@@ -1,6 +1,7 @@
 """Phase 4 #3/#11: a verified high-priority item takes a weaker unproduced item's slot; uploaded, scheduled and
 gate-approved items never move (studio/schedule.py)."""
 import datetime as dt
+import unittest
 
 from studio import schedule
 
@@ -68,3 +69,33 @@ def test_never_moves_a_numbered_map_short_or_a_finished_video(monkeypatch):
     assert r["moved"] is None
     assert r["placed"]["en"] == [(NOW.date() + dt.timedelta(days=4)).isoformat(), "8:00 AM"]  # first free slot
     assert {i["slug"]: i["en"] for i in qq["items"]}["secret-mapspot"] == items[1]["en"]
+
+
+class SwapTests(unittest.TestCase):
+    def q(self):
+        return {"items": [{"slug": "aa-guide", "item": "short", "en": ["2026-12-17", "8:00 AM"]},
+                          {"slug": "bb-quiz", "item": "short", "en": ["2026-12-03", "6:00 PM"]},
+                          {"slug": "cc-done", "item": "short", "en": ["2026-12-04", "8:00 AM"]}]}
+
+    def test_swap_exchanges_slots_and_records_the_reason(self):
+        from studio import schedule
+        q = self.q()
+        e = schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=q, uploaded=set(), store={},
+                          write=False, now=__import__("datetime").datetime(2026, 11, 28, 20, 0))
+        self.assertEqual(q["items"][0]["en"], ["2026-12-03", "6:00 PM"])
+        self.assertEqual(q["items"][1]["en"], ["2026-12-17", "8:00 AM"])
+        self.assertEqual(e["why"], "holiday buying window")
+        self.assertEqual(len(q["items"][0]["moves"]), 1)
+
+    def test_swap_refuses_uploaded_approved_and_missing_reason(self):
+        from studio import schedule, approvals
+        now = __import__("datetime").datetime(2026, 11, 28, 20, 0)
+        with self.assertRaises(ValueError):
+            schedule.swap("aa-guide", "cc-done", "en", "holiday buying window", queue=self.q(),
+                          uploaded={("cc-done", "short")}, store={}, write=False, now=now)
+        store = {approvals.key_of("bb-quiz", "short", "youtube-en"): {"state": "AUTO_APPROVED"}}
+        with self.assertRaises(ValueError):
+            schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
+                          store=store, write=False, now=now)
+        with self.assertRaises(ValueError):
+            schedule.swap("aa-guide", "bb-quiz", "en", "", queue=self.q(), uploaded=set(), store={}, write=False, now=now)

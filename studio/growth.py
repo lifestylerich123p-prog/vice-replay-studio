@@ -206,6 +206,34 @@ def audit(lang):
         "unavailable": UNAVAILABLE}
 
 
+def patterns(r):
+    """What wins on THIS channel (owner Nov 28 learning engine): medians by content category (studio.mix, from our
+    episode files) and by length, at matched ages. Each language on its own; n shown; n < 5 = preliminary."""
+    from . import mix
+    reg_f = LEARN / ("uploads-es.json" if r["lang"] == "es" else "uploads.json")
+    try:
+        reg = json.loads(reg_f.read_text())
+    except (OSError, ValueError):
+        reg = {}
+    out = {"category": {}, "length": {}}
+    for v in r.get("shorts", []):
+        slug = (reg.get(v["id"]) or {}).get("slug")
+        try:
+            cat = mix.category(json.loads((ROOT / "episodes" / f"{slug}.json").read_text())) if slug else "unknown"
+        except (OSError, ValueError):
+            cat = "unknown"
+        length = round(v["avg_sec"] * 100 / v["avg_pct"]) if v.get("avg_sec") and v.get("avg_pct") else None
+        band = None if length is None else ("<=18 s" if length <= 18 else "19-30 s" if length <= 30 else "31 s+")
+        for dim, key in (("category", cat), ("length", band or "unknown")):
+            out[dim].setdefault(key, []).append(v)
+    table = {}
+    for dim, groups in out.items():
+        table[dim] = {k: {"n": len(vs), "views_72h": _med([x["at_72h"] for x in vs]), "views": _med([x["views"] for x in vs]),
+                          "stayed_pct": _med([x["stayed_pct"] for x in vs]), "avg_pct": _med([x["avg_pct"] for x in vs]),
+                          "subs_per_1k": _med([x["subs_per_1k"] for x in vs])} for k, vs in groups.items()}
+    return table
+
+
 def md(r):
     if r.get("error"):
         return f"## {r['lang'].upper()}: {r['error']}\n"
@@ -232,6 +260,11 @@ def md(r):
     lines += ["", "| Weakest | views | 72 h | stayed | % viewed | hook kept | problem |", "|---|---|---|---|---|---|---|"]
     lines += [f"| {v['title'][:55]} | {v['views']} | {v['at_72h']} | {v['stayed_pct']} | {v['avg_pct']} | "
               f"{v.get('hook_kept_pct')} | {v.get('problem')} |" for v in r["bottom"]]
+    for dim, rows in (r.get("patterns") or {}).items():
+        lines += ["", f"| By {dim} | n | median views | at 72 h | stayed | % viewed | subs/1k |", "|---|---|---|---|---|---|---|"]
+        for k, m in sorted(rows.items(), key=lambda kv: -(kv[1]["views"] or 0)):
+            lines.append(f"| {k}{' (prelim.)' if m['n'] < 5 else ''} | {m['n']} | {m['views']} | {m['views_72h']} | "
+                         f"{m['stayed_pct']} | {m['avg_pct']} | {m['subs_per_1k']} |")
     lines += ["", "Unavailable through the API: " + "; ".join(r["unavailable"]) + "."]
     return "\n".join(lines) + "\n"
 
@@ -240,6 +273,9 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     langs = [argv[argv.index("--lang") + 1]] if "--lang" in argv else ["en", "es"]
     out = {lang: audit(lang) for lang in langs}
+    for r in out.values():
+        if not r.get("error"):
+            r["patterns"] = patterns(r)
     old = json.loads((LEARN / "growth-audit.json").read_text()) if (LEARN / "growth-audit.json").exists() else {}
     old.update(out)
     (LEARN / "growth-audit.json").write_text(json.dumps(old, indent=1, ensure_ascii=False, default=str))

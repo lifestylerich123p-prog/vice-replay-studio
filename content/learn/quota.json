@@ -134,13 +134,13 @@
   "registry_est": 600
  },
  "2026-11-28": {
-  "used": 811,
+  "used": 826,
   "calls": {
-   "GET channels": 124,
-   "GET playlistItems": 35,
+   "GET channels": 130,
+   "GET playlistItems": 39,
    "GET playlists": 3,
    "POST playlistItems": 2,
-   "GET videos": 38,
+   "GET videos": 43,
    "PUT videos": 3,
    "PUT playlistItems": 3,
    "GET commentThreads": 11,

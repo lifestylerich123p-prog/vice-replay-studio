@@ -3,6 +3,7 @@ Allow the scheduling engine to move weaker, unproduced concepts when a verified 
 with videos that are already publicly scheduled without a documented reason").
 
     python -m studio.schedule place <slug> --lang en|es [--within 14] [--priority timely|followup|evergreen|experiment]
+    python -m studio.schedule swap <slug_a> <slug_b> --lang en|es --why "..."   # exchange two unpublished slots, logged
 
 Puts an item into the earliest plan slot (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM; config auto_publish*.slots)
 that is free, or held by a WEAKER item that can still move: not uploaded (registry), not past the gate into
@@ -124,15 +125,77 @@ def _done(q, item, moved, write):
     return {"placed": item, "moved": moved}
 
 
+LOG = ROOT / "content" / "learn" / "schedule-log.jsonl"
+
+
+def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write=True, now=None):
+    """Exchange two unpublished items' slots in one language (owner Nov 28: "intelligently reposition unpublished
+    evergreen content when justified... log every scheduling change"). Same publishing frequency, no duplicates.
+    Refuses: an uploaded item, one already past the gate (AUTO_APPROVED/UPLOADING/SCHEDULED/PUBLISHED: its approval is
+    bound to its slot), a numbered map-series Short (would renumber later spots), "pinned": true, an item whose
+    episode "expires" before its new slot, a slot already in the past, and an empty reason."""
+    if not why or len(why.strip()) < 10:
+        raise ValueError("give the reason for the change (--why), it goes into the schedule log")
+    raw = QUEUE.read_text() if queue is None else None
+    q = queue if queue is not None else json.loads(raw)
+    uploaded = uploaded if uploaded is not None else _registry(lang)
+    store = store if store is not None else approvals._load()
+    items = {it["slug"]: it for it in q["items"] if isinstance(it.get(lang), list)}
+    now = now or dt.datetime.now()
+    for slug in (slug_a, slug_b):
+        it = items.get(slug)
+        if it is None:
+            raise ValueError(f"{slug} has no {lang} slot")
+        if it.get("pinned") or (slug, it.get("item", "short")) in uploaded:
+            raise ValueError(f"{slug} is pinned or already uploaded: it keeps its slot")
+        rec = store.get(approvals.key_of(slug, it.get("item", "short"), "youtube-es" if lang == "es" else "youtube-en"))
+        if rec and rec.get("state") in ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED"):
+            raise ValueError(f"{slug} already passed the gate ({rec['state']}): its approval is bound to its slot")
+        if _series_member(it):
+            raise ValueError(f"{slug} is a numbered map Short: moving it would renumber every later spot")
+        if dt.datetime.strptime(it[lang][0] + " " + it[lang][1], "%Y-%m-%d %I:%M %p") <= now:
+            raise ValueError(f"{slug}'s slot is already in the past")
+    a, b = items[slug_a], items[slug_b]
+    for it, new in ((a, b[lang]), (b, a[lang])):
+        try:
+            exp = json.loads((ROOT / "episodes" / f"{it['slug']}.json").read_text()).get("expires")
+        except (OSError, ValueError):
+            exp = None
+        if exp and new[0] > exp:
+            raise ValueError(f"{it['slug']} expires {exp}, before its new slot {new[0]}")
+    old_a, old_b = list(a[lang]), list(b[lang])
+    a[lang], b[lang] = old_b, old_a
+    entry = {"at": now.isoformat(timespec="minutes"), "lang": lang, "swap": [
+        {"slug": slug_a, "from": old_a, "to": old_b}, {"slug": slug_b, "from": old_b, "to": old_a}], "why": why.strip()}
+    for it in (a, b):
+        it.setdefault("moves", []).append({"at": entry["at"], "lang": lang, "why": why.strip()[:200]})
+    if write:
+        QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1 if raw and raw.startswith('{\n "') else 2) + "\n")
+        with LOG.open("a") as f:
+            f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    return entry
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.schedule")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    w = sub.add_parser("swap")
+    w.add_argument("slug_a")
+    w.add_argument("slug_b")
+    w.add_argument("--lang", choices=("en", "es"), default="en")
+    w.add_argument("--why", required=True)
     p = sub.add_parser("place")
     p.add_argument("slug")
     p.add_argument("--lang", choices=("en", "es"), default="en")
     p.add_argument("--priority", choices=list(PRIORITY), default="evergreen")
     p.add_argument("--within", type=int, default=14)
     a = ap.parse_args(argv)
+    if a.cmd == "swap":
+        e = swap(a.slug_a, a.slug_b, a.lang, a.why)
+        for m in e["swap"]:
+            print(f"{m['slug']} ({a.lang}): {m['from'][0]} {m['from'][1]} -> {m['to'][0]} {m['to'][1]}")
+        print(f"logged in {LOG.relative_to(ROOT)}: {e['why']}")
+        return
     r = place(a.slug, a.lang, a.priority, a.within)
     print(f"{a.slug} -> {a.lang} {r['placed'][a.lang]}")
     if r["moved"]:

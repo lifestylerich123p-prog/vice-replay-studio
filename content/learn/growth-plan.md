@@ -58,8 +58,10 @@ YouTube copy 1,204 views, 118% viewed = rewatched): a real search question ("gta
 search term); ~12 s in 4 beats; line 1 = the answer with the place name ("...is in Key Lento"); beat 2 = the map card
 on the spot; beat 3 = one useful extra step ("open the map, pick Style, then Footwear"); beat 4 ends mid-sentence so
 it loops; caption = answer + "Save this for when you play 📌". Weaker TikTok posts were 25-40 s news cards with
-0-8% full watch. Mask location (16 s, same pattern) got 416 views in ~4 h. Rule for new location Shorts: 10-18 s,
-answer in the first line, map by second 3, one useful extra, loop ending; no padding segments. Original every time:
+0-8% full watch. Mask location (16 s, same pattern) got 416 views in ~4 h. Keep for new location Shorts: answer in the first line, map by second 3, one useful extra, loop ending, no padding.
+**Length is NOT settled** (Nov 28 studio.growth patterns, English YouTube): <=18 s Shorts median 287 views / stayed proxy
+27.5% / 71% viewed (n 10) vs 19-30 s 377 / 39.5% / 66% (n 30, launch-week hype inflates it). One TikTok winner is not
+proof: length is the planned week-2 test (experiments.json en-length), not a rule. Original every time:
 same structure, new verified place; never re-post the same video.
 
 **Mix for future uncommitted production** (config/channel.json content_mix, studio.mix): 40% location + interactive

@@ -580,8 +580,8 @@
    "slug": "gta6-map-quiz-places",
    "item": "short",
    "en": [
-    "2026-12-03",
-    "6:00 PM"
+    "2026-12-17",
+    "8:00 AM"
    ],
    "approved": "Nov 26 (owner: \"approve and check everything\"): map/tier formats from the mid-week verdict; facts in 2+ sources (re-check right before upload)",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
@@ -590,7 +590,14 @@
     "2026-12-02",
     "12:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "moves": [
+    {
+     "at": "2026-11-28T22:46",
+     "lang": "en",
+     "why": "Time-sensitive commercial window: PS5 Pro buying guide moved before the December holiday shopping peak (was Dec 17); the evergreen map quiz takes its slot. Owner Nov 28 dynamic scheduling."
+    }
+   ]
   },
   {
    "slug": "gta6-alligators-where",
@@ -810,11 +817,18 @@
    "item": "short",
    "es_only": true,
    "es": [
-    "2026-12-06",
-    "12:30 PM"
+    "2026-12-15",
+    "7:00 PM"
    ],
    "approved": "Nov 23 (owner \"all\": fill the open slots with new lettering Shorts; owner can pull any before its slot)",
-   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)"
+   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
+   "moves": [
+    {
+     "at": "2026-11-28T22:46",
+     "lang": "es",
+     "why": "Time-sensitive commercial window: Spanish PS5 Pro buying guide moved before the holiday shopping peak (was Dec 15); evergreen 'sin doblaje' experiment takes its slot. Dec 6 12:30 PM is a natural-title"
+    }
+   ]
   },
   {
    "slug": "gta6-barber-shop-where",
@@ -1026,12 +1040,24 @@
    "item": "short",
    "approved": "Nov 28 owner request (PS5 Pro buying Short, verified sources; gate decides)",
    "en": [
-    "2026-12-17",
-    "8:00 AM"
+    "2026-12-03",
+    "6:00 PM"
    ],
    "es": [
-    "2026-12-15",
-    "7:00 PM"
+    "2026-12-06",
+    "12:30 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-11-28T22:46",
+     "lang": "en",
+     "why": "Time-sensitive commercial window: PS5 Pro buying guide moved before the December holiday shopping peak (was Dec 17); the evergreen map quiz takes its slot. Owner Nov 28 dynamic scheduling."
+    },
+    {
+     "at": "2026-11-28T22:46",
+     "lang": "es",
+     "why": "Time-sensitive commercial window: Spanish PS5 Pro buying guide moved before the holiday shopping peak (was Dec 15); evergreen 'sin doblaje' experiment takes its slot. Dec 6 12:30 PM is a natural-title"
+    }
    ]
   }
  ],

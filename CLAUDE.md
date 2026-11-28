@@ -52,6 +52,17 @@ hypothetical / fiction). Details: docs/OPERATIONS.md "Phase 3 tools".
 
 **Phase 6-7 (owner Nov 26)**: comments only via `python -m studio.comments post` (channel/public/duplicate/affiliate checks + read-back; never say "pinned"). Affiliate links only through `studio/affiliate.py` (`python -m studio.affiliate status|plan`): account confirmed by the owner, but each PROPERTY must be listed in Associates Central (vicereplay.com yes; YouTube EN/ES + Instagram unverified = no links there), relevant to the video/page, disclosure first, no typed prices, direct amazon.com links only. Every Short needs a `claims` ledger from Nov 30 (`python -m studio.sources`: direct vs search-summary, independence, hedged wording) and `hook_type`/`first_frame`. `python -m studio.cycle` is the one-table check of the autonomous cycle. Lacy campaign clips stay public until the pool pays out (content/campaigns/lacy-gta6.json). No subscriptions, credit purchases or paid ads.
 
+**Nov 28 (owner: "next development phase", a profitable GTA 6 media business)**: research sources go in
+`content/learn/research-sources.json` by tier (official / independent testing / secondary / speculation) with what we
+actually read; never present secondary reporting as first-hand testing. `python -m studio.patchwatch` (2:04 AM run)
+flags new GTA 6 patch headlines and the booked Shorts/guides to re-check. `python -m studio.schedule swap <a> <b> --lang
+en|es --why "..."` repositions two unpublished, non-numbered, not-yet-approved items (time-sensitive or commercial
+windows), logged in `content/learn/schedule-log.jsonl`. `studio.growth` shows per-channel patterns by category and
+length at matched ages (each language on its own; n < 5 = preliminary). The 5 AM helper builds one item a day from
+`docs/WEBSITE-ROADMAP.md`. Gameplay clips: `rights/gameplay-clips.json` (source, owner, location, edition, date,
+version, resolution, rights, which unpublished Shorts each clip upgrades); shot list `rights/gameplay-shot-list.md`.
+Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`.
+
 ## Rules for this channel
 - **Footage**: everything in `media/` is used as backgrounds. Allowed: official Rockstar screenshots
   (`media/official/`, 175 incl. 37 Ultimate Edition shots of cars/shops/style, named by place/character/car, incl. vintage-* and `leonida-map-poster.jpg`, Rockstar's

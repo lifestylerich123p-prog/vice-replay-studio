@@ -1,0 +1,21 @@
+{
+ "_note": "Registry of original gameplay clips (owner Nov 28). One entry per file in media/gameplay (pulled from the Drive drop zone by python -m studio.gameplay). Required: file, source (owner-capture / creator-permission with the written permission's location), owner, location, console_edition, recorded (date), game_version, resolution, shot_list (number in rights/gameplay-shot-list.md or null), videos (slugs it can improve), rights (what we may do with it). Never AI-generated footage presented as gameplay; never downloaded clips. A new clip whose shot_list number matches the table lists the unpublished Shorts it can upgrade (the 1 PM run re-renders those with use_gameplay before their gate).",
+ "shot_list_to_videos": {
+  "1": ["gta6-shoe-store-where", "gta6-clothing-stores-where", "gta6-tattoo-shops-where", "gta6-barber-shop-where", "gta6-mask-where", "gta6-map-easter-eggs-filter", "gta6-interactive-map-howto"],
+  "2": ["gta6-shoe-store-where"],
+  "3": ["gta6-mask-where"],
+  "4": ["gta6-tattoo-shops-where"],
+  "5": ["gta6-barber-shop-where"],
+  "6": ["gta6-clothing-stores-where"],
+  "7": ["gta6-sell-cars-where"],
+  "8": ["gta6-skip-time-sleep"],
+  "9": ["gta6-atm-robbery-guide"],
+  "10": ["gta6-fishing-pays"],
+  "11": ["gta6-backrooms-where"],
+  "12": ["gta6-silent-hill-hotel"],
+  "13": ["gta6-white-fox-where", "gta6-black-panther-where"],
+  "14": ["gta6-fast-travel-skip"],
+  "16": ["gta6-ps5-pro-worth-it-buy"]
+ },
+ "clips": []
+}
