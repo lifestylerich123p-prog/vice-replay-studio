@@ -11,7 +11,7 @@
   "¿VALE LA PENA?",
   "vice-city-21.jpg"
  ],
- "lede": "Respuesta corta: <b>la PS5 Pro es el mejor lugar para jugar GTA 6, pero no da 60 FPS.</b> Todas las consolas lo corren a 30 FPS. Esto es lo que cambia la Pro, según las pruebas de Digital Foundry publicadas esta semana.",
+ "lede": "Respuesta corta: <b>la PS5 Pro es el mejor lugar para jugar GTA 6, pero no da 60 FPS.</b> Todas las consolas lo corren a 30 FPS. Esto es lo que cambia la Pro, según las pruebas de Digital Foundry publicadas esta semana. <i>Actualizado el 28 de nov.: la página oficial de Sony confirma que GTA VI es PS5 Pro Enhanced, con PSSR y sombras con trazado de rayos; Rockstar sigue en 30 FPS, sin modo rendimiento antes de la versión de PC.</i>",
  "sections": [
   [
    "30 FPS en todas las consolas",
@@ -19,7 +19,11 @@
   ],
   [
    "Lo que mejora la PS5 Pro",
-   "<ul class=\"list\"><li><b>Imagen más nítida</b> con escalado PSSR.</li><li><b>Sombras con trazado de rayos.</b></li><li><b>Rendimiento más estable:</b> la PS5 normal puede bajar a poco más de 20 en la acción intensa, según Digital Foundry.</li></ul>"
+   "<ul class=\"list\"><li><b>PS5 Pro Enhanced</b> (confirmado por Sony): escalado PSSR y sombras con trazado de rayos.</li><li><b>Imagen más nítida:</b> PSSR convierte la misma imagen interna en una salida mucho más limpia, cerca de 4K.</li><li><b>Sombras más limpias:</b> el trazado de rayos quita los bordes cuadrados de las sombras de la PS5 normal, según las pruebas de Digital Foundry citadas por la prensa.</li><li><b>30 FPS más estables:</b> casi perfectos en la Pro tras más de 50 horas de pruebas (una bajada breve a 24 en la peor prueba de explosiones); la PS5 normal baja a poco más de 20 con más frecuencia.</li></ul>"
+  ],
+  [
+   "Resolución nativa o escalada: qué significa \"4K\"",
+   "<p>Según las pruebas de Digital Foundry citadas por la prensa, la <b>resolución interna (nativa) ronda los 1440p tanto en PS5 como en PS5 Pro</b>. La diferencia está en el escalado: en la PS5 Pro, PSSR reconstruye esa imagen hasta una <b>salida cercana a 4K</b>; la PS5 normal usa un escalado más simple. O sea, \"PS5 Pro Enhanced\" significa una imagen más nítida, no 4K nativo ni 60 FPS. Rockstar no ha publicado cifras oficiales de resolución. ¿Por qué no hay 60 FPS? El límite es el procesador, y el de la Pro es apenas un poco más rápido que el de la PS5 normal.</p>"
   ],
   [
    "¿Quién debería cambiarse?",
@@ -33,7 +37,7 @@
   ],
   [
    "¿GTA 6 es PS5 Pro Enhanced?",
-   "Sí. GTA 6 tiene la etiqueta PS5 Pro Enhanced en la PlayStation Store, pero eso no significa 60 FPS: Rockstar apunta a 30 FPS también en PS5 Pro, con escalado PSSR y sombras con trazado de rayos extra. Rockstar no ha dicho la resolución exacta; lo de 4K viene de reglas filtradas de la etiqueta, no de Rockstar."
+   "Sí. La página oficial de Sony de GTA VI lo marca como PS5 Pro Enhanced, con escalado PSSR y sombras con trazado de rayos. Sigue a 30 FPS (el objetivo de Rockstar), y las pruebas de Digital Foundry citadas por la prensa ubican la resolución interna en unos 1440p, con PSSR llevando la salida cerca de 4K: más nítida, pero no 4K nativo."
   ],
   [
    "¿GTA 6 se ve mejor en PS5 Pro?",
@@ -75,6 +79,22 @@
   [
    "TweakTown: Rockstar confirms 30 FPS on PS5 Pro with PSSR and ray-traced shadows",
    "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html"
+  ],
+  [
+   "PlayStation: GTA VI features on PS5 / PS5 Pro (official)",
+   "https://www.playstation.com/GTAVIfeatures/"
+  ],
+  [
+   "PlayStation Blog: pre-load GTA VI on PS5 (official, Nov 10)",
+   "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/"
+  ],
+  [
+   "TweakTown: GTA 6 struggles to hold 30 FPS on base PS5 more often than expected",
+   "https://www.tweaktown.com/news/114764/gta-6-struggles-to-hold-30-fps-on-base-ps5-more-often-than-expected/index.html"
+  ],
+  [
+   "Dexerto: GTA 6's PS5 Pro upgrade is bigger than you might expect",
+   "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
   ]
  ],
  "modified": "2026-11-28"

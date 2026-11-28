@@ -11,7 +11,7 @@
   "WORTH IT?",
   "vice-city-21.jpg"
  ],
- "lede": "Short answer: <b>the PS5 Pro is the best place to play GTA 6, but it doesn't get you 60 FPS.</b> Every console runs the game at 30 FPS. Here's what the Pro changes, based on Digital Foundry's testing. <i>Updated Nov 26: Rockstar says no 60 FPS mode is coming to consoles before a PC version.</i>",
+ "lede": "Short answer: <b>the PS5 Pro is the best place to play GTA 6, but it doesn't get you 60 FPS.</b> Every console runs the game at 30 FPS. Here's what the Pro changes, based on Digital Foundry's testing. <i>Updated Nov 28: Sony's GTA VI feature page confirms PS5 Pro Enhanced with PSSR and ray-traced shadows; Rockstar still targets 30 FPS, with no performance mode before a PC version.</i>",
  "sections": [
   [
    "30 FPS on every console",
@@ -19,15 +19,15 @@
   ],
   [
    "What the PS5 Pro improves",
-   "<ul class=\"list\"><li><b>A sharper image</b> with PSSR upscaling.</li><li><b>Ray-traced shadows.</b></li><li><b>Steadier performance:</b> the base PS5 can dip into the low 20s in heavy action, according to Digital Foundry's testing.</li></ul>"
+   "<ul class=\"list\"><li><b>PS5 Pro Enhanced</b> (confirmed by Sony): PSSR upscaling and ray-traced shadows.</li><li><b>A sharper image:</b> PSSR turns the same internal image into a much cleaner, near-4K output.</li><li><b>Cleaner shadows:</b> the ray-traced shadows remove the blocky shadow artifacts seen on base PS5, per Digital Foundry's testing as reported.</li><li><b>Steadier 30 FPS:</b> reported as near-flawless on Pro over 50+ hours of testing (one brief dip to 24 in a worst-case explosion test), while the base PS5 drops into the low 20s more often.</li></ul>"
+  ],
+  [
+   "Native vs upscaled: what \"4K\" means here",
+   "<p>Digital Foundry's testing, as reported, puts the <b>internal (native) resolution around 1440p on both PS5 and PS5 Pro</b>. The difference is the upscaler: on PS5 Pro, PSSR rebuilds that image to an <b>output close to 4K</b>; the base PS5 uses a simpler upscale. So \"PS5 Pro Enhanced\" means a sharper picture, not native 4K and not 60 FPS. Rockstar hasn't published official resolution numbers. Why no 60 FPS? The limit is the CPU, and the Pro's CPU is only slightly faster than the base PS5's.</p>"
   ],
   [
    "Who should upgrade",
    "<ul class=\"list\"><li><b>Buying a console for GTA 6 anyway:</b> the Pro is the best version. <a href=\"https://www.amazon.com/s?k=PS5+Pro&tag=vicereplay-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See PS5 Pro (affiliate)</a>.</li><li><b>Already on a base PS5:</b> the game is fully playable; the Pro is a nice-to-have, not a must. A <a href=\"https://www.amazon.com/s?k=PS5+compatible+2TB+NVMe+SSD+with+heatsink&tag=vicereplay-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">storage upgrade (affiliate)</a> may matter more for the 212 GB install.</li><li><b>On Xbox Series S:</b> it's the weakest version, per the same testing; Series X or PS5 Pro look clearly better.</li></ul>"
-  ],
-  [
-   "Black Friday",
-   "<p>Consoles and bundles often drop on Black Friday (November 27, 2026). <a href=\"/guides/gta-6-black-friday/\">Our Black Friday page</a> tracks what's worth it for GTA 6.</p>"
   ]
  ],
  "faq": [
@@ -37,7 +37,7 @@
   ],
   [
    "Is GTA 6 PS5 Pro Enhanced?",
-   "Yes. GTA 6 carries the PS5 Pro Enhanced label on the PlayStation Store, but the label doesn't mean 60 FPS: Rockstar targets 30 FPS on PS5 Pro too, with PSSR upscaling and extra ray-traced shadows. Rockstar hasn't said the exact resolution; the 4K claims come from leaked label rules, not from Rockstar."
+   "Yes. Sony's GTA VI feature page lists it as PS5 Pro Enhanced, with PSSR upscaling and ray-traced shadows. It still runs at 30 FPS (Rockstar's target), and testing reported by Digital Foundry puts the internal resolution around 1440p, with PSSR upscaling the output close to 4K: sharper, but not native 4K."
   ],
   [
    "Is GTA 6 better on PS5 Pro?",
@@ -107,6 +107,22 @@
   [
    "TweakTown: Rockstar confirms 30 FPS on PS5 Pro with PSSR and ray-traced shadows",
    "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html"
+  ],
+  [
+   "PlayStation: GTA VI features on PS5 / PS5 Pro (official)",
+   "https://www.playstation.com/GTAVIfeatures/"
+  ],
+  [
+   "PlayStation Blog: pre-load GTA VI on PS5 (official, Nov 10)",
+   "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/"
+  ],
+  [
+   "TweakTown: GTA 6 struggles to hold 30 FPS on base PS5 more often than expected",
+   "https://www.tweaktown.com/news/114764/gta-6-struggles-to-hold-30-fps-on-base-ps5-more-often-than-expected/index.html"
+  ],
+  [
+   "Dexerto: GTA 6's PS5 Pro upgrade is bigger than you might expect",
+   "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
   ]
  ],
  "pair": "ps5-pro-gta-6-vale-la-pena",
