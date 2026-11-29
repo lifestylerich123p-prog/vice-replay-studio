@@ -79,7 +79,7 @@ def _licensing():
 
 def _merchants():
     try:
-        return json.load(open(ROOT / "site" / "affiliates.json")).get("merchants", {})
+        return json.load(open(os.environ.get("AFFILIATES_FILE") or ROOT / "site" / "affiliates.json")).get("merchants", {})
     except (OSError, ValueError):
         return {}
 
@@ -104,7 +104,7 @@ def _merchant_links(doc):
 
 def _unapproved_hosts(doc):
     try:
-        cfg = json.loads((ROOT / "site" / "affiliates.json").read_text())
+        cfg = json.loads(Path(os.environ.get("AFFILIATES_FILE") or ROOT / "site" / "affiliates.json").read_text())
     except (OSError, ValueError):
         return []
     bad = set(cfg.get("unapproved_link_hosts", []))

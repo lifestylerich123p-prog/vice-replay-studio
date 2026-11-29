@@ -24,16 +24,16 @@
    "cookie_days": null,
    "deep_links": "unverified",
    "regions": "unverified",
-   "status": "VERIFY_ACTIVE_AGREEMENT",
+   "status": "OWNER_CONFIRMED_ACTIVE - PROMO_TERMS_UNVERIFIED",
    "enabled": false,
    "evidence": "Nov 29 owner screenshot (app.impact.com): tracking link razer.a9yw.net/xJgQa1 for the Razer Affiliate Program, landing page rzr.to/Aff-store, created Nov 29 2026 22:21:33, subIds N/A, earnings $0.00. Razer's own affiliate page says the program runs on the Impact marketplace (search summary). Commission and cookie terms seen only on third-party sites and they disagree (3-10%, 14 or 30 days): not used.",
    "verify_before_enabling": [
-    "Impact: Brands -> Razer -> contract status says Active, and note the commission and cookie (referral period) terms",
-    "Impact contract: allowed promotional methods (website content: yes/no; YouTube and social media; coupon/deal wording)",
-    "Impact contract: required disclosure wording or brand rules for Razer",
-    "whether deep links to individual products are allowed (if yes, create each one in Impact's Create a Link, never by editing the URL)",
-    "which countries/stores the program covers (US only? the Spanish pages need a store their readers can buy from)",
-    "click the tracking link once on your phone and confirm it opens Razer's store (we don't click it from automation: that would add a fake click)"
+    "Impact -> Brands -> Razer -> Contract/Terms: allowed promotional methods include website/content (vicereplay.com)",
+    "approved properties: vicereplay.com listed (and whether YouTube/Instagram are allowed; they stay off until listed)",
+    "required disclosure or brand rules (we already show a general disclosure before every affiliate link)",
+    "countries/stores the program pays on (US only? the Spanish pages need a store their readers can buy from)",
+    "optional: product deep links made in Impact's Create a Link for the products in docs/MONETIZATION-REGISTER.md (never edit the URL by hand)",
+    "one tap on the tracking link from your phone lands on Razer's store (we don't click it from automation: that would be a fake click)"
    ],
    "disclosure_en": "Vice Replay may earn a commission from qualifying purchases through our links. This does not increase your purchase price.",
    "disclosure_es": "Vice Replay puede ganar una comisión por compras que cumplan los requisitos hechas con nuestros enlaces. No sube tu precio.",
@@ -46,8 +46,15 @@
      "date": "2026-11-29",
      "source": "connected Gmail (read-only)",
      "note": "Impact email from 'Razer Affiliate Program' at 14:17 UTC: invitation to the program + partner account created (username ViceReplayTV). Invitation/account only: no contract terms in it. Status unchanged: terms, permitted methods and regions still unverified."
+    },
+    {
+     "date": "2026-11-29",
+     "source": "owner (chat)",
+     "note": "Owner: 'My Razer affiliate partnership is active.' Recorded as owner-confirmed active. Commission, promotional methods and approved properties not visible to us (no Impact access from the chat; the connected Gmail has only the invitation, a login alert and an Impact digest, no contract terms)."
     }
-   ]
+   ],
+   "partnership": "active (owner confirmed in chat, Nov 29)",
+   "activation_rule": "Owner, Nov 29: activate eligible Razer links without another routine approval once the applicable promotional terms are verified: (1) vicereplay.com is an approved property / website content is an allowed method, (2) any required disclosure or brand wording, (3) which countries the store link serves (decides whether the Spanish pages get it). Commission and cookie terms are recorded only in the owner's private Drive record (public repo)."
   },
   "newegg": {
    "name": "Newegg",

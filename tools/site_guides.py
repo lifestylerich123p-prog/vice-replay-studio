@@ -1655,7 +1655,7 @@ def self_host_fonts():
 
 def merchants():
     try:
-        return json.load(open(os.path.join(STUDIO, "site", "affiliates.json"))).get("merchants", {})
+        return json.load(open(os.environ.get("AFFILIATES_FILE") or os.path.join(STUDIO, "site", "affiliates.json"))).get("merchants", {})
     except (OSError, ValueError):
         return {}
 
@@ -1688,10 +1688,12 @@ def advisor_html(lang="en"):
     L = "es" if es else "en"
     ms = merchants()
     on = [m for m in ms.values() if m.get("enabled")]
-    disc = " ".join(m.get("disclosure_es" if es else "disclosure_en", "") for m in on)
     lead = ("Divulgación de afiliados: " if es else "Affiliate disclosure: ")
     generic = ("Vice Replay puede ganar una comisión por compras que cumplan los requisitos hechas con nuestros enlaces. No sube tu precio. "
                if es else "Vice Replay may earn a commission from qualifying purchases through our links. This does not increase your purchase price. ")
+    # each merchant's own required wording once (Amazon's exact sentence; Razer's matches the general one, so it isn't repeated)
+    disc = " ".join(dict.fromkeys(t for t in (m.get("disclosure_es" if es else "disclosure_en", "").strip() for m in on)
+                                  if t and t not in generic))
     src = d["sources"]
     btns = "".join(f'<button type="button" class="vrpick" data-pick="{p["id"]}" aria-pressed="false">{html.escape(p[L])}</button>'
                    for p in d["platforms"])
