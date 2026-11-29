@@ -43,8 +43,13 @@ def gate(steps, push):
 
 
 def sync(repo):
+    code, out = _run(["git", "fetch", "-q", "origin", "main"], repo)
+    if code:
+        return False, "fetch failed: " + out[-200:]
+    if _run(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], repo)[0] == 0:
+        return True, "remote has nothing new (no rebase needed)"
     code, out = _run(["git", "pull", "--rebase", "--autostash", "origin", "main"], repo)
-    return code == 0, out.splitlines()[-1] if out else "up to date"
+    return code == 0, out.splitlines()[-1] if out else "rebased"
 
 
 def tests(reuse=False):
