@@ -3251,7 +3251,7 @@
   "slug": "gta6-sell-jewelry-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -3306,24 +3306,60 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-01",
    "6:00 PM"
   ],
-  "title": "GTA 6 where to sell jewelry: best fence 💎 #GTA6 #Shorts",
+  "title": "GTA 6 sell jewelry to Yasmani: the best rate 💎 #GTA6",
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short.mp4",
-  "duration": 16.4,
-  "spec_hash": "0e330953c80907e4dde881224a498e462d10aa327b98a868694a646af3752471",
-  "evaluated_at": "2026-11-29 03:53 ET",
+  "duration": 20.2,
+  "spec_hash": "b7ed1224ade60bee8ae022167d9ca6ce627049758ef0a922bc0f725cada636a3",
+  "evaluated_at": "2026-11-29 08:50 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+  "reviews": [],
+  "advice": [
+   "title: 'GTA 6 sell jewelry to Yasmani: the best rate 💎' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "advice": [],
-  "video_sha256": "b96b03adf4e2ff7694a524361fb6f29edb9d186c0438b50886b3d5bb807961fc"
+  "video_sha256": "3e30799520d11c04b39c732e7b2857de9e832dbcdd6093a105e863d9106678de"
  },
  "gta6-sell-jewelry-where:short:youtube-es": {
   "slug": "gta6-sell-jewelry-where",
@@ -3384,6 +3420,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -3392,16 +3446,18 @@
   ],
   "title": "GTA 6: dónde VENDER joyas 💎 #GTA6 #Shorts",
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short-es.mp4",
-  "duration": 20.9,
-  "spec_hash": "b586dd63413620a1d987fb32e59c6b200dd20094823a220cf09ac236583b7ac1",
-  "evaluated_at": "2026-11-29 03:53 ET",
+  "duration": 26.7,
+  "spec_hash": "3910524b45edd74778af83c27b7e0ca478a78269c6d918a12dca126be79f0848",
+  "evaluated_at": "2026-11-29 08:50 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "cca0b2ade8817ada84fefb51714fd4cdde7565d3049859fb306cc9356952fb26"
+  "advice": [
+   "title: 'GTA 6 sell jewelry to Yasmani: the best rate 💎' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "87c01f2015a60f99842d476b17a656ba15f1003556e82e0c5115108a8ffc298e"
  },
  "gta6-white-fox-where:short:youtube-en": {
   "slug": "gta6-white-fox-where",
@@ -4906,26 +4962,40 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot"
    ]
   ],
-  "publish": [
-   "2026-12-10",
-   "6:00 PM"
-  ],
+  "publish": null,
   "title": "GTA 6 car dealership location: there isn't one 🚗 #GTA6 #Shorts",
   "video": "output/gta6-car-dealership/gta6-car-dealership-short.mp4",
-  "duration": 13.4,
-  "spec_hash": "dfb12364f45979d5cb102904eecd8826a76cd8fe58f3318fd0f5c418b607282f",
-  "evaluated_at": "2026-11-29 03:59 ET",
+  "duration": 15.5,
+  "spec_hash": "3b9c5b09b48a135039f7ea1bdaf9b20d1d6c28f7edb0c3b2f934521c7134846e",
+  "evaluated_at": "2026-11-29 08:50 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "no publishing slot"
   ],
   "advice": [
    "title: 'GTA 6 car dealership location: there isn't one 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "bea847e25d97435b07a7c7028ebd6fa91175d70b444db6d4b67d6524751d96a9"
+  "video_sha256": "a7c9e5f4a6915eec7a7bc41dd2154a5de57eb755c4cf66b64dcb0c90bf010943"
  },
  "gta6-car-dealership:short:youtube-es": {
   "slug": "gta6-car-dealership",
@@ -6608,6 +6678,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -6616,16 +6722,18 @@
   ],
   "title": "How to keep a stolen car in GTA 6 #GTA6",
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short.mp4",
-  "duration": 15.1,
-  "spec_hash": "b15464e4e896f9aec3b0a99f6b76d3780aa78ff034f2be39937724ef04f5c248",
-  "evaluated_at": "2026-11-29 03:57 ET",
+  "duration": 20.0,
+  "spec_hash": "8e6a4b81bffc8f90a5eb92129ba2075c5cb93222db4ae0d99c5aa67d2e8b5206",
+  "evaluated_at": "2026-11-29 08:51 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "7564c4905630de0e907ead6f3eee36fee985c71a178e3033d6f86fd2720c86e6"
+  "advice": [
+   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "917cb96e1349c8d1a8845738009a5ac0814f97d1ce6a145e98204b3ab5e629ea"
  },
  "gta6-keep-stolen-car:short:youtube-es": {
   "slug": "gta6-keep-stolen-car",
@@ -6650,6 +6758,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 08:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -6658,16 +6784,18 @@
   ],
   "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short-es.mp4",
-  "duration": 17.8,
-  "spec_hash": "8b4a8398863faba4023c11d17896a24f46abe126a26207661b2d829ce2f0e5b9",
-  "evaluated_at": "2026-11-29 03:57 ET",
+  "duration": 23.9,
+  "spec_hash": "cbfe817308d931709a03a752b08e2bd7fae5037b6de76634ebc603abfc1641ba",
+  "evaluated_at": "2026-11-29 08:51 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "130cd6a3f3737d121e1779d46b06184c964d0cce08986e12a2d4a5aaac499792"
+  "advice": [
+   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "ebba4557c211caa97d48b8e1b52b9756d20963563dac8da6987f81939ef5faef"
  },
  "gta6-skip-time-sleep:short:youtube-en": {
   "slug": "gta6-skip-time-sleep",

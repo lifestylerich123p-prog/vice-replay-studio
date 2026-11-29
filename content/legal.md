@@ -46,8 +46,31 @@ licensing requests go to copyright@take2games.com with "a detailed description o
 proposed use". A website with affiliate links using official screenshots/map is therefore outside the fan policy, not
 merely "unclear".
 
-**Escalation (owner decision before monetized use expands, OWNER-TODO 7d):** whether to email Take-Two for written
+**Licensing request: SENT, AWAITING RESPONSE** (record: rights/licensing-requests.json). Sent Nov 29, 2026 by the owner
+from the Vice Replay business Gmail to copyright@take2games.com, subject "Licensing inquiry — GTA VI fan guides, videos,
+screenshots and interactive map" (owner confirmation; message ID and delivery not inspected here). Response: none yet.
+**Permission granted: NO.** Silence is not approval. Follow-up draft for owner review if nothing arrives by about Dec 17
+(14 business days). Never send a duplicate request.
+
+**Until a written answer is saved here:** no NEW commercial use of official artwork, screenshots or the Leonida map
+(no affiliate links added to pages built on official imagery or the official map; no YPP/monetization application;
+no sponsored or paid posts with official assets); existing content is reviewed case by case, not taken down; owner
+gameplay is preferred but doesn't settle every licensing question on its own (see the table above).
+
+**Earlier escalation note (owner decision, OWNER-TODO 7d, now done):** whether to email Take-Two for written
 clarification on (1) monetized YouTube videos with original commentary over the owner's gameplay, (2) official press
 screenshots and the official map on an ad/affiliate-supported fan site. Draft in docs/TAKE-TWO-PERMISSION-DRAFT.md; nothing
 is sent without the owner. Until then: no new monetized uses of official images beyond what's live, keep commentary
 substantial, keep the "not affiliated" line.
+
+## What the licensing hold affects (audit, Nov 29)
+| Item | Uses | Commercial today? | Decision while awaiting Take-Two |
+|---|---|---|---|
+| 52 booked Shorts (EN + ES) | our cards on official screenshots + the official map; our narration | No: neither channel is in YPP (15 and 0 subscribers), no ads, no sponsorships | **Keep publishing** (existing practice, non-commercial today); nothing new added |
+| Website: 24 pages with Amazon links (baseline in rights/licensing-requests.json) | our cards built on official screenshots | Yes (affiliate links) | **Keep as is**, reviewed case by case; no new affiliate pages, no official map next to affiliate links (`studio.sitecheck` errors on either) |
+| Interactive map pages (EN/ES) | official Leonida map | No affiliate links on them (checked Nov 29) | keep; affiliate links stay off these pages |
+| Monday gift-guide refresh | existing affiliate page (in the baseline) | Yes | allowed as an update; no new official images added to it |
+| Vehicle-ownership long-form pilot | official car screenshot thumbnail + cards; owner gameplay later | Not while unmonetized | stays on hold (Dec 4 review + gameplay); **monetizing it waits for Take-Two** |
+| YPP / ad revenue application, YouTube Shopping, sponsorships, paid posts | all official-asset content | would be | **BLOCKED until a written answer** (not reachable before Feb 2027 anyway) |
+| Instagram / TikTok reposts | same Shorts, no paid promotion | No | continue |
+| Owner gameplay captures | gameplay under commentary | not while unmonetized | preferred going forward; still part of the licensing question for monetized use |

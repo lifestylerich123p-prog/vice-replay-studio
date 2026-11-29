@@ -107,5 +107,26 @@ class SiteCheck(unittest.TestCase):
         self.assertFalse(any(u == "/" for _, u in r["weakly_linked"]))
 
 
+class LicensingHold(unittest.TestCase):
+    def test_no_new_commercial_pages_while_licensing_is_pending(self):
+        import studio.sitecheck as sc
+        orig = sc._licensing
+        sc._licensing = lambda: {"hold": True, "pages": ["/guides/old/"]}
+        try:
+            link = '<a href="https://www.amazon.com/dp/B0TEST?tag=vicereplay-20">buy</a>'
+            site = SiteCheck().build({"/guides/old/": page("Old", "/guides/old/", link),
+                                      "/guides/new/": page("New", "/guides/new/", link),
+                                      "/guides/map/": page("Map", "/guides/map/", '<div id="vrmap"></div>' + link)},
+                                     ["/guides/old/", "/guides/new/", "/guides/map/"])
+            text = " | ".join(check_site(site)["problems"])
+            self.assertIn("new page with affiliate links /guides/new/", text)
+            self.assertIn("affiliate links next to the official map on /guides/map/", text)
+            self.assertNotIn("/guides/old/", text)
+            sc._licensing = lambda: {"hold": False, "pages": ["/guides/old/"]}  # written permission saved: no hold
+            self.assertNotIn("new page with affiliate links", " | ".join(check_site(site)["problems"]))
+        finally:
+            sc._licensing = orig
+
+
 if __name__ == "__main__":
     unittest.main()

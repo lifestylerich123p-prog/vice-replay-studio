@@ -1,4 +1,10 @@
-# Licensing / permission request to Take-Two: FINAL DRAFT (not sent; the owner sends it, from their own address)
+# Licensing / permission request to Take-Two
+
+**STATUS: SENT Nov 29, 2026 by the owner from the Vice Replay business Gmail — AWAITING RESPONSE.** Subject as sent:
+"Licensing inquiry — GTA VI fan guides, videos, screenshots and interactive map" (owner confirmation; not inspected
+here). Permission granted: NO. Do not send again; follow-ups only through the draft at the end of this file, after owner
+review. Record: rights/licensing-requests.json. The text below is the final draft the owner sent (kept as the scope of
+the request; the owner may have edited it before sending).
 
 **Recipient:** copyright@take2games.com. Rockstar's "Policy on posting copyrighted Rockstar Games material" (dated Jan 10,
 2025) names this address for questions and says licensing requests are reviewed case by case and must include "a
@@ -61,3 +67,24 @@ Vice Replay — vicereplay.com
 Owner checklist before sending: confirm the address on the live policy page; fill in your name and email; reply
 "Take-Two email sent" so the main chat logs the date. Nothing in our records may say permission was granted unless a
 written answer is saved in content/legal.md.
+
+
+---
+
+## Follow-up draft (for owner review around Dec 17 if there's no answer; NOT sent automatically)
+
+**To:** copyright@take2games.com (reply in the same thread, from the Vice Replay business Gmail)
+**Subject:** Re: Licensing inquiry — GTA VI fan guides, videos, screenshots and interactive map
+
+Hello,
+
+I'm following up on my message of November 29 about Vice Replay, our independent GTA VI fan guide channels (English and
+Spanish) and vicereplay.com. I'd be grateful for any guidance on the uses I described: monetized YouTube videos with my
+own gameplay and commentary, and official screenshots and the official Leonida map on our fan website, which carries
+affiliate links. Until I hear from you, we're not adding any new commercial uses of Rockstar material.
+
+If there's a better contact or a form for this kind of request, please let me know.
+
+Thank you,
+[Your name]
+Vice Replay — vicereplay.com

@@ -67,6 +67,16 @@ def _internal(href, page_url):
     return urllib.parse.urljoin(page_url, href)  # relative link
 
 
+def _licensing():
+    """{"hold": bool, "pages": [...]}: hold = a request is still awaiting a written answer (permission not granted)."""
+    try:
+        r = json.loads((ROOT / "rights" / "licensing-requests.json").read_text())
+    except (OSError, ValueError):
+        return {}
+    hold = any(not q.get("permission_granted") for q in r.get("requests", []))
+    return {"hold": hold, "pages": (r.get("commercial_baseline") or {}).get("affiliate_pages")}
+
+
 def check_site(site=SITE):
     problems, warnings = [], []
     pages = {}
@@ -97,6 +107,13 @@ def check_site(site=SITE):
                 if key != url:
                     inbound.setdefault(key, set()).add(url)
         tagged = re.search(r'href="https?://(www\.)?amazon\.com/[^"]*tag=', doc)
+        if tagged and not redirect:  # Nov 29 licensing hold: no NEW commercial uses of official imagery or the map
+            lic = _licensing()
+            if lic.get("hold") and 'id="vrmap"' in doc:
+                problems.append(f"affiliate links next to the official map on {url} (licensing pending: rights/licensing-requests.json)")
+            elif lic.get("hold") and lic.get("pages") is not None and url not in lic["pages"]:
+                problems.append(f"new page with affiliate links {url}: not in the Nov 29 baseline while licensing is pending "
+                                "(rights/licensing-requests.json); add it only after the owner decides")
         if tagged:  # Nov 29 affiliate audit: the required disclosure comes BEFORE the first affiliate link
             disc = re.search(r"(?i)as an amazon associate i earn from qualifying purchases|como afiliado de amazon", doc)
             if not disc:

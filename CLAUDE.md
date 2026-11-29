@@ -119,6 +119,10 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
   commentary; monetization is tolerated, not licensed. Never post isolated cutscenes, endings/big story moments,
   standalone in-game TV/comedy shows, or anything from leaked copies. YouTube ads: no graphic violence in the first
   7 seconds (make_video keeps openings calm automatically) and no violence/gore montages as the focus.
+  **Licensing request to Take-Two SENT Nov 29, awaiting answer** (rights/licensing-requests.json; permission NOT granted;
+  never send a duplicate): until a written answer is saved, no NEW commercial use of official screenshots, artwork or the
+  Leonida map (no new affiliate pages, no affiliate links next to the map, no YPP application or paid/sponsored posts);
+  existing content is reviewed case by case, not taken down (audit: content/legal.md).
 - **Not official**: no Rockstar logos; descriptions keep the "not affiliated" line. No story spoilers in titles or
   thumbnails. Every video needs a real angle; no near-identical/mass-produced videos (demonetization).
 - **Publishing = the automatic gate** (owner Nov 26, "Autonomous publishing authorization update", replacing per-video

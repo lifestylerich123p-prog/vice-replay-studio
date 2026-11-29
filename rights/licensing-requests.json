@@ -1,0 +1,69 @@
+{
+ "_note": "Licensing / permission requests to rights holders (owner Nov 29). One entry per request. Facts here come from the owner's confirmation unless 'verified' says otherwise. Never mark permission granted without a saved written answer. Never send a second copy of a request: follow-ups only after owner review.",
+ "requests": [
+  {
+   "id": "take2-2026-11-29",
+   "recipient": "copyright@take2games.com",
+   "sent": "2026-11-29",
+   "sender": "Vice Replay business Gmail (NOT the personal Gmail connected to this workspace)",
+   "subject": "Licensing inquiry — GTA VI fan guides, videos, screenshots and interactive map",
+   "body_source": "docs/TAKE-TWO-PERMISSION-DRAFT.md (final draft the owner sent; the owner may have edited it before sending)",
+   "status": "SENT — AWAITING RESPONSE",
+   "evidence": "owner confirmation in chat, Nov 29 2026; sent-message ID and delivery status NOT independently inspected (the sending mailbox isn't connected here)",
+   "response": null,
+   "permission_granted": false,
+   "scope_asked": [
+    "owner gameplay captures under commentary (monetized YouTube, EN + ES)",
+    "official screenshots/artwork as backgrounds",
+    "official Leonida map on the interactive website map and in map videos",
+    "affiliate-supported website (Amazon links)",
+    "Instagram + TikTok reposts (no paid promotion)",
+    "brief silent trailer excerpts; no logos, radio or score"
+   ],
+   "follow_up": {
+    "required_if_no_response": true,
+    "after": "about 14 business days",
+    "due": "2026-12-17",
+    "how": "main chat prepares a polite follow-up draft for owner review; never sent automatically; same thread, no new request"
+   },
+   "on_response": [
+    "save the message and headers (owner forwards or pastes it; the sending mailbox isn't connected)",
+    "split permitted / restricted / prohibited per use: gameplay, screenshots, promo artwork, map, trailers, YouTube monetization, social, affiliate website",
+    "record terms, duration, attribution, restrictions",
+    "flag ambiguous wording for the owner",
+    "never accept a paid licence, contract or financial commitment automatically",
+    "recommend the smallest changes to comply"
+   ]
+  }
+ ],
+ "commercial_baseline": {
+  "_note": "Pages that already combined affiliate links with our cards (built on official screenshots) when the request was sent. studio.sitecheck errors on any OTHER page with affiliate links, and on any affiliate link next to the interactive map, until a written answer is saved (rule: no NEW commercial uses).",
+  "recorded": "2026-11-29",
+  "affiliate_pages": [
+   "/",
+   "/es/equipo/",
+   "/es/guias/espacio-gta-6/",
+   "/es/guias/gta-6-xbox-almacenamiento/",
+   "/es/guias/guia-lanzamiento-gta-6/",
+   "/es/guias/mejor-ssd-gta-6/",
+   "/es/guias/ofertas-gta-6/",
+   "/es/guias/precio-gta-6/",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   "/gear/",
+   "/guides/gta-6-best-settings/",
+   "/guides/gta-6-best-ssd/",
+   "/guides/gta-6-black-friday/",
+   "/guides/gta-6-deals/",
+   "/guides/gta-6-gift-guide/",
+   "/guides/gta-6-launch-checklist/",
+   "/guides/gta-6-launch-day-survival-guide/",
+   "/guides/gta-6-physical-edition/",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   "/guides/gta-6-storage/",
+   "/guides/gta-6-ultimate-edition/",
+   "/guides/gta-6-vs-gta-5/",
+   "/guides/gta-6-xbox-storage-size/",
+   "/links/"
+  ]
+ }
+}
