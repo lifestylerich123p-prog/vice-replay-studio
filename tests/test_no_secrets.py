@@ -1,5 +1,6 @@
 """Nov 29 (owner: both GitHub repos are public): no credentials or private account details in tracked files.
 Runs with the test suite, which the publishing gate requires before anything goes out."""
+import hashlib
 import re
 import subprocess
 import unittest
@@ -37,11 +38,12 @@ class NoSecretsInRepo(unittest.TestCase):
         self.assertEqual(hits, [], "credentials in tracked files (public repo): " + "; ".join(hits))
 
     def test_private_affiliate_identifiers_stay_out(self):
-        # Newegg/Rakuten offer identifiers and Impact account IDs live only in the owner's private Drive record
-        out = subprocess.run(["git", "grep", "-n", "-E", r"\b(2142385|8257449|8349608)\b"], cwd=ROOT,
-                             capture_output=True, text=True).stdout
-        self.assertEqual(out.strip(), "")
-
+        # Newegg/Rakuten offer and Impact account identifiers live only in the owner's private Drive record. The test
+        # holds only their SHA-256 hashes (Nov 29 incident: an earlier version of this test contained the IDs).
+        private = {"20e62691e05900c5aebd90a19856a1dc6fe2041115dd372468f2967ff49f41ba", "5aab8e3d6fbc193c0fdd08db3402ed1498cdfba639fbbe24899986a3198f8052", "e64a0c7195dd9a1133da48490142a4e3d1a4048e3122147f9cbd7b1d22da9777"}
+        out = subprocess.run(["git", "grep", "-h", "-o", "-E", r"\b[0-9]{7}\b"], cwd=ROOT, capture_output=True, text=True).stdout
+        found = {n for n in set(out.split()) if hashlib.sha256(n.encode()).hexdigest() in private}
+        self.assertEqual(found, set(), "private affiliate/account identifiers in tracked files")
 
 if __name__ == "__main__":
     unittest.main()
