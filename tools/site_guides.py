@@ -1054,6 +1054,23 @@ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias 
 import glob as _glob
 
 
+def pin_meta(p):
+    """The facts about a pin that the map AND the progress dashboard share, so they can never disagree (Nov 29):
+    permanent id, how it's known, region, old ids, chapter."""
+    m = {"id": p.get("id") or _re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")}  # permanent id
+    # Nov 29 (owner: "Clearly label locations"): how each spot is known; nothing says "verified in our gameplay"
+    # until a pin carries a first-hand test record ("first_hand": true is set only from studio.sources test records)
+    m["vs"] = ("first" if p.get("first_hand") else "official" if p["cat"] == "places"
+               else "reported" if len(p.get("src") or []) >= 2 else "unconfirmed")
+    m["r"] = p.get("at", "")  # region / place name: searchable
+    if p.get("old_ids"):
+        m["old"] = p["old_ids"]
+    chs = [int(c) for c in _re.findall(r"[Cc]hapter (\d)", p["en"]["d"] + " " + p["en"]["t"])]
+    if chs:  # chapter requirement (number only, no story detail) for the "My chapter" filter
+        m["ch"] = min(chs)
+    return m
+
+
 def interactive_map(lang="en", only=None):
     """Nov 24 (owner: "research those maps pictures more"): Rockstar's official Leonida map, zoomable to full HD
     (tiles from tools/map_tiles.py), with our pins from site/map-pins.json and category filters. A guide JSON section
@@ -1076,22 +1093,19 @@ def interactive_map(lang="en", only=None):
         if "dx" not in p and "dy" not in p and str(p["at"]).lower() in {k.lower() for k in mappins.PLACES}:
             y -= 0.009  # just above the printed place name, so the pin doesn't cover it
         t = p[lang]
-        slug = p.get("id") or _re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # permanent id (Nov 29)
+        meta = pin_meta(p)
+        slug = meta["id"]
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
         if p.get("src"):  # Nov 29: the evidence behind each spot, in the popup ("Sources: Game8, PC Gamer")
             pins[-1]["s"] = ", ".join(p["src"][:4])
-        # Nov 29 (owner: "Clearly label locations"): how each spot is known; nothing says "verified in our gameplay"
-        # until a pin carries a first-hand test record ("first_hand": true is set only from studio.sources test records)
-        pins[-1]["vs"] = ("first" if p.get("first_hand") else "official" if p["cat"] == "places"
-                          else "reported" if len(p.get("src") or []) >= 2 else "unconfirmed")
-        pins[-1]["r"] = p.get("at", "")  # region / place name: searchable
-        if p.get("old_ids"):
-            pins[-1]["old"] = p["old_ids"]
-        chs = [int(c) for c in _re.findall(r"[Cc]hapter (\d)", p["en"]["d"] + " " + p["en"]["t"])]
-        if chs:  # Nov 29: chapter requirement (number only, no story detail) for the "My chapter" filter
-            pins[-1]["ch"] = min(chs)
+        pins[-1]["vs"] = meta["vs"]
+        pins[-1]["r"] = meta["r"]
+        if "old" in meta:
+            pins[-1]["old"] = meta["old"]
+        if "ch" in meta:
+            pins[-1]["ch"] = meta["ch"]
         v = (vids.get(slug) or {}).get(lang)
         if v:
             pins[-1]["v"], pins[-1]["vl"] = v["id"], 1 if v.get("long") else 0
@@ -1120,7 +1134,9 @@ def interactive_map(lang="en", only=None):
              '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#0a7a45;font-weight:700}.leaflet-popup .vrlink{color:#5b4b70}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#d6006f;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrwatch{white-space:nowrap;font-weight:600}.vrvs{font-weight:700;color:#5b4b70}.vrvs-first,.vrvs-official{color:#0a7a45}.vrvs-unconfirmed{color:#a04000}.vrfav{background:none;border:0;color:#8a5a00;font:600 13px var(--body);cursor:pointer;padding:0 0 0 6px}.vrtoday{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 8px;border-radius:8px;border:1px solid #00e5d2;background:rgba(0,229,210,.12);color:#f4eefc;font:600 13px/1.35 var(--body);cursor:pointer}.vrtoday small{display:block;color:#b7a9cf;font-weight:400;margin:0}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw}.vrprog .vrlink{font-size:13px}}</style>')
     return (f'<link rel="stylesheet" href="/js/leaflet.css">{style}<div id="vrmap" role="application" '
             f'aria-label="{"Mapa interactivo de Leonida" if es else "Interactive map of Leonida"}"></div>'
-            f'<p class="meta">{hint}</p><ul class="list vrlist">{items}</ul>'
+            f'<p class="meta">{hint}</p>'
+            + (f'<p class="meta"><a href="{"/es/progreso/" if es else "/progress/"}">{"✅ Tu progreso: encontrados, guardados y copia de seguridad →" if es else "✅ Your progress: found, saved and a backup →"}</a></p>' if not only else "")
+            + f'<ul class="list vrlist">{items}</ul>'
             f'<script type="application/json" id="vrpins">{data}</script>'
             '<script src="/js/leaflet.js"></script><script src="/js/vr-map.js"></script>')
 
@@ -1195,7 +1211,7 @@ SEARCH_JS = ('<script>(function(){var q=document.getElementById("q");if(!q)retur
              'hs.forEach(function(h){var g=h.nextElementSibling;var any=g&&[].some.call(g.children,function(c){return c.style.display!=="none";});h.style.display=any?"":"none";});});})();</script>')
 GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 page("es/", "Guías de GTA 6 en español · Vice Replay", "Guías de GTA 6 en español: el mapa oficial de Leonida con los secretos marcados, trucos, consejos, precios y noticias. Sin spoilers y actualizado cada día.",
-     banner('Guías de GTA&nbsp;6 <span>en español</span>', 'swamp-nature') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día.</p><div class="search"><input type="search" id="q" placeholder="Busca entre ' + str(len(GUIDES_ES)) + ' guías: trucos, precio, online..." aria-label="Buscar guías" autocomplete="off"><span id="qn"></span></div>'
+     banner('Guías de GTA&nbsp;6 <span>en español</span>', 'swamp-nature') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" placeholder="Busca entre ' + str(len(GUIDES_ES)) + ' guías: trucos, precio, online..." aria-label="Buscar guías" autocomplete="off"><span id="qn"></span></div>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS, lang="es")
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
@@ -1220,7 +1236,7 @@ page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA
 # guides index
 GUIDES.sort(key=lambda g: (g[0] != "gta-6-launch-live", g[3]), reverse=False)
 GUIDES[1:] = sorted(GUIDES[1:], key=lambda g: g[3], reverse=True)
-card("default", "GTA'S WILDEST MOMENTS.", "ON REPLAY.", "vice-city-11.jpg")
+card("default", "GTA'S WILDEST MOMENTS.", "ON REPLAY.", None, bg="night-streets")  # Nov 29: our own illustration (the home page has affiliate links)
 
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
@@ -1333,7 +1349,110 @@ page("es/acerca/", "Quiénes somos: así revisa Vice Replay las noticias de GTA 
 <p>Vice Replay es un proyecto de fans, no afiliado con Rockstar Games ni con Take-Two Interactive.</p>""",
      jsonld=[_ORG, {"@context": "https://schema.org", "@type": "AboutPage", "name": "Quiénes somos", "url": DOMAIN + "/es/acerca/"}], lang="es")
 
-urls = [("", _newest), ("guides/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-23"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+# Nov 29 (owner master plan, first product "My Vice"): one dashboard over the map's own browser progress.
+# Working name only in the code: no public "My Vice" branding until the owner checks the name.
+PROGRESS = {"en": ("progress/", "/guides/gta-6-map-leonida-places/"), "es": ("es/progreso/", "/es/guias/mapa-gta-6/")}
+ALT.update({"progress/": "es/progreso/", "es/progreso/": "progress/"})
+
+
+def progress_page(lang="en"):
+    import shutil
+    es = lang == "es"
+    path, mapurl = PROGRESS[lang]
+    src = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))
+    pins = []
+    for n, p in enumerate(src["pins"], 1):  # same order and numbers as the map (n = the map's pin number)
+        m = pin_meta(p)
+        rec = {"n": n, "id": m["id"], "cat": p["cat"], "t": p[lang]["t"]}
+        for k in ("ch", "old"):
+            if k in m:
+                rec[k] = m[k]
+        pins.append(rec)
+    t = ({"chapter": "capítulo", "found": "Encontrado", "mark": "Marcar encontrado", "foundOf": "encontrados ({pct}%)",
+          "locked": "{n} lugares necesitan un capítulo después del {ch}: ocultos aquí.", "allDone": "¡Encontraste todos los lugares disponibles!",
+          "noneOpen": "No queda nada abierto para tu capítulo.", "more": "Ver los {n}", "less": "Ver menos",
+          "exported": "Copia descargada: {n} encontrados, {s} guardados.", "imported": "Copia importada: {n} lugares nuevos ({x} desconocidos ignorados).",
+          "badFile": "Ese archivo no es una copia de progreso de Vice Replay.",
+          "noStorage": "Tu navegador no está guardando el progreso (¿modo privado?). Descarga una copia antes de cerrar."}
+         if es else
+         {"chapter": "chapter", "found": "Found", "mark": "Mark found", "foundOf": "found ({pct}%)",
+          "locked": "{n} spots need a chapter after {ch}: hidden here.", "allDone": "You've found every spot open to you!",
+          "noneOpen": "Nothing left open for your chapter.", "more": "Show all {n}", "less": "Show fewer",
+          "exported": "Backup downloaded: {n} found, {s} saved.", "imported": "Backup imported: {n} new spots ({x} unknown ignored).",
+          "badFile": "That file isn't a Vice Replay progress backup.",
+          "noStorage": "Your browser isn't saving progress (private window?). Download a backup before you close it."})
+    data = json.dumps({"lang": lang, "map": mapurl, "notrack": ["places"],
+                       "cats": {c["id"]: c[lang] for c in src["cats"]}, "pins": pins, "t": t},
+                      ensure_ascii=False).replace("</", "<\\/")
+    os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
+    shutil.copy(os.path.join(STUDIO, "site", "assets", "vr-progress.js"), os.path.join(SITE, "js", "vr-progress.js"))
+    L = (("Tu progreso en GTA&nbsp;6", "Tus lugares encontrados, tus guardados y tu capítulo del mapa interactivo, en un solo sitio. "
+          "Se guarda solo en este navegador: sin cuenta y no nos llega nada.", "Tu capítulo de la historia",
+          "Todo (sin filtro)", "Solo el número del capítulo, sin detalles de la historia: oculta los lugares que se abren más tarde.",
+          "🎯 Lugar del día", "Siguientes para tu capítulo", "Por categoría", "Tus lugares guardados",
+          "Todavía no guardaste lugares. En el mapa, toca un pin y luego ☆ Guardar.", "Copia de seguridad",
+          "Descargar copia (.json)", "Importar una copia", "Al importar se suman los lugares de la copia a los que ya tienes; no se borra nada.",
+          "Cómo se guarda tu progreso",
+          "Se guarda en este navegador y en este dispositivo, no en una cuenta: otro teléfono u otro navegador no lo ven. "
+          "Si borras los datos del sitio, usas una ventana privada o el navegador limpia datos de sitios que no visitas "
+          "(Safari puede hacerlo tras unos 7 días sin visitas), se pierde: descarga una copia de vez en cuando. "
+          "No leemos tu partida: tú marcas lo que encontraste. Los lugares vienen de guías publicadas y del mapa oficial; "
+          "cada pin del mapa dice cómo se sabe.", "Abrir el mapa", "Activa JavaScript para ver tu progreso.", "Encontrados")
+         if es else
+         ("Your GTA&nbsp;6 progress", "Your found spots, saved spots and chapter from our interactive map, in one place. "
+          "Saved in this browser only: no account, nothing is sent to us.", "Your story chapter",
+          "Everything (no filter)", "The chapter number only, no story details: hides spots that open later.",
+          "🎯 Today's spot", "Next for your chapter", "By category", "Your saved spots",
+          "No saved spots yet. On the map, tap a pin, then ☆ Save.", "Backup",
+          "Download backup (.json)", "Import a backup", "Importing adds the backup's spots to the ones you have; nothing is deleted.",
+          "How your progress is saved",
+          "It's stored in this browser on this device, not in an account: another phone or browser won't see it. "
+          "Clearing site data, a private window, or a browser that clears sites you haven't visited for a while "
+          "(Safari can after about 7 days without a visit) loses it, so download a backup now and then. "
+          "We can't read your game save: you mark what you've found. Spots come from published guides and the official "
+          "map; every pin on the map says how it's known.", "Open the map", "Turn on JavaScript to see your progress.", "Found"))
+    opts = f'<option value="0">{L[3]}</option>' + "".join(f'<option value="{i}">{i}</option>' for i in range(1, 8))
+    style = ('<style>#vr-me select,#vr-me button,#vr-me .vrme-file{min-height:44px;font:600 16px var(--body);border-radius:10px}'
+             '#vr-me select{padding:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);max-width:100%}'
+             '#vr-me button{padding:8px 14px;border:1px solid var(--line);background:var(--panel-2);color:var(--fg);cursor:pointer}'
+             '#vr-me .vrme-primary{background:#d6006f;border-color:#d6006f;color:#fff}'
+             '#vr-me .vrme-score{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel);margin:12px 0}'
+             '#vrme-count{font:400 44px/1 var(--head);color:#fff}#vr-me progress{width:100%;height:14px;accent-color:#ff1f8e}'
+             '.vrme-list{list-style:none;padding-left:0}.vrme-item{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;'
+             'padding:8px 0;border-bottom:1px solid var(--line)}.vrme-item a{font-weight:700}.vrme-item small{color:var(--muted)}'
+             '.vrme-item .vrme-mark{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
+             '.vrme-mark[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}.vrme-done a{opacity:.7}'
+             '.vrme-ok{color:#2fd38a;font-weight:700}#vrme-msg{font-weight:700;color:var(--cyan)}'
+             '.vrme-file input{position:absolute;opacity:0;width:1px;height:1px}.vrme-file{display:inline-flex;align-items:center;'
+             'padding:8px 14px;border:1px solid var(--line);background:var(--panel-2);cursor:pointer}'
+             '.vrme-file:focus-within{outline:2px solid #00e5d2}#vr-me:not(.vrme-on) .vrme-js{display:none}</style>')
+    body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>'
+            + f'<noscript><p class="note">{L[17]}</p></noscript>'
+            + f'<section id="vr-me"><div class="vrme-js">'
+            + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
+            + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
+            + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'
+            + f'<h2>{L[5]}</h2><div id="vrme-today"></div>'
+            + f'<h2>{L[6]}</h2><ul id="vrme-next" class="list vrme-list"></ul><button type="button" id="vrme-more" hidden></button>'
+            + f'<h2>{L[7]}</h2><ul id="vrme-cats" class="list"></ul>'
+            + f'<h2>{L[8]}</h2><ul id="vrme-saved" class="list vrme-list"></ul><p id="vrme-saved-empty" class="fine">{L[9]}</p>'
+            + f'<h2>{L[10]}</h2><p><button type="button" id="vrme-export" class="vrme-primary">{L[11]}</button> '
+            + f'<label class="vrme-file">{L[12]}<input type="file" id="vrme-import" accept="application/json,.json"></label></p>'
+            + f'<p class="fine">{L[13]}</p><p id="vrme-msg" aria-live="polite"></p></div>'
+            + f'<h2>{L[14]}</h2><p>{L[15]}</p><p><a class="item" href="{mapurl}">{L[16]} →</a></p></section>'
+            + f'<script type="application/json" id="vr-me-data">{data}</script><script src="/js/vr-progress.js" defer></script>')
+    title = ("Progreso en GTA 6: tus lugares encontrados y guardados" if es else "GTA 6 Progress Tracker: Found and Saved Spots")
+    desc = ("Lleva tu progreso del mapa de GTA 6: lugares encontrados, guardados, tu capítulo y el lugar del día. Gratis, sin cuenta, "
+            "guardado en tu navegador y con copia de seguridad." if es else
+            "Track your GTA 6 map progress: found spots, saved spots, your chapter and today's spot. Free, no account, saved in "
+            "your browser, with a backup file.")
+    page(path, title, desc, body, lang=lang)
+
+
+progress_page("en")
+progress_page("es")
+
+urls = [("", _newest), ("guides/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-23"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
@@ -1376,7 +1495,7 @@ def refresh_home():
                    'quick sourced guides and GTA 6 news. New Shorts every day.</p>', doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r'\s*<div class="hrow">.*?</nav></div>', "", doc2, count=1, flags=_re.S)
     hrow = (f'<div class="hrow"><a class="subbtn" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>'
-            '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-map-leonida-places/">🗺️ Map</a><a href="/guides/">Guides</a>'
+            '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-map-leonida-places/">🗺️ Map</a><a href="/progress/">✅ My progress</a><a href="/guides/">Guides</a>'
             '<a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a><a href="/es/" hreflang="es">Español</a></nav></div>')
     k = doc2.find("</p>", doc2.find('<p class="lede">')) + 4
     doc2 = doc2[:k] + "\n  " + hrow + doc2[k:]
@@ -1675,6 +1794,37 @@ def install_advisor():
     return done
 
 
+def plain_thumbs_on_shop_pages():
+    """Nov 29 (owner: replace unclear commercial-use assets): on pages with affiliate links, a related-guide thumbnail
+    built on a Rockstar screenshot is swapped for the same card on our own illustration (og/t/o-<slug>.webp). The
+    guide's own card and its other appearances are unchanged."""
+    shop = _shop_pages()
+    shop_slugs = {p.rstrip("/").split("/")[-1] for p in shop}
+    titles = {s_: t_ for s_, t_, *_ in list(GUIDES) + list(GUIDES_ES)}
+    made, swapped = set(), 0
+    for rel in shop:
+        f = os.path.join(SITE, rel.strip("/"), "index.html") if rel != "/" else os.path.join(SITE, "index.html")
+        if not os.path.exists(f):
+            continue
+        doc = open(f, encoding="utf-8").read()
+        def repl(m):
+            nonlocal swapped
+            slug = m.group(1)
+            if slug in shop_slugs or slug.startswith("o-") or slug not in titles:
+                return m.group(0)
+            if slug not in made:
+                l1, l2, _shot = CARDS.get(slug, (titles[slug].split(":")[0][:28], "", None))
+                card("o-" + slug, l1, l2 or "On replay", None, bg=shop_bg(slug))
+                made.add(slug)
+            swapped += 1
+            return f'/og/t/o-{slug}.webp'
+        new = _re.sub(r"/og/t/([a-z0-9-]+)\.webp", repl, doc)
+        if new != doc:
+            open(f, "w", encoding="utf-8").write(new)
+    return swapped, len(made)
+
+
+print("original thumbnails on shop pages (swapped, cards made):", plain_thumbs_on_shop_pages())
 print("advisor on", install_advisor())
 print("fonts self-hosted on", self_host_fonts(), "pages")
 print("ok", len(GUIDES))

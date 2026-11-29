@@ -1,0 +1,156 @@
+/* Vice Replay progress dashboard (Nov 29, owner: "My Vice", first product). It reads and writes the SAME browser
+   storage as the interactive map (vr-map-found, vr-map-saved, vr-map-chapter), so there is one progress, not two.
+   Nothing is sent anywhere: no account, no server. The backup is a file the player downloads and keeps. */
+(function () {
+  var root = document.getElementById("vr-me"), dataEl = document.getElementById("vr-me-data");
+  if (!root || !dataEl) return;
+  var D = JSON.parse(dataEl.textContent), T = D.t;
+  var KEY = "vr-map-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
+  var $ = function (id) { return document.getElementById(id); };
+  function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+
+  var byId = {}, alias = {}, NOTRACK = {};
+  (D.notrack || []).forEach(function (c) { NOTRACK[c] = 1; });
+  D.pins.forEach(function (p) { byId[p.id] = p; (p.old || []).forEach(function (o) { alias[o] = p.id; }); });
+  var tracked = D.pins.filter(function (p) { return !NOTRACK[p.cat]; });
+  var found, fav, chap, showAll = false;
+
+  // Spots marked under an old id (before a title change) count under the current id; unknown ids are kept, not deleted.
+  function migrate(obj, key) {
+    var changed = false;
+    Object.keys(obj).forEach(function (k) { if (alias[k] && !obj[alias[k]]) { obj[alias[k]] = 1; changed = true; } });
+    if (changed) save(key, obj);
+    return obj;
+  }
+  function read() {
+    found = migrate(load(KEY, {}) || {}, KEY);
+    fav = migrate(load(FAV, {}) || {}, FAV);
+    chap = +load(CHAP, 0) || 0;
+  }
+  function open(p) { return !(chap && p.ch && p.ch > chap); }
+  function todaySpot() {  // the same pick as the map's "Today's spot"
+    var day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+    var start = (day * 7) % tracked.length;
+    for (var i = 0; i < tracked.length; i++) {
+      var p = tracked[(start + i) % tracked.length];
+      if (!found[p.id] && open(p)) return {p: p, done: false};
+    }
+    return {p: tracked[start], done: true};
+  }
+  function item(p, withToggle) {
+    var f = !!found[p.id];
+    return '<li class="vrme-item' + (f ? " vrme-done" : "") + '"><a href="' + D.map + "#" + encodeURIComponent(p.id) + '">' +
+      p.n + ". " + esc(p.t) + "</a> <small>" + esc(D.cats[p.cat] || "") + (p.ch ? " · " + T.chapter + " " + p.ch : "") + "</small>" +
+      (withToggle ? ' <button type="button" class="vrme-mark" data-id="' + esc(p.id) + '" aria-pressed="' + f + '">' +
+        (f ? "✓ " + T.found : T.mark) + "</button>" : (f ? ' <span class="vrme-ok">✓ ' + T.found + "</span>" : "")) + "</li>";
+  }
+
+  function render() {
+    read();
+    $("vrme-chap").value = String(chap);
+    var got = tracked.filter(function (p) { return found[p.id]; }).length, total = tracked.length;
+    var pct = total ? Math.round(got * 100 / total) : 0;
+    $("vrme-count").textContent = got + " / " + total;
+    $("vrme-of").textContent = T.foundOf.replace("{pct}", pct);
+    var bar = $("vrme-bar"); bar.value = pct; bar.textContent = pct + "%";
+    var locked = tracked.filter(function (p) { return !open(p); }).length;
+    $("vrme-locked").textContent = chap && locked ? T.locked.replace("{n}", locked).replace("{ch}", chap) : "";
+
+    var t = todaySpot();
+    $("vrme-today").innerHTML = t.done ? "<p>" + T.allDone + "</p>" :
+      '<ul class="list vrme-list">' + item(t.p, true) + "</ul>";
+
+    var todo = tracked.filter(function (p) { return !found[p.id] && open(p) && p.id !== (t.done ? "" : t.p.id); });
+    var shown = showAll ? todo : todo.slice(0, 6);
+    $("vrme-next").innerHTML = shown.length ? shown.map(function (p) { return item(p, true); }).join("") :
+      "<li>" + (got === total ? T.allDone : T.noneOpen) + "</li>";
+    var more = $("vrme-more");
+    more.hidden = todo.length <= 6;
+    more.textContent = showAll ? T.less : T.more.replace("{n}", todo.length);
+    more.setAttribute("aria-expanded", String(showAll));
+
+    var catIds = Object.keys(D.cats).filter(function (c) { return !NOTRACK[c]; });
+    $("vrme-cats").innerHTML = catIds.map(function (c) {
+      var all = tracked.filter(function (p) { return p.cat === c; });
+      if (!all.length) return "";
+      var g = all.filter(function (p) { return found[p.id]; }).length;
+      return '<li><a href="' + D.map + "?layer=" + c + '">' + esc(D.cats[c]) + "</a>: " + g + " / " + all.length + "</li>";
+    }).join("");
+
+    var saved = Object.keys(fav).map(function (k) { return byId[k] || byId[alias[k]]; })
+      .filter(function (p, i, a) { return p && a.indexOf(p) === i; }).sort(function (a, b) { return a.n - b.n; });
+    $("vrme-saved").innerHTML = saved.map(function (p) { return item(p, false); }).join("");
+    $("vrme-saved-empty").hidden = saved.length > 0;
+  }
+
+  root.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".vrme-mark");
+    if (b) {
+      read();
+      var id = b.getAttribute("data-id");
+      if (found[id]) delete found[id]; else found[id] = 1;
+      if (!save(KEY, found)) $("vrme-msg").textContent = T.noStorage;
+      render();
+      var again = root.querySelector('.vrme-mark[data-id="' + id + '"]');
+      if (again) again.focus();
+    }
+  });
+  $("vrme-chap").addEventListener("change", function (e) {
+    chap = +e.target.value || 0;
+    save(CHAP, chap);
+    render();
+  });
+  $("vrme-more").addEventListener("click", function () { showAll = !showAll; render(); });
+
+  // Backup: a JSON file the player keeps; nothing leaves the device.
+  $("vrme-export").addEventListener("click", function () {
+    read();
+    var out = {app: "vicereplay-progress", v: 1, exported: new Date().toISOString(),
+               found: Object.keys(found), saved: Object.keys(fav), chapter: chap};
+    var blob = new Blob([JSON.stringify(out, null, 1)], {type: "application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "vicereplay-progress-" + new Date().toISOString().slice(0, 10) + ".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    $("vrme-msg").textContent = T.exported.replace("{n}", out.found.length).replace("{s}", out.saved.length);
+  });
+  $("vrme-import").addEventListener("change", function (e) {
+    var f = e.target.files && e.target.files[0];
+    if (!f) return;
+    if (f.size > 200000) { $("vrme-msg").textContent = T.badFile; e.target.value = ""; return; }
+    var r = new FileReader();
+    r.onload = function () {
+      var d;
+      try { d = JSON.parse(r.result); } catch (x) { d = null; }
+      if (!d || d.app !== "vicereplay-progress" || !Array.isArray(d.found) || !Array.isArray(d.saved || [])) {
+        $("vrme-msg").textContent = T.badFile; e.target.value = ""; return;
+      }
+      read();
+      var added = 0, skipped = 0;
+      function take(list, obj) {
+        list.forEach(function (k) {
+          var id = typeof k === "string" ? (byId[k] ? k : alias[k]) : null;
+          if (!id) { skipped++; return; }
+          if (!obj[id]) { obj[id] = 1; if (obj === found) added++; }
+        });
+      }
+      take(d.found, found); take(d.saved || [], fav);
+      var ok = save(KEY, found) && save(FAV, fav);
+      var c = +d.chapter;
+      if (!chap && c >= 1 && c <= 7) save(CHAP, c);
+      e.target.value = "";
+      render();
+      $("vrme-msg").textContent = ok ? T.imported.replace("{n}", added).replace("{x}", skipped) : T.noStorage;
+    };
+    r.readAsText(f);
+  });
+
+  window.addEventListener("storage", function (e) { if ([KEY, FAV, CHAP].indexOf(e.key) >= 0) render(); });  // map open in another tab
+  if (!save("vr-me-test", 1)) $("vrme-msg").textContent = T.noStorage;
+  try { localStorage.removeItem("vr-me-test"); } catch (x) { /* private mode */ }
+  root.classList.add("vrme-on");
+  render();
+})();

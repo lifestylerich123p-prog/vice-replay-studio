@@ -33,3 +33,14 @@ media/official-hd/
 content/revenue/raw/
 # Nov 29: the repo is public, so earnings data stays local + in the owner's private Drive record
 content/revenue/*.json
+
+# Nov 29 (owner: both repos are public): never commit credentials, tokens or private exports
+.env
+.env.*
+*.pem
+*.key
+*token*.json
+*client_secret*.json
+*credentials*.json
+secrets/
+private/

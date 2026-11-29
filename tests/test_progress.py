@@ -1,0 +1,37 @@
+"""Nov 29 progress dashboard: it must read the SAME browser storage as the map (one progress, not two)."""
+import re
+import unittest
+from pathlib import Path
+
+A = Path(__file__).resolve().parent.parent / "site" / "assets"
+MAP = (A / "vr-map.js").read_text()
+DASH = (A / "vr-progress.js").read_text()
+BUILD = (Path(__file__).resolve().parent.parent / "tools" / "site_guides.py").read_text()
+
+
+class ProgressDashboard(unittest.TestCase):
+    def test_same_storage_keys_as_the_map(self):
+        for key in ("vr-map-found", "vr-map-saved", "vr-map-chapter"):
+            self.assertIn(f'"{key}"', MAP)
+            self.assertIn(f'"{key}"', DASH)
+
+    def test_same_untracked_categories(self):
+        self.assertIn("NOTRACK = {places: 1}", MAP)
+        self.assertIn('"notrack": ["places"]', BUILD)
+
+    def test_nothing_leaves_the_browser(self):
+        self.assertNotRegex(DASH, r"fetch\(|XMLHttpRequest|sendBeacon|navigator\.share|location\.search")
+
+    def test_today_spot_matches_the_map(self):
+        rule = "var start = (day * 7) % tracked.length;"
+        self.assertIn(rule, MAP)
+        self.assertIn(rule, DASH)
+
+    def test_import_validates_and_merges(self):
+        self.assertIn('d.app !== "vicereplay-progress"', DASH)
+        self.assertIn("f.size > 200000", DASH)
+        self.assertNotRegex(DASH, r"localStorage\.clear\(")
+
+
+if __name__ == "__main__":
+    unittest.main()
