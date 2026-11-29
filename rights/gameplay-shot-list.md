@@ -27,5 +27,24 @@ File name = the number below + a word ("03-mask-shop.mp4").
 | 15 | Vice City landmarks | 5 s establishing drives: Little Cuba, Sahara Arena, Vice Beach, Port Gellhorn | car or drone-style | 5 s each | any | backgrounds for many Shorts + site |
 | 16 | PS5 Pro vs PS5 (only if both consoles are at hand) | Same spot, same time of day, both consoles | static | 10 s each | PS5 + PS5 Pro | PS5 Pro buying Short + guide |
 
-Priority: 1 > 2 > 7 > 8 > 3-6 > the rest. Clip 1 alone upgrades six booked Shorts.
+Priority: 1 > 2 > 7 > 8 > 3-6 > the rest. Clip 1 alone upgrades seven unpublished Shorts.
 Not allowed in this folder: other creators' videos, downloaded clips, trailer rips, AI-generated "gameplay".
+
+## One-session capture checklist (owner Nov 28; ~30-40 minutes, ranked by videos improved)
+Before you start: radio OFF, music volume 0, HUD on, 1080p+; PS5 Create button -> "Save recent gameplay" (15-30 s)
+right after each action, or start a recording and stop after it. Name files with the clip number.
+
+1. At a safehouse: **#8** lie down, pick a wake-up time, show the clock jump (1 video).
+2. Open the pause map: **#1** Style filters one by one (7 unpublished Shorts), then **#14** pick a fast-travel
+   destination near Key Lento and arrive (1).
+3. Key Lento: **#2** Flip Flop House door + shoe menu (1), **#10** cast/catch/release at the nearest fishing spot (1).
+4. Use the map filter to drive to the nearest **#6** clothing store, **#3** mask shop, **#4** tattoo parlor and
+   **#5** barber: exterior + menu, 10 s each (1 each, + Spanish versions).
+5. Any ATM on the way: **#9** the interaction only, no shooting (1).
+6. Port Gellhorn (Chapter 2+): **#7** drive a stolen car into Moses' garage, show the sale prompt (1), and a 5 s
+   **#15** drive past the port.
+7. Vice City: **#15** 5 s drives through Little Cuba, past Sahara Arena and along Vice Beach (backgrounds for many).
+8. If there's time: **#12** Silent Hill hotel code, **#11** backrooms entrance (outside only), **#13** white fox /
+   black panther spot.
+Then drop everything into the Drive "Gameplay Drop Zone"; the studio pulls it, registers each clip in
+rights/gameplay-clips.json and re-renders the unpublished Shorts it upgrades before their gate.

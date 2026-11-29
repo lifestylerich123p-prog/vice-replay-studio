@@ -3,7 +3,8 @@ Allow the scheduling engine to move weaker, unproduced concepts when a verified 
 with videos that are already publicly scheduled without a documented reason").
 
     python -m studio.schedule place <slug> --lang en|es [--within 14] [--priority timely|followup|evergreen|experiment]
-    python -m studio.schedule swap <slug_a> <slug_b> --lang en|es --why "..."   # exchange two unpublished slots, logged
+    python -m studio.schedule swap <slug_a> <slug_b> --lang en|es --kind <why-now> --evidence "..." --why "..."
+        # exchange two unpublished slots; max 2 per language per 7 days, one move per item per week; logged
 
 Puts an item into the earliest plan slot (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM; config auto_publish*.slots)
 that is free, or held by a WEAKER item that can still move: not uploaded (registry), not past the gate into
@@ -128,7 +129,31 @@ def _done(q, item, moved, write):
 LOG = ROOT / "content" / "learn" / "schedule-log.jsonl"
 
 
-def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write=True, now=None):
+KINDS = ("patch", "trending-question", "new-location", "hardware-promotion", "limited-event", "search-demand",
+         "seasonal", "time-sensitive-guide")
+MAX_SWAPS_PER_WEEK = 2  # per language: prevents excessive rearrangement (owner Nov 28)
+
+
+def _recent(log, lang, now, days=7):
+    out = []
+    for e in log:
+        try:
+            when = dt.datetime.fromisoformat(e["at"])
+        except (KeyError, ValueError):
+            continue
+        if e.get("lang") == lang and now - when < dt.timedelta(days=days):
+            out.append(e)
+    return out
+
+
+def _log_entries():
+    if not LOG.exists():
+        return []
+    return [json.loads(l) for l in LOG.read_text().splitlines() if l.strip()]
+
+
+def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write=True, now=None, kind=None,
+         evidence=None, log=None):
     """Exchange two unpublished items' slots in one language (owner Nov 28: "intelligently reposition unpublished
     evergreen content when justified... log every scheduling change"). Same publishing frequency, no duplicates.
     Refuses: an uploaded item, one already past the gate (AUTO_APPROVED/UPLOADING/SCHEDULED/PUBLISHED: its approval is
@@ -136,6 +161,17 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
     episode "expires" before its new slot, a slot already in the past, and an empty reason."""
     if not why or len(why.strip()) < 10:
         raise ValueError("give the reason for the change (--why), it goes into the schedule log")
+    if kind is not None and kind not in KINDS:
+        raise ValueError(f"--kind must be one of {', '.join(KINDS)}")
+    now_ = now or dt.datetime.now()
+    recent = _recent(log if log is not None else _log_entries(), lang, now_)
+    if len(recent) >= MAX_SWAPS_PER_WEEK:
+        raise ValueError(f"already {len(recent)} {lang} swaps in the last 7 days (max {MAX_SWAPS_PER_WEEK}): "
+                         "the plan stays stable; wait or make the case in the daily report")
+    moved = {m["slug"] for e in recent for m in e.get("swap", [])}
+    for sl in (slug_a, slug_b):
+        if sl in moved:
+            raise ValueError(f"{sl} already moved in the last 7 days: one move per item per week")
     raw = QUEUE.read_text() if queue is None else None
     q = queue if queue is not None else json.loads(raw)
     uploaded = uploaded if uploaded is not None else _registry(lang)
@@ -166,7 +202,8 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
     old_a, old_b = list(a[lang]), list(b[lang])
     a[lang], b[lang] = old_b, old_a
     entry = {"at": now.isoformat(timespec="minutes"), "lang": lang, "swap": [
-        {"slug": slug_a, "from": old_a, "to": old_b}, {"slug": slug_b, "from": old_b, "to": old_a}], "why": why.strip()}
+        {"slug": slug_a, "from": old_a, "to": old_b}, {"slug": slug_b, "from": old_b, "to": old_a}], "why": why.strip(),
+        "kind": kind, "evidence": evidence}
     for it in (a, b):
         it.setdefault("moves", []).append({"at": entry["at"], "lang": lang, "why": why.strip()[:200]})
     if write:
@@ -184,6 +221,8 @@ def main(argv=None):
     w.add_argument("slug_b")
     w.add_argument("--lang", choices=("en", "es"), default="en")
     w.add_argument("--why", required=True)
+    w.add_argument("--kind", choices=KINDS, required=True, help="what makes the moved-earlier item time-sensitive")
+    w.add_argument("--evidence", required=True, help="the data behind it: URL, search term + views, patch headline...")
     p = sub.add_parser("place")
     p.add_argument("slug")
     p.add_argument("--lang", choices=("en", "es"), default="en")
@@ -191,7 +230,7 @@ def main(argv=None):
     p.add_argument("--within", type=int, default=14)
     a = ap.parse_args(argv)
     if a.cmd == "swap":
-        e = swap(a.slug_a, a.slug_b, a.lang, a.why)
+        e = swap(a.slug_a, a.slug_b, a.lang, a.why, kind=a.kind, evidence=a.evidence)
         for m in e["swap"]:
             print(f"{m['slug']} ({a.lang}): {m['from'][0]} {m['from'][1]} -> {m['to'][0]} {m['to'][1]}")
         print(f"logged in {LOG.relative_to(ROOT)}: {e['why']}")

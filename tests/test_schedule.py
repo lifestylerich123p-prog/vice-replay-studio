@@ -81,7 +81,8 @@ class SwapTests(unittest.TestCase):
         from studio import schedule
         q = self.q()
         e = schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=q, uploaded=set(), store={},
-                          write=False, now=__import__("datetime").datetime(2026, 11, 28, 20, 0))
+                          write=False, now=__import__("datetime").datetime(2026, 11, 28, 20, 0), log=[],
+                          kind="seasonal", evidence="Search Console: 'is ps5 pro worth it for gta 6' 30 impressions")
         self.assertEqual(q["items"][0]["en"], ["2026-12-03", "6:00 PM"])
         self.assertEqual(q["items"][1]["en"], ["2026-12-17", "8:00 AM"])
         self.assertEqual(e["why"], "holiday buying window")
@@ -92,10 +93,27 @@ class SwapTests(unittest.TestCase):
         now = __import__("datetime").datetime(2026, 11, 28, 20, 0)
         with self.assertRaises(ValueError):
             schedule.swap("aa-guide", "cc-done", "en", "holiday buying window", queue=self.q(),
-                          uploaded={("cc-done", "short")}, store={}, write=False, now=now)
+                          uploaded={("cc-done", "short")}, store={}, write=False, now=now, log=[])
         store = {approvals.key_of("bb-quiz", "short", "youtube-en"): {"state": "AUTO_APPROVED"}}
         with self.assertRaises(ValueError):
             schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
-                          store=store, write=False, now=now)
+                          store=store, write=False, now=now, log=[])
         with self.assertRaises(ValueError):
-            schedule.swap("aa-guide", "bb-quiz", "en", "", queue=self.q(), uploaded=set(), store={}, write=False, now=now)
+            schedule.swap("aa-guide", "bb-quiz", "en", "", queue=self.q(), uploaded=set(), store={}, write=False, now=now,
+                          log=[])
+
+    def test_swap_rate_limits(self):
+        from studio import schedule
+        now = __import__("datetime").datetime(2026, 11, 28, 20, 0)
+        two = [{"at": "2026-11-27T10:00", "lang": "en", "swap": [{"slug": "x"}, {"slug": "y"}]},
+               {"at": "2026-11-26T10:00", "lang": "en", "swap": [{"slug": "z"}, {"slug": "w"}]}]
+        with self.assertRaises(ValueError):  # weekly cap
+            schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
+                          store={}, write=False, now=now, log=two)
+        once = [{"at": "2026-11-27T10:00", "lang": "en", "swap": [{"slug": "aa-guide"}, {"slug": "y"}]}]
+        with self.assertRaises(ValueError):  # same item twice in a week
+            schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
+                          store={}, write=False, now=now, log=once)
+        old = [{"at": "2026-11-10T10:00", "lang": "en", "swap": [{"slug": "aa-guide"}, {"slug": "y"}]}]
+        schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
+                      store={}, write=False, now=now, log=old)

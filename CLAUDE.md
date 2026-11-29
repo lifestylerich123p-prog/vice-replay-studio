@@ -61,7 +61,10 @@ windows), logged in `content/learn/schedule-log.jsonl`. `studio.growth` shows pe
 length at matched ages (each language on its own; n < 5 = preliminary). The 5 AM helper builds one item a day from
 `docs/WEBSITE-ROADMAP.md`. Gameplay clips: `rights/gameplay-clips.json` (source, owner, location, edition, date,
 version, resolution, rights, which unpublished Shorts each clip upgrades); shot list `rights/gameplay-shot-list.md`.
-Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`.
+Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`. **Topic choice**: `python -m studio.oppscore` ranks unproduced topics per language (owner weights in config
+`opportunity_weights`; missing data = n/a, never zero; duplicates flagged COVERED; verification/rights are gates):
+research the top NEEDS VERIFICATION topics, produce the top READY ones. Swaps need `--kind` + `--evidence` (max 2 per
+language per 7 days, one move per item per week).
 
 ## Rules for this channel
 - **Footage**: everything in `media/` is used as backgrounds. Allowed: official Rockstar screenshots

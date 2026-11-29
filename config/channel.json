@@ -148,5 +148,15 @@
         "_note": "no Spanish map-series playlist exists (only the general 'GTA 6 en Español' PLf81PGcQlKHM): Spanish lines name no playlist"
       }
     }
+  },
+  "opportunity_weights": {
+    "search": 25,
+    "freshness": 20,
+    "history": 20,
+    "usefulness": 15,
+    "competition": 10,
+    "website": 5,
+    "monetization": 5,
+    "_note": "Owner Nov 28 starting hypothesis for studio.oppscore; tune from results (which scored topics actually won at matched ages). Fact verification, rights and production readiness are gates, never weights."
   }
 }
