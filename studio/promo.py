@@ -102,6 +102,22 @@ FORMATS = [
      "value": "e.g. getting a car back from the impound (sources on the guide)", "page": "/guides/gta-6-stolen-cars-guide/"},
     {"id": "weekly", "name": "Weekly verified discoveries", "template": "map (next)", "status": "backlog",
      "value": "only spots that reached 2+ sources that week; none = no video", "page": "/guides/gta-6-map-leonida-places/"},
+
+    # Owner Nov 29 ("Promotional performance and continuous learning" #3): show the feature solving a real player
+    # problem, never "visit our website". Measured by its /v/<topic>-<platform>/ link + feature counts (/e/).
+    {"id": "map-filters", "name": "Too many pins? Show one kind at a time", "template": "walkthrough beats (layers, chapter)",
+     "status": "ready to cut from the map walkthrough", "value": "find only wildlife / only shops / only what opens in your chapter",
+     "page": "/guides/gta-6-map-leonida-places/"},
+    {"id": "vehicle-spots", "name": "Where the special vehicles are, and which you own", "template": "tracker (vehicles beat) + map cars layer",
+     "status": "backlog", "value": "sourced vehicles (6) and where to get them, marked owned", "page": "/progress/"},
+    {"id": "organize-progress", "name": "Keep your progress: saved spots + backup", "template": "tracker (saved + backup)",
+     "status": "backlog", "value": "save spots for later, download a backup before changing phones", "page": "/progress/"},
+    {"id": "never-miss", "name": "Next spot you haven't found", "template": "walkthrough beats (next unfound, today's spot)",
+     "status": "backlog", "value": "one tap to the next verified spot left (only our verified list, never 'everything')",
+     "page": "/guides/gta-6-map-leonida-places/"},
+    {"id": "collectibles", "name": "Don't miss any collectible", "template": "-",
+     "status": "BLOCKED: no verified collectibles list (the tracker says 'not tracked yet'); would overclaim", "value": "-",
+     "page": "-"},
 ]
 
 # words that must never appear in a promo (owner: verified tracking is NOT the official completion percentage)
