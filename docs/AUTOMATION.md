@@ -61,3 +61,19 @@ Recurring jobs were renamed "Vice Replay · <time ET> <what it does>" (names onl
 Breaking news (trig_01MTxMGMgd8nF44C6VxmmFHZ, ends Nov 30 anyway), momentum (trig_01BDJUjM9FysWFCqmPJsfA4s) and 9:13 PM
 comment replies (trig_01T8agB7rbk9ewL6C1w314Zr) are off; the 2:04 AM run and the 1 PM report cover their work.
 trig_01HQkXuqynQDcEhJPVHzDJKL (Mon Nov 30 12:50 PM ET) re-enables momentum + replies. Everything else runs as listed.
+
+## Nov 29 (owner: "Sunday morning operations and corrections")
+- **3:45 AM upload = immediate obligations only**: `python -m studio.spend upload --budget-min 20` renders/evaluates/uploads
+  Shorts with slots within 48 h; Shorts booked weeks out are skipped (their 2-day re-check isn't due, the gate would hold
+  them). The budget stops between items, never mid-upload; running it again resumes, and the registries + duplicate guards
+  mean a completed upload is never repeated. Each day's runs: `content/learn/spend-run.json` (uploaded / held / stopped
+  before). Optional idle-time renders of later Shorts: `python -m studio.spend regen --budget-min N` (never uploads).
+  Nov 29 incident: the run hit a 25-min command limit while re-rendering Dec 14-16 Shorts AFTER all 5 due uploads were
+  done (recovered: nothing missed, nothing duplicated); fixed by the above.
+- **Evidence bases** (`studio/sources.py`): official / directly verified gameplay / corroborated reporting (2+ independent
+  non-fan outlets) / fan interpretation / conflicting / unverified. Fan-only and conflicting material claims block
+  whatever the wording; corroborated reporting needs natural attribution; a hedge is never a way past the gate.
+- **Topic readiness** (`topic_readiness`): READY needs an official page or 2+ independent non-fan sites; otherwise
+  RESEARCH_REQUIRED, whatever the score (opportunities prints the potential score separately; oppscore uses the same rule).
+- **Spanish screen check**: the youtube-es gate blocks English words on a Spanish Short's headlines/cards.
+

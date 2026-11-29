@@ -56,7 +56,7 @@
   "PC Gamer - you can't swap whenever you want: https://www.pcgamer.com/games/grand-theft-auto/gta-6s-story-is-too-important-for-rockstar-to-let-you-swap-between-lucia-and-jason-whenever-you-want/",
   "GamesRadar - switching limited by story progression: https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/"
  ],
- "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24).",
+ "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24). | Nov 29 main-chat review: opening line attributed (same Chapter 2 claim), unsourced 'a quick tap does something else' replaced by 'hold it, don't just tap it' (what the guides describe); controls + Chapter 2 re-checked (GFinity, PowerPyx, KeenGamer, SVG; exact mission differs, so only 'Chapter 2').",
  "claims": [
   {
    "claim": "Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)",
@@ -101,6 +101,8 @@
    "kind": "game",
    "keywords": [
     "Chapter 2",
+    "al empezar",
+    "at the start",
     "capítulo dos"
    ],
    "wording": "hedged",
@@ -120,6 +122,14 @@
      "published": null,
      "checked": "search-summary",
      "supports": "Chapter 2 mission unlock",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=370478",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "switching comes later in Chapter 2 (after Coffee Break); guides differ on the exact mission",
      "copies": null
     }
    ]
@@ -157,8 +167,8 @@
   {
    "headline": "SWITCH TO LUCIA",
    "headline_es": "CAMBIA A LUCIA",
-   "text": "You can't switch characters in GTA 6 at the start. Here's when.",
-   "text_es": "No puedes cambiar de personaje al empezar GTA seis. Así es cuándo.",
+   "text": "Guides say GTA 6 won't let you switch characters at the start. Here's when.",
+   "text_es": "Según las guías, GTA seis no te deja cambiar de personaje al empezar. Así es cuándo.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -235,8 +245,8 @@
   {
    "headline": "DON'T TAP",
    "headline_es": "NO TOQUES",
-   "text": "Hold it. A quick tap does something else.",
-   "text_es": "Mantenlo. Un toque rápido hace otra cosa.",
+   "text": "Hold it, don't just tap it.",
+   "text_es": "Mantenlo, no lo toques solo una vez.",
    "keep_media": true,
    "chart": {
     "type": "text",

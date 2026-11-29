@@ -43,3 +43,13 @@ class Readiness(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TikTokShapes(unittest.TestCase):
+    def test_windsor_and_our_export_shapes_both_read(self):
+        from studio.opportunities import _tiktok_norm
+        w = _tiktok_norm({"video_create_datetime": "2026-11-27 14:05:00", "video_views_count": 17445,
+                          "video_caption": "GTA 6: dónde está la tienda de zapatos"})
+        self.assertEqual((w["posted_at_utc"], w["views"], w["lang"]), ("2026-11-27 14:05:00", 17445, "es"))
+        o = _tiktok_norm({"posted_at_utc": "2026-11-27T14:05:00", "views": 3, "caption": "GTA 6 shoe store", "lang": "en"})
+        self.assertEqual((o["views"], o["lang"]), (3, "en"))
