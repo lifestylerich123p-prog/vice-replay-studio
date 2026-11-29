@@ -144,3 +144,26 @@ HyperX (creators only), WD (gaming SSDs moved to SanDisk). No Florida exclusion 
 Rakuten publisher basics (help-center summaries): W-9 by the master user (else 24% backup withholding), $50 payment
 threshold per network, PayPal/ACH/check, inactivity fee after 12 months without commissions, disclosure starting with
 "Disclosure:" above the fold. Licensing hold still applies: a new merchant only on already-reviewed pages.
+
+## Razer products (Nov 29 research; shown only once Razer links are switched on)
+Every fact below is from search summaries of Razer's and the console makers' pages (razer.com isn't reachable from this
+environment), so the cards make no claims beyond the edition and platform; "Tested by us? No" on every card. Razer links
+go to Razer's store front (no product deep links yet), so each card names the exact product and edition.
+
+| Advisor category | Razer pick (store link label) | Why it fits | Main caveat | Amazon card in the same slot |
+|---|---|---|---|---|
+| Headset (all consoles) | BlackShark V3 Pro, "for PlayStation" or "for Xbox" edition | console editions with their own wireless dongle; PS edition reported as officially licensed for PS5, Xbox edition as licensed by Xbox | editions aren't interchangeable; PS5 has no Bluetooth audio, so the dongle is needed; top-tier model, more than many players need | broad search across brands and prices (more choice, more wrong-edition risk) |
+| PS controller | Raiju V3 Pro for PS5 | reported as officially licensed for PS5 | sources disagree on haptics/rumble: we claim neither; the stock DualSense stays the default pick | DualSense search |
+| Xbox controller | Wolverine V3 Pro (Xbox Series X\|S and PC) | reported as officially licensed by Xbox; listed by Xbox | wireless needs its USB dongle; no PlayStation | Xbox Wireless Controller search |
+| Storage | none | Razer sells no console storage | | Amazon stays the only option |
+
+Not recommended for console GTA 6 players: Kitsune (leverless fight stick, no analog sticks), Barracuda X Chroma for Xbox
+players (no Xbox wireless), PC-only editions (easy wrong buy from a store-front link), discontinued bundles.
+Re-check before relying on details (needs razer.com allowed or the owner's eyes): Raiju V3 Pro haptics, BlackShark V3 X
+HyperSpeed US availability, BlackShark V3 Pro for Xbox in USB mode on PS5. PS5 Pro: say "works with PS5 accessories"
+only, never "PS5 Pro certified". Commission/cookie/region terms: private Drive record only (public summaries conflict).
+
+**Separate measurement:** Amazon from Associates Central CSV/snapshots (`studio.revenue import` / `snapshot amazon`), Razer
+from Impact exports (`import-impact` / `snapshot razer`); `python -m studio.revenue report` prints each merchant on its
+own and "Not available" until a report exists. The site sends no click events, links aren't cloaked or redirected, and
+our tests never request a tracking URL (checked in the preview run: 0 requests to Razer or Amazon hosts).
