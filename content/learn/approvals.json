@@ -464,6 +464,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -474,7 +492,7 @@
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short.mp4",
   "duration": 12.9,
   "spec_hash": "4dce55c1e8da1963883c580c639c9f0eaf17153301da6632cc82819a58daec73",
-  "evaluated_at": "2026-11-28 03:58 ET",
+  "evaluated_at": "2026-11-29 04:03 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -1336,7 +1354,7 @@
   "slug": "gta6-mask-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:22 ET",
@@ -1403,6 +1421,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-11-30 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -1413,11 +1461,12 @@
   "video": "output/gta6-mask-where/gta6-mask-where-short-es.mp4",
   "duration": 23.8,
   "spec_hash": "6e507a8f653f60b9b701a45649d0b4e0f884d768f64e93a119edb78bc11bd3b6",
-  "evaluated_at": "2026-11-29 02:26 ET",
+  "evaluated_at": "2026-11-29 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "d7be81a80fb37f8675e6958e851ef54eba934b18d8bc90489e97307ef643a938"
+  "video_sha256": "d7be81a80fb37f8675e6958e851ef54eba934b18d8bc90489e97307ef643a938",
+  "video_id": "7Dl2SpNcn0E"
  },
  "gta6-map-easter-eggs-filter:short:youtube-en": {
   "slug": "gta6-map-easter-eggs-filter",
@@ -1514,7 +1563,7 @@
   "slug": "gta6-little-cuba-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1581,6 +1630,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-11-29 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -1591,11 +1670,12 @@
   "video": "output/gta6-little-cuba-es/gta6-little-cuba-es-short-es.mp4",
   "duration": 14.4,
   "spec_hash": "f332b4ffda2234283af644553524a075fa8a1e12280c3a150cd33dfd99c631f9",
-  "evaluated_at": "2026-11-28 10:27 ET",
+  "evaluated_at": "2026-11-29 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "e32061a1c20abd1f41999a32c15c9863f96f5e0cb51d69ee3649f80d94117b52"
+  "video_sha256": "e32061a1c20abd1f41999a32c15c9863f96f5e0cb51d69ee3649f80d94117b52",
+  "video_id": "zZqDI8Gou10"
  },
  "gta6-tattoo-shops-where:short:youtube-en": {
   "slug": "gta6-tattoo-shops-where",
@@ -1701,7 +1781,7 @@
   "slug": "gta6-map-checklist",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1774,6 +1854,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-11-30 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -1784,7 +1894,7 @@
   "video": "output/gta6-map-checklist/gta6-map-checklist-short.mp4",
   "duration": 11.9,
   "spec_hash": "c64acb1c4a73f54414aa7a650f83fc8efe31fc30c09949de68e5b155872bfe00",
-  "evaluated_at": "2026-11-29 02:25 ET",
+  "evaluated_at": "2026-11-29 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -1792,13 +1902,14 @@
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
    "title: 'GTA 6 map checklist: track every spot you find ✅' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "eeedfe0110e66907f1489275d21ca746c7cbdf88f4df1086922f7d1c517aabf2"
+  "video_sha256": "eeedfe0110e66907f1489275d21ca746c7cbdf88f4df1086922f7d1c517aabf2",
+  "video_id": "cz0qm5w73AE"
  },
  "gta6-vice-city-real-miami:short:youtube-es": {
   "slug": "gta6-vice-city-real-miami",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1901,6 +2012,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-11-30 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -1911,20 +2052,21 @@
   "video": "output/gta6-vice-city-real-miami/gta6-vice-city-real-miami-short-es.mp4",
   "duration": 26.0,
   "spec_hash": "ea104c3551832711b9f69c73e0433defa122243ef6673c66f30624e378d14bbd",
-  "evaluated_at": "2026-11-29 02:26 ET",
+  "evaluated_at": "2026-11-29 03:50 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 real life locations: Vice City vs Miami 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "ce2c08dee16a0c93d38de296f3ac1c1c8dd6a8720906eabdc993f9ae5418d4f8"
+  "video_sha256": "ce2c08dee16a0c93d38de296f3ac1c1c8dd6a8720906eabdc993f9ae5418d4f8",
+  "video_id": "2W1-Kq9EaXc"
  },
  "gta6-fishing-pays:short:youtube-en": {
   "slug": "gta6-fishing-pays",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1997,6 +2139,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-11-30 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -2007,13 +2179,14 @@
   "video": "output/gta6-fishing-pays/gta6-fishing-pays-short.mp4",
   "duration": 13.9,
   "spec_hash": "9301e0afed98ffe8481941586130828b2ac247009f4b35f6ee73ab30d3ff1fda",
-  "evaluated_at": "2026-11-29 02:26 ET",
+  "evaluated_at": "2026-11-29 03:52 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 fishing: does it pay? The answer is no 🎣' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "917529ae4ecd23d6723ef798da911fc255f8a4051f04835d8ea985aed0200033"
+  "video_sha256": "917529ae4ecd23d6723ef798da911fc255f8a4051f04835d8ea985aed0200033",
+  "video_id": "L40wbOLcOYU"
  },
  "gta6-hialeah-balsero-es:short:youtube-es": {
   "slug": "gta6-hialeah-balsero-es",
@@ -2074,6 +2247,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2084,7 +2275,7 @@
   "video": "output/gta6-hialeah-balsero-es/gta6-hialeah-balsero-es-short-es.mp4",
   "duration": 26.2,
   "spec_hash": "dc874379977b535b1135db141a76b49fabdc07b5b3a77d89d68964d1fa4b9ecb",
-  "evaluated_at": "2026-11-28 03:53 ET",
+  "evaluated_at": "2026-11-29 03:58 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -2137,6 +2328,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -2147,7 +2356,7 @@
   "video": "output/gta6-shoe-store-where/gta6-shoe-store-where-short-es.mp4",
   "duration": 16.8,
   "spec_hash": "658a08bb9a36098e094ad32b80031d67c18c6aa9299712a949847dfc116a9f0b",
-  "evaluated_at": "2026-11-28 03:47 ET",
+  "evaluated_at": "2026-11-29 03:47 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2197,6 +2406,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -2207,7 +2434,7 @@
   "video": "output/gta6-giant-crab/gta6-giant-crab-short-es.mp4",
   "duration": 14.8,
   "spec_hash": "dd8f97152d05235de3dc41523636389a16ea03ea66309bca75eb976214fd919f",
-  "evaluated_at": "2026-11-28 03:47 ET",
+  "evaluated_at": "2026-11-29 03:47 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2257,6 +2484,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2267,7 +2512,7 @@
   "video": "output/gta6-barber-shop-where/gta6-barber-shop-where-short-es.mp4",
   "duration": 14.7,
   "spec_hash": "48a5b28ecc6383ab3ed67926a5b02195735c6e527f7722299a585bcec03b31fc",
-  "evaluated_at": "2026-11-28 03:48 ET",
+  "evaluated_at": "2026-11-29 03:47 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2317,6 +2562,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2327,7 +2590,7 @@
   "video": "output/gta6-ninja-turtles-where/gta6-ninja-turtles-where-short.mp4",
   "duration": 14.1,
   "spec_hash": "7bf4806a3037c813f7bc497125e7dfae45490c6d0fb27c89a7968b735055d655",
-  "evaluated_at": "2026-11-28 03:48 ET",
+  "evaluated_at": "2026-11-29 03:48 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2377,6 +2640,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2387,7 +2668,7 @@
   "video": "output/gta6-silent-hill-hotel/gta6-silent-hill-hotel-short.mp4",
   "duration": 16.3,
   "spec_hash": "cef9410a2c638badd47d031855b977c5446e9cf8f73262203dd5279d6c13e2ef",
-  "evaluated_at": "2026-11-28 03:48 ET",
+  "evaluated_at": "2026-11-29 03:48 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2437,6 +2718,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
    ]
   ],
   "publish": [
@@ -2447,7 +2746,7 @@
   "video": "output/gta6-map-easter-eggs-filter/gta6-map-easter-eggs-filter-short-es.mp4",
   "duration": 15.5,
   "spec_hash": "0617952a705bf43cc5ddf2259862d5cf5278eb54b99321347b00e139df1a3282",
-  "evaluated_at": "2026-11-28 03:48 ET",
+  "evaluated_at": "2026-11-29 03:48 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2500,6 +2799,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:48 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
    ]
   ],
   "publish": [
@@ -2510,7 +2827,7 @@
   "video": "output/gta6-tattoo-shops-where/gta6-tattoo-shops-where-short-es.mp4",
   "duration": 20.7,
   "spec_hash": "5ba6a81765ea91cc90317bccb12bbddfcaaaf5a72ac348aa3e3a390ba06c925f",
-  "evaluated_at": "2026-11-28 03:49 ET",
+  "evaluated_at": "2026-11-29 03:48 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2560,6 +2877,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:49 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2568,20 +2903,19 @@
   ],
   "title": "GTA 6: tu LISTA de lugares encontrados ✅ #GTA6 #Shorts",
   "video": "output/gta6-map-checklist/gta6-map-checklist-short-es.mp4",
-  "duration": 13.2,
-  "spec_hash": "778d467fb0e347ac3cc3062e6d3e8dbe96c7cdb856d0175d0f715bbce2ea4431",
-  "evaluated_at": "2026-11-28 03:50 ET",
+  "duration": 13.6,
+  "spec_hash": "b9dde0578383c34a52b38d17ee3a5fbd1195971ef3104087777a5d5c7fda2ea8",
+  "evaluated_at": "2026-11-29 03:49 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
    "title: 'GTA 6 map checklist: track every spot you find ✅' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "6d14d98a7a93e3ee13f0ea1b5757655b74e16c1415a015360d8ca336d5c64b84"
+  "video_sha256": "b53b11f7c4f870ea8488785980735a55eb286a8963d1b8318cac63174f616b15"
  },
  "gta6-vice-city-real-miami:short:youtube-en": {
   "slug": "gta6-vice-city-real-miami",
@@ -2624,6 +2958,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2632,18 +2984,18 @@
   ],
   "title": "GTA 6 real life locations: Vice City vs Miami 🌴 #GTA6 #Shorts",
   "video": "output/gta6-vice-city-real-miami/gta6-vice-city-real-miami-short.mp4",
-  "duration": 20.9,
-  "spec_hash": "d9a7565b87e03111166fe102c2a81966cba63a476385725131785149d413c8cc",
-  "evaluated_at": "2026-11-28 03:50 ET",
+  "duration": 23.2,
+  "spec_hash": "60b5601d0c012f1d0aa3523046a23066ce2d53d84e625f9db6fcac2f11ca0ae7",
+  "evaluated_at": "2026-11-29 03:50 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
   "advice": [
-   "title: 'GTA 6 real life locations: Vice City vs Miami 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "title: 'GTA 6 real life locations: Vice City vs Miami 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "de6b775357388d4a209498aba4a5c4e556386c4300bca4e58d8025bb127a3e7c"
+  "video_sha256": "d878c6bd13a064c0bea54e041d805e31e4aaa43d4e12cc5fe0be00b2fd7d446b"
  },
  "gta6-fishing-pays:short:youtube-es": {
   "slug": "gta6-fishing-pays",
@@ -2686,26 +3038,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-04",
+   "2026-12-16",
    "12:30 PM"
   ],
   "title": "GTA 6: pescar NO da dinero 🎣 #GTA6 #Shorts",
   "video": "output/gta6-fishing-pays/gta6-fishing-pays-short-es.mp4",
-  "duration": 17.4,
-  "spec_hash": "49457c854e432f2977dd148008850fc7ae907fa8a885a3be1e7a3b311bb172d7",
-  "evaluated_at": "2026-11-28 03:51 ET",
+  "duration": 17.9,
+  "spec_hash": "e82c3efb5e7149075ec2feb5be386a71f5255f34e4b3e06ed3d7bfc424e7f56d",
+  "evaluated_at": "2026-11-29 03:52 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 fishing: does it pay? The answer is no 🎣' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "61afcfbe7561a353bd90edffe359a053e1ee756c25f6ed139b46e1621c55aa13"
+  "video_sha256": "04117c34de638cf0b46534722088216127bc741c980d1d4c0187122e0d02020a"
  },
  "gta6-sahara-arena-where:short:youtube-en": {
   "slug": "gta6-sahara-arena-where",
@@ -2748,6 +3117,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2758,7 +3145,7 @@
   "video": "output/gta6-sahara-arena-where/gta6-sahara-arena-where-short.mp4",
   "duration": 16.9,
   "spec_hash": "8dfcc6db4776b7cf787730e94c824e60afb98843b486347113838fb3ee8649a5",
-  "evaluated_at": "2026-11-28 03:51 ET",
+  "evaluated_at": "2026-11-29 03:52 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -2807,6 +3194,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:52 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2817,7 +3222,7 @@
   "video": "output/gta6-sahara-arena-where/gta6-sahara-arena-where-short-es.mp4",
   "duration": 19.9,
   "spec_hash": "4fffbb76cc5112ea1ddf2abb112deb4a7986fcb3427e7539642f21236ecab0ef",
-  "evaluated_at": "2026-11-28 03:51 ET",
+  "evaluated_at": "2026-11-29 03:52 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -2866,6 +3271,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2876,7 +3299,7 @@
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short.mp4",
   "duration": 16.4,
   "spec_hash": "0e330953c80907e4dde881224a498e462d10aa327b98a868694a646af3752471",
-  "evaluated_at": "2026-11-28 03:51 ET",
+  "evaluated_at": "2026-11-29 03:53 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2926,6 +3349,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2936,7 +3377,7 @@
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short-es.mp4",
   "duration": 20.9,
   "spec_hash": "b586dd63413620a1d987fb32e59c6b200dd20094823a220cf09ac236583b7ac1",
-  "evaluated_at": "2026-11-28 03:51 ET",
+  "evaluated_at": "2026-11-29 03:53 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -2986,6 +3427,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -2996,7 +3455,7 @@
   "video": "output/gta6-white-fox-where/gta6-white-fox-where-short.mp4",
   "duration": 15.2,
   "spec_hash": "9afe835e1d59635b5fd37ac7926ac1d53a34e06d03320d1c98af2015f0a85581",
-  "evaluated_at": "2026-11-28 03:52 ET",
+  "evaluated_at": "2026-11-29 03:53 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3040,6 +3499,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -3050,7 +3527,7 @@
   "video": "output/gta6-white-fox-where/gta6-white-fox-where-short-es.mp4",
   "duration": 18.5,
   "spec_hash": "f9b46eea97203bfa7de1482ac80eeaf75efbe5028eb11d5f26c9155bfdca37c9",
-  "evaluated_at": "2026-11-28 03:52 ET",
+  "evaluated_at": "2026-11-29 03:53 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3100,6 +3577,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3110,7 +3605,7 @@
   "video": "output/gta6-mapa-oficial-es/gta6-mapa-oficial-es-short-es.mp4",
   "duration": 24.2,
   "spec_hash": "8c87bedb98a68bde077753133298fd4ba9b9d8db1e1254753774c2c899a144ba",
-  "evaluated_at": "2026-11-28 03:52 ET",
+  "evaluated_at": "2026-11-29 03:53 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3160,6 +3655,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3170,7 +3683,7 @@
   "video": "output/gta6-2021-house/gta6-2021-house-short.mp4",
   "duration": 18.0,
   "spec_hash": "8dd8a2f10ce90c8f80a1af98a36f975fc260eb96c11f5c07c76edcbf15fbb4f0",
-  "evaluated_at": "2026-11-28 03:52 ET",
+  "evaluated_at": "2026-11-29 03:54 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3222,6 +3735,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3232,7 +3763,7 @@
   "video": "output/gta6-ufo-where/gta6-ufo-where-short.mp4",
   "duration": 16.2,
   "spec_hash": "d7b331489e88a01dce4e6d12cf760b8f354139f8025f37dcc5a82c5b2e73f4a5",
-  "evaluated_at": "2026-11-28 03:52 ET",
+  "evaluated_at": "2026-11-29 03:54 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3282,6 +3813,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3292,7 +3841,7 @@
   "video": "output/gta6-ufo-where/gta6-ufo-where-short-es.mp4",
   "duration": 20.0,
   "spec_hash": "0ea64b64b5857eb8c60fb16f43185d70dcc3faefd40b72d0bbb0e94ecf01c216",
-  "evaluated_at": "2026-11-28 03:53 ET",
+  "evaluated_at": "2026-11-29 03:54 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3464,6 +4013,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3474,7 +4041,7 @@
   "video": "output/gta6-mod-shops/gta6-mod-shops-short.mp4",
   "duration": 12.3,
   "spec_hash": "fc64d7f5370ef42498821690fbf934c045877263a35d5b14c4eec3b2d6f3285b",
-  "evaluated_at": "2026-11-28 03:53 ET",
+  "evaluated_at": "2026-11-29 03:57 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3526,6 +4093,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3536,7 +4121,7 @@
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short.mp4",
   "duration": 15.1,
   "spec_hash": "35961cf6348de92d054a9717a39f93a80d82f8cdbb85d4ca03646e177dbcf764",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "evaluated_at": "2026-11-29 03:58 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3588,6 +4173,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -3598,7 +4201,7 @@
   "video": "output/gta6-black-panther-where/gta6-black-panther-where-short.mp4",
   "duration": 13.2,
   "spec_hash": "b47a57c637bb2202baa8b148a4b2ffc35e5e27a03ab16ed9c8f2e630543fe50d",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "evaluated_at": "2026-11-29 03:58 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3650,6 +4253,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -3660,7 +4281,7 @@
   "video": "output/gta6-black-panther-where/gta6-black-panther-where-short-es.mp4",
   "duration": 15.4,
   "spec_hash": "11f66da4e7b54cdc4acf700a7dd9299fa1dc22e1627a444ed1af7da37ebbe622",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "evaluated_at": "2026-11-29 03:58 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3712,6 +4333,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3722,7 +4361,7 @@
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short.mp4",
   "duration": 14.0,
   "spec_hash": "c7d5a89775f5af1758624202fbc86429ab405c110490da4b41c27c8facf82836",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "evaluated_at": "2026-11-29 03:58 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3836,6 +4475,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3846,7 +4503,7 @@
   "video": "output/gta6-alligators-where/gta6-alligators-where-short.mp4",
   "duration": 16.9,
   "spec_hash": "33f556d8100742c45c7dd5abd85a31db0a5206ac62a87bc32c5b92afb8c63e4c",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3896,6 +4553,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -3906,7 +4581,7 @@
   "video": "output/gta6-alligators-where/gta6-alligators-where-short-es.mp4",
   "duration": 21.8,
   "spec_hash": "636f519ff67f537fbf581cbbccea8f601d646d7665ff3eb9deae5b1ad3119487",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -3956,6 +4631,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -3966,7 +4659,7 @@
   "video": "output/gta6-interactive-map-howto/gta6-interactive-map-howto-short.mp4",
   "duration": 12.1,
   "spec_hash": "95a40ff9545084d28c4f38ed82f09d50df15a10c5c8c6a2fd12fcdcffe27f7be",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4019,6 +4712,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4029,7 +4740,7 @@
   "video": "output/gta6-interactive-map-howto/gta6-interactive-map-howto-short-es.mp4",
   "duration": 15.2,
   "spec_hash": "20edbce9d8ddf82b8deb0586ef5d070bfd2cbe5964899c6e0de20de413e5e323",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4082,6 +4793,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -4092,7 +4821,7 @@
   "video": "output/gta6-military-base-jets/gta6-military-base-jets-short.mp4",
   "duration": 13.5,
   "spec_hash": "c33f7ee1e1342c62370b2ec43c5b107df5b111bb1d740c23ffe9f050b2bde94d",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4142,6 +4871,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4152,7 +4899,7 @@
   "video": "output/gta6-car-dealership/gta6-car-dealership-short.mp4",
   "duration": 13.4,
   "spec_hash": "dfb12364f45979d5cb102904eecd8826a76cd8fe58f3318fd0f5c418b607282f",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 03:59 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4204,6 +4951,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4214,7 +4979,7 @@
   "video": "output/gta6-car-dealership/gta6-car-dealership-short-es.mp4",
   "duration": 15.0,
   "spec_hash": "7f796d87ce5cbaeb9b345cb4082b292bd6af79827c40688a860ee28132b08c9b",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 04:00 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4266,6 +5031,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -4276,7 +5059,7 @@
   "video": "output/gta6-red-dead-easter-eggs/gta6-red-dead-easter-eggs-short.mp4",
   "duration": 12.2,
   "spec_hash": "f9439000bd236feb356b4a22c8fba7d415d2beb524769f7a4c89436998412e17",
-  "evaluated_at": "2026-11-28 03:55 ET",
+  "evaluated_at": "2026-11-29 04:00 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4328,6 +5111,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -4338,7 +5139,7 @@
   "video": "output/gta6-atm-robbery-guide/gta6-atm-robbery-guide-short.mp4",
   "duration": 19.6,
   "spec_hash": "5a2223033341f63657023620def841556c0c90a141e50b07fa2a5255933ad0a3",
-  "evaluated_at": "2026-11-28 03:56 ET",
+  "evaluated_at": "2026-11-29 04:00 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4394,6 +5195,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4404,7 +5223,7 @@
   "video": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short.mp4",
   "duration": 15.9,
   "spec_hash": "82af684f771eeafc986d0ac0ade1332b48d437fbf9c1d283fca8553332b8dfb2",
-  "evaluated_at": "2026-11-28 03:56 ET",
+  "evaluated_at": "2026-11-29 04:01 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4454,6 +5273,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4464,7 +5301,7 @@
   "video": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short-es.mp4",
   "duration": 21.5,
   "spec_hash": "ed9aa21ebdfa725e8f0de18846ce1f71a7197db38ac41e7941f353c60933d2d0",
-  "evaluated_at": "2026-11-28 03:56 ET",
+  "evaluated_at": "2026-11-29 04:01 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4514,6 +5351,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4524,7 +5379,7 @@
   "video": "output/gta6-nombres-espanol-mapa-es/gta6-nombres-espanol-mapa-es-short-es.mp4",
   "duration": 21.5,
   "spec_hash": "b40e74ea06dcd58afbbc6580cab77316f287b763d54b4d4f934e1a615cf346ab",
-  "evaluated_at": "2026-11-28 03:56 ET",
+  "evaluated_at": "2026-11-29 04:01 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -4573,6 +5428,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -4583,7 +5456,7 @@
   "video": "output/gta6-vintage-stanier/gta6-vintage-stanier-short.mp4",
   "duration": 14.7,
   "spec_hash": "8399f29aca9e5d492a5d01a5d8d953ae996a2f8bd4230a3fe59aff802008aa55",
-  "evaluated_at": "2026-11-28 03:57 ET",
+  "evaluated_at": "2026-11-29 04:01 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4633,6 +5506,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4643,7 +5534,7 @@
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
   "duration": 26.9,
   "spec_hash": "b9750e403365f09df8ecacca32bf7877913ffe0c2ead37979abaecccaa14ede2",
-  "evaluated_at": "2026-11-28 03:57 ET",
+  "evaluated_at": "2026-11-29 04:02 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -4694,6 +5585,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
    ]
   ],
   "publish": [
@@ -4704,7 +5613,7 @@
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short.mp4",
   "duration": 11.8,
   "spec_hash": "b049e744f3370bfae208922313fb985c1785c4d608d9fcc76bcb88df02fef104",
-  "evaluated_at": "2026-11-28 03:57 ET",
+  "evaluated_at": "2026-11-29 04:02 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -4756,6 +5665,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4766,7 +5693,7 @@
   "video": "output/gta6-map-size-scale/gta6-map-size-scale-short.mp4",
   "duration": 22.3,
   "spec_hash": "f20cadbf2fd5159e18de978fcdde38e6b2b68d6f2942493dcc70e5addf28381f",
-  "evaluated_at": "2026-11-28 03:57 ET",
+  "evaluated_at": "2026-11-29 04:02 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -4818,6 +5745,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4828,7 +5773,7 @@
   "video": "output/gta6-map-size-scale/gta6-map-size-scale-short-es.mp4",
   "duration": 24.8,
   "spec_hash": "25083c1a7db5d3c4b4a005811de6176865bc5eb5bca706eb8ab4a568f9f49f22",
-  "evaluated_at": "2026-11-28 03:57 ET",
+  "evaluated_at": "2026-11-29 04:02 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -4880,6 +5825,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4890,7 +5853,7 @@
   "video": "output/gta6-mercado-pulgas-es/gta6-mercado-pulgas-es-short-es.mp4",
   "duration": 18.2,
   "spec_hash": "65e5b192175e3cd1c3ce715cc519f2a2548feacaf7aa5c1c32e4dd124b67519a",
-  "evaluated_at": "2026-11-28 03:58 ET",
+  "evaluated_at": "2026-11-29 04:02 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -4939,6 +5902,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -4949,7 +5930,7 @@
   "video": "output/gta6-dexter-apartment-map/gta6-dexter-apartment-map-short.mp4",
   "duration": 13.2,
   "spec_hash": "114f2ac5b6fa18d1573122098617859e19a74ad7467cdbeda62c1e724b2303c3",
-  "evaluated_at": "2026-11-28 03:58 ET",
+  "evaluated_at": "2026-11-29 04:03 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5001,6 +5982,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5011,7 +6010,7 @@
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short-es.mp4",
   "duration": 15.5,
   "spec_hash": "ef0322ef85237aeda2d343a79bef62af3c3bc3cd821581dc07284372cc6a53a9",
-  "evaluated_at": "2026-11-28 03:58 ET",
+  "evaluated_at": "2026-11-29 04:03 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5061,6 +6060,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5071,7 +6088,7 @@
   "video": "output/gta6-vercetti-portal/gta6-vercetti-portal-short.mp4",
   "duration": 15.3,
   "spec_hash": "72cd8bba0ea9d5f5e5ba97ac6881df63309382fd35f5227d91d1667c637d18e4",
-  "evaluated_at": "2026-11-28 03:58 ET",
+  "evaluated_at": "2026-11-29 04:03 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5121,6 +6138,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5131,7 +6166,7 @@
   "video": "output/gta6-vercetti-portal/gta6-vercetti-portal-short-es.mp4",
   "duration": 18.2,
   "spec_hash": "d4a708c59a4804b5a3440dcc809f8b733121ea8ad61a0772659d34c6866d7fe6",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:03 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5181,6 +6216,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -5191,7 +6244,7 @@
   "video": "output/gta6-map-spanish-words/gta6-map-spanish-words-short.mp4",
   "duration": 23.2,
   "spec_hash": "1c78186de34428c0a3758672f3b0c4f3673ab13e399ab5481e3574c262c855f8",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:04 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
@@ -5224,6 +6277,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5234,7 +6305,7 @@
   "video": "output/gta6-hunting-where/gta6-hunting-where-short.mp4",
   "duration": 15.1,
   "spec_hash": "59e66e233c895ea2c04914ec57f7598c7ce51e6f807bb086d634b3acd2454d64",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:04 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5260,6 +6331,18 @@
     "RENDERED",
     "BLOCKED",
     "QA: QC captions: speech matches the captioned script with 29% word error (47 words heard)"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: QC captions: speech matches the captioned script with 29% word error (47 words heard)"
    ]
   ],
   "publish": [
@@ -5270,7 +6353,7 @@
   "video": "output/gta6-hunting-where/gta6-hunting-where-short-es.mp4",
   "duration": 18.2,
   "spec_hash": "91187bbce93ca8584cdce542bd872ec028c276f0c606cb29bab950953e651c86",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:04 ET",
   "blockers": [
    "QA: QC captions: speech matches the captioned script with 29% word error (47 words heard)"
   ],
@@ -5304,6 +6387,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5314,7 +6415,7 @@
   "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short.mp4",
   "duration": 17.2,
   "spec_hash": "bcf3c74f6bca4a6a9e96f64e24d8b57a3cf78f5795a7e05e7b22214a6f2e77ef",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:04 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5346,6 +6447,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
@@ -5356,7 +6475,7 @@
   "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short-es.mp4",
   "duration": 20.7,
   "spec_hash": "e9770115be0bf5b4f8e223475973420dab66450745ec5c10bbb036c2940c8d02",
-  "evaluated_at": "2026-11-28 03:59 ET",
+  "evaluated_at": "2026-11-29 04:04 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
@@ -5364,5 +6483,299 @@
   ],
   "advice": [],
   "video_sha256": "e20e8411af6aaddbf3652e05457e85f6fc0b94d252d8bdc310cad10f5bcf4d78"
+ },
+ "gta6-ps5-pro-worth-it-buy:short:youtube-en": {
+  "slug": "gta6-ps5-pro-worth-it-buy",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 03:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-03",
+   "6:00 PM"
+  ],
+  "title": "Is PS5 Pro worth it for GTA 6? Who should buy #GTA6",
+  "video": "output/gta6-ps5-pro-worth-it-buy/gta6-ps5-pro-worth-it-buy-short.mp4",
+  "duration": 16.7,
+  "spec_hash": "134831407fa2a5ab4c1321b14ef49932bee966a5763b5d2c76773809d6bda801",
+  "evaluated_at": "2026-11-29 03:57 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "9c9e6e1a8b85d2bedb021bad84989e9e58d2dd83f457dd24421de04761376a58"
+ },
+ "gta6-ps5-pro-worth-it-buy:short:youtube-es": {
+  "slug": "gta6-ps5-pro-worth-it-buy",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 03:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-06",
+   "12:30 PM"
+  ],
+  "title": "¿Vale la pena la PS5 Pro para GTA 6? #GTA6",
+  "video": "output/gta6-ps5-pro-worth-it-buy/gta6-ps5-pro-worth-it-buy-short-es.mp4",
+  "duration": 19.0,
+  "spec_hash": "48f8b361a990fe7a0b77d696607470fa8a0375cf87f7ecdef9f6ac7bb801db56",
+  "evaluated_at": "2026-11-29 03:57 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "814661e1c165eff8de0750e4bcfd29890a9d4d1279a21822050b04abe164f0db"
+ },
+ "gta6-keep-stolen-car:short:youtube-en": {
+  "slug": "gta6-keep-stolen-car",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 03:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-04",
+   "8:00 AM"
+  ],
+  "title": "How to keep a stolen car in GTA 6 #GTA6",
+  "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short.mp4",
+  "duration": 15.1,
+  "spec_hash": "b15464e4e896f9aec3b0a99f6b76d3780aa78ff034f2be39937724ef04f5c248",
+  "evaluated_at": "2026-11-29 03:57 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "7564c4905630de0e907ead6f3eee36fee985c71a178e3033d6f86fd2720c86e6"
+ },
+ "gta6-keep-stolen-car:short:youtube-es": {
+  "slug": "gta6-keep-stolen-car",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 03:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 03:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-04",
+   "12:30 PM"
+  ],
+  "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
+  "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short-es.mp4",
+  "duration": 17.8,
+  "spec_hash": "8b4a8398863faba4023c11d17896a24f46abe126a26207661b2d829ce2f0e5b9",
+  "evaluated_at": "2026-11-29 03:57 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "130cd6a3f3737d121e1779d46b06184c964d0cce08986e12a2d4a5aaac499792"
+ },
+ "gta6-skip-time-sleep:short:youtube-en": {
+  "slug": "gta6-skip-time-sleep",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 04:07 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-16",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 how to skip time: sleep 🛏️ #GTA6 #Shorts",
+  "video": "output/gta6-skip-time-sleep/gta6-skip-time-sleep-short.mp4",
+  "duration": 16.1,
+  "spec_hash": "1fdb6d2d908409add411aee916a7ffe32a22a3c557bebccc36f826d2878e7d49",
+  "evaluated_at": "2026-11-29 04:07 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "8caf95a9cb15254d0a4ba03aeebc00cf53470749e54366bcd7e5a5feb7092ce7"
+ },
+ "gta6-skip-time-sleep:short:youtube-es": {
+  "slug": "gta6-skip-time-sleep",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 04:08 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:08 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-14",
+   "7:00 PM"
+  ],
+  "title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
+  "video": "output/gta6-skip-time-sleep/gta6-skip-time-sleep-short-es.mp4",
+  "duration": 22.0,
+  "spec_hash": "02c3b91d71a2e35808dd7233d9e05a3091206fe42f634ed348b3b0448ce7be09",
+  "evaluated_at": "2026-11-29 04:08 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "3d7570e80fe2d09aaf32b24a0e0e2ef38b02295d4a4bdd3855166508e80e3444"
+ },
+ "gta6-sell-cars-where:short:youtube-en": {
+  "slug": "gta6-sell-cars-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-29 04:11 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 04:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 04:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ]
+  ],
+  "publish": [
+   "2026-12-16",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 where to sell stolen cars 🚗💰 #GTA6 #Shorts",
+  "video": "output/gta6-sell-cars-where/gta6-sell-cars-where-short.mp4",
+  "duration": 15.8,
+  "spec_hash": "3da113b7c536be593e1065e2e88bc70413bbb988833be6022bb21603c8685803",
+  "evaluated_at": "2026-11-29 04:11 ET",
+  "blockers": [],
+  "reviews": [
+   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "babff97d21fe25e6ed4fc579370b53e09bac007e77fad50b407600ce91ab998f"
  }
 }
