@@ -151,13 +151,13 @@
   "registry_est": 300
  },
  "2026-11-29": {
-  "used": 1349,
+  "used": 1357,
   "calls": {
-   "GET channels": 249,
-   "GET playlistItems": 55,
+   "GET channels": 253,
+   "GET playlistItems": 57,
    "GET playlists": 7,
    "POST playlistItems": 9,
-   "GET videos": 93,
+   "GET videos": 95,
    "POST playlists": 1,
    "GET commentThreads": 45,
    "POST commentThreads": 4,

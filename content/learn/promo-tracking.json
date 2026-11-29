@@ -7,18 +7,36 @@
    "url": "https://www.instagram.com/reel/DgVkVMxPpZ4/",
    "posted_at": "2026-11-29T19:21:34+0000",
    "latest": {
-    "at": "2026-11-29T19:54+00:00",
+    "at": "2026-11-29T22:23+00:00",
     "metrics": {},
     "website": {
-     "status": "unavailable (Cloudflare read token missing: docs/WEBSITE-ANALYTICS.md)",
-     "paths": [
-      "/progress/",
-      "/es/progreso/",
-      "/links/",
-      "/v/ig/",
-      "/v/gta6-tracker-promo/",
-      "/v/gta6-tracker-promo-es/"
-     ]
+     "status": "ok (rolling 7 d to 2026-11-29T22:23:31Z; includes the owner's own visits)",
+     "paths": {
+      "/progress/": {
+       "page_views": 8,
+       "visits": 2
+      },
+      "/es/progreso/": {
+       "page_views": 6,
+       "visits": 0
+      },
+      "/links/": {
+       "page_views": 32,
+       "visits": 18
+      },
+      "/v/ig/": {
+       "page_views": 7,
+       "visits": 7
+      },
+      "/v/gta6-tracker-promo/": {
+       "page_views": 0,
+       "visits": 0
+      },
+      "/v/gta6-tracker-promo-es/": {
+       "page_views": 1,
+       "visits": 1
+      }
+     }
     }
    }
   },
@@ -29,22 +47,40 @@
    "posted_at": "2026-11-29T19:30:02Z",
    "public": true,
    "latest": {
-    "at": "2026-11-29T19:54+00:00",
+    "at": "2026-11-29T22:23+00:00",
     "metrics": {
-     "viewCount": 64,
+     "viewCount": 76,
      "likeCount": 0,
      "commentCount": 1
     },
     "website": {
-     "status": "unavailable (Cloudflare read token missing: docs/WEBSITE-ANALYTICS.md)",
-     "paths": [
-      "/progress/",
-      "/es/progreso/",
-      "/links/",
-      "/v/ig/",
-      "/v/gta6-tracker-promo/",
-      "/v/gta6-tracker-promo-es/"
-     ]
+     "status": "ok (rolling 7 d to 2026-11-29T22:23:31Z; includes the owner's own visits)",
+     "paths": {
+      "/progress/": {
+       "page_views": 8,
+       "visits": 2
+      },
+      "/es/progreso/": {
+       "page_views": 6,
+       "visits": 0
+      },
+      "/links/": {
+       "page_views": 32,
+       "visits": 18
+      },
+      "/v/ig/": {
+       "page_views": 7,
+       "visits": 7
+      },
+      "/v/gta6-tracker-promo/": {
+       "page_views": 0,
+       "visits": 0
+      },
+      "/v/gta6-tracker-promo-es/": {
+       "page_views": 1,
+       "visits": 1
+      }
+     }
     }
    }
   },
@@ -55,22 +91,40 @@
    "posted_at": "2026-11-29T19:26:47Z",
    "public": true,
    "latest": {
-    "at": "2026-11-29T19:54+00:00",
+    "at": "2026-11-29T22:23+00:00",
     "metrics": {
      "viewCount": 0,
      "likeCount": 0,
      "commentCount": 1
     },
     "website": {
-     "status": "unavailable (Cloudflare read token missing: docs/WEBSITE-ANALYTICS.md)",
-     "paths": [
-      "/progress/",
-      "/es/progreso/",
-      "/links/",
-      "/v/ig/",
-      "/v/gta6-tracker-promo/",
-      "/v/gta6-tracker-promo-es/"
-     ]
+     "status": "ok (rolling 7 d to 2026-11-29T22:23:31Z; includes the owner's own visits)",
+     "paths": {
+      "/progress/": {
+       "page_views": 8,
+       "visits": 2
+      },
+      "/es/progreso/": {
+       "page_views": 6,
+       "visits": 0
+      },
+      "/links/": {
+       "page_views": 32,
+       "visits": 18
+      },
+      "/v/ig/": {
+       "page_views": 7,
+       "visits": 7
+      },
+      "/v/gta6-tracker-promo/": {
+       "page_views": 0,
+       "visits": 0
+      },
+      "/v/gta6-tracker-promo-es/": {
+       "page_views": 1,
+       "visits": 1
+      }
+     }
     }
    }
   },
