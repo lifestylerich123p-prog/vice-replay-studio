@@ -40,7 +40,8 @@ EVENTS = ("first", "mark", "filter", "catdone", "reset", "vehicle")
 
 
 def event_page(name):
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta name="robots" content="noindex,nofollow"><link rel="canonical" href="{DOMAIN}/privacy/">'
             f'<title>{name}</title>{BEACON}</head><body></body></html>')
 
 
