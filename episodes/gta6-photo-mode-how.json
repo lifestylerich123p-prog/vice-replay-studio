@@ -1,0 +1,344 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "hype",
+ "use_gameplay": false,
+ "style": "vice (lettering cards on official photos, Nov 29)",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "slug": "gta6-photo-mode-how",
+ "title": "GTA 6: How to Open Photo Mode (Photo Studio)",
+ "short_title": "GTA 6 photo mode: how to open it 📸 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 photo mode: how to open it 📸 #GTA6 #Shorts",
+  "GTA 6 photo mode has a different name #GTA6 #Shorts",
+  "Where is photo mode in GTA 6? #GTA6 #Shorts"
+ ],
+ "title_rule": "search phrase first ('gta 6 photo mode'); tutorial share 3% vs 25% target (studio.mix Nov 29)",
+ "hook_type": "statement",
+ "first_frame": "kinetic card 'PHOTO MODE IS HERE' on a Vice City photo",
+ "short_description": "How to open photo mode in GTA 6: according to guides it's called Photo Studio and sits in the pause menu (Options on PS5, Menu on Xbox). Guides say it's there from the prologue, no unlock needed. It can't change the weather or time of day, so sleep in a safehouse bed first if you want a night shot. For quick selfies, the phone camera works too. No story spoilers.\n\nSources: Beebom, Gfinity, games.gg, Insider Gaming, TechRadar.\n\nMore GTA 6 how-tos at vicereplay.com (Guides).",
+ "short_es": {
+  "title": "GTA 6: cómo abrir el MODO foto 📸 #GTA6 #Shorts",
+  "description": "Cómo abrir el modo foto en GTA 6: según las guías se llama Photo Studio y está en el menú de pausa (Options en PS5, Menú en Xbox). Según las guías está desde el prólogo, sin desbloquear nada. No cambia el clima ni la hora: duerme en una cama antes si quieres una foto de noche. Fuentes: Beebom, Gfinity, games.gg, Insider Gaming.",
+  "tags": [
+   "GTA 6 modo foto",
+   "GTA 6 Photo Studio",
+   "GTA 6 fotos",
+   "GTA 6 español",
+   "GTA 6 trucos"
+  ]
+ },
+ "pinned_comment": "Taking photos tonight? Reply 📸 👇",
+ "short_pinned_comment_es": "¿Vas a sacar fotos hoy? Responde 📸 👇",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "GTA 6 photo mode",
+  "GTA 6 Photo Studio",
+  "GTA 6 how to take pictures",
+  "GTA 6 screenshots",
+  "GTA 6 tips",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "sources": [
+  "Beebom - How to use photo mode in GTA 6: https://beebom.com/gta-6-photo-mode/",
+  "Gfinity - How to access and use photo mode: https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode",
+  "games.gg - GTA 6 photo mode: https://games.gg/grand-theft-auto-vi/guides/gta-6-photomode/",
+  "Insider Gaming - Does GTA 6 have photo mode (Photo Studio): https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+  "TechRadar - players hail the photo mode: https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+ ],
+ "facts_note": "Nov 29 web search (search summaries; page fetches blocked in this container, so every claim is hedged): name Photo Studio, pause menu (Options/Menu), available from the prologue, no weather/time-of-day change (Beebom, Gfinity, games.gg, Insider Gaming). Square/X shortcut is single-source: left out.",
+ "claims": [
+  {
+   "claim": "GTA 6's photo mode is called Photo Studio and opens from the pause menu",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Photo Studio"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://beebom.com/gta-6-photo-mode/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "pause menu, Photo Studio",
+     "copies": null
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "pause menu, Photo Studio",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-photomode/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Photo Studio in the pause menu",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Photo Studio is available from the prologue with no unlock",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "prologue",
+    "prólogo"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "available from the prologue",
+     "copies": null
+    },
+    {
+     "url": "https://beebom.com/gta-6-photo-mode/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no unlock needed",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Photo Studio can't change the weather or time of day",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "time of day",
+    "la hora"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://beebom.com/gta-6-photo-mode/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no weather or time-of-day change",
+     "copies": null
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "can't change time of day",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PHOTO MODE",
+   "headline_es": "MODO FOTO",
+   "text": "Photo mode in GTA 6 has a different name.",
+   "text_es": "El modo foto en GTA seis tiene otro nombre.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PHOTO MODE",
+     "IS HERE"
+    ],
+    "pink": [
+     "IS HERE"
+    ],
+    "sub": "GTA 6 how-to",
+    "seed": 311,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL MODO FOTO",
+     "ESTÁ AQUÍ"
+    ],
+    "pink": [
+     "ESTÁ AQUÍ"
+    ],
+    "sub": "cómo se hace",
+    "seed": 311,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  },
+  {
+   "headline": "THE REAL NAME",
+   "headline_es": "SU NOMBRE",
+   "text": "According to guides, it's Photo Studio, in the pause menu.",
+   "text_es": "Según las guías, se llama Photo Studio y está en el menú de pausa.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "bg": "vice",
+    "title": "OPEN PHOTO MODE",
+    "items": [
+     [
+      "1. Pause the game",
+      "YES"
+     ],
+     [
+      "2. Pick Photo Studio",
+      "YES"
+     ],
+     [
+      "3. Frame your shot",
+      "YES"
+     ]
+    ]
+   },
+   "chart_es": {
+    "type": "list",
+    "bg": "vice",
+    "title": "ABRIR MODO FOTO",
+    "items": [
+     [
+      "1. Pausa el juego",
+      "SÍ"
+     ],
+     [
+      "2. Elige Photo Studio",
+      "SÍ"
+     ],
+     [
+      "3. Encuadra",
+      "SÍ"
+     ]
+    ]
+   }
+  },
+  {
+   "headline": "NO UNLOCK",
+   "headline_es": "SIN DESBLOQUEO",
+   "text": "Reportedly it's open from the prologue, no unlock.",
+   "text_es": "Según las guías, está desde el prólogo, sin desbloquear.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Reportedly open from the prologue",
+    "pink": [
+     "prologue"
+    ],
+    "src": "Insider Gaming · Beebom",
+    "seed": 312,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Según las guías: desde el prólogo",
+    "pink": [
+     "prólogo"
+    ],
+    "src": "Insider Gaming · Beebom",
+    "seed": 312,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   }
+  },
+  {
+   "headline": "NO NIGHT BUTTON",
+   "headline_es": "SIN BOTÓN NOCHE",
+   "text": "Reportedly it can't change the time of day. Sleep in a bed first.",
+   "text_es": "Según las guías no cambia la hora. Duerme en una cama antes.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "It reportedly can't skip time. Sleep first",
+    "pink": [
+     "Sleep first"
+    ],
+    "src": "Beebom · Gfinity",
+    "seed": 313,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Según las guías no salta la hora. Duerme antes",
+    "pink": [
+     "Duerme antes"
+    ],
+    "src": "Beebom · Gfinity",
+    "seed": 313,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   }
+  },
+  {
+   "headline": "OUR TAKE",
+   "headline_es": "NUESTRA OPINIÓN",
+   "text": "Our take: sunset in the Keys is the best shot in the game.",
+   "text_es": "Nuestra opinión: el atardecer en los Cayos es la mejor foto del juego.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Best shot: Keys at sunset",
+    "pink": [
+     "sunset"
+    ],
+    "seed": 314,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "La mejor foto: los Cayos al atardecer",
+    "pink": [
+     "atardecer"
+    ],
+    "seed": 314,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   }
+  },
+  {
+   "headline": "SHOW US",
+   "headline_es": "ENSÉÑANOS",
+   "text": "Taking photos tonight? Comment yes, because",
+   "text_es": "¿Vas a sacar fotos hoy? Comenta sí, porque",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHOOTING TONIGHT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 315
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿FOTOS HOY?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 315
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-11-29",
+ "checkpoints": [
+  {
+   "at": "2026-11-29T10:15:58.635383+00:00",
+   "step": "episode",
+   "message": "Episodes: gta6-photo-mode-how + gta6-switch-characters-how (tutorials, claims ledgers); fix studio.opportunities for the Windsor TikTok export",
+   "files": 4
+  }
+ ],
+ "files": {
+  "content/learn/opportunities.json": "ae125ae4220fae8197ec59fba6e7a5c69e9d4d7b149de6aaf3963b7411f66bee",
+  "episodes/gta6-photo-mode-how.json": "efde17bf5520e337fcc169586ade763e8bfe859d04a929ebb9ef0d0246115a42",
+  "episodes/gta6-switch-characters-how.json": "0ff8656edd174d9653ed5f1cd7fd517df67219adc6c1c84d4e09f2b5f2e95b8f",
+  "studio/opportunities.py": "feae25c0e35854e0639250a349c2f16cdbf6ecb23600d10a7b1cf039781fb984"
+ }
+}
