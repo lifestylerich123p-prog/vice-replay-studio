@@ -48,3 +48,39 @@ class ProgressDashboard(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FeatureCounts(unittest.TestCase):
+    """Nov 29 (owner: measure real feature use, privacy-preserving; docs/PRIVACY-FEATURE-COUNTS.md)."""
+
+    def test_only_fixed_event_names_ever_leave(self):
+        from studio import sitelinks
+        for js in (MAP, DASH):
+            names = re.findall(r'vrEvent\(([^)]*)\)', js)
+            self.assertTrue(names)
+            for n in names:
+                if n == "name":                                    # the helper's own signature
+                    continue
+                self.assertRegex(n, r'^"[a-z]+"$')                 # a literal, never a spot id or a number
+                self.assertIn(n.strip('"'), sitelinks.EVENTS)
+            self.assertIn('f.src = "/e/" + name + "/";', js)       # the only outbound URL: a fixed blank page
+            self.assertIn("if (!EVENTS[name] || SENT[name]) return;", js)
+            self.assertNotRegex(js, r'localStorage\.setItem\("vr-ev')  # nothing extra stored on the device
+            self.assertIn('localStorage.getItem("vr-no-count")', js)  # the visitor's switch wins
+
+    def test_event_pages_carry_nothing_but_the_counter(self):
+        from studio import sitelinks
+        for n in sitelinks.EVENTS:
+            page = sitelinks.event_page(n)
+            self.assertIn('content="noindex,nofollow"', page)
+            self.assertIn('vr-no-count', page)
+            self.assertEqual(re.sub(r"<script>.*?</script>|<!--.*?-->", "", page, flags=re.S).count("<script"), 0)
+            self.assertIn("<body></body>", page)
+
+    def test_every_page_counter_has_the_switch(self):
+        from studio import sitelinks
+        self.assertIn('localStorage.getItem("vr-no-count")', sitelinks.BEACON)
+        self.assertIn("{CF_LOADER}", BUILD)
+        self.assertNotIn("type='module' src='https://static.cloudflareinsights.com", BUILD)
+        self.assertIn("Disallow: /e/", BUILD)
+        self.assertIn('id="vr-nocount"', BUILD)

@@ -643,6 +643,29 @@ def site_visits():
                       for p in paths}}
 
 
+def site_window(key, start, end, store):
+    """Website numbers for one posted promo in [start, end) (owner Nov 29: funnel per checkpoint; arrivals and moves
+    between our own pages kept apart, platforms' automatic link checks shown apart). Tracker interactions come from
+    the aggregate /e/ counts once they exist; until then 'unavailable'."""
+    from . import webquality, webstats
+    lang = "es" if key.endswith("-es") else "en"
+    tracker = "/es/progreso/" if lang == "es" else "/progress/"
+    w = webstats.window(store, start, end)
+    pg = w["pages"].get(tracker, {})
+    out = {"window_utc": [w["from_utc"], w["to_utc"]], "complete": w["covered"],
+           "tracker_page": {"path": tracker, "arrivals_raw": pg.get("arrivals", 0), "arrivals_likely_human": pg.get("arrivals_likely_human", 0),
+                            "from_our_pages_raw": pg.get("internal", 0), "from_our_pages_likely_human": pg.get("internal_likely_human", 0),
+                            "arrivals_by_source": pg.get("by_source", {}), "came_from": pg.get("from_pages", {})}}
+    link = f"/v/gta6-tracker-promo{'-es' if lang == 'es' else ''}/"
+    out["promo_link"] = dict(webquality.link_clicks(store, link, start, end), path=link)
+    if key.startswith("instagram"):
+        out["bio_link"] = dict(webquality.link_clicks(store, "/v/ig/", start, end), path="/v/ig/",
+                               note="all Instagram bio taps in the window, not only this post's viewers")
+    ev = {k: v for k, v in w["events"].items()}
+    out["tracker_interactions"] = ev if ev else "unavailable (no event counts in this window)"
+    return out
+
+
 def track(ep_path, record=None):
     """Snapshot every posted promo; fill the 24 h / 72 h / 7 d checkpoint once each post reaches that age (the actual
     age is stored, so a late reading is visible). `record` = (key, {metric: value}) for numbers read elsewhere, e.g.
@@ -658,6 +681,11 @@ def track(ep_path, record=None):
         seen[key] = {**prev, **{k: v for k, v in metrics.items() if k in ("url", "posted_at")},
                      "metrics": {k: v for k, v in metrics.items() if k not in ("url", "posted_at")}}
     web = site_visits()
+    from . import webstats
+    try:
+        store, _ = webstats.update(3)
+    except webstats.Unavailable:
+        store = None
     lines = []
     for key, post in sorted(seen.items()):
         if "posted_at" not in post:
@@ -665,12 +693,15 @@ def track(ep_path, record=None):
             continue
         rec = data["posts"].setdefault(key, {"checkpoints": {}})
         rec.update({k: post[k] for k in ("id", "url", "posted_at", "public") if k in post})
-        rec["latest"] = {"at": now.isoformat(timespec="minutes"), "metrics": post.get("metrics", {}), "website": web}
-        age = (now - dt.datetime.fromisoformat(post["posted_at"].replace("Z", "+00:00"))).total_seconds() / 3600
+        posted = dt.datetime.fromisoformat(post["posted_at"].replace("Z", "+00:00"))
+        site_now = site_window(key, posted, now, store) if store else web
+        rec["latest"] = {"at": now.isoformat(timespec="minutes"), "metrics": post.get("metrics", {}), "website": site_now}
+        age = (now - posted).total_seconds() / 3600
         for name, hours in CHECKPOINTS:
             if age >= hours and name not in rec["checkpoints"]:
+                site_cp = site_window(key, posted, posted + dt.timedelta(hours=hours), store) if store else web
                 rec["checkpoints"][name] = {"age_h": round(age, 1), "late_h": round(age - hours, 1), "metrics": post.get("metrics", {}),
-                                            "website": web}
+                                            "website": site_cp}
                 lines.append(f"{key} {name} (at {age:.0f} h): {json.dumps(post.get('metrics', {}), ensure_ascii=False)}")
     for key in ("youtube-en", "youtube-es", "instagram-en", "instagram-es", "tiktok-en", "tiktok-es"):
         if key not in data["posts"] or "posted_at" not in data["posts"][key]:

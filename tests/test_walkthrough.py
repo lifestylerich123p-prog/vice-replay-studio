@@ -92,7 +92,7 @@ class Funnel(unittest.TestCase):
         self.assertEqual(f["hub_page_views_with_picks"], 7)
         text = "\n".join(funnel.lines(f))
         self.assertIn("ordered items are not earnings", text)
-        self.assertIn("Useful tracker interactions: not available", text)
+        self.assertIn("Useful tracker interactions: not measured before Nov 29 evening", text)  # no event rows = never 0
         self.assertIn(webstats.ET.key, "America/New_York")
 
 
@@ -110,3 +110,27 @@ class MapPopupButtons(unittest.TestCase):
         self.assertIn('el.addEventListener("click", function (ev) {', js)
         self.assertIn('closest("[data-copy],[data-fav],[data-found]")', js)
         self.assertIn("}, true);", js)                     # capture phase: Leaflet stops clicks bubbling out of popups
+
+
+class ReleaseGuard(unittest.TestCase):
+    def test_release_refuses_uncommitted_code(self):
+        """Nov 29 lesson: the suite passed on a working-tree fix that was never committed, and the test went out alone."""
+        import subprocess
+        from studio import release
+        d = Path(tempfile.mkdtemp())
+        run = lambda *c: subprocess.run(c, cwd=d, capture_output=True, text=True)  # noqa: E731
+        run("git", "init", "-q")
+        run("git", "config", "user.email", "t@example.invalid")
+        run("git", "config", "user.name", "t")
+        (d / "studio").mkdir()
+        (d / "studio" / "x.py").write_text("A = 1\n")
+        (d / "notes.md").write_text("x\n")
+        run("git", "add", "-A")
+        run("git", "commit", "-qm", "init")
+        self.assertTrue(release.committed(d)[0])
+        (d / "notes.md").write_text("y\n")                        # docs/data changes don't block
+        self.assertTrue(release.committed(d)[0])
+        (d / "studio" / "x.py").write_text("A = 2\n")             # code does
+        ok, why = release.committed(d)
+        self.assertFalse(ok)
+        self.assertIn("studio/x.py", why)

@@ -44,6 +44,12 @@ FIRST_DAY = dt.date(2026, 11, 18)       # first day with beacon data (checked No
 PAGE_LIMIT = 500
 RETURNING = "unavailable (cookieless analytics can't recognise returning visitors)"
 UNIQUE = "unavailable (Cloudflare Web Analytics offers no unique-visitor measure; visits are not people)"
+# pages whose hourly arrivals and internal moves we keep (owner Nov 29 #2: the promo funnel per 24 h / 72 h / 7 d window)
+FUNNEL_PATHS = ["/progress/", "/es/progreso/", "/links/", "/guides/gta-6-map-leonida-places/", "/es/guias/mapa-gta-6/",
+                "/gear/", "/es/equipo/", "/"]
+SOCIAL_HOSTS = ["www.facebook.com", "m.facebook.com", "l.facebook.com", "lm.facebook.com", "web.facebook.com",
+                "l.instagram.com", "www.instagram.com", "instagram.com", "www.youtube.com", "m.youtube.com", "youtube.com",
+                "www.tiktok.com", "tiktok.com", "t.co"]
 AFFILIATE = "unavailable here (affiliate links go straight to amazon.com: only an imported Associates report counts them)"
 
 # referrer host -> group. Order matters: the first match wins.
@@ -80,7 +86,10 @@ QUERY = """query($a:String!,$s:Time!,$e:Time!,$h:String!){viewer{accounts(filter
  countries: rumPageloadEventsAdaptiveGroups(limit:10, filter:{F}, orderBy:[count_DESC]){count sum{visits} dimensions{countryName}}
  clicks: rumPageloadEventsAdaptiveGroups(limit:1000, filter:{F, requestPath_like:"/v/%"}, orderBy:[datetimeHour_ASC]){count dimensions{datetimeHour requestPath refererHost}}
  typed: rumPageloadEventsAdaptiveGroups(limit:1000, filter:{F, requestPath_in:$t}, orderBy:[datetimeHour_ASC]){count dimensions{datetimeHour requestPath refererHost}}
-}}}""".replace("{F}", "{" + _F + "}").replace("{F,", "{" + _F + ",").replace("LIMIT", str(PAGE_LIMIT)).replace("$h:String!)", "$h:String!,$t:[string!])")
+ funnel: rumPageloadEventsAdaptiveGroups(limit:2000, filter:{F, requestPath_in:$fp}, orderBy:[datetimeHour_ASC]){count sum{visits} dimensions{datetimeHour requestPath refererHost refererPath}}
+ events: rumPageloadEventsAdaptiveGroups(limit:2000, filter:{F, requestPath_like:"/e/%"}, orderBy:[datetimeHour_ASC]){count dimensions{datetimeHour requestPath refererPath}}
+ minutes: rumPageloadEventsAdaptiveGroups(limit:3000, filter:{F, OR:[{requestPath_like:"/v/%"},{refererPath_like:"/v/%"},{requestPath_in:$t},{refererPath_in:$t},{refererHost_in:$soc}]}, orderBy:[datetimeMinute_ASC]){count dimensions{datetimeMinute requestPath refererHost refererPath userAgentBrowser userAgentOS deviceType countryName}}
+}}}""".replace("{F}", "{" + _F + "}").replace("{F,", "{" + _F + ",").replace("LIMIT", str(PAGE_LIMIT)).replace("$h:String!)", "$h:String!,$t:[string!],$fp:[string!],$soc:[string!])")
 
 
 class Unavailable(Exception):
@@ -145,7 +154,8 @@ def _accounts(resp):
 def query(start, end, call=_call, acct=None):
     acct = acct or account_id(call)
     return _accounts(call("POST", "graphql", {"query": QUERY, "variables": {
-        "a": acct, "s": _z(start), "e": _z(end), "h": HOST, "t": typed_paths() or ["/__none__/"]}}))
+        "a": acct, "s": _z(start), "e": _z(end), "h": HOST, "t": typed_paths() or ["/__none__/"], "fp": FUNNEL_PATHS,
+        "soc": SOCIAL_HOSTS}}))
 
 
 def window_record(a, start, end, complete, now):
@@ -167,6 +177,22 @@ def window_record(a, start, end, complete, now):
         "clicks": [[(r["dimensions"] or {}).get("datetimeHour"), (r["dimensions"] or {}).get("requestPath"),
                     (r["dimensions"] or {}).get("refererHost") or "", r["count"]]
                    for r in (a.get("clicks") or []) + (a.get("typed") or [])],
+        # [hour, path, referrer host, referrer path (our own pages only), page views, visits]
+        "funnel": [[(r["dimensions"] or {}).get("datetimeHour"), (r["dimensions"] or {}).get("requestPath"),
+                    (r["dimensions"] or {}).get("refererHost") or "",
+                    ((r["dimensions"] or {}).get("refererPath") or "") if ref_group((r["dimensions"] or {}).get("refererHost")) == "Internal" else "",
+                    r["count"], (r.get("sum") or {}).get("visits", 0)] for r in a.get("funnel") or []],
+        # minute rows for short links and social/video arrivals, to spot automated link checks (studio.webquality):
+        # [minute, path, referrer host, referrer path (ours only), browser, OS, device, country, page views]
+        "minutes": [[(r["dimensions"] or {}).get("datetimeMinute"), (r["dimensions"] or {}).get("requestPath"),
+                     (r["dimensions"] or {}).get("refererHost") or "",
+                     ((r["dimensions"] or {}).get("refererPath") or "") if ref_group((r["dimensions"] or {}).get("refererHost")) == "Internal" else "",
+                     (r["dimensions"] or {}).get("userAgentBrowser") or "", (r["dimensions"] or {}).get("userAgentOS") or "",
+                     (r["dimensions"] or {}).get("deviceType") or "", (r["dimensions"] or {}).get("countryName") or "",
+                     r["count"]] for r in a.get("minutes") or []],
+        # [hour, event path, page it was sent from (ours)] : aggregate feature-use counts, see studio/events docs
+        "events": [[(r["dimensions"] or {}).get("datetimeHour"), (r["dimensions"] or {}).get("requestPath"),
+                    (r["dimensions"] or {}).get("refererPath") or "", r["count"]] for r in a.get("events") or []],
     }
     if not rec["exact"]:
         rec["confidence_95"] = {k: conf.get(k) for k in ("lower", "upper", "sampleSize", "isValid")}
@@ -195,7 +221,7 @@ def update(days_back=14, now=None, call=_call, store=None, save=True):
     fetched = []
     while day <= today:
         old = store["days"].get(day.isoformat())
-        if not (old and old.get("complete")):
+        if not (old and old.get("complete") and "minutes" in old):  # days stored before the Nov 29 fields are read again
             store["days"][day.isoformat()] = fetch_day(day, now, call, acct)
             fetched.append(day.isoformat())
         day += dt.timedelta(days=1)
@@ -229,8 +255,59 @@ def period(store, first, last):
             g[0] += pv
             g[1] += v
         out["clicks"] += d.get("clicks", [])
+    out["events"] = {}
+    for d in have:
+        for _h, path, _rp, n in d.get("events", []):
+            out["events"][path] = out["events"].get(path, 0) + n
     out["spanish_page_views"] = sum(pv for p, (pv, _) in out["pages"].items() if p.startswith("/es/"))
     out["redirect_clicks"] = sum(c[3] for c in out["clicks"])
+    return out
+
+
+def window(store, start, end):
+    """Hour-resolution counts in [start's hour, end): arrivals (visits from outside) and internal moves per funnel page,
+    redirect clicks per counted path, feature events. Arrivals and internal page views are kept apart so a bio tap that
+    lands on /links/ and then opens /progress/ is ONE arrival and one internal move, never two arrivals."""
+    from datetime import timezone
+    s = start.astimezone(timezone.utc).replace(minute=0, second=0, microsecond=0)
+    e = end.astimezone(timezone.utc)
+    t = lambda h: dt.datetime.fromisoformat(h.replace("Z", "+00:00"))  # noqa: E731
+    out = {"from_utc": _z(s), "to_utc": _z(e), "pages": {}, "clicks": {}, "events": {}, "covered": False}
+    last = None
+    for day in store["days"].values():
+        last = max(last or dt.datetime.min.replace(tzinfo=timezone.utc),
+                   dt.datetime.fromisoformat(day["window_et"][1] if day["complete"] else day["read_at_et"]))
+        for h, path, rh, rp, pv, v in day.get("funnel", []):
+            if s <= t(h) < e:
+                a = out["pages"].setdefault(path, {"arrivals": 0, "internal": 0, "by_source": {}, "from_pages": {}})
+                g = ref_group(rh)
+                if g == "Internal":
+                    a["internal"] += pv
+                    a["from_pages"][rp or "?"] = a["from_pages"].get(rp or "?", 0) + pv
+                else:
+                    a["arrivals"] += pv
+                    a["by_source"][g] = a["by_source"].get(g, 0) + pv
+        for h, path, rh, n in day.get("clicks", []):
+            if s <= t(h) < e:
+                c = out["clicks"].setdefault(path, {"total": 0, "by_source": {}})
+                c["total"] += n
+                c["by_source"][ref_group(rh)] = c["by_source"].get(ref_group(rh), 0) + n
+        for h, path, rp, n in day.get("events", []):
+            if s <= t(h) < e:
+                out["events"][path] = out["events"].get(path, 0) + n
+    # minute data: which arrivals were platforms' automatic link checks (studio.webquality), kept apart, never dropped
+    from . import webquality
+    rows = [r for day in store["days"].values() for r in day.get("minutes", []) if s <= t(r[0]) < e]
+    flags = webquality.classify(rows)
+    for i, r in enumerate(rows):
+        if i in flags and r[1] in out["pages"]:
+            a = out["pages"][r[1]]
+            key = "internal_automated" if ref_group(r[2]) == "Internal" else "arrivals_automated"
+            a[key] = a.get(key, 0) + r[8]
+    for a in out["pages"].values():
+        a["arrivals_likely_human"] = max(0, a["arrivals"] - a.get("arrivals_automated", 0))
+        a["internal_likely_human"] = max(0, a["internal"] - a.get("internal_automated", 0))
+    out["covered"] = bool(last and last >= e)
     return out
 
 
@@ -268,8 +345,18 @@ def report_lines(store, now=None):
     L.append("Top landing pages (visits): " + ", ".join(f"{p} {v}" for p, v in landing))
     L.append(f"Spanish pages: {cur['spanish_page_views']} page views; redirect clicks (/v/ + typed short paths): "
              f"{cur['redirect_clicks']}")
+    ev = cur.get("events") or {}
+    L.append("Tracker/map feature counts (page views where it was used, not people; live since Nov 29 evening): " +
+             (", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items())) if ev else "none in this period"))
     L.append(f"Not measurable: unique visitors {UNIQUE.split(' (')[0]}; returning visitors {RETURNING.split(' (')[0]}; "
              f"affiliate clicks {AFFILIATE.split(' (')[0]} (Associates report only)")
+    from . import webquality
+    days = [store["days"].get((end - dt.timedelta(days=i)).isoformat()) for i in range(7)]
+    rows = [r for d in days if d for r in d.get("minutes", [])]
+    if rows:
+        raw, auto, _f = webquality.split(rows)
+        L.append(f"Automated link checks: {auto} of the {raw} short-link and social page views look like platforms "
+                 f"opening links the minute they appear (studio.webquality; likely, not certain), so they are not viewers")
     L.append("Includes the owner's own visits and our browser checks (Cloudflare can't separate them)")
     return L
 

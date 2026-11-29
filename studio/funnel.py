@@ -72,7 +72,10 @@ def goals(f):
         ("300 weekly visits", f"{f['visits']} ({f['visits'] / GOALS['weekly_visits']:.0%})"),
         ("Spanish discovery", f"{p['spanish_page_views']} Spanish page views (Search Console Spanish impressions: see the report)"),
         ("Measurable YouTube website referrals", f"{yt} (YouTube referrer visits + YouTube campaign/channel link clicks)"),
-        ("Useful tracker interactions", f"{NA} as interactions (no event measurement; tracker page views: {tracker})"),
+        ("Useful tracker interactions", (lambda ev: (f"{sum(ev.values())} feature counts ("
+                                                    + ", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items()))
+                                                    + f"); tracker page views {tracker}") if ev else
+                                                   f"not measured before Nov 29 evening (feature counts start then); tracker page views {tracker}")(p.get("events") or {})),
         ("First verified affiliate commission", "not yet" if not earn else f"${earn:,.2f} ({f['amazon']['source']})"),
     ]
 

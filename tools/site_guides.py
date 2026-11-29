@@ -98,6 +98,7 @@ footer a{display:inline-block;padding:6px 0}
 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 STUDIO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
 FONT_H = os.path.join(STUDIO, "assets/fonts/Anton.ttf"); FONT_B = os.path.join(STUDIO, "assets/fonts/Montserrat.ttf")
 OFFICIAL = os.path.join(STUDIO, "media/official")
 # English page path -> Spanish page path (hreflang pairs)
@@ -310,7 +311,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
 </main>
 <footer>{foot}</footer>
 </div>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4c4c637dcde8478da5fd7073dcde1b11"}}'></script><!-- End Cloudflare Web Analytics -->
+{CF_LOADER}
 </body>
 </html>
 """
@@ -1292,13 +1293,21 @@ page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and 
 # Privacy policy + terms (Nov 22, 2026): Google needs both links on its Branding page before the YouTube upload app
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated November 23, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible.</p>
+<p class="lede">Last updated November 29, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible.</p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites.</li>
+<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> a feature was used (for example "a spot was marked" or "a filter was used"), at most once per page view for each kind, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
+<h2 id="dont-count">Don't count my visits</h2>
+<p>You can switch off all counting (page counts and feature counts) for this browser. It's saved only in this browser: do it once on each phone or browser you use. / <span lang="es">Puedes desactivar todo conteo en este navegador.</span></p>
+<p><button type="button" id="vr-nocount" style="min-height:44px;padding:8px 16px;border-radius:10px;font:600 16px var(--body)">Don't count my visits on this browser</button> <span id="vr-nocount-state" role="status"></span></p>
+<script>(function(){{var b=document.getElementById("vr-nocount"),st=document.getElementById("vr-nocount-state");
+function show(){{var off=false;try{{off=!!localStorage.getItem("vr-no-count")}}catch(e){{}}
+b.textContent=off?"Count my visits again":"Don't count my visits on this browser";st.textContent=off?"Counting is off on this browser.":"Counting is on (cookieless).";}}
+b.addEventListener("click",function(){{try{{if(localStorage.getItem("vr-no-count"))localStorage.removeItem("vr-no-count");else localStorage.setItem("vr-no-count","1")}}catch(e){{st.textContent="This browser blocks site storage, so the switch can't be saved."}}show()}});show();}})();</script>
 <h2>Creator HQ (our YouTube tool)</h2>
 <p>Creator HQ is a private tool that uploads and manages videos on <b>the owner's own</b> YouTube channels (Vice Replay, Vice Replay en Español, What If Arena and ClipCircuit) through the <b>YouTube API Services</b>.
 It is used only by the channel owner. When the owner signs in with Google, the tool receives access to those channels to upload and schedule videos, add them to playlists, post and reply to comments on the owner's own videos, and read those channels' statistics.</p>
@@ -1321,7 +1330,7 @@ page("terms/", "Terms of Use · Vice Replay", "Terms of use for vicereplay.com a
 
 INDEXNOW_KEY = "42ea7b879d668a2c990cad4a77c32361"  # public by design: proves to Bing/IndexNow that we own the site
 open(os.path.join(SITE, f"{INDEXNOW_KEY}.txt"), "w").write(INDEXNOW_KEY)
-open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/sitemap-es.xml\n")
+open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /e/\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/sitemap-es.xml\n")
 try:  # Phase 5: measurable video -> site short links (/v/<slug>/, noindex), studio/sitelinks.py
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from studio import sitelinks as _sl
@@ -1927,6 +1936,24 @@ def plain_thumbs_on_shop_pages():
 print("original thumbnails on shop pages (swapped, cards made):", plain_thumbs_on_shop_pages())
 print("advisor on", install_advisor())
 print("fonts self-hosted on", self_host_fonts(), "pages")
+
+
+def counter_loader_everywhere():
+    """Nov 29: every page loads Cloudflare's counter through the loader with the "don't count me" switch (pages made
+    by hand, like the home page, still had the plain tag)."""
+    n = 0
+    for f in _glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        if os.sep + "r" + os.sep in f:
+            continue
+        t = open(f, encoding="utf-8").read()
+        t2 = _re.sub(OLD_BEACON_RE, lambda m: CF_LOADER, t)
+        if t2 != t:
+            open(f, "w", encoding="utf-8").write(t2)
+            n += 1
+    return n
+
+
+print("counter loader added to", counter_loader_everywhere(), "hand-made pages")
 print("ok", len(GUIDES))
 
 

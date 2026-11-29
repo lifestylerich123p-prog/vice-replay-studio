@@ -24,8 +24,24 @@ ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = "https://vicereplay.com"
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
 DEFAULT = {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"}
-BEACON = ("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-          "data-cf-beacon='{\"token\": \"4c4c637dcde8478da5fd7073dcde1b11\"}'></script>")
+CF_TOKEN = "4c4c637dcde8478da5fd7073dcde1b11"   # Cloudflare Web Analytics site token (public by design: it's in every page)
+# Nov 29 (owner: "separate owner testing where practical"): the cookieless counter loads through this snippet, which
+# skips it in a browser that chose "Don't count my visits" on /privacy/ (localStorage vr-no-count; nothing is sent).
+BEACON = ('<!-- Cloudflare Web Analytics (cookieless; off in browsers that chose "don\'t count me" on /privacy/) -->'
+          '<script>(function(){try{if(localStorage.getItem("vr-no-count"))return}catch(e){}'
+          'var s=document.createElement("script");s.defer=true;'
+          's.src="https://static.cloudflareinsights.com/beacon.min.js";'
+          's.setAttribute("data-cf-beacon",\'{"token": "' + CF_TOKEN + '"}\');'
+          '(document.head||document.documentElement).appendChild(s)})()</script><!-- End Cloudflare Web Analytics -->')
+OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' src='https://static\.cloudflareinsights\.com/beacon\.min\.js' data-cf-beacon='\{\"token\": \"[0-9a-f]+\"\}'></script>(?:<!-- End Cloudflare Web Analytics -->)?"
+# Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
+# frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
+EVENTS = ("first", "mark", "filter", "catdone", "reset", "vehicle")
+
+
+def event_page(name):
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'
+            f'<title>{name}</title>{BEACON}</head><body></body></html>')
 
 
 # path under /v/ -> (language, existing target page, utm_source, utm_medium, where the link lives). Never a new page:
@@ -183,6 +199,11 @@ def build(site=SITE):
         out = Path(site) / "v" / key / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(channel_page(key))
+        n += 1
+    for name in EVENTS:
+        out = Path(site) / "e" / name / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(event_page(name))
         n += 1
     for path, c in campaign_links().items():
         if c["kind"] == "profile":

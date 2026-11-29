@@ -1,6 +1,7 @@
 /* Vice Replay progress dashboard (Nov 29, owner: "My Vice", first product). It reads and writes the SAME browser
    storage as the interactive map (vr-map-found, vr-map-saved, vr-map-chapter), so there is one progress, not two.
-   Nothing is sent anywhere: no account, no server. The backup is a file the player downloads and keeps. */
+   Progress is never sent anywhere: no account, no server. The backup is a file the player downloads and keeps. The only
+   outbound thing is an anonymous "a feature was used" count (vrEvent below), never what was marked. */
 (function () {
   var root = document.getElementById("vr-me"), dataEl = document.getElementById("vr-me-data");
   if (!root || !dataEl) return;
@@ -8,6 +9,23 @@
   var KEY = "vr-map-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter", VEH = "vr-track-vehicles";
   var $ = function (id) { return document.getElementById(id); };
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
+  // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
+  // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
+  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
+  // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
+  var EVENTS = {first: 1, mark: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1}, SENT = {};
+  function vrEvent(name) {
+    if (!EVENTS[name] || SENT[name]) return;
+    SENT[name] = 1;
+    try { if (localStorage.getItem("vr-no-count")) return; } catch (e) { return; }
+    var f = document.createElement("iframe");
+    f.src = "/e/" + name + "/";
+    f.hidden = true; f.tabIndex = -1; f.title = ""; f.setAttribute("aria-hidden", "true");
+    document.body.appendChild(f);
+    setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 8000);
+  }
+
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
 
@@ -108,8 +126,10 @@
     if (vb) {
       read();
       var vid = vb.getAttribute("data-veh");
+      if (!Object.keys(found).length && !Object.keys(owned).length) vrEvent("first");
       if (owned[vid]) delete owned[vid]; else owned[vid] = 1;
       if (!save(VEH, owned)) $("vrme-msg").textContent = T.noStorage;
+      if (owned[vid]) vrEvent("vehicle");
       render();
       var vb2 = root.querySelector('.vrme-own[data-veh="' + vid + '"]');
       if (vb2) vb2.focus();
@@ -119,8 +139,14 @@
     if (b) {
       read();
       var id = b.getAttribute("data-id");
+      if (!Object.keys(found).length && !Object.keys(owned).length) vrEvent("first");
       if (found[id]) delete found[id]; else found[id] = 1;
       if (!save(KEY, found)) $("vrme-msg").textContent = T.noStorage;
+      if (found[id]) {
+        vrEvent("mark");
+        var pin = D.pins.filter(function (x) { return x.id === id; })[0];
+        if (pin && D.pins.every(function (x) { return x.cat !== pin.cat || found[x.id]; })) vrEvent("catdone");
+      }
       render();
       var again = root.querySelector('.vrme-mark[data-id="' + id + '"]');
       if (again) again.focus();
@@ -129,6 +155,7 @@
   $("vrme-chap").addEventListener("change", function (e) {
     chap = +e.target.value || 0;
     save(CHAP, chap);
+    vrEvent("filter");
     render();
   });
   $("vrme-more").addEventListener("click", function () { showAll = !showAll; render(); });

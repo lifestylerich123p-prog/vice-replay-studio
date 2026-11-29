@@ -4,6 +4,7 @@
     python -m studio.release site        # vicereplay-site    -> origin main (the live website)
 
 Order, and any failure stops everything after it (exit code 1, nothing pushed):
+  0. committed  no uncommitted code in vice-replay-studio (the tests must check what is pushed; Nov 29 lesson)
   1. sync      git pull --rebase (so the checks run on exactly what will be pushed)
   2. tests     the full test suite passes on the current code (studio.approvals; the site reuses a passing run
                on the same code from the last 36 h)
@@ -50,6 +51,22 @@ def sync(repo):
         return True, "remote has nothing new (no rebase needed)"
     code, out = _run(["git", "pull", "--rebase", "--autostash", "origin", "main"], repo)
     return code == 0, out.splitlines()[-1] if out else "rebased"
+
+
+CODE_DIRS = ("studio/", "tools/", "tests/", "site/assets/", ".githooks/", "config/")
+
+
+def committed(repo=ROOT):
+    """Nov 29 lesson (content/learn/lessons.json L-release-untested-commit): a test was pushed while the fix it tests
+    sat uncommitted in the working tree, so the suite passed on files that were never pushed. Code changes must be
+    committed before the tests run."""
+    code, out = _run(["git", "status", "--porcelain"], repo)
+    if code:
+        return False, "git status failed"
+    dirty = [ln[3:] for ln in out.splitlines() if ln[3:].startswith(CODE_DIRS) or ln[3:].endswith((".py", ".js"))]
+    if dirty:
+        return False, f"uncommitted code changes ({', '.join(dirty[:4])}{'...' if len(dirty) > 4 else ''}): commit them first, so the tests check what is pushed"
+    return True, "no uncommitted code changes"
 
 
 def tests(reuse=False):
@@ -122,12 +139,12 @@ def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
     target = a[0] if a else "studio"
     if target == "studio":
-        steps = [("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)), ("security", lambda: security(ROOT)),
-                 ("verify", lambda: verify_studio(ROOT))]
+        steps = [("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)),
+                 ("security", lambda: security(ROOT)), ("verify", lambda: verify_studio(ROOT))]
         ok = gate(steps, push(ROOT))
     elif target == "site":
-        steps = [("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)), ("security", lambda: security(SITE)),
-                 ("verify", verify_site)]
+        steps = [("committed", lambda: committed(ROOT)), ("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)),
+                 ("security", lambda: security(SITE)), ("verify", verify_site)]
         ok = gate(steps, push(SITE))
     else:
         print(__doc__)

@@ -4,48 +4,48 @@
   "paths": [
    "/v/ig/"
   ],
-  "placed_utc": "2026-11-29T19:00:00Z",
+  "placed_utc": "2026-11-29T19:49:00Z",
   "where": "Instagram bio website field (owner)",
   "platform": "ig",
   "topic": "site",
   "lang": "en",
-  "note": "exact change time unknown: first counted click 2:00-3:00 PM ET Nov 29; earlier bio clicks went straight to /links/"
+  "note": "time from evidence: Meta's automated link checks hit /v/ig/ in a burst at 19:49-19:50 UTC (the moment the website field changed); earlier bio taps went straight to /links/"
  },
  {
   "id": "canal-es-progreso",
   "paths": [
    "/v/canal-es-progreso/"
   ],
-  "placed_utc": "2026-11-29T17:00:00Z",
+  "placed_utc": "2026-11-29T17:21:00Z",
   "where": "Spanish channel description (set by API)",
   "platform": "yt-es",
   "topic": "tracker",
   "lang": "es",
-  "note": "approximate: description updated around 12:00-12:17 PM ET Nov 29"
+  "note": "time from evidence: automated link checks opened all three links at 17:21 UTC (the description update)"
  },
  {
   "id": "canal-es-mapa",
   "paths": [
    "/v/canal-es-mapa/"
   ],
-  "placed_utc": "2026-11-29T17:00:00Z",
+  "placed_utc": "2026-11-29T17:21:00Z",
   "where": "Spanish channel description (set by API)",
   "platform": "yt-es",
   "topic": "map",
   "lang": "es",
-  "note": "approximate: description updated around 12:00-12:17 PM ET Nov 29"
+  "note": "time from evidence: automated link checks opened all three links at 17:21 UTC (the description update)"
  },
  {
   "id": "canal-es-guias",
   "paths": [
    "/v/canal-es-guias/"
   ],
-  "placed_utc": "2026-11-29T17:00:00Z",
+  "placed_utc": "2026-11-29T17:21:00Z",
   "where": "Spanish channel description (set by API)",
   "platform": "yt-es",
   "topic": "site",
   "lang": "es",
-  "note": "approximate: description updated around 12:00-12:17 PM ET Nov 29"
+  "note": "time from evidence: automated link checks opened all three links at 17:21 UTC (the description update)"
  },
  {
   "id": "gta6-tracker-promo",

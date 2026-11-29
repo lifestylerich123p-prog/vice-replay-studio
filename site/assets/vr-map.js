@@ -28,6 +28,23 @@
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
   var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false, myChap = load(CHAP, 0);
+  // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
+  // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
+  // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
+  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
+  // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
+  var EVENTS = {first: 1, mark: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1}, SENT = {};
+  function vrEvent(name) {
+    if (!EVENTS[name] || SENT[name]) return;
+    SENT[name] = 1;
+    try { if (localStorage.getItem("vr-no-count")) return; } catch (e) { return; }
+    var f = document.createElement("iframe");
+    f.src = "/e/" + name + "/";
+    f.hidden = true; f.tabIndex = -1; f.title = ""; f.setAttribute("aria-hidden", "true");
+    document.body.appendChild(f);
+    setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 8000);
+  }
+
 
   var map = L.map(el, {crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.25, zoomDelta: 0.5,
                        wheelPxPerZoomLevel: 90, attributionControl: true});
@@ -141,15 +158,21 @@
       t.textContent = "✓ " + T.copied;
     } else if (t.hasAttribute("data-fav")) {
       var fid = t.getAttribute("data-fav");
+      if (!Object.keys(found).length && !Object.keys(fav).length) vrEvent("first");
       if (fav[fid]) delete fav[fid]; else fav[fid] = 1;
       save(FAV, fav);
       t.textContent = fav[fid] ? "★ " + T.faved : "☆ " + T.fav;
       refresh();
     } else {
       var id = t.getAttribute("data-found");
+      if (!Object.keys(found).length && !Object.keys(fav).length) vrEvent("first");
       if (found[id]) delete found[id]; else found[id] = 1;
       save(KEY, found);
       var pin = D.pins.filter(function (x) { return x.id === id; })[0];
+      if (found[id]) {
+        vrEvent("mark");
+        if (pin && D.pins.every(function (x) { return x.cat !== pin.cat || found[x.id]; })) vrEvent("catdone");
+      }
       if (pin && markers[pin.n]) markers[pin.n].getPopup().setContent(popupHtml(pin));
       map.closePopup();
       refresh();
@@ -192,6 +215,7 @@
       else if (e.target.hasAttribute("data-onlyfav")) { onlyFav = e.target.checked; }
       else if (e.target.hasAttribute("data-chap")) { myChap = +e.target.value; save(CHAP, myChap); }
       else { catOn[e.target.getAttribute("data-cat")] = e.target.checked; }
+      vrEvent("filter");
       refresh();
     });
     box.querySelector(".vrsearch").addEventListener("input", function (e) {
@@ -211,7 +235,7 @@
     var tb = box.querySelector("[data-today]");
     if (tb) tb.addEventListener("click", function () { go(+tb.getAttribute("data-today"), true); });
     box.querySelector("[data-reset]").addEventListener("click", function () {
-      if (window.confirm(T.sure)) { found = {}; save(KEY, found); refresh(); }
+      if (window.confirm(T.sure)) { found = {}; save(KEY, found); vrEvent("reset"); refresh(); }
     });
     return box;
   };

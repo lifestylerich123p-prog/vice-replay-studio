@@ -18,7 +18,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import webstats
+from . import webquality, webstats
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
@@ -72,9 +72,19 @@ def evaluate(store=None, placements=None, now=None):
         rec["checkpoints"] = {}
         for name, hours in CHECKS:
             end = start + dt.timedelta(hours=hours)
-            n, by = clicks(store, p["paths"], start, min(end, upto))
+            stop = min(end, upto)
+            n, by = clicks(store, p["paths"], start, stop)
+            # minute data: the redirect often leaves before the counter loads, and platforms open new links
+            # automatically; count clicks as max(redirect views, arrivals it sent) per minute, machines apart
+            q = {"clicks": 0, "likely_automated": 0, "likely_human": 0}
+            for path in p["paths"]:
+                lc = webquality.link_clicks(store, path, start.replace(second=0), stop)
+                for k in q:
+                    q[k] += lc[k]
             final = upto >= end
-            rec["checkpoints"][name] = {"clicks": n, "by_source": by, "final": final,
+            rec["checkpoints"][name] = {"clicks": max(n, q["clicks"]), "likely_automated": q["likely_automated"],
+                                        "likely_human": max(n, q["clicks"]) - q["likely_automated"],
+                                        "redirect_page_views": n, "by_source": by, "final": final,
                                         **({} if final else {"so_far_through": upto.astimezone(webstats.ET).isoformat(timespec="minutes")})}
         out.append(rec)
     tests = {}
@@ -93,7 +103,7 @@ def lines(res):
         for name, _h in CHECKS:
             c = p["checkpoints"][name]
             src = ", ".join(f"{g} {n}" for g, n in sorted(c["by_source"].items(), key=lambda x: -x[1]))
-            cps.append(f"{name} {c['clicks']}{'' if c['final'] else ' so far'}" + (f" ({src})" if src else ""))
+            cps.append(f"{name} {c.get('likely_human', c['clicks'])} likely human / {c['clicks']} raw{'' if c['final'] else ' so far'}")
         placed = _t(p["placed_utc"]).astimezone(webstats.ET)
         L.append(f"{p['id']} [{p['platform']}, {p['topic']}] placed {placed:%b %-d %-I:%M %p} ET ({p['where']}): " + "; ".join(cps))
     if res["owner_test_clicks"]:

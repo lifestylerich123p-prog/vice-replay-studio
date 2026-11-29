@@ -7,36 +7,48 @@
    "url": "https://www.instagram.com/reel/DgVkVMxPpZ4/",
    "posted_at": "2026-11-29T19:21:34+0000",
    "latest": {
-    "at": "2026-11-29T22:27+00:00",
+    "at": "2026-11-29T22:46+00:00",
     "metrics": {},
     "website": {
-     "status": "ok (rolling 7 d to 2026-11-29T22:27:26Z; includes the owner's own visits)",
-     "paths": {
-      "/progress/": {
-       "page_views": 8,
-       "visits": 2
+     "window_utc": [
+      "2026-11-29T19:00:00Z",
+      "2026-11-29T22:46:52.062310Z"
+     ],
+     "complete": false,
+     "tracker_page": {
+      "path": "/progress/",
+      "arrivals_raw": 2,
+      "arrivals_likely_human": 0,
+      "from_our_pages_raw": 5,
+      "from_our_pages_likely_human": 0,
+      "arrivals_by_source": {
+       "Facebook": 2
       },
-      "/es/progreso/": {
-       "page_views": 6,
-       "visits": 0
-      },
-      "/links/": {
-       "page_views": 32,
-       "visits": 18
-      },
-      "/v/ig/": {
-       "page_views": 7,
-       "visits": 7
-      },
-      "/v/gta6-tracker-promo/": {
-       "page_views": 0,
-       "visits": 0
-      },
-      "/v/gta6-tracker-promo-es/": {
-       "page_views": 1,
-       "visits": 1
+      "came_from": {
+       "/v/gta6-tracker-promo/": 3,
+       "/v/channel-progress/": 2
       }
-     }
+     },
+     "promo_link": {
+      "clicks": 3,
+      "likely_automated": 3,
+      "likely_human": 0,
+      "reasons": [
+       "placement gta6-tracker-promo"
+      ],
+      "path": "/v/gta6-tracker-promo/"
+     },
+     "bio_link": {
+      "clicks": 12,
+      "likely_automated": 9,
+      "likely_human": 3,
+      "reasons": [
+       "placement ig"
+      ],
+      "path": "/v/ig/",
+      "note": "all Instagram bio taps in the window, not only this post's viewers"
+     },
+     "tracker_interactions": "unavailable (no event counts in this window)"
     }
    }
   },
@@ -47,40 +59,40 @@
    "posted_at": "2026-11-29T19:30:02Z",
    "public": true,
    "latest": {
-    "at": "2026-11-29T22:27+00:00",
+    "at": "2026-11-29T22:46+00:00",
     "metrics": {
      "viewCount": 76,
      "likeCount": 0,
      "commentCount": 1
     },
     "website": {
-     "status": "ok (rolling 7 d to 2026-11-29T22:27:26Z; includes the owner's own visits)",
-     "paths": {
-      "/progress/": {
-       "page_views": 8,
-       "visits": 2
+     "window_utc": [
+      "2026-11-29T19:00:00Z",
+      "2026-11-29T22:46:52.062310Z"
+     ],
+     "complete": false,
+     "tracker_page": {
+      "path": "/progress/",
+      "arrivals_raw": 2,
+      "arrivals_likely_human": 0,
+      "from_our_pages_raw": 5,
+      "from_our_pages_likely_human": 0,
+      "arrivals_by_source": {
+       "Facebook": 2
       },
-      "/es/progreso/": {
-       "page_views": 6,
-       "visits": 0
-      },
-      "/links/": {
-       "page_views": 32,
-       "visits": 18
-      },
-      "/v/ig/": {
-       "page_views": 7,
-       "visits": 7
-      },
-      "/v/gta6-tracker-promo/": {
-       "page_views": 0,
-       "visits": 0
-      },
-      "/v/gta6-tracker-promo-es/": {
-       "page_views": 1,
-       "visits": 1
+      "came_from": {
+       "/v/gta6-tracker-promo/": 3,
+       "/v/channel-progress/": 2
       }
-     }
+     },
+     "promo_link": {
+      "clicks": 0,
+      "likely_automated": 0,
+      "likely_human": 0,
+      "reasons": [],
+      "path": "/v/gta6-tracker-promo/"
+     },
+     "tracker_interactions": "unavailable (no event counts in this window)"
     }
    }
   },
@@ -91,40 +103,37 @@
    "posted_at": "2026-11-29T19:26:47Z",
    "public": true,
    "latest": {
-    "at": "2026-11-29T22:27+00:00",
+    "at": "2026-11-29T22:46+00:00",
     "metrics": {
      "viewCount": 0,
      "likeCount": 0,
      "commentCount": 1
     },
     "website": {
-     "status": "ok (rolling 7 d to 2026-11-29T22:27:26Z; includes the owner's own visits)",
-     "paths": {
-      "/progress/": {
-       "page_views": 8,
-       "visits": 2
-      },
-      "/es/progreso/": {
-       "page_views": 6,
-       "visits": 0
-      },
-      "/links/": {
-       "page_views": 32,
-       "visits": 18
-      },
-      "/v/ig/": {
-       "page_views": 7,
-       "visits": 7
-      },
-      "/v/gta6-tracker-promo/": {
-       "page_views": 0,
-       "visits": 0
-      },
-      "/v/gta6-tracker-promo-es/": {
-       "page_views": 1,
-       "visits": 1
+     "window_utc": [
+      "2026-11-29T19:00:00Z",
+      "2026-11-29T22:46:52.062310Z"
+     ],
+     "complete": false,
+     "tracker_page": {
+      "path": "/es/progreso/",
+      "arrivals_raw": 0,
+      "arrivals_likely_human": 0,
+      "from_our_pages_raw": 3,
+      "from_our_pages_likely_human": 0,
+      "arrivals_by_source": {},
+      "came_from": {
+       "/v/gta6-tracker-promo-es/": 3
       }
-     }
+     },
+     "promo_link": {
+      "clicks": 0,
+      "likely_automated": 0,
+      "likely_human": 0,
+      "reasons": [],
+      "path": "/v/gta6-tracker-promo-es/"
+     },
+     "tracker_interactions": "unavailable (no event counts in this window)"
     }
    }
   },
