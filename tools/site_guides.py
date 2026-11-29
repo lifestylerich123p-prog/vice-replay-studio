@@ -1191,8 +1191,11 @@ for g in _JSON:
     items = (GAME if "game" in g.get("gear", []) else []) + (STORAGE if "storage" in g.get("gear", []) else []) + (GEAR if "gear" in g.get("gear", []) else [])
     es = g.get("lang") == "es"
     h1 = g.get("h1") or g["title"]
-    pins_n = len(json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))["pins"])
-    g = json.loads(json.dumps(g).replace("{PINS}", str(pins_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
+    _pins = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))["pins"]
+    pins_n = len(_pins)
+    spots_n = sum(1 for p in _pins if p.get("cat") != "places")   # Nov 29: "places" are names printed on Rockstar's map
+    g = json.loads(json.dumps(g).replace("{PINS}", str(pins_n)).replace("{SPOTS}", str(spots_n))
+                   .replace("{PLACES}", str(pins_n - spots_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
     body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
@@ -1247,12 +1250,16 @@ page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: t
 
 # links page
 latest = GUIDES[0]
-page("links/", "Vice Replay Links", "Every Vice Replay link: GTA 6 Black Friday deals, storage fixes, gear, YouTube, TikTok and Instagram.", f"""<h1>Vice Replay <span>links</span></h1>
-<p class="lede">GTA's wildest moments. On replay. Fresh GTA 6 news first, then deals and our channels.</p>
+_PINS = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))["pins"]
+SPOTS_N = sum(1 for p in _PINS if p.get("cat") != "places")     # spots to find (2+ guides); "places" = map labels
+PLACES_N = len(_PINS) - SPOTS_N
+page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map and progress tracker, guides in English and Spanish, gear, YouTube, TikTok and Instagram.", f"""<h1>Vice Replay <span>links</span></h1>
+<p class="lede">The free GTA 6 map and progress tracker, plus quick guides. No account, no spoilers. <a href="/es/" hreflang="es" lang="es">En español</a></p>
 <div class="btns">
 <a class="item" href="/progress/">✅ Free GTA 6 progress tracker<small>Mark spots you found, hide later-chapter spoilers, track your vehicles. No account.</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/es/progreso/" hreflang="es" lang="es">✅ Controla tu progreso en GTA 6 (español)<small>Gratis y sin registrarte</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-map-leonida-places/">🗺️ Interactive GTA 6 map<small>52 spots, each checked in 2+ guides</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-map-leonida-places/">🗺️ Interactive GTA 6 map<small>{SPOTS_N} spots to find, each in 2+ guides, plus {PLACES_N} official place names</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/es/guias/mapa-gta-6/" hreflang="es" lang="es">🗺️ Mapa interactivo de GTA 6 (español)<small>{SPOTS_N} lugares para encontrar, sin spoilers</small><span aria-hidden="true">→</span></a>
 </div>
 <h2>Latest</h2>
 <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
@@ -1476,7 +1483,25 @@ def progress_page(lang="en"):
              'padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.vrme-table b{font-size:18px}'
              '.vrme-item .vrme-own{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
              '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}</style>')
-    body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>'
+    # Nov 29 (owner: tracker adoption): a visitor from a promo lands on 0 found. Say in three steps how to start and
+    # how to come back, before anything else. No new data is collected: it's the same browser-only storage.
+    how = (('Cómo funciona', ('Abre el mapa y toca un lugar, o elige uno de la lista de abajo.',
+                              'Toca <b>Marcar encontrado</b> (o ☆ Guardar para después).',
+                              'Vuelve a esta página: aquí se suma todo.'),
+            'Para volver: guarda esta página en favoritos. Tu progreso se queda en este navegador.', 'Empezar en el mapa →')
+           if es else
+           ('How it works', ('Open the map and tap a spot, or pick one from the list below.',
+                             'Tap <b>Mark found</b> (or ☆ Save for later).',
+                             'Come back to this page: everything adds up here.'),
+            'To come back: bookmark this page. Your progress stays in this browser.', 'Start on the map →'))
+    howto = (f'<div class="vrme-how"><h2>{how[0]}</h2><ol>' + "".join(f"<li>{x}</li>" for x in how[1])
+             + f'</ol><p><a class="vrme-start" href="{mapurl}">{how[3]}</a></p><p class="fine">{how[2]}</p></div>')
+    style = style.replace("</style>", ".vrme-how{border:1px solid var(--line);border-radius:14px;padding:4px 16px 8px;"
+                          "background:var(--panel);margin:12px 0}.vrme-how h2{margin:10px 0 6px;font-size:22px}"
+                          ".vrme-how ol{margin:0 0 8px;padding-left:22px}.vrme-how li{margin:4px 0}"
+                          ".vrme-start{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;"
+                          "background:#d6006f;color:#fff;font-weight:700;text-decoration:none}</style>")
+    body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>' + howto
             + f'<noscript><p class="note">{L[17]}</p></noscript>'
             + f'<section id="vr-me"><div class="vrme-js">'
             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
@@ -1550,8 +1575,8 @@ def refresh_home():
     # Nov 29 (owner: traffic + conversion): the first phone screen shows the three things a player comes for. The
     # YouTube button moved to a secondary link: the site is a companion, not a channel landing page.
     hrow = ('<div class="hrow"><nav class="hact" aria-label="Start here">'
-            '<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>40 verified spots, filters, your chapter</small></a>'
-            '<a class="hbtn" href="/progress/">✅ Track your progress<small>Found, saved, completion: saved on your phone</small></a>'
+            f'<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>{SPOTS_N} verified spots, filters, your chapter</small></a>'
+            '<a class="hbtn" href="/progress/">✅ Track your progress<small>Found, saved, completion: kept on this device</small></a>'
             '<a class="hbtn" href="/guides/">📚 Find a guide<small>Quick answers with sources</small></a></nav>'
             '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a>'
             f'<a href="/es/" hreflang="es">Español</a><a href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube</a></nav></div>')
@@ -1559,7 +1584,7 @@ def refresh_home():
                    "<h1>Your GTA&nbsp;6 companion. <span>Find it. Track it.</span></h1>", doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r"<title>[^<]*</title>", "<title>Vice Replay: GTA 6 Map, Progress Tracker &amp; Guides</title>", doc2, count=1)
     doc2 = _re.sub(r'<meta name="description" content="[^"]*"',
-                   '<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with 40 verified spots, a progress and completion tracker saved on your phone, and quick sourced guides. No account, no spoilers."',
+                   f'<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with {SPOTS_N} verified spots, a progress and completion tracker saved on your device, and quick sourced guides. No account, no spoilers."',
                    doc2, count=1)
     doc2 = _re.sub(r'\s*<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
     head, sep, rest = doc2.partition("</head>")  # Nov 29: earlier builds left blank lines in the head; keep it tidy

@@ -8,6 +8,7 @@ It is noindex and canonical to the target, so it never competes in search.
 
     python -m studio.sitelinks build      # writes ../vicereplay-site/v/<slug>/index.html for every linked episode
     python -m studio.sitelinks channels   # the channel/profile links (CHANNEL_LINKS) and where each one points
+    python -m studio.sitelinks campaigns  # promotion campaign paths, owner-test paths and typed short paths
 
 Which episodes get one: location / map_tutorial / secrets Shorts (studio.mix categories) or any with "site_target".
 Channel and profile links (owner Nov 29, "channel-specific landing experiences with campaign parameters", no duplicate
@@ -35,9 +36,68 @@ CHANNEL_LINKS = {
     "canal-es-guias": ("es", "/es/", "youtube", "channel", "Spanish channel description: all Spanish guides"),
     "channel-progress": ("en", "/progress/", "youtube", "channel", "English channel links/description: tracker"),
     "channel-map": ("en", "/guides/gta-6-map-leonida-places/", "youtube", "channel", "English channel: map"),
+    "channel-cars": ("en", "/guides/gta-6-stolen-cars-guide/", "youtube", "channel", "English channel description: cars guide"),
+    "channel-guides": ("en", "/links/", "youtube", "channel", "English channel description: all guides"),
     "ig": ("en", "/links/", "instagram", "bio", "Instagram bio: the owner points the website field here (now /links)"),
     "tt": ("en", "/links/", "tiktok", "bio", "TikTok bio, once the account can show a website link"),
 }
+
+
+# Promotion campaigns (owner Nov 29, "Website traffic, audience conversion and revenue" #3): one counted path per
+# topic x platform (x language), always forwarding to an EXISTING page. Cloudflare counts paths, not query strings, so
+# the PATH is the campaign id; utm_* is still added on the target for any future analytics, never relied on.
+#   /v/<topic>-<platform>/        e.g. /v/tracker-ig/, /v/map-yt-es/, /v/hardware-fb-es/
+#   /v/test-<topic>[-es]/         owner testing: same destination, counted apart so checks don't pollute a campaign
+#   /<typed>/                     short paths for SPOKEN or ON-SCREEN mentions (vicereplay.com/map), counted on their own
+CAMPAIGN_TOPICS = {
+    "map": {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"},
+    "tracker": {"en": "/progress/", "es": "/es/progreso/"},
+    "vehicles": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
+    "hardware": {"en": "/gear/", "es": "/es/equipo/"},
+}
+CAMPAIGN_PLATFORMS = {   # id -> (label, utm_source, languages)
+    "yt-en": ("English YouTube", "youtube", ("en",)),
+    "yt-es": ("Spanish YouTube", "youtube", ("es",)),
+    "ig": ("Instagram", "instagram", ("en", "es")),
+    "tt": ("TikTok", "tiktok", ("en", "es")),
+    "fb": ("Facebook", "facebook", ("en", "es")),
+}
+TYPED = {   # typed path -> (language, topic): what a narrator says / a card shows ("vicereplay.com/map")
+    "/map/": ("en", "map"), "/mapa/": ("es", "map"), "/track/": ("en", "tracker"), "/progreso/": ("es", "tracker"),
+}
+
+
+def campaign_links():
+    """Every promotion campaign path -> {lang, topic, platform, label, target, kind}."""
+    out = {}
+    for topic, tg in CAMPAIGN_TOPICS.items():
+        for plat, (label, _src, langs) in CAMPAIGN_PLATFORMS.items():
+            for lang in langs:
+                key = f"{topic}-{plat}" + ("-es" if lang == "es" and len(langs) > 1 else "")
+                out[f"/v/{key}/"] = {"id": key, "lang": lang, "topic": topic, "platform": plat, "label": label,
+                                     "target": tg[lang], "kind": "link"}
+        for lang in ("en", "es"):
+            key = f"test-{topic}" + ("-es" if lang == "es" else "")
+            out[f"/v/{key}/"] = {"id": key, "lang": lang, "topic": topic, "platform": "owner-test",
+                                 "label": "Owner testing", "target": tg[lang], "kind": "owner-test"}
+    for path, (lang, topic) in TYPED.items():
+        out[path] = {"id": "typed" + path.rstrip("/").replace("/", "-"), "lang": lang, "topic": topic, "platform": "typed",
+                     "label": "Typed (spoken / on-screen mention)", "target": CAMPAIGN_TOPICS[topic][lang], "kind": "typed"}
+    for key, (lang, tgt, src, _med, where) in CHANNEL_LINKS.items():
+        plat = {"youtube": "yt-es" if lang == "es" else "yt-en", "instagram": "ig", "tiktok": "tt"}.get(src, src)
+        topic = ("tracker" if "progre" in tgt else "map" if "map" in tgt else "vehicles" if "cars" in tgt or "carros" in tgt
+                 else "site")
+        out[f"/v/{key}/"] = {"id": key, "lang": lang, "topic": topic, "platform": plat, "label": where, "target": tgt,
+                             "kind": "profile"}
+    return out
+
+
+def typed_paths():
+    return list(TYPED)
+
+
+def campaign_url(key):
+    return DOMAIN + f"/v/{key}/"
 
 
 def channel_url(key):
@@ -124,12 +184,25 @@ def build(site=SITE):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(channel_page(key))
         n += 1
+    for path, c in campaign_links().items():
+        if c["kind"] == "profile":
+            continue
+        out = Path(site) / path.strip("/") / "index.html"
+        if c["kind"] == "typed" and out.exists() and "noindex" not in out.read_text()[:2000]:
+            raise SystemExit(f"typed path {path} would overwrite a real page")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        src = CAMPAIGN_PLATFORMS.get(c["platform"], (None, c["platform"]))[1]
+        out.write_text(_redirect(c["lang"], c["target"], c["id"], src, c["kind"], "Vice Replay"))
+        n += 1
     return n
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["build"]:
         print(f"{build()} short-link pages -> {SITE}/v/")
+    elif sys.argv[1:2] == ["campaigns"]:
+        for path, c in campaign_links().items():
+            print(f"{DOMAIN + path:52} -> {c['target']:36} {c['kind']:10} {c['label']}")
     elif sys.argv[1:2] == ["channels"]:
         for k, (lang, tgt, src, med, where) in CHANNEL_LINKS.items():
             print(f"{channel_url(k):45} -> {tgt:38} {src}/{med}  ({where})")

@@ -628,17 +628,17 @@ def _instagram_posts(ep):
 
 
 def site_visits():
-    """Page views of the pages and counted links these videos point to, last 7 days (Cloudflare Web Analytics via
+    """Page views of the pages and counted links these videos point to, rolling 7 days (Cloudflare Web Analytics via
     studio.webstats, read-only). Unreadable = 'unavailable', never 0; includes the owner's own visits."""
     from . import webstats
     paths = ["/progress/", "/es/progreso/", "/links/", "/v/ig/", "/v/gta6-tracker-promo/", "/v/gta6-tracker-promo-es/"]
     d = webstats.safe_fetch(7)
     if d["status"] != "ok":
         return {"status": d["status"], "paths": paths}
-    seen = {p["requestPath"]: p for p in d["pages"]}
-    full = len(d["pages"]) < webstats.PAGE_LIMIT        # every viewed page is listed: a missing path really had 0
-    return {"status": f"ok (7 d to {d['to_utc']}; {d['caveat']})",
-            "paths": {p: ({k: seen[p][k] for k in ("page_views", "visits")} if p in seen else
+    seen, full = d["pages"], not d["pages_truncated"]   # every viewed page listed: a missing path really had 0
+    est = "" if d["exact"] else ", ESTIMATE (Cloudflare sampled)"
+    return {"status": f"ok (rolling 7 d to {d['to_utc']}{est}; includes the owner's own visits)",
+            "paths": {p: ({"page_views": seen[p][0], "visits": seen[p][1]} if p in seen else
                           {"page_views": 0, "visits": 0} if full else "unavailable (beyond the top pages read)")
                       for p in paths}}
 

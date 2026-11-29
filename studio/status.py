@@ -160,7 +160,11 @@ def main():
     L.append("## Website")
     try:  # Cloudflare Web Analytics, read-only (studio.webstats); unreadable = "unavailable", never 0
         from . import webstats
-        L += ["- " + x for x in webstats.lines(webstats.safe_fetch(7))]
+        try:
+            store, _ = webstats.update(14)
+            L += ["- " + x for x in webstats.report_lines(store)]
+        except webstats.Unavailable as e:
+            L.append(f"- Website visitors: unavailable ({e})")
     except Exception as e:  # noqa: BLE001 - the status screen must never fail on this
         L.append(f"- website: unavailable ({str(e)[:80]})")
     L.append("")

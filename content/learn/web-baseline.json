@@ -1,0 +1,63 @@
+{
+ "recorded": "2026-11-29",
+ "why": "Owner Nov 29 directive 'Website traffic, audience conversion and revenue' #2: the first growth baseline. Two versions: the owner's numbers as reported (a rolling 7x24 h window that includes most of Nov 29), and the equivalent completed-days version (Nov 22-28 ET) that every later week is compared with.",
+ "owner_reported_rolling_7d": {
+  "window": "2026-11-22 15:28 ET -> 2026-11-29 15:28 ET (rolling 7 x 24 h, read 3:28 PM ET; includes a PARTIAL Nov 29)",
+  "page_views": 202,
+  "visits": 139,
+  "visits_by_source": {
+   "Direct / none": 63,
+   "Google web search (www.google.com)": 45,
+   "Google app on Android (com.google.android.googlequicksearchbox)": 1,
+   "Instagram (l.instagram.com)": 17,
+   "Facebook (www.facebook.com 6 + m.facebook.com 6)": 12,
+   "YouTube (www.youtube.com)": 1
+  },
+  "spanish_page_views": 16,
+  "video_short_link_clicks": 12,
+  "nov29_page_views_at_report_time": 76,
+  "nov29_note": "76 = Cloudflare's UTC date Nov 29 (from 7 PM ET Nov 28) up to 3:28 PM ET; in ET calendar terms Nov 29 had 72 page views by 3:55 PM ET. A partial day, never compared with completed days.",
+  "one_visit_gap_explained": "45 Google + 17 Instagram + 12 Facebook + 1 YouTube + 63 direct = 138; the 139th visit came from the Android Google app (com.google.android.googlequicksearchbox, 1 visit, Nov 25, landing on /). It is Google traffic, listed under its app name. Google total = 46.",
+  "internal_navigation": "63 page views with referrer vicereplay.com count as page views but not visits (moving between our own pages)."
+ },
+ "completed_days_7d": {
+  "window": "Nov 22-28, 2026, ET calendar days (complete)",
+  "exact": true,
+  "page_views": 135,
+  "visits": 108,
+  "visits_by_source_group": {
+   "Direct / none": {
+    "page_views": 47,
+    "visits": 47
+   },
+   "Google": {
+    "page_views": 45,
+    "visits": 45
+   },
+   "Instagram": {
+    "page_views": 12,
+    "visits": 12
+   },
+   "Facebook": {
+    "page_views": 3,
+    "visits": 3
+   },
+   "YouTube": {
+    "page_views": 1,
+    "visits": 1
+   },
+   "Internal": {
+    "page_views": 27,
+    "visits": 0
+   }
+  },
+  "spanish_page_views": 4,
+  "redirect_clicks": 1
+ },
+ "attribution_caution": "Nov 29's jump coincides with the owner posting the tracker promos (YouTube EN/ES 2:25-2:26 PM ET, Instagram 2:21 PM ET, TikTok 2:24/2:30 PM ET) and checking the links; Cloudflare can't separate owner testing from real visitors. Not called organic growth until later days show it without promotion or testing.",
+ "not_measurable": {
+  "unique_visitors": "unavailable (Cloudflare Web Analytics offers no unique-visitor measure; visits are not people)",
+  "returning_visitors": "unavailable (cookieless analytics can't recognise returning visitors)",
+  "affiliate_clicks": "unavailable here (affiliate links go straight to amazon.com: only an imported Associates report counts them)"
+ }
+}

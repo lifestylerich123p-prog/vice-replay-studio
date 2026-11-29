@@ -1,0 +1,1129 @@
+{
+ "source": "studio.webstats (Cloudflare Web Analytics)",
+ "days": {
+  "2026-11-18": {
+   "window_et": [
+    "2026-11-18T00:00-05:00",
+    "2026-11-19T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 10.0,
+   "exact": false,
+   "page_views": 70,
+   "visits": 70,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-launch-live/": [
+     30,
+     30
+    ],
+    "/guides/gta-6-launch-checklist/": [
+     10,
+     10
+    ],
+    "/": [
+     10,
+     10
+    ],
+    "/links/": [
+     10,
+     10
+    ],
+    "/guides/gta-6-unlock-time/": [
+     10,
+     10
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     60,
+     60
+    ],
+    "m.facebook.com": [
+     10,
+     10
+    ]
+   },
+   "devices": {
+    "desktop": 40,
+    "mobile": 30
+   },
+   "countries": {
+    "US": [
+     40,
+     40
+    ],
+    "IN": [
+     20,
+     20
+    ],
+    "SA": [
+     10,
+     10
+    ]
+   },
+   "clicks": [],
+   "confidence_95": {
+    "lower": 20.8052944206666,
+    "upper": 119.1947055793334,
+    "sampleSize": 7,
+    "isValid": false
+   }
+  },
+  "2026-11-19": {
+   "window_et": [
+    "2026-11-19T00:00-05:00",
+    "2026-11-20T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 10.0,
+   "exact": false,
+   "page_views": 20,
+   "visits": 10,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-reviews/": [
+     10,
+     0
+    ],
+    "/": [
+     10,
+     10
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     10,
+     10
+    ],
+    "vicereplay.com": [
+     10,
+     0
+    ]
+   },
+   "devices": {
+    "desktop": 10,
+    "mobile": 10
+   },
+   "countries": {
+    "US": [
+     20,
+     10
+    ]
+   },
+   "clicks": [],
+   "confidence_95": {
+    "lower": 0,
+    "upper": 46.29567621729744,
+    "sampleSize": 2,
+    "isValid": false
+   }
+  },
+  "2026-11-20": {
+   "window_et": [
+    "2026-11-20T00:00-05:00",
+    "2026-11-21T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 10.0,
+   "exact": false,
+   "page_views": 30,
+   "visits": 20,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-reviews/": [
+     10,
+     0
+    ],
+    "/": [
+     10,
+     10
+    ],
+    "/links/": [
+     10,
+     10
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "l.instagram.com": [
+     10,
+     10
+    ],
+    "": [
+     10,
+     10
+    ],
+    "vicereplay.com": [
+     10,
+     0
+    ]
+   },
+   "devices": {
+    "desktop": 20,
+    "mobile": 10
+   },
+   "countries": {
+    "US": [
+     20,
+     10
+    ],
+    "GB": [
+     10,
+     10
+    ]
+   },
+   "clicks": [],
+   "confidence_95": {
+    "lower": 0,
+    "upper": 62.20549458690881,
+    "sampleSize": 3,
+    "isValid": false
+   }
+  },
+  "2026-11-21": {
+   "window_et": [
+    "2026-11-21T00:00-05:00",
+    "2026-11-22T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 24,
+   "visits": 24,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     9,
+     9
+    ],
+    "/guides/gta-6-black-friday/": [
+     8,
+     8
+    ],
+    "/es/equipo/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-how-long-to-beat/": [
+     2,
+     2
+    ],
+    "/links/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     19,
+     19
+    ],
+    "www.facebook.com": [
+     2,
+     2
+    ],
+    "m.facebook.com": [
+     2,
+     2
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 21,
+    "mobile": 3
+   },
+   "countries": {
+    "US": [
+     13,
+     13
+    ],
+    "NL": [
+     2,
+     2
+    ],
+    "EG": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "DE": [
+     1,
+     1
+    ],
+    "GE": [
+     1,
+     1
+    ],
+    "MY": [
+     1,
+     1
+    ],
+    "RU": [
+     1,
+     1
+    ],
+    "ID": [
+     1,
+     1
+    ],
+    "VN": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-22": {
+   "window_et": [
+    "2026-11-22T00:00-05:00",
+    "2026-11-23T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 6,
+   "visits": 6,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-launch-streams/": [
+     1,
+     1
+    ],
+    "/links/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "www.google.com": [
+     3,
+     3
+    ],
+    "": [
+     2,
+     2
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 5,
+    "desktop": 1
+   },
+   "countries": {
+    "US": [
+     3,
+     3
+    ],
+    "NL": [
+     1,
+     1
+    ],
+    "IN": [
+     1,
+     1
+    ],
+    "IR": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-23": {
+   "window_et": [
+    "2026-11-23T00:00-05:00",
+    "2026-11-24T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 12,
+   "visits": 10,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     4,
+     4
+    ],
+    "/guides/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-launch-live/": [
+     2,
+     0
+    ],
+    "/es/": [
+     2,
+     2
+    ],
+    "/contact/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     8,
+     8
+    ],
+    "www.google.com": [
+     2,
+     2
+    ],
+    "vicereplay.com": [
+     2,
+     0
+    ]
+   },
+   "devices": {
+    "desktop": 10,
+    "mobile": 2
+   },
+   "countries": {
+    "IN": [
+     7,
+     5
+    ],
+    "US": [
+     3,
+     3
+    ],
+    "IQ": [
+     1,
+     1
+    ],
+    "DZ": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-24": {
+   "window_et": [
+    "2026-11-24T00:00-05:00",
+    "2026-11-25T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 25,
+   "visits": 16,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     7,
+     7
+    ],
+    "/links/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     3,
+     0
+    ],
+    "/guides/gta-6-black-friday/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-deals/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-launch-live/": [
+     1,
+     0
+    ],
+    "/guides/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-launch-week-numbers/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-patch-notes/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     9,
+     0
+    ],
+    "": [
+     8,
+     8
+    ],
+    "l.instagram.com": [
+     6,
+     6
+    ],
+    "www.google.com": [
+     2,
+     2
+    ]
+   },
+   "devices": {
+    "mobile": 15,
+    "desktop": 8,
+    "tablet": 2
+   },
+   "countries": {
+    "US": [
+     17,
+     11
+    ],
+    "JO": [
+     3,
+     3
+    ],
+    "AZ": [
+     3,
+     1
+    ],
+    "RU": [
+     1,
+     0
+    ],
+    "BR": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-25": {
+   "window_et": [
+    "2026-11-25T00:00-05:00",
+    "2026-11-26T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 32,
+   "visits": 27,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     10,
+     10
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-ps5-pro-worth-it/": [
+     5,
+     3
+    ],
+    "/guides/gta-6-atm-robbery/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-streaming-records/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-patch-notes/": [
+     2,
+     0
+    ],
+    "/contact/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-criminal-profile/": [
+     1,
+     0
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "www.google.com": [
+     15,
+     15
+    ],
+    "": [
+     11,
+     11
+    ],
+    "vicereplay.com": [
+     5,
+     0
+    ],
+    "com.google.android.googlequicksearchbox": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 25,
+    "mobile": 7
+   },
+   "countries": {
+    "MA": [
+     9,
+     6
+    ],
+    "BR": [
+     6,
+     6
+    ],
+    "US": [
+     4,
+     4
+    ],
+    "CH": [
+     3,
+     1
+    ],
+    "BE": [
+     2,
+     2
+    ],
+    "PL": [
+     2,
+     2
+    ],
+    "ID": [
+     2,
+     2
+    ],
+    "AT": [
+     1,
+     1
+    ],
+    "ZA": [
+     1,
+     1
+    ],
+    "TW": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-26": {
+   "window_et": [
+    "2026-11-26T00:00-05:00",
+    "2026-11-27T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 21,
+   "visits": 20,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     11,
+     11
+    ],
+    "/contact/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-ultimate-edition/": [
+     2,
+     2
+    ],
+    "/links/": [
+     2,
+     2
+    ],
+    "/gear/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-beginner-tips/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-make-money/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "www.google.com": [
+     13,
+     13
+    ],
+    "": [
+     5,
+     5
+    ],
+    "l.instagram.com": [
+     2,
+     2
+    ],
+    "vicereplay.com": [
+     1,
+     0
+    ]
+   },
+   "devices": {
+    "mobile": 13,
+    "desktop": 7,
+    "tablet": 1
+   },
+   "countries": {
+    "US": [
+     6,
+     5
+    ],
+    "IQ": [
+     4,
+     4
+    ],
+    "AZ": [
+     3,
+     3
+    ],
+    "IN": [
+     2,
+     2
+    ],
+    "KR": [
+     1,
+     1
+    ],
+    "UZ": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ],
+    "XK": [
+     1,
+     1
+    ],
+    "IL": [
+     1,
+     1
+    ],
+    "TR": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-27": {
+   "window_et": [
+    "2026-11-27T00:00-05:00",
+    "2026-11-28T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 23,
+   "visits": 19,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     8,
+     4
+    ],
+    "/": [
+     6,
+     6
+    ],
+    "/es/guias/mapa-gta-6/": [
+     2,
+     2
+    ],
+    "/contact/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-easter-eggs/": [
+     2,
+     2
+    ],
+    "/gear/": [
+     1,
+     1
+    ],
+    "/v/gta6-barber-shop-where/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     9,
+     9
+    ],
+    "www.google.com": [
+     9,
+     9
+    ],
+    "vicereplay.com": [
+     4,
+     0
+    ],
+    "www.youtube.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 16,
+    "mobile": 7
+   },
+   "countries": {
+    "US": [
+     8,
+     8
+    ],
+    "BR": [
+     7,
+     5
+    ],
+    "RU": [
+     5,
+     5
+    ],
+    "IL": [
+     2,
+     0
+    ],
+    "GB": [
+     1,
+     1
+    ]
+   },
+   "clicks": [
+    [
+     "2026-11-27T23:00:00Z",
+     "/v/gta6-barber-shop-where/",
+     "",
+     1
+    ]
+   ]
+  },
+  "2026-11-28": {
+   "window_et": [
+    "2026-11-28T00:00-05:00",
+    "2026-11-29T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-11-29T15:55-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 16,
+   "visits": 10,
+   "bot_page_views": 0,
+   "pages": {
+    "/links/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     2,
+     0
+    ],
+    "/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-game-awards/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     6,
+     0
+    ],
+    "": [
+     4,
+     4
+    ],
+    "l.instagram.com": [
+     3,
+     3
+    ],
+    "www.facebook.com": [
+     2,
+     2
+    ],
+    "m.facebook.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 9,
+    "desktop": 7
+   },
+   "countries": {
+    "US": [
+     11,
+     9
+    ],
+    "BR": [
+     4,
+     0
+    ],
+    "TW": [
+     1,
+     1
+    ]
+   },
+   "clicks": []
+  },
+  "2026-11-29": {
+   "window_et": [
+    "2026-11-29T00:00-05:00",
+    "2026-11-29T16:07-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-11-29T16:07-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 72,
+   "visits": 36,
+   "bot_page_views": 0,
+   "pages": {
+    "/links/": [
+     15,
+     4
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     9,
+     3
+    ],
+    "/": [
+     8,
+     7
+    ],
+    "/v/ig/": [
+     7,
+     7
+    ],
+    "/es/progreso/": [
+     6,
+     0
+    ],
+    "/progress/": [
+     6,
+     2
+    ],
+    "/guides/gta-6-stolen-cars-guide/": [
+     5,
+     3
+    ],
+    "/es/guias/mapa-gta-6/": [
+     3,
+     0
+    ],
+    "/contact/": [
+     3,
+     3
+    ],
+    "/es/guias/gta-6-premios-game-awards/": [
+     2,
+     2
+    ],
+    "/es/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-launch-live/": [
+     1,
+     1
+    ],
+    "/v/gta6-tracker-promo-es/": [
+     1,
+     1
+    ],
+    "/v/canal-es-progreso/": [
+     1,
+     1
+    ],
+    "/gear/": [
+     1,
+     0
+    ],
+    "/v/canal-es-guias/": [
+     1,
+     1
+    ],
+    "/v/canal-es-mapa/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     36,
+     0
+    ],
+    "": [
+     17,
+     17
+    ],
+    "l.instagram.com": [
+     6,
+     6
+    ],
+    "m.facebook.com": [
+     5,
+     5
+    ],
+    "www.facebook.com": [
+     4,
+     4
+    ],
+    "www.google.com": [
+     4,
+     4
+    ]
+   },
+   "devices": {
+    "desktop": 42,
+    "mobile": 30
+   },
+   "countries": {
+    "US": [
+     44,
+     24
+    ],
+    "BR": [
+     16,
+     4
+    ],
+    "BE": [
+     5,
+     3
+    ],
+    "SE": [
+     5,
+     3
+    ],
+    "PK": [
+     2,
+     2
+    ]
+   },
+   "clicks": [
+    [
+     "2026-11-29T17:00:00Z",
+     "/v/canal-es-mapa/",
+     "",
+     1
+    ],
+    [
+     "2026-11-29T17:00:00Z",
+     "/v/canal-es-progreso/",
+     "",
+     1
+    ],
+    [
+     "2026-11-29T17:00:00Z",
+     "/v/canal-es-guias/",
+     "",
+     1
+    ],
+    [
+     "2026-11-29T19:00:00Z",
+     "/v/ig/",
+     "www.facebook.com",
+     2
+    ],
+    [
+     "2026-11-29T19:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     1
+    ],
+    [
+     "2026-11-29T19:00:00Z",
+     "/v/gta6-tracker-promo-es/",
+     "",
+     1
+    ],
+    [
+     "2026-11-29T19:00:00Z",
+     "/v/ig/",
+     "m.facebook.com",
+     3
+    ],
+    [
+     "2026-11-29T20:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     1
+    ]
+   ]
+  }
+ }
+}
