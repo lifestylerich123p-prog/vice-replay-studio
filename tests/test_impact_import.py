@@ -45,5 +45,16 @@ class ImpactImport(unittest.TestCase):
             revenue.parse_impact("name,email\nx,y\n")
 
 
+class Snapshots(unittest.TestCase):
+    def test_snapshot_recorded_once_and_latest_wins(self):
+        f = Path(tempfile.mkdtemp()) / "snap.json"
+        revenue.add_snapshot("amazon", "Nov", {"clicks": 40, "ordered": 1, "shipped": 0, "earnings": 0.0}, "test", "2026-11-29", f)
+        with self.assertRaises(ValueError):
+            revenue.add_snapshot("amazon", "Nov", {"clicks": 40, "ordered": 1, "shipped": 0, "earnings": 0.0}, "test", "2026-11-29", f)
+        revenue.add_snapshot("amazon", "Dec", {"clicks": 5}, "test", "2026-12-05", f)
+        self.assertEqual(revenue.latest_snapshot("amazon", f)["period"], "Dec")
+        self.assertIsNone(revenue.latest_snapshot("razer", f))
+
+
 if __name__ == "__main__":
     unittest.main()

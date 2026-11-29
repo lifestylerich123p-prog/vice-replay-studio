@@ -253,6 +253,33 @@ def impact_summary(store=None):
             "earnings_pending_usd": tot(acts, "earnings_pending") if acts else None, "dates": [dates[0], dates[-1]]}
 
 
+# ---- Dashboard snapshots, Nov 29 ----------------------------------------------------------------------------------
+# What the owner reads off a network's dashboard (a screenshot) when no CSV was exported. Kept apart from imported
+# reports and always labelled "dashboard snapshot". content/revenue/ is git-ignored (public repo): the durable copy is
+# the owner's private Drive record.
+SNAPSHOTS = ROOT / "content" / "revenue" / "snapshots.json"
+SNAP_FIELDS = ("clicks", "ordered", "shipped", "earnings", "conversions", "approved", "pending")
+
+
+def add_snapshot(merchant, period, values, source, as_of, path=None):
+    path = Path(path or SNAPSHOTS)
+    data = _load(path) if path.exists() else {}
+    rows = data.setdefault("snapshots", [])
+    rec = {"merchant": merchant, "period": period, "as_of": as_of, "source": source,
+           **{k: v for k, v in values.items() if k in SNAP_FIELDS and v is not None}}
+    if any(all(r.get(k) == rec.get(k) for k in rec) for r in rows):
+        raise ValueError("this snapshot is already recorded")
+    rows.append(rec)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=1) + "\n")
+    return rec
+
+
+def latest_snapshot(merchant, path=None):
+    rows = [r for r in _load(Path(path or SNAPSHOTS)).get("snapshots", []) if r["merchant"] == merchant]
+    return sorted(rows, key=lambda r: r["as_of"])[-1] if rows else None
+
+
 def report():
     """One line per merchant; "Not available" whenever no official export was imported (never 0 by default)."""
     na = "Not available"
@@ -274,9 +301,14 @@ def report():
                      f"approved earnings {show(i['earnings_approved_usd'], True)} · pending {show(i['earnings_pending_usd'], True)}")
     a = summary()
     lines.append("Amazon Associates (vicereplay-20)")
+    snap = latest_snapshot("amazon")
+    if snap:
+        lines.append(f"  dashboard snapshot {snap['as_of']} ({snap['period']}; {snap['source']}): clicks "
+                     f"{show(snap.get('clicks'))} · ordered {show(snap.get('ordered'))} · shipped {show(snap.get('shipped'))}"
+                     f" · earnings {show(snap.get('earnings'), True)}")
     if not a:
-        lines.append(f"  clicks {na} · ordered items {na} · shipped items {na} · returns {na} · earnings {na} "
-                     "(no Associates Central report imported: python -m studio.revenue import <file.csv>)")
+        lines.append(f"  imported reports: clicks {na} · ordered items {na} · shipped items {na} · returns {na} · earnings {na} "
+                     "(no Associates Central CSV imported: python -m studio.revenue import <file.csv>)")
     else:
         lines.append(f"  {a['dates'][0] if a['dates'] else '?'}..{a['dates'][1] if a['dates'] else '?'}: clicks "
                      f"{show(a['clicks'])} · ordered {show(a['ordered'])} · shipped {show(a['shipped'])} · returns "
@@ -295,7 +327,22 @@ def main(argv=None):
     pi = sub.add_parser("import-impact")
     pi.add_argument("file")
     sub.add_parser("report")
+    sn = sub.add_parser("snapshot", help="record numbers read off a network dashboard (no CSV)")
+    sn.add_argument("merchant", choices=["amazon", "razer"])
+    sn.add_argument("--period", required=True)
+    sn.add_argument("--as-of", required=True)
+    sn.add_argument("--source", required=True)
+    for f in SNAP_FIELDS:
+        sn.add_argument("--" + f, type=float)
     a = ap.parse_args(argv)
+    if a.cmd == "snapshot":
+        vals = {f: (int(getattr(a, f)) if f != "earnings" and getattr(a, f) is not None else getattr(a, f))
+                for f in SNAP_FIELDS}
+        try:
+            print("recorded:", add_snapshot(a.merchant, a.period, vals, a.source, a.as_of))
+        except ValueError as e:
+            print("NOT RECORDED:", e)
+        return
     if a.cmd == "import-impact":
         try:
             r = import_impact(a.file)

@@ -127,3 +127,20 @@ disclosure before the first link on every page (studio.sitecheck enforces it).
   clicks/orders/shipped/earnings from imported official exports only, and "Not available" until one is imported.
   The site itself has no click tracking (Cloudflare's free beacon counts page views only); links aren't cloaked or
   redirected through our own domain.
+
+## Candidate affiliate programs (Nov 29 research; nothing applied for)
+Full table, sources and basis: docs/AFFILIATE-PROGRAMS-2026-11-29.md. Every term there is from search summaries (no
+official page was reachable from this environment), so each one is re-checked inside the network dashboard before the
+owner applies. Ranked by fit with storage/controllers/headsets, then by how checkable the terms are:
+1. SanDisk (CJ): PS5 SSD (Optimus GX PRO 850P / SN850P), Xbox C50 card, USB drives; free, 90-day window; base rate unverified.
+2. Logitech G / Astro (Impact, existing account): headsets; official page: 5%, 30 days. Risk: may refuse "violent" or IP-infringing sites.
+3. PowerA (Impact): licensed controllers; "up to 10%", base rate + cookie unverified.
+4. Walmart (Impact): broad; 1-4% (old pages), approves each site/post, "#WalmartPartner"/"paid link" wording.
+5. GameStop (reportedly Rakuten): very relevant, terms unverifiable; owner can look it up in Rakuten.
+6. B&H Photo: 2% then 3% (official agreement), payout threshold conflicting; California-only clause.
+7. PlayStation Direct (Partnerize): PS5 Pro, DualSense, PULSE; rates third-party only.
+Not pursued: Crucial (Micron left consumer business), Target (family-friendly sites only), eBay (24 h cookie),
+HyperX (creators only), WD (gaming SSDs moved to SanDisk). No Florida exclusion found for any candidate (snippets only).
+Rakuten publisher basics (help-center summaries): W-9 by the master user (else 24% backup withholding), $50 payment
+threshold per network, PayPal/ACH/check, inactivity fee after 12 months without commissions, disclosure starting with
+"Disclosure:" above the fold. Licensing hold still applies: a new merchant only on already-reviewed pages.

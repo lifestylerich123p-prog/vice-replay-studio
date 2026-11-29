@@ -31,3 +31,5 @@ media/official-hd/
 
 # Associates Central exports (owner drops them here; only aggregates go to content/revenue/ledger.json)
 content/revenue/raw/
+# Nov 29: the repo is public, so earnings data stays local + in the owner's private Drive record
+content/revenue/*.json
