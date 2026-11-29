@@ -32,7 +32,8 @@
    ],
    "unbooked_drafts": [],
    "guides": [
-    "gta-6-stolen-cars-guide"
+    "gta-6-stolen-cars-guide",
+    "carros-robados-gta-6"
    ]
   },
   "property": {
@@ -184,7 +185,6 @@
     "gta6-money-chart-es"
    ],
    "booked": [
-    "gta6-3-lugares-secretos-es",
     "gta6-money-chart-es",
     "gta6-sell-jewelry-where"
    ],
@@ -193,7 +193,6 @@
     "carros-robados-gta-6",
     "gta-6-atm-robbery",
     "gta-6-make-money",
-    "gta-6-premios-game-awards",
     "robar-cajeros-gta-6"
    ],
    "gap": "Spanish hub = robar-cajeros-gta-6 only covers ATMs"
@@ -241,13 +240,9 @@
    "hub_en": "/guides/gta-6-how-to/",
    "hub_es": "/es/guias/como-hacer-gta-6/",
    "published_en": [
-    "gta6-beginner-tips-nobody-tells-you",
-    "gta6-first-platinum",
-    "gta6-first-to-finish"
+    "gta6-beginner-tips-nobody-tells-you"
    ],
-   "published_es": [
-    "gta6-first-to-finish"
-   ],
+   "published_es": [],
    "booked": [
     "gta6-skip-time-sleep"
    ],
@@ -264,7 +259,6 @@
    "hub_en": "/guides/gta-6-ps5-pro-worth-it/",
    "hub_es": "/es/guias/ps5-pro-gta-6-vale-la-pena/",
    "published_en": [
-    "gta-tier-list-protagonists",
     "gta6-no-60fps-ps5-pro",
     "gta6-storage-full",
     "gta6-vs-gta5-fps"
@@ -273,7 +267,6 @@
     "gta6-no-60fps-ps5-pro"
    ],
    "booked": [
-    "gta6-3-lugares-secretos-es",
     "gta6-ps5-pro-worth-it-buy"
    ],
    "unbooked_drafts": [
@@ -283,11 +276,9 @@
     "gta-6-best-settings",
     "gta-6-best-ssd",
     "gta-6-black-friday",
-    "gta-6-criminal-profile",
     "gta-6-gift-guide",
     "gta-6-launch-day-survival-guide",
     "gta-6-launch-day-survival-guide-es",
-    "gta-6-premios-game-awards",
     "gta-6-ps5-pro-worth-it",
     "gta-6-xbox-almacenamiento",
     "gta-6-xbox-storage-size",
@@ -297,5 +288,5 @@
    "gap": "13 guides overlap (SSD, storage, PS5 Pro, gift, Black Friday): consolidate links, retire expired deal pages"
   }
  },
- "_updated": "2026-11-29"
+ "_updated": "2026-11-29 (removed keyword-match mistakes: Game Awards/criminal profile/protagonist tier list out of hardware, launch-race news out of tutorials; Spanish car hub in vehicle-ownership)"
 }

@@ -1,0 +1,146 @@
+"""Related-video checklist (owner Nov 29): the strongest follow-up for every published Short, in ONE list.
+
+YouTube Studio's "Related video" on a Short is owner-only (the API can't set or read it), so the owner works through
+one checklist instead of being asked again and again. Free and offline: clusters (content/learn/clusters.json), our
+upload registries and the latest view snapshot (history.jsonl). Strongest follow-up = the most-viewed other public video
+that shares the most clusters with the Short (a proven next answer on the same subject), else the cluster's long guide.
+Rows the owner already set are remembered (`done`), so the 1 PM report only lists NEW or CHANGED rows.
+
+    python -m studio.related            # rebuild content/learn/related-videos.md and print what's new/changed
+    python -m studio.related done <id>… # the owner set these (or `done all`)
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LEARN = ROOT / "content" / "learn"
+STATE = LEARN / "related-videos.json"
+OUT = LEARN / "related-videos.md"
+LONG_GUIDE = {"en": "nbxIU7S67c4"}  # GTA 6 map secrets guide (public long video)
+
+
+def _load(p, default):
+    try:
+        return json.loads(Path(p).read_text())
+    except (OSError, ValueError):
+        return default
+
+
+def latest_views():
+    last = {}
+    f = LEARN / "history.jsonl"
+    if f.exists():
+        for line in f.read_text().splitlines():
+            try:
+                last.update(json.loads(line).get("views") or {})
+            except ValueError:
+                continue
+    return last
+
+
+def _base(slug):
+    return slug[:-3] if slug.endswith("-es") else slug
+
+
+def clusters_by_slug(clusters, lang, uploads=None):
+    """slug -> cluster names. Spanish uploads usually reuse the English slug, so they inherit its clusters."""
+    out = {}
+    for name, c in clusters.items():
+        if not isinstance(c, dict):
+            continue
+        for key in ([f"published_{lang}"] if lang == "en" else ["published_es", "published_en"]):
+            for slug in c.get(key) or []:
+                out.setdefault(slug, set()).add(name)
+    if lang != "en" and uploads is not None:
+        live = {r.get("slug") for r in uploads.values()}
+        out = {s: (out.get(s) or out.get(_base(s))) for s in live if s and (s in out or _base(s) in out)}
+    return out
+
+
+def plan(lang, clusters, uploads, views):
+    """[(video_id, title, follow_id, follow_title, why)] for every uploaded Short in a cluster."""
+    by_slug = clusters_by_slug(clusters, lang, uploads)
+    vids = {}  # slug -> (id, title, item) of the upload with the most views (no snapshot yet = 0)
+    for vid, r in uploads.items():
+        if not r.get("uploaded") and vid not in views:
+            continue
+        cur = vids.get(r.get("slug"))
+        if not cur or views.get(vid, 0) > views.get(cur[0], 0):
+            vids[r.get("slug")] = (vid, r.get("title", ""), r.get("item"))
+    rows = []
+    for slug, mine in sorted(by_slug.items()):
+        if slug not in vids or vids[slug][2] != "short":
+            continue
+        vid, title, _ = vids[slug]
+        best = None
+        for other, theirs in by_slug.items():
+            if other == slug or other not in vids or vids[other][0] == vid:
+                continue
+            shared = len(mine & theirs)
+            if not shared:
+                continue
+            key = (shared, views.get(vids[other][0], 0))
+            if not best or key > best[0]:
+                best = (key, other)
+        if best:
+            o = vids[best[1]]
+            n = views.get(o[0])
+            why = f"same subject ({', '.join(sorted(mine & by_slug[best[1]]))}), " + (f"{n:,} views" if n is not None else "views n/a yet")
+            rows.append((vid, title, o[0], o[1], why))
+        elif LONG_GUIDE.get(lang) and LONG_GUIDE[lang] != vid:
+            rows.append((vid, title, LONG_GUIDE[lang], "GTA 6 map secrets guide (long)", "no other public video in its cluster"))
+    return rows
+
+
+def build():
+    clusters = _load(LEARN / "clusters.json", {}).get("clusters", {})
+    views = latest_views()
+    state = _load(STATE, {"done": {}})
+    done = state.get("done", {})
+    regs = {"en": _load(LEARN / "uploads.json", {}), "es": _load(LEARN / "uploads-es.json", {})}
+    lines = ["# Related video checklist (owner-only in YouTube Studio; rebuilt by `python -m studio.related`)", "",
+             "Studio -> Content -> Shorts -> the Short -> Details -> 'Related video'. One list, strongest follow-up per",
+             "published Short: the most-viewed other public video on the same subject (shared cluster), else the long",
+             "guide. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done",
+             "(`python -m studio.related done <id>` or `done all`) so you're never asked again.", ""]
+    todo = []
+    for lang, label in (("en", "English channel"), ("es", "Spanish channel")):
+        rows = plan(lang, clusters, regs[lang], views)
+        lines += [f"## {label} ({len(rows)} Shorts)", "", "| Status | Short | Video id | Set Related video to | Why |",
+                  "|---|---|---|---|---|"]
+        for vid, title, fid, ftitle, why in rows:
+            status = "set" if done.get(vid) == fid else ("CHANGED" if vid in done else "NEW")
+            if status != "set":
+                todo.append((lang, vid, fid))
+            lines.append(f"| {status} | {title[:58]} | {vid} | {fid} ({ftitle[:42]}) | {why} |")
+        if not rows:
+            lines.append("| - | (no public Shorts in a cluster yet, or no view snapshot for them) | | | |")
+        lines.append("")
+    state["current"] = {vid: fid for _, vid, fid in todo} | {v: f for v, f in done.items()}
+    STATE.write_text(json.dumps({"done": done, "todo": [{"lang": l, "video": v, "follow": f} for l, v, f in todo]},
+                                indent=1) + "\n")
+    OUT.write_text("\n".join(lines))
+    return todo
+
+
+def mark_done(ids):
+    state = _load(STATE, {"done": {}, "todo": []})
+    todo = {t["video"]: t["follow"] for t in state.get("todo", [])}
+    for vid in (list(todo) if ids == ["all"] else ids):
+        if vid in todo:
+            state.setdefault("done", {})[vid] = todo[vid]
+    STATE.write_text(json.dumps(state, indent=1) + "\n")
+    return build()
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    todo = mark_done(argv[1:]) if argv[:1] == ["done"] else build()
+    print(f"related-video checklist: {len(todo)} to set (NEW/CHANGED) -> {OUT.relative_to(ROOT)}")
+    for lang, vid, fid in todo:
+        print(f"  {lang} {vid} -> {fid}")
+
+
+if __name__ == "__main__":
+    main()

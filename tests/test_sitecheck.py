@@ -79,6 +79,20 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("map pin Egg: 1 source(s)", out)
         self.assertIn("unknown category nope", out)
 
+    def test_orphan_and_weak_pages_are_warned(self):
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a>'),
+                           "/guides/a/": page("A", "/guides/a/", '<a href="/guides/b/">b</a>'),
+                           "/guides/b/": page("B", "/guides/b/"),
+                           "/guides/lost/": page("Lost", "/guides/lost/"),
+                           "/v/x/": page("X", "/guides/lost/", '<a href="/guides/lost/">go</a>')},
+                          ["/", "/guides/a/", "/guides/b/", "/guides/lost/"])
+        r = check_site(site)
+        text = " | ".join(r["warnings"])
+        self.assertIn("orphan page (0 internal links in): /guides/lost/", text)  # /v/ redirects don't count
+        self.assertIn("weakly linked page (1 internal link in): /guides/b/", text)
+        self.assertNotIn("page ( ", text)
+        self.assertFalse(any(u == "/" for _, u in r["weakly_linked"]))
+
 
 if __name__ == "__main__":
     unittest.main()

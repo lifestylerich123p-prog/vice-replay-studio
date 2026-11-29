@@ -365,6 +365,22 @@ TOPIC_NAMES = {"en": {"map": "🗺️ Map & locations", "tips": "🎮 Tips & sys
                       "archive": "🗄️ Semana de lanzamiento (archivo)"}}
 
 
+def _clusters():
+    """slug -> names of the content clusters whose 'guides' list it (content/learn/clusters.json)."""
+    out = {}
+    try:
+        data = json.load(open(os.path.join(STUDIO, "content", "learn", "clusters.json")))
+    except (OSError, ValueError):
+        return out
+    for name, c in data.get("clusters", {}).items():
+        for g in c.get("guides") or []:
+            out.setdefault(g, set()).add(name)
+    return out
+
+
+CLUSTERS = _clusters()
+
+
 def topic(slug):
     if slug in ARCHIVE:
         return "archive"
@@ -1258,7 +1274,11 @@ def add_related():
                 continue
             # Nov 24 review: shared words paired shoe stores with Game Awards; same topic first, never launch-week archive
             pool = [o for o in info if o != slug and o not in ARCHIVE and o not in CANONICAL]
-            ranked = sorted(pool, key=lambda o: (topic(o) == topic(slug), len(w & info[o][3]), info[o][2]), reverse=True)[:4]
+            # Nov 29: guides of the same content cluster (content/learn/clusters.json) come first, then same topic,
+            # then shared words, newest first
+            mine = CLUSTERS.get(slug, set())
+            ranked = sorted(pool, key=lambda o: (bool(mine & CLUSTERS.get(o, set())), topic(o) == topic(slug),
+                                                 len(w & info[o][3]), info[o][2]), reverse=True)[:4]
             cards = "".join(f'<a class="card pic" href="/{base}/{o}/"><img src="/og/t/{o}.webp" width="480" height="252" alt="{html.escape(info[o][0])}" loading="lazy"><span><b>{html.escape(info[o][0])}</b><small>{html.escape(info[o][1])}</small></span></a>' for o in ranked)
             box = f'<div class="related"><h2>{heading}</h2><div class="cards">{cards}</div></div>'
             doc = open(f).read()

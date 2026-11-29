@@ -75,6 +75,7 @@ def check_site(site=SITE):
         pages[url_of(rel)] = f.read_text(errors="ignore")
     titles = {}
     canon = {}
+    inbound = {}  # Nov 29: internal links pointing at each page (orphans / weakly linked pages)
     alts = {}
     indexable = set()
     for url, doc in pages.items():
@@ -84,6 +85,11 @@ def check_site(site=SITE):
             path = _internal(href, url)
             if path and not exists(site, path):
                 problems.append(f"broken link {url} -> {href}")
+            elif path and attr == "href":
+                key = urllib.parse.unquote(path.split("#")[0].split("?")[0])
+                key = key if key.endswith("/") or "." in key.rsplit("/", 1)[-1] else key + "/"
+                if key != url:
+                    inbound.setdefault(key, set()).add(url)
         for href in re.findall(r'<a\s[^>]*href="(https?://[^"]*(?:amazon\.|amzn\.)[^"]*)"', doc):
             h = html.unescape(href)
             if "/gp/help/" in h:  # Amazon's own help/policy pages (privacy page): information, not an affiliate link
@@ -131,6 +137,12 @@ def check_site(site=SITE):
         alts[url] = re.findall(r'<link rel="alternate" hreflang="([\w-]+)" href="([^"]+)"', doc)
         if not noindex and canon.get(url) == url:
             indexable.add(url)
+    weak = []
+    for u in sorted(indexable):
+        n = len({src for src in inbound.get(u, set()) if not src.startswith("/v/")})
+        if u != "/" and n <= 2:
+            weak.append((n, u))
+            warnings.append(f"{'orphan' if n == 0 else 'weakly linked'} page ({n} internal link{'s' if n != 1 else ''} in): {u}")
     for title, urls in titles.items():
         if len(urls) > 1:
             warnings.append(f"duplicate title on {len(urls)} pages: {title[:60]} ({', '.join(urls[:3])})")
@@ -168,7 +180,7 @@ def check_site(site=SITE):
         if f.is_file() and ".git" not in f.parts and f.suffix in (".html", ".js", ".json", ".xml", ".txt", ".css"):
             if SECRET.search(f.read_text(errors="ignore")):
                 problems.append(f"secret-looking string in a published file: {f.relative_to(site)}")
-    return {"pages": len(pages), "indexable": len(indexable), "sitemap": len(listed),
+    return {"pages": len(pages), "indexable": len(indexable), "sitemap": len(listed), "weakly_linked": weak,
             "problems": problems, "warnings": warnings}
 
 

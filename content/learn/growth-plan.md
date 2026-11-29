@@ -95,7 +95,8 @@ nothing tells them there is a next useful answer. Clusters (content/learn/cluste
 - **Series identity**: cluster Shorts carry a recognizable series name ("Car Guide", "Map Spot #N") and the ending
   points to the NEXT answer in the same cluster ("next: where to sell it"), only when that video exists or is booked.
 - **Related video + playlists**: each cluster Short's Related video (set in Studio: owner-only, the API can't) points
-  to the previous cluster Short; a cluster playlist is created once 3+ cluster Shorts are public.
+  to the strongest public follow-up in its cluster (`python -m studio.related` -> one checklist, content/learn/related-videos.md;
+  most shared clusters, then most views; the owner is asked only about NEW/CHANGED rows); a cluster playlist is created once 3+ cluster Shorts are public.
 - **One central website guide per cluster** (vehicle ownership: /guides/gta-6-stolen-cars-guide/ + ES), linked from
   every cluster description; existing guides link to it instead of repeating it.
 - **No subscribe ask on every Short**; at most a short natural line on cluster Shorts, tested as a variable later.
