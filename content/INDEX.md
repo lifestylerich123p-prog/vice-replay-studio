@@ -249,10 +249,10 @@ Read this first instead of searching the repo.
 | Date | Page | Title |
 |---|---|---|
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo quedártelos, registrarlos y venderlos |
-| 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas, del inicio al final |
-| 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6: cómo cambiar de personaje, clonar llaves, sacar el coche del depósito y perder a la policía |
+| 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas |
+| 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6 cómo hacer: cambiar personaje, llaves, depósito y policía |
 | 2026-11-20 | /es/guias/consejos-gta-6-principiantes/ | Consejos de GTA 6 para principiantes: 6 cosas que el juego no te dice |
-| 2026-11-21 | /es/guias/cuanto-dura-gta-6/ | ¿Cuánto dura GTA 6? Horas de la historia, tiempos reales y el 100% (sin spoilers) |
+| 2026-11-21 | /es/guias/cuanto-dura-gta-6/ | ¿Cuánto dura GTA 6? Horas de historia y del 100% (sin spoilers) |
 | 2026-11-22 | /es/guias/dardos-gta-6/ | ¿GTA 6 tiene dardos? No, y Rockstar explica por qué (el billar sí está) |
 | 2026-11-25 | /guides/gta-6-atm-robbery/ | GTA 6 ATM Robbery: How to Steal ATMs With a Winch (and the Catch) |
 | 2026-11-20 | /guides/gta-6-beginner-tips/ | GTA 6 Beginner Tips: 6 Things the Game Doesn't Tell You (No Spoilers) |
@@ -282,7 +282,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-online/ | Does GTA 6 Have Online? GTA 6 Online Release Date: What's Confirmed |
 | 2026-11-23 | /guides/gta-6-patch-notes/ | GTA 6 Update 1.002.002 Patch Notes: All 7 Fixes (Nov 23, 2026) |
 | 2026-11-18 | /guides/gta-6-physical-edition/ | GTA 6 Physical Edition: No Disc in the Box? What You're Actually Buying |
-| 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 en The Game Awards 2026: sus 8 nominaciones, rivales y probabilidades |
+| 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 en The Game Awards 2026: sus 8 nominaciones |
 | 2026-11-19 | /guides/gta-6-ps5-pro-worth-it/ | Is PS5 Pro Worth It for GTA 6? Still 30 FPS: Our Verdict |
 | 2026-11-24 | /guides/gta-6-radio-stations/ | GTA 6 Radio Stations: Every Station and Its Hosts (V-Rock, Flash FM and More) |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
@@ -299,7 +299,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | GTA 6: ofertas y códigos de descuento reales esta semana |
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |
 | 2026-11-24 | /es/guias/precio-gta-6/ | Precio de GTA 6 en cada país: España, México, Colombia y Argentina |
-| 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS, PSSR y lo que realmente cambia |
+| 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS y lo que cambia |
 | 2026-11-25 | /es/guias/robar-cajeros-gta-6/ | Cómo robar cajeros en GTA 6: el método del cabrestante (y la trampa) |
 | 2026-11-24 | /es/guias/secretos-gta-6/ | Easter eggs de GTA 6: todas las ubicaciones (mapa) |
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar zapatos (mapa) |

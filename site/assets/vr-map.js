@@ -14,14 +14,16 @@
                 tap: "Toca el mapa para moverlo", watch: "Ver nuestro video", guide: "Ver la guía en video",
                 fav: "Guardar", faved: "Guardado", favs: "Solo guardados", today: "🎯 Lugar del día",
                 tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro",
-                chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo", src: "Fuentes (guías)"}
+                chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo", src: "Fuentes (guías)",
+                vs: {first: "✔ Verificado en nuestro gameplay", official: "✔ Nombre del mapa oficial", reported: "Según 2+ guías (no probado por nosotros)", unconfirmed: "Sin confirmar"}}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
                 copied: "Link copied!", full: "Full screen", tap: "Tap the map to move it", watch: "Watch our video",
                 guide: "Watch the video guide", fav: "Save", faved: "Saved", favs: "Only saved", today: "🎯 Today's spot",
                 tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow",
-                chap: "My chapter", chapAll: "All", needs: "From Chapter", src: "Sources (guides)"};
+                chap: "My chapter", chapAll: "All", needs: "From Chapter", src: "Sources (guides)",
+                vs: {first: "✔ Verified in our gameplay", official: "✔ Official map label", reported: "Reported by 2+ guides (not tested by us)", unconfirmed: "Unconfirmed"}};
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
@@ -76,6 +78,7 @@
     return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
       "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
       (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
+      (p.vs ? '<br><small class="vrvs vrvs-' + p.vs + '">' + T.vs[p.vs] + "</small>" : "") +
       (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
       "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
       '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
@@ -96,7 +99,7 @@
     D.pins.forEach(function (p) {
       var m = markers[p.n], f = !!found[p.id];
       if (f && !NOTRACK[p.cat]) n++;
-      var hay = (p.t + " " + p.d + " " + (p.k || "")).toLowerCase();
+      var hay = (p.t + " " + p.d + " " + (p.k || "") + " " + (p.r || "")).toLowerCase();
       var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && !(myChap && p.ch && p.ch > myChap) &&
         (!query || hay.indexOf(query) >= 0);
       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
@@ -195,7 +198,7 @@
     box.querySelector(".vrsearch").addEventListener("input", function (e) {
       query = e.target.value.toLowerCase().trim();
       refresh();
-      var hits = D.pins.filter(function (p) { return query && (p.t + " " + p.d + " " + (p.k || "")).toLowerCase().indexOf(query) >= 0 && catOn[p.cat]; });
+      var hits = D.pins.filter(function (p) { return query && (p.t + " " + p.d + " " + (p.k || "") + " " + (p.r || "")).toLowerCase().indexOf(query) >= 0 && catOn[p.cat]; });
       if (hits.length === 1) go(hits[0].n, true);
     });
     var last = 0;
@@ -218,7 +221,7 @@
   refresh();
 
   var bySlug = {};
-  D.pins.forEach(function (p) { bySlug[p.id] = p.n; });
+  D.pins.forEach(function (p) { bySlug[p.id] = p.n; (p.old || []).forEach(function (o) { bySlug[o] = p.n; }); });  // old links keep working
   function go(n, smooth) {
     var m = markers[n];
     if (!m) return false;

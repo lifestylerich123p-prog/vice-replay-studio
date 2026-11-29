@@ -1,5 +1,5 @@
 {
- "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized. 'videos' = our episode slugs about the spot, best first ('yt:<id>' for an upload under another slug); studio.related writes site/pin-videos.json with the first one YouTube reports PUBLIC per language, and the map links it (never a scheduled or private video).",
+ "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized. 'videos' = our episode slugs about the spot, best first ('yt:<id>' for an upload under another slug); studio.related writes site/pin-videos.json with the first one YouTube reports PUBLIC per language, and the map links it (never a scheduled or private video). 'id' = the pin's permanent link id (#id); never change it, even when the title changes; a retired id goes into the new pin's 'old_ids' so old links still open it.",
  "checked": "2026-11-28",
  "cats": [
   {
@@ -41,6 +41,7 @@
  ],
  "pins": [
   {
+   "id": "vice-city",
    "cat": "places",
    "at": "Vice City",
    "src": [
@@ -59,6 +60,7 @@
    ]
   },
   {
+   "id": "leonida-keys",
    "cat": "places",
    "at": "Key Lento",
    "src": [
@@ -74,6 +76,7 @@
    }
   },
   {
+   "id": "grassrivers",
    "cat": "places",
    "at": "Grassrivers",
    "src": [
@@ -91,6 +94,7 @@
    }
   },
   {
+   "id": "port-gellhorn",
    "cat": "places",
    "at": "Port Gellhorn",
    "src": [
@@ -106,6 +110,7 @@
    }
   },
   {
+   "id": "ambrosia",
    "cat": "places",
    "at": "Ambrosia",
    "src": [
@@ -121,6 +126,7 @@
    }
   },
   {
+   "id": "mount-kalaga-national-park",
    "cat": "places",
    "at": "Mount Kalaga",
    "src": [
@@ -138,6 +144,7 @@
    }
   },
   {
+   "id": "egg-tower",
    "cat": "eggs",
    "at": "Bluegrass",
    "src": [
@@ -159,6 +166,7 @@
    ]
   },
   {
+   "id": "dexters-apartment",
    "cat": "eggs",
    "at": "Washington Island",
    "src": [
@@ -182,6 +190,7 @@
    ]
   },
   {
+   "id": "cool-dog-on-a-jet-ski",
    "cat": "eggs",
    "at": "Gambit Bay",
    "src": [
@@ -201,6 +210,7 @@
    }
   },
   {
+   "id": "the-npc-who-knows-its-a-game",
    "cat": "eggs",
    "at": "Belville",
    "src": [
@@ -221,6 +231,7 @@
    ]
   },
   {
+   "id": "arthur-morgans-hat",
    "cat": "eggs",
    "at": "Port Gellhorn",
    "src": [
@@ -245,6 +256,7 @@
    ]
   },
   {
+   "id": "a-red-dead-book",
    "cat": "eggs",
    "at": "Millport",
    "src": [
@@ -266,6 +278,7 @@
    ]
   },
   {
+   "id": "tommy-vercettis-portal",
    "cat": "eggs",
    "at": "T.H. Power Station",
    "src": [
@@ -288,6 +301,7 @@
    ]
   },
   {
+   "id": "ufo-abduction",
    "cat": "wild",
    "at": "Port Gellhorn",
    "src": [
@@ -320,6 +334,7 @@
    ]
   },
   {
+   "id": "skunk-ape",
    "cat": "wild",
    "at": "Cottonmouth Lake",
    "src": [
@@ -350,6 +365,7 @@
    ]
   },
   {
+   "id": "giant-crab",
    "cat": "wild",
    "at": "Gullet Marsh",
    "src": [
@@ -376,6 +392,7 @@
    ]
   },
   {
+   "id": "paul-walkers-car",
    "cat": "cars",
    "at": "Vespucci Island",
    "src": [
@@ -398,6 +415,7 @@
    ]
   },
   {
+   "id": "95-grotti-cheetah-ultimate-edition",
    "cat": "cars",
    "at": "Tequesta Retreat",
    "src": [
@@ -419,6 +437,7 @@
    ]
   },
   {
+   "id": "dominator-buggy-paradise-garage-ultimate-edition",
    "cat": "cars",
    "at": "Paradise RV Park",
    "src": [
@@ -440,6 +459,7 @@
    ]
   },
   {
+   "id": "squalo-boat-ultimate-edition",
    "cat": "cars",
    "at": "Washington Beach",
    "src": [
@@ -462,6 +482,7 @@
    ]
   },
   {
+   "id": "55-vapid-stanier-vintage-pack",
    "cat": "cars",
    "at": "Vice Beach",
    "src": [
@@ -481,6 +502,7 @@
    ]
   },
   {
+   "id": "early-helicopter",
    "cat": "cars",
    "at": "Southwind",
    "src": [
@@ -506,6 +528,7 @@
    ]
   },
   {
+   "id": "military-base-jets",
    "cat": "cars",
    "at": "Mile Zero Air Station",
    "src": [
@@ -533,6 +556,7 @@
    ]
   },
   {
+   "id": "rideout-customs",
    "cat": "mods",
    "at": "Crosstown",
    "src": [
@@ -558,6 +582,7 @@
    ]
   },
   {
+   "id": "euroform-automotive",
    "cat": "mods",
    "at": "Little Cuba",
    "src": [
@@ -585,6 +610,7 @@
    ]
   },
   {
+   "id": "capri-classic",
    "cat": "mods",
    "at": "Capri",
    "src": [
@@ -610,6 +636,7 @@
    ]
   },
   {
+   "id": "coastal-auto-care",
    "cat": "mods",
    "at": "Key Lento",
    "src": [
@@ -637,6 +664,7 @@
    ]
   },
   {
+   "id": "ledford-motorcycle-workshop",
    "cat": "mods",
    "at": "Grayson",
    "src": [
@@ -662,6 +690,7 @@
    ]
   },
   {
+   "id": "one-eyed-willies",
    "cat": "mods",
    "at": "Lake Leonida",
    "src": [
@@ -689,6 +718,7 @@
    ]
   },
   {
+   "id": "dirt-merchants-wasteland-off-road",
    "cat": "mods",
    "at": "Port Gellhorn",
    "src": [
@@ -716,6 +746,7 @@
    ]
   },
   {
+   "id": "flip-flop-house-shoe-store",
    "cat": "shops",
    "at": "Key Lento",
    "dx": -0.006,
@@ -747,6 +778,7 @@
    ]
   },
   {
+   "id": "the-backrooms",
    "cat": "eggs",
    "at": "Lake Tallaloko",
    "dx": 0.008,
@@ -776,6 +808,7 @@
    ]
   },
   {
+   "id": "silent-hill-hotel-marbelle-hotel",
    "cat": "eggs",
    "at": "Crosstown",
    "src": [
@@ -805,6 +838,7 @@
    ]
   },
   {
+   "id": "ninja-turtles-drain",
    "cat": "eggs",
    "at": "Millport",
    "dx": -0.0147,
@@ -834,6 +868,7 @@
    ]
   },
   {
+   "id": "ghost-ship-st-lucia-lighthouse",
    "cat": "eggs",
    "at": "Little Hardin Island",
    "dx": 0.008,
@@ -865,6 +900,7 @@
    ]
   },
   {
+   "id": "alligators",
    "cat": "wild",
    "at": "Grassrivers",
    "dy": 0.006,
@@ -892,6 +928,7 @@
    ]
   },
   {
+   "id": "white-fox-legendary-animal",
    "cat": "wild",
    "at": "Howe Dairy",
    "src": [
@@ -917,6 +954,7 @@
    ]
   },
   {
+   "id": "black-panther-legendary-animal",
    "cat": "wild",
    "at": "Belpoint",
    "dx": 0.02,
@@ -945,6 +983,7 @@
    ]
   },
   {
+   "id": "black-bear-legendary-animal",
    "cat": "wild",
    "at": "Hamlet",
    "dy": 0.008,
@@ -972,6 +1011,7 @@
    ]
   },
   {
+   "id": "coyote-legendary-animal",
    "cat": "wild",
    "at": "Belville",
    "dy": -0.012,
@@ -993,6 +1033,7 @@
    ]
   },
   {
+   "id": "chucks-tackle-shot-first-mask",
    "cat": "shops",
    "at": "Key Lento",
    "dx": 0.006,
@@ -1022,6 +1063,7 @@
    ]
   },
   {
+   "id": "the-inked-mermaid-tattoo-shop",
    "cat": "shops",
    "at": "Key Lento",
    "dx": -0.014,
@@ -1050,6 +1092,7 @@
    ]
   },
   {
+   "id": "barnacle-beauties-barber-salon",
    "cat": "shops",
    "at": "Key Lento",
    "dx": 0.0,
@@ -1082,6 +1125,7 @@
    ]
   },
   {
+   "id": "yasmani-best-fence-for-jewelry",
    "cat": "shops",
    "at": "Little Cuba",
    "dx": -0.004,
@@ -1113,6 +1157,7 @@
    ]
   },
   {
+   "id": "balsero",
    "cat": "places",
    "at": "Balsero",
    "src": [
@@ -1139,6 +1184,7 @@
    ]
   },
   {
+   "id": "sahara-arena",
    "cat": "places",
    "at": "Sahara Arena",
    "src": [
@@ -1163,6 +1209,7 @@
    ]
   },
   {
+   "id": "riquezas-keys",
    "cat": "places",
    "at": "Riquezas Keys",
    "src": [
@@ -1183,6 +1230,7 @@
    ]
   },
   {
+   "id": "abismo-key",
    "cat": "places",
    "at": "Abismo Key",
    "src": [
@@ -1204,6 +1252,7 @@
    ]
   },
   {
+   "id": "borrachero-sound",
    "cat": "places",
    "at": "Borrachero Sound",
    "src": [
@@ -1224,6 +1273,7 @@
    ]
   },
   {
+   "id": "hunting-brets-first-hunt",
    "cat": "wild",
    "at": "Mount Kalaga",
    "dy": -0.012,
@@ -1251,6 +1301,7 @@
    ]
   },
   {
+   "id": "moses-sell-stolen-cars",
    "cat": "cars",
    "at": "Port Gellhorn",
    "dx": 0.01,
@@ -1278,6 +1329,7 @@
    ]
   },
   {
+   "id": "la-perle",
    "cat": "places",
    "at": "La Perle",
    "src": [

@@ -135,7 +135,7 @@ def pin_videos(pins, uploads_by_lang, public_by_lang):
     import re
     out = {}
     for p in pins:
-        pid = re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # = the map's pin id
+        pid = p.get("id") or re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # = the map's pin id
         for lang, ups in uploads_by_lang.items():
             pub = public_by_lang.get(lang) or set()
             for ref in p.get("videos") or []:
@@ -147,6 +147,39 @@ def pin_videos(pins, uploads_by_lang, public_by_lang):
                     out.setdefault(pid, {})[lang] = {"id": vid, "long": r.get("item") == "main"}
                     break
     return out
+
+
+def video_status(ids):
+    """{id: {"privacy", "title", "published", "duration"}} for videos on either channel (1 unit per 50 per channel).
+    Nov 29 site audit: the English darts guide embedded a Short that had been set private ("Video unavailable")."""
+    from .youtube_upload import req, token
+    from . import youtube_es as y
+    out, ids = {}, sorted(set(ids))
+    for tok in (token(), y.token_for(y.config().get("vice-replay-es", {}).get("channel_id"), y.ENV)):
+        for i in range(0, len(ids), 50):
+            res, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet,contentDetails&id="
+                         + ",".join(ids[i:i + 50]), tok)
+            for v in res.get("items", []):
+                out[v["id"]] = {"privacy": v["status"]["privacyStatus"], "title": v["snippet"]["title"],
+                                "published": v["snippet"]["publishedAt"], "duration": v["contentDetails"]["duration"]}
+    for i in ids:
+        out.setdefault(i, {"privacy": "missing"})
+    return out
+
+
+def guide_video_ids():
+    """Every video the site embeds: guide JSON "video" fields + video("<id>", ...) calls in tools/site_guides.py."""
+    import re
+    ids = []
+    for f in sorted((ROOT / "site" / "guides").glob("*.json")):
+        v = _load(f, {}).get("video")
+        if v:
+            ids.append(v)
+    try:
+        ids += re.findall(r'video\("([A-Za-z0-9_-]{11})"', (ROOT / "tools" / "site_guides.py").read_text())
+    except OSError:
+        pass
+    return ids
 
 
 def build():
@@ -162,6 +195,10 @@ def build():
              "(`python -m studio.related done <id>` or `done all`) so you're never asked again.", ""]
     todo = []
     pub = {lang: public_ids(lang, regs[lang]) for lang in regs}
+    vs = video_status(guide_video_ids())  # the site build only embeds videos YouTube reports public
+    (ROOT / "site" / "video-status.json").write_text(json.dumps(
+        {"about": "written by `python -m studio.related`: status of every video a site guide embeds (tools/site_guides.py skips "
+                  "non-public ones and builds VideoObject data from public ones)", "videos": vs}, indent=1, ensure_ascii=False) + "\n")
     pins = _load(ROOT / "site" / "map-pins.json", {}).get("pins") or []
     (ROOT / "site" / "pin-videos.json").write_text(json.dumps(
         {"about": "written by `python -m studio.related` (public videos only); the map links each spot to our video",

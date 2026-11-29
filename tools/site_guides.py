@@ -74,8 +74,8 @@ footer{margin-top:44px;color:var(--muted);font-size:13px;border-top:1px solid va
 .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,7,23,.88) 0%,rgba(13,7,23,.5) 42%,rgba(13,7,23,0) 72%)}
 .banner h1{position:relative;z-index:1;margin:0;padding:18px 20px;max-width:68%}
 .related{margin-top:34px}
-.watch{display:flex;flex-direction:column;background:var(--pink);color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:12px;padding:12px 16px;margin:0 0 22px}
-.watch small{font-weight:500;font-size:13px;opacity:.9}
+.watch{display:flex;flex-direction:column;background:#d6006f;color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:12px;padding:12px 16px;margin:0 0 22px}
+.watch small{font-weight:600;font-size:13px}
 table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:16px}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--cyan);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
@@ -298,7 +298,34 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(tag_amazon(doc))
 
+try:  # Nov 29: YouTube status of every embedded video (studio.related writes it after a live API check)
+    VSTAT = json.load(open(os.path.join(STUDIO, "site", "video-status.json"))).get("videos", {})
+except (OSError, ValueError):
+    VSTAT = {}
+
+
+def video_ok(vid):
+    """False only when YouTube says the video isn't public (private/deleted embeds show 'Video unavailable')."""
+    st = VSTAT.get(vid)
+    return not st or st.get("privacy") == "public"
+
+
+def video_ld(body, page_url, desc):
+    """VideoObject for the first public embedded video on a page, from YouTube's own metadata (name, date, length)."""
+    m = _re.search(r"youtube-nocookie\.com/embed/([A-Za-z0-9_-]{11})", body)
+    st = VSTAT.get(m.group(1)) if m else None
+    if not st or st.get("privacy") != "public" or not st.get("published"):
+        return None
+    vid = m.group(1)
+    return {"@context": "https://schema.org", "@type": "VideoObject", "name": st["title"][:100], "description": desc[:300],
+            "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": st["published"],
+            "duration": st.get("duration"), "embedUrl": f"https://www.youtube.com/embed/{vid}",
+            "contentUrl": f"https://www.youtube.com/watch?v={vid}", "url": page_url}
+
+
 def video(vid, title):
+    if not video_ok(vid):
+        return ""
     return f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
 
 def gearbox(items, intro="If you're short on space for the 212 GB install, these searches show current options and prices:"):
@@ -319,6 +346,8 @@ def sources(lst):  # Amazon listings cited as a source are affiliate links: rel=
         for n, u in lst) + "</ul></div>"
 
 def watchmore(vid, lang="en"):
+    if not video_ok(vid):
+        return ""
     if lang == "es":
         return f'<div class="box"><h3>Mira más</h3><div class="btns"><a class="item" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">Míralo en YouTube<span aria-hidden="true">→</span></a><a class="item" href="{YT_ES}?sub_confirmation=1" target="_blank" rel="noopener">Suscríbete a Vice Replay en Español<small>Noticias y Shorts de GTA 6 en español</small><span aria-hidden="true">→</span></a></div></div>'
     return f'<div class="box"><h3>Watch more</h3><div class="btns"><a class="item" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">Watch this on YouTube<span aria-hidden="true">→</span></a><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to Vice Replay<small>New GTA 6 news and Shorts every day</small><span aria-hidden="true">→</span></a></div></div>'
@@ -640,6 +669,9 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
            "author": {"@type": "Organization", "name": "Vice Replay", "url": YT},
            "publisher": {"@type": "Organization", "name": "Vice Replay", "url": DOMAIN + "/", "logo": {"@type": "ImageObject", "url": DOMAIN + "/favicon.png"}},
            "mainEntityOfPage": f"{DOMAIN}/{path}"}]
+    vld = video_ld(body, f"{DOMAIN}/{path}", desc)
+    if vld:
+        ld.append(vld)
     if faq:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
@@ -1003,12 +1035,19 @@ def interactive_map(lang="en", only=None):
         if "dx" not in p and "dy" not in p and str(p["at"]).lower() in {k.lower() for k in mappins.PLACES}:
             y -= 0.009  # just above the printed place name, so the pin doesn't cover it
         t = p[lang]
-        slug = _re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # same id in EN and ES
+        slug = p.get("id") or _re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # permanent id (Nov 29)
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
         if p.get("src"):  # Nov 29: the evidence behind each spot, in the popup ("Sources: Game8, PC Gamer")
             pins[-1]["s"] = ", ".join(p["src"][:4])
+        # Nov 29 (owner: "Clearly label locations"): how each spot is known; nothing says "verified in our gameplay"
+        # until a pin carries a first-hand test record ("first_hand": true is set only from studio.sources test records)
+        pins[-1]["vs"] = ("first" if p.get("first_hand") else "official" if p["cat"] == "places"
+                          else "reported" if len(p.get("src") or []) >= 2 else "unconfirmed")
+        pins[-1]["r"] = p.get("at", "")  # region / place name: searchable
+        if p.get("old_ids"):
+            pins[-1]["old"] = p["old_ids"]
         chs = [int(c) for c in _re.findall(r"[Cc]hapter (\d)", p["en"]["d"] + " " + p["en"]["t"])]
         if chs:  # Nov 29: chapter requirement (number only, no story detail) for the "My chapter" filter
             pins[-1]["ch"] = min(chs)
@@ -1032,12 +1071,12 @@ def interactive_map(lang="en", only=None):
                     + (f' <i>({html.escape(p["when"])})</i>' if p["when"] else "") + watch(p) + "</li>" for p in pins
                     if not only or p["cat"] in only)
     style = ('<style>#vrmap{height:min(78vh,720px);border-radius:14px;border:1px solid var(--line);margin:12px 0 6px;background:#0d0717}'
-             '.vrpin b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;'
+             '.vrpin b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#0d0717;'
              'font:700 14px/1 var(--body);border:2px solid #fff;box-shadow:0 0 0 3px rgba(13,7,23,.55),0 0 14px rgba(255,31,142,.6)}'
              '.vrsmall .vrpin b{width:18px;height:18px;margin:6px;font-size:10px;border-width:1.5px;box-shadow:0 0 0 2px rgba(13,7,23,.5)}'
              '.vrlegend{background:rgba(13,7,23,.88);color:#f4eefc;padding:8px 10px;border-radius:10px;font:600 13px/1.5 var(--body)}'
              '.vrlegend label{display:flex;align-items:center;gap:6px;cursor:pointer}.vrlegend i{width:12px;height:12px;border-radius:50%;display:inline-block}'
-             '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#1a9c5b;font-weight:700}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#ff1f8e;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrwatch{white-space:nowrap;font-weight:600}.vrfav{background:none;border:0;color:#8a5a00;font:600 13px var(--body);cursor:pointer;padding:0 0 0 6px}.vrtoday{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 8px;border-radius:8px;border:1px solid #00e5d2;background:rgba(0,229,210,.12);color:#f4eefc;font:600 13px/1.35 var(--body);cursor:pointer}.vrtoday small{display:block;color:#b7a9cf;font-weight:400;margin:0}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw}.vrprog .vrlink{font-size:13px}}</style>')
+             '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#0a7a45;font-weight:700}.leaflet-popup .vrlink{color:#5b4b70}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#d6006f;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrwatch{white-space:nowrap;font-weight:600}.vrvs{font-weight:700;color:#5b4b70}.vrvs-first,.vrvs-official{color:#0a7a45}.vrvs-unconfirmed{color:#a04000}.vrfav{background:none;border:0;color:#8a5a00;font:600 13px var(--body);cursor:pointer;padding:0 0 0 6px}.vrtoday{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 8px;border-radius:8px;border:1px solid #00e5d2;background:rgba(0,229,210,.12);color:#f4eefc;font:600 13px/1.35 var(--body);cursor:pointer}.vrtoday small{display:block;color:#b7a9cf;font-weight:400;margin:0}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw}.vrprog .vrlink{font-size:13px}}</style>')
     return (f'<link rel="stylesheet" href="/js/leaflet.css">{style}<div id="vrmap" role="application" '
             f'aria-label="{"Mapa interactivo de Leonida" if es else "Interactive map of Leonida"}"></div>'
             f'<p class="meta">{hint}</p><ul class="list vrlist">{items}</ul>'
@@ -1312,7 +1351,7 @@ def refresh_home():
              'grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px}.card.pic img{display:block;width:100%;height:auto;'
              'aspect-ratio:40/21;border-radius:8px}.card.pic b{font-size:16px;line-height:1.3;display:block}.card.pic small{color:var(--muted);'
              'font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card.hot{outline:2px solid #ff1f8e}'
-             '@media(min-width:640px){.card.pic{grid-template-columns:200px 1fr}}@media(max-width:639px){.card.pic{grid-template-columns:1fr}.card.pic b{font-size:18px}.hero{aspect-ratio:2.2/1}.hero .brand{font-size:clamp(36px,11vw,56px)}main>h1,.wrap>h1{font-size:clamp(30px,9vw,42px);margin-top:16px}}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:4px 0 18px}.subbtn{display:inline-block;background:#ff1f8e;color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;box-shadow:0 0 18px rgba(255,31,142,.45)}.subbtn:hover{filter:brightness(1.1)}.hmenu{display:flex;flex-wrap:wrap;gap:8px 14px;font-weight:700;font-size:15px}.hmenu a{color:#00e5d2;text-decoration:none}</style>')
+             '@media(min-width:640px){.card.pic{grid-template-columns:200px 1fr}}@media(max-width:639px){.card.pic{grid-template-columns:1fr}.card.pic b{font-size:18px}.hero{aspect-ratio:2.2/1}.hero .brand{font-size:clamp(36px,11vw,56px)}main>h1,.wrap>h1{font-size:clamp(30px,9vw,42px);margin-top:16px}}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:4px 0 18px}.subbtn{display:inline-block;background:#d6006f;color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;box-shadow:0 0 18px rgba(255,31,142,.45)}.subbtn:hover{filter:brightness(1.1)}.hmenu{display:flex;flex-wrap:wrap;gap:8px 14px;font-weight:700;font-size:15px}.hmenu a{color:#00e5d2;text-decoration:none}</style>')
     doc2 = _re.sub(r'<style id="vr-cards">.*?</style>', "", doc2, flags=_re.S)
     org = json.dumps([{"@context": "https://schema.org", "@type": "WebSite", "name": "Vice Replay", "url": DOMAIN + "/", "inLanguage": ["en", "es"]},
                       {"@context": "https://schema.org", "@type": "Organization", "name": "Vice Replay", "url": DOMAIN + "/", "logo": DOMAIN + "/favicon.png",
@@ -1424,6 +1463,37 @@ try:
 except Exception as _e:  # the check must never break a build
     print("stale check skipped:", _e)
 
+GFONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap">'
+SELF_FONTS = ('<link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>'
+              '<link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>'
+              '<link rel="stylesheet" href="/fonts/fonts.css">')
+
+
+def self_host_fonts():
+    """Nov 29 site audit: Google Fonts was the only render-blocking third-party request (mobile LCP 2.7-2.9 s) and sent
+    every visitor's IP to Google. Anton + Montserrat (SIL OFL 1.1, licence files shipped next to them) are served from
+    /fonts/ instead; same families, weights and unicode ranges (latin + latin-ext), so pages render the same."""
+    import shutil
+    src = os.path.join(STUDIO, "site", "assets", "fonts")
+    dst = os.path.join(SITE, "fonts")
+    os.makedirs(dst, exist_ok=True)
+    for f in os.listdir(src):
+        shutil.copy(os.path.join(src, f), os.path.join(dst, f))
+    n = 0
+    for root, _dirs, files in os.walk(SITE):
+        if ".git" in root:
+            continue
+        for f in files:
+            if f.endswith(".html"):
+                fp = os.path.join(root, f)
+                doc = open(fp, encoding="utf-8").read()
+                if GFONTS in doc:
+                    open(fp, "w", encoding="utf-8").write(doc.replace(GFONTS, SELF_FONTS))
+                    n += 1
+    return n
+
+
+print("fonts self-hosted on", self_host_fonts(), "pages")
 print("ok", len(GUIDES))
 
 
