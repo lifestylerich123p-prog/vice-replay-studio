@@ -337,6 +337,14 @@ def report_lines(store, now=None):
                  f"{_pct(cur['page_views'], prev['page_views'])} page views, {_pct(cur['visits'], prev['visits'])} visits")
     else:
         L.append(f"Previous 7 days ({lab(prev)}): not comparable (data starts {FIRST_DAY:%b %-d}; {prev['days_stored']}/7 days)")
+    # counter health (Nov 29: every page now loads the counter through the "don't count me" loader; this container
+    # can't reach Cloudflare's hosts to watch it fire, so the data itself is the check)
+    loader_live = dt.datetime(2026, 11, 29, 22, 55, tzinfo=dt.timezone.utc)
+    since = [d for d in store["days"].values() if dt.datetime.fromisoformat(d["window_et"][1]) > loader_live]
+    if since and (now - loader_live) > dt.timedelta(hours=12):
+        pv_after = sum(r[4] for d in since for r in d.get("funnel", []) if dt.datetime.fromisoformat(r[0].replace("Z", "+00:00")) >= loader_live)
+        L.append(("Counter health: OK, " if pv_after else "⚠ Counter health: NO page views on the main pages since the loader change; check it, ")
+                 + f"{pv_after} main-page views since Nov 29 5:55 PM ET")
     if today:
         L.append(f"Today (PARTIAL, through {dt.datetime.fromisoformat(today['window_et'][1]):%-I:%M %p} ET): "
                  f"{today['page_views']:,} page views, {today['visits']:,} visits")

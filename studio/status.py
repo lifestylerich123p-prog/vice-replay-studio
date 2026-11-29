@@ -169,6 +169,18 @@ def main():
         L.append(f"- website: unavailable ({str(e)[:80]})")
     L.append("")
 
+    L.append("## Learning")
+    try:  # owner Nov 29: lessons must change decisions (studio.lessons: registry, checks, metrics)
+        from . import lessons
+        m = lessons.metrics()
+        L += [f"- Lessons: {m['lessons']} ({m['open_or_monitoring']} open/monitoring); {m['repeated_mistakes']}; "
+              f"unenforced: {m['unenforced_lessons']}",
+              f"- First-pass publishing: {m['first_pass_publishing_approval']}",
+              f"- Corrections after production: {m['factual_corrections_after_production']}"]
+    except Exception as e:  # noqa: BLE001 - the status screen must never fail on this
+        L.append(f"- lessons: unavailable ({str(e)[:80]})")
+    L.append("")
+
     L.append("## Credits")
     try:
         from . import credits

@@ -1,0 +1,505 @@
+{
+ "_note": "Structured lessons (owner Nov 29 'continuous learning'). Narrative log stays in lessons.md. Each lesson names the check that enforces it; python -m studio.lessons check verifies those still exist; a repeat is appended to 'repeats', never a new lesson.",
+ "lessons": [
+  {
+   "id": "L-everygen-double-spend",
+   "date": "2026-11-24",
+   "areas": [
+    "spending",
+    "operations"
+   ],
+   "title": "Two chats paid for the same Spanish voice",
+   "what_happened": "Two chats generated the same Everygen voice twice.",
+   "expected": "Each paid job runs once.",
+   "evidence": "Everygen credit ledger, Nov 24",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "No shared claim before paid calls; chats could not see each other's jobs."
+   },
+   "correction": "Claim-before-spend ledger on GitHub (one winner) + a hook that blocks paid calls without a fresh claim.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_everygen_claim.py::test_race_exactly_one_wins"
+   },
+   "measurement": "duplicate paid jobs per month (claims list)",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-duplicate-upload",
+   "date": "2026-11-23",
+   "areas": [
+    "publishing",
+    "scheduling"
+   ],
+   "title": "A Short could be uploaded twice",
+   "what_happened": "A long (39 s) duplicate of a Short was public; older pairs (chapter-1 money, Black Friday) had two copies.",
+   "expected": "One copy per episode and item on each channel.",
+   "evidence": "uploads registries; owner Nov 23 'duplicate 39M Short private'",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Uploads were not checked against the registries and the live channel titles before posting."
+   },
+   "correction": "studio/postguard.py checks registry + live titles before every post; the gate refuses duplicates.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_postguard.py::test_registry_match_blocks_same_episode_item"
+   },
+   "measurement": "duplicate-prevention blocks (postguard) vs duplicates that reached YouTube",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-english-on-spanish-screen",
+   "date": "2026-11-26",
+   "areas": [
+    "editing",
+    "publishing",
+    "spanish"
+   ],
+   "title": "English words on Spanish Shorts' screens",
+   "what_happened": "Spanish renders carried English card words.",
+   "expected": "Every headline, card line and caption in Spanish.",
+   "evidence": "owner review of Spanish renders",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Card text fell back to English when a Spanish field was missing."
+   },
+   "correction": "The gate blocks English words on a Spanish screen; promos check the language of every caption.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/approvals.py::English words on the Spanish Short's screen"
+   },
+   "measurement": "Spanish Shorts blocked for language per week",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-es-homophone-cincuenta",
+   "date": "2026-11-29",
+   "areas": [
+    "scripting",
+    "spanish",
+    "promotion"
+   ],
+   "title": "'Sin cuenta' heard as 'cincuenta'",
+   "what_happened": "The Spanish promo's 'sin cuenta' sounded like 'cincuenta' (fifty) in the Piper voice.",
+   "expected": "The line is understood as 'no account'.",
+   "evidence": "Whisper transcript of the Spanish render",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Homophone in fast synthetic speech."
+   },
+   "correction": "Wording changed to 'sin registrarte'; QA checks known homophones and narration WER.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_promo.py::PromoEpisode::test_words_cover_every_beat_in_both_languages"
+   },
+   "measurement": "WER per Spanish render",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-es-brand-pronunciation",
+   "date": "2026-11-29",
+   "areas": [
+    "editing",
+    "spanish"
+   ],
+   "title": "Piper mispronounced 'Vice Replay'",
+   "what_happened": "The brand name came out unstable between Piper takes.",
+   "expected": "Brand clearly recognisable.",
+   "evidence": "Whisper scores per take (media/voice-local/*/es/takes.json)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Piper is stochastic; English brand words in a Spanish voice."
+   },
+   "correction": "Spoken respelling 'Váis Riplei' + best of 3 takes scored by Whisper, cached.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/promo.py::brand name recognised"
+   },
+   "measurement": "brand recognised in every Spanish render's transcript",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-worker-timeout-spend",
+   "date": "2026-11-29",
+   "areas": [
+    "operations",
+    "publishing"
+   ],
+   "title": "3:45 AM run hit its command timeout",
+   "what_happened": "studio.spend upload kept re-rendering Shorts booked weeks later and hit the 25-minute timeout after the due uploads.",
+   "expected": "The run finishes its immediate obligations inside its window.",
+   "evidence": "content/learn/lessons.md Nov 29 cycle note",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "No priority between due uploads and far-future renders."
+   },
+   "correction": "Time budget + only renders due within 48 h; a stopped run resumes without repeating uploads.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/spend.py::TIME BUDGET"
+   },
+   "measurement": "worker runs stopped by a timeout per week",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-unsupported-claims",
+   "date": "2026-11-28",
+   "areas": [
+    "research",
+    "scripting",
+    "website"
+   ],
+   "title": "Gameplay claims without enough sources",
+   "what_happened": "Some Short and guide claims rested on one fan source or a search summary.",
+   "expected": "Material claims need 2+ independent sources or an official page.",
+   "evidence": "fact re-checks (content/learn/factchecks.json), cut-claims.json",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Claims weren't recorded per source with independence."
+   },
+   "correction": "Claims ledger per Short (studio.sources), cut claims tracked and flagged on the site.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/sitecheck.py::cut-claims"
+   },
+   "measurement": "claims cut after production per week (content/learn/cut-claims.json)",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-map-series-order",
+   "date": "2026-11-26",
+   "areas": [
+    "scheduling",
+    "publishing"
+   ],
+   "title": "Map series numbers out of order",
+   "what_happened": "Rescheduling made numbered map Shorts publish out of order.",
+   "expected": "Numbers follow publishing order per channel.",
+   "evidence": "studio.doctor warning",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Numbers were fixed at render time, not at publish order."
+   },
+   "correction": "studio.mapseries number/sync; English and Spanish series independent.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_mapseries.py::test_rescheduling_english_never_renumbers_spanish"
+   },
+   "measurement": "doctor 'out of order' warnings",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-analytics-sampled-window",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics"
+   ],
+   "title": "28-day website numbers were Cloudflare estimates",
+   "what_happened": "A 28-day window came back sampled (1 in 10; 400 / 280 shown as if exact).",
+   "expected": "Exact numbers, or estimates labelled.",
+   "evidence": "Cloudflare avg.sampleInterval = 10, confidence isValid false",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Long windows are sampled by Cloudflare."
+   },
+   "correction": "Each ET day read on its own (exact since Nov 21); sampling only from Cloudflare's metadata; estimates labelled.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_webstats.py::Store::test_sampling_comes_from_cloudflare_metadata"
+   },
+   "measurement": "share of reported windows that are estimates",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-analytics-utc-days",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics"
+   ],
+   "title": "UTC days mixed with ET days",
+   "what_happened": "'Nov 29: 76 page views' was Cloudflare's UTC day (from 7 PM ET Nov 28); ET Nov 29 had 72 by 3:55 PM.",
+   "expected": "One time zone (ET) everywhere.",
+   "evidence": "web-baseline.json",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Cloudflare's date dimension is UTC."
+   },
+   "correction": "ET calendar windows, partial day labelled.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_webstats.py::Grouping::test_et_days_are_dst_safe"
+   },
+   "measurement": "reports using non-ET days (should be 0)",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-automated-link-checks",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics",
+    "promotion"
+   ],
+   "title": "Link 'clicks' were platforms' automatic checks",
+   "what_happened": "Every counted link was opened within the minute it went live (YouTube/Google, Meta), from desktop browsers in BR/PK/BE/SE; 'Facebook referrals' were mostly these.",
+   "expected": "Clicks and referrals measure people.",
+   "evidence": "Cloudflare minute data (studio.webquality): 63 of 108 short-link/social page views",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Platforms scan new links with real browsers; Cloudflare doesn't flag them as bots."
+   },
+   "correction": "Likely-automated views kept apart (placement/publish minutes, bursts) and shown next to raw numbers.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_webquality.py::WebQuality::test_placement_minute_and_burst_are_flagged"
+   },
+   "measurement": "likely-automated share of short-link views",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-redirect-undercount",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics"
+   ],
+   "title": "Short-link pages undercounted their own clicks",
+   "what_happened": "The /v/ redirect leaves before the counter loads: 13 redirect views vs 46 arrivals they sent (Nov 21-29).",
+   "expected": "Each click counted once.",
+   "evidence": "Cloudflare refererPath query",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "600 ms redirect vs a counter script that loads later."
+   },
+   "correction": "Clicks = per minute the larger of the redirect's views and the arrivals it sent.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/webquality.py::def link_clicks"
+   },
+   "measurement": "redirect views / arrivals ratio",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-spot-count-inconsistent",
+   "date": "2026-11-29",
+   "areas": [
+    "website"
+   ],
+   "title": "Site said 52 verified spots and 40 in different places",
+   "what_happened": "Map: '52 spots two guides agree on'; tracker: 40; 12 of the 52 are place names printed on Rockstar's map.",
+   "expected": "One consistent, true count.",
+   "evidence": "site audit",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Counts typed by hand in copy."
+   },
+   "correction": "Counts computed from the pin data everywhere (40 to find + 12 place names).",
+   "prevention": {
+    "kind": "code",
+    "ref": "tools/site_guides.py::SPOTS_N"
+   },
+   "measurement": "hard-coded counts in site copy",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-map-popup-dead-buttons",
+   "date": "2026-11-29",
+   "areas": [
+    "website"
+   ],
+   "title": "Map buttons stopped working after a search",
+   "what_happened": "Typing past a unique match ('shoe store', 'zapatos') made Mark found / Save / Copy link do nothing (EN + ES).",
+   "expected": "Buttons always work.",
+   "evidence": "walkthrough render QA (counter stayed 9/40), reproduced in a browser",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Per-popup listeners lost when Leaflet rebuilt an open popup."
+   },
+   "correction": "One capture-phase click handler on the map container.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_walkthrough.py::MapPopupButtons::test_popup_buttons_survive_a_rebuilt_popup"
+   },
+   "measurement": "site JS errors found by renders/tests before users",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-release-untested-commit",
+   "date": "2026-11-29",
+   "areas": [
+    "operations"
+   ],
+   "title": "A test was pushed without the fix it tests",
+   "what_happened": "site/assets/vr-map.js stayed uncommitted while its test was pushed; the suite had passed on the working tree.",
+   "expected": "Tests check exactly what is pushed.",
+   "evidence": "git status after release",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Release ran tests on the working tree, not the commit."
+   },
+   "correction": "Release step 0 'committed' refuses uncommitted code.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_walkthrough.py::ReleaseGuard::test_release_refuses_uncommitted_code"
+   },
+   "measurement": "releases stopped at 'committed'",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-scout-push-refused",
+   "date": "2026-11-29",
+   "areas": [
+    "operations",
+    "research"
+   ],
+   "title": "Sunday scout couldn't push its report",
+   "what_happened": "The scout session committed its competitor report but the push was refused (repository not in that session's authorized set).",
+   "expected": "SCOUT READY branch on GitHub for the main chat to merge.",
+   "evidence": "scout session transcript (SendMessage 'SCOUT NOT PUSHED')",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Fresh scheduled sessions don't get push access unless they request it."
+   },
+   "correction": "Scout prompt asks for push access (add_repo access push) before work; failure reported, never worked around.",
+   "prevention": {
+    "kind": "process",
+    "ref": "scheduled task 'Vice Replay · Sunday scout + competitor learning'"
+   },
+   "measurement": "scout branches merged per week",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-shorts-links-not-clickable",
+   "date": "2026-11-29",
+   "areas": [
+    "promotion",
+    "website"
+   ],
+   "title": "Shorts description links can't be clicked",
+   "what_happened": "The English tracker promo got 76 views in 3 h and no human click on its description link.",
+   "expected": "Some viewers reach the site.",
+   "evidence": "promo-tracking.json + webcampaigns",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "YouTube Shorts descriptions aren't clickable."
+   },
+   "correction": "Channel links, long tutorials with clickable links, spoken short addresses (vicereplay.com/map); no site mention in every Short.",
+   "prevention": {
+    "kind": "process",
+    "ref": "docs/TRAFFIC-2026-11-29.md section 5"
+   },
+   "measurement": "human clicks per 1,000 views by placement type",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-xplat-raw-rows",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics",
+    "operations"
+   ],
+   "title": "Cross-platform report crashed on raw TikTok rows",
+   "what_happened": "studio.xplat raised KeyError on the raw Windsor TikTok file.",
+   "expected": "Report runs on the stored file.",
+   "evidence": "1 PM report run",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Parser expected our renamed fields only."
+   },
+   "correction": "Parser accepts the raw Windsor fields.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/xplat.py::video_create_datetime"
+   },
+   "measurement": "report crashes per week",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-render-filters-close-popup",
+   "date": "2026-11-29",
+   "areas": [
+    "editing",
+    "promotion"
+   ],
+   "title": "Walkthrough render clicked buttons that weren't there",
+   "what_happened": "Mark found closes the popup; a leftover search or chapter filter hid the pin Next unfound opened.",
+   "expected": "Every scripted click lands.",
+   "evidence": "render-report.json missing actions",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Beat order ignored the site's own behaviour."
+   },
+   "correction": "Save before Mark found; empty the search; filters after navigation steps; QA fails on any missing control.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_walkthrough.py::Walkthrough::test_beat_order_keeps_popups_open"
+   },
+   "measurement": "renders failing QA for missing controls",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-owner-testing-contamination",
+   "date": "2026-11-29",
+   "areas": [
+    "analytics",
+    "promotion"
+   ],
+   "title": "Owner checks inflate early numbers",
+   "what_happened": "Promo-day numbers mix the owner's own link checks with visitors.",
+   "expected": "Owner checks counted apart.",
+   "evidence": "Nov 29 2-3 PM ET spike",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Cookieless analytics can't recognise the owner."
+   },
+   "correction": "/v/test-* links + a 'Don't count my visits' switch on /privacy/ (all counting off in that browser).",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_progress.py::FeatureCounts::test_every_page_counter_has_the_switch"
+   },
+   "measurement": "owner-test clicks reported apart",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-promo-tracker-no-human-arrivals",
+   "date": "2026-11-29",
+   "areas": [
+    "promotion"
+   ],
+   "title": "Tracker promos: no human tracker visits after 3.5 h (preliminary)",
+   "what_happened": "YouTube EN 76 views, ES 0; TikTok 4 / 6; 3 likely-human bio taps; 0 likely-human tracker arrivals in the first 3.5 h.",
+   "expected": "Some viewers try the tracker.",
+   "evidence": "promo-tracking.json, studio.webquality",
+   "root_cause": {
+    "status": "suspected",
+    "text": "Not known yet (n=1 per platform; 3.5 h)."
+   },
+   "correction": "None yet: measure at 24 h / 72 h / 7 d before any change (owner Nov 29).",
+   "prevention": {
+    "kind": "process",
+    "ref": "scheduled task 'Tracker promo results (24 h / 72 h / 7 d)'"
+   },
+   "measurement": "likely-human tracker arrivals and feature counts per 1,000 promo views",
+   "repeats": [],
+   "status": "monitoring"
+  }
+ ]
+}

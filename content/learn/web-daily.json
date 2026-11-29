@@ -1877,13 +1877,13 @@
   "2026-11-29": {
    "window_et": [
     "2026-11-29T00:00-05:00",
-    "2026-11-29T17:47-05:00"
+    "2026-11-29T18:02-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-11-29T17:47-05:00",
+   "read_at_et": "2026-11-29T18:02-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 87,
+   "page_views": 89,
    "visits": 38,
    "bot_page_views": 0,
    "pages": {
@@ -1892,7 +1892,7 @@
      4
     ],
     "/guides/gta-6-map-leonida-places/": [
-     12,
+     14,
      3
     ],
     "/guides/gta-6-stolen-cars-guide/": [
@@ -1967,7 +1967,7 @@
    "pages_truncated": false,
    "refs": {
     "vicereplay.com": [
-     49,
+     51,
      0
     ],
     "": [
@@ -1992,7 +1992,7 @@
     ]
    },
    "devices": {
-    "desktop": 54,
+    "desktop": 56,
     "mobile": 33
    },
    "countries": {
@@ -2005,7 +2005,7 @@
      4
     ],
     "PK": [
-     11,
+     13,
      3
     ],
     "BE": [
@@ -2297,6 +2297,14 @@
      "/v/channel-guides/",
      2,
      0
+    ],
+    [
+     "2026-11-29T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-tattoo-shops-where/",
+     2,
+     0
     ]
    ],
    "minutes": [
@@ -2346,36 +2354,14 @@
     ],
     [
      "2026-11-29T17:21:00Z",
-     "/es/guias/mapa-gta-6/",
+     "/es/",
      "vicereplay.com",
-     "/v/canal-es-mapa/",
+     "/v/canal-es-guias/",
      "Chrome",
      "Windows",
      "desktop",
      "BR",
-     1
-    ],
-    [
-     "2026-11-29T17:21:00Z",
-     "/v/canal-es-progreso/",
-     "",
-     "",
-     "Unknown",
-     "Unknown",
-     "desktop",
-     "BE",
-     1
-    ],
-    [
-     "2026-11-29T17:21:00Z",
-     "/es/guias/mapa-gta-6/",
-     "vicereplay.com",
-     "/v/canal-es-mapa/",
-     "Unknown",
-     "Unknown",
-     "desktop",
-     "BE",
-     1
+     2
     ],
     [
      "2026-11-29T17:21:00Z",
@@ -2386,6 +2372,17 @@
      "Unknown",
      "desktop",
      "US",
+     1
+    ],
+    [
+     "2026-11-29T17:21:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/v/canal-es-mapa/",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "BE",
      1
     ],
     [
@@ -2412,6 +2409,17 @@
     ],
     [
      "2026-11-29T17:21:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/v/canal-es-mapa/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "BR",
+     1
+    ],
+    [
+     "2026-11-29T17:21:00Z",
      "/es/progreso/",
      "vicereplay.com",
      "/v/canal-es-progreso/",
@@ -2434,14 +2442,14 @@
     ],
     [
      "2026-11-29T17:21:00Z",
-     "/es/",
-     "vicereplay.com",
-     "/v/canal-es-guias/",
-     "Chrome",
-     "Windows",
+     "/v/canal-es-progreso/",
+     "",
+     "",
+     "Unknown",
+     "Unknown",
      "desktop",
-     "BR",
-     2
+     "BE",
+     1
     ],
     [
      "2026-11-29T17:25:00Z",
@@ -2577,6 +2585,28 @@
     ],
     [
      "2026-11-29T19:49:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Facebook",
+     "Android",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-11-29T19:49:00Z",
+     "/v/ig/",
+     "m.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "SE",
+     1
+    ],
+    [
+     "2026-11-29T19:49:00Z",
      "/v/ig/",
      "www.facebook.com",
      "",
@@ -2591,41 +2621,8 @@
      "/links/",
      "vicereplay.com",
      "/v/ig/",
-     "ChromeMobile",
-     "Android",
-     "mobile",
-     "SE",
-     1
-    ],
-    [
-     "2026-11-29T19:49:00Z",
-     "/links/",
-     "vicereplay.com",
-     "/v/ig/",
      "Unknown",
      "Unknown",
-     "mobile",
-     "US",
-     1
-    ],
-    [
-     "2026-11-29T19:49:00Z",
-     "/v/ig/",
-     "m.facebook.com",
-     "",
-     "ChromeMobile",
-     "Android",
-     "mobile",
-     "SE",
-     1
-    ],
-    [
-     "2026-11-29T19:49:00Z",
-     "/links/",
-     "vicereplay.com",
-     "/v/ig/",
-     "Facebook",
-     "Android",
      "mobile",
      "US",
      1
@@ -2642,21 +2639,21 @@
      2
     ],
     [
+     "2026-11-29T19:49:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "SE",
+     1
+    ],
+    [
      "2026-11-29T19:50:00Z",
      "/links/",
      "vicereplay.com",
      "/v/ig/",
-     "MobileSafari",
-     "iOS",
-     "mobile",
-     "US",
-     2
-    ],
-    [
-     "2026-11-29T19:50:00Z",
-     "/v/ig/",
-     "m.facebook.com",
-     "",
      "MobileSafari",
      "iOS",
      "mobile",
@@ -2676,22 +2673,22 @@
     ],
     [
      "2026-11-29T19:50:00Z",
+     "/v/ig/",
+     "m.facebook.com",
+     "",
+     "MobileSafari",
+     "iOS",
+     "mobile",
+     "US",
+     2
+    ],
+    [
+     "2026-11-29T19:50:00Z",
      "/links/",
      "vicereplay.com",
      "/v/ig/",
      "Facebook",
      "Android",
-     "mobile",
-     "US",
-     1
-    ],
-    [
-     "2026-11-29T20:01:00Z",
-     "/v/ig/",
-     "l.instagram.com",
-     "",
-     "Unknown",
-     "Unknown",
      "mobile",
      "US",
      1
@@ -2706,6 +2703,17 @@
      "mobile",
      "US",
      2
+    ],
+    [
+     "2026-11-29T20:01:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     "",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
     ],
     [
      "2026-11-29T21:09:00Z",
@@ -2720,54 +2728,10 @@
     ],
     [
      "2026-11-29T21:13:00Z",
-     "/v/channel-map/",
-     "",
-     "",
-     "Unknown",
-     "Unknown",
-     "desktop",
-     "BE",
-     1
-    ],
-    [
-     "2026-11-29T21:13:00Z",
-     "/guides/gta-6-stolen-cars-guide/",
-     "vicereplay.com",
-     "/v/channel-cars/",
-     "Unknown",
-     "Unknown",
-     "desktop",
-     "US",
-     1
-    ],
-    [
-     "2026-11-29T21:13:00Z",
      "/guides/gta-6-map-leonida-places/",
      "vicereplay.com",
      "/v/channel-map/",
      "ChromeDerivative",
-     "Windows",
-     "desktop",
-     "PK",
-     2
-    ],
-    [
-     "2026-11-29T21:13:00Z",
-     "/guides/gta-6-map-leonida-places/",
-     "vicereplay.com",
-     "/v/channel-map/",
-     "Unknown",
-     "Unknown",
-     "desktop",
-     "BE",
-     1
-    ],
-    [
-     "2026-11-29T21:13:00Z",
-     "/guides/gta-6-stolen-cars-guide/",
-     "vicereplay.com",
-     "/v/channel-cars/",
-     "Chrome",
      "Windows",
      "desktop",
      "PK",
@@ -2786,9 +2750,64 @@
     ],
     [
      "2026-11-29T21:13:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/channel-map/",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "BE",
+     1
+    ],
+    [
+     "2026-11-29T21:13:00Z",
+     "/v/channel-map/",
+     "",
+     "",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "BE",
+     1
+    ],
+    [
+     "2026-11-29T21:13:00Z",
+     "/guides/gta-6-stolen-cars-guide/",
+     "vicereplay.com",
+     "/v/channel-cars/",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-11-29T21:13:00Z",
      "/progress/",
      "vicereplay.com",
      "/v/channel-progress/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PK",
+     2
+    ],
+    [
+     "2026-11-29T21:13:00Z",
+     "/guides/gta-6-stolen-cars-guide/",
+     "vicereplay.com",
+     "/v/channel-cars/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PK",
+     2
+    ],
+    [
+     "2026-11-29T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-tattoo-shops-where/",
      "Chrome",
      "Windows",
      "desktop",
