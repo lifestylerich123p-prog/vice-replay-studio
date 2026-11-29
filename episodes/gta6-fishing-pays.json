@@ -77,8 +77,7 @@
     "pink": [
      "$0"
     ],
-    "seed": 221,
-    "sub": "catch & release, reportedly"
+    "seed": 221
    },
    "chart_es": {
     "type": "kinetic",
@@ -89,13 +88,12 @@
     "pink": [
      "$0"
     ],
-    "seed": 221,
-    "sub": "atrapa y suelta, según las guías"
+    "seed": 221
    }
   },
   {
-   "headline": "VERDICT: TRUE",
-   "headline_es": "VEREDICTO: CIERTO",
+   "headline": "PER THE GUIDES",
+   "headline_es": "SEGÚN LAS GUÍAS",
    "text": "According to guides, every fish you catch goes back in the water.",
    "text_es": "Según las guías, cada pez que atrapas vuelve al agua.",
    "keep_media": true,
