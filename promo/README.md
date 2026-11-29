@@ -15,11 +15,39 @@ e.g. to 512x910). Check a download with `sha256sum <file>` against the table.
   bio has no website yet; the end card shows the typed address).
 - Instagram Reels: `*-instagram.mp4` (end card says "Link in bio" / "Link en la bio": the profile's website link is active).
 
-## YouTube
-- EN title: Track your GTA 6 discoveries for free (no account)
-- EN description: A free GTA 6 tracker: mark the map spots you've found, hide spots from chapters you haven't reached, and track the vehicles you own. Your progress stays in your browser: no account, no sign-up. English and Spanish. It counts what we've verified in 2+ guides, not the game's official completion. https://vicereplay.com/v/gta6-tracker-promo/
-- ES título: Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)
-- ES descripción: Una página gratis para llevar tu progreso en GTA 6: marca los lugares del mapa que ya encontraste, oculta los de capítulos que aún no juegas y registra tus vehículos. Se guarda en tu navegador: sin cuenta y sin registrarte. En español e inglés. Cuenta lo que verificamos con 2+ guías, no el progreso oficial del juego. https://vicereplay.com/v/gta6-tracker-promo-es/
+## YouTube (updated: matches the new openings)
+
+**EN title:** Free GTA 6 progress tracker (no account needed)
+
+**EN description:**
+```
+Free GTA 6 progress tracker: tap the spots you've found and watch your count climb, pick your chapter to hide spoilers from later chapters, and mark the vehicles you own. Your progress stays in your browser: no account, no sign-up, nothing to download. In English and Spanish.
+
+📍 Open the tracker: https://vicereplay.com/v/gta6-tracker-promo/
+
+It counts the spots and vehicles we've verified in 2+ guides, not the game's official completion percentage.
+
+Vice Replay is a fan channel, not affiliated with Rockstar Games.
+🇪🇸 Vice Replay en Español: https://www.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ
+
+#GTA6 #GTAVI
+```
+
+**ES título:** Controla tu progreso en GTA 6 gratis (sin registrarte)
+
+**ES descripción:**
+```
+Controla tu progreso en GTA 6 gratis: marca los lugares que ya encontraste y mira cómo sube tu contador, elige tu capítulo para no ver spoilers de capítulos que aún no juegas y registra los vehículos que ya tienes. Tu progreso se guarda en tu navegador: sin cuenta, sin registrarte y sin descargar nada. En español e inglés.
+
+📍 Abre el tracker: https://vicereplay.com/v/gta6-tracker-promo-es/
+
+Cuenta los lugares y vehículos que verificamos con 2+ guías, no el porcentaje oficial del juego.
+
+Vice Replay es un canal de fans, no afiliado con Rockstar Games.
+🇺🇸 Vice Replay in English: https://www.youtube.com/@ViceReplayTV-q8s
+
+#GTA6 #GTAVI
+```
 
 ## Instagram
 - EN: Free GTA 6 progress tracker 🗺️ Mark the spots you've found, hide later-chapter spoilers and track the vehicles you own. Free, no account. Link in bio → vicereplay.com/progress
