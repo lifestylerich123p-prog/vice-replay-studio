@@ -409,6 +409,8 @@ def write_package(ep, lang, video, platform="youtube"):
     tags = " ".join("#" + t for t in (ep.get("hashtags") or ["GTA6"]))
     from . import sitelinks  # the counted link to the page the video shows (/v/<slug>/, typed or copied)
     link = sitelinks.line(ep, lang)
+    if link and link.split(": ", 1)[-1] in (desc or ""):
+        link = None
     video.with_suffix(".txt").write_text("\n".join(["TITLE", title or "", "", "DESCRIPTION", desc, "", *([link, ""] if link else []),
                                                      *tail, "", tags]))
 
