@@ -12,7 +12,7 @@ automated checks (studio.sitecheck: links, canonical, hreflang, sitemap, affilia
 | # | Item | Why (evidence) | Status |
 |---|---|---|---|
 | 1 | Site-wide search box (EN + ES): static JSON index of guides + map pins, small vanilla JS, no tracking | Search Console queries are specific ("ps5 pro fps", "shoe store"): help visitors land on the answer | todo |
-| 2 | Related guides block at the end of every guide (same category first, then EN/ES pair) | internal links help ranking + session depth | done (block since Nov 24; Nov 29: ranked by shared cluster first (content/learn/clusters.json), and studio.sitecheck warns about orphan / weakly linked pages: 0 orphans, 3 weak = launch-week archive pages, expected) |
+| 2 | Related guides block at the end of every guide (same category first, then EN/ES pair) | internal links help ranking + session depth | done (block since Nov 24; Nov 29: ranked by shared cluster first (content/learn/clusters.json), and studio.sitecheck warns about orphan / weakly linked pages: 0 orphans; the 3 weak launch-week archive pages now link each other with a "More from launch week" row: 0 weak) |
 | 3 | BreadcrumbList + VideoObject structured data (guides that embed one of our videos) | richer results for "where is X" queries | todo |
 | 4 | Vehicle database page (EN + ES): official Rockstar car names from media/official, class, where to get/sell (Moses, Port Gellhorn), only sourced facts | "gta 6 cars" demand; affiliate-free useful page | todo |
 | 5 | Completion tracker upgrade: per-category % and a "copy my progress" export (localStorage only, no accounts) | map is our most useful page | todo |

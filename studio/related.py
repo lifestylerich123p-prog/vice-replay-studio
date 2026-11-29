@@ -58,11 +58,29 @@ def clusters_by_slug(clusters, lang, uploads=None):
     return out
 
 
-def plan(lang, clusters, uploads, views):
-    """[(video_id, title, follow_id, follow_title, why)] for every uploaded Short in a cluster."""
+def public_ids(lang, ids):
+    """Video ids YouTube reports as PUBLIC right now (scheduled/private ones are never a follow-up yet). 1 unit / 50."""
+    from .youtube_upload import req, token
+    if lang == "es":
+        from . import youtube_es as y
+        tok = y.token_for(y.config().get("vice-replay-es", {}).get("channel_id"), y.ENV)
+    else:
+        tok = token()
+    ids, out = list(ids), set()
+    for i in range(0, len(ids), 50):
+        res, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/videos?part=status&id=" + ",".join(ids[i:i + 50]), tok)
+        out |= {v["id"] for v in res.get("items", []) if v.get("status", {}).get("privacyStatus") == "public"}
+    return out
+
+
+def plan(lang, clusters, uploads, views, public=None):
+    """[(video_id, title, follow_id, follow_title, why)] for every PUBLIC Short in a cluster (public=None: no live
+    check, used by tests)."""
     by_slug = clusters_by_slug(clusters, lang, uploads)
     vids = {}  # slug -> (id, title, item) of the upload with the most views (no snapshot yet = 0)
     for vid, r in uploads.items():
+        if public is not None and vid not in public:
+            continue
         if not r.get("uploaded") and vid not in views:
             continue
         cur = vids.get(r.get("slug"))
@@ -102,11 +120,11 @@ def build():
     lines = ["# Related video checklist (owner-only in YouTube Studio; rebuilt by `python -m studio.related`)", "",
              "Studio -> Content -> Shorts -> the Short -> Details -> 'Related video'. One list, strongest follow-up per",
              "published Short: the most-viewed other public video on the same subject (shared cluster), else the long",
-             "guide. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done",
+             "guide. Only videos YouTube reports as public are listed or suggested. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done",
              "(`python -m studio.related done <id>` or `done all`) so you're never asked again.", ""]
     todo = []
     for lang, label in (("en", "English channel"), ("es", "Spanish channel")):
-        rows = plan(lang, clusters, regs[lang], views)
+        rows = plan(lang, clusters, regs[lang], views, public_ids(lang, regs[lang]))
         lines += [f"## {label} ({len(rows)} Shorts)", "", "| Status | Short | Video id | Set Related video to | Why |",
                   "|---|---|---|---|---|"]
         for vid, title, fid, ftitle, why in rows:

@@ -1280,7 +1280,15 @@ def add_related():
             ranked = sorted(pool, key=lambda o: (bool(mine & CLUSTERS.get(o, set())), topic(o) == topic(slug),
                                                  len(w & info[o][3]), info[o][2]), reverse=True)[:4]
             cards = "".join(f'<a class="card pic" href="/{base}/{o}/"><img src="/og/t/{o}.webp" width="480" height="252" alt="{html.escape(info[o][0])}" loading="lazy"><span><b>{html.escape(info[o][0])}</b><small>{html.escape(info[o][1])}</small></span></a>' for o in ranked)
-            box = f'<div class="related"><h2>{heading}</h2><div class="cards">{cards}</div></div>'
+            arch = ""
+            if slug in ARCHIVE:  # Nov 29 (owner: weakly linked launch-week pages): archive pages link each other too
+                sib = [o for o in info if o != slug and o in ARCHIVE and o not in CANONICAL]
+                if sib:
+                    label = "Más de la semana de lanzamiento" if base.startswith("es") else "More from launch week"
+                    arch = (f'<p class="arch"><b>{label}:</b> ' + " · ".join(
+                        f'<a href="/{base}/{o}/">{html.escape(info[o][0])}</a>' for o in sib) + "</p>")
+            # the archive row sits BEFORE the cards so the box still ends with "</div></div>" (the strip regex relies on it)
+            box = f'<div class="related"><h2>{heading}</h2>{arch}<div class="cards">{cards}</div></div>'
             doc = open(f).read()
             doc = _re.sub(r'<div class="related">.*?</div></div>', "", doc, flags=_re.S)
             doc = doc.replace("</main>", box + "\n</main>", 1)

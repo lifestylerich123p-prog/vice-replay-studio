@@ -33,3 +33,12 @@ class Related(unittest.TestCase):
         rows = {r[0]: r[2] for r in plan("es", CL, es_up, {})}
         self.assertEqual(rows["E2"], "E1")
         self.assertTrue(all("n/a" in r[4] for r in plan("es", CL, es_up, {})))
+
+
+class RelatedPublicOnly(unittest.TestCase):
+    def test_scheduled_videos_are_never_listed_or_suggested(self):
+        rows = plan("en", CL, UP, VIEWS, public={"M1", "V1", "B1", "D1"})  # S1 (most viewed) still scheduled
+        follow = {r[0]: r[2] for r in rows}
+        self.assertNotIn("S1", follow)
+        self.assertNotIn("S1", follow.values())
+        self.assertEqual(follow["V1"], "M1")
