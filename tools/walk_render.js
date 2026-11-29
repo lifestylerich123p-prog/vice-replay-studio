@@ -29,22 +29,51 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
   const page = await ctx.newPage();
   await page.clock.install({ time: new Date(plan.clock) });
   await page.addInitScript(() => { Element.prototype.scrollIntoView = function () {}; });  // the camera is ours
-  await page.goto(plan.url, { waitUntil: 'load' });
-  await page.evaluate(s => {
+  const NO_MOTION = `*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important;caret-color:transparent!important}
+    html{overflow:hidden!important}`;
+  // PHONE MODE (owner Nov 29: "clear mobile demonstrations"): the site runs in a phone-sized frame on a 16:9 stage;
+  // captions sit beside the phone; taps are real clicks inside it. `site` is where the website lives, `page` the stage.
+  let site = page, OX = 0, OY = 0;
+  const seed = async fr => fr.evaluate(s => {
     localStorage.clear();
     const f = {}; s.found.forEach(i => { f[i] = 1; });
     localStorage.setItem('vr-map-found', JSON.stringify(f));
   }, plan.seed);
-  await page.reload({ waitUntil: 'load' });
-  await page.evaluate(() => document.fonts.ready);
+  if (plan.phone) {
+    const P = plan.phone;
+    // The stage must live on the site's own origin: a blank stage makes the framed site an insecure context, and
+    // secure-only features (the "Keep the screen on" button, clipboard) then disappear from the demo.
+    await page.goto(new URL('/404.html', plan.url).href, { waitUntil: 'load' });
+    await page.setContent(`<!doctype html><html><head><style>html,body{margin:0;height:100%;overflow:hidden;
+      background:radial-gradient(ellipse at 30% 40%,#3a0f4e 0%,#0d0717 72%)}
+      .phone{position:absolute;left:${P.left}px;top:${(H - P.h) / 2 - 14}px;width:${P.w}px;height:${P.h}px;padding:14px;
+      border-radius:46px;background:#06030b;box-shadow:0 0 0 3px #2a1838,0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(255,31,142,.25)}
+      iframe{display:block;width:${P.w}px;height:${P.h}px;border:0;border-radius:32px;background:#0d0717}</style></head>
+      <body><div class="phone"><iframe id="site" allow="screen-wake-lock; clipboard-write" src="${plan.url}"></iframe></div></body></html>`, { waitUntil: 'load' });
+    site = page.frames().find(f => f !== page.mainFrame() && f.url().startsWith(new URL(plan.url).origin));
+    if (!site) throw new Error('phone iframe did not load ' + plan.url);
+    await seed(site);
+    await site.goto(plan.url, { waitUntil: 'load' });
+    const o = await page.evaluate(() => { const r = document.getElementById('site').getBoundingClientRect(); return { x: r.left, y: r.top }; });
+    OX = o.x; OY = o.y;
+    await site.evaluate(() => document.fonts.ready);
+    await site.addStyleTag({ content: NO_MOTION });
+  } else {
+    await page.goto(plan.url, { waitUntil: 'load' });
+    await seed(page);
+    await page.reload({ waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+  }
   await page.addStyleTag({ content: `
-    *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important;caret-color:transparent!important}
-    html{overflow:hidden!important}
+    ${plan.phone ? '' : NO_MOTION}
     #pv{position:fixed;inset:0;pointer-events:none;z-index:2147483647;font-family:var(--body,system-ui)}
     #pv .bar{position:absolute;left:0;right:0;bottom:0;min-height:62px;padding:10px 120px;display:flex;align-items:center;justify-content:center;
       background:rgba(13,7,23,.9);border-top:3px solid #ff1f8e;color:#fff;font:700 25px/1.25 var(--body,system-ui);text-align:center}
+    #pv.pvphone .bar{left:${plan.phone ? plan.phone.left + plan.phone.w + 90 : 0}px;right:70px;top:38%;bottom:auto;min-height:0;padding:0 0 0 26px;
+      justify-content:flex-start;text-align:left;background:none;border-top:0;border-left:5px solid #ff1f8e;font:700 40px/1.2 Montserrat,system-ui,sans-serif}
     #pv .chip{position:absolute;left:16px;top:14px;padding:6px 12px;border-radius:999px;background:rgba(13,7,23,.86);
       border:2px solid #00e5d2;color:#00e5d2;font:800 15px var(--body,system-ui);letter-spacing:.02em}
+    #pv.pvphone .chip{left:${plan.phone ? plan.phone.left + plan.phone.w + 90 : 16}px;top:30%;font:800 18px Montserrat,system-ui,sans-serif}
     #pv .wm{position:absolute;right:18px;top:16px;color:#00e5d2;font:800 15px var(--body,system-ui);opacity:.9;
       text-shadow:0 1px 3px #000}
     #pv .rip{position:absolute;border:4px solid #ff1f8e;border-radius:50%;box-shadow:0 0 18px #ff1f8e}
@@ -56,7 +85,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
     #pv .end .url2{font:700 26px var(--body,system-ui);color:#00e5d2}
     #pv .end .free{font:600 22px var(--body,system-ui);color:#e8dcf5}
     #pv .end .legal{font:500 16px var(--body,system-ui);color:#b9a8cc;margin-top:18px}` });
-  await page.evaluate(() => { const d = document.createElement('div'); d.id = 'pv'; document.body.appendChild(d); });
+  if (plan.phone) await page.addStyleTag({ url: new URL('/fonts/fonts.css', plan.url).href }).catch(() => {});
+  await page.evaluate(ph => { const d = document.createElement('div'); d.id = 'pv'; if (ph) d.className = 'pvphone'; document.body.appendChild(d); }, !!plan.phone);
 
   const report = { actions: [], missing: [], tiles_waits: 0, search_hits: null, popup_after_search: null,
                    counter: [], end_frames: 0, beats: plan.beats.map(b => ({ id: b.id, start: b.start, end: b.end })) };
@@ -64,7 +94,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(FPS), plan.out]);
   let ffErr = ''; ff.stderr.on('data', d => { ffErr += d; });
 
-  const scrollFor = async cam => page.evaluate(c => {
+  const scrollFor = async cam => site.evaluate(c => {
     const el = document.querySelector(c.target);
     if (!el) return null;
     const r = el.getBoundingClientRect();
@@ -74,7 +104,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
   const camY = [];
   for (const b of plan.beats) camY.push(await scrollFor(b.camera));
   let curY = camY[0] || 0;
-  await page.evaluate(y => window.scrollTo(0, y), curY);
+  await site.evaluate(y => window.scrollTo(0, y), curY);
 
   const pending = [];          // actions not yet performed, sorted by time
   plan.beats.forEach((b, bi) => b.actions.forEach(a => pending.push({ ...a, beat: bi })));
@@ -90,27 +120,28 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
     if (beat && camY[bi] != null) {
       const from = bi > 0 && camY[bi - 1] != null ? camY[bi - 1] : camY[bi];
       const y = Math.round(from + (camY[bi] - from) * ease((t - beat.start) / 0.8));
-      if (y !== curY) { await page.evaluate(v => window.scrollTo(0, v), y); curY = y; }
+      if (y !== curY) { await site.evaluate(v => window.scrollTo(0, v), y); curY = y; }
     }
     // actions due now
     while (pending.length && pending[0].t <= t + 1e-6) {
       const a = pending.shift();
-      const box = await page.evaluate(sel => {
+      const box = await site.evaluate(sel => {
         const el = document.querySelector(sel);
         if (!el) return null;
         const r = el.getBoundingClientRect();
         return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height };
-      }, a.selector);
+      }, a.selector).then(b => b && Object.assign(b, { x: b.x + OX, y: b.y + OY }));
       if (!box || box.w === 0) { report.missing.push({ t: +t.toFixed(2), selector: a.selector, type: a.type }); continue; }
-      const onScreen = box.x > 0 && box.x < W && box.y > 0 && box.y < H - 62;
+      const onScreen = plan.phone ? (box.x > OX && box.x < OX + plan.phone.w && box.y > OY && box.y < OY + plan.phone.h)
+        : (box.x > 0 && box.x < W && box.y > 0 && box.y < H - 62);
       report.actions.push({ t: +t.toFixed(2), type: a.type, selector: a.selector, on_screen: onScreen,
                             rect: [box.x - box.w / 2, box.y - box.h / 2, box.x + box.w / 2, box.y + box.h / 2].map(v => Math.round(v * plan.dpr)) });
       if (a.type === 'click') { ripples.push({ x: box.x, y: box.y, t }); await page.mouse.click(box.x, box.y); }
-      else if (a.type === 'select') { ripples.push({ x: box.x, y: box.y, t }); await page.selectOption(a.selector, a.value); }
+      else if (a.type === 'select') { ripples.push({ x: box.x, y: box.y, t }); await site.selectOption(a.selector, a.value); }
       else if (a.type === 'type') { ripples.push({ x: box.x, y: box.y, t }); await page.mouse.click(box.x, box.y); typing.push({ text: a.text, t0: t, n: 0, cps: a.cps || 7 }); }
-      else if (a.type === 'clear') { await page.fill(a.selector, ''); }   // e.g. empty the search box (fires 'input')
+      else if (a.type === 'clear') { await site.fill(a.selector, ''); }   // e.g. empty the search box (fires 'input')
       else if (a.type === 'probe-search') {
-        report.search_hits = await page.evaluate(() => document.querySelectorAll('.leaflet-marker-icon.vrpin').length);
+        report.search_hits = await site.evaluate(() => document.querySelectorAll('.leaflet-marker-icon.vrpin').length);
       }
     }
     for (const ty of typing) {        // one key press at a time, at a typing speed a viewer can read
@@ -120,13 +151,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
     await page.clock.runFor(DT);
     // let map tiles that the last move asked for finish loading (real network time, not video time)
     for (let k = 0; k < 8; k++) {
-      const ok = await page.evaluate(() => [...document.querySelectorAll('#vrmap img.leaflet-tile')].every(im => im.complete));
+      const ok = await site.evaluate(() => [...document.querySelectorAll('#vrmap img.leaflet-tile')].every(im => im.complete));
       if (ok) break;
       report.tiles_waits++;
       await new Promise(r => setTimeout(r, 60));
     }
     if (beat && beat.probe && Math.abs(t - (beat.start + beat.probe.at)) < 0.5 / FPS) {
-      const v = await page.evaluate(p => ({ popup: !!document.querySelector('.leaflet-popup-content'),
+      const v = await site.evaluate(p => ({ popup: !!document.querySelector('.leaflet-popup-content'),
         popup_text: (document.querySelector('.leaflet-popup-content') || {}).textContent || '',
         counter: (document.querySelector(p.counter) || {}).textContent || '' }), beat.probe);
       v.t = +t.toFixed(2); v.beat = beat.id;
@@ -146,8 +177,12 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
       html.push(`<div class="bar" style="opacity:${a.toFixed(3)}">${esc(beat.caption)}</div>`);
       html.push(`<div class="chip">${esc(beat.chapter)}</div><div class="wm">${esc(plan.watermark)}</div>`);
       if (beat.highlight && t - beat.start > 0.4) {
-        const r = await page.evaluate(sel => { const e = document.querySelector(sel); if (!e) return null; const b = e.getBoundingClientRect(); return { x: b.left, y: b.top, w: b.width, h: b.height }; }, beat.highlight);
+        const r = await site.evaluate(sel => { const e = document.querySelector(sel); if (!e) return null; const b = e.getBoundingClientRect(); return { x: b.left, y: b.top, w: b.width, h: b.height }; }, beat.highlight)
+          .then(b => b && Object.assign(b, { x: b.x + OX, y: b.y + OY }));
         if (r && r.w) html.push(`<div class="ring" style="left:${r.x - 6}px;top:${r.y - 6}px;width:${r.w + 12}px;height:${r.h + 12}px;opacity:${ease((t - beat.start - 0.4) / 0.4).toFixed(3)}"></div>`);
+        // a highlighted element that is missing or hidden means the beat shows nothing: QA fails it
+        else if (!report.missing.some(m => m.selector === beat.highlight && m.beat === beat.id))
+          report.missing.push({ t: +t.toFixed(2), selector: beat.highlight, type: 'highlight', beat: beat.id });
       }
     }
     for (const rp of ripples) {

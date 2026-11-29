@@ -1,0 +1,294 @@
+{
+ "slug": "gta6-progress-tutorial",
+ "renderer": "walkthrough",
+ "format": "tutorial",
+ "long_form": true,
+ "supersedes": "gta6-map-walkthrough (never posted; this one adds the progress page and a phone demo)",
+ "experiment": {
+  "id": "yt-long-progress-tutorial",
+  "what": "Owner Nov 29 ('Research-backed expansion' #4): one 2-4 minute 16:9 tutorial on the tracker + map, desktop and phone, with clickable description links.",
+  "measure": [
+   "/v/map-yt-en/ + /v/tracker-yt-en/ clicks (and -es) at 24 h / 72 h / 7 d after posting (python -m studio.webcampaigns)",
+   "typed /map/ and /mapa/ visits after the end card's spoken address",
+   "views, average view duration, % viewed (Studio)",
+   "YouTube referrals to vicereplay.com (studio.webstats 'YouTube' group)"
+  ],
+  "topic_evidence": "map guide = the most-visited guide page (Cloudflare, Nov 22-28); map/location Shorts are the best performers on YouTube, TikTok (41.9x median) and Instagram; top YouTube search term 'gta 6 shoe store' (2,324 views) is a where-is question the map answers; an existing long 'map secrets guide' covers the spots themselves, this one covers using the tool",
+  "min_evidence": "one long video per language is a pilot, not a winner: compare its 7-day website clicks with the channel-description links over the same week"
+ },
+ "site_target": "/progress/",
+ "site_target_es": "/es/progreso/",
+ "walkthrough": {
+  "template": "progress",
+  "en": {
+   "lines": [
+    "This free tracker keeps your GTA 6 progress in one place: the spots you've found, what's left, your chapter and your vehicles. It starts on our interactive map, on Rockstar's own map of Leonida.",
+    "Search for anything, like shoe, and the map flies straight to it.",
+    "Each pin says what it is, where it is, and which guides report it.",
+    "Tap Save to keep it for later,",
+    "and Mark as found once you've got it. Your count goes up right away.",
+    "Tick Hide found, and the map only shows what's left.",
+    "Not sure where to go next? Nearest unfound jumps to the closest spot you haven't found yet.",
+    "Or ask for a route through the next five. It's a straight-line order between pins, not road directions, so use it to plan your next stops.",
+    "Set your story chapter, and spots that open later stay hidden. It's just the chapter number, with no story details.",
+    "Everything you mark also shows up on your progress page, with your total and your chapter.",
+    "Each category shows how much you've done, and what's left, spot by spot.",
+    "You can also mark the special vehicles you own,",
+    "and download a backup of your progress before you switch phones.",
+    "On your phone it works the same way. Keep it open next to your game,",
+    "and tap Mark found as you play.",
+    "Turn on Keep the screen on, so your phone doesn't lock while you play.",
+    "It's free, there's no account, and your progress stays in your browser. It's never sent to us.",
+    "Open the tracker at Vice Replay dot com slash track. The link is in the description."
+   ],
+   "captions": {
+    "intro": "Free GTA 6 progress tracker",
+    "search": "Search: it flies you there",
+    "popup": "What it is + which guides say so",
+    "save": "Save for later",
+    "found": "Mark as found: your count goes up",
+    "hide": "Hide what you've found",
+    "nearest": "Nearest spot you haven't found",
+    "route": "A route: straight-line, not roads",
+    "chapter": "Pick your chapter: no spoilers",
+    "page": "Your progress page",
+    "cats": "Each category: done + what's left",
+    "vehicles": "Vehicles you own",
+    "backup": "Back up your progress",
+    "phone": "Same on your phone",
+    "phonemark": "Mark found as you play",
+    "awake": "Keep the screen on",
+    "privacy": "Free · no account · stays in your browser"
+   },
+   "chapters": {
+    "intro": "Intro",
+    "search": "Search",
+    "popup": "Every pin",
+    "save": "Save",
+    "found": "Mark found",
+    "hide": "Hide found",
+    "nearest": "Nearest",
+    "route": "Route",
+    "chapter": "Chapter",
+    "page": "Progress page",
+    "cats": "Categories",
+    "vehicles": "Vehicles",
+    "backup": "Backup",
+    "phone": "Phone",
+    "phonemark": "Phone",
+    "awake": "Phone",
+    "privacy": "Privacy"
+   },
+   "chapter_titles": {
+    "intro": "What the tracker does",
+    "search": "Find any spot",
+    "save": "Save and mark found",
+    "nearest": "Nearest unfound and routes",
+    "chapter": "Spoiler-free chapters",
+    "page": "Your progress page",
+    "phone": "On your phone",
+    "end": "Where to open it"
+   },
+   "end": {
+    "url": "vicereplay.com/track",
+    "url2": "Map: vicereplay.com/map",
+    "free": "Free · No account · English + Spanish",
+    "legal": "Unofficial fan site · not affiliated with Rockstar Games · Map: Rockstar Games' Leonida map"
+   },
+   "title": "How to Track Your GTA 6 Progress — Free Interactive Map",
+   "title_options": [
+    "How to Track Your GTA 6 Progress — Free Interactive Map",
+    "GTA 6 progress tracker: find, mark and route every spot",
+    "Track every GTA 6 spot you've found (free map + tracker)"
+   ],
+   "links": [
+    "https://vicereplay.com/v/tracker-yt-en/",
+    "https://vicereplay.com/v/map-yt-en/"
+   ],
+   "description": "How to track your GTA 6 progress with the free Vice Replay tracker and interactive map: search any spot, save it, mark it found, hide what you've found, jump to the nearest spot you haven't found, plan a short straight-line route, keep later chapters spoiler-free, see what's left in each category, mark the vehicles you own, back up your progress, and use it on your phone with the screen kept on.\n\n✅ Open the tracker: https://vicereplay.com/v/tracker-yt-en/\n🗺️ Open the map: https://vicereplay.com/v/map-yt-en/\n\nChapters\n{CHAPTERS}\n\nFree, no account: your progress stays in your browser and is never sent to us. Routes are a straight-line order between pins, not in-game road directions. The map shows the spots at least two guides agree on (each pin lists them) plus the place names printed on Rockstar's map; it counts what we've verified, not the game's own completion percentage.\n\nIndependent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' Leonida map.\n#GTA6 #GTA6Map",
+   "pinned_comment": "What should the tracker add next? Tell us a spot or feature you want 👇"
+  },
+  "es": {
+   "lines": [
+    "Este tracker gratis guarda tu progreso de GTA 6 en un solo lugar: los lugares que encontraste, lo que te falta, tu capítulo y tus vehículos. Empieza en nuestro mapa interactivo, sobre el mapa de Leonida de Rockstar.",
+    "Busca lo que quieras, por ejemplo zapatos, y el mapa te lleva directo.",
+    "Cada pin dice qué es, dónde está y qué guías lo reportan.",
+    "Toca Guardar para dejarlo para después,",
+    "y Marcar como encontrado cuando ya lo tengas. Tu contador sube al instante.",
+    "Activa Ocultar encontrados y el mapa muestra solo lo que te falta.",
+    "¿No sabes adónde ir? El más cercano sin encontrar te lleva al lugar más cercano que todavía no encontraste.",
+    "O pide una ruta por los cinco siguientes. Es un orden en línea recta entre pines, no por carreteras, para planear tus próximas paradas.",
+    "Elige tu capítulo de la historia y los lugares que se abren más tarde se quedan ocultos. Solo el número del capítulo, sin detalles de la historia.",
+    "Todo lo que marcas aparece también en tu página de progreso, con tu total y tu capítulo.",
+    "Cada categoría muestra cuánto llevas y lo que te falta, lugar por lugar.",
+    "También puedes marcar los vehículos especiales que tienes,",
+    "y descargar una copia de tu progreso antes de cambiar de teléfono.",
+    "En el teléfono funciona igual. Déjalo abierto junto a tu partida,",
+    "y toca Marcar encontrado mientras juegas.",
+    "Activa Mantener la pantalla encendida, para que el teléfono no se bloquee mientras juegas.",
+    "Es gratis, sin cuenta, y tu progreso se queda en tu navegador. Nunca nos llega.",
+    "Abre el tracker en Vice Replay punto com barra progreso. El enlace está en la descripción."
+   ],
+   "say": {
+    "Vice Replay": "Váis Riplei"
+   },
+   "captions": {
+    "intro": "Tracker gratis de tu progreso en GTA 6",
+    "search": "Busca: te lleva directo",
+    "popup": "Qué es y qué guías lo dicen",
+    "save": "Guárdalo para después",
+    "found": "Márcalo: tu contador sube",
+    "hide": "Oculta lo que ya encontraste",
+    "nearest": "El más cercano que te falta",
+    "route": "Una ruta: en línea recta, no carreteras",
+    "chapter": "Elige tu capítulo: sin spoilers",
+    "page": "Tu página de progreso",
+    "cats": "Cada categoría: lo hecho y lo que falta",
+    "vehicles": "Tus vehículos",
+    "backup": "Copia de tu progreso",
+    "phone": "Igual en tu teléfono",
+    "phonemark": "Márcalo mientras juegas",
+    "awake": "Pantalla siempre encendida",
+    "privacy": "Gratis · sin cuenta · en tu navegador"
+   },
+   "chapters": {
+    "intro": "Intro",
+    "search": "Buscar",
+    "popup": "Cada pin",
+    "save": "Guardar",
+    "found": "Encontrado",
+    "hide": "Ocultar",
+    "nearest": "Cercano",
+    "route": "Ruta",
+    "chapter": "Capítulo",
+    "page": "Tu progreso",
+    "cats": "Categorías",
+    "vehicles": "Vehículos",
+    "backup": "Copia",
+    "phone": "Teléfono",
+    "phonemark": "Teléfono",
+    "awake": "Teléfono",
+    "privacy": "Privacidad"
+   },
+   "chapter_titles": {
+    "intro": "Qué hace el tracker",
+    "search": "Busca cualquier lugar",
+    "save": "Guarda y marca lo encontrado",
+    "nearest": "El más cercano y rutas",
+    "chapter": "Capítulos sin spoilers",
+    "page": "Tu página de progreso",
+    "phone": "En tu teléfono",
+    "end": "Dónde abrirlo"
+   },
+   "end": {
+    "url": "vicereplay.com/progreso",
+    "url2": "Mapa: vicereplay.com/mapa",
+    "free": "Gratis · Sin registro · Español + inglés",
+    "legal": "Sitio de fans no oficial · sin relación con Rockstar Games · Mapa: el mapa de Leonida de Rockstar Games"
+   },
+   "title": "Cómo llevar el control de tu progreso en GTA 6 | Mapa interactivo gratis",
+   "title_options": [
+    "Cómo llevar el control de tu progreso en GTA 6 | Mapa interactivo gratis",
+    "Tracker de GTA 6: marca, ordena y sigue cada lugar",
+    "Lleva tu progreso de GTA 6 con el mapa interactivo gratis"
+   ],
+   "links": [
+    "https://vicereplay.com/v/tracker-yt-es/",
+    "https://vicereplay.com/v/map-yt-es/"
+   ],
+   "description": "Cómo llevar el control de tu progreso en GTA 6 con el tracker gratis y el mapa interactivo de Vice Replay: busca cualquier lugar, guárdalo, márcalo como encontrado, oculta lo que ya encontraste, salta al más cercano que te falta, planea una ruta corta en línea recta, evita spoilers de capítulos que aún no juegas, mira lo que falta en cada categoría, marca tus vehículos, guarda una copia y úsalo en el teléfono con la pantalla encendida.\n\n✅ Abre el tracker: https://vicereplay.com/v/tracker-yt-es/\n🗺️ Abre el mapa: https://vicereplay.com/v/map-yt-es/\n\nCapítulos\n{CHAPTERS}\n\nGratis y sin cuenta: tu progreso se queda en tu navegador y nunca nos llega. Las rutas son un orden en línea recta entre pines, no indicaciones por carreteras del juego. El mapa muestra los lugares en los que coinciden al menos dos guías (cada pin las nombra) y los nombres de lugares impresos en el mapa de Rockstar; cuenta lo verificado, no el porcentaje de completado del juego.\n\nCanal de fans independiente, sin relación con Rockstar Games ni Take-Two Interactive. Mapa: el mapa de Leonida de Rockstar Games.\n#GTA6",
+   "pinned_comment": "¿Qué le agregamos al tracker? Dinos un lugar o función que quieras 👇"
+  }
+ },
+ "related_video_for": {
+  "youtube-en": "nfn91uxsX2k",
+  "youtube-es": "hW1sv8E97RU"
+ },
+ "tags": [
+  "GTA 6",
+  "GTA 6 map",
+  "GTA 6 tracker",
+  "GTA 6 progress",
+  "GTA 6 interactive map",
+  "GTA VI"
+ ],
+ "hook_type": "benefit",
+ "first_frame": "the interactive map zooming in within the first second",
+ "claim_status": "confirmed",
+ "sources": [
+  "Vice Replay: GTA 6 interactive map (the tool shown, filmed from this page): https://vicereplay.com/guides/gta-6-map-leonida-places/",
+  "Vice Replay: progress page: https://vicereplay.com/progress/",
+  "Vice Replay: privacy (browser storage, cookieless page counts): https://vicereplay.com/privacy/"
+ ],
+ "claims": [
+  {
+   "claim": "The map's features: zoom, search, per-pin sources, mark found, save, layers, chapter filter, next unfound, today's spot",
+   "material": true,
+   "keywords": [
+    "search",
+    "layers",
+    "chapter",
+    "buscador",
+    "capas",
+    "capítulo"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "our own page: every action in the video is a real click on it (output/gta6-map-walkthrough/work-*/render-report.json)",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "Spots on the map are the ones at least two guides agree on; place names come from Rockstar's printed map",
+   "material": true,
+   "keywords": [
+    "two guides",
+    "dos guías"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "site/map-pins.json: every non-place pin lists 2+ guide sources; 'places' pins are labels printed on Rockstar's map",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "Progress stays in the browser; no account; never sent to us",
+   "material": true,
+   "keywords": [
+    "browser",
+    "navegador",
+    "account",
+    "cuenta"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/privacy/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "localStorage only (tests/test_progress.py); privacy page",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  }
+ ]
+}

@@ -34,9 +34,11 @@ class Walkthrough(unittest.TestCase):
 
     def test_plan_is_16x9_and_language_specific(self):
         en, es = self.plan("en"), self.plan("es")
-        self.assertEqual([round(v * en["dpr"]) for v in en["viewport"]], [1920, 1080])
-        self.assertTrue(en["url"].endswith("/guides/gta-6-map-leonida-places/"))
-        self.assertTrue(es["url"].endswith("/es/guias/mapa-gta-6/"))
+        self.assertEqual(len(en["segments"]), 1)                              # a one-page walk is one segment
+        s_en, s_es = en["segments"][0], es["segments"][0]
+        self.assertEqual([round(v * s_en["dpr"]) for v in s_en["viewport"]], [1920, 1080])
+        self.assertTrue(s_en["url"].endswith("/guides/gta-6-map-leonida-places/"))
+        self.assertTrue(s_es["url"].endswith("/es/guias/mapa-gta-6/"))
         search = lambda p: next(a for b in p["beats"] for a in b["actions"] if a["type"] == "type")["text"]  # noqa: E731
         self.assertEqual((search(en), search(es)), ("shoe", "zapatos"))
         prog = next(b for b in es["beats"] if b["id"] == "progress")
@@ -72,6 +74,80 @@ class Walkthrough(unittest.TestCase):
                            cwd=ROOT, capture_output=True, text=True, timeout=120)
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("studio.walkthrough render", r.stdout + r.stderr)
+
+
+EP2 = json.loads((ROOT / "episodes" / "gta6-progress-tutorial.json").read_text())
+
+
+class ProgressTutorial(unittest.TestCase):
+    """Owner Nov 29 ("Research-backed expansion" #4): map + progress page + phone, 16:9, chapters, clickable links."""
+    def plan(self, lang):
+        n = sum(len(s["beats"]) for s in walkthrough.segments_of(walkthrough.WALKS["progress"])) + 1
+        d = Path(tempfile.mkdtemp())
+        return walkthrough.build_plan(EP2, lang, "http://127.0.0.1:1", [8.0] * n, d, d / "v.mp4")
+
+    def test_owner_titles_and_script_cover_every_beat(self):
+        ids = [b["id"] for s in walkthrough.segments_of(walkthrough.WALKS["progress"]) for b in s["beats"]]
+        self.assertEqual(EP2["walkthrough"]["en"]["title"], "How to Track Your GTA 6 Progress — Free Interactive Map")
+        self.assertEqual(EP2["walkthrough"]["es"]["title"], "Cómo llevar el control de tu progreso en GTA 6 | Mapa interactivo gratis")
+        for lang in ("en", "es"):
+            w = EP2["walkthrough"][lang]
+            self.assertEqual(len(w["lines"]), len(ids) + 1, lang)
+            self.assertEqual(set(w["captions"]), set(ids), lang)
+            self.assertEqual(set(w["chapters"]), set(ids), lang)
+            self.assertFalse(walkthrough.FORBIDDEN.search(" ".join(w["lines"] + [w["title"], w["description"]])), lang)
+            self.assertNotIn("amazon.", w["description"])
+            for u in w["links"]:
+                self.assertIn(u, w["description"])
+                self.assertRegex(u, r"/v/(map|tracker)-yt-(en|es)/$")
+        route = ids.index("route")
+        self.assertIn("not road directions", EP2["walkthrough"]["en"]["lines"][route])       # approximate, said out loud
+        self.assertIn("no por carreteras", EP2["walkthrough"]["es"]["lines"][route])
+        self.assertIn("not road directions", EP2["walkthrough"]["en"]["description"].replace("in-game road directions", "not road directions"))
+        self.assertIn("never sent to us", EP2["walkthrough"]["en"]["lines"][ids.index("privacy")])
+
+    def test_segments_are_contiguous_16x9_with_a_phone_demo(self):
+        for lang in ("en", "es"):
+            p = self.plan(lang)
+            segs = p["segments"]
+            self.assertEqual([s["segment"] for s in segs], ["map", "tracker", "phone"])
+            for s in segs:
+                self.assertEqual([round(v * s["dpr"]) for v in s["viewport"]], [1920, 1080], s["segment"])
+            for a, b in zip(segs, segs[1:]):
+                self.assertAlmostEqual(b["offset"], a["offset"] + a["duration"], places=2)
+            self.assertTrue(segs[-1]["phone"] and not segs[0]["phone"])
+            self.assertEqual([s["end"]["start"] <= s["duration"] for s in segs], [False, False, True])  # end card once, at the end
+            self.assertAlmostEqual(p["duration"], segs[-1]["offset"] + segs[-1]["duration"], places=2)
+            self.assertTrue(segs[1]["url"].endswith("/es/progreso/" if lang == "es" else "/progress/"))
+            ids = [b["id"] for b in p["beats"]]
+            self.assertLess(ids.index("save"), ids.index("found"))
+
+    def test_related_video_steps_name_the_promo_short(self):
+        for lang, vid in (("en", "nfn91uxsX2k"), ("es", "hW1sv8E97RU")):
+            self.assertEqual(EP2["related_video_for"]["youtube-" + lang], vid)
+            self.assertIn(vid, walkthrough.related_steps(vid, lang))
+            self.assertIn("can't set it", walkthrough.related_steps(vid, lang))
+
+
+class StoryAndThumbnail(unittest.TestCase):
+    def test_story_link_is_counted_apart_from_the_bio(self):
+        from studio import igstory, sitelinks
+        c = sitelinks.campaign_links()
+        for lang in ("en", "es"):
+            path = igstory.COPY[lang]["path"]
+            self.assertIn(path, c)
+            self.assertEqual((c[path]["platform"], c[path]["lang"]), ("igs", lang))
+            self.assertNotEqual(path, "/v/ig/")
+        self.assertLessEqual(igstory.SAFE_TOP, igstory.STICKER_BAND[0])
+        self.assertLessEqual(igstory.STICKER_BAND[1], igstory.H - igstory.SAFE_BOTTOM)   # sticker inside Instagram's safe zone
+
+    def test_thumbnail_uses_our_ui_only(self):
+        from studio import tutorial_thumb
+        h = tutorial_thumb.html("en", b"x")
+        self.assertNotIn("media/official", h)
+        self.assertNotIn("leonida-map-poster", h)
+        for lang in ("en", "es"):
+            self.assertLessEqual(len((tutorial_thumb.COPY[lang]["h1"] + " " + tutorial_thumb.COPY[lang]["h2"]).split()), 6)
 
 
 class Funnel(unittest.TestCase):

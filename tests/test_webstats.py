@@ -120,7 +120,7 @@ class Campaigns(unittest.TestCase):
     def test_campaign_paths_cover_every_platform_topic_and_owner_tests(self):
         c = sitelinks.campaign_links()
         for topic in ("map", "tracker", "vehicles", "hardware"):
-            for key in ("yt-en", "yt-es", "ig", "ig-es", "tt", "tt-es", "fb", "fb-es"):
+            for key in ("yt-en", "yt-es", "ig", "ig-es", "igs", "igs-es", "tt", "tt-es", "fb", "fb-es"):
                 self.assertIn(f"/v/{topic}-{key}/", c)
             self.assertEqual(c[f"/v/test-{topic}/"]["kind"], "owner-test")
         self.assertEqual(c["/v/tracker-yt-es/"]["target"], "/es/progreso/")

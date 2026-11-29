@@ -76,6 +76,7 @@ CAMPAIGN_PLATFORMS = {   # id -> (label, utm_source, languages)
     "yt-en": ("English YouTube", "youtube", ("en",)),
     "yt-es": ("Spanish YouTube", "youtube", ("es",)),
     "ig": ("Instagram", "instagram", ("en", "es")),
+    "igs": ("Instagram Story link sticker", "instagram", ("en", "es")),   # owner adds the sticker in the app (the API can't)
     "tt": ("TikTok", "tiktok", ("en", "es")),
     "fb": ("Facebook", "facebook", ("en", "es")),
 }

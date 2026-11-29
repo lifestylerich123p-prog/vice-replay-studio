@@ -77,6 +77,59 @@ WALKS = {
 }
 
 
+PHONE = {"viewport": [1536, 864], "dpr": 1.25, "w": 390, "h": 800, "left": 250}   # 1920 x 1080 native
+SEED = ["egg-tower", "dexters-apartment", "cool-dog-on-a-jet-ski", "rideout-customs", "euroform-automotive",
+        "capri-classic", "paul-walkers-car", "alligators", "giant-crab"]
+WALKS["progress"] = {
+    "about": "Progress tutorial (owner Nov 29): map on desktop (search, save, mark found, hide found, nearest unfound, "
+             "route, chapter), the progress page (categories + what's left, vehicles, backup), then the same on a phone.",
+    "search": {"en": "shoe", "es": "zapatos"},
+    "progress": {"en": "/progress/", "es": "/es/progreso/"},
+    "segments": [
+        {"id": "map", "device": "desktop", "page": {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"},
+         "seed": SEED, "beats": [
+            {"id": "intro", "min": 6, "camera": {"target": "#interactive-map", "offset": 10},
+             "actions": [{"at": 0.6, "type": "click", "selector": ".leaflet-control-zoom-in"}]},
+            {"id": "search", "min": 7, "camera": {"target": MAP, "offset": 40},
+             "actions": [{"at": 0.5, "type": "type", "selector": f"{LEG} .vrsearch", "text": "{search}", "cps": 6}],
+             "probe": {"at": -0.2, "counter": f"{LEG} .vrprog .vrcount"}},
+            {"id": "popup", "min": 7, "camera": {"target": MAP, "offset": 40}, "highlight": ".leaflet-popup-content-wrapper", "actions": []},
+            {"id": "save", "min": 5, "camera": {"target": MAP, "offset": 40},
+             "actions": [{"at": 0.6, "type": "click", "selector": ".leaflet-popup-content .vrfav"}]},
+            {"id": "found", "min": 6, "camera": {"target": MAP, "offset": 40}, "highlight": f"{LEG} .vrprog .vrcount",
+             "actions": [{"at": 0.6, "type": "click", "selector": ".leaflet-popup-content [data-found]"}],
+             "probe": {"at": -0.2, "counter": f"{LEG} .vrprog .vrcount"}},
+            {"id": "hide", "min": 6, "camera": {"target": MAP, "offset": 40},
+             "actions": [{"at": 0.6, "type": "click", "selector": f"{LEG} input[data-hide]"}]},
+            {"id": "nearest", "min": 6, "camera": {"target": MAP, "offset": 40},
+             "actions": [{"at": 0.2, "type": "clear", "selector": f"{LEG} .vrsearch"},
+                         {"at": 0.9, "type": "click", "selector": f"{LEG} [data-nearest]"}]},
+            {"id": "route", "min": 7, "camera": {"target": MAP, "offset": 40}, "highlight": f"{LEG} .vrroute",
+             "actions": [{"at": 0.6, "type": "click", "selector": f"{LEG} [data-route]"}]},
+            {"id": "chapter", "min": 7, "camera": {"target": f"{LEG} select[data-chap]", "offset": 300},
+             "actions": [{"at": 0.7, "type": "select", "selector": f"{LEG} select[data-chap]", "value": "1"}]},
+        ]},
+        {"id": "tracker", "device": "desktop", "page": {"en": "/progress/", "es": "/es/progreso/"},
+         "seed": SEED + ["flip-flop-house-shoe-store"], "beats": [
+            {"id": "page", "min": 6, "camera": {"target": "h1", "offset": 80}, "highlight": ".vrme-score", "actions": []},
+            {"id": "cats", "min": 8, "camera": {"target": "#vrme-cats", "offset": 120},
+             "actions": [{"at": 0.8, "type": "click", "selector": "#vrme-cats details summary"}]},
+            {"id": "vehicles", "min": 6, "camera": {"target": ".vrme-own", "offset": 260},
+             "actions": [{"at": 0.7, "type": "click", "selector": ".vrme-own"}]},
+            {"id": "backup", "min": 6, "camera": {"target": "#vrme-export", "offset": 300}, "highlight": "#vrme-export", "actions": []},
+        ]},
+        {"id": "phone", "device": "phone", "page": {"en": "/progress/", "es": "/es/progreso/"},
+         "seed": SEED + ["flip-flop-house-shoe-store"], "beats": [
+            {"id": "phone", "min": 7, "camera": {"target": ".vrme-how", "offset": 60}, "highlight": ".vrme-how", "actions": []},
+            {"id": "phonemark", "min": 7, "camera": {"target": "#vrme-next", "offset": 140},
+             "actions": [{"at": 0.8, "type": "click", "selector": "#vrme-next .vrme-mark"}]},
+            {"id": "awake", "min": 7, "camera": {"target": "#vrme-awake", "offset": 300}, "highlight": "#vrme-awake", "actions": []},
+            {"id": "privacy", "min": 6, "camera": {"target": "h1", "offset": 20}, "highlight": ".lede", "actions": []},
+        ]},
+    ],
+}
+
+
 def _fill(x, subs):
     if isinstance(x, str):
         for k, v in subs.items():
@@ -89,25 +142,47 @@ def _fill(x, subs):
     return x
 
 
+def segments_of(tpl):
+    """A template is either one page ("page" + "beats") or several ("segments"), each filmed on its own."""
+    if "segments" in tpl:
+        return tpl["segments"]
+    return [{"id": "main", "device": "desktop", "page": tpl["page"], "seed": tpl["seed"], "beats": tpl["beats"]}]
+
+
 def build_plan(ep, lang, base_url, durations, work, out_video):
+    """One timeline for the whole video (narration sets it), split into one render plan per segment."""
     w = ep["walkthrough"][lang]
     tpl = WALKS[ep["walkthrough"]["template"]]
     subs = {"search": tpl["search"][lang], "progress_link": f'a[href="{tpl["progress"][lang]}"]'}
-    beats_t = _fill(tpl["beats"], subs)
+    segs = [dict(sg, beats=_fill(sg["beats"], subs)) for sg in segments_of(tpl)]
+    beats_t = [b for sg in segs for b in sg["beats"]]
     beats, lines, end_start, total = promo.plan_timeline(beats_t, durations, lead=0.3, gap=1.1, end_tail=2.2)
     for b, raw in zip(beats, beats_t):
-        b["caption"] = w["captions"][b["id"]].replace("GTA 6", "GTA 6")
+        b["caption"] = w["captions"][b["id"]].replace("GTA 6", "GTA\u00a06")
         b["chapter"] = w["chapters"][b["id"]]
         if raw.get("probe"):
             b["probe"] = dict(raw["probe"], at=(b["end"] - b["start"]) + raw["probe"]["at"])
-    return {
-        "url": base_url + tpl["page"][lang], "lang": lang, "viewport": list(VIEWPORT), "dpr": DPR, "fps": FPS,
-        "duration": total, "clock": "2026-11-30T12:00:00", "seed": {"found": tpl["seed"]},
-        "beats": beats, "lines": lines, "watermark": promo.DOMAIN if hasattr(promo, "DOMAIN") else "vicereplay.com",
-        "end": {"start": end_start, "url": w["end"]["url"], "url2": w["end"]["url2"], "free": w["end"]["free"],
-                "legal": w["end"]["legal"]},
-        "out": str(out_video), "report": str(work / "render-report.json"),
-    }
+    end = {"start": end_start, "url": w["end"]["url"], "url2": w["end"]["url2"], "free": w["end"]["free"], "legal": w["end"]["legal"]}
+    plans, i = [], 0
+    for k, sg in enumerate(segs):
+        mine = beats[i:i + len(sg["beats"])]
+        i += len(sg["beats"])
+        t0 = mine[0]["start"]
+        last = k == len(segs) - 1
+        t1 = total if last else mine[-1]["end"]
+        shifted = [dict(b, start=round(b["start"] - t0, 3), end=round(b["end"] - t0, 3),
+                        actions=[dict(a, t=round(a["t"] - t0, 3)) for a in b["actions"]]) for b in mine]
+        phone = sg["device"] == "phone"
+        plans.append({
+            "segment": sg["id"], "offset": round(t0, 3), "url": base_url + sg["page"][lang], "lang": lang,
+            "viewport": PHONE["viewport"] if phone else list(VIEWPORT), "dpr": PHONE["dpr"] if phone else DPR, "fps": FPS,
+            "phone": {"w": PHONE["w"], "h": PHONE["h"], "left": PHONE["left"]} if phone else None,
+            "duration": round(t1 - t0, 3), "clock": "2026-11-30T12:00:00", "seed": {"found": sg["seed"]},
+            "beats": shifted, "watermark": "vicereplay.com",
+            "end": dict(end, start=round(end_start - t0, 3)) if last else dict(end, start=1e9),
+            "out": str(work / f"seg-{k}-{sg['id']}.mp4"), "report": str(work / f"seg-{k}-report.json")})
+    return {"segments": plans, "beats": beats, "lines": lines, "end": end, "duration": total,
+            "out": str(out_video), "report": str(work / "render-report.json")}
 
 
 def chapters(plan, ep, lang):
@@ -139,8 +214,31 @@ def render(ep_path, lang):
     with promo.serve_site() as base:
         plan = build_plan(ep, lang, base, durations, work, silent)
         (work / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False))
-        subprocess.run(["node", str(ROOT / "tools" / "walk_render.js"), str(work / "plan.json")], check=True)
-    rep = json.loads((work / "render-report.json").read_text())
+        for k, sp in enumerate(plan["segments"]):
+            f = work / f"seg-{k}-plan.json"
+            f.write_text(json.dumps(sp, indent=1, ensure_ascii=False))
+            key = work / f"seg-{k}-plan.key"          # same plan (port aside) + files present = reuse the segment
+            sig = json.dumps(sp, sort_keys=True, ensure_ascii=False).replace(base, "BASE")
+            sig += Path(ROOT / "tools" / "walk_render.js").read_text()
+            sig = __import__("hashlib").sha256(sig.encode()).hexdigest()
+            if key.exists() and key.read_text() == sig and Path(sp["out"]).exists() and Path(sp["report"]).exists():
+                print(f"segment {k}: unchanged, reused")
+                continue
+            subprocess.run(["node", str(ROOT / "tools" / "walk_render.js"), str(f)], check=True)
+            key.write_text(sig)
+    lst = work / "segments.txt"
+    lst.write_text("".join(f"file '{sp['out']}'\n" for sp in plan["segments"]))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)], check=True)
+    rep = {"actions": [], "missing": [], "counter": [], "end_frames": 0, "tiles_waits": 0}
+    for sp in plan["segments"]:
+        r = json.loads(Path(sp["report"]).read_text())
+        off = sp["offset"]
+        rep["actions"] += [dict(a, t=round(a["t"] + off, 2), segment=sp["segment"]) for a in r["actions"]]
+        rep["missing"] += [dict(a, t=round(a["t"] + off, 2), segment=sp["segment"]) for a in r["missing"]]
+        rep["counter"] += [dict(c, t=round(c["t"] + off, 2), segment=sp["segment"]) for c in r["counter"]]
+        rep["end_frames"] += r["end_frames"]
+        rep["tiles_waits"] += r["tiles_waits"]
+    (work / "render-report.json").write_text(json.dumps(rep, indent=1))
     taps = [a["t"] for a in rep["actions"]]
     audio = promo.mix_audio(narr, plan["lines"], taps, plan["beats"], plan["end"]["start"], plan["duration"], work,
                             music_level=0.10)
@@ -155,9 +253,29 @@ def write_package(ep, lang, plan, video):
     w = ep["walkthrough"][lang]
     desc = w["description"].replace("{CHAPTERS}", chapters(plan, ep, lang))
     pkg = video.with_suffix(".txt")
+    thumb = video.parent / f"thumb-{lang}.jpg"
+    extra = ""
+    if thumb.exists():
+        extra += f"\nTHUMBNAIL\n{thumb.name} (1280x720; Studio -> Details -> Thumbnail -> Upload file)\n"
+    if w.get("title_options"):
+        extra += "\nOTHER TITLES (A/B or later)\n" + "\n".join(w["title_options"][1:]) + "\n"
+    short = (ep.get("related_video_for") or {}).get("youtube-es" if lang == "es" else "youtube-en")
+    if short:
+        extra += related_steps(short, lang)
     pkg.write_text(f"TITLE\n{w['title']}\n\nDESCRIPTION\n{desc}\n\nPINNED COMMENT\n{w['pinned_comment']}\n\n"
-                   f"TAGS\n{', '.join(ep.get('tags', []))}\n")
+                   f"TAGS\n{', '.join(ep.get('tags', []))}\n{extra}")
     return pkg
+
+
+def related_steps(short_id, lang):
+    """Manual YouTube Studio steps: the API has no field for a Short's 'Related video', so the owner sets it."""
+    ch = "Vice Replay en Español" if lang == "es" else "Vice Replay"
+    return (f"\nRELATED VIDEO (manual: the YouTube API can't set it)\n"
+            f"After this video is public on {ch}:\n"
+            f"  1. YouTube Studio -> Content -> Shorts -> open the tracker promo Short ({short_id}).\n"
+            f"  2. Details -> 'Related video' -> pick this tutorial -> Save.\n"
+            f"  3. Tell the main chat the tutorial's video id, so the related-video list and the link tracking include it.\n"
+            f"Viewers of the Short then see a link to this tutorial, whose description links are clickable.\n")
 
 
 def qa(ep_path, lang, live=False):

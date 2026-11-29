@@ -142,6 +142,18 @@ def costs():
     return " / ".join(x.strip() for x in credits.lines(credits.summary()))[:160]
 
 
+def recurrence_rate(les):
+    """Share of lessons whose problem came back after the lesson was recorded (each repeat reopens it until the
+    prevention is strengthened). Lessons younger than 7 days are counted apart: too new to have had a chance to recur."""
+    import datetime as _dt
+    today = _dt.date.today()
+    old = [x for x in les if (today - _dt.date.fromisoformat(x["date"])).days >= 7]
+    if not old:
+        return f"{NA} until lessons are 7+ days old ({len(les)} recorded, all newer)"
+    rep = [x for x in old if x["repeats"]]
+    return f"{len(rep)}/{len(old)} ({len(rep) / len(old):.0%}) of lessons 7+ days old recurred; {len(les) - len(old)} newer not counted"
+
+
 def metrics(d=None):
     d = d or load()
     les = d["lessons"]
@@ -154,6 +166,7 @@ def metrics(d=None):
     return {
         "lessons": len(les), "open_or_monitoring": sum(1 for x in les if x["status"] != "fixed"),
         "repeated_mistakes": f"{len(rep)} lessons repeated ({', '.join(x['id'] for x in rep) or 'none'})",
+        "recurrence_rate": recurrence_rate(les),
         "unenforced_lessons": unenforced or "none",
         "by_area": dict(sorted(by_area.items(), key=lambda kv: -kv[1])),
         "first_pass_publishing_approval": _safe(first_pass_approval),

@@ -500,6 +500,78 @@
    "measurement": "likely-human tracker arrivals and feature counts per 1,000 promo views",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-research-hosts-blocked",
+   "date": "2026-11-29",
+   "areas": [
+    "research",
+    "operations"
+   ],
+   "title": "Research sites and docs can't be opened from the cloud environment",
+   "what_happened": "Nov 29: competitor map sites (gtabase, teamrespawn, gtatown, gamemapa), the open map's GitHub Pages site and Cloudflare/Google developer docs all returned no connection (proxy allowlist).",
+   "expected": "Read each site before comparing features or citing limits.",
+   "evidence": "curl to developers.cloudflare.com, www.gtabase.com, gamemapa.com, fbritoferreira.github.io: HTTP 000 (Nov 29 23:31 UTC); web-fetch agents blocked earlier the same day.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The environment's network policy allows package registries and named hosts only; these hosts aren't on it."
+   },
+   "correction": "Never fill a blocked page from memory. Use the repository itself (git works), web-search summaries labelled secondary with their URLs, and list the hosts the owner can allow.",
+   "prevention": {
+    "kind": "process",
+    "ref": "docs/ANALYTICS-ENGINE-EVALUATION.md::read Nov 29 through web search"
+   },
+   "measurement": "Research notes that cite a blocked host as read first-hand: target 0 (checked in each research doc's source line).",
+   "repeats": [],
+   "status": "monitoring"
+  },
+  {
+   "id": "L-open-licence-not-permission",
+   "date": "2026-11-29",
+   "areas": [
+    "research",
+    "website"
+   ],
+   "title": "An open licence on third-party map data isn't permission for everything in it",
+   "what_happened": "The Open GTA 6 Map repo declares CC BY 4.0, but its own commits say locations were synced from another site's categories and the coastline traced from Rockstar's map.",
+   "expected": "A CC BY dataset could be imported with attribution.",
+   "evidence": "docs/OPENDATA-2026-11-29.md (commit notes at a1eda8d8; 1 of 5,838 records has a source URL).",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "A licence can only cover material its author owns; the dataset mixes data it doesn't own."
+   },
+   "correction": "Use open data as leads only: stage locally, verify with 2+ independent guides or the official map, give our own stable id, never import.",
+   "prevention": {
+    "kind": "code",
+    "ref": "studio/opendata.py::community-reported (not verified by Vice Replay)"
+   },
+   "measurement": "Pins whose only source is the open dataset: target 0 (studio.opendata compare + pin source fields).",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-walkthrough-blind-qa",
+   "date": "2026-11-29",
+   "areas": [
+    "editing",
+    "website"
+   ],
+   "title": "A tutorial render can pass QA while a demo beat shows nothing",
+   "what_happened": "Nov 29: the first progress-tutorial render passed every tap check, but frame review showed a dark panel over the phone (the overlay reused the stage's 'phone' class) and an empty 'Keep the screen on' beat (the button is hidden outside a secure context).",
+   "expected": "QA fails when any beat's highlighted or tapped element isn't visible.",
+   "evidence": "output/gta6-progress-tutorial frames at 86/91/96/102 s (Nov 29 render 1); QA had checked taps only.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "QA covered tapped controls, not highlighted ones; the phone stage was an about:blank page (insecure context) and shared a CSS class with the overlay."
+   },
+   "correction": "Renamed the overlay class, put the phone stage on the site's own origin, and the renderer now reports a hidden or missing highlight as missing (QA fails). Frames from every segment are viewed before a render is called done.",
+   "prevention": {
+    "kind": "code",
+    "ref": "tools/walk_render.js::type: 'highlight'"
+   },
+   "measurement": "Renders whose frame review finds a problem QA passed: target 0 per render.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
