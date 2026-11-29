@@ -188,6 +188,36 @@
    "applied": [
     "channel page"
    ]
+  },
+  {
+   "id": "channel-links-counted",
+   "lang": "en+es",
+   "variable": "channel description links go through counted /v/ paths",
+   "status": "applied 2026-11-29 (ES ~17:00 UTC, EN 21:13 UTC; set by API, read back)",
+   "variant": "EN /v/channel-map/, /v/channel-progress/, /v/channel-cars/, /v/channel-guides/; ES /v/canal-es-mapa/, /v/canal-es-progreso/, /v/canal-es-guias/",
+   "control": "before: direct links that Cloudflare could not attribute (EN) / no links (ES)",
+   "why": "owner Nov 29 traffic directive #4: Shorts description links aren't clickable; the channel page is",
+   "measure": "python -m studio.webcampaigns: clicks per path at 24 h / 72 h / 7 d (owner-test and our own checks excluded where known)",
+   "success": "any measured click from the channel page is new information; compare EN vs ES per 1,000 channel views when Studio shows them",
+   "period": "Nov 29 - Dec 6",
+   "experiment_slots": {},
+   "applied": [
+    "channel descriptions"
+   ]
+  },
+  {
+   "id": "yt-long-site-walkthrough",
+   "lang": "en+es",
+   "variable": "a 2-5 minute 16:9 map tutorial with clickable description links",
+   "status": "prepared 2026-11-29 (owner posts manually; not booked in the Shorts schedule)",
+   "variant": "episodes/gta6-map-walkthrough.json -> output/gta6-map-walkthrough/gta6-map-walkthrough-<lang>.mp4",
+   "control": "the channel-description links over the same week",
+   "why": "owner Nov 29 #5; map guide = top landing guide; map/location content performs best on every platform",
+   "measure": "/v/map-yt-en/ + /v/tracker-yt-en/ (and -es) clicks at 24 h / 72 h / 7 d after posting; typed /map/ and /mapa/ visits; views and average view duration (Studio)",
+   "success": "website clicks per 1,000 views above the channel-description links; pilot only (n=1 per language)",
+   "period": "from the owner's posting time + 7 days",
+   "experiment_slots": {},
+   "applied": []
   }
  ],
  "results": []

@@ -68,5 +68,49 @@
   "platform": "youtube-short",
   "topic": "video",
   "lang": "es"
+ },
+ {
+  "id": "channel-map",
+  "paths": [
+   "/v/channel-map/"
+  ],
+  "placed_utc": "2026-11-29T21:13:00Z",
+  "where": "English channel description (set by API, read back)",
+  "platform": "yt-en",
+  "topic": "map",
+  "lang": "en"
+ },
+ {
+  "id": "channel-progress",
+  "paths": [
+   "/v/channel-progress/"
+  ],
+  "placed_utc": "2026-11-29T21:13:00Z",
+  "where": "English channel description (set by API, read back)",
+  "platform": "yt-en",
+  "topic": "tracker",
+  "lang": "en"
+ },
+ {
+  "id": "channel-cars",
+  "paths": [
+   "/v/channel-cars/"
+  ],
+  "placed_utc": "2026-11-29T21:13:00Z",
+  "where": "English channel description (set by API, read back)",
+  "platform": "yt-en",
+  "topic": "vehicles",
+  "lang": "en"
+ },
+ {
+  "id": "channel-guides",
+  "paths": [
+   "/v/channel-guides/"
+  ],
+  "placed_utc": "2026-11-29T21:13:00Z",
+  "where": "English channel description (set by API, read back)",
+  "platform": "yt-en",
+  "topic": "site",
+  "lang": "en"
  }
 ]

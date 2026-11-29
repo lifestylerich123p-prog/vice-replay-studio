@@ -1,0 +1,263 @@
+{
+ "slug": "gta6-map-walkthrough",
+ "renderer": "walkthrough",
+ "format": "tutorial",
+ "long_form": true,
+ "experiment": {
+  "id": "yt-long-site-walkthrough",
+  "what": "Owner Nov 29 #4/#5: a 2-5 minute 16:9 tutorial filmed from the real interactive map, because a long video's description links are clickable and Shorts' are not.",
+  "measure": [
+   "/v/map-yt-en/ + /v/tracker-yt-en/ clicks (and -es) at 24 h / 72 h / 7 d after posting (python -m studio.webcampaigns)",
+   "typed /map/ and /mapa/ visits after the end card's spoken address",
+   "views, average view duration, % viewed (Studio)",
+   "YouTube referrals to vicereplay.com (studio.webstats 'YouTube' group)"
+  ],
+  "topic_evidence": "map guide = the most-visited guide page (Cloudflare, Nov 22-28); map/location Shorts are the best performers on YouTube, TikTok (41.9x median) and Instagram; top YouTube search term 'gta 6 shoe store' (2,324 views) is a where-is question the map answers; an existing long 'map secrets guide' covers the spots themselves, this one covers using the tool",
+  "min_evidence": "one long video per language is a pilot, not a winner: compare its 7-day website clicks with the channel-description links over the same week"
+ },
+ "site_target": "/guides/gta-6-map-leonida-places/",
+ "site_target_es": "/es/guias/mapa-gta-6/",
+ "walkthrough": {
+  "template": "map",
+  "en": {
+   "lines": [
+    "This free GTA 6 map puts every spot that at least two guides agree on onto Rockstar's own map of Leonida. Here's how to use it to find things fast, and keep track of what you've found.",
+    "It's Rockstar's official map at full print resolution, so you can zoom right down to the street names. Drag to move around, or open it full screen.",
+    "Looking for something specific? Type it in the search box. Here: shoe. With a single match, the map flies straight to it: the Flip Flop House shoe store in Key Lento.",
+    "Every pin tells you what it is, where exactly, and which guides report it, so you can check it for yourself.",
+    "Want to come back to it later? Tap Save. Turn on Only saved, and the map shows just your saved spots.",
+    "Found it in your game? Tap Mark as found. The pin is marked, and your count goes up.",
+    "Then tick Hide found, so the map only shows what's still left to find.",
+    "Not sure where to go next? Tap Next unfound, and the map jumps to a spot you haven't found yet.",
+    "Want to send a spot to a friend? Copy link gives you a link that opens the map right on that pin.",
+    "Or tap Today's spot for a new one to look for every day.",
+    "Use the layers to show one kind of spot at a time: easter eggs, wildlife, vehicles, mod shops, shops, or place names. The numbers next to each one show how many you've found, out of how many there are. Here, just the wildlife and mysteries.",
+    "Set your story chapter, and spots that only open later stay hidden. It's just the chapter number, with no story details, and you can change it any time as you play.",
+    "Everything you mark here also shows up on your progress page, with your found spots, your chapter and the vehicles you own. It all stays in your browser: no account, and it's never sent to us. Switching phones? Download a backup from that page.",
+    "Open the free map at Vice Replay dot com slash map. The link is in the description."
+   ],
+   "captions": {
+    "intro": "Free GTA 6 map: every verified spot",
+    "zoom": "Zoom down to street names",
+    "search": "Search: one match flies you there",
+    "popup": "What it is + which guides report it",
+    "found": "Found it? Mark it",
+    "save": "Save spots for later",
+    "layers": "One kind of spot at a time",
+    "chapter": "Pick your chapter: later spots hide",
+    "next": "Jump to a spot you haven't found",
+    "today": "A new spot to find every day",
+    "progress": "It all adds up on your progress page",
+    "hide": "Hide what you've found",
+    "share": "Share a spot: copy its link"
+   },
+   "chapters": {
+    "intro": "Intro",
+    "zoom": "The map",
+    "search": "Search",
+    "popup": "Every pin",
+    "found": "Mark found",
+    "save": "Save",
+    "layers": "Layers",
+    "chapter": "No spoilers",
+    "next": "Next unfound",
+    "today": "Today's spot",
+    "progress": "Your progress",
+    "hide": "Hide found",
+    "share": "Share"
+   },
+   "chapter_titles": {
+    "intro": "What this map is",
+    "search": "Search any spot",
+    "save": "Save and mark what you found",
+    "layers": "Layers and spoiler-free chapters",
+    "next": "Next unfound, sharing and today's spot",
+    "progress": "Your progress page",
+    "end": "Where to open it"
+   },
+   "end": {
+    "url": "vicereplay.com/map",
+    "url2": "Your progress: vicereplay.com/track",
+    "free": "Free · No account · English + Spanish",
+    "legal": "Unofficial fan site · not affiliated with Rockstar Games · Map: Rockstar Games' Leonida map"
+   },
+   "title": "How to use the free GTA 6 interactive map (walkthrough)",
+   "title_options": [
+    "How to use the free GTA 6 interactive map (walkthrough)",
+    "GTA 6 interactive map: find and track every spot",
+    "Free GTA 6 map tutorial: search, mark found, track"
+   ],
+   "links": [
+    "https://vicereplay.com/v/map-yt-en/",
+    "https://vicereplay.com/v/tracker-yt-en/"
+   ],
+   "description": "How to use the free GTA 6 interactive map: zoom Rockstar's Leonida map down to street names, search any spot, see which guides report it, mark what you've found, save spots for later, show one kind of spot at a time, hide spots from later chapters, and jump to the next one you haven't found.\n\n🗺️ Open the map: https://vicereplay.com/v/map-yt-en/\n✅ Your progress page (found spots, chapter, vehicles): https://vicereplay.com/v/tracker-yt-en/\n\nChapters\n{CHAPTERS}\n\nFree, no account: your progress stays in your browser and is never sent to us. The map shows the spots at least two guides agree on (each pin lists them) plus the place names printed on Rockstar's map. It counts what's verified, not the game's own completion percentage.\n\nIndependent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' Leonida map.\n#GTA6 #GTA6Map",
+   "pinned_comment": "What should we add to the map next? Tell us a spot you're looking for 👇"
+  },
+  "es": {
+   "lines": [
+    "Este mapa gratis de GTA 6 pone cada lugar en el que coinciden al menos dos guías sobre el mapa de Leonida de Rockstar. Así lo usas para encontrar todo rápido y llevar la cuenta de lo que ya encontraste.",
+    "Es el mapa oficial de Rockstar en resolución de impresión, así que puedes acercarte hasta los nombres de las calles. Arrástralo para moverte o ábrelo en pantalla completa.",
+    "¿Buscas algo en concreto? Escríbelo en el buscador. Aquí: zapatos. Con un solo resultado, el mapa te lleva directo: la zapatería Flip Flop House, en Key Lento.",
+    "Cada pin te dice qué es, dónde está exactamente y qué guías lo reportan, para que lo compruebes tú mismo.",
+    "¿Quieres volver más tarde? Toca Guardar. Activa Solo guardados y el mapa muestra solo tus lugares guardados.",
+    "¿Ya lo encontraste en tu partida? Toca Marcar como encontrado. El pin queda marcado y tu contador sube.",
+    "Luego activa Ocultar encontrados, para que el mapa muestre solo lo que te falta.",
+    "¿No sabes adónde ir? Toca Siguiente sin encontrar y el mapa salta a un lugar que todavía no encontraste.",
+    "¿Quieres mandarle un lugar a un amigo? Copiar enlace te da un enlace que abre el mapa justo en ese pin.",
+    "O toca Lugar del día: uno nuevo para buscar cada día.",
+    "Usa las capas para ver un tipo de lugar a la vez: easter eggs, fauna, vehículos, talleres, tiendas o nombres de lugares. Los números junto a cada una muestran cuántos encontraste de cuántos hay. Aquí, solo la fauna y los misterios.",
+    "Elige tu capítulo de la historia y los lugares que se abren más tarde se quedan ocultos. Solo es el número del capítulo, sin detalles de la historia, y puedes cambiarlo cuando quieras.",
+    "Todo lo que marcas aquí aparece también en tu página de progreso: tus lugares encontrados, tu capítulo y los vehículos que tienes. Todo se queda en tu navegador: sin cuenta, y nunca nos llega. ¿Cambias de teléfono? Descarga una copia desde esa página.",
+    "Abre el mapa gratis en Vice Replay punto com barra mapa. El enlace está en la descripción."
+   ],
+   "say": {
+    "Vice Replay": "Váis Riplei"
+   },
+   "captions": {
+    "intro": "Mapa gratis de GTA 6: lugares verificados",
+    "zoom": "Acércate hasta las calles",
+    "search": "Busca: con un resultado, te lleva directo",
+    "popup": "Qué es y qué guías lo reportan",
+    "found": "¿Lo encontraste? Márcalo",
+    "save": "Guarda lugares para después",
+    "layers": "Un tipo de lugar a la vez",
+    "chapter": "Elige tu capítulo: lo de después se oculta",
+    "next": "Salta a un lugar que te falta",
+    "today": "Un lugar nuevo cada día",
+    "progress": "Todo se suma en tu página de progreso",
+    "hide": "Oculta lo que ya encontraste",
+    "share": "Comparte un lugar: copia su enlace"
+   },
+   "chapters": {
+    "intro": "Intro",
+    "zoom": "El mapa",
+    "search": "Buscar",
+    "popup": "Cada pin",
+    "found": "Encontrado",
+    "save": "Guardar",
+    "layers": "Capas",
+    "chapter": "Sin spoilers",
+    "next": "Siguiente",
+    "today": "Lugar del día",
+    "progress": "Tu progreso",
+    "hide": "Ocultar",
+    "share": "Compartir"
+   },
+   "chapter_titles": {
+    "intro": "Qué es este mapa",
+    "search": "Busca cualquier lugar",
+    "save": "Guarda y marca lo que encontraste",
+    "layers": "Capas y capítulos sin spoilers",
+    "next": "Siguiente, compartir y lugar del día",
+    "progress": "Tu página de progreso",
+    "end": "Dónde abrirlo"
+   },
+   "end": {
+    "url": "vicereplay.com/mapa",
+    "url2": "Tu progreso: vicereplay.com/progreso",
+    "free": "Gratis · Sin registro · Español + inglés",
+    "legal": "Sitio de fans no oficial · sin relación con Rockstar Games · Mapa: el mapa de Leonida de Rockstar Games"
+   },
+   "title": "Cómo usar el mapa interactivo gratis de GTA 6 (tutorial)",
+   "title_options": [
+    "Cómo usar el mapa interactivo gratis de GTA 6 (tutorial)",
+    "Mapa interactivo de GTA 6: encuentra y marca cada lugar",
+    "Tutorial del mapa gratis de GTA 6: buscar, marcar y seguir"
+   ],
+   "links": [
+    "https://vicereplay.com/v/map-yt-es/",
+    "https://vicereplay.com/v/tracker-yt-es/"
+   ],
+   "description": "Cómo usar el mapa interactivo gratis de GTA 6: acércate al mapa de Leonida de Rockstar hasta los nombres de las calles, busca cualquier lugar, mira qué guías lo reportan, marca lo que ya encontraste, guarda lugares para después, muestra un tipo de lugar a la vez, oculta los lugares de capítulos que aún no juegas y salta al siguiente que te falta.\n\n🗺️ Abre el mapa: https://vicereplay.com/v/map-yt-es/\n✅ Tu página de progreso (lugares, capítulo, vehículos): https://vicereplay.com/v/tracker-yt-es/\n\nCapítulos\n{CHAPTERS}\n\nGratis y sin cuenta: tu progreso se queda en tu navegador y nunca nos llega. El mapa muestra los lugares en los que coinciden al menos dos guías (cada pin las nombra) y los nombres de lugares impresos en el mapa de Rockstar. Cuenta lo verificado, no el porcentaje de completado del juego.\n\nCanal de fans independiente, sin relación con Rockstar Games ni Take-Two Interactive. Mapa: el mapa de Leonida de Rockstar Games.\n#GTA6",
+   "pinned_comment": "¿Qué lugar quieres que agreguemos al mapa? Dínoslo aquí 👇"
+  }
+ },
+ "tags": [
+  "GTA 6",
+  "GTA 6 map",
+  "GTA 6 interactive map",
+  "GTA 6 map tutorial",
+  "GTA VI",
+  "Leonida map"
+ ],
+ "hook_type": "benefit",
+ "first_frame": "the interactive map on Rockstar's Leonida map, zooming in within the first second",
+ "claim_status": "confirmed",
+ "sources": [
+  "Vice Replay: GTA 6 interactive map (the tool shown, filmed from this page): https://vicereplay.com/guides/gta-6-map-leonida-places/",
+  "Vice Replay: progress page: https://vicereplay.com/progress/",
+  "Vice Replay: privacy (browser storage, cookieless page counts): https://vicereplay.com/privacy/"
+ ],
+ "claims": [
+  {
+   "claim": "The map's features: zoom, search, per-pin sources, mark found, save, layers, chapter filter, next unfound, today's spot",
+   "material": true,
+   "keywords": [
+    "search",
+    "layers",
+    "chapter",
+    "buscador",
+    "capas",
+    "capítulo"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "our own page: every action in the video is a real click on it (output/gta6-map-walkthrough/work-*/render-report.json)",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "Spots on the map are the ones at least two guides agree on; place names come from Rockstar's printed map",
+   "material": true,
+   "keywords": [
+    "two guides",
+    "dos guías"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "site/map-pins.json: every non-place pin lists 2+ guide sources; 'places' pins are labels printed on Rockstar's map",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "Progress stays in the browser; no account; never sent to us",
+   "material": true,
+   "keywords": [
+    "browser",
+    "navegador",
+    "account",
+    "cuenta"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/privacy/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "localStorage only (tests/test_progress.py); privacy page",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  }
+ ]
+}

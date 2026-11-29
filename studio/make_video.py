@@ -1116,6 +1116,8 @@ def main():
     ep = json.loads(ep_path.read_text())
     if ep.get("renderer") == "promo":  # Nov 29: website promos film the real site; the card renderer must never redo them
         sys.exit(f"{ep_path.name} is a website promo: render it with python -m studio.promo render {a.episode}")
+    if ep.get("renderer") == "walkthrough":  # Nov 29: 16:9 site tutorials (studio/walkthrough.py), never card renders
+        sys.exit(f"{ep_path.name} is a website walkthrough: render it with python -m studio.walkthrough render {a.episode}")
     ep_disk = json.loads(ep_path.read_text())  # renderdeps fingerprints the episode as loaded (rendering adds _payoff etc.)
     base = ep_path.parent
     slug = ep.get("slug") or re.sub(r"[^a-z0-9]+", "-", ep["title"].lower()).strip("-")
