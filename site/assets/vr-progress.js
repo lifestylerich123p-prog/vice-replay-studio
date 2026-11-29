@@ -133,6 +133,23 @@
   });
   $("vrme-more").addEventListener("click", function () { showAll = !showAll; render(); });
 
+  // Share (Nov 29, owner: shareable features): counts only, never the lists, notes or chapter details.
+  var shareBtn = $("vrme-share");
+  if (shareBtn) shareBtn.addEventListener("click", function () {
+    read();
+    var got = tracked.filter(function (p) { return found[p.id]; }).length;
+    var own = (D.vehicles || []).filter(function (v) { return owned[v.id]; }).length;
+    var text = T.shareText.replace("{got}", got).replace("{total}", tracked.length)
+      .replace("{own}", own).replace("{veh}", (D.vehicles || []).length);
+    var url = location.origin + location.pathname;
+    function done(msg) { $("vrme-msg").textContent = msg; }
+    if (navigator.share) {
+      navigator.share({title: document.title, text: text, url: url}).then(function () { done(T.shared); }, function () {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(text + " " + url).then(function () { done(T.copied); }, function () { done(text + " " + url); });
+    } else { done(text + " " + url); }
+  });
+
   // Backup: a JSON file the player keeps; nothing leaves the device.
   $("vrme-export").addEventListener("click", function () {
     read();

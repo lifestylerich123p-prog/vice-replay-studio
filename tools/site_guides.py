@@ -1405,6 +1405,8 @@ def progress_page(lang="en"):
                  **({"ch": v["chapter"]} if v.get("chapter") else {})} for v in vdata["vehicles"]]
     t = ({"chapter": "capítulo", "found": "Encontrado", "mark": "Marcar encontrado", "foundOf": "encontrados ({pct}%)",
           "owned": "Lo tengo", "markOwned": "Marcar que lo tengo", "later": "más adelante", "noChapter": "sin elegir",
+          "shareText": "Mi progreso en GTA 6: {got}/{total} lugares del mapa y {own}/{veh} vehículos. Lleva el tuyo gratis, sin cuenta:",
+          "shared": "¡Compartido!", "copied": "Texto copiado: pégalo donde quieras.",
           "locked": "{n} lugares necesitan un capítulo después del {ch}: ocultos aquí.", "allDone": "¡Encontraste todos los lugares disponibles!",
           "noneOpen": "No queda nada abierto para tu capítulo.", "more": "Ver los {n}", "less": "Ver menos",
           "exported": "Copia descargada: {n} encontrados, {s} guardados.", "imported": "Copia importada: {n} lugares nuevos ({x} desconocidos ignorados).",
@@ -1413,6 +1415,8 @@ def progress_page(lang="en"):
          if es else
          {"chapter": "chapter", "found": "Found", "mark": "Mark found", "foundOf": "found ({pct}%)",
           "owned": "Owned", "markOwned": "Mark owned", "later": "later", "noChapter": "not set",
+          "shareText": "My GTA 6 progress: {got}/{total} map spots and {own}/{veh} vehicles. Track yours free, no account:",
+          "shared": "Shared!", "copied": "Copied: paste it anywhere.",
           "locked": "{n} spots need a chapter after {ch}: hidden here.", "allDone": "You've found every spot open to you!",
           "noneOpen": "Nothing left open for your chapter.", "more": "Show all {n}", "less": "Show fewer",
           "exported": "Backup downloaded: {n} found, {s} saved.", "imported": "Backup imported: {n} new spots ({x} unknown ignored).",
@@ -1474,6 +1478,7 @@ def progress_page(lang="en"):
             + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
             + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'
             + tracker_html(lang, len([p for p in src["pins"] if p["cat"] != "places"]), len(vehicles))
+            + f'<p><button type="button" id="vrme-share">{"📤 Compartir mi progreso (solo los números)" if es else "📤 Share my progress (numbers only)"}</button></p>'
             + f'<h2>{L[5]}</h2><div id="vrme-today"></div>'
             + f'<h2>{L[6]}</h2><ul id="vrme-next" class="list vrme-list"></ul><button type="button" id="vrme-more" hidden></button>'
             + f'<h2>{L[7]}</h2><ul id="vrme-cats" class="list"></ul>'
@@ -1533,13 +1538,32 @@ def refresh_home():
     k = doc2.find("</p>", k) + 4
     doc2 = doc2[:k] + "\n  " + latest_sec + doc2[k:]
     # Nov 24 review: no menu on the homepage, the YouTube link sat ~2,960 px down, and the deals came before the guides.
-    doc2 = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Rockstar\'s official Leonida map with every secret pinned, '
-                   'quick sourced guides and GTA 6 news. New Shorts every day.</p>', doc2, count=1, flags=_re.S)
+    doc2 = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Free tools for GTA 6 players: Rockstar\'s official Leonida map with every '
+                   'verified spot pinned, a progress tracker that remembers what you found, and quick sourced guides. No account needed.</p>',
+                   doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r'\s*<div class="hrow">.*?</nav></div>', "", doc2, count=1, flags=_re.S)
-    hrow = (f'<div class="hrow"><a class="subbtn" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>'
-            '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-map-leonida-places/">🗺️ Map</a><a href="/progress/">✅ My progress</a><a href="/guides/">Guides</a>'
-            '<a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a><a href="/es/" hreflang="es">Español</a></nav></div>')
-    k = doc2.find("</p>", doc2.find('<p class="lede">')) + 4
+    # Nov 29 (owner: traffic + conversion): the first phone screen shows the three things a player comes for. The
+    # YouTube button moved to a secondary link: the site is a companion, not a channel landing page.
+    hrow = ('<div class="hrow"><nav class="hact" aria-label="Start here">'
+            '<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>40 verified spots, filters, your chapter</small></a>'
+            '<a class="hbtn" href="/progress/">✅ Track your progress<small>Found, saved, completion: saved on your phone</small></a>'
+            '<a class="hbtn" href="/guides/">📚 Find a guide<small>Quick answers with sources</small></a></nav>'
+            '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a>'
+            f'<a href="/es/" hreflang="es">Español</a><a href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube</a></nav></div>')
+    doc2 = _re.sub(r"<h1>GTA's wildest moments\. <span>On replay\.</span></h1>|<h1>Your GTA 6 companion\..*?</h1>",
+                   "<h1>Your GTA&nbsp;6 companion. <span>Find it. Track it.</span></h1>", doc2, count=1, flags=_re.S)
+    doc2 = _re.sub(r"<title>[^<]*</title>", "<title>Vice Replay: GTA 6 Map, Progress Tracker &amp; Guides</title>", doc2, count=1)
+    doc2 = _re.sub(r'<meta name="description" content="[^"]*"',
+                   '<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with 40 verified spots, a progress and completion tracker saved on your phone, and quick sourced guides. No account, no spoilers."',
+                   doc2, count=1)
+    doc2 = _re.sub(r'<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
+    doc2 = doc2.replace("</head>", '<style id="vr-home-actions">.hact{display:grid;gap:10px;margin:14px 0 8px}'
+                        '.hbtn{display:block;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel-2);'
+                        'color:var(--fg);text-decoration:none;font:800 19px/1.25 var(--body)}.hbtn small{display:block;margin-top:3px;'
+                        'font:500 14px/1.35 var(--body);color:var(--muted)}.hbtn-1{background:#d6006f;border-color:#d6006f;color:#fff}'
+                        '.hbtn-1 small{color:#fff}.hbtn:hover{border-color:#ff1f8e}@media(min-width:640px){.hact{grid-template-columns:repeat(3,1fr)}}'
+                        '</style></head>', 1)
+    k = doc2.find("</h1>", doc2.find("<main")) + 5  # Nov 29: the three actions right under the headline (first phone screen)
     doc2 = doc2[:k] + "\n  " + hrow + doc2[k:]
     dm = _re.search(r'\s*<section class="group" id="deals">.*?</section>', doc2, flags=_re.S)
     gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc2, flags=_re.S)
