@@ -22,6 +22,17 @@
     "exact registration fees (guides disagree)",
     "fence tracker removal (conflicting)",
     "vehicle storage/impound details (how-to guide covers impound)"
+   ],
+   "published_en": [],
+   "published_es": [],
+   "booked": [
+    "gta6-car-dealership",
+    "gta6-keep-stolen-car",
+    "gta6-sell-cars-where"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "gta-6-stolen-cars-guide"
    ]
   },
   "property": {
@@ -36,7 +47,8 @@
     "garages via property app (single source)",
     "saving progress at safehouses"
    ],
-   "next": "no Short until 2 independent post-launch sources agree; then Spanish-first 'Can you buy houses?' + a properties section in a central guide"
+   "next": "no Short until 2 independent post-launch sources agree; then Spanish-first 'Can you buy houses?' + a properties section in a central guide",
+   "status": "BLOCKED until 2 independent post-launch sources agree (Rockstar hasn't confirmed buying houses)"
   },
   "map-locations": {
    "hub_en": "/guides/gta-6-map-leonida-places/",
@@ -52,6 +64,238 @@
     "map legend/Index (needs owner clip #1)",
     "neighbourhood guide expansion"
    ]
+  },
+  "vehicle-customization": {
+   "hub_en": null,
+   "hub_es": null,
+   "published_en": [],
+   "published_es": [],
+   "booked": [
+    "gta6-mod-shops",
+    "gta6-ultimate-cars-where"
+   ],
+   "unbooked_drafts": [],
+   "guides": [],
+   "gap": "no central guide yet: needs a verified mod-shops/customization guide (2+ post-launch sources) before writing one"
+  },
+  "map-navigation": {
+   "hub_en": "/guides/gta-6-map-leonida-places/",
+   "hub_es": "/es/guias/mapa-gta-6/",
+   "published_en": [
+    "gta6-map-easter-eggs-filter"
+   ],
+   "published_es": [],
+   "booked": [
+    "gta6-black-bear-where",
+    "gta6-black-panther-where",
+    "gta6-fast-travel-skip",
+    "gta6-interactive-map-howto",
+    "gta6-map-checklist",
+    "gta6-map-quiz-places",
+    "gta6-map-size-scale",
+    "gta6-mapa-oficial-es",
+    "gta6-white-fox-where"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "gta-6-map-size"
+   ]
+  },
+  "shops-services": {
+   "hub_en": "/guides/gta-6-clothing-stores/",
+   "hub_es": null,
+   "published_en": [
+    "gta6-barber-shop-where",
+    "gta6-clothing-stores-where",
+    "gta6-mask-where",
+    "gta6-shoe-store-where",
+    "gta6-tattoo-shops-where",
+    "gta6-ultimate-edition-shops",
+    "gta6-video-store-closing"
+   ],
+   "published_es": [
+    "gta6-clothing-stores-where",
+    "gta6-ultimate-edition-shops"
+   ],
+   "booked": [
+    "gta6-mercado-pulgas-es",
+    "gta6-mod-shops"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "gta-6-clothing-stores",
+    "gta-6-shoe-stores",
+    "gta-6-ultimate-edition"
+   ],
+   "gap": "Spanish hub missing (clothing/shoe guides are EN-only?) - check before writing"
+  },
+  "activities": {
+   "hub_en": null,
+   "hub_es": null,
+   "published_en": [
+    "gta6-no-darts",
+    "gta6-race-hud-details"
+   ],
+   "published_es": [
+    "gta6-no-darts"
+   ],
+   "booked": [
+    "gta6-fishing-pays",
+    "gta6-hunting-where"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "gta-6-darts"
+   ],
+   "gap": "no central activities hub: fishing + hunting + darts + ATMs could become one 'side activities' guide (roadmap #7)"
+  },
+  "character-customization": {
+   "hub_en": "/guides/gta-6-clothing-stores/",
+   "hub_es": null,
+   "published_en": [
+    "gta6-barber-shop-where",
+    "gta6-clothing-stores-where",
+    "gta6-lucia-outfits",
+    "gta6-mask-where",
+    "gta6-tattoo-shops-where"
+   ],
+   "published_es": [
+    "gta6-clothing-stores-where",
+    "gta6-lucia-outfits"
+   ],
+   "booked": [],
+   "unbooked_drafts": [],
+   "guides": [
+    "gta-6-clothing-stores"
+   ],
+   "gap": "shares the clothing guide; tattoo/barber/mask sections could live there (update, not new pages)"
+  },
+  "money-making": {
+   "hub_en": "/guides/gta-6-make-money/",
+   "hub_es": null,
+   "published_en": [
+    "gta6-atm-robbery-guide",
+    "gta6-chapter-1-money-catch",
+    "gta6-money-tier-list",
+    "gta6-sunken-treasure"
+   ],
+   "published_es": [
+    "gta6-chapter-1-money-catch",
+    "gta6-money-chart-es"
+   ],
+   "booked": [
+    "gta6-3-lugares-secretos-es",
+    "gta6-money-chart-es",
+    "gta6-sell-jewelry-where"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "carros-robados-gta-6",
+    "gta-6-atm-robbery",
+    "gta-6-make-money",
+    "gta-6-premios-game-awards",
+    "robar-cajeros-gta-6"
+   ],
+   "gap": "Spanish hub = robar-cajeros-gta-6 only covers ATMs"
+  },
+  "secrets-collectibles": {
+   "hub_en": "/guides/gta-6-easter-eggs/",
+   "hub_es": "/es/guias/secretos-gta-6/",
+   "published_en": [
+    "gta6-backrooms-where",
+    "gta6-giant-crab",
+    "gta6-map-easter-eggs-filter",
+    "gta6-map-secrets-guide"
+   ],
+   "published_es": [
+    "gta6-backrooms-where",
+    "gta6-ninja-turtles-where",
+    "gta6-silent-hill-hotel"
+   ],
+   "booked": [
+    "gta6-2021-house",
+    "gta6-3-lugares-secretos-es",
+    "gta6-4-secrets",
+    "gta6-alligators-where",
+    "gta6-black-panther-where",
+    "gta6-dexter-apartment-map",
+    "gta6-ghost-ship-where",
+    "gta6-ninja-turtles-where",
+    "gta6-red-dead-easter-eggs",
+    "gta6-silent-hill-hotel",
+    "gta6-skunk-ape-where",
+    "gta6-ufo-where",
+    "gta6-white-fox-where"
+   ],
+   "unbooked_drafts": [
+    "gta6-easter-eggs-tier-list"
+   ],
+   "guides": [
+    "gta-6-easter-eggs",
+    "gta-6-map-leonida-places",
+    "mapa-gta-6",
+    "secretos-gta-6"
+   ]
+  },
+  "beginner-tutorials": {
+   "hub_en": "/guides/gta-6-how-to/",
+   "hub_es": "/es/guias/como-hacer-gta-6/",
+   "published_en": [
+    "gta6-beginner-tips-nobody-tells-you",
+    "gta6-first-platinum",
+    "gta6-first-to-finish"
+   ],
+   "published_es": [
+    "gta6-first-to-finish"
+   ],
+   "booked": [
+    "gta6-skip-time-sleep"
+   ],
+   "unbooked_drafts": [],
+   "guides": [
+    "como-hacer-gta-6",
+    "gta-6-beginner-tips",
+    "gta-6-best-settings",
+    "gta-6-how-to",
+    "gta-6-launch-day-survival-guide"
+   ]
+  },
+  "hardware-performance": {
+   "hub_en": "/guides/gta-6-ps5-pro-worth-it/",
+   "hub_es": "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   "published_en": [
+    "gta-tier-list-protagonists",
+    "gta6-no-60fps-ps5-pro",
+    "gta6-storage-full",
+    "gta6-vs-gta5-fps"
+   ],
+   "published_es": [
+    "gta6-no-60fps-ps5-pro"
+   ],
+   "booked": [
+    "gta6-3-lugares-secretos-es",
+    "gta6-ps5-pro-worth-it-buy"
+   ],
+   "unbooked_drafts": [
+    "gta6-criminal-profile"
+   ],
+   "guides": [
+    "gta-6-best-settings",
+    "gta-6-best-ssd",
+    "gta-6-black-friday",
+    "gta-6-criminal-profile",
+    "gta-6-gift-guide",
+    "gta-6-launch-day-survival-guide",
+    "gta-6-launch-day-survival-guide-es",
+    "gta-6-premios-game-awards",
+    "gta-6-ps5-pro-worth-it",
+    "gta-6-xbox-almacenamiento",
+    "gta-6-xbox-storage-size",
+    "mejor-ssd-gta-6",
+    "ps5-pro-gta-6-vale-la-pena"
+   ],
+   "gap": "13 guides overlap (SSD, storage, PS5 Pro, gift, Black Friday): consolidate links, retire expired deal pages"
   }
- }
+ },
+ "_updated": "2026-11-29"
 }

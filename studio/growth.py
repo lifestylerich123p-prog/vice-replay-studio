@@ -215,7 +215,16 @@ def patterns(r):
         reg = json.loads(reg_f.read_text())
     except (OSError, ValueError):
         reg = {}
-    out = {"category": {}, "length": {}}
+    out = {"category": {}, "length": {}, "cluster": {}}
+    try:  # owner Nov 29: clustered vs standalone Shorts (content/learn/clusters.json)
+        cl = json.loads((LEARN / "clusters.json").read_text()).get("clusters", {})
+    except (OSError, ValueError):
+        cl = {}
+    slug_cluster = {}
+    for name, c in cl.items():
+        for key in ("published_en", "published_es", "booked"):
+            for sl in c.get(key) or []:
+                slug_cluster.setdefault(sl, name)
     for v in r.get("shorts", []):
         slug = (reg.get(v["id"]) or {}).get("slug")
         try:
@@ -224,7 +233,8 @@ def patterns(r):
             cat = "unknown"
         length = round(v["avg_sec"] * 100 / v["avg_pct"]) if v.get("avg_sec") and v.get("avg_pct") else None
         band = None if length is None else ("<=18 s" if length <= 18 else "19-30 s" if length <= 30 else "31 s+")
-        for dim, key in (("category", cat), ("length", band or "unknown")):
+        for dim, key in (("category", cat), ("length", band or "unknown"),
+                         ("cluster", "clustered" if slug_cluster.get(slug) else "standalone")):
             out[dim].setdefault(key, []).append(v)
     table = {}
     for dim, groups in out.items():

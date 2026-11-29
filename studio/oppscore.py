@@ -236,8 +236,8 @@ def rank(candidates, inputs, fetch=news_count, w=None):
 
 PRED = LEARN / "predictions.jsonl"
 ACC = LEARN / "prediction-accuracy.json"
-MIN_N = 8  # per language: from 8 an EXPLORATORY reading; 20+ before calling it reliable (owner Nov 28)
-RELIABLE_N = 20
+MIN_N = 8  # per language: from 8 an EXPLORATORY reading (owner Nov 28-29)
+RELIABLE_N = 20  # an INITIAL evaluation sample, still not proof of reliability; check by category too
 
 
 def record(key, slug, lang, rows=None, now=None):
@@ -307,8 +307,19 @@ def evaluate(preds=None, audit=None, registries=None):
             res["score_vs_views_72h"] = spearman([p["score"] or 0 for p, _ in pairs], ys)
             res["factors_vs_views_72h"] = {k: spearman([p["factors"].get(k) or 0 for p, _ in pairs], ys)
                                            for k in DEFAULT_W if any(p["factors"].get(k) is not None for p, _ in pairs)}
-            res["verdict"] = ("reliable reading" if len(pairs) >= RELIABLE_N else
+            res["verdict"] = (f"initial evaluation sample (n={len(pairs)}): not proof; confirm across categories and "
+                              "a larger sample before any weight change" if len(pairs) >= RELIABLE_N else
                               f"exploratory only (n={len(pairs)} < {RELIABLE_N}): no weight changes yet")
+            from . import mix
+            by_cat = {}
+            for p_, v in pairs:
+                try:
+                    cat = mix.category(json.loads((ROOT / "episodes" / f"{p_['slug']}.json").read_text()))
+                except (OSError, ValueError):
+                    cat = "unknown"
+                by_cat.setdefault(cat, []).append((p_["score"] or 0, v["at_72h"]))
+            res["by_category"] = {k: {"n": len(xs), "score_vs_views_72h": spearman([a for a, _ in xs], [b for _, b in xs])
+                                      if len(xs) >= 5 else "n<5"} for k, xs in by_cat.items()}
         out[lang] = res
     ACC.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     return out
