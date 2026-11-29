@@ -250,15 +250,30 @@
    ],
    "place": null,
    "grid": null,
-   "claim_status": null,
-   "sources": [],
-   "status": "idea",
+   "claim_status": "theory",
+   "sources": [
+    "https://gtabase.com/gta-6/properties/",
+    "https://gtaintel.com/news/gta-6-safehouses-properties-garages",
+    "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/"
+   ],
+   "status": "researching",
    "notes": "",
    "langs": [
     "en",
     "es"
    ],
-   "credits": 0
+   "credits": 0,
+   "research_nov28": {
+    "verified": "NO: sources conflict on buying property; 3 safehouses named (Starlet Motel, Leonida Keys, Bayside) mostly pre-launch; Insider Gaming has a post-launch 'when do you get a new safehouse' explainer: need a 2nd independent post-launch source",
+    "interest": "EN suggest: 'gta 6 safehouse', 'jason safehouse', 'safehouse in the hills'; ES suggest: 'gta 6 comprar casas' (strong Spanish question: can you buy houses?)",
+    "competition": "GTABase/GTAIntel pages; not measured on YouTube",
+    "format": "tutorial: 'Can you buy houses in GTA 6?' (ES first) + where the safehouses are (map pins)",
+    "footage": "clip #8 (safehouse bed) helps; map card works without it",
+    "website": "Safehouses section in a properties guide (EN + ES) once verified",
+    "previous": "skip-time Short (safehouse bed)",
+    "demand": "EN medium, ES medium-high ('comprar casas')"
+   },
+   "checked": "2026-11-28"
   },
   {
    "key": "interactive-map-howto",
@@ -304,14 +319,28 @@
    "place": null,
    "grid": null,
    "claim_status": null,
-   "sources": [],
+   "sources": [
+    "https://gameriv.com/every-gta-6-icon-explained/",
+    "https://www.gtaboom.com/gta-6-minimap-c6d7"
+   ],
    "status": "idea",
    "notes": "",
    "langs": [
     "en",
     "es"
    ],
-   "credits": 0
+   "credits": 0,
+   "research_nov28": {
+    "verified": "partial: no official complete legend; the in-game Index is the reference (guides agree); symbol details secondhand",
+    "interest": "EN suggest weak ('gta 6 map icons' next to leak searches); ES none ('gta 6 mapa completo/oficial/actualizado' are strong but already covered)",
+    "competition": "a few icon guides",
+    "format": "tutorial built on owner clip #1 (map filters) + Index screens",
+    "footage": "clip #1 required (no official screenshot of the Index)",
+    "website": "short FAQ in the interactive map guide",
+    "previous": "interactive-map-howto, map-checklist",
+    "demand": "low: deprioritized"
+   },
+   "checked": "2026-11-28"
   },
   {
    "key": "sharks",
@@ -329,14 +358,28 @@
    "place": null,
    "grid": null,
    "claim_status": null,
-   "sources": [],
+   "sources": [
+    "https://www.gtabase.com/gta-6/animals/shark",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/"
+   ],
    "status": "idea",
    "notes": "",
    "langs": [
     "en",
     "es"
    ],
-   "credits": 0
+   "credits": 0,
+   "research_nov28": {
+    "verified": "NO: thin, mostly pre-release; no confirmed spawn areas; GTA 5 behaviour must not be assumed",
+    "interest": "EN suggest: 'gta 6 shark attack', 'shark fishing' ('shark cards' = GTA Online money, unrelated); ES: only 'gta 6 tiburon'",
+    "competition": "not measured",
+    "format": "only after verification: 'where sharks are + how to survive' with map area",
+    "footage": "would need owner gameplay (ocean)",
+    "website": "wildlife section of the map",
+    "previous": "alligators, giant crab Shorts",
+    "demand": "EN low-medium, ES low"
+   },
+   "checked": "2026-11-28"
   },
   {
    "key": "fishing-spots",
@@ -481,15 +524,29 @@
    "place": "La Perle (label on Rockstar's map)",
    "grid": null,
    "claim_status": "community-found",
-   "sources": [],
-   "status": "researching",
+   "sources": [
+    "Rockstar official map (label 'La Perle', studio/mappins.py)",
+    "https://meowdb.com/gta6/map/la-perle",
+    "https://thegameswiki.com/gta6/wiki/la-perle"
+   ],
+   "status": "verified",
    "notes": "Label confirmed on the official map; the Little Haiti reading needs 2+ guides re-checked before scripting.",
    "langs": [
     "en",
     "es"
    ],
    "credits": 0,
-   "checked": "2026-11-26"
+   "checked": "2026-11-28",
+   "research_nov28": {
+    "verified": "place name + position: printed on Rockstar's official map; 'inspired by Little Haiti' = fan-wiki interpretation (label it)",
+    "interest": "EN YouTube suggest: 'gta 6 la perle', '... garage', '... trap house', '... lab' (the last ones sit next to leak searches: never use leak footage/claims); ES: none seen",
+    "competition": "fan wikis only, few videos seen (not measured)",
+    "format": "map-pin Short: where La Perle is + the Little Haiti parallel (labelled as fan read); Spanish/Latino angle",
+    "footage": "none required (official map); clip #15 drive-by would help",
+    "website": "map pin exists? add/confirm pin + note in Vice City neighbourhoods guide",
+    "previous": "Little Cuba ES (Miami angle), Vice City = real Miami ES",
+    "demand": "EN low-medium, ES unknown"
+   }
   },
   {
    "key": "spanish-place-names",

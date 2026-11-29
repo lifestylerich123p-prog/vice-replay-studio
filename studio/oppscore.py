@@ -2,6 +2,8 @@
 
     python -m studio.oppscore            # ranks content/learn/map-candidates.json topics not yet produced, per language
     python -m studio.oppscore --no-news  # skip the Google News freshness lookups (offline)
+    python -m studio.oppscore record <topic-key> <episode-slug> --lang en|es   # predicted score, BEFORE production
+    python -m studio.oppscore evaluate   # predictions vs actual views at 72 h, per language (needs 8+ per language)
 
 Weights live in config/channel.json "opportunity_weights" (owner's starting hypothesis: search 25, freshness 20,
 history 20, usefulness 15, competition 10, website 5, monetization 5); tune them from results, not by feel.
@@ -213,14 +215,103 @@ def rank(candidates, inputs, fetch=news_count, w=None):
                  "monetization": MONEY.get(c.get("family"), 0.0)}
             s, cov = score(f, w)
             rank_value = round((s or 0) * cov / 100)  # thin data can't outrank well-measured topics
+            g = gate(c, slugs)
             rows.append({"key": c["key"], "lang": lang, "score": s, "coverage_pct": cov, "rank_value": rank_value,
-                         "gate": gate(c, slugs), "factors": f})
+                         "gate": g, "factors": f,
+                         # owner Nov 28: ~10% of flexible content explores promising topics with little data, so
+                         # missing data never shuts out every new opportunity
+                         "explore": g == "READY" and cov < 50 and (s or 0) >= 60})
     rows.sort(key=lambda r: (r["gate"] != "READY", -r["rank_value"]))
     return rows
 
 
+PRED = LEARN / "predictions.jsonl"
+ACC = LEARN / "prediction-accuracy.json"
+MIN_N = 8  # per language, before any accuracy number is reported; weights change only from much more (owner Nov 28)
+
+
+def record(key, slug, lang, rows=None, now=None):
+    """Store the topic's predicted score BEFORE production (owner Nov 28), so results can be compared later."""
+    rows = rows if rows is not None else json.loads(OUT.read_text()).get("rows", [])
+    row = next((r for r in rows if r["key"] == key and r["lang"] == lang), None)
+    if row is None:
+        raise SystemExit(f"{key} ({lang}) isn't in {OUT.name}: run python -m studio.oppscore first")
+    entry = {"at": (now or dt.datetime.now()).isoformat(timespec="minutes"), "key": key, "slug": slug, "lang": lang,
+             "score": row["score"], "coverage_pct": row["coverage_pct"], "factors": row["factors"], "weights": weights()}
+    with PRED.open("a") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    return entry
+
+
+def spearman(xs, ys):
+    def ranks(v):
+        order = sorted(range(len(v)), key=lambda i: v[i])
+        r = [0.0] * len(v)
+        i = 0
+        while i < len(order):
+            j = i
+            while j + 1 < len(order) and v[order[j + 1]] == v[order[i]]:
+                j += 1
+            for k in range(i, j + 1):
+                r[order[k]] = (i + j) / 2
+            i = j + 1
+        return r
+    if len(xs) < 3:
+        return None
+    rx, ry = ranks(xs), ranks(ys)
+    mx, my = sum(rx) / len(rx), sum(ry) / len(ry)
+    cov = sum((a - mx) * (b - my) for a, b in zip(rx, ry))
+    sx = math.sqrt(sum((a - mx) ** 2 for a in rx))
+    sy = math.sqrt(sum((b - my) ** 2 for b in ry))
+    return round(cov / (sx * sy), 2) if sx and sy else None
+
+
+def evaluate(preds=None, audit=None, registries=None):
+    """Predicted score vs actual results at matched ages, per language. Below MIN_N: 'insufficient', never a verdict."""
+    preds = preds if preds is not None else [json.loads(l) for l in PRED.read_text().splitlines() if l.strip()] \
+        if PRED.exists() else []
+    audit = audit if audit is not None else json.loads((LEARN / "growth-audit.json").read_text())
+    if registries is None:
+        registries = {}
+        for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json")):
+            try:
+                registries[lang] = json.loads((LEARN / f).read_text())
+            except (OSError, ValueError):
+                registries[lang] = {}
+    out = {}
+    for lang in ("en", "es"):
+        by_slug = {r.get("slug"): vid for vid, r in registries.get(lang, {}).items()}
+        shorts = {v["id"]: v for v in (audit.get(lang) or {}).get("shorts", [])}
+        pairs = []
+        for p in preds:
+            if p["lang"] != lang or p["slug"] not in by_slug:
+                continue
+            v = shorts.get(by_slug[p["slug"]])
+            if v and v.get("at_72h") is not None:
+                pairs.append((p, v))
+        res = {"n": len(pairs), "min_n": MIN_N}
+        if len(pairs) < MIN_N:
+            res["verdict"] = f"insufficient (n={len(pairs)} < {MIN_N}): keep the starting weights"
+        else:
+            ys = [v["at_72h"] for _, v in pairs]
+            res["score_vs_views_72h"] = spearman([p["score"] or 0 for p, _ in pairs], ys)
+            res["factors_vs_views_72h"] = {k: spearman([p["factors"].get(k) or 0 for p, _ in pairs], ys)
+                                           for k in DEFAULT_W if any(p["factors"].get(k) is not None for p, _ in pairs)}
+            res["verdict"] = "measured (Spearman; change weights only if a factor stays clearly better/worse over 20+)"
+        out[lang] = res
+    ACC.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    return out
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["record"]:
+        lang = argv[argv.index("--lang") + 1] if "--lang" in argv else "en"
+        print(json.dumps(record(argv[1], argv[2], lang), ensure_ascii=False))
+        return
+    if argv[:1] == ["evaluate"]:
+        print(json.dumps(evaluate(), indent=1, ensure_ascii=False))
+        return
     m = json.loads((LEARN / "map-candidates.json").read_text())
     cands = list(m.get("candidates", [])) + [dict(x, status=x.get("status", "idea")) for x in m.get("es_backlog", [])
                                               if isinstance(x, dict) and x.get("key")]

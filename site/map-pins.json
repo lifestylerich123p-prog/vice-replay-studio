@@ -1,6 +1,6 @@
 {
  "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized.",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "cats": [
   {
    "id": "places",
@@ -1144,6 +1144,22 @@
     "moses",
     "stolen cars"
    ]
+  },
+  {
+   "cat": "places",
+   "at": "La Perle",
+   "src": [
+    "Rockstar Games (official map label)",
+    "meowdb.com + thegameswiki.com (Little Haiti parallel, fan read)"
+   ],
+   "en": {
+    "t": "La Perle",
+    "d": "A Vice City neighbourhood printed on Rockstar's map. Fans read it as GTA 6's take on Miami's Little Haiti (a fan interpretation, not confirmed by Rockstar)."
+   },
+   "es": {
+    "t": "La Perle",
+    "d": "Un barrio de Vice City que aparece en el mapa de Rockstar. Los fans lo ven como la versión de GTA 6 de Little Haiti en Miami (lectura de fans, no confirmada por Rockstar)."
+   }
   }
  ]
 }

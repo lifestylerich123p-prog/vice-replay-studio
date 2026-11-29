@@ -26,5 +26,21 @@ class OppScore(unittest.TestCase):
         self.assertTrue(o.gate(dict(C, status="idea", sources=[]), []).startswith("NEEDS VERIFICATION"))
 
 
+class Predictions(unittest.TestCase):
+    def test_evaluate_needs_enough_data_and_keeps_languages_apart(self):
+        import tempfile
+        from pathlib import Path
+        o.ACC = Path(tempfile.mkdtemp()) / "acc.json"
+        preds = [{"lang": "en", "slug": f"s{i}", "score": i * 10, "factors": {"search": i / 10}} for i in range(10)]
+        audit = {"en": {"shorts": [{"id": f"v{i}", "at_72h": i * 100} for i in range(10)]}, "es": {"shorts": []}}
+        regs = {"en": {f"v{i}": {"slug": f"s{i}"} for i in range(10)}, "es": {}}
+        r = o.evaluate(preds, audit, regs)
+        self.assertEqual(r["en"]["n"], 10)
+        self.assertEqual(r["en"]["score_vs_views_72h"], 1.0)
+        self.assertTrue(r["es"]["verdict"].startswith("insufficient"))
+        r2 = o.evaluate(preds[:3], audit, regs)
+        self.assertTrue(r2["en"]["verdict"].startswith("insufficient"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -65,6 +65,13 @@ Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`. **Topic choice*
 `opportunity_weights`; missing data = n/a, never zero; duplicates flagged COVERED; verification/rights are gates):
 research the top NEEDS VERIFICATION topics, produce the top READY ones. Swaps need `--kind` + `--evidence` (max 2 per
 language per 7 days, one move per item per week).
+**Growth loop** (owner Nov 28: Research -> Score -> Verify -> Produce -> Publish -> Measure -> Learn): the 5 AM helper
+and the Spanish director run `python -m studio.topicscan` (YouTube suggestions EN/ES + our comments + competitor-comment
+questions -> `content/learn/topic-backlog.json`; spoilers, leaks, news and drug topics filtered; RECURRING = 2+ days or
+sources) and move verified recurring questions into map-candidates.json; before producing a scored topic, run
+`python -m studio.oppscore record <key> <slug> --lang en|es`; the 1 PM report runs `python -m studio.oppscore evaluate`
+(per language, n >= 8 before any accuracy claim; weights change only on sustained evidence) and lists new recurring
+questions. Topics flagged `explore` fill the ~10% experimental share.
 
 ## Rules for this channel
 - **Footage**: everything in `media/` is used as backgrounds. Allowed: official Rockstar screenshots
