@@ -128,34 +128,33 @@
       if (p) a.parentNode.classList.toggle("vrdone-item", !!found[p.id]);
     });
   }
-  map.on("popupopen", function (e) {
-    var cp = e.popup.getElement().querySelector("[data-copy]");
-    if (cp) cp.addEventListener("click", function () {
-      var url = location.origin + location.pathname + "#" + cp.getAttribute("data-copy");
+  // Nov 29 fix: one click handler for the popup buttons, on the map in the capture phase (Leaflet stops clicks from
+  // bubbling out of popups). Per-popup listeners were lost when Leaflet rebuilt an open popup's content, e.g. while
+  // typing more letters of a search that already matched one spot ("shoe store", "zapatos"): the buttons went dead.
+  el.addEventListener("click", function (ev) {
+    var t = ev.target && ev.target.closest ? ev.target.closest("[data-copy],[data-fav],[data-found]") : null;
+    if (!t || !t.closest(".leaflet-popup")) return;
+    if (t.hasAttribute("data-copy")) {
+      var url = location.origin + location.pathname + "#" + t.getAttribute("data-copy");
       try { navigator.clipboard.writeText(url); } catch (err) { window.prompt(T.copy, url); }
-      if (history.replaceState) history.replaceState(null, "", "#" + cp.getAttribute("data-copy"));
-      cp.textContent = "✓ " + T.copied;
-    });
-    var fb = e.popup.getElement().querySelector("[data-fav]");
-    if (fb) fb.addEventListener("click", function () {
-      var id = fb.getAttribute("data-fav");
-      if (fav[id]) delete fav[id]; else fav[id] = 1;
+      if (history.replaceState) history.replaceState(null, "", "#" + t.getAttribute("data-copy"));
+      t.textContent = "✓ " + T.copied;
+    } else if (t.hasAttribute("data-fav")) {
+      var fid = t.getAttribute("data-fav");
+      if (fav[fid]) delete fav[fid]; else fav[fid] = 1;
       save(FAV, fav);
-      fb.textContent = fav[id] ? "★ " + T.faved : "☆ " + T.fav;
+      t.textContent = fav[fid] ? "★ " + T.faved : "☆ " + T.fav;
       refresh();
-    });
-    var b = e.popup.getElement().querySelector("[data-found]");
-    if (!b) return;
-    b.addEventListener("click", function () {
-      var id = b.getAttribute("data-found");
+    } else {
+      var id = t.getAttribute("data-found");
       if (found[id]) delete found[id]; else found[id] = 1;
       save(KEY, found);
-      var m = e.popup._source;
-      e.popup.setContent(popupHtml(m._vr));
+      var pin = D.pins.filter(function (x) { return x.id === id; })[0];
+      if (pin && markers[pin.n]) markers[pin.n].getPopup().setContent(popupHtml(pin));
       map.closePopup();
       refresh();
-    });
-  });
+    }
+  }, true);
 
   var ctl = L.control({position: "topright"});
   ctl.onAdd = function () {
