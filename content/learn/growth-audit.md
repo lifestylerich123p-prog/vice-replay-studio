@@ -58,7 +58,7 @@
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-11-29T13:17+00:00)
+## Spanish channel (2026-11-29T15:57+00:00)
 - Subscribers 0, total views 52, videos 27 (public 16, scheduled 4, private 7, unlisted 0)
 - Views last 24 h / 48 h / 7 d (our snapshots): None / None / None
 - Public Shorts 48 h+: 12. Medians: views 1.0, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 34.0%; % viewed 60.7; subs per 1,000 engaged views 0.0
@@ -77,9 +77,9 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | 0 |
 | Jugaba GTA 6 para CERO personas... hasta que llegó Ibai | 1 | None | None | None | None | 0 |
 | IShowSpeed se EMOCIONÓ con el apellido de su familia en | 1 | None | None | None | None | 0 |
+| IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts | 0 | None | None | None | None | 0 |
 | GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con tramp | 0 | None | None | None | None | 0 |
 | IShowSpeed tiene los 3 directos MÁS vistos de GTA 6 😳 # | 0 | None | None | None | None | 0 |
-| GTA 6 BLOQUEA 5 tiendas tras la edición de 100 dólares  | 0 | None | None | None | None | 0 |
 
 | Weakest | views | 72 h | stayed | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -87,12 +87,12 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | GTA 6 BLOQUEA 5 tiendas tras la edición de 100 dólares  | 0 | None | None | None | None | A |
 | IShowSpeed tiene los 3 directos MÁS vistos de GTA 6 😳 # | 0 | None | None | None | None | A |
 | GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con tramp | 0 | None | None | None | None | A |
+| IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts | 0 | None | None | None | None | A |
 | IShowSpeed se EMOCIONÓ con el apellido de su familia en | 1 | None | None | None | None | A |
 | Jugaba GTA 6 para CERO personas... hasta que llegó Ibai | 1 | None | None | None | None | A |
 | GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | A |
 | NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) | 4 | None | None | None | None | A |
 | GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GT | 5 | None | None | None | None | A |
-| El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6  | 11 | None | 36 | 93.9 | None | A |
 
 | By category | n | median views | at 72 h | stayed | % viewed | subs/1k |
 |---|---|---|---|---|---|---|

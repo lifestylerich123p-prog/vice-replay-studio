@@ -719,5 +719,80 @@
   "cómo conseguir: Vandal '¿Cómo conseguir dinero rápido?', Vandal 'Ultimate Edition: contenidos exclusivos y cómo desbloquearlos'",
   "lugares secretos: Infobae 'GTA 6 tiene una isla secreta de perros' (one source: research before using)",
   "note: seeds from search summaries, not proven keywords"
+ ],
+ "es_backlog": [
+  {
+   "added": "2026-11-29",
+   "topic": "Sprint and controls: L3 runs by default; the Classic scheme puts Run back on X / A",
+   "title_es": "Cómo correr en GTA 6 (y poner los controles clásicos) #GTA6",
+   "hook_es": "first frame = controller card 'CORRER = L3'; first line: 'En GTA seis se corre con L3, no con X.' (immediate-answer)",
+   "category": "tutorial",
+   "status": "verified (guide-reported: search summaries, 5 guides agree on L3; 2 on the Classic remap) -> 'según las guías' wording; re-check the in-game menu wording before producing",
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-how-to-sprint",
+    "https://thegamehaus.com/gta-6/gta-6-how-to-sprint-and-change-to-classic-gta-5-controls/2026/11/19/",
+    "https://allthings.how/gta-6-controls/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-drops-iconic-tap-x-to-sprint-controls-after-decades",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-playstation-5-controls"
+   ],
+   "why_now": "Spanish autocomplete 'gta 6 controles', 'controles gta 6 ps5' (Nov 29); Spanish outliers Nov 26-29: Érika García 'Los 5 controles secretos de GTA VI' 26.7K in 29 h (3.4x her channel's average per video), gamer_secreto16 '5 trucos de GTA 6 que el juego NO te explica' 28.8K (2.6x); Spanish mix: tutorials 3% vs 25% target",
+   "needs": "free: Piper voice + lettering cards (PS / Xbox button names both); no gameplay"
+  },
+  {
+   "added": "2026-11-29",
+   "topic": "Strength stat: train with the weights at Jason's house (bench press, deadlifts, squats, pull-ups) or a gym; each character trains separately; finish the workout to keep the gain; stats can slip if ignored",
+   "title_es": "Cómo subir la fuerza en GTA 6 #GTA6",
+   "hook_es": "first frame = answer card 'FUERZA = PESAS EN CASA DE JASON'; first line states it (immediate-answer)",
+   "category": "tutorial",
+   "status": "verified (guide-reported, 6 guides; effect of Strength on health stated by fewer guides: hedge or cut); location pin only if 2+ guides name the spot",
+   "sources": [
+    "https://techwiser.com/gta-6-character-stats/",
+    "https://metaforge.app/gta-6/how-to-increase-stats-in-gta-6-strength-cardio-and-focus",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/",
+    "https://www.shacknews.com/article/151398/working-out-gta6",
+    "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/",
+    "https://www.keengamer.com/articles/guides/gta-6-stamina-guide-how-to-work-out-and-increase-cardio/"
+   ],
+   "why_now": "Spanish autocomplete 'gta 6 gimnasio' (Nov 29); FAZZGTA 'Como Hacer a JASON MÁS FUERTE (ENTRENAMIENTO SECRETO)' 3.2M (market Nov 26); EN 'How to Hit Max Muscle FAST' 252K in 70 h (3.5x channel average); topic-backlog 'gta 6 how to max strength' (en, Nov 29, not covered)",
+   "needs": "free: Piper voice, cards on official Keys pictures; no gym footage needed"
+  },
+  {
+   "added": "2026-11-29",
+   "topic": "Money hub: 3 verified ways to make money (sell jewelry to Yasmani, sell stolen cars by tracker, fishing) reusing the claims ledgers of the booked Shorts",
+   "title_es": "Cómo ganar dinero en GTA 6: 3 formas #GTA6",
+   "hook_es": "first frame = numbered list card '1 JOYAS · 2 CARROS · 3 PESCA'; first line names the best one per the guides (immediate-answer)",
+   "category": "tutorial",
+   "status": "idea: produce after gta6-sell-jewelry-where (ES Dec 3) and gta6-sell-cars-where (ES Dec 15) are public so it can link them; no glitches/exploits",
+   "sources": [
+    "claims ledgers of gta6-sell-jewelry-where, gta6-sell-cars-where, gta6-fishing-pays"
+   ],
+   "why_now": "Spanish autocomplete 'gta 6 como ganar dinero' (Nov 29); GHOSPY money-glitch video 55.6K in 48 h (2.7x) shows demand (we skip glitches: patch and exploit risk)",
+   "needs": "free; connected-tutorial cluster (money)"
+  },
+  {
+   "added": "2026-11-29",
+   "topic": "Map trick: which buildings you can enter (map colour / entrance icon)",
+   "title_es": "Qué edificios se pueden entrar en GTA 6 #GTA6",
+   "hook_es": "first frame = official map close-up with an enterable building marked",
+   "category": "map_tutorial",
+   "status": "research: sources disagree (one guide: dark-blue buildings are enterable; others: a white entrance icon); most articles are pre-launch. Needs 2 post-launch guides that agree or the owner's gameplay; do not produce yet",
+   "sources": [
+    "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/",
+    "https://games.gg/grand-theft-auto-vi/guides/can-you-go-inside-buildings-in-gta-6/"
+   ],
+   "why_now": "Spanish outlier 'El truco del mapa de GTA 6 que nadie te dijo 🗺️' 18.2K in 71 h (6.7x a 154-subscriber channel); Spanish autocomplete 'gta 6 edificios'",
+   "needs": "gameplay or post-launch confirmation"
+  },
+  {
+   "added": "2026-11-29",
+   "topic": "'Truco de la grúa': tow truck takes luxury cars undamaged to sell at 100%",
+   "title_es": null,
+   "hook_es": null,
+   "category": "tutorial",
+   "status": "rejected: no source found for GTA 6 (Nov 29 search: only GTA Online sell mechanics); the competitor credits a streamer. Do not use unless 2 guides confirm it",
+   "sources": [],
+   "why_now": "Spanish outlier 'GTA VI truco de la grúa para ganar DINERO' 30K in 28 h (5.8x a 144-subscriber channel)",
+   "needs": "verification first"
+  }
  ]
 }

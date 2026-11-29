@@ -15,8 +15,8 @@
  ],
  "short_description": "Where to find GTA 6's UFO: a country road just east of Port Gellhorn, in Kelly County (guides also say northwest of the Starlet Motel). Go alone after 2 AM, from Chapter 2 on, and look for an abandoned car with flashing lights on the roadside. It doesn't happen every night, so try again the next one. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #12 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, The Click, Game8, GameSpot, Red Bull.",
  "short_es": {
-  "title": "GTA 6: el OVNI existe y está aquí 👽 #GTA6 #Shorts",
-  "description": "Dónde encontrar el OVNI de GTA 6: una carretera rural justo al este de Port Gellhorn, en Kelly County. Ve solo después de las 2 AM, desde el capítulo 2, y busca un coche abandonado con luces intermitentes. No pasa todas las noches: si no está, vuelve la noche siguiente. Sin spoilers. Mapa interactivo en vicereplay.com/es/guias/mapa-gta-6/. Mapa: Rockstar Games (oficial). Fuentes: PowerPyx, The Click, Game8, GameSpot, Red Bull.\n\n📍 Lugar #34 de nuestra serie del mapa de GTA 6.",
+  "title": "Dónde encontrar el ovni en GTA 6 #GTA6",
+  "description": "Dónde encontrar el ovni de GTA 6: según las guías, aparece en una carretera rural justo al este de Port Gellhorn, en Kelly County. Ve solo después de las 2 AM, desde el capítulo 2, y busca un carro abandonado con luces intermitentes. No pasa todas las noches: si no está, vuelve la noche siguiente. Sin spoilers. Mapa interactivo en vicereplay.com/es/guias/mapa-gta-6/. Mapa: Rockstar Games (oficial). Fuentes: PowerPyx, The Click, Game8, GameSpot, Red Bull.\n\n📍 Lugar #34 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 OVNI",
    "GTA 6 ovni ubicación",
@@ -28,6 +28,7 @@
    "GTA VI"
   ],
   "title_options": [
+   "Dónde encontrar el ovni en GTA 6 #GTA6",
    "GTA 6: el OVNI existe y está aquí 👽 #GTA6 #Shorts",
    "El OVNI de GTA 6 existe y está AQUÍ 👽 #GTA6 #Shorts"
   ]
@@ -71,9 +72,9 @@
  "short": [
   {
    "headline": "A REAL UFO",
-   "headline_es": "OVNI REAL",
+   "headline_es": "OVNI AQUÍ",
    "text": "GTA 6 has a real UFO. Here's exactly where.",
-   "text_es": "GTA seis tiene un OVNI de verdad. Te digo dónde.",
+   "text_es": "Según las guías, el ovni de GTA seis aparece aquí.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -88,23 +89,20 @@
     "seed": 31
    },
    "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "GTA 6 TIENE",
-     "UN OVNI REAL"
-    ],
-    "pink": [
-     "UN OVNI REAL"
-    ],
-    "sub": "y dónde encontrarlo",
-    "seed": 31
+    "type": "map",
+    "style": "zoom",
+    "at": "Port Gellhorn",
+    "dx": 0.057,
+    "label": "OVNI · según las guías",
+    "n": 1,
+    "locale": "es"
    }
   },
   {
    "headline": "KELLY COUNTY",
    "headline_es": "KELLY COUNTY",
    "text": "Country roads just east of Port Gellhorn, in Kelly County.",
-   "text_es": "Carreteras rurales al este de Port Gellhorn, en Kelly County.",
+   "text_es": "En caminos rurales al este de Port Gellhorn, en Kelly County.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -114,11 +112,16 @@
     "n": 1
    },
    "chart_es": {
-    "type": "map",
-    "at": "Port Gellhorn",
-    "dx": 0.057,
-    "label": "OVNI · tras las 2 AM",
-    "n": 1
+    "type": "text",
+    "text": "Al este de Port Gellhorn · Kelly County",
+    "pink": [
+     "Port Gellhorn"
+    ],
+    "sub": "según las guías",
+    "src": "PowerPyx · Game8 · The Click",
+    "seed": 35,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
    }
   },
   {
@@ -150,7 +153,7 @@
    "headline": "LOOK FOR THIS",
    "headline_es": "BUSCA ESTO",
    "text": "Look for an abandoned car with flashing lights.",
-   "text_es": "Busca un coche abandonado con luces parpadeando.",
+   "text_es": "Busca un carro abandonado con las luces parpadeando.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -166,7 +169,7 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "UN COCHE ABANDONADO",
+     "UN CARRO ABANDONADO",
      "LUCES PARPADEANDO"
     ],
     "pink": [
@@ -208,5 +211,7 @@
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
  "series_id": "hidden",
- "spot_es": 34
+ "spot_es": 34,
+ "hook_type_es": "location-info",
+ "first_frame_es": "map pin (zoom) on Rockstar's official map east of Port Gellhorn, label 'OVNI · según las guías'; first line says where it appears (9 words)"
 }

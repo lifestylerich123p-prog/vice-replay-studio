@@ -3438,17 +3438,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
    "2026-12-03",
    "7:00 PM"
   ],
-  "title": "GTA 6: dónde VENDER joyas 💎 #GTA6 #Shorts",
+  "title": "Dónde vender joyas en GTA 6 #GTA6",
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short-es.mp4",
   "duration": 26.7,
-  "spec_hash": "3910524b45edd74778af83c27b7e0ca478a78269c6d918a12dca126be79f0848",
-  "evaluated_at": "2026-11-29 08:50 ET",
+  "spec_hash": "b3f1b85ec9ff5628c3cddc4b97830467be8e50315292b5f645946f295aba3080",
+  "evaluated_at": "2026-11-29 11:11 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
@@ -3668,20 +3686,37 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 11:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
    "2026-12-02",
    "12:30 PM"
   ],
-  "title": "GTA 6: el MAPA oficial en HD (y gratis) 🗺️ #GTA6 #Shorts",
+  "title": "Mapa oficial de GTA 6: descárgalo gratis #GTA6",
   "video": "output/gta6-mapa-oficial-es/gta6-mapa-oficial-es-short-es.mp4",
   "duration": 24.2,
-  "spec_hash": "8c87bedb98a68bde077753133298fd4ba9b9d8db1e1254753774c2c899a144ba",
-  "evaluated_at": "2026-11-29 03:53 ET",
+  "spec_hash": "ef1f6251c83baf4a87090b5c72d5824e24d2e0b25ab9efa4714ef9e5ec3e6b4e",
+  "evaluated_at": "2026-11-29 11:11 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [],
@@ -3904,24 +3939,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 11:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 11:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 11:10 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
    ]
   ],
   "publish": [
    "2026-12-05",
    "7:00 PM"
   ],
-  "title": "GTA 6: el OVNI existe y está aquí 👽 #GTA6 #Shorts",
+  "title": "Dónde encontrar el ovni en GTA 6 #GTA6",
   "video": "output/gta6-ufo-where/gta6-ufo-where-short-es.mp4",
-  "duration": 20.0,
-  "spec_hash": "0ea64b64b5857eb8c60fb16f43185d70dcc3faefd40b72d0bbb0e94ecf01c216",
-  "evaluated_at": "2026-11-29 03:54 ET",
+  "duration": 20.2,
+  "spec_hash": "c7dc63e28c34309a6252c996d2fdf0c5dfb362122644d7f50aa2a0e734938e4e",
+  "evaluated_at": "2026-11-29 11:10 ET",
   "blockers": [],
   "reviews": [
    "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [],
-  "video_sha256": "41c0bd08725bf8eb18a8a14929dca7019b0d988adcc5e3bcd6c6bd332f73ea14"
+  "video_sha256": "947f22e055c7dffbbefa15b9bfc66ee5c8fd5beca3cb24f586a907428d7d7aa8"
  },
  "gta6-map-quiz-places:short:youtube-en": {
   "slug": "gta6-map-quiz-places",

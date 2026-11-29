@@ -10,8 +10,8 @@
  "short_title": "GTA 6's official map, in HD #GTA6 #Shorts",
  "short_description": "Spanish-channel-only Short (Nov 24 search research: 'gta 6 mapa', 'mapa oficial', 'mapa interactivo' are top Spanish searches and no Spanish page explains the official download). Our cards + Rockstar's official map.",
  "short_es": {
-  "title": "GTA 6: el MAPA oficial en HD (y gratis) 🗺️ #GTA6 #Shorts",
-  "description": "Rockstar publicó el mapa oficial de Leonida, el mapa completo de GTA 6, como póster imprimible gratis el día del lanzamiento, el 19 de noviembre. Se descarga en la página de descargas de GTA VI de Rockstar (rockstargames.com/VI/downloads). En vicereplay.com lo tienes interactivo: acércate hasta las calles y mira 30 secretos marcados (Guías → Mapa).\n\n📍 Lugar #30 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (oficial). Fuentes: Rockstar Newswire, PC Gamer.",
+  "title": "Mapa oficial de GTA 6: descárgalo gratis #GTA6",
+  "description": "Rockstar publicó el mapa oficial de Leonida, el mapa completo de GTA 6, como póster imprimible gratis el día del lanzamiento, el 19 de noviembre. Se descarga en la página de descargas de GTA VI de Rockstar (rockstargames.com/VI/downloads). En vicereplay.com lo tienes interactivo: acércate hasta las calles y mira más de 30 secretos marcados (Guías → Mapa).\n\n📍 Lugar #30 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (oficial). Fuentes: Rockstar Newswire, PC Gamer.",
   "tags": [
    "GTA 6 mapa",
    "GTA 6 mapa oficial",
@@ -23,6 +23,7 @@
    "GTA VI"
   ],
   "title_options": [
+   "Mapa oficial de GTA 6: descárgalo gratis #GTA6",
    "GTA 6: el MAPA oficial en HD (y gratis) 🗺️ #GTA6 #Shorts",
    "El MAPA oficial de GTA 6 en HD (y gratis) 🗺️ #GTA6 #Shorts"
   ]
@@ -205,5 +206,108 @@
  ],
  "series_id": "gps",
  "spot_es": 30,
- "cta_es": "LUGAR #31 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #31 PRONTO: SÍGUENOS",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic answer card 'EL MAPA OFICIAL DE GTA 6 · gratis y en HD' on the official map; first line says Rockstar published it free in HD (12 words)",
+ "claims": [
+  {
+   "claim": "Rockstar's official Leonida map (the whole state, Vice City to the Keys) is a free, high-resolution download on Rockstar's GTA VI site",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "mapa oficial",
+    "alta definición",
+    "Todo Leonida",
+    "descarga"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "visual",
+     "supports": "the official poster we downloaded free from Rockstar's GTA VI site on Nov 21 (content/owner.md 2026-11-21; media/official/leonida-map-poster.jpg, 2900 x 3967 px): all of Leonida, Vice City to Key Lento and the Keys; re-viewed Nov 29",
+     "copies": null
+    },
+    {
+     "url": "https://www.ofzenandcomputing.com/gta-6-gets-a-free-physical-map-but-not-for-physical-buyers/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "free download files of the map; a printed poster for $0.99",
+     "copies": null
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/rockstar-announces-a-physical-gta-6-poster-and-leonida-map",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar announced a printable map of Leonida as a free digital download on its official site",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact"
+  },
+  {
+   "claim": "The map was posted on Nov 19, launch day",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "19 de noviembre",
+    "diecinueve de noviembre"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.gfinityesports.com/article/rockstar-announces-a-physical-gta-6-poster-and-leonida-map",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar's announcement quoted: 'On November 19 we will be adding an official printable ... map of Leonida as a free digital download'",
+     "copies": null
+    },
+    {
+     "url": "https://azat.tv/en/rockstar-games-releases-official-leonida-map-digital-download/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar released the official Leonida map as a digital download",
+     "copies": null
+    },
+    {
+     "url": "https://www.ofzenandcomputing.com/gta-6-gets-a-free-physical-map-but-not-for-physical-buyers/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the free files went live on GTA 6's website on Nov 19, 2026",
+     "copies": null
+    }
+   ],
+   "confidence": "medium",
+   "wording": "fact",
+   "note": "minor detail (the date), not what the viewer acts on: Rockstar's own pre-launch announcement reported by 3 outlets; consistent with our download on Nov 21. Voice line is a recorded Viral Adam line, kept."
+  },
+  {
+   "claim": "Vicereplay.com has the map interactive with 30+ marked secrets",
+   "material": false,
+   "kind": "real-world",
+   "keywords": [
+    "interactivo",
+    "treinta secretos",
+    "30 secretos"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "our own page, built from site/map-pins.json in this repo: 52 pins on Nov 29 (11 easter eggs, 9 wildlife/mysteries, 12 key places, 20 shops/cars/mod shops), so '30 secretos' is a lower bound; description says 'más de 30'",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact"
+  }
+ ]
 }
