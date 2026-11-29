@@ -51,3 +51,19 @@ Cloudflare dashboard -> My Profile -> API Tokens -> Create Token -> Create Custo
   `https://api.cloudflare.com/client/v4/graphql` (POST). If the token works but every count is 0, check that the
   beacon is actually ingesting (a community thread traced zeros to the beacon, not the token) before concluding
   "no traffic". Until the token exists, video -> website clicks are reported as "not measurable yet".
+
+## Privacy-preserving tool usage (Nov 29 proposal; nothing installed)
+Cloudflare Web Analytics (already on every page) counts page views only; it can't count clicks inside a page. What we
+could measure without personal data, if the owner approves:
+- **Free, no new service:** page views of /progress/, /es/progreso/, /gear/, /es/equipo/ and the map pages, once the
+  read-only token below exists. That's adoption, not individual actions.
+- **Tool actions (optional, $0 on Cloudflare's free Workers tier):** a tiny Cloudflare Worker that receives an event NAME
+  only (e.g. `progress_export`, `tracker_vehicle`, `advisor_pick_ps5`, `affiliate_out_amazon`), stores counts per day in
+  Workers Analytics Engine, and keeps no IP, no cookie, no ID, no progress data, no notes. The page would send it with
+  `navigator.sendBeacon` only after a visible notice in the privacy policy. Needs the owner to create the Worker (Cloudflare
+  dashboard) and a privacy-policy update; not built until approved.
+- **Never sent:** player notes, found/saved lists, chapter, backup files.
+Read-only token (owner, exact minimum): Cloudflare dashboard → My Profile → API Tokens → Create Token → Custom token →
+Permissions: **Account → Account Analytics → Read** (nothing else) → Account Resources: Include → the one Vice Replay
+account → no zone permissions, no edit rights → create, then save it as a network secret for api.cloudflare.com in the
+environment settings (never in chat or the repo).

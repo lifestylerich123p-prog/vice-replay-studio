@@ -249,8 +249,8 @@
     },
     {
      "merchant": "razer",
-     "label_en": "Razer store: Raiju V3 Pro for PS5",
-     "label_es": "Tienda de Razer: Raiju V3 Pro para PS5",
+     "label_en": "Razer store home page (opens the store, not a product): look for Raiju V3 Pro for PS5",
+     "label_es": "Página principal de la tienda Razer (abre la tienda, no un producto): busca Raiju V3 Pro para PS5",
      "basis": "search summaries of razer.com product pages (razer.com not reachable from the build environment); re-read before relying on details"
     }
    ]
@@ -284,8 +284,8 @@
     },
     {
      "merchant": "razer",
-     "label_en": "Razer store: Wolverine V3 Pro (Xbox Series X|S and PC)",
-     "label_es": "Tienda de Razer: Wolverine V3 Pro (Xbox Series X|S y PC)",
+     "label_en": "Razer store home page (opens the store, not a product): look for Wolverine V3 Pro (Xbox Series X|S and PC)",
+     "label_es": "Página principal de la tienda Razer (abre la tienda, no un producto): busca Wolverine V3 Pro (Xbox Series X|S y PC)",
      "basis": "search summaries of razer.com product pages (razer.com not reachable from the build environment); re-read before relying on details"
     }
    ]
@@ -321,8 +321,8 @@
     },
     {
      "merchant": "razer",
-     "label_en": "Razer store: BlackShark V3 Pro (choose the 'for PlayStation' or 'for Xbox' edition)",
-     "label_es": "Tienda de Razer: BlackShark V3 Pro (elige la edición 'for PlayStation' o 'for Xbox')",
+     "label_en": "Razer store home page (opens the store, not a product): look for BlackShark V3 Pro, 'for PlayStation' or 'for Xbox' edition",
+     "label_es": "Página principal de la tienda Razer (abre la tienda, no un producto): busca BlackShark V3 Pro, edición 'for PlayStation' o 'for Xbox'",
      "basis": "search summaries of razer.com product pages (razer.com not reachable from the build environment); re-read before relying on details"
     }
    ]

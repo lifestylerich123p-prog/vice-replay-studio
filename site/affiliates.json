@@ -54,7 +54,9 @@
     }
    ],
    "partnership": "active (owner confirmed in chat, Nov 29)",
-   "activation_rule": "Owner, Nov 29: activate eligible Razer links without another routine approval once the applicable promotional terms are verified: (1) vicereplay.com is an approved property / website content is an allowed method, (2) any required disclosure or brand wording, (3) which countries the store link serves (decides whether the Spanish pages get it). Commission and cookie terms are recorded only in the owner's private Drive record (public repo)."
+   "activation_rule": "Owner, Nov 29: activate eligible Razer links without another routine approval once the applicable promotional terms are verified: (1) vicereplay.com is an approved property / website content is an allowed method, (2) any required disclosure or brand wording, (3) which countries the store link serves (decides whether the Spanish pages get it). Commission and cookie terms are recorded only in the owner's private Drive record (public repo).",
+   "geography_rule": "Owner Nov 29: eligibility depends on where the VISITOR is, not on the page language (Spanish readers can be in the US). The static site doesn't geolocate visitors (privacy), so once the program's countries are known: if it pays only on the US store, show Razer on both languages labelled as the US store; if it pays worldwide, show it everywhere; never infer location from language.",
+   "link_type": "store front (tracking link opens Razer's store home page; product deep links only if made in Impact)"
   },
   "newegg": {
    "name": "Newegg",
