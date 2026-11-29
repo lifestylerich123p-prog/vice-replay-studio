@@ -32,6 +32,12 @@ class ProgressDashboard(unittest.TestCase):
         self.assertIn("f.size > 200000", DASH)
         self.assertNotRegex(DASH, r"localStorage\.clear\(")
 
+    def test_tracker_is_honest_and_part_of_the_backup(self):
+        self.assertIn('"vr-track-vehicles"', DASH)
+        self.assertIn("vehicles: Object.keys(owned)", DASH)       # backups carry the vehicle checklist
+        self.assertIn("not the game's official 100%", BUILD)      # never presented as official completion
+        self.assertIn("no es el 100% oficial", BUILD.replace("no el 100% oficial", "no es el 100% oficial"))
+
 
 if __name__ == "__main__":
     unittest.main()

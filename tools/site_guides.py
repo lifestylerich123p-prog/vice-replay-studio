@@ -1175,7 +1175,9 @@ def vehicle_table(lang="en"):
                      + f'<br><small>{lab[4]}: {srcs} ({lab[5]}, {d.get("checked", "")})</small></li>')
     intro = ("<p>Datos de guías publicadas (no probados por nosotros todavía); \"sin datos\" = ninguna fuente lo dice aún.</p>" if es else
              "<p>From published guides (not tested by us yet); \"not reported\" = no source says it yet.</p>")
-    return intro + f'<ul class="list">{"".join(cards)}</ul>'
+    track = (f'<p><a href="{"/es/progreso/#vrme-tracker" if es else "/progress/#vrme-tracker"}">'
+             f'{"✅ Marca los que ya tienes en tu registro de progreso →" if es else "✅ Mark the ones you own in your completion tracker →"}</a></p>')
+    return intro + f'<ul class="list">{"".join(cards)}</ul>' + track
 
 
 _MAPTAG = _re.compile(r"<!--MAP(?::([a-z,]+))?-->")  # <!--MAP--> = every pin; <!--MAP:mods--> = a category page
@@ -1355,6 +1357,36 @@ PROGRESS = {"en": ("progress/", "/guides/gta-6-map-leonida-places/"), "es": ("es
 ALT.update({"progress/": "es/progreso/", "es/progreso/": "progress/"})
 
 
+def tracker_html(lang, n_spots, n_veh):
+    """Completion tracker (owner Nov 29: high-priority gap). Only sections with verified data are tracked; the rest
+    are listed as not tracked yet. Website-tracked progress, never presented as the game's official 100%."""
+    es = lang == "es"
+    vurl = "/es/guias/carros-robados-gta-6/" if es else "/guides/gta-6-stolen-cars-guide/"
+    if es:
+        rows = (("Historia", "vrme-tr-chap", "tu capítulo (lo eliges tú arriba; no leemos tu partida)"),
+                ("Lugares del mapa", "vrme-tr-loc", f"{n_spots} lugares que confirman 2+ guías, por categoría abajo"),
+                ("Vehículos", "vrme-tr-veh", f"{n_veh} vehículos con fuentes, de <a href=\"{vurl}\">nuestra guía de carros</a>"))
+        head, total, note, nt = ("Registro de progreso", "Total en este sitio",
+            "Esto cuenta lo que hemos verificado, no el 100% oficial del juego: Rockstar no ha publicado la lista completa "
+            "y no la inventamos.",
+            "Todavía no se registra (sin una lista verificada): coleccionables, actividades secundarias, misiones, trofeos. "
+            "Los añadimos cuando 2+ fuentes coincidan.")
+    else:
+        rows = (("Story", "vrme-tr-chap", "your chapter (you set it above; we can't read your save)"),
+                ("Map spots", "vrme-tr-loc", f"{n_spots} spots confirmed by 2+ guides, by category below"),
+                ("Vehicles", "vrme-tr-veh", f"{n_veh} sourced vehicles from <a href=\"{vurl}\">our vehicles guide</a>"))
+        head, total, note, nt = ("Completion tracker", "Tracked on this site",
+            "This counts what we've verified, not the game's official 100%: Rockstar hasn't published the full list and "
+            "we don't make one up.",
+            "Not tracked yet (no verified list): collectibles, side activities, missions, trophies. We add them when 2+ "
+            "sources agree.")
+    trs = "".join(f'<tr><th scope="row">{a}</th><td><b id="{i}">–</b></td><td><small>{d}</small></td></tr>' for a, i, d in rows)
+    return (f'<h2 id="vrme-tracker">{head}</h2><p class="fine">{note}</p>'
+            f'<table class="vrme-table"><tbody>{trs}<tr><th scope="row">{total}</th><td colspan="2"><b id="vrme-tr-all">–</b></td></tr></tbody></table>'
+            f'<h3>{"Tus vehículos" if es else "Your vehicles"}</h3><ul id="vrme-veh" class="list vrme-list"></ul>'
+            f'<p class="fine">{nt}</p>')
+
+
 def progress_page(lang="en"):
     import shutil
     es = lang == "es"
@@ -1368,7 +1400,11 @@ def progress_page(lang="en"):
             if k in m:
                 rec[k] = m[k]
         pins.append(rec)
+    vdata = json.load(open(os.path.join(STUDIO, "site", "vehicles.json")))
+    vehicles = [{"id": v["id"], "name": v["name"], "cat": v["category"][lang], "acq": v["acquisition"][lang],
+                 **({"ch": v["chapter"]} if v.get("chapter") else {})} for v in vdata["vehicles"]]
     t = ({"chapter": "capítulo", "found": "Encontrado", "mark": "Marcar encontrado", "foundOf": "encontrados ({pct}%)",
+          "owned": "Lo tengo", "markOwned": "Marcar que lo tengo", "later": "más adelante", "noChapter": "sin elegir",
           "locked": "{n} lugares necesitan un capítulo después del {ch}: ocultos aquí.", "allDone": "¡Encontraste todos los lugares disponibles!",
           "noneOpen": "No queda nada abierto para tu capítulo.", "more": "Ver los {n}", "less": "Ver menos",
           "exported": "Copia descargada: {n} encontrados, {s} guardados.", "imported": "Copia importada: {n} lugares nuevos ({x} desconocidos ignorados).",
@@ -1376,13 +1412,14 @@ def progress_page(lang="en"):
           "noStorage": "Tu navegador no está guardando el progreso (¿modo privado?). Descarga una copia antes de cerrar."}
          if es else
          {"chapter": "chapter", "found": "Found", "mark": "Mark found", "foundOf": "found ({pct}%)",
+          "owned": "Owned", "markOwned": "Mark owned", "later": "later", "noChapter": "not set",
           "locked": "{n} spots need a chapter after {ch}: hidden here.", "allDone": "You've found every spot open to you!",
           "noneOpen": "Nothing left open for your chapter.", "more": "Show all {n}", "less": "Show fewer",
           "exported": "Backup downloaded: {n} found, {s} saved.", "imported": "Backup imported: {n} new spots ({x} unknown ignored).",
           "badFile": "That file isn't a Vice Replay progress backup.",
           "noStorage": "Your browser isn't saving progress (private window?). Download a backup before you close it."})
     data = json.dumps({"lang": lang, "map": mapurl, "notrack": ["places"],
-                       "cats": {c["id"]: c[lang] for c in src["cats"]}, "pins": pins, "t": t},
+                       "cats": {c["id"]: c[lang] for c in src["cats"]}, "pins": pins, "t": t, "vehicles": vehicles},
                       ensure_ascii=False).replace("</", "<\\/")
     os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
     shutil.copy(os.path.join(STUDIO, "site", "assets", "vr-progress.js"), os.path.join(SITE, "js", "vr-progress.js"))
@@ -1425,13 +1462,18 @@ def progress_page(lang="en"):
              '.vrme-ok{color:#2fd38a;font-weight:700}#vrme-msg{font-weight:700;color:var(--cyan)}'
              '.vrme-file input{position:absolute;opacity:0;width:1px;height:1px}.vrme-file{display:inline-flex;align-items:center;'
              'padding:8px 14px;border:1px solid var(--line);background:var(--panel-2);cursor:pointer}'
-             '.vrme-file:focus-within{outline:2px solid #00e5d2}#vr-me:not(.vrme-on) .vrme-js{display:none}</style>')
+             '.vrme-file:focus-within{outline:2px solid #00e5d2}#vr-me:not(.vrme-on) .vrme-js{display:none}'
+             '.vrme-table{width:100%;border-collapse:collapse;margin:8px 0}.vrme-table th,.vrme-table td{text-align:left;'
+             'padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.vrme-table b{font-size:18px}'
+             '.vrme-item .vrme-own{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
+             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}</style>')
     body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>'
             + f'<noscript><p class="note">{L[17]}</p></noscript>'
             + f'<section id="vr-me"><div class="vrme-js">'
             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
             + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
             + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'
+            + tracker_html(lang, len([p for p in src["pins"] if p["cat"] != "places"]), len(vehicles))
             + f'<h2>{L[5]}</h2><div id="vrme-today"></div>'
             + f'<h2>{L[6]}</h2><ul id="vrme-next" class="list vrme-list"></ul><button type="button" id="vrme-more" hidden></button>'
             + f'<h2>{L[7]}</h2><ul id="vrme-cats" class="list"></ul>'
