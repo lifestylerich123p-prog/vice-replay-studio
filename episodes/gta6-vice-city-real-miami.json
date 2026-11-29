@@ -21,10 +21,10 @@
   "GTA 6 Vice City vs Miami: number 5 is huge #GTA6 #Shorts",
   "GTA 6's Vice City is real Miami: 5 spots 🌴 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6's Vice City vs real Miami, five places pinned on Rockstar's official Leonida map: Little Cuba (Little Havana), Downtown (downtown Miami), Port Vice City (PortMiami), the VCIA airport (Miami International) and Vice-Dale County (Miami-Dade). Each match is in two or more guides; Rockstar itself names Little Cuba and the VC Port. Sources: Rockstar Games, Forbes, GTA6 Life, The Miami Guide, Miami New Times, iTechGuides, Quartz, Axios.\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".",
+ "short_description": "GTA 6's Vice City vs real Miami, five places pinned on Rockstar's official Leonida map and the real Miami spots guides say inspired them: Little Cuba (Little Havana), Downtown (downtown Miami), Port Vice City (PortMiami), the VCIA airport (Miami International) and Vice-Dale County (Miami-Dade). Each match is reported by two or more guides (Rockstar hasn't confirmed the real-world models); Rockstar itself names Little Cuba and the VC Port. Sources: Rockstar Games, Forbes, GTA6 Life, The Miami Guide, Miami New Times, iTechGuides, Quartz, Axios.\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".",
  "short_es": {
-  "title": "GTA 6: Vice City es MIAMI de verdad (5 lugares) 🌴 #GTA6 #Shorts",
-  "description": "Vice City de GTA 6 contra el Miami real, cinco lugares en el mapa oficial de Leonida: Little Cuba (Pequeña Habana), Downtown (el centro de Miami), Port Vice City (PortMiami), el aeropuerto VCIA (Miami International) y Vice-Dale County (Miami-Dade). Fuentes: Rockstar Games, Forbes, GTA6 Life, The Miami Guide, Miami New Times.\n\n📍 Lugar #27 de nuestra serie del mapa de GTA 6.",
+  "title": "Lugares reales de Miami en GTA 6 #GTA6",
+  "description": "Vice City de GTA 6 contra el Miami real, cinco lugares en el mapa oficial de Leonida y, según las guías, el lugar real de Miami que los inspiró (Rockstar no lo ha confirmado): Little Cuba (Pequeña Habana), Downtown (el centro de Miami), Port Vice City (PortMiami), el aeropuerto VCIA (Miami International) y Vice-Dale County (Miami-Dade). Fuentes: Rockstar Games, Forbes, GTA6 Life, The Miami Guide, Miami New Times.\n\n📍 Lugar #27 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 español",
    "Vice City Miami",
@@ -66,9 +66,11 @@
   "Miami New Times - 20 Miami landmarks in GTA 6: https://www.miaminewtimes.com/arts/interactive-map-20-miami-landmarks-in-gta-6-and-where-to-find-them-22206001",
   "iTechGuides - GTA 6 Vice City's real Miami counterparts: https://www.itechguides.com/gta-6-vice-city-real-miami-counterparts-across-leonida/",
   "Quartz - GTA 6 Vice City real places: https://qz.com/gta-6-vice-city-real-florida-places",
-  "Axios Miami - Every Miami landmark in the GTA VI trailer: https://www.axios.com/local/miami/2023/12/05/gta-6-trailer-vice-city-landmarks"
+  "Axios Miami - Every Miami landmark in the GTA VI trailer: https://www.axios.com/local/miami/2023/12/05/gta-6-trailer-vice-city-landmarks",
+  "All Things How - What the GTA 6 map is based on (Vice-Dale County, Little Cuba): https://allthings.how/what-the-gta-6-map-is-based-on-vice-city-and-the-state-of-leonida/",
+  "GTA Intel - GTA 6 Vice City vs real Miami: https://gtaintel.com/news/gta-6-vice-city-vs-real-miami"
  ],
- "facts_note": "Each match in 2+ sources: Little Cuba = Little Havana (Rockstar, Forbes, GTA6 Life); Downtown = downtown Miami (The Miami Guide, Miami New Times, iTechGuides); Port Vice City = PortMiami (Rockstar names the VC Port; iTechGuides, Axios); VCIA = Miami International Airport (iTechGuides, Quartz); Vice-Dale County = Miami-Dade (GTA6 Life, Forbes, The Miami Guide). Left out: Ocean Beach = South Beach (Rockstar) because Ocean Beach isn't printed on the map, and Vice Beach = Miami Beach (only one guide).",
+ "facts_note": "Each match in 2+ sources: Little Cuba = Little Havana (Rockstar, Forbes, GTA6 Life); Downtown = downtown Miami (The Miami Guide, Miami New Times, iTechGuides); Port Vice City = PortMiami (Rockstar names the VC Port; iTechGuides, Axios); VCIA = Miami International Airport (iTechGuides, Quartz); Vice-Dale County = Miami-Dade (GTA6 Life, Forbes, The Miami Guide). Left out: Ocean Beach = South Beach (Rockstar) because Ocean Beach isn't printed on the map, and Vice Beach = Miami Beach (only one guide). | Nov 29 2:04 AM: the five real-Miami matches are reported inspirations (2+ guides each, search summaries; Rockstar hasn't confirmed them): narration hedged in EN + ES, card '=' -> '≈'.",
  "short": [
   {
    "headline": "REAL MIAMI",
@@ -102,20 +104,20 @@
   {
    "headline": "LITTLE CUBA",
    "headline_es": "LITTLE CUBA",
-   "text": "Little Cuba is Little Havana.",
-   "text_es": "Little Cuba es la Pequeña Habana.",
+   "text": "According to guides, Little Cuba is Little Havana.",
+   "text_es": "Según las guías, Little Cuba es la Pequeña Habana.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Little Cuba",
-    "label": "= Little Havana",
+    "label": "≈ Little Havana",
     "n": 1,
     "src": "Rockstar · Forbes"
    },
    "chart_es": {
     "type": "map",
     "at": "Little Cuba",
-    "label": "= Pequeña Habana",
+    "label": "≈ Pequeña Habana",
     "n": 1,
     "src": "Rockstar · Forbes",
     "locale": "es"
@@ -124,20 +126,20 @@
   {
    "headline": "DOWNTOWN",
    "headline_es": "DOWNTOWN",
-   "text": "Downtown is downtown Miami.",
-   "text_es": "Downtown es el centro de Miami.",
+   "text": "Downtown seems to be downtown Miami.",
+   "text_es": "Downtown parece el centro de Miami.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Downtown",
-    "label": "= downtown Miami",
+    "label": "≈ downtown Miami",
     "n": 2,
     "src": "The Miami Guide · Miami New Times"
    },
    "chart_es": {
     "type": "map",
     "at": "Downtown",
-    "label": "= centro de Miami",
+    "label": "≈ centro de Miami",
     "n": 2,
     "src": "The Miami Guide · Miami New Times",
     "locale": "es"
@@ -146,20 +148,20 @@
   {
    "headline": "PORT VICE CITY",
    "headline_es": "PORT VICE CITY",
-   "text": "Port Vice City is PortMiami, the cruise port.",
-   "text_es": "Port Vice City es PortMiami, el puerto de cruceros.",
+   "text": "Port Vice City appears to be PortMiami, the cruise port.",
+   "text_es": "Port Vice City parece PortMiami, el puerto de cruceros.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Port Vice City",
-    "label": "= PortMiami",
+    "label": "≈ PortMiami",
     "n": 3,
     "src": "Rockstar · Axios"
    },
    "chart_es": {
     "type": "map",
     "at": "Port Vice City",
-    "label": "= PortMiami",
+    "label": "≈ PortMiami",
     "n": 3,
     "src": "Rockstar · Axios",
     "locale": "es"
@@ -168,20 +170,20 @@
   {
    "headline": "THE AIRPORT",
    "headline_es": "THE AIRPORT",
-   "text": "Vice City's airport is Miami International.",
-   "text_es": "El aeropuerto de Vice City es el de Miami.",
+   "text": "And the airport? Reportedly Miami International.",
+   "text_es": "¿Y el aeropuerto? Según las guías, el de Miami.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "VCIA",
-    "label": "= Miami International",
+    "label": "≈ Miami International",
     "n": 4,
     "src": "iTechGuides · Quartz"
    },
    "chart_es": {
     "type": "map",
     "at": "VCIA",
-    "label": "= aeropuerto de Miami",
+    "label": "≈ aeropuerto de Miami",
     "n": 4,
     "src": "iTechGuides · Quartz",
     "locale": "es"
@@ -190,20 +192,20 @@
   {
    "headline": "VICE-DALE",
    "headline_es": "VICE-DALE",
-   "text": "And Vice-Dale County? That's Miami-Dade.",
-   "text_es": "¿Y Vice-Dale County? Es Miami-Dade.",
+   "text": "And Vice-Dale County? Seems like Miami-Dade.",
+   "text_es": "¿Y Vice-Dale County? Parece Miami-Dade.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Vice-Dale County",
-    "label": "= Miami-Dade",
+    "label": "≈ Miami-Dade",
     "n": 5,
     "src": "GTA6 Life · Forbes"
    },
    "chart_es": {
     "type": "map",
     "at": "Vice-Dale County",
-    "label": "= Miami-Dade",
+    "label": "≈ Miami-Dade",
     "n": 5,
     "src": "GTA6 Life · Forbes",
     "locale": "es"
@@ -244,5 +246,182 @@
  "cta": "SPOT #18 NEXT: FOLLOW",
  "cta_es": "LUGAR #28 PRONTO: SÍGUENOS",
  "series_id": "miami",
- "spot_es": 27
+ "spot_es": 27,
+ "claims": [
+  {
+   "claim": "Little Cuba is modelled on Miami's Little Havana",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Little Havana",
+    "Pequeña Habana"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.forbes.com/sites/brianmazique/2026/10/27/gta-6s-vice-city-is-packed-with-real-miami---heres-every-spot-so-far/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City spots and their real Miami models",
+     "copies": null
+    },
+    {
+     "url": "https://allthings.how/what-the-gta-6-map-is-based-on-vice-city-and-the-state-of-leonida/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice-Dale County nods to Miami-Dade; Little Cuba = Little Havana stand-in",
+     "copies": null
+    },
+    {
+     "url": "https://gtaintel.com/news/gta-6-vice-city-vs-real-miami",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City vs real Miami comparison table",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Vice City's Downtown is modelled on downtown Miami",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "downtown Miami",
+    "centro de Miami"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.forbes.com/sites/brianmazique/2026/10/27/gta-6s-vice-city-is-packed-with-real-miami---heres-every-spot-so-far/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City spots and their real Miami models",
+     "copies": null
+    },
+    {
+     "url": "https://www.miaminewtimes.com/arts/interactive-map-20-miami-landmarks-in-gta-6-and-where-to-find-them-22206001",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "20 Miami landmarks in GTA 6 (incl. the airport/MIA station)",
+     "copies": null
+    },
+    {
+     "url": "https://www.axios.com/local/miami/2023/12/05/gta-6-trailer-vice-city-landmarks",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Miami landmarks in the trailer (PortMiami, downtown)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Port Vice City is modelled on PortMiami",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "PortMiami"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.itechguides.com/gta-6-vice-city-real-miami-counterparts-across-leonida/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Port Vice City = PortMiami; VCIA = Miami International",
+     "copies": null
+    },
+    {
+     "url": "https://www.axios.com/local/miami/2023/12/05/gta-6-trailer-vice-city-landmarks",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Miami landmarks in the trailer (PortMiami, downtown)",
+     "copies": null
+    },
+    {
+     "url": "https://www.forbes.com/sites/brianmazique/2026/10/27/gta-6s-vice-city-is-packed-with-real-miami---heres-every-spot-so-far/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City spots and their real Miami models",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "VCIA is modelled on Miami International Airport",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Miami International",
+    "el de Miami"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.itechguides.com/gta-6-vice-city-real-miami-counterparts-across-leonida/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Port Vice City = PortMiami; VCIA = Miami International",
+     "copies": null
+    },
+    {
+     "url": "https://www.miaminewtimes.com/arts/interactive-map-20-miami-landmarks-in-gta-6-and-where-to-find-them-22206001",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "20 Miami landmarks in GTA 6 (incl. the airport/MIA station)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Vice-Dale County is a nod to Miami-Dade County",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Miami-Dade"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://allthings.how/what-the-gta-6-map-is-based-on-vice-city-and-the-state-of-leonida/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice-Dale County nods to Miami-Dade; Little Cuba = Little Havana stand-in",
+     "copies": null
+    },
+    {
+     "url": "https://gtaintel.com/news/gta-6-vice-city-vs-real-miami",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City vs real Miami comparison table",
+     "copies": null
+    },
+    {
+     "url": "https://www.forbes.com/sites/brianmazique/2026/10/27/gta-6s-vice-city-is-packed-with-real-miami---heres-every-spot-so-far/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City spots and their real Miami models",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

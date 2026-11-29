@@ -19,10 +19,10 @@
   "GTA 6 fishing location + why it pays $0 🎣 #GTA6 #Shorts"
  ],
  "title_rule": "Phase 4 follow-up of the sunken treasure money Short (12x matched baseline); 'gta 6 fishing' / 'gta 6 fishing money'; Mythbusters format",
- "short_description": "Does fishing make money in GTA 6? No: every fish you catch is released, so it pays $0 (TheClick, GTABase, games.gg). It's still worth it for the 35 species and Cal's 'Catch a Bigger Fish' challenge in Gambit Bay, which earns the Baited My Tackle trophy. You can fish from the start: the rods are by Jason's house in Key Lento (guides differ: the pier or the boat). No story spoilers.\n\nSources: Shacknews, GTABase, TheClick, PowerPyx.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "Does fishing make money in GTA 6? According to guides, no: fishing is catch and release, so it pays $0 (games.gg, All Things How, Notebookcheck). Guides put the first rods on the pier by Jason's house in Key Lento. Fish for fun, not money. No story spoilers.\n\nSources: Shacknews, games.gg, All Things How, Notebookcheck.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: pescar NO da dinero 🎣 #GTA6 #Shorts",
-  "description": "¿Pescar da dinero en GTA 6? No: cada pez se suelta solo, así que paga 0 dólares (TheClick, GTABase). Vale la pena por las 35 especies y el reto de Cal en Gambit Bay, que da el trofeo Baited My Tackle. Puedes pescar desde el principio: las cañas están junto a la casa de Jason en Key Lento (las guías difieren: el muelle o el barco). Fuentes: Shacknews, GTABase, TheClick, PowerPyx.",
+  "description": "¿Pescar da dinero en GTA 6? Según las guías, no: es atrapar y soltar, así que paga 0 dólares (games.gg, All Things How). Las guías ponen las primeras cañas en el muelle junto a la casa de Jason, en Key Lento. Fuentes: Shacknews, games.gg, All Things How, Notebookcheck.",
   "tags": [
    "GTA 6 pescar",
    "GTA 6 pesca dinero",
@@ -54,16 +54,19 @@
   "TheClick - All GTA 6 fish locations: https://www.theclick.gg/gta-6-all-fish-locations/",
   "GTABase - Catch a Bigger Fish: https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
   "games.gg - GTA 6 fishing guide (catch and release, Cal's challenge): https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
-  "PowerPyx - Catch a Bigger Fish (Baited My Tackle): https://www.powerpyx.com/?p=375539"
+  "PowerPyx - Catch a Bigger Fish (Baited My Tackle): https://www.powerpyx.com/?p=375539",
+  "games.gg - How fishing works (catch and release): https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+  "All Things How - GTA 6 fishing and hunting, catch and release explained: https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/",
+  "Notebookcheck - Fishing in GTA 6 (catch and release, developer-interview reporting): https://www.notebookcheck.net/Fishing-in-GTA-6-will-be-as-extensive-as-in-RDR2-but-there-s-a-catch.1391730.0.html"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research: fishing pays no cash, fish auto-released (TheClick, GTABase, games.gg); 35 species (TheClick, GTABase); rods by Jason's house in Key Lento (Shacknews; guides differ: pier vs boat, said in the description); Cal's challenge in Gambit Bay -> Baited My Tackle trophy (GTABase, PowerPyx). 'Lake Leonida bass' (fan wiki only) left out.",
+ "facts_note": "Nov 29 2:04 AM re-check: CUT '35 species' (sources disagree / no published count) and 'Cal's challenge in Gambit Bay' (location not confirmed today); catch-and-release + rods at Jason's pier kept, hedged (search summaries only; direct page reading unavailable in this environment).",
  "short": [
   {
    "headline": "FISHING PAYS $0",
    "headline_es": "PESCAR PAGA $0",
-   "text": "Fishing in GTA 6 doesn't pay a single dollar.",
-   "text_es": "En GTA seis, pescar no te paga ni un dólar.",
+   "text": "Fishing in GTA 6 reportedly doesn't pay a single dollar.",
+   "text_es": "Pescar en GTA seis, según las guías, no te da ni un dólar.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -75,7 +78,7 @@
      "$0"
     ],
     "seed": 221,
-    "sub": "GTA 6 mythbusters"
+    "sub": "catch & release, reportedly"
    },
    "chart_es": {
     "type": "kinetic",
@@ -87,104 +90,164 @@
      "$0"
     ],
     "seed": 221,
-    "sub": "mitos de GTA 6"
+    "sub": "atrapa y suelta, según las guías"
    }
   },
   {
    "headline": "VERDICT: TRUE",
    "headline_es": "VEREDICTO: CIERTO",
-   "text": "Every fish you catch is released, guides confirm.",
-   "text_es": "Cada pez que atrapas se suelta solo, según las guías.",
+   "text": "According to guides, every fish you catch goes back in the water.",
+   "text_es": "Según las guías, cada pez que atrapas vuelve al agua.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Catch → released → $0",
+    "text": "Catch → release → $0",
     "pink": [
      "$0"
     ],
-    "src": "TheClick · GTABase",
+    "sub": "according to guides",
+    "src": "games.gg · All Things How",
     "seed": 222
    },
    "chart_es": {
     "type": "text",
-    "text": "Lo atrapas → se suelta → $0",
+    "text": "Atrapas → sueltas → $0",
     "pink": [
      "$0"
     ],
-    "src": "TheClick · GTABase",
-    "seed": 222
-   }
-  },
-  {
-   "headline": "35 SPECIES",
-   "headline_es": "35 ESPECIES",
-   "text": "But there are thirty-five species to collect.",
-   "text_es": "Pero hay treinta y cinco especies para atrapar.",
-   "keep_media": true,
-   "chart": {
-    "type": "counter",
-    "value": 35,
-    "label": "fish species",
-    "src": "TheClick · GTABase"
-   },
-   "chart_es": {
-    "type": "counter",
-    "value": 35,
-    "label": "especies de peces",
-    "src": "TheClick · GTABase",
+    "sub": "según las guías",
+    "src": "games.gg · All Things How",
+    "seed": 222,
     "locale": "es"
    }
   },
   {
    "headline": "FIRST ROD",
    "headline_es": "PRIMERA CAÑA",
-   "text": "Your first rod is by Jason's house in Key Lento.",
-   "text_es": "Tu primera caña está junto a la casa de Jason, en Key Lento.",
+   "text": "The rods are reportedly on the pier by Jason's house in Key Lento.",
+   "text_es": "Las cañas están, según las guías, en el muelle junto a la casa de Jason, en Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "style": "area",
     "at": "Key Lento",
     "r": 0.02,
-    "label": "Rods by Jason's house",
-    "src": "Shacknews · GTABase"
+    "label": "Rods: Jason's pier",
+    "src": "Shacknews · games.gg"
    },
    "chart_es": {
     "type": "map",
     "style": "area",
     "at": "Key Lento",
     "r": 0.02,
-    "label": "Cañas junto a la casa",
-    "src": "Shacknews · GTABase",
+    "label": "Cañas: muelle de Jason",
+    "src": "Shacknews · games.gg",
     "locale": "es"
    }
   },
   {
-   "headline": "TROPHY",
-   "headline_es": "TROFEO",
-   "text": "Cal's challenge in Gambit Bay earns a trophy, but",
-   "text_es": "El reto de Cal en Gambit Bay da un trofeo, pero",
    "keep_media": true,
+   "text": "So fish for fun, not for money, because",
+   "text_es": "Así que pesca por diversión, no por dinero, porque",
    "chart": {
-    "type": "map",
-    "style": "route",
-    "from": "Key Lento",
-    "at": "Gambit Bay",
-    "label": "Cal's challenge",
-    "n": 1,
-    "src": "GTABase · PowerPyx"
+    "type": "kinetic",
+    "lines": [
+     "FOR FUN,",
+     "NOT MONEY"
+    ],
+    "pink": [
+     "NOT MONEY"
+    ],
+    "seed": 223
    },
    "chart_es": {
-    "type": "map",
-    "style": "route",
-    "from": "Key Lento",
-    "at": "Gambit Bay",
-    "label": "Reto de Cal",
-    "n": 1,
-    "src": "GTABase · PowerPyx",
-    "locale": "es"
-   }
+    "type": "kinetic",
+    "lines": [
+     "POR DIVERSIÓN,",
+     "NO POR DINERO"
+    ],
+    "pink": [
+     "NO POR DINERO"
+    ],
+    "seed": 223
+   },
+   "headline": "FOR FUN",
+   "headline_es": "POR DIVERSIÓN"
   }
  ],
- "series_id": "mythbusters"
+ "series_id": "mythbusters",
+ "claims": [
+  {
+   "claim": "GTA 6 fishing is catch and release: caught fish are released and fishing earns no money",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "doesn't pay",
+    "back in the water",
+    "release",
+    "no te da ni un dólar",
+    "vuelve al agua",
+    "atrapa y suelta",
+    "sueltas"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "catch and release; THROW BACK on the result screen",
+     "copies": null
+    },
+    {
+     "url": "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "fishing is catch and release; hunting is the earning activity",
+     "copies": null
+    },
+    {
+     "url": "https://www.notebookcheck.net/Fishing-in-GTA-6-will-be-as-extensive-as-in-RDR2-but-there-s-a-catch.1391730.0.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "developer-interview reporting: catch and release, not an income source (preview era)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The first fishing rods are on the pier beside Jason's house in Key Lento",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pier by Jason's house",
+    "muelle junto a la casa de Jason",
+    "rods are"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "rods at Jason's house in Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "pier at Jason's house holds the rods",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

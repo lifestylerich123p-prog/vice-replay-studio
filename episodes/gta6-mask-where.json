@@ -22,7 +22,7 @@
  "short_description": "Where to buy your first mask in GTA 6: Chuck's Tackle & Shot in Key Lento, just east of (down the road from) Jason's house. Look for the stand with the alligator head on top; the map index lists it under weapons / Ammu-Nation. The first face covering is a neck gaiter (Game8 lists a $35 bandana on the Neckwear shelf): pull it up over your face. To wear it: hold L1 / LB for the loadout, open items and pick the mask; the D-pad changes how it's worn. Most Ammu-Nation stores sell face coverings too, but many are out of reach early on. No story spoilers.\n\nSources: PC Gamer, PCGamesN, GamesRadar, Game8, Dork.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: dónde comprar tu PRIMERA máscara 🎭 #GTA6 #Shorts",
-  "description": "Tu primera máscara en GTA 6 se compra en Chuck's Tackle & Shot, en Key Lento, justo al este de la casa de Jason. Busca el puesto con la cabeza de caimán encima. Compra un pañuelo de cuello y súbelo para taparte la cara: mantén L1 / LB, entra en objetos y elígelo. Casi todas las Ammu-Nation venden también, pero muchas no están abiertas al principio. Fuentes: PC Gamer, PCGamesN, GamesRadar, Game8, Dork.",
+  "description": "Según las guías, tu primera máscara en GTA 6 se compra en Chuck's Tackle & Shot, en Key Lento, justo al este de la casa de Jason: pañuelos de cuello en la sección de cuello; súbelo para taparte la cara (mantén L1 / LB, entra en objetos y elígelo). No borra tu nivel de búsqueda. Fuentes: PC Gamer, PCGamesN, GAMES.GG, Game8, All Things How, Shacknews.",
   "tags": [
    "GTA 6 máscara",
    "GTA 6 dónde comprar máscara",
@@ -56,15 +56,17 @@
   "GamesRadar - How to get a mask in GTA 6 and disguise yourself from cops: https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
   "Game8 - List of all masks and where to buy them: https://game8.co/games/GTA-6/archives/638735",
   "Dork - Where to find a mask in GTA 6, and how it helps you avoid the police: https://readdork.com/features/where-find-mask-gta-6-how-helps",
-  "GAMES.GG - How to get a mask in Grand Theft Auto 6: https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/"
+  "GAMES.GG - How to get a mask in Grand Theft Auto 6: https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+  "All Things How - GTA 6 weapon wheel and inventory (hold L1/LB, Items tab): https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+  "Shacknews - GTA 6 PS5 controls: https://www.shacknews.com/article/151396/gta6-ps5-controls"
  ],
- "facts_note": "Nov 26 momentum follow-up to the shoe store map Short (692 views, 55/h) and the search gap 'gta 6 mask shop / mask location' (Google + YouTube autocomplete). Store + Key Lento + east of Jason's house: PC Gamer, PCGamesN, GAMES.GG (and Game8). Gaiter: PCGamesN + Dork (Game8 says bandana, so the card says 'neck gaiter' and the description mentions both). Controls: GamesRadar/PCGamesN search summaries. Masks hide you from the police: GamesRadar + Dork headlines. Game8's 'Gear Up mission first' detail is single-source: left out. Read from search-result summaries (the pages couldn't be opened from the cloud session): re-check right before upload.",
+ "facts_note": "Nov 26 momentum follow-up to the shoe store map Short (692 views, 55/h) and the search gap 'gta 6 mask shop / mask location' (Google + YouTube autocomplete). Store + Key Lento + east of Jason's house: PC Gamer, PCGamesN, GAMES.GG (and Game8). Gaiter: PCGamesN + Dork (Game8 says bandana, so the card says 'neck gaiter' and the description mentions both). Controls: GamesRadar/PCGamesN search summaries. Masks hide you from the police: GamesRadar + Dork headlines. Game8's 'Gear Up mission first' detail is single-source: left out. Read from search-result summaries (the pages couldn't be opened from the cloud session): re-check right before upload. | Nov 29 2:04 AM (Spanish version only; the English Short has been public since Nov 27): the alligator-head stand line is cut from the Spanish script (one source only today); store, neck gaiter and L1/LB items confirmed by 2+ guides (search summaries), hedged.",
  "short": [
   {
    "headline": "FIRST MASK",
    "headline_es": "PRIMERA MÁSCARA",
    "text": "Your first GTA 6 mask is next to Jason's house.",
-   "text_es": "Tu primera máscara en GTA seis está junto a la casa de Jason.",
+   "text_es": "Tu primera máscara en GTA seis está junto a la casa de Jason, dicen las guías.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -95,7 +97,7 @@
    "headline": "KEY LENTO",
    "headline_es": "KEY LENTO",
    "text": "Chuck's Tackle and Shot, just east of it in Key Lento.",
-   "text_es": "Chuck's Tackle and Shot, justo al este, en Key Lento.",
+   "text_es": "Es Chuck's Tackle and Shot, al este, en Key Lento, según las guías.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -117,7 +119,7 @@
    "headline": "LOOK FOR THIS",
    "headline_es": "BUSCA ESTO",
    "text": "Look for the alligator head on the stand.",
-   "text_es": "Busca la cabeza de caimán sobre el puesto.",
+   "text_es": "Ahí venden pañuelos de cuello, según las guías.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -131,20 +133,21 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "El puesto con una cabeza de caimán encima",
+    "text": "Sección de cuello: pañuelos",
     "pink": [
-     "cabeza de caimán"
+     "pañuelos"
     ],
-    "src": "GamesRadar",
+    "src": "GAMES.GG · Game8",
     "seed": 182,
-    "bg": "photo:media/official/leonida-keys-02.jpg"
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "sub": "según las guías"
    }
   },
   {
    "headline": "BUY A GAITER",
    "headline_es": "COMPRA UN PAÑUELO",
    "text": "Buy a neck gaiter and pull it over your face.",
-   "text_es": "Compra un pañuelo de cuello y súbelo para taparte la cara.",
+   "text_es": "Súbelo a la cara y, según las guías, te la tapa.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -164,14 +167,15 @@
     ],
     "src": "PCGamesN · Dork",
     "seed": 183,
-    "bg": "photo:media/official/leonida-keys-04.jpg"
+    "bg": "photo:media/official/leonida-keys-04.jpg",
+    "sub": "según las guías"
    }
   },
   {
    "headline": "PUT IT ON",
    "headline_es": "PÓNTELA",
    "text": "Hold L1 or LB, and pick it under items.",
-   "text_es": "Mantén L1 o LB y elígela en objetos.",
+   "text_es": "Mantén L1 o LB y elígela en objetos, según las guías.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -189,16 +193,17 @@
     "pink": [
      "L1 / LB"
     ],
-    "src": "GamesRadar · PCGamesN",
+    "src": "All Things How · Shacknews",
     "seed": 184,
-    "bg": "photo:media/official/leonida-keys-07.jpg"
+    "bg": "photo:media/official/leonida-keys-07.jpg",
+    "sub": "según las guías"
    }
   },
   {
    "headline": "HIDES YOU",
-   "headline_es": "TE TAPA LA CARA",
+   "headline_es": "TE RECONOCEN MENOS",
    "text": "It hides you from the cops, and",
-   "text_es": "Te tapa la cara ante la policía, y",
+   "text_es": "Dicen que así te reconocen menos, y",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -214,16 +219,142 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "TE TAPA",
-     "LA CARA"
+     "¿TE RECONOCEN?",
+     "MENOS"
     ],
     "pink": [
-     "LA CARA"
+     "MENOS"
     ],
-    "seed": 185
+    "seed": 185,
+    "sub": "dicen las guías"
    }
   }
  ],
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
- "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: leonida-keys-05 -> leonida-keys-04, leonida-keys-03 -> leonida-keys-07 (guns / character close-ups / swimwear / drinking are not allowed)."
+ "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: leonida-keys-05 -> leonida-keys-04, leonida-keys-03 -> leonida-keys-07 (guns / character close-ups / swimwear / drinking are not allowed).",
+ "claims": [
+  {
+   "claim": "The first mask is sold at Chuck's Tackle and Shot, just east of Jason's house in Key Lento (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "junto a la casa de Jason",
+    "es chuck's tackle"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "head east of Jason's house to Chuck's Tackle & Shot, the earliest mask shop",
+     "copies": null
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "first mask at Chuck's Tackle and Shot in Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://www.pcgamesn.com/grand-theft-auto-vi/mask-where-to-find",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "mask location in Key Lento",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Neck gaiters/bandanas are on the neckwear shelf and can be pulled up over the face (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pañuelos de cuello",
+    "súbelo a la cara"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "neckwear shelf; gaiters raised over the face",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638735",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "$35 bandana on the Neckwear shelf at Chuck's",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Equip it by holding L1 / LB and choosing it in the Items tab (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "L1 o LB",
+    "elígela en objetos"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "hold L1 (LB) for the wheel, R1 (RB) to Items, pick the mask",
+     "copies": null
+    },
+    {
+     "url": "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "PS5 controls: L1 opens the wheel",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "A mask makes you harder to identify but doesn't clear your Heat (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "dicen que así te reconocen"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "harder for witnesses to identify you; doesn't clear Heat",
+     "copies": null
+    },
+    {
+     "url": "https://readdork.com/features/where-find-mask-gta-6-how-helps",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "how a mask helps you avoid the police",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

@@ -23,10 +23,10 @@
   "GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shorts",
   "GTA 6 collectibles tracker: free, no account ✅ #GTA6 #Shorts"
  ],
- "short_description": "Our free GTA 6 map keeps your checklist: tick 'Mark as found' on any of the 38 trackable spots and it remembers (on your device, no account), then 'Next unfound' takes you to one you haven't found yet. https://vicereplay.com/guides/gta-6-map-leonida-places/\n\nMap: Rockstar Games (official map download). Pins and directions: Vice Replay.",
+ "short_description": "Our free GTA 6 map keeps your checklist: tick 'Mark as found' on any of the 40 trackable spots (and counting) and it remembers (on your device, no account), then 'Next unfound' takes you to one you haven't found yet. https://vicereplay.com/guides/gta-6-map-leonida-places/\n\nMap: Rockstar Games (official map download). Pins and directions: Vice Replay.",
  "short_es": {
   "title": "GTA 6: tu LISTA de lugares encontrados ✅ #GTA6 #Shorts",
-  "description": "Nuestro mapa gratis de GTA 6 guarda tu lista: marca 'Encontrado' en cualquiera de los 38 lugares y lo recuerda (en tu dispositivo, sin cuenta); 'Siguiente sin encontrar' te lleva al próximo. https://vicereplay.com/es/guias/mapa-gta-6/",
+  "description": "Nuestro mapa gratis de GTA 6 guarda tu lista: marca 'Encontrado' en cualquiera de los 40 lugares (y contando) y lo recuerda (en tu dispositivo, sin cuenta); 'Siguiente sin encontrar' te lleva al próximo. https://vicereplay.com/es/guias/mapa-gta-6/",
   "tags": [
    "GTA 6 mapa",
    "GTA 6 lista",
@@ -51,7 +51,7 @@
   "#gta6map",
   "#gta6tips"
  ],
- "facts_note": "Nov 26: 38 trackable spots (legend 'Found: 0/38'); progress is stored in the browser (localStorage, no account); demo recorded with tools/record_map_demo.js --script (progress).",
+ "facts_note": "Nov 29 2:04 AM: map now tracks 40 spots (52 pins, the 12 'places to know' aren't tracked: js/vr-map.js NOTRACK); demos re-recorded from the current site ('Found: 0/40'); Nov 26 version said 38.",
  "short": [
   {
    "headline": "TRACK IT",
@@ -65,10 +65,10 @@
    "media_start_es": 2.4
   },
   {
-   "headline": "38 SPOTS",
-   "headline_es": "38 LUGARES",
-   "text": "Thirty-eight trackable spots, from the giant crab to Bigfoot.",
-   "text_es": "Treinta y ocho lugares, del cangrejo gigante al Pie Grande.",
+   "headline": "40 SPOTS",
+   "headline_es": "40 LUGARES",
+   "text": "Forty trackable spots and counting, from the giant crab to Bigfoot.",
+   "text_es": "Cuarenta lugares y contando, del cangrejo gigante al Pie Grande.",
    "keep_media": true,
    "media": "../media/site/map-demo-progress-en.mp4",
    "media_start": 0.6,
@@ -116,5 +116,85 @@
    }
   }
  ],
- "series_id": "map-school"
+ "series_id": "map-school",
+ "claims": [
+  {
+   "claim": "Vice Replay's free interactive map tracks 40 spots, remembers the ones you mark as found in this browser (no account) and 'Next unfound' jumps to one you haven't found",
+   "material": false,
+   "kind": "real-world",
+   "keywords": [
+    "trackable",
+    "no account",
+    "sin cuenta",
+    "Next unfound"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "our own page: 'Found: 0/40', Mark as found, Next unfound; progress saved with localStorage (js/vr-map.js)",
+     "copies": null
+    },
+    {
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "visual",
+     "supports": "Spanish page, same tracker: 'Encontrados: 0/40' (re-recorded Nov 29)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The map's spots include the giant crab outpost (Gullet Marsh) and the Skunk Ape, GTA 6's Bigfoot easter egg; each pin has 2+ guides in site/map-pins.json",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "giant crab",
+    "Bigfoot",
+    "cangrejo gigante",
+    "Pie Grande"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "giant crab easter egg location",
+     "copies": null
+    },
+    {
+     "url": "https://www.thegamer.com/grand-theft-auto-6-giant-crab-location-crabshack-vf5-legendary-smg-research-code-safe-double-success-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "giant crab research outpost location and codes",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Bigfoot / Skunk Ape location",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Skunk Ape easter egg",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

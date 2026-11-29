@@ -2,15 +2,150 @@
  "_note": "Research register (owner Nov 28): every source we rely on, by tier. official = platform holder/publisher pages; testing = independent first-hand testing (cite the tester, not the press); secondary = press reporting of someone else's testing or statements (say 'as reported'); speculation = leaks, rumors, analyst guesses (never stated as fact). 'access' says what WE actually read: never present secondary reporting as first-hand testing, never quote a page we couldn't open.",
  "topics": {
   "ps5-pro-performance": [
-   {"tier": "official", "source": "PlayStation: GTA VI features", "url": "https://www.playstation.com/GTAVIfeatures/", "supports": "PS5 Pro Enhanced, PSSR upscaling, ray-traced shadows", "access": "not readable from our environment (playstation.com blocked); content relayed by the owner Nov 28; Rockstar's own page points to it", "checked": "2026-11-28"},
-   {"tier": "official", "source": "PlayStation (India): Grand Theft Auto VI game page", "url": "https://www.playstation.com/en-in/games/grand-theft-auto-vi/", "supports": "official PlayStation product page", "access": "not readable from our environment (playstation.com blocked)", "checked": "2026-11-28"},
-   {"tier": "official", "source": "PlayStation Blog, Nov 10, 2026: pre-load GTA VI", "url": "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/", "supports": "pre-load date, PS5 details", "access": "not readable from our environment (blog.playstation.com blocked)", "checked": "2026-11-28"},
-   {"tier": "official", "source": "Rockstar Games: GTA VI Out Now", "url": "https://www.rockstargames.com/VI/out-now", "supports": "points to playstation.com/GTAVIfeatures for PlayStation benefits; no performance figures on the page", "access": "read Nov 28 (page text)", "checked": "2026-11-28"},
-   {"tier": "official", "source": "Rockstar via Kotaku (Marc Chambers, technology production director), as reported by TechRadar / PC Gamer", "url": "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit", "supports": "30 FPS target on all consoles; CPU limit; no performance mode before PC", "access": "secondary report of an official statement", "checked": "2026-11-28"},
-   {"tier": "testing", "source": "Digital Foundry: Grand Theft Auto 6 - The Big Console Comparison - PS5/PS5 Pro/Xbox Series X|S (YouTube, Nov 24, 2026, 18:50)", "url": "https://www.youtube.com/watch?v=lhx-NZmGAdQ", "supports": "the first-hand console testing behind the ~1440p internal / PSSR near-4K output / steadier 30 FPS on Pro figures", "access": "title, date and chapter list read via the YouTube API; the video itself NOT watched here: figures come from secondary coverage of it, worded 'as reported'", "checked": "2026-11-28"},
-   {"tier": "secondary", "source": "GTA Boom: Digital Foundry finds GTA 6 runs best on PS5 Pro", "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f", "supports": "reported DF findings", "access": "search summary", "checked": "2026-11-28"},
-   {"tier": "secondary", "source": "TweakTown: GTA 6 struggles to hold 30 FPS on base PS5", "url": "https://www.tweaktown.com/news/114764/gta-6-struggles-to-hold-30-fps-on-base-ps5-more-often-than-expected/index.html", "supports": "reported DF findings on base PS5 dips", "access": "search summary", "checked": "2026-11-28"},
-   {"tier": "speculation", "source": "Leaked PS5 Pro Enhanced label requirements (TweakTown 113419 and others)", "url": "https://www.tweaktown.com/news/113419/leaked-playstation-5-pro-enhanced-tag-requirements-point-to-gta-6-running-at-4k-30fps/index.html", "supports": "nothing we state; pre-launch 4K guesses superseded by testing", "access": "search summary", "checked": "2026-11-28"}
+   {
+    "tier": "official",
+    "source": "PlayStation: GTA VI features",
+    "url": "https://www.playstation.com/GTAVIfeatures/",
+    "supports": "PS5 Pro Enhanced, PSSR upscaling, ray-traced shadows",
+    "access": "not readable from our environment (playstation.com blocked); content relayed by the owner Nov 28; Rockstar's own page points to it",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "official",
+    "source": "PlayStation (India): Grand Theft Auto VI game page",
+    "url": "https://www.playstation.com/en-in/games/grand-theft-auto-vi/",
+    "supports": "official PlayStation product page",
+    "access": "not readable from our environment (playstation.com blocked)",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "official",
+    "source": "PlayStation Blog, Nov 10, 2026: pre-load GTA VI",
+    "url": "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/",
+    "supports": "pre-load date, PS5 details",
+    "access": "not readable from our environment (blog.playstation.com blocked)",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "official",
+    "source": "Rockstar Games: GTA VI Out Now",
+    "url": "https://www.rockstargames.com/VI/out-now",
+    "supports": "points to playstation.com/GTAVIfeatures for PlayStation benefits; no performance figures on the page",
+    "access": "read Nov 28 (page text)",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "official",
+    "source": "Rockstar via Kotaku (Marc Chambers, technology production director), as reported by TechRadar / PC Gamer",
+    "url": "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit",
+    "supports": "30 FPS target on all consoles; CPU limit; no performance mode before PC",
+    "access": "secondary report of an official statement",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "testing",
+    "source": "Digital Foundry: Grand Theft Auto 6 - The Big Console Comparison - PS5/PS5 Pro/Xbox Series X|S (YouTube, Nov 24, 2026, 18:50)",
+    "url": "https://www.youtube.com/watch?v=lhx-NZmGAdQ",
+    "supports": "the first-hand console testing behind the ~1440p internal / PSSR near-4K output / steadier 30 FPS on Pro figures",
+    "access": "title, date and chapter list read via the YouTube API; the video itself NOT watched here: figures come from secondary coverage of it, worded 'as reported'",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "secondary",
+    "source": "GTA Boom: Digital Foundry finds GTA 6 runs best on PS5 Pro",
+    "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f",
+    "supports": "reported DF findings",
+    "access": "search summary",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "secondary",
+    "source": "TweakTown: GTA 6 struggles to hold 30 FPS on base PS5",
+    "url": "https://www.tweaktown.com/news/114764/gta-6-struggles-to-hold-30-fps-on-base-ps5-more-often-than-expected/index.html",
+    "supports": "reported DF findings on base PS5 dips",
+    "access": "search summary",
+    "checked": "2026-11-28"
+   },
+   {
+    "tier": "speculation",
+    "source": "Leaked PS5 Pro Enhanced label requirements (TweakTown 113419 and others)",
+    "url": "https://www.tweaktown.com/news/113419/leaked-playstation-5-pro-enhanced-tag-requirements-point-to-gta-6-running-at-4k-30fps/index.html",
+    "supports": "nothing we state; pre-launch 4K guesses superseded by testing",
+    "access": "search summary",
+    "checked": "2026-11-28"
+   }
+  ],
+  "fishing": [
+   {
+    "tier": "secondary",
+    "source": "games.gg fishing guide",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "catch and release; rods on the pier at Jason's house",
+    "date": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "All Things How: fishing and hunting",
+    "url": "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "fishing is catch and release; hunting earns money",
+    "date": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Notebookcheck (preview-era developer-interview reporting)",
+    "url": "https://www.notebookcheck.net/Fishing-in-GTA-6-will-be-as-extensive-as-in-RDR2-but-there-s-a-catch.1391730.0.html",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "catch and release, not an income source",
+    "date": "2026-11-29"
+   }
+  ],
+  "masks": [
+   {
+    "tier": "secondary",
+    "source": "games.gg: how to get a mask",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "Chuck's Tackle & Shot east of Jason's house; neckwear shelf; gaiter over the face",
+    "date": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "All Things How: weapon wheel and inventory",
+    "url": "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "hold L1/LB, Items tab; mask doesn't clear Heat",
+    "date": "2026-11-29"
+   }
+  ],
+  "vice-city-vs-miami": [
+   {
+    "tier": "secondary",
+    "source": "All Things How: what the GTA 6 map is based on",
+    "url": "https://allthings.how/what-the-gta-6-map-is-based-on-vice-city-and-the-state-of-leonida/",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "Vice-Dale County nods to Miami-Dade; Little Cuba ~ Little Havana",
+    "date": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "GTA Intel: Vice City vs real Miami",
+    "url": "https://gtaintel.com/news/gta-6-vice-city-vs-real-miami",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "comparison table incl. Vice-Dale = Miami-Dade",
+    "date": "2026-11-29"
+   }
+  ],
+  "radio": [
+   {
+    "tier": "secondary",
+    "source": "GTABase: La Ola station page",
+    "url": "https://www.gtabase.com/gta-6/radio-stations/la-ola",
+    "access": "search summary only (Nov 29: direct page reading unavailable in this environment)",
+    "supports": "Celia Cruz ft. Johnny Pacheco 'Besito de Coco' on La Ola",
+    "date": "2026-11-29"
+   }
   ]
  }
 }
