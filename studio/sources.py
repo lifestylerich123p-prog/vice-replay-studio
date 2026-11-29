@@ -35,7 +35,10 @@ OFFICIAL_HOSTS = re.compile(r"(^|\.)(rockstargames\.com|take2games\.com|playstat
                             r"|support\.google\.com|affiliate-program\.amazon\.com|ftc\.gov)$")
 WEAK_TYPES = {"wiki", "community"}
 # Nov 29 (owner: "Syndicated articles must not count as independent corroboration"): aggregators that republish other
-# outlets' articles count once together, like wikis; same-owner pairs that share guides count once (registry groups)
+# outlets' articles count once together, like wikis. Owner Nov 29 (later): "shared ownership alone does not prove that
+# two articles rely on the same reporting": sister outlets are NOT merged automatically; they count once only when the
+# ledger shows shared reporting ("same_reporting": "<key>" on both, or "copies"), and the gate notes the shared owner
+# as advice so someone checks.
 SYNDICATORS = re.compile(r"(^|\.)(msn\.com|yahoo\.com|aol\.com|flipboard\.com|newsbreak\.com|ground\.news|inkl\.com|"
                          r"headtopics\.com|newsnow\.co\.uk)$")
 SAME_OWNER = {"pcgamer.com": "future-plc", "gamesradar.com": "future-plc", "techradar.com": "future-plc",
@@ -57,12 +60,15 @@ def independent(evidence):
     """Evidence items that count as separate confirmations: one per site, copies of another listed URL removed,
     wiki/community sources count once together."""
     urls = {e["url"] for e in evidence}
-    out, sites, weak, synd = [], set(), False, False
+    out, sites, weak, synd, shared = [], set(), False, False, set()
     for e in evidence:
         if e.get("copies") in urls:
             continue
+        if e.get("same_reporting"):  # e.g. two outlets writing up one interview: one piece of evidence
+            if e["same_reporting"] in shared:
+                continue
+            shared.add(e["same_reporting"])
         h = host(e["url"])
-        h = SAME_OWNER.get(h, h)  # sister outlets sharing one guide count once
         if h in sites:
             continue
         if SYNDICATORS.search(host(e["url"])):
@@ -76,6 +82,17 @@ def independent(evidence):
         sites.add(h)
         out.append(e)
     return out
+
+
+def ownership_notes(evidence):
+    """Advice only: sister outlets in one claim, so someone checks whether they share reporting."""
+    groups = {}
+    for e in evidence or []:
+        g = SAME_OWNER.get(host(e.get("url", "")))
+        if g:
+            groups.setdefault(g, set()).add(host(e["url"]))
+    return [f"same owner ({g}): {', '.join(sorted(hs))}: check they aren't one piece of reporting (mark same_reporting)"
+            for g, hs in groups.items() if len(hs) > 1]
 
 
 def verdict(c):
@@ -185,6 +202,7 @@ def evaluate(ep):
             block.append(f"{BASIS[status]} can't carry a material claim: {c.get('claim')!r} (hold it or cut it)")
         elif probs or wp:
             (block if c.get("material", True) else advice).extend(f"{c.get('claim')!r}: {p}" for p in probs + wp)
+        advice.extend(f"{c.get('claim')!r}: {n}" for n in ownership_notes(c.get("evidence")))
     # Nov 29 (advanced-tracker correction): a claim a fact-check cut (content/learn/cut-claims.json) can't come back in
     # the narration, cards, titles OR descriptions (the old absolute was still in both descriptions)
     for where, t in public_text(ep):

@@ -74,21 +74,37 @@ no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon ea
 - Publish revenue projections or treat a search summary as a page we read.
 - Apply, sign, accept terms, or enter tax or bank details for the owner.
 
-## YPP eligibility tracker (Nov 29; each channel on its own, never combined)
-Thresholds (search summaries of YouTube's official Community post + help pages; support.google.com is blocked here,
-so re-read them when reachable): today 1,000 subs + 4,000 public watch hours in 12 months or 10M Shorts views in 90
-days; **from Feb 1, 2027 new applicants need 1,000 subs + 8,000 h (365 d) or 20M Shorts views (90 d)**; existing
-members keep their status if they accept the updated terms by Jan 31, 2027; Shorts Creator Pool revenue reportedly
-needs 10M Shorts views per 90 days ongoing; fan funding stays 500 subs + 3,000 h or 3M Shorts views. Regional
-availability and ongoing requirements (policy compliance, 2-step verification, AdSense) must be checked in Studio
-(Earn tab) by the owner.
+## YPP eligibility tracker (updated Nov 29; each channel on its own, never combined)
+Thresholds read through search summaries (support.google.com is blocked here; re-read answer 72851 / 12843009 /
+13376398 when reachable). Today: 1,000 subs + 4,000 public watch hours (12 months) or 10M Shorts views (90 days).
+**From Feb 1, 2027 for new applicants: 1,000 subs + 8,000 hours (365 days) or 20M Shorts views (90 days)**; existing
+members keep their status if they accept the new terms by Jan 31, 2027; Shorts Creator Pool revenue reportedly needs 10M
+Shorts views per 90 days, ongoing. Fan funding (expanded YPP): 500 subs + 3,000 hours or 3M Shorts views (secondary sources
+also mention 3 public uploads in 90 days). YouTube Shopping affiliate: YPP members with 500+ subscribers in eligible
+countries (YouTube blog, March 2026; a help-page snippet still says 10,000: unresolved). Originality: the inauthentic
+(mass-produced/repetitive) content policy applies to the whole channel at review and after.
 
-| Channel | Subscribers (API, Nov 29) | Lifetime views (API) | Watch hours 365 d | Qualified Shorts views 90 d | Gap to the Feb 2027 bar |
+Measured Nov 29 (YouTube Analytics API, Nov 29 2025 - Nov 29 2026; "qualified" counts are Studio-only, so these are labelled proxies):
+
+| Channel | Subscribers (net) | Shorts views / engaged | Long-form views / engaged | Long-form watch hours (proxy for qualified public hours) | Subs gained per 1,000 engaged views |
 |---|---|---|---|---|---|
-| English | 15 | 44,035 | unavailable (Studio/Analytics only) | unavailable (Studio "qualified" views; lifetime views ≠ qualified) | 985 subs + (8,000 h or 20M Shorts views) |
-| Spanish | 0 | 52 | unavailable | unavailable | 1,000 subs + (8,000 h or 20M Shorts views) |
+| English | 15 (24 gained, 10 lost) | 40,649 / 17,431 | 482 / 170 | 2.5 h (152 min); Shorts minutes 5,951 don't count toward hours | Shorts 1.3; long-form 5.9 (n=170 engaged views: preliminary) |
+| Spanish | 0 | 43 / 14 | 0 / 0 | 0 h | 0 |
 
-Reading: neither channel can realistically qualify before Feb 1, 2027, so plan for the higher bar. Long-form
-tutorials are the only realistic route to watch hours (Shorts views don't add watch hours toward the 8,000);
-the vehicle-ownership pilot (docs/LONGFORM-PILOT-VEHICLES.md) is the first test. No buying views/subs, no repetitive
-mass-produced Shorts (the inauthentic-content policy judges the whole channel).
+| Tier | English | Spanish |
+|---|---|---|
+| Ad revenue (Feb 2027 bar) | 985 subs + 7,997.5 h (or ~20M Shorts views) short | 1,000 subs + 8,000 h short |
+| Fan funding | 485 subs + 2,997.5 h (or ~3M Shorts views) short | 500 subs + 3,000 h short |
+| Shopping affiliate | needs YPP first | needs YPP first |
+| Originality risk | medium: one TTS voice + card style on every Short; mitigation = gameplay, tests, tutorials | same |
+
+Reading: Shorts views alone are far from either bar (40,649 of 3M-20M); watch hours only come from long videos, and the
+English long videos have 2.5 hours in a year. Long-form is a route to test (the vehicle pilot), not a guaranteed one.
+No buying views/subs; no repetitive mass-produced uploads.
+
+## Amazon product data (Nov 29)
+Amazon's Creators API replaces PA-API 5 (PA-API retirement reported for spring 2026) and needs **10 qualifying sales in the
+last 30 days** (Amazon's Creators API docs, via search summaries; affiliate-program.amazon.com is blocked here). We have no
+imported Associates report, so sales and earnings are "not available" and the API is out of reach: no development time on
+automated prices. Until then the site shows no typed Amazon prices or availability ("check the price on Amazon"),
+disclosure before the first link on every page (studio.sitecheck enforces it).

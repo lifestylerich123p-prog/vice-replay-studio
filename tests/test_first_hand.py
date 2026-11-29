@@ -82,9 +82,10 @@ if __name__ == "__main__":
 
 
 class Syndication(unittest.TestCase):
-    def test_syndicated_and_sister_copies_count_once(self):
+    def test_syndicated_copies_count_once_sister_outlets_only_with_shared_reporting(self):
         ev = [{"url": "https://www.msn.com/en-us/a", "type": "news"}, {"url": "https://www.yahoo.com/b", "type": "news"},
               {"url": "https://www.pcgamer.com/x", "type": "news"}, {"url": "https://www.gamesradar.com/y", "type": "news"}]
-        self.assertEqual(len(sources.independent(ev)), 2)  # one syndicated copy + one Future plc outlet
-        ev.append({"url": "https://www.destructoid.com/z", "type": "news"})
-        self.assertEqual(len(sources.independent(ev)), 3)
+        self.assertEqual(len(sources.independent(ev)), 3)  # syndicators once; sister outlets stay separate by default
+        self.assertTrue(sources.ownership_notes(ev))       # ...but the gate asks someone to check
+        ev[2]["same_reporting"] = ev[3]["same_reporting"] = "nelson-interview"
+        self.assertEqual(len(sources.independent(ev)), 2)  # shown to be one piece of reporting: once

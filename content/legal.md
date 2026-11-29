@@ -41,6 +41,11 @@ monetized videos; isolated cinematics, spoilers and leaked footage are removed; 
 | Logos / branding | none; "not affiliated" line everywhere | none | never |
 | Affiliate-supported website | uses official screenshots + map | none specific | **open question** |
 
+Nov 29 (second search): the policy also says it "does not apply to" advertisements or digital publishing, and that
+licensing requests go to copyright@take2games.com with "a detailed description of the content in question and specific
+proposed use". A website with affiliate links using official screenshots/map is therefore outside the fan policy, not
+merely "unclear".
+
 **Escalation (owner decision before monetized use expands, OWNER-TODO 7d):** whether to email Take-Two for written
 clarification on (1) monetized YouTube videos with original commentary over the owner's gameplay, (2) official press
 screenshots and the official map on an ad/affiliate-supported fan site. Draft in docs/TAKE-TWO-PERMISSION-DRAFT.md; nothing

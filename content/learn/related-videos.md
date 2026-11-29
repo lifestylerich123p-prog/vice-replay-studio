@@ -32,5 +32,5 @@ guide. Only videos YouTube reports as public are listed or suggested. Rows marke
 | NEW | GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Short | 3N6MvIZAN1Q | ErpD84UKr20 (GTA 6 esconde a las TORTUGAS NINJA: aquí e) | same subject (secrets-collectibles), views n/a yet |
 | NEW | NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) 💸  | awRrpVjLzvE | lX6U4Z78EiY (GTA 6 hizo 5 VECES el lanzamiento de GTA 5) | same subject (money-making), views n/a yet |
 | NEW | GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con trampa 💰 | lX6U4Z78EiY | awRrpVjLzvE (NO farmees dinero en el Capítulo 1 de GTA ) | same subject (money-making), views n/a yet |
-| NEW | GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Sh | ErpD84UKr20 | UICiUaDoCDg (GTA 6: el SECRETO de Silent Hill (clave 95) | same subject (secrets-collectibles), views n/a yet |
-| NEW | GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #S | UICiUaDoCDg | ErpD84UKr20 (GTA 6 esconde a las TORTUGAS NINJA: aquí e) | same subject (secrets-collectibles), views n/a yet |
+| NEW | GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Sh | ErpD84UKr20 | 3N6MvIZAN1Q (GTA 6: los BACKROOMS existen y así se entr) | same subject (secrets-collectibles), views n/a yet |
+| NEW | GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #S | UICiUaDoCDg | 3N6MvIZAN1Q (GTA 6: los BACKROOMS existen y así se entr) | same subject (secrets-collectibles), views n/a yet |

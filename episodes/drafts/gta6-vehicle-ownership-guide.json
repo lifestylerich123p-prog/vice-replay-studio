@@ -1,0 +1,311 @@
+{
+ "draft": true,
+ "hold": "Long videos are on hold until the Dec 4 review (CLAUDE.md); produce only after it allows a long video AND clip D1 + two of G1-G4 exist (rights/gameplay-capture-plan.md). Never a slideshow of Shorts.",
+ "slug": "gta6-vehicle-ownership-guide",
+ "format": "long",
+ "title": "GTA 6 Vehicle Ownership: Everything You Need to Know",
+ "title_options": [
+  "GTA 6 Vehicle Ownership: Everything You Need to Know",
+  "GTA 6 Cars: How to Keep, Register, Mod and Sell Them",
+  "How Cars Work in GTA 6 (Keep, Register, Sell)"
+ ],
+ "thumbnail": {
+  "line1": "KEEP IT · REGISTER IT",
+  "line2": "SELL IT",
+  "tag": "GTA 6 cars, every step",
+  "image": "media/official/car-grotti-cheetah-01.jpg",
+  "variants": [
+   {
+    "line1": "RED TRACKER?",
+    "line2": "HERE'S THE FIX",
+    "tag": "GTA 6 car ownership guide",
+    "image": "media/official/car-grotti-cheetah-03.jpg"
+   }
+  ],
+  "note": "rendered Nov 29 with studio.brand.thumbnail -> output/gta6-vehicle-ownership-guide/thumb-a.jpg / thumb-b.jpg (official screenshot under our lettering; no logo, no character close-up)"
+ },
+ "description": "Every step of owning a car in GTA 6, in the order the game unlocks it: keeping stolen cars, registering them, yellow vs red trackers, garages, selling, and the mistakes that cost you. No story spoilers (chapter numbers only).\n\nFull written guide with the map: https://vicereplay.com/guides/gta-6-stolen-cars-guide/\nEn español: https://vicereplay.com/es/guias/carros-robados-gta-6/\n\nCHAPTERS (filled from the render)\n\nFacts come from published guides and outlets (listed below), not from our own testing. Sources: KeenGamer, games.gg, gamerblurb, GTABase, Game8, Destructoid, Shacknews, VICE, VGC, Mobalytics, Beebom, PowerPyx.\n\nIndependent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive.",
+ "affiliate": "none on YouTube (not a listed Associates property)",
+ "use_gameplay": true,
+ "music": "none",
+ "sfx": false,
+ "segments": [
+  {
+   "chapter": "The short answer",
+   "text": "There's no car dealership in GTA 6, guides agree. You steal a car, then make it yours, and this video is every step in the order the game unlocks them, plus the mistakes that cost players their cars.",
+   "visual_plan": "kinetic card NO DEALERSHIP over official car shot; chapter list card",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO DEALERSHIP",
+     "STEAL · REGISTER · KEEP"
+    ],
+    "pink": [
+     "REGISTER"
+    ]
+   }
+  },
+  {
+   "chapter": "Before Chapter 2",
+   "text": "Early on, stolen cars don't stay yours: guides say they're gone once you leave them. Parking one in a garage only keeps it for a while.",
+   "visual_plan": "official Key Lento screenshot + card 'CHAPTER 1: NOT YOURS YET'; GAMEPLAY if available: a car despawning"
+  },
+  {
+   "chapter": "Your first registered car",
+   "text": "From Moses' Chapter 2 mission, his garage in Port Gellhorn registers tracker-free cars: drive in, respray, choose Register. Guides say the first one is free, you need a free vehicle slot, and he refuses cars stolen right next to his garage.",
+   "visual_plan": "map zoom Port Gellhorn (studio.mappins) -> GAMEPLAY D1 (Moses' garage) + G1 (Register menu); fallback: steps card"
+  },
+  {
+   "chapter": "Pay 'n' Sprays",
+   "text": "Early in Chapter 3, guides say Pay 'n' Sprays can register cars too, including ones with a standard, yellow tracker. That's the moment owning cars gets easy.",
+   "visual_plan": "map steps: 3 Pay 'n' Spray pins; GAMEPLAY G3 (Pay 'n' Spray menu)"
+  },
+  {
+   "chapter": "Trackers",
+   "text": "Yellow tracker: a Pay 'n' Spray or registering deals with it. Red, advanced tracker: it gives you away when you drive slowly or stop, and early on you can't register those cars. According to Destructoid, Shacknews and VICE, once you deliver the '64 Mamba GT Randy asks for in Chapter 4, he calls back about a day later, and from then on Pay 'n' Sprays register them too.",
+   "visual_plan": "split card YELLOW (Chapter 2-3) vs RED (Chapter 4+); GAMEPLAY G2 (red-tracker car at a Pay 'n' Spray, before/after Randy's call = our first-hand test)"
+  },
+  {
+   "chapter": "Garages",
+   "text": "Registering makes a car yours; a garage is where you keep it. You can't buy houses in story mode, but according to the guides, from Chapter 2 the Vice City Real Estate app sells eight garages. The cheapest is Mitchell Auto Center at four thousand dollars, the most expensive Atlantic Court Garage at forty thousand. Guides disagree on the others' prices, so check the app.",
+   "visual_plan": "app-style card with the 4 agreed prices + 'check the app' row; no garage map pins (locations not verified)"
+  },
+  {
+   "chapter": "Selling cars",
+   "text": "Moses buys untracked cars, and damage lowers the price. Later, Randy takes high-end ones, and after his Mamba GT call, Pay 'n' Sprays buy advanced-tracker cars too, according to Shacknews and Destructoid.",
+   "visual_plan": "map pin Moses; GAMEPLAY D1 sale prompt; card 'DAMAGE = LESS MONEY'"
+  },
+  {
+   "chapter": "Modding",
+   "text": "Guides list fourteen mod shops. Euroform Automotive in Little Cuba, Rideout Customs in Crosstown with the Ultimate Edition, and two off-road shops in Port Gellhorn.",
+   "visual_plan": "map pins (mods layer); GAMEPLAY G4 (mod menu)"
+  },
+  {
+   "chapter": "Common mistakes",
+   "text": "Three mistakes guides see most: stealing a car right next to Moses' garage, wrecking a car before you sell it, and filling every slot before Chapter 3, when Pay 'n' Sprays open up.",
+   "visual_plan": "numbered list card 1-2-3 (each from the sections above, no new facts)"
+  },
+  {
+   "chapter": "Recap",
+   "text": "Keep, register, mod, sell: the whole list, with the map and every source, is on vicereplay.com. Link in the description.",
+   "visual_plan": "recap card + website screenshot (our own page)"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "No car dealership in GTA 6",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "car dealership"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no dealership",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no dealership",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Moses' garage registers tracker-free cars from Chapter 2; first registration free; free slot needed; refuses cars stolen near it",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "moses' chapter 2"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Moses Chapter 2 registration",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Moses, tracker-free",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamerblurb.com/articles/gta-6-how-to-register-a-car",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "respray + Register, first free",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Pay 'n' Sprays register cars (incl. standard trackers) from early Chapter 3",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "early in chapter 3"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Pay 'n' Spray from Chapter 3",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "standard trackers at Pay 'n' Spray",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Advanced trackers: registrable at Pay 'n' Spray after delivering Randy's '64 Mamba GT (Chapter 4) and his follow-up call",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "mamba gt"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Mamba GT then Pay 'n' Spray",
+     "copies": null
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "register or sell at Pay 'n' Spray",
+     "copies": null
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Leaf Links -> Leonida Auto World -> call",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "No houses in story mode; 8 garages via the Vice City Real Estate app from Chapter 2; Mitchell Auto Center $4,000 cheapest, Atlantic Court $40,000 most expensive",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "eight garages"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no houses; garages via app; prices",
+     "copies": null
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "8 garages, prices",
+     "copies": null
+    },
+    {
+     "url": "https://beebom.com/gta-6-garage-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "garage list and prices",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "14 mod shops; Euroform (Little Cuba), Rideout (Crosstown, Ultimate), 2 off-road in Port Gellhorn",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "fourteen mod shops"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "all mod shops",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "mod shops",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "unverified_held": [
+  "what triggers Randy's Mamba GT request (more Wish List deliveries vs story progress)",
+  "prices of Persistence Road, Wyatt Motors, Vela Rota Drive, Bonita Court",
+  "garage locations and capacity",
+  "Pay 'n' Spray daily sale limit (one source)",
+  "pre-order bonus vehicles can't be sold (one source)"
+ ],
+ "evidence_note": "All claims are search-summary evidence (guide-reported). Before production: re-read the sources directly if the owner allows the hosts (OWNER-TODO 1), and turn G2 into a first-hand test record (studio.sources first-hand).",
+ "sources": [
+  "KeenGamer: https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+  "games.gg: https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+  "gamerblurb: https://www.gamerblurb.com/articles/gta-6-how-to-register-a-car",
+  "GTABase: https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+  "Game8: https://game8.co/games/GTA-6/archives/639287",
+  "Destructoid: https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/",
+  "Shacknews: https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+  "VICE: https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+  "VGC: https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+  "Mobalytics: https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+  "Beebom: https://beebom.com/gta-6-garage-locations/",
+  "PowerPyx: https://www.powerpyx.com/gta-6-all-mod-shops-locations/"
+ ],
+ "runtime_estimate": "~2.5 min of narration (371 words at ~150 wpm) + gameplay demonstrations = about 3.5-4 min"
+}

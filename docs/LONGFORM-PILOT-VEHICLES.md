@@ -1,5 +1,11 @@
 # Long-form pilot (draft, not produced): "GTA 6 Vehicle Ownership: Everything You Need to Know"
 
+**Nov 29 package:** script + visual plan + claims ledger in episodes/drafts/gta6-vehicle-ownership-guide.json (10 chapters,
+~3.5-4 min with demonstrations; studio.sources: no blockers; every claim is search-summary evidence and says so);
+original thumbnails rendered (official car screenshot under our lettering): "KEEP IT · REGISTER IT / SELL IT" and "RED
+TRACKER? / HERE'S THE FIX" (output/gta6-vehicle-ownership-guide/, re-render from the draft's thumbnail spec). Held until
+the Dec 4 review allows a long video and clip D1 + two of G1-G4 exist.
+
 Status: **script + storyboard only** (owner Nov 29). Long videos stay on hold until the Dec 4 review; this pilot is the
 first candidate after it. Produce only when (1) the Dec 4 review allows a long video, (2) at least clip D1 plus two of
 G1-G4 below exist (real gameplay, not a slideshow), and (3) every claim below has been re-checked that week

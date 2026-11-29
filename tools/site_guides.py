@@ -1007,6 +1007,8 @@ def interactive_map(lang="en", only=None):
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
+        if p.get("src"):  # Nov 29: the evidence behind each spot, in the popup ("Sources: Game8, PC Gamer")
+            pins[-1]["s"] = ", ".join(p["src"][:4])
         chs = [int(c) for c in _re.findall(r"[Cc]hapter (\d)", p["en"]["d"] + " " + p["en"]["t"])]
         if chs:  # Nov 29: chapter requirement (number only, no story detail) for the "My chapter" filter
             pins[-1]["ch"] = min(chs)
@@ -1043,6 +1045,43 @@ def interactive_map(lang="en", only=None):
             '<script src="/js/leaflet.js"></script><script src="/js/vr-map.js"></script>')
 
 
+def vehicle_table(lang="en"):
+    """Nov 29 (owner: "a small verified vehicle database"): site/vehicles.json as one list of cards inside an existing
+    guide (cards, not a table: readable on a phone). Every card says where its facts come from and when they were
+    checked; 'not reported' is never filled in by guessing."""
+    try:
+        d = json.load(open(os.path.join(STUDIO, "site", "vehicles.json")))
+    except (OSError, ValueError):
+        return ""
+    es = lang == "es"
+    L = "es" if es else "en"
+    try:
+        vids = json.load(open(os.path.join(STUDIO, "site", "pin-videos.json"))).get("pins", {})
+    except (OSError, ValueError):
+        vids = {}
+    lab = (("Cómo conseguirlo", "Capítulo", "Registro", "Rastreador", "Fuentes", "según las guías", "mapa") if es else
+           ("How to get it", "Chapter", "Registration", "Tracker", "Sources", "guide-reported", "map"))
+    cards = []
+    for v in d.get("vehicles", []):
+        links = []
+        if v.get("pin"):
+            links.append(f'<a href="{"/es/guias/mapa-gta-6/" if es else "/guides/gta-6-map-leonida-places/"}#{v["pin"]}">📍 {lab[6]}</a>')
+        pv = (vids.get(v.get("pin") or "") or {}).get(L)
+        if pv and not pv.get("long"):
+            links.append(f'<a href="https://www.youtube.com/shorts/{pv["id"]}" target="_blank" rel="noopener">▶ video</a>')
+        srcs = ", ".join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(n)}</a>' if u else html.escape(n)
+                         for n, u in v.get("sources", []))
+        note = f'<br><i>{html.escape(v["note"])}</i>' if v.get("note") and not es else ""
+        cards.append(f'<li><b>{html.escape(v["name"])}</b> · {html.escape(v["category"][L])}'
+                     + (f' · {" · ".join(links)}' if links else "")
+                     + f'<br>{lab[0]}: {html.escape(v["acquisition"][L])}{note}'
+                     + f'<br>{lab[1]}: {v["chapter"] or "—"} · {lab[2]}: {html.escape(v["registration"][L])} · {lab[3]}: {html.escape(v["tracker"][L])}'
+                     + f'<br><small>{lab[4]}: {srcs} ({lab[5]}, {d.get("checked", "")})</small></li>')
+    intro = ("<p>Datos de guías publicadas (no probados por nosotros todavía); \"sin datos\" = ninguna fuente lo dice aún.</p>" if es else
+             "<p>From published guides (not tested by us yet); \"not reported\" = no source says it yet.</p>")
+    return intro + f'<ul class="list">{"".join(cards)}</ul>'
+
+
 _MAPTAG = _re.compile(r"<!--MAP(?::([a-z,]+))?-->")  # <!--MAP--> = every pin; <!--MAP:mods--> = a category page
 _JSON = [json.load(open(_f)) for _f in sorted(_glob.glob(os.path.join(STUDIO, "site/guides/*.json")))]
 for _g in _JSON:  # "pair": slug of the same guide in the other language (EN guides/<slug>/ <-> ES es/guias/<slug>/)
@@ -1059,7 +1098,8 @@ for g in _JSON:
     body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
-                                f"<h2>{html.escape(h)}</h2>{b}") for h, b in g.get("sections", []))
+                                f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
+                     for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
     body += watchmore(g["video"], "es" if es else "en") if g.get("video") else ""

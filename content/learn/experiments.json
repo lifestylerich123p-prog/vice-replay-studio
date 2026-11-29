@@ -70,7 +70,7 @@
    "variant": "Shorts in clusters with a public long tutorial point to it (n78uk6y2gKE ATM guide, nbxIU7S67c4 map secrets)",
    "control": "before: no Related video set",
    "why": "Nov 29 API: the long tutorials have 0-1 views while Shorts in the same clusters have hundreds; only the long video's description links are clickable",
-   "measure": "views of the two tutorials + Analytics traffic source 'related video'/'Shorts' into them, 14 days after the rows are set vs the 14 days before",
+   "measure": "views of the two tutorials + Analytics traffic source 'related video'/'Shorts' into them, 14 days after the rows are set vs the 14 days before; also subs per 1,000 engaged views of the Shorts that get a Related video vs those that don't (same ages)",
    "success": ">= 1% of the linked Shorts' views reach a tutorial",
    "period": "14 days from the owner's 'related videos done'",
    "experiment_slots": {},
@@ -101,6 +101,39 @@
    "measure": "YouTube Analytics external traffic from vicereplay.com to the linked videos, Nov 30 - Dec 13 vs before (baseline unmeasured = 'unavailable')",
    "success": "any measurable external traffic from the site",
    "period": "Nov 30 - Dec 13",
+   "experiment_slots": {},
+   "applied": []
+  },
+  {
+   "id": "en-howto-connected-set",
+   "lang": "en",
+   "variable": "connected tutorial set (each how-to names the next one)",
+   "status": "booked: Dec 15-18 (English)",
+   "variant": "4 How To Shorts end on a named next answer: fast travel -> skip time -> photo mode -> switch characters ('NEXT: SKIP TIME · FOLLOW'...); playlist 'GTA 6 How To' once 3+ are public",
+   "control": "location Shorts of the same weeks (generic 'SPOT #N NEXT: FOLLOW' badge)",
+   "why": "Nov 29 studio.growth: subs per 1,000 engaged views = 0.0 for location Shorts (n=5) that already promise a generic 'next spot'; the only category above 0 is tutorial (1.6, n=1, preliminary); 9,733 search views in 28 d come from people with one question, who leave after the answer",
+   "measure": "subscribers gained per 1,000 engaged views at 72 h and 7 d (YouTube Analytics, matched ages), plus views of the next Short in the set from 'related/shorts' traffic",
+   "success": "subs/1k engaged higher than the same-week location median at both ages; preliminary until 5+ per arm",
+   "period": "Dec 15 - Dec 25 readout",
+   "experiment_slots": {},
+   "applied": [
+    "gta6-fast-travel-skip",
+    "gta6-skip-time-sleep",
+    "gta6-photo-mode-how",
+    "gta6-switch-characters-how"
+   ]
+  },
+  {
+   "id": "es-first-questions",
+   "lang": "es",
+   "variable": "Spanish-first recurring question series",
+   "status": "first item Nov 30 (gta6-comprar-casas-es), follow-up 'Cómo comprar garajes' after its 72 h readout",
+   "variant": "Spanish-only answers to questions Spanish players search ('¿Se pueden comprar casas en GTA 6?'), one series badge, natural Latin American titles",
+   "control": "the Spanish channel's matched-age median (translated Shorts)",
+   "why": "Spanish channel: 52 lifetime views, 0 subscribers; Spanish autocomplete shows its own questions ('gta 6 comprar casas', 'se podra comprar casas en gta 6')",
+   "measure": "views at 24 h / 72 h / 7 d, search share of views, subs per 1,000 engaged views (Spanish channel only, never combined with English)",
+   "success": "beats the Spanish matched-age median on views and search share; any subscriber is above the current 0",
+   "period": "Nov 30 - Dec 14",
    "experiment_slots": {},
    "applied": []
   }

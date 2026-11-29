@@ -192,6 +192,6 @@ UNSUPPORTED never carry a material claim; CUT = removed by a fact-check, never r
 | REPORTED (guides) | GTA 6's photo mode is called Photo Studio and opens from the pause menu | corroborated reporting | 3 independent (medium) | episodes/gta6-photo-mode-how.json |
 | REPORTED (guides) | Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox) | corroborated reporting | 3 independent (medium) | episodes/gta6-switch-characters-how.json |
 | REPORTED (guides) | Free switching unlocks in Chapter 2 | corroborated reporting | 3 independent (medium) | episodes/gta6-switch-characters-how.json |
-| REPORTED (guides) | Story moments can block switching (Rockstar's Rob Nelson) | corroborated reporting | 3 independent (medium) | episodes/gta6-switch-characters-how.json |
+| REPORTED (guides) | Story moments can block switching (Rockstar's Rob Nelson) | corroborated reporting | 4 independent (medium) | episodes/gta6-switch-characters-how.json |
 | REPORTED (guides) | Tommy Vercetti's portal: A 12-switch puzzle that starts at the Badger radio tower in Key Lento and ends here,  | corroborated reporting | 5 guides | site/map-pins.json |
 | TOPIC RESEARCH_REQUIRED | GTA 6 fast travel: the $100 skip (topic) | community-found | status researching | content/learn/map-candidates.json |

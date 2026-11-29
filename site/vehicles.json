@@ -1,0 +1,265 @@
+{
+ "about": "Owner Nov 29 'vehicle database': a small set of vehicle records our content already covers. Every field comes from 2+ guides or outlets read as search summaries ('guide-reported'), never first-hand until a test record exists (studio.sources first-hand). 'not reported' = no source yet; never guessed. No stats (speed, price) and nothing imported from other databases. Rendered as a table where a guide section contains <!--VEHICLES--> (tools/site_guides.py vehicle_table).",
+ "checked": "2026-11-29",
+ "vehicles": [
+  {
+   "id": "grotti-cheetah-95",
+   "name": "'95 Grotti Cheetah",
+   "category": {
+    "en": "Sports car",
+    "es": "Deportivo"
+   },
+   "acquisition": {
+    "en": "Ultimate Edition bonus: waiting in the underground garage of Pegassi Residences, Tequesta Retreat",
+    "es": "Regalo de la Ultimate Edition: en el garaje subterráneo de Pegassi Residences, Tequesta Retreat"
+   },
+   "chapter": 5,
+   "location": "Tequesta Retreat",
+   "registration": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "tracker": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "sources": [
+    [
+     "GTABase",
+     "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    ],
+    [
+     "GamesRadar",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+    ],
+    [
+     "Red Bull",
+     "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses"
+    ],
+    [
+     "GameSpot",
+     "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/"
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ],
+   "pin": "95-grotti-cheetah-ultimate-edition"
+  },
+  {
+   "id": "dominator-buggy",
+   "name": "Dominator Buggy",
+   "category": {
+    "en": "Off-road buggy",
+    "es": "Buggy todoterreno"
+   },
+   "acquisition": {
+    "en": "Ultimate Edition bonus with the one-car Paradise Garage by Paradise RV Park, after a dirt-track race at Wyman's Thrillbilly Mud Club",
+    "es": "Regalo de la Ultimate Edition con el Paradise Garage (un coche) junto a Paradise RV Park, tras una carrera en el Thrillbilly Mud Club de Wyman"
+   },
+   "chapter": 2,
+   "location": "Paradise RV Park",
+   "registration": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "tracker": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "sources": [
+    [
+     "GameSpot",
+     "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/"
+    ],
+    [
+     "GTABase",
+     "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    ],
+    [
+     "Game8",
+     null
+    ],
+    [
+     "The Click",
+     null
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ],
+   "pin": "dominator-buggy-paradise-garage-ultimate-edition"
+  },
+  {
+   "id": "squalo",
+   "name": "Squalo",
+   "category": {
+    "en": "Speedboat",
+    "es": "Lancha"
+   },
+   "acquisition": {
+    "en": "Ultimate Edition bonus: in a canal just south of Washington Beach",
+    "es": "Regalo de la Ultimate Edition: en un canal justo al sur de Washington Beach"
+   },
+   "chapter": 4,
+   "location": "Washington Beach",
+   "registration": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "tracker": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "sources": [
+    [
+     "GamesRadar",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+    ],
+    [
+     "Red Bull",
+     "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses"
+    ],
+    [
+     "GameSpot",
+     "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/"
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ],
+   "pin": "squalo-boat-ultimate-edition"
+  },
+  {
+   "id": "vapid-stanier-55",
+   "name": "'55 Vapid Stanier",
+   "category": {
+    "en": "Classic car (Vintage pack)",
+    "es": "Clásico (pack Vintage)"
+   },
+   "acquisition": {
+    "en": "Pre-order bonus: parked outside the Ocean View Hotel, Vice Beach",
+    "es": "Regalo de reserva: aparcado frente al Ocean View Hotel, Vice Beach"
+   },
+   "chapter": 3,
+   "location": "Vice Beach",
+   "registration": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "tracker": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "sources": [
+    [
+     "PC Gamer",
+     null
+    ],
+    [
+     "GTABase",
+     "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [
+    "gta6-vintage-stanier"
+   ],
+   "pin": "55-vapid-stanier-vintage-pack"
+  },
+  {
+   "id": "maibatsu-penumbra-ff",
+   "name": "Maibatsu Penumbra FF",
+   "category": {
+    "en": "Tuner (Paul Walker tribute)",
+    "es": "Tuner (homenaje a Paul Walker)"
+   },
+   "acquisition": {
+    "en": "Found in a villa garage near the middle of Vespucci Island; guides say the side door next to the garage gets you in",
+    "es": "En el garaje de una villa en el centro de Vespucci Island; según las guías, se entra por la puerta lateral"
+   },
+   "chapter": null,
+   "location": "Vespucci Island",
+   "registration": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "tracker": {
+    "en": "not reported",
+    "es": "sin datos"
+   },
+   "sources": [
+    [
+     "VICE",
+     "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/"
+    ],
+    [
+     "Red Bull",
+     "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses"
+    ],
+    [
+     "GamesRadar",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+    ],
+    [
+     "The Click",
+     null
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [
+    "yt:ChmiOLulOvo"
+   ],
+   "pin": "paul-walkers-car"
+  },
+  {
+   "id": "declasse-mamba-gt-64",
+   "name": "'64 Declasse Mamba GT",
+   "category": {
+    "en": "Classic sports car (Randy's special request)",
+    "es": "Deportivo clásico (encargo especial de Randy)"
+   },
+   "acquisition": {
+    "en": "Randy asks for it in Chapter 4: steal it at Leaf Links and deliver it to Randy at Leonida Auto World. About a day later he calls, and Pay 'n' Sprays can then register cars with an advanced tracker",
+    "es": "Randy lo pide en el Capítulo 4: róbalo en Leaf Links y entrégaselo en Leonida Auto World. Más o menos un día después te llama y desde entonces los Pay 'n' Spray registran carros con rastreador avanzado"
+   },
+   "chapter": 4,
+   "location": "Leaf Links",
+   "registration": {
+    "en": "delivered to Randy",
+    "es": "se entrega a Randy"
+   },
+   "tracker": {
+    "en": "unlocks advanced-tracker registration",
+    "es": "desbloquea registrar carros con rastreador avanzado"
+   },
+   "sources": [
+    [
+     "Destructoid",
+     "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/"
+    ],
+    [
+     "VICE",
+     "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/"
+    ],
+    [
+     "Shacknews",
+     "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    ]
+   ],
+   "status": "guide-reported",
+   "checked": "2026-11-29",
+   "videos": [],
+   "pin": null,
+   "note": "guides disagree on what triggers Randy's request (more Wish List deliveries or story progress)"
+  }
+ ]
+}

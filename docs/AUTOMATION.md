@@ -82,9 +82,9 @@ trig_01HQkXuqynQDcEhJPVHzDJKL (Mon Nov 30 12:50 PM ET) re-enables momentum + rep
 - **Cut claims everywhere** (Nov 29): a phrase in content/learn/cut-claims.json blocks an episode if it appears in its
   narration, cards, titles OR descriptions (the old "advanced tracker can't be removed" was still in two descriptions),
   and `studio.sitecheck` flags it on any built page.
-- **Independence** (Nov 29): syndicators (msn, yahoo, aol, flipboard…) count once together; sister outlets that share
-  guides count once (Future: PC Gamer/GamesRadar/TechRadar; Valnet: Game Rant/TheGamer/Screen Rant/CBR/DualShockers;
-  Fandom: GameSpot). Source registry with access level per source: content/learn/research-sources.json "registry".
+- **Independence** (Nov 29): syndicators (msn, yahoo, aol, flipboard…) count once together; sister outlets (Future: PC
+  Gamer/GamesRadar/TechRadar; Valnet: Game Rant/TheGamer/Screen Rant/CBR/DualShockers; Fandom: GameSpot) stay separate
+  unless the ledger marks shared reporting (`same_reporting` / `copies`); the gate adds advice to check them. Source registry with access level per source: content/learn/research-sources.json "registry".
 - **Knowledge index** (Nov 29): `python -m studio.knowledge` rebuilds content/learn/knowledge.md from the claim ledgers,
   map pins, researched topics and cut claims (vehicles / property / money / map / controls; CONFIRMED vs REPORTED vs
   CONFLICTING vs CUT kept apart). Nothing new is stored. Test records now also need the story chapter and the footage

@@ -14,14 +14,14 @@
                 tap: "Toca el mapa para moverlo", watch: "Ver nuestro video", guide: "Ver la guía en video",
                 fav: "Guardar", faved: "Guardado", favs: "Solo guardados", today: "🎯 Lugar del día",
                 tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro",
-                chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo"}
+                chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo", src: "Fuentes (guías)"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
                 copied: "Link copied!", full: "Full screen", tap: "Tap the map to move it", watch: "Watch our video",
                 guide: "Watch the video guide", fav: "Save", faved: "Saved", favs: "Only saved", today: "🎯 Today's spot",
                 tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow",
-                chap: "My chapter", chapAll: "All", needs: "From Chapter"};
+                chap: "My chapter", chapAll: "All", needs: "From Chapter", src: "Sources (guides)"};
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
@@ -76,6 +76,7 @@
     return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
       "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
       (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
+      (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
       "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
       '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
       '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button>";

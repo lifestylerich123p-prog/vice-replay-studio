@@ -35,6 +35,30 @@
    "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts)",
    "production": "free: Piper es_MX voice, official screenshots + lettering cards, no gameplay needed (a safehouse clip from the capture plan would upgrade it); 0 credits",
    "primary": "search-demand"
+  },
+  {
+   "id": "es-comprar-garajes",
+   "slug": "gta6-garajes-es",
+   "lang": "es",
+   "by": "main chat (owner Nov 29 'audience conversion' #5: garages follow-up)",
+   "proposed": "2026-11-29",
+   "produce_on": null,
+   "status": "waiting: produce only after gta6-comprar-casas-es has 72 h of data (Spanish channel, matched age) and a FREE Spanish slot exists",
+   "audience": "ES: players who learned they can't buy a house and want the alternative",
+   "question": "¿Cómo comprar garajes en GTA 6?",
+   "search_phrase": "gta 6 garajes",
+   "demand": {
+    "type": "estimated",
+    "detail": "Spanish autocomplete for 'gta 6 garaje' showed no garage-specific suggestions on Nov 29 (English has 'gta 6 garage locations', 'gta 6 garages explained'); this is a connected follow-up, labelled estimated"
+   },
+   "competition": "not measured yet",
+   "facts": "guide-reported (search summaries): garages via the Vice City Real Estate app from Chapter 2; 8 garages; cheapest Mitchell Auto Center $4,000, most expensive Atlantic Court $40,000; other prices disagree -> 'revisa la app'; no locations/capacity (not verified)",
+   "usefulness": "answers the next question after 'no houses': how to get more space for your cars",
+   "related": "gta6-comprar-casas-es, gta6-keep-stolen-car (ES Dec 4), /es/guias/carros-robados-gta-6/ garages section",
+   "website": "/es/guias/carros-robados-gta-6/ (garajes section exists)",
+   "expected": "a labelled guess: below the casas Short (narrower question)",
+   "production": "free: Piper voice, official pictures, cards; 0 credits",
+   "primary": "connected-tutorial"
   }
  ]
 }
