@@ -1556,7 +1556,9 @@ def refresh_home():
     doc2 = _re.sub(r'<meta name="description" content="[^"]*"',
                    '<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with 40 verified spots, a progress and completion tracker saved on your phone, and quick sourced guides. No account, no spoilers."',
                    doc2, count=1)
-    doc2 = _re.sub(r'<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
+    doc2 = _re.sub(r'\s*<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
+    head, sep, rest = doc2.partition("</head>")  # Nov 29: earlier builds left blank lines in the head; keep it tidy
+    doc2 = _re.sub(r"\n\s*\n+", "\n", head) + sep + rest
     doc2 = doc2.replace("</head>", '<style id="vr-home-actions">.hact{display:grid;gap:10px;margin:14px 0 8px}'
                         '.hbtn{display:block;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel-2);'
                         'color:var(--fg);text-decoration:none;font:800 19px/1.25 var(--body)}.hbtn small{display:block;margin-top:3px;'
@@ -1578,7 +1580,7 @@ def refresh_home():
              'aspect-ratio:40/21;border-radius:8px}.card.pic b{font-size:16px;line-height:1.3;display:block}.card.pic small{color:var(--muted);'
              'font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card.hot{outline:2px solid #ff1f8e}'
              '@media(min-width:640px){.card.pic{grid-template-columns:200px 1fr}}@media(max-width:639px){.card.pic{grid-template-columns:1fr}.card.pic b{font-size:18px}.hero{aspect-ratio:2.2/1}.hero .brand{font-size:clamp(36px,11vw,56px)}main>h1,.wrap>h1{font-size:clamp(30px,9vw,42px);margin-top:16px}}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:4px 0 18px}.subbtn{display:inline-block;background:#d6006f;color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;box-shadow:0 0 18px rgba(255,31,142,.45)}.subbtn:hover{filter:brightness(1.1)}.hmenu{display:flex;flex-wrap:wrap;gap:8px 14px;font-weight:700;font-size:15px}.hmenu a{color:#00e5d2;text-decoration:none}</style>')
-    doc2 = _re.sub(r'<style id="vr-cards">.*?</style>', "", doc2, flags=_re.S)
+    doc2 = _re.sub(r'\s*<style id="vr-cards">.*?</style>', "", doc2, flags=_re.S)
     org = json.dumps([{"@context": "https://schema.org", "@type": "WebSite", "name": "Vice Replay", "url": DOMAIN + "/", "inLanguage": ["en", "es"]},
                       {"@context": "https://schema.org", "@type": "Organization", "name": "Vice Replay", "url": DOMAIN + "/", "logo": DOMAIN + "/favicon.png",
                        "sameAs": [YT, YT_ES, "https://www.tiktok.com/@vicereplay00", "https://www.instagram.com/vice.replaytv/"]}], ensure_ascii=False)
