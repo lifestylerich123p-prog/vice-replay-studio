@@ -92,8 +92,14 @@ def set_description(tok, cid):
     bs["description"] = DESCRIPTION
     req("PUT", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings", tok,
         {"id": cid, "brandingSettings": {"channel": bs}})
-    back, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
-    ok = back["items"][0]["brandingSettings"]["channel"].get("description") == DESCRIPTION
+    import time
+    ok = False
+    for wait in (0, 30, 60, 90):  # Nov 29: the first read right after the update still showed the old text (lag)
+        time.sleep(wait)
+        back, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
+        ok = back["items"][0]["brandingSettings"]["channel"].get("description") == DESCRIPTION
+        if ok:
+            break
     print("Spanish channel description " + ("updated and read back: matches." if ok else "sent, but the read-back DIFFERS."))
     return ok
 

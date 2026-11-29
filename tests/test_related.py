@@ -82,3 +82,21 @@ class PinVideos(unittest.TestCase):
         out = pin_videos(self.PINS, self.UPS, {"en": {"G1", "H1"}, "es": set()})
         self.assertEqual(out["giant-crab"]["en"]["id"], "G1")        # C1 scheduled, H1 hidden -> falls back to the guide
         self.assertNotIn("es", out.get("giant-crab", {}))
+
+
+class OrderAndDestination(unittest.TestCase):
+    def test_highest_views_first_and_no_snapshot_last(self):
+        from studio.related import by_views
+        rows = [("a", "", "", "", ""), ("b", "", "", "", ""), ("c", "", "", "", "")]
+        self.assertEqual([r[0] for r in by_views(rows, {"a": 5, "c": 900})], ["c", "a", "b"])
+
+    def test_leads_to_picks_the_language_guide(self):
+        from studio.related import leads_to
+        text = "x https://vicereplay.com/es/guias/robar-cajeros-gta-6/ y https://vicereplay.com/guides/gta-6-atm-robbery/ z"
+        self.assertEqual(leads_to(text, "en"), "https://vicereplay.com/guides/gta-6-atm-robbery/")
+        self.assertEqual(leads_to(text, "es"), "https://vicereplay.com/es/guias/robar-cajeros-gta-6/")
+        self.assertEqual(leads_to("no link", "en"), "")
+
+    def test_a_short_follow_up_has_no_clickable_destination(self):
+        from studio.related import destination
+        self.assertIn("aren't clickable", destination("s1", {"s1": {"item": "short", "slug": "x"}}, "en"))

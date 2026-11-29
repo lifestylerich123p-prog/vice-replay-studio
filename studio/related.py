@@ -128,6 +128,35 @@ def plan(lang, clusters, uploads, views, public=None):
     return rows
 
 
+def leads_to(text, lang):
+    """The first site guide a long video's description links to (Nov 29 owner: 'exact Short, related video and destination
+    URL'). Shorts' description links aren't clickable, so a Short follow-up leads nowhere clickable."""
+    import re
+    pat = r"https://vicereplay\.com/es/guias/[a-z0-9-]+/" if lang == "es" else r"https://vicereplay\.com/guides/[a-z0-9-]+/"
+    m = re.search(pat, text or "")
+    return m.group(0) if m else ""
+
+
+def destination(follow_id, uploads, lang):
+    r = uploads.get(follow_id) or {}
+    if r.get("item") != "main":
+        return "(a Short: its links aren't clickable)"
+    slug = r.get("slug") or ""
+    for f in (ROOT / "episodes" / f"{slug}.json", ROOT / "episodes" / f"{_base(slug)}.json"):
+        try:
+            url = leads_to(f.read_text(), lang)
+        except OSError:
+            continue
+        if url:
+            return url
+    return "https://vicereplay.com" + ("/es/guias/mapa-gta-6/" if lang == "es" else "/guides/gta-6-map-leonida-places/")
+
+
+def by_views(rows, views):
+    """Highest-viewed Shorts first (owner Nov 29: 'ordered by performance'); no snapshot yet = last, never zero."""
+    return sorted(rows, key=lambda r: (views.get(r[0]) is None, -(views.get(r[0]) or 0)))
+
+
 def pin_videos(pins, uploads_by_lang, public_by_lang):
     """Nov 29 (map audit: 'related video tutorials' per spot): pin id -> {lang: {"id", "long"}} = the first slug in the
     pin's 'videos' list that has a PUBLIC upload in that language (a Short first, then a long video under the same
@@ -192,7 +221,9 @@ def build():
              "Studio -> Content -> Shorts -> the Short -> Details -> 'Related video'. One list, strongest follow-up per",
              "published Short: the most-viewed other public video on the same subject (shared cluster), else the long",
              "guide. Only videos YouTube reports as public are listed or suggested. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done",
-             "(`python -m studio.related done <id>` or `done all`) so you're never asked again.", ""]
+             "(`python -m studio.related done <id>` or `done all`) so you're never asked again.",
+             "Ordered by the Short's views (latest snapshot; n/a = no snapshot yet), so do the top rows first. 'Leads to' is",
+             "the clickable site page in the follow-up's description (long videos only: Shorts' links aren't clickable).", ""]
     todo = []
     pub = {lang: public_ids(lang, regs[lang]) for lang in regs}
     vs = video_status(guide_video_ids())  # the site build only embeds videos YouTube reports public
@@ -204,14 +235,17 @@ def build():
         {"about": "written by `python -m studio.related` (public videos only); the map links each spot to our video",
          "pins": pin_videos(pins, regs, pub)}, indent=1, ensure_ascii=False) + "\n")
     for lang, label in (("en", "English channel"), ("es", "Spanish channel")):
-        rows = plan(lang, clusters, regs[lang], views, pub[lang])
-        lines += [f"## {label} ({len(rows)} Shorts)", "", "| Status | Short | Video id | Set Related video to | Why |",
-                  "|---|---|---|---|---|"]
-        for vid, title, fid, ftitle, why in rows:
+        rows = by_views(plan(lang, clusters, regs[lang], views, pub[lang]), views)
+        lines += [f"## {label} ({len(rows)} Shorts)", "",
+                  "| # | Status | Views | Short | Video id | Set Related video to | Leads to | Why |",
+                  "|---|---|---|---|---|---|---|---|"]
+        for k, (vid, title, fid, ftitle, why) in enumerate(rows, 1):
             status = "set" if done.get(vid) == fid else ("CHANGED" if vid in done else "NEW")
             if status != "set":
                 todo.append((lang, vid, fid))
-            lines.append(f"| {status} | {title[:58]} | {vid} | {fid} ({ftitle[:42]}) | {why} |")
+            n = views.get(vid)
+            lines.append(f"| {k} | {status} | {f'{n:,}' if n is not None else 'n/a'} | {title[:58]} | {vid} | "
+                         f"{fid} ({ftitle[:42]}) | {destination(fid, regs[lang], lang)} | {why} |")
         if not rows:
             lines.append("| - | (no public Shorts in a cluster yet, or no view snapshot for them) | | | |")
         lines.append("")
