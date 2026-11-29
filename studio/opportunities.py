@@ -267,12 +267,27 @@ def youtube_winners(snap=None, hist=None, ups=None, now=None, days=14, recent_h=
     return out
 
 
+def _tiktok_norm(v):
+    """Read both TikTok export shapes: ours (posted_at_utc/views/caption) and the Windsor one
+    (video_create_datetime/video_views_count/video_caption, Nov 28 file)."""
+    v = dict(v)
+    v.setdefault("posted_at_utc", v.get("video_create_datetime"))
+    if v.get("views") is None:
+        v["views"] = v.get("video_views_count")
+    v.setdefault("caption", v.get("video_caption", ""))
+    if not v.get("lang"):
+        cap = (v.get("caption") or "").lower()
+        v["lang"] = "es" if any(w in cap for w in ("dónde", "español", "cómo", " tu ", "máscara")) else "en"
+    return v
+
+
 def tiktok_winners(path=None, now=None):
     now = now or _now()
     files = sorted(LEARN.glob("tiktok-*.json")) if path is None else [Path(path)]
     if not files:
         return []
-    vids = json.loads(files[-1].read_text()).get("videos", [])
+    vids = [_tiktok_norm(v) for v in json.loads(files[-1].read_text()).get("videos", [])]
+    vids = [v for v in vids if v.get("posted_at_utc") and v.get("views") is not None]
     out = []
     for v in vids:
         t = dt.datetime.fromisoformat(v["posted_at_utc"]).replace(tzinfo=dt.timezone.utc)
