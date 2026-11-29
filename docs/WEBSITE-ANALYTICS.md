@@ -3,8 +3,8 @@
 | Source | Status | What it gives | Access needed (minimum) |
 |---|---|---|---|
 | Google Search Console | **AVAILABLE** (Windsor.ai, read-only, `sc-domain:vicereplay.com`) | clicks, impressions, position by page and query (`content/learn/searchconsole-<date>.json`) | none more |
-| Cloudflare Web Analytics | beacon on every page (cookieless); **API not readable** | page views by path, incl. the `/v/<slug>/` short links = clicks from our videos | owner: one API token, Account → Account Analytics → **Read** only, saved as a network secret for `api.cloudflare.com` (environment settings) |
-| Short-link pages `/v/<slug>/` | live for every location/map Short (EN + ES) | one path per Short, counted by Cloudflare once the token exists; UTM kept on the target page | same token |
+| Cloudflare Web Analytics | **AVAILABLE since Nov 29** (owner's account key, Account Analytics **Read** only, saved as a network secret for `api.cloudflare.com`; account found at run time, its ID never stored) | `python -m studio.webstats [--days N]` -> `content/learn/web-<date>.json`: page views, visits from outside, by day/page/referrer/country, `/v/<slug>/` short links = clicks from our videos, Spanish pages; also in `studio.status` and `studio.promo track`. 7 days = exact; longer windows can be sampled by Cloudflare and are labelled ESTIMATES. Returning visitors: not measurable (cookieless). Includes the owner's own visits | none more |
+| Short-link pages `/v/<slug>/` | live for every location/map Short (EN + ES) | one path per Short, counted by Cloudflare (studio.webstats `video_links`); UTM kept on the target page | none more |
 | Google Analytics 4 | not set up | sessions, sources, engagement; needed later for ad networks (Mediavine asks for GA4) | owner: create a GA4 property (we add the tag + update /privacy/); optional |
 | Bing Webmaster Tools | not connected (Windsor has a connector) | Bing clicks/impressions | owner: connect in Windsor (read-only); optional |
 | Hosting logs | none we can read (static hosting) | — | — |

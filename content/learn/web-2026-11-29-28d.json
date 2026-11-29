@@ -1,0 +1,262 @@
+{
+ "status": "ok",
+ "source": "Cloudflare Web Analytics (read-only GraphQL rumPageloadEventsAdaptiveGroups)",
+ "host": "vicereplay.com",
+ "from_utc": "2026-11-01T20:30+00:00",
+ "to_utc": "2026-11-29T20:30+00:00",
+ "days": 28,
+ "sample_interval": 10.0,
+ "exact": false,
+ "totals": {
+  "page_views": 400,
+  "visits": 280,
+  "returning_visitors": "unavailable (cookieless analytics can't recognise returning visitors)"
+ },
+ "by_day": [
+  {
+   "date": "2026-11-18",
+   "page_views": 110,
+   "visits": 110
+  },
+  {
+   "date": "2026-11-19",
+   "page_views": 30,
+   "visits": 20
+  },
+  {
+   "date": "2026-11-20",
+   "page_views": 20,
+   "visits": 10
+  },
+  {
+   "date": "2026-11-21",
+   "page_views": 20,
+   "visits": 20
+  },
+  {
+   "date": "2026-11-22",
+   "page_views": 30,
+   "visits": 30
+  },
+  {
+   "date": "2026-11-23",
+   "page_views": 30,
+   "visits": 30
+  },
+  {
+   "date": "2026-11-24",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "date": "2026-11-25",
+   "page_views": 50,
+   "visits": 30
+  },
+  {
+   "date": "2026-11-26",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "date": "2026-11-27",
+   "page_views": 20,
+   "visits": 20
+  },
+  {
+   "date": "2026-11-28",
+   "page_views": 20,
+   "visits": 0
+  },
+  {
+   "date": "2026-11-29",
+   "page_views": 50,
+   "visits": 0
+  }
+ ],
+ "pages": [
+  {
+   "requestPath": "/",
+   "page_views": 100,
+   "visits": 100
+  },
+  {
+   "requestPath": "/guides/gta-6-launch-live/",
+   "page_views": 40,
+   "visits": 40
+  },
+  {
+   "requestPath": "/links/",
+   "page_views": 40,
+   "visits": 20
+  },
+  {
+   "requestPath": "/guides/gta-6-map-leonida-places/",
+   "page_views": 40,
+   "visits": 0
+  },
+  {
+   "requestPath": "/contact/",
+   "page_views": 30,
+   "visits": 30
+  },
+  {
+   "requestPath": "/guides/gta-6-reviews/",
+   "page_views": 20,
+   "visits": 0
+  },
+  {
+   "requestPath": "/es/guias/mapa-gta-6/",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "requestPath": "/es/progreso/",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "requestPath": "/guides/gta-6-launch-streams/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/gear/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/gta-6-launch-checklist/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/gta-6-ps5-pro-worth-it/",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "requestPath": "/guides/gta-6-black-friday/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/gta-6-gift-guide/",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "requestPath": "/guides/gta-6-pc-release-date/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/gta-6-easter-eggs/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/es/",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "requestPath": "/guides/gta-6-unlock-time/",
+   "page_views": 10,
+   "visits": 10
+  }
+ ],
+ "video_links": {
+  "page_views": 0,
+  "pages": []
+ },
+ "spanish": {
+  "page_views": 30,
+  "visits": 10
+ },
+ "referrers": [
+  {
+   "refererHost": "",
+   "page_views": 190,
+   "visits": 190
+  },
+  {
+   "refererHost": "vicereplay.com",
+   "page_views": 120,
+   "visits": 0
+  },
+  {
+   "refererHost": "www.google.com",
+   "page_views": 70,
+   "visits": 70
+  },
+  {
+   "refererHost": "l.instagram.com",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "refererHost": "m.facebook.com",
+   "page_views": 10,
+   "visits": 10
+  }
+ ],
+ "countries": [
+  {
+   "countryName": "US",
+   "page_views": 180,
+   "visits": 110
+  },
+  {
+   "countryName": "IN",
+   "page_views": 50,
+   "visits": 50
+  },
+  {
+   "countryName": "NL",
+   "page_views": 30,
+   "visits": 30
+  },
+  {
+   "countryName": "BR",
+   "page_views": 20,
+   "visits": 0
+  },
+  {
+   "countryName": "GB",
+   "page_views": 20,
+   "visits": 20
+  },
+  {
+   "countryName": "AZ",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "countryName": "SE",
+   "page_views": 10,
+   "visits": 0
+  },
+  {
+   "countryName": "MA",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "countryName": "NG",
+   "page_views": 10,
+   "visits": 10
+  },
+  {
+   "countryName": "RU",
+   "page_views": 10,
+   "visits": 10
+  }
+ ],
+ "caveat": "includes the owner's own visits and our browser checks; Cloudflare can't separate them"
+}

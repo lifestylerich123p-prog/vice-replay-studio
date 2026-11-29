@@ -1,0 +1,368 @@
+{
+ "status": "ok",
+ "source": "Cloudflare Web Analytics (read-only GraphQL rumPageloadEventsAdaptiveGroups)",
+ "host": "vicereplay.com",
+ "from_utc": "2026-11-22T20:30+00:00",
+ "to_utc": "2026-11-29T20:30+00:00",
+ "days": 7,
+ "sample_interval": 1.0,
+ "exact": true,
+ "totals": {
+  "page_views": 202,
+  "visits": 139,
+  "returning_visitors": "unavailable (cookieless analytics can't recognise returning visitors)"
+ },
+ "by_day": [
+  {
+   "date": "2026-11-23",
+   "page_views": 14,
+   "visits": 12
+  },
+  {
+   "date": "2026-11-24",
+   "page_views": 20,
+   "visits": 12
+  },
+  {
+   "date": "2026-11-25",
+   "page_views": 35,
+   "visits": 29
+  },
+  {
+   "date": "2026-11-26",
+   "page_views": 16,
+   "visits": 16
+  },
+  {
+   "date": "2026-11-27",
+   "page_views": 23,
+   "visits": 18
+  },
+  {
+   "date": "2026-11-28",
+   "page_views": 18,
+   "visits": 12
+  },
+  {
+   "date": "2026-11-29",
+   "page_views": 76,
+   "visits": 40
+  }
+ ],
+ "pages": [
+  {
+   "requestPath": "/",
+   "page_views": 50,
+   "visits": 49
+  },
+  {
+   "requestPath": "/links/",
+   "page_views": 29,
+   "visits": 18
+  },
+  {
+   "requestPath": "/guides/gta-6-map-leonida-places/",
+   "page_views": 26,
+   "visits": 9
+  },
+  {
+   "requestPath": "/contact/",
+   "page_views": 9,
+   "visits": 9
+  },
+  {
+   "requestPath": "/v/ig/",
+   "page_views": 7,
+   "visits": 7
+  },
+  {
+   "requestPath": "/es/progreso/",
+   "page_views": 6,
+   "visits": 0
+  },
+  {
+   "requestPath": "/guides/gta-6-shoe-stores/",
+   "page_views": 6,
+   "visits": 6
+  },
+  {
+   "requestPath": "/progress/",
+   "page_views": 6,
+   "visits": 2
+  },
+  {
+   "requestPath": "/es/guias/mapa-gta-6/",
+   "page_views": 5,
+   "visits": 2
+  },
+  {
+   "requestPath": "/guides/gta-6-stolen-cars-guide/",
+   "page_views": 5,
+   "visits": 3
+  },
+  {
+   "requestPath": "/guides/gta-6-ps5-pro-worth-it/",
+   "page_views": 5,
+   "visits": 3
+  },
+  {
+   "requestPath": "/guides/gta-6-launch-live/",
+   "page_views": 4,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/",
+   "page_views": 4,
+   "visits": 3
+  },
+  {
+   "requestPath": "/es/",
+   "page_views": 4,
+   "visits": 2
+  },
+  {
+   "requestPath": "/guides/gta-6-streaming-records/",
+   "page_views": 3,
+   "visits": 3
+  },
+  {
+   "requestPath": "/guides/gta-6-patch-notes/",
+   "page_views": 3,
+   "visits": 1
+  },
+  {
+   "requestPath": "/gear/",
+   "page_views": 3,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-atm-robbery/",
+   "page_views": 3,
+   "visits": 3
+  },
+  {
+   "requestPath": "/guides/gta-6-clothing-stores/",
+   "page_views": 2,
+   "visits": 0
+  },
+  {
+   "requestPath": "/guides/gta-6-gift-guide/",
+   "page_views": 2,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-pc-release-date/",
+   "page_views": 2,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-black-friday/",
+   "page_views": 2,
+   "visits": 2
+  },
+  {
+   "requestPath": "/guides/gta-6-ultimate-edition/",
+   "page_views": 2,
+   "visits": 2
+  },
+  {
+   "requestPath": "/guides/gta-6-easter-eggs/",
+   "page_views": 2,
+   "visits": 2
+  },
+  {
+   "requestPath": "/v/gta6-barber-shop-where/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/v/canal-es-guias/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-game-awards/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-beginner-tips/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-criminal-profile/",
+   "page_views": 1,
+   "visits": 0
+  },
+  {
+   "requestPath": "/v/canal-es-mapa/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-make-money/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-launch-week-numbers/",
+   "page_views": 1,
+   "visits": 0
+  },
+  {
+   "requestPath": "/v/canal-es-progreso/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/es/guias/gta-6-premios-game-awards/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/v/gta6-tracker-promo-es/",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "requestPath": "/guides/gta-6-deals/",
+   "page_views": 1,
+   "visits": 0
+  }
+ ],
+ "video_links": {
+  "page_views": 12,
+  "pages": [
+   {
+    "requestPath": "/v/ig/",
+    "page_views": 7,
+    "visits": 7
+   },
+   {
+    "requestPath": "/v/gta6-barber-shop-where/",
+    "page_views": 1,
+    "visits": 1
+   },
+   {
+    "requestPath": "/v/canal-es-guias/",
+    "page_views": 1,
+    "visits": 1
+   },
+   {
+    "requestPath": "/v/canal-es-mapa/",
+    "page_views": 1,
+    "visits": 1
+   },
+   {
+    "requestPath": "/v/canal-es-progreso/",
+    "page_views": 1,
+    "visits": 1
+   },
+   {
+    "requestPath": "/v/gta6-tracker-promo-es/",
+    "page_views": 1,
+    "visits": 1
+   }
+  ]
+ },
+ "spanish": {
+  "page_views": 16,
+  "visits": 5
+ },
+ "referrers": [
+  {
+   "refererHost": "",
+   "page_views": 63,
+   "visits": 63
+  },
+  {
+   "refererHost": "vicereplay.com",
+   "page_views": 63,
+   "visits": 0
+  },
+  {
+   "refererHost": "www.google.com",
+   "page_views": 45,
+   "visits": 45
+  },
+  {
+   "refererHost": "l.instagram.com",
+   "page_views": 17,
+   "visits": 17
+  },
+  {
+   "refererHost": "www.facebook.com",
+   "page_views": 6,
+   "visits": 6
+  },
+  {
+   "refererHost": "m.facebook.com",
+   "page_views": 6,
+   "visits": 6
+  },
+  {
+   "refererHost": "com.google.android.googlequicksearchbox",
+   "page_views": 1,
+   "visits": 1
+  },
+  {
+   "refererHost": "www.youtube.com",
+   "page_views": 1,
+   "visits": 1
+  }
+ ],
+ "countries": [
+  {
+   "countryName": "US",
+   "page_views": 95,
+   "visits": 66
+  },
+  {
+   "countryName": "BR",
+   "page_views": 35,
+   "visits": 17
+  },
+  {
+   "countryName": "IN",
+   "page_views": 9,
+   "visits": 7
+  },
+  {
+   "countryName": "MA",
+   "page_views": 9,
+   "visits": 6
+  },
+  {
+   "countryName": "BE",
+   "page_views": 7,
+   "visits": 5
+  },
+  {
+   "countryName": "RU",
+   "page_views": 6,
+   "visits": 5
+  },
+  {
+   "countryName": "AZ",
+   "page_views": 6,
+   "visits": 4
+  },
+  {
+   "countryName": "IQ",
+   "page_views": 5,
+   "visits": 5
+  },
+  {
+   "countryName": "SE",
+   "page_views": 5,
+   "visits": 3
+  },
+  {
+   "countryName": "IL",
+   "page_views": 3,
+   "visits": 1
+  }
+ ],
+ "caveat": "includes the owner's own visits and our browser checks; Cloudflare can't separate them"
+}

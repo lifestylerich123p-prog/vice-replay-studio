@@ -628,13 +628,19 @@ def _instagram_posts(ep):
 
 
 def site_visits():
-    """Visits to the pages and counted links these videos point to. Cloudflare Web Analytics needs a read token that the
-    owner hasn't added yet: until then every number here is 'unavailable', never 0."""
-    import os
-    if not os.environ.get("CLOUDFLARE_API_TOKEN"):
-        return {"status": "unavailable (Cloudflare read token missing: docs/WEBSITE-ANALYTICS.md)",
-                "paths": ["/progress/", "/es/progreso/", "/links/", "/v/ig/", "/v/gta6-tracker-promo/", "/v/gta6-tracker-promo-es/"]}
-    return {"status": "token present: query not wired yet (docs/WEBSITE-ANALYTICS.md has the exact GraphQL query)"}
+    """Page views of the pages and counted links these videos point to, last 7 days (Cloudflare Web Analytics via
+    studio.webstats, read-only). Unreadable = 'unavailable', never 0; includes the owner's own visits."""
+    from . import webstats
+    paths = ["/progress/", "/es/progreso/", "/links/", "/v/ig/", "/v/gta6-tracker-promo/", "/v/gta6-tracker-promo-es/"]
+    d = webstats.safe_fetch(7)
+    if d["status"] != "ok":
+        return {"status": d["status"], "paths": paths}
+    seen = {p["requestPath"]: p for p in d["pages"]}
+    full = len(d["pages"]) < webstats.PAGE_LIMIT        # every viewed page is listed: a missing path really had 0
+    return {"status": f"ok (7 d to {d['to_utc']}; {d['caveat']})",
+            "paths": {p: ({k: seen[p][k] for k in ("page_views", "visits")} if p in seen else
+                          {"page_views": 0, "visits": 0} if full else "unavailable (beyond the top pages read)")
+                      for p in paths}}
 
 
 def track(ep_path, record=None):

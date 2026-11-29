@@ -1,7 +1,7 @@
-# Vice Replay status (Sun Nov 29, 2:51 PM ET, `python -m studio.status`)
+# Vice Replay status (Sun Nov 29, 3:30 PM ET, `python -m studio.status`)
 
 ## Health
-Last check (2026-11-29 04:00 UTC, `python -m studio.doctor`)
+Last check (2026-11-29 19:52 UTC, `python -m studio.doctor`)
 - 🟢 all good
 
 ## YouTube
@@ -9,10 +9,10 @@ Last check (2026-11-29 04:00 UTC, `python -m studio.doctor`)
 - ⏰ Mon 8:00 AM: GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shor
 - ⏰ Mon 6:00 PM: GTA 6 fishing: does it pay? The answer is no 🎣 #GTA6 #Shorts
 - 201 views: GTA 6 clothing store location: buy clothes here 👕 #GTA6 #Sho
-- 64 views: Track your GTA 6 discoveries for free (no account)
+- 75 views: Track your GTA 6 discoveries for free (no account)
 - 37 views: GTA 6 easter eggs map: only the secrets, free 🥚 #GTA6 #Short
 - 🔥 TAKING OFF: GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts (966 views, 31/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~15,568 units usable today (~103 uploads), resets 3 AM ET
+- Quota: ~15,496 units usable today (~103 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 0 subscribers, 76 views, 17 videos
@@ -30,8 +30,8 @@ Last check (2026-11-29 04:00 UTC, `python -m studio.doctor`)
 - 0 views: IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts
 - 12 views: GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts
 - 1 views: GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shor
-- 10 views: GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Sho
-- 21 views: GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts
+- 11 views: GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Sho
+- 23 views: GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts
 - 2 views: GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Shorts
 - 0 views: Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)
 - ⏰ Sun 7:00 PM: GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts
@@ -48,6 +48,13 @@ Last check (2026-11-29 04:00 UTC, `python -m studio.doctor`)
 - Next 11-30 08:05: gta6-map-checklist
 - Next 11-30 14:05: gta6-atm-robbery-guide (tips)
 - Next 11-30 18:05: gta6-fishing-pays
+
+## Website
+- Website (7 d, Cloudflare): 202 page views, 139 visits from outside; returning visitors unavailable
+- Spanish pages: 16 page views; video short links (/v/): 12
+- Top pages: / 50, /links/ 29, /guides/gta-6-map-leonida-places/ 26, /contact/ 9, /v/ig/ 7
+- Arrivals from: (direct/none) 63, www.google.com 45, l.instagram.com 17, www.facebook.com 6, m.facebook.com 6, com.google.android.googlequicksearchbox 1, www.youtube.com 1
+- Note: includes the owner's own visits and our browser checks; Cloudflare can't separate them
 
 ## Credits
 - Everygen: 56 credits VERIFIED (provider reading 2026-11-29T13:46:36Z, 56 purchased + 0 plan)

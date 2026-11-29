@@ -157,6 +157,14 @@ def main():
     L += [f"- Next {i['at'][5:]}: {label(i)}" for i in nxt] or ["- queue empty"]
     L.append("")
 
+    L.append("## Website")
+    try:  # Cloudflare Web Analytics, read-only (studio.webstats); unreadable = "unavailable", never 0
+        from . import webstats
+        L += ["- " + x for x in webstats.lines(webstats.safe_fetch(7))]
+    except Exception as e:  # noqa: BLE001 - the status screen must never fail on this
+        L.append(f"- website: unavailable ({str(e)[:80]})")
+    L.append("")
+
     L.append("## Credits")
     try:
         from . import credits
