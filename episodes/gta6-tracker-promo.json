@@ -1,0 +1,245 @@
+{
+ "slug": "gta6-tracker-promo",
+ "renderer": "promo",
+ "format": "tutorial",
+ "experiment": {
+  "id": "promo-tracker",
+  "arm": "feature-tour-v1",
+  "what": "Website feature tour filmed from the real tracker (studio/promo.py): opens on a real tap, then locations, chapter filter, vehicles, privacy, end card.",
+  "compare_against": "the channel's matched-age Shorts in the same language (studio.growth); later arms change ONE thing (opening feature or CTA), never micro-variants",
+  "metrics": [
+   "engaged views",
+   "average percentage viewed",
+   "average view duration",
+   "viewed vs swiped away (Studio, owner)",
+   "/v/gta6-tracker-promo/ visits (Cloudflare, once the token exists)"
+  ],
+  "min_evidence": "2+ promo videos per arm per language and 7+ days each before any winner is named"
+ },
+ "site_target": "/progress/",
+ "site_target_es": "/es/progreso/",
+ "promo": {
+  "template": "tracker",
+  "variant": {
+   "zoom": 1.0,
+   "music": 0.15,
+   "hook": "real tap in the first half-second",
+   "cta": "free at the site"
+  },
+  "en": {
+   "lines": [
+    "Stop losing track of your GTA 6 discoveries.",
+    "Mark every location you've found,",
+    "hide spoilers from chapters you haven't reached,",
+    "and track the vehicles you own.",
+    "Your progress stays in your browser. No account needed.",
+    "Start tracking for free at Vice Replay dot com."
+   ],
+   "captions": {
+    "hook": "Stop losing track",
+    "locations": "Mark what you found",
+    "chapter": "No spoilers: pick your chapter",
+    "vehicles": "Track your vehicles",
+    "privacy": "Saved in your browser"
+   },
+   "stamps": {
+    "found": "✓ FOUND",
+    "owned": "✓ OWNED"
+   },
+   "counter": {
+    "found": "SPOTS FOUND",
+    "vehicles": "VEHICLES OWNED"
+   },
+   "end": {
+    "url": "vicereplay.com/progress",
+    "tagline": "Your GTA 6 companion",
+    "free": "Free · No account · English + Spanish",
+    "legal": "Unofficial fan site · not affiliated with Rockstar Games"
+   }
+  },
+  "es": {
+   "lines": [
+    "¿Ya no recuerdas qué lugares descubriste en GTA 6?",
+    "Marca tus hallazgos,",
+    "evita spoilers de capítulos que aún no juegas",
+    "y registra tus vehículos.",
+    "Tu progreso se guarda en tu navegador, sin registrarte.",
+    "Empieza gratis en Vice Replay punto com."
+   ],
+   "captions": {
+    "hook": "Lleva la cuenta",
+    "locations": "Marca lo que encontraste",
+    "chapter": "Sin spoilers: elige tu capítulo",
+    "vehicles": "Registra tus vehículos",
+    "privacy": "Se guarda en tu navegador"
+   },
+   "stamps": {
+    "found": "✓ ENCONTRADO",
+    "owned": "✓ LO TENGO"
+   },
+   "counter": {
+    "found": "LUGARES ENCONTRADOS",
+    "vehicles": "VEHÍCULOS"
+   },
+   "end": {
+    "url": "vicereplay.com/es/progreso",
+    "tagline": "Tu compañero para GTA 6",
+    "free": "Gratis · Sin registro · Español + inglés",
+    "legal": "Sitio de fans no oficial · sin relación con Rockstar Games"
+   },
+   "say": {
+    "Vice Replay": "Váis Riplei"
+   }
+  }
+ },
+ "short": [
+  {
+   "text": "Stop losing track of your GTA 6 discoveries.",
+   "text_es": "¿Ya no recuerdas qué lugares descubriste en GTA 6?"
+  },
+  {
+   "text": "Mark every location you've found,",
+   "text_es": "Marca tus hallazgos,"
+  },
+  {
+   "text": "hide spoilers from chapters you haven't reached,",
+   "text_es": "evita spoilers de capítulos que aún no juegas"
+  },
+  {
+   "text": "and track the vehicles you own.",
+   "text_es": "y registra tus vehículos."
+  },
+  {
+   "text": "Your progress stays in your browser. No account needed.",
+   "text_es": "Tu progreso se guarda en tu navegador, sin registrarte."
+  },
+  {
+   "text": "Start tracking for free at Vice Replay dot com.",
+   "text_es": "Empieza gratis en Vice Replay punto com."
+  }
+ ],
+ "short_title": "Track your GTA 6 discoveries for free (no account)",
+ "short_title_options": [
+  "Track your GTA 6 discoveries for free (no account)",
+  "GTA 6 progress tracker: mark every spot you find",
+  "Never lose track of the GTA 6 spots you've found"
+ ],
+ "short_description": "A free GTA 6 tracker: mark the map spots you've found, hide spots from chapters you haven't reached, and track the vehicles you own. Your progress stays in your browser: no account, no sign-up. English and Spanish. It counts what we've verified in 2+ guides, not the game's official completion.",
+ "short_es": {
+  "title": "Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)",
+  "title_options": [
+   "Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)",
+   "Marca todo lo que encontraste en GTA 6",
+   "Tracker gratis de GTA 6: lugares y vehículos"
+  ],
+  "description": "Una página gratis para llevar tu progreso en GTA 6: marca los lugares del mapa que ya encontraste, oculta los de capítulos que aún no juegas y registra tus vehículos. Se guarda en tu navegador: sin cuenta y sin registrarte. En español e inglés. Cuenta lo que verificamos con 2+ guías, no el progreso oficial del juego."
+ },
+ "pinned_comment": "How many spots have you found so far? Reply with your count 👇",
+ "short_pinned_comment_es": "¿Cuántos lugares llevas? Responde con tu número 👇",
+ "tags": [
+  "GTA 6",
+  "GTA 6 map",
+  "GTA 6 tracker",
+  "GTA 6 progress",
+  "GTA 6 checklist",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6",
+  "GTAVI"
+ ],
+ "hook_type": "benefit",
+ "first_frame": "a real spot being marked found on the tracker: the counter climbs 11 -> 12 / 40 in the first half-second",
+ "claim_status": "confirmed",
+ "sources": [
+  "Vice Replay: GTA 6 progress tracker (the product shown, filmed from this page): https://vicereplay.com/progress/",
+  "Vice Replay: privacy (browser storage, cookieless page counts): https://vicereplay.com/privacy/"
+ ],
+ "claims": [
+  {
+   "claim": "The tracker marks map spots as found, hides spots from later chapters and tracks owned vehicles",
+   "material": true,
+   "keywords": [
+    "mark",
+    "chapter",
+    "vehicles",
+    "hallazgos",
+    "capítulos",
+    "vehículos"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/progress/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "our own page: every action in the video is a real click on this page, recorded by the renderer (output/gta6-tracker-promo/work-*/render-report.json)",
+     "copies": null
+    },
+    {
+     "url": "https://vicereplay.com/es/progreso/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "the Spanish page, same features, filmed for the Spanish video",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "Progress stays in the browser; no account is needed and progress is never sent to us",
+   "material": true,
+   "keywords": [
+    "browser",
+    "account",
+    "navegador",
+    "registrarte"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/progress/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "page text + code: progress lives in localStorage only; tests/test_progress.py asserts nothing but a counts-only share leaves the browser",
+     "copies": null
+    },
+    {
+     "url": "https://vicereplay.com/privacy/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "privacy page: cookieless page counts (Cloudflare Web Analytics); progress is not collected",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  },
+  {
+   "claim": "The tracker is free",
+   "material": true,
+   "keywords": [
+    "free",
+    "gratis"
+   ],
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/progress/",
+     "type": "official",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "no payment, sign-up or account anywhere on the site",
+     "copies": null
+    }
+   ],
+   "confidence": "high",
+   "wording": "fact",
+   "kind": "game"
+  }
+ ]
+}

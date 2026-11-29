@@ -156,7 +156,8 @@
   "asset_class": "AI narration voice",
   "match": [
    "assets/voice/*",
-   "voice:kokoro"
+   "voice:kokoro",
+   "media/voice-local/*/en/*"
   ],
   "owner": "hexgrad/Kokoro-82M",
   "permission": "Apache-2.0 model licence",
@@ -179,6 +180,36 @@
   ],
   "status": "cleared",
   "notes": "Disclose AI voice if YouTube's altered-content question applies (it doesn't for narration).",
+  "es_note": "vice-replay-es added Nov 22, 2026 (main chat): Spanish-voice versions of Vice Replay Shorts on the owner's Spanish channel; owner approval in content/owner.md (2026-11-22); same conditions apply"
+ },
+ {
+  "id": "piper-voice",
+  "asset_class": "AI narration voice",
+  "match": [
+   "media/voice-local/*/es/*",
+   "voice:piper"
+  ],
+  "owner": "Piper TTS (rhasspy) voice es_MX-claude-high",
+  "permission": "free local voice; licence recorded as Apache-2.0 on Nov 26 (studio/make_video.py piper_tts): re-read the voice's model card before any paid or sponsored use",
+  "license_url": "https://huggingface.co/rhasspy/piper-voices",
+  "commercial_use": "yes",
+  "creator_restrictions": "not allowed on campaigns that ban AI content (Lacy)",
+  "music_rights": "n/a",
+  "campaign": null,
+  "attribution": null,
+  "expires": null,
+  "content_id_risk": "none",
+  "platforms_allowed": [
+   "YouTube",
+   "Instagram",
+   "TikTok"
+  ],
+  "destinations_allowed": [
+   "vice-replay",
+   "vice-replay-es"
+  ],
+  "status": "conditional",
+  "notes": "Generated locally at $0 (no Everygen credits). Website promo narration (studio/promo.py) and Spanish Shorts.",
   "es_note": "vice-replay-es added Nov 22, 2026 (main chat): Spanish-voice versions of Vice Replay Shorts on the owner's Spanish channel; owner approval in content/owner.md (2026-11-22); same conditions apply"
  },
  {

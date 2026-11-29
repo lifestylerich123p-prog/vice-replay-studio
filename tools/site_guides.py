@@ -1428,7 +1428,7 @@ def progress_page(lang="en"):
     os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
     shutil.copy(os.path.join(STUDIO, "site", "assets", "vr-progress.js"), os.path.join(SITE, "js", "vr-progress.js"))
     L = (("Tu progreso en GTA&nbsp;6", "Tus lugares encontrados, tus guardados y tu capítulo del mapa interactivo, en un solo sitio. "
-          "Se guarda solo en este navegador: sin cuenta y no nos llega nada.", "Tu capítulo de la historia",
+          "Tu progreso se guarda solo en este navegador: sin cuenta, y nunca nos llega.", "Tu capítulo de la historia",
           "Todo (sin filtro)", "Solo el número del capítulo, sin detalles de la historia: oculta los lugares que se abren más tarde.",
           "🎯 Lugar del día", "Siguientes para tu capítulo", "Por categoría", "Tus lugares guardados",
           "Todavía no guardaste lugares. En el mapa, toca un pin y luego ☆ Guardar.", "Copia de seguridad",
@@ -1441,7 +1441,7 @@ def progress_page(lang="en"):
           "cada pin del mapa dice cómo se sabe.", "Abrir el mapa", "Activa JavaScript para ver tu progreso.", "Encontrados")
          if es else
          ("Your GTA&nbsp;6 progress", "Your found spots, saved spots and chapter from our interactive map, in one place. "
-          "Saved in this browser only: no account, nothing is sent to us.", "Your story chapter",
+          "Your progress is saved in this browser only: no account, and it's never sent to us.", "Your story chapter",
           "Everything (no filter)", "The chapter number only, no story details: hides spots that open later.",
           "🎯 Today's spot", "Next for your chapter", "By category", "Your saved spots",
           "No saved spots yet. On the map, tap a pin, then ☆ Save.", "Backup",

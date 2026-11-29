@@ -106,5 +106,9 @@
  "gta6-keep-stolen-car": {
   "date": "2026-11-29",
   "note": "Nov 29 main chat: Moses Ch2 + yellow tracker (games.gg, KeenGamer, GTABase, Shacknews); advanced trackers corrected: Pay 'n' Spray after Randy's Mamba GT request Ch4 (Destructoid, Shacknews, VICE), search summaries"
+ },
+ "gta6-tracker-promo": {
+  "date": "2026-11-29",
+  "note": "Product claims re-checked Nov 29: every action in both renders is a real click on /progress/ and /es/progreso/ (render-report.json: counts 12-14/40, 2-3/6 read from the page); progress-in-browser-only covered by tests/test_progress.py; privacy page states cookieless page counts"
  }
 }

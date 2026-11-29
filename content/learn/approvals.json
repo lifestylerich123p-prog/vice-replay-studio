@@ -6975,5 +6975,42 @@
   ],
   "advice": [],
   "video_sha256": "babff97d21fe25e6ed4fc579370b53e09bac007e77fad50b407600ce91ab998f"
+ },
+ "gta6-tracker-promo:short:youtube-en": {
+  "slug": "gta6-tracker-promo",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "BLOCKED",
+  "history": [
+   [
+    "2026-11-29 13:40 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 13:40 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: publish check did not run: /re/__init__.py\", line 177, in search\n    return _compile(pattern, flags).search(string)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nTypeError: expected string or"
+   ]
+  ],
+  "publish": [
+   "2026-12-19",
+   "8:00 AM"
+  ],
+  "title": "Track your GTA 6 discoveries for free (no account)",
+  "video": "output/gta6-tracker-promo/gta6-tracker-promo-short.mp4",
+  "duration": 18.2,
+  "spec_hash": "81c62c2f797d40412773a4160123750964861da236a46b3ae44c8f474cfb31ad",
+  "evaluated_at": "2026-11-29 13:40 ET",
+  "blockers": [
+   "QA: publish check did not run: /re/__init__.py\", line 177, in search\n    return _compile(pattern, flags).search(string)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nTypeError: expected string or bytes-like object, got 'list'\n"
+  ],
+  "reviews": [
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
+  ],
+  "advice": [],
+  "video_sha256": "ce6ef9b763f0beeb423be2e97f2e61d0c81cf41be2c78582b9194c6dfe1c6874"
  }
 }
