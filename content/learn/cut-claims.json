@@ -1,22 +1,61 @@
 {
  "_note": "Rejected-claims registry (owner Nov 28): claims a fact-check cut from a video or the website. studio.sitecheck flags any 'phrase' on vicereplay.com as a PROBLEM, and video scripts must not reuse them. Each entry keeps the original rejection reason, the evidence checked and the verification date. Reconsider an entry ONLY when credible new evidence appears AND an independent fact-check passes (2+ independent sources, python -m studio.approvals factcheck); then set status 'confirmed', add the new sources and date, and keep the history (never delete an entry silently).",
  "claims": [
-  {"phrase": "Benny Moré", "status": "rejected", "from": "gta6-little-cuba-es (video)",
+  {
+   "phrase": "Benny Moré",
+   "status": "rejected",
+   "from": "gta6-little-cuba-es (video)",
    "claim": "Benny Moré plays on the GTA 6 radio",
    "why": "no independent source confirms it on the GTA 6 soundtrack",
    "evidence": "Nov 28 2:04 AM ET re-check (web search, search summaries): Celia Cruz confirmed by GTABase + KeenGamer; no source for Benny Moré",
-   "checked": "2026-11-28"},
-  {"phrase": "Robertiko Ramos", "status": "rejected", "from": "gta6-little-cuba-es (video)",
+   "checked": "2026-11-28"
+  },
+  {
+   "phrase": "Robertiko Ramos",
+   "status": "rejected",
+   "from": "gta6-little-cuba-es (video)",
    "claim": "GTA 6's tattoos are by Cuban artist Robertiko Ramos",
    "why": "single-sourced (Cuban news sites quoting each other), no second independent source",
    "evidence": "Nov 28 2:04 AM ET re-check: no independent confirmation found",
-   "checked": "2026-11-28"},
-  {"phrase": "Gloria and Emilio Estefan", "status": "rejected", "from": "gta6-little-cuba-es (video) + /guides/gta-6-radio-stations/ (website)",
+   "checked": "2026-11-28"
+  },
+  {
+   "phrase": "Gloria and Emilio Estefan",
+   "status": "rejected",
+   "from": "gta6-little-cuba-es (video) + /guides/gta-6-radio-stations/ (website)",
    "claim": "Gloria and Emilio Estefan host Radio La Ola",
    "why": "hosting not confirmed; sources only show Gloria Estefan's music on La Ola's tracklist",
    "evidence": "Nov 28 10:45 AM ET web search: GTABase La Ola page + GTA Wiki list her song, no host credit; Red Bull notes Rockstar hasn't confirmed some station details. Website cell changed to 'Not confirmed yet'",
-   "checked": "2026-11-28"},
-  {"phrase": "Gloria y Emilio Estefan", "status": "rejected", "from": "gta6-little-cuba-es (Spanish description)",
-   "claim": "same as above, Spanish wording", "why": "same as above", "evidence": "same as above", "checked": "2026-11-28"}
+   "checked": "2026-11-28"
+  },
+  {
+   "phrase": "Gloria y Emilio Estefan",
+   "status": "rejected",
+   "from": "gta6-little-cuba-es (Spanish description)",
+   "claim": "same as above, Spanish wording",
+   "why": "same as above",
+   "evidence": "same as above",
+   "checked": "2026-11-28"
+  },
+  {
+   "phrase": "muchos se quedaron en Hialeah",
+   "status": "rejected",
+   "from": "gta6-hialeah-balsero-es (video)",
+   "claim": "Many 1994 rafters settled in Hialeah",
+   "why": "no reliable source ties the 1994 rafters to Hialeah specifically (only a fan wiki says it)",
+   "evidence": "Nov 29 re-check (web search, summaries): Wikipedia's 1994 rafter crisis page and the University of Miami exhibit cover the crisis and Cuban exiles in Miami-Dade generally; gta.wiki was the only source for the Hialeah settlement line",
+   "date": "2026-11-29",
+   "reconsider": "only with a reliable source on where the 1994 rafters settled"
+  },
+  {
+   "phrase": "many stayed in Hialeah",
+   "status": "rejected",
+   "from": "gta6-hialeah-balsero-es (English mirror)",
+   "claim": "Many 1994 rafters settled in Hialeah",
+   "why": "same as above",
+   "evidence": "same as above",
+   "date": "2026-11-29",
+   "reconsider": "same as above"
+  }
  ]
 }

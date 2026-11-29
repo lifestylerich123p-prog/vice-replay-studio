@@ -2265,27 +2265,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-29 06:29 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 06:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-29 06:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
    "2026-12-04",
    "7:00 PM"
   ],
-  "title": "GTA 6: ¿dónde está HIALEAH? 🇨🇺 #GTA6 #Shorts",
+  "title": "GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts",
   "video": "output/gta6-hialeah-balsero-es/gta6-hialeah-balsero-es-short-es.mp4",
-  "duration": 26.2,
-  "spec_hash": "dc874379977b535b1135db141a76b49fabdc07b5b3a77d89d68964d1fa4b9ecb",
-  "evaluated_at": "2026-11-29 03:58 ET",
+  "duration": 21.7,
+  "spec_hash": "61a04d73923c7e59f599a946378256e3f558a04e0a73d6e023b2e7bd1d34639d",
+  "evaluated_at": "2026-11-29 06:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
   "advice": [
-   "hook: Short 'short' opens with a question as a TEST (\"Where's Hialeah in GTA 6?\"); compare its % viewed with statement hooks in studio.xplat before using it again",
-   "facts: Short 'short' makes a 'nothing yet' claim (\"hasn't confirmed\") that can stop being true within hours (Nov 23: 'zero patch notes' was outdated the same afternoon). Re-check it within 2 h of the slot, or say it as a dated fact (\"3 updates in 10 days\")",
-   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "hook: Short 'short' opens with a question as a TEST ('Hialeah in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again",
+   "facts: Short 'short' makes a 'nothing yet' claim (\"hasn't said\") that can stop being true within hours (Nov 23: 'zero patch notes' was outdated the same afternoon). Re-check it within 2 h of the slot, or say it as a dated fact (\"3 updates in 10 days\")"
   ],
-  "video_sha256": "8360ade88ff3777a809a8fd8c4be669bbc8a117f57c88ced2210197d739c8319"
+  "video_sha256": "8380726eb3f241b32605d4ab20bca486cb2ba5aec734bfdf94e2534679add866"
  },
  "gta6-shoe-store-where:short:youtube-es": {
   "slug": "gta6-shoe-store-where",
