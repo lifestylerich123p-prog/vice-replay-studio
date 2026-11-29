@@ -942,23 +942,31 @@
   "2026-11-29": {
    "window_et": [
     "2026-11-29T00:00-05:00",
-    "2026-11-29T16:07-05:00"
+    "2026-11-29T17:22-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-11-29T16:07-05:00",
+   "read_at_et": "2026-11-29T17:22-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 72,
-   "visits": 36,
+   "page_views": 87,
+   "visits": 38,
    "bot_page_views": 0,
    "pages": {
     "/links/": [
-     15,
+     18,
      4
     ],
     "/guides/gta-6-map-leonida-places/": [
-     9,
+     12,
      3
+    ],
+    "/guides/gta-6-stolen-cars-guide/": [
+     8,
+     3
+    ],
+    "/progress/": [
+     8,
+     2
     ],
     "/": [
      8,
@@ -972,28 +980,32 @@
      6,
      0
     ],
-    "/progress/": [
-     6,
-     2
-    ],
-    "/guides/gta-6-stolen-cars-guide/": [
-     5,
-     3
-    ],
     "/es/guias/mapa-gta-6/": [
      3,
      0
+    ],
+    "/es/guias/gta-6-premios-game-awards/": [
+     3,
+     3
     ],
     "/contact/": [
      3,
      3
     ],
-    "/es/guias/gta-6-premios-game-awards/": [
+    "/gear/": [
      2,
-     2
+     0
     ],
     "/es/": [
      2,
+     0
+    ],
+    "/v/channel-map/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-xbox-storage-size/": [
+     1,
      0
     ],
     "/guides/gta-6-launch-live/": [
@@ -1008,10 +1020,6 @@
      1,
      1
     ],
-    "/gear/": [
-     1,
-     0
-    ],
     "/v/canal-es-guias/": [
      1,
      1
@@ -1024,12 +1032,12 @@
    "pages_truncated": false,
    "refs": {
     "vicereplay.com": [
-     36,
+     49,
      0
     ],
     "": [
-     17,
-     17
+     19,
+     19
     ],
     "l.instagram.com": [
      6,
@@ -1049,29 +1057,29 @@
     ]
    },
    "devices": {
-    "desktop": 42,
-    "mobile": 30
+    "desktop": 54,
+    "mobile": 33
    },
    "countries": {
     "US": [
-     44,
+     48,
      24
     ],
     "BR": [
      16,
      4
     ],
-    "BE": [
-     5,
+    "PK": [
+     11,
      3
+    ],
+    "BE": [
+     7,
+     4
     ],
     "SE": [
      5,
      3
-    ],
-    "PK": [
-     2,
-     2
     ]
    },
    "clicks": [
@@ -1121,6 +1129,12 @@
      "2026-11-29T20:00:00Z",
      "/v/ig/",
      "l.instagram.com",
+     1
+    ],
+    [
+     "2026-11-29T21:00:00Z",
+     "/v/channel-map/",
+     "",
      1
     ]
    ]
