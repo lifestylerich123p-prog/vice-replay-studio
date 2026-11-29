@@ -55,4 +55,5 @@ experiment (location Shorts from Dec 7).
 > Independent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' official
 > Leonida map.
 
-Reply "update channel page" and the main chat applies both through the API and reads them back.
+**Applied Nov 29 ~13:54 UTC** (owner: "update channel page"): trailer nbxIU7S67c4 + the description above, read back from
+the API. Measured as experiment `en-channel-page` (before/after, 14 days each).

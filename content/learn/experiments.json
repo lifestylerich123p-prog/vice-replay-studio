@@ -136,6 +136,22 @@
    "period": "Nov 30 - Dec 14",
    "experiment_slots": {},
    "applied": []
+  },
+  {
+   "id": "en-channel-page",
+   "lang": "en",
+   "variable": "channel page identity (trailer + description)",
+   "status": "applied 2026-11-29 13:54 UTC (owner approved)",
+   "variant": "trailer = map secrets long guide (nbxIU7S67c4); description = map + how-to promise, 52-spot map, car guide link",
+   "control": "the 14 days before (tier-list trailer jQbv5GPR3dk, older description)",
+   "why": "subscriber-conversion.md: channel page promised tier lists/streamer stories; 0.0 subs per 1,000 engaged views on location Shorts",
+   "measure": "subscribers gained per 1,000 engaged views (channel, Analytics API) and YT_CHANNEL traffic views, 14 days after vs 14 days before; confounded by everything else that changes, so read as a before/after signal, not proof",
+   "success": "subs per 1,000 engaged views up with no drop in views",
+   "period": "Nov 29 - Dec 13",
+   "experiment_slots": {},
+   "applied": [
+    "channel page"
+   ]
   }
  ],
  "results": []

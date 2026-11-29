@@ -1,11 +1,15 @@
-# Channel page update: proposal for owner approval (NOT applied)
+# Channel page update
+
+**English: APPLIED Nov 29, 2026 ~13:54 UTC** after the owner's "update channel page" (tools/channel_branding.py --apply;
+YouTube API read-back confirmed trailer nbxIU7S67c4 and the new description; keywords unchanged).
+**Spanish: NOT applied** (waits for "actualiza el canal").
 
 Why (content/learn/subscriber-conversion.md): viewers who tap the channel name land on a page that promises formats we no
 longer make, with a trailer that doesn't show what the channel is for. Nothing here is applied until the owner replies
 **"update channel page"** (English), **"actualiza el canal"** (Spanish), or both. Then the main chat changes only these
 fields through the YouTube API (brandingSettings) and reads them back. Each channel is decided separately.
 
-## English channel (@ViceReplayTV-q8s)
+## English channel (@ViceReplayTV-q8s) — applied Nov 29
 
 | Field | Now | Proposed |
 |---|---|---|

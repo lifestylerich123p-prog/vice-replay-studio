@@ -1,5 +1,6 @@
 """Vice Replay channel page: description, keywords and the trailer non-subscribers see (owner, Nov 24, 2026: "continue to
-modify channel and system to help get better views").
+modify channel and system to help get better views"). Nov 29: owner approved docs/CHANNEL-PAGE-PROPOSAL.md (English):
+map/how-to description + map secrets guide as the trailer.
 
 Why (Nov 24 data): YouTube search brought 22% of our views and the map / "where to find" Shorts are the format that
 works, but the description led with streamer news and the channel trailer was a long video with 0 views.
@@ -16,23 +17,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from studio.flops import API, get, token  # noqa: E402
 from studio.youtube_upload import channel_ids, req  # noqa: E402
 
-DESCRIPTION = """Where to find everything in GTA 6: easter eggs, secrets, bonus cars and shops, pinned on Rockstar's official map, plus the day's GTA 6 news. No story spoilers. 🗺️🌴
+DESCRIPTION = """GTA 6 answers, pinned on Rockstar's official map: where to find shops, secrets, cars and animals, and how things work (cars, money, controls). Every fact checked in 2+ sources; no story spoilers. 🗺️🌴
 
-🗺️ Interactive GTA 6 map (zoom to street names, 30+ spots): https://vicereplay.com/guides/gta-6-map-leonida-places/
-🔥 GTA 6 guides, deals & gear: https://vicereplay.com/links
+🗺️ Free interactive GTA 6 map (52 spots, tracks what you've found): https://vicereplay.com/guides/gta-6-map-leonida-places/
+🚗 Keep, register and sell cars: https://vicereplay.com/guides/gta-6-stolen-cars-guide/
+🔥 All guides: https://vicereplay.com/links
 
-New Shorts every day: where-to-find map guides, tier lists, streamer stories and the numbers behind GTA 6, every fact checked against two or more sources.
+A new GTA 6 Map Spot every morning, how-to tutorials every week.
 
-Noticias y guías de GTA 6 en español: @vicereplayes
+Español: @vicereplayes
 
-Run it back. ⏪
-
-Independent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' official Leonida map. Sources are listed in every description."""
+Independent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' official Leonida map."""
 
 KEYWORDS = ('"GTA 6" "GTA VI" "GTA 6 map" "GTA 6 easter eggs" "GTA 6 secrets" "GTA 6 locations" "where to find GTA 6" '
             '"GTA 6 interactive map" "GTA 6 tips" "GTA 6 news" "Vice City" Leonida "Grand Theft Auto VI" "GTA 6 Shorts" '
             '"GTA 6 tier list" "GTA 6 Ultimate Edition" "Vice Replay"')
-TRAILER = "jQbv5GPR3dk"  # "GTA 6 tier list: Vice City is only B tier" (613 views, our best recent Short); was EJOdYW3sx44 (0)
+TRAILER = "nbxIU7S67c4"  # Nov 29 owner "update channel page": the map secrets long guide (was jQbv5GPR3dk, a tier list)
 
 
 def main():
