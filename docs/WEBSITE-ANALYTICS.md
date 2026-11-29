@@ -8,6 +8,7 @@
 | Google Analytics 4 | not set up | sessions, sources, engagement; needed later for ad networks (Mediavine asks for GA4) | owner: create a GA4 property (we add the tag + update /privacy/); optional |
 | Bing Webmaster Tools | not connected (Windsor has a connector) | Bing clicks/impressions | owner: connect in Windsor (read-only); optional |
 | Hosting logs | none we can read (static hosting) | — | — |
+| Cloudflare zone Overview (Unique Visitors / Total Requests / Data Served) | **always 0, not a visitor count** (checked Nov 29: the site answers from GitHub Pages, `server: GitHub.com`, no `cf-ray`, so no request passes Cloudflare's proxy) | nothing for this site | none: read Web Analytics instead (dashboard: Analytics & Logs → Web Analytics → vicereplay.com) |
 
 Rules: read-only scopes only, never account-wide admin; until a source is readable the daily report says
 "not measurable yet" (never an estimate).
