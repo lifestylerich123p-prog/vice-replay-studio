@@ -102,6 +102,21 @@ def _merchant_links(doc):
     return out
 
 
+def _unapproved_hosts(doc):
+    try:
+        cfg = json.loads((ROOT / "site" / "affiliates.json").read_text())
+    except (OSError, ValueError):
+        return []
+    bad = set(cfg.get("unapproved_link_hosts", []))
+    ok = {h for m in cfg.get("merchants", {}).values() if m.get("enabled") for h in m.get("link_domains", [])}
+    found = []
+    for href in re.findall(r'<a\s[^>]*href="(https?://[^"]+)"', doc):
+        host = (urllib.parse.urlparse(html.unescape(href)).hostname or "").lower()
+        if host in bad and host not in ok and host not in found:
+            found.append(host)
+    return found
+
+
 def _other_affiliate(doc):
     """A non-Amazon affiliate link counts like a tagged Amazon link for the licensing-hold rules."""
     import types
@@ -147,6 +162,9 @@ def check_site(site=SITE):
                                 f"(site/affiliates.json status {info.get('status', '?')}): {host}")
             if "sponsored" not in (re.search(r'rel="([^"]*)"', tag) or [None, ""])[1]:
                 problems.append(f"affiliate link without rel=\"sponsored\" on {url}: {host}")
+        for host in _unapproved_hosts(doc):  # Nov 29: no tracking links for programs we aren't approved in
+            problems.append(f"affiliate network link for an unapproved program on {url}: {host} "
+                            "(site/affiliates.json unapproved_link_hosts; e.g. Newegg via Rakuten is on hold)")
         amz_tagged = re.search(r'href="https?://(www\.)?amazon\.com/[^"]*tag=', doc)
         other = _other_affiliate(doc)
         if other:  # owner Nov 29: the general disclosure sits before the first non-Amazon affiliate link

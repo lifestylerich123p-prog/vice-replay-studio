@@ -51,6 +51,10 @@
   [].slice.call(root.querySelectorAll("#vr-calc input, #vr-calc select")).forEach(function (el) {
     el.addEventListener("input", calc); el.addEventListener("change", calc);
   });
-  var start = (location.hash || "").slice(1) || load();
+  var hash = (location.hash || "").slice(1), start = hash || load();
   if (start) pick(start, false); else calc();
+  // A link from a storage guide (/gear/#ps5, #xsx, #vr-advisor) lands on the advisor, not the top of the page.
+  if (hash && (hash === "vr-advisor" || D.platforms.some(function (p) { return p.id === hash; }))) {
+    try { root.scrollIntoView(); } catch (e) { /* old browsers */ }
+  }
 })();

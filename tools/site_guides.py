@@ -651,6 +651,26 @@ def with_notice(slug, body, lang):
             return body[:end] + "\n" + box + body[end:]
     return box + body
 
+ADVISOR_LINKS = {"gta-6-storage": "", "gta-6-best-ssd": "ps5", "gta-6-ps5-pro-worth-it": "ps5pro", "gta-6-xbox-storage-size": "xsx",
+                 "espacio-gta-6": "", "mejor-ssd-gta-6": "ps5", "ps5-pro-gta-6-vale-la-pena": "ps5pro",
+                 "gta-6-xbox-almacenamiento": "xsx"}
+
+
+def with_advisor_link(slug, body, lang):
+    """Nov 29 (owner: help visitors choose compatible storage): storage guides point to the gear advisor, opened on the
+    right console. A plain internal link (no affiliate link added here); placed before the first section heading."""
+    if slug not in ADVISOR_LINKS or 'class="vradv-link"' in body:
+        return body
+    es = lang == "es"
+    href = ("/es/equipo/#" if es else "/gear/#") + (ADVISOR_LINKS[slug] or "vr-advisor")
+    box = (f'<div class="box vradv-link"><h3>{"¿Qué disco sirve para tu consola?" if es else "Which drive works with your console?"}</h3>'
+           f'<p>{"Elige tu consola en nuestro asesor gratis: las reglas de las páginas de soporte de PlayStation y Xbox y una calculadora de espacio." if es else "Pick your console in our free advisor: the rules from PlayStation and Xbox support pages, plus a storage calculator."}</p>'
+           f'<div class="btns"><a class="item" href="{href}">{"Abrir el asesor de almacenamiento" if es else "Open the storage advisor"}'
+           '<span aria-hidden="true">→</span></a></div></div>')
+    i = body.find("<h2")
+    return body[:i] + box + body[i:] if i >= 0 else body + box
+
+
 def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lead=True):
     faq = faq or FAQS.get(slug)
     body = with_notice(slug, body, lang)
@@ -672,6 +692,7 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
     body = with_toc(body, lang)
     body = with_watch(slug, body, lang)
     body = soften_gear(slug, body, lang)
+    body = with_advisor_link(slug, body, lang)
     if lang == "es":
         body = es_gear(body)
     sub = ""

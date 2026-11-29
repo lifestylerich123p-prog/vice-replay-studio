@@ -40,7 +40,68 @@
    "link_domains": [
     "razer.a9yw.net",
     "rzr.to"
+   ],
+   "evidence_log": [
+    {
+     "date": "2026-11-29",
+     "source": "connected Gmail (read-only)",
+     "note": "Impact email from 'Razer Affiliate Program' at 14:17 UTC: invitation to the program + partner account created (username ViceReplayTV). Invitation/account only: no contract terms in it. Status unchanged: terms, permitted methods and regions still unverified."
+    }
    ]
+  },
+  "newegg": {
+   "name": "Newegg",
+   "network": "Rakuten Advertising",
+   "status": "ON_HOLD_FLORIDA_ELIGIBILITY",
+   "enabled": false,
+   "joined": false,
+   "agreement_accepted": false,
+   "tracking_link_available": false,
+   "eligibility_email_sent": "yes: owner confirmed; also seen in the connected Gmail's Sent folder (Nov 29 14:48 UTC); no bounce seen",
+   "response_received": "no (checked Nov 29)",
+   "commission_rate": "in the private record (offer reviewed, not an active agreement)",
+   "may_publish_links": false,
+   "requires_owner_approval": true,
+   "private_record": "Drive > Creator HQ > 'Vice Replay — affiliate programs (private record)' (offer details, concerns, follow-up draft; the repos are public, so no agreement text here)",
+   "next": "wait for Newegg's written answer; a follow-up draft is ready for owner review if there's no answer by about Dec 11-17; never send it or accept terms automatically"
+  },
+  "steelseries": {
+   "name": "SteelSeries",
+   "status": "APPLICATIONS_CLOSED",
+   "enabled": false,
+   "joined": false,
+   "note": "owner's application attempt Nov 29: applications unavailable. Don't re-apply repeatedly or create extra accounts."
   }
- }
+ },
+ "networks": {
+  "rakuten": {
+   "name": "Rakuten Advertising",
+   "publisher_account": "created by the owner Nov 29; login activation email received (link valid 48 h); status otherwise unverified (no access from the chat)",
+   "partnered_advertisers": "none verified",
+   "pending_applications": "none known (Newegg: NOT applied)",
+   "note": "an active publisher account does not mean any advertiser approved Vice Replay"
+  },
+  "impact": {
+   "name": "Impact",
+   "partner_account": "active login Nov 29 (Razer invitation); an earlier partner application was declined Nov 18",
+   "brands": "Razer (invited; terms unverified)"
+  }
+ },
+ "unapproved_link_hosts": [
+  "click.linksynergy.com",
+  "linksynergy.com",
+  "www.anrdoezrs.net",
+  "www.dpbolvw.net",
+  "www.jdoqocy.com",
+  "www.kqzyfj.com",
+  "www.tkqlhce.com",
+  "www.awin1.com",
+  "shareasale.com",
+  "www.shareasale.com",
+  "goto.walmart.com",
+  "goto.target.com",
+  "bestbuy.7tiv.net",
+  "rover.ebay.com"
+ ],
+ "_note_unapproved": "Affiliate redirect hosts of networks/merchants we haven't been approved for. studio.sitecheck fails the build if a link to one of them doesn't belong to an enabled merchant above."
 }

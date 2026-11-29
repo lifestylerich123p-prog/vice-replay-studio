@@ -160,6 +160,22 @@ class MerchantFlag(unittest.TestCase):
         self.assertIsNone(cfg["razer"]["commission_rate"])
         self.assertEqual(cfg["razer"]["tracking_url"], "https://razer.a9yw.net/xJgQa1")
 
+    def test_unapproved_network_link_is_a_problem(self):
+        from unittest import mock
+        link = '<a href="https://click.linksynergy.com/deeplink?id=x&mid=1" rel="sponsored noopener">Newegg</a>'
+        site = SiteCheck().build({"/gear/": page("Gear", "/gear/", self.GENERAL + link)}, ["/gear/"])
+        with mock.patch("studio.sitecheck._licensing", return_value={}):
+            text = " | ".join(check_site(site)["problems"])
+        self.assertIn("affiliate network link for an unapproved program on /gear/: click.linksynergy.com", text)
+
+    def test_real_config_keeps_newegg_on_hold(self):
+        cfg = json.loads((Path(__file__).resolve().parent.parent / "site" / "affiliates.json").read_text())
+        n = cfg["merchants"]["newegg"]
+        self.assertEqual(n["status"], "ON_HOLD_FLORIDA_ELIGIBILITY")
+        self.assertFalse(n["enabled"] or n["joined"] or n["may_publish_links"] or n["tracking_link_available"])
+        self.assertEqual(cfg["merchants"]["steelseries"]["status"], "APPLICATIONS_CLOSED")
+        self.assertIn("click.linksynergy.com", cfg["unapproved_link_hosts"])
+
 
 if __name__ == "__main__":
     unittest.main()
