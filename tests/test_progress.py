@@ -84,3 +84,28 @@ class FeatureCounts(unittest.TestCase):
         self.assertNotIn("type='module' src='https://static.cloudflareinsights.com", BUILD)
         self.assertIn("Disallow: /e/", BUILD)
         self.assertIn('id="vr-nocount"', BUILD)
+
+
+class CompanionFeatures(unittest.TestCase):
+    """Nov 29 (owner: nearest unfinished spot, route suggestions, category completion, what's left, companion mode)."""
+
+    def test_route_is_labelled_straight_line_not_road_directions(self):
+        self.assertIn("Straight-line order between pins, not in-game roads.", MAP)
+        self.assertIn("Orden en línea recta entre pines, no por carreteras del juego.", MAP)
+        self.assertIn("!(myChap && p.ch && p.ch > myChap)", MAP)     # spoiler-free: never routes into later chapters
+        self.assertIn('vrEvent("route")', MAP)
+
+    def test_category_percent_and_whats_left(self):
+        self.assertIn('"%)"', DASH)
+        self.assertIn("T.left", DASH)
+        self.assertIn('"left": "What\'s left"', BUILD)
+        self.assertIn('"left": "Lo que falta"', BUILD)
+
+    def test_companion_mode_stores_and_sends_nothing(self):
+        part = DASH[DASH.find("mobile companion mode"):DASH.find('window.addEventListener("storage"')]
+        self.assertIn('navigator.wakeLock.request("screen")', part)
+        self.assertNotIn("localStorage", part)
+        self.assertNotIn("vrEvent", part)
+
+    def test_guide_links_only_to_existing_pages(self):
+        self.assertIn('os.path.exists(os.path.join(SITE, g[lang].strip("/"), "index.html"))', BUILD)

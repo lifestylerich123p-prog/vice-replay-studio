@@ -1,16 +1,21 @@
 {
- "pages": 255,
+ "pages": 260,
  "indexable": 83,
  "sitemap": 83,
  "weakly_linked": [],
  "problems": [],
  "warnings": [
   "no meta description on /e/catdone/",
+  "no meta description on /e/export/",
   "no meta description on /e/filter/",
   "no meta description on /e/first/",
+  "no meta description on /e/guide/",
+  "no meta description on /e/import/",
   "no meta description on /e/mark/",
   "no meta description on /e/reset/",
+  "no meta description on /e/route/",
   "no meta description on /e/test/",
+  "no meta description on /e/uncompleted/",
   "no meta description on /e/vehicle/",
   "title over 70 characters on /es/guias/dardos-gta-6/ (71)",
   "title over 70 characters on /guides/gta-6-black-friday/ (72)",
@@ -22,8 +27,9 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "site checkout has uncommitted changes (12 file(s)): publish or discard them"
  ],
  "site_commit": "66e9fcf5cc40",
- "checked_at": "2026-11-29T23:01"
+ "checked_at": "2026-11-29T23:19"
 }

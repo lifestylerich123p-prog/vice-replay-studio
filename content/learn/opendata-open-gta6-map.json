@@ -1,0 +1,72 @@
+{
+ "source": "Open GTA 6 Map",
+ "repo": "https://github.com/fbritoferreira/gta6",
+ "commit": "a1eda8d82b21e452be02196f0f26a7b120d72d6d",
+ "commit_date": "2026-11-28T20:41:15+00:00",
+ "checked": "2026-11-29",
+ "update_frequency": "50 commits Nov 21-28, 2026 (several data syncs a day)",
+ "files": {
+  "locations.json": {
+   "sha256": "289628eedbf72f6139df570fc96071fbf2102149bd23920d6a2783789e3a1631",
+   "bytes": 2048012
+  },
+  "places.json": {
+   "sha256": "aeb79b2fd5f89cda1dcdf8c9fe78a459cbae6744729f402ea77cd19f27f60f0a",
+   "bytes": 272169
+  },
+  "categories.json": {
+   "sha256": "edde77e27eb61a0f07f4a6dbfba78890eb4e674071317b641a32098b2273ef38",
+   "bytes": 8239
+  },
+  "districts.json": {
+   "sha256": "087020dd1f64b2c466b92e98c46997cc68e25a731c960d5d62c834955e3e13a5",
+   "bytes": 73277
+  },
+  "removed.json": {
+   "sha256": "d1f7102afb99f76d358e65a54d7cb3cf5e6d527398e0523c3a6050deec047710",
+   "bytes": 5057
+  }
+ },
+ "counts": {
+  "locations": 5838,
+  "places": 1021,
+  "removed_ids": 56,
+  "screenshots": 1470,
+  "confidence": {
+   "community": 3097,
+   "not stated": 2741
+  },
+  "locations_with_source_urls": 1
+ },
+ "licence": {
+  "declared": "CC BY 4.0 for 'the data, tiles and other original material'; excludes Rockstar/Take-Two names, logos, map art and in-game screenshots",
+  "credit_requested": "Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0, with a link to the repository",
+  "concerns": [
+   "commit notes say new locations are synced from another site's categories (gtabase): third-party data the author may not be able to license",
+   "coastline traced from Rockstar's printable map",
+   "screenshots are in-game images (excluded by the repo's own licence)"
+  ],
+  "use": "LEAD SOURCE ONLY: compare and research; nothing republished or shown as ours; a record reaches our map only after OUR verification (2+ independent guides or the official map) with a new stable id"
+ },
+ "ids": "stable string ids (e.g. footwear-001); removed ids kept with reasons in removed.json",
+ "coordinates": "1024-unit square (Leaflet CRS.Simple, lat = -y); affine-compatible with Rockstar's 5775x7900 poster (our space)",
+ "transform": {
+  "T": [
+   [
+    0.08012709716901249,
+    -0.0030756576216658745
+   ],
+   [
+    -0.0011030442457287911,
+    0.08196929413626187
+   ],
+   [
+    170.74281516961892,
+    175.44609448768512
+   ]
+  ],
+  "fitted_on": "12 shared spots (shops, events) matched by name",
+  "median_residual_units": 12.9,
+  "poster_px_per_unit": 12.3
+ }
+}

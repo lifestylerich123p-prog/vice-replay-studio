@@ -14,7 +14,7 @@
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
   // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
   // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
-  var EVENTS = {first: 1, mark: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1}, SENT = {};
+  var EVENTS = {first: 1, mark: 1, uncompleted: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -112,7 +112,12 @@
       var all = tracked.filter(function (p) { return p.cat === c; });
       if (!all.length) return "";
       var g = all.filter(function (p) { return found[p.id]; }).length;
-      return '<li><a href="' + D.map + "?layer=" + c + '">' + esc(D.cats[c]) + "</a>: " + g + " / " + all.length + "</li>";
+      var left = all.filter(function (p) { return !found[p.id]; });
+      return '<li><a href="' + D.map + "?layer=" + c + '">' + esc(D.cats[c]) + "</a>: " + g + " / " + all.length +
+        " (" + Math.round(g * 100 / all.length) + "%)" + (left.length ? '<details><summary>' + esc(T.left) + " (" + left.length + ")</summary><ul>" +
+        left.map(function (p) { return '<li><a href="' + D.map + "#" + esc(p.id) + '">' + esc(p.t) + "</a>" +
+          (p.ch && chap && p.ch > chap ? " <small>🔒 " + esc(T.chapter) + " " + p.ch + "</small>" : "") + "</li>"; }).join("") +
+        "</ul></details>" : "") + "</li>";
     }).join("");
 
     var saved = Object.keys(fav).map(function (k) { return byId[k] || byId[alias[k]]; })
@@ -142,6 +147,7 @@
       if (!Object.keys(found).length && !Object.keys(owned).length) vrEvent("first");
       if (found[id]) delete found[id]; else found[id] = 1;
       if (!save(KEY, found)) $("vrme-msg").textContent = T.noStorage;
+      if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
         var pin = D.pins.filter(function (x) { return x.id === id; })[0];
@@ -179,6 +185,7 @@
 
   // Backup: a JSON file the player keeps; nothing leaves the device.
   $("vrme-export").addEventListener("click", function () {
+    vrEvent("export");
     read();
     var out = {app: "vicereplay-progress", v: 2, exported: new Date().toISOString(),
                found: Object.keys(found), saved: Object.keys(fav), chapter: chap, vehicles: Object.keys(owned)};
@@ -202,6 +209,7 @@
         $("vrme-msg").textContent = T.badFile; e.target.value = ""; return;
       }
       read();
+      vrEvent("import");
       var added = 0, skipped = 0;
       function take(list, obj) {
         list.forEach(function (k) {
@@ -224,6 +232,23 @@
     r.readAsText(f);
   });
 
+  // Nov 29 (owner: mobile companion mode): keep the phone's screen on while playing (Screen Wake Lock). Nothing is
+  // stored or sent; the browser drops the lock when the tab is hidden, so it's asked again when the page comes back.
+  var awake = $("vrme-awake"), lock = null, want = false;
+  function setAwake() { awake.textContent = lock ? T.keepOff : T.keepOn; }
+  function grab() {
+    navigator.wakeLock.request("screen").then(function (l) {
+      lock = l; setAwake();
+      l.addEventListener("release", function () { lock = null; setAwake(); });
+    }).catch(function () { want = false; $("vrme-awake-msg").textContent = T.keepNo; });
+  }
+  if (awake && "wakeLock" in navigator) {
+    awake.hidden = false; setAwake();
+    awake.addEventListener("click", function () {
+      if (lock) { want = false; lock.release(); } else { want = true; grab(); }
+    });
+    document.addEventListener("visibilitychange", function () { if (want && !lock && document.visibilityState === "visible") grab(); });
+  }
   window.addEventListener("storage", function (e) { if ([KEY, FAV, CHAP, VEH].indexOf(e.key) >= 0) render(); });  // map open in another tab
   if (!save("vr-me-test", 1)) $("vrme-msg").textContent = T.noStorage;
   try { localStorage.removeItem("vr-me-test"); } catch (x) { /* private mode */ }

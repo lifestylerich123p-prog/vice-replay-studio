@@ -98,6 +98,12 @@ footer a{display:inline-block;padding:6px 0}
 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 STUDIO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# pin id (or "cat:<category>") -> the guide that answers it, per language (checked to exist at build time)
+PIN_GUIDES = {
+    "flip-flop-house-shoe-store": {"en": "/guides/gta-6-shoe-stores/", "es": "/es/guias/tienda-de-zapatos-gta-6/"},
+    "cat:eggs": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
+    "moses-sell-stolen-cars": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
+}
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
 FONT_H = os.path.join(STUDIO, "assets/fonts/Anton.ttf"); FONT_B = os.path.join(STUDIO, "assets/fonts/Montserrat.ttf")
 OFFICIAL = os.path.join(STUDIO, "media/official")
@@ -1107,6 +1113,10 @@ def interactive_map(lang="en", only=None):
             pins[-1]["old"] = meta["old"]
         if "ch" in meta:
             pins[-1]["ch"] = meta["ch"]
+        # Nov 29 (owner: location-specific guide links): only where a guide page really answers that spot
+        g = PIN_GUIDES.get(slug) or PIN_GUIDES.get("cat:" + p["cat"])
+        if g and os.path.exists(os.path.join(SITE, g[lang].strip("/"), "index.html")):
+            pins[-1]["g"] = g[lang]
         v = (vids.get(slug) or {}).get(lang)
         if v:
             pins[-1]["v"], pins[-1]["vl"] = v["id"], 1 if v.get("long") else 0
@@ -1425,6 +1435,8 @@ def progress_page(lang="en"):
     vehicles = [{"id": v["id"], "name": v["name"], "cat": v["category"][lang], "acq": v["acquisition"][lang],
                  **({"ch": v["chapter"]} if v.get("chapter") else {})} for v in vdata["vehicles"]]
     t = ({"chapter": "capítulo", "found": "Encontrado", "mark": "Marcar encontrado", "foundOf": "encontrados ({pct}%)",
+          "left": "Lo que falta", "keepOn": "🔆 Mantener la pantalla encendida mientras juegas", "keepOff": "🔆 Pantalla encendida: toca para apagarla",
+          "keepNo": "Este navegador no puede mantener la pantalla encendida.",
           "owned": "Lo tengo", "markOwned": "Marcar que lo tengo", "later": "más adelante", "noChapter": "sin elegir",
           "shareText": "Mi progreso en GTA 6: {got}/{total} lugares del mapa y {own}/{veh} vehículos. Lleva el tuyo gratis, sin cuenta:",
           "shared": "¡Compartido!", "copied": "Texto copiado: pégalo donde quieras.",
@@ -1435,6 +1447,8 @@ def progress_page(lang="en"):
           "noStorage": "Tu navegador no está guardando el progreso (¿modo privado?). Descarga una copia antes de cerrar."}
          if es else
          {"chapter": "chapter", "found": "Found", "mark": "Mark found", "foundOf": "found ({pct}%)",
+          "left": "What's left", "keepOn": "🔆 Keep the screen on while you play", "keepOff": "🔆 Screen stays on: tap to stop",
+          "keepNo": "This browser can't keep the screen on.",
           "owned": "Owned", "markOwned": "Mark owned", "later": "later", "noChapter": "not set",
           "shareText": "My GTA 6 progress: {got}/{total} map spots and {own}/{veh} vehicles. Track yours free, no account:",
           "shared": "Shared!", "copied": "Copied: paste it anywhere.",
@@ -1511,6 +1525,7 @@ def progress_page(lang="en"):
                           ".vrme-start{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;"
                           "background:#d6006f;color:#fff;font-weight:700;text-decoration:none}</style>")
     body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>' + howto
+            + '<p class="vrme-js"><button type="button" id="vrme-awake" hidden></button> <span id="vrme-awake-msg" class="fine"></span></p>'
             + f'<noscript><p class="note">{L[17]}</p></noscript>'
             + f'<section id="vr-me"><div class="vrme-js">'
             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'

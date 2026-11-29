@@ -36,7 +36,7 @@ BEACON = ('<!-- Cloudflare Web Analytics (cookieless; off in browsers that chose
 OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' src='https://static\.cloudflareinsights\.com/beacon\.min\.js' data-cf-beacon='\{\"token\": \"[0-9a-f]+\"\}'></script>(?:<!-- End Cloudflare Web Analytics -->)?"
 # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
 # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
-EVENTS = ("first", "mark", "filter", "catdone", "reset", "vehicle")
+EVENTS = ("first", "mark", "uncompleted", "filter", "catdone", "reset", "vehicle", "guide", "export", "import", "route")
 
 
 def event_page(name):

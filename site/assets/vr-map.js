@@ -15,6 +15,8 @@
                 fav: "Guardar", faved: "Guardado", favs: "Solo guardados", today: "🎯 Lugar del día",
                 tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro",
                 chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo", src: "Fuentes (guías)",
+                nearest: "📍 El más cercano sin encontrar", route: "🧭 Ruta: 5 cercanos", readGuide: "📖 Leer la guía",
+                routeNote: "Orden en línea recta entre pines, no por carreteras del juego.",
                 vs: {first: "✔ Verificado en nuestro gameplay", official: "✔ Nombre del mapa oficial", reported: "Según 2+ guías (no probado por nosotros)", unconfirmed: "Sin confirmar"}}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
@@ -23,6 +25,8 @@
                 guide: "Watch the video guide", fav: "Save", faved: "Saved", favs: "Only saved", today: "🎯 Today's spot",
                 tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow",
                 chap: "My chapter", chapAll: "All", needs: "From Chapter", src: "Sources (guides)",
+                nearest: "📍 Nearest unfound", route: "🧭 Route: 5 nearby", readGuide: "📖 Read the guide",
+                routeNote: "Straight-line order between pins, not in-game roads.",
                 vs: {first: "✔ Verified in our gameplay", official: "✔ Official map label", reported: "Reported by 2+ guides (not tested by us)", unconfirmed: "Unconfirmed"}};
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
@@ -33,7 +37,7 @@
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
   // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
   // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
-  var EVENTS = {first: 1, mark: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1}, SENT = {};
+  var EVENTS = {first: 1, mark: 1, uncompleted: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -75,10 +79,13 @@
     layers[c.id] = L.layerGroup().addTo(map);
     catOn[c.id] = !want || want.indexOf(c.id) >= 0;
   });
+  function guideHtml(p) {
+    return p.g ? '<br><a class="vrwatch" data-guide href="' + p.g + '">' + T.readGuide + "</a>" : "";
+  }
   function watchHtml(p) {
-    if (!p.v) return "";
+    if (!p.v) return guideHtml(p);
     var url = p.vl ? "https://www.youtube.com/watch?v=" + p.v : "https://www.youtube.com/shorts/" + p.v;
-    return '<br><a class="vrwatch" href="' + url + '" target="_blank" rel="noopener">▶ ' + (p.vl ? T.guide : T.watch) + "</a>";
+    return '<br><a class="vrwatch" href="' + url + '" target="_blank" rel="noopener">▶ ' + (p.vl ? T.guide : T.watch) + "</a>" + guideHtml(p);
   }
   // one spot a day, the same for everyone that day: a tracked spot picked by the date, skipping ones you found
   function todaySpot() {
@@ -149,6 +156,8 @@
   // bubbling out of popups). Per-popup listeners were lost when Leaflet rebuilt an open popup's content, e.g. while
   // typing more letters of a search that already matched one spot ("shoe store", "zapatos"): the buttons went dead.
   el.addEventListener("click", function (ev) {
+    var gl = ev.target && ev.target.closest ? ev.target.closest("[data-guide]") : null;
+    if (gl) { vrEvent("guide"); return; }
     var t = ev.target && ev.target.closest ? ev.target.closest("[data-copy],[data-fav],[data-found]") : null;
     if (!t || !t.closest(".leaflet-popup")) return;
     if (t.hasAttribute("data-copy")) {
@@ -169,6 +178,7 @@
       if (found[id]) delete found[id]; else found[id] = 1;
       save(KEY, found);
       var pin = D.pins.filter(function (x) { return x.id === id; })[0];
+      if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
         if (pin && D.pins.every(function (x) { return x.cat !== pin.cat || found[x.id]; })) vrEvent("catdone");
@@ -190,7 +200,8 @@
         return '<label><input type="checkbox"' + (catOn[c.id] ? " checked" : "") + ' data-cat="' + c.id + '"><i style="background:' +
           c.color + '"></i>' + c.name + '<small data-cnt="' + c.id + '"></small></label>';
       }).join("") + '<div class="vrprog"><b class="vrcount"></b><button type="button" class="vrbtn vrnext" data-next>' + T.next +
-      '</button><label><input type="checkbox" data-hide>' + T.hide + '</label><label><input type="checkbox" data-onlyfav>★ ' +
+      '</button><button type="button" class="vrbtn" data-nearest>' + T.nearest + '</button><button type="button" class="vrlink" data-route>' +
+      T.route + '</button><ol class="vrroute" hidden></ol><small class="vrroute-note" hidden>' + T.routeNote + '</small><label><input type="checkbox" data-hide>' + T.hide + '</label><label><input type="checkbox" data-onlyfav>★ ' +
       T.favs + '<small data-favcnt></small></label>' + (D.pins.some(function (p) { return p.ch; }) ?
       '<label>' + T.chap + ' <select data-chap aria-label="' + T.chap + '"><option value="0">' + T.chapAll + "</option>" +
       [1, 2, 3, 4, 5, 6, 7].map(function (n) { return '<option value="' + n + '"' + (myChap === n ? " selected" : "") + ">" + n + "</option>"; }).join("") +
@@ -231,6 +242,37 @@
       var nxt = todo.filter(function (p) { return p.n > last; })[0] || todo[0];
       last = nxt.n;
       go(nxt.n, true);
+    });
+    // Nov 29 (owner: "find the next nearby unfinished location", "route suggestions"): straight-line distances in
+    // map units from the map's centre, among spots you can see (layers, chapter) and haven't found. Not road directions.
+    function todoNear(from, exclude) {
+      return D.pins.filter(function (p) {
+        return !found[p.id] && catOn[p.cat] && !NOTRACK[p.cat] && !(myChap && p.ch && p.ch > myChap) && !(exclude && exclude[p.id]);
+      }).map(function (p) { var dx = p.x * W - from[0], dy = p.y * H - from[1]; return {p: p, d: dx * dx + dy * dy}; })
+        .sort(function (a, b) { return a.d - b.d; });
+    }
+    function centre() { var c = map.project(map.getCenter(), Z); return [c.x, c.y]; }
+    box.querySelector("[data-nearest]").addEventListener("click", function () {
+      var t = todoNear(centre())[0];
+      if (!t) { window.alert(T.none); return; }
+      vrEvent("route");
+      go(t.p.n, true);
+    });
+    box.querySelector("[data-route]").addEventListener("click", function () {
+      var at = centre(), used = {}, out = [];
+      for (var i = 0; i < 5; i++) {
+        var t = todoNear(at, used)[0];
+        if (!t) break;
+        used[t.p.id] = 1; out.push(t.p); at = [t.p.x * W, t.p.y * H];
+      }
+      var ol = box.querySelector(".vrroute");
+      ol.innerHTML = out.map(function (p) { return '<li><a href="#' + p.id + '" data-go="' + p.n + '">' + p.n + ". " + p.t + "</a></li>"; }).join("");
+      ol.hidden = !out.length; box.querySelector(".vrroute-note").hidden = !out.length;
+      if (!out.length) window.alert(T.none); else vrEvent("route");
+    });
+    box.querySelector(".vrroute").addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("[data-go]");
+      if (a) { e.preventDefault(); go(+a.getAttribute("data-go"), true); }
     });
     var tb = box.querySelector("[data-today]");
     if (tb) tb.addEventListener("click", function () { go(+tb.getAttribute("data-today"), true); });
