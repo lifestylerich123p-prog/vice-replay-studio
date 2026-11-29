@@ -104,3 +104,12 @@ nothing tells them there is a next useful answer. Clusters (content/learn/cluste
   preliminary until 5+ per side.
 - First cluster: vehicle ownership (keep/register/trackers Dec 4 EN+ES, mod shops Dec 4, sell Dec 15-16). Property
   waits for verification ("can you buy houses" is unconfirmed by Rockstar; Spanish demand noted).
+
+## Effort allocation (owner Nov 29, provisional; adjust only on measured results)
+Discretionary development time: **40% content quality + audience growth / 25% research + competitor analysis / 20% website
+discovery + monetization / 15% maintenance + automation**. Critical security, factual or publishing failures override it.
+The goal is measurable growth (views, engaged views, subs per 1,000, search clicks, affiliate revenue), not more passing tests
+or a bigger backlog: the calendar is full to mid-December, so new production goes to free slots or permitted swaps only when
+it beats what's booked (search demand, a competitor outlier, a viewer question). Nov 29 backlog check (`python -m studio.backlog`):
+51 of 52 booked Shorts are evergreen, only 2 match phrases people searched to find us, 18 would improve with owner gameplay.
+

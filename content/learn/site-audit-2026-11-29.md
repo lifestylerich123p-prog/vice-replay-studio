@@ -28,3 +28,6 @@ survival guide 3). Roadmap #2 (related guides block) fixes this across the site;
 **Priorities (useful existing pages first):** 1) Spanish indexing (owner: submit sitemap-es.xml, inspect /es/ +
 /es/guias/mapa-gta-6/); 2) gift guide refresh Mon Nov 30; 3) characters page post-launch update; 4) related-guides
 block (roadmap #2); 5) re-check PS5 Pro position Dec 5.
+
+## Correction (Nov 29, owner asked: 82 vs 81)
+The 82 above counted every page without a noindex tag. One of them, /guides/gta-6-game-awards-nominations/, has carried `rel=canonical` -> /guides/gta-6-game-awards/ since the Nov 24 consolidation of near-duplicates (tools/site_guides.py CANONICAL), so Google treats it as a copy of the full Game Awards page. Counting only self-canonical indexable pages (studio.sitecheck), the site has **81 content pages (50 English, 31 Spanish)**, the same as the sitemap. No page was deleted: it is a counting correction (the consolidation itself happened Nov 24). Redirect short links (/v/) are counted separately.
