@@ -576,9 +576,11 @@ def _youtube_posts(ep):
     from . import youtube_es as y
     found = {}
     for key, tok, titles in (
-            ("youtube-en", lambda: token(), [ep.get("short_title")] + (ep.get("short_title_options") or [])),
+            ("youtube-en", lambda: token(), [ep.get("short_title"), (ep.get("posted_titles") or {}).get("youtube-en")]
+             + (ep.get("short_title_options") or [])),
             ("youtube-es", lambda: y.token_for(y.config().get("vice-replay-es", {}).get("channel_id"), y.ENV),
-             [(ep.get("short_es") or {}).get("title")] + ((ep.get("short_es") or {}).get("title_options") or []))):
+             [(ep.get("short_es") or {}).get("title"), (ep.get("posted_titles") or {}).get("youtube-es")]
+             + ((ep.get("short_es") or {}).get("title_options") or []))):
         try:
             t = tok()
             ch, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true", t)
