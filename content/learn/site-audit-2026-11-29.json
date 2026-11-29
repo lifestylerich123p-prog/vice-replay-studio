@@ -1,0 +1,217 @@
+{
+ "date": "2026-11-29",
+ "method": "live crawl (sitemaps + internal links), curl redirects/headers, Lighthouse 12 mobile (lab, single run), Playwright iPhone 13 / Pixel 7 / 1366px desktop, axe-core WCAG 2 A/AA, YouTube Data API for embeds, Search Console via Windsor (read-only)",
+ "crawl": {
+  "pages": 82,
+  "status": {
+   "200": 82
+  },
+  "broken_images": 0,
+  "images_checked": 148,
+  "not_in_sitemap": [
+   "/guides/gta-6-game-awards-nominations/"
+  ],
+  "titles_over_65": 30
+ },
+ "lighthouse_mobile_before_after": [
+  {
+   "page": "/",
+   "before": {
+    "perf": 92,
+    "a11y": 95,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 2.72,
+    "lcp": 2.72,
+    "cls": 0,
+    "tbt": 0
+   },
+   "after": {
+    "perf": 99,
+    "a11y": 100,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 1.59,
+    "lcp": 1.86,
+    "cls": 0,
+    "tbt": 0
+   }
+  },
+  {
+   "page": "/es/guias/mapa-gta-6/",
+   "before": {
+    "perf": 91,
+    "a11y": 93,
+    "bp": 93,
+    "seo": 100,
+    "fcp": 2.79,
+    "lcp": 2.79,
+    "cls": 0,
+    "tbt": 0
+   },
+   "after": {
+    "perf": 98,
+    "a11y": 96,
+    "bp": 93,
+    "seo": 100,
+    "fcp": 1.76,
+    "lcp": 2.03,
+    "cls": 0,
+    "tbt": 16
+   }
+  },
+  {
+   "page": "/guides/gta-6-map-leonida-places/",
+   "before": {
+    "perf": 90,
+    "a11y": 93,
+    "bp": 93,
+    "seo": 100,
+    "fcp": 2.88,
+    "lcp": 2.88,
+    "cls": 0,
+    "tbt": 0
+   },
+   "after": {
+    "perf": 100,
+    "a11y": 96,
+    "bp": 93,
+    "seo": 100,
+    "fcp": 0.96,
+    "lcp": 1.4,
+    "cls": 0,
+    "tbt": 45
+   }
+  },
+  {
+   "page": "/guides/gta-6-ps5-pro-worth-it/",
+   "before": {
+    "perf": 99,
+    "a11y": 95,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 1.56,
+    "lcp": 1.81,
+    "cls": 0,
+    "tbt": 0
+   },
+   "after": {
+    "perf": 100,
+    "a11y": 100,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 0.77,
+    "lcp": 1.51,
+    "cls": 0,
+    "tbt": 15
+   }
+  },
+  {
+   "page": "/guides/gta-6-stolen-cars-guide/",
+   "before": {
+    "perf": 99,
+    "a11y": 100,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 1.53,
+    "lcp": 1.96,
+    "cls": 0.022,
+    "tbt": 0
+   },
+   "after": {
+    "perf": 100,
+    "a11y": 100,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 0.79,
+    "lcp": 1.68,
+    "cls": 0,
+    "tbt": 47
+   }
+  }
+ ],
+ "axe_before": {
+  "iphone /": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 1,
+    "ex": ".subbtn"
+   }
+  ],
+  "iphone /guides/gta-6-map-leonida-places/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 24,
+    "ex": "div[title=\"The NPC who knows it's a game\"] > b"
+   }
+  ],
+  "iphone /guides/gta-6-ps5-pro-worth-it/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 2,
+    "ex": ".watch"
+   }
+  ],
+  "iphone /es/guias/mapa-gta-6/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 22,
+    "ex": ".leaflet-marker-icon.vrpin.leaflet-interactive:nth-child(10) > b"
+   }
+  ],
+  "desktop /": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 1,
+    "ex": ".subbtn"
+   }
+  ],
+  "desktop /guides/gta-6-map-leonida-places/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 20,
+    "ex": "div[title=\"Arthur Morgan's hat\"] > b"
+   }
+  ],
+  "desktop /guides/gta-6-ps5-pro-worth-it/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 2,
+    "ex": ".watch"
+   }
+  ],
+  "desktop /es/guias/mapa-gta-6/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 18,
+    "ex": "div[title=\"El sombrero de Arthur Morgan\"] > b"
+   }
+  ]
+ },
+ "axe_after": "0 violations on the 12 audited pages (desktop + iPhone) and in an open map popup (local build, Nov 29)",
+ "embeds": {
+  "private_embed_removed": "/guides/gta-6-darts/ (JYYfpuj-jwQ)",
+  "videoobject_pages": 7
+ },
+ "search_console_28d": {
+  "impressions": 608,
+  "clicks": 26,
+  "pages_with_impressions": 17,
+  "spanish_impressions": 0,
+  "top": "/guides/gta-6-ps5-pro-worth-it/ 194 impr, 1 click, pos 11.5"
+ },
+ "not_verifiable_here": [
+  "http->https (port 80 blocked here)",
+  "security headers (GitHub Pages can't set them)",
+  "Google indexing / selected canonical (owner-only Search Console)",
+  "field Core Web Vitals (no CrUX data at this traffic)"
+ ]
+}
