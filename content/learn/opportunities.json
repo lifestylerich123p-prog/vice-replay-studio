@@ -1,49 +1,20 @@
 {
- "at": "2026-11-29T10:14:31.097282+00:00",
+ "at": "2026-11-29T19:51:21.092401+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
-   "id": "UEZZx84mzQI",
-   "title": "GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts",
-   "age_h": 19.2,
-   "views": 337,
-   "format": "other",
-   "slug": "gta-tier-list-maps",
-   "sufficient": true,
-   "at_h": 19.2,
-   "views_at": 337,
-   "baseline": 36,
-   "baseline_n": 21,
-   "baseline_group": "same format",
-   "ratio": 9.4,
-   "family": "map",
-   "ready": [
-    "miami-la-perle"
-   ],
-   "scores": {
-    "miami-la-perle": 0.838
-   },
-   "research_next": [
-    "safehouses"
-   ],
-   "related_existing": [
-    "gta6-skip-time-sleep"
-   ]
-  },
-  {
-   "platform": "youtube-en",
    "id": "CGAd-LB82d4",
    "title": "GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts",
-   "age_h": 80.7,
-   "views": 1220,
+   "age_h": 90.3,
+   "views": 1251,
    "format": "map",
    "slug": "gta6-shoe-store-where",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 941,
    "baseline": 304.0,
-   "baseline_n": 4,
+   "baseline_n": 6,
    "baseline_group": "same format",
    "ratio": 3.1,
    "family": "shopping",
@@ -52,97 +23,131 @@
    "research_next": [
     "rare-outfits"
    ],
+   "research_required": [
+    {
+     "key": "rare-outfits",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status researching",
+     "potential_score": 0.699
+    }
+   ],
    "related_existing": []
+  },
+  {
+   "platform": "youtube-en",
+   "id": "UEZZx84mzQI",
+   "title": "GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts",
+   "age_h": 28.9,
+   "views": 389,
+   "format": "other",
+   "slug": "gta-tier-list-maps",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 379,
+   "baseline": 41,
+   "baseline_n": 21,
+   "baseline_group": "same format",
+   "ratio": 9.2,
+   "family": "map",
+   "ready": [
+    "garages",
+    "safehouses"
+   ],
+   "scores": {
+    "garages": 0.773,
+    "safehouses": 0.723
+   },
+   "research_next": [
+    "miami-la-perle"
+   ],
+   "research_required": [
+    {
+     "key": "miami-la-perle",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status research",
+     "potential_score": 0.834
+    }
+   ],
+   "related_existing": [
+    "gta6-2021-house",
+    "gta6-4-secrets",
+    "gta6-car-dealership",
+    "gta6-keep-stolen-car",
+    "gta6-sell-cars-where",
+    "gta6-skip-time-sleep"
+   ]
   },
   {
    "platform": "youtube-en",
    "id": "Isga_2KMNTc",
    "title": "Rockstar's games ranked: Red Dead 2 isn't S tier 😤 #GTA6 #Shorts",
-   "age_h": 42.2,
-   "views": 288,
+   "age_h": 51.9,
+   "views": 396,
    "format": "other",
    "slug": "gta6-atm-robbery-guide",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 267,
    "baseline": 41,
-   "baseline_n": 19,
+   "baseline_n": 21,
    "baseline_group": "same format",
    "ratio": 6.5,
    "family": "money",
    "ready": [],
    "scores": {},
    "research_next": [],
+   "research_required": [],
    "related_existing": []
   },
   {
    "platform": "youtube-en",
    "id": "iUMOzeRaG7A",
    "title": "Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts",
-   "age_h": 43.7,
-   "views": 198,
+   "age_h": 53.3,
+   "views": 233,
    "format": "other",
    "slug": "gta6-money-tier-list",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 194,
    "baseline": 41,
-   "baseline_n": 19,
+   "baseline_n": 21,
    "baseline_group": "same format",
    "ratio": 4.7,
    "family": "money",
    "ready": [],
    "scores": {},
    "research_next": [],
+   "research_required": [],
    "related_existing": []
   },
   {
    "platform": "youtube-en",
    "id": "OliGdX-eRFY",
    "title": "GTA protagonists ranked: CJ isn't S tier 😤 #GTA6 #Shorts",
-   "age_h": 64.7,
-   "views": 272,
+   "age_h": 74.4,
+   "views": 294,
    "format": "other",
    "slug": "gta-tier-list-protagonists",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 143,
    "baseline": 41,
-   "baseline_n": 19,
+   "baseline_n": 21,
    "baseline_group": "same format",
    "ratio": 3.5,
    "family": null,
    "ready": [],
    "scores": {},
    "research_next": [],
-   "related_existing": []
-  },
-  {
-   "platform": "youtube-en",
-   "id": "sEg8EWL2XPA",
-   "title": "GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 #Shorts",
-   "age_h": 91.7,
-   "views": 278,
-   "format": "other",
-   "slug": "gta6-vs-gta5-fps",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 186,
-   "baseline": 41,
-   "baseline_n": 19,
-   "baseline_group": "same format",
-   "ratio": 4.5,
-   "family": null,
-   "ready": [],
-   "scores": {},
-   "research_next": [],
+   "research_required": [],
    "related_existing": []
   },
   {
    "platform": "tiktok",
    "title": "GTA 6 shoe store: where to buy shoes 👟 Flip Flop House, Key Lento. Save this for",
    "posted": "2026-11-25T02:21:55",
-   "age_h": 103.9,
+   "age_h": 113.5,
    "views": 17445,
    "lang": "en",
    "sufficient": true,
@@ -154,6 +159,14 @@
    "scores": {},
    "research_next": [
     "rare-outfits"
+   ],
+   "research_required": [
+    {
+     "key": "rare-outfits",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status researching",
+     "potential_score": 0.816
+    }
    ],
    "related_existing": []
   }

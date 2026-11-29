@@ -1,119 +1,105 @@
 {
- "source": "Windsor searchconsole (read-only), sc-domain:vicereplay.com",
- "range": "last_28dT (to Nov 29)",
- "pages": [
-  {
-   "page": "https://vicereplay.com/",
-   "clicks": 18,
-   "impressions": 112,
-   "position": 14.08
-  },
-  {
-   "page": "https://vicereplay.com/contact/",
-   "clicks": 4,
-   "impressions": 10,
-   "position": 3.5
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-gift-guide/",
-   "clicks": 1,
-   "impressions": 111,
-   "position": 11.26
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-launch-streams/",
-   "clicks": 1,
-   "impressions": 15,
-   "position": 6.73
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-pc-release-date/",
-   "clicks": 1,
-   "impressions": 21,
-   "position": 30.9
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/",
-   "clicks": 1,
-   "impressions": 194,
-   "position": 11.5
-  },
-  {
-   "page": "http://vicereplay.com/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "https://vicereplay.com/about/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "https://vicereplay.com/gear/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-characters/",
-   "clicks": 0,
-   "impressions": 53,
-   "position": 7.92
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-game-awards-nominations/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10.5
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-how-long-to-beat/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-launch-checklist/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-launch-live/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-physical-edition/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-storage/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "https://vicereplay.com/guides/gta-6-unlock-time/",
-   "clicks": 0,
-   "impressions": 82,
-   "position": 8.28
-  }
+ "source": "Windsor searchconsole (read-only), pulled 2026-11-29; Search Console data lags ~2 days (last day: 2026-11-27)",
+ "daily": [
+  [
+   "2026-11-20",
+   0,
+   9
+  ],
+  [
+   "2026-11-21",
+   1,
+   47
+  ],
+  [
+   "2026-11-22",
+   3,
+   87
+  ],
+  [
+   "2026-11-23",
+   2,
+   87
+  ],
+  [
+   "2026-11-24",
+   2,
+   109
+  ],
+  [
+   "2026-11-25",
+   5,
+   110
+  ],
+  [
+   "2026-11-26",
+   9,
+   94
+  ],
+  [
+   "2026-11-27",
+   4,
+   52
+  ]
  ],
- "totals": {
+ "pages_28d": {
+  "/": [
+   18,
+   112,
+   14.1
+  ],
+  "/contact/": [
+   4,
+   10,
+   3.5
+  ],
+  "/guides/gta-6-gift-guide/": [
+   1,
+   111,
+   11.3
+  ],
+  "/guides/gta-6-launch-streams/": [
+   1,
+   15,
+   6.7
+  ],
+  "/guides/gta-6-pc-release-date/": [
+   1,
+   21,
+   30.9
+  ],
+  "/guides/gta-6-ps5-pro-worth-it/": [
+   1,
+   194,
+   11.5
+  ],
+  "/guides/gta-6-characters/": [
+   0,
+   53,
+   7.9
+  ],
+  "/guides/gta-6-unlock-time/": [
+   0,
+   82,
+   8.3
+  ],
+  "other (9 pages)": [
+   0,
+   10,
+   null
+  ]
+ },
+ "columns": "clicks, impressions, avg position",
+ "7d": {
+  "window": "2026-11-21..27",
+  "clicks": 26,
+  "impressions": 586
+ },
+ "28d": {
   "clicks": 26,
   "impressions": 608,
-  "pages_with_impressions": 17,
-  "es_pages_with_impressions": 0
- },
- "notes": [
-  "query rows for /guides/gta-6-characters/ came back empty (Google hides low-volume queries)",
-  "indexing not verified: needs Search Console > Indexing > Pages (owner)",
-  "site: 81 indexable content pages (50 EN, 31 ES) + ~110 noindex /v/ redirects (studio.sitecheck)"
- ]
+  "ctr_pct": 4.3,
+  "pages_with_impressions": 16,
+  "spanish_pages": 0
+ }
 }

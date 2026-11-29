@@ -1472,7 +1472,7 @@
   "slug": "gta6-map-easter-eggs-filter",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1539,6 +1539,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-11-29 8:00 AM ET"
+   ],
+   [
+    "2026-11-29 14:50 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -1557,13 +1563,14 @@
    "title: 'GTA 6 easter eggs map: only the secrets, free 🥚' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "90e5a0295442257e81501ce9382ea5739955e8b32fba305a68ee1263253a1080",
-  "video_id": "QiHKVdGaVGs"
+  "video_id": "QiHKVdGaVGs",
+  "published_verified": "2026-11-29 14:50 ET"
  },
  "gta6-little-cuba-es:short:youtube-es": {
   "slug": "gta6-little-cuba-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1660,6 +1667,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-11-29 12:30 PM ET"
+   ],
+   [
+    "2026-11-29 14:50 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -1675,7 +1688,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "e32061a1c20abd1f41999a32c15c9863f96f5e0cb51d69ee3649f80d94117b52",
-  "video_id": "zZqDI8Gou10"
+  "video_id": "zZqDI8Gou10",
+  "published_verified": "2026-11-29 14:50 ET"
  },
  "gta6-tattoo-shops-where:short:youtube-en": {
   "slug": "gta6-tattoo-shops-where",

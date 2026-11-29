@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T03:27",
+ "at": "2026-11-29T19:51",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -13,14 +13,14 @@
   {
    "key": "vehicle-ownership",
    "lang": "en",
-   "score": 59,
-   "coverage_pct": 65,
-   "rank_value": 38,
+   "score": 70,
+   "coverage_pct": 85,
+   "rank_value": 60,
    "gate": "READY",
    "factors": {
     "search": 0.5,
-    "freshness": null,
-    "history": 0.48,
+    "freshness": 1.0,
+    "history": 0.53,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -29,33 +29,51 @@
    "explore": false
   },
   {
-   "key": "miami-la-perle",
+   "key": "safehouses",
    "lang": "en",
    "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
+   "coverage_pct": 85,
+   "rank_value": 53,
    "gate": "READY",
    "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
+    "search": 0.45,
+    "freshness": 0.8,
+    "history": 0.53,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
    },
-   "explore": true
+   "explore": false
+  },
+  {
+   "key": "garages",
+   "lang": "en",
+   "score": 43,
+   "coverage_pct": 85,
+   "rank_value": 37,
+   "gate": "READY",
+   "factors": {
+    "search": 0.45,
+    "freshness": 0.0,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
   },
   {
    "key": "vehicle-ownership",
    "lang": "es",
-   "score": 82,
-   "coverage_pct": 20,
-   "rank_value": 16,
+   "score": 91,
+   "coverage_pct": 40,
+   "rank_value": 36,
    "gate": "READY",
    "factors": {
     "search": null,
-    "freshness": null,
+    "freshness": 1.0,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
@@ -63,6 +81,330 @@
     "monetization": 0.3
    },
    "explore": true
+  },
+  {
+   "key": "safehouses",
+   "lang": "es",
+   "score": 78,
+   "coverage_pct": 40,
+   "rank_value": 31,
+   "gate": "READY",
+   "factors": {
+    "search": null,
+    "freshness": 0.8,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": true
+  },
+  {
+   "key": "garages",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 40,
+   "rank_value": 15,
+   "gate": "READY",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-scale",
+   "lang": "en",
+   "score": 74,
+   "coverage_pct": 85,
+   "rank_value": 63,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": 0.7,
+    "freshness": 1.0,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "clothing-stores",
+   "lang": "en",
+   "score": 62,
+   "coverage_pct": 60,
+   "rank_value": 37,
+   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.5,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "rare-outfits",
+   "lang": "en",
+   "score": 62,
+   "coverage_pct": 60,
+   "rank_value": 37,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.5,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "map-scale",
+   "lang": "es",
+   "score": 88,
+   "coverage_pct": 40,
+   "rank_value": 35,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "en",
+   "score": 72,
+   "coverage_pct": 40,
+   "rank_value": 29,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "es",
+   "score": 72,
+   "coverage_pct": 40,
+   "rank_value": 29,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "clothing-stores",
+   "lang": "es",
+   "score": 66,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.5,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "rare-outfits",
+   "lang": "es",
+   "score": 66,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.5,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "map-legend-howto",
+   "lang": "en",
+   "score": 43,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "en",
+   "score": 64,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "hunting-spots",
+   "lang": "en",
+   "score": 43,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "miami-la-perle",
+   "lang": "en",
+   "score": 64,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fast-travel-skip",
+   "lang": "en",
+   "score": 64,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.53,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-legend-howto",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 40,
+   "rank_value": 15,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "es",
+   "score": 75,
+   "coverage_pct": 20,
+   "rank_value": 15,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "hunting-spots",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 40,
+   "rank_value": 15,
+   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
   },
   {
    "key": "miami-la-perle",
@@ -70,259 +412,7 @@
    "score": 75,
    "coverage_pct": 20,
    "rank_value": 15,
-   "gate": "READY",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": true
-  },
-  {
-   "key": "map-scale",
-   "lang": "en",
-   "score": 65,
-   "coverage_pct": 65,
-   "rank_value": 42,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
-   "factors": {
-    "search": 0.7,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "clothing-stores",
-   "lang": "en",
-   "score": 65,
-   "coverage_pct": 40,
-   "rank_value": 26,
-   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "rare-outfits",
-   "lang": "en",
-   "score": 65,
-   "coverage_pct": 40,
-   "rank_value": 26,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "safehouses",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
-   "gate": "NEEDS VERIFICATION (3 sources, status researching)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-legend-howto",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
-   "gate": "NEEDS VERIFICATION (2 sources, status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fishing-spots",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "hunting-spots",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
-   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 40,
-   "rank_value": 25,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "clothing-stores",
-   "lang": "es",
-   "score": 82,
-   "coverage_pct": 20,
-   "rank_value": 16,
-   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "rare-outfits",
-   "lang": "es",
-   "score": 82,
-   "coverage_pct": 20,
-   "rank_value": 16,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "safehouses",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "NEEDS VERIFICATION (3 sources, status researching)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-legend-howto",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "NEEDS VERIFICATION (2 sources, status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fishing-spots",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "hunting-spots",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
     "freshness": null,
@@ -346,60 +436,6 @@
     "freshness": null,
     "history": null,
     "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-scale",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 20,
-   "rank_value": 9,
-   "gate": "NEEDS VERIFICATION (2 sources, status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 0.6,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "es",
-   "score": 45,
-   "coverage_pct": 20,
-   "rank_value": 9,
-   "gate": "NEEDS VERIFICATION (2 sources, status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0

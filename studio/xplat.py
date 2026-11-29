@@ -158,7 +158,17 @@ def tiktok_rows(path=None):
     if not files:
         return []
     out = []
-    for v in json.loads(files[-1].read_text()).get("videos", []):
+    data = json.loads(files[-1].read_text())
+    # Nov 29: the daily report saves the Windsor rows as they come (video_* fields); older files were normalized
+    rows = data.get("videos", []) if isinstance(data, dict) else data
+    for v in rows:
+        if "video_create_datetime" in v and "posted_at_utc" not in v:
+            v = {"posted_at_utc": str(v.get("video_create_datetime") or "").replace(" ", "T")[:19] or None,
+                 "caption": v.get("video_caption") or "", "views": v.get("video_views_count"),
+                 "full_watch_rate": v.get("video_full_watched_rate"), "avg_watch_s": v.get("video_average_time_watched"),
+                 "new_followers": v.get("video_new_followers"), "lang": "es" if re.search(r"[ñáéíóú¿¡]", v.get("video_caption") or "") else "en"}
+        if not v.get("posted_at_utc"):
+            continue  # no timestamp: can't place it in time (never invented)
         out.append({"platform": "tiktok", "lang": v.get("lang"), "id": v.get("posted_at_utc"), "title": v.get("caption", "")[:90],
                     "slug": None, "format": fmt_of(v.get("caption")), "published": v.get("posted_at_utc"),
                     "hour_et": (dt.datetime.fromisoformat(v["posted_at_utc"]).replace(tzinfo=dt.timezone.utc)
