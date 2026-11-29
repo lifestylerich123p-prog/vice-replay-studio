@@ -77,6 +77,40 @@ def _licensing():
     return {"hold": hold, "pages": (r.get("commercial_baseline") or {}).get("affiliate_pages")}
 
 
+def _merchants():
+    try:
+        return json.load(open(ROOT / "site" / "affiliates.json")).get("merchants", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _merchant_links(doc):
+    """(merchant, host, <a> tag) for every link to a merchant's affiliate domain (Amazon only when tagged)."""
+    hosts = {h: m for m, info in _merchants().items() for h in info.get("link_domains", [])}
+    out = []
+    for tag in re.findall(r"<a\s[^>]*>", doc):
+        mh = re.search(r'href="(https?://[^"]+)"', tag)
+        if not mh:
+            continue
+        h = html.unescape(mh.group(1))
+        host = (urllib.parse.urlparse(h).hostname or "").lower()
+        m = hosts.get(host)
+        if m == "amazon" and "tag=" not in h:
+            continue
+        if m:
+            out.append((m, host, tag))
+    return out
+
+
+def _other_affiliate(doc):
+    """A non-Amazon affiliate link counts like a tagged Amazon link for the licensing-hold rules."""
+    import types
+    for m, host, tag in _merchant_links(doc):
+        if m != "amazon":
+            return types.SimpleNamespace(start=lambda i=doc.find(tag): i)
+    return None
+
+
 def check_site(site=SITE):
     problems, warnings = [], []
     pages = {}
@@ -106,7 +140,20 @@ def check_site(site=SITE):
                 key = key if key.endswith("/") or "." in key.rsplit("/", 1)[-1] else key + "/"
                 if key != url:
                     inbound.setdefault(key, set()).add(url)
-        tagged = re.search(r'href="https?://(www\.)?amazon\.com/[^"]*tag=', doc)
+        for mname, host, tag in _merchant_links(doc):  # Nov 29: Razer stays off until its Impact agreement is verified
+            info = _merchants().get(mname) or {}
+            if not info.get("enabled"):
+                problems.append(f"{info.get('name', mname)} affiliate link on {url} while that merchant is disabled "
+                                f"(site/affiliates.json status {info.get('status', '?')}): {host}")
+            if "sponsored" not in (re.search(r'rel="([^"]*)"', tag) or [None, ""])[1]:
+                problems.append(f"affiliate link without rel=\"sponsored\" on {url}: {host}")
+        amz_tagged = re.search(r'href="https?://(www\.)?amazon\.com/[^"]*tag=', doc)
+        other = _other_affiliate(doc)
+        if other:  # owner Nov 29: the general disclosure sits before the first non-Amazon affiliate link
+            dg = re.search(r"(?i)may earn a commission from qualifying purchases|puede ganar una comisión por compras", doc)
+            if not dg or dg.start() > other.start():
+                problems.append(f"non-Amazon affiliate link without the general disclosure before it on {url}")
+        tagged = amz_tagged or other
         if tagged and not redirect:  # Nov 29 licensing hold: no NEW commercial uses of official imagery or the map
             lic = _licensing()
             if lic.get("hold") and 'id="vrmap"' in doc:
@@ -114,6 +161,7 @@ def check_site(site=SITE):
             elif lic.get("hold") and lic.get("pages") is not None and url not in lic["pages"]:
                 problems.append(f"new page with affiliate links {url}: not in the Nov 29 baseline while licensing is pending "
                                 "(rights/licensing-requests.json); add it only after the owner decides")
+        tagged = amz_tagged
         if tagged:  # Nov 29 affiliate audit: the required disclosure comes BEFORE the first affiliate link
             disc = re.search(r"(?i)as an amazon associate i earn from qualifying purchases|como afiliado de amazon", doc)
             if not disc:

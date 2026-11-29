@@ -1,0 +1,46 @@
+{
+ "_note": "Central affiliate merchants for vicereplay.com (owner Nov 29). The site builder (tools/site_guides.py) only emits a merchant's links when \"enabled\" is true; a merchant whose agreement isn't verified stays off. Never build a tracking URL by hand: Razer links use exactly the tracking_url Impact generated. Amazon links keep using content/affiliate.json + studio/affiliate.py (unchanged). studio.sitecheck errors if a disabled merchant's link appears anywhere on the site.",
+ "merchants": {
+  "amazon": {
+   "name": "Amazon",
+   "network": "Amazon Associates",
+   "status": "ACTIVE (owner confirmed the account; vicereplay.com is the listed property)",
+   "enabled": true,
+   "config": "content/affiliate.json (tag vicereplay-20)",
+   "disclosure_en": "As an Amazon Associate I earn from qualifying purchases.",
+   "disclosure_es": "Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases).",
+   "link_domains": [
+    "amazon.com",
+    "www.amazon.com"
+   ]
+  },
+  "razer": {
+   "name": "Razer",
+   "network": "Impact",
+   "program": "Razer Affiliate Program",
+   "tracking_url": "https://razer.a9yw.net/xJgQa1",
+   "fallback_destination": "https://rzr.to/Aff-store",
+   "commission_rate": null,
+   "cookie_days": null,
+   "deep_links": "unverified",
+   "regions": "unverified",
+   "status": "VERIFY_ACTIVE_AGREEMENT",
+   "enabled": false,
+   "evidence": "Nov 29 owner screenshot (app.impact.com): tracking link razer.a9yw.net/xJgQa1 for the Razer Affiliate Program, landing page rzr.to/Aff-store, created Nov 29 2026 22:21:33, subIds N/A, earnings $0.00. Razer's own affiliate page says the program runs on the Impact marketplace (search summary). Commission and cookie terms seen only on third-party sites and they disagree (3-10%, 14 or 30 days): not used.",
+   "verify_before_enabling": [
+    "Impact: Brands -> Razer -> contract status says Active, and note the commission and cookie (referral period) terms",
+    "Impact contract: allowed promotional methods (website content: yes/no; YouTube and social media; coupon/deal wording)",
+    "Impact contract: required disclosure wording or brand rules for Razer",
+    "whether deep links to individual products are allowed (if yes, create each one in Impact's Create a Link, never by editing the URL)",
+    "which countries/stores the program covers (US only? the Spanish pages need a store their readers can buy from)",
+    "click the tracking link once on your phone and confirm it opens Razer's store (we don't click it from automation: that would add a fake click)"
+   ],
+   "disclosure_en": "Vice Replay may earn a commission from qualifying purchases through our links. This does not increase your purchase price.",
+   "disclosure_es": "Vice Replay puede ganar una comisión por compras que cumplan los requisitos hechas con nuestros enlaces. No sube tu precio.",
+   "link_domains": [
+    "razer.a9yw.net",
+    "rzr.to"
+   ]
+  }
+ }
+}

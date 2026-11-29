@@ -8,6 +8,8 @@ summary, CSV) and drops the file anywhere in the checkout; then:
 
     python -m studio.revenue import <report.csv>     # validate + add (refuses the same file or rows twice)
     python -m studio.revenue summary                  # verified totals; "unavailable" when nothing was imported
+    python -m studio.revenue import-impact <file.csv> # Razer (Impact) export: daily clicks/actions/approved/pending
+    python -m studio.revenue report                   # per merchant; "Not available" until a report is imported
 
 Only daily aggregates per tracking ID (+ product ASIN/category for "best products") are kept, in
 content/revenue/ledger.json. The raw report is never copied or committed. Earnings = Amazon's "Ad Fees" on SHIPPED
@@ -161,13 +163,152 @@ def summary(ledger=None):
     return s
 
 
+# ---- Impact (Razer Affiliate Program), Nov 29 --------------------------------------------------------------------
+# The owner exports a CSV from app.impact.com (Reports: a performance-by-day report with Clicks/Actions, or the Actions
+# list with each action's Status). Column names differ between Impact reports, so the parser accepts the common ones
+# and refuses anything it can't read. Only daily aggregates are stored (no action IDs, customer or order details) in
+# content/revenue/impact.json. Earnings count only APPROVED actions; pending ones are shown separately.
+IMPACT = ROOT / "content" / "revenue" / "impact.json"
+
+
+def parse_impact(text, today=None):
+    today = today or dt.date.today()
+    lines = [l for l in text.splitlines() if l.strip()]
+    start = next((i for i, l in enumerate(lines) if "," in l and re.search(r"\bdate\b", l, re.I)
+                  and re.search(r"click|action|status|payout|earning", l, re.I)), None)
+    if start is None:
+        raise ValueError("not an Impact report (no header with Date + Clicks/Actions/Status/Payout)")
+    rows = list(csv.DictReader(io.StringIO("\n".join(lines[start:]))))
+    head = " ".join(h.strip().lower() for h in (rows[0].keys() if rows else []))
+    per_action = "status" in head
+    days, probs = {}, []
+    for i, r in enumerate(rows, 1):
+        d = _date(_col(r, "action date", "event date", "date") or "")
+        if not d:
+            probs.append(f"row {i}: no valid date")
+            continue
+        if d > today:
+            probs.append(f"row {i}: date {d} is in the future")
+            continue
+        b = days.setdefault(d.isoformat(), {"clicks": 0, "actions": 0, "approved": 0, "pending": 0, "reversed": 0,
+                                            "sales": 0.0, "earnings_approved": 0.0, "earnings_pending": 0.0})
+        pay = _num(_col(r, "payout", "action earnings", "earnings", "commission"))
+        if per_action:
+            st = (_col(r, "status", "action status") or "").strip().lower()
+            b["actions"] += 1
+            b["sales"] = round(b["sales"] + _num(_col(r, "sale amount", "amount", "revenue")), 2)
+            if st.startswith(("approved", "locked", "paid", "cleared")):
+                b["approved"] += 1
+                b["earnings_approved"] = round(b["earnings_approved"] + pay, 2)
+            elif st.startswith("pending"):
+                b["pending"] += 1
+                b["earnings_pending"] = round(b["earnings_pending"] + pay, 2)
+            elif st.startswith(("reversed", "rejected", "declined")):
+                b["reversed"] += 1
+            else:
+                probs.append(f"row {i}: unknown status {st!r} (counted as an action only)")
+        else:
+            b["clicks"] += int(_num(_col(r, "clicks")))
+            b["actions"] += int(_num(_col(r, "actions", "conversions")))
+            b["sales"] = round(b["sales"] + _num(_col(r, "sale amount", "revenue")), 2)
+    return ("actions" if per_action else "performance"), days, probs
+
+
+def import_impact(path, today=None, write=True, store=None):
+    raw = Path(path).read_bytes()
+    fh = hashlib.sha256(raw).hexdigest()
+    led = store if store is not None else _load(IMPACT)
+    if fh in led["imports"]:
+        raise ValueError(f"this exact report was already imported on {led['imports'][fh]['at']}")
+    kind, days, probs = parse_impact(raw.decode("utf-8-sig", errors="replace"), today)
+    over = [d for d in days if d in led["days"].get(kind, {})]
+    led["days"].setdefault(kind, {}).update(days)  # a newer export of the same day replaces it (statuses change)
+    led["imports"][fh] = {"at": dt.datetime.now(dt.timezone.utc).isoformat()[:19], "kind": kind,
+                          "days": len(days), "replaced_days": len(over), "problems": probs[:20]}
+    if write:
+        IMPACT.parent.mkdir(parents=True, exist_ok=True)
+        IMPACT.write_text(json.dumps(led, indent=1) + "\n")
+    return {"kind": kind, "days": len(days), "replaced": len(over), "problems": probs}
+
+
+def _load(path):
+    try:
+        return json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return {"imports": {}, "days": {}}
+
+
+def impact_summary(store=None):
+    led = store if store is not None else _load(IMPACT)
+    perf, acts = led.get("days", {}).get("performance", {}), led.get("days", {}).get("actions", {})
+    if not perf and not acts:
+        return None
+    tot = lambda src, k: round(sum(v[k] for v in src.values()), 2)
+    dates = sorted(list(perf) + list(acts))
+    return {"clicks": tot(perf, "clicks") if perf else None,
+            "actions": tot(acts, "actions") if acts else (tot(perf, "actions") if perf else None),
+            "approved": tot(acts, "approved") if acts else None, "pending": tot(acts, "pending") if acts else None,
+            "reversed": tot(acts, "reversed") if acts else None,
+            "earnings_approved_usd": tot(acts, "earnings_approved") if acts else None,
+            "earnings_pending_usd": tot(acts, "earnings_pending") if acts else None, "dates": [dates[0], dates[-1]]}
+
+
+def report():
+    """One line per merchant; "Not available" whenever no official export was imported (never 0 by default)."""
+    na = "Not available"
+    show = lambda v, money=False: na if v is None else (f"${v:,.2f}" if money else f"{v:,}")
+    lines = []
+    try:
+        from .affiliate import merchants
+        rz = merchants().get("razer", {})
+    except Exception:
+        rz = {}
+    i = impact_summary()
+    lines.append(f"Razer (Impact; site links {'ON' if rz.get('enabled') else 'OFF: ' + rz.get('status', '?')})")
+    if not i:
+        lines.append(f"  clicks {na} · conversions {na} · approved {na} · pending {na} · earnings {na} "
+                     "(no Impact report imported: python -m studio.revenue import-impact <file.csv>)")
+    else:
+        lines.append(f"  {i['dates'][0]}..{i['dates'][1]}: clicks {show(i['clicks'])} · conversions {show(i['actions'])} · "
+                     f"approved {show(i['approved'])} · pending {show(i['pending'])} · reversed {show(i['reversed'])} · "
+                     f"approved earnings {show(i['earnings_approved_usd'], True)} · pending {show(i['earnings_pending_usd'], True)}")
+    a = summary()
+    lines.append("Amazon Associates (vicereplay-20)")
+    if not a:
+        lines.append(f"  clicks {na} · ordered items {na} · shipped items {na} · returns {na} · earnings {na} "
+                     "(no Associates Central report imported: python -m studio.revenue import <file.csv>)")
+    else:
+        lines.append(f"  {a['dates'][0] if a['dates'] else '?'}..{a['dates'][1] if a['dates'] else '?'}: clicks "
+                     f"{show(a['clicks'])} · ordered {show(a['ordered'])} · shipped {show(a['shipped'])} · returns "
+                     f"{show(a['returned'])} · verified earnings {show(a['verified_earnings_usd'], True)}")
+    lines.append(f"Clicks counted on vicereplay.com itself: {na} (the site has no click tracking; the networks' "
+                 "own reports are the source)")
+    return "\n".join(lines)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.revenue")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("import")
     p.add_argument("file")
     sub.add_parser("summary")
+    pi = sub.add_parser("import-impact")
+    pi.add_argument("file")
+    sub.add_parser("report")
     a = ap.parse_args(argv)
+    if a.cmd == "import-impact":
+        try:
+            r = import_impact(a.file)
+        except ValueError as e:
+            print(f"NOT IMPORTED: {e}")
+            sys.exit(1)
+        print(f"imported Impact {r['kind']} report: {r['days']} days ({r['replaced']} replaced an earlier export)")
+        for pr in r["problems"][:10]:
+            print("  ! " + pr)
+        return
+    if a.cmd == "report":
+        print(report())
+        return
     if a.cmd == "import":
         try:
             r = import_file(a.file)

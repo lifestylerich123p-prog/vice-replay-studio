@@ -113,7 +113,7 @@ class LicensingHold(unittest.TestCase):
         orig = sc._licensing
         sc._licensing = lambda: {"hold": True, "pages": ["/guides/old/"]}
         try:
-            link = '<a href="https://www.amazon.com/dp/B0TEST?tag=vicereplay-20">buy</a>'
+            link = '<a href="https://www.amazon.com/dp/B0TEST?tag=vicereplay-20" rel="sponsored noopener">buy</a>'
             site = SiteCheck().build({"/guides/old/": page("Old", "/guides/old/", link),
                                       "/guides/new/": page("New", "/guides/new/", link),
                                       "/guides/map/": page("Map", "/guides/map/", '<div id="vrmap"></div>' + link)},
@@ -126,6 +126,39 @@ class LicensingHold(unittest.TestCase):
             self.assertNotIn("new page with affiliate links", " | ".join(check_site(site)["problems"]))
         finally:
             sc._licensing = orig
+
+
+class MerchantFlag(unittest.TestCase):
+    """Nov 29 (owner: Razer behind a disabled flag until the Impact agreement is verified)."""
+    RAZER = '<a href="https://razer.a9yw.net/xJgQa1" target="_blank" rel="sponsored noopener noreferrer">Razer</a>'
+    GENERAL = "<p>Vice Replay may earn a commission from qualifying purchases through our links.</p>"
+
+    def run_check(self, body, merchants):
+        from unittest import mock
+        site = SiteCheck().build({"/gear/": page("Gear", "/gear/", body)}, ["/gear/"])
+        with mock.patch("studio.sitecheck._merchants", return_value=merchants), \
+                mock.patch("studio.sitecheck._licensing", return_value={}):
+            return " | ".join(check_site(site)["problems"])
+
+    def razer(self, enabled):
+        return {"razer": {"name": "Razer", "enabled": enabled, "status": "VERIFY_ACTIVE_AGREEMENT",
+                          "link_domains": ["razer.a9yw.net", "rzr.to"]},
+                "amazon": {"enabled": True, "link_domains": ["www.amazon.com", "amazon.com"]}}
+
+    def test_disabled_merchant_link_is_a_problem(self):
+        self.assertIn("Razer affiliate link on /gear/ while that merchant is disabled", self.run_check(self.GENERAL + self.RAZER, self.razer(False)))
+
+    def test_enabled_merchant_needs_disclosure_first_and_sponsored(self):
+        self.assertEqual(self.run_check(self.GENERAL + self.RAZER, self.razer(True)), "")
+        self.assertIn("without the general disclosure before it", self.run_check(self.RAZER + self.GENERAL, self.razer(True)))
+        bare = self.RAZER.replace('rel="sponsored noopener noreferrer"', 'rel="noopener"')
+        self.assertIn('without rel="sponsored"', self.run_check(self.GENERAL + bare, self.razer(True)))
+
+    def test_real_config_keeps_razer_off(self):
+        cfg = json.loads((Path(__file__).resolve().parent.parent / "site" / "affiliates.json").read_text())["merchants"]
+        self.assertFalse(cfg["razer"]["enabled"], "Razer must stay off until the owner verifies the Impact contract")
+        self.assertIsNone(cfg["razer"]["commission_rate"])
+        self.assertEqual(cfg["razer"]["tracking_url"], "https://razer.a9yw.net/xJgQa1")
 
 
 if __name__ == "__main__":

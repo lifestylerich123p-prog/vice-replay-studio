@@ -31,6 +31,7 @@ no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon ea
 | Shorts Creator Pool (both channels) | not-eligible-yet (P2) | Only after the ad tier. From Feb 2027 it also needs 10M Shorts views/90 d each month | Us |
 | Whop Content Rewards (GTA 6, on ClipCircuit) | active (P2) | Record real earnings in tracker.md; decide on the 6 public Lacy clips | Owner |
 | YPP both tiers, Spanish | not-eligible-yet (P3) | Grow per docs/ES-RECOVERY.md; separate application later | Us |
+| Razer Affiliate Program (Impact) | owner-action (P2): VERIFY_ACTIVE_AGREEMENT | Owner created the tracking link razer.a9yw.net/xJgQa1 on Nov 29 (screenshot; earnings $0.00). Contract status, commission, cookie, allowed methods and regions not verified: site links OFF (site/affiliates.json) until docs/OWNER-TODO.md 7h is answered. Measured only from Impact exports (`python -m studio.revenue import-impact`, `report`) | Owner, then us |
 | Best Buy (Impact) | not-eligible-yet (P3) | Reapply once traffic is steady (Impact declined Nov 18) | Owner |
 | AdSense (site) | research (P3) | Decide whether to run ads at all, and only on pages without Rockstar map/screenshots | Owner |
 | Mediavine Journey | not-eligible-yet (P3) | Create a GA4 property so sessions can be measured (needs 5,000/month from 7 countries, domain 4+ months) | Owner, then us (tag) |
@@ -108,3 +109,18 @@ last 30 days** (Amazon's Creators API docs, via search summaries; affiliate-prog
 imported Associates report, so sales and earnings are "not available" and the API is out of reach: no development time on
 automated prices. Until then the site shows no typed Amazon prices or availability ("check the price on Amazon"),
 disclosure before the first link on every page (studio.sitecheck enforces it).
+
+## Website merchants + measurement (Nov 29, Razer directive)
+- One file decides which merchant links the site may show: `site/affiliates.json` (Amazon ON, Razer OFF). The builder
+  emits a merchant's links only when `enabled` is true; `studio.sitecheck` fails the build if a disabled merchant's
+  domain appears, if an affiliate link lacks `rel="sponsored"`, or if the disclosure doesn't come before the first link.
+- Gear advisor (/gear/, /es/equipo/): console picker, storage rules quoted from PlayStation and Xbox support pages,
+  a storage calculator (runs in the browser, nothing sent), and accessory categories with merchant-neutral links
+  (Amazon search links today; Razer appears automatically once enabled). Every card says "Tested by us? No".
+- Budget tiers (Under $50 / $50-100 / $100-200 / $200+): **not built**. We have no verified price source we may show
+  (Amazon forbids typed prices outside its API; no Creators API access) and inventing tiers would be a price claim.
+  Build them only with a permitted, live price source.
+- Earnings: `python -m studio.revenue report` shows Razer clicks/conversions/approved/pending and Amazon
+  clicks/orders/shipped/earnings from imported official exports only, and "Not available" until one is imported.
+  The site itself has no click tracking (Cloudflare's free beacon counts page views only); links aren't cloaked or
+  redirected through our own domain.

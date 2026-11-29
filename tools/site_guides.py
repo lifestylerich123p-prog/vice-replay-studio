@@ -1493,6 +1493,148 @@ def self_host_fonts():
     return n
 
 
+def merchants():
+    try:
+        return json.load(open(os.path.join(STUDIO, "site", "affiliates.json"))).get("merchants", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def merchant_link(m, lang, cat):
+    """One merchant option for an advisor category, or "" when that merchant is off (Razer until its agreement is
+    verified). Razer uses exactly the tracking URL Impact generated; Amazon goes through studio.affiliate (tag)."""
+    ms = merchants()
+    info = ms.get(m["merchant"]) or {}
+    if not info.get("enabled"):
+        return ""
+    es = lang == "es"
+    if m["merchant"] == "amazon":
+        href, label = amz(m["query"]), ("Buscar en Amazon" if es else "Search on Amazon")
+    else:
+        href = info.get("tracking_url")
+        label = m.get("label_es" if es else "label_en") or info.get("name", m["merchant"])
+        if not href:
+            return ""
+    return (f'<a class="item" href="{html.escape(href)}" target="_blank" rel="sponsored noopener noreferrer" '
+            f'data-merchant="{m["merchant"]}" data-cat="{cat}">{html.escape(label)}<span aria-hidden="true">→</span></a>')
+
+
+def advisor_html(lang="en"):
+    """Nov 29 (owner: "free gaming-storage and accessories finder"): console picker, storage rules from the console
+    makers' support pages, a storage calculator and merchant-neutral accessory categories. Static HTML first (works and
+    is indexable without JavaScript); /js/gear-advisor.js adds the picker and the calculator. No Rockstar imagery."""
+    d = json.load(open(os.path.join(STUDIO, "site", "gear-advisor.json")))
+    es = lang == "es"
+    L = "es" if es else "en"
+    ms = merchants()
+    on = [m for m in ms.values() if m.get("enabled")]
+    disc = " ".join(m.get("disclosure_es" if es else "disclosure_en", "") for m in on)
+    lead = ("Divulgación de afiliados: " if es else "Affiliate disclosure: ")
+    generic = ("Vice Replay puede ganar una comisión por compras que cumplan los requisitos hechas con nuestros enlaces. No sube tu precio. "
+               if es else "Vice Replay may earn a commission from qualifying purchases through our links. This does not increase your purchase price. ")
+    src = d["sources"]
+    btns = "".join(f'<button type="button" class="vrpick" data-pick="{p["id"]}" aria-pressed="false">{html.escape(p[L])}</button>'
+                   for p in d["platforms"])
+    panels = ""
+    for p in d["platforms"]:
+        pts = "".join(f"<li>{x}</li>" for x in p[f"{L}_points"])
+        links = ", ".join(f'<a href="{src[k][1]}" target="_blank" rel="noopener">{html.escape(src[k][0])}</a>' for k in p["src"])
+        panels += (f'<div class="vrpanel" data-panel="{p["id"]}"><h3>{html.escape(p[L])}</h3><ul class="list">{pts}</ul>'
+                   + (f'<p class="sources">{"Fuente" if es else "Source"}: {links} ({"revisado" if es else "checked"} {d["checked"]})</p>' if links else "")
+                   + "</div>")
+    opts = "".join(f'<option value="{p["id"]}">{html.escape(p[L])}</option>' for p in d["platforms"])
+    lab = (("Consola o plataforma", "Espacio libre ahora (GB)", "Tamaño del juego (GB, míralo en la tienda)", "Otros juegos que quieres conservar",
+            "Tamaño medio de cada uno (GB)", "Espacio extra que quieres dejar libre (GB)") if es else
+           ("Console or platform", "Free space now (GB)", "Game size (GB, as shown on the store page)", "Other games you want to keep",
+            "Average size of each (GB)", "Extra free space you want to keep (GB)"))
+    ids = ("vr-calc-platform", "vr-free", "vr-game", "vr-n", "vr-avg", "vr-keep")
+    fields = f'<label for="{ids[0]}">{lab[0]}</label><select id="{ids[0]}"><option value="">—</option>{opts}</select>'
+    fields += "".join(f'<label for="{i}">{t}</label><input id="{i}" type="number" inputmode="decimal" min="0" max="100000" step="1">'
+                      for i, t in zip(ids[1:], lab[1:]))
+    assume = ("Cómo calcula: juego + (otros juegos × su tamaño medio) + espacio extra, menos tu espacio libre. Para ir a lo seguro "
+              "contamos 1 TB como 931 GB (los fabricantes cuentan 1 TB = 1.000 GB y algunos sistemas muestran menos). Solo "
+              "sugerimos un tamaño de disco donde el fabricante de la consola publica un máximo (PS5: 8 TB). Los juegos crecen con "
+              "las actualizaciones, así que deja margen. No sabemos el tamaño de GTA 6 hasta que la tienda lo muestre: escríbelo "
+              "tú. Nada de lo que escribes sale de tu navegador." if es else
+              "How it works: game + (other games × their average size) + extra space, minus your free space. To be safe we count "
+              "1 TB as 931 GB (drive makers count 1 TB = 1,000 GB and some systems show less). We only suggest a drive size where "
+              "the console maker publishes a maximum (PS5: 8 TB). Games grow with updates, so leave headroom. We don't know GTA 6's "
+              "size until the store shows it: type it in yourself. Nothing you type leaves your browser.")
+    cards = ""
+    for c in d["categories"]:
+        t = c[L]
+        mlinks = "".join(merchant_link(m, lang, c["id"]) for m in c["merchants"])
+        cards += (f'<div class="vrcat" data-platforms="{" ".join(c["platforms"])}"><h3>{html.escape(t["name"])}</h3><p>{html.escape(t["why"])}</p>'
+                  f'<ul class="list"><li><b>{"A favor" if es else "Pros"}:</b> {html.escape(t["pros"])}</li>'
+                  f'<li><b>{"En contra" if es else "Cons"}:</b> {html.escape(t["cons"])}</li>'
+                  f'<li><b>{"Para quién" if es else "Who it suits"}:</b> {html.escape(t["who"])}</li>'
+                  f'<li><b>{"¿Probado por nosotros?" if es else "Tested by us?"}</b> {"No: información del fabricante y de la tienda" if es else "No: maker and store information"}</li></ul>'
+                  + (f'<div class="btns">{mlinks}</div>' if mlinks else "") + "</div>")
+    t = {"fill": ("Escribe tu espacio libre y el tamaño del juego." if es else "Enter your free space and the game size."),
+         "enough": ("Te alcanza: te quedarían unos {left} GB libres." if es else "You have enough: about {left} GB would be left."),
+         "short": ("Te faltan unos {need} GB." if es else "You need about {need} GB more."),
+         "size": ("Un disco de {tb} TB los cubre." if es else "A {tb} TB drive covers that."),
+         "nomax": ("Revisa en la web del fabricante qué tamaños funcionan con tu equipo." if es else
+                   "Check the maker's site for which drive sizes work with your system."),
+         "toobig": ("Es más de lo que cabe en una sola unidad compatible: borra algo o usa varias." if es else
+                    "That's more than one supported drive holds: free up space or plan for more than one."),
+         "note": {"ps5": ("Para JUGAR juegos de PS5 desde ahí, tiene que ser un SSD M.2; el USB solo los guarda." if es else
+                          "To PLAY PS5 games from it, it has to be an M.2 SSD; USB only stores them."),
+                  "ps5pro": ("Para JUGAR juegos de PS5 desde ahí, tiene que ser un SSD M.2; el USB solo los guarda." if es else
+                             "To PLAY PS5 games from it, it has to be an M.2 SSD; USB only stores them."),
+                  "xsx": ("Para juegos optimizados para Series X|S: tarjeta de expansión, no USB." if es else
+                          "For games optimized for Series X|S: a Storage Expansion Card, not USB."),
+                  "xss": ("Para juegos optimizados para Series X|S: tarjeta de expansión, no USB." if es else
+                          "For games optimized for Series X|S: a Storage Expansion Card, not USB."),
+                  "pc": ("Mira qué conexiones libres tiene tu PC." if es else "Check which drive connections your PC has free.")}}
+    data = json.dumps({"lang": L, "t": t, "platforms": [{"id": p["id"], "max_tb": p["max_tb"]} for p in d["platforms"]]},
+                      ensure_ascii=False).replace("</", "<\\/")
+    style = ('<style>#vr-advisor .vrplat{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#vr-advisor .vrpick{min-height:44px;padding:8px 14px;'
+             'border-radius:999px;border:1px solid var(--line);background:var(--panel-2);color:var(--fg);font:700 15px var(--body);cursor:pointer}'
+             '#vr-advisor .vrpick[aria-pressed=true]{background:#d6006f;border-color:#d6006f}#vr-advisor .vrlinkbtn{background:none;border:0;color:var(--cyan);'
+             'font:600 14px var(--body);text-decoration:underline;cursor:pointer;min-height:44px}#vr-calc{display:grid;gap:6px;max-width:460px;margin:8px 0}'
+             '#vr-calc input,#vr-calc select{min-height:44px;font:16px var(--body);padding:8px;border-radius:8px;border:1px solid var(--line);'
+             'background:var(--panel);color:var(--fg)}#vr-calc-out{font-weight:700;color:var(--cyan);margin:8px 0 4px}'
+             '#vr-advisor .vrcat,#vr-advisor .vrpanel{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--panel)}'
+             '#vr-advisor h3{margin:0 0 6px}</style>')
+    h = (("Asesor de almacenamiento y accesorios", "Elige tu consola", "Ver todo", "Calculadora de espacio", "Accesorios que encajan con tu consola")
+         if es else ("Storage & accessory advisor", "Pick your console", "Show all", "Storage calculator", "Accessories that fit your console"))
+    return ("<!--ADVISOR-->" + style + f'<section class="group" id="vr-advisor"><h2>{h[0]}</h2>'
+            + f'<p class="fine">{lead}{generic}{html.escape(disc)}</p>'
+            + f'<p><b>{h[1]}:</b></p><div class="vrplat" role="group" aria-label="{h[1]}">{btns}'
+            + f'<button type="button" class="vrlinkbtn" data-showall>{h[2]}</button></div>' + panels
+            + f'<h3>{h[3]}</h3><form id="vr-calc" onsubmit="return false">{fields}</form><p id="vr-calc-out" aria-live="polite"></p>'
+            + f'<p class="fine">{assume}</p><h3>{h[4]}</h3>{cards}</section>'
+            + f'<script type="application/json" id="vr-advisor-data">{data}</script><script src="/js/gear-advisor.js" defer></script>'
+            + "<!--/ADVISOR-->")
+
+
+def install_advisor():
+    """Put the advisor into the two existing gear pages (both already carry affiliate links: no new affiliate page)."""
+    import shutil
+    os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
+    shutil.copy(os.path.join(STUDIO, "site", "assets", "gear-advisor.js"), os.path.join(SITE, "js", "gear-advisor.js"))
+    done = []
+    for rel, lang, anchor in (("gear/index.html", "en", 'id="disclosure-top">'), ("es/equipo/index.html", "es", '<p class="lede">')):
+        fp = os.path.join(SITE, rel)
+        if not os.path.exists(fp):
+            continue
+        doc = open(fp, encoding="utf-8").read()
+        block = advisor_html(lang)
+        if "<!--ADVISOR-->" in doc:
+            doc = _re.sub(r"<!--ADVISOR-->.*?<!--/ADVISOR-->", lambda m: block, doc, count=1, flags=_re.S)
+        else:
+            i = doc.find(anchor)
+            if i < 0:
+                continue
+            j = doc.find("</p>", i) + 4
+            doc = doc[:j] + block + doc[j:]
+        open(fp, "w", encoding="utf-8").write(doc)
+        done.append(rel)
+    return done
+
+
+print("advisor on", install_advisor())
 print("fonts self-hosted on", self_host_fonts(), "pages")
 print("ok", len(GUIDES))
 

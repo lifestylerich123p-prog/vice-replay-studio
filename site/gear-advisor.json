@@ -1,0 +1,318 @@
+{
+ "_note": "Storage + accessory advisor on /gear/ and /es/equipo/ (owner Nov 29). Every compatibility line comes from the console maker's support page (read through search summaries on Nov 29: playstation.com and support.xbox.com are blocked from our build environment; re-read them directly when the owner allows the hosts). No prices, no ratings, no GTA 6 file size (the visitor types it from the store page), nothing marked as tested by us. Merchant links: amazon = a search on amazon.com (tagged by studio.affiliate); razer = the Impact tracking link from site/affiliates.json, only when that merchant is enabled.",
+ "checked": "2026-11-29",
+ "sources": {
+  "ps5_m2": [
+   "PlayStation Support: How to add an M.2 SSD to a PS5 console",
+   "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+  ],
+  "ps5_usb": [
+   "PlayStation Support: USB extended storage on PS5 consoles",
+   "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
+  ],
+  "xbox_storage": [
+   "Xbox Support: Manage storage on your Xbox console",
+   "https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage"
+  ],
+  "xbox_wire": [
+   "Xbox Wire: storage options for Xbox Series X and Series S",
+   "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
+  ]
+ },
+ "platforms": [
+  {
+   "id": "ps5",
+   "en": "PlayStation 5",
+   "es": "PlayStation 5",
+   "max_tb": 8,
+   "en_points": [
+    "<b>To play PS5 games from extra storage:</b> add an internal M.2 SSD: PCIe Gen4 x4 M.2 NVMe, 250 GB to 8 TB, sizes 2230 to 22110, 5,500 MB/s or faster recommended, and it must have a heatsink or heat-transfer sheet (total thickness up to 11.25 mm). Update the console software first.",
+    "<b>USB extended storage</b> (SuperSpeed USB 5 Gbps or faster, 250 GB to 8 TB) can <b>store</b> PS5 games but can't <b>play</b> them: you copy them back to console storage first. PS4 games can be played straight from it.",
+    "No USB hubs, and only one extended storage drive at a time."
+   ],
+   "es_points": [
+    "<b>Para jugar juegos de PS5 desde almacenamiento extra:</b> añade un SSD M.2 interno: M.2 NVMe PCIe Gen4 x4, de 250 GB a 8 TB, tamaños 2230 a 22110, se recomiendan 5.500 MB/s o más, y debe llevar disipador o lámina térmica (grosor total hasta 11,25 mm). Actualiza antes el software de la consola.",
+    "El <b>almacenamiento USB ampliado</b> (USB SuperSpeed 5 Gbps o más, de 250 GB a 8 TB) puede <b>guardar</b> juegos de PS5 pero no <b>jugarlos</b>: primero los copias de vuelta a la consola. Los juegos de PS4 sí se juegan desde ahí.",
+    "Sin hubs USB, y solo una unidad de almacenamiento ampliado a la vez."
+   ],
+   "src": [
+    "ps5_m2",
+    "ps5_usb"
+   ]
+  },
+  {
+   "id": "ps5pro",
+   "en": "PlayStation 5 Pro",
+   "es": "PlayStation 5 Pro",
+   "max_tb": 8,
+   "en_points": [
+    "The PS5 Pro takes the same kind of add-on storage: an internal M.2 NVMe SSD (PCIe Gen4 x4, 250 GB to 8 TB, with a heatsink) to play PS5 games from, or USB extended storage to store them. Follow the install steps for your model on PlayStation's support page.",
+    "USB extended storage can <b>store</b> PS5 games but not <b>play</b> them; PS4 games can be played from it."
+   ],
+   "es_points": [
+    "La PS5 Pro admite el mismo almacenamiento extra: un SSD M.2 NVMe interno (PCIe Gen4 x4, de 250 GB a 8 TB, con disipador) para jugar juegos de PS5, o almacenamiento USB ampliado para guardarlos. Sigue los pasos de tu modelo en la página de soporte de PlayStation.",
+    "El almacenamiento USB ampliado puede <b>guardar</b> juegos de PS5 pero no <b>jugarlos</b>; los de PS4 sí se juegan desde ahí."
+   ],
+   "src": [
+    "ps5_m2",
+    "ps5_usb"
+   ]
+  },
+  {
+   "id": "xsx",
+   "en": "Xbox Series X",
+   "es": "Xbox Series X",
+   "max_tb": null,
+   "en_points": [
+    "<b>Games optimized for Xbox Series X|S</b> only play from the internal SSD or a <b>Storage Expansion Card for Xbox Series X|S</b>, which plugs into the expansion port on the back.",
+    "A <b>USB 3.1 external drive</b> can play Xbox One, Xbox 360 and original Xbox games, and can store Series X|S games, but those must be moved to the internal SSD or the card to play."
+   ],
+   "es_points": [
+    "Los <b>juegos optimizados para Xbox Series X|S</b> solo se juegan desde el SSD interno o una <b>tarjeta de expansión de almacenamiento para Xbox Series X|S</b>, que va en el puerto de expansión de atrás.",
+    "Un <b>disco externo USB 3.1</b> puede jugar juegos de Xbox One, Xbox 360 y la Xbox original, y puede guardar juegos de Series X|S, pero para jugarlos hay que moverlos al SSD interno o a la tarjeta."
+   ],
+   "src": [
+    "xbox_storage",
+    "xbox_wire"
+   ]
+  },
+  {
+   "id": "xss",
+   "en": "Xbox Series S",
+   "es": "Xbox Series S",
+   "max_tb": null,
+   "en_points": [
+    "Same rules as the Series X: the Series S has the same expansion port, so <b>optimized games</b> play from the internal SSD or a <b>Storage Expansion Card</b>; a <b>USB 3.1 drive</b> plays older-generation games and stores Series X|S games (move them back to play)."
+   ],
+   "es_points": [
+    "Las mismas reglas que la Series X: la Series S tiene el mismo puerto de expansión, así que los <b>juegos optimizados</b> se juegan desde el SSD interno o una <b>tarjeta de expansión</b>; un <b>disco USB 3.1</b> juega juegos de generaciones anteriores y guarda los de Series X|S (hay que devolverlos para jugarlos)."
+   ],
+   "src": [
+    "xbox_storage",
+    "xbox_wire"
+   ]
+  },
+  {
+   "id": "pc",
+   "en": "PC",
+   "es": "PC",
+   "max_tb": null,
+   "en_points": [
+    "It depends on your PC: check which drive connections your motherboard has (M.2 NVMe and/or SATA), how much free space you have, and each game's official system requirements.",
+    "GTA 6 has no official PC release date yet, so there are no official PC requirements to plan for."
+   ],
+   "es_points": [
+    "Depende de tu PC: mira qué conexiones de disco tiene tu placa base (M.2 NVMe y/o SATA), cuánto espacio libre tienes y los requisitos oficiales de cada juego.",
+    "GTA 6 todavía no tiene fecha oficial en PC, así que no hay requisitos oficiales de PC para planear."
+   ],
+   "src": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "storage",
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "tested": false,
+   "en": {
+    "name": "M.2 NVMe SSD with heatsink (PS5 / PS5 Pro)",
+    "why": "Lets you keep and play more PS5 games without deleting any.",
+    "pros": "Plays PS5 games at full speed; up to 8 TB.",
+    "cons": "You open the console to install it; it must meet Sony's size, speed and heatsink rules.",
+    "who": "Anyone who keeps running out of space for PS5 games."
+   },
+   "es": {
+    "name": "SSD M.2 NVMe con disipador (PS5 / PS5 Pro)",
+    "why": "Te deja tener y jugar más juegos de PS5 sin borrar ninguno.",
+    "pros": "Juega los juegos de PS5 a toda velocidad; hasta 8 TB.",
+    "cons": "Hay que abrir la consola para instalarlo; debe cumplir las reglas de tamaño, velocidad y disipador de Sony.",
+    "who": "Quien siempre se queda sin espacio para juegos de PS5."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "PS5 compatible NVMe SSD with heatsink"
+    }
+   ]
+  },
+  {
+   "id": "usb_ps",
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "tested": false,
+   "en": {
+    "name": "USB external drive (PS5 extended storage)",
+    "why": "Cheap place to park PS5 games and to play PS4 games.",
+    "pros": "No installation; plays PS4 games.",
+    "cons": "PS5 games stored there must be copied back before you can play them.",
+    "who": "Players with a big PS4 library, or who want a backup shelf."
+   },
+   "es": {
+    "name": "Disco externo USB (almacenamiento ampliado de PS5)",
+    "why": "Un lugar barato para aparcar juegos de PS5 y jugar los de PS4.",
+    "pros": "Sin instalación; juega juegos de PS4.",
+    "cons": "Los juegos de PS5 que guardes ahí hay que copiarlos de vuelta antes de jugarlos.",
+    "who": "Quien tiene muchos juegos de PS4 o quiere una estantería de respaldo."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "external SSD USB 3.2 for PS5"
+    }
+   ]
+  },
+  {
+   "id": "storage_xbox",
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "tested": false,
+   "en": {
+    "name": "Storage Expansion Card for Xbox Series X|S",
+    "why": "The only add-on storage that plays games optimized for Series X|S.",
+    "pros": "Plugs into the back, same performance as the internal SSD.",
+    "cons": "Only this card format works in that port.",
+    "who": "Series X|S players who want more space for current-gen games."
+   },
+   "es": {
+    "name": "Tarjeta de expansión de almacenamiento para Xbox Series X|S",
+    "why": "El único almacenamiento extra que juega los juegos optimizados para Series X|S.",
+    "pros": "Va atrás y rinde como el SSD interno.",
+    "cons": "En ese puerto solo sirve este formato de tarjeta.",
+    "who": "Jugadores de Series X|S que quieren más espacio para juegos actuales."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "Xbox Series X S storage expansion card"
+    }
+   ]
+  },
+  {
+   "id": "usb_xbox",
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "tested": false,
+   "en": {
+    "name": "USB 3.1 external drive (Xbox)",
+    "why": "Plays Xbox One, 360 and original Xbox games; stores Series X|S games.",
+    "pros": "No installation; plays older-generation games.",
+    "cons": "Series X|S games must be moved back to the SSD or the card to play.",
+    "who": "Players with a big back catalogue."
+   },
+   "es": {
+    "name": "Disco externo USB 3.1 (Xbox)",
+    "why": "Juega juegos de Xbox One, 360 y Xbox original; guarda juegos de Series X|S.",
+    "pros": "Sin instalación; juega juegos de generaciones anteriores.",
+    "cons": "Los juegos de Series X|S hay que devolverlos al SSD o a la tarjeta para jugarlos.",
+    "who": "Quien tiene muchos juegos antiguos."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "external hard drive USB 3 for Xbox Series X"
+    }
+   ]
+  },
+  {
+   "id": "controller_ps",
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "tested": false,
+   "en": {
+    "name": "DualSense wireless controller",
+    "why": "A second controller, or a spare while one charges.",
+    "pros": "Made by Sony for PS5.",
+    "cons": "Check current reviews before you buy.",
+    "who": "Two-player homes or long sessions."
+   },
+   "es": {
+    "name": "Mando inalámbrico DualSense",
+    "why": "Un segundo mando, o uno de repuesto mientras carga el otro.",
+    "pros": "Hecho por Sony para PS5.",
+    "cons": "Mira opiniones recientes antes de comprar.",
+    "who": "Casas con dos jugadores o sesiones largas."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "PS5 DualSense wireless controller"
+    }
+   ]
+  },
+  {
+   "id": "controller_xbox",
+   "platforms": [
+    "xsx",
+    "xss",
+    "pc"
+   ],
+   "tested": false,
+   "en": {
+    "name": "Xbox Wireless Controller",
+    "why": "Microsoft's controller for Series X|S; also used on Windows PCs.",
+    "pros": "Made by Microsoft for Series X|S.",
+    "cons": "Check whether the version you buy includes batteries or a charging option.",
+    "who": "Series X|S players who need a second controller, or PC players who prefer a controller."
+   },
+   "es": {
+    "name": "Mando inalámbrico de Xbox",
+    "why": "El mando de Microsoft para Series X|S; también se usa en PC con Windows.",
+    "pros": "Hecho por Microsoft para Series X|S.",
+    "cons": "Mira si la versión que compras trae pilas u opción de carga.",
+    "who": "Jugadores de Series X|S que necesitan un segundo mando, o de PC que prefieren mando."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "Xbox Wireless Controller"
+    }
+   ]
+  },
+  {
+   "id": "headset",
+   "platforms": [
+    "ps5",
+    "ps5pro",
+    "xsx",
+    "xss",
+    "pc"
+   ],
+   "tested": false,
+   "en": {
+    "name": "Gaming headset",
+    "why": "Hear voice chat and positional audio without disturbing anyone.",
+    "pros": "Big range of styles.",
+    "cons": "Wireless headsets often work with only one console family: check the box lists yours.",
+    "who": "Anyone who plays at night or in a shared room."
+   },
+   "es": {
+    "name": "Auriculares gaming",
+    "why": "Oír el chat de voz y el audio posicional sin molestar a nadie.",
+    "pros": "Muchos estilos para elegir.",
+    "cons": "Los inalámbricos a menudo solo funcionan con una familia de consolas: mira que la caja diga la tuya.",
+    "who": "Quien juega de noche o en una habitación compartida."
+   },
+   "merchants": [
+    {
+     "merchant": "amazon",
+     "query": "gaming headset PS5 Xbox"
+    },
+    {
+     "merchant": "razer",
+     "label_en": "Razer store (check the product page lists your console)",
+     "label_es": "Tienda Razer (mira que la página del producto diga tu consola)"
+    }
+   ]
+  }
+ ]
+}

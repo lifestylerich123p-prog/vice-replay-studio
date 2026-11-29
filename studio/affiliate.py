@@ -17,6 +17,7 @@ One switch and three rules, used by video descriptions (make_video), comments (s
 """
 import argparse
 import json
+import os
 import re
 import sys
 from dataclasses import dataclass
@@ -36,6 +37,15 @@ RELEVANCE = {
     "game": r"\b(buy|price|edition|pre-?order|physical|disc|where to buy|comprar|precio|edici[oó]n)\b",
     "deals": r"\b(deal|deals|sale|black friday|cyber monday|discount|oferta|ofertas)\b",
 }
+
+
+def merchants():
+    """Website merchants (Nov 29): Amazon + Razer, each with an on/off flag; the site builder reads the same file."""
+    try:
+        return json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site",
+                                           "affiliates.json"))).get("merchants", {})
+    except (OSError, ValueError):
+        return {}
 
 
 def cfg():
@@ -217,6 +227,13 @@ def main(argv=None):
         print("account: " + ("CONFIRMED by the owner" if c.get("account_status") == "active" else why_inactive(c)))
         for prop in (c.get("properties") or {}):
             print(f"  {prop:15} links {'ON' if active(c, prop) else 'OFF'}  ({property_status(prop, c)})")
+        print("website merchants (site/affiliates.json):")
+        for key, m in merchants().items():
+            terms = "" if key == "amazon" else (f"  commission {m['commission_rate']}" if m.get("commission_rate")
+                                                 else "  commission: not verified")
+            print(f"  {m.get('name', key):8} {'ON ' if m.get('enabled') else 'OFF'}  {m.get('status', '?')}{terms}")
+            for step in m.get("verify_before_enabling", []) if not m.get("enabled") else []:
+                print(f"      owner to verify: {step}")
         return
     if a.cmd == "plan":
         rows = plan(a.prop)
