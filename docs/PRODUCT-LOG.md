@@ -25,6 +25,21 @@ and how it is measured. Business numbers and account details are in the owner's 
   ways, progress survives a full browser restart, export → import into a fresh browser restores the same count, a bad
   file is refused without changing progress, saved spots list, no-JS message, axe-core WCAG 2 A/AA 0 violations.
 
+## 2. Completion tracker v1 — shipped Nov 29 (inside the progress dashboard, not a separate system)
+- **Player problem:** "how much of the game have I done?" Competitors offer 100% checklists; ours had only a map counter.
+- **What it covers (verified data only):** story chapter (player-set), the 40 trackable map spots (all confirmed by 2+
+  guides), the 6 sourced vehicles (new "Mark owned" checklist with acquisition and chapter). Total shown as
+  "tracked on this site", with "not the game's official 100%" next to it and an explicit "not tracked yet" list
+  (collectibles, side activities, missions, trophies) until 2+ sources agree on a list.
+- **Map audit (52 vs 40):** 52 pins = 12 place labels printed on Rockstar's official map (cities/regions: not things to
+  find, so not tracked) + 40 trackable spots (eggs 11, wildlife 9, cars 8, mod shops 7, shops 5), all with 2+ sources,
+  10 with a chapter requirement, 0 first-hand verified yet.
+- **Backups:** v2 files carry owned vehicles; v1 files still import. Same browser storage as the map; nothing sent.
+- **Measured by:** page views of /progress/ once the Cloudflare read token exists; in-page actions not measured
+  (privacy-preserving event counter proposed in docs/WEBSITE-ANALYTICS.md, owner decision).
+- **Tested:** iPhone + desktop, EN + ES, local and live: totals, chapter "later" labels, restart persistence, backup
+  round trip incl. vehicles, v1 import, axe 0 violations.
+
 ## Next candidates (ranked; not started; one at a time)
 Ranked by repeat use while playing (competitor gaps in docs/COMPETITORS-2026-11-29.md) and by what we can verify.
 1. **More trackable spots, category by category** (our 40 vs hundreds elsewhere): only spots with 2+ independent
