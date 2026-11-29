@@ -9,6 +9,25 @@ make sensible choices, finish the whole run, and explain your choices in the fin
 - Record `hook_type` (`hook_type_es` for Spanish) = immediate-answer | visual-reveal | question | comparison | myth-reality | location-info | before-you-buy, and `first_frame` (what the first frame shows). Rotate structures across days; a question opener is allowed only as a tagged test with the answer visible in the first frame.
 - No affiliate links unless `python -m studio.affiliate status` says ON and the link matches the video's topic; comments go through `python -m studio.comments post` (never claim a comment is pinned).
 
+**OWNER NOV 29, "Demand-driven growth" (wins over PHASE 3 and everything below for WHAT to make; PHASE 3 still
+governs how runs save):** the calendar is full until mid-December, so the daily run does NOT build inventory for its own sake.
+1. **Backlog first (most of the run).** `python -m studio.backlog --demand` (booked Shorts by kind + YouTube autocomplete
+   demand, EN + ES -> content/learn/backlog-classes.md). For booked Shorts 3-6 days out (the 2:04 AM run owns 0-2 days):
+   write/refresh the claims ledger (`python -m studio.sources`; official or visual sources first; fan wikis never confirm;
+   corroborated reporting needs natural attribution; unsupported, fan-only or conflicting MATERIAL claims are cut, never
+   re-worded); English map/how-to titles START with the phrase people search (autocomplete evidence in backlog-classes.md);
+   Spanish experiment slots get natural titles, control slots keep the old style; every Spanish headline/card in Spanish
+   (`studio.approvals.english_on_spanish`); first frame = the answer. Never change slots; re-render only what changed.
+   Shorts that need the owner's gameplay go into rights/gameplay-capture-plan.md (one plan; never ask clip by clip).
+2. **New Shorts: at most ONE a day, only when it beats what's booked.** First its record in content/learn/proposals.json
+   (audience, player question, search phrase, demand {type: observed: our search traffic | observed: YouTube autocomplete |
+   observed: Search Console | competitor outlier | estimated}, competition, facts, usefulness, related content, website,
+   expected result (a labelled guess), production needs, ONE primary category: search-demand / connected-tutorial /
+   competitor / experiment, provisional split 50/25/15/10), then `python -m studio.backlog proposals` must show no "!" for
+   it. Prefer observed demand; experiments may be "estimated" if they say so. It waits for a free slot or a permitted swap.
+3. **Website:** one roadmap item only if it improves an existing page with search impressions or a cluster hub.
+4. Report to the main chat: backlog Shorts improved (slug: what changed), cuts + reasons, any new Short with its proposal.
+
 **PHASE 3 (owner Nov 26, "Data-driven growth and autonomous optimization"; wins over EVERYTHING below):**
 - **Where this runs and how it saves.** The run fires into the persistent helper session "🎬 Vice Replay: daily run"
   (cloned with this repo; push verified). It NEVER pushes to main, posts, uploads or books slots. Start with

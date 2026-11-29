@@ -1,7 +1,9 @@
 """Booked backlog by kind (owner Nov 29: "Classify future content by time-sensitive, evergreen, search-driven,
 experimental, connected tutorial, gameplay verification required").
 
-    python -m studio.backlog         # writes content/learn/backlog-classes.md and prints the counts + freshness risks
+    python -m studio.backlog            # writes content/learn/backlog-classes.md and prints the counts + freshness risks
+    python -m studio.backlog --demand   # + YouTube autocomplete check per topic (EN + ES; free, cached)
+    python -m studio.backlog proposals  # checks content/learn/proposals.json (12 fields each) + the 50/25/15/10 split
 
 Read-only: it never moves a booking (protected bookings and the 2-swaps-a-week limit stay with studio.schedule). Classes
 can overlap; "evergreen" = not time-sensitive. Evidence for each tag:
@@ -62,7 +64,51 @@ def classify(item, ep, search_phrases, recurring, cluster_of, shot_slugs):
     return tags, why
 
 
-def run(today=None):
+GENERIC = set("gta 6 vi where how what find location locations get to the a in de el la en los las dónde donde cómo "
+               "como está esta encontrar ubicación shorts".split())
+
+
+def topic_words(slug, ep, lang):
+    """The topic in plain words: from the slug (English) or the Spanish title (Spanish)."""
+    if lang == "es" and (ep.get("short_es") or {}).get("title"):
+        src = re.sub(r"#\S+|[^\w\sáéíóúñü]", " ", ep["short_es"]["title"].lower())
+    else:
+        src = re.sub(r"^gta6?-|-(where|es|how|howto)$", "", slug).replace("-", " ")
+    return [w for w in re.findall(r"[a-záéíóúñü0-9]+", src) if w not in GENERIC and len(w) > 2][:3]
+
+
+def autocomplete(rows, suggest=None, cache=None):
+    """Observed PUBLIC demand: does YouTube's autocomplete complete 'gta 6 <topic>' with the topic (EN + ES)?
+    Free (suggestqueries.google.com). Cached per topic in content/learn/backlog-demand.json."""
+    if suggest is None:
+        from .topicscan import suggest
+    persist = cache is None  # a test's cache is never written to the real file
+    cache = cache if cache is not None else _load(LEARN / "backlog-demand.json", {})
+    for r in rows:
+        ep = _load(ROOT / "episodes" / f"{r['slug']}.json", {})
+        for lang in ("en", "es"):
+            words = topic_words(r["slug"], ep, lang)
+            if not words:
+                continue
+            q = "gta 6 " + " ".join(words[:2])
+            if q not in cache:
+                try:
+                    cache[q] = suggest(q, lang)
+                except Exception as e:  # noqa: BLE001 - network refusal = unknown, never "no demand"
+                    cache[q] = {"error": type(e).__name__}
+            res = cache[q]
+            if isinstance(res, dict):
+                r.setdefault("autocomplete", {})[lang] = "unavailable"
+            else:
+                # only suggestions about GTA 6 itself count (not "gta 5" / "gta online" / other games)
+                hits = [x for x in res if all(w in x.lower() for w in words[:2]) and re.search(r"gta ?(6|vi)\b", x.lower())]
+                r.setdefault("autocomplete", {})[lang] = hits[:3]
+    if persist:
+        (LEARN / "backlog-demand.json").write_text(json.dumps(cache, indent=1, ensure_ascii=False) + "\n")
+    return rows
+
+
+def run(today=None, with_autocomplete=False):
     today = today or dt.date.today()
     q = _load(LEARN / "approved_queue.json", {"items": []})["items"]
     terms = _load(LEARN / "search-terms.json", {}).get("terms") or []
@@ -91,22 +137,72 @@ def run(today=None):
         rows.append({"slug": it["slug"], "first": first.isoformat(), "en": up(it.get("en")), "es": up(it.get("es")),
                      "tags": tags, "why": why, "risk": risk})
     rows.sort(key=lambda r: r["first"])
+    if with_autocomplete:
+        autocomplete(rows)
+        for r in rows:
+            ac = r.get("autocomplete") or {}
+            seen = [lang for lang, v in ac.items() if isinstance(v, list) and v]
+            if seen and "search-driven" not in r["tags"]:
+                r["tags"].append("search-driven")
+            if seen:
+                r["why"]["search-driven"] = (r["why"].get("search-driven", "") + "; " if "search-driven" in r["why"] else "") + \
+                    "autocomplete " + "/".join(seen) + ": " + "; ".join(f"{ac[l][0]!r}" for l in seen)
+            r["demand"] = ("observed: our search traffic" if "searched:" in r["why"].get("search-driven", "") else
+                           "observed: YouTube autocomplete" if seen else
+                           "unknown (autocomplete unavailable)" if "unavailable" in ac.values() else "none observed")
     counts = {}
     for r in rows:
         for t in r["tags"]:
             counts[t] = counts.get(t, 0) + 1
     lines = [f"# Booked backlog by kind ({today}; `python -m studio.backlog`, read-only)", "",
              f"{len(rows)} booked Shorts not yet past their slots. " + ", ".join(f"{k}: {v}" for k, v in sorted(counts.items())), "",
-             "| First slot | Short | EN | ES | Kinds | Evidence | Risk |", "|---|---|---|---|---|---|---|"]
+             "| First slot | Short | EN | ES | Kinds | Demand | Evidence | Risk |", "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         lines.append(f"| {r['first']} | {r['slug']} | {' '.join(r['en'] or ['-'])} | {' '.join(r['es'] or ['-'])} | "
-                     f"{', '.join(r['tags'])} | {'; '.join(f'{k}: {v}' for k, v in r['why'].items())} | {r['risk']} |")
+                     f"{', '.join(r['tags'])} | {r.get('demand', 'not checked')} | "
+                     f"{'; '.join(f'{k}: {v}' for k, v in r['why'].items())} | {r['risk']} |")
     (LEARN / "backlog-classes.md").write_text("\n".join(lines) + "\n")
     return rows, counts
 
 
+# --- Proposal records (owner Nov 29: "For every newly proposed Short, record ...") + the production-allocation test ---
+PROPOSAL_FIELDS = ("audience", "question", "search_phrase", "demand", "competition", "facts", "usefulness", "related",
+                   "website", "expected", "production", "primary")
+DEMAND_TYPES = ("observed: our search traffic", "observed: YouTube autocomplete", "observed: Search Console",
+                "competitor outlier", "estimated")
+PRIMARY = {"search-demand": 50, "connected-tutorial": 25, "competitor": 15, "experiment": 10}  # provisional test
+
+
+def check_proposals(items):
+    """Problems per proposal (missing fields, unknown demand type/primary) and the share of each primary category."""
+    probs, counts = [], {k: 0 for k in PRIMARY}
+    for p in items:
+        key = p.get("key", "?")
+        miss = [f for f in PROPOSAL_FIELDS if not p.get(f)]
+        if miss:
+            probs.append(f"{key}: missing {', '.join(miss)}")
+        d = p.get("demand") or {}
+        if d and d.get("type") not in DEMAND_TYPES:
+            probs.append(f"{key}: demand type must be one of {DEMAND_TYPES}")
+        if p.get("primary") not in PRIMARY:
+            probs.append(f"{key}: primary must be one of {tuple(PRIMARY)} (one per video, no double counting)")
+        else:
+            counts[p["primary"]] += 1
+    n = sum(counts.values()) or 1
+    share = {k: round(100 * v / n) for k, v in counts.items()}
+    return probs, counts, share
+
+
 def main():
-    rows, counts = run()
+    import sys
+    if sys.argv[1:2] == ["proposals"]:
+        data = _load(LEARN / "proposals.json", {"proposals": []})
+        probs, counts, share = check_proposals(data.get("proposals", []))
+        for x in probs:
+            print("! " + x)
+        print("primary categories: " + ", ".join(f"{k} {counts[k]} ({share[k]}% vs target {PRIMARY[k]}%)" for k in PRIMARY))
+        return
+    rows, counts = run(with_autocomplete="--demand" in sys.argv)
     print(f"{len(rows)} booked Shorts: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     for r in rows:
         if r["risk"]:

@@ -1,0 +1,15 @@
+{
+ "_note": "Owner Nov 29 'demand-driven growth': every NEW Short proposal gets one entry here before production. Fields: audience (EN/ES + who), question (the player's own words), search_phrase, demand {type, detail} with type one of: 'observed: our search traffic' | 'observed: YouTube autocomplete' | 'observed: Search Console' | 'competitor outlier' | 'estimated' (estimated is allowed for experiments, never presented as observed), competition (who already answers it, how well), facts (sources + basis from studio.sources), usefulness, related (our videos/guides it connects to), website (guide/pin/FAQ it adds), expected (views/engagement range vs our matched-age median, a guess, labelled), production (free voice, cards, map, gameplay needed?), primary: ONE of search-demand / connected-tutorial / competitor / experiment (provisional split 50/25/15/10 for flexible production; booked items are never displaced). Validate: python -m studio.backlog proposals.",
+ "allocation_test": {
+  "targets": {
+   "search-demand": 50,
+   "connected-tutorial": 25,
+   "competitor": 15,
+   "experiment": 10
+  },
+  "started": "2026-11-29",
+  "measure": "per primary category at matched ages (24 h / 72 h / 7 d views, engaged views, % viewed, subs per 1,000); preliminary until 5+ per category",
+  "status": "active for NEW flexible production only"
+ },
+ "proposals": []
+}

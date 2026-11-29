@@ -12,3 +12,21 @@ def test_kinds_and_freshness_risk():
     assert "connected tutorial" in tags and "gameplay verification" in tags
     tags, _ = backlog.classify({"slug": "gta6-cars-tier-list"}, {}, [], [], {}, set())
     assert "experimental" in tags
+
+
+def test_autocomplete_counts_only_gta6_suggestions():
+    rows = [{"slug": "gta6-black-panther-where", "tags": ["evergreen"], "why": {}}]
+    fake = {"gta 6 black panther": ["gta 6 black panther location", "gta 5 black panther"],
+            "gta 6 pantera negra": ["pantera negra gta 5"]}
+    backlog.autocomplete(rows, suggest=lambda q, lang: fake.get(q, []), cache={})
+    assert rows[0]["autocomplete"]["en"] == ["gta 6 black panther location"]
+
+
+def test_proposals_need_every_field_and_one_primary():
+    full = {k: "x" for k in backlog.PROPOSAL_FIELDS}
+    full.update(key="a", demand={"type": "observed: YouTube autocomplete", "detail": "gta 6 white fox"}, primary="search-demand")
+    probs, counts, share = backlog.check_proposals([full, dict(full, key="b", primary="connected-tutorial"),
+                                                    {"key": "c", "primary": "both"}])
+    assert not any(p.startswith("a:") or p.startswith("b:") for p in probs)
+    assert any(p.startswith("c: missing") for p in probs) and any("primary must be one of" in p for p in probs)
+    assert counts["search-demand"] == 1 and share["connected-tutorial"] == 50

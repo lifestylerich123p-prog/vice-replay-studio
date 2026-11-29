@@ -46,6 +46,16 @@ It has its own identity: it is not a translated copy of the English channel. Rea
   Cuba, Sahara Arena = Kaseya Center), never forced. Voices: keep testing Piper / Kokoro / Viral Adam by % viewed at
   72 h (studio.xplat "by voice"); no winner from 1-2 videos.
 
+## Owner Nov 29: demand-driven production (wins over the production rules below)
+- The Spanish calendar is full to mid-December: don't build inventory for its own sake. Improve booked Spanish Shorts
+  3-6 days out first (claims ledger, natural title on es-title-natural experiment slots, every card in Spanish, answer-first
+  opening); `python -m studio.backlog --demand` shows which booked topics Spanish speakers actually search (autocomplete).
+- Every NEW Spanish Short first gets a record in content/learn/proposals.json (audience, the player's question in their own
+  words, Spanish search phrase, demand type: observed / competitor / estimated, competition, facts, usefulness, related
+  content, website page, expected result as a labelled guess, production needs, ONE primary category of the provisional
+  50/25/15/10 split) and `python -m studio.backlog proposals` shows no "!" for it. Judge Spanish results on their own
+  history, never against English.
+
 ## How to produce (shared engine, no separate pipeline)
 1. Topics: Spanish-first. A map/secret Short that already exists in English is adapted (not just re-voiced): Spanish
    hook, Spanish on-screen text (`text_es`, `chart_es`, `headline_es`), Spanish title/description/tags (`short_es`),
