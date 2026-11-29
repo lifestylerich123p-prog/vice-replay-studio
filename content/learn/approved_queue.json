@@ -72,8 +72,8 @@
    "slug": "gta6-4-secrets",
    "item": "short",
    "en": [
-    "2026-12-04",
-    "8:00 AM"
+    "2026-12-17",
+    "6:00 PM"
    ],
    "approved": "Nov 23 6:45 AM (APPROVE; GTA 6-style countdown cards)",
    "moved": "Nov 24 (owner 'Research those maps pictures more / Approve everything'): map Shorts get earlier slots; now shows where each secret is (official map zooms)",
@@ -83,7 +83,14 @@
     "2026-12-04",
     "9:30 AM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "moves": [
+    {
+     "at": "2026-11-29T03:26",
+     "lang": "en",
+     "why": "Players are asking now how to keep stolen cars and remove trackers; the evergreen secrets Short (secrets share already over target) takes the later slot."
+    }
+   ]
   },
   {
    "slug": "gta6-vs-gta5-fps",
@@ -915,8 +922,15 @@
     "6:00 PM"
    ],
    "es": [
-    "2026-12-04",
+    "2026-12-16",
     "12:30 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-11-29T03:26",
+     "lang": "es",
+     "why": "Same player question in Spanish (carros robados); the evergreen fishing Short takes the later slot."
+    }
    ]
   },
   {
@@ -1057,6 +1071,31 @@
      "at": "2026-11-28T22:46",
      "lang": "es",
      "why": "Time-sensitive commercial window: Spanish PS5 Pro buying guide moved before the holiday shopping peak (was Dec 15); evergreen 'sin doblaje' experiment takes its slot. Dec 6 12:30 PM is a natural-title"
+    }
+   ]
+  },
+  {
+   "slug": "gta6-keep-stolen-car",
+   "item": "short",
+   "approved": "Nov 29: vehicle-ownership cluster, verified (6 sources), gate decides",
+   "en": [
+    "2026-12-04",
+    "8:00 AM"
+   ],
+   "es": [
+    "2026-12-04",
+    "12:30 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-11-29T03:26",
+     "lang": "en",
+     "why": "Players are asking now how to keep stolen cars and remove trackers; the evergreen secrets Short (secrets share already over target) takes the later slot."
+    },
+    {
+     "at": "2026-11-29T03:26",
+     "lang": "es",
+     "why": "Same player question in Spanish (carros robados); the evergreen fishing Short takes the later slot."
     }
    ]
   }

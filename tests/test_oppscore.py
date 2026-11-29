@@ -19,6 +19,9 @@ class OppScore(unittest.TestCase):
         f = o.search_factor(C, "en", yt, {"en": [], "es": []})
         self.assertAlmostEqual(f, round(min(1.0, __import__("math").log10(301) / 3.5), 2))
         self.assertIsNone(o.search_factor(C, "es", yt, {"en": [], "es": []}))
+        bl = {"fishing spots": {"langs": ["es"], "examples": ["gta 6 donde pescar fishing"], "days": ["d1", "d2"],
+                                "hits": {"d1": 2}}}
+        self.assertEqual(o.search_factor(C, "es", yt, {"en": [], "es": []}, bl), 0.6)
 
     def test_gates_and_duplicates(self):
         self.assertTrue(o.gate(C, ["gta6-fishing-pays"]).startswith("COVERED by gta6-fishing-pays"))
@@ -37,6 +40,7 @@ class Predictions(unittest.TestCase):
         r = o.evaluate(preds, audit, regs)
         self.assertEqual(r["en"]["n"], 10)
         self.assertEqual(r["en"]["score_vs_views_72h"], 1.0)
+        self.assertTrue(r["en"]["verdict"].startswith("exploratory"))
         self.assertTrue(r["es"]["verdict"].startswith("insufficient"))
         r2 = o.evaluate(preds[:3], audit, regs)
         self.assertTrue(r2["en"]["verdict"].startswith("insufficient"))

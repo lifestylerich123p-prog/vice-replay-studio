@@ -70,15 +70,20 @@ def _match(term, ps):
     return any(p and p in t for p in ps)  # the topic phrase must appear in the search term, never the reverse
 
 
-def search_factor(c, lang, yt_terms, autocomplete):
+def search_factor(c, lang, yt_terms, autocomplete, backlog=None):
     ps = phrases(c)
     views = sum(r.get("views", 0) for r in yt_terms.get(lang, []) if _match(r.get("insightTrafficSourceDetail", ""), ps))
     ac = max([s for q, s in autocomplete.get(lang, []) if _match(q, ps)] or [0])
-    if not views and not ac:
+    # YouTube search suggestions from studio.topicscan: players typing this question (more days/hits = stronger)
+    bl = [t for core_, t in (backlog or {}).items() if lang in t.get("langs", []) and
+          any(_match(e, ps) for e in t.get("examples", []) + [core_])]
+    sug = max([min(0.8, 0.4 + 0.1 * (len(t.get("days", [])) - 1) + 0.05 * sum(t.get("hits", {}).values()))
+               for t in bl] or [0])
+    if not views and not ac and not sug:
         return None
     v = min(1.0, math.log10(1 + views) / 3.5) if views else 0  # ~3,000 search views = 1.0
     a = min(1.0, ac / 40) if ac else 0  # autocomplete score 40+ = a top search
-    return round(max(v, a), 2)
+    return round(max(v, a, sug), 2)
 
 
 def freshness_factor(c, fetch):
@@ -202,6 +207,10 @@ def news_count(q):
 def rank(candidates, inputs, fetch=news_count, w=None):
     w = w or weights()
     yt, ac, gaps, sc, patterns = inputs
+    try:
+        backlog = json.loads((LEARN / "topic-backlog.json").read_text()).get("topics", {})
+    except (OSError, ValueError):
+        backlog = {}
     slugs = sorted(p.stem for p in (ROOT / "episodes").glob("*.json"))
     rows = []
     for c in candidates:
@@ -209,7 +218,7 @@ def rank(candidates, inputs, fetch=news_count, w=None):
             continue
         fresh = freshness_factor(c, fetch)
         for lang in ("en", "es"):
-            f = {"search": search_factor(c, lang, yt, ac), "freshness": fresh,
+            f = {"search": search_factor(c, lang, yt, ac, backlog), "freshness": fresh,
                  "history": history_factor(c, lang, patterns), "usefulness": USEFUL.get(c.get("family"), 0.5),
                  "competition": None, "website": website_factor(c, sc, gaps),
                  "monetization": MONEY.get(c.get("family"), 0.0)}
@@ -227,7 +236,8 @@ def rank(candidates, inputs, fetch=news_count, w=None):
 
 PRED = LEARN / "predictions.jsonl"
 ACC = LEARN / "prediction-accuracy.json"
-MIN_N = 8  # per language, before any accuracy number is reported; weights change only from much more (owner Nov 28)
+MIN_N = 8  # per language: from 8 an EXPLORATORY reading; 20+ before calling it reliable (owner Nov 28)
+RELIABLE_N = 20
 
 
 def record(key, slug, lang, rows=None, now=None):
@@ -297,7 +307,8 @@ def evaluate(preds=None, audit=None, registries=None):
             res["score_vs_views_72h"] = spearman([p["score"] or 0 for p, _ in pairs], ys)
             res["factors_vs_views_72h"] = {k: spearman([p["factors"].get(k) or 0 for p, _ in pairs], ys)
                                            for k in DEFAULT_W if any(p["factors"].get(k) is not None for p, _ in pairs)}
-            res["verdict"] = "measured (Spearman; change weights only if a factor stays clearly better/worse over 20+)"
+            res["verdict"] = ("reliable reading" if len(pairs) >= RELIABLE_N else
+                              f"exploratory only (n={len(pairs)} < {RELIABLE_N}): no weight changes yet")
         out[lang] = res
     ACC.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     return out

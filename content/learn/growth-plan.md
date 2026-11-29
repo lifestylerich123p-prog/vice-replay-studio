@@ -88,3 +88,18 @@ doorway pages.
 (PS5 Create button -> Drive "Gameplay Drop Zone", radio/music off; studio.gameplay pulls it; provenance in
 rights/). Official Rockstar media stays as already allowed (screenshots, official map). Other creators only with
 written permission recorded in rights/registry.json. Never AI footage presented as gameplay, never downloaded clips.
+
+## Clusters + subscriber conversion (owner Nov 29)
+Evidence: ~0 subscribers per 1,000 engaged views on both channels (studio.growth). People get one answer and leave:
+nothing tells them there is a next useful answer. Clusters (content/learn/clusters.json) fix that without nagging:
+- **Series identity**: cluster Shorts carry a recognizable series name ("Car Guide", "Map Spot #N") and the ending
+  points to the NEXT answer in the same cluster ("next: where to sell it"), only when that video exists or is booked.
+- **Related video + playlists**: each cluster Short's Related video (set in Studio: owner-only, the API can't) points
+  to the previous cluster Short; a cluster playlist is created once 3+ cluster Shorts are public.
+- **One central website guide per cluster** (vehicle ownership: /guides/gta-6-stolen-cars-guide/ + ES), linked from
+  every cluster description; existing guides link to it instead of repeating it.
+- **No subscribe ask on every Short**; at most a short natural line on cluster Shorts, tested as a variable later.
+- Measure: subscribers gained per 1,000 engaged views per cluster vs non-cluster Shorts at matched ages (studio.growth);
+  preliminary until 5+ per side.
+- First cluster: vehicle ownership (keep/register/trackers Dec 4 EN+ES, mod shops Dec 4, sell Dec 15-16). Property
+  waits for verification ("can you buy houses" is unconfirmed by Rockstar; Spanish demand noted).

@@ -84,7 +84,9 @@ def ledger_summary(rows, now=None):
                            "balance_reported": None if str(r.get("balance", "?")) in ("?", "", "None")
                            else r.get("balance")})
         elif act == "external":  # another project's spend, logged afterwards so the shared balance reconciles
-            spends.append({"t": r["t"], "job": job, "credits": int(r.get("credits") or 0), "chat": r.get("chat"),
+            # "spent_at" = when the credits actually left the account (logging can be days later): balance math must
+            # use it, or a spend that happened BEFORE a provider reading gets subtracted twice (Nov 29 fix)
+            spends.append({"t": r.get("spent_at") or r["t"], "job": job, "credits": int(r.get("credits") or 0), "chat": r.get("chat"),
                            "what": "EXTERNAL: " + r.get("reason", ""), "project": r.get("project", "?"),
                            "balance_reported": None})
         elif act in ("release", "failed"):

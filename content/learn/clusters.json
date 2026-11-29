@@ -1,0 +1,57 @@
+{
+ "_note": "Connected content clusters (owner Nov 29). Each cluster = related verified questions, the Shorts that answer them (EN/ES), one central website guide and a playlist. Only verified mechanics get Shorts; unverified ones stay in 'research'. The 1 PM report tracks each cluster's combined views, engaged views, subscribers and guide clicks (when measurable).",
+ "clusters": {
+  "vehicle-ownership": {
+   "hub_en": "/guides/gta-6-stolen-cars-guide/",
+   "hub_es": "/es/guias/carros-robados-gta-6/",
+   "playlist": "GTA 6 Car Guide (to create when 3+ are public)",
+   "shorts": {
+    "gta6-keep-stolen-car": "EN Dec 4 8 AM, ES Dec 4 12:30 PM (keep/register/trackers)",
+    "gta6-sell-cars-where": "EN Dec 16 8 AM #32, ES Dec 15 12:30 PM #48 (where to sell)",
+    "gta6-mod-shops": "EN Dec 4 6 PM (customization)",
+    "gta6-car-dealership": "booked (buying cars)",
+    "gta6-ultimate-cars-where": "EN Dec 5 8 AM"
+   },
+   "verified": [
+    "registration unlocks Chapter 2 at Moses' garage",
+    "yellow tracker: Pay 'n' Spray/registration",
+    "red tracker can't be removed; Randy buys (Chapter 3)",
+    "limited garage slots"
+   ],
+   "research": [
+    "exact registration fees (guides disagree)",
+    "fence tracker removal (conflicting)",
+    "vehicle storage/impound details (how-to guide covers impound)"
+   ]
+  },
+  "property": {
+   "hub_en": null,
+   "hub_es": null,
+   "playlist": null,
+   "shorts": {},
+   "verified": [],
+   "research": [
+    "can you buy houses (Rockstar unconfirmed; sources conflict) - Spanish demand 'comprar casas'",
+    "when new safehouses unlock (Insider Gaming post-launch explainer; need a 2nd post-launch source)",
+    "garages via property app (single source)",
+    "saving progress at safehouses"
+   ],
+   "next": "no Short until 2 independent post-launch sources agree; then Spanish-first 'Can you buy houses?' + a properties section in a central guide"
+  },
+  "map-locations": {
+   "hub_en": "/guides/gta-6-map-leonida-places/",
+   "hub_es": "/es/guias/mapa-gta-6/",
+   "playlist": "GTA 6 Map: Where to Find It (exists, EN)",
+   "shorts": "numbered map series (studio.mapseries)",
+   "verified": [
+    "La Perle (official map label; Little Haiti = fan read)",
+    "shops via map filters",
+    "activities (fishing, hunting)"
+   ],
+   "research": [
+    "map legend/Index (needs owner clip #1)",
+    "neighbourhood guide expansion"
+   ]
+  }
+ }
+}

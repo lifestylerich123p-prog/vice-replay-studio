@@ -273,7 +273,8 @@ def cmd_external(a):
     if a.project not in PROJECTS:
         raise Refused(f"--project must be one of {', '.join(PROJECTS)}")
     rows = [{"t": iso(), "job": k.lower(), "act": "external", "chat": chat_id(), "credits": a.credits,
-             "project": a.project, "reason": a.reason, "balance": a.balance} for k in a.jobs]
+             "project": a.project, "reason": a.reason, "balance": a.balance,
+             **({"spent_at": a.spent_at} if getattr(a, "spent_at", None) else {})} for k in a.jobs]
     push_rows(rows, lambda last: None)
     print(f"EXTERNAL spend logged: {a.credits} credits by {a.project} ({a.reason}); balance after {a.balance}")
 
@@ -340,6 +341,8 @@ def main(argv=None):
     x.add_argument("--project", required=True)
     x.add_argument("--reason", required=True)
     x.add_argument("--balance", default="?")
+    x.add_argument("--spent-at", dest="spent_at", help="when the credits actually left the account (UTC ISO, e.g. "
+                   "2026-11-27T00:03:00Z); required for an older spend, or it is subtracted twice")
     f = sub.add_parser("failed", help="the provider call failed; --charged = credits it still took (0 if none)")
     f.add_argument("jobs", nargs="+")
     f.add_argument("--reason", required=True)

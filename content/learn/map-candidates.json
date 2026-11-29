@@ -244,9 +244,12 @@
     "gta 6 casas"
    ],
    "keywords": [
+    "buy a house",
+    "buy houses",
+    "casas",
+    "comprar casas",
     "safehouse",
-    "safehouses",
-    "casas"
+    "safehouses"
    ],
    "place": null,
    "grid": null,
@@ -627,6 +630,35 @@
    ],
    "credits": 0,
    "checked": "2026-11-26"
+  },
+  {
+   "key": "vehicle-ownership",
+   "family": "vehicles",
+   "status": "verified",
+   "claim_status": "community-found",
+   "title_en": "How to keep a stolen car in GTA 6",
+   "title_es": "Cómo quedarte un carro robado en GTA 6",
+   "search": [
+    "gta 6 how to register car",
+    "gta 6 how to remove advanced tracker",
+    "gta 6 keep stolen car"
+   ],
+   "keywords": [
+    "register car",
+    "advanced tracker",
+    "keep stolen car",
+    "tracker"
+   ],
+   "sources": [
+    "games.gg: How to keep stolen cars: https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+    "games.gg: Yellow and red trackers: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/",
+    "KeenGamer: How to register personal cars: https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+    "GTABase: Car stealing guide: https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "Shacknews: Vehicle trackers: https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+    "Gamer Guides: Vehicles: https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"
+   ],
+   "checked": "2026-11-29",
+   "notes": "topicscan Nov 29: 'how to register car' and 'how to remove advanced tracker' (EN YouTube suggestions). Cluster: vehicle-ownership (sell = gta6-sell-cars-where)."
   }
  ],
  "spanish_seeds_2026_11_26": [

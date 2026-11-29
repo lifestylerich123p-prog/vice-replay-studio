@@ -1,0 +1,161 @@
+{
+ "title": "How to Keep a Stolen Car in GTA 6",
+ "slug": "gta6-keep-stolen-car",
+ "series": "Car Guide",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "vehicle-ownership",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "claim_note": "Post-launch guides agree: registration unlocks in Chapter 2 at Moses' garage (Port Gellhorn); yellow tracker handled by Pay 'n' Spray/registration; red (advanced) tracker can't be removed. Fence-removal claim (GTABase) left out: conflicting.",
+ "hook_type": "immediate-answer",
+ "first_frame": "map pin (zoom): Moses' garage, Port Gellhorn, with the answer headline",
+ "site_target": "/guides/gta-6-stolen-cars-guide/",
+ "short_title": "How to keep a stolen car in GTA 6 #GTA6",
+ "short_title_options": [
+  "How to keep a stolen car in GTA 6 #GTA6",
+  "GTA 6 advanced tracker: can you remove it? #GTA6",
+  "How to register a car in GTA 6 #GTA6"
+ ],
+ "short_description": "How to keep a stolen car in GTA 6: register it at Moses' garage in Port Gellhorn (unlocks in Chapter 2). A yellow tracker is handled by a Pay 'n' Spray or registering; a red (advanced) tracker can't be removed, so sell that car (Randy, Chapter 3). Full guide with trackers, selling and garage slots: vicereplay.com (Stolen cars guide). Sources: games.gg, KeenGamer, GTABase, Shacknews, Gamer Guides, noobfeed. Not affiliated with Rockstar Games.",
+ "short_es": {
+  "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
+  "description": "Cómo quedarte un carro robado en GTA 6: regístralo en el taller de Moses en Port Gellhorn (se desbloquea en el Capítulo 2). El rastreador amarillo se resuelve en un Pay 'n' Spray o al registrarlo; el rojo (avanzado) no se puede quitar, así que ese carro se vende (Randy, Capítulo 3). Guía completa en vicereplay.com/es/ (Carros robados). Fuentes: games.gg, KeenGamer, GTABase, Shacknews, Gamer Guides, noobfeed. No afiliado con Rockstar Games.",
+  "tags": [
+   "GTA 6 carros robados",
+   "como registrar carro GTA 6",
+   "rastreador GTA 6",
+   "GTA 6 español",
+   "Moses GTA 6"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "pinned_comment": "Keep it or sell it? Reply KEEP or SELL 👇",
+ "short_pinned_comment_es": "¿Te lo quedas o lo vendes? Responde 👇",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#gta6cars"
+ ],
+ "sources": [
+  "games.gg: How to keep stolen cars: https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+  "games.gg: Yellow and red trackers: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/",
+  "KeenGamer: How to register personal cars: https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+  "GTABase: Car stealing guide: https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+  "Shacknews: Vehicle trackers: https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+  "Gamer Guides: Vehicles: https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"
+ ],
+ "short": [
+  {
+   "headline": "REGISTER IT",
+   "headline_es": "REGÍSTRALO",
+   "text": "To keep a stolen car in GTA 6, register it at Moses' garage.",
+   "text_es": "Para quedarte un carro robado en GTA 6, regístralo en el taller de Moses.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEEP IT?",
+     "REGISTER IT"
+    ],
+    "pink": [
+     "REGISTER"
+    ]
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE LO QUEDAS?",
+     "REGÍSTRALO"
+    ],
+    "pink": [
+     "REGÍSTRALO"
+    ],
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PORT GELLHORN",
+   "headline_es": "PORT GELLHORN",
+   "text": "His garage is in Port Gellhorn. It unlocks in Chapter 2.",
+   "text_es": "Su taller está en Port Gellhorn. Se desbloquea en el Capítulo 2.",
+   "chart": {
+    "type": "map",
+    "style": "zoom",
+    "at": "Port Gellhorn",
+    "label": "Moses' garage",
+    "src": "games.gg · KeenGamer"
+   },
+   "chart_es": {
+    "type": "map",
+    "style": "zoom",
+    "at": "Port Gellhorn",
+    "label": "Taller de Moses",
+    "src": "games.gg · KeenGamer",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TRACKERS",
+   "headline_es": "RASTREADORES",
+   "text": "Yellow tracker? Fine. A red tracker can't be removed: sell that one.",
+   "text_es": "¿Rastreador amarillo? Bien. El rojo no se quita: ese se vende.",
+   "chart": {
+    "type": "list",
+    "title": "TRACKER",
+    "items": [
+     [
+      "Yellow",
+      "KEEP"
+     ],
+     [
+      "Red",
+      "SELL"
+     ]
+    ],
+    "src": "games.gg · Shacknews"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "RASTREADOR",
+    "items": [
+     [
+      "Amarillo",
+      "SÍ"
+     ],
+     [
+      "Rojo",
+      "VENDER"
+     ]
+    ],
+    "src": "games.gg · Shacknews",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR NEXT ONE",
+   "headline_es": "EL PRÓXIMO",
+   "text": "So, want to keep your next one? Here's how:",
+   "text_es": "¿Quieres quedarte el próximo? Así se hace:",
+   "chart": {
+    "type": "text",
+    "text": "Keep or sell?",
+    "pink": [
+     "Keep"
+    ],
+    "sub": "Reply KEEP or SELL"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "¿Te lo quedas o lo vendes?",
+    "pink": [
+     "quedas"
+    ],
+    "sub": "Responde abajo",
+    "locale": "es"
+   }
+  }
+ ]
+}
