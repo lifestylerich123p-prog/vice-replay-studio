@@ -146,5 +146,20 @@ class ReleaseOrder(unittest.TestCase):
         self.assertEqual(_git(["ls-remote", str(tmp / "r.git")], tmp).stdout.strip(), "")
 
 
+class ReleaseTestReuse(unittest.TestCase):
+    def test_code_changes_force_a_full_run_data_only_may_reuse(self):
+        calls = []
+        with mock.patch.object(release, "tests", side_effect=lambda reuse: calls.append(reuse) or (True, "")), \
+                mock.patch.object(release, "_run", return_value=(0, "studio/guard.py\ncontent/x.json")):
+            release.tests_for_push()
+        with mock.patch.object(release, "tests", side_effect=lambda reuse: calls.append(reuse) or (True, "")), \
+                mock.patch.object(release, "_run", return_value=(0, "content/learn/tests_status.json\ndatabase/vice.db")):
+            release.tests_for_push()
+        with mock.patch.object(release, "tests", side_effect=lambda reuse: calls.append(reuse) or (True, "")), \
+                mock.patch.object(release, "_run", return_value=(1, "")):
+            release.tests_for_push()   # can't tell what changed: run everything
+        self.assertEqual(calls, [False, True, False])
+
+
 if __name__ == "__main__":
     unittest.main()

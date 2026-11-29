@@ -62,6 +62,19 @@ def tests(reuse=False):
     return ok, tail
 
 
+CODE_PATHS = ("studio/", "tools/", "tests/", ".githooks/", "config/", ".claude/")
+
+
+def tests_for_push(repo=ROOT):
+    """Full suite whenever the commits being pushed touch code, tests, hooks or config. A push of data/docs/state only
+    may reuse a passing run on byte-identical code from the last 36 h (otherwise every release would re-dirty the
+    state files the suite writes)."""
+    code, out = _run(["git", "diff", "--name-only", "origin/main..HEAD"], repo)
+    files = out.split() if code == 0 else ["?"]
+    touches_code = any(f.startswith(CODE_PATHS) or f.endswith(".py") or f == "?" for f in files)
+    return tests(reuse=not touches_code)
+
+
 def security(repo):
     from studio import guard
     found = guard.tree(repo)
@@ -109,7 +122,7 @@ def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
     target = a[0] if a else "studio"
     if target == "studio":
-        steps = [("sync", lambda: sync(ROOT)), ("tests", lambda: tests(False)), ("security", lambda: security(ROOT)),
+        steps = [("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)), ("security", lambda: security(ROOT)),
                  ("verify", lambda: verify_studio(ROOT))]
         ok = gate(steps, push(ROOT))
     elif target == "site":
