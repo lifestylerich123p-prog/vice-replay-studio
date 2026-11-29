@@ -1,0 +1,4 @@
+#!/bin/sh
+# Vice Replay guard: scan every commit about to be pushed (added lines, file names, author/committer emails).
+G="$(cd "$(dirname "$0")/.." && pwd)/studio/guard.py"
+exec python3 "$G" prepush

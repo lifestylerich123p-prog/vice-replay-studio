@@ -1,0 +1,4 @@
+#!/bin/sh
+# Vice Replay guard (public repos): block commits with credentials, personal emails, account IDs, private files.
+G="$(cd "$(dirname "$0")/.." && pwd)/studio/guard.py"
+exec python3 "$G" staged

@@ -1,0 +1,121 @@
+"""Gated push (owner Nov 29, after a failed test was followed by a push): the ONLY way the main chat pushes.
+
+    python -m studio.release studio      # vice-replay-studio -> origin main
+    python -m studio.release site        # vicereplay-site    -> origin main (the live website)
+
+Order, and any failure stops everything after it (exit code 1, nothing pushed):
+  1. sync      git pull --rebase (so the checks run on exactly what will be pushed)
+  2. tests     the full test suite passes on the current code (studio.approvals; the site reuses a passing run
+               on the same code from the last 36 h)
+  3. security  studio.guard on every tracked file AND every unpushed commit (credentials, personal emails, account
+               IDs, private files, the private denylist)
+  4. verify    artifacts: studio = every tracked JSON parses + Python compiles; site = studio.sitecheck 0 problems
+  5. push      git push origin HEAD:main, then confirm the remote points at the pushed commit
+"""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = ROOT.parent / "vicereplay-site"
+
+
+def _run(cmd, cwd):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, errors="replace")
+    return r.returncode, (r.stdout + r.stderr).strip()
+
+
+def gate(steps, push):
+    """Run (name, fn) steps in order; fn() -> (ok, message). Stops at the first failure; push only if all passed."""
+    for name, fn in steps:
+        try:
+            ok, msg = fn()
+        except Exception as e:  # a crashing check is a failed check
+            ok, msg = False, f"{type(e).__name__}: {e}"
+        print(f"[{'PASS' if ok else 'FAIL'}] {name}: {msg}".rstrip())
+        if not ok:
+            print(f"STOPPED at '{name}': nothing was pushed.")
+            return False
+    ok, msg = push()
+    print(f"[{'PASS' if ok else 'FAIL'}] push: {msg}")
+    return ok
+
+
+def sync(repo):
+    code, out = _run(["git", "pull", "--rebase", "--autostash", "origin", "main"], repo)
+    return code == 0, out.splitlines()[-1] if out else "up to date"
+
+
+def tests(reuse=False):
+    from studio import approvals
+    if reuse:
+        ok, why = approvals.tests_ok()
+        if ok:
+            return True, "passing run on this exact code (last 36 h)"
+    ok, tail = approvals.run_tests()
+    return ok, tail
+
+
+def security(repo):
+    from studio import guard
+    found = guard.tree(repo)
+    code, upstream = _run(["git", "rev-parse", "--verify", "origin/main"], repo)
+    if code == 0:
+        found += guard.commit_range("origin/main..HEAD", repo)
+    if found:
+        return False, f"{len(found)} finding(s): " + "; ".join(found[:5])
+    return True, "clean (" + guard.denylist_status() + ")"
+
+
+def verify_studio(repo=ROOT):
+    bad = []
+    code, files = _run(["git", "ls-files", "*.json"], repo)
+    for f in files.splitlines():
+        try:
+            json.loads((repo / f).read_text())
+        except (ValueError, OSError) as e:
+            bad.append(f"{f}: {e}")
+    code, out = _run([sys.executable, "-m", "compileall", "-q", "studio", "tools"], repo)
+    if code:
+        bad.append("python compile: " + out[-300:])
+    return (not bad), ("all tracked JSON parses, Python compiles" if not bad else "; ".join(bad[:5]))
+
+
+def verify_site():
+    code, out = _run([sys.executable, "-m", "studio.sitecheck"], ROOT)
+    last = out.splitlines()[-1] if out else ""
+    return (code == 0 and last.startswith("0 problem")), last
+
+
+def push(repo):
+    def _p():
+        code, out = _run(["git", "push", "origin", "HEAD:main"], repo)
+        if code:
+            return False, out[-400:]
+        _, local = _run(["git", "rev-parse", "HEAD"], repo)
+        _, remote = _run(["git", "ls-remote", "origin", "refs/heads/main"], repo)
+        same = remote.split()[0] == local.strip() if remote else False
+        return same, f"origin/main = {local.strip()[:8]}" + ("" if same else " (remote differs!)")
+    return _p
+
+
+def main(argv=None):
+    a = sys.argv[1:] if argv is None else argv
+    target = a[0] if a else "studio"
+    if target == "studio":
+        steps = [("sync", lambda: sync(ROOT)), ("tests", lambda: tests(False)), ("security", lambda: security(ROOT)),
+                 ("verify", lambda: verify_studio(ROOT))]
+        ok = gate(steps, push(ROOT))
+    elif target == "site":
+        steps = [("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)), ("security", lambda: security(SITE)),
+                 ("verify", verify_site)]
+        ok = gate(steps, push(SITE))
+    else:
+        print(__doc__)
+        return 2
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

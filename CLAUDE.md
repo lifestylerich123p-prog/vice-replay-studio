@@ -138,6 +138,7 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
   YouTube auto-publishes only through its own gate (`youtube-es`, see "Spanish channel"); TikTok (owner posts by hand) and Instagram keep their arrangements. Never
   bypass a check to make a slot; contact the owner for repeated failures, conflicting sources, spending, strategy
   changes, copyright/account issues. Uploads go to their own API bucket (1 unit, 100/day) since 2026, not 1,600 units.
+- **Pushing (owner Nov 29, public repos)**: push only with `python -m studio.release studio|site` (sync -> full tests -> studio.guard security scan of files + unpushed commits -> artifact checks -> push; any failure stops everything after it). Git hooks (`.githooks`, enabled at session start by tools/install_hooks.sh) block commits/pushes with credentials, personal emails, labelled account IDs, private files; exact private values live only in the private denylist outside git (~/.config/vice-replay/denylist.txt or VR_PRIVATE_DENYLIST_VALUES). Never put a real account number, offer ID or email in a test, not even hashed.
 - **Several chats**: only the main control chat posts (YouTube, Instagram, comments, site); helper chats work on
   their own `claude/...` branch and never post. `git pull --rebase origin main` before every commit. Details and the
   duplicate-post guard (studio/postguard.py): `content/owner.md`.
