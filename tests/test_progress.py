@@ -20,7 +20,14 @@ class ProgressDashboard(unittest.TestCase):
         self.assertIn('"notrack": ["places"]', BUILD)
 
     def test_nothing_leaves_the_browser(self):
-        self.assertNotRegex(DASH, r"fetch\(|XMLHttpRequest|sendBeacon|navigator\.share|location\.search")
+        self.assertNotRegex(DASH, r"fetch\(|XMLHttpRequest|sendBeacon|location\.search")
+        # the only outbound path is the player's own Share tap, and it carries counts only
+        i = DASH.find("navigator.share")
+        self.assertGreater(i, DASH.find('$("vrme-share")'))
+        share = DASH[DASH.find('$("vrme-share")'):DASH.find("// Backup:")]
+        self.assertNotRegex(share, r"Object\.keys|JSON\.stringify|\.t\b|notes")
+        for tmpl in __import__("re").findall(r'"shareText": "([^"]+)"', BUILD):
+            self.assertEqual(sorted(__import__("re").findall(r"\{(\w+)\}", tmpl)), ["got", "own", "total", "veh"])
 
     def test_today_spot_matches_the_map(self):
         rule = "var start = (day * 7) % tracked.length;"
