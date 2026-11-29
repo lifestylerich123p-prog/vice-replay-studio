@@ -7,8 +7,11 @@ then forwards to the guide or map spot with utm_source/medium/campaign kept on t
 It is noindex and canonical to the target, so it never competes in search.
 
     python -m studio.sitelinks build      # writes ../vicereplay-site/v/<slug>/index.html for every linked episode
+    python -m studio.sitelinks channels   # the channel/profile links (CHANNEL_LINKS) and where each one points
 
 Which episodes get one: location / map_tutorial / secrets Shorts (studio.mix categories) or any with "site_target".
+Channel and profile links (owner Nov 29, "channel-specific landing experiences with campaign parameters", no duplicate
+landing pages): one counted path per place a link lives (CHANNEL_LINKS), each forwarding to an EXISTING page.
 """
 import html
 import json
@@ -22,6 +25,23 @@ SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site"
 DEFAULT = {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"}
 BEACON = ("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
           "data-cf-beacon='{\"token\": \"4c4c637dcde8478da5fd7073dcde1b11\"}'></script>")
+
+
+# path under /v/ -> (language, existing target page, utm_source, utm_medium, where the link lives). Never a new page:
+# each one forwards to the map, the progress tracker or the home page, so search sees no duplicate content.
+CHANNEL_LINKS = {
+    "canal-es-progreso": ("es", "/es/progreso/", "youtube", "channel", "Spanish channel description: free tracker"),
+    "canal-es-mapa": ("es", "/es/guias/mapa-gta-6/", "youtube", "channel", "Spanish channel description: map"),
+    "canal-es-guias": ("es", "/es/", "youtube", "channel", "Spanish channel description: all Spanish guides"),
+    "channel-progress": ("en", "/progress/", "youtube", "channel", "English channel links/description: tracker"),
+    "channel-map": ("en", "/guides/gta-6-map-leonida-places/", "youtube", "channel", "English channel: map"),
+    "ig": ("en", "/", "instagram", "bio", "Instagram bio (owner sets it by hand)"),
+    "tt": ("en", "/", "tiktok", "bio", "TikTok bio (owner sets it by hand)"),
+}
+
+
+def channel_url(key):
+    return DOMAIN + f"/v/{key}/"
 
 
 def wants_link(ep):
@@ -53,22 +73,32 @@ def line(ep, lang):
             f"📍 Full guide + interactive map: {url}")
 
 
-def page(ep, lang):
-    tgt = target(ep, lang)
+def _redirect(lang, tgt, campaign, source, medium, title):
+    """The counted /v/ page: noindex, canonical to the target, forwards with utm_* kept (Cloudflare counts the path)."""
     sep = "&" if "?" in tgt else "?"
     base, frag = (tgt.split("#", 1) + [""])[:2]
-    dest = f"{base}{sep}utm_source=youtube&utm_medium=short&utm_campaign={ep['slug']}{'-es' if lang == 'es' else ''}"
+    dest = f"{base}{sep}utm_source={source}&utm_medium={medium}&utm_campaign={campaign}"
     dest += f"#{frag}" if frag else ""
-    title = html.escape((ep.get("short_es") or {}).get("title") if lang == "es" else ep.get("short_title") or "")
     msg = "Abriendo la guía…" if lang == "es" else "Opening the guide…"
     d = html.escape(dest, quote=True)
     return (f"<!doctype html><html lang=\"{lang}\"><head><meta charset=\"utf-8\">"
             f"<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex\">"
-            f"<link rel=\"canonical\" href=\"{DOMAIN}{html.escape(base)}\"><title>{title}</title>"
+            f"<link rel=\"canonical\" href=\"{DOMAIN}{html.escape(base)}\"><title>{html.escape(title)}</title>"
             f"<meta http-equiv=\"refresh\" content=\"2;url={d}\">{BEACON}</head>"
             f"<body style=\"background:#0d0717;color:#f4eefc;font-family:sans-serif;padding:40px\">"
             f"<p>{msg} <a style=\"color:#00e5d2\" href=\"{d}\">{html.escape(DOMAIN + base)}</a></p>"
             f"<script>setTimeout(function(){{location.replace({json.dumps(dest)})}},600)</script></body></html>")
+
+
+def channel_page(key):
+    lang, tgt, source, medium, _where = CHANNEL_LINKS[key]
+    return _redirect(lang, tgt, key, source, medium, "Vice Replay")
+
+
+def page(ep, lang):
+    tgt = target(ep, lang)
+    title = (ep.get("short_es") or {}).get("title") if lang == "es" else ep.get("short_title")
+    return _redirect(lang, tgt, ep["slug"] + ("-es" if lang == "es" else ""), "youtube", "short", title or "")
 
 
 def build(site=SITE):
@@ -89,9 +119,17 @@ def build(site=SITE):
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(page(ep, lang))
             n += 1
+    for key in CHANNEL_LINKS:
+        out = Path(site) / "v" / key / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(channel_page(key))
+        n += 1
     return n
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["build"]:
         print(f"{build()} short-link pages -> {SITE}/v/")
+    elif sys.argv[1:2] == ["channels"]:
+        for k, (lang, tgt, src, med, where) in CHANNEL_LINKS.items():
+            print(f"{channel_url(k):45} -> {tgt:38} {src}/{med}  ({where})")

@@ -2,6 +2,7 @@
 
     python -m studio.youtube_es whoami                                   # which channel YT_ES_REFRESH_TOKEN belongs to
     python -m studio.youtube_es brand                                    # Spanish description, keywords, banner
+    python -m studio.youtube_es description                              # only the description (site links), read back
     python -m studio.youtube_es comment VIDEO_ID "texto"                 # pinned question, once the Short is public
     python -m studio.youtube_es recent [N]                               # newest N uploads (spot a by-hand post)
     python -m studio.youtube_es episodes/<slug>.json --approve short,news [--date YYYY-MM-DD] [--at "9:30 AM"]
@@ -43,13 +44,18 @@ EN_LINK = "🇺🇸 Vice Replay en inglés: https://www.youtube.com/@ViceReplayT
 SITE_ES = "🌴 Guías de GTA 6 en español: https://vicereplay.com/es/"
 
 
+# Nov 29 (owner: "AGGRESSIVE ORGANIC CUSTOMER ACQUISITION", ViceReplay.com links in the Spanish channel description
+# authorized): leads with what the channel is now (map spots, secrets, guides; docs/ES-RECOVERY.md) and the free tools.
+# Full https links (bare domains aren't reliably clickable) through counted /v/ paths (studio/sitelinks.CHANNEL_LINKS).
+# No affiliate link here: YouTube isn't a listed Associates property (studio/affiliate.py).
 DESCRIPTION = (
-    "Vice Replay en Español: GTA 6 en español para Miami y toda Latinoamérica. Vice City es Miami: la Pequeña Habana, "
-    "la radio latina de Bad Bunny, los streamers y los récords, el mapa de Leonida contra la vida real y los detalles "
-    "que casi nadie ve. Sin spoilers de la historia.\n\n"
-    "Shorts nuevos todos los días. Suscríbete para no perderte nada de Vice City.\n\n"
-    "🌴 Guías en español: vicereplay.com/es/\n🎮 Equipo para GTA 6 (Amazon): vicereplay.com/es/equipo/\n"
-    "📩 Contacto: vicereplay.com/contact/\n\n"
+    "Vice Replay en Español: GTA 6 en español. Dónde está cada cosa en el mapa de Leonida, secretos, easter eggs y guías "
+    "cortas para avanzar sin perder tiempo. Sin spoilers de la historia.\n\n"
+    "🗺️ Mapa interactivo gratis de GTA 6: https://vicereplay.com/v/canal-es-mapa/\n"
+    "✅ Lleva tu progreso (gratis, sin registrarte): https://vicereplay.com/v/canal-es-progreso/\n"
+    "🌴 Todas las guías en español: https://vicereplay.com/v/canal-es-guias/\n\n"
+    "Shorts nuevos cada semana. Suscríbete para no perderte ningún secreto de Vice City.\n\n"
+    "📩 Contacto: https://vicereplay.com/contact/\n\n"
     "Canal de fans: no afiliado a Rockstar Games ni a Take-Two Interactive. Las imágenes oficiales pertenecen a sus "
     "dueños y las usamos con comentario propio.")
 KEYWORDS = ['GTA 6', 'GTA VI', 'GTA 6 español', 'noticias GTA 6', 'GTA 6 en español', 'Grand Theft Auto VI', 'Vice City',
@@ -74,6 +80,22 @@ def brand(tok, cid):
                {"id": cid, "brandingSettings": {"channel": bs["channel"], "image": bs["image"]}})
     c = r["brandingSettings"]["channel"]
     print(f"Spanish channel branded: description {len(c.get('description', ''))} chars, keywords set, banner set.")
+
+
+def set_description(tok, cid):
+    """Only the channel description (keywords, banner and trailer untouched); reads it back. ~51 quota units."""
+    ch, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
+    bs = ch["items"][0]["brandingSettings"].setdefault("channel", {})
+    if bs.get("description") == DESCRIPTION:
+        print("Spanish channel description already up to date: nothing sent.")
+        return True
+    bs["description"] = DESCRIPTION
+    req("PUT", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings", tok,
+        {"id": cid, "brandingSettings": {"channel": bs}})
+    back, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
+    ok = back["items"][0]["brandingSettings"]["channel"].get("description") == DESCRIPTION
+    print("Spanish channel description " + ("updated and read back: matches." if ok else "sent, but the read-back DIFFERS."))
+    return ok
 
 
 def set_trailer(tok, cid, vid=None):
@@ -169,7 +191,7 @@ def spanish_waits(ep_path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("episode", help="episodes/<slug>.json, 'whoami', 'brand', 'trailer', 'comment' or 'recent'")
+    ap.add_argument("episode", help="episodes/<slug>.json, 'whoami', 'brand', 'description', 'trailer', 'comment' or 'recent'")
     ap.add_argument("rest", nargs="*", help="for comment: VIDEO_ID TEXT")
     ap.add_argument("--approve", default="", help="short, news, ... or all (owner approval in chat only)")
     ap.add_argument("--date", help="posting date YYYY-MM-DD (default today, ET)")
@@ -199,6 +221,8 @@ def main():
     if a.episode == "brand":
         brand(tok, cid)
         return
+    if a.episode == "description":  # Nov 29: only the description (site links), nothing else on the channel page
+        sys.exit(0 if set_description(tok, cid) else 1)
     if a.episode == "trailer":  # python -m studio.youtube_es trailer [VIDEO_ID]: the channel trailer for new visitors
         set_trailer(tok, cid, a.rest[0] if a.rest else None)
         return

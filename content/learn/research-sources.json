@@ -236,6 +236,96 @@
     "access": "snippet-only: web-search summaries, page not opened by us",
     "checked": "2026-11-29"
    }
+  ],
+  "impound-recovery": [
+   {
+    "tier": "secondary",
+    "source": "GamesRadar+: personal vehicles",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/",
+    "supports": "two ways out of the impound; Scooter Bros retrieval can lose trunk stash bags",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "GTABase: personal vehicles guide",
+    "url": "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+    "supports": "busted/wasted near a registered car -> impound; unregistered cars lost; trunk warning; Moses unlock",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "GameRant: busted",
+    "url": "https://gamerant.com/gta-6-arrested-busted-what-happens/",
+    "supports": "registered vs unregistered after busted; impound trigger",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "GameRant: summon personal vehicles",
+    "url": "https://gamerant.com/gta-6-summon-personal-vehicles/",
+    "supports": "Joey in Chapter 1 (Just a Scratch, Coastal Auto Care); Scooter Bros from Chapter 2",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Game8: impounded vehicles",
+    "url": "https://game8.co/games/GTA-6/archives/638716",
+    "supports": "four police lots (Key Lento, Hamlet, Port Gellhorn, Vice City Parking Department); Personal map section",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Beebom: impound",
+    "url": "https://beebom.com/gta-6-get-car-back-from-impound/",
+    "supports": "same four lots (independent of Game8); one to two stars for a break-in",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "VGC: Moses walkthrough",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/",
+    "supports": "Scooter Bros unlocks at the end of Moses (Chapter 2)",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Vandal (ES)",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/reparar-y-llamar-vehiculos",
+    "supports": "Joey, Scooter Bros; not for stolen unregistered cars",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Eurogamer.es",
+    "url": "https://www.eurogamer.es/gta-6-repara-coche-walkthrough-es-solo-un-rasguno-capitulo-1",
+    "supports": "Spanish mission name Es solo un rasguño",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "GTABase / tracker.gg Pay 'n' Spray maps",
+    "url": "https://tracker.gg/gta6/map/resprays",
+    "supports": "19 Pay 'n' Sprays (same names in PowerPyx's list)",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "speculation",
+    "source": "fee reports (Beebom, Game8, Pro-Gamer, others)",
+    "url": null,
+    "supports": "NOT USED: retrieval fees reported from $100 to $900 and Premium $12,000 vs $12,500; no number printed until the owner's capture (G5/G8)",
+    "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
+    "checked": "2026-11-29"
+   }
   ]
  },
  "_registry_note": "Owner Nov 29 'External research' #5: one entry per SOURCE (the topics below list what each supported). class: primary = platform holder / publisher / policy owner; secondary = press and guides. independence_group: sources in the same group count ONCE (same owner network republishing, syndication on msn/yahoo, or a guide copying another); 'access' says what we actually read. Syndicated copies never count as independent corroboration (studio.sources treats syndicators as one).",

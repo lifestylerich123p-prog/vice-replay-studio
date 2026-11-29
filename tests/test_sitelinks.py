@@ -31,5 +31,47 @@ class SiteLinksTest(unittest.TestCase):
                 self.assertFalse((Path(d) / "v" / p.stem / "index.html").exists(), p.stem)
 
 
+class ChannelLinksTest(unittest.TestCase):
+    """Owner Nov 29: channel/profile links are counted paths that forward to EXISTING pages (no duplicate landing pages)."""
+
+    def test_each_channel_link_is_noindex_counted_and_tagged(self):
+        for key, (lang, tgt, src, med, _w) in sitelinks.CHANNEL_LINKS.items():
+            page = sitelinks.channel_page(key)
+            self.assertIn('name="robots" content="noindex"', page, key)
+            self.assertIn(f'rel="canonical" href="https://vicereplay.com{tgt}"', page, key)
+            self.assertIn(f"utm_source={src}&amp;utm_medium={med}&amp;utm_campaign={key}", page, key)
+            self.assertIn(f'lang="{lang}"', page, key)
+            self.assertEqual(tgt.startswith("/es/"), lang == "es", key)
+
+    def test_targets_exist_and_keys_never_collide_with_short_links(self):
+        site = sitelinks.SITE
+        if not (site / "index.html").exists():
+            self.skipTest("no site checkout next to the studio")
+        slugs = {p.stem for p in (sitelinks.ROOT / "episodes").glob("*.json")}
+        for key, (_l, tgt, *_r) in sitelinks.CHANNEL_LINKS.items():
+            self.assertTrue((site / tgt.strip("/") / "index.html").exists(), f"{key} -> {tgt} is not a page")
+            self.assertNotIn(key, slugs)
+            self.assertNotIn(key.removesuffix("-es"), slugs)
+
+    def test_spanish_channel_description_uses_only_registered_links_and_no_affiliate(self):
+        import re
+        from studio import youtube_es
+        d = youtube_es.DESCRIPTION
+        keys = re.findall(r"https://vicereplay\.com/v/([\w-]+)/", d)
+        self.assertTrue(keys)
+        for k in keys:
+            self.assertIn(k, sitelinks.CHANNEL_LINKS)
+            self.assertEqual(sitelinks.CHANNEL_LINKS[k][0], "es", k)
+        self.assertNotRegex(d.lower(), r"amazon|amzn|tag=|razer|impact")  # YouTube isn't an Associates property
+        self.assertIn("no afiliado a Rockstar", d)
+        self.assertLessEqual(len(d), 1000)
+
+    def test_build_writes_channel_links(self):
+        with tempfile.TemporaryDirectory() as d:
+            sitelinks.build(d)
+            for key in sitelinks.CHANNEL_LINKS:
+                self.assertTrue((Path(d) / "v" / key / "index.html").exists(), key)
+
+
 if __name__ == "__main__":
     unittest.main()

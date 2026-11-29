@@ -19,7 +19,7 @@
   ],
   [
    "How to register a car",
-   "<ul class=\"list\"><li>Drive the car to <b>Moses' garage</b> in Port Gellhorn, respray it and choose <b>Register</b>.</li><li>Your first registration (during the mission) is free; later ones cost a fee and need a free personal-vehicle slot.</li><li>From early in <b>Chapter 3</b>, guides say Pay 'n' Sprays can register cars too, including ones with a standard (yellow) tracker.</li><li>Guides list slightly different fees: check the price in your game.</li></ul>"
+   "<ul class=\"list\"><li>Drive the car to <b>Moses' garage</b> in Port Gellhorn, respray it and choose <b>Register</b>.</li><li>Your first registration (during the mission) is free; later ones cost a fee and need a free personal-vehicle slot.</li><li>From early in <b>Chapter 3</b>, guides say Pay 'n' Sprays can register cars too, including ones with a standard (yellow) tracker.</li><li>Guides list slightly different fees: check the price in your game.</li><li>Guides count <b>19 Pay 'n' Sprays</b> (GTABase, tracker.gg). They appear on the map as you explore, and Map &gt; Vehicles &gt; Pay 'n' Sprays lists the ones you've found. Lose the cops first: the garage stays shut while police can see you.</li></ul>"
   ],
   [
    "Trackers: yellow vs red",
@@ -30,6 +30,10 @@
    "<p>Early on, <b>Moses</b> in Port Gellhorn buys untracked cars (he won't take cars stolen from his own garage, and damage lowers the price). Tracked high-end cars go to <b>Randy</b>, whom you meet in <b>Chapter 3</b>. See the <a href=\"/guides/gta-6-map-leonida-places/\">interactive map</a> for Port Gellhorn.</p>"
   ],
   [
+   "Lost your car or got it impounded?",
+   "<p>If a car is <b>registered to you</b>, it isn't gone. In Chapter 1 you call <b>Joey</b> (his number comes with the Just a Scratch mission at Coastal Auto Care in Key Lento) and he brings it back repaired, free. From <b>Chapter 2</b>, after the Moses mission, the <b>Scooter Bros</b> app delivers it for a small fee. Unregistered stolen cars are gone for good once you're busted or wasted, which is one more reason to register the ones you like.</p><ul class=\"list\"><li><b>Impounded:</b> guides say the police can take a registered car if you're busted or wasted in or near it. The pause map's <b>Personal</b> section shows which lot it's in.</li><li><b>Where the lots are:</b> guides list police impounds at <b>Key Lento</b>, <b>Hamlet</b>, <b>Port Gellhorn</b> and the <b>Vice City Parking Department</b> next to Vice Beach Police, and there may be more.</li><li><b>Getting it out:</b> break in and drive it out (expect a wanted level; guides report one to two stars), or pay Scooter Bros to bring it. The app shows the fee before you confirm; guides report different amounts depending on distance, so we don't print one.</li><li><b>Check the trunk first:</b> according to GamesRadar and GTABase, retrieving a car through the app can lose stash bags you left in the trunk.</li></ul>"
+  ],
+  [
    "Specific vehicles: where and when",
    "<!--VEHICLES-->"
   ],
@@ -38,7 +42,7 @@
    "<p>In story mode you can't buy houses, apartments or businesses: safehouses come with the story, and the only property you buy is <b>garages</b> (VGC, HappyGamer, gta.guide). Registering a car makes it yours; a garage is where you keep it. When your personal-vehicle slots are full, sell a registered car or buy another garage.</p><ul class=\"list\"><li><b>How:</b> from Chapter 2 (after the mission \"Daily Driver\", guides say), your phone's <b>Vice City Real Estate</b> app sells <b>eight garages</b>.</li></ul><table><thead><tr><th>Garage</th><th>Price</th></tr></thead><tbody><tr><td>Mitchell Auto Center (cheapest)</td><td>$4,000</td></tr><tr><td>7th Avenue Garage</td><td>$12,000</td></tr><tr><td>Store 'N' Bolt</td><td>$16,800</td></tr><tr><td>Atlantic Court Garage (most expensive)</td><td>$40,000</td></tr><tr><td>Persistence Road Garage, Wyatt Motors, Vela Rota Drive Garage, Bonita Court Garage</td><td>guides list different prices: check the app</td></tr></tbody></table><p>Prices from guides that agree (Mobalytics, Beebom, games.gg, VGC); patches can change them, and the app's price is the one that counts. We don't list how many cars each garage holds until two sources agree.</p>"
   ]
  ],
- "note": "From post-launch guides (Nov 2026); patches can change fees and details. Checked November 29, 2026 (advanced trackers corrected: they can be cleared later via Randy's Mamba GT request, per Destructoid, Shacknews and VICE).",
+ "note": "From post-launch guides (Nov 2026); patches can change fees and details. Checked November 29, 2026 (advanced trackers corrected: they can be cleared later via Randy's Mamba GT request, per Destructoid, Shacknews and VICE). Impound and lost-car section added November 29, 2026; we don't print a retrieval fee because guides report different amounts.",
  "faq": [
   [
    "Can you remove an advanced tracker in GTA 6?",
@@ -59,6 +63,10 @@
   [
    "What's the cheapest garage in GTA 6?",
    "Mitchell Auto Center at $4,000, according to the guides that list all eight (Mobalytics, Beebom, games.gg, VGC); the most expensive is Atlantic Court Garage at $40,000. Check the app: patches can change prices."
+  ],
+  [
+   "Where is the impound in GTA 6?",
+   "Open the pause map's Personal section to see which lot your car is in. Guides list police impounds at Key Lento, Hamlet, Port Gellhorn and the Vice City Parking Department next to Vice Beach Police, and there may be more."
   ]
  ],
  "sources": [
@@ -117,6 +125,42 @@
   [
    "games.gg: All GTA 6 garage locations",
    "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+  ],
+  [
+   "GamesRadar+: Personal vehicles (register, switch, recover)",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/"
+  ],
+  [
+   "GTABase: Personal vehicles guide",
+   "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide"
+  ],
+  [
+   "GameRant: What happens when you're busted",
+   "https://gamerant.com/gta-6-arrested-busted-what-happens/"
+  ],
+  [
+   "GameRant: Summoning personal vehicles",
+   "https://gamerant.com/gta-6-summon-personal-vehicles/"
+  ],
+  [
+   "Game8: Impounded vehicles",
+   "https://game8.co/games/GTA-6/archives/638716"
+  ],
+  [
+   "Beebom: Getting your car back from the impound",
+   "https://beebom.com/gta-6-get-car-back-from-impound/"
+  ],
+  [
+   "VGC: Moses mission walkthrough",
+   "https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/"
+  ],
+  [
+   "GTABase: Pay 'n' Spray map",
+   "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray"
+  ],
+  [
+   "tracker.gg: Pay 'n' Spray map",
+   "https://tracker.gg/gta6/map/resprays"
   ]
  ],
  "pair": "carros-robados-gta-6",
