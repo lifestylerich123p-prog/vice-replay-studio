@@ -2,7 +2,14 @@
 comments").
 
     python -m studio.spend           # plan: units left today, which approved Shorts fit, how many comments wait
-    python -m studio.spend upload    # MAIN CHAT: upload the approved Shorts that fit, earliest slot first (scheduled)
+    python -m studio.spend upload    # MAIN CHAT: upload the approved Shorts due within 48 h, earliest slot first
+    python -m studio.spend regen     # optional, idle time: re-render later Shorts whose episode changed (no uploads)
+
+Owner Nov 29 (publishing-worker efficiency): the 3:45 AM upload does the IMMEDIATE obligations only (slots within
+HORIZON_H); Shorts booked weeks out are never rendered or evaluated there (their 2-day fact re-check isn't due, so the
+gate would hold them anyway). A time budget (--budget-min, default BUDGET_MIN) stops between items, never mid-upload;
+the next run resumes, and uploads already done are never repeated (the upload registries + studio.ship /
+studio.youtube_es duplicate guards against the live channel). Progress of the day's runs: content/learn/spend-run.json.
 
 Order: (1) approved Shorts from content/learn/approved_queue.json that aren't up yet, uploaded early and scheduled
 for their own slots (each upload is checked with `studio.vice publish` first; studio.ship's duplicate guard skips
@@ -14,6 +21,7 @@ import datetime as dt
 import json
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from . import quota
@@ -23,6 +31,9 @@ LEARN = ROOT / "content" / "learn"
 QUEUE = LEARN / "approved_queue.json"
 PER_CHANNEL = 160  # videos.insert is billed to its own uploads bucket (100/day) since 2026; playlist 50 + thumbnail 50 + reads
 KEEP = 300          # left for comments posted after Shorts go live
+HORIZON_H = 48      # owner Nov 29: the upload run handles slots within the next 48 h only
+BUDGET_MIN = 20     # stop starting new items after this many minutes (the scheduled run's command limit is ~25)
+PROGRESS = LEARN / "spend-run.json"
 
 
 def _registry(name):
@@ -245,7 +256,60 @@ def renders_needed(it, ne, ns):
     return need
 
 
-def upload():
+def _slot(x):
+    return dt.datetime.strptime(f"{x[0]} {x[1]}", "%Y-%m-%d %I:%M %p").replace(tzinfo=quota.ET)
+
+
+def due(it, ne, ns, now, horizon_h=HORIZON_H):
+    """(needs_en, needs_es) narrowed to the channels whose slot falls within the horizon (past slots count: late)."""
+    lim = now + dt.timedelta(hours=horizon_h)
+    return (bool(ne and it.get("en") and _slot(it["en"]) <= lim), bool(ns and it.get("es") and _slot(it["es"]) <= lim))
+
+
+def _progress(now):
+    """Today's run record (ET day): what each run did, so a run after a timeout reports what it recovered."""
+    day = now.strftime("%Y-%m-%d")
+    try:
+        p = json.loads(PROGRESS.read_text())
+    except (OSError, ValueError):
+        p = {}
+    if p.get("day") != day:
+        p = {"day": day, "runs": [], "done": {}}
+    return p
+
+
+def _save_progress(p):
+    try:
+        PROGRESS.write_text(json.dumps(p, indent=1, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+def regen(budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
+    """Re-render Shorts booked AFTER the upload horizon whose episode changed (no evaluation, no upload), within a time
+    budget. Optional idle-time job; renders are also redone at the item's own upload run if this never runs."""
+    now, t0, done = now or dt.datetime.now(quota.ET), clock(), 0
+    for it, ne, ns in (items if items is not None else pending()):
+        dne, dns = due(it, ne, ns, now)
+        later_en, later_es = ne and not dne, ns and not dns
+        if not (later_en or later_es):
+            continue
+        for cmd in renders_needed(it, later_en, later_es):
+            if budget_min and (clock() - t0) / 60 >= budget_min:
+                print(f"TIME BUDGET: regen stopped after {done} render(s); the rest wait for the next idle run")
+                return done
+            print("$", " ".join(cmd), "(later Short: episode changed)")
+            run(cmd, cwd=ROOT)
+            done += 1
+    print(f"regen: {done} later Short(s) re-rendered")
+    return done
+
+
+def upload(horizon_h=HORIZON_H, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
+    now, t0 = now or dt.datetime.now(quota.ET), clock()
+    prog = _progress(now)
+    this = {"started": now.strftime("%H:%M ET"), "uploaded": [], "held": [], "later": 0, "stopped_before": None}
+    prog["runs"].append(this)
     # Nov 26 (owner APPROVE ALL: numbered map series): number the spots right before uploading, so a Short booked in
     # between renumbers only the ones not uploaded yet; renders_needed() then re-renders those (episode is newer)
     try:
@@ -262,11 +326,20 @@ def upload():
         print(f"$ python -m studio.approvals tests ({why})")
         passed, tail = approvals.run_tests()
         print(("tests passed: " if passed else "! tests FAILED (nothing posts until they pass): ") + tail)
-    held = []
-    for it, ne, ns in plan():
+    held, stopped = [], False
+    for it, ne, ns in (items if items is not None else plan()):
+        ne, ns = due(it, ne, ns, now, horizon_h)
+        if not (ne or ns):
+            this["later"] += 1  # booked beyond the horizon: its own run renders/evaluates it (owner Nov 29)
+            continue
+        if budget_min and (clock() - t0) / 60 >= budget_min:
+            print(f"TIME BUDGET ({budget_min} min): stopped before {it['slug']}; run `python -m studio.spend upload` again "
+                  f"to resume (uploads already done are never repeated)")
+            this["stopped_before"], stopped = it["slug"], True
+            break
         for cmd in renders_needed(it, ne, ns):
             print("$", " ".join(cmd), "(video missing or older than its episode: rendering it first)")
-            subprocess.run(cmd, cwd=ROOT)
+            run(cmd, cwd=ROOT)
         # each channel is checked on its own (English: 8 AM / 6 PM map plan; Spanish: its own identity, owner Nov 26)
         for lang, need, platform in (("en", ne, "youtube-en"), ("es", ns, "youtube-es")):
             if not need:
@@ -280,6 +353,7 @@ def upload():
                 reasons = "; ".join(rec.get("blockers") or rec.get("reviews") or [])
                 print(f"! hold {it['slug']} {platform} ({rec['state']}): {reasons[:300]}")
                 held.append((dict(it, en=it[lang]), reasons))
+                this["held"].append(f"{it['slug']}:{platform}")
                 if lang == "en":
                     ne = False
                 else:
@@ -290,25 +364,50 @@ def upload():
             continue
         for cmd in commands(it, ne, ns):
             print("$", " ".join(cmd))
-            r = subprocess.run(cmd, cwd=ROOT)
+            r = run(cmd, cwd=ROOT)
             if r.returncode:
                 print(f"! {it['slug']}: upload step failed (exit {r.returncode}); stopping")
-                return
+                this["failed"] = it["slug"]
+                _save_progress(prog)
+                return this
+            for plat in (["youtube-en"] if "studio.ship" in cmd and "--no-es-upload" in cmd else
+                         ["youtube-es"] if "studio.youtube_es" in cmd else
+                         ["youtube-en"] + (["youtube-es"] if ns else [])):
+                prog["done"][f"{it['slug']}:{plat}"] = "uploaded"
+                this["uploaded"].append(f"{it['slug']}:{plat}")
+        _save_progress(prog)
+    _save_progress(prog)
     if held:
         print(f"\nHELD FOR REVIEW ({len(held)}): " + "; ".join(f"{h['slug']} {' '.join(h['en'])}" for h, _ in held))
+    print(f"later Shorts skipped (booked beyond {horizon_h} h): {this['later']}")
+    if stopped:
+        return this
     # Nov 24: the backup titles (option 2, a "catch" angle on the map Shorts) were never used because nothing ran the
     # swap. Underperformers 24-96 h old get their option-2 title once (owner's standing approval; ~60 units each).
     try:
         from . import quota
         if quota.left_today() > 800:
             print("$ python -m studio.title_swap")
-            subprocess.run(["python", "-m", "studio.title_swap"], cwd=ROOT)
+            run(["python", "-m", "studio.title_swap"], cwd=ROOT)
         else:
             print("title swap skipped tonight: under 800 units left")
     except Exception as e:  # noqa: BLE001 - never block the upload run on the swap
         print(f"title swap skipped ({type(e).__name__})")
     print("Done. Schedule each printed COMMENTS TO POST for 10 min after its slot, commit uploads*.json, quota.json.")
+    return this
+
+
+def _budget(argv):
+    if "--budget-min" in argv:
+        return float(argv[argv.index("--budget-min") + 1])
+    return BUDGET_MIN
 
 
 if __name__ == "__main__":
-    upload() if sys.argv[1:2] == ["upload"] else plan()
+    a = sys.argv[1:]
+    if a[:1] == ["upload"]:
+        upload(budget_min=_budget(a))
+    elif a[:1] == ["regen"]:
+        regen(budget_min=_budget(a))
+    else:
+        plan()

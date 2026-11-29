@@ -35,7 +35,8 @@ OFFICIAL_HOSTS = re.compile(r"(^|\.)(rockstargames\.com|take2games\.com|playstat
                             r"|support\.google\.com|affiliate-program\.amazon\.com|ftc\.gov)$")
 WEAK_TYPES = {"wiki", "community"}
 INSPECTED = {"direct", "visual"}
-HEDGE = re.compile(r"\b(reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
+HEDGE = re.compile(r"\b(guides? (say|agree|show|list|put|report)|players (say|report|found)|testers? (found|report)|"
+                   r"las guías (dicen|coinciden|indican|ponen)|reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
                    r"hasn'?t confirmed|may|might|seems?|appears?|theory|según|dicen|los fans|se rumorea|no (lo )?ha "
                    r"confirmado|no (lo )?confirma|parece|podría|teoría|supuestamente)(?!\w)", re.I)  # "FANS:" ends in a colon
 
@@ -77,6 +78,10 @@ def verdict(c):
     ind = independent(ev)
     inspected = [e for e in ev if e.get("checked") in INSPECTED]
     strong = [e for e in ind if e.get("type") not in WEAK_TYPES]
+    if any(e.get("contradicts") for e in ev) or c.get("conflicting"):
+        # owner Nov 29: conflicting information is held (or the claim cut), never worded around
+        status, conf = "conflicting", "low"
+        return status, conf, probs + ["conflicting sources: hold or cut this claim (a hedge doesn't resolve a conflict)"]
     if official and any(e.get("checked") in INSPECTED for e in official):
         status, conf = "confirmed", "high"
     elif len(ind) >= 2 and all(e.get("type") in ("real-world", "news") for e in strong) and len(strong) >= 2 and \
@@ -84,8 +89,10 @@ def verdict(c):
         status, conf = "confirmed", "medium"  # established real-world fact (history, sports) in 2+ independent outlets
     elif len(ind) >= 2 and len(strong) >= 1 and inspected:
         status, conf = "confirmed", "high" if len(strong) >= 2 else "medium"
-    elif len(ind) >= 2 and len(strong) >= 1:
-        status, conf = "reported", "medium"  # search summaries only: true per sources, but say it as reported
+    elif len(strong) >= 2:
+        # Nov 29: corroborated reporting = 2+ independent non-fan outlets (was 1 + a wiki), read as search summaries:
+        # publishable only with natural attribution ("guides say", "según las guías")
+        status, conf = "reported", "medium"
     elif ev and all(e.get("type") in WEAK_TYPES for e in ev):
         status, conf = "theory", "low"
     else:
@@ -96,6 +103,23 @@ def verdict(c):
     if status != "confirmed" and c.get("wording", "fact") == "fact":
         probs.append(f"{status}: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact")
     return status, conf, probs
+
+
+BASIS = {"confirmed": "officially confirmed / directly verified", "reported": "corroborated reporting",
+         "theory": "fan interpretation", "conflicting": "conflicting information", "unsupported": "unverified claim"}
+
+
+def basis(c, status):
+    """Owner Nov 29 categories: official, directly verified gameplay, corroborated reporting, fan interpretation,
+    conflicting information, unverified."""
+    if status == "confirmed":
+        ev = c.get("evidence") or []
+        if any(OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official" for e in ev):
+            return "official"
+        if any(e.get("type") == "gameplay" and e.get("checked") in INSPECTED for e in ev):
+            return "directly verified gameplay"
+        return "corroborated (one source read directly)" if c.get("kind") != "real-world" else "real-world fact, 2+ outlets"
+    return BASIS.get(status, status)
 
 
 def script_lines(ep):
@@ -130,14 +154,56 @@ def evaluate(ep):
     for c in ep.get("claims") or []:
         status, conf, probs = verdict(c)
         wp = wording_problems(ep, c)
-        rows.append({"claim": c.get("claim"), "status": status, "confidence": conf,
+        rows.append({"claim": c.get("claim"), "status": status, "basis": basis(c, status), "confidence": conf,
                      "inspected": sum(1 for e in c.get("evidence", []) if e.get("checked") in INSPECTED),
                      "independent": len(independent(c.get("evidence") or [])), "problems": probs + wp})
         if c.get("material", True) and status == "unsupported":
             block.append(f"unsupported material claim: {c.get('claim')!r} (cut it or add 2 independent sources)")
+        elif c.get("material", True) and status in ("theory", "conflicting"):
+            # owner Nov 29: "Do not use disclaimers to bypass the factual publishing gate": a fan interpretation or a
+            # conflict can't carry a material claim, however it's worded
+            block.append(f"{BASIS[status]} can't carry a material claim: {c.get('claim')!r} (hold it or cut it)")
         elif probs or wp:
             (block if c.get("material", True) else advice).extend(f"{c.get('claim')!r}: {p}" for p in probs + wp)
     return {"claims": rows, "blockers": block, "advice": advice}
+
+
+# --- Topic readiness (owner Nov 29: "Opportunity score and production eligibility must remain separate. A high-scoring
+# topic without sufficient factual evidence must be classified as RESEARCH_REQUIRED, not READY.") -----------------
+# A candidate's "sources" are free text with URLs. Fan wikis / databases / social posts never make a topic ready on their
+# own (the La Perle case: two wiki URLs + a map label counted as "verified"); an official page, or 2+ independent
+# non-fan sites, does.
+FAN_HOSTS = re.compile(r"(^|\.)(fandom\.com|thegameswiki\.com|meowdb\.com|gta\.wiki|wikily\.gg|wikipedia\.org|reddit\.com|"
+                       r"gtaforums\.com|x\.com|twitter\.com|tiktok\.com|discord\.(gg|com)|facebook\.com|instagram\.com)$")
+_URL = re.compile(r"https?://[^\s)\]]+")
+
+
+def candidate_evidence(srcs):
+    """{"official": [...hosts], "independent": [...hosts], "fan": [...hosts]} from a topic's source strings."""
+    off, ind, fan = set(), set(), set()
+    for s in srcs or []:
+        for u in _URL.findall(str(s)):
+            h = host(u)
+            if OFFICIAL_HOSTS.search(h):
+                off.add(h)
+            elif FAN_HOSTS.search(h):
+                fan.add(h)
+            else:
+                ind.add(h)
+    return {"official": sorted(off), "independent": sorted(ind), "fan": sorted(fan)}
+
+
+def topic_readiness(c):
+    """("READY", "") or ("RESEARCH_REQUIRED", why) for a topic candidate, whatever its score."""
+    ev = candidate_evidence(c.get("sources"))
+    if c.get("status") != "verified":
+        return "RESEARCH_REQUIRED", f"status {c.get('status') or 'none'}"
+    if ev["official"] or len(ev["independent"]) >= 2:
+        return "READY", ""
+    if ev["fan"] and not ev["independent"]:
+        return "RESEARCH_REQUIRED", "fan wikis/posts only (" + ", ".join(ev["fan"]) + ")"
+    n = len(ev["independent"])
+    return "RESEARCH_REQUIRED", f"{n} independent non-fan source{'s' if n != 1 else ''} with a URL (need 2, or an official page)"
 
 
 def main(argv=None):
@@ -147,7 +213,7 @@ def main(argv=None):
     if not r["claims"]:
         print("no claim ledger in this episode (\"claims\": [...]); see python -m studio.sources --help")
     for c in r["claims"]:
-        print(f"- {c['status'].upper():11} conf {c['confidence']:6} {c['independent']} independent, "
+        print(f"- {c['status'].upper():11} [{c['basis']}] conf {c['confidence']:6} {c['independent']} independent, "
               f"{c['inspected']} inspected: {c['claim']}")
         for p in c["problems"]:
             print(f"    ! {p}")

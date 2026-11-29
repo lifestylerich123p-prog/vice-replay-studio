@@ -288,6 +288,30 @@ def gate(ep_path, platform="youtube-en"):
         return [f"publish check did not run: {out[-200:]}"], []
 
 
+# Everyday English words that never belong on a Spanish card (place/brand names like "Little Cuba", "Downtown",
+# "Port Vice City", "Chuck's Tackle and Shot" are allowed: they're the game's own names)
+_EN_WORDS = re.compile(r"\b(the|and|where|how|your|you|what|this|that|next|find|first|best|here|from|with|free|"
+                       r"spots?|airport|store|shop|money|cars?|map|secret|location|guides?|follow|comment|according|"
+                       r"reportedly|is|are|it|its|to|of|in|on|for|not|one|only|near|after|before|still|says?)\b", re.I)
+_NAMES = re.compile(r"\b(little cuba|downtown|port vice city|vice city|vice-dale|vice beach|key lento|leonida|"
+                    r"chuck's tackle (and|&) shot|gta|vcia|vice replay|ultimate|mod shops?)\b", re.I)
+
+
+def english_on_spanish(segs):
+    """Lines a Spanish viewer sees (headline_es, the card's lines/text/sub) that are still English. The headline falls
+    back to the English one when headline_es is missing, so a missing one counts too."""
+    out = []
+    for i, s in enumerate(segs or []):
+        card = s.get("chart_es") or {}
+        shown = [("headline_es", s.get("headline_es") or s.get("headline") or "")]
+        shown += [("chart_es", str(card.get(k) or "")) for k in ("text", "title", "sub")]
+        shown += [("chart_es", str(x)) for x in card.get("lines") or []]
+        for where, t in shown:
+            if t and _EN_WORDS.search(_NAMES.sub(" ", t)):
+                out.append(f"segment {i + 1} {where}: {t[:40]!r}")
+    return out
+
+
 def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None, run_gate=True, store=None):
     """The 10 conditions. Returns (blockers, reviews, info): blockers = must be fixed; reviews = must be decided."""
     ep_path = Path(ep_path)
@@ -358,6 +382,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
                    next((x.get("es") for x in ep.get("shorts", []) if x.get("id") == item), None)) or ep.get("es") or {}
         if not es_meta.get("title"):
             block.append("no Spanish title (short_es.title)")
+        eng = english_on_spanish(segs)  # owner Nov 29: "THE AIRPORT" reached a Spanish render
+        if eng:
+            block.append("English words on the Spanish Short's screen: " + "; ".join(eng[:3]))
     if not video.exists():
         block.append(f"no rendered video {video.name}")
     else:

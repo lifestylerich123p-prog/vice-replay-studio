@@ -21,7 +21,7 @@ re-weighted over what exists ("coverage" says how much of the weight had data). 
   monetization relevant gear/hardware topics 1.0, shopping/vehicles 0.3, else 0 (affiliate rules still apply).
 
 Gates are NOT scored: fact verification (status verified + 2 sources), rights and production readiness are shown
-as READY / NEEDS ... and a topic can't be produced until they pass, whatever its score.
+as READY / RESEARCH_REQUIRED / NEEDS ... and a topic can't be produced until they pass, whatever its score.
 """
 import datetime as dt
 import json
@@ -143,9 +143,10 @@ def gate(c, slugs=()):
     dup = covered_by(c, slugs)
     if dup:
         return f"COVERED by {dup} (only a genuinely new angle)"
-    src = len(c.get("sources") or [])
-    if c.get("status") != "verified" or src < 2:
-        return f"NEEDS VERIFICATION ({src} source{'s' if src != 1 else ''}, status {c.get('status')})"
+    from .sources import topic_readiness  # owner Nov 29: fan wikis or a pile of source lines never make a topic ready
+    state, why = topic_readiness(c)
+    if state != "READY":
+        return f"RESEARCH_REQUIRED ({why})"
     if not c.get("claim_status"):
         return "NEEDS claim_status"
     return "READY"

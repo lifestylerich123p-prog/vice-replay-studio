@@ -85,6 +85,9 @@ def related(cand, index):
     return [slug for slug, head, script in index if any(re.search(r"\b" + re.escape(k), script) for k in _keys(cand))]
 
 
+from .sources import topic_readiness  # noqa: E402  (shared evidence rule)
+
+
 def _domains(srcs):
     return {m.group(1).lower() for s in srcs or [] for m in [re.search(r"https?://(?:www\.)?([^/\s]+)", s)] if m}
 
@@ -103,8 +106,11 @@ def evaluate_follow_up(winner, candidates, index, budget_credits=0, lang="en"):
             continue
         if lang not in c.get("langs", ["en", "es"]) or c.get("credits", 0) > budget_credits:
             continue
-        verified = c.get("status") == "verified" and len(_domains(c.get("sources"))) >= 2
-        (ready if verified else research).append(c)
+        state, why = topic_readiness(c)  # eligibility is separate from the score (owner Nov 29, La Perle)
+        if state == "READY":
+            ready.append(c)
+        else:
+            research.append({**c, "_why": why})
     return ready, research
 
 
@@ -144,10 +150,15 @@ class Opportunity:
                 raise ValueError(f"opportunity input {k}={v!r} must be within 0..1")
 
 
+def potential_score(o):
+    """The topic's score on demand/fit alone, shown for RESEARCH_REQUIRED topics too (never a production decision)."""
+    return round(sum(getattr(o, k) * w for k, w in WEIGHTS.items()) - o.estimated_credit_cost * COST_WEIGHT, 3)
+
+
 def score_opportunity(o):
     if not o.facts_verified or o.duplicate or not o.rights_verified:
         return float("-inf")
-    return round(sum(getattr(o, k) * w for k, w in WEIGHTS.items()) - o.estimated_credit_cost * COST_WEIGHT, 3)
+    return potential_score(o)
 
 
 LICENSING = {"own": 0.0, "official": 0.3, "permission": 0.7, "third-party": 1.0}
@@ -202,7 +213,7 @@ def opportunity_for(cand, winner, index):
         estimated_credit_cost=production_cost(cand),
         website_value=1.0 if cand.get("site_target") else 0.8 if (cand.get("place") or cand.get("grid")) else 0.3,
         monetization_relevance=_affiliate_relevance(cand),
-        facts_verified=cand.get("status") == "verified" and len(_domains(cand.get("sources"))) >= 2,
+        facts_verified=topic_readiness(cand)[0] == "READY",
         duplicate=bool(already_produced(cand, index)) or cand.get("status") == "produced",
         rights_verified=True,  # our own map/cards/site; footage-based topics must set "rights_verified": false until cleared
         evidence={"search_demand": "verified analytics (YouTube search terms)" if sv else "hypothesis",
@@ -296,6 +307,9 @@ def run(now=None):
         ready = [next(c for c in ready if c["key"] == k) for _, k in scored]
         rows.append({**w, "ready": [c["key"] for c in ready], "scores": {k: v for v, k in scored},
                      "research_next": [c["key"] for c in research],
+                     "research_required": [{"key": c["key"], "eligibility": "RESEARCH_REQUIRED", "why": c.get("_why"),
+                                            "potential_score": potential_score(opportunity_for(c, w, index))}
+                                           for c in research],
                      "related_existing": sorted({x for c in ready + research for x in related(c, index)})[:6]})
     res = {"at": (now or _now()).isoformat(), "ratio_rule": RATIO, "winners": rows}
     OUT.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
@@ -316,9 +330,10 @@ def main(argv=None):
         print(f"WINNER {w['platform']}: {w['title'][:60]} = {w['ratio']}x baseline ({w.get('views_at', w['views'])} vs "
               f"median {w['baseline']} of {w['baseline_n']}{', ' + w['baseline_group'] if w.get('baseline_group') else ''}"
               f"{', at ' + str(w['at_h']) + ' h' if w.get('at_h') else ''}); family: {w['family']}")
-        print("  ready (verified, not made yet): " + (", ".join(f"{k} (score {w['scores'].get(k)})" for k in w["ready"])
-                                                         or "none"))
-        print("  research next (map intelligence agent): " + (", ".join(w["research_next"]) or "none"))
+        print("  READY (evidence passed, not made yet): " + (", ".join(f"{k} (score {w['scores'].get(k)})" for k in w["ready"])
+                                                                or "none"))
+        print("  RESEARCH_REQUIRED (score is potential only, not producible): " + (", ".join(
+            f"{r['key']} (potential {r['potential_score']}; {r['why']})" for r in w.get("research_required", [])) or "none"))
 
 
 if __name__ == "__main__":

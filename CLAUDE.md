@@ -63,7 +63,7 @@ length at matched ages (each language on its own; n < 5 = preliminary). The 5 AM
 version, resolution, rights, which unpublished Shorts each clip upgrades); shot list `rights/gameplay-shot-list.md`.
 Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`. **Topic choice**: `python -m studio.oppscore` ranks unproduced topics per language (owner weights in config
 `opportunity_weights`; missing data = n/a, never zero; duplicates flagged COVERED; verification/rights are gates):
-research the top NEEDS VERIFICATION topics, produce the top READY ones. Swaps need `--kind` + `--evidence` (max 2 per
+research the top RESEARCH_REQUIRED topics, produce the top READY ones. Swaps need `--kind` + `--evidence` (max 2 per
 language per 7 days, one move per item per week).
 **Growth loop** (owner Nov 28: Research -> Score -> Verify -> Produce -> Publish -> Measure -> Learn): the 5 AM helper
 and the Spanish director run `python -m studio.topicscan` (YouTube suggestions EN/ES + our comments + competitor-comment

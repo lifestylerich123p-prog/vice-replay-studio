@@ -3,7 +3,7 @@ import unittest
 from studio import oppscore as o
 
 C = {"key": "fishing-spots", "family": "money", "status": "verified", "claim_status": "community-found",
-     "sources": ["a", "b"], "search": ["gta 6 fishing", "gta 6 pescar"], "keywords": ["fishing"]}
+     "sources": ["https://www.pcgamer.com/fishing", "https://games.gg/fishing"], "search": ["gta 6 fishing", "gta 6 pescar"], "keywords": ["fishing"]}
 
 
 class OppScore(unittest.TestCase):
@@ -26,7 +26,7 @@ class OppScore(unittest.TestCase):
     def test_gates_and_duplicates(self):
         self.assertTrue(o.gate(C, ["gta6-fishing-pays"]).startswith("COVERED by gta6-fishing-pays"))
         self.assertEqual(o.gate(C, ["gta6-shoe-store-where"]), "READY")
-        self.assertTrue(o.gate(dict(C, status="idea", sources=[]), []).startswith("NEEDS VERIFICATION"))
+        self.assertTrue(o.gate(dict(C, status="idea", sources=[]), []).startswith("RESEARCH_REQUIRED"))
 
 
 class Predictions(unittest.TestCase):
