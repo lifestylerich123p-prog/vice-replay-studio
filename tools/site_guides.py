@@ -106,13 +106,33 @@ ALT = {"guides/gta-6-cheats/": "es/guias/trucos-gta-6/", "guides/gta-6-storage/"
        "guides/gta-6-launch-live/": "es/guias/gta-6-lanzamiento-en-vivo/", "guides/": "es/"}
 ALT.update({v: k for k, v in list(ALT.items())})
 
-def card(name, line1, line2, shot=None):
-    """1200x630 share image (og:image) in the channel style. Returns its URL."""
+def _shop_pages():
+    try:
+        return set(json.load(open(os.path.join(STUDIO, "rights", "licensing-requests.json")))
+                   .get("commercial_baseline", {}).get("affiliate_pages", []))
+    except (OSError, ValueError):
+        return set()
+
+
+def shop_bg(slug):
+    """Nov 29 (owner: "original visuals for shopping pages"): pages with affiliate links use our own AI illustrations
+    (rights: ai-backgrounds) instead of Rockstar screenshots, while licensing is pending."""
+    for keys, bg in ((("storage", "ssd", "almacenamiento", "espacio", "ps5-pro", "settings"), "tested-lab"),
+                     (("deal", "ofertas", "black-friday", "price", "precio", "gift", "edition"), "deals-gear"),
+                     ((), "night-streets")):
+        if not keys or any(k in slug for k in keys):
+            return bg
+
+
+def card(name, line1, line2, shot=None, bg=None):
+    """1200x630 share image (og:image) in the channel style. Returns its URL. bg = one of our AI backgrounds."""
     W, H = 1200, 630
     im = Image.new("RGB", (W, H), "#0d0717")
-    if shot and os.path.exists(os.path.join(OFFICIAL, shot)):
-        _hd = os.path.join(STUDIO, "media", "official-hd", shot)  # Nov 24: 4K original when present (studio.officialhd)
-        ph = Image.open(_hd if os.path.exists(_hd) else os.path.join(OFFICIAL, shot)).convert("RGB")
+    src = os.path.join(AI_BG, bg + ".jpg") if bg else None
+    if src and os.path.exists(src) or shot and os.path.exists(os.path.join(OFFICIAL, shot)):
+        _hd = os.path.join(STUDIO, "media", "official-hd", shot or "")  # Nov 24: 4K original when present (studio.officialhd)
+        ph = Image.open(src if src and os.path.exists(src) else _hd if shot and os.path.exists(_hd)
+                        else os.path.join(OFFICIAL, shot)).convert("RGB")
         r = max(W / ph.width, H / ph.height); ph = ph.resize((int(ph.width * r) + 1, int(ph.height * r) + 1), Image.LANCZOS)
         ph = ph.crop(((ph.width - W) // 2, (ph.height - H) // 2, (ph.width - W) // 2 + W, (ph.height - H) // 2 + H))
         im.paste(ph)
@@ -646,7 +666,7 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
     body = _re.sub(r'(<p class="meta">[^<]*?)· Vice Replay', lambda m: m.group(1) + "· " + team, body, count=1)
     path = f"guides/{slug}/" if lang == "en" else f"es/guias/{slug}/"
     l1, l2, shot = CARDS.get(slug, (title.split(":")[0][:28], "", None))
-    img = card(slug, l1, l2 or "On replay", shot)
+    img = card(slug, l1, l2 or "On replay", shot, bg=shop_bg(slug) if "/" + path in _shop_pages() else None)
     if lead:  # map pages skip it (Nov 24 review: the map started 1,149 px down on a phone, under a picture of a map)
         body = with_lead(body, img, title)
     body = with_toc(body, lang)
