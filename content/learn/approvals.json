@@ -1336,7 +1336,7 @@
   "slug": "gta6-mask-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-26 15:22 ET",
@@ -1385,6 +1385,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-27: re-check within 2"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -1393,16 +1411,13 @@
   ],
   "title": "GTA 6: dónde comprar tu PRIMERA máscara 🎭 #GTA6 #Shorts",
   "video": "output/gta6-mask-where/gta6-mask-where-short-es.mp4",
-  "duration": 20.9,
-  "spec_hash": "b63e83697ff433799ddb25c5c36fd47acd904c599c23dbd0f9c1f1a08ac4d45d",
-  "evaluated_at": "2026-11-28 03:47 ET",
+  "duration": 23.8,
+  "spec_hash": "6e507a8f653f60b9b701a45649d0b4e0f884d768f64e93a119edb78bc11bd3b6",
+  "evaluated_at": "2026-11-29 02:26 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-27: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "8803e2924210f112760d9208467bb385e98d7d1718f4e039c29f587dfd4159a5"
+  "video_sha256": "d7be81a80fb37f8675e6958e851ef54eba934b18d8bc90489e97307ef643a938"
  },
  "gta6-map-easter-eggs-filter:short:youtube-en": {
   "slug": "gta6-map-easter-eggs-filter",
@@ -1686,7 +1701,7 @@
   "slug": "gta6-map-checklist",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1741,6 +1756,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 02:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 02:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 02:25 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -1749,26 +1782,23 @@
   ],
   "title": "GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shorts",
   "video": "output/gta6-map-checklist/gta6-map-checklist-short.mp4",
-  "duration": 11.3,
-  "spec_hash": "4c853c0524723509e10f4e24b53edc55f119ba07b0a4f91271e9c9fb832b80b9",
-  "evaluated_at": "2026-11-28 03:50 ET",
+  "duration": 11.9,
+  "spec_hash": "c64acb1c4a73f54414aa7a650f83fc8efe31fc30c09949de68e5b155872bfe00",
+  "evaluated_at": "2026-11-29 02:25 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
    "title: 'GTA 6 map checklist: track every spot you find ✅' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "70db0b014cbeb1c19ae68609fae26996efb82dccb8722ed24865b832531d95e8"
+  "video_sha256": "eeedfe0110e66907f1489275d21ca746c7cbdf88f4df1086922f7d1c517aabf2"
  },
  "gta6-vice-city-real-miami:short:youtube-es": {
   "slug": "gta6-vice-city-real-miami",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1853,32 +1883,48 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-11-30",
    "12:30 PM"
   ],
-  "title": "GTA 6: Vice City es MIAMI de verdad (5 lugares) 🌴 #GTA6 #Shorts",
+  "title": "Lugares reales de Miami en GTA 6 #GTA6",
   "video": "output/gta6-vice-city-real-miami/gta6-vice-city-real-miami-short-es.mp4",
-  "duration": 23.3,
-  "spec_hash": "7dfb3541b003d938552282afebb8251e8f5bf7db051e532eb68cb130e0ae7c01",
-  "evaluated_at": "2026-11-28 03:50 ET",
+  "duration": 26.0,
+  "spec_hash": "ea104c3551832711b9f69c73e0433defa122243ef6673c66f30624e378d14bbd",
+  "evaluated_at": "2026-11-29 02:26 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
-   "title: 'GTA 6 real life locations: Vice City vs Miami 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "title: 'GTA 6 real life locations: Vice City vs Miami 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "02b2feb97b74f62db763f1d6cd720462be5bce41102d63b39f2b2645f0b48f37"
+  "video_sha256": "ce2c08dee16a0c93d38de296f3ac1c1c8dd6a8720906eabdc993f9ae5418d4f8"
  },
  "gta6-fishing-pays:short:youtube-en": {
   "slug": "gta6-fishing-pays",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -1933,6 +1979,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-29 02:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -1941,18 +2005,15 @@
   ],
   "title": "GTA 6 fishing: does it pay? The answer is no 🎣 #GTA6 #Shorts",
   "video": "output/gta6-fishing-pays/gta6-fishing-pays-short.mp4",
-  "duration": 14.9,
-  "spec_hash": "723804cdbd32224e3ae6865e2464e8c63125db49c7e7f864dc72ec9f274c29d2",
-  "evaluated_at": "2026-11-28 03:50 ET",
+  "duration": 13.9,
+  "spec_hash": "9301e0afed98ffe8481941586130828b2ac247009f4b35f6ee73ab30d3ff1fda",
+  "evaluated_at": "2026-11-29 02:26 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 fishing: does it pay? The answer is no 🎣' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "82fb7788b3ac5a53ad188cb9c43ef068c1795777176e8f92492735b746f8efd7"
+  "video_sha256": "917529ae4ecd23d6723ef798da911fc255f8a4051f04835d8ea985aed0200033"
  },
  "gta6-hialeah-balsero-es:short:youtube-es": {
   "slug": "gta6-hialeah-balsero-es",
