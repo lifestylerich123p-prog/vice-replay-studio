@@ -2,8 +2,9 @@
 
 YouTube Studio's "Related video" on a Short is owner-only (the API can't set or read it), so the owner works through
 one checklist instead of being asked again and again. Free and offline: clusters (content/learn/clusters.json), our
-upload registries and the latest view snapshot (history.jsonl). Strongest follow-up = the most-viewed other public video
-that shares the most clusters with the Short (a proven next answer on the same subject), else the cluster's long guide.
+upload registries and the latest view snapshot (history.jsonl). Strongest follow-up = a public LONG tutorial in the same
+cluster (Nov 29 funnel: Shorts' description links aren't clickable, a long video's are, so Short -> tutorial -> site),
+else the most-viewed other public video that shares the most clusters with the Short, else the map secrets guide.
 Rows the owner already set are remembered (`done`), so the 1 PM report only lists NEW or CHANGED rows.
 
     python -m studio.related            # rebuild content/learn/related-videos.md and print what's new/changed
@@ -78,11 +79,14 @@ def plan(lang, clusters, uploads, views, public=None):
     check, used by tests)."""
     by_slug = clusters_by_slug(clusters, lang, uploads)
     vids = {}  # slug -> (id, title, item) of the upload with the most views (no snapshot yet = 0)
+    longs = {}  # slug -> (id, title) of a public long tutorial (its description links are clickable, Shorts' aren't)
     for vid, r in uploads.items():
         if public is not None and vid not in public:
             continue
         if not r.get("uploaded") and vid not in views:
             continue
+        if r.get("item") == "main" and r.get("title"):
+            longs[r.get("slug")] = (vid, r.get("title", ""))
         cur = vids.get(r.get("slug"))
         if not cur or views.get(vid, 0) > views.get(cur[0], 0):
             vids[r.get("slug")] = (vid, r.get("title", ""), r.get("item"))
@@ -91,6 +95,19 @@ def plan(lang, clusters, uploads, views, public=None):
         if slug not in vids or vids[slug][2] != "short":
             continue
         vid, title, _ = vids[slug]
+        # Nov 29 funnel (owner: Shorts -> complete tutorials -> vicereplay.com): a public long tutorial on the same
+        # subject comes first, because its description carries clickable guide links; else the best Short
+        tut = None
+        for other, theirs in by_slug.items():
+            if other in longs and longs[other][0] != vid and mine & theirs:
+                key = (len(mine & theirs), views.get(longs[other][0], 0))
+                if not tut or key > tut[0]:
+                    tut = (key, other)
+        if tut:
+            o = longs[tut[1]]
+            rows.append((vid, title, o[0], o[1], f"long tutorial on the same subject ({', '.join(sorted(mine & by_slug[tut[1]]))}): "
+                         "its description links to the site guide"))
+            continue
         best = None
         for other, theirs in by_slug.items():
             if other == slug or other not in vids or vids[other][0] == vid:
@@ -111,6 +128,27 @@ def plan(lang, clusters, uploads, views, public=None):
     return rows
 
 
+def pin_videos(pins, uploads_by_lang, public_by_lang):
+    """Nov 29 (map audit: 'related video tutorials' per spot): pin id -> {lang: {"id", "long"}} = the first slug in the
+    pin's 'videos' list that has a PUBLIC upload in that language (a Short first, then a long video under the same
+    slug). Scheduled/private videos are never linked. 'yt:<id>' names one upload directly."""
+    import re
+    out = {}
+    for p in pins:
+        pid = re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")  # = the map's pin id
+        for lang, ups in uploads_by_lang.items():
+            pub = public_by_lang.get(lang) or set()
+            for ref in p.get("videos") or []:
+                hits = [(vid, r) for vid, r in ups.items() if vid in pub and not r.get("hidden") and not r.get("retired")
+                        and (vid == ref[3:] if ref.startswith("yt:") else r.get("slug") == ref)]
+                hits.sort(key=lambda h: h[1].get("item") != "short")
+                if hits:
+                    vid, r = hits[0]
+                    out.setdefault(pid, {})[lang] = {"id": vid, "long": r.get("item") == "main"}
+                    break
+    return out
+
+
 def build():
     clusters = _load(LEARN / "clusters.json", {}).get("clusters", {})
     views = latest_views()
@@ -123,8 +161,13 @@ def build():
              "guide. Only videos YouTube reports as public are listed or suggested. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done",
              "(`python -m studio.related done <id>` or `done all`) so you're never asked again.", ""]
     todo = []
+    pub = {lang: public_ids(lang, regs[lang]) for lang in regs}
+    pins = _load(ROOT / "site" / "map-pins.json", {}).get("pins") or []
+    (ROOT / "site" / "pin-videos.json").write_text(json.dumps(
+        {"about": "written by `python -m studio.related` (public videos only); the map links each spot to our video",
+         "pins": pin_videos(pins, regs, pub)}, indent=1, ensure_ascii=False) + "\n")
     for lang, label in (("en", "English channel"), ("es", "Spanish channel")):
-        rows = plan(lang, clusters, regs[lang], views, public_ids(lang, regs[lang]))
+        rows = plan(lang, clusters, regs[lang], views, pub[lang])
         lines += [f"## {label} ({len(rows)} Shorts)", "", "| Status | Short | Video id | Set Related video to | Why |",
                   "|---|---|---|---|---|"]
         for vid, title, fid, ftitle, why in rows:

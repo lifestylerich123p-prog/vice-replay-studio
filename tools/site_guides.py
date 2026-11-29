@@ -973,6 +973,10 @@ def interactive_map(lang="en", only=None):
     os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
     shutil.copy(os.path.join(STUDIO, "site", "assets", "vr-map.js"), os.path.join(SITE, "js", "vr-map.js"))
     cats = [{"id": c["id"], "color": c["color"], "name": c[lang]} for c in src["cats"]]
+    try:  # Nov 29: our PUBLIC video about each spot (studio.related writes it after a live YouTube status check)
+        vids = json.load(open(os.path.join(STUDIO, "site", "pin-videos.json"))).get("pins", {})
+    except (OSError, ValueError):
+        vids = {}
     pins = []
     for n, p in enumerate(src["pins"], 1):
         x, y = mappins.where(p["at"])
@@ -983,6 +987,9 @@ def interactive_map(lang="en", only=None):
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
+        v = (vids.get(slug) or {}).get(lang)
+        if v:
+            pins[-1]["v"], pins[-1]["vl"] = v["id"], 1 if v.get("long") else 0
     data = {"lang": lang, "w": 5775, "h": 7900, "cats": cats, "pins": pins}
     if only:  # a category page (<!--MAP:mods-->): opens on that layer, lists only its pins; the rest stay one tap away
         data["only"] = list(only)
@@ -990,8 +997,14 @@ def interactive_map(lang="en", only=None):
     es = lang == "es"
     hint = ("Pellizca o usa la rueda para acercarte hasta las calles; toca un pin para ver qué hay y dónde. Los pines marcan la zona."
             if es else "Pinch or scroll to zoom down to street names; tap a pin for what's there. Pins mark the area.")
+    def watch(p):
+        if not p.get("v"):
+            return ""
+        url = f"https://www.youtube.com/watch?v={p['v']}" if p.get("vl") else f"https://www.youtube.com/shorts/{p['v']}"
+        label = ("▶ ver nuestro video" if es else "▶ watch our video") if not p.get("vl") else ("▶ ver la guía en video" if es else "▶ watch the video guide")
+        return f' <a class="vrwatch" href="{url}" target="_blank" rel="noopener">{label}</a>'
     items = "".join(f'<li id="{p["id"]}-item"><a href="#{p["id"]}" data-pin="{p["n"]}"><b>{p["n"]}. {html.escape(p["t"])}</b></a>: {html.escape(p["d"])}'
-                    + (f' <i>({html.escape(p["when"])})</i>' if p["when"] else "") + "</li>" for p in pins
+                    + (f' <i>({html.escape(p["when"])})</i>' if p["when"] else "") + watch(p) + "</li>" for p in pins
                     if not only or p["cat"] in only)
     style = ('<style>#vrmap{height:min(78vh,720px);border-radius:14px;border:1px solid var(--line);margin:12px 0 6px;background:#0d0717}'
              '.vrpin b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;'
@@ -999,7 +1012,7 @@ def interactive_map(lang="en", only=None):
              '.vrsmall .vrpin b{width:18px;height:18px;margin:6px;font-size:10px;border-width:1.5px;box-shadow:0 0 0 2px rgba(13,7,23,.5)}'
              '.vrlegend{background:rgba(13,7,23,.88);color:#f4eefc;padding:8px 10px;border-radius:10px;font:600 13px/1.5 var(--body)}'
              '.vrlegend label{display:flex;align-items:center;gap:6px;cursor:pointer}.vrlegend i{width:12px;height:12px;border-radius:50%;display:inline-block}'
-             '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#1a9c5b;font-weight:700}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#ff1f8e;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw}.vrprog .vrlink{font-size:13px}}</style>')
+             '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#1a9c5b;font-weight:700}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#ff1f8e;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrwatch{white-space:nowrap;font-weight:600}.vrfav{background:none;border:0;color:#8a5a00;font:600 13px var(--body);cursor:pointer;padding:0 0 0 6px}.vrtoday{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 8px;border-radius:8px;border:1px solid #00e5d2;background:rgba(0,229,210,.12);color:#f4eefc;font:600 13px/1.35 var(--body);cursor:pointer}.vrtoday small{display:block;color:#b7a9cf;font-weight:400;margin:0}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw}.vrprog .vrlink{font-size:13px}}</style>')
     return (f'<link rel="stylesheet" href="/js/leaflet.css">{style}<div id="vrmap" role="application" '
             f'aria-label="{"Mapa interactivo de Leonida" if es else "Interactive map of Leonida"}"></div>'
             f'<p class="meta">{hint}</p><ul class="list vrlist">{items}</ul>'

@@ -21,6 +21,8 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+from .sources import SAYS_TESTED
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
 PINS = ROOT / "site" / "map-pins.json"
@@ -176,6 +178,10 @@ def check_site(site=SITE):
         for ph in phrases:
             if ph.lower() in text:
                 problems.append(f"cut claim still on the site: {ph!r} on {url} (content/learn/cut-claims.json)")
+        # owner Nov 29: "we tested it" only next to a generated test line (studio.sources.tested_line, which needs a
+        # complete record: platform, version, date, prerequisites, action, result, our footage, limitations)
+        if SAYS_TESTED.search(text) and not re.search(r"(tested by vice replay on|probado por vice replay en) \S", text):
+            problems.append(f"says we tested something but shows no first-hand test record: {url}")
     for f in site.rglob("*"):
         if f.is_file() and ".git" not in f.parts and f.suffix in (".html", ".js", ".json", ".xml", ".txt", ".css"):
             if SECRET.search(f.read_text(errors="ignore")):

@@ -53,13 +53,13 @@
   "GameRant - GTA 6 garages and the Little Boxes trophy: https://gamerant.com/gta-6-store-cars-garage-little-boxes/"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research (GTABase, Game8, TheClick, GameRant; search summaries): no dealership, steal + register; 19 Pay 'n' Sprays (TheClick, PowerPyx, GTABase agree). Moses details, registration prices and the story car purchase left out (single-source or spoiler).",
+ "facts_note": "Nov 26 map intelligence research (GTABase, Game8, TheClick, GameRant; search summaries): no dealership, steal + register; 19 Pay 'n' Sprays (TheClick, PowerPyx, GTABase agree). Moses details, registration prices and the story car purchase left out (single-source or spoiler). Nov 29 re-check (main chat, competitor audit): the old line said any of 19 Pay 'n' Sprays registers cars, but guides put registration at Moses' garage first (Chapter 2) and Pay 'n' Spray registration from early Chapter 3; lines 0-2 rewritten with attribution, ledger added. Re-check the 19 count directly when the research hosts are allowed.",
  "short": [
   {
    "headline": "NO DEALERSHIP",
    "headline_es": "NO HAY",
-   "text": "There's no car dealership in GTA 6. Here's how you get one.",
-   "text_es": "En GTA seis no hay concesionario. Así consigues coche.",
+   "text": "Guides agree: there's no car dealership in GTA 6. Here's how you get one.",
+   "text_es": "Las guías coinciden: en GTA seis no hay concesionario. Así consigues coche.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -71,7 +71,7 @@
      "DEALERSHIP"
     ],
     "seed": 193,
-    "sub": "how to own a car"
+    "sub": "guides agree"
    },
    "chart_es": {
     "type": "kinetic",
@@ -83,41 +83,43 @@
      "CONCESIONARIO"
     ],
     "seed": 193,
-    "sub": "cómo tener coche"
+    "sub": "las guías coinciden"
    }
   },
   {
    "headline": "STEAL IT",
    "headline_es": "RÓBALO",
-   "text": "Steal the car you want, then register it.",
-   "text_es": "Roba el coche que quieras y luego regístralo.",
+   "text": "Guides say: steal one, then register it at Moses' garage in Chapter 2.",
+   "text_es": "Según las guías: roba uno y regístralo en el taller de Moses, en el capítulo dos.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Steal it → register it",
+    "text": "Steal it → register it at Moses'",
     "pink": [
-     "register it"
+     "Moses'"
     ],
-    "src": "GTABase · Game8",
+    "src": "KeenGamer · games.gg",
     "seed": 194,
-    "bg": "photo:media/official/vice-city-15.jpg"
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "sub": "guides say"
    },
    "chart_es": {
     "type": "text",
-    "text": "Róbalo → regístralo",
+    "text": "Róbalo → regístralo con Moses",
     "pink": [
-     "regístralo"
+     "Moses"
     ],
-    "src": "GTABase · Game8",
+    "src": "KeenGamer · games.gg",
     "seed": 194,
-    "bg": "photo:media/official/vice-city-15.jpg"
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "sub": "según las guías"
    }
   },
   {
    "headline": "19 PAY 'N' SPRAYS",
    "headline_es": "19 PAY 'N' SPRAY",
-   "text": "Guides list nineteen Pay 'n' Sprays that do it, from Key Lento to Port Gellhorn.",
-   "text_es": "Las guías cuentan diecinueve Pay 'n' Spray que lo hacen, de Key Lento a Port Gellhorn.",
+   "text": "From Chapter 3, guides say nineteen Pay 'n' Sprays do it too.",
+   "text_es": "Desde el capítulo tres, según las guías, también sirven diecinueve Pay 'n' Spray.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -189,5 +191,107 @@
    }
   }
  ],
- "series_id": "mythbusters"
+ "series_id": "mythbusters",
+ "hook_type": "immediate-answer",
+ "first_frame": "NO CAR DEALERSHIP kinetic card on an official Vice City picture: the answer to the searched question in frame one",
+ "claims": [
+  {
+   "claim": "GTA 6 has no car dealership: you steal a car and register it",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "car dealership",
+    "concesionario"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no dealership; you acquire cars by stealing and registering them",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "there is no car dealership in GTA 6",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Registration first happens at Moses' garage (Port Gellhorn, Chapter 2); Pay 'n' Spray registration unlocks early in Chapter 3",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "moses",
+    "capítulo dos",
+    "capítulo tres",
+    "chapter 2",
+    "chapter 3"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "register at Moses' garage after his Chapter 2 mission; more vehicle services at Pay 'n' Spray from Chapter 3",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Moses' garage in Port Gellhorn registers tracker-free cars from Chapter 2",
+     "copies": null
+    },
+    {
+     "url": "https://gamerblurb.com/articles/gta-6-how-to-register-a-car",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "respray at Moses' garage and choose Register; first registration free",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Guides count nineteen Pay 'n' Spray locations, from Key Lento to Port Gellhorn",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "nineteen",
+    "diecinueve"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-pay-n-spray-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "all Pay 'n' Spray locations listed (19)",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Pay 'n' Spray / mod shop locations across Leonida",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

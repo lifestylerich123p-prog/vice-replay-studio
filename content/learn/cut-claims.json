@@ -56,6 +56,24 @@
    "evidence": "same as above",
    "date": "2026-11-29",
    "reconsider": "same as above"
+  },
+  {
+   "phrase": "red tracker can't be removed",
+   "status": "conflicting",
+   "from": "gta6-keep-stolen-car (video, EN) + site stolen-cars guide",
+   "claim": "A red (advanced) tracker can never be removed",
+   "why": "guides disagree: most say no, one says fences can remove trackers later",
+   "evidence": "Nov 29 main-chat re-check (web search, search summaries: KeenGamer, games.gg, gamerblurb, existing ledger)",
+   "checked": "2026-11-29"
+  },
+  {
+   "phrase": "el rojo no se quita",
+   "status": "conflicting",
+   "from": "gta6-keep-stolen-car (video, ES)",
+   "claim": "El rastreador rojo no se puede quitar",
+   "why": "las guías no coinciden",
+   "evidence": "Nov 29 main-chat re-check",
+   "checked": "2026-11-29"
   }
  ]
 }

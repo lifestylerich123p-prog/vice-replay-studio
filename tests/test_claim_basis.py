@@ -51,7 +51,7 @@ class ClaimBasis(unittest.TestCase):
         off = {"evidence": [G("https://www.rockstargames.com/VI", "official", "direct")]}
         self.assertEqual(sources.basis(off, sources.verdict(off)[0]), "official")
         gp = {"evidence": [G("https://example.com/clip", "gameplay", "visual"), G("https://games.gg/a")]}
-        self.assertEqual(sources.basis(gp, sources.verdict(gp)[0]), "directly verified gameplay")
+        self.assertEqual(sources.basis(gp, sources.verdict(gp)[0]), "gameplay footage reviewed (not our own test)")
 
 
 if __name__ == "__main__":

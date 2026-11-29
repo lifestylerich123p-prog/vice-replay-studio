@@ -1,5 +1,5 @@
 {
- "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized.",
+ "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized. 'videos' = our episode slugs about the spot, best first ('yt:<id>' for an upload under another slug); studio.related writes site/pin-videos.json with the first one YouTube reports PUBLIC per language, and the map links it (never a scheduled or private video).",
  "checked": "2026-11-28",
  "cats": [
   {
@@ -53,7 +53,10 @@
    "es": {
     "t": "Vice City",
     "d": "El corazón de neón de Leonida, la Miami de Rockstar: playas, vida nocturna, dinero y caos."
-   }
+   },
+   "videos": [
+    "gta6-vice-city-real-miami"
+   ]
   },
   {
    "cat": "places",
@@ -150,7 +153,10 @@
    "es": {
     "t": "Torre del huevo",
     "d": "Un nido con huevos pintados en lo alto de una antena de radio en Bluegrass, al norte de Hamlet (algunas guías dicen South Vice-Dale). La subida dura unos 7 minutos; lanza un huevo con toda la fuerza."
-   }
+   },
+   "videos": [
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "eggs",
@@ -168,7 +174,12 @@
    "es": {
     "t": "El apartamento de Dexter",
     "d": "Un guiño a la serie Dexter: un edificio azul claro junto al agua, con escalera de caracol, en Washington Island. La puerta no se abre."
-   }
+   },
+   "videos": [
+    "gta6-dexter-apartment",
+    "gta6-dexter-apartment-map",
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "eggs",
@@ -204,7 +215,10 @@
    "es": {
     "t": "El NPC que sabe que es un juego",
     "d": "La casa de una foto escondida en el remaster de GTA San Andreas de 2021. En su garaje hay notas de un hombre que cree que vive en un videojuego. La casa está cerrada."
-   }
+   },
+   "videos": [
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "eggs",
@@ -224,7 +238,11 @@
     "d": "Un 'Genuine Cowboy Hat' en una venta de garaje al sur de Port Gellhorn: el sombrero de Red Dead Redemption 2. Desde el capítulo 2; las guías dan precios distintos."
    },
    "dx": -0.004,
-   "dy": 0.03
+   "dy": 0.03,
+   "videos": [
+    "gta6-red-dead-easter-eggs",
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "eggs",
@@ -241,7 +259,11 @@
    "es": {
     "t": "Un libro de Red Dead",
     "d": "Dentro de Jacob's Tavern, en Millport: una novela del oeste sobre un vaquero de New Austin."
-   }
+   },
+   "videos": [
+    "gta6-red-dead-easter-eggs",
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "eggs",
@@ -260,7 +282,10 @@
    "es": {
     "t": "El portal de Tommy Vercetti",
     "d": "Un puzzle de 12 interruptores que empieza en la torre de radio Badger de Key Lento y termina aquí, en la central de Turtle Head, entre las 7 PM y las 6 AM. Premio: la camisa y la moto de Tommy Vercetti. El viaje rápido lo reinicia."
-   }
+   },
+   "videos": [
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "wild",
@@ -289,6 +314,9 @@
     "alien",
     "aliens",
     "ufo"
+   ],
+   "videos": [
+    "gta6-ufo-where"
    ]
   },
   {
@@ -315,6 +343,10 @@
     "bigfoot",
     "sasquatch",
     "pie grande"
+   ],
+   "videos": [
+    "gta6-skunk-ape-where",
+    "gta6-map-secrets-guide"
    ]
   },
   {
@@ -337,6 +369,10 @@
    "aliases": [
     "cangrejo",
     "crab"
+   ],
+   "videos": [
+    "gta6-giant-crab",
+    "gta6-map-secrets-guide"
    ]
   },
   {
@@ -355,7 +391,11 @@
    "es": {
     "t": "El coche de Paul Walker",
     "d": "Un deportivo verde inspirado en su Eclipse de la primera Rápidos y Furiosos (en el juego: Maibatsu Penumbra FF), en el garaje de una villa en el centro de Vespucci Island. Según las guías, se entra por la puerta lateral."
-   }
+   },
+   "videos": [
+    "yt:ChmiOLulOvo",
+    "gta6-map-secrets-guide"
+   ]
   },
   {
    "cat": "cars",
@@ -373,7 +413,10 @@
    "es": {
     "t": "Grotti Cheetah del 95 (Ultimate Edition)",
     "d": "En el garaje subterráneo de Pegassi Residences, en Tequesta Retreat. Se desbloquea en el capítulo 5 (índice del mapa, Exploración)."
-   }
+   },
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ]
   },
   {
    "cat": "cars",
@@ -391,7 +434,10 @@
    "es": {
     "t": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
     "d": "Un buggy de regalo y un garaje para un coche junto a Paradise RV Park, al noreste de Watson Bay. Capítulo 2, tras una carrera en el Thrillbilly Mud Club de Wyman."
-   }
+   },
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ]
   },
   {
    "cat": "cars",
@@ -410,7 +456,10 @@
     "d": "La lancha de regalo espera en un canal justo al sur de Washington Beach. Capítulo 4 (índice del mapa, Personal)."
    },
    "dx": -0.006,
-   "dy": 0.014
+   "dy": 0.014,
+   "videos": [
+    "gta6-ultimate-cars-where"
+   ]
   },
   {
    "cat": "cars",
@@ -426,7 +475,10 @@
    "es": {
     "t": "Vapid Stanier del 55 (pack Vintage)",
     "d": "El clásico de la reserva, aparcado frente al Ocean View Hotel en Vice Beach. Capítulo 3 (índice del mapa, Exploración)."
-   }
+   },
+   "videos": [
+    "gta6-vintage-stanier"
+   ]
   },
   {
    "cat": "cars",
@@ -448,6 +500,9 @@
    "aliases": [
     "heli",
     "helicóptero"
+   ],
+   "videos": [
+    "gta6-early-helicopter"
    ]
   },
   {
@@ -472,6 +527,9 @@
     "fighter",
     "caza",
     "militar"
+   ],
+   "videos": [
+    "gta6-military-base-jets"
    ]
   },
   {
@@ -494,6 +552,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -518,6 +579,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -540,6 +604,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -564,6 +631,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -586,6 +656,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -610,6 +683,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -634,6 +710,9 @@
     "tuning",
     "taller",
     "customize"
+   ],
+   "videos": [
+    "gta6-mod-shops"
    ]
   },
   {
@@ -661,6 +740,10 @@
     "zapatos",
     "zapatería",
     "tienda de zapatos"
+   ],
+   "videos": [
+    "gta6-shoe-store-where",
+    "gta6-map-secrets-guide"
    ]
   },
   {
@@ -687,6 +770,9 @@
     "backrooms",
     "container",
     "contenedor"
+   ],
+   "videos": [
+    "gta6-backrooms-where"
    ]
   },
   {
@@ -713,6 +799,9 @@
     "fog",
     "niebla",
     "safe code"
+   ],
+   "videos": [
+    "gta6-silent-hill-hotel"
    ]
   },
   {
@@ -739,6 +828,9 @@
     "ninja turtles",
     "tortugas ninja",
     "turtles"
+   ],
+   "videos": [
+    "gta6-ninja-turtles-where"
    ]
   },
   {
@@ -767,6 +859,9 @@
     "lighthouse",
     "faro",
     "cursed knife"
+   ],
+   "videos": [
+    "gta6-ghost-ship-where"
    ]
   },
   {
@@ -791,6 +886,9 @@
     "gator",
     "caimán",
     "cocodrilo"
+   ],
+   "videos": [
+    "gta6-alligators-where"
    ]
   },
   {
@@ -813,6 +911,9 @@
     "zorro blanco",
     "legendary animals",
     "animales legendarios"
+   ],
+   "videos": [
+    "gta6-white-fox-where"
    ]
   },
   {
@@ -838,6 +939,9 @@
     "panther",
     "pantera",
     "legendary animals"
+   ],
+   "videos": [
+    "gta6-black-panther-where"
    ]
   },
   {
@@ -862,6 +966,9 @@
     "bear",
     "oso",
     "legendary animals"
+   ],
+   "videos": [
+    "gta6-black-bear-where"
    ]
   },
   {
@@ -909,6 +1016,9 @@
     "máscara",
     "mascara",
     "bandana"
+   ],
+   "videos": [
+    "gta6-mask-where"
    ]
   },
   {
@@ -934,6 +1044,9 @@
     "tattoo",
     "tatuajes",
     "tattoos"
+   ],
+   "videos": [
+    "gta6-tattoo-shops-where"
    ]
   },
   {
@@ -963,6 +1076,9 @@
     "salon",
     "peluquería",
     "corte de pelo"
+   ],
+   "videos": [
+    "gta6-barber-shop-where"
    ]
   },
   {
@@ -990,6 +1106,9 @@
     "jewelry",
     "perista",
     "joyas"
+   ],
+   "videos": [
+    "gta6-sell-jewelry-where"
    ]
   },
   {
@@ -1013,6 +1132,9 @@
     "balseros",
     "cuban",
     "cubano"
+   ],
+   "videos": [
+    "gta6-hialeah-balsero-es"
    ]
   },
   {
@@ -1034,6 +1156,9 @@
     "kaseya",
     "basketball",
     "baloncesto"
+   ],
+   "videos": [
+    "gta6-sahara-arena-where"
    ]
   },
   {
@@ -1119,6 +1244,9 @@
     "cazar",
     "caza",
     "bret"
+   ],
+   "videos": [
+    "gta6-hunting-where"
    ]
   },
   {
@@ -1143,6 +1271,9 @@
     "vender coches",
     "moses",
     "stolen cars"
+   ],
+   "videos": [
+    "gta6-sell-cars-where"
    ]
   },
   {

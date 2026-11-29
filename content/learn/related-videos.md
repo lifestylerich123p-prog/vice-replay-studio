@@ -9,17 +9,17 @@ guide. Only videos YouTube reports as public are listed or suggested. Rows marke
 
 | Status | Short | Video id | Set Related video to | Why |
 |---|---|---|---|---|
-| NEW | GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | yBc7KGUJWsc | sZvpH1td1jU (GTA 6 has a giant crab: here's where 🦀 #GT) | same subject (secrets-collectibles), 197 views |
+| NEW | GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | yBc7KGUJWsc | nbxIU7S67c4 (GTA 6 Map: Every Secret and Exactly Where ) | long tutorial on the same subject (secrets-collectibles): its description links to the site guide |
 | NEW | GTA 6 barber shop location: the closest one 💈 #GTA6 #Short | WvHbn0jE1Ms | YlVyesTxTZg (GTA 6 mask location: your first one is her) | same subject (character-customization, shops-services), 383 views |
 | NEW | GTA 6 has NO mission replay (save like this) #GTA6 #Shorts | yU-xKsoUdbM | nbxIU7S67c4 (GTA 6 map secrets guide (long)) | no other public video in its cluster |
-| NEW | Don't grind money in GTA 6 Chapter 1 (here's the catch) #G | vkvg5KPqb70 | Ocu-HYE9Ygw (GTA 6's easiest early money is underwater ) | same subject (money-making), 403 views |
+| NEW | Don't grind money in GTA 6 Chapter 1 (here's the catch) #G | vkvg5KPqb70 | n78uk6y2gKE (GTA 6 ATM Robbery Guide: Winch, Tow Truck ) | long tutorial on the same subject (money-making): its description links to the site guide |
 | NEW | GTA 6 clothing store location: buy clothes here 👕 #GTA6 #S | kKtexV69F-Q | YlVyesTxTZg (GTA 6 mask location: your first one is her) | same subject (character-customization, shops-services), 383 views |
-| NEW | GTA 6 has a giant crab: here's where 🦀 #GTA6 #Shorts | sZvpH1td1jU | yBc7KGUJWsc (GTA 6 Backrooms location: here it is 🚪 #GT) | same subject (secrets-collectibles), 698 views |
+| NEW | GTA 6 has a giant crab: here's where 🦀 #GTA6 #Shorts | sZvpH1td1jU | nbxIU7S67c4 (GTA 6 Map: Every Secret and Exactly Where ) | long tutorial on the same subject (secrets-collectibles): its description links to the site guide |
 | NEW | GTA 6 mask location: your first one is here 🎭 #GTA6 #Short | YlVyesTxTZg | WvHbn0jE1Ms (GTA 6 barber shop location: the closest on) | same subject (character-customization, shops-services), 127 views |
-| NEW | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | iUMOzeRaG7A | vkvg5KPqb70 (Don't grind money in GTA 6 Chapter 1 (here) | same subject (money-making), 580 views |
+| NEW | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | iUMOzeRaG7A | n78uk6y2gKE (GTA 6 ATM Robbery Guide: Winch, Tow Truck ) | long tutorial on the same subject (money-making): its description links to the site guide |
 | NEW | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | CGAd-LB82d4 | YlVyesTxTZg (GTA 6 mask location: your first one is her) | same subject (shops-services), 383 views |
 | NEW | GTA 6 says NOT ENOUGH SPACE? Do this first #GTA6 #Shorts | Wl6K3f5FtVU | sEg8EWL2XPA (GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 ) | same subject (hardware-performance), 278 views |
-| NEW | GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts | Ocu-HYE9Ygw | vkvg5KPqb70 (Don't grind money in GTA 6 Chapter 1 (here) | same subject (money-making), 580 views |
+| NEW | GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts | Ocu-HYE9Ygw | n78uk6y2gKE (GTA 6 ATM Robbery Guide: Winch, Tow Truck ) | long tutorial on the same subject (money-making): its description links to the site guide |
 | NEW | GTA 6 locks 5 shops behind the $100 edition #GTA6 #Shorts | xvA4O2ytSnE | CGAd-LB82d4 (GTA 6 shoe store: where to buy shoes 👟 #GT) | same subject (shops-services), 1,220 views |
 | NEW | GTA 6 has a video game store... and it's closing #GTA6 #Sh | Rt18FhG-DYk | CGAd-LB82d4 (GTA 6 shoe store: where to buy shoes 👟 #GT) | same subject (shops-services), 1,220 views |
 | NEW | GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 #Shorts | sEg8EWL2XPA | Wl6K3f5FtVU (GTA 6 says NOT ENOUGH SPACE? Do this first) | same subject (hardware-performance), 981 views |

@@ -52,8 +52,8 @@
   {
    "headline": "REGISTER IT",
    "headline_es": "REGÍSTRALO",
-   "text": "To keep a stolen car in GTA 6, register it at Moses' garage.",
-   "text_es": "Para quedarte un carro robado en GTA 6, regístralo en el taller de Moses.",
+   "text": "To keep a stolen car in GTA 6, guides say: register it at Moses' garage.",
+   "text_es": "Para quedarte un carro robado en GTA 6, según las guías, regístralo en el taller de Moses.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -79,8 +79,8 @@
   {
    "headline": "PORT GELLHORN",
    "headline_es": "PORT GELLHORN",
-   "text": "His garage is in Port Gellhorn. It unlocks in Chapter 2.",
-   "text_es": "Su taller está en Port Gellhorn. Se desbloquea en el Capítulo 2.",
+   "text": "His garage is in Port Gellhorn, and guides say it unlocks in Chapter 2.",
+   "text_es": "Su taller está en Port Gellhorn y, según las guías, se desbloquea en el Capítulo 2.",
    "chart": {
     "type": "map",
     "style": "zoom",
@@ -100,8 +100,8 @@
   {
    "headline": "TRACKERS",
    "headline_es": "RASTREADORES",
-   "text": "Yellow tracker? Fine. A red tracker can't be removed: sell that one.",
-   "text_es": "¿Rastreador amarillo? Bien. El rojo no se quita: ese se vende.",
+   "text": "Yellow tracker? Guides say registering deals with it. Red tracker? Sell it to be safe.",
+   "text_es": "¿Rastreador amarillo? Según las guías, registrarlo lo resuelve. ¿Rojo? Mejor véndelo.",
    "chart": {
     "type": "list",
     "title": "TRACKER",
@@ -157,5 +157,76 @@
     "locale": "es"
    }
   }
- ]
+ ],
+ "claims": [
+  {
+   "claim": "Stolen cars are kept by registering them at Moses' garage in Port Gellhorn, unlocked in Chapter 2",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "moses' garage",
+    "taller de moses",
+    "chapter 2",
+    "capítulo 2"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "register tracker-free cars at Moses' garage, Port Gellhorn, from Chapter 2",
+     "copies": null
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Moses' services unlock in his Chapter 2 mission; respray and Register",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "how to keep stolen vehicles: register them",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "A yellow (standard) tracker is dealt with by registering the car (or a Pay 'n' Spray)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "registering deals",
+    "registrarlo lo resuelve"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "yellow trackers can be handled; red ones are the problem",
+     "copies": null
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "how to disable standard vehicle trackers",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "facts_note": "Nov 29 re-check (main chat): 'a red tracker can't be removed' CUT (guides disagree: one says fences remove trackers later), now advice only ('sell it to be safe'); narration attributed to guides; ledger added."
 }

@@ -1,6 +1,6 @@
 import unittest
 
-from studio.related import clusters_by_slug, plan
+from studio.related import clusters_by_slug, pin_videos, plan
 
 CL = {"shops": {"published_en": ["shoe", "mask", "video-store"], "published_es": ["shoe"]},
       "custom": {"published_en": ["mask", "barber"]},
@@ -42,3 +42,43 @@ class RelatedPublicOnly(unittest.TestCase):
         self.assertNotIn("S1", follow)
         self.assertNotIn("S1", follow.values())
         self.assertEqual(follow["V1"], "M1")
+
+
+class RelatedPrefersLongTutorial(unittest.TestCase):
+    def test_public_long_tutorial_in_the_cluster_comes_first(self):
+        up = dict(UP, L1={"slug": "shop-guide", "item": "main", "title": "Every shop, explained", "uploaded": "x"})
+        cl = dict(CL, shops=dict(CL["shops"], published_en=CL["shops"]["published_en"] + ["shop-guide"]))
+        rows = {r[0]: (r[2], r[4]) for r in plan("en", cl, up, VIEWS)}
+        self.assertEqual(rows["S1"][0], "L1")       # even though M1 has views: the tutorial's links are clickable
+        self.assertIn("long tutorial", rows["S1"][1])
+        self.assertEqual(rows["B1"][0], "M1")       # 'custom' has no tutorial -> best Short as before
+        self.assertNotIn("L1", rows)                # a long video is never given a Related video row
+
+    def test_scheduled_long_tutorial_is_not_suggested(self):
+        up = dict(UP, L1={"slug": "shop-guide", "item": "main", "title": "Every shop, explained", "uploaded": "x"})
+        cl = dict(CL, shops=dict(CL["shops"], published_en=CL["shops"]["published_en"] + ["shop-guide"]))
+        rows = {r[0]: r[2] for r in plan("en", cl, up, VIEWS, public={"S1", "M1", "V1", "B1", "D1"})}
+        self.assertEqual(rows["S1"], "M1")
+
+
+class PinVideos(unittest.TestCase):
+    PINS = [{"en": {"t": "Giant crab"}, "videos": ["crab", "guide"]},
+            {"en": {"t": "Paul Walker's car"}, "videos": ["yt:P1", "guide"]},
+            {"en": {"t": "Egg tower"}, "videos": ["guide"]},
+            {"en": {"t": "No video"}}]
+    UPS = {"en": {"C1": {"slug": "crab", "item": "short"}, "G1": {"slug": "guide", "item": "main"},
+                  "P1": {"slug": "atm", "item": "tips"}, "H1": {"slug": "crab", "item": "short", "hidden": "x"}},
+           "es": {"C2": {"slug": "crab", "item": "short"}}}
+
+    def test_first_public_video_per_language(self):
+        out = pin_videos(self.PINS, self.UPS, {"en": {"C1", "G1", "P1", "H1"}, "es": {"C2"}})
+        self.assertEqual(out["giant-crab"], {"en": {"id": "C1", "long": False}, "es": {"id": "C2", "long": False}})
+        self.assertEqual(out["paul-walkers-car"]["en"]["id"], "P1")   # yt: names one upload under another slug
+        self.assertEqual(out["egg-tower"]["en"], {"id": "G1", "long": True})
+        self.assertNotIn("es", out["egg-tower"])                     # no Spanish long guide
+        self.assertNotIn("no-video", out)
+
+    def test_scheduled_or_hidden_videos_are_never_linked(self):
+        out = pin_videos(self.PINS, self.UPS, {"en": {"G1", "H1"}, "es": set()})
+        self.assertEqual(out["giant-crab"]["en"]["id"], "G1")        # C1 scheduled, H1 hidden -> falls back to the guide
+        self.assertNotIn("es", out.get("giant-crab", {}))

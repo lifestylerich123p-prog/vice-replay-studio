@@ -249,6 +249,7 @@ def write_index():
              "- Screenshots: `media/official/` (names = place/character/car; 4K copies in `media/official-hd/`, fetched by `studio/officialhd.py`) · gameplay: `media/gameplay/` (+ processed.json)",
              "- Map (Nov 24): spots `site/map-pins.json` (2+ guides each) · map labels + pictures `studio/mappins.py`, `tools/map_pictures.py` · website tiles `tools/map_tiles.py` · Short card `chart` type `map` · photo picks `studio/cardphotos.py`",
              "- Ready to upload? `python -m studio.readiness` (every booked video: rendered, 30 fps, checks passed) · search: `content/learn/search-terms.json` (YouTube searches that find us), `content/learn/search-demand-*.md` (Google/Bing) · channel page `tools/channel_branding.py`",
+             "- Owner-only tasks: `docs/OWNER-TODO.md` · gameplay capture plan: `rights/gameplay-capture-plan.md` · competitor audit, formats, 30-day plan: `docs/COMPETITOR-AUDIT.md` · long-form pilot draft: `docs/LONGFORM-PILOT-VEHICLES.md` · map pin -> our video: `site/pin-videos.json` (`studio.related`)",
              "- Renders: `output/<slug>/` (videos auto-deleted 2 days after upload; `uploaded.json` kept)",
              "- Live status: `content/learn/status.md` (`python -m studio.status`) · health: `content/learn/health.md`",
              "- Instagram: queue `content/learn/reels_queue.json`, carousels `content/carousels/`, how-to "

@@ -7,7 +7,7 @@ An episode's "claims" list (part of the facts fingerprint, so editing it means t
 
   {"claim": "BALSERO is a district label on Rockstar's official map", "material": true,
    "keywords": ["Balsero"],                 # words that show the claim in the script (EN or ES)
-   "evidence": [{"url": "...", "type": "official|gameplay|guide|news|real-world|wiki|community",
+   "evidence": [{"url": "...", "type": "official|first-hand|gameplay|guide|news|real-world|wiki|community",
                  "published": "2026-11-19" | null, "checked": "direct|visual|search-summary",
                  "supports": "what the source says", "copies": "<url it repeats>" | null}],
    "confidence": "high|medium|low", "wording": "fact|hedged",
@@ -70,6 +70,12 @@ def verdict(c):
     """(status, confidence, problems) for one claim."""
     ev = c.get("evidence") or []
     probs = []
+    bad = [e for e in ev if e.get("type") == "first-hand" and first_hand_problems(e.get("test") or {})]
+    for e in bad:  # owner Nov 29: an incomplete test record is no test at all
+        probs.append("first-hand test record incomplete (not counted): " + "; ".join(first_hand_problems(e.get("test") or {})))
+    ev = [e for e in ev if e not in bad]
+    if any(e.get("type") == "first-hand" for e in ev) and not any(e.get("contradicts") for e in ev):
+        return "confirmed", "high", probs  # we recorded it ourselves: platform, version, date, action, result, footage
     for e in ev:
         for k in ("url", "type", "checked", "supports"):
             if not e.get(k):
@@ -116,8 +122,10 @@ def basis(c, status):
         ev = c.get("evidence") or []
         if any(OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official" for e in ev):
             return "official"
+        if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):
+            return "directly verified gameplay (first-hand test by Vice Replay)"
         if any(e.get("type") == "gameplay" and e.get("checked") in INSPECTED for e in ev):
-            return "directly verified gameplay"
+            return "gameplay footage reviewed (not our own test)"
         return "corroborated (one source read directly)" if c.get("kind") != "real-world" else "real-world fact, 2+ outlets"
     return BASIS.get(status, status)
 
@@ -165,7 +173,70 @@ def evaluate(ep):
             block.append(f"{BASIS[status]} can't carry a material claim: {c.get('claim')!r} (hold it or cut it)")
         elif probs or wp:
             (block if c.get("material", True) else advice).extend(f"{c.get('claim')!r}: {p}" for p in probs + wp)
+    said = [(w, t) for w, t in list(script_lines(ep)) + [("title", ep.get("title", "")), ("title_es", ep.get("title_es", "")),
+                                                        ("description", ep.get("description", ""))] if t and SAYS_TESTED.search(t)]
+    if said and not tested_claims(ep):
+        block.append(f"{said[0][0]} says we tested it ({said[0][1][:60]!r}) but no claim has a complete first-hand test "
+                     "record (studio.sources.first_hand_problems): cut the wording or record the test")
     return {"claims": rows, "blockers": block, "advice": advice}
+
+
+# --- First-hand verification (owner Nov 29: "Create a first-hand verification system... Display first-hand
+# verification only when an actual test occurred. Do not falsely label guide-derived facts as personally verified.") --
+# An evidence item {"type": "first-hand", "checked": "direct", "url": "rights/gameplay-clips.json#<file>", "supports":
+# "...", "test": {...}} with every field below. "footage" must be a clip logged in rights/gameplay-clips.json as an
+# owner capture (or a creator's written permission); the clip itself is the proof. Anything missing = not a test.
+TEST_FIELDS = ("platform", "version", "date", "prerequisites", "action", "result", "footage", "limitations")
+PLATFORMS = {"PS5", "PS5 Pro", "Xbox Series X", "Xbox Series S"}
+SAYS_TESTED = re.compile(r"\b(we tested|we('ve| have)? tried it|tested by vice replay|we checked (it )?in[- ]game|"
+                         r"(lo|la|los|las) (probamos|comprobamos)|probado por vice replay|comprobado en el juego)\b", re.I)
+
+
+def _clips():
+    try:
+        return {c.get("file"): c for c in json.loads((Path(__file__).resolve().parent.parent / "rights" /
+                                                       "gameplay-clips.json").read_text()).get("clips", [])}
+    except (OSError, ValueError):
+        return {}
+
+
+def first_hand_problems(test, clips=None):
+    """[] when the record proves an actual test, else what's missing."""
+    from datetime import date
+    clips = _clips() if clips is None else clips
+    out = [f"no {f}" for f in TEST_FIELDS if not str(test.get(f) or "").strip()]
+    if test.get("platform") and test["platform"] not in PLATFORMS:
+        out.append(f"platform {test['platform']!r} is not one of {sorted(PLATFORMS)}")
+    if test.get("date"):
+        try:
+            if date.fromisoformat(str(test["date"])[:10]) > date.today():
+                out.append("test date is in the future")
+        except ValueError:
+            out.append(f"test date {test['date']!r} is not YYYY-MM-DD")
+    if test.get("footage"):
+        clip = clips.get(test["footage"])
+        if not clip:
+            out.append(f"footage {test['footage']!r} isn't logged in rights/gameplay-clips.json")
+        elif clip.get("source") not in ("owner-capture", "creator-permission"):
+            out.append(f"footage {test['footage']!r} isn't our own capture or a permitted one")
+    return out
+
+
+def tested_claims(ep):
+    """Claims backed by a complete first-hand test record."""
+    return [c for c in ep.get("claims") or [] for e in c.get("evidence") or []
+            if e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {})]
+
+
+def tested_line(test, lang="en"):
+    """The only public wording for a test ("Tested by Vice Replay ..."), or "" when the record isn't complete."""
+    if first_hand_problems(test):
+        return ""
+    if lang == "es":
+        return (f"Probado por Vice Replay en {test['platform']} (versión {test['version']}, {test['date']}): {test['action']}. "
+                f"Límites: {test['limitations']}")
+    return (f"Tested by Vice Replay on {test['platform']} (version {test['version']}, {test['date']}): {test['action']}. "
+            f"Limits: {test['limitations']}")
 
 
 # --- Topic readiness (owner Nov 29: "Opportunity score and production eligibility must remain separate. A high-scoring

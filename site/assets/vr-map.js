@@ -1,6 +1,7 @@
 /* Vice Replay interactive map: Rockstar's official Leonida map (HD tiles) + our pins. Leaflet 1.9.4, self-hosted.
    Nov 24: "mark as found" progress (saved in this browser only), a found counter and "hide found", like the big
-   GTA 6 map sites (MapGenie, GTABase). */
+   GTA 6 map sites (MapGenie, GTABase). Nov 29: each spot links our PUBLIC video about it, "Save" favourites (this
+   browser only) and one daily "Today's spot" (the returning-visitor test: a new unfound spot every day, no account). */
 (function () {
   var el = document.getElementById("vrmap"), data = document.getElementById("vrpins");
   if (!el || !data || !window.L) return;
@@ -10,15 +11,19 @@
                 hide: "Ocultar encontrados", reset: "Borrar progreso", sure: "¿Borrar tu progreso?",
                 search: "Buscar en el mapa…", next: "Siguiente sin encontrar →", none: "¡Todo encontrado!",
                 layers: "Capas y búsqueda", copy: "Copiar enlace", copied: "¡Enlace copiado!", full: "Pantalla completa",
-                tap: "Toca el mapa para moverlo"}
+                tap: "Toca el mapa para moverlo", watch: "Ver nuestro video", guide: "Ver la guía en video",
+                fav: "Guardar", faved: "Guardado", favs: "Solo guardados", today: "🎯 Lugar del día",
+                tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
-                copied: "Link copied!", full: "Full screen", tap: "Tap the map to move it"};
-  var KEY = "vr-map-found", HIDE = "vr-map-hide-found";
+                copied: "Link copied!", full: "Full screen", tap: "Tap the map to move it", watch: "Watch our video",
+                guide: "Watch the video guide", fav: "Save", faved: "Saved", favs: "Only saved", today: "🎯 Today's spot",
+                tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow"};
+  var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved";
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
-  var found = load(KEY, {}), hideFound = load(HIDE, false);
+  var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false;
 
   var map = L.map(el, {crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.25, zoomDelta: 0.5,
                        wheelPxPerZoomLevel: 90, attributionControl: true});
@@ -49,12 +54,29 @@
     layers[c.id] = L.layerGroup().addTo(map);
     catOn[c.id] = !want || want.indexOf(c.id) >= 0;
   });
+  function watchHtml(p) {
+    if (!p.v) return "";
+    var url = p.vl ? "https://www.youtube.com/watch?v=" + p.v : "https://www.youtube.com/shorts/" + p.v;
+    return '<br><a class="vrwatch" href="' + url + '" target="_blank" rel="noopener">▶ ' + (p.vl ? T.guide : T.watch) + "</a>";
+  }
+  // one spot a day, the same for everyone that day: a tracked spot picked by the date, skipping ones you found
+  function todaySpot() {
+    var day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+    var start = (day * 7) % tracked.length;
+    for (var i = 0; i < tracked.length; i++) {
+      var p = tracked[(start + i) % tracked.length];
+      if (!found[p.id]) return {p: p, done: false};
+    }
+    return {p: tracked[start], done: true};
+  }
   function popupHtml(p) {
-    var f = !!found[p.id];
-    return "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
-      (p.when ? "<br><i>" + p.when + "</i>" : "") +
+    var f = !!found[p.id], t = todaySpot();
+    return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
+      "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
+      (p.when ? "<br><i>" + p.when + "</i>" : "") + watchHtml(p) +
       "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
-      '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>";
+      '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
+      '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button>";
   }
   D.pins.forEach(function (p) {
     var c = D.cats.filter(function (x) { return x.id === p.cat; })[0];
@@ -72,13 +94,21 @@
       var m = markers[p.n], f = !!found[p.id];
       if (f && !NOTRACK[p.cat]) n++;
       var hay = (p.t + " " + p.d + " " + (p.k || "")).toLowerCase();
-      var show = catOn[p.cat] && !(hideFound && f) && (!query || hay.indexOf(query) >= 0);
+      var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && (!query || hay.indexOf(query) >= 0);
       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
       if (!show && layers[p.cat].hasLayer(m)) layers[p.cat].removeLayer(m);
       var ic = m.getElement && m.getElement();
       if (ic) ic.classList.toggle("vrdone", f);
     });
     if (counter) counter.textContent = T.count + ": " + n + "/" + tracked.length;
+    var nf = Object.keys(fav).length, fc = document.querySelector(".vrlegend [data-favcnt]");
+    if (fc) fc.textContent = " " + nf;
+    var tb = document.querySelector(".vrlegend [data-today]");
+    if (tb && tracked.length) {
+      var t = todaySpot();
+      tb.setAttribute("data-today", t.p.n);
+      tb.innerHTML = T.today + ": " + t.p.n + ". " + t.p.t + "<small>" + (t.done || found[t.p.id] ? T.todayDone : T.tomorrow) + "</small>";
+    }
     D.cats.forEach(function (c) {
       if (NOTRACK[c.id]) return;
       var all = D.pins.filter(function (p) { return p.cat === c.id; });
@@ -99,6 +129,14 @@
       if (history.replaceState) history.replaceState(null, "", "#" + cp.getAttribute("data-copy"));
       cp.textContent = "✓ " + T.copied;
     });
+    var fb = e.popup.getElement().querySelector("[data-fav]");
+    if (fb) fb.addEventListener("click", function () {
+      var id = fb.getAttribute("data-fav");
+      if (fav[id]) delete fav[id]; else fav[id] = 1;
+      save(FAV, fav);
+      fb.textContent = fav[id] ? "★ " + T.faved : "☆ " + T.fav;
+      refresh();
+    });
     var b = e.popup.getElement().querySelector("[data-found]");
     if (!b) return;
     b.addEventListener("click", function () {
@@ -117,12 +155,14 @@
     var box = L.DomUtil.create("div", "vrlegend" + (phone ? "" : " open"));
     box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !phone + '">☰ ' + T.layers + " (" + D.pins.length + ")</button>" +
       '<button type="button" class="vrlink vrfullbtn" data-full>⛶ ' + T.full + "</button>" +
-      '<div class="vrbody"><input type="search" class="vrsearch" placeholder="' + T.search + '" aria-label="' + T.search + '">' +
+      '<div class="vrbody">' + (tracked.length ? '<button type="button" class="vrtoday" data-today="0"></button>' : "") +
+      '<input type="search" class="vrsearch" placeholder="' + T.search + '" aria-label="' + T.search + '">' +
       D.cats.map(function (c) {
         return '<label><input type="checkbox"' + (catOn[c.id] ? " checked" : "") + ' data-cat="' + c.id + '"><i style="background:' +
           c.color + '"></i>' + c.name + '<small data-cnt="' + c.id + '"></small></label>';
       }).join("") + '<div class="vrprog"><b class="vrcount"></b><button type="button" class="vrbtn vrnext" data-next>' + T.next +
-      '</button><label><input type="checkbox" data-hide>' + T.hide + '</label><button type="button" class="vrlink" data-reset>' +
+      '</button><label><input type="checkbox" data-hide>' + T.hide + '</label><label><input type="checkbox" data-onlyfav>★ ' +
+      T.favs + '<small data-favcnt></small></label><button type="button" class="vrlink" data-reset>' +
       T.reset + "</button></div></div>";
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);
@@ -140,6 +180,7 @@
     box.querySelector("[data-hide]").checked = !!hideFound;
     box.addEventListener("change", function (e) {
       if (e.target.hasAttribute("data-hide")) { hideFound = e.target.checked; save(HIDE, hideFound); }
+      else if (e.target.hasAttribute("data-onlyfav")) { onlyFav = e.target.checked; }
       else { catOn[e.target.getAttribute("data-cat")] = e.target.checked; }
       refresh();
     });
@@ -157,6 +198,8 @@
       last = nxt.n;
       go(nxt.n, true);
     });
+    var tb = box.querySelector("[data-today]");
+    if (tb) tb.addEventListener("click", function () { go(+tb.getAttribute("data-today"), true); });
     box.querySelector("[data-reset]").addEventListener("click", function () {
       if (window.confirm(T.sure)) { found = {}; save(KEY, found); refresh(); }
     });
@@ -177,6 +220,7 @@
     if (phone && lg) lg.classList.remove("open");
     // Nov 24 review: a centred pin opened its popup under the legend; land it in the lower third so the popup fits
     var pt = map.project(m.getLatLng(), 4).subtract([0, map.getSize().y * 0.2]);
+    if (!phone && lg && lg.classList.contains("open")) pt = pt.add([lg.offsetWidth / 2 + 10, 0]);  // clear of the legend
     map.flyTo(map.unproject(pt, 4), 4, {duration: smooth ? 0.8 : 0.01});
     if (!map.dragging.enabled()) map.dragging.enable();
     var hn = el.querySelector(".vrhint");

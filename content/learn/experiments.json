@@ -61,6 +61,48 @@
    "why": "TikTok shoe store (12 s) won, but YouTube <=18 s Shorts so far have lower stayed proxy (27.5% vs 39.5%, era-confounded)",
    "experiment_slots": {},
    "applied": []
+  },
+  {
+   "id": "funnel-related-long",
+   "lang": "en",
+   "variable": "Related video target",
+   "status": "waiting for the owner to set the Related-video rows (OWNER-TODO #4)",
+   "variant": "Shorts in clusters with a public long tutorial point to it (n78uk6y2gKE ATM guide, nbxIU7S67c4 map secrets)",
+   "control": "before: no Related video set",
+   "why": "Nov 29 API: the long tutorials have 0-1 views while Shorts in the same clusters have hundreds; only the long video's description links are clickable",
+   "measure": "views of the two tutorials + Analytics traffic source 'related video'/'Shorts' into them, 14 days after the rows are set vs the 14 days before",
+   "success": ">= 1% of the linked Shorts' views reach a tutorial",
+   "period": "14 days from the owner's 'related videos done'",
+   "experiment_slots": {},
+   "applied": []
+  },
+  {
+   "id": "site-today-spot",
+   "lang": "en+es",
+   "variable": "returning-visitor feature",
+   "status": "live from the next site publish (Nov 29)",
+   "variant": "'Today's spot' on both map pages (one unfound spot a day, browser only) + Save favourites",
+   "control": "the 14 days before",
+   "why": "competitor maps keep players with progress/completion; ours had progress but no reason to come back daily",
+   "measure": "Cloudflare page views per day for /guides/gta-6-map-leonida-places/ and /es/guias/mapa-gta-6/ (token missing = 'not measurable yet'; the beacon has no returning-visitor metric) + Search Console clicks to both pages",
+   "success": "map-page views per day +20% with flat search clicks",
+   "period": "Nov 30 - Dec 13",
+   "experiment_slots": {},
+   "applied": []
+  },
+  {
+   "id": "site-pin-videos",
+   "lang": "en+es",
+   "variable": "map pin links to our video",
+   "status": "live from the next site publish (Nov 29): 15 public videos linked",
+   "variant": "each pin with a public video shows 'Watch our video'",
+   "control": "before: pins had no video link",
+   "why": "map pages get Search Console impressions; the site never sent anyone back to our videos",
+   "measure": "YouTube Analytics external traffic from vicereplay.com to the linked videos, Nov 30 - Dec 13 vs before (baseline unmeasured = 'unavailable')",
+   "success": "any measurable external traffic from the site",
+   "period": "Nov 30 - Dec 13",
+   "experiment_slots": {},
+   "applied": []
   }
  ],
  "results": []

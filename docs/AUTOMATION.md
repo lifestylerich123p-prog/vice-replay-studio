@@ -73,6 +73,16 @@ trig_01HQkXuqynQDcEhJPVHzDJKL (Mon Nov 30 12:50 PM ET) re-enables momentum + rep
 - **Evidence bases** (`studio/sources.py`): official / directly verified gameplay / corroborated reporting (2+ independent
   non-fan outlets) / fan interpretation / conflicting / unverified. Fan-only and conflicting material claims block
   whatever the wording; corroborated reporting needs natural attribution; a hedge is never a way past the gate.
+- **First-hand tests** (Nov 29, `studio.sources.first_hand_problems`): evidence `type: "first-hand"` with a `test` record
+  (platform, version, date, prerequisites, action, result, footage = a clip logged in rights/gameplay-clips.json as our
+  capture, limitations). Only a complete record counts ("directly verified gameplay (first-hand test by Vice Replay)");
+  someone else's gameplay video is "gameplay footage reviewed (not our own test)". Any "we tested it / lo probamos"
+  wording without a complete record blocks the video (gate) and fails `studio.sitecheck` on the site; the only public
+  wording is `tested_line()` ("Tested by Vice Replay on PS5 (version …, date): … Limits: …").
+- **Map extras** (Nov 29): each pin links our PUBLIC video about it (`site/pin-videos.json`, rebuilt by `studio.related`
+  after a live YouTube privacy check; slugs in map-pins.json `videos`), "Save" favourites and one daily "Today's spot"
+  (returning-visitor test; this browser only, no account, no tracking). After `studio.related` changes
+  site/pin-videos.json, rebuild + publish the site so newly public videos get linked.
 - **Topic readiness** (`topic_readiness`): READY needs an official page or 2+ independent non-fan sites; otherwise
   RESEARCH_REQUIRED, whatever the score (opportunities prints the potential score separately; oppscore uses the same rule).
 - **Spanish screen check**: the youtube-es gate blocks English words on a Spanish Short's headlines/cards.
