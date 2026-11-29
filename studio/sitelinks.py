@@ -201,7 +201,7 @@ def build(site=SITE):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(channel_page(key))
         n += 1
-    for name in EVENTS:
+    for name in EVENTS + ("test",):              # /e/test/: our own end-to-end checks, never reported as use
         out = Path(site) / "e" / name / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(event_page(name))

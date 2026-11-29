@@ -258,7 +258,8 @@ def period(store, first, last):
     out["events"] = {}
     for d in have:
         for _h, path, _rp, n in d.get("events", []):
-            out["events"][path] = out["events"].get(path, 0) + n
+            if path != "/e/test/":                      # our own end-to-end checks
+                out["events"][path] = out["events"].get(path, 0) + n
     out["spanish_page_views"] = sum(pv for p, (pv, _) in out["pages"].items() if p.startswith("/es/"))
     out["redirect_clicks"] = sum(c[3] for c in out["clicks"])
     return out
@@ -293,7 +294,7 @@ def window(store, start, end):
                 c["total"] += n
                 c["by_source"][ref_group(rh)] = c["by_source"].get(ref_group(rh), 0) + n
         for h, path, rp, n in day.get("events", []):
-            if s <= t(h) < e:
+            if s <= t(h) < e and path != "/e/test/":
                 out["events"][path] = out["events"].get(path, 0) + n
     # minute data: which arrivals were platforms' automatic link checks (studio.webquality), kept apart, never dropped
     from . import webquality
