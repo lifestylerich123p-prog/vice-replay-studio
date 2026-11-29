@@ -3,6 +3,7 @@ experimental, connected tutorial, gameplay verification required").
 
     python -m studio.backlog            # writes content/learn/backlog-classes.md and prints the counts + freshness risks
     python -m studio.backlog --demand   # + YouTube autocomplete check per topic (EN + ES; free, cached)
+    python -m studio.backlog opportunities  # each demand topic: phrase, intent, competition (~101 units), title/opening/site fit
     python -m studio.backlog proposals  # checks content/learn/proposals.json (12 fields each) + the 50/25/15/10 split
 
 Read-only: it never moves a booking (protected bookings and the 2-swaps-a-week limit stay with studio.schedule). Classes
@@ -65,15 +66,22 @@ def classify(item, ep, search_phrases, recurring, cluster_of, shot_slugs):
 
 
 GENERIC = set("gta 6 vi where how what find location locations get to the a in de el la en los las dónde donde cómo "
-               "como está esta encontrar ubicación shorts".split())
+               "como está esta encontrar ubicación shorts has have this that here your you is are can its it one "
+               "más mas fácil facil del aquí aqui esconde tiene hay este eso son que qué por para una uno tu sus mejor "
+               "primera primer nuevo existe así asi solo sólo".split())
 
 
 def topic_words(slug, ep, lang):
-    """The topic in plain words: from the slug (English) or the Spanish title (Spanish)."""
-    if lang == "es" and (ep.get("short_es") or {}).get("title"):
-        src = re.sub(r"#\S+|[^\w\sáéíóúñü]", " ", ep["short_es"]["title"].lower())
-    else:
-        src = re.sub(r"^gta6?-|-(where|es|how|howto)$", "", slug).replace("-", " ")
+    """The topic in plain words, from the title's lead phrase (what a viewer would type: 'GTA 6 helicopter location: the
+    easiest...' -> helicopter location), falling back to the slug. Spanish uses the Spanish title."""
+    title = (ep.get("short_es") or {}).get("title") if lang == "es" else ep.get("short_title")
+    if title:
+        lead = re.split(r"[:|—!?¿¡(]|\.\.\.", re.sub(r"#\S+", " ", title), maxsplit=1)
+        lead = lead[0] if re.sub(r"gta ?(6|vi)", "", lead[0].lower()).strip(" ,") else " ".join(lead[:2])
+        words = [w for w in re.findall(r"[a-záéíóúñü0-9]+", lead.lower()) if w not in GENERIC and len(w) > 2]
+        if words:
+            return words[:3]
+    src = re.sub(r"^gta6?-|-(where|es|how|howto)$", "", slug).replace("-", " ")
     return [w for w in re.findall(r"[a-záéíóúñü0-9]+", src) if w not in GENERIC and len(w) > 2][:3]
 
 
@@ -193,6 +201,83 @@ def check_proposals(items):
     return probs, counts, share
 
 
+# --- Search opportunities (owner Nov 29: "Convert search interest into actual traffic") ------------------------------
+INTENT = [("how-to", re.compile(r"\b(how|cómo|como|guide|guía|tutorial|switch|skip|sell|keep|vender|cambiar)\b")),
+          ("location", re.compile(r"\b(where|location|dónde|donde|ubicación|ubicacion|map|mapa|find)\b"))]
+
+
+def intent_of(phrase):
+    for name, rx in INTENT:
+        if rx.search(phrase):
+            return name
+    return "topic (answer what/where it is)"
+
+
+def competition(phrase, lang, call=None, published_after="2026-11-19T00:00:00Z"):
+    """Who already answers it on YouTube: GTA 6 videos since launch whose title has the phrase's words; top views.
+    ~101 units (search.list + videos.list). Never a volume estimate."""
+    if call is None:
+        from .learn import call
+    words = [w for w in re.findall(r"[a-záéíóúñü0-9]+", phrase.lower()) if w not in GENERIC and len(w) > 2]
+    s = call("search", part="snippet", q=phrase, type="video", maxResults=10, order="relevance",
+             publishedAfter=published_after, relevanceLanguage=lang)
+    ids = [i["id"]["videoId"] for i in s.get("items", [])]
+    match = [i for i in s.get("items", []) if all(w in i["snippet"]["title"].lower() for w in words[:2])]
+    views = {}
+    if ids:
+        v = call("videos", part="statistics,snippet", id=",".join(ids))
+        views = {x["id"]: int(x["statistics"].get("viewCount", 0)) for x in v.get("items", [])}
+    top = sorted((views.get(i["id"]["videoId"], 0) for i in match), reverse=True)
+    return {"answering_videos": len(match), "of": len(ids), "top_views": top[:3]}
+
+
+def opportunities(rows, call=None, cache=None):
+    """One row per booked Short with OBSERVED demand: phrase, intent, competition, title fit, opening, demo, site."""
+    persist = cache is None
+    cache = cache if cache is not None else _load(LEARN / "search-competition.json", {})
+    guides = " ".join(json.dumps(_load(f, {}).get("title", "")) for f in (ROOT / "site" / "guides").glob("*.json")).lower()
+    pins = " ".join(p["en"]["t"] + " " + p.get("es", {}).get("t", "") + " " + " ".join(p.get("aliases", []))
+                    for p in (_load(ROOT / "site" / "map-pins.json", {}).get("pins") or [])).lower()
+    out = []
+    for r in rows:
+        ac = r.get("autocomplete") or {}
+        for lang in ("en", "es"):
+            hits = ac.get(lang)
+            if not (isinstance(hits, list) and hits) or not r.get(lang):
+                continue
+            phrase = hits[0]
+            ep = _load(ROOT / "episodes" / f"{r['slug']}.json", {})
+            title = (ep.get("short_title") if lang == "en" else (ep.get("short_es") or {}).get("title")) or ""
+            words = topic_words(r["slug"], ep, lang)[:2]
+            key = f"{lang}:{phrase}"
+            if key not in cache:
+                try:
+                    cache[key] = competition(phrase, lang, call=call)
+                except BaseException as e:  # noqa: BLE001 - quota/network: unknown, never zero competition
+                    cache[key] = {"error": type(e).__name__}
+            comp = cache[key]
+            seg0 = (ep.get("short") or [{}])[0]
+            first = (seg0.get("headline_es" if lang == "es" else "headline") or "") + " " + (seg0.get("text_es" if lang == "es" else "text") or "")
+            title_fit = ("leads with it" if all(w in title.lower()[:len(phrase) + 12] for w in words) else
+                         "contains it" if all(w in title.lower() for w in words) else "missing the phrase")
+            opening = "answer in the first line" if all(w in first.lower() for w in words) else "topic not named in the first line"
+            demo = "owner gameplay planned" if "gameplay verification" in r["tags"] else "official map/photo cards"
+            site = "guide/pin covers it" if any(w in guides or w in pins for w in words) else "no site page/pin yet"
+            todo = []
+            if title_fit == "missing the phrase":
+                todo.append("title: use the searched phrase")
+            if opening.startswith("topic not"):
+                todo.append("opening: name the answer in line 1")
+            if site.startswith("no site"):
+                todo.append("site: add a FAQ/section or pin (2+ sources)")
+            out.append({"slug": r["slug"], "lang": lang, "slot": " ".join(r[lang]), "phrase": phrase, "intent": intent_of(phrase),
+                        "competition": comp, "title_fit": title_fit, "opening": opening, "demo": demo, "site": site,
+                        "next": "; ".join(todo) or "ready as is"})
+    if persist:
+        (LEARN / "search-competition.json").write_text(json.dumps(cache, indent=1, ensure_ascii=False) + "\n")
+    return out
+
+
 def main():
     import sys
     if sys.argv[1:2] == ["proposals"]:
@@ -201,6 +286,24 @@ def main():
         for x in probs:
             print("! " + x)
         print("primary categories: " + ", ".join(f"{k} {counts[k]} ({share[k]}% vs target {PRIMARY[k]}%)" for k in PRIMARY))
+        return
+    if sys.argv[1:2] == ["opportunities"]:
+        rows, _ = run(with_autocomplete=True)
+        ops = opportunities(rows)
+        lines = ["# Search opportunities in the booked backlog (python -m studio.backlog opportunities)", "",
+                 "Observed demand = the phrase appears in YouTube autocomplete (search INTEREST, not verified volume) or in our own "
+                 "search traffic. Competition = GTA 6 videos since Nov 19 whose title has the phrase (YouTube search, top 10). "
+                 "Measure real discovery after publishing (YT_SEARCH views per Short at matched ages, studio.growth).", "",
+                 "| Slot | Short | Lang | Phrase | Intent | Competition (answering/top10, top views) | Title | Opening | Demo | Site | Next |",
+                 "|---|---|---|---|---|---|---|---|---|---|---|"]
+        for o in sorted(ops, key=lambda x: x["slot"]):
+            c = o["competition"]
+            comp = (f"{c['answering_videos']}/{c['of']}, {', '.join(f'{v:,}' for v in c['top_views']) or '-'}"
+                    if "answering_videos" in c else f"unavailable ({c.get('error')})")
+            lines.append(f"| {o['slot']} | {o['slug']} | {o['lang']} | {o['phrase']} | {o['intent']} | {comp} | {o['title_fit']} | "
+                         f"{o['opening']} | {o['demo']} | {o['site']} | {o['next']} |")
+        (LEARN / "search-opportunities.md").write_text("\n".join(lines) + "\n")
+        print(f"{len(ops)} demand opportunities -> content/learn/search-opportunities.md")
         return
     rows, counts = run(with_autocomplete="--demand" in sys.argv)
     print(f"{len(rows)} booked Shorts: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
