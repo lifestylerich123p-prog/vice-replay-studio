@@ -51,3 +51,22 @@ studio.growth / Studio, kept separately per language. A winner is named only wit
 ## Formats backlog
 `python -m studio.promo formats`: tracker tour (done), map demo, location tracking, vehicles, chapter filter, secrets
 guide, feature update, tutorial (e.g. impound), weekly verified discoveries. Each must be useful on its own.
+
+## Second pass (Nov 29, owner: targeted improvements; everything is posted MANUALLY by the owner)
+- Openings: EN "FREE GTA 6 PROGRESS TRACKER", ES "CONTROLA TU PROGRESO EN GTA 6 GRATIS" (a no-break space keeps
+  "GTA 6" on one line); a small `vicereplay.com` watermark on every frame (top-left, inside the safe zone).
+- Caption band sized by its own text; the camera keeps each framed control just below it; the counter steps aside in the
+  chapter beat. New QA: "controls visible" (every tapped control fully on screen and not under the caption band,
+  counter, subtitle or watermark at the moment it's tapped) and "highlights visible".
+- Platform files (`--platform youtube|instagram`): "Link in bio" only where our profile link is ACTIVE. Checked Nov 29:
+  Instagram website field = vicereplay.com/links (Graph API); TikTok bio has no website (Windsor bio_description;
+  TikTok needs 1,000 followers or a business account); YouTube Shorts have no bio link. YouTube + TikTok use
+  `<slug>-short[-es].mp4`, Instagram uses `<slug>-short[-es]-ig.mp4`.
+- The Instagram bio page (/links/) now leads with the tracker (EN + ES) and the map. `/v/ig/` now forwards to /links/
+  (counted path + utm): the owner points Instagram's website field to https://vicereplay.com/v/ig/ to make bio taps
+  measurable.
+- Tracking: `python -m studio.promo track episodes/gta6-tracker-promo.json` finds the posts (YouTube by title on both
+  channels, Instagram by caption; TikTok via `--record` from the read-only Windsor connector), stores 24 h / 72 h / 7 d
+  checkpoints with the actual age in content/learn/promo-tracking.json. A daily scheduled check (4:41 PM ET) runs it
+  and messages the owner only when a checkpoint is reached; it switches itself off after the 7 d readings or Dec 10.
+  Website visits stay "unavailable" until the Cloudflare read token exists.

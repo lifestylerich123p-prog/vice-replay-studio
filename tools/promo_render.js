@@ -48,17 +48,20 @@ const lerp = (a, b, k) => a + (b - a) * k;
     body{transform-origin:0 0;will-change:auto}
     #pv{position:fixed;inset:0;pointer-events:none;z-index:2147483647;font-family:var(--body)}
     #pv .cap{position:absolute;left:18px;right:18px;text-align:center}
-    #pv .scrim{position:absolute;left:0;right:0;top:0;height:${SAFE.top + 128}px;background:linear-gradient(rgba(13,7,23,.97) 0%,rgba(13,7,23,.95) 74%,rgba(13,7,23,0) 100%)}
-    #pv .capbox{position:absolute;left:30px;right:30px;top:${SAFE.top + 22}px;display:flex;flex-direction:column;align-items:center;gap:12px}
+    #pv .capbox{position:absolute;left:0;right:0;top:0;padding:${SAFE.top + 26}px 30px 22px;display:flex;flex-direction:column;align-items:center;gap:9px;
+      background:linear-gradient(rgba(13,7,23,.97) 0,rgba(13,7,23,.95) calc(100% - 22px),rgba(13,7,23,0) 100%)}
+    #pv .wmk{position:absolute;left:20px;top:${SAFE.top + 3}px;font-weight:800;font-size:13px;letter-spacing:.02em;color:#00e5d2;opacity:.92}
+    #pv .end .bio{position:absolute;left:0;right:0;text-align:center;font-family:var(--display);font-size:21px;color:#0d0717;text-transform:uppercase}
+    #pv .end .bio span{background:#00e5d2;padding:5px 14px;border-radius:10px}
     #pv .capbox .cap{position:static;left:auto;right:auto}
-    #pv .head{font-family:var(--display);font-size:27px;line-height:1.25;color:#fff;text-transform:uppercase}
+    #pv .head{font-family:var(--display);font-size:25px;line-height:1.2;color:#fff;text-transform:uppercase}
     #pv .head span{background:#d6006f;padding:4px 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-    #pv .sub{font-weight:700;font-size:15px;line-height:1.3;color:#fff}
+    #pv .sub{font-weight:700;font-size:14px;line-height:1.3;color:#fff}
     #pv .sub span{background:rgba(13,7,23,.9);padding:3px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
     #pv .ctr{position:absolute;left:50%;width:230px;margin-left:-115px;background:#00e5d2;color:#0d0717;border-radius:14px;
-      padding:6px 12px 8px;text-align:center;font-family:var(--display);box-shadow:0 6px 22px rgba(0,0,0,.45);transform-origin:50% 100%}
+      padding:5px 12px 6px;text-align:center;font-family:var(--display);box-shadow:0 6px 22px rgba(0,0,0,.45);transform-origin:50% 100%}
     #pv .ctr b{display:block;font-size:12px;letter-spacing:.06em;font-weight:400}
-    #pv .ctr i{display:block;font-style:normal;font-size:26px;line-height:1}
+    #pv .ctr i{display:block;font-style:normal;font-size:24px;line-height:1}
     #pv .ctr u{display:block;height:6px;border-radius:4px;background:rgba(13,7,23,.25);margin-top:5px;text-decoration:none;overflow:hidden}
     #pv .ctr u s{display:block;height:100%;background:#d6006f;text-decoration:none}
     #pv .ring{position:absolute;border:3px solid #00e5d2;border-radius:12px;box-shadow:0 0 0 4px rgba(0,229,210,.25),0 0 24px rgba(0,229,210,.6)}
@@ -119,6 +122,18 @@ const lerp = (a, b, k) => a + (b - a) * k;
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', String(FPS), plan.out]);
   let ffErr = ''; ff.stderr.on('data', d => { ffErr += d; });
 
+  const capBottom = [];                                   // where each beat's caption band ends (CSS px)
+  for (const [n, b] of plan.beats.entries()) {
+    const ln = (plan.lines || [])[n];
+    capBottom.push(await page.evaluate(h => {
+      const ov = document.getElementById('pv'); ov.innerHTML = h;
+      const r = ov.querySelector('.capbox').getBoundingClientRect(); ov.innerHTML = ''; return r.bottom - 8;
+    }, `<div class="capbox"><div class="cap head"><span>${b.caption}</span></div>` +
+       (ln && ln.text ? `<div class="cap sub"><span>${ln.text}</span></div>` : '') + `</div>`));
+  }
+  report.caption_bottom = capBottom.map(v => Math.round(v * plan.dpr));
+  report.controls = []; report.highlights = [];
+
   for (let i = 0; i < N; i++) {
     const t = i / FPS;
     const bi = plan.beats.findIndex(b => t >= b.start && t < b.end);
@@ -141,7 +156,7 @@ const lerp = (a, b, k) => a + (b - a) * k;
           e.click();
         }, [a.selector]);
       }
-      taps.push({ dx: r.x + r.w / 2, dy: r.y + r.h / 2, bx: r.x, br: r.x + r.w, bt: r.y, t: a.t, label: a.stamp || '' });
+      taps.push({ dx: r.x + r.w / 2, dy: r.y + r.h / 2, bx: r.x, br: r.x + r.w, bt: r.y, bh: r.h, t: a.t, sel: a.selector, label: a.stamp || '' });
       let val = null;
       if (a.counter) {
         val = parseCount(await readText(a.counter.selector));
@@ -165,7 +180,9 @@ const lerp = (a, b, k) => a + (b - a) * k;
       const r = await measure(tgtSel);
       if (!r) throw new Error('camera target not found: ' + tgtSel);
       const z = (K.zoom || beat.camera.zoom) * (1 + (beat.camera.push || 0.05) * (local / span));
-      const target = camFor(r, z, K.anchor_y ?? beat.camera.anchor_y, K.align || beat.camera.align);
+      const al = K.align || beat.camera.align;
+      const need = capBottom[bi] + 8 + (al === 'top' ? 0 : z * r.h / 2);           // just below the caption band
+      const target = camFor(r, z, Math.max(K.anchor_y ?? beat.camera.anchor_y, need), al);
       if (bi !== beatIdx) { beatIdx = bi; beatStartCam = prevCam || target; keyIdx = 0; keyStartCam = beatStartCam; }
       if (ki !== keyIdx) { keyIdx = ki; keyStartCam = prevCam || target; }
       const k = ease((local - K.at) / (beat.camera.move || 0.45));
@@ -182,7 +199,6 @@ const lerp = (a, b, k) => a + (b - a) * k;
     if (!ending && beat) {
       const into = bi === 0 ? 1 : ease((t - beat.start) / 0.25);  // frame 0 already carries the hook words
       const line = (plan.lines || []).find(l => t >= l.start && t < l.end + 0.15);
-      html.push(`<div class="scrim"></div>`);
       html.push(`<div class="capbox"><div class="cap head" data-box="head" style="opacity:${into};transform:translateY(${(1 - into) * 10}px)">` +
         `<span>${beat.caption}</span></div>` + (line && line.text ? `<div class="cap sub" data-box="sub"><span>${line.text}</span></div>` : '') + `</div>`);
       if (hl && hl.h >= 4) {
@@ -226,9 +242,11 @@ const lerp = (a, b, k) => a + (b - a) * k;
         `<div class="wm" data-box="end-wm" style="top:${e.y.wm}px;transform:translateY(${(1 - k) * 14}px)"><span>VICE <em>REPLAY</em></span></div>` +
         `<div class="tg" data-box="end-tag" style="top:${e.y.tag}px"><span>${e.tagline}</span></div>` +
         `<div class="url" data-box="end-url" style="top:${e.y.url}px;font-size:${Math.min(30, 262 / (e.url_text.length * 0.47)).toFixed(1)}px;transform:translateX(-50%) scale(${(0.85 + 0.15 * ease((a - 0.15) / 0.3)) * pulse})"><span>${e.url_text}</span></div>` +
+        (e.bio ? `<div class="bio" data-box="end-bio" style="top:${e.y.bio}px;opacity:${ease((a - 0.3) / 0.25)}"><span>${e.bio}</span></div>` : '') +
         `<div class="fr" data-box="end-free" style="top:${e.y.free}px;opacity:${ease((a - 0.4) / 0.3)}"><span>${e.free_text}</span></div>` +
         `<div class="lg" data-box="end-legal" style="top:${e.y.legal}px;opacity:${ease((a - 0.4) / 0.3)}"><span>${e.legal}</span></div></div>`);
     }
+    html.push(`<div class="wmk" data-box="wm">${plan.watermark}</div>`);   // small brand mark, every frame
     const boxes = await page.evaluate(h => {
       const ov = document.getElementById('pv'); ov.innerHTML = h;
       return [...ov.querySelectorAll('[data-box]')].map(e => {
@@ -246,6 +264,23 @@ const lerp = (a, b, k) => a + (b - a) * k;
       if (b.y0 < SAFE.top - 0.5 || b.y1 > SAFE.bottom + 0.5 || b.x0 < SAFE.left - 0.5 || b.x1 > SAFE.right + 0.5 || inRail)
         if (report.safe_violations.length < 20) report.safe_violations.push({ t: +t.toFixed(2), box: b.k,
           rect: [b.x0, b.y0, b.x1, b.y1].map(v => Math.round(v * plan.dpr)) });
+    }
+    // the tapped control must be fully on screen and not under the caption band, counter, subtitle or watermark
+    const covers = (rc, list) => list.filter(b => b.op >= 0.3 && ['head', 'sub', 'counter', 'wm'].includes(b.k) &&
+      rc.x0 < b.x1 && rc.x1 > b.x0 && rc.y0 < b.y1 && rc.y1 > b.y0).map(b => b.k);
+    for (const tp0 of taps) {
+      if (!(t >= tp0.t - 1e-6 && t - tp0.t < 1 / FPS - 1e-6) || !beat) continue;
+      const rc = { x0: cam.tx + cam.z * tp0.bx, x1: cam.tx + cam.z * tp0.br, y0: cam.ty + cam.z * tp0.bt, y1: cam.ty + cam.z * (tp0.bt + tp0.bh) };
+      const hid = covers(rc, boxes);
+      if (rc.y0 < capBottom[bi] - 2) hid.push('caption band');
+      if (rc.x0 < -1 || rc.x1 > W + 1 || rc.y0 < -1 || rc.y1 > H + 1) hid.push('off screen');
+      report.controls.push({ t: +t.toFixed(2), selector: tp0.sel, rect: [rc.x0, rc.y0, rc.x1, rc.y1].map(v => Math.round(v * plan.dpr)), hidden_by: hid });
+    }
+    if (beat && hl && hl.h >= 4 && Math.abs(t - (beat.start + 0.6 * (beat.end - beat.start))) < 0.5 / FPS) {
+      const rc = { x0: cam.tx + cam.z * hl.x, x1: cam.tx + cam.z * (hl.x + hl.w), y0: cam.ty + cam.z * hl.y, y1: cam.ty + cam.z * (hl.y + hl.h) };
+      const hid = covers(rc, boxes);
+      if (rc.y0 < capBottom[bi] - 2) hid.push('caption band');
+      report.highlights.push({ t: +t.toFixed(2), selector: beat.highlight, hidden_by: hid });
     }
     const jpg = await page.screenshot({ type: 'jpeg', quality: 92 });
     if (!ff.stdin.write(jpg)) await new Promise(r => ff.stdin.once('drain', r));

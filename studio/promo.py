@@ -52,17 +52,18 @@ TEMPLATES = {
         "seed": {"found": 11, "vehicles": 1, "max_ch": 3},
         "counter": {"start": {"kind": "found", "selector": "#vrme-count"}},
         "beats": [
-            {"id": "hook", "min": 2.2, "camera": {"target": "#vrme-today", "zoom": 1.12, "anchor_y": 268},
-             "highlight": "#vrme-today", "actions": [
+            # list tops never move when an item is marked (the tapped item leaves the list): stable camera targets
+            {"id": "hook", "min": 2.2, "camera": {"target": "#vrme-today", "zoom": 1.0, "anchor_y": 0, "align": "top", "push": 0.03},
+             "actions": [
                 {"at": 0.35, "selector": "#vrme-today .vrme-mark", "counter": {"kind": "found", "selector": "#vrme-count"},
                  "stamp": "found"}]},
-            {"id": "locations", "min": 2.4, "camera": {"target": "#vrme-next li >> nth=0", "zoom": 1.08, "anchor_y": 280},
+            {"id": "locations", "min": 2.4, "camera": {"target": "#vrme-next", "zoom": 1.04, "anchor_y": 0, "align": "top", "push": 0.03},
              "actions": [
                 {"at": 0.5, "selector": "#vrme-next .vrme-mark >> nth=0", "counter": {"kind": "found", "selector": "#vrme-count"},
                  "stamp": "found"},
                 {"at": 1.3, "selector": "#vrme-next .vrme-mark >> nth=0", "counter": {"kind": "found", "selector": "#vrme-count"},
                  "stamp": "found"}]},
-            {"id": "chapter", "min": 2.8, "camera": {"target": "#vrme-chap", "zoom": 1.1, "anchor_y": 250},
+            {"id": "chapter", "min": 2.8, "counter": False, "camera": {"target": "#vrme-chap", "zoom": 1.1, "anchor_y": 250},
              "highlight": "#vrme-locked", "actions": [{"at": 0.5, "type": "select", "selector": "#vrme-chap", "value": "3"}]},
             {"id": "vehicles", "min": 2.7, "camera": {"target": ".vrme-own >> nth=0", "zoom": 1.06, "anchor_y": 296,
                                                        "keys": [{"at": 0.0, "target": ".vrme-own >> nth=0"},
@@ -305,7 +306,17 @@ def mix_audio(narr, lines, taps, beats, end_start, total, work, music_level=0.15
 
 
 # ---------------------------------------------------------------------------------------------- render
-def build_plan(ep, lang, base_url, durations, work, out_video):
+# Platform variants (owner Nov 29): "Link in bio" only where our profile link is ACTIVE. Checked Nov 29: Instagram's
+# website field = vicereplay.com/links (Graph API); TikTok's bio has no website (Windsor bio_description; TikTok needs
+# 1,000 followers or a business account for one); YouTube Shorts have no bio link. TikTok uses the YouTube file.
+PLATFORMS = {"youtube": {"suffix": "", "bio": False}, "instagram": {"suffix": "-ig", "bio": True}}
+
+
+def variant_name(slug, lang, platform="youtube"):
+    return f"{slug}-short" + ("-es" if lang == "es" else "") + PLATFORMS[platform]["suffix"]
+
+
+def build_plan(ep, lang, base_url, durations, work, out_video, platform="youtube"):
     pr = ep["promo"]
     tpl = TEMPLATES[pr["template"]]
     words = pr[lang]
@@ -319,37 +330,42 @@ def build_plan(ep, lang, base_url, durations, work, out_video):
         for a in b.get("actions", []):
             if a.get("stamp"):
                 a["stamp"] = words["stamps"][a["stamp"]]
-        b["caption"] = words["captions"][b["id"]]
+        b["caption"] = words["captions"][b["id"]].replace("GTA 6", "GTA\u00a06")  # never "GTA / 6" across lines
         var = pr.get("variant") or {}
         b["camera"]["zoom"] = round(b["camera"]["zoom"] * float(var.get("zoom", 1.0)), 3)
         beats.append(b)
     beats, lines, end_start, total = plan_timeline(beats, durations)
     for ln, text in zip(lines, words["lines"]):
-        ln["text"] = text
+        ln["text"] = text.replace("GTA 6", "GTA\u00a06")
     end = words["end"]
+    bio = end.get("bio") if PLATFORMS[platform]["bio"] else None
+    ys = ({"wm": 108, "tag": 162, "url": 202, "bio": 262, "free": 306, "legal": 352} if bio else
+          {"wm": 112, "tag": 170, "url": 214, "free": 290, "legal": 346})
     return {
         "url": base_url + tpl["page"][lang], "lang": lang, "viewport": list(VIEWPORT), "dpr": DPR, "fps": FPS,
-        "duration": total, "safe": SAFE, "clock": "2026-11-30T12:00:00", "seed": tpl["seed"],
+        "duration": total, "safe": SAFE, "clock": "2026-11-30T12:00:00", "seed": tpl["seed"], "platform": platform,
+        "watermark": DOMAIN,
         "beats": beats, "lines": lines[:-1] + [dict(lines[-1], text="")],  # the end card carries its own words
-        "counter": {"labels": words["counter"], "y": 345, "start_kind": "found", "start_selector": "#vrme-count"},
+        "counter": {"labels": words["counter"], "y": 351, "start_kind": "found", "start_selector": "#vrme-count"},
         "end": {"start": end_start, "url_text": end["url"], "tagline": end["tagline"], "free_text": end["free"],
-                "legal": end["legal"], "y": {"wm": 112, "tag": 170, "url": 214, "free": 290, "legal": 346}},
+                "legal": end["legal"], "bio": bio, "y": ys},
         "out": str(out_video), "report": str(work / "render-report.json"),
     }
 
 
-def render(ep_path, lang):
+def render(ep_path, lang, platform="youtube"):
     ep_path = Path(ep_path)
     ep = json.loads(ep_path.read_text())
     slug = ep["slug"]
     out_dir = ROOT / "output" / slug
-    work = out_dir / f"work-{lang}"
+    sfx = PLATFORMS[platform]["suffix"]
+    work = out_dir / f"work-{lang}{sfx}"
     work.mkdir(parents=True, exist_ok=True)
     words = ep["promo"][lang]
     t0 = time.time()
     narr, voice, rate = tts_lines(words["lines"], lang, words, work, slug)
     with serve_site() as base:
-        plan = build_plan(ep, lang, base, [d for _, d in narr], work, work / "video.mp4")
+        plan = build_plan(ep, lang, base, [d for _, d in narr], work, work / "video.mp4", platform)
         (work / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False))
         r = subprocess.run(["node", str(RENDERER), str(work / "plan.json")], capture_output=True, text=True, timeout=1800)
         if r.returncode:
@@ -357,8 +373,7 @@ def render(ep_path, lang):
     taps = [a["t"] for b in plan["beats"] for a in b.get("actions", [])]
     audio = mix_audio(narr, plan["lines"], taps, plan["beats"], plan["end"]["start"], plan["duration"], work,
                       float((ep["promo"].get("variant") or {}).get("music", 0.15)))
-    name = f"{slug}-short" + ("-es" if lang == "es" else "")
-    final = out_dir / f"{name}.mp4"
+    final = out_dir / f"{variant_name(slug, lang, platform)}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(work / "video.mp4"), "-i", str(audio), "-map", "0:v", "-map", "1:a",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
                     str(final)], check=True)
@@ -366,17 +381,22 @@ def render(ep_path, lang):
     timings = [{"start": b["start"], "end": b["end"]} for b in plan["beats"]] + \
               [{"start": plan["end"]["start"], "end": plan["duration"]}]
     final.with_suffix(".timings.json").write_text(json.dumps(timings, indent=1))
-    write_package(ep, lang, final)
-    from . import renderdeps
-    renderdeps.write(final, ep, "short", lang)
+    write_package(ep, lang, final, platform)
+    if platform == "youtube":  # the gate's render manifest belongs to the YouTube file only
+        from . import renderdeps
+        renderdeps.write(final, ep, "short", lang)
     seconds = round(time.time() - t0, 1)
-    meta = {"lang": lang, "voice": voice, "rate": rate, "render_seconds": seconds, "cost_usd": 0,
+    meta = {"lang": lang, "platform": platform, "voice": voice, "rate": rate, "render_seconds": seconds, "cost_usd": 0,
             "plan": str((work / "plan.json").relative_to(ROOT)), "report": str((work / "render-report.json").relative_to(ROOT))}
-    (out_dir / f"promo-render-{lang}.json").write_text(json.dumps(meta, indent=1))
+    (out_dir / f"promo-render-{lang}{sfx}.json").write_text(json.dumps(meta, indent=1))
     return final, plan, meta
 
 
-def write_package(ep, lang, video):
+def write_package(ep, lang, video, platform="youtube"):
+    if platform != "youtube":  # Instagram / TikTok: the caption the owner pastes (links there aren't clickable)
+        cap = ((ep.get("social") or {}).get(lang) or {}).get(platform, "")
+        video.with_suffix(".txt").write_text("CAPTION\n" + cap + "\n")
+        return
     if lang == "es":
         es = ep.get("short_es") or {}
         title, desc = es.get("title"), es.get("description", "")
@@ -428,12 +448,13 @@ def _transcribe(video, lang):
     return " ".join(s.text.strip() for s in segs)
 
 
-def qa(ep_path, lang, plan=None, live=True):
+def qa(ep_path, lang, plan=None, live=True, platform="youtube"):
     """Every promo check. Returns {"status": PASS|FAIL, "checks": [...]}; written next to the video."""
     ep = json.loads(Path(ep_path).read_text())
     slug, words = ep["slug"], ep["promo"][lang]
-    video = ROOT / "output" / slug / (f"{slug}-short" + ("-es" if lang == "es" else "") + ".mp4")
-    work = video.parent / f"work-{lang}"
+    sfx = PLATFORMS[platform]["suffix"]
+    video = ROOT / "output" / slug / f"{variant_name(slug, lang, platform)}.mp4"
+    work = video.parent / f"work-{lang}{sfx}"
     plan = plan or json.loads((work / "plan.json").read_text())
     rep = json.loads((work / "render-report.json").read_text())
     C = []
@@ -476,7 +497,7 @@ def qa(ep_path, lang, plan=None, live=True):
         + ", ".join(f"{a['reads'][0]}/{a['reads'][1]}" for a in reads))
     shown = [b["caption"] for b in plan["beats"]] + [l["text"] for l in plan["lines"] if l.get("text")] + \
         list(words["stamps"].values()) + list(words["counter"].values()) + \
-        [plan["end"][k] for k in ("tagline", "free_text", "legal")]
+        [plan["end"][k] for k in ("tagline", "free_text", "legal")] + ([plan["end"]["bio"]] if plan["end"].get("bio") else [])
     lp = language_problems(shown, lang)
     add("language (screen)", not lp, "every on-screen word is " + ("Spanish" if lang == "es" else "English") if not lp else "; ".join(lp[:3]))
     add("language (interface)", plan["url"].endswith(TEMPLATES[ep["promo"]["template"]]["page"][lang]),
@@ -484,6 +505,21 @@ def qa(ep_path, lang, plan=None, live=True):
     claims = [t for t in shown + words["lines"] if t != plan["end"]["legal"] and FORBIDDEN.search(t or "")]
     add("claims", not claims, "no '100%', 'official', 'complete the game' or endorsement wording" if not claims else f"{claims}")
     add("not affiliated", "rockstar" in plan["end"]["legal"].lower(), plan["end"]["legal"])
+    hidden = [c for c in rep.get("controls", []) if c["hidden_by"]]
+    add("controls visible", rep.get("controls") is not None and not hidden and len(rep.get("controls", [])) >= 5,
+        f"{len(rep.get('controls', []))} tapped controls fully on screen, none under the caption band, counter, subtitle or "
+        "watermark at the moment they're tapped" if not hidden else json.dumps(hidden[:3]))
+    hh = [h for h in rep.get("highlights", []) if h["hidden_by"]]
+    add("highlights visible", not hh, f"{len(rep.get('highlights', []))} highlighted page elements unobstructed" if not hh
+        else json.dumps(hh[:3]))
+    wm = rep.get("boxes", {}).get("wm")
+    add("watermark", bool(wm), f"'{plan.get('watermark')}' on every frame inside the safe zone" if wm else "missing")
+    bio_box = "end-bio" in rep.get("boxes", {})
+    want_bio = PLATFORMS[platform]["bio"] and bool(words["end"].get("bio"))
+    add("link-in-bio CTA", bio_box == want_bio,
+        (f"'{words['end'].get('bio')}' on the end card ({platform}: profile link active)" if want_bio else
+         f"no 'link in bio' ({platform}: no active profile link; the typed URL carries the CTA)") if bio_box == want_bio
+        else f"bio CTA {'missing' if want_bio else 'shown where there is no bio link'}")
     url = plan["end"]["url_text"]
     path = "/" + url.split("/", 1)[1] if "/" in url else "/"
     want_es = lang == "es"
@@ -518,35 +554,164 @@ def qa(ep_path, lang, plan=None, live=True):
             add("homophones", "cincuenta" not in heard.lower(), "no 'sin cuenta' → 'cincuenta' confusion")
     res = {"status": "FAIL" if any(c["status"] == "fail" for c in C) else "PASS", "lang": lang, "video": str(video.relative_to(ROOT)),
            "duration": round(dur, 2), "loudness": i, "true_peak": tp, "checks": C}
-    (video.parent / f"promo-qa-{lang}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
+    (video.parent / f"promo-qa-{lang}{sfx}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
     return res
+
+
+# ---------------------------------------------------------------------------------------------- tracking
+TRACK = ROOT / "content" / "learn" / "promo-tracking.json"
+CHECKPOINTS = (("24h", 24), ("72h", 72), ("7d", 168))
+
+
+def _match(title, wants):
+    n = lambda x: re.sub(r"[^a-z0-9áéíóúñ]+", " ", (x or "").lower()).strip()  # noqa: E731
+    return any(w and n(w) in n(title) for w in wants)
+
+
+def _youtube_posts(ep):
+    """Our promo on each YouTube channel, found by title among the recent uploads (the owner posts by hand)."""
+    from .youtube_upload import req, token
+    from . import youtube_es as y
+    found = {}
+    for key, tok, titles in (
+            ("youtube-en", lambda: token(), [ep.get("short_title")] + (ep.get("short_title_options") or [])),
+            ("youtube-es", lambda: y.token_for(y.config().get("vice-replay-es", {}).get("channel_id"), y.ENV),
+             [(ep.get("short_es") or {}).get("title")] + ((ep.get("short_es") or {}).get("title_options") or []))):
+        try:
+            t = tok()
+            ch, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true", t)
+            up = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+            r, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=25&playlistId=" + up, t)
+            for it in r.get("items", []):
+                if _match(it["snippet"]["title"], titles):
+                    vid = it["snippet"]["resourceId"]["videoId"]
+                    v, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,statistics,snippet&id={vid}", t)
+                    v = v["items"][0]
+                    stats = {k: int(x) for k, x in v.get("statistics", {}).items() if k in ("viewCount", "likeCount", "commentCount")}
+                    try:
+                        from . import retention
+                        rows = retention.report(t, metrics="views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained",
+                                                dimensions="video", filters=f"video=={vid}")
+                        stats.update({k: rows[0][k] for k in rows[0] if k != "video"} if rows else {})
+                    except Exception as e:  # noqa: BLE001 - Analytics lags ~1-2 days; never report missing as zero
+                        stats["analytics"] = f"unavailable ({type(e).__name__})"
+                    found[key] = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "posted_at": v["snippet"]["publishedAt"],
+                                  "public": v["status"]["privacyStatus"] == "public", "metrics": stats}
+                    break
+        except (Exception, SystemExit) as e:  # noqa: BLE001
+            found.setdefault(key, {"error": f"{type(e).__name__}: {str(e)[:120]}"})
+    return found
+
+
+def _instagram_posts(ep):
+    from .instagram_upload import call
+    from . import ig_stats
+    import os
+    found = {}
+    try:
+        uid = os.environ.get("IG_USER_ID", "17841454790873754")
+        r = call("GET", f"{uid}/media", {"fields": "id,caption,timestamp,permalink,media_type", "limit": "30"})
+        for m in r.get("data", []):
+            cap = m.get("caption") or ""
+            for lang in ("en", "es"):
+                hook = ep["promo"][lang]["captions"]["hook"]
+                if f"instagram-{lang}" not in found and _match(cap, [hook]):
+                    found[f"instagram-{lang}"] = {"id": m["id"], "url": m.get("permalink"), "posted_at": m.get("timestamp"),
+                                                  "metrics": ig_stats.insights(m)}
+    except (Exception, SystemExit) as e:  # noqa: BLE001
+        found["instagram"] = {"error": f"{type(e).__name__}: {str(e)[:120]}"}
+    return found
+
+
+def site_visits():
+    """Visits to the pages and counted links these videos point to. Cloudflare Web Analytics needs a read token that the
+    owner hasn't added yet: until then every number here is 'unavailable', never 0."""
+    import os
+    if not os.environ.get("CLOUDFLARE_API_TOKEN"):
+        return {"status": "unavailable (Cloudflare read token missing: docs/WEBSITE-ANALYTICS.md)",
+                "paths": ["/progress/", "/es/progreso/", "/links/", "/v/ig/", "/v/gta6-tracker-promo/", "/v/gta6-tracker-promo-es/"]}
+    return {"status": "token present: query not wired yet (docs/WEBSITE-ANALYTICS.md has the exact GraphQL query)"}
+
+
+def track(ep_path, record=None):
+    """Snapshot every posted promo; fill the 24 h / 72 h / 7 d checkpoint once each post reaches that age (the actual
+    age is stored, so a late reading is visible). `record` = (key, {metric: value}) for numbers read elsewhere, e.g.
+    TikTok through the read-only Windsor connector (owner posts TikTok by hand)."""
+    import datetime as dt
+    ep = json.loads(Path(ep_path).read_text())
+    data = json.loads(TRACK.read_text()) if TRACK.exists() else {"slug": ep["slug"], "posts": {}}
+    now = dt.datetime.now(dt.timezone.utc)
+    seen = {**_youtube_posts(ep), **_instagram_posts(ep)}
+    if record:
+        key, metrics = record
+        prev = data["posts"].get(key, {})
+        seen[key] = {**prev, **{k: v for k, v in metrics.items() if k in ("url", "posted_at")},
+                     "metrics": {k: v for k, v in metrics.items() if k not in ("url", "posted_at")}}
+    web = site_visits()
+    lines = []
+    for key, post in sorted(seen.items()):
+        if "posted_at" not in post:
+            data["posts"].setdefault(key, {}).update({k: v for k, v in post.items() if k == "error"})
+            continue
+        rec = data["posts"].setdefault(key, {"checkpoints": {}})
+        rec.update({k: post[k] for k in ("id", "url", "posted_at", "public") if k in post})
+        rec["latest"] = {"at": now.isoformat(timespec="minutes"), "metrics": post.get("metrics", {}), "website": web}
+        age = (now - dt.datetime.fromisoformat(post["posted_at"].replace("Z", "+00:00"))).total_seconds() / 3600
+        for name, hours in CHECKPOINTS:
+            if age >= hours and name not in rec["checkpoints"]:
+                rec["checkpoints"][name] = {"age_h": round(age, 1), "late_h": round(age - hours, 1), "metrics": post.get("metrics", {}),
+                                            "website": web}
+                lines.append(f"{key} {name} (at {age:.0f} h): {json.dumps(post.get('metrics', {}), ensure_ascii=False)}")
+    for key in ("youtube-en", "youtube-es", "instagram-en", "instagram-es", "tiktok-en", "tiktok-es"):
+        if key not in data["posts"] or "posted_at" not in data["posts"][key]:
+            lines.append(f"{key}: not posted yet (or not found by title/caption)")
+    TRACK.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    print("\n".join(lines) if lines else "no new checkpoint reached")
+    print(f"website: {web['status']}")
+    return data
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["render", "qa", "formats"])
+    ap.add_argument("cmd", choices=["render", "qa", "formats", "track"])
     ap.add_argument("episode", nargs="?")
     ap.add_argument("--lang", choices=["en", "es"], action="append")
     ap.add_argument("--offline", action="store_true", help="QA without the live destination check")
+    ap.add_argument("--platform", choices=list(PLATFORMS), action="append",
+                    help="youtube (also TikTok: no bio link there) and/or instagram (adds 'Link in bio')")
+    ap.add_argument("--record", nargs="+", metavar="KEY=VALUE",
+                    help="track: numbers read elsewhere, e.g. --record tiktok-en posted_at=2026-11-30T15:00:00Z views=812 url=...")
     a = ap.parse_args(argv)
+    if a.cmd == "track":
+        rec = None
+        if a.record:
+            key, *kv = a.record
+            rec = (key, {k: (int(v) if v.isdigit() else v) for k, v in (x.split("=", 1) for x in kv)})
+        track(a.episode, rec)
+        return 0
     if a.cmd == "formats":
         for f in FORMATS:
             print(f"{f['id']:18} {f['status']:28} {f['name']}: {f['value']} ({f['page']})")
         return 0
     langs = a.lang or ["en", "es"]
     worst = 0
-    for lang in langs:
-        plan = None
-        if a.cmd == "render":
-            video, plan, meta = render(a.episode, lang)
-            print(f"{lang}: rendered {video.relative_to(ROOT)} in {meta['render_seconds']} s (cost $0)")
-        res = qa(a.episode, lang, plan, live=not a.offline)
-        print(f"{lang}: QA {res['status']} ({res['duration']} s, {res['loudness']} LUFS, {res['true_peak']} dBTP)")
-        for c in res["checks"]:
-            if c["status"] != "pass":
-                print(f"   {c['status'].upper()} {c['check']}: {c['detail']}")
-        worst = max(worst, res["status"] == "FAIL")
+    for platform in a.platform or ["youtube"]:
+        for lang in langs:
+            worst = max(worst, _run_one(a, lang, platform))
     return worst
+
+
+def _run_one(a, lang, platform):
+    plan, tag = None, f"{lang}/{platform}"
+    if a.cmd == "render":
+        video, plan, meta = render(a.episode, lang, platform)
+        print(f"{tag}: rendered {video.relative_to(ROOT)} in {meta['render_seconds']} s (cost $0)")
+    res = qa(a.episode, lang, plan, live=not a.offline, platform=platform)
+    print(f"{tag}: QA {res['status']} ({res['duration']} s, {res['loudness']} LUFS, {res['true_peak']} dBTP)")
+    for c in res["checks"]:
+        if c["status"] != "pass":
+            print(f"   {c['status'].upper()} {c['check']}: {c['detail']}")
+    return int(res["status"] == "FAIL")
 
 
 if __name__ == "__main__":

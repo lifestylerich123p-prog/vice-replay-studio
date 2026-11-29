@@ -1249,6 +1249,11 @@ page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: t
 latest = GUIDES[0]
 page("links/", "Vice Replay Links", "Every Vice Replay link: GTA 6 Black Friday deals, storage fixes, gear, YouTube, TikTok and Instagram.", f"""<h1>Vice Replay <span>links</span></h1>
 <p class="lede">GTA's wildest moments. On replay. Fresh GTA 6 news first, then deals and our channels.</p>
+<div class="btns">
+<a class="item" href="/progress/">✅ Free GTA 6 progress tracker<small>Mark spots you found, hide later-chapter spoilers, track your vehicles. No account.</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/es/progreso/" hreflang="es" lang="es">✅ Controla tu progreso en GTA 6 (español)<small>Gratis y sin registrarte</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-map-leonida-places/">🗺️ Interactive GTA 6 map<small>52 spots, each checked in 2+ guides</small><span aria-hidden="true">→</span></a>
+</div>
 <h2>Latest</h2>
 <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
 <div class="btns" style="margin-top:12px"><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶️ Watch on YouTube<small>Daily GTA 6 Shorts and news</small><span aria-hidden="true">→</span></a></div>

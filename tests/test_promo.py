@@ -123,6 +123,42 @@ class PromoEpisode(unittest.TestCase):
             self.assertIn(need, ids)
 
 
+class PlatformVariants(unittest.TestCase):
+    """Owner Nov 29: openings, watermark, 'Link in bio' only where the profile link is active, GTA 6 never split."""
+
+    def plan(self, lang, platform):
+        import tempfile
+        ep = json.loads(EP.read_text())
+        n = len(promo.TEMPLATES["tracker"]["beats"]) + 1
+        d = Path(tempfile.mkdtemp())
+        return promo.build_plan(ep, lang, "http://127.0.0.1:1", [2.0] * n, d, d / "v.mp4", platform)
+
+    def test_openings_and_watermark(self):
+        en, es = self.plan("en", "youtube"), self.plan("es", "youtube")
+        self.assertEqual(en["beats"][0]["caption"], "Free GTA\u00a06 progress tracker")
+        self.assertEqual(es["beats"][0]["caption"], "Controla tu progreso en GTA\u00a06 gratis")
+        self.assertEqual(en["watermark"], "vicereplay.com")
+        self.assertTrue(all("GTA 6" not in b["caption"] for b in en["beats"] + es["beats"]))  # always the no-break space
+
+    def test_link_in_bio_only_where_the_profile_link_is_active(self):
+        self.assertTrue(promo.PLATFORMS["instagram"]["bio"])
+        self.assertFalse(promo.PLATFORMS["youtube"]["bio"])                     # also the TikTok file: no website in bio
+        self.assertEqual(self.plan("en", "instagram")["end"]["bio"], "Link in bio")
+        self.assertEqual(self.plan("es", "instagram")["end"]["bio"], "Link en la bio")
+        self.assertIsNone(self.plan("en", "youtube")["end"]["bio"])
+        self.assertEqual(promo.variant_name("x", "es", "instagram"), "x-short-es-ig")
+        self.assertEqual(promo.variant_name("x", "en", "youtube"), "x-short")    # the publishing gate's own file name
+
+    def test_bio_page_leads_with_the_tracker(self):
+        page = promo.SITE / "links" / "index.html"
+        if not page.exists():
+            self.skipTest("no site checkout")
+        h = page.read_text()
+        self.assertIn('href="/progress/"', h)
+        self.assertIn('href="/es/progreso/"', h)
+        self.assertLess(h.index('href="/progress/"'), h.index("<h2>Latest</h2>"))
+
+
 class Guards(unittest.TestCase):
     def test_free_voice_cache_is_never_filed_as_everygen(self):
         import fnmatch

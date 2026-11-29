@@ -35,8 +35,8 @@ CHANNEL_LINKS = {
     "canal-es-guias": ("es", "/es/", "youtube", "channel", "Spanish channel description: all Spanish guides"),
     "channel-progress": ("en", "/progress/", "youtube", "channel", "English channel links/description: tracker"),
     "channel-map": ("en", "/guides/gta-6-map-leonida-places/", "youtube", "channel", "English channel: map"),
-    "ig": ("en", "/", "instagram", "bio", "Instagram bio (owner sets it by hand)"),
-    "tt": ("en", "/", "tiktok", "bio", "TikTok bio (owner sets it by hand)"),
+    "ig": ("en", "/links/", "instagram", "bio", "Instagram bio: the owner points the website field here (now /links)"),
+    "tt": ("en", "/links/", "tiktok", "bio", "TikTok bio, once the account can show a website link"),
 }
 
 

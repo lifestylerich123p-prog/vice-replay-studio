@@ -36,7 +36,7 @@
     "Start tracking for free at Vice Replay dot com."
    ],
    "captions": {
-    "hook": "Stop losing track",
+    "hook": "Free GTA 6 progress tracker",
     "locations": "Mark what you found",
     "chapter": "No spoilers: pick your chapter",
     "vehicles": "Track your vehicles",
@@ -54,7 +54,8 @@
     "url": "vicereplay.com/progress",
     "tagline": "Your GTA 6 companion",
     "free": "Free · No account · English + Spanish",
-    "legal": "Unofficial fan site · not affiliated with Rockstar Games"
+    "legal": "Unofficial fan site · not affiliated with Rockstar Games",
+    "bio": "Link in bio"
    }
   },
   "es": {
@@ -67,7 +68,7 @@
     "Empieza gratis en Vice Replay punto com."
    ],
    "captions": {
-    "hook": "Lleva la cuenta",
+    "hook": "Controla tu progreso en GTA 6 gratis",
     "locations": "Marca lo que encontraste",
     "chapter": "Sin spoilers: elige tu capítulo",
     "vehicles": "Registra tus vehículos",
@@ -85,7 +86,8 @@
     "url": "vicereplay.com/es/progreso",
     "tagline": "Tu compañero para GTA 6",
     "free": "Gratis · Sin registro · Español + inglés",
-    "legal": "Sitio de fans no oficial · sin relación con Rockstar Games"
+    "legal": "Sitio de fans no oficial · sin relación con Rockstar Games",
+    "bio": "Link en la bio"
    },
    "say": {
     "Vice Replay": "Váis Riplei"
@@ -241,5 +243,15 @@
    "wording": "fact",
    "kind": "game"
   }
- ]
+ ],
+ "social": {
+  "en": {
+   "instagram": "Free GTA 6 progress tracker 🗺️ Mark the spots you've found, hide later-chapter spoilers and track the vehicles you own. Free, no account. Link in bio → vicereplay.com/progress\n\nUnofficial fan site, not affiliated with Rockstar Games.\n#GTA6 #GTAVI #GTA6Map",
+   "tiktok": "Free GTA 6 progress tracker 🗺️ Mark the spots you've found, hide later-chapter spoilers and track the vehicles you own. Free, no account: vicereplay.com/progress\n\nUnofficial fan site, not affiliated with Rockstar Games.\n#GTA6 #GTAVI #GTA6Map"
+  },
+  "es": {
+   "instagram": "Controla tu progreso en GTA 6 gratis 🗺️ Marca tus hallazgos, evita spoilers de capítulos que aún no juegas y registra tus vehículos. Sin registrarte. Link en la bio → vicereplay.com/es/progreso\n\nSitio de fans no oficial, sin relación con Rockstar Games.\n#GTA6 #GTAVI #GTA6Español",
+   "tiktok": "Controla tu progreso en GTA 6 gratis 🗺️ Marca tus hallazgos, evita spoilers de capítulos que aún no juegas y registra tus vehículos. Sin registrarte: vicereplay.com/es/progreso\n\nSitio de fans no oficial, sin relación con Rockstar Games.\n#GTA6 #GTAVI #GTA6Español"
+  }
+ }
 }
