@@ -11,5 +11,30 @@
   "measure": "per primary category at matched ages (24 h / 72 h / 7 d views, engaged views, % viewed, subs per 1,000); preliminary until 5+ per category",
   "status": "active for NEW flexible production only"
  },
- "proposals": []
+ "proposals": [
+  {
+   "id": "es-comprar-casas",
+   "slug": "gta6-comprar-casas-es",
+   "lang": "es",
+   "by": "main chat (owner Nov 29 'External research' #2: Spanish-first)",
+   "proposed": "2026-11-29",
+   "produce_on": "2026-11-30",
+   "status": "approved for production Nov 30 (today's one new Short was already used by the 5 AM run); publishes only through the youtube-es gate, in a FREE slot or a permitted swap",
+   "audience": "ES: Spanish-speaking GTA 6 players asking whether they can buy a house",
+   "question": "¿Se pueden comprar casas en GTA 6?",
+   "search_phrase": "gta 6 comprar casas",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "Nov 29 suggestqueries (es): 'gta 6 comprar casa' -> 'gta 6 comprar casas'; 'se pueden comprar casas en gta 6' -> 'se podra comprar casas en gta 6'. Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet (python -m studio.backlog opportunities); English guides (VGC, HappyGamer, gta.guide) answer it in text",
+   "facts": "guide-reported (search summaries): no houses/apartments/businesses for sale in story mode; safehouses come with the story; garages via the Vice City Real Estate app from Chapter 2 (after 'Daily Driver'); 8 garages, cheapest Mitchell Auto Center $4,000 (2+ guides agree). Sources VGC, HappyGamer, gta.guide, eGamers, Mobalytics, Beebom. Basis: corroborated reporting -> natural attribution ('según las guías'). Nothing about a future online mode.",
+   "usefulness": "answers a direct yes/no question players search, plus the real alternative (garages) and when it unlocks",
+   "related": "vehicle-ownership cluster: gta6-keep-stolen-car (Dec 4), gta6-car-dealership (ES Dec 7), site guide /es/guias/carros-robados-gta-6/ (new garages section)",
+   "website": "/es/guias/carros-robados-gta-6/ garages section + FAQ '¿Se pueden comprar casas en GTA 6?' (published Nov 29)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts)",
+   "production": "free: Piper es_MX voice, official screenshots + lettering cards, no gameplay needed (a safehouse clip from the capture plan would upgrade it); 0 credits",
+   "primary": "search-demand"
+  }
+ ]
 }

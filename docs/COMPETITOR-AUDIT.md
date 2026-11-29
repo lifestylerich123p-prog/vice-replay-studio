@@ -26,7 +26,8 @@ video for many spots, Spanish pages, no leaks.
 3. **Short → tutorial → site path** (DONE today): Related video now points vehicle/money/secrets Shorts at our public long
    tutorials first (their links are clickable); checklist content/learn/related-videos.md (19 rows).
 4. **First-hand proof** (DONE today): test records; "we tested it" is blocked unless a complete record exists.
-5. Chapter/spoiler filter on the map: needs a `chapter` field per pin (data work, 1 h; next week).
+5. Chapter/spoiler filter on the map (DONE Nov 29): pins that state a chapter get "From Chapter N" and a "My chapter"
+   filter hides later spots (numbers only, no story detail).
 6. Collectible **routes** (shortest order through a category): needs our gameplay to verify travel; after captures.
 7. Vehicle database: large and better served by GTABase; **not worth building** (no differentiation). Our angle is
    the vehicle-ownership tutorial instead (pilot below).
@@ -48,6 +49,12 @@ Related-video change targets. Owner-only steps are in docs/OWNER-TODO.md (Relate
 | Mythbusters (first-hand tests) | EN+ES | $0 + owner test clips | real tests (first-hand records) | rumours in comments/topic backlog | "tested" boxes on guides | after the first 3 test records |
 | Real Miami vs Vice City | EN + strong ES/Latino | $0 + optional owner filming | documented comparisons | "lugares reales" low competition (ES) | real-vs-game page | optional series, rules below |
 | Settings / hardware | buyers | $0 | measured settings | storage/PS5 Pro pages have impressions | 11 existing guides | no new format: improve existing pages only |
+
+**Nov 29 addition (owner "External research" #15): the one extra format experiment = Spanish-first player questions.**
+First item: "¿Se pueden comprar casas en GTA 6?" (proposal es-comprar-casas, produced Nov 30). Why this one: observed
+Spanish autocomplete demand ("gta 6 comprar casas", "se podra comprar casas en gta 6"), verified answer (VGC + 4 more),
+$0, no gameplay needed, and it builds the Spanish channel's own angle instead of translating English Shorts. Measure at
+24 h / 72 h / 7 d against the Spanish channel's matched-age median (n < 5 = preliminary).
 
 ## 5. Optional real-Miami series (owner #5) — only if the owner wants to film
 Public landmarks only (e.g. arena exteriors, Ocean Drive, Little Havana streets); never the owner's home, workplace,

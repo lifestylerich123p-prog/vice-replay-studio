@@ -9,7 +9,8 @@ D = "https://vicereplay.com"
 
 
 def page(title, canon, extra="", alts=""):
-    return (f'<html><head><meta name="viewport" content="width=device-width"><title>{title}</title>'
+    lang = "es" if "/es/" in canon or canon.rstrip("/").endswith("/es") else "en"  # Nov 29: lang must match the section
+    return (f'<html lang="{lang}"><head><meta name="viewport" content="width=device-width"><title>{title}</title>'
             f'<meta name="description" content="d"><link rel="canonical" href="{D}{canon}">{alts}</head>'
             f'<body>{extra}<footer>As an Amazon Associate I earn from qualifying purchases.</footer></body></html>')
 
@@ -45,6 +46,18 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("hreflang es on / points to a missing page", text)
         self.assertIn("without tag=vicereplay-20", text)
         self.assertIn("not a direct amazon.com link", text)
+
+    def test_wrong_language_and_late_or_missing_disclosure(self):
+        es_in_english = page("A es", "/es/guias/a/").replace('<html lang="es">', '<html lang="en">')
+        link = '<a href="https://www.amazon.com/dp/B0TEST?tag=vicereplay-20">buy</a>'
+        no_disc = page("B", "/guides/b/", link).replace("As an Amazon Associate I earn from qualifying purchases.", "")
+        site = self.build({"/es/guias/a/": es_in_english, "/guides/a/": page("A", "/guides/a/", link),
+                           "/guides/b/": no_disc}, ["/es/guias/a/", "/guides/a/", "/guides/b/"])
+        r = check_site(site)
+        text = " | ".join(r["problems"])
+        self.assertIn("doesn't match the section of /es/guias/a/", text)
+        self.assertIn("without the Amazon Associates disclosure on /guides/b/", text)
+        self.assertIn("disclosure comes after the first affiliate link on /guides/a/", " | ".join(r["warnings"]))
 
     def test_non_reciprocal_hreflang_and_secret(self):
         site = self.build({"/guides/a/": page("A", "/guides/a/",

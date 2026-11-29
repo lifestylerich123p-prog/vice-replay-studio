@@ -56,7 +56,7 @@
   "PC Gamer - you can't swap whenever you want: https://www.pcgamer.com/games/grand-theft-auto/gta-6s-story-is-too-important-for-rockstar-to-let-you-swap-between-lucia-and-jason-whenever-you-want/",
   "GamesRadar - switching limited by story progression: https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/"
  ],
- "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24). | Nov 29 main-chat review: opening line attributed (same Chapter 2 claim), unsourced 'a quick tap does something else' replaced by 'hold it, don't just tap it' (what the guides describe); controls + Chapter 2 re-checked (GFinity, PowerPyx, KeenGamer, SVG; exact mission differs, so only 'Chapter 2').",
+ "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24). | Nov 29 main-chat review: opening line attributed (same Chapter 2 claim), unsourced 'a quick tap does something else' replaced by 'hold it, don't just tap it' (what the guides describe); controls + Chapter 2 re-checked (GFinity, PowerPyx, KeenGamer, SVG; exact mission differs, so only 'Chapter 2'). Nov 29: PC Gamer + GamesRadar are sister outlets (Future plc) so they now count once; TweakTown + Mein-MMO (Famitsu interview coverage) added as independent reporting.",
  "claims": [
   {
    "claim": "Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)",
@@ -158,6 +158,22 @@
      "published": null,
      "checked": "search-summary",
      "supports": "Rockstar: not whenever you want",
+     "copies": null
+    },
+    {
+     "url": "https://www.tweaktown.com/news/113383/rockstar-explains-how-gta-6-character-switching-will-work-between-jason-and-lucia/index.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rob Nelson: switching restricted by story progression to keep story logic",
+     "copies": null
+    },
+    {
+     "url": "https://mein-mmo.de/en/gta-6-offers-two-characters-to-choose-from-but-rockstar-now-says-this-doesnt-always-work,1585496/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar (Famitsu interview): choosing won't always be possible",
      "copies": null
     }
    ]

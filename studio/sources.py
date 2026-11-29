@@ -34,6 +34,13 @@ from urllib.parse import urlparse
 OFFICIAL_HOSTS = re.compile(r"(^|\.)(rockstargames\.com|take2games\.com|playstation\.com|xbox\.com|youtube\.com/@rockstar"
                             r"|support\.google\.com|affiliate-program\.amazon\.com|ftc\.gov)$")
 WEAK_TYPES = {"wiki", "community"}
+# Nov 29 (owner: "Syndicated articles must not count as independent corroboration"): aggregators that republish other
+# outlets' articles count once together, like wikis; same-owner pairs that share guides count once (registry groups)
+SYNDICATORS = re.compile(r"(^|\.)(msn\.com|yahoo\.com|aol\.com|flipboard\.com|newsbreak\.com|ground\.news|inkl\.com|"
+                         r"headtopics\.com|newsnow\.co\.uk)$")
+SAME_OWNER = {"pcgamer.com": "future-plc", "gamesradar.com": "future-plc", "techradar.com": "future-plc",
+              "gamespot.com": "fandom-gaming", "gamerant.com": "valnet", "thegamer.com": "valnet", "screenrant.com": "valnet",
+              "cbr.com": "valnet", "dualshockers.com": "valnet"}
 INSPECTED = {"direct", "visual"}
 HEDGE = re.compile(r"\b(guides? (say|agree|show|list|put|report)|players (say|report|found)|testers? (found|report)|"
                    r"las guías (dicen|coinciden|indican|ponen)|reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
@@ -50,13 +57,18 @@ def independent(evidence):
     """Evidence items that count as separate confirmations: one per site, copies of another listed URL removed,
     wiki/community sources count once together."""
     urls = {e["url"] for e in evidence}
-    out, sites, weak = [], set(), False
+    out, sites, weak, synd = [], set(), False, False
     for e in evidence:
         if e.get("copies") in urls:
             continue
         h = host(e["url"])
+        h = SAME_OWNER.get(h, h)  # sister outlets sharing one guide count once
         if h in sites:
             continue
+        if SYNDICATORS.search(host(e["url"])):
+            if synd:
+                continue
+            synd = True
         if e.get("type") in WEAK_TYPES:
             if weak:
                 continue
@@ -173,6 +185,13 @@ def evaluate(ep):
             block.append(f"{BASIS[status]} can't carry a material claim: {c.get('claim')!r} (hold it or cut it)")
         elif probs or wp:
             (block if c.get("material", True) else advice).extend(f"{c.get('claim')!r}: {p}" for p in probs + wp)
+    # Nov 29 (advanced-tracker correction): a claim a fact-check cut (content/learn/cut-claims.json) can't come back in
+    # the narration, cards, titles OR descriptions (the old absolute was still in both descriptions)
+    for where, t in public_text(ep):
+        low = t.lower()
+        for ph in cut_phrases():
+            if ph in low:
+                block.append(f"{where} repeats a cut claim {ph!r} (content/learn/cut-claims.json): rewrite it")
     said = [(w, t) for w, t in list(script_lines(ep)) + [("title", ep.get("title", "")), ("title_es", ep.get("title_es", "")),
                                                         ("description", ep.get("description", ""))] if t and SAYS_TESTED.search(t)]
     if said and not tested_claims(ep):
@@ -181,12 +200,33 @@ def evaluate(ep):
     return {"claims": rows, "blockers": block, "advice": advice}
 
 
+def cut_phrases():
+    try:
+        cc = json.loads((Path(__file__).resolve().parent.parent / "content" / "learn" / "cut-claims.json").read_text())
+    except (OSError, ValueError):
+        return []
+    return [c["phrase"].lower() for c in cc.get("claims", []) if c.get("phrase")]
+
+
+def public_text(ep):
+    """Everything a viewer can read or hear: script lines plus titles and descriptions (EN and ES)."""
+    yield from script_lines(ep)
+    for k in ("title", "short_title", "title_es", "description", "short_description"):
+        if isinstance(ep.get(k), str) and ep[k]:
+            yield k, ep[k]
+    es = ep.get("short_es") or {}
+    for k in ("title", "description"):
+        if isinstance(es.get(k), str) and es[k]:
+            yield f"short_es.{k}", es[k]
+
+
 # --- First-hand verification (owner Nov 29: "Create a first-hand verification system... Display first-hand
 # verification only when an actual test occurred. Do not falsely label guide-derived facts as personally verified.") --
 # An evidence item {"type": "first-hand", "checked": "direct", "url": "rights/gameplay-clips.json#<file>", "supports":
 # "...", "test": {...}} with every field below. "footage" must be a clip logged in rights/gameplay-clips.json as an
 # owner capture (or a creator's written permission); the clip itself is the proof. Anything missing = not a test.
-TEST_FIELDS = ("platform", "version", "date", "prerequisites", "action", "result", "footage", "limitations")
+TEST_FIELDS = ("platform", "version", "date", "chapter", "prerequisites", "action", "result", "footage", "timestamp",
+               "limitations")  # chapter = story chapter at the time; timestamp = where in the footage it shows (m:ss)
 PLATFORMS = {"PS5", "PS5 Pro", "Xbox Series X", "Xbox Series S"}
 SAYS_TESTED = re.compile(r"\b(we tested|we('ve| have)? tried it|tested by vice replay|we checked (it )?in[- ]game|"
                          r"(lo|la|los|las) (probamos|comprobamos)|probado por vice replay|comprobado en el juego)\b", re.I)
@@ -213,6 +253,8 @@ def first_hand_problems(test, clips=None):
                 out.append("test date is in the future")
         except ValueError:
             out.append(f"test date {test['date']!r} is not YYYY-MM-DD")
+    if test.get("timestamp") and not re.fullmatch(r"\d{1,3}:\d{2}(-\d{1,3}:\d{2})?", str(test["timestamp"]).strip()):
+        out.append(f"timestamp {test['timestamp']!r} is not m:ss (or m:ss-m:ss)")
     if test.get("footage"):
         clip = clips.get(test["footage"])
         if not clip:
@@ -233,9 +275,9 @@ def tested_line(test, lang="en"):
     if first_hand_problems(test):
         return ""
     if lang == "es":
-        return (f"Probado por Vice Replay en {test['platform']} (versión {test['version']}, {test['date']}): {test['action']}. "
+        return (f"Probado por Vice Replay en {test['platform']} (versión {test['version']}, {test['date']}, {test['chapter']}): {test['action']}. "
                 f"Límites: {test['limitations']}")
-    return (f"Tested by Vice Replay on {test['platform']} (version {test['version']}, {test['date']}): {test['action']}. "
+    return (f"Tested by Vice Replay on {test['platform']} (version {test['version']}, {test['date']}, {test['chapter']}): {test['action']}. "
             f"Limits: {test['limitations']}")
 
 

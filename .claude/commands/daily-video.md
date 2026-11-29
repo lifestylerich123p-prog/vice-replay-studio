@@ -25,6 +25,9 @@ governs how runs save):** the calendar is full until mid-December, so the daily 
    expected result (a labelled guess), production needs, ONE primary category: search-demand / connected-tutorial /
    competitor / experiment, provisional split 50/25/15/10), then `python -m studio.backlog proposals` must show no "!" for
    it. Prefer observed demand; experiments may be "estimated" if they say so. It waits for a free slot or a permitted swap.
+   If proposals.json already has a proposal with `"produce_on"` = today from the main chat, THAT is today's one new
+   Short: don't make another (Nov 30: gta6-comprar-casas-es). Facts cut by a re-check live in content/learn/cut-claims.json:
+   the gate blocks them in narration, cards, titles and descriptions, so never reuse them.
 3. **Website:** one roadmap item only if it improves an existing page with search impressions or a cluster hub.
 4. Report to the main chat: backlog Shorts improved (slug: what changed), cuts + reasons, any new Short with its proposal.
 

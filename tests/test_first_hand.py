@@ -5,7 +5,8 @@ from studio import sources
 
 CLIPS = {"B4-shoe-store.mp4": {"file": "B4-shoe-store.mp4", "source": "owner-capture"},
          "someone-else.mp4": {"file": "someone-else.mp4", "source": "youtube-download"}}
-TEST = {"platform": "PS5", "version": "1.02", "date": "2026-11-28", "prerequisites": "Chapter 1, Key Lento unlocked",
+TEST = {"platform": "PS5", "version": "1.02", "date": "2026-11-28", "chapter": "Chapter 1", "timestamp": "0:04-0:11",
+        "prerequisites": "Key Lento unlocked",
         "action": "walked into Flip Flop House and opened the shoe menu", "result": "the shoe menu opened",
         "footage": "B4-shoe-store.mp4", "limitations": "one console, one save; prices not checked"}
 
@@ -20,7 +21,7 @@ class FirstHand(unittest.TestCase):
 
     def test_complete_record_with_our_footage(self):
         self.assertEqual(sources.first_hand_problems(TEST), [])
-        self.assertIn("Tested by Vice Replay on PS5 (version 1.02, 2026-11-28)", sources.tested_line(TEST))
+        self.assertIn("Tested by Vice Replay on PS5 (version 1.02, 2026-11-28, Chapter 1)", sources.tested_line(TEST))
         self.assertIn("Probado por Vice Replay en PS5", sources.tested_line(TEST, "es"))
 
     def test_each_missing_field_means_no_test(self):
@@ -34,6 +35,7 @@ class FirstHand(unittest.TestCase):
         self.assertTrue(sources.first_hand_problems(dict(TEST, footage="someone-else.mp4")))
         self.assertTrue(sources.first_hand_problems(dict(TEST, platform="PC")))
         self.assertTrue(sources.first_hand_problems(dict(TEST, date="2099-01-01")))
+        self.assertTrue(sources.first_hand_problems(dict(TEST, timestamp="around the middle")))
 
     def test_valid_test_confirms_and_is_labelled(self):
         c = {"claim": "shoe store menu", "evidence": [{"url": "rights/gameplay-clips.json#B4", "type": "first-hand",
@@ -61,5 +63,28 @@ class FirstHand(unittest.TestCase):
         self.assertEqual(sources.evaluate(ok)["blockers"], [])
 
 
+class CutClaimsEverywhere(unittest.TestCase):
+    def test_cut_claim_in_a_description_blocks(self):
+        orig = sources.cut_phrases
+        sources.cut_phrases = lambda: ["tracker can't be removed"]
+        try:
+            ep = {"claims": [], "short": [{"text": "Register it at Moses' garage."}],
+                  "short_description": "A red (advanced) tracker can't be removed, so sell it."}
+            self.assertTrue(any("cut claim" in b for b in sources.evaluate(ep)["blockers"]))
+            ep_es = {"claims": [], "short_es": {"description": "nada que ver"}, "short_description": "Register it."}
+            self.assertEqual(sources.evaluate(ep_es)["blockers"], [])
+        finally:
+            sources.cut_phrases = orig
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class Syndication(unittest.TestCase):
+    def test_syndicated_and_sister_copies_count_once(self):
+        ev = [{"url": "https://www.msn.com/en-us/a", "type": "news"}, {"url": "https://www.yahoo.com/b", "type": "news"},
+              {"url": "https://www.pcgamer.com/x", "type": "news"}, {"url": "https://www.gamesradar.com/y", "type": "news"}]
+        self.assertEqual(len(sources.independent(ev)), 2)  # one syndicated copy + one Future plc outlet
+        ev.append({"url": "https://www.destructoid.com/z", "type": "news"})
+        self.assertEqual(len(sources.independent(ev)), 3)

@@ -83,6 +83,10 @@ def check_site(site=SITE):
     for url, doc in pages.items():
         redirect = url.startswith("/v/") or 'http-equiv="refresh"' in doc
         noindex = re.search(r'<meta name="robots" content="[^"]*noindex', doc) is not None
+        if not redirect and not noindex:  # Nov 29 Spanish discovery audit: the page's language matches its section
+            lang = (re.search(r'<html lang="([^"]+)"', doc) or [None, ""])[1]
+            if not lang.startswith("es" if url.startswith("/es/") or url == "/es" else "en"):
+                problems.append(f"<html lang=\"{lang}\"> doesn't match the section of {url}")
         for attr, href in re.findall(r'\s(href|src)="([^"]*)"', doc):
             path = _internal(href, url)
             if path and not exists(site, path):
@@ -92,6 +96,13 @@ def check_site(site=SITE):
                 key = key if key.endswith("/") or "." in key.rsplit("/", 1)[-1] else key + "/"
                 if key != url:
                     inbound.setdefault(key, set()).add(url)
+        tagged = re.search(r'href="https?://(www\.)?amazon\.com/[^"]*tag=', doc)
+        if tagged:  # Nov 29 affiliate audit: the required disclosure comes BEFORE the first affiliate link
+            disc = re.search(r"(?i)as an amazon associate i earn from qualifying purchases|como afiliado de amazon", doc)
+            if not disc:
+                problems.append(f"affiliate links without the Amazon Associates disclosure on {url}")
+            elif disc.start() > tagged.start():
+                warnings.append(f"Amazon disclosure comes after the first affiliate link on {url} (put it first)")
         for href in re.findall(r'<a\s[^>]*href="(https?://[^"]*(?:amazon\.|amzn\.)[^"]*)"', doc):
             h = html.unescape(href)
             if "/gp/help/" in h:  # Amazon's own help/policy pages (privacy page): information, not an affiliate link

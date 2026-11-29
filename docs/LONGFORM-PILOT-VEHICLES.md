@@ -34,7 +34,7 @@ narration, new chapter cards, map positions, decision rules, and gameplay where 
 | Before Chapter 2 | 0:20 | "Early on, stolen cars don't stay yours: guides say they're gone when you leave them. Here's when that changes." | official Key Lento screenshot, card | C2 |
 | Your first registered car | 0:40 | "From Moses' Chapter 2 mission, his garage in Port Gellhorn registers tracker-free cars: respray it, choose Register. Guides say the first one is free, you need a free garage slot, and he refuses cars stolen too close to his garage." | map zoom Port Gellhorn (studio.mappins); **D1** Moses' garage + G1 register menu | C3 |
 | Pay 'n' Sprays | 1:30 | "Early in Chapter 3, guides say Pay 'n' Sprays can register cars too, including ones with a standard tracker." | map steps (3 pins); **G3** Pay 'n' Spray menu | C4, C5 |
-| Trackers | 2:00 | "Yellow tracker: guides agree a Pay 'n' Spray or registering deals with it. Red tracker: guides disagree on whether it can ever be removed, so we'll test it ourselves before saying more." | tracker HUD **G2**; card YELLOW vs RED (red = "testing") | C6 (red tracker: HELD) |
+| Trackers | 2:00 | "Yellow tracker: guides agree a Pay 'n' Spray or registering deals with it. Red tracker: early on you can't register those. Destructoid, Shacknews and VICE report that once you deliver the '64 Mamba GT Randy asks for in Chapter 4, he calls back, and from then on Pay 'n' Sprays register them too, which removes the tracker." | tracker HUD **G2**; card YELLOW (now) vs RED (Chapter 4+) | C6 |
 | Garage slots | 2:40 | "You start with very little garage space. Full? Sell a registered car before you register another." | card | C7 (extra garages: HELD, one source) |
 | Selling | 3:05 | "Moses buys untracked cars, and damage lowers the price. Later, Randy takes high-end ones." | **D1** sale prompt; map pin | C8 |
 | Modding | 3:40 | "Mod shops: guides count fourteen. Euroform Automotive in Little Cuba, Rideout Customs in Crosstown with the Ultimate Edition, two off-road shops in Port Gellhorn." | map pins (mods layer); **G4** mod menu | C9 |
@@ -52,18 +52,23 @@ only from the owner's clips with radio off, synthwave theme, Kokoro `af_heart`.
 | C3 | Moses' garage, Port Gellhorn, Chapter 2: respray → Register; first free; free slot; refuses cars stolen near it | KeenGamer, games.gg, gamerblurb | reported (3 guides) |
 | C4 | Pay 'n' Spray registration from early Chapter 3 | KeenGamer, games.gg summaries | reported; **this corrected the car-dealership Short on Nov 29** |
 | C5 | 19 Pay 'n' Spray locations | TheClick, PowerPyx | reported; re-check the count directly |
-| C6 | Red (advanced) tracker can't be removed | guides disagree (Randy / fences / Pay 'n' Spray) | **conflicting: HELD**; settle with a first-hand test (G2) |
+| C6 | Advanced (red) trackers: not registrable early; after the '64 Declasse Mamba GT Randy asks for in Chapter 4 is delivered and he calls back (~1 in-game day), Pay 'n' Sprays register (= remove) or buy them | Destructoid, Shacknews, VICE (3 independent news outlets) + fan guides | **corrected Nov 29** (the old "can't be removed" was wrong); reported; what triggers the Mamba GT call (more Wish List cars vs story) still differs between guides, so the script doesn't say; G2 would make it a first-hand test |
 | C7 | Garage slots; extra garages via an app | one guide for the app | slots reported; app **HELD** |
 | C8 | Moses buys untracked cars (damage lowers price); Randy later takes high-end cars | site guide sources | reported; Randy detail re-check (guides differ on trackers) |
 | C9 | 14 mod shops; Euroform (Little Cuba), Rideout (Crosstown, Ultimate), 2 off-road in Port Gellhorn | PowerPyx, Game8 | reported |
 | C10 | Ultimate cars: buggy Paradise RV Park Ch2, Squalo south of Washington Beach Ch4, Cheetah Tequesta Retreat Ch5 | GTABase, GamesRadar, Red Bull, GameSpot | reported (4) |
 
+Garages (C7) are being re-researched (Nov 29: 8 garages via the Vice City Real Estate app after Chapter 2's "Daily
+Driver", per several guides; prices differ between guides, so no prices until 2 independent sources agree).
+Spanish version: not now (Spanish vehicle guide has no impressions yet and the Spanish channel is at 52 lifetime
+views); decide after the English pilot's 14-day numbers.
+
 HELD claims stay out of the narration unless a first-hand test record (studio.sources `first-hand`) settles them; then
 the line becomes "We tested it on <console>, version <v>: …" via `tested_line()`.
 
 ## Gameplay needed (added to rights/gameplay-capture-plan.md as optional "long-form pilot" clips)
-D1 (Moses' garage: drive in, respray, Register and sale prompts) plus G1 register menu, G2 a red-tracker car (does the
-HUD/tracker persist after Pay 'n' Spray? = the C6 test), G3 a Pay 'n' Spray menu in Chapter 3, G4 a mod shop menu.
+D1 (Moses' garage: drive in, respray, Register and sale prompts) plus G1 register menu, G2 a red-tracker car at a Pay 'n' Spray
+before and after Randy's Mamba GT call (the C6 test), G3 a Pay 'n' Spray menu in Chapter 3, G4 a mod shop menu.
 Each clip with its test line (console, version, action, result, limits).
 
 ## How we'll know (matched windows; Studio-only numbers come from the owner's screenshots via /stats)

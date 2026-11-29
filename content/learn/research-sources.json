@@ -146,6 +146,407 @@
     "supports": "Celia Cruz ft. Johnny Pacheco 'Besito de Coco' on La Ola",
     "date": "2026-11-29"
    }
+  ],
+  "vehicle-trackers": [
+   {
+    "tier": "secondary",
+    "source": "Destructoid: How to remove Advanced Trackers from cars in GTA 6",
+    "url": "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/",
+    "supports": "after Chapter 4, deliver the Mamba GT Randy asks for; after his call any Pay 'n' Spray registers (removes) or buys advanced-tracker cars",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Shacknews: How to disable vehicle trackers in GTA 6",
+    "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+    "supports": "advanced-tracker cars can be registered or sold at Pay 'n' Spray after Randy's unlock",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "VICE: GTA 6 advanced tracker removal explained",
+    "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+    "supports": "'¡Dale Mamba!': steal the Mamba GT at Leaf Links, deliver to Randy at Leonida Auto World, wait for his call (~1 in-game day)",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "speculation",
+    "source": "YouTube walkthrough (owner lead)",
+    "url": "https://www.youtube.com/watch?v=uXIZDzOsa20",
+    "supports": "not watched: another creator's video; never used as footage",
+    "access": "not opened",
+    "checked": "2026-11-29"
+   }
+  ],
+  "property-garages": [
+   {
+    "tier": "secondary",
+    "source": "VGC: Can you buy houses in GTA 6?",
+    "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+    "supports": "no houses in story mode; safehouses via story; garages via the real estate app; 8 garages with prices",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "HappyGamer / gta.guide / eGamers / 6cheats",
+    "url": "https://gta.guide/gta-6/guides/garages-and-safehouses",
+    "supports": "no houses or businesses for sale; garages via the Vice City Real Estate app after 'Daily Driver' (Chapter 2)",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   },
+   {
+    "tier": "secondary",
+    "source": "Mobalytics / Beebom / games.gg / ofzenandcomputing / xboxplay",
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+    "supports": "8 garage names; prices agree for Mitchell $4,000, 7th Avenue $12,000, Store 'N' Bolt $16,800, Atlantic Court $40,000; Persistence Road, Wyatt Motors, Vela Rota differ; Bonita Court single-source",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   }
+  ],
+  "jewelry-fences": [
+   {
+    "tier": "secondary",
+    "source": "games.gg / PC Gamer / Sportskeeda / Game8 / Libertycity / GTABase",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+    "supports": "Yasmani (Little Cuba) top jewelry rating, Chapter 3; Dunk (Port Gellhorn) earlier, lower; pawn shops refuse stolen jewelry; ratings, not amounts",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   }
+  ],
+  "ypp-thresholds": [
+   {
+    "tier": "official",
+    "source": "YouTube Community: Updates to the YouTube Partner Program",
+    "url": "https://support.google.com/youtube/thread/451804019",
+    "supports": "from Feb 1, 2027 new applicants need 8,000 watch hours (365 d) or 20M Shorts views (90 d); existing members unaffected; Shorts Creator Pool revenue needs 10M Shorts views (90 d); fan funding tier stays 500 subs + 3,000 h or 3M Shorts views",
+    "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+    "checked": "2026-11-29"
+   }
+  ],
+  "profile-links": [
+   {
+    "tier": "secondary",
+    "source": "TikTok link-in-bio guides (Stan Store, Sprout Social, others)",
+    "url": "https://sproutsocial.com/insights/tiktok-link-in-bio-guide/",
+    "supports": "most say a clickable bio link needs a business account or 1,000+ followers; a minority say no minimum since 2024 (conflicting) -> check the app's Edit profile screen",
+    "access": "snippet-only: web-search summaries, page not opened by us",
+    "checked": "2026-11-29"
+   }
   ]
- }
+ },
+ "_registry_note": "Owner Nov 29 'External research' #5: one entry per SOURCE (the topics below list what each supported). class: primary = platform holder / publisher / policy owner; secondary = press and guides. independence_group: sources in the same group count ONCE (same owner network republishing, syndication on msn/yahoo, or a guide copying another); 'access' says what we actually read. Syndicated copies never count as independent corroboration (studio.sources treats syndicators as one).",
+ "registry": [
+  {
+   "name": "Rockstar Games: GTA VI",
+   "url": "https://www.rockstargames.com/VI",
+   "class": "primary",
+   "independence_group": "rockstar",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "allowed host; read when needed",
+   "limitations": "marketing pages; no gameplay mechanics detail"
+  },
+  {
+   "name": "Rockstar Newswire",
+   "url": "https://www.rockstargames.com/newswire",
+   "class": "primary",
+   "independence_group": "rockstar",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "allowed host",
+   "limitations": "announcements only"
+  },
+  {
+   "name": "Rockstar Support: GTA VI",
+   "url": "https://support.rockstargames.com/VI",
+   "class": "primary",
+   "independence_group": "rockstar",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1) (WebFetch DNS fails even though the proxy lists it)",
+   "limitations": "support articles; read through search summaries until reachable"
+  },
+  {
+   "name": "Rockstar: Policy on posting copyrighted Rockstar Games material",
+   "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material",
+   "class": "primary",
+   "independence_group": "rockstar",
+   "author": null,
+   "published": "2025-01-10",
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "search summary: page dated Jan 10, 2025; non-commercial use tolerated; no explicit monetization permission"
+  },
+  {
+   "name": "PlayStation",
+   "url": "https://www.playstation.com/",
+   "class": "primary",
+   "independence_group": "sony",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "product/feature pages"
+  },
+  {
+   "name": "PlayStation Blog",
+   "url": "https://blog.playstation.com/",
+   "class": "primary",
+   "independence_group": "sony",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "announcements"
+  },
+  {
+   "name": "Xbox",
+   "url": "https://www.xbox.com/",
+   "class": "primary",
+   "independence_group": "microsoft",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "product/support pages"
+  },
+  {
+   "name": "Xbox Wire",
+   "url": "https://news.xbox.com/",
+   "class": "primary",
+   "independence_group": "microsoft",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "announcements"
+  },
+  {
+   "name": "YouTube Help",
+   "url": "https://support.google.com/youtube/",
+   "class": "primary",
+   "independence_group": "google-youtube",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "policy pages (YPP 72851, 12843009, 1311392; Shorts links 13748639; related video 14075157) read via search summaries"
+  },
+  {
+   "name": "Google Search Central",
+   "url": "https://developers.google.com/search/",
+   "class": "primary",
+   "independence_group": "google-search",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "not yet tested from our environment",
+   "limitations": "hreflang, sitemaps, helpful content docs"
+  },
+  {
+   "name": "Amazon Associates Central help",
+   "url": "https://affiliate-program.amazon.com/",
+   "class": "primary",
+   "independence_group": "amazon",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "operating agreement + policies: required disclosure wording; read via search summaries"
+  },
+  {
+   "name": "VGC (Video Games Chronicle)",
+   "url": "https://www.videogameschronicle.com/",
+   "class": "secondary",
+   "independence_group": "vgc",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide writing; may not show its testing"
+  },
+  {
+   "name": "Destructoid",
+   "url": "https://www.destructoid.com/",
+   "class": "secondary",
+   "independence_group": "destructoid",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "Shacknews",
+   "url": "https://www.shacknews.com/",
+   "class": "secondary",
+   "independence_group": "shacknews",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "VICE (Waypoint)",
+   "url": "https://www.vice.com/en/section/waypoint/",
+   "class": "secondary",
+   "independence_group": "vice",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guides + a reported glitch (treated as unsettled)"
+  },
+  {
+   "name": "PC Gamer",
+   "url": "https://www.pcgamer.com/",
+   "class": "secondary",
+   "independence_group": "future-plc",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "same owner as GamesRadar: count PC Gamer + GamesRadar once when they share a guide"
+  },
+  {
+   "name": "GamesRadar+",
+   "url": "https://www.gamesradar.com/",
+   "class": "secondary",
+   "independence_group": "future-plc",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "see PC Gamer"
+  },
+  {
+   "name": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/",
+   "class": "secondary",
+   "independence_group": "sportskeeda",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "high-volume guides; check for copies"
+  },
+  {
+   "name": "Game8",
+   "url": "https://game8.co/",
+   "class": "secondary",
+   "independence_group": "game8",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide database"
+  },
+  {
+   "name": "games.gg",
+   "url": "https://games.gg/",
+   "class": "secondary",
+   "independence_group": "games-gg",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "GTABase",
+   "url": "https://www.gtabase.com/",
+   "class": "secondary",
+   "independence_group": "gtabase",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us; blocked from our environment (DNS/allow-list; docs/OWNER-TODO.md item 1)",
+   "limitations": "fan database with community submissions; never import its map data (no commercial license)"
+  },
+  {
+   "name": "KeenGamer",
+   "url": "https://www.keengamer.com/",
+   "class": "secondary",
+   "independence_group": "keengamer",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "Mobalytics",
+   "url": "https://mobalytics.gg/",
+   "class": "secondary",
+   "independence_group": "mobalytics",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide database"
+  },
+  {
+   "name": "Beebom",
+   "url": "https://beebom.com/",
+   "class": "secondary",
+   "independence_group": "beebom",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "gta.guide",
+   "url": "https://gta.guide/",
+   "class": "secondary",
+   "independence_group": "gta-guide",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "fan guide site (non-wiki)"
+  },
+  {
+   "name": "HappyGamer",
+   "url": "https://happygamer.com/",
+   "class": "secondary",
+   "independence_group": "happygamer",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "guide writing"
+  },
+  {
+   "name": "Libertycity",
+   "url": "https://libertycity.net/",
+   "class": "secondary",
+   "independence_group": "libertycity",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us",
+   "limitations": "fan site; count once"
+  },
+  {
+   "name": "Mission Passed Guides (map)",
+   "url": "https://missionpassedguides.com/map/gta-6-properties/",
+   "class": "secondary",
+   "independence_group": "missionpassed",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-29",
+   "access": "snippet-only: web-search summaries, page not opened by us (lead only, not used yet)",
+   "limitations": "fan map: never import its data"
+  }
+ ]
 }

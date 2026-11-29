@@ -35,8 +35,8 @@ couldn't check. Without that line the clip is still usable footage, but the site
 | 18 | F1 | Same spot, same time, PS5 and PS5 Pro (only if both consoles are at hand) | Static side-by-side | 10 s each | static | OFF | PS5 Pro EN Dec 3 / ES Dec 6 | optional |
 
 **Optional, only for the long-form pilot** (docs/LONGFORM-PILOT-VEHICLES.md; after the Dec 4 review, Chapter 2+/3+):
-G1 Moses' garage Register menu (8 s) · G2 a car with a red tracker: Pay 'n' Spray, then show whether the tracker is
-still there (12 s; this is the test that settles a claim guides disagree on) · G3 a Pay 'n' Spray menu in Chapter 3
+G1 Moses' garage Register menu (8 s) · G2 a car with a red tracker at a Pay 'n' Spray (12 s; if you've already had Randy's call after the
+Mamba GT in Chapter 4, show it being registered: guides say that's when it becomes possible) · G3 a Pay 'n' Spray menu in Chapter 3
 (8 s) · G4 any mod shop menu (8 s). Same rules: radio off, HUD on, one test line each.
 
 **If there's only time for 15 minutes:** A1, B4, B5, C1, E1 (priority 1) cover the Shorts due Dec 1-3.

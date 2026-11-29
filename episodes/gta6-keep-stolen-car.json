@@ -19,10 +19,10 @@
   "GTA 6 advanced tracker: can you remove it? #GTA6",
   "How to register a car in GTA 6 #GTA6"
  ],
- "short_description": "How to keep a stolen car in GTA 6: register it at Moses' garage in Port Gellhorn (unlocks in Chapter 2). A yellow tracker is handled by a Pay 'n' Spray or registering; a red (advanced) tracker can't be removed, so sell that car (Randy, Chapter 3). Full guide with trackers, selling and garage slots: vicereplay.com (Stolen cars guide). Sources: games.gg, KeenGamer, GTABase, Shacknews, Gamer Guides, noobfeed. Not affiliated with Rockstar Games.",
+ "short_description": "How to keep a stolen car in GTA 6: register it at Moses' garage in Port Gellhorn (unlocks in Chapter 2). A yellow tracker is handled by a Pay 'n' Spray or registering; for a red (advanced) tracker, guides say Pay 'n' Sprays can only register the car after you deliver the Mamba GT Randy asks for in Chapter 4. Full guide with trackers, selling and garage slots: vicereplay.com (Stolen cars guide). Sources: games.gg, KeenGamer, GTABase, Shacknews, Destructoid, VICE, Gamer Guides. Not affiliated with Rockstar Games.",
  "short_es": {
   "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
-  "description": "Cómo quedarte un carro robado en GTA 6: regístralo en el taller de Moses en Port Gellhorn (se desbloquea en el Capítulo 2). El rastreador amarillo se resuelve en un Pay 'n' Spray o al registrarlo; el rojo (avanzado) no se puede quitar, así que ese carro se vende (Randy, Capítulo 3). Guía completa en vicereplay.com/es/ (Carros robados). Fuentes: games.gg, KeenGamer, GTABase, Shacknews, Gamer Guides, noobfeed. No afiliado con Rockstar Games.",
+  "description": "Cómo quedarte un carro robado en GTA 6: regístralo en el taller de Moses en Port Gellhorn (se desbloquea en el Capítulo 2). El rastreador amarillo se resuelve en un Pay 'n' Spray o al registrarlo; con el rojo (avanzado), según las guías, los Pay 'n' Spray solo registran el carro después de entregar el Mamba GT que Randy te pide en el Capítulo 4. Guía completa en vicereplay.com/es/ (Carros robados). Fuentes: games.gg, KeenGamer, GTABase, Shacknews, Destructoid, VICE, Gamer Guides. No afiliado con Rockstar Games.",
   "tags": [
    "GTA 6 carros robados",
    "como registrar carro GTA 6",
@@ -100,22 +100,22 @@
   {
    "headline": "TRACKERS",
    "headline_es": "RASTREADORES",
-   "text": "Yellow tracker? Guides say registering deals with it. Red tracker? Sell it to be safe.",
-   "text_es": "¿Rastreador amarillo? Según las guías, registrarlo lo resuelve. ¿Rojo? Mejor véndelo.",
+   "text": "Yellow tracker? Guides say registering deals with it. Red? Only after Randy's Mamba GT job, in Chapter 4.",
+   "text_es": "¿Amarillo? Según las guías, registrarlo lo resuelve. ¿Rojo? Solo después del encargo del Mamba GT de Randy, en el capítulo cuatro.",
    "chart": {
     "type": "list",
     "title": "TRACKER",
     "items": [
      [
       "Yellow",
-      "KEEP"
+      "REGISTER"
      ],
      [
       "Red",
-      "SELL"
+      "CHAPTER 4"
      ]
     ],
-    "src": "games.gg · Shacknews"
+    "src": "Destructoid · Shacknews"
    },
    "chart_es": {
     "type": "list",
@@ -123,14 +123,14 @@
     "items": [
      [
       "Amarillo",
-      "SÍ"
+      "REGISTRAR"
      ],
      [
       "Rojo",
-      "VENDER"
+      "CAPÍTULO 4"
      ]
     ],
-    "src": "games.gg · Shacknews",
+    "src": "Destructoid · Shacknews",
     "locale": "es"
    }
   },
@@ -226,7 +226,43 @@
      "copies": null
     }
    ]
+  },
+  {
+   "claim": "Advanced (red) tracker cars can be registered at a Pay 'n' Spray only after delivering the '64 Declasse Mamba GT Randy asks for in Chapter 4 and his follow-up call",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "mamba gt"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "after Chapter 4, deliver the Mamba GT; after Randy's call, any Pay 'n' Spray registers advanced-tracker cars (removing the tracker) or buys them",
+     "copies": null
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "advanced-tracker vehicles can be registered or sold at Pay 'n' Spray after Randy's unlock",
+     "copies": null
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Mamba GT from Leaf Links to Randy at Leonida Auto World; Randy calls about a day later; Pay 'n' Spray then registers advanced-tracker cars",
+     "copies": null
+    }
+   ]
   }
  ],
- "facts_note": "Nov 29 re-check (main chat): 'a red tracker can't be removed' CUT (guides disagree: one says fences remove trackers later), now advice only ('sell it to be safe'); narration attributed to guides; ledger added."
+ "facts_note": "Nov 29 re-check (main chat): 'a red tracker can't be removed' CUT (guides disagree: one says fences remove trackers later), now advice only ('sell it to be safe'); narration attributed to guides; ledger added. Nov 29 (owner research): advanced trackers CAN be cleared later (Randy's Mamba GT request, Chapter 4; Destructoid, Shacknews, VICE); line 2 and both descriptions corrected; the earlier 'sell it to be safe' wording replaced."
 }

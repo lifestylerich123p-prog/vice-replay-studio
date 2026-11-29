@@ -79,6 +79,19 @@ trig_01HQkXuqynQDcEhJPVHzDJKL (Mon Nov 30 12:50 PM ET) re-enables momentum + rep
   someone else's gameplay video is "gameplay footage reviewed (not our own test)". Any "we tested it / lo probamos"
   wording without a complete record blocks the video (gate) and fails `studio.sitecheck` on the site; the only public
   wording is `tested_line()` ("Tested by Vice Replay on PS5 (version …, date): … Limits: …").
+- **Cut claims everywhere** (Nov 29): a phrase in content/learn/cut-claims.json blocks an episode if it appears in its
+  narration, cards, titles OR descriptions (the old "advanced tracker can't be removed" was still in two descriptions),
+  and `studio.sitecheck` flags it on any built page.
+- **Independence** (Nov 29): syndicators (msn, yahoo, aol, flipboard…) count once together; sister outlets that share
+  guides count once (Future: PC Gamer/GamesRadar/TechRadar; Valnet: Game Rant/TheGamer/Screen Rant/CBR/DualShockers;
+  Fandom: GameSpot). Source registry with access level per source: content/learn/research-sources.json "registry".
+- **Knowledge index** (Nov 29): `python -m studio.knowledge` rebuilds content/learn/knowledge.md from the claim ledgers,
+  map pins, researched topics and cut claims (vehicles / property / money / map / controls; CONFIRMED vs REPORTED vs
+  CONFLICTING vs CUT kept apart). Nothing new is stored. Test records now also need the story chapter and the footage
+  timestamp (m:ss).
+- **Affiliate disclosure first** (Nov 29): every page with Amazon links gets "As an Amazon Associate I earn from
+  qualifying purchases" (Spanish: "Como afiliado de Amazon…") BEFORE the first link (tools/site_guides.py
+  `disclose_first`, gear boxes, home deals box); `studio.sitecheck` errors if it's missing and warns if it comes after.
 - **Map extras** (Nov 29): each pin links our PUBLIC video about it (`site/pin-videos.json`, rebuilt by `studio.related`
   after a live YouTube privacy check; slugs in map-pins.json `videos`), "Save" favourites and one daily "Today's spot"
   (returning-visitor test; this browser only, no account, no tracking). After `studio.related` changes

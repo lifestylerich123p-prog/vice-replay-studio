@@ -73,3 +73,22 @@ no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon ea
 - Post GTA 6 campaign clips on Vice Replay (they go on ClipCircuit), or repost other creators' videos.
 - Publish revenue projections or treat a search summary as a page we read.
 - Apply, sign, accept terms, or enter tax or bank details for the owner.
+
+## YPP eligibility tracker (Nov 29; each channel on its own, never combined)
+Thresholds (search summaries of YouTube's official Community post + help pages; support.google.com is blocked here,
+so re-read them when reachable): today 1,000 subs + 4,000 public watch hours in 12 months or 10M Shorts views in 90
+days; **from Feb 1, 2027 new applicants need 1,000 subs + 8,000 h (365 d) or 20M Shorts views (90 d)**; existing
+members keep their status if they accept the updated terms by Jan 31, 2027; Shorts Creator Pool revenue reportedly
+needs 10M Shorts views per 90 days ongoing; fan funding stays 500 subs + 3,000 h or 3M Shorts views. Regional
+availability and ongoing requirements (policy compliance, 2-step verification, AdSense) must be checked in Studio
+(Earn tab) by the owner.
+
+| Channel | Subscribers (API, Nov 29) | Lifetime views (API) | Watch hours 365 d | Qualified Shorts views 90 d | Gap to the Feb 2027 bar |
+|---|---|---|---|---|---|
+| English | 15 | 44,035 | unavailable (Studio/Analytics only) | unavailable (Studio "qualified" views; lifetime views ≠ qualified) | 985 subs + (8,000 h or 20M Shorts views) |
+| Spanish | 0 | 52 | unavailable | unavailable | 1,000 subs + (8,000 h or 20M Shorts views) |
+
+Reading: neither channel can realistically qualify before Feb 1, 2027, so plan for the higher bar. Long-form
+tutorials are the only realistic route to watch hours (Shorts views don't add watch hours toward the 8,000);
+the vehicle-ownership pilot (docs/LONGFORM-PILOT-VEHICLES.md) is the first test. No buying views/subs, no repetitive
+mass-produced Shorts (the inauthentic-content policy judges the whole channel).

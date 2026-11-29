@@ -223,8 +223,27 @@ def light_maps(body):
     return MAPS_IMG.sub(swap, body)
 
 
+def disclose_first(body, lang="en"):
+    """Nov 29 affiliate audit (Amazon Associates + FTC: disclosure before the link): a page whose first tagged
+    amazon.com link comes before the disclosure gets one short disclosure line ahead of it."""
+    import re as _r
+    link = _r.search(r'<a [^>]*href="https?://(www\.)?amazon\.com/(?!gp/help)[^"]*"', body)  # tagged later if not yet
+    if not link:
+        return body
+    disc = _r.search(r"(?i)as an amazon associate i earn from qualifying purchases|como afiliado de amazon", body)
+    if disc and disc.start() < link.start():
+        return body
+    line = ('<p class="fine" style="margin:6px 0 10px">Como afiliado de Amazon, gano una comisión por las compras que cumplen '
+            'los requisitos (As an Amazon Associate I earn from qualifying purchases). Los enlaces a Amazon de esta página son de afiliado.</p>'
+            if lang == "es" else '<p class="fine" style="margin:6px 0 10px">As an Amazon Associate I earn from qualifying purchases. '
+            'Amazon links on this page are affiliate links, at no extra cost to you.</p>')
+    blocks = list(_r.finditer(r'<(p|div|section|ul|h2)[\s>]', body))
+    at = next((b.start() for b in reversed(blocks) if b.start() < link.start()), link.start())
+    return body[:at] + line + body[at:]
+
+
 def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=None):
-    body = light_maps(body)
+    body = disclose_first(light_maps(body), lang)
     body = __import__("re").sub(r"<h1>(.*?)</h1>", lambda m: "<h1>" + m.group(1).replace("GTA 6", "GTA&nbsp;6") + "</h1>", body, flags=16)  # never split "GTA 6" (16 = re.S)
     url = f"{DOMAIN}/{path}" if path else DOMAIN + "/"
     image = image or f"{DOMAIN}/og/default.jpg"
@@ -285,7 +304,8 @@ def video(vid, title):
 def gearbox(items, intro="If you're short on space for the 212 GB install, these searches show current options and prices:"):
     items = list(items) + [("Free 30-day Amazon Prime trial: fast delivery", "https://www.amazon.com/tryprimefree")]
     lis = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in items)
-    return f'<div class="box"><h3>Gear for GTA 6 (affiliate links)</h3><p>{intro}</p><div class="btns">{lis}</div><p class="sources" style="margin:10px 0 0">Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven\'t tested these products; check reviews and compatibility before you buy. <a href="/gear/">All gear picks</a></p></div>'
+    # Nov 29 affiliate audit: the disclosure sits ABOVE the links (it used to follow them)
+    return f'<div class="box"><h3>Gear for GTA 6 (affiliate links)</h3><p class="sources" style="margin:0 0 8px">Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven\'t tested these products; check reviews and compatibility before you buy.</p><p>{intro}</p><div class="btns">{lis}</div><p class="sources" style="margin:10px 0 0"><a href="/gear/">All gear picks</a></p></div>'
 
 STORAGE = [("PS5 storage upgrade (2TB NVMe SSD with heatsink)", "PS5 compatible 2TB NVMe SSD with heatsink"),
            ("Xbox Series X|S storage expansion card", "Xbox Series X S storage expansion card 2TB")]
@@ -987,6 +1007,9 @@ def interactive_map(lang="en", only=None):
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
+        chs = [int(c) for c in _re.findall(r"[Cc]hapter (\d)", p["en"]["d"] + " " + p["en"]["t"])]
+        if chs:  # Nov 29: chapter requirement (number only, no story detail) for the "My chapter" filter
+            pins[-1]["ch"] = min(chs)
         v = (vids.get(slug) or {}).get(lang)
         if v:
             pins[-1]["v"], pins[-1]["vl"] = v["id"], 1 if v.get("long") else 0
@@ -1206,8 +1229,9 @@ def refresh_home():
     deals = "".join(f'\n    <li><a class="item big" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(t)}<span aria-hidden="true">→</span></a></li>'
                     for t, sub, q in DEALS)
     deals_sec = (f'<section class="group" id="deals"><h2>🔥 Black Friday deals on Amazon</h2><p>Reviewed {DEALS_CHECKED} · no prices quoted, Amazon shows the current price · '
-                 f'<a href="/guides/gta-6-deals/" style="color:#00e5d2">every real GTA 6 deal</a></p><ul class="links">{deals}\n  </ul>'
-                 '<p style="font-size:13px;opacity:.75">Affiliate links: as an Amazon Associate we earn from qualifying purchases, at no extra cost to you.</p></section>')
+                 f'<a href="/guides/gta-6-deals/" style="color:#00e5d2">every real GTA 6 deal</a></p>'
+                 '<p style="font-size:13px;opacity:.75">Affiliate links: As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>'
+                 f'<ul class="links">{deals}\n  </ul></section>')  # Nov 29: disclosure before the links, Amazon's exact wording
     newest = [g for g in GUIDES if g[0] not in ("gta-6-launch-live", "gta-6-map-leonida-places")][:5]
     def short(title):  # "GTA 6 Streaming Records: Most-Watched..." -> "GTA 6 Streaming Records"
         head = title.split(":")[0].strip()

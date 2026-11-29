@@ -13,17 +13,19 @@
                 layers: "Capas y búsqueda", copy: "Copiar enlace", copied: "¡Enlace copiado!", full: "Pantalla completa",
                 tap: "Toca el mapa para moverlo", watch: "Ver nuestro video", guide: "Ver la guía en video",
                 fav: "Guardar", faved: "Guardado", favs: "Solo guardados", today: "🎯 Lugar del día",
-                tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro"}
+                tomorrow: "Mañana hay otro", todayDone: "¡Ya lo encontraste! Mañana hay otro",
+                chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
                 copied: "Link copied!", full: "Full screen", tap: "Tap the map to move it", watch: "Watch our video",
                 guide: "Watch the video guide", fav: "Save", faved: "Saved", favs: "Only saved", today: "🎯 Today's spot",
-                tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow"};
-  var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved";
+                tomorrow: "A new one tomorrow", todayDone: "You found it! A new one tomorrow",
+                chap: "My chapter", chapAll: "All", needs: "From Chapter"};
+  var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
-  var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false;
+  var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false, myChap = load(CHAP, 0);
 
   var map = L.map(el, {crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.25, zoomDelta: 0.5,
                        wheelPxPerZoomLevel: 90, attributionControl: true});
@@ -65,7 +67,7 @@
     var start = (day * 7) % tracked.length;
     for (var i = 0; i < tracked.length; i++) {
       var p = tracked[(start + i) % tracked.length];
-      if (!found[p.id]) return {p: p, done: false};
+      if (!found[p.id] && !(myChap && p.ch && p.ch > myChap)) return {p: p, done: false};
     }
     return {p: tracked[start], done: true};
   }
@@ -73,7 +75,7 @@
     var f = !!found[p.id], t = todaySpot();
     return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
       "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
-      (p.when ? "<br><i>" + p.when + "</i>" : "") + watchHtml(p) +
+      (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
       "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
       '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
       '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button>";
@@ -94,7 +96,8 @@
       var m = markers[p.n], f = !!found[p.id];
       if (f && !NOTRACK[p.cat]) n++;
       var hay = (p.t + " " + p.d + " " + (p.k || "")).toLowerCase();
-      var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && (!query || hay.indexOf(query) >= 0);
+      var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && !(myChap && p.ch && p.ch > myChap) &&
+        (!query || hay.indexOf(query) >= 0);
       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
       if (!show && layers[p.cat].hasLayer(m)) layers[p.cat].removeLayer(m);
       var ic = m.getElement && m.getElement();
@@ -162,7 +165,10 @@
           c.color + '"></i>' + c.name + '<small data-cnt="' + c.id + '"></small></label>';
       }).join("") + '<div class="vrprog"><b class="vrcount"></b><button type="button" class="vrbtn vrnext" data-next>' + T.next +
       '</button><label><input type="checkbox" data-hide>' + T.hide + '</label><label><input type="checkbox" data-onlyfav>★ ' +
-      T.favs + '<small data-favcnt></small></label><button type="button" class="vrlink" data-reset>' +
+      T.favs + '<small data-favcnt></small></label>' + (D.pins.some(function (p) { return p.ch; }) ?
+      '<label>' + T.chap + ' <select data-chap aria-label="' + T.chap + '"><option value="0">' + T.chapAll + "</option>" +
+      [1, 2, 3, 4, 5, 6, 7].map(function (n) { return '<option value="' + n + '"' + (myChap === n ? " selected" : "") + ">" + n + "</option>"; }).join("") +
+      "</select></label>" : "") + '<button type="button" class="vrlink" data-reset>' +
       T.reset + "</button></div></div>";
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);
@@ -181,6 +187,7 @@
     box.addEventListener("change", function (e) {
       if (e.target.hasAttribute("data-hide")) { hideFound = e.target.checked; save(HIDE, hideFound); }
       else if (e.target.hasAttribute("data-onlyfav")) { onlyFav = e.target.checked; }
+      else if (e.target.hasAttribute("data-chap")) { myChap = +e.target.value; save(CHAP, myChap); }
       else { catOn[e.target.getAttribute("data-cat")] = e.target.checked; }
       refresh();
     });

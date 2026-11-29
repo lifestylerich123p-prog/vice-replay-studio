@@ -236,12 +236,13 @@
   {
    "key": "safehouses",
    "family": "map",
-   "title_en": "GTA 6 safehouse locations",
-   "title_es": "GTA 6: todas las CASAS que puedes comprar",
+   "title_en": "Can you buy houses in GTA 6?",
+   "title_es": "¿Se pueden comprar casas en GTA 6?",
    "search": [
-    "gta 6 safehouses",
-    "gta 6 houses to buy",
-    "gta 6 casas"
+    "can you buy houses in gta 6",
+    "gta 6 comprar casas",
+    "se podra comprar casas en gta 6",
+    "gta 6 safehouses"
    ],
    "keywords": [
     "buy a house",
@@ -253,13 +254,16 @@
    ],
    "place": null,
    "grid": null,
-   "claim_status": "theory",
+   "claim_status": "community-found",
    "sources": [
-    "https://gtabase.com/gta-6/properties/",
-    "https://gtaintel.com/news/gta-6-safehouses-properties-garages",
-    "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/"
+    "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+    "https://happygamer.com/gta-6-buy-property-garages-176990/",
+    "https://gta.guide/gta-6/guides/garages-and-safehouses",
+    "https://egamers.io/gta-6-buy-properties-safehouses-businesses/",
+    "https://www.6cheats.com/en/guides/gta-6-buy-houses-properties-real-estate",
+    "https://outputlag.com/guides/gta-6-safehouses/"
    ],
-   "status": "researching",
+   "status": "verified",
    "notes": "",
    "langs": [
     "en",
@@ -276,7 +280,13 @@
     "previous": "skip-time Short (safehouse bed)",
     "demand": "EN medium, ES medium-high ('comprar casas')"
    },
-   "checked": "2026-11-28"
+   "checked": "2026-11-29",
+   "research_nov29": {
+    "verified": "YES (guide-reported, search summaries): no houses, apartments or businesses for sale in STORY mode; safehouses come with the story (can't be bought); the only property you buy is garages, through the phone's Vice City Real Estate app (after the Chapter 2 mission 'Daily Driver', several guides). Sources: VGC (news) + HappyGamer + gta.guide + eGamers + 6cheats + outputlag. Never say anything about a future online mode.",
+    "conflicts": "gta6guide.fr lists 15 garages / 4 safehouses with different prices: outlier, not used",
+    "demand": "autocomplete Nov 29: ES 'gta 6 comprar casas', 'se podra comprar casas en gta 6'; EN 'can you buy houses in gta 6'",
+    "next": "Spanish-first Short (proposal in content/learn/proposals.json, produce Nov 30) + garages section in the vehicle guides (done Nov 29)"
+   }
   },
   {
    "key": "interactive-map-howto",
@@ -659,6 +669,49 @@
    ],
    "checked": "2026-11-29",
    "notes": "topicscan Nov 29: 'how to register car' and 'how to remove advanced tracker' (EN YouTube suggestions). Cluster: vehicle-ownership (sell = gta6-sell-cars-where)."
+  },
+  {
+   "key": "garages",
+   "family": "map",
+   "title_en": "How to buy a garage in GTA 6",
+   "title_es": "Cómo comprar garajes en GTA 6",
+   "search": [
+    "gta 6 garage locations",
+    "gta 6 garages explained",
+    "gta 6 garage space",
+    "gta 6 buy garage"
+   ],
+   "keywords": [
+    "garage",
+    "garages",
+    "garaje",
+    "garajes",
+    "real estate app"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+    "https://beebom.com/gta-6-garage-locations/",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/",
+    "https://www.ofzenandcomputing.com/all-gta-6-garage-locations-and-their-prices/",
+    "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"
+   ],
+   "status": "verified",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "research_nov29": {
+    "verified": "names of the 8 buyable garages agree across guides; prices 2+ guides agree on: Mitchell Auto Center $4,000 (cheapest), 7th Avenue Garage $12,000, Store 'N' Bolt $16,800, Atlantic Court Garage $40,000 (most expensive)",
+    "conflicting": "Persistence Road ($7,600 vs $9,500), Wyatt Motors ($21,600 vs $27,000, maybe a discount), Vela Rota Drive ($24,000 vs $30,000): say 'check the app'",
+    "single_source": "Bonita Court $34,000; locations (Mitchell = Kelly County east of Port Gellhorn, Store 'N' Bolt = Ambrosia, Atlantic Court = Ocean Beach: xboxplay only); storage capacity per garage: not found -> no map pins, no capacity claims yet",
+    "demand": "EN autocomplete: 'gta 6 garage locations', 'gta 6 garages explained', 'gta 6 garage space'"
+   },
+   "checked": "2026-11-29"
   }
  ],
  "spanish_seeds_2026_11_26": [

@@ -5,7 +5,7 @@ published Short: the most-viewed other public video on the same subject (shared 
 guide. Only videos YouTube reports as public are listed or suggested. Rows marked NEW/CHANGED are the only ones to do; tell the main chat when done
 (`python -m studio.related done <id>` or `done all`) so you're never asked again.
 
-## English channel (14 Shorts)
+## English channel (15 Shorts)
 
 | Status | Short | Video id | Set Related video to | Why |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ guide. Only videos YouTube reports as public are listed or suggested. Rows marke
 | NEW | Don't grind money in GTA 6 Chapter 1 (here's the catch) #G | vkvg5KPqb70 | n78uk6y2gKE (GTA 6 ATM Robbery Guide: Winch, Tow Truck ) | long tutorial on the same subject (money-making): its description links to the site guide |
 | NEW | GTA 6 clothing store location: buy clothes here 👕 #GTA6 #S | kKtexV69F-Q | YlVyesTxTZg (GTA 6 mask location: your first one is her) | same subject (character-customization, shops-services), 383 views |
 | NEW | GTA 6 has a giant crab: here's where 🦀 #GTA6 #Shorts | sZvpH1td1jU | nbxIU7S67c4 (GTA 6 Map: Every Secret and Exactly Where ) | long tutorial on the same subject (secrets-collectibles): its description links to the site guide |
+| NEW | GTA 6 easter eggs map: only the secrets, free 🥚 #GTA6 #Sho | QiHKVdGaVGs | nbxIU7S67c4 (GTA 6 Map: Every Secret and Exactly Where ) | long tutorial on the same subject (secrets-collectibles): its description links to the site guide |
 | NEW | GTA 6 mask location: your first one is here 🎭 #GTA6 #Short | YlVyesTxTZg | WvHbn0jE1Ms (GTA 6 barber shop location: the closest on) | same subject (character-customization, shops-services), 127 views |
 | NEW | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | iUMOzeRaG7A | n78uk6y2gKE (GTA 6 ATM Robbery Guide: Winch, Tow Truck ) | long tutorial on the same subject (money-making): its description links to the site guide |
 | NEW | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | CGAd-LB82d4 | YlVyesTxTZg (GTA 6 mask location: your first one is her) | same subject (shops-services), 383 views |
