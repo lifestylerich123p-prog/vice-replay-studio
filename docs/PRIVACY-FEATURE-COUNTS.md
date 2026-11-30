@@ -56,7 +56,9 @@ Cloudflare counter every page has. Nothing else is sent.
   captured, none sent. Fields: `bi, cls, eventType, fcp, firstContentfulPaint, firstPaint, lcp, location, memory, n,
   nt, ntapi, pageloadId, referrer, siteToken, st, startTime, timingsV2, ttfb, versions` = page URL, referrer, paint and
   load timings, a random per-page-load id, the site token and a few technical fields (`bi`, `memory`, `n`, `nt`, `st`,
-  `versions`: the next run logs sample values from the synthetic browser so their meaning can be confirmed). No spot
+  `versions`; sample values logged Nov 30 14:10 UTC from the synthetic browser: `bi` = browser engine + version and OS
+  version {"be":"Blink","bev":"131","bv":"131","ov":"7"}, `memory` = rounded JavaScript heap sizes, `nt` = navigation
+  type, `versions` = the counter's own version, `st`/`n` = small internal counters). No spot
   id, no saved progress, no cookie, no storage key besides the player's own progress; marking a spot sent only
   `/e/mark/`.
 - **How it's captured:** the "privacy-probe" step of tools/functional_check.js on GitHub Actions

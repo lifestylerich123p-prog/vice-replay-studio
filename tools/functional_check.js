@@ -42,7 +42,21 @@ async function context(browser, { mobile = false, found = null } = {}) {
   return ctx;
 }
 
+// A temporary server error (HTTP 5xx, e.g. GitHub Pages right after a deploy) gets ONE retry in a fresh session before
+// it counts as a failure (Nov 30: a single deploy-time 503 on a map resource opened an issue; bounded retries).
 async function run(name, browser, opts, fn) {
+  const before = checks.length, probs = problems.length;
+  await runOnce(name, browser, opts, fn);
+  const last = checks[checks.length - 1];
+  if (last && !last.ok && /status of 5\d\d/.test(last.error || '')) {
+    checks.splice(before); problems.splice(probs);
+    await runOnce(name, browser, opts, fn);
+    const again = checks[checks.length - 1];
+    again.note = (again.note || '') + (again.ok ? ' (passed on retry after a temporary 5xx)' : '');
+  }
+}
+
+async function runOnce(name, browser, opts, fn) {
   const ctx = await context(browser, opts);
   const page = await ctx.newPage();
   const errors = [];
