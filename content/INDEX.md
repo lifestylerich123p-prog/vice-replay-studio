@@ -25,8 +25,11 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-11-29 | gta6-tracker-promo | Short |  | - |
 | 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | - |
+| 2026-11-29 | gta6-progress-tutorial | Short |  | - |
 | 2026-11-29 | gta6-photo-mode-how | Short | GTA 6: How to Open Photo Mode (Photo Studio) | - |
+| 2026-11-29 | gta6-map-walkthrough | Short |  | - |
 | 2026-11-29 | gta6-keep-stolen-car | Short | How to Keep a Stolen Car in GTA 6 | - |
 | 2026-11-28 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
 | 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Stolen Cars (Moses, Port Gellhorn) | - |
@@ -171,71 +174,73 @@ Read this first instead of searching the repo.
 ## Channel uploads (from the last learn run)
 | YouTube id | Title | Views |
 |---|---|---|
-| yBc7KGUJWsc | GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | 698 |
-| UEZZx84mzQI | GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts | 337 |
-| aYBokm3TIYE | LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 9637 |
-| CGAd-LB82d4 | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1220 |
+| nfn91uxsX2k | Track your GTA 6 discoveries for free (no account) | 64 |
+| aYBokm3TIYE | LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 9656 |
+| yBc7KGUJWsc | GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | 966 |
 | oYqPC06109w | Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy | 5331 |
-| YlVyesTxTZg | GTA 6 mask location: your first one is here 🎭 #GTA6 #Shorts | 383 |
-| Isga_2KMNTc | Rockstar's games ranked: Red Dead 2 isn't S tier 😤 #GTA6 #Shorts | 288 |
+| CGAd-LB82d4 | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1251 |
+| UEZZx84mzQI | GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts | 389 |
+| kKtexV69F-Q | GTA 6 clothing store location: buy clothes here 👕 #GTA6 #Shorts | 201 |
+| YlVyesTxTZg | GTA 6 mask location: your first one is here 🎭 #GTA6 #Shorts | 423 |
+| Isga_2KMNTc | Rockstar's games ranked: Red Dead 2 isn't S tier 😤 #GTA6 #Shorts | 396 |
 | ty0KP7MLaKU | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Shorts | 1858 |
-| sZvpH1td1jU | GTA 6 giant crab location + password 🦀 #GTA6 #Shorts | 197 |
-| Ocu-HYE9Ygw | GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts | 403 |
-| iUMOzeRaG7A | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | 198 |
-| WvHbn0jE1Ms | GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts | 127 |
+| sZvpH1td1jU | GTA 6 giant crab location + password 🦀 #GTA6 #Shorts | 290 |
 | b4pWGuZNPJY | GTA 6 already made $1.65 BILLION #GTA6 #Shorts | 1380 |
+| QiHKVdGaVGs | GTA 6 easter eggs map: only the secrets, free 🥚 #GTA6 #Shorts | 37 |
 | uCNHbnOqgs0 | IShowSpeed teared up over his family's name in GTA 6 #GTA6 #Shorts | 1192 |
+| WvHbn0jE1Ms | GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts | 236 |
+| Ocu-HYE9Ygw | GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts | 403 |
 | Z8jQK8nZ1cQ | GTA 6 on PS5 vs PS5 Pro: the verdict is in #GTA6 #Shorts | 1189 |
-| OliGdX-eRFY | GTA protagonists ranked: CJ isn't S tier 😤 #GTA6 #Shorts | 272 |
 | DG_MpuSMDV8 | GTA 6 is already OUT in New Zealand (the catch) #GTA6 #Shorts | 1307 |
 | vlPV5Yre8T8 | GTA 6 cheats are real... but there's a catch #GTA6 #Shorts | 1172 |
 | YKR0s2dWJ8o | GTA 6 NZ trick: 18 hours early? #GTA6 #Shorts | 1344 |
+| iUMOzeRaG7A | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | 233 |
 | jQbv5GPR3dk | GTA 6 tier list: Vice City is only B tier #GTA6 #Shorts | 617 |
-| Eikozi0uFec | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 #shorts | 1009 |
 | S5L5Mah6LIU | GTA 6 just got a 99 on Metacritic #GTA6 #Shorts | 1075 |
 | _5ZWAUY75y4 | Lucia's actress is CONFIRMED before launch #GTA6 #Shorts | 1223 |
-| Egb3otGWJIg | The first person to finish GTA 6 wasn't IShowSpeed #GTA6 #Shorts | 662 |
-| ChmiOLulOvo | GTA 6: where to find Paul Walker's car 🏎️ #GTA6 #Shorts | 303 |
+| Eikozi0uFec | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 #shorts | 1009 |
+| OliGdX-eRFY | GTA protagonists ranked: CJ isn't S tier 😤 #GTA6 #Shorts | 294 |
 | Wl6K3f5FtVU | GTA 6 says NOT ENOUGH SPACE? Do this first #GTA6 #Shorts | 981 |
+| Egb3otGWJIg | The first person to finish GTA 6 wasn't IShowSpeed #GTA6 #Shorts | 663 |
 | gvIH1aLtJuc | IShowSpeed heads to New Zealand for GTA 6? #GTA6 #Shorts | 1001 |
-| sEg8EWL2XPA | GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 #Shorts | 278 |
 | DBlAdqc1orw | GTA 6 is OUT: do these 3 things first #GTA6 #Shorts | 834 |
+| ChmiOLulOvo | GTA 6: where to find Paul Walker's car 🏎️ #GTA6 #Shorts | 303 |
 | 6bPAn80dKno | 7 MILLION people watched GTA 6 at once #GTA6 #Shorts | 779 |
+| sEg8EWL2XPA | GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 #Shorts | 279 |
 | Y4AT3Y4kcmg | GTA 6 at 9 PM the night before? #GTA6 #Shorts | 798 |
 | vkvg5KPqb70 | Don't grind money in GTA 6 Chapter 1 (here's the catch) #GTA6 #Shorts | 580 |
 | aU1Js-p-FCo | Every GTA ranked by sales: GTA 5 is alone #GTA6 #Shorts | 189 |
 | 9lTZNbwbSec | GTA 6 physical edition has NO DISC #GTA6 #Shorts | 402 |
 | bVoHzywwvgc | IShowSpeed beat GTA 6 in 52 HOURS... then lost his save #GTA6 #Shorts | 268 |
-| 4EuMnzlLKTY | Rockstar's boss just broke his silence on GTA 6 #GTA6 #Shorts | 374 |
-| Zb40bCmejBQ | GTA 6's first trailer STILL wins (309M views) #GTA6 #Shorts | 109 |
+| 4EuMnzlLKTY | Rockstar's boss just broke his silence on GTA 6 #GTA6 #Shorts | 375 |
 | xvudsg_o6ow | GTA 6 just got nominated for GAME OF THE YEAR #GTA6 #Shorts | 353 |
 | wPPhLBHS7-M | GTA 6 in 3 days: what you need to know #GTA6 #Shorts | 379 |
-| xvA4O2ytSnE | GTA 6 locks 5 shops behind the $100 edition #GTA6 #Shorts | 167 |
-| zfjEiiiQdJk | GTA 6 Black Friday deals have a catch #GTA6 #Shorts | 183 |
-| KlelqBLnEUI | GTA 6 made $3.79 BILLION in ONE day (official) #GTA6 #Shorts | 199 |
+| Zb40bCmejBQ | GTA 6's first trailer STILL wins (309M views) #GTA6 #Shorts | 110 |
+| xvA4O2ytSnE | GTA 6 locks 5 shops behind the $100 edition #GTA6 #Shorts | 168 |
 | ZUcedkldfsE | Kai Cenat's 130 HOUR GTA warm-up is over #GTA6 #Shorts | 277 |
 | pcoMWOraJA4 | GTA 6 Unlock Time in Every Time Zone (US, UK, EU, Australia) | 297 |
-| K9Ii3rntcog | GTA 6 is the CHEAPEST GTA ever (inflation) #GTA6 #Shorts | 102 |
-| fckK4qbyd48 | GTA 6's Platinum trophy is already taken #GTA6 #Shorts | 69 |
-| yU-xKsoUdbM | GTA 6 won't let you replay missions #GTA6 #Shorts | 173 |
+| zfjEiiiQdJk | GTA 6 Black Friday deals have a catch #GTA6 #Shorts | 183 |
+| KlelqBLnEUI | GTA 6 made $3.79 BILLION in ONE day (official) #GTA6 #Shorts | 199 |
 | yKISW4fJj3Y | Those GTA 6 cheat codes are FAKE #GTA6 #Shorts | 240 |
+| K9Ii3rntcog | GTA 6 is the CHEAPEST GTA ever (inflation) #GTA6 #Shorts | 103 |
+| yU-xKsoUdbM | GTA 6 won't let you replay missions #GTA6 #Shorts | 173 |
 | DIFRHVF6T0E | YouTube is streaming GTA 6 for 24 HOURS #GTA6 #Shorts | 254 |
+| fckK4qbyd48 | GTA 6's Platinum trophy is already taken #GTA6 #Shorts | 68 |
 | uvWNXugdvSo | 4 things GTA 5 had that GTA 6 doesn't #GTA6 #Shorts | 130 |
 | fmE0eA1ayf4 | GTA 6's hacker got 7 years, then walked free 😳 #GTA6 #Shorts | 47 |
-| h9gMGI8gUiU | GTA 6 cops remember your outfit #GTA6 #Shorts | 26 |
 | kLxIVUzSOaI | GTA 6 Is More Than Vice City! 🌴 6 Locations to Explore | 175 |
-| LYmF6sSQtYE | GTA 6 beat every Rockstar game's review score #GTA6 #Shorts | 41 |
 | Rt18FhG-DYk | GTA 6 details: the video game store going bust #GTA6 #Shorts | 76 |
 | rhf1qryjRSM | Rockstar sent GTA 6 packages to streamers #GTA6 #Shorts | 98 |
 | -C9KX5Afwgw | GTA 6 New Zealand Trick: Play Early or Risk Your Account? | 106 |
+| h9gMGI8gUiU | GTA 6 cops remember your outfit #GTA6 #Shorts | 26 |
+| LYmF6sSQtYE | GTA 6 beat every Rockstar game's review score #GTA6 #Shorts | 41 |
+| Aln9RLi-KjY | GTA 6 fans paid $100, not $80. Here's why #GTA6 #Shorts | 12 |
 | jVcY1N4bBHU | GTA 6 update 1.002.002: every fix #GTA6 #Shorts | 29 |
 | kQ_OUxG_GYk | GTA 6: 39 million PS5 players in 4 days #GTA6 #Shorts | 31 |
-| Aln9RLi-KjY | GTA 6 fans paid $100, not $80. Here's why #GTA6 #Shorts | 12 |
+| kSufP4pt08I | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | 7 |
 | pPYdMlKMaEI | GTA 6 isn't in PlayStation's Black Friday sale #GTA6 #Shorts | 12 |
-| kSufP4pt08I | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | 6 |
-| GjhaJdjHR4Q | GTA 6 Is Bigger Than Vice City: 6 Places to Know | 18 |
-| nbxIU7S67c4 | GTA 6 Map: Every Secret and Exactly Where to Find It | 0 |
-| n78uk6y2gKE | GTA 6: How to Rob ATMs With a Winch, Step by Step | 0 |
+| nbxIU7S67c4 | GTA 6 Map: Every Secret and Exactly Where to Find It | 1 |
+| n78uk6y2gKE | GTA 6: How to Rob ATMs With a Winch, Step by Step | 1 |
 | EJOdYW3sx44 | GTA 6's First Week in 2 Minutes (No Spoilers) | 1 |
 | rHaMTePDRUQ | GTA 6 Is Almost Twice as Long as GTA 5 (No Spoilers) | 0 |
 | S_H61BzbFKA | GTA 6 Black Friday: What's Actually Worth Buying | 2 |
@@ -243,6 +248,7 @@ Read this first instead of searching the repo.
 | x8C9oncanac | LACY got tackled mid-robbery in GTA 6 😳😭 #LACY #GTA6 #Shorts | 2 |
 | c_l7udfLNnk | LACY vs a GTA 6 shark 🦈😳 #LACY #GTA6 #shortsyoutube | 8 |
 | vJDnv7_7Hcs | GTA 6 in 3 Days: Exact Unlock Time & 212GB Download | 5 |
+| GjhaJdjHR4Q | GTA 6 Is Bigger Than Vice City: 6 Places to Know | 18 |
 | YqnShunG7WY | GTA 6 Survival Guide: 7 Things to Do Before You Play | 15 |
 
 ## Website guides
