@@ -133,7 +133,7 @@
    "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
    "proposed": "2026-11-30",
    "produce_on": null,
-   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "status": "RESERVE READY (not booked)",
    "id": "es-ps4-xbox-one",
    "slug": "gta6-ps4-xbox-one-es",
    "lang": "es",
@@ -159,7 +159,18 @@
    "website": "/es/guias/donde-se-puede-jugar-gta-6/ (site_target_es; counted link /v/gta6-ps4-xbox-one-es-es/ by the sitelinks convention)",
    "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts); search-led, so slow and steady rather than a feed spike",
    "production": "free: Piper es_MX voice (new respelling 'Xbox One' -> 'Équisbox Uan', bounded test 2/2), official screenshots + lettering cards, no gameplay needed; 0 credits",
-   "primary": "search-demand"
+   "primary": "search-demand",
+   "reserve": {
+    "rendered": "output/gta6-ps4-xbox-one-es/gta6-ps4-xbox-one-es-short-es.mp4",
+    "episode": "episodes/gta6-ps4-xbox-one-es.json",
+    "sha256": "65fb5e7ecd66a1adaea280128df520d5997b047d538cd097ac8052b95ee09f13",
+    "duration_s": 24.35,
+    "voice": "piper:es_MX-claude-high (free, local); pronounce_check --whisper: 7/7 lines heard, no BLOCK/LISTEN",
+    "vice_publish": "no blockers (QC PASSED: 0 fail, 0 warn; captions 5% WER; -14.0 LUFS); advice: 58 words, target 35-55",
+    "gate_at_2026-12-18": "BLOCKED (youtube-es, 2026-12-18 12:30 PM): (1) 'English words on the Spanish Short's screen': a false positive on the console name 'Xbox One' (the detector's word list has 'one'; adding 'xbox one' to _NAMES in studio/approvals.py clears it, dry-checked without changing the file); (2) facts not re-checked before posting: needs `python -m studio.approvals factcheck` within 2 days of the slot (expected for a reserve)",
+    "site_link": "description links vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ directly: studio.sitelinks.wants_link() is False for this es_only tutorial (no EN site_target, category not location/map_tutorial/secrets), so no /v/gta6-ps4-xbox-one-es-es/ page would be built",
+    "checked": "2026-11-30"
+   }
   },
   {
    "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
