@@ -1,4 +1,4 @@
-# Owner checklist: one list, highest impact first (updated 2026-11-30, 3:45 PM ET)
+# Owner checklist: one list, highest impact first (updated 2026-11-30, 4:30 PM ET)
 
 Only things the system can't do (owner login, no API, or a decision). Each item says why it matters with today's
 numbers. Tell the main chat "done: <number>" and it is checked and ticked; nothing is marked done until verified.
@@ -37,7 +37,7 @@ https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → 
 0 Spanish pages had search impressions in 28 days (not proof they aren't indexed). https://search.google.com/search-console
 → vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`; then URL inspection → "Request indexing" for
 https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ ,
-https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). Steps: docs/SEARCH-CONSOLE-STEPS.md.
+https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). **Amazon first:** also https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ and https://vicereplay.com/guides/gta-6-gift-guide/ (our two buying pages just off Google's first page, position ~11; both updated Nov 30). Steps: docs/SEARCH-CONSOLE-STEPS.md.
 
 ### 5. Allow the research sites (one change, 2 min)
 Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains
@@ -60,9 +60,11 @@ Each one is read-only, to check a claim at its original source (several summarie
 | `game8.co` | Game8 (guide site) | store menus, mask list, prices shown in game |
 | `www.powerpyx.com` | PowerPyx (guide site) | store counts and locations, luxury watches |
 
-### 6. Amazon Associates: report export (5 min)
-Revenue stays "unavailable" until Amazon's own export is imported; Amazon reviews the account after 3 shipped sales
-within 180 days of sign-up. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
+### 6. Amazon Associates: sign-up date + report export (5 min), our top revenue priority
+**Tell the main chat your sign-up date** (Associates Central; the deadline is that date + 180 days, and we don't know it):
+just the date and the qualifying-sales count, no IDs. Revenue stays "unavailable" until Amazon's own export is imported;
+Amazon reviews the account after 3 shipped sales within 180 days of sign-up (Nov 29 snapshot: 40 clicks, 1 ordered,
+0 shipped). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
 docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 
 ## Then (quality and reach)
