@@ -403,7 +403,10 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         eng = english_on_spanish(segs)  # owner Nov 29: "THE AIRPORT" reached a Spanish render
         if eng:
             block.append("English words on the Spanish Short's screen: " + "; ".join(eng[:3]))
-        cfg_voice = json.loads((ROOT / "config" / "channel.json").read_text()).get("voice_es")
+        try:
+            cfg_voice = json.loads((ROOT / "config" / "channel.json").read_text()).get("voice_es")
+        except (OSError, ValueError):
+            cfg_voice = "piper:es_MX"                     # the channel's default free voice
         unclear = piper_unclear(segs, ep.get("voice_es") or cfg_voice)   # lesson L-piper-guias (Nov 30)
         if unclear:
             block.append("Spanish narration the free voice can't say clearly: " + "; ".join(unclear[:2]))
