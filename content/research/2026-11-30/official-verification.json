@@ -1,0 +1,1517 @@
+{
+ "date": "2026-11-30",
+ "scope": "Official-page verification of platform/cloud, Vintage Vice City Pack, console storage + gifting, cheats, property/outfit claims for vicereplay.com guides.",
+ "method": "curl -sL --max-time 30 from the session; HTML stripped with python re + html.unescape. Newswire article bodies: the same public GET the Newswire page makes: https://graph.rockstargames.com/?origin=https://www.rockstargames.com&operationName=NewswirePost&variables={locale:en_us,id_hash}&extensions={persistedQuery:{version:1,sha256Hash:555658813abe5acc8010de1a1feddd6fd8fddffbdc35d3723d4dc0fe4ded6810}} (hash = sha256 of the printed query from the modules-core-newswire-article 18.1.2 bundle with Apollo's __typename transform; worked on the first request; no credentials or cookies). Xbox Store facts not printed on the page come from the page's own __PRELOADED_STATE__ (marked 'store data').",
+ "counts": {
+  "claims": 31,
+  "upgraded": 12,
+  "downgraded_or_corrected": 1,
+  "unchanged": 17,
+  "new": 1,
+  "edits": 34
+ },
+ "claims": [
+  {
+   "id": 1,
+   "claim": "GTA 6 is only on PS5 and Xbox Series X|S (no native PS4, PC, Switch 2 or phone version)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6",
+    "trucos-gta-6",
+    "gta-6-gift-guide"
+   ],
+   "prior_class": "official-direct",
+   "new_class": "official-direct",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Grand Theft Auto VI will only be playable on PlayStation 5 consoles. It will not be available for PlayStation 4 consoles."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire (body via the public graph.rockstargames.com NewswirePost GET)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S."
+    }
+   ],
+   "note": "Re-confirmed; PlayStation now adds a direct no-PS4 statement.",
+   "edit_ns": []
+  },
+  {
+   "id": 3,
+   "claim": "Xbox One can play GTA 6 through Xbox Cloud Gaming, at Xbox Series S graphics settings (A1+A2)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6",
+    "trucos-gta-6",
+    "gta-6-gift-guide"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE (+ correction on gift guide)",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+     "publisher": "Rockstar Newswire, Nov 10 (body via the public graph.rockstargames.com NewswirePost GET)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "available via XBOX Cloud Gaming on XBOX Series X|S and XBOX One consoles, utilizing XBOX Series S graphics settings."
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire, Nov 10",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Grand Theft Auto VI will be playable on day one through XBOX Cloud Gaming on XBOX One and XBOX Series X|S"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire, Nov 10",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "The game uses XBOX Series S graphics settings when cloud-streamed with XBOX Cloud Gaming."
+    }
+   ],
+   "note": "Two first-hand official sources (Rockstar + Xbox). The gift guide still says there is no Xbox One version and answers 'No' to 'Does GTA 6 work on Xbox One?': corrected.",
+   "edit_ns": [
+    1,
+    2,
+    6,
+    13,
+    18,
+    19,
+    26
+   ]
+  },
+  {
+   "id": 4,
+   "claim": "You must own/buy the game to stream it; GTA 6 is not in Game Pass (A3)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE",
+   "opened": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire, Nov 10",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Grand Theft Auto VI must be purchased separately."
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire, Nov 23",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "a copy of Grand Theft Auto VI from the XBOX Store is required"
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Store data: includedWithPassesProductIds = [] and passMetadataByPassProductId = {} for product 9P3H4968GRSM (no Game Pass badge on the page)."
+    }
+   ],
+   "note": "'Not in Game Pass' rests on 'must be purchased separately' plus the store listing showing no pass; no sentence literally says 'not in Game Pass'.",
+   "edit_ns": [
+    1,
+    2,
+    4,
+    13,
+    14,
+    19,
+    26
+   ]
+  },
+  {
+   "id": 5,
+   "claim": "Cloud streaming only to Xbox consoles, not PC/phone/TV (A4)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE",
+   "opened": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Play with: Cloud Gaming on XBOX Consoles; XBOX Series X|S (store data availableOn: CloudStreamableOnConsole, XboxSeriesX)"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire, Nov 23",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "streaming it straight from the cloud to your XBOX One, or XBOX Series X|S"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire, Nov 10",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Cloud gaming availability, purchasing options, supported devices, account eligibility, and features may vary by market and device."
+    }
+   ],
+   "note": "Xbox names only consoles for cloud play; it never says 'not on phone/TV' in words, and its footnote says devices may vary. Matthew Ball's no-PC quote is still secondary (not opened).",
+   "edit_ns": [
+    7,
+    16
+   ]
+  },
+  {
+   "id": 6,
+   "claim": "Cloud hour caps per Game Pass tier",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE (cap only; per-tier split still unconfirmed)",
+   "opened": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire, Nov 23",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Select Game Pass plans include a monthly allotment of up to 15 play hours, and you can buy more cloud playtime"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire, Nov 10",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "players in supported markets can buy cloud playtime to stream supported games without a Game Pass subscription."
+    }
+   ],
+   "note": "Official: 'up to 15 hours' on select plans + buyable playtime. The 15/10/5 per-tier figures in the press are still not official; don't print them.",
+   "edit_ns": [
+    5
+   ]
+  },
+  {
+   "id": 7,
+   "claim": "Remote Play is supported on PlayStation and Xbox (which devices) (A5)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE (Xbox devices official; PlayStation devices still general platform behaviour)",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+     "publisher": "Rockstar Newswire, Nov 10 (body via the public graph.rockstargames.com NewswirePost GET)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "GTAVI will also fully support Remote Play on PlayStation and XBOX."
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire, Nov 23",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "stream gameplay directly from your XBOX Series X|S console to devices you already own, like your mobile phone, laptops, PCs"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire, Nov 23",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Play from mobile device: From your browser go to play.xbox.com/remoteplay"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Remote Play supported"
+    }
+   ],
+   "note": "Xbox Remote Play is from Xbox Series X|S (not Xbox One); phone via browser, PC/handheld via the Xbox PC app. PlayStation's page names no devices.",
+   "edit_ns": [
+    10,
+    11,
+    15,
+    16
+   ]
+  },
+  {
+   "id": 2,
+   "claim": "No PlayStation cloud streaming has been announced for GTA 6 (A6)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct",
+   "verdict": "CORRECT (official text contradicts the page)",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation (compatibility notice on the GTA VI page)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "PS5 and PS Portal cloud streaming supported only with Premium subscription"
+    }
+   ],
+   "note": "PlayStation's own GTA VI page lists cloud streaming on PS5 and PS Portal with PlayStation Plus Premium. Not on PS4. Rockstar's posts mention only Xbox Cloud Gaming, but nothing official denies PS cloud. Suggest adding 'no se ha anunciado en la nube de PlayStation' to content/learn/cut-claims.json.",
+   "edit_ns": [
+    3,
+    8,
+    9,
+    12
+   ]
+  },
+  {
+   "id": 8,
+   "claim": "Page note/sources: Xbox Wire announcement (previously unopened)",
+   "pages": [
+    "donde-se-puede-jugar-gta-6"
+   ],
+   "prior_class": "unconfirmed",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE",
+   "opened": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "publisher": "Xbox Wire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19 (title; published 2026-11-10 15:45 UTC)"
+    }
+   ],
+   "note": "Exists and was read; it can go back into 'sources' (see sources_add).",
+   "edit_ns": [
+    17
+   ]
+  },
+  {
+   "id": 22,
+   "claim": "Vintage Vice City Pack: only with purchases by Nov 19 vs still sold as an add-on",
+   "pages": [
+    "tiendas-de-ropa-gta-6",
+    "comprar-casas-gta-6",
+    "gta-6-character-customization",
+    "gta-6-gift-guide",
+    "site/live.json"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE (both true: free with purchase through Nov 19, sold separately since Nov 20)",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire, Nov 19 (body via the public graph.rockstargames.com NewswirePost GET)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Today's the last day to get the Vintage Vice City Pack and a free month of GTA+ ... included with purchase."
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store (GTA VI)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Purchase prior to 19 November 2026 23:59:59 to receive: -The Vintage Vice City Pack -One Month of GTA+"
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "publisher": "Xbox Store (Vintage Vice City Pack; price shown, schema.org InStock)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Release date 11/20/2026 ... This content requires a game (sold separately)."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Add-Ons ... Grand Theft Auto VI: Vintage Vice City Pack, PS5, Item (price shown)"
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/ultimate-edition",
+     "publisher": "Rockstar (same HTML as /VI; 'Buy Add-On' links to the Xbox Store pack page and PS Store CONTENTPACK00001)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Digital Add-On Vintage Vice City Pack. Purchase this add-on to get unique benefits that flash back to when the neon burned brightest."
+    }
+   ],
+   "note": "Both stores show a price; site rule = no typed prices, so the edits say 'sold separately' only. Side finding: PlayStation's US page showed the Ultimate Edition Upgrade price as 'Unavailable' (Xbox lists it). The free-bonus wording: Rockstar says 'included with purchase' (not 'digital only'); Xbox's text is a store SKU so digital by nature.",
+   "edit_ns": [
+    20,
+    27,
+    28,
+    29,
+    32
+   ]
+  },
+  {
+   "id": 23,
+   "claim": "Vintage pack contents: Jason's pastel linen suit, Lucia's red sequin dress, '55 Vapid Stanier + Shore Court garage",
+   "pages": [
+    "tiendas-de-ropa-gta-6",
+    "comprar-casas-gta-6",
+    "gta-6-character-customization"
+   ],
+   "prior_class": "official-direct",
+   "new_class": "official-direct",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "publisher": "Xbox Store (Rockstar's text)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Jason's effortlessly chic linen suit in vintage pastel ... Lucia's red sequin mini dress and curls."
+    }
+   ],
+   "note": "Re-confirmed on the Xbox Store listing too.",
+   "edit_ns": []
+  },
+  {
+   "id": 38,
+   "claim": "PS5 M.2 SSD: PCIe Gen4 NVMe, 250 GB-8 TB, heatsink required",
+   "pages": [
+    "gta-6-gift-guide",
+    "site/gear-advisor.json"
+   ],
+   "prior_class": "search-summary-only (gear-advisor note: read via summaries Nov 29)",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "publisher": "PlayStation Support",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Interface PCI-Express Gen4x4 supported M.2 NVMe SSD (Key M) ... Storage space 250 GB - 8 TB"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "publisher": "PlayStation Support",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Do not use an M.2 SSD without a heat-dissipation mechanism, such as a heat sink or heat transfer sheet."
+    }
+   ],
+   "note": "Also: form factors 2230-22110, thickness up to 11.25 mm, 5,500 MB/s recommended, M.2 SATA not supported, covers CFI-1000 and CFI-2000/7000 (incl. PS5 Pro). gear-advisor lines match exactly.",
+   "edit_ns": [
+    22,
+    23,
+    33,
+    34
+   ]
+  },
+  {
+   "id": 39,
+   "claim": "PS5 USB extended storage stores PS5 games but can't play them",
+   "pages": [
+    "gta-6-gift-guide",
+    "site/gear-advisor.json"
+   ],
+   "prior_class": "search-summary-only (gear-advisor note)",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "publisher": "PlayStation Support",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "PlayStation 5 games can't be played directly from USB extended storage, so make sure to copy PS5 game data back"
+    }
+   ],
+   "note": "Also official: SuperSpeed USB 5 Gbps+, 250 GB-8 TB, no hubs, one drive at a time, PS4 games play from it.",
+   "edit_ns": [
+    22,
+    33,
+    34
+   ]
+  },
+  {
+   "id": 40,
+   "claim": "Xbox Series X|S: only the Storage Expansion Card (or internal SSD) plays Series X|S games; USB stores them",
+   "pages": [
+    "gta-6-gift-guide",
+    "site/gear-advisor.json"
+   ],
+   "prior_class": "search-summary-only (gear-advisor note)",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE (via Xbox Wire, not support.xbox.com)",
+   "opened": [
+    {
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+     "publisher": "Xbox Wire, Sep 24 2020 (table)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Plays games optimized for Xbox Series X|S: USB 3.1 HDD/SSD No; Seagate Expansion Card Yes"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+     "publisher": "Xbox Wire, Sep 24 2020",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "You can also use USB 3.1 storage to store next generation games"
+    },
+    {
+     "url": "https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage",
+     "publisher": "Xbox Support (not readable)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "App shell only: article text loads from content.support.xboxlive.com, not an allowed host (not tried)."
+    }
+   ],
+   "note": "Official but dated (2020). support.xbox.com could not be read.",
+   "edit_ns": [
+    22,
+    33,
+    34
+   ]
+  },
+  {
+   "id": 41,
+   "claim": "How to gift a digital game (PlayStation / Xbox)",
+   "pages": [
+    "gta-6-gift-guide"
+   ],
+   "prior_class": "not on page",
+   "new_class": "official-direct (PlayStation) / unconfirmed (Xbox)",
+   "verdict": "NEW (optional addition)",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Yes - PlayStation Store gift cards are the go-to way of gifting digital games on PS5, PS5 Pro and PS4."
+    },
+    {
+     "url": "https://support.xbox.com/en-US/help/subscriptions-billing/buy-games-apps/buy-digital-games-as-gifts",
+     "publisher": "Xbox Support (not readable)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "App shell only; article text not reachable (content.support.xboxlive.com)."
+    }
+   ],
+   "note": "Xbox store pages carry gifting feature flags but no readable how-to; don't write Xbox gifting steps yet.",
+   "edit_ns": [
+    24
+   ]
+  },
+  {
+   "id": 42,
+   "claim": "GTA 6 install size",
+   "pages": [
+    "gta-6-gift-guide"
+   ],
+   "prior_class": "search-summary-only ('reportedly up to 212 GB')",
+   "new_class": "official-direct",
+   "verdict": "UPGRADE + wording fix ('at least 212 GB on PS5', not 'up to')",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Get ready by clearing a minimum of 212GB of storage space on your PlayStation 5."
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store (catalog data)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Store data: maxInstallSize 225331556352 bytes (= 209.9 GiB, about 210 GB as a console counts it); not printed as page text."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No install size in the Pre-Load post."
+    }
+   ],
+   "note": "Rockstar states no size. Out of scope but flagged: gta-6-xbox-storage-size / gta-6-xbox-almacenamiento attribute '212 GB' to 'Rockstar's pre-load guidance' for PS5 and Xbox; officially 212 GB is PlayStation's PS5 figure; Xbox store data (~209.9 GiB) matches the '~210 GB on the console' reports.",
+   "edit_ns": [
+    21,
+    25
+   ]
+  },
+  {
+   "id": 9,
+   "claim": "Cheats work only after the main story; most also need their own challenge",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 10,
+   "claim": "Activation: D-pad up opens the phone, hold L1 and press R1 (LB/RB), then the sequence",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 11,
+   "claim": "No saving while a cheat is active",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "conflicting",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 12,
+   "claim": "Trophies/achievements off for the session; reload a save to get them back",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "conflicting",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 13,
+   "claim": "$250,000 cheat money isn't kept",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 14,
+   "claim": "61 cheats in total",
+   "pages": [
+    "trucos-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat, save or trophy text on Rockstar's VI page."
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "publisher": "Rockstar Newswire",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "No cheat text in any of the 5 GTA VI Newswire posts read (Nov 9, 10, 19, 20, 23)."
+    },
+    {
+     "url": "https://support.rockstargames.com/",
+     "publisher": "Rockstar Support (not reachable)",
+     "http": 0,
+     "accessed": "2026-11-30",
+     "quote": "Timed out twice (25 s each)."
+    }
+   ],
+   "note": "Nothing official from Rockstar about cheats exists in the sources we could open. Keep the guide attributions.",
+   "edit_ns": []
+  },
+  {
+   "id": 15,
+   "claim": "Each bought garage adds one vehicle slot",
+   "pages": [
+    "comprar-casas-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 16,
+   "claim": "8 garages for sale through the Vice City Real Estate app, from Chapter 2",
+   "pages": [
+    "comprar-casas-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 17,
+   "claim": "Garage prices",
+   "pages": [
+    "comprar-casas-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 18,
+   "claim": "Outfits can be stored in the personal vehicle's trunk",
+   "pages": [
+    "gta-6-shopping-guide",
+    "gta-6-clothing-stores",
+    "tiendas-de-ropa-gta-6",
+    "gta-6-masks"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 19,
+   "claim": "How many outfits fit in the trunk",
+   "pages": [
+    "gta-6-shopping-guide",
+    "gta-6-clothing-stores"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "conflicting",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 20,
+   "claim": "How many outfits the wardrobe saves",
+   "pages": [
+    "gta-6-shopping-guide"
+   ],
+   "prior_class": "conflicting",
+   "new_class": "conflicting",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 21,
+   "claim": "No houses/apartments/businesses for sale in story mode; only garages",
+   "pages": [
+    "comprar-casas-gta-6"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "still search-summary-only",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "publisher": "Rockstar",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only official property text: Shore Court and Paradise Garage (weapon locker, stolen-goods deposit) and 'Jason's Safehouse Vehicles'; no real estate app, slots, wardrobe or trunk."
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Same garage text; no buying, slots or wardrobe mechanics."
+    }
+   ],
+   "note": "No official text on buying property, vehicle slots, wardrobes or trunk storage.",
+   "edit_ns": []
+  },
+  {
+   "id": 24,
+   "claim": "Ultimate-only shops: Stock 305, Electric Fang Tattoo, Sara's Unisex Salon, plus two mod shops",
+   "pages": [
+    "gta-6-shopping-guide",
+    "gta-6-tattoo-shops",
+    "gta-6-character-customization",
+    "gta-6-clothing-stores",
+    "tiendas-de-ropa-gta-6",
+    "gta-6-masks"
+   ],
+   "prior_class": "official-direct",
+   "new_class": "official-direct",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Only open for business in the Ultimate Edition: Rideout Customs, Sara's Unisex Salon, Stock 305, Electric Fang Tattoo, One-Eyed Willie's"
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-ultimate-edition-upgrade/9PN4LLBR8RCH/0017",
+     "publisher": "Xbox Store",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Special Destinations Only Open for Business with the Ultimate Edition"
+    }
+   ],
+   "note": "Re-confirmed on both console stores.",
+   "edit_ns": []
+  },
+  {
+   "id": 25,
+   "claim": "Paradise Garage (Watson Bay) and Shore Court (Ocean Beach) have a weapon locker and a stolen-goods deposit",
+   "pages": [
+    "comprar-casas-gta-6",
+    "gta-6-jewelry"
+   ],
+   "prior_class": "official-direct",
+   "new_class": "official-direct",
+   "verdict": "UNCHANGED",
+   "opened": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Paradise Garage in Watson Bay, which features a weapon locker plus a secure place to deposit stolen goods to be fenced."
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "publisher": "Xbox Store",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "Shore Court garage, complete with a weapon locker plus a secure place to deposit stolen goods to be fenced."
+    }
+   ],
+   "note": "Re-confirmed.",
+   "edit_ns": []
+  },
+  {
+   "id": 37,
+   "claim": "Ultimate/pre-order outfits appear in the wardrobe automatically, some only in later chapters",
+   "pages": [
+    "gta-6-shopping-guide",
+    "gta-6-character-customization"
+   ],
+   "prior_class": "search-summary-only",
+   "new_class": "official-direct (unlock over the story) / still search-summary-only (wardrobe, chapter numbers)",
+   "verdict": "UPGRADE (partial)",
+   "opened": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-ultimate-edition-upgrade/9PN4LLBR8RCH/0017",
+     "publisher": "Xbox Store (Ultimate Edition Upgrade; same text in Xbox Wire's embedded listing)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "available to Jason and Lucia across their story, with new items uncovered behind each chapter"
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "publisher": "Xbox Store (Vintage Vice City Pack)",
+     "http": 200,
+     "accessed": "2026-11-30",
+     "quote": "All items will be available to Jason and Lucia as their story progresses."
+    }
+   ],
+   "note": "Official: items arrive as the story progresses / each chapter. Not official: that they land in the wardrobe by themselves, and which chapter (VGC 4 vs PowerPyx 5).",
+   "edit_ns": [
+    30,
+    31
+   ]
+  }
+ ],
+ "edits": [
+  {
+   "claims": [
+    3,
+    4
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "En <b>Xbox One</b> sí se puede jugar, pero <b>por la nube</b> (Xbox Cloud Gaming) y comprando el juego, según el anuncio de Rockstar del 10 de noviembre y medios como GameSpot.",
+   "new": "En <b>Xbox One</b> sí se puede jugar, pero <b>por la nube</b> (Xbox Cloud Gaming) y comprando el juego, según Rockstar y Xbox Wire (10 de noviembre).",
+   "n": 1
+  },
+  {
+   "claims": [
+    3,
+    4
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<td>Xbox Cloud Gaming, con los gráficos de la Series S, según el anuncio de Rockstar citado por la prensa. Tienes que comprar el juego.</td>",
+   "new": "<td>Xbox Cloud Gaming, con los gráficos de la Series S, según Rockstar y Xbox. Tienes que comprar el juego.</td>",
+   "n": 2
+  },
+  {
+   "claims": [
+    2
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<td>No hay versión de PS4 y no se ha anunciado en la nube de PlayStation.</td>",
+   "new": "<td>No hay versión de PS4: PlayStation dice que solo se juega en PS5. Su nube (con PlayStation Plus Premium) aparece solo para PS5 y PS Portal.</td>",
+   "n": 3
+  },
+  {
+   "claims": [
+    4
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<li><b>Compra el juego:</b> según GameSpot, Windows Central y Digital Trends, GTA 6 no viene en Game Pass y la nube no te da el juego: tiene que estar en tu cuenta.</li>",
+   "new": "<li><b>Compra el juego:</b> Xbox dice que GTA 6 se compra por separado y que necesitas una copia de la tienda de Xbox; la tienda no lo muestra incluido en ningún plan de Game Pass. La nube no te da el juego: tiene que estar en tu cuenta.</li>",
+   "n": 4
+  },
+  {
+   "claims": [
+    6
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<li><b>Acceso a Xbox Cloud Gaming:</b> con un plan de Game Pass que incluya la nube o con tiempo de nube, según tu país. Varios medios hablan de un límite de horas al mes según el plan, pero no dan las mismas cifras: revísalo en la app de Xbox antes de pagar.</li>",
+   "new": "<li><b>Acceso a Xbox Cloud Gaming:</b> según Xbox Wire, algunos planes de Game Pass incluyen hasta 15 horas de juego en la nube al mes, y en los países compatibles también se puede comprar tiempo de nube sin Game Pass. Revisa lo que incluye tu plan en la app de Xbox antes de pagar.</li>",
+   "n": 5
+  },
+  {
+   "claims": [
+    3
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "en la nube se juega con la configuración de la <b>Xbox Series S</b>, según el anuncio de Rockstar citado por GameSpot y TweakTown.</li>",
+   "new": "en la nube se juega con la configuración de la <b>Xbox Series S</b>, según Rockstar y Xbox Wire.</li>",
+   "n": 6
+  },
+  {
+   "claims": [
+    5
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<li><b>Solo en consolas Xbox:</b> Matthew Ball, de Xbox, dijo que GTA 6 no se transmitiría a PC (citado por GodisaGeek y Shacknews). Windows Central y otros medios dicen que la nube es solo para consolas Xbox, así que no cuentes con jugarlo por la nube en el celular o la tele.</li>",
+   "new": "<li><b>Solo en consolas Xbox:</b> la tienda de Xbox indica la nube solo en consolas Xbox (Cloud Gaming on Xbox Consoles), y Xbox Wire solo nombra Xbox One y Xbox Series X|S. Matthew Ball, de Xbox, también dijo que no se transmitiría a PC (citado por GodisaGeek y Shacknews). Para el celular o la PC, lo oficial es Remote Play desde tu propia consola.</li>",
+   "n": 7
+  },
+  {
+   "claims": [
+    2
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "No hay versión de PS4, y ni Rockstar ni Sony han anunciado GTA 6 en el streaming en la nube de PlayStation.",
+   "new": "No hay versión de PS4: PlayStation dice que GTA 6 solo se puede jugar en consolas PS5. Su página de GTA 6 sí indica streaming en la nube en <b>PS5 y PS Portal</b>, solo con PlayStation Plus Premium, pero no en PS4.",
+   "n": 8
+  },
+  {
+   "claims": [
+    2
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "No damos por hecha ninguna exclusiva: lo seguro es que hoy la nube es Xbox Cloud Gaming.",
+   "new": "No damos por hecha ninguna exclusiva: hoy Xbox Cloud Gaming lo ofrece en consolas Xbox, y la página de PlayStation indica streaming en la nube en PS5 y PS Portal con PlayStation Plus Premium.",
+   "n": 9
+  },
+  {
+   "claims": [
+    7
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "<p>Según el anuncio de Rockstar del 10 de noviembre (citado por GamingBolt e Insider Gaming), GTA 6 funciona con <b>Remote Play en PlayStation y Xbox</b>.",
+   "new": "<p>Rockstar lo confirmó en su anuncio del 10 de noviembre: GTA 6 es compatible con <b>Remote Play en PlayStation y Xbox</b>.",
+   "n": 10
+  },
+  {
+   "claims": [
+    7
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "Rockstar no dijo cuáles; en general, el Remote Play de PlayStation y Xbox funciona en el PlayStation Portal, en una PC o en un celular con la app de PS Remote Play o la app de Xbox.",
+   "new": "En Xbox, Xbox Wire explica que desde una Xbox Series X|S se juega en el celular (en el navegador, en play.xbox.com/remoteplay), en una PC o laptop con la app Xbox, o en una PC portátil como la ROG Ally. En PlayStation, la página del juego solo dice que tiene Remote Play; en general, funciona en el PlayStation Portal, en una PC o en un celular con la app de PS Remote Play.",
+   "n": 11
+  },
+  {
+   "claims": [
+    2
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "No. GTA 6 salió solo para PS5 y Xbox Series X|S, y no se ha anunciado en la nube de PlayStation.",
+   "new": "No. PlayStation dice que GTA 6 solo se puede jugar en consolas PS5, y su streaming en la nube (con PlayStation Plus Premium) aparece solo para PS5 y PS Portal.",
+   "n": 12
+  },
+  {
+   "claims": [
+    3,
+    4
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "Sí, pero solo por la nube, según el anuncio de Rockstar del 10 de noviembre citado por la prensa: con Xbox Cloud Gaming,",
+   "new": "Sí, pero solo por la nube, según Rockstar y Xbox Wire (10 de noviembre): con Xbox Cloud Gaming,",
+   "n": 13
+  },
+  {
+   "claims": [
+    4
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "No, según GameSpot, Windows Central y Digital Trends: hay que comprar el juego, también para jugarlo en la nube.",
+   "new": "No. Xbox dice que GTA 6 se compra por separado, también para jugarlo en la nube, y la tienda de Xbox no lo muestra incluido en ningún plan de Game Pass.",
+   "n": 14
+  },
+  {
+   "claims": [
+    7
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "así que puedes jugar en el celular desde tu propia PS5 o Xbox Series con la app de PS Remote Play o la app de Xbox.",
+   "new": "así que puedes jugar en el celular desde tu propia PS5 (con la app de PS Remote Play) o Xbox Series X|S (en el navegador, en play.xbox.com/remoteplay, según Xbox Wire).",
+   "n": 15
+  },
+  {
+   "claims": [
+    5,
+    7
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "Con Remote Play, que Rockstar confirma, puedes jugarlo en una PC desde tu propia consola con la app de PS Remote Play o la de Xbox.",
+   "new": "Con Remote Play, que Rockstar confirma, puedes jugarlo en una PC desde tu propia consola: con la app Xbox para PC (lo explica Xbox Wire) o con la app de PS Remote Play.",
+   "n": 16
+  },
+  {
+   "claims": [
+    8
+   ],
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "lang": "es",
+   "old": "Lo de Xbox Cloud Gaming y Remote Play viene del anuncio de Rockstar del 10 de noviembre tal como lo citan GameSpot, Windows Central y otros medios;",
+   "new": "Lo de la nube y Remote Play se leyó directamente el 30 de noviembre en el anuncio de Rockstar del 10 de noviembre, en Xbox Wire (10 y 23 de noviembre), en la tienda de Xbox y en la página de GTA 6 de PlayStation;",
+   "n": 17
+  },
+  {
+   "claims": [
+    3
+   ],
+   "file": "site/guides/trucos-gta-6.json",
+   "lang": "es",
+   "old": "En Xbox One solo se juega por la nube, con la versión de Xbox Series:",
+   "new": "En Xbox One solo se juega por la nube (Xbox Cloud Gaming, con los gráficos de la Series S, según Rockstar y Xbox):",
+   "n": 18
+  },
+  {
+   "claims": [
+    3,
+    4
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "GTA 6 is out on <b>PS5 and Xbox Series X|S</b> only: there's no PS4, Xbox One or PC version yet.",
+   "new": "GTA 6 is out on <b>PS5 and Xbox Series X|S</b>: there's no PS4 or PC version yet, and Xbox One can only stream it through Xbox Cloud Gaming with a bought copy (Xbox Wire).",
+   "n": 19
+  },
+  {
+   "claims": [
+    22
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "the <b>Vintage Vice City Pack</b>, a digital add-on. Only buy one if you know which edition they own.",
+   "new": "the <b>Vintage Vice City Pack</b>, a digital add-on that the Xbox and PlayStation stores now sell on its own. Only buy one if you know which edition they own, and check their console's store first: on Nov 30 PlayStation's US page showed the Upgrade as unavailable.",
+   "n": 20
+  },
+  {
+   "claims": [
+    42
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "GTA 6 reportedly needs up to <b>212 GB</b> of free space, so full consoles are common.",
+   "new": "PlayStation says to clear at least <b>212 GB</b> on a PS5 for GTA 6, so full consoles are common.",
+   "n": 21
+  },
+  {
+   "claims": [
+    38,
+    39,
+    40
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "(rules from PlayStation's and Xbox's support pages)",
+   "new": "(rules from PlayStation's support pages and Xbox Wire)",
+   "n": 22
+  },
+  {
+   "claims": [
+    38
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "with a <b>heatsink</b>, 250 GB to 8 TB.",
+   "new": "with a <b>heatsink</b> or heat-transfer sheet, 250 GB to 8 TB.",
+   "n": 23
+  },
+  {
+   "claims": [
+    41
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "<li><b>Region:</b> game codes can be tied",
+   "new": "<li><b>Gifting it digitally:</b> PlayStation says a PlayStation Store gift card is the way to gift digital games on PS5 and PS5 Pro.</li><li><b>Region:</b> game codes can be tied",
+   "n": 24
+  },
+  {
+   "claims": [
+    42
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "(GTA 6 reportedly needs up to 212 GB)",
+   "new": "(PlayStation says to clear at least 212 GB on a PS5)",
+   "n": 25
+  },
+  {
+   "claims": [
+    3,
+    4
+   ],
+   "file": "site/guides/gta-6-gift-guide.json",
+   "lang": "en",
+   "old": "No. Rockstar released GTA 6 for PS5 and Xbox Series X|S only, and there's no PC version yet.",
+   "new": "Not on PS4: PlayStation says it only plays on PS5. On Xbox One it can only be streamed through Xbox Cloud Gaming, with a bought copy (Xbox Wire). There's no PC version yet.",
+   "n": 26
+  },
+  {
+   "claims": [
+    22
+   ],
+   "file": "site/guides/tiendas-de-ropa-gta-6.json",
+   "lang": "es",
+   "old": "Según la prensa (PC Gamer, Technobezz), venía con las compras digitales hechas hasta el 19 de noviembre de 2026; la página de Rockstar todavía lo muestra como complemento, pero sin precio. Revisa la tienda de tu consola antes de dar por hecho que ya no se puede comprar.",
+   "new": "Rockstar dice que venía incluido con las compras hechas hasta el 19 de noviembre de 2026; desde el 20 de noviembre, la tienda de Xbox y la de PlayStation lo venden aparte como complemento.",
+   "n": 27
+  },
+  {
+   "claims": [
+    22
+   ],
+   "file": "site/guides/comprar-casas-gta-6.json",
+   "lang": "es",
+   "old": "Rockstar todavía lo muestra como complemento en su página; si sigue a la venta, revísalo en la tienda de tu consola.",
+   "new": "Venía incluido con las compras hechas hasta el 19 de noviembre, según Rockstar; desde el 20 de noviembre, la tienda de Xbox y la de PlayStation lo venden aparte como complemento.",
+   "n": 28
+  },
+  {
+   "claims": [
+    22
+   ],
+   "file": "site/guides/gta-6-character-customization.json",
+   "lang": "en",
+   "old": "<b>Electric Fang Tattoo</b>, and says the Vintage Vice City Pack adds ",
+   "new": "<b>Electric Fang Tattoo</b>, and says the Vintage Vice City Pack (included with purchases through Nov 19, now sold separately on the Xbox and PlayStation stores) adds ",
+   "n": 29
+  },
+  {
+   "claims": [
+    37
+   ],
+   "file": "site/guides/gta-6-character-customization.json",
+   "lang": "en",
+   "old": "Guides say those outfits appear in your wardrobe by themselves, some only from later chapters.",
+   "new": "Rockstar's store text says the pack's items become available “as their story progresses”, and guides say the outfits then appear in your wardrobe by themselves.",
+   "n": 30
+  },
+  {
+   "claims": [
+    37
+   ],
+   "file": "site/guides/gta-6-shopping-guide.json",
+   "lang": "en",
+   "old": "Guides say Ultimate Edition and pre-order outfits appear in your wardrobe on their own, some only in later chapters.",
+   "new": "Rockstar's store text says Ultimate Edition items come across the story, with new ones “uncovered behind each chapter”; guides say the outfits then appear in your wardrobe on their own.",
+   "n": 31
+  },
+  {
+   "claims": [
+    22
+   ],
+   "file": "site/live.json",
+   "lang": "en",
+   "old": "(read today) still offers the <b>Vintage Vice City Pack</b> as a digital add-on (no price shown), although press reports had described it as a bonus for digital purchases made by Nov 19. Check your console's store before assuming it's gone.",
+   "new": "(read today) still offers the <b>Vintage Vice City Pack</b> as a digital add-on. Rockstar's Nov 19 post called launch day the last day to get it included with purchase; since Nov 20 the Xbox and PlayStation stores sell it separately.",
+   "n": 32
+  },
+  {
+   "claims": [
+    38,
+    39,
+    40
+   ],
+   "file": "site/gear-advisor.json",
+   "lang": "en",
+   "old": "(read through search summaries on Nov 29: playstation.com and support.xbox.com are blocked from our build environment; re-read them directly when the owner allows the hosts)",
+   "new": "(PlayStation's two support pages read directly on Nov 30 and they match; support.xbox.com articles load from a host we can't reach, so the Xbox lines rest on Xbox Wire's storage primer, read directly on Nov 30)",
+   "n": 33
+  },
+  {
+   "claims": [
+    38,
+    39,
+    40
+   ],
+   "file": "site/gear-advisor.json",
+   "lang": "en",
+   "old": "\"checked\": \"2026-11-29\"",
+   "new": "\"checked\": \"2026-11-30\"",
+   "n": 34
+  }
+ ],
+ "sources_add": [
+  {
+   "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+   "add": [
+    [
+     "Xbox Wire: GTA VI en Xbox One y Xbox Series X|S por Xbox Cloud Gaming (10 nov.)",
+     "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/"
+    ],
+    [
+     "Xbox Wire: cómo jugar GTA VI en la nube y con Remote Play (23 nov.)",
+     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
+    ],
+    [
+     "Tienda de Xbox: Grand Theft Auto VI",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM"
+    ],
+    [
+     "PlayStation: Grand Theft Auto VI (Remote Play, nube con Premium, solo PS5)",
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+    ]
+   ]
+  },
+  {
+   "file": "site/guides/gta-6-gift-guide.json",
+   "add": [
+    [
+     "Xbox Wire: GTA VI on Xbox One through Xbox Cloud Gaming",
+     "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/"
+    ],
+    [
+     "PlayStation: Grand Theft Auto VI (212 GB to clear, PS5 only, add-ons)",
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+    ],
+    [
+     "PlayStation: gift cards FAQ (gifting digital games)",
+     "https://www.playstation.com/en-us/playstation-gift-cards/"
+    ]
+   ],
+   "remove_or_demote": [
+    [
+     "Forbes: download size",
+     "https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"
+    ]
+   ]
+  },
+  {
+   "file": "site/guides/tiendas-de-ropa-gta-6.json",
+   "add": [
+    [
+     "Rockstar Newswire: Grand Theft Auto VI Now Available (19 nov.)",
+     "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+    ],
+    [
+     "Tienda de Xbox: Vintage Vice City Pack",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x"
+    ]
+   ]
+  },
+  {
+   "file": "site/guides/comprar-casas-gta-6.json",
+   "add": [
+    [
+     "Rockstar Newswire: Grand Theft Auto VI Now Available (19 nov.)",
+     "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+    ],
+    [
+     "Tienda de Xbox: Vintage Vice City Pack",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x"
+    ]
+   ]
+  },
+  {
+   "file": "site/guides/gta-6-character-customization.json",
+   "add": [
+    [
+     "Xbox Store: Vintage Vice City Pack",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x"
+    ]
+   ]
+  },
+  {
+   "file": "site/guides/gta-6-shopping-guide.json",
+   "add": [
+    [
+     "Xbox Store: Grand Theft Auto VI Ultimate Edition Upgrade",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-ultimate-edition-upgrade/9PN4LLBR8RCH"
+    ]
+   ]
+  }
+ ],
+ "could_not_open": [
+  {
+   "url": "https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage",
+   "why": "HTTP 200 app shell only; article text loads from content.support.xboxlive.com, which is not an allowed host (not tried). Same for the storage-expansion-card and gifting help URLs."
+  },
+  {
+   "url": "https://support.rockstargames.com/",
+   "why": "Timed out twice (25 s each); stopped as instructed."
+  },
+  {
+   "url": "https://store.playstation.com/product/EP1004-PPSA01547_00-CONTENTPACK00001",
+   "why": "Not an allowed host; used the add-on data on www.playstation.com's GTA VI page instead."
+  },
+  {
+   "url": "https://www.xbox.com/en-US/gift-cards",
+   "why": "HTTP 404; no official Xbox gifting how-to read."
+  },
+  {
+   "url": "https://www.playstation.com/en-us/support/store/ps-store-gift-cards/",
+   "why": "HTTP 404; used /playstation-gift-cards/ instead."
+  }
+ ]
+}

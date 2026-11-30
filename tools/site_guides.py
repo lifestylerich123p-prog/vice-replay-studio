@@ -815,7 +815,7 @@ FAQS = {
  "gta-6-cheats": [("Are there GTA 6 cheat codes?", "Yes. Launch guides from GameSpot, GamesRadar and PC Gamer list them, but they only unlock after you finish the main story. Open the phone, hold L1 + R1 (LB + RB) and enter the code on the D-pad."),
                   ("Do GTA 6 cheats disable trophies?", "Yes. While a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back."),
                   ("Is there a GTA 6 money cheat?", "Yes: up, right, down, left, up, left, down, right gives $250,000 once you finish the story, according to GameSpot, PC Gamer and GamesRadar. Cheats block saving, so the cash doesn't stay in your save. 'Money generator' sites are scams.")],
- "gta-6-storage": [("How much space does GTA 6 need?", "Rockstar says up to 212 GB, depending on your console, plus some temporary space while it installs."),
+ "gta-6-storage": [("How much space does GTA 6 need?", "PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size."),
                    ("Can I play GTA 6 from a USB drive?", "No. On PS5 and Xbox Series X|S, current-gen games have to run from internal storage, a PS5 M.2 SSD or an Xbox storage expansion card. USB drives can only store them.")],
  "gta-6-unlock-time": [("What time does GTA 6 unlock?", "At midnight local time on November 19, 2026, region by region. New Zealand is first, around 6 AM Eastern on November 18, according to PlayStation Store listings."),
                        ("When does GTA 6 start on Xbox Cloud Gaming?", "At 1 AM Eastern on November 19, according to Forbes.")],
@@ -872,13 +872,13 @@ guide("gta-6-new-zealand-trick", "GTA 6 New Zealand Trick: Can You Play Early, a
 
 # 3. Launch checklist
 guide("gta-6-launch-checklist", "GTA 6 Launch Checklist: Download Size, Price and What's Missing on Day One",
- "GTA 6's install is up to 212 GB. Here's the launch-night checklist: preload, day-one patch, price, what's not there at launch, and how to dodge spoilers.",
+ "PlayStation says to clear at least 212 GB for GTA 6 on a PS5. Here's the launch-night checklist: preload, day-one patch, price, what's not there at launch, and how to dodge spoilers.",
  "2026-11-16", f"""<h1>GTA 6 launch checklist: <span>be ready at midnight</span></h1>
 <p class="meta">Updated November 16, 2026 · Vice Replay</p>
 <p class="lede">GTA 6 launches November 19 on PS5 and Xbox Series X and S. Here's how much space you need, what it costs, what isn't there on day one, and a simple launch-night plan.</p>
 {video("vJDnv7_7Hcs","GTA 6 Launches in 3 Days")}
-<h2>Download size: up to 212 GB</h2>
-<p>The preload went live on November 10. Rockstar says the install is <b>up to 212 GB</b>, depending on your console, and your console may need extra temporary space while it installs. <a href="/guides/gta-6-storage/">How to make room for GTA 6.</a></p>
+<h2>Download size: at least 212 GB free on PS5</h2>
+<p>The preload went live on November 10. PlayStation says to clear <b>at least 212 GB</b> on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size, and your console may need extra temporary space while it installs. <a href="/guides/gta-6-storage/">How to make room for GTA 6.</a></p>
 <h2>Price</h2>
 <p>The standard edition is <b>$79.99</b> in the US and the Ultimate edition is <b>$99.99</b>. Physical copies are reportedly a code in a box, so you still need the download.</p>
 <h2>Not there on day one</h2>
@@ -895,10 +895,10 @@ guide("gta-6-launch-checklist", "GTA 6 Launch Checklist: Download Size, Price an
 
 # 5. Storage evergreen
 guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS5 and Xbox",
- "GTA 6 needs up to 212 GB. Free ways to clear space on PS5 and Xbox Series X|S first, then what to look for if you need a storage upgrade.",
+ "PlayStation says to clear at least 212 GB for GTA 6 on PS5. Free ways to clear space on PS5 and Xbox Series X|S first, then what to look for if you need a storage upgrade.",
  "2026-11-18", f"""<h1>GTA 6 storage full? <span>Free fixes first</span></h1>
 <p class="meta">Updated November 18, 2026 · Vice Replay</p>
-<p class="lede">Rockstar says GTA 6 needs <b>up to 212 GB</b>, plus some temporary space while it installs. On a base console that's a big part of the drive. Try the free fixes first; buy storage only if you still need it.</p>
+<p class="lede">PlayStation says to clear <b>at least 212 GB</b> on a PS5 for GTA 6 (Xbox: about 210 GB, per the Xbox Store's listing data). On a base console that's a big part of the drive. Try the free fixes first; buy storage only if you still need it.</p>
 <h2>Free fix 1: check what's using space</h2>
 <p><b>PS5:</b> Settings → Storage → Console Storage → Games and Apps, sorted by size. <b>Xbox:</b> My games &amp; apps → Manage → Storage. Big games you finished are the first to go.</p>
 <h2>Free fix 2: delete, don't lose</h2>
@@ -1033,10 +1033,10 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 # trucos-gta-6: since Nov 30 a data guide (site/guides/trucos-gta-6.json: step by step, what you lose, PS4/Xbox One)
 
 guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
- "GTA 6 necesita hasta 212 GB. Primero las soluciones gratis para liberar espacio en PS5 y Xbox Series X|S, y luego qué buscar si necesitas más almacenamiento.",
+ "PlayStation pide liberar al menos 212 GB para GTA 6 en PS5. Primero las soluciones gratis para liberar espacio en PS5 y Xbox Series X|S, y luego qué buscar si necesitas más almacenamiento.",
  "2026-11-18", f"""<h1>¿Sin espacio? <span>Primero lo gratis</span></h1>
 <p class="meta">Actualizado el 18 de noviembre de 2026 · Vice Replay</p>
-<p class="lede">Según Rockstar, GTA 6 ocupa <b>hasta 212 GB</b>, más un poco de espacio temporal durante la instalación. Prueba primero lo gratis.</p>
+<p class="lede">PlayStation pide liberar <b>al menos 212 GB</b> en PS5 para GTA 6 (en Xbox, unos 210 GB según los datos de la tienda de Xbox). Prueba primero lo gratis.</p>
 <h2>1. Mira qué ocupa espacio</h2>
 <p><b>PS5:</b> Ajustes → Almacenamiento → Almacenamiento de la consola → Juegos y aplicaciones. <b>Xbox:</b> Mis juegos y aplicaciones → Administrar → Almacenamiento.</p>
 <h2>2. Borra sin perder nada</h2>
@@ -1049,7 +1049,7 @@ guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
 <p><b>PS5:</b> tiene una ranura para un SSD M.2 NVMe (PCIe Gen4); Sony recomienda uno con disipador. <b>Xbox Series X|S:</b> los juegos actuales solo funcionan desde el almacenamiento interno o una tarjeta de expansión oficial.</p>
 {gearbox(STORAGE, "Opciones y precios actuales (Amazon EE. UU.). Revisa la compatibilidad con tu consola antes de comprar:")}
 {sources([("PlayStation: SSD M.2 en PS5","https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"),("Xbox: almacenamiento Series X|S","https://support.xbox.com/es-MX/help/hardware-network/console/xbox-series-x-s-storage-options")])}""",
- faq=[("¿Cuánto pesa GTA 6?", "Según Rockstar, hasta 212 GB según la consola, más espacio temporal durante la instalación.")], lang="es")
+ faq=[("¿Cuánto pesa GTA 6?", "PlayStation pide liberar al menos 212 GB en PS5; en Xbox, unos 210 GB según los datos de la tienda de Xbox. Rockstar no ha publicado un tamaño.")], lang="es")
 
 guide("hora-de-lanzamiento-gta-6", "GTA 6: a qué hora se desbloquea en cada país",
  "GTA 6 se desbloquea a la medianoche hora local el 19 de noviembre de 2026. Quién juega primero, la duda de EE. UU., Xbox Cloud Gaming y el truco de Nueva Zelanda.",

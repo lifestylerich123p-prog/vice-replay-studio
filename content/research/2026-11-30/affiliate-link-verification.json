@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-30",
+  "checked_utc": "2026-11-30T19:22Z-19:35Z",
+  "by": "monetization specialist (helper, read-only)",
+  "scope": "Every amazon.com link in the built site (/home/user/vicereplay-site), maker compatibility pages, official accessories, Spanish parity. Nothing edited, committed or published; no purchases, sign-ups or new arrangements.",
+  "method": {
+    "tool": "curl -sL --max-time 30 -A \"Mozilla/5.0\" (gzip bodies decompressed locally, no extra requests)",
+    "amazon_requests": 40,
+    "amazon_spacing": "4-20 s between requests",
+    "tag_parameter_sent": false,
+    "official_requests": {"www.playstation.com": 7, "www.xbox.com": 4, "support.xbox.com": 2},
+    "bot_check": "Amazon answered 18 of 30 search requests with an interstitial bot check (bm-verify proof-of-work page). Recorded as blocked; at most one retry each; never solved or bypassed. All 9 product (/dp/) pages and the Prime page loaded normally.",
+    "read_type": "direct (page HTML) for every row marked verified; availability is a snapshot and changes fast",
+    "not_recorded_on_purpose": "prices, ratings, review counts, best-seller ranks, 'only N left' urgency text (not for our pages)"
+  },
+  "performance_data": {
+    "clicks": "unavailable",
+    "ordered": "unavailable",
+    "shipped": "unavailable",
+    "returned": "unavailable",
+    "earnings": "unavailable",
+    "note": "No Associates Central export imported; nothing estimated."
+  },
+  "inventory": {
+    "unique_urls": 22,
+    "href_placements": 131,
+    "pages_with_amazon_links": 26,
+    "affiliate_pages": 24,
+    "by_type": {"dp_product": 2, "search": 17, "other": 3},
+    "other": ["/tryprimefree (affiliate)", "/deals (affiliate)", "/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ (Amazon privacy notice, privacy pages only, untagged)"],
+    "rel": "all tagged links carry rel containing 'sponsored'; the 2 links without rel are the privacy-notice links",
+    "shorteners_or_v_redirects": "none found (no amzn.to, a.co, or /v/ path pointing to Amazon)"
+  },
+  "links": [
+    {
+      "url": "https://www.amazon.com/dp/B0H6K928WL?tag=vicereplay-20",
+      "type": "dp", "placements": 12,
+      "pages": ["/", "/links/", "/gear/", "/es/equipo/", "/es/guias/precio-gta-6/", "/guides/gta-6-black-friday/", "/guides/gta-6-gift-guide/", "/guides/gta-6-launch-checklist/", "/guides/gta-6-physical-edition/", "/guides/gta-6-ultimate-edition/", "/guides/gta-6-vs-gta-5/"],
+      "site_label": "GTA 6 for PS5",
+      "verified": "yes",
+      "seen": {"title": "Grand Theft Auto VI - PlayStation 5 (Code in Box)", "byline": "Visit the Rockstar Games Store", "platform": "PlayStation 5", "availability": "In Stock", "seller": "Ships from and sold by Amazon.com", "notes": ["Listing: 'This product contains a download code inside the box - no disc is included. Code can only be used by users holding an account for PlayStation registered to the US or Canada.'", "Listing: 'This item is non-returnable'", "Listing: 'Grand Theft Auto VI is a single-player experience.'", "Rated: Mature; release date November 12, 2026 (as listed)"]},
+      "matches_label": true,
+      "compat_source": "Amazon listing (platform field) + https://www.playstation.com/GTAVIfeatures/ (PS5, PS5 Pro Enhanced)",
+      "recommendation": "keep",
+      "priority": "-"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0H6K49W6Y?tag=vicereplay-20",
+      "type": "dp", "placements": 10,
+      "pages": ["/gear/", "/es/equipo/", "/es/guias/precio-gta-6/", "/guides/gta-6-black-friday/", "/guides/gta-6-gift-guide/", "/guides/gta-6-launch-checklist/", "/guides/gta-6-physical-edition/", "/guides/gta-6-ultimate-edition/", "/guides/gta-6-vs-gta-5/"],
+      "site_label": "GTA 6 for Xbox Series X|S",
+      "verified": "yes",
+      "seen": {"title": "Grand Theft Auto VI - Xbox Series X|S (Code in Box)", "byline": "Visit the Rockstar Games Store", "platform": "Xbox Series S, Xbox Series X", "availability": "In Stock", "seller": "Ships from and sold by Amazon.com", "notes": ["Listing: 'This product contains a download code inside the box - no disc is included.' (no region line on the Xbox listing)", "Listing: 'This item is non-returnable'", "Listing: 'Grand Theft Auto VI is a single-player experience.'"]},
+      "matches_label": true,
+      "compat_source": "Amazon listing (platform field)",
+      "recommendation": "keep",
+      "priority": "-"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PS5+compatible+2TB+NVMe+SSD+with+heatsink&tag=vicereplay-20",
+      "type": "search", "placements": 25,
+      "pages": ["/", "/links/", "/gear/", "/es/equipo/", "/es/guias/espacio-gta-6/", "/es/guias/guia-lanzamiento-gta-6/", "/es/guias/mejor-ssd-gta-6/", "/es/guias/ofertas-gta-6/", "/es/guias/ps5-pro-gta-6-vale-la-pena/", "/guides/gta-6-best-ssd/", "/guides/gta-6-black-friday/", "/guides/gta-6-deals/", "/guides/gta-6-gift-guide/", "/guides/gta-6-launch-checklist/", "/guides/gta-6-launch-day-survival-guide/", "/guides/gta-6-physical-edition/", "/guides/gta-6-ps5-pro-worth-it/", "/guides/gta-6-storage/"],
+      "verified": "blocked",
+      "seen": {"attempts": 2, "result": "blocked by Amazon's bot check both times"},
+      "related_evidence": "A narrower search (WD_BLACK SN850P NVMe SSD for PS5) loaded: officially licensed SN850P 1/2/8 TB first, but also PCIe 5.0 drives and unbranded Gen4 drives in the first 8 results, so a broad SSD search can surface drives a reader must check against Sony's size/heatsink rules.",
+      "compat_source": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/ (direct)",
+      "recommendation": "replace with /dp/B0C47ZX1WB (WD_BLACK SN850P 2TB, officially licensed for PS5, sold by Amazon.com) on the gift guide and storage/launch guides; a search may stay on the /gear/ advisor next to Sony's rules",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/tryprimefree?tag=vicereplay-20",
+      "type": "other", "placements": 22,
+      "pages": "every page carrying a gear box (22)",
+      "verified": "yes",
+      "seen": {"page": "Prime sign-up page", "text": "'Start your free 30-day trial' (logged-out US visitor)"},
+      "matches_label": true,
+      "recommendation": "keep; change the sub-label 'fast delivery on all of the above' (tools/site_guides.py DEALS) to 'fast delivery on eligible items' (not every listing is Prime-eligible; trial eligibility depends on the account)",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=Xbox+Series+X+S+storage+expansion+card+2TB&tag=vicereplay-20",
+      "type": "search", "placements": 16,
+      "pages": ["/gear/", "/es/equipo/", "/es/guias/espacio-gta-6/", "/es/guias/guia-lanzamiento-gta-6/", "/es/guias/mejor-ssd-gta-6/", "/es/guias/ofertas-gta-6/", "/es/guias/ps5-pro-gta-6-vale-la-pena/", "/guides/gta-6-best-ssd/", "/guides/gta-6-black-friday/", "/guides/gta-6-deals/", "/guides/gta-6-gift-guide/", "/guides/gta-6-launch-checklist/", "/guides/gta-6-launch-day-survival-guide/", "/guides/gta-6-physical-edition/", "/guides/gta-6-ps5-pro-worth-it/", "/guides/gta-6-storage/"],
+      "verified": "blocked",
+      "seen": {"attempts": 2, "result": "blocked by Amazon's bot check both times"},
+      "related_evidence": "The same query without '2TB' loaded (see next-but-one row): official cards mixed with unofficial M.2 2230 enclosures and CFexpress adapters.",
+      "compat_source": "https://www.xbox.com/en-US/consoles/xbox-series-x (direct): 'Storage Expansion Cards for Xbox Series X|S which match internal storage performance'",
+      "recommendation": "replace with /dp/B0H8YDQQKW (SanDisk Optimus GX C50 2TB, 'Officially licensed for Xbox Series X|S', sold by Amazon.com)",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=gaming+headset+PS5+Xbox&tag=vicereplay-20",
+      "type": "search", "placements": 8,
+      "pages": ["/gear/", "/es/equipo/", "/guides/gta-6-best-settings/", "/guides/gta-6-black-friday/", "/guides/gta-6-deals/", "/guides/gta-6-gift-guide/"],
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["Sponsored: Turtle Beach Stealth 700 (Xbox, PS5, PC, Mobile)", "Sponsored: Turtle Beach Atlas 200 wired", "Turtle Beach Stealth 600 (Xbox, PS5, PC, Mobile)", "Turtle Beach Stealth 700", "Ozeino wired", "Turtle Beach Stealth 600 Multiplatform for PS5 & PC", "Sponsored: AOC wireless", "Turtle Beach Recon 70 wired"]},
+      "query_sensible": "partly: relevant headsets, but PS5-only and Xbox-capable variants of the same model sit side by side and sponsored ads lead",
+      "compat_source": "content/affiliate.json compat.headset (check the box names your console); maker pages for the two official headsets below",
+      "recommendation": "gift guide: replace with two console-matched links (PS5: /dp/B0HNMCHPBB PlayStation PULSE Wireless Headset; Xbox: /dp/B0DH689JGY Xbox Wireless Headset); /gear/ may keep the search with the 'check your console' line",
+      "priority": "P2"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PS5+DualSense+controller&tag=vicereplay-20",
+      "type": "search", "placements": 6,
+      "pages": ["/gear/", "/es/equipo/", "/guides/gta-6-best-settings/", "/guides/gta-6-black-friday/", "/guides/gta-6-deals/", "/guides/gta-6-gift-guide/"],
+      "verified": "yes",
+      "seen": {"top_results": ["PlayStation DualSense Wireless Controller (B0FY6X2XXY)", "PlayStation DualSense Edge (B0BSYFB99D)", "DualSense White (Renewed)", "DualSense Marathon Limited Edition", "PlayStation Access Controller", "third-party charging dock", "replacement joysticks x2"]},
+      "query_sensible": "yes: official Sony controllers first",
+      "compat_source": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/ (direct)",
+      "recommendation": "keep (a /dp/ link only after choosing a colour ASIN whose featured offer is new from Amazon.com: B0FY6X2XXY's featured offer was 'Sold by Amazon Resale')",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PS5+DualSense+wireless+controller&tag=vicereplay-20",
+      "type": "search", "placements": 5,
+      "pages": ["/", "/links/", "/gear/", "/es/equipo/", "/guides/gta-6-black-friday/"],
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["DualSense Cosmic Red (B0FY6VF3Q5)", "DualSense Edge", "DualSense Marathon Limited Edition", "JYELUK third-party controller", "charging dock", "joysticks", "YUYIU third-party controller", "DualSense God of War 20th Anniversary"]},
+      "query_sensible": "yes, but third-party lookalikes appear from position 4",
+      "compat_source": "playstation.com DualSense page (direct)",
+      "recommendation": "keep; merge with the 'PS5 DualSense controller' query so the site uses one",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=Xbox+Series+X+S+storage+expansion+card&tag=vicereplay-20",
+      "type": "search", "placements": 4,
+      "pages": ["/gear/", "/es/equipo/", "/es/guias/gta-6-xbox-almacenamiento/", "/guides/gta-6-xbox-storage-size/"],
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["1 SanDisk Optimus GX C50 2TB (B0H8YDQQKW)", "2 'Storage Expansion Card for Xbox Series X|S With 1TB NVMe SSD' (no brand in title)", "3 M.2 2230 'Hard Drive Box'", "4 'External Hard Drive Box ... Storage Expansion Card'", "5 M.2 2230 to CFexpress B adapter", "6-8 USB hard drives", "11 Seagate Storage Expansion Card 512GB (B09BJYFJ6G)", "13 WD Black C50 1TB bundle"]},
+      "query_sensible": "no longer safe: unofficial enclosures/adapters rank above the Seagate card, while our page says only the official card plays Series X|S games",
+      "compat_source": "xbox.com Series X page (direct)",
+      "recommendation": "replace with /dp/B0H8YDQQKW",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PlayStation+Pulse+Elite+wireless+headset&tag=vicereplay-20",
+      "type": "search", "placements": 3,
+      "pages": ["/", "/links/", "/guides/gta-6-black-friday/"],
+      "site_label": "PlayStation Pulse Elite headset",
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["Pulse Explore earbuds (B0DSQSX7FB)", "PlayStation PULSE Wireless Headset (B0HNMCHPBB)", "Sony INZONE H9", "Arctis Nova 5", "Turtle Beach Stealth 700", "INZONE H5", "INZONE H9 II", "Turtle Beach Stealth 600"], "pulse_elite_in_first_16": false, "note": "Only refurbished/renewed Pulse Elite listings appeared (as related items on the PULSE Wireless Headset page). playstation.com's Pulse Elite page is still live."},
+      "matches_label": false,
+      "compat_source": "https://www.playstation.com/en-us/accessories/pulse-elite-wireless-headset/ (direct)",
+      "recommendation": "remove as outdated: the label promises a product the results don't show; replace with /dp/B0HNMCHPBB 'PlayStation PULSE Wireless Headset' (Sony's GTA VI page names 'PlayStation Pulse wireless headset'). Source: tools/site_guides.py DEALS + content/affiliate.json sets.deals",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=external+hard+drive+USB+3+for+Xbox+Series+X&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/gear/", "/es/equipo/"],
+      "verified": "blocked", "seen": {"attempts": 2, "result": "blocked by Amazon's bot check both times"},
+      "compat_source": "xbox.com Series X page: 'Support for USB 3.1 external HDD'",
+      "recommendation": "keep pending; re-check next session",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=external+SSD+USB+3.2+for+PS5&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/gear/", "/es/equipo/"],
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["Lexar ES3 1TB (USB 3.2 Gen 2)", "Lexar ES3 512GB", "Buffalo external SSD 1TB", "Lexar ES3 1TB Blue", "Samsung T7 1TB", "Samsung T9 2TB", "unbranded 1TB Gen 2x2", "SanDisk 1TB Extreme Portable"]},
+      "query_sensible": "yes: all USB 3.2 portable SSDs (Sony: SuperSpeed USB 5 Gbps or later, 250 GB-8 TB)",
+      "compat_source": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/ (direct)",
+      "recommendation": "keep; label must keep 'stores PS5 games, can't play them' (already on /gear/)",
+      "priority": "-"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=Xbox+Wireless+Controller&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/gear/", "/es/equipo/"],
+      "verified": "yes",
+      "seen": {"top_results": ["XBOX Wireless Gaming Controller Shock Blue", "Velocity Green", "+ USB-C Cable Carbon Black (B0F1J1JTKP)", "Deep Pink", "Ice Breaker Special Edition", "Heart Breaker Special Edition", "GameSir G7 Pro wired", "Elite Series 2 Core"]},
+      "query_sensible": "yes: Microsoft controllers first",
+      "compat_source": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller (direct)",
+      "recommendation": "keep; the gift guide should add /dp/B0F1J1JTKP (it has no Xbox controller today)",
+      "priority": "P2"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=Xbox+Series+X+storage+expansion+card&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/es/guias/mejor-ssd-gta-6/", "/guides/gta-6-best-ssd/"],
+      "verified": "blocked", "seen": {"attempts": 1, "result": "blocked by Amazon's bot check (not retried: request budget)"},
+      "recommendation": "replace with /dp/B0H8YDQQKW (same intent as the verified sibling query, which surfaces unofficial adapters)",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PS5+compatible+NVMe+SSD+with+heatsink&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/gear/", "/es/equipo/"],
+      "verified": "blocked", "seen": {"attempts": 1, "result": "blocked by Amazon's bot check (not retried: request budget)"},
+      "compat_source": "playstation.com M.2 page (direct)",
+      "recommendation": "keep on the advisor (Sony's rules printed next to it) or switch to /dp/B0C47ZX1WB",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=PS5+Pro&tag=vicereplay-20",
+      "type": "search", "placements": 2, "pages": ["/guides/gta-6-ps5-pro-worth-it/", "/es/guias/ps5-pro-gta-6-vale-la-pena/"],
+      "verified": "blocked", "seen": {"attempts": 2, "result": "blocked by Amazon's bot check both times"},
+      "compat_source": "playstation.com GTA VI page: 'PS5 Pro Enhanced' (direct)",
+      "recommendation": "keep pending; re-check next session (owner can open it once in a browser)",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+      "type": "other", "placements": 2, "pages": ["/privacy/", "/es/privacidad/"],
+      "verified": "not fetched (untagged privacy-notice link, not an affiliate link; request budget)",
+      "recommendation": "keep",
+      "priority": "-"
+    },
+    {
+      "url": "https://www.amazon.com/deals?tag=vicereplay-20",
+      "type": "other", "placements": 2, "pages": ["/", "/links/"],
+      "site_label": "Amazon's full Black Friday sale",
+      "verified": "not fetched (request budget)",
+      "recommendation": "remove from Dec 1: label is about a sale that ends with Cyber Monday (today) and a store-wide deals page isn't a GTA 6 product (relevance rule); /links/ heading 'Black Friday deals on Amazon' goes with it. Source: tools/site_guides.py DEALS + deals_html heading",
+      "priority": "P1"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=external+hard+drive+for+PS5+Xbox+2TB&tag=vicereplay-20",
+      "type": "search", "placements": 1, "pages": ["/guides/gta-6-storage/"],
+      "site_label": "External USB drive (to park games)",
+      "verified": "blocked", "seen": {"attempts": 1, "result": "blocked by Amazon's bot check (not retried: request budget)"},
+      "compat_source": "playstation.com USB extended storage page (direct); xbox.com Series X page (direct)",
+      "recommendation": "keep pending; label already matches Sony's 'store, not play' rule",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=capture+card+PS5+1080p&tag=vicereplay-20",
+      "type": "search", "placements": 1, "pages": ["/gear/"],
+      "verified": "yes",
+      "seen": {"top_results": "8 HDMI-to-USB capture cards, mostly without a brand in the title"},
+      "query_sensible": "relevant but low-quality results; console HDCP/capture behaviour not verified",
+      "recommendation": "keep only on /gear/ (not in the gift guide); align EN/ES queries",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=capture+card+4K60+PS5&tag=vicereplay-20",
+      "type": "search", "placements": 1, "pages": ["/es/equipo/"],
+      "verified": "yes",
+      "seen": {"top_results": "8 capture cards (4K S / 4K X named cards plus unbranded ones)"},
+      "recommendation": "align with the English query (EN 1080p vs ES 4K60 for the same button)",
+      "priority": "P3"
+    },
+    {
+      "url": "https://www.amazon.com/s?k=GTA+6+DualSense+controller&tag=vicereplay-20",
+      "type": "search", "placements": 1, "pages": ["/guides/gta-6-black-friday/"],
+      "site_label": "Check stock",
+      "verified": "yes (on retry)",
+      "seen": {"top_results": ["DualSense Midnight Black (B0FY6Y9WZT)", "'G. T. A. 6 Custom PS-5 Controller Wireless for Play-Station 5 Console' (B0CVF2QQXL, third-party)", "YUYIU third-party", "DualSense Edge Midnight Black", "DualSense Marathon LE", "BETMI third-party", "DualSense LISA LE", "SCUF OMEGA"]},
+      "query_sensible": "no: puts an unofficial 'GTA 6' custom controller second and suggests an official GTA 6 controller exists",
+      "recommendation": "remove; use the plain DualSense link",
+      "priority": "P1"
+    }
+  ],
+  "official_compatibility": [
+    {"topic": "PS5 M.2 SSD", "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/", "read": "direct", "quotes": ["Interface PCI-Express Gen4x4 supported M.2 NVMe SSD (Key M)", "Storage space 250 GB - 8 TB", "Form factor 2230, 2242, 2260, 2280, 22110", "Width: up to 25 mm ... Thickness: up to 11.25 mm", "Sequential read speed 5,500MB/s or faster is recommended", "Do not use an M.2 SSD without a heat-dissipation mechanism", "M.2 SATA SSDs aren't supported", "SIE cannot guarantee that all M.2 SSD devices meeting the described specifications will work"]},
+    {"topic": "PS5 USB extended storage", "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/", "read": "direct", "quotes": ["PlayStation 5 games can't be played directly from USB extended storage", "SuperSpeed USB 5 Gbps or later.", "250 GB minimum, 8 TB maximum capacity.", "You can't connect the drive through a USB hub."]},
+    {"topic": "GTA VI on PS5 (Sony)", "url": "https://www.playstation.com/GTAVIfeatures/ (redirects to /en-us/games/grand-theft-auto-vi/)", "read": "direct", "quotes": ["Get ready by clearing a minimum of 212GB of storage space on your PlayStation 5.", "Remote Play supported", "PS5 and PS Portal cloud streaming supported only with Premium subscription", "PS5 Pro Enhanced", "Vibration function and trigger effect supported (DualSense wireless controller)", "Players looking to personalize their experience can explore accessories including the DualSense Edge wireless controller, PlayStation Pulse wireless headset, Pulse Elevate Wireless speakers"]},
+    {"topic": "DualSense", "url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/", "read": "direct", "quotes": ["The innovative new controller for PS5", "Connect using a USB Type-C cable or Bluetooth technology and easily play on more devices including Windows PC and Mac computers, and Android and iOS mobile phones and tablets."]},
+    {"topic": "PULSE Wireless Headset", "url": "https://www.playstation.com/en-us/accessories/pulse-wireless-headset/", "read": "direct", "quotes": ["Experience exceptionally lifelike gaming audio, crystal clear chat functionality, and convenient portability on your PS5, PC, or Mac desktop setup.", "Connect to multiple devices simultaneously ... via Bluetooth and PlayStation Link connectivity"]},
+    {"topic": "PULSE Elite", "url": "https://www.playstation.com/en-us/accessories/pulse-elite-wireless-headset/", "read": "direct", "quotes": ["The PULSE Elite wireless headset comes complete with a PlayStation Link USB adapter for use with PS5 consoles, PC and Mac."]},
+    {"topic": "PlayStation Portal", "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/", "read": "direct", "quotes": ["PlayStation Portal Remote Player can stream compatible games installed on your PS5 console.", "requires broadband internet Wi-Fi with at least 5Mbps for use ... at least 15Mbps is recommended", "A PS5 console and account for PlayStation is required."]},
+    {"topic": "Xbox Wireless Controller", "url": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller", "read": "direct", "quotes": ["Quickly pair with, play on, and switch between devices including Xbox Series X|S, Xbox One, Windows PC, Android, and iOS", "AA batteries for up to 40 hours of battery life"]},
+    {"topic": "Xbox Wireless Headset", "url": "https://www.xbox.com/en-US/accessories/headsets/xbox-wireless-headset", "read": "direct", "quotes": ["compatible with Xbox Series X|S, Xbox One, Windows PCs, and mobile devices with Bluetooth"]},
+    {"topic": "Xbox Series X|S storage", "url": "https://www.xbox.com/en-US/consoles/xbox-series-x", "read": "direct", "quotes": ["Expandable Storage. Support for Storage Expansion Cards for Xbox Series X|S which match internal storage performance (sold separately). Support for USB 3.1 external HDD (sold separately).", "the 1TB Storage Expansion Cards for Xbox Series X|S plugs into the back of the console via the dedicated storage expansion port and replicates the console's custom SSD experience"]},
+    {"topic": "Xbox: USB can store but not play Series X|S games", "url": "https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options", "read": "NOT read: support.xbox.com is a script app whose article text loads from content.support.xboxlive.com (not an approved host). The rule on our pages still rests on earlier search summaries / Xbox Wire."}
+  ],
+  "accessories": [
+    {"product": "DualSense wireless controller (Sony)", "official": "playstation.com DualSense page", "official_compat": "PS5; also PC/Mac/iOS/Android via USB-C or Bluetooth", "amazon_asin": "B0FY6X2XXY", "amazon_title": "PlayStation DualSense Wireless Controller - for PS5, PC, MAC & Mobile", "availability": "In Stock, but the featured offer was 'Sold by Amazon Resale' (merchant A2L77EE7U53NWQ)", "recommendation": "don't link this ASIN; keep the DualSense search or pick a colour ASIN with a new Amazon.com offer (seen in search, not opened: B0FY6Y9WZT Midnight Black, B0FY6VF3Q5 Cosmic Red)"},
+    {"product": "Xbox Wireless Controller (Microsoft)", "official": "xbox.com controller page", "official_compat": "Xbox Series X|S, Xbox One, Windows PC, Android, iOS", "amazon_asin": "B0F1J1JTKP", "amazon_title": "XBOX Wireless Gaming Controller + USB-C Cable | Carbon Black (Microsoft, EP2-29943)", "availability": "In Stock; ships from and sold by Amazon.com", "recommendation": "add to the gift guide (Xbox controller missing there)"},
+    {"product": "PlayStation PULSE Wireless Headset (Sony)", "official": "playstation.com/en-us/accessories/pulse-wireless-headset/", "official_compat": "PS5, PC, Mac (PlayStation Link) + Bluetooth", "amazon_asin": "B0HNMCHPBB", "amazon_title": "PlayStation PULSE Wireless Headset (Sony Interactive Entertainment, 1000053547)", "availability": "In Stock; sold by Amazon.com", "recommendation": "replace the Pulse Elite search; PS5 headset pick for the gift guide"},
+    {"product": "PULSE Elite wireless headset (Sony)", "official": "playstation.com Pulse Elite page (live)", "official_compat": "PS5, PC, Mac via included PS Link USB adapter; PlayStation Portal", "amazon_asin": "not found new (absent from first 16 results of our query; only refurbished/renewed listings seen)", "availability": "n/a", "recommendation": "outdated for our links"},
+    {"product": "Xbox Wireless Headset (Microsoft)", "official": "xbox.com headset page", "official_compat": "Xbox Series X|S, Xbox One, Windows PCs, Bluetooth mobile", "amazon_asin": "B0DH689JGY", "amazon_title": "XBOX Wireless Gaming Headset | Carbon Black (Microsoft, TLL-00020)", "availability": "In Stock; sold by Amazon.com", "recommendation": "Xbox headset pick for the gift guide"},
+    {"product": "WD_BLACK SN850P NVMe SSD for PS5, 2TB", "official": "maker page not on the approved hosts; checked against Sony's M.2 requirements", "official_compat": "Listing: 'Officially licensed M.2 SSD for PlayStation 5 consoles'; M.2 2280; PCIe Gen 4; up to 7,300MB/s; heatsink designed for PS5 -> meets every Sony requirement (2280, Gen4 NVMe, >=5,500MB/s, heatsink, 2TB in 250GB-8TB)", "amazon_asin": "B0C47ZX1WB", "amazon_title": "WD_BLACK 2TB SN850P NVMe M.2 SSD Officially Licensed Storage Expansion for PS5 Consoles ... with heatsink - WDBBYV0020BNC-WRSN", "availability": "In Stock; ships from and sold by Amazon.com", "recommendation": "replace the PS5 SSD search on the gift guide/storage guides"},
+    {"product": "SanDisk Optimus GX C50 Storage Expansion Card for Xbox, 2TB", "official": "Xbox: 'Storage Expansion Cards for Xbox Series X|S' (console page); maker page not on the approved hosts", "official_compat": "Listing: 'Officially licensed for Xbox Series X|S consoles'; Xbox Expansion Slot", "amazon_asin": "B0H8YDQQKW", "amazon_title": "SANDISK Optimus GX C50 2TB Storage Expansion Card for Xbox (SDCEOGN-2T00-GNAGX)", "availability": "In Stock; ships from and sold by Amazon.com", "recommendation": "replace the Xbox expansion-card searches"},
+    {"product": "PlayStation Portal Remote Player (Sony)", "official": "playstation.com Portal page + GTA VI page ('Remote Play supported')", "official_compat": "Needs a PS5 and a PlayStation account; Wi-Fi 5 Mbps minimum, 15 Mbps recommended; streams games installed on the PS5; cloud streaming of GTA VI only with PS Plus Premium", "amazon_asin": "B0CJT5DJ16", "amazon_title": "PlayStation 5 Portal Remote Player", "availability": "In Stock; ships from and sold by Amazon.com", "recommendation": "optional gift-guide addition for PS5 owners, with the PS5 + Wi-Fi requirement stated; no new page"}
+  ],
+  "spanish_parity": {
+    "pages_with_links": ["/es/equipo/", "/es/guias/espacio-gta-6/", "/es/guias/gta-6-xbox-almacenamiento/", "/es/guias/guia-lanzamiento-gta-6/", "/es/guias/mejor-ssd-gta-6/", "/es/guias/ofertas-gta-6/", "/es/guias/precio-gta-6/", "/es/guias/ps5-pro-gta-6-vale-la-pena/"],
+    "labels_spanish": true,
+    "disclosure_before_first_link": "8 of 8: 'Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases)'",
+    "issues": [
+      "/es/guias/ofertas-gta-6/ also has a non-standard sentence: 'como Asociado de Amazon ganamos con las compras que califican' (same on /es/acerca/, which has no links): use the standard sentence",
+      "Pulse Elite / GTA 6 DualSense / deals links are English-only (not on Spanish pages): nothing to fix in Spanish",
+      "Capture-card button: ES query 'capture card 4K60 PS5' vs EN 'capture card PS5 1080p'",
+      "When the storage searches become /dp/ links, Spanish labels need the same product names (see md)"
+    ]
+  },
+  "other_flags": [
+    "Typed list prices on pages that carry Amazon links: /guides/gta-6-deals/, gta-6-black-friday ($79.99; 'about $300 at Best Buy', an ended deal), gta-6-launch-checklist, gta-6-physical-edition, gta-6-ultimate-edition, gta-6-vs-gta-5, /es/guias/ofertas-gta-6/, /es/guias/precio-gta-6/ (Rockstar/news prices, not Amazon's): main chat to review against the 'no typed prices' rule",
+    "/links/ deals box says 'as an Amazon Associate we earn': the owner's wording is 'I earn' (page also has the standard sentence elsewhere)",
+    "Sony now states the PS5 install size directly ('a minimum of 212GB'): storage pages can cite playstation.com instead of 'reportedly'",
+    "Licensing hold (Take-Two request pending): new links go only into existing pages after the content/legal.md case-by-case check; no new affiliate pages"
+  ]
+}
