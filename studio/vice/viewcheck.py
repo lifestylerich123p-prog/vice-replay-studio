@@ -177,6 +177,31 @@ def check(ep, gameplay_available=False, recent=None):
     return blockers, warnings + check_tags(ep) + stale_charts(ep)
 
 
+# Nov 30 (owner: "Resolve this using accurate asset provenance ... Do not bypass licensing checks"): renderers that
+# film OUR OWN website (tools/promo_render.js, tools/walk_render.js) produce first-party screen recordings, not stock
+# or trailer footage. They count as original footage only while their rights entry exists and isn't blocked.
+FIRST_PARTY_RENDERERS = {"promo": "vicereplay-site-recordings", "walkthrough": "vicereplay-site-recordings"}
+
+
+def first_party_footage(ep):
+    """(True, rights id) when the episode is rendered by one of our website recorders AND rights/registry.json allows
+    that material; (False, reason) otherwise. Licensed stock, official assets and third-party gameplay never pass."""
+    rid = FIRST_PARTY_RENDERERS.get(ep.get("renderer") or "")
+    if not rid:
+        return False, "not a first-party screen-recording renderer"
+    try:
+        reg = json.loads((ROOT / "rights" / "registry.json").read_text())
+    except (OSError, ValueError):
+        return False, "rights registry unreadable"
+    items = reg if isinstance(reg, list) else next((v for v in reg.values() if isinstance(v, list)), [])
+    entry = next((x for x in items if isinstance(x, dict) and x.get("id") == rid), None)
+    if not entry:
+        return False, f"rights entry {rid} missing"
+    if str(entry.get("status", "")).lower() in ("blocked", "denied", "revoked"):
+        return False, f"rights entry {rid} is {entry.get('status')}"
+    return True, rid
+
+
 def _uses_gameplay(segs):
     return any("media/gameplay" in str(x.get("media") or "") or any("media/gameplay" in str(y.get("media") or "")
                for y in x.get("shots") or []) for x in segs)
@@ -187,7 +212,7 @@ def footage_segments(ep, segs, gameplay_available=False):
     gameplay. A segment with no media named still counts (the renderer picks stock footage for it). Owner, Nov 23:
     "stop posting the video with trailer imaging, we're moving to the ones with lettering and more modern style"; an
     episode `originality` note waives it only with the owner's new, explicit approval (none since Nov 23)."""
-    if ep.get("originality"):
+    if ep.get("originality") or first_party_footage(ep)[0]:
         return []
     swap = gameplay_available and ep.get("use_gameplay", True) is not False
     out = []
@@ -210,7 +235,8 @@ def check_short(ep, key, title, segs, gameplay_available=False):
     # update ranks original Shorts higher; narration over reused trailer footage doesn't count. A Short needs at least
     # one `chart` segment (our graphic of checked numbers) or owner gameplay, unless the episode carries an
     # owner-approved "originality" note (e.g. the curated Lucia outfit montage).
-    gameplay = _uses_gameplay(segs) or (gameplay_available and ep.get("use_gameplay", True) is not False)
+    gameplay = _uses_gameplay(segs) or (gameplay_available and ep.get("use_gameplay", True) is not False) \
+        or first_party_footage(ep)[0]   # our own site recording is original footage (not trailer imaging)
     if segs and not any(x.get("chart") for x in segs) and not gameplay and not ep.get("originality"):
         blockers.append(f"originality: Short '{key}' is narration over trailer footage only. Add a `chart` segment "
                         f"(leaderboard / counter / VS of numbers we checked, studio/charts.py) or owner gameplay; "
@@ -300,7 +326,7 @@ def check_short(ep, key, title, segs, gameplay_available=False):
                             f"the result in 3-10 words")
         first = segs[0]
         swapped = gameplay_available and ep.get("use_gameplay", True) is not False and not first.get("keep_media")
-        if not swapped and not _moves(first):
+        if not swapped and not _moves(first) and not first_party_footage(ep)[0]:   # a site recording moves from frame 1
             blockers.append(f"views: Short '{key}' opens on a still picture with no zoom/magnifier. Since launch, Shorts "
                             f"that open on a moving clip got ~5x the views (median 92 vs 18): use a media/trailer clip "
                             f"or `shots` for segment 1, or add a `zoom`")

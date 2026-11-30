@@ -7187,24 +7187,37 @@
     "RENDERED",
     "BLOCKED",
     "QA: publish check did not run: /re/__init__.py\", line 177, in search\n    return _compile(pattern, flags).search(string)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nTypeError: expected string or"
+   ],
+   [
+    "2026-11-30 13:21 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 13:21 ET",
+    "RENDERED",
+    "BLOCKED",
+    "already uploaded (registry)"
    ]
   ],
   "publish": [
    "2026-12-19",
    "8:00 AM"
   ],
-  "title": "Track your GTA 6 discoveries for free (no account)",
+  "title": "Free GTA 6 progress tracker (no account needed)",
   "video": "output/gta6-tracker-promo/gta6-tracker-promo-short.mp4",
   "duration": 18.2,
-  "spec_hash": "81c62c2f797d40412773a4160123750964861da236a46b3ae44c8f474cfb31ad",
-  "evaluated_at": "2026-11-29 13:40 ET",
+  "spec_hash": "aa5eef22348c05b833dbfe4c9a0fbe0110b8f6bd1f70dc2d1addc43dc6df60c9",
+  "evaluated_at": "2026-11-30 13:21 ET",
   "blockers": [
-   "QA: publish check did not run: /re/__init__.py\", line 177, in search\n    return _compile(pattern, flags).search(string)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nTypeError: expected string or bytes-like object, got 'list'\n"
+   "already uploaded (registry)"
   ],
   "reviews": [
-   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
-  "video_sha256": "ce6ef9b763f0beeb423be2e97f2e61d0c81cf41be2c78582b9194c6dfe1c6874"
+  "video_sha256": "21623f404d809a430ee74e3ca61d09bc598e599b1d2f841e64b136b792afd6eb"
  }
 }

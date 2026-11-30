@@ -676,6 +676,30 @@
    "measurement": "release site stops at site-committed whenever the site checkout is dirty",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-weekday-by-hand",
+   "date": "2026-11-30",
+   "areas": [
+    "scheduling",
+    "analytics"
+   ],
+   "title": "A weekday in the owner report was typed by hand and was wrong",
+   "what_happened": "Nov 30 1:15 PM report said 'Wed Dec 3' for the Spanish property Short; Dec 3, 2026 is Thursday (the booking itself, 2026-12-03 12:30 PM, was correct)",
+   "expected": "every weekday in a report comes from studio.calcheck.label(date)",
+   "evidence": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE' #13; datetime: 2026-12-03 = Thursday; approved_queue.json es ['2026-12-03','12:30 PM']",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "the report was composed by hand instead of naming days with calcheck.label(), which the 1 PM prompt already requires"
+   },
+   "correction": "corrected in the next message; booking unchanged",
+   "prevention": {
+    "kind": "process",
+    "ref": "tests/test_calcheck.py::test_labels_and_utc"
+   },
+   "measurement": "no hand-typed weekday in reports: run python -c 'from studio import calcheck; print(calcheck.label(d))' for every date named",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
