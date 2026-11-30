@@ -146,11 +146,11 @@
    },
    "facts": "official-direct: PS5 + Xbox Series X|S only (rockstargames.com/VI read Nov 30). Xbox One via cloud: Rockstar's Nov 10 announcement as quoted by the press (search-summary): say 'según el anuncio de Rockstar citado por la prensa'",
    "hook_type": "myth-reality",
-   "first_frame": "'PS4: NO · XBOX ONE: SOLO POR LA NUBE'",
+   "first_frame": "'PS4: NO · XBOX ONE: SÍ, POR LA NUBE'",
    "page": "/es/guias/donde-se-puede-jugar-gta-6/",
    "map_pin": null,
    "why_not_repetitive": "no Spanish Short covers platforms; Spanish-first demand",
-   "evidence_status": "platform list official-direct (rockstargames.com/VI); Xbox One cloud being read directly on news.xbox.com (Nov 30 PM)"
+   "evidence_status": "VERIFIED official-direct (official-verification.md ids 2-8): PS5 only on PlayStation, PS5 + PS Portal cloud with PlayStation Plus Premium; Xbox One via Xbox Cloud Gaming with a bought copy, Series S settings (Rockstar + Xbox Wire)"
   },
   {
    "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
@@ -174,6 +174,48 @@
    "map_pin": "none (Stockyard not printed on Rockstar's map)",
    "why_not_repetitive": "no store-location repeat; edition decision info",
    "experiment": true
+  },
+  {
+   "by": "main chat (owner Nov 30 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4: verified reserve candidates, outside the live queue)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate (reserve): not in approved_queue; produce for the first free slot, or a justified swap under the swap policy",
+   "id": "en-vintage-pack-still",
+   "slug": "gta6-vintage-pack-still",
+   "lang": "en",
+   "question": "Can you still get the Vintage Vice City Pack in GTA 6?",
+   "title": "GTA 6 Vintage Vice City Pack: can you still get it?",
+   "search_phrase": "gta 6 vintage vice city pack",
+   "demand": {
+    "type": "observed",
+    "detail": "es-MX/EN autocomplete 'gta 6 vintage outfits' (es-demand-and-guides.md #7); our own Nov 23 Short claimed it was gone (private, disputed)"
+   },
+   "facts": "official-direct (official-verification.md id 22): Rockstar's Nov 19 post: launch day was the last day to get it included with purchase; since Nov 20 the Xbox Store and PlayStation's GTA VI page sell it separately (no typed price)",
+   "hook_type": "myth-reality",
+   "first_frame": "'YES, STILL ON SALE: SOLD SEPARATELY SINCE NOV 20'",
+   "page": "/guides/gta-6-character-customization/",
+   "why_not_repetitive": "corrects our own disputed claim; no other Short covers add-on availability"
+  },
+  {
+   "by": "main chat (owner Nov 30 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4: verified reserve candidates, outside the live queue)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate (reserve): not in approved_queue; produce for the first free slot, or a justified swap under the swap policy",
+   "id": "en-remote-play-devices",
+   "slug": "gta6-remote-play-phone",
+   "lang": "en",
+   "question": "Can you play GTA 6 on your phone or PC?",
+   "title": "Can you play GTA 6 on your phone? (Remote Play)",
+   "search_phrase": "gta 6 on phone",
+   "demand": {
+    "type": "observed",
+    "detail": "search_demand GAP 'gta 6 apk' / 'para celular' (ES); EN 'gta 6 mobile' autocomplete (Nov 29 topicscan)"
+   },
+   "facts": "official-direct: Rockstar Nov 10 (Remote Play supported); Xbox Wire Nov 23 (phone browser, PC/laptop app, handheld PC from your Series X|S); PlayStation page (Remote Play supported; PS5 + PS Portal cloud with Premium)",
+   "hook_type": "immediate-answer",
+   "first_frame": "'ONLY BY STREAMING YOUR OWN CONSOLE'",
+   "page": "/es/guias/donde-se-puede-jugar-gta-6/ (EN page: none yet: use /guides/gta-6-pc-release-date/)",
+   "why_not_repetitive": "no platform/streaming Short exists"
   }
  ]
 }
