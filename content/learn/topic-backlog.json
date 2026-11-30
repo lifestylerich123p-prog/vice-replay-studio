@@ -12,14 +12,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 3
+    "2026-11-29": 3,
+    "2026-11-30": 3
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "kyle": {
@@ -33,14 +35,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob bank": {
@@ -54,14 +58,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "register car": {
@@ -83,7 +89,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "open bank vault": {
    "examples": [
@@ -96,14 +102,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob big banks": {
@@ -117,14 +125,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob jewelry store": {
@@ -138,14 +148,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "remove advanced tracker": {
@@ -159,14 +171,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "drift": {
@@ -180,14 +194,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "buy houses": {
@@ -209,7 +225,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "live normal life": {
    "examples": [
@@ -222,14 +238,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "go jail": {
@@ -243,14 +261,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "job": {
@@ -264,14 +284,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "every explained": {
@@ -285,14 +307,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "auto drive": {
@@ -306,14 +330,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "aim better": {
@@ -327,14 +353,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "avoid spoilers": {
@@ -348,14 +376,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "break into vaults": {
@@ -369,14 +399,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "buy house": {
@@ -398,7 +430,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "buy jewelry": {
    "examples": [
@@ -411,14 +443,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "be professional": {
@@ -432,14 +466,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "body slam": {
@@ -453,14 +489,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "buy garage": {
@@ -474,14 +512,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "be stealthy": {
@@ -495,14 +535,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "boost focus": {
@@ -516,14 +558,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "boost stats": {
@@ -537,14 +581,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "beat chapter 3": {
@@ -558,14 +604,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "build focus": {
@@ -579,14 +627,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "basic": {
@@ -600,14 +650,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "catch fish": {
@@ -621,14 +673,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "change plates": {
@@ -642,14 +696,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "crack vault": {
@@ -663,14 +719,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "complete chapter 2": {
@@ -684,14 +742,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "catch big fish": {
@@ -705,14 +765,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "crack lucia": {
@@ -726,14 +788,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "combat roll": {
@@ -747,14 +811,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "clip": {
@@ -768,14 +834,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "drive better": {
@@ -789,14 +857,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "disable alarm": {
@@ -810,14 +880,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "drive": {
@@ -831,14 +903,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "date mandy": {
@@ -852,14 +926,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "robberies": {
@@ -873,14 +949,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "cartel heist": {
@@ -894,14 +972,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "date vicki": {
@@ -915,14 +995,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "big bank jobs": {
@@ -936,14 +1018,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "duplicate stash bags": {
@@ -957,14 +1041,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "drill safe": {
@@ -978,14 +1064,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "disable tracker": {
@@ -999,14 +1087,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "escape cops": {
@@ -1020,14 +1110,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "escape stars": {
@@ -1041,14 +1133,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "earn money": {
@@ -1062,14 +1156,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "everything": {
@@ -1083,14 +1179,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "enter code": {
@@ -1104,14 +1202,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "earn": {
@@ -1125,14 +1225,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "flip car": {
@@ -1146,14 +1248,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fix weather": {
@@ -1167,14 +1271,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "finish chapter 1": {
@@ -1188,14 +1294,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fight satan": {
@@ -1209,14 +1317,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "mattia": {
@@ -1230,14 +1340,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fix weather xbox": {
@@ -1251,14 +1363,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fix driving": {
@@ -1272,14 +1386,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "finish chapter 3": {
@@ -1293,14 +1409,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fly helicopter": {
@@ -1314,14 +1432,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "fix weather ps5": {
@@ -1335,14 +1455,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "finish chapter 2": {
@@ -1356,14 +1478,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "into vaults": {
@@ -1377,14 +1501,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "bugatti": {
@@ -1398,14 +1524,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "snap gun": {
@@ -1419,14 +1547,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "thrax": {
@@ -1440,14 +1570,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "hurricanes": {
@@ -1461,14 +1593,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "gloves": {
@@ -1482,14 +1616,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "matching tattoos": {
@@ -1503,14 +1639,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "gold shooting range": {
@@ -1524,14 +1662,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "scuba gear": {
@@ -1545,14 +1685,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "heist": {
@@ -1566,14 +1708,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "increase bank limit": {
@@ -1587,14 +1731,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "increase focus": {
@@ -1608,14 +1754,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "improve stats": {
@@ -1629,14 +1777,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "increase focus fast": {
@@ -1650,14 +1800,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "increase buck me": {
@@ -1671,14 +1823,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "increase": {
@@ -1692,14 +1846,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "install": {
@@ -1713,14 +1869,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "keep stolen cars": {
@@ -1742,7 +1900,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "keep cars": {
    "examples": [
@@ -1763,7 +1921,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "keep guns": {
    "examples": [
@@ -1776,14 +1934,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "lose muscle": {
@@ -1797,14 +1957,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "level up focus": {
@@ -1818,14 +1980,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "level up focus fast": {
@@ -1839,14 +2003,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "meet randy": {
@@ -1860,14 +2026,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "make 2 million": {
@@ -1881,14 +2049,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "make money chapter 1": {
@@ -1902,14 +2072,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "make lucia thick": {
@@ -1923,14 +2095,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "meditate": {
@@ -1944,14 +2118,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "max out stats": {
@@ -1965,14 +2141,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "make money chapter 2": {
@@ -1986,14 +2164,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "max out focus": {
@@ -2007,14 +2187,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "make money chapter 3": {
@@ -2028,14 +2210,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "max out relationship": {
@@ -2049,14 +2233,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "max strength": {
@@ -2070,14 +2256,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "meet raul": {
@@ -2112,14 +2300,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "open vault": {
@@ -2133,14 +2323,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "open atm": {
@@ -2154,14 +2346,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "open bank account": {
@@ -2175,14 +2369,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "own car": {
@@ -2196,14 +2392,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "open": {
@@ -2225,7 +2423,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "order": {
    "examples": [
@@ -2238,14 +2436,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "push car": {
@@ -2259,14 +2459,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "play golf": {
@@ -2280,14 +2482,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "put subwoofers car": {
@@ -2301,14 +2505,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "plant all charges": {
@@ -2322,14 +2528,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "progress chapter 3": {
@@ -2343,14 +2551,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "preload": {
@@ -2364,14 +2574,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "prepare": {
@@ -2385,14 +2597,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob vaults": {
@@ -2406,14 +2620,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob bank without alarm": {
@@ -2427,14 +2643,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob bank vaults": {
@@ -2448,14 +2666,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "remove tracker": {
@@ -2469,14 +2689,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob pawn shop": {
@@ -2490,14 +2712,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "restore cars": {
@@ -2511,14 +2735,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "register super cars": {
@@ -2532,14 +2758,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "rob stores": {
@@ -2553,14 +2781,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "swap plates": {
@@ -2574,14 +2804,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "sink 8 ball": {
@@ -2595,14 +2827,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "switch lucia": {
@@ -2624,7 +2858,7 @@
    },
    "last_seen": "2026-11-29",
    "recurring": false,
-   "covered": false
+   "covered": true
   },
   "stealth": {
    "examples": [
@@ -2637,14 +2871,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "slam": {
@@ -2658,14 +2894,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "slap": {
@@ -2679,14 +2917,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "store clothes car": {
@@ -2700,14 +2940,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "stealth bank": {
@@ -2721,14 +2963,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "spend money": {
@@ -2763,14 +3007,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "turn fog lights": {
@@ -2784,14 +3030,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock hurricane": {
@@ -2805,14 +3053,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock randy": {
@@ -2826,14 +3076,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "upgrade buck me": {
@@ -2847,14 +3099,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock advanced tracker": {
@@ -2868,14 +3122,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock key cloner": {
@@ -2889,14 +3145,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock vaults": {
@@ -2910,14 +3168,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use dye pack jammer": {
@@ -2931,14 +3191,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use snap gun": {
@@ -2952,14 +3214,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use cheat codes": {
@@ -2973,14 +3237,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use focus": {
@@ -2994,14 +3260,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "upgrade focus": {
@@ -3015,14 +3283,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use treasmill": {
@@ -3036,14 +3306,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "use winch": {
@@ -3057,14 +3329,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "unlock yasmani": {
@@ -3078,14 +3352,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "whistle": {
@@ -3099,14 +3375,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "workout": {
@@ -3120,14 +3398,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "win races": {
@@ -3141,14 +3421,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "workout together": {
@@ -3162,14 +3444,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "workout chapter 2": {
@@ -3183,14 +3467,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "wear gloves": {
@@ -3204,14 +3490,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "robar bancos": {
@@ -3225,14 +3513,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "juega": {
@@ -3246,14 +3536,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 3
+    "2026-11-29": 3,
+    "2026-11-30": 3
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar play 4": {
@@ -3267,14 +3559,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar xbox one": {
@@ -3288,14 +3582,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar": {
@@ -3310,14 +3606,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar playstation 4": {
@@ -3331,14 +3629,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar amigos": {
@@ -3352,14 +3652,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar online": {
@@ -3373,14 +3675,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar ps4": {
@@ -3394,14 +3698,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "compartir": {
@@ -3415,14 +3721,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar xbox": {
@@ -3436,14 +3744,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "jugar pc": {
@@ -3457,14 +3767,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "todo lo que hacer": {
@@ -3478,14 +3790,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "misteriosa": {
@@ -3499,14 +3813,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "alex": {
@@ -3520,14 +3836,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "podra jugar": {
@@ -3541,14 +3859,16 @@
     "youtube-suggest"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "anyone notice red ball red line mobile turns into car instead": {
@@ -3562,14 +3882,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "did me refrigerator go": {
@@ -3583,14 +3905,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "who guys think won think most realistic by far": {
@@ -3604,14 +3928,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "why take digital codes mid game at best anyway": {
@@ -3625,14 +3951,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "which better yes": {
@@ -3646,14 +3974,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "tf u away if y'all still store y'all comedy": {
@@ -3667,14 +3997,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "hold your gun ahh moment": {
@@ -3688,14 +4020,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "who ate my fridge": {
@@ -3709,14 +4043,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "who would actually believe something like this": {
@@ -3730,14 +4066,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "even imagine much stuff still hiding this map": {
@@ -3751,14 +4089,16 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
-   "recurring": false,
+   "last_seen": "2026-11-30",
+   "recurring": true,
    "covered": false
   },
   "what portal would open with better main story": {
@@ -3772,16 +4112,39 @@
     "competitor-comments"
    ],
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ],
    "first_seen": "2026-11-29",
    "hits": {
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    },
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
+   "recurring": true,
+   "covered": false
+  },
+  "max out love": {
+   "examples": [
+    "gta 6 how to max out love"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "youtube-suggest"
+   ],
+   "days": [
+    "2026-11-30"
+   ],
+   "first_seen": "2026-11-30",
+   "hits": {
+    "2026-11-30": 1
+   },
+   "last_seen": "2026-11-30",
    "recurring": false,
    "covered": false
   }
  },
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }

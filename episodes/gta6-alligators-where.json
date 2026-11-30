@@ -65,14 +65,14 @@
   "Xbox Play - GTA 6 alligator locations: https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
   "EGamers - GTA 6 alligators, Grassrivers locations: https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/"
  ],
- "facts_note": "Nov 26 (YouTube search 'gta 6 alligator', 56 views to our LACY clip, no Short of ours answers it). Grassrivers = the alligator region (Rockstar, GTABase, games.gg, Red Bull, Xbox Play); open water + vegetated shores (GTABase, Xbox Play); airboats are Grassrivers' vehicle (Rockstar, Red Bull); a gator in a residential pool is in Rockstar's first trailer (Xbox Play, EGamers). Left out: albino alligators (no source confirms) and exact spawn points (guides say none are published yet).",
+ "facts_note": "Nov 26 (YouTube search 'gta 6 alligator', 56 views to our LACY clip, no Short of ours answers it). Grassrivers = the alligator region (Rockstar, GTABase, games.gg, Red Bull, Xbox Play); open water + vegetated shores (GTABase, Xbox Play); airboats are Grassrivers' vehicle (Rockstar, Red Bull); a gator in a residential pool is in Rockstar's first trailer (Xbox Play, EGamers). Left out: albino alligators (no source confirms) and exact spawn points (guides say none are published yet). | Nov 30 5 AM backlog pass: claims ledger added; Rockstar's page can't be opened from the helper container (proxy 403), so it's attributed ('according to Rockstar') rather than stated; headlines no longer state claims.",
  "short": [
   {
    "headline": "GATORS LIVE HERE",
    "headline_es": "VIVEN AQUÍ",
    "keep_media": true,
-   "text": "Most GTA 6 alligators live in one swamp. Here it is.",
-   "text_es": "Casi todos los caimanes de GTA seis viven en un pantano. Es este.",
+   "text": "Most GTA 6 alligators live in one swamp, according to Rockstar. Here it is.",
+   "text_es": "Según Rockstar, casi todos los caimanes de GTA seis viven en un pantano. Es este.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -97,24 +97,24 @@
    }
   },
   {
-   "headline": "GRASSRIVERS",
-   "headline_es": "GRASSRIVERS",
+   "headline": "THE SWAMP",
+   "headline_es": "EL PANTANO",
    "keep_media": true,
-   "text": "Grassrivers, Leonida's swamp in the south.",
-   "text_es": "Grassrivers, el pantano del sur de Leonida.",
+   "text": "According to Rockstar, Grassrivers, Leonida's swamp in the south.",
+   "text_es": "Según Rockstar, Grassrivers, el pantano del sur de Leonida.",
    "chart": {
     "type": "map",
     "at": "Grassrivers",
     "label": "Alligators",
     "n": 1,
-    "src": "Rockstar · GTABase"
+    "src": "according to Rockstar · GTABase"
    },
    "chart_es": {
     "type": "map",
     "at": "Grassrivers",
     "label": "Caimanes",
     "n": 1,
-    "src": "Rockstar · GTABase",
+    "src": "según Rockstar · GTABase",
     "locale": "es"
    }
   },
@@ -122,11 +122,11 @@
    "headline": "LOOK HERE",
    "headline_es": "BUSCA AQUÍ",
    "keep_media": true,
-   "text": "Check open water and the grassy shores.",
-   "text_es": "Busca en aguas abiertas y en las orillas con hierba.",
+   "text": "According to guides, check open water and the grassy shores.",
+   "text_es": "Según las fuentes, busca en aguas abiertas y en las orillas con hierba.",
    "chart": {
     "type": "text",
-    "text": "Open water + grassy shores",
+    "text": "Reportedly: open water + grassy shores",
     "pink": [
      "grassy shores"
     ],
@@ -135,7 +135,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Aguas abiertas + orillas con hierba",
+    "text": "Según las fuentes: aguas abiertas + orillas",
     "pink": [
      "orillas"
     ],
@@ -144,14 +144,14 @@
    }
   },
   {
-   "headline": "TAKE AN AIRBOAT",
-   "headline_es": "USA UN AERODESLIZADOR",
+   "headline": "MOVE FAST",
+   "headline_es": "MUÉVETE RÁPIDO",
    "keep_media": true,
-   "text": "Take an airboat. It's the fastest way through the swamp.",
-   "text_es": "Usa un aerodeslizador. Es lo más rápido en el pantano.",
+   "text": "According to Rockstar, airboats run that swamp. Take one.",
+   "text_es": "Según Rockstar, en ese pantano se mueven en lancha. Usa una.",
    "chart": {
     "type": "text",
-    "text": "Airboat = fastest through the swamp",
+    "text": "Reportedly: airboats rule the swamp",
     "pink": [
      "Airboat"
     ],
@@ -160,7 +160,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Aerodeslizador = lo más rápido",
+    "text": "Según Rockstar: muévete en lancha",
     "pink": [
      "Aerodeslizador"
     ],
@@ -169,14 +169,14 @@
    }
   },
   {
-   "headline": "EVEN IN POOLS",
-   "headline_es": "HASTA EN PISCINAS",
+   "headline": "IN TOWN TOO",
+   "headline_es": "TAMBIÉN EN LA CIUDAD",
    "keep_media": true,
-   "text": "And watch the pools in town. Rockstar showed one there.",
-   "text_es": "Y vigila las piscinas de la ciudad. Rockstar mostró uno ahí.",
+   "text": "And watch town pools: reportedly Rockstar's trailer showed one there.",
+   "text_es": "Y vigila las piscinas: según las fuentes, el tráiler de Rockstar mostró uno ahí.",
    "chart": {
     "type": "text",
-    "text": "Even in pools in town",
+    "text": "Reportedly even in town pools",
     "pink": [
      "pools"
     ],
@@ -185,7 +185,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Hasta en piscinas de la ciudad",
+    "text": "Según las fuentes: hasta en piscinas",
     "pink": [
      "piscinas"
     ],
@@ -229,5 +229,132 @@
  "cta_es": "LUGAR #36 PRONTO: SÍGUENOS",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "series_id": "hidden",
- "spot_es": 35
+ "spot_es": 35,
+ "claims": [
+  {
+   "claim": "Grassrivers (the southern swamp) is GTA 6's alligator region",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Grassrivers"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "type": "official",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar's Grassrivers description mentions alligators (not opened here: host blocked)",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/alligator",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "alligators in Grassrivers",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alligators-where-to-find-them-in-leonida/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Grassrivers",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Look in open water and on vegetated shores",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "grassy shores",
+    "orillas",
+    "open water",
+    "aguas abiertas"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/alligator",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "open water and shores",
+     "copies": null
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "vegetated shores",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Airboats are Grassrivers' vehicle",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "airboat",
+    "lancha"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "type": "official",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "airboats in Grassrivers",
+     "copies": null
+    },
+    {
+     "url": "https://www.redbull.com/us-en/gta-6-wildlife",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "airboats",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Rockstar's first trailer shows an alligator in a residential pool",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pools",
+    "piscinas"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "gator in a pool in the first trailer",
+     "copies": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "pool gator, trailer 1",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

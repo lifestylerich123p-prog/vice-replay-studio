@@ -187,5 +187,96 @@
   "heard": "así que en corto",
   "match": 1.0,
   "terms": {}
+ },
+ "f59c4eb93608b23a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, casi todos los caimanes de GTA seis viven en un pantano. Es este.",
+  "heard": "Según Rockstar, casi todos los caimanes de GTA 6 viven en un pantano, es este.",
+  "match": 0.93,
+  "terms": {
+   "Rockstar": true,
+   "GTA": true
+  }
+ },
+ "1c28252d73f09e1b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, Grass Ríver, el pantano del sur de Leonida.",
+  "heard": "Según Rockstar, Gras River, el pantano del sur de Leonida.",
+  "match": 0.84,
+  "terms": {
+   "Grassrivers": false,
+   "Rockstar": true
+  }
+ },
+ "e71d165ec8723208": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, busca en aguas abiertas y en las orillas con hierba.",
+  "heard": "Según las fuentes, busca en aguas abiertas y en las orillas con hierba.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cf6fb5ab34255860": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, en ese pantano se usan aerodeslizadores. Usa uno.",
+  "heard": "Según Rockstar, en ese pantano se usa naro de cizadores, 12 a 1or.",
+  "match": 0.61,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "b12c8fa9a7c0c290": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y vigila las piscinas: según las fuentes, el tráiler de Rocstar mostró uno ahí.",
+  "heard": "y vigila las piscinas, según las fuentes, el trailer de Rockstar mostró uno ahí.",
+  "match": 1.0,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "c39166285834c7bc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Comenta sí, porque",
+  "heard": "¿Lo encontraste? Comenta así por qué.",
+  "match": 0.55,
+  "terms": {}
+ },
+ "17c24d0e7ee1514a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis tiene una pantera negra, y según las fuentes se esconde en esta isla.",
+  "heard": "que te hace instiene una pantera negra y según las fuentes se esconde en esta isla.",
+  "match": 0.77,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "a11ce5c111945d51": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, Belpoint Island, justo al oeste de Capri.",
+  "heard": "según las fuentes del Point Disneyland justo al oeste de Capri.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "e54e8acc35232670": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, solo aparece después de que Bret te mande su pista.",
+  "heard": "Según las fuentes, solo aparece después de que Brett te mande su pista.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "e60fb732c3b16912": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, puede pagar hasta quince mil dólares.",
+  "heard": "Según las fuentes, puede pagar hasta 15 mil dólares.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "abc668ebddc24e80": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, en ese pantano se mueven en lancha. Usa una.",
+  "heard": "Según Rockstar, en ese pantano se mueven el lancha, dos a una.",
+  "match": 0.78,
+  "terms": {
+   "Rockstar": true
+  }
  }
 }

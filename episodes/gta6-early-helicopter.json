@@ -61,8 +61,8 @@
   {
    "headline": "FREE HELICOPTER",
    "headline_es": "HELI GRATIS",
-   "text": "The easiest early helicopter in GTA 6 is in Southwind.",
-   "text_es": "El helicóptero más fácil de GTA seis está en Southwind.",
+   "text": "Guides say the easiest early helicopter in GTA 6 is in Southwind.",
+   "text_es": "Según las fuentes, el helicóptero más fácil de GTA seis está en Southwind.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -88,35 +88,37 @@
    }
   },
   {
-   "headline": "SOUTHWIND",
-   "headline_es": "SOUTHWIND",
-   "text": "Head to Southwind, in Leonida's far southwest.",
-   "text_es": "Ve a Southwind, en el extremo suroeste de Leonida.",
+   "headline": "GO SOUTHWEST",
+   "headline_es": "VE AL SUROESTE",
+   "text": "According to guides, head to Southwind, in Leonida's far southwest.",
+   "text_es": "Según las fuentes, ve a Southwind, en el extremo suroeste de Leonida.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Southwind",
     "label": "Helicopter dock",
     "n": 1,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "reportedly: PC Gamer · The Click"
    },
    "chart_es": {
     "type": "map",
     "at": "Southwind",
     "label": "Muelle del helicóptero",
     "n": 1,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "según PC Gamer · The Click"
    }
   },
   {
    "headline": "FOLLOW THE SIGNS",
    "headline_es": "SIGUE LOS CARTELES",
-   "text": "Turn at the Sherwin Boatworks and Chicki's Tiki Bar signs.",
-   "text_es": "Gira en los carteles de Sherwin Boatworks y Chicki's Tiki Bar.",
+   "text": "Reportedly, turn at the Sherwin Boatworks and Chicki's Tiki Bar signs.",
+   "text_es": "Según las fuentes, gira en los carteles de Sherwin Boatworks y Chicki's Tiki Bar.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Turn at Sherwin Boatworks + Chicki's Tiki Bar",
+    "text": "Reportedly: turn at Sherwin Boatworks + Chicki's Tiki Bar",
     "pink": [
      "Sherwin Boatworks"
     ],
@@ -125,7 +127,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Gira en Sherwin Boatworks + Chicki's Tiki Bar",
+    "text": "Según las fuentes: gira en Sherwin Boatworks + Chicki's Tiki Bar",
     "pink": [
      "Sherwin Boatworks"
     ],
@@ -134,14 +136,14 @@
    }
   },
   {
-   "headline": "EAST OF THE LOT",
-   "headline_es": "AL ESTE",
-   "text": "The dock is east of the parking lot. Empty? Check back, because",
-   "text_es": "El muelle está al este del aparcamiento. ¿Vacío? Vuelve, porque",
+   "headline": "NEXT TO THE LOT",
+   "headline_es": "JUNTO AL APARCAMIENTO",
+   "text": "Reportedly the dock is east of the parking lot. Empty? Check back, because",
+   "text_es": "Según las fuentes, el muelle está al este del aparcamiento. ¿Vacío? Vuelve, porque",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Dock east of the parking lot. Not every time.",
+    "text": "Reportedly: dock east of the lot. Not every time.",
     "pink": [
      "east"
     ],
@@ -149,7 +151,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Muelle al este del aparcamiento. No siempre está.",
+    "text": "Según las fuentes: muelle al este. No siempre.",
     "pink": [
      "al este"
     ],
@@ -157,10 +159,106 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger added from the Nov 24 sources (search summaries); lines/cards attributed.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 16,
  "cta": "SPOT #17 NEXT: FOLLOW",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
- "series_id": "gps"
+ "series_id": "gps",
+ "claims": [
+  {
+   "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Southwind"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "first helicopter in Southwind",
+     "copies": null
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Southwind helipad/dock",
+     "copies": null
+    },
+    {
+     "url": "https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "easy early helicopter, Southwind",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Turn at the Sherwin Boatworks and Chicki's Tiki Bar signs",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Sherwin",
+    "Chicki"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Sherwin Boatworks / Chicki's Tiki Bar signs",
+     "copies": null
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "directions",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The dock is east of the parking lot and the helicopter isn't always there",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "parking lot",
+    "al este del"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "dock east of the lot",
+     "copies": null
+    },
+    {
+     "url": "https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "may not always spawn",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }
