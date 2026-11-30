@@ -107,7 +107,8 @@ WALKS["progress"] = {
             {"id": "route", "min": 7, "camera": {"target": MAP, "offset": 40}, "highlight": f"{LEG} .vrroute",
              "actions": [{"at": 0.6, "type": "click", "selector": f"{LEG} [data-route]"}]},
             {"id": "chapter", "min": 7, "camera": {"target": f"{LEG} select[data-chap]", "offset": 300},
-             "actions": [{"at": 0.7, "type": "select", "selector": f"{LEG} select[data-chap]", "value": "1"}]},
+             "actions": [{"at": 0.3, "type": "reveal", "selector": f"{LEG} select[data-chap]"},
+                         {"at": 0.9, "type": "select", "selector": f"{LEG} select[data-chap]", "value": "1"}]},
         ]},
         {"id": "tracker", "device": "desktop", "page": {"en": "/progress/", "es": "/es/progreso/"},
          "seed": SEED + ["flip-flop-house-shoe-store"], "beats": [
@@ -220,6 +221,9 @@ def render(ep_path, lang):
             key = work / f"seg-{k}-plan.key"          # same plan (port aside) + files present = reuse the segment
             sig = json.dumps(sp, sort_keys=True, ensure_ascii=False).replace(base, "BASE")
             sig += Path(ROOT / "tools" / "walk_render.js").read_text()
+            page = promo.SITE / sp["url"].replace(base, "").split("?")[0].lstrip("/") / "index.html"
+            for sf in [page, *sorted((promo.SITE / "js").glob("*.js"))]:     # the filmed site, not just the plan
+                sig += sf.read_text(errors="ignore") if sf.exists() else str(sf)
             sig = __import__("hashlib").sha256(sig.encode()).hexdigest()
             if key.exists() and key.read_text() == sig and Path(sp["out"]).exists() and Path(sp["report"]).exists():
                 print(f"segment {k}: unchanged, reused")

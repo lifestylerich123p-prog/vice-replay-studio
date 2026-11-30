@@ -188,6 +188,22 @@ class MapPopupButtons(unittest.TestCase):
         self.assertIn("}, true);", js)                     # capture phase: Leaflet stops clicks bubbling out of popups
 
 
+class MapLegendReach(unittest.TestCase):
+    def test_legend_scrolls_so_every_control_stays_reachable(self):
+        """Nov 30: with the route list open, 'My chapter' and 'Reset progress' fell below the map's edge (the legend
+        couldn't scroll). The legend is capped to the map's height and scrolls, on desktop, phone and full screen."""
+        import re
+        src = (ROOT / "tools" / "site_guides.py").read_text()
+        self.assertRegex(src, r"\.vrlegend\{[^}]*max-height:calc\(min\(78vh,720px\) - 24px\);overflow-y:auto")
+        self.assertIn("#vrmap.vrfull .vrlegend{max-height:calc(100vh - 24px)}", src)
+        self.assertIn(".vrlegend{max-width:78vw;max-height:calc(64vh - 24px)}", src)
+
+    def test_renderer_checks_taps_by_hit_test(self):
+        js = (ROOT / "tools" / "walk_render.js").read_text()
+        self.assertIn("document.elementFromPoint(cx, cy)", js)          # clipped or covered controls fail QA
+        self.assertIn("type: 'highlight'", js)                          # so do highlights that never showed
+
+
 class ReleaseGuard(unittest.TestCase):
     def test_release_refuses_uncommitted_code(self):
         """Nov 29 lesson: the suite passed on a working-tree fix that was never committed, and the test went out alone."""

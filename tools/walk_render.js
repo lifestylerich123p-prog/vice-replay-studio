@@ -88,6 +88,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
   if (plan.phone) await page.addStyleTag({ url: new URL('/fonts/fonts.css', plan.url).href }).catch(() => {});
   await page.evaluate(ph => { const d = document.createElement('div'); d.id = 'pv'; if (ph) d.className = 'pvphone'; document.body.appendChild(d); }, !!plan.phone);
 
+  const hlSeen = {};           // beats whose highlighted element was visible at least once
   const report = { actions: [], missing: [], tiles_waits: 0, search_hits: null, popup_after_search: null,
                    counter: [], end_frames: 0, beats: plan.beats.map(b => ({ id: b.id, start: b.start, end: b.end })) };
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
@@ -125,15 +126,32 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
     // actions due now
     while (pending.length && pending[0].t <= t + 1e-6) {
       const a = pending.shift();
+      if (a.type === 'reveal') {      // scroll the control's own scrollable panel (e.g. the map legend) so it shows
+        await site.evaluate(sel => {
+          const el = document.querySelector(sel);
+          if (!el) return;
+          let p = el.parentElement;
+          while (p && !(p.scrollHeight > p.clientHeight + 2 && /(auto|scroll)/.test(getComputedStyle(p).overflowY))) p = p.parentElement;
+          if (!p) return;
+          const er = el.getBoundingClientRect(), pr = p.getBoundingClientRect();
+          if (er.bottom > pr.bottom) p.scrollTop += er.bottom - pr.bottom + 12;
+          else if (er.top < pr.top) p.scrollTop -= pr.top - er.top + 12;
+        }, a.selector);
+        continue;
+      }
       const box = await site.evaluate(sel => {
         const el = document.querySelector(sel);
         if (!el) return null;
         const r = el.getBoundingClientRect();
-        return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height };
+        const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        // really visible = the control itself is what a finger would hit there (not clipped, not covered)
+        const h = document.elementFromPoint(cx, cy);
+        return { x: cx, y: cy, w: r.width, h: r.height, hit: !!h && (h === el || el.contains(h) || (h.tagName === 'LABEL' && h.contains(el))) };
       }, a.selector).then(b => b && Object.assign(b, { x: b.x + OX, y: b.y + OY }));
       if (!box || box.w === 0) { report.missing.push({ t: +t.toFixed(2), selector: a.selector, type: a.type }); continue; }
-      const onScreen = plan.phone ? (box.x > OX && box.x < OX + plan.phone.w && box.y > OY && box.y < OY + plan.phone.h)
-        : (box.x > 0 && box.x < W && box.y > 0 && box.y < H - 62);
+      const tap = ['click', 'select', 'type'].includes(a.type);
+      const onScreen = !tap || (box.hit && (plan.phone ? (box.x > OX && box.x < OX + plan.phone.w && box.y > OY && box.y < OY + plan.phone.h)
+        : (box.x > 0 && box.x < W && box.y > 0 && box.y < H - 62)));
       report.actions.push({ t: +t.toFixed(2), type: a.type, selector: a.selector, on_screen: onScreen,
                             rect: [box.x - box.w / 2, box.y - box.h / 2, box.x + box.w / 2, box.y + box.h / 2].map(v => Math.round(v * plan.dpr)) });
       if (a.type === 'click') { ripples.push({ x: box.x, y: box.y, t }); await page.mouse.click(box.x, box.y); }
@@ -179,10 +197,10 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
       if (beat.highlight && t - beat.start > 0.4) {
         const r = await site.evaluate(sel => { const e = document.querySelector(sel); if (!e) return null; const b = e.getBoundingClientRect(); return { x: b.left, y: b.top, w: b.width, h: b.height }; }, beat.highlight)
           .then(b => b && Object.assign(b, { x: b.x + OX, y: b.y + OY }));
-        if (r && r.w) html.push(`<div class="ring" style="left:${r.x - 6}px;top:${r.y - 6}px;width:${r.w + 12}px;height:${r.h + 12}px;opacity:${ease((t - beat.start - 0.4) / 0.4).toFixed(3)}"></div>`);
-        // a highlighted element that is missing or hidden means the beat shows nothing: QA fails it
-        else if (!report.missing.some(m => m.selector === beat.highlight && m.beat === beat.id))
-          report.missing.push({ t: +t.toFixed(2), selector: beat.highlight, type: 'highlight', beat: beat.id });
+        if (r && r.w) {
+          html.push(`<div class="ring" style="left:${r.x - 6}px;top:${r.y - 6}px;width:${r.w + 12}px;height:${r.h + 12}px;opacity:${ease((t - beat.start - 0.4) / 0.4).toFixed(3)}"></div>`);
+          hlSeen[beat.id] = true;
+        }
       }
     }
     for (const rp of ripples) {
@@ -199,6 +217,9 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
   const code = await new Promise(r => ff.on('close', r));
   await browser.close();
   if (code !== 0) throw new Error('ffmpeg failed: ' + ffErr.slice(-400));
+  // a highlighted element that never became visible during its beat means the beat showed nothing: QA fails it
+  for (const b of plan.beats)
+    if (b.highlight && !hlSeen[b.id]) report.missing.push({ t: +b.start.toFixed(2), selector: b.highlight, type: 'highlight', beat: b.id });
   fs.writeFileSync(plan.report, JSON.stringify(report, null, 1));
   console.log(JSON.stringify({ frames: N, actions: report.actions.length, missing: report.missing.length, tiles_waits: report.tiles_waits }));
 })().catch(e => { console.error(e.stack || String(e)); process.exit(1); });

@@ -564,13 +564,19 @@
     "status": "confirmed",
     "text": "QA covered tapped controls, not highlighted ones; the phone stage was an about:blank page (insecure context) and shared a CSS class with the overlay."
    },
-   "correction": "Renamed the overlay class, put the phone stage on the site's own origin, and the renderer now reports a hidden or missing highlight as missing (QA fails). Frames from every segment are viewed before a render is called done.",
+   "correction": "Renamed the overlay class, put the phone stage on the site's own origin, and the renderer now reports a hidden or missing highlight as missing (QA fails). Frames from every segment are viewed before a render is called done. Nov 30 (repeat): taps are now checked by hit test (the control must be what a finger hits there, so clipped or covered controls fail), and the map legend scrolls so its controls stay reachable.",
    "prevention": {
-    "kind": "code",
-    "ref": "tools/walk_render.js::type: 'highlight'"
+    "kind": "test",
+    "ref": "tests/test_walkthrough.py::MapLegendReach::test_renderer_checks_taps_by_hit_test"
    },
    "measurement": "Renders whose frame review finds a problem QA passed: target 0 per render.",
-   "repeats": [],
+   "repeats": [
+    {
+     "date": "2026-11-30",
+     "evidence": "Nov 30 render 3: the chapter dropdown was clipped inside the map legend (the route list pushed it below the map edge); QA's on-screen check used the bounding box, so the tap on empty text passed. Also a real site bug: the legend couldn't scroll. Fixed: hit-test check (elementFromPoint) for every tap, legend capped + scrollable, 'reveal' step.",
+     "resolved": "2026-11-30: hit-test QA proven on the EN + ES progress-tutorial renders (chapter tap lands on the dropdown)"
+    }
+   ],
    "status": "fixed"
   }
  ]
