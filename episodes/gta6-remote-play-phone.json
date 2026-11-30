@@ -1,0 +1,349 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "hype",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on official Vice City / Leonida photos from the vetted pool, rotated)",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "slug": "gta6-remote-play-phone",
+ "title": "GTA 6 on Phone: How to Play It With Remote Play",
+ "short_title": "GTA 6 on phone: play it with Remote Play 📱 #GTA6",
+ "short_title_options": [
+  "GTA 6 on phone: play it with Remote Play 📱 #GTA6",
+  "GTA 6 on phone: no app, stream your own console 📱 #GTA6",
+  "GTA 6 on mobile: Remote Play is the real way 📱 #GTA6"
+ ],
+ "title_rule": "Nov 28 owner: natural title, starts with the search phrase ('gta 6 on phone', proposals.json en-remote-play-devices), mentions GTA 6, one hashtag, under 60 characters, no '?'",
+ "short_description": "GTA 6 on phone: there's no phone version. GTA 6 is out on PS5 and Xbox Series X|S only (Rockstar, PlayStation), so any \"GTA 6 APK\" or mobile download is fake. What works is Remote Play from your own console: Rockstar says GTA 6 fully supports Remote Play on PlayStation and Xbox.\n\nXbox Series X|S (Xbox Wire, Nov 23): turn on Settings > Devices & connections > Remote features, then play on your phone in the browser at play.xbox.com/remoteplay, or on a PC, laptop or handheld PC with the Xbox PC app.\nPS5: PlayStation's GTA VI page lists Remote Play as supported; the PS Remote Play app streams your PS5 to a phone, tablet or PC (PlayStation). PlayStation's cloud streaming for GTA 6 is listed for PS5 and PS Portal only, with PlayStation Plus Premium.\n\nSources: Rockstar Newswire (Nov 10, Nov 19), Xbox Wire (Nov 23), PlayStation (GTA VI page, PS Remote Play page). Not affiliated with Rockstar Games, Sony or Microsoft.\n\n📍 Guide: https://vicereplay.com/v/gta6-remote-play-phone/",
+ "pinned_comment": "Would you play GTA 6 on your phone? Reply 📱 — or 📺 if you stay on the TV 👇",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "GTA 6 on phone",
+  "GTA 6 mobile",
+  "GTA 6 Remote Play",
+  "play GTA 6 on phone",
+  "GTA 6 APK",
+  "GTA 6 Xbox Remote Play",
+  "GTA 6 PS Remote Play",
+  "GTA 6 PS Portal",
+  "GTA 6 PC",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#gaming"
+ ],
+ "sources": [
+  "Rockstar Newswire, Nov 19, 2026 - Grand Theft Auto VI Now Available (\"now available worldwide for PlayStation 5 and XBOX Series X|S\"): https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+  "Rockstar Newswire, Nov 10, 2026 - Pre-Load Grand Theft Auto VI Now (\"GTAVI will also fully support Remote Play on PlayStation and XBOX.\"): https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+  "Xbox Wire, Nov 23, 2026 - Grand Theft Auto VI: Xbox Cloud and Remote Play (phone browser play.xbox.com/remoteplay, Xbox PC app, handheld PCs): https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+  "PlayStation - Grand Theft Auto VI (\"Remote Play supported\"; \"PS5 and PS Portal cloud streaming supported only with Premium subscription\"; PS5 only): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "PlayStation - PS Remote Play (stream from your console to your phone, tablet, laptop, desktop): https://www.playstation.com/en-us/remote-play/"
+ ],
+ "facts_note": "Nov 30: all official, read directly (official-verification.md ids 1, 2, 7; this run re-read Xbox Wire Nov 23, PlayStation's GTA VI page and PlayStation's PS Remote Play page, same wording). Owner rule kept: cloud gaming, Remote Play, subscriptions and regions are separate. Remote Play = from YOUR console (Xbox: Series X|S, not Xbox One; PS5). PlayStation cloud = PS5 + PS Portal only with PS Plus Premium (card sub line + description). Xbox Cloud Gaming is NOT claimed for phones (Xbox lists cloud play only on Xbox consoles and says devices may vary): not mentioned. The 'any APK is fake' line rests on the official platform list (no mobile platform). Not mentioned: Game Pass, cloud hours, Xbox One, prices, connection speeds.",
+ "short": [
+  {
+   "headline": "NO PHONE VERSION",
+   "text": "GTA 6 has no phone version, but you can stream it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO PHONE VERSION",
+     "STREAM IT"
+    ],
+    "pink": [
+     "STREAM IT"
+    ],
+    "seed": 321
+   }
+  },
+  {
+   "headline": "PS5 + XBOX ONLY",
+   "text": "It's only on PS5 and Xbox Series X and S. Any APK is fake.",
+   "chart": {
+    "type": "list",
+    "title": "WHERE GTA 6 RUNS",
+    "items": [
+     [
+      "PS5",
+      "YES"
+     ],
+     [
+      "Xbox Series X|S",
+      "YES"
+     ],
+     [
+      "Phone app / APK",
+      "NO"
+     ]
+    ],
+    "src": "Rockstar · PlayStation",
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  },
+  {
+   "headline": "REMOTE PLAY",
+   "text": "Rockstar supports Remote Play on both.",
+   "chart": {
+    "type": "quote",
+    "text": "GTAVI will also fully support Remote Play on PlayStation and XBOX.",
+    "pink": [
+     "Remote",
+     "Play"
+    ],
+    "who": "Rockstar Newswire, Nov 10",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   }
+  },
+  {
+   "headline": "XBOX SERIES X|S",
+   "text": "From your own Xbox Series X or S, play in your phone's browser.",
+   "chart": {
+    "type": "list",
+    "title": "FROM YOUR XBOX SERIES X|S",
+    "items": [
+     [
+      "Phone",
+      "BROWSER"
+     ],
+     [
+      "PC / laptop",
+      "XBOX APP"
+     ],
+     [
+      "Handheld PC",
+      "XBOX APP"
+     ]
+    ],
+    "good": [
+     "browser",
+     "xbox app"
+    ],
+    "note": "play.xbox.com/remoteplay · Xbox Wire, Nov 23",
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   }
+  },
+  {
+   "headline": "PS5",
+   "text": "From a PS5, use the PS Remote Play app.",
+   "chart": {
+    "type": "text",
+    "text": "PS5: the PS Remote Play app",
+    "pink": [
+     "PS",
+     "Remote",
+     "Play"
+    ],
+    "sub": "Cloud streaming: PS5 + PS Portal only, with PS Plus Premium",
+    "src": "PlayStation",
+    "seed": 322,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   }
+  },
+  {
+   "headline": "ON YOUR PHONE?",
+   "text": "Playing on your phone? Comment yes, because",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ON YOUR PHONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 323,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  }
+ ],
+ "hook_type": "immediate-answer",
+ "first_frame": "payoff frame: 'NO PHONE VERSION / STREAM IT' lettering over the finished WHERE GTA 6 RUNS list (PS5 YES · Xbox Series X|S YES · Phone app / APK NO) on the official Vice City sign photo",
+ "claims": [
+  {
+   "claim": "GTA 6 is only on PS5 and Xbox Series X|S: there is no phone version",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "no phone version",
+    "only on PS5 and Xbox Series X and S"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Grand Theft Auto VI will only be playable on PlayStation 5 consoles. It will not be available for PlayStation 4 consoles.\"",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Any 'GTA 6' APK or mobile download is fake: phones are not an official platform",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Any APK is fake"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "official platform list: PlayStation 5 and Xbox Series X|S only (no mobile version)",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Grand Theft Auto VI will only be playable on PlayStation 5 consoles.\" (PS5 only on PlayStation; no mobile version listed)",
+     "copies": null
+    }
+   ],
+   "limitations": "an inference from the official platform list (no mobile platform), not a Rockstar statement about APKs; worded as 'any APK is fake', never as Rockstar's words"
+  },
+  {
+   "claim": "Rockstar: GTA 6 fully supports Remote Play on PlayStation and Xbox",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Remote Play on both"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+     "type": "official",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"GTAVI will also fully support Remote Play on PlayStation and XBOX.\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Remote Play supported\"",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "From your own Xbox Series X|S, Remote Play runs on a phone in the browser (play.xbox.com/remoteplay) and on a PC, laptop or handheld PC with the Xbox PC app",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "phone's browser",
+    "Xbox Series X or S"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"stream gameplay directly from your XBOX Series X|S console to devices you already own, like your mobile phone, laptops, PCs, or even a handheld gaming PC\"; \"Play from mobile device: From your browser go to play.xbox.com/remoteplay\"; \"Play from PC or XBOX ROG Ally: Open the XBOX on PC app\"",
+     "copies": null
+    }
+   ],
+   "limitations": "Xbox Remote Play is from Xbox Series X|S (Xbox Wire names no Xbox One Remote Play); Xbox Wire says a copy of GTA VI from the Xbox Store is required for these features"
+  },
+  {
+   "claim": "On PS5, the PS Remote Play app streams the game from your console to a phone (GTA VI lists Remote Play as supported)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "PS Remote Play app"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Stream your PlayStation games from your console to your phone, tablet, laptop, desktop, Android TV devices, PS5 or PS4 consoles, or the dedicated PlayStation Portal remote player.\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Remote Play supported\"",
+     "copies": null
+    }
+   ],
+   "limitations": "PlayStation's GTA VI page names no devices; the phone part is PlayStation's general PS Remote Play page"
+  },
+  {
+   "claim": "PlayStation cloud streaming for GTA 6: PS5 and PS Portal only, with PlayStation Plus Premium",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "PS Plus Premium",
+    "PS Portal only"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"PS5 and PS Portal cloud streaming supported only with Premium subscription\"",
+     "copies": null
+    }
+   ],
+   "limitations": "on the card's sub line and in the description only (not narrated)"
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "Every claim is Rockstar's, Xbox's or PlayStation's own text, read directly on Nov 30 (official-verification.md ids 1, 2, 7 + this run's re-read); the APK line is an inference from the official platform list.",
+ "site_target": "/guides/gta-6-pc-release-date/",
+ "site_target_why": "Nov 30 (main chat brief): no English page covers Remote Play yet; the PC page answers the closest English question. Spanish equivalent /es/guias/donde-se-puede-jugar-gta-6/ (Spanish only).",
+ "reserve": true,
+ "reserve_note": "Nov 30 (owner 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4): reserve video, rendered and checked but NOT booked (not in approved_queue.json). English channel only: no Spanish version made."
+}

@@ -878,6 +878,7 @@
    "exists": true,
    "episodes": [
     "gta6-black-bear-where",
+    "gta6-ps4-xbox-one-es",
     "houser-launch-statement"
    ],
    "rights_id": "rockstar-official-screens",
@@ -1499,6 +1500,7 @@
     "gta6-new-zealand-trick",
     "gta6-photo-mode-how",
     "gta6-physical-edition-no-disc",
+    "gta6-remote-play-phone",
     "gta6-shoe-store-where",
     "gta6-tattoo-shops-where"
    ],
@@ -1558,7 +1560,8 @@
     "gta6-mask-where",
     "gta6-no-mission-replay",
     "gta6-photo-mode-how",
-    "gta6-physical-edition-no-disc"
+    "gta6-physical-edition-no-disc",
+    "gta6-ps4-xbox-one-es"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -1855,6 +1858,7 @@
    "exists": true,
    "episodes": [
     "gta6-backrooms-where",
+    "gta6-ps4-xbox-one-es",
     "gta6-white-fox-where"
    ],
    "rights_id": "rockstar-official-screens",
@@ -1930,6 +1934,7 @@
    "exists": true,
    "episodes": [
     "gta6-atm-robbery-guide",
+    "gta6-ps4-xbox-one-es",
     "gta6-sell-cars-where",
     "gta6-white-fox-where"
    ],
@@ -2259,6 +2264,8 @@
     "gta6-new-zealand-trick",
     "gta6-photo-mode-how",
     "gta6-physical-edition-no-disc",
+    "gta6-ps4-xbox-one-es",
+    "gta6-remote-play-phone",
     "gta6-stream-wars",
     "gta6-this-week-launch",
     "houser-launch-statement"
@@ -2348,7 +2355,8 @@
    "episodes": [
     "gta6-launch-day-survival-guide",
     "gta6-new-zealand-trick",
-    "gta6-physical-edition-no-disc"
+    "gta6-physical-edition-no-disc",
+    "gta6-ps4-xbox-one-es"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -2365,6 +2373,7 @@
    "episodes": [
     "gta6-fast-travel-skip",
     "gta6-no-mission-replay",
+    "gta6-remote-play-phone",
     "gta6-sahara-arena-where",
     "gta6-storage-full",
     "gta6-switch-characters-how"
@@ -2384,6 +2393,7 @@
    "episodes": [
     "gta6-map-size-scale",
     "gta6-photo-mode-how",
+    "gta6-remote-play-phone",
     "youtube-24h-gta6-stream"
    ],
    "rights_id": "rockstar-official-screens",
@@ -2745,7 +2755,9 @@
   {
    "file": "media/official/vintage-vice-city-pack-vapid-stanier-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-vintage-pack-still"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -2771,7 +2783,9 @@
   {
    "file": "media/official/vintage-vice-city-pack-vapid-stanier-03.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-vintage-pack-still"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -2784,7 +2798,9 @@
   {
    "file": "media/official/vintage-vice-city-pack-vapid-stanier-04.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-vintage-pack-still"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",

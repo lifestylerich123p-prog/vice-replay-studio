@@ -337,5 +337,26 @@
   "heard": "juegas en la nube, responde si o no.",
   "match": 1.0,
   "terms": {}
+ },
+ "a53029112819f988": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "PS4, no. Équisbox Uan, sí: por la nube.",
+  "heard": "PS4 o no, Xbox One, sí, por la nube.",
+  "match": 0.94,
+  "terms": {
+   "Xbox": true,
+   "Xbox One": true,
+   "PS4": true
+  }
+ },
+ "634a2c4bb408560d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Équisbox Uan usa la nube de Équisbox, con gráficos de Series S.",
+  "heard": "Xbox One usa la nube de Xbox con gráficos de series S.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true,
+   "Xbox One": true
+  }
  }
 }

@@ -630,6 +630,71 @@
    ],
    "round_closed": true,
    "note": "found by the first pre-render run; fixed in gta6-map-checklist (Spanish, Dec 2 7 PM) before upload. On-screen text and descriptions may keep 'sin cuenta' (it reads fine)."
+  },
+  {
+   "word": "Xbox One",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Équisbox Uan",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written ('Équisbox One' after the Xbox respelling)",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Xbox Tone / Xbox pone",
+     "how": "studio.pronounce_check --whisper on gta6-ps4-xbox-one-es (2 lines)"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Équisbox Uan",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Xbox One",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Équisbox Guan",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Xbox One",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Équisbox Uán",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Xbox One",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ],
+   "note": "Piper reads 'One' as Spanish 'o-ne'; all 3 respellings passed 2/2, the simplest one is used. Round closed (3 variants)."
+  },
+  {
+   "word": "PS4",
+   "kind": "proper name",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "PS4",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "PS4",
+     "how": "studio.pronounce_check --whisper on gta6-ps4-xbox-one-es (2 lines)"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "En PS4, no. (line test)",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "en PS4 o no (name right; Whisper adds an 'o' before 'no', likely the end of 'cuatro')",
+     "how": "Piper es_MX-claude-high, Whisper small"
+    }
+   ],
+   "note": "heard right as written; no respelling needed (PS5 keeps its 'pe ese cinco' respelling)"
   }
  ]
 }

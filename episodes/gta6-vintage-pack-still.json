@@ -1,0 +1,271 @@
+{
+ "series": "Explained",
+ "format": "tips",
+ "mood": "hype",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on Rockstar's official Vintage Vice City Pack Stanier photos, exact-image rule)",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "slug": "gta6-vintage-pack-still",
+ "title": "GTA 6 Vintage Vice City Pack: Can You Still Get It?",
+ "short_title": "GTA 6 Vintage Vice City Pack: still available 🌴 #GTA6",
+ "short_title_options": [
+  "GTA 6 Vintage Vice City Pack: still available 🌴 #GTA6",
+  "GTA 6 Vintage Vice City Pack: you can still get it 🌴 #GTA6",
+  "GTA 6 Vintage Vice City Pack is now a separate add-on 🌴"
+ ],
+ "title_rule": "Nov 28 owner: natural title, starts with the search phrase ('gta 6 vintage vice city pack', proposals.json en-vintage-pack-still), mentions GTA 6, one hashtag, under 60 characters, no '?'",
+ "short_description": "GTA 6 Vintage Vice City Pack: yes, you can still get it. Rockstar's Nov 19 Newswire post called launch day the last day to get it included with a purchase. Since Nov 20 the Xbox Store and PlayStation's GTA VI page sell it separately as an add-on (US store pages, checked Nov 30; the price is on your console's store). Inside, per Rockstar: Jason's pastel linen suit, Lucia's red sequin mini dress and curls, the '55 Vapid Stanier and the Shore Court garage near Ocean Beach. The store listing says the items become available as Jason and Lucia's story progresses. No story spoilers.\n\nSources: Rockstar Newswire (Nov 19), Rockstar's GTA VI Ultimate Edition page, Xbox Store, PlayStation.\n\n📍 Guide: https://vicereplay.com/v/gta6-vintage-pack-still/",
+ "pinned_comment": "Got the Vintage Pack? Reply ✅ — or 😭 if you missed it at launch 👇",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "GTA 6 Vintage Vice City Pack",
+  "Vintage Vice City Pack",
+  "GTA 6 vintage outfits",
+  "GTA 6 Vapid Stanier",
+  "GTA 6 Shore Court garage",
+  "GTA 6 add-on",
+  "GTA 6 pre-order bonus",
+  "GTA 6 Lucia red dress",
+  "GTA 6 Jason linen suit",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#vicecity",
+  "#gta6tips"
+ ],
+ "sources": [
+  "Rockstar Newswire, Nov 19, 2026 - Grand Theft Auto VI Now Available (\"Today's the last day to get the Vintage Vice City Pack ... included with purchase\"): https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+  "Rockstar Games - GTA VI Ultimate Edition page (Digital Add-On Vintage Vice City Pack; '55 Vapid Stanier, Shore Court garage, outfits and hairstyles): https://www.rockstargames.com/VI/ultimate-edition",
+  "Xbox Store - Grand Theft Auto VI: Vintage Vice City Pack (release date 11/20/2026, in stock; contents): https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+  "Xbox Store - Grand Theft Auto VI (\"Purchase prior to 19 November 2026 23:59:59 to receive: The Vintage Vice City Pack\"): https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+  "PlayStation - Grand Theft Auto VI (Add-Ons: Vintage Vice City Pack, PS5, Item): https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+ ],
+ "facts_note": "Nov 30: all facts official and read directly (content/research/2026-11-30/official-verification.md ids 22-23; Xbox Store pack page, Rockstar's Ultimate Edition page and PlayStation's GTA VI page re-read by this run on Nov 30, same wording). Both stores show a price: never typed (site rule). Store pages read are the US ones (en-US): the description says so. Not mentioned: the pack's weapon pattern (guns), any price, physical-copy details. Duplicate check: the booked gta6-vintage-stanier (Dec 9) answers WHERE the Stanier is parked; the published Ultimate Edition shops Shorts cover Stock 305 etc.; no Short covers whether the pack can still be bought. Older descriptions (gta6-lucia-outfits: 'Rockstar hasn't said if it's coming back'; gta6-vintage-stanier: 'came with digital purchases before November 20') describe the launch bonus only.",
+ "short": [
+  {
+   "headline": "STILL AVAILABLE",
+   "text": "You can still get GTA 6's Vintage Vice City Pack.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YES, YOU CAN",
+     "STILL GET IT"
+    ],
+    "pink": [
+     "STILL GET IT"
+    ],
+    "seed": 311
+   }
+  },
+  {
+   "headline": "SINCE NOV 20",
+   "text": "Launch day was the last day it came with the game, Rockstar said.",
+   "chart": {
+    "type": "list",
+    "title": "VINTAGE VICE CITY PACK",
+    "items": [
+     [
+      "Until Nov 19",
+      "INCLUDED"
+     ],
+     [
+      "Since Nov 20",
+      "ADD-ON"
+     ]
+    ],
+    "good": [
+     "included",
+     "add-on"
+    ],
+    "src": "Rockstar Newswire · Xbox Store",
+    "bg": "photo:media/official/vintage-vice-city-pack-vapid-stanier-01.jpg"
+   }
+  },
+  {
+   "headline": "SOLD SEPARATELY",
+   "text": "Now Xbox and PlayStation sell it separately.",
+   "chart": {
+    "type": "text",
+    "text": "Xbox + PlayStation: sold separately",
+    "pink": [
+     "sold",
+     "separately"
+    ],
+    "src": "Xbox Store · PlayStation (US), Nov 30",
+    "seed": 312,
+    "bg": "photo:media/official/vintage-vice-city-pack-vapid-stanier-03.jpg"
+   }
+  },
+  {
+   "headline": "WHAT YOU GET",
+   "text": "You get Jason's pastel suit, Lucia's red sequin dress, a fifty five Stanier and a garage.",
+   "chart": {
+    "type": "list",
+    "title": "IN THE PACK",
+    "items": [
+     [
+      "Jason's pastel linen suit",
+      "IN"
+     ],
+     [
+      "Lucia's red sequin dress",
+      "IN"
+     ],
+     [
+      "'55 Vapid Stanier",
+      "IN"
+     ],
+     [
+      "Shore Court garage",
+      "IN"
+     ]
+    ],
+    "src": "Rockstar · Xbox Store",
+    "bg": "photo:media/official/vintage-vice-city-pack-vapid-stanier-04.jpg"
+   }
+  },
+  {
+   "headline": "MISSED IT?",
+   "text": "Missed it at launch? Comment yes, because",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MISSED IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 313,
+    "bg": "photo:media/official/vintage-vice-city-pack-vapid-stanier-01.jpg"
+   }
+  }
+ ],
+ "hook_type": "immediate-answer",
+ "first_frame": "payoff frame: 'YES, YOU CAN / STILL GET IT' lettering over the finished VINTAGE VICE CITY PACK list (Until Nov 19: INCLUDED · Since Nov 20: ADD-ON) on Rockstar's official '55 Stanier photo",
+ "claims": [
+  {
+   "claim": "Rockstar's Nov 19 post called launch day the last day to get the Vintage Vice City Pack included with a purchase (Xbox: purchases before Nov 19, 23:59:59)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "last day it came with the game",
+    "Until Nov 19"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Today's the last day to get the Vintage Vice City Pack and a free month of GTA+ ... included with purchase.\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Purchase prior to 19 November 2026 23:59:59 to receive: -The Vintage Vice City Pack -One Month of GTA+\"",
+     "copies": null
+    }
+   ],
+   "limitations": "Rockstar says 'included with purchase' (not 'digital only'); the Short says 'came with the game' and gives no physical-copy details"
+  },
+  {
+   "claim": "Since Nov 20 the Vintage Vice City Pack is sold separately as an add-on on the Xbox Store and PlayStation's GTA VI page (no price stated)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "still get",
+    "sell it separately",
+    "sold separately"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "Pack listing: \"Release date 11/20/2026\" ... \"This content requires a game (sold separately)\"; schema.org availability InStock (price shown, not typed)",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "Add-ons: \"Grand Theft Auto VI: Vintage Vice City Pack\", PS5, Item (price shown, not typed)",
+     "copies": null
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/ultimate-edition",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Digital Add-On Vintage Vice City Pack. Purchase this add-on to get unique benefits that flash back to when the neon burned brightest.\"",
+     "copies": null
+    }
+   ],
+   "limitations": "US store pages (en-US) read; availability and price can differ by region and change: the description says 'US store pages, checked Nov 30' and points to the console's store for the price; re-check before posting"
+  },
+  {
+   "claim": "The pack includes Jason's pastel linen suit, Lucia's red sequin mini dress, the '55 Vapid Stanier and the Shore Court garage",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pastel suit",
+    "red sequin dress",
+    "Stanier",
+    "garage"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/ultimate-edition",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"Dress for excess with Jason's effortlessly chic linen suit in vintage pastel ... Lucia's red sequin mini dress and curls\"; \"'55 Vapid Stanier ... store it in the Shore Court personal garage that's just a stone's throw from the glistening sands of Ocean Beach\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "\"'55 VAPID STANIER: Cruise Shore Drive in this classic sedan ... in the Shore Court garage\"; \"Jason's effortlessly chic linen suit in vintage pastel ... Lucia's red sequin mini dress and curls\"",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "Every claim is Rockstar's or a platform store's own text, read directly on Nov 30 (official-verification.md ids 22-23 + this run's re-read).",
+ "site_target": "/guides/gta-6-character-customization/",
+ "site_target_why": "Nov 30 (main chat brief): the customization guide already says the pack was included with purchases through Nov 19 and is now sold separately on the Xbox and PlayStation stores",
+ "reserve": true,
+ "reserve_note": "Nov 30 (owner 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4): reserve video, rendered and checked but NOT booked (not in approved_queue.json). English channel only: no Spanish version made."
+}

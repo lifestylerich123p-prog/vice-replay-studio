@@ -141,16 +141,25 @@
    "title": "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
    "search_phrase": "gta 6 se puede jugar en play 4",
    "demand": {
-    "type": "observed",
-    "detail": "ES YouTube suggest 'jugar ps4' / 'jugar xbox one' Nov 29 + Nov 30 (topic-backlog.json); search_demand GAPs 'gta 6 donde se puede jugar' (17), 'donde se podra jugar' (12)"
+    "type": "observed: YouTube autocomplete",
+    "detail": "ES YouTube suggest 'jugar ps4' / 'jugar xbox one' Nov 29 + Nov 30 (topic-backlog.json); search_demand GAPs 'gta 6 donde se puede jugar' (17), 'donde se podra jugar' (12) (autocomplete = interest, not volume)"
    },
-   "facts": "official-direct: PS5 + Xbox Series X|S only (rockstargames.com/VI read Nov 30). Xbox One via cloud: Rockstar's Nov 10 announcement as quoted by the press (search-summary): say 'según el anuncio de Rockstar citado por la prensa'",
+   "facts": "official-direct, all read Nov 30 (content/research/2026-11-30/official-verification.md ids 1-6): PS5 + Xbox Series X|S only (PlayStation: 'will not be available for PlayStation 4 consoles'; Rockstar Newswire Nov 19); PlayStation cloud only PS5 + PS Portal with PlayStation Plus Premium; Xbox One only via Xbox Cloud Gaming at Series S settings (Rockstar Nov 10 + Xbox Wire Nov 10); game bought separately, no Game Pass on the store listing (Xbox Wire Nov 10/23 + Xbox Store); select Game Pass plans up to 15 cloud hours a month (Xbox Wire Nov 23); availability varies by market and device (Xbox Wire Nov 10). Basis: official -> fact wording",
    "hook_type": "myth-reality",
    "first_frame": "'PS4: NO · XBOX ONE: SÍ, POR LA NUBE'",
    "page": "/es/guias/donde-se-puede-jugar-gta-6/",
    "map_pin": null,
    "why_not_repetitive": "no Spanish Short covers platforms; Spanish-first demand",
-   "evidence_status": "VERIFIED official-direct (official-verification.md ids 2-8): PS5 only on PlayStation, PS5 + PS Portal cloud with PlayStation Plus Premium; Xbox One via Xbox Cloud Gaming with a bought copy, Series S settings (Rockstar + Xbox Wire)"
+   "evidence_status": "VERIFIED official-direct (official-verification.md ids 2-8): PS5 only on PlayStation, PS5 + PS Portal cloud with PlayStation Plus Premium; Xbox One via Xbox Cloud Gaming with a bought copy, Series S settings (Rockstar + Xbox Wire)",
+   "key": "es-ps4-xbox-one",
+   "audience": "ES: Spanish-speaking players on a PS4 or Xbox One asking whether they can play GTA 6 without a new console",
+   "competition": "not measured on YouTube in this run (studio.backlog opportunities uses the main chat's API quota); our own ES guide /es/guias/donde-se-puede-jugar-gta-6/ answers it in text",
+   "usefulness": "answers a yes/no question owners of last-generation consoles search before buying, with the real Xbox One path and its conditions (buy the game, internet, cloud access, country) and a warning about fake PS4 downloads",
+   "related": "ES guide /es/guias/donde-se-puede-jugar-gta-6/ (Nov 30); ES Short gta6-no-60fps-ps5-pro and gta6-precio-por-pais-es; guides /es/guias/gta-6-pc/, /es/guias/gta-6-xbox-almacenamiento/",
+   "website": "/es/guias/donde-se-puede-jugar-gta-6/ (site_target_es; counted link /v/gta6-ps4-xbox-one-es-es/ by the sitelinks convention)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts); search-led, so slow and steady rather than a feed spike",
+   "production": "free: Piper es_MX voice (new respelling 'Xbox One' -> 'Équisbox Uan', bounded test 2/2), official screenshots + lettering cards, no gameplay needed; 0 credits",
+   "primary": "search-demand"
   },
   {
    "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
