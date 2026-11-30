@@ -246,6 +246,38 @@ async function privacyProbe(browser) {
 }
 
 
+// Nov 30 universal search: partial words, a typo, accents, synonyms, the kind filters, language-specific results;
+// typing never sends anything except the one index file (no counts, no logging).
+async function searchCheck(page, lang) {
+  const sent = [];
+  page.on('request', r => { const u = r.url(); if (!/\.(js|css|woff2|webp|avif|png|jpg|svg|ico)(\?|$)/.test(u) && !/search-(en|es)\.json|\/$|\/index\.html$/.test(u)) sent.push(u); });
+  const home = lang === 'en' ? '/' : '/es/';
+  await page.goto(BASE + home, { waitUntil: 'networkidle' });
+  const box = page.locator('[data-vs]').first();
+  const hrefs = async q => { await box.fill(''); await box.fill(q); await page.waitForTimeout(700); return page.$$eval('#vs-out a', as => as.map(a => a.getAttribute('href'))); };
+  const crab = await hrefs(lang === 'en' ? 'giant crab' : 'cangréjo gigante');
+  if (!crab.some(h => /#giant-crab$/.test(h))) throw new Error(`"${lang === 'en' ? 'giant crab' : 'cangréjo gigante'}" didn't find the crab spot: ${crab.slice(0, 3)}`);
+  const typo = await hrefs(lang === 'en' ? 'crabb' : 'cangrjo');
+  if (!typo.some(h => /#giant-crab$/.test(h))) throw new Error('a one-letter typo found nothing');
+  const other = lang === 'en' ? '/es/' : '/guides/';
+  if (crab.concat(typo).some(h => lang === 'en' ? h.startsWith('/es/') : !h.startsWith('/es/'))) throw new Error('results from the other language');
+  let veh = '';
+  if (lang === 'en') {
+    await page.click('[data-vsk="vehicle"]');
+    const v = await hrefs('cheetah');
+    if (!v.length || v.some(h => !/#vrme-veh$/.test(h))) throw new Error(`vehicle filter: ${v}`);
+    veh = `, vehicle filter -> ${v.length}`;
+    await page.click('[data-vsk="all"]');
+    const g = await hrefs('chaet');
+    if (!g.some(h => /cheats/.test(h))) throw new Error(`"chaet" (swapped letters) didn't find the cheats guide: ${g.slice(0, 3)}`);
+  } else {
+    const syn = await hrefs('vehiculos deportivos');
+    if (!syn.some(h => /#vrme-veh$/.test(h))) throw new Error(`accent-free "vehiculos deportivos" found no vehicle: ${syn.slice(0, 3)}`);
+  }
+  if (sent.length) throw new Error('search sent requests: ' + sent.slice(0, 3).join(' '));
+  return `crab -> ${crab[0]}, typo ok, no other-language results${veh}, nothing sent while typing`;
+}
+
 // Nov 30 performance budgets (config/perf-budgets.json): throttled phone LCP / bytes / layout shift and desktop bytes
 // per page; each page is measured twice and the better run counts (one slow network moment is not a regression).
 const BUDGETS = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'perf-budgets.json'), 'utf8')); } catch (e) { return null; } })();
@@ -299,6 +331,7 @@ async function perfBudget(browser) {
     await run(`map-${lang}`, browser, {}, p => mapCheck(p, lang));
     await run(`progress-${lang}`, browser, { found: SEED }, p => progressCheck(p, lang));
     await run(`mobile-${lang}`, browser, { mobile: true }, p => mobileCheck(p, lang));
+    await run(`search-${lang}`, browser, {}, p => searchCheck(p, lang));
   }
   await run('privacy-probe', browser, {}, () => privacyProbe(browser));
   await run('perf-budget', browser, {}, () => perfBudget(browser));

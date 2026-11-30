@@ -1287,10 +1287,72 @@ SEARCH_JS = ('<script>(function(){var q=document.getElementById("q");if(!q)retur
              'q.addEventListener("input",function(){var t=q.value.toLowerCase().trim(),k=0;cs.forEach(function(c){var m=!t||c.textContent.toLowerCase().indexOf(t)>-1;'
              'c.style.display=m?"":"none";if(m)k++;});n.textContent=t?(k+" / "+cs.length):"";if(e)e.hidden=!(t&&k===0);'
              'hs.forEach(function(h){var g=h.nextElementSibling;var any=g&&[].some.call(g.children,function(c){return c.style.display!=="none";});h.style.display=any?"":"none";});});})();</script>')
+# Nov 30 (owner: universal search, before any desktop redesign): one search over guides, map spots/places and vehicles,
+# per language, free and client-side. The index (/js/search-<lang>.json, write_search_index) loads only when someone
+# types. Accent-insensitive, partial words, one typo, Spanish/English synonyms folded; nothing is logged or counted.
+VS_CSS = ('<style id="vs-css">.vs{margin:0 0 16px}.vs input{width:100%;box-sizing:border-box;min-height:48px;padding:10px 14px;'
+          'border-radius:12px;border:1px solid var(--line,#3a2a55);background:var(--panel,#160d24);color:#f4eefc;font:16px var(--body,sans-serif)}'
+          '.vs input:focus{outline:2px solid #00e5d2;outline-offset:1px}.vs-k{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}'
+          '.vs-k button{min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line,#3a2a55);background:none;color:#cfc3e4;'
+          'font:600 13px var(--body,sans-serif);cursor:pointer}.vs-k button[aria-pressed="true"]{background:#d6006f;border-color:#d6006f;color:#fff}'
+          '.vs-out{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}.vs-out a{display:block;padding:9px 12px;border-radius:10px;'
+          'background:var(--panel-2,#1d1230);border:1px solid var(--line,#3a2a55);color:#f4eefc;text-decoration:none}.vs-out a:focus,.vs-out a:hover{border-color:#00e5d2}'
+          '.vs-out b{display:block;font-weight:700}.vs-out small{color:#b7a9cf}.vs-none{color:#b7a9cf;padding:6px 2px}'
+          '.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>')
+VS_T = {"en": {"ph": "Search guides, map spots and vehicles: crab, garage, cheats...", "lbl": "Search Vice Replay",
+               "all": "All", "guide": "Guides", "map": "Map", "vehicle": "Vehicles",
+               "none": "Nothing found. Try fewer words, or open the map search.", "err": "Search is unavailable right now."},
+        "es": {"ph": "Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos...", "lbl": "Buscar en Vice Replay",
+               "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos",
+               "none": "Sin resultados. Prueba con menos palabras o usa la búsqueda del mapa.", "err": "La búsqueda no está disponible ahora."}}
+VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)return;var L=b.getAttribute("data-vs"),K=(b.getAttribute("data-kinds")||"guide,spot,place,vehicle").split(","),
+T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
+var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
+garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money"};
+var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,to:1,how:1,where:1,donde:1,como:1,is:1,y:1,and:1,un:1,una:1};
+function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9$]+/g," ")}
+function W(s){return n(s).split(" ").filter(Boolean).map(function(w){return SYN[w]||w})}
+function IW(s){var o=[];n(s).split(" ").filter(Boolean).forEach(function(w){o.push(w);if(SYN[w])o.push(SYN[w])});return o}
+var KW={guide:"guide guides guia guias",spot:"map mapa spot spots lugar lugares",place:"map mapa place places zona zonas",vehicle:"vehicle vehiculo"};
+function e1(a,c){if(Math.abs(a.length-c.length)>1)return false;var i=0,j=0,d=0;while(i<a.length&&j<c.length){if(a[i]===c[j]){i++;j++;continue}if(++d>1)return false;
+if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.length>c.length)i++;else if(c.length>a.length)j++;else{i++;j++}}return d+(a.length-i)+(c.length-j)<=1}
+function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
+function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
+if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
+function ok(k){return kind==="all"||(kind==="map"?(k==="spot"||k==="place"):k===kind)}
+function run(){var q=W(b.value).filter(function(w){return !STOP[w]});if(!q.length){o.innerHTML="";o.hidden=true;return}
+load().then(function(d){var r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s-x.s}).slice(0,12);o.hidden=false;
+var qe=document.getElementById("qe");if(qe&&r.length)qe.hidden=true;if(qe&&!r.length){o.hidden=true;return}
+o.textContent="";if(!r.length){none(T.none);return}r.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("b"),m=document.createElement("small");
+a.setAttribute("href",x.it.u);t.textContent=x.it.t;m.textContent=T[x.it.k==="place"||x.it.k==="spot"?"map":x.it.k]+(x.it.c?" · "+x.it.c:"");a.appendChild(t);a.appendChild(m);li.appendChild(a);o.appendChild(li)})})
+["catch"](function(){o.hidden=false;o.textContent="";none(T.err)})}
+function none(msg){var li=document.createElement("li");li.className="vs-none";li.textContent=msg;o.appendChild(li)}
+b.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(run,120)});b.addEventListener("focus",function(){load()["catch"](function(){})},{once:true});
+[].forEach.call(document.querySelectorAll("[data-vsk]"),function(c){c.addEventListener("click",function(){kind=c.getAttribute("data-vsk");
+[].forEach.call(document.querySelectorAll("[data-vsk]"),function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});run()})});})();</script>"""
+
+def vs_t(lang):
+    t = VS_T[lang]
+    return html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "none", "err")}, ensure_ascii=False), quote=True)
+
+def vs_box(lang, kinds="guide,spot,place,vehicle", input_id="vs", chips=True):
+    """The search box + results list. On the guide hubs it reuses the existing card filter's input (id q) and adds
+    map spots/places + vehicles below it (the cards already filter the guides)."""
+    t = VS_T[lang]
+    tj = html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "none", "err")}, ensure_ascii=False), quote=True)
+    ch = ""
+    if chips:
+        ch = '<div class="vs-k" role="group" aria-label="' + t["lbl"] + '">' + "".join(
+            f'<button type="button" data-vsk="{k}" aria-pressed="{"true" if k == "all" else "false"}">{t[k]}</button>'
+            for k in ("all", "guide", "map", "vehicle")) + "</div>"
+    return (f'<div class="vs" role="search"><label class="sr-only" for="{input_id}">{t["lbl"]}</label>'
+            f'<input type="search" id="{input_id}" data-vs="{lang}" data-kinds="{kinds}" data-t="{tj}" placeholder="{t["ph"]}" '
+            f'autocomplete="off" enterkeyhint="search">{ch}<ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul></div>')
+
 GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 page("es/", "Guías de GTA 6 en español · Vice Replay", "Guías de GTA 6 en español: el mapa oficial de Leonida con los secretos marcados, trucos, consejos, precios y noticias. Sin spoilers y actualizado cada día.",
-     art_banner('Guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" placeholder="Busca entre ' + str(len(GUIDES_ES)) + ' guías: trucos, precio, online..." aria-label="Buscar guías" autocomplete="off"><span id="qn"></span></div>'
-     + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS, lang="es")
+     art_banner('Guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
+     + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
@@ -1320,7 +1382,7 @@ card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" placeholder="Search {len(GUIDES)} guides: money, radio, cheats..." aria-label="Search guides" autocomplete="off"><span id="qn"></span></div><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
 
 # links page
 latest = GUIDES[0]
@@ -1394,6 +1456,7 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
 <li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown. Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
@@ -1422,6 +1485,7 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
 <li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta. Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
 <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
 <h2 id="no-contar">No contar mis visitas</h2>
@@ -1777,6 +1841,14 @@ def refresh_home():
                         '.hero .brand{z-index:1;margin-left:7%}'
                         '.ill{position:absolute;right:8px;bottom:6px;z-index:2;font:600 11px/1.4 var(--body);color:#e9def7;'
                         'background:rgba(13,7,23,.62);padding:2px 8px;border-radius:999px;letter-spacing:.02em}</style>\n</head>', 1)
+    # Nov 30: universal search right under the headline (before the three actions), loaded only when used
+    doc2 = _re.sub(r'\s*<div class="vs" role="search">.*?</ul></div>', "", doc2, count=1, flags=_re.S)
+    doc2 = _re.sub(r'\s*<style id="vs-css">.*?</style>', "", doc2, flags=_re.S)
+    doc2 = _re.sub(r"<!--vs-js-->.*?<!--/vs-js-->", "", doc2, flags=_re.S)
+    k = doc2.find("</h1>", doc2.find("<main")) + 5
+    doc2 = doc2[:k] + "\n  " + vs_box("en") + doc2[k:]
+    doc2 = doc2.replace("</head>", VS_CSS + "\n</head>", 1)
+    doc2 = doc2.replace("</main>", "</main><!--vs-js-->" + VS_JS + "<!--/vs-js-->", 1)
     if doc2 != doc:
         open(path, "w").write(doc2)
 

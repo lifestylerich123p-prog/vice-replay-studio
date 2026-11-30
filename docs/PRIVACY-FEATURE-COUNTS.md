@@ -76,6 +76,11 @@ tools/functional_check.js blocks the counter and `/e/` (the privacy probe answer
 tools/promo_render.js, record_map_demo.js, shots.js and walk_render.js block both. tests/test_progress.py fails if any
 browser script in tools/ loads pages without that block.
 
+## Site search (Nov 30)
+The search box loads one static file (/js/search-<lang>.json) and matches in the browser. What a visitor types is never
+sent, stored or counted (tools/functional_check.js search-* fails if typing sends any request). Aggregating
+unsuccessful searches would need a new privacy review first (owner Nov 30).
+
 ## Switch ("Don't count my visits")
 /privacy/#dont-count and /es/privacidad/#no-contar switch off ALL counting for that browser (page views and feature
 counts). The choice is the only thing saved (localStorage `vr-no-count`), at the visitor's request.
