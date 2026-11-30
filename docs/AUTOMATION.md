@@ -14,6 +14,8 @@ session** (`list_triggers` → `update_trigger`), then update this file. Times a
 ## Recurring
 | Job | When (ET) | Session | May do | Audit Nov 26 |
 |---|---|---|---|---|
+| site-uptime (GitHub Actions, no AI session) | every 15 min (:07/:22/:37/:52) | GitHub runner | read-only checks of key EN/ES pages, map + progress pages, map scripts, sitemaps, robots (`python -m studio.monitor`); opens ONE `site-down` issue on failure (GitHub emails the owner), closes it on recovery | added Nov 30, first run passed |
+| site-daily (GitHub Actions, no AI session) | daily 5:41 AM | GitHub runner | SSL days left, domain expiry (RDAP), sitemap/robots validity, broken internal links/images on every sitemap page, EN/ES pairs (`--mode daily`); ONE `site-check` issue | added Nov 30, first run: SSL 77 d, domain 352 d, 0 problems |
 | trig_019pesiorLpAZ6Nkd8bExXDY nightly prep | daily 2:04 AM | main | fact re-checks + claim ledgers for the next 2 days' slots (both channels), applies the Nov 28 growth experiment variant (content/learn/experiments.json, one variable), comment replies; **no uploads** | OK |
 | trig_01DpEa4hojQ9uFfxLbMLq7xF autonomous publishing | daily 3:45 AM | main | numbers the map series, re-renders stale videos, runs tests if code changed, uploads ONLY gate-approved Shorts (EN + ES) scheduled for their slot, title swap | OK (tonight's first real run; untouched) |
 | trig_01AQ4TgsmpD4BDUjmTeJxe1n helper daily run | daily 5:13 AM | helper | research + 2 Shorts on branch `claude/daily-<date>`; never pushes main, posts or spends | OK |

@@ -193,6 +193,7 @@ said where the store is).
 - **Status**: `python -m studio.status` = one screen (health, YouTube schedule + views, free slots + quota, Instagram
   posted/next, campaigns + clip views); use it for "how are we doing?". `python -m studio.quota`: YouTube units left
   today (learned limit, resets 3 AM ET) and free posting slots for 3 days (the gate's slots from config/channel.json).
+- **Website monitoring** (owner Nov 30): GitHub Actions run `python -m studio.monitor` every 15 min (uptime) and daily (SSL, domain, links, sitemaps, EN/ES pairs), opening ONE GitHub issue (`site-down` / `site-check`) on failure and closing it on recovery; the 1 PM report reads open issues + content/learn/monitor.json. YouTube Studio-only steps: `python -m studio.owner_actions`; channel permissions: `python -m studio.ytcaps`; thumbnails only via `python -m studio.thumbnail_ops`.
 - **Health**: `python -m studio.doctor` (free) checks the YouTube connection (no 7-day expiry since the Google app was
   published Nov 22), missing pinned
   comments (`--fix` posts approved ones), the website and disk. After reconnecting YouTube, write today's date to
