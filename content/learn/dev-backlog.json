@@ -53,7 +53,7 @@
    "id": "guides-target-week",
    "kind": "content",
    "priority": 1,
-   "status": "in_progress",
+   "status": "done",
    "title": "5-10 useful new or substantially improved guides Nov 30-Dec 6 (shopping hub, rare outfits, vehicle ownership/registration, garages, safehouses/property, ES platform compatibility, ES cheats, gift guide + accessories refresh)",
    "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; no thin pages, no unsupported claims on cheats/platforms/property; internal links + map pins where they apply",
    "progress": {
@@ -78,6 +78,15 @@
      "review": "main chat read every claim against the agents' per-claim tables; cut or hedged: Vintage pack 'pre-order only' (Rockstar page still lists it), trunk outfit count (guides differ: 'a few', Game Rant says 5), clothes-change effect on wanted level (not confirmed), cheat money persistence (hedged), Stock 305 'priciest' (single source), a leak-intent section on the ES shoe page (dropped)",
      "left": "rare outfits (too little verified for a page), gift guide + accessories refresh, vehicle registration page"
     }
+   },
+   "done_at": "2026-11-30T19:14:19+00:00",
+   "record": {
+    "problem": "players' shopping/customization, console and cheats questions had no or thin pages",
+    "dev_time_min": 150,
+    "cost": "$0 (research agents + local build)",
+    "verification": "12 pages live (HTTP 200), functional checks passed live + local, sitecheck 0 problems; evidence audit (content/research/2026-11-30/guide-evidence-audit.md): 4 official-direct, 0 independent-direct, 23 search-summary-only, 7 conflicting, 3 unconfirmed; 34 hedges/withholds applied",
+    "usage": "baseline recorded (content/learn/guide-launches.json); checkpoints 24 h/72 h/7 d/28 d via python -m studio.guidelaunch; unavailable until then (not zero)",
+    "next": "no more pages for page count (owner Nov 30); upgrade QUALIFY claims when outlets can be opened or a gameplay record exists"
    }
   },
   {
@@ -86,7 +95,9 @@
    "kind": "website",
    "priority": 2,
    "status": "todo",
-   "notes": "backlog #3 ★"
+   "notes": "backlog #3 ★",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "es-player-guides",
@@ -94,7 +105,9 @@
    "kind": "website",
    "priority": 2,
    "status": "todo",
-   "notes": "backlog #2 ★; re-check every fact before translating; owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': localized guides for high-demand Spanish questions, natural Spanish terms, Spanish-only content on Spanish pages"
+   "notes": "backlog #2 ★; re-check every fact before translating; owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': localized guides for high-demand Spanish questions, natural Spanish terms, Spanish-only content on Spanish pages",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "daily-opportunity-report",
@@ -118,7 +131,9 @@
    "priority": 2,
    "status": "todo",
    "title": "Moderated corrections/feedback (wrong info, missing spots, discoveries, defects, translations, suggestions): no account, no personal data, secure submission, rate limit, spam checks, sanitizing, moderation queue, nothing published automatically, factual reports need evidence",
-   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': investigate a FREE secure endpoint first; if it needs paid infrastructure, defer the live endpoint and keep a no-endpoint option (prefilled report text the visitor sends themselves); never put private submissions in public issues"
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': investigate a FREE secure endpoint first; if it needs paid infrastructure, defer the live endpoint and keep a no-endpoint option (prefilled report text the visitor sends themselves); never put private submissions in public issues",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "search-console-es-sitemap",
@@ -166,7 +181,9 @@
    "kind": "website",
    "priority": 3,
    "status": "todo",
-   "notes": "backlog #4; 'gta 6 shoe store' ~4,500 YouTube-search views in Nov"
+   "notes": "backlog #4; 'gta 6 shoe store' ~4,500 YouTube-search views in Nov",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "progress-durability",
@@ -174,7 +191,9 @@
    "kind": "website",
    "priority": 3,
    "status": "todo",
-   "notes": "backlog #6"
+   "notes": "backlog #6",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "record-hygiene",
@@ -198,7 +217,9 @@
    "priority": 3,
    "status": "todo",
    "title": "Garage/budget calculator with MANUAL price entry (no unverified values shown as fact); verified prices added one by one with evidence",
-   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE'"
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE'",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "shared-db-migration",
@@ -222,7 +243,9 @@
    "kind": "website",
    "priority": 4,
    "status": "todo",
-   "notes": "backlog #8; 2+ guides each"
+   "notes": "backlog #8; 2+ guides each",
+   "deferred_until": "2026-12-07",
+   "deferred_why": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
   },
   {
    "id": "research-trophies-missables-chapters",
@@ -442,6 +465,26 @@
     "usage": "unavailable until 7 days of Cloudflare data after release (compare homepage -> map/tracker click-through at matched windows)",
     "next": "image 7 (homepage concept) guides unified-search placement: search box in the header"
    }
+  },
+  {
+   "id": "es-seo-pass",
+   "kind": "content",
+   "priority": 1,
+   "status": "done",
+   "done_at": "2026-11-30T19:14:19+00:00",
+   "title": "Spanish SEO pass: /es/guias/ hub, /es/ home, breadcrumbs from /es/, og:locale, titles <= 60, money page, ropa links",
+   "record": {
+    "problem": "no Spanish hub (breadcrumb 'Guías' pointed to /es/, position 1 to the English home), no og:locale, 16 Spanish titles over 60 characters, money page said 'coches' and had no 'dinero infinito' answer, ropa had 3 inbound links",
+    "dev_time_min": 60,
+    "cost": "$0",
+    "verification": "built + sitecheck 0 problems; /es/guias/ in sitemap-es.xml with reciprocal hreflang to /guides/; breadcrumb position 1 = /es/; og:locale es_MX/en_US; functional checks (search-es, mobile-es, perf /es/) passed locally",
+    "usage": "Search Console impressions for Spanish pages: none yet in the Nov 30 snapshot (not proof of non-indexing); owner-only URL Inspection pending",
+    "next": "8 shortened titles; 8 more Spanish titles are 61-64 characters (left: within Google's pixel width in most cases)"
+   }
   }
- ]
+ ],
+ "feature_limit": {
+  "until": "2026-12-07",
+  "rule": "owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #9: no new website features until 2026-12-07 unless audience behavior shows a need; maintenance/security/privacy/reliability continue"
+ }
 }

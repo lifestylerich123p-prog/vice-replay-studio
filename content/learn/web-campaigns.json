@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-11-30T18:12+00:00",
- "data_through": "2026-11-30T13:12-05:00",
+ "evaluated_at": "2026-11-30T19:15+00:00",
+ "data_through": "2026-11-30T14:15-05:00",
  "placements": [
   {
    "id": "ig",
@@ -15,40 +15,40 @@
    "note": "time from evidence: Meta's automated link checks hit /v/ig/ in a burst at 19:49-19:50 UTC (the moment the website field changed); earlier bio taps went straight to /links/",
    "checkpoints": {
     "24h": {
-     "clicks": 18,
+     "clicks": 19,
      "likely_automated": 9,
-     "likely_human": 9,
+     "likely_human": 10,
      "redirect_page_views": 13,
      "by_source": {
       "Facebook": 5,
       "Instagram": 8
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
-     "clicks": 18,
+     "clicks": 19,
      "likely_automated": 9,
-     "likely_human": 9,
+     "likely_human": 10,
      "redirect_page_views": 13,
      "by_source": {
       "Facebook": 5,
       "Instagram": 8
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
-     "clicks": 18,
+     "clicks": 19,
      "likely_automated": 9,
-     "likely_human": 9,
+     "likely_human": 10,
      "redirect_page_views": 13,
      "by_source": {
       "Facebook": 5,
       "Instagram": 8
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -83,7 +83,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -94,7 +94,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -129,7 +129,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -140,7 +140,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -175,7 +175,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 2,
@@ -186,7 +186,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -208,7 +208,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -217,7 +217,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -226,7 +226,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -250,7 +250,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -261,7 +261,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -272,7 +272,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -296,7 +296,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -307,7 +307,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -318,7 +318,7 @@
       "Direct / none": 1
      },
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -340,7 +340,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 2,
@@ -349,7 +349,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 2,
@@ -358,7 +358,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -380,7 +380,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -389,7 +389,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -398,7 +398,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -420,7 +420,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 2,
@@ -429,7 +429,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 2,
@@ -438,7 +438,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -461,7 +461,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 2,
@@ -470,7 +470,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 2,
@@ -479,7 +479,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -502,7 +502,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -511,7 +511,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -520,7 +520,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -543,7 +543,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 2,
@@ -552,7 +552,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 2,
@@ -561,7 +561,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   },
@@ -584,7 +584,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "72h": {
      "clicks": 3,
@@ -593,7 +593,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     },
     "7d": {
      "clicks": 3,
@@ -602,7 +602,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-11-30T13:12-05:00"
+     "so_far_through": "2026-11-30T14:15-05:00"
     }
    }
   }

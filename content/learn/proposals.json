@@ -59,6 +59,117 @@
    "expected": "a labelled guess: below the casas Short (narrower question)",
    "production": "free: Piper voice, official pictures, cards; 0 credits",
    "primary": "connected-tutorial"
+  },
+  {
+   "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "id": "en-store-outfits-car",
+   "slug": "gta6-store-outfits-car",
+   "lang": "en",
+   "question": "How do you store clothes in your car in GTA 6?",
+   "title": "GTA 6 how to store outfits in your car 👕🚗",
+   "search_phrase": "gta 6 how to store clothes in car",
+   "demand": {
+    "type": "observed",
+    "detail": "YouTube suggest 'gta 6 how to store clothes in car' on Nov 29 + Nov 30 (topic-backlog.json, RECURRING)"
+   },
+   "facts": "search-summary only (guide-evidence-audit.json): outfits ride in your registered personal vehicle's trunk; counts differ (Game Rant says 5): script says 'a few', no number, 'guides say'",
+   "hook_type": "immediate-answer",
+   "first_frame": "car trunk card: 'SAVE OUTFITS IN YOUR TRUNK'",
+   "page": "/guides/gta-6-clothing-stores/ (How to change and save outfits)",
+   "map_pin": null,
+   "why_not_repetitive": "a how-to the shoe-store video never answered; no store location"
+  },
+  {
+   "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "id": "en-lucia-heels",
+   "slug": "gta6-lucia-heels-where",
+   "lang": "en",
+   "question": "Where do you buy heels for Lucia in GTA 6?",
+   "title": "GTA 6 where to buy heels for Lucia 👠",
+   "search_phrase": "gta 6 heels",
+   "demand": {
+    "type": "estimated",
+    "detail": "shoe intent is our largest search cluster ('gta 6 shoe store' 2,324 YouTube search views/28 d; TikTok shoe Short 24,051 views); 'heels' itself not yet observed in suggest: label estimated"
+   },
+   "facts": "search-summary only: Nola and Ferruccio Tucci (Game8, Sportskeeda), Decor District/Capri/Ocean Beach; hedged",
+   "hook_type": "location-info",
+   "first_frame": "'LUCIA'S HEELS: NOLA + FERRUCCIO TUCCI' over the official Capri/Ocean Beach map area",
+   "page": "/guides/gta-6-shoe-stores/ (Shoes for Lucia)",
+   "map_pin": "none yet (store names not printed on Rockstar's map; region zoom only)",
+   "why_not_repetitive": "answers who/what (Lucia's heels at designer stores), not where the first shoe store is"
+  },
+  {
+   "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "id": "en-buy-jewelry",
+   "slug": "gta6-buy-jewelry-where",
+   "lang": "en",
+   "question": "How do you buy jewelry in GTA 6?",
+   "title": "GTA 6 how to buy jewelry (chains, rings, watches) 💎",
+   "search_phrase": "gta 6 how to buy jewelry",
+   "demand": {
+    "type": "observed",
+    "detail": "YouTube suggest 'gta 6 how to buy jewelry' Nov 29 + Nov 30 (RECURRING)"
+   },
+   "facts": "search-summary only: display tables in some boutiques and thrift stores; Nola/Ferruccio Tucci for high-end; 34 luxury watches found on the map; no prices",
+   "hook_type": "immediate-answer",
+   "first_frame": "'JEWELRY = CLOTHING STORES, NOT JEWELERS'",
+   "page": "/guides/gta-6-jewelry/",
+   "map_pin": null,
+   "why_not_repetitive": "the existing jewelry Short is about SELLING stolen jewelry (Yasmani); this is buying to wear"
+  },
+  {
+   "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "id": "es-ps4-xbox-one",
+   "slug": "gta6-ps4-xbox-one-es",
+   "lang": "es",
+   "question": "¿Se puede jugar GTA 6 en PS4 o Xbox One?",
+   "title": "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
+   "search_phrase": "gta 6 se puede jugar en play 4",
+   "demand": {
+    "type": "observed",
+    "detail": "ES YouTube suggest 'jugar ps4' / 'jugar xbox one' Nov 29 + Nov 30 (topic-backlog.json); search_demand GAPs 'gta 6 donde se puede jugar' (17), 'donde se podra jugar' (12)"
+   },
+   "facts": "official-direct: PS5 + Xbox Series X|S only (rockstargames.com/VI read Nov 30). Xbox One via cloud: Rockstar's Nov 10 announcement as quoted by the press (search-summary): say 'según el anuncio de Rockstar citado por la prensa'",
+   "hook_type": "myth-reality",
+   "first_frame": "'PS4: NO · XBOX ONE: SOLO POR LA NUBE'",
+   "page": "/es/guias/donde-se-puede-jugar-gta-6/",
+   "map_pin": null,
+   "why_not_repetitive": "no Spanish Short covers platforms; Spanish-first demand"
+  },
+  {
+   "by": "main chat (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #3: original follow-ups to the shoe-store success)",
+   "proposed": "2026-11-30",
+   "produce_on": null,
+   "status": "candidate: no free slot before the booked inventory ends (EN Dec 18, ES Dec 17); produce for the first free slot, or swap only if a related Short takes off (studio.opportunities 3x+) and the swap policy allows it",
+   "id": "es-stock-305",
+   "slug": "gta6-stock-305-es",
+   "lang": "es",
+   "question": "¿Qué tienda de ropa solo abre con la Ultimate Edition?",
+   "title": "La tienda de ropa de GTA 6 que solo abre con la Ultimate",
+   "search_phrase": "gta 6 ultimate edition ropa",
+   "demand": {
+    "type": "estimated",
+    "detail": "es-MX autocomplete shows English-typed 'gta 6 ultimate edition outfits' (es-demand-and-guides.md #7); weak in Spanish: experiment"
+   },
+   "facts": "official-direct: Stock 305 in Stockyard, only open with the Ultimate Edition (rockstargames.com/VI/ultimate-edition read Nov 30)",
+   "hook_type": "before-you-buy",
+   "first_frame": "official stock-305 screenshot + 'SOLO ULTIMATE' (Ultimate Edition pack shot, already in media/official)",
+   "page": "/es/guias/tiendas-de-ropa-gta-6/ (Ropa exclusiva)",
+   "map_pin": "none (Stockyard not printed on Rockstar's map)",
+   "why_not_repetitive": "no store-location repeat; edition decision info",
+   "experiment": true
   }
  ]
 }
