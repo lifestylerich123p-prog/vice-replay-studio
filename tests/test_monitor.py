@@ -36,7 +36,7 @@ def test_noncritical_slow_is_a_warning():
 
 
 def test_daily_finds_broken_link_and_unpaired_language():
-    r = M.run("daily", site(down={"/img/x.webp"}), ssl_fn=lambda: 60, domain_fn=lambda: 300)
+    r = M.run("daily", site(down={"/img/x.webp"}), ssl_fn=lambda: 60, domain_fn=lambda: 300, hop=GOOD_HOP)
     whats = " | ".join(p["what"] for p in r["problems"])
     assert "/img/x.webp" in whats
     assert "doesn't link back" in whats or "not a sitemap page" in whats
@@ -44,7 +44,7 @@ def test_daily_finds_broken_link_and_unpaired_language():
 
 
 def test_ssl_and_domain_expiry_thresholds():
-    r = M.run("daily", site(), ssl_fn=lambda: 3, domain_fn=lambda: 10)
+    r = M.run("daily", site(), ssl_fn=lambda: 3, domain_fn=lambda: 10, hop=GOOD_HOP)
     assert r["critical"] >= 2 and not r["ok"]
 
 
@@ -87,3 +87,30 @@ def test_functional_label_opens_on_failure_only():
     good = {"ok": True, "mode": "functional", "t": "2026-11-30T19:00:00+00:00", "problems": []}
     assert M.sync_issue(bad, "site-functional", "o/r", "t", api) == "opened"
     assert M.sync_issue(good, "site-functional", "o/r", "t", api) == "closed"
+
+
+def GOOD_HOP(url):
+    return (301, "https://vicereplay.com/")
+
+
+def test_https_enforced_and_www_redirect():
+    rows, probs = M.https_checks(GOOD_HOP)
+    assert rows["https_enforced"] is True and not probs
+
+
+def test_plain_http_served_is_critical_with_one_owner_link():
+    rows, probs = M.https_checks(lambda u: (200, "") if u.startswith("http://") else (301, "https://vicereplay.com/"))
+    assert rows["https_enforced"] is False
+    assert probs[0]["level"] == "critical" and "Enforce HTTPS" in probs[0]["what"] and M.PAGES_SETTINGS in probs[0]["what"]
+
+
+def test_unreachable_http_is_unavailable_not_a_failure():
+    rows, probs = M.https_checks(lambda u: (0, "URLError: blocked"))
+    assert str(rows["https_enforced"]).startswith("unavailable") and not probs
+
+
+def test_mixed_content_detected():
+    assert M.MIXED.search('<img src="http://example.com/a.png">')
+    assert M.MIXED.search('<link rel="stylesheet" href="http://x.com/a.css">')
+    assert not M.MIXED.search('<a href="http://example.com/">link</a>')   # a plain link is not mixed content
+

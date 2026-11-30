@@ -55,6 +55,48 @@ def fetch(url, method="GET", timeout=20):
         return 0, int((time.monotonic() - t0) * 1000), b"", f"{type(e).__name__}: {e}"[:160]
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def first_hop(url, timeout=20):
+    """(status, Location header) of ONE request, redirects not followed. status 0 = network error."""
+    try:
+        opener = urllib.request.build_opener(_NoRedirect)
+        with opener.open(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
+            return r.status, r.headers.get("Location", "")
+    except urllib.error.HTTPError as e:
+        return e.code, e.headers.get("Location", "") if e.headers else ""
+    except Exception as e:  # noqa: BLE001
+        return 0, f"{type(e).__name__}: {e}"[:160]
+
+
+PAGES_SETTINGS = "https://github.com/lifestylerich123p-prog/vicereplay-site/settings/pages"
+MIXED = re.compile(r'(?:\bsrc|\bsrcset|\bdata|\bposter)="http://|<link[^>]+href="http://[^"]+\.css|url\(\s*["\']?http://', re.I)
+
+
+def https_checks(hop=first_hop):
+    """Owner Nov 30: HTTP -> HTTPS redirect, www -> apex, i.e. GitHub Pages 'Enforce HTTPS' is on (a site without it
+    answers plain HTTP with 200). One direct link for the owner if it's off."""
+    rows, problems = {}, []
+    st, loc = hop(f"http://{HOST}/")
+    rows["http_redirect"] = f"{st} -> {loc}"
+    if st in (301, 308) and loc.startswith(f"https://{HOST}"):
+        rows["https_enforced"] = True
+    elif st == 0:
+        rows["https_enforced"] = f"unavailable: {loc}"
+    else:
+        rows["https_enforced"] = False
+        problems.append({"level": "critical", "what": f"plain HTTP is not redirected to HTTPS ({st} {loc or 'no Location'}): "
+                         f"owner: open {PAGES_SETTINGS} and tick 'Enforce HTTPS'"})
+    st, loc = hop(f"https://www.{HOST}/")
+    rows["www_redirect"] = f"{st} -> {loc}"
+    if st and not (st in (301, 308) and loc.startswith(f"https://{HOST}")):
+        problems.append({"level": "warn", "what": f"https://www.{HOST}/ doesn't redirect to https://{HOST}/ ({st} {loc})"})
+    return rows, problems
+
+
 def check_pages(fetcher=fetch):
     rows, problems = [], []
     for path in CRITICAL_PATHS + OTHER_PATHS:
@@ -111,8 +153,11 @@ class Links(HTMLParser):
                 self.links.add(v)
 
 
-def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None):
+def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
     rows, problems = {}, []
+    r2, p2 = https_checks(hop)
+    rows.update(r2)
+    problems += p2
     try:
         d = ssl_fn()
         rows["ssl_days_left"] = d
@@ -151,7 +196,7 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None):
         pages += urls
     pages = sorted(set(pages))
     rows["sitemap_pages"] = len(pages)
-    targets, alts, broken_pages = {}, {}, []
+    targets, alts, broken_pages, mixed = {}, {}, [], []
     for u in pages:
         status, _, body, final = fetcher(u)
         if status != 200:
@@ -163,12 +208,17 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None):
         except Exception:  # noqa: BLE001 - malformed HTML is checked by sitecheck, not here
             pass
         alts[u] = p.alts
+        if MIXED.search(body.decode(errors="ignore")):
+            mixed.append(urlparse(u).path)
         for link in p.links:
             full = urljoin(u, link)
             if urlparse(full).netloc == HOST:
                 targets.setdefault(full.split("#")[0], urlparse(u).path)
     for u in broken_pages:
         problems.append({"level": "critical", "what": f"sitemap page down: {u}"})
+    rows["mixed_content_pages"] = len(mixed)
+    for u in mixed[:10]:
+        problems.append({"level": "critical", "what": f"mixed content (an http:// resource on an https page): {u}"})
     bad = []
     for t, src in sorted(targets.items())[:MAX_LINKS]:
         if t in pages:
