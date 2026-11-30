@@ -1,6 +1,12 @@
 {
  "about": "written by `python -m studio.related` (public videos only); the map links each spot to our video",
  "pins": {
+  "vice-city": {
+   "es": {
+    "id": "2W1-Kq9EaXc",
+    "long": false
+   }
+  },
   "egg-tower": {
    "en": {
     "id": "nbxIU7S67c4",
@@ -86,6 +92,12 @@
   "chucks-tackle-shot-first-mask": {
    "en": {
     "id": "YlVyesTxTZg",
+    "long": false
+   }
+  },
+  "the-inked-mermaid-tattoo-shop": {
+   "en": {
+    "id": "3BaP7cJUbNI",
     "long": false
    }
   },
