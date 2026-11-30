@@ -25,6 +25,12 @@
    "step": "episode",
    "message": "Backlog Dec 5-6: claims ledgers + attributed wording for gta6-black-panther-where, gta6-early-helicopter, gta6-alligators-where",
    "files": 8
+  },
+  {
+   "at": "2026-11-30T10:25:35.931915+00:00",
+   "step": "render",
+   "message": "New Short rendered: gta6-comprar-casas-es (ES, QA 0 blockers) + bookings",
+   "files": 1
   }
  ],
  "files": {
@@ -43,6 +49,7 @@
   "database/vice.db": "20a07199f666f5be9abcd97d880a45eab8ed44a659b68c8567b5bc2b143f6c1f",
   "episodes/gta6-alligators-where.json": "c3ba5b89d891b56aeac2a4044851f5c9160ea3d8dfd3b41765ba1a4be775f908",
   "episodes/gta6-black-panther-where.json": "8550c1e8499c768281518a3ce7ee21781da28b2d0607a61a26274658f68d66a1",
-  "episodes/gta6-early-helicopter.json": "73acb29352a2bc377c0237ce750a4777b96a510c657063fe6a69a775846cc56e"
+  "episodes/gta6-early-helicopter.json": "73acb29352a2bc377c0237ce750a4777b96a510c657063fe6a69a775846cc56e",
+  "content/runs/daily-2026-11-30-bookings.json": "35372fb701cd472e30cab58963aa65934a6172ecb3e95358679f69909b67aad4"
  }
 }
