@@ -1,6 +1,6 @@
 {
  "_note": "Persistent prioritized development backlog (owner Nov 30: 'Maintain a persistent prioritized backlog and continue executing authorized work'). Scheduled work blocks take the first 'todo' item by priority, ship it through tests + studio.release, set status 'done' with the commit, and continue; 'blocked' items list why. Production (slots, wake-ups, 3:45/2:04/10:23/1:05 runs) always wins. Source of the website ranking: docs/WEBSITE-BACKLOG-2026-11-30.md.",
- "updated": "2026-11-30",
+ "updated": "2026-11-30T13:09:18+00:00",
  "done": [
   {
    "id": "site-monitor-http",
@@ -26,11 +26,11 @@
  "items": [
   {
    "id": "privacy-counts-6-to-11",
-   "title": "Re-assess the 5 feature counts added since the privacy assessment (uncompleted, guide, export, import, route) and update docs/PRIVACY-FEATURE-COUNTS.md + /privacy/ if needed",
+   "title": "Privacy inventory of all 11 feature-count events: exact payload, destination, retention, purpose, whether IPs/identifiers/other identifying data are processed (site, GitHub Pages, Cloudflare), whether consent or disclosure is needed; disable any event that fails the privacy gate; confirm synthetic browser tests are never recorded; update docs/PRIVACY-FEATURE-COUNTS.md + /privacy/ (EN+ES)",
    "kind": "compliance",
    "priority": 1,
    "status": "todo",
-   "notes": "audit F3: the doc's own rule says re-assess before adding"
+   "notes": "audit F3 + owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': never call analytics 'anonymous' without verifying the implementation; first item of the loop"
   },
   {
    "id": "roadmap-statuses",
@@ -62,7 +62,7 @@
    "kind": "website",
    "priority": 2,
    "status": "todo",
-   "notes": "backlog #1 ★"
+   "notes": "backlog #1 ★; owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': partial matches, aliases, typos, accent-insensitive Spanish, category filters, language-specific results, guide + map links, spoiler-safe, mobile; free client-side over existing structured data; aggregate unsuccessful searches only after a privacy review"
   },
   {
    "id": "guide-map-video-links",
@@ -78,15 +78,15 @@
    "kind": "website",
    "priority": 2,
    "status": "todo",
-   "notes": "backlog #2 ★; re-check every fact before translating"
+   "notes": "backlog #2 ★; re-check every fact before translating; owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': localized guides for high-demand Spanish questions, natural Spanish terms, Spanish-only content on Spanish pages"
   },
   {
    "id": "search-demand-accuracy",
-   "title": "studio.search_demand: language-aware COVERED (ES queries need ES pages) and phrase matching, not shared keywords",
+   "title": "Per-language search coverage: an English page never satisfies a Spanish requirement; separate EN/ES classifications; Spanish synonyms (carros, coches, autos, garajes, cocheras); topic match instead of single keywords",
    "kind": "seo",
    "priority": 2,
    "status": "todo",
-   "notes": "audit F4"
+   "notes": "audit F2 + owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE'"
   },
   {
    "id": "daily-opportunity-report",
@@ -103,6 +103,30 @@
    "priority": 2,
    "status": "todo",
    "notes": "from the YouTube directive"
+  },
+  {
+   "id": "corrections-feedback",
+   "kind": "feature",
+   "priority": 2,
+   "status": "todo",
+   "title": "Moderated corrections/feedback (wrong info, missing spots, discoveries, defects, translations, suggestions): no account, no personal data, secure submission, rate limit, spam checks, sanitizing, moderation queue, nothing published automatically, factual reports need evidence",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': investigate a FREE secure endpoint first; if it needs paid infrastructure, defer the live endpoint and keep a no-endpoint option (prefilled report text the visitor sends themselves); never put private submissions in public issues"
+  },
+  {
+   "id": "search-console-es-sitemap",
+   "kind": "seo",
+   "priority": 2,
+   "status": "todo",
+   "title": "Search Console: check the existing authorization; if it allows it, submit /es/sitemap.xml via the official API and verify; report sitemap-discovered vs indexed separately",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': don't resubmit unchanged sitemaps, don't request new permissions; if not authorized, one owner action"
+  },
+  {
+   "id": "https-verification",
+   "kind": "ops",
+   "priority": 2,
+   "status": "todo",
+   "title": "HTTPS check: HTTP->HTTPS redirect, certificate, domain config, mixed content, GitHub Pages 'Enforce HTTPS'",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': if the owner must act, one direct link + exact steps (owner-actions queue); add the check to studio.monitor daily"
   },
   {
    "id": "helper-handoff",
@@ -146,11 +170,11 @@
   },
   {
    "id": "business-outcomes-windows",
-   "title": "Outcomes at 7/28/90-day windows (organic clicks, impressions, returning visitors where measurable, feature use, guide engagement, YouTube referrals, affiliate, costs, features deployed, defects + recoveries)",
+   "title": "Baselines + 7/28/90-day windows: organic clicks, indexed pages, returning visitors (unavailable from Cloudflare = say so, never 0), search success, map interactions, tracker use, guide->map navigation, YouTube referrals, affiliate clicks/earnings, expenses",
    "kind": "analytics",
    "priority": 3,
    "status": "todo",
-   "notes": "owner Nov 30 item 7"
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': 'Do not mistake development activity for business growth'"
   },
   {
    "id": "actions-usage-watch",
@@ -161,12 +185,44 @@
    "notes": "owner Nov 30 item 5"
   },
   {
+   "id": "garage-calculator-manual",
+   "kind": "feature",
+   "priority": 3,
+   "status": "todo",
+   "title": "Garage/budget calculator with MANUAL price entry (no unverified values shown as fact); verified prices added one by one with evidence",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE'"
+  },
+  {
+   "id": "shared-db-migration",
+   "kind": "architecture",
+   "priority": 3,
+   "status": "todo",
+   "title": "Incremental shared-database migration preserving stable map IDs, saved progress, URLs, EN/ES translation relationships and source evidence, with migration tests",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': one data family at a time; tests prove ids/urls/pairs unchanged"
+  },
+  {
+   "id": "work-loop-controls",
+   "kind": "ops",
+   "priority": 3,
+   "status": "todo",
+   "title": "Work-loop controls: time limit per task, duplicate prevention, one agent per component, bounded retries, one failed task never stops unrelated work",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE'"
+  },
+  {
    "id": "map-coverage",
    "title": "Map coverage from verified candidates (fishing, hunting, safehouses/garages, clothing, barbers)",
    "kind": "website",
    "priority": 4,
    "status": "todo",
    "notes": "backlog #8; 2+ guides each"
+  },
+  {
+   "id": "research-trophies-missables-chapters",
+   "kind": "research",
+   "priority": 4,
+   "status": "todo",
+   "title": "Research tasks (separate): trophy list, missables, chapter structure: collect official/verified sources only",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': chapter + trophy features stay unpublished until the data is supported"
   },
   {
    "id": "chapter-explorer",
@@ -182,7 +238,7 @@
    "kind": "website",
    "priority": 5,
    "status": "blocked",
-   "notes": "audit: no sourced price set beyond 4 garages; disputed prices; build only on verified data"
+   "notes": "audit: no sourced price set beyond 4 garages; disputed prices; build only on verified data; split: garage-calculator-manual is unblocked"
   },
   {
    "id": "trophy-assistant",
