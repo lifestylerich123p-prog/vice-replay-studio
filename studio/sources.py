@@ -7,13 +7,17 @@ An episode's "claims" list (part of the facts fingerprint, so editing it means t
 
   {"claim": "BALSERO is a district label on Rockstar's official map", "material": true,
    "keywords": ["Balsero"],                 # words that show the claim in the script (EN or ES)
-   "evidence": [{"url": "...", "type": "official|first-hand|gameplay|guide|news|real-world|wiki|community",
+   "evidence": [{"url": "...", "type": "official|first-hand|first-party|gameplay|guide|news|real-world|wiki|community",
                  "published": "2026-11-19" | null, "checked": "direct|visual|search-summary",
                  "supports": "what the source says", "copies": "<url it repeats>" | null}],
    "confidence": "high|medium|low", "wording": "fact|hedged",
-   "kind": "game|real-world"}             # real-world facts (history, sports) may rest on 2+ independent outlets
+   "kind": "game|real-world",             # real-world facts (history, sports) may rest on 2+ independent outlets
+   "scope": "own_product"}                # only for claims about our own product (map, site, counts): see first-party
 
 Rules (evaluate()):
+  - "first-party" evidence (our own files/pages, checked "direct") confirms a claim ONLY when the claim has
+    "scope": "own_product" (e.g. "our map pins 11 easter eggs"); for any other claim it is not counted, and a claim
+    resting on first-party data alone is UNSUPPORTED (owner Nov 30 claim_gate: FIRST_PARTY_DATA outside own_product = BLOCK);
   - a claim is CONFIRMED by an official source (Rockstar / platform) that we inspected directly or visually, or by 2+
     INDEPENDENT sources (different sites, not one copying the other, not both wikis/community posts) of which at
     least one was inspected directly or visually;
@@ -117,6 +121,24 @@ def verdict(c):
         # owner Nov 29: conflicting information is held (or the claim cut), never worded around
         status, conf = "conflicting", "low"
         return status, conf, probs + ["conflicting sources: hold or cut this claim (a hedge doesn't resolve a conflict)"]
+    # Owner Nov 30 (claim_gate spec): FIRST_PARTY_DATA passes only for claims about our own product (our map, our
+    # site, our counts), read directly from our own files/pages; for anything else it proves nothing.
+    fp = [e for e in ev if e.get("type") == "first-party"]
+    if fp:
+        if c.get("scope") == "own_product":
+            if all(e.get("checked") in INSPECTED for e in fp):
+                return "confirmed", "high", probs
+            probs.append("first-party evidence must be checked 'direct' (read from our own files/pages)")
+        else:
+            probs.append("first-party data only confirms claims about our own product (set scope: own_product); "
+                         "not counted for this claim")
+        ev = [e for e in ev if e.get("type") != "first-party"]
+        if not ev:
+            return "unsupported", "low", probs
+        official = [e for e in ev if OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official"]
+        ind = independent(ev)
+        inspected = [e for e in ev if e.get("checked") in INSPECTED]
+        strong = [e for e in ind if e.get("type") not in WEAK_TYPES]
     if official and any(e.get("checked") in INSPECTED for e in official):
         status, conf = "confirmed", "high"
     elif len(ind) >= 2 and all(e.get("type") in ("real-world", "news") for e in strong) and len(strong) >= 2 and \
@@ -149,6 +171,8 @@ def basis(c, status):
     conflicting information, unverified."""
     if status == "confirmed":
         ev = c.get("evidence") or []
+        if c.get("scope") == "own_product" and any(e.get("type") == "first-party" for e in ev):
+            return "first-party data (our own product, read directly)"
         if any(OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official" for e in ev):
             return "official"
         if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):

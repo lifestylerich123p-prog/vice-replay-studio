@@ -49,6 +49,12 @@
    "step": "report",
    "message": "Daily run report",
    "files": 0
+  },
+  {
+   "at": "2026-11-30T11:18:03.573634+00:00",
+   "step": "report",
+   "message": "studio.sources: first-party evidence (owner Nov 30 claim_gate) passes only for scope own_product, read directly; otherwise not counted / blocks; map-filter claims retyped; tests/test_sources_first_party.py",
+   "files": 3
   }
  ],
  "files": {
@@ -56,7 +62,7 @@
   "content/learn/backlog-demand.json": "c957afa668a2c95fc70d9d01ad54e7addecbc493caf9d859c26fed633a493a75",
   "content/learn/pronounce-cache.json": "478471e1d3bac272200b538140b09364b644740d38f126df5af847fd48e5f44f",
   "episodes/gta6-comprar-casas-es.json": "4afe1d5cde77a1700b5a4126f3b5d295417bef3b4a4e9baf51faefed7360edfe",
-  "episodes/gta6-map-easter-eggs-filter.json": "2e424ada9fb49cedbfc3effbc0e827f2b2625f8c41a59fbee8f6654f1940cefe",
+  "episodes/gta6-map-easter-eggs-filter.json": "1232415da35882f6e2fc0ec960387bf60efaa3486845de9fcd8d8939dfa80b21",
   "episodes/gta6-ps5-pro-worth-it-buy.json": "cccd5c33e67c8170f17ad51c9b7368371c500b0fe457b1b18450ba220959b024",
   "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98",
   "content/INDEX.md": "ced913c36f2994ae6270b74aeff449c4e23a5fac559f89d563297929a8b7bedf",
@@ -68,6 +74,8 @@
   "episodes/gta6-alligators-where.json": "c3ba5b89d891b56aeac2a4044851f5c9160ea3d8dfd3b41765ba1a4be775f908",
   "episodes/gta6-black-panther-where.json": "8550c1e8499c768281518a3ce7ee21781da28b2d0607a61a26274658f68d66a1",
   "episodes/gta6-early-helicopter.json": "73acb29352a2bc377c0237ce750a4777b96a510c657063fe6a69a775846cc56e",
-  "content/runs/daily-2026-11-30-bookings.json": "35372fb701cd472e30cab58963aa65934a6172ecb3e95358679f69909b67aad4"
+  "content/runs/daily-2026-11-30-bookings.json": "35372fb701cd472e30cab58963aa65934a6172ecb3e95358679f69909b67aad4",
+  "studio/sources.py": "6254ea862bf339ec33a2c587a0a44d6ba923d9e0d2a0dab67a3e7b11b0fd9217",
+  "tests/test_sources_first_party.py": "6b31f4f8cd3d197d70d75b9ba979947010fbd1e8d5e547f7a84fa7aaa3de43ab"
  }
 }

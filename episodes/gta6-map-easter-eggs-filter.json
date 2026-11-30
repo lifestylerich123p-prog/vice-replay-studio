@@ -161,14 +161,15 @@
    "evidence": [
     {
      "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
-     "type": "official",
+     "type": "first-party",
      "published": "2026-11-30",
      "checked": "direct",
      "supports": "our own map: the Easter eggs layer has 11 pins (site/map-pins.json cat 'eggs', counted Nov 30 5 AM); each pin's src lists 3-5 guides",
      "copies": null
     }
    ],
-   "note": "a claim about our own product, checked directly in site/map-pins.json (count 11, src lengths 3-5); the easter eggs themselves are each sourced on their pins"
+   "note": "a claim about our own product, checked directly in site/map-pins.json (count 11, src lengths 3-5); the easter eggs themselves are each sourced on their pins",
+   "scope": "own_product"
   },
   {
    "claim": "The map is free to use",
@@ -183,13 +184,14 @@
    "evidence": [
     {
      "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
-     "type": "official",
+     "type": "first-party",
      "published": "2026-11-30",
      "checked": "direct",
      "supports": "no login or payment on our site",
      "copies": null
     }
-   ]
+   ],
+   "scope": "own_product"
   }
  ]
 }
