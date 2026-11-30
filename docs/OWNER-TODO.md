@@ -10,10 +10,13 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 ### 1. Rakuten: profile 3 of 4 done (owner, Nov 30)
 Done: login activation, channel details, company details, payment method. **Not confirmed: the tax form** (tell the main
 chat when it's submitted; we don't assume it). **Remaining onboarding step: partner with one advertiser**, your decision
-only; we never apply or accept terms. Best candidate on Rakuten so far: GameStop (look up: Advertisers → Find
-Advertisers → search "GameStop"; read the terms, don't click Apply until you decide). Comparison of all candidates:
-content/research/2026-11-30/affiliate-partners-2026-11-30.md. If Rakuten emails you about moving to impact.com,
-which Impact account to link (you already have one for Razer) is your call.
+only; we never apply or accept terms. Best fit: **GameStop**, but whether it's on Rakuten is only inferred (look up:
+Advertisers → Find Advertisers → search "GameStop"; read the terms, don't click Apply until you decide). Logitech G,
+Lenovo, Microsoft and Corsair are on Impact, SanDisk on CJ, ASUS on Awin, so none of them can be your Rakuten partner;
+if GameStop isn't listed, nothing is worth picking just to finish the profile. Comparison:
+content/research/2026-11-30/affiliate-partners-2026-11-30.md. **Rakuten → impact.com:** Impact's FAQ says partnerships
+carry over only if you link accounts through Rakuten's emailed link; otherwise Impact makes a separate account. Which
+Impact account to link (you already have one for Razer) is your call.
 
 ### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were
