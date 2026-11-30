@@ -17,7 +17,7 @@ governs how runs save):** the calendar is full until mid-December, so the daily 
    corroborated reporting needs natural attribution; unsupported, fan-only or conflicting MATERIAL claims are cut, never
    re-worded); English map/how-to titles START with the phrase people search (autocomplete evidence in backlog-classes.md);
    Spanish experiment slots get natural titles, control slots keep the old style; every Spanish headline/card in Spanish
-   (`studio.approvals.english_on_spanish`); first frame = the answer. Never change slots; re-render only what changed.
+   (`studio.approvals.english_on_spanish`); first frame = the answer. Before rendering Spanish: `python -m studio.pronounce_check episodes/<slug>.json --whisper` (fix BLOCK/LISTEN lines with the dictionary's wording). Never change slots; re-render only what changed.
    Shorts that need the owner's gameplay go into rights/gameplay-capture-plan.md (one plan; never ask clip by clip).
 2. **New Shorts: at most ONE a day, only when it beats what's booked.** First its record in content/learn/proposals.json
    (audience, player question, search phrase, demand {type: observed: our search traffic | observed: YouTube autocomplete |

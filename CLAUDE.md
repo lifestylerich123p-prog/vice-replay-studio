@@ -161,7 +161,7 @@ said where the store is).
   `content/learn/market-es-<date>.md`, daily director run 10:23 AM ET. 2 Spanish Shorts a day max at 12:30 PM and
   7:00 PM ET (test slots), booked as `"es"` slots in approved_queue.json, published automatically ONLY through the gate
   on platform `youtube-es` (Spanish render + Spanish title, facts, QA, duplicates; `studio.youtube_es` refuses any token
-  that isn't the Spanish channel). Free local Piper voice (`voice_es` piper:es_MX-claude-high); Everygen Viral Adam only
+  that isn't the Spanish channel). Free local Piper voice (`voice_es` piper:es_MX-claude-high; pronunciation dictionary content/learn/pronunciation-es.json, checked before every Spanish render with `python -m studio.pronounce_check <ep> --whisper`); Everygen Viral Adam only
   for proven winners with a claim. Winners-only rule OFF. Titles (owner Nov 28): natural Latin American Spanish search phrases that mention "GTA 6" ("Dónde vender carros robados en GTA 6"), no required CAPS word, max one hashtag; the old CAPS + emoji style is the experiment control (content/learn/experiments.json);
   registry `content/learn/uploads-es.json`.
 - **TikTok**: the owner posts by hand; Shorts go to the "📱 Vice Replay: TikTok files" chat (see owner.md;

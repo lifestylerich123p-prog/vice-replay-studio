@@ -1,0 +1,30 @@
+{
+ "3eda7979a26d7328": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Marca un lugar y nuestro mapa recuerda que lo encontraste.",
+  "heard": "Maca un lugar y nuestro mapa recuerda que lo encontraste.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "574a253f9c8af0f2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuarenta lugares y contando, del cangrejo gigante al Pie Grande.",
+  "heard": "40 lugares y contando del cangrejo gigante al pie grande.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "7e7511b5ca0f5b27": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Siguiente te lleva a uno que aún no encuentras.",
+  "heard": "Siguiente te lleva a uno que aún no encuentras.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0f229bd45994537d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es gratis y sin cuenta, así que",
+  "heard": "es gratis y 50, así que...",
+  "match": 0.77,
+  "terms": {}
+ }
+}

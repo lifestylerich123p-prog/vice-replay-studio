@@ -627,6 +627,31 @@
    "measurement": "Publishing runs that fail on a Python error: target 0 (spend-run.json / 3:45 reports).",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-spanish-homophone",
+   "date": "2026-11-30",
+   "areas": [
+    "spanish",
+    "scripting",
+    "editing"
+   ],
+   "title": "Free Spanish voice: words heard as other words ('guías' -> 'vidas', 'sin cuenta' -> 'cincuenta')",
+   "what_happened": "Nov 30: today's Spanish mask Short says 'según las guías' 5 times and Whisper hears 'las vidas'; the pre-render check then found 'sin cuenta' heard as 'cincuenta' in the Dec 2 Spanish Short",
+   "expected": "every Spanish narration line understood as written",
+   "evidence": "Whisper small on the rendered mask Short: 'dicen las vidas' x5; map checklist line 'Es gratis y sin cuenta' -> 'es gratis y 50'; content/learn/pronunciation-es.json tests",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Piper es_MX blurs some words; 'sin cuenta' and 'cincuenta' sound the same in Latin American Spanish; no line was tested by ear or ASR before rendering"
+   },
+   "correction": "persistent dictionary with evidence (content/learn/pronunciation-es.json), 'sin cuenta' -> 'no necesitas cuenta' in the Dec 2 Short before upload, 'Inked Mermaid' respelled, 'Sunbelt Highway' moved to safe wording; no re-upload of public videos",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_pronounce_check.py"
+   },
+   "measurement": "Spanish lines flagged LISTEN or BLOCK by python -m studio.pronounce_check per rendered Short (target 0 at upload); words heard wrong in published Spanish Shorts",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

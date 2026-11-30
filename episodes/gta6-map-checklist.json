@@ -90,7 +90,7 @@
    "headline": "NO ACCOUNT",
    "headline_es": "SIN CUENTA",
    "text": "It's free, no account needed, so",
-   "text_es": "Es gratis y sin cuenta, así que",
+   "text_es": "Es gratis y no necesitas cuenta, así que",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -113,7 +113,8 @@
      "SIN CUENTA"
     ],
     "seed": 212
-   }
+   },
+   "pronounce_note_es": "Nov 30 pre-render check: Piper 'sin cuenta' was heard as 'cincuenta' (fifty); 'no necesitas cuenta' heard right 2/2 (content/learn/pronunciation-es.json)"
   }
  ],
  "series_id": "map-school",

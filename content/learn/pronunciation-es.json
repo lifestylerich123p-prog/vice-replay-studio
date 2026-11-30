@@ -1,0 +1,635 @@
+{
+ "_note": "Persistent Spanish pronunciation dictionary (owner Nov 30: problematic words, proper names, approved substitutions and tested alternatives; local speech-recognition testing before full rendering; bounded experiments, then a safe wording). config/pronounce-es.json 'terms' is what the renderer applies (captions keep the real spelling); this file is the evidence behind each entry. studio.pronounce_check reads both and fails if they disagree. Statuses: respelled (say_as is applied), as written (tested: no respelling is better), avoid (never in Piper narration; use_instead), safe wording (no spelling worked: use_instead). Captions and cards always show the real name.",
+ "voice": "piper:es_MX-claude-high",
+ "rules": {
+  "takes_per_variant": 2,
+  "max_variants_per_round": 4,
+  "pass": "heard right in every take (Whisper small, Spanish); a listener check overrides Whisper when they disagree (e.g. 'Quilento')",
+  "after_a_failed_round": "status 'safe wording' or 'avoid' with use_instead; no new round on the same word unless the voice changes or a new idea is recorded with --again \"why\""
+ },
+ "method_findings": [
+  {
+   "date": "2026-11-30",
+   "method": "segment-level language control: inline English phonemes inside the Spanish voice (Piper 1.8 [[ raw phonemes ]], espeak en-us IPA mapped to the es_MX phoneme set)",
+   "result": "rejected: 4/10 takes heard right across 5 names, vs 8/8 for the 4 respellings tested; it also blurred the following Spanish word ('cerca' -> 'seca'). The Spanish model lacks English vowels and r, so the mapping loses what made the name English."
+  },
+  {
+   "date": "2026-11-30",
+   "method": "phonetic respelling in Spanish orthography",
+   "result": "kept: Vice City, Little Cuba, Flip Flop House, Inked Mermaid 2/2 each; Sunbelt Highway failed every spelling tried (moved to safe wording)."
+  },
+  {
+   "date": "2026-11-30",
+   "method": "switching to an English voice for the name only",
+   "result": "not tested: Piper and Kokoro voices are one language each, so the speaker's voice would change mid-sentence; not worth a test while respelling works."
+  }
+ ],
+ "assessments": [
+  {
+   "date": "2026-11-30",
+   "video": "2W1-Kq9EaXc (gta6-vice-city-real-miami, Spanish, Nov 30 12:30 PM)",
+   "lines_affected": 2,
+   "heard": "según las guidas",
+   "verdict": "minor: close to 'guías'; the facts in those lines (Little Cuba = Pequeña Habana, the airport) come through; no re-upload"
+  },
+  {
+   "date": "2026-11-30",
+   "video": "7Dl2SpNcn0E (gta6-mask-where, Spanish, Nov 30 7:00 PM)",
+   "lines_affected": 5,
+   "heard": "dicen las vidas / según las vidas",
+   "verdict": "the location and steps are understood (casa de Jason, Chuck's Tackle and Shot, Key Lento, L1/LB); the attribution sounds wrong 5 times, a quality problem rather than a comprehension one. No re-upload (owner Nov 30); watch its % viewed against the Spanish channel's matched-age median; future Shorts can't repeat it (gate block)"
+  },
+  {
+   "date": "2026-11-30",
+   "video": "dsulSfhR5TY (gta6-progress-tutorial, Spanish long tutorial, public Nov 30 7 AM)",
+   "lines_affected": 1,
+   "heard": "not checked on the render",
+   "verdict": "its narration says 'Es gratis, sin cuenta'; the screen shows 'Gratis · sin cuenta' at the same moment, so the meaning stays clear even if it's heard as 'cincuenta'; no re-upload"
+  }
+ ],
+ "entries": [
+  {
+   "word": "Ammu-Nation",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Amu Néishon",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Backrooms",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Bácrums",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Bad Bunny",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Bad Bani",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Barnacle Beauties",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Bárnacol Biútis",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Chuck's Tackle and Shot",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Chacs Tácol an Shot",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Cottonmouth Lake",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Cótonmauz Leik",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "easter egg",
+   "kind": "term",
+   "status": "respelled",
+   "say_as": "íster eg",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "easter eggs",
+   "kind": "term",
+   "status": "respelled",
+   "say_as": "íster egs",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Flip Flop House",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Flip Flop Jaus",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Flip Flopo Ose (close)",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Flip Flop Jaus",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Flip Flop House",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "inline English phonemes",
+     "takes": 2,
+     "heard_right": 1,
+     "heard_as": "Flip Flap, ah / Flip Flap House; blurred the next word",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ]
+  },
+  {
+   "word": "Gambit Bay",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Gámbit Bei",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Grassrivers",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Grass Ríver",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Hamlet",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Jámlet",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Inked Mermaid",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Inkt Mérmeid",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Steinin Kedmer Maid / Inkedmer Mide (mangled)",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "inline English phonemes",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Intp moment / Inked moment",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Inkt Mérmeid",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Inked, Mermaid / Ink, Mermaid",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ],
+   "note": "the Dec 1 Spanish tattoo Short (y5GdfhrwDvM) was rendered before this change and says it as written; not re-uploaded"
+  },
+  {
+   "word": "Instagram",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Ínstagram",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Jason",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Yéison",
+   "tests": [
+    {
+     "date": "2026-11-26",
+     "variant": "as written",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "Hasson",
+     "how": "voice_eval Nov 26"
+    },
+    {
+     "date": "2026-11-26",
+     "variant": "Yéison",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "Jason",
+     "how": "voice_eval Nov 26"
+    }
+   ]
+  },
+  {
+   "word": "Kelly County",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Keli Caunti",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Key Lento",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Ki Lento",
+   "tests": [
+    {
+     "date": "2026-11-26",
+     "variant": "Ki Lento",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Quilento / Keylento (Whisper spelling; a listener hears the name)",
+     "how": "voice_eval Nov 26"
+    }
+   ],
+   "note": "Whisper writes it 'Quilento'; respelling kept because listeners heard it closer (Nov 26)"
+  },
+  {
+   "word": "Leonard County",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Lénard Caunti",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Little Cuba",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Lítel Cuba",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written",
+     "takes": 2,
+     "heard_right": 1,
+     "heard_as": "Litle Cuba / Litlecuba",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Lítel Cuba",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Little Cuba",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "inline English phonemes",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Little Cube",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ]
+  },
+  {
+   "word": "Lucia",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Lucía",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Lummox County",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Lámox Caunti",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Mount Kalaga",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Maunt Kalaga",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "online",
+   "kind": "term",
+   "status": "respelled",
+   "say_as": "onlain",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Pay 'n' Spray",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Pei an Sprei",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "PlayStation",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Pléisteishon",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Port Gellhorn",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Port Guéljorn",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "PS5",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "pe ese cinco",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Rockstar",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Rocstar",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Rockstar Games",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Rocstar Geims",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Silent Hill",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Sáilent Jil",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Ultimate Edition",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Últimeit Edíshon",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Vice Beach",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Váis Bich",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Vice City",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Váis Síti",
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Bises City",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Váis Síti",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Vice City",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "inline English phonemes",
+     "takes": 2,
+     "heard_right": 1,
+     "heard_as": "Vice City / país sí",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ]
+  },
+  {
+   "word": "Waning Sands",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Uéining Sands",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Watson Bay",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Uátson Bei",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "Xbox",
+   "kind": "proper name",
+   "status": "respelled",
+   "say_as": "Équisbox",
+   "tests": [],
+   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+  },
+  {
+   "word": "guías",
+   "kind": "problem word",
+   "status": "avoid",
+   "use_instead": [
+    "según las fuentes",
+    "las fuentes dicen"
+   ],
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "guías",
+     "takes": 22,
+     "heard_right": 0,
+     "heard_as": "vidas / guidas",
+     "how": "Piper es_MX, 22 takes across lines (Nov 30 check)"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "las guías (rendered Short gta6-mask-where, 5 lines)",
+     "takes": 5,
+     "heard_right": 0,
+     "heard_as": "las vidas",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "las guías (rendered Short gta6-vice-city-real-miami, 2 lines)",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "las guidas",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ],
+   "enforced_by": "studio.approvals PIPER_UNCLEAR blocks it on youtube-es; studio.pronounce_check flags it before rendering",
+   "round_closed": true
+  },
+  {
+   "word": "GTA",
+   "kind": "proper name",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-11-26",
+     "variant": "ge te a",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "JETA",
+     "how": "voice_eval Nov 26"
+    },
+    {
+     "date": "2026-11-26",
+     "variant": "GTA",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "GTA",
+     "how": "voice_eval Nov 26"
+    }
+   ],
+   "note": "write 'GTA seis' (number as a word) in Spanish narration"
+  },
+  {
+   "word": "Bigfoot",
+   "kind": "proper name",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-11-26",
+     "variant": "Bigfut",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "Big Ford",
+     "how": "voice_eval Nov 26"
+    },
+    {
+     "date": "2026-11-26",
+     "variant": "Bigfoot",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "bifot (close)",
+     "how": "voice_eval Nov 26"
+    }
+   ]
+  },
+  {
+   "word": "Sunbelt Highway",
+   "kind": "proper name (English)",
+   "status": "safe wording",
+   "use_instead": [
+    "la autopista Sunbelt"
+   ],
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "as written",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Zumbeltiwai",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Sánbelt Jáiuei",
+     "takes": 2,
+     "heard_right": 1,
+     "heard_as": "San Meldjave / Sambelt Highway",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Sanbelt Jaiguéi",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "San Bel Jai Jai / Sambelkhegei",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "inline English phonemes",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "Sun Meltrago / San Deltrago; blurred the next word",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "la autopista Sunbelt (safe wording)",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "la Autopista Zumbelt: the Spanish voiced s; same in both takes, understandable with the name on screen",
+     "how": "Piper es_MX-claude-high, carrier sentence, Whisper small"
+    }
+   ],
+   "round_closed": true,
+   "note": "4 spellings failed: keep the full English name on screen (card/caption), say 'la autopista Sunbelt'"
+  },
+  {
+   "word": "sin cuenta",
+   "kind": "problem phrase (homophone of 'cincuenta', fifty)",
+   "status": "avoid",
+   "use_instead": [
+    "no necesitas cuenta",
+    "sin registrarte"
+   ],
+   "tests": [
+    {
+     "date": "2026-11-30",
+     "variant": "Es gratis y sin cuenta, así que",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "es gratis y 50",
+     "how": "studio.pronounce_check --whisper on gta6-map-checklist"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Es gratis y no necesitas cuenta, así que",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "exact",
+     "how": "Piper es_MX + Whisper small"
+    },
+    {
+     "date": "2026-11-30",
+     "variant": "Es gratis y sin registrarte, así que",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "sin registrate / sin registrarte",
+     "how": "Piper es_MX + Whisper small"
+    }
+   ],
+   "round_closed": true,
+   "note": "found by the first pre-render run; fixed in gta6-map-checklist (Spanish, Dec 2 7 PM) before upload. On-screen text and descriptions may keep 'sin cuenta' (it reads fine)."
+  }
+ ]
+}

@@ -66,7 +66,11 @@ It has its own identity: it is not a translated copy of the English channel. Rea
    After re-checking: `python -m studio.approvals factcheck episodes/<slug>.json --note "..."`.
 4. Voice: free local Piper Mexican Spanish voice (`config/channel.json` `voice_es`). Everygen Viral Adam (paid) only
    for proven winners, and only after `python -m studio.everygen_claim claim ...` succeeds. Never buy credits.
-5. Render: `python -m studio.make_video episodes/<slug>.json --short --es` (never two renders at once). Read the
+5. Pronunciation first (owner Nov 30): `python -m studio.pronounce_check episodes/<slug>.json --whisper` (free, local;
+   cached per line). Fix every BLOCK with the dictionary's wording (content/learn/pronunciation-es.json), and every
+   LISTEN line or untested English name with ONE bounded test (2 takes, max 4 variants) or a safe wording; record the
+   result in the dictionary; never retry an established failure. Then render: `python -m studio.make_video
+   episodes/<slug>.json --short --es` (never two renders at once). Read the
    check frames: Spanish lettering, no English text left on screen, captions match the Spanish voice.
 6. Book: set the item's `"es": [date, time]` in `content/learn/approved_queue.json` (test slots 12:30 PM and 7:00 PM
    ET, `auto_publish_es.slots` in config/channel.json; the gate holds any other time). Max 2 a day; never publish filler to fill a slot.
