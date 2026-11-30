@@ -1,0 +1,88 @@
+{
+ "_note": "Baseline before the owner sets Related video on the top-5 Shorts (docs/OWNER-TODO.md item 2). Compare target views and the target long videos' traffic from SHORTS/related sources at 7 and 14 days after the owner confirms. YouTube Data API viewCount; views are views, not people.",
+ "read_at": "2026-11-30T20:41:48+00:00",
+ "pairs": [
+  {
+   "short": "CGAd-LB82d4",
+   "target": "YlVyesTxTZg",
+   "short_views": 1258,
+   "target_views": 436,
+   "set_by_owner": null
+  },
+  {
+   "short": "yBc7KGUJWsc",
+   "target": "nbxIU7S67c4",
+   "short_views": 1046,
+   "target_views": 3,
+   "set_by_owner": null
+  },
+  {
+   "short": "Wl6K3f5FtVU",
+   "target": "sEg8EWL2XPA",
+   "short_views": 981,
+   "target_views": 279,
+   "set_by_owner": null
+  },
+  {
+   "short": "vkvg5KPqb70",
+   "target": "n78uk6y2gKE",
+   "short_views": 580,
+   "target_views": 2,
+   "set_by_owner": null
+  },
+  {
+   "short": "Ocu-HYE9Ygw",
+   "target": "n78uk6y2gKE",
+   "short_views": 403,
+   "target_views": 2,
+   "set_by_owner": null
+  }
+ ],
+ "videos": {
+  "CGAd-LB82d4": {
+   "title": "GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts",
+   "views": 1258,
+   "likes": 7
+  },
+  "yBc7KGUJWsc": {
+   "title": "GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts",
+   "views": 1046,
+   "likes": 14
+  },
+  "Wl6K3f5FtVU": {
+   "title": "GTA 6 says NOT ENOUGH SPACE? Do this first #GTA6 #Shorts",
+   "views": 981,
+   "likes": 15
+  },
+  "vkvg5KPqb70": {
+   "title": "Don't grind money in GTA 6 Chapter 1 (here's the catch) #GTA",
+   "views": 580,
+   "likes": 6
+  },
+  "Ocu-HYE9Ygw": {
+   "title": "GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts",
+   "views": 403,
+   "likes": 1
+  },
+  "YlVyesTxTZg": {
+   "title": "GTA 6 mask location: your first one is here 🎭 #GTA6 #Shorts",
+   "views": 436,
+   "likes": 3
+  },
+  "nbxIU7S67c4": {
+   "title": "GTA 6: 12 Secrets on the Official Map (Where + When)",
+   "views": 3,
+   "likes": 0
+  },
+  "sEg8EWL2XPA": {
+   "title": "GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 #GTA6 #Shorts",
+   "views": 279,
+   "likes": 6
+  },
+  "n78uk6y2gKE": {
+   "title": "GTA 6: How to Rob ATMs With a Winch, Step by Step",
+   "views": 2,
+   "likes": 0
+  }
+ }
+}

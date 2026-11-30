@@ -1,4 +1,6 @@
-# One gameplay capture plan (Nov 29) — the only footage request
+# Gameplay capture plan (Nov 29): footage clips
+
+> **Nov 30: the one list is now rights/gameplay-test-session.md** (tests first: property, garages, outfits, shops, cheats in a separate save). The clips below still apply as footage.
 
 Why: 18 booked Shorts would show the real thing instead of map cards (studio.backlog "gameplay verification"); real
 footage also lets facts be checked visually instead of resting on guides. One session, about 45-60 minutes, in route
