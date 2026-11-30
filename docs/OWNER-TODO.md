@@ -65,7 +65,9 @@ Each one is read-only, to check a claim at its original source (several summarie
 
 ### 6. Amazon Associates: sign-up date + report export (5 min), our top revenue priority
 **Tell the main chat your sign-up date** (Associates Central; the deadline is that date + 180 days, and we don't know it):
-just the date and the qualifying-sales count, no IDs. Revenue stays "unavailable" until Amazon's own export is imported;
+just the date and the qualifying-sales count, no IDs. We searched the connected Gmail read-only on Nov 30: it has **no
+Amazon Associates email at all**, so the account was probably opened with another email address. The fastest route is the
+"Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
 Amazon reviews the account after 3 shipped sales within 180 days of sign-up (Nov 29 snapshot: 40 clicks, 1 ordered,
 0 shipped). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
 docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
