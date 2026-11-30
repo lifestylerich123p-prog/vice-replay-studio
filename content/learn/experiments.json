@@ -1,5 +1,5 @@
 {
- "_note": "Owner Nov 28 growth directive: 7-day creative experiment, one variable per channel, alternating slots (the other slot is the control). The 2:04 AM run applies the variant to the experiment item of the next 2 days' slots BEFORE the 3:45 AM render/gate, records it under 'applied'; the 1 PM report measures with python -m studio.growth at matched ages. Preliminary until 5+ per arm.",
+ "_note": "Owner Nov 28 growth directive: 7-day creative experiment, one variable per channel, alternating slots (the other slot is the control). The 2:04 AM run applies the variant to the experiment item of the next 2 days' slots BEFORE the 3:45 AM render/gate, records it under 'applied'; the 1 PM report measures with python -m studio.growth at matched ages. Preliminary until 5+ per arm. Nov 30 (owner): readouts with python -m studio.expreadout; the next map-format variables are queued one at a time (planned entries).",
  "experiments": [
   {
    "id": "en-opening-map-first",
@@ -30,7 +30,10 @@
      "slug": "gta6-sahara-arena-where",
      "change": "already map-first: segment 1 is a map card on Sahara Arena (Rockstar's official map), headline = the answer; unchanged"
     }
-   ]
+   ],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent",
+   "readout_note": "Nov 30: the readout counts only fair pairs (variant opens on a map card, control doesn't; n/a days excluded). Nov 30 6 PM (fishing) is n/a; at most 6 fair pairs this week, so the result stays preliminary."
   },
   {
    "id": "es-title-natural",
@@ -224,6 +227,85 @@
    "period": "from the owner's posting time + 7 days",
    "experiment_slots": {},
    "applied": []
+  },
+  {
+   "id": "en-map-zoom",
+   "lang": "en",
+   "variable": "map card motion",
+   "status": "planned (after en-length; owner Nov 30 list)",
+   "variant": "first card zooms from the full Leonida map to the exact pin (chart style 'zoom')",
+   "control": "map card that opens already on the pin (static)",
+   "applies_to": "map-first location Shorts only",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "en-benefit-headline",
+   "lang": "en",
+   "variable": "opening headline",
+   "status": "planned (after en-map-zoom)",
+   "variant": "headline = place + what you get there ('SAHARA ARENA: FREE GAMES')",
+   "control": "headline = place only",
+   "applies_to": "location Shorts where the benefit is verified in 2+ sources (never invented to fill the arm)",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "en-tip-after-reveal",
+   "lang": "en",
+   "variable": "segment 2",
+   "status": "planned (after en-benefit-headline)",
+   "variant": "segment 2 is one short verified gameplay tip about the spot (how to get there / when it opens)",
+   "control": "segment 2 is the next location fact",
+   "applies_to": "location Shorts with a verified tip; otherwise n/a",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "en-cta-save-share",
+   "lang": "en",
+   "variable": "closing call to action",
+   "status": "planned (after en-tip-after-reveal)",
+   "variant": "natural save/share line ('Save this for when you get there')",
+   "control": "one-tap comment prompt ('Found it? Reply ✅')",
+   "applies_to": "location Shorts",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "en-pinned-guide-link",
+   "lang": "en",
+   "variable": "our first comment",
+   "status": "planned (can run alongside the video experiments: it changes nothing in the video)",
+   "variant": "first comment links the matching vicereplay.com guide through a counted /v/<slug>-yt-en path (python -m studio.webcampaigns place ... for each)",
+   "control": "first comment without a link",
+   "applies_to": "location Shorts whose guide page exists; alternate by publish order, not by slot; never a website mention in every Short",
+   "measure_extra": "clicks per placement (likely-human vs raw, studio.webquality) at 24 h / 72 h / 7 d; comment replies",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "es-opening-map-first",
+   "lang": "es",
+   "variable": "opening frame",
+   "status": "planned (after es-title-natural ends Dec 6; Spanish channel judged on its own history only)",
+   "variant": "segment 1 is a map card on the spot, Spanish headline = the answer",
+   "control": "current Spanish opening",
+   "applies_to": "Spanish location Shorts only",
+   "experiment_slots": {},
+   "applied": [],
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
   }
  ],
  "results": []

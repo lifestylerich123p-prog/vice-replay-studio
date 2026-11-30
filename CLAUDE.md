@@ -9,7 +9,7 @@ Vice Replay (owner, Nov 20: reposted clips can mark the main channel an aggregat
 non-GTA campaign; What If Arena = AI videos.
 
 ## How a video gets made
-1. **Research** with web search: read `content/learn/growth-plan.md` first (owner Nov 28 growth directive: what the numbers say, first frame = payoff, natural titles, 7-day experiment in `content/learn/experiments.json`), then check `content/learn/scorecard.md`, `ideas.md`, `lessons.md`, `content/performance.md` and the latest
+1. **Research** with web search: read `content/learn/growth-plan.md` first (owner Nov 28 growth directive: what the numbers say, first frame = payoff, natural titles, 7-day experiment in `content/learn/experiments.json`; readouts at 24 h/72 h/7 d, fair pairs only: `python -m studio.expreadout --save`), then check `content/learn/scorecard.md`, `ideas.md`, `lessons.md`, `content/performance.md` and the latest
    `content/learn/market-*.md` first and lean toward what works. Use only facts from today/recent days, keep source
    URLs for `sources`, and label rumors/leaks ("reportedly", "according to leaks").
 2. **Write** `episodes/<slug>.json` exactly as `content/episode-format.md` says (read it first: segments, hook in the
