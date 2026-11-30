@@ -49,6 +49,9 @@ def _month_day(text, today):
     return d.replace(year=d.year - 1) if d > today else d
 
 
+ENDED = re.compile(r"\b(?:offers?|deals?|sales?|ofertas?|descuentos?)\b[^.<]{0,100}?\b(?:ended on|ended nov|have all ended|are over|terminaron|se acabaron)", re.I)
+
+
 def freshness(studio_root, today=None, max_days=3):
     """Warnings for time-sensitive site content (Nov 24 owner: "monitor so this doesn't happen"):
     expired guides (`expires` in site/guides/*.json), deal prices checked more than `max_days` ago (DEALS_CHECKED in
@@ -63,6 +66,10 @@ def freshness(studio_root, today=None, max_days=3):
             continue
         if g.get("expires") and dt.date.fromisoformat(g["expires"]) < today:
             out.append(f"guide {g.get('slug', f.stem)} expired on {g['expires']}: update its deals or retire it")
+        # Nov 30 (owner: "Do not state that all Cyber Monday offers have ended without verifying their individual
+        # expiration dates"): a deal page may only say offers ended when it lists where each end date was checked.
+        if g.get("expires") and not g.get("expiry_verified") and ENDED.search(json.dumps(g, ensure_ascii=False)):
+            out.append(f"guide {g.get('slug', f.stem)} says offers ended without verified end dates (add expiry_verified or use neutral wording)")
     src = root / "tools" / "site_guides.py"
     m = re.search(r'^DEALS_CHECKED = "([^"]+)"', src.read_text(), re.M) if src.exists() else None
     checked = _month_day(m.group(1), today) if m else None

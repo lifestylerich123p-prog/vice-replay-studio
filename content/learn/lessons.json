@@ -700,6 +700,30 @@
    "measurement": "no hand-typed weekday in reports: run python -c 'from studio import calcheck; print(calcheck.label(d))' for every date named",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-deal-expiry-unverified",
+   "date": "2026-11-30",
+   "areas": [
+    "website",
+    "promotion"
+   ],
+   "title": "Said Cyber Monday offers had ended without checking each end date",
+   "what_happened": "Nov 30 ~2:05 PM ET, on Cyber Monday itself, /guides/gta-6-deals/ and /es/guias/ofertas-gta-6/ were rewritten to say the Black Friday/Cyber Monday offers 'ended on Nov 30'",
+   "expected": "Only verified end dates stated; otherwise neutral wording: check live price and availability with the retailer",
+   "evidence": "owner Nov 30 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #3; git history of site/guides/gta-6-deals.json",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "assumed the sale week ended with the date the page expired, instead of checking each offer's own end date"
+   },
+   "correction": "neutral wording on both pages (some may still be live, check the retailer); no deal listed until re-verified",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_site_stale.py::test_offers_ended_needs_verified_end_dates"
+   },
+   "measurement": "studio.site_stale freshness warnings on deal pages (must be 0)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
