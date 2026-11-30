@@ -256,6 +256,14 @@ def main(argv=None):
             print(f"DRY RUN OK: would post on {a.video}: {rec['would_post']!r}")
             return
         print(f"COMMENT POSTED (confirmed on YouTube): {rec['url']}\n  text: {rec['text']!r}\n  pinned: {rec['pinned']}")
+        try:  # owner Nov 30: pinning has no public API -> one owner action per video, never asked twice
+            from . import owner_actions
+            owner_actions.add(f"pin:{a.video}", a.lang, f"Pin our comment on {a.video}",
+                              f"https://studio.youtube.com/video/{a.video}/comments",
+                              f"open the link (signed in as this channel), find our comment ({rec['text'][:40]!r}...), "
+                              "⋮ > Pin", 2, why="the API posted it; only Studio can pin it")
+        except Exception:  # noqa: BLE001 - the queue never blocks a posted comment
+            pass
     except Fail as f:
         if a.cmd == "check":  # a preflight records nothing
             print(f"COMMENT FAILED: {f.step}: {f.why}")

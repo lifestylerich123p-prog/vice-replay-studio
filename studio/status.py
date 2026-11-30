@@ -200,6 +200,18 @@ def main():
         x = vids.get(vid)
         if x:
             L.append(f"  - {int(x['statistics'].get('viewCount', 0)):,} views: {x['snippet']['title'][:55]}")
+    # owner Nov 30: Studio-only actions (no public API) in one place, and what each channel can do through the API
+    try:
+        from . import owner_actions, ytcaps
+        acts = owner_actions.report_lines()
+        L.append(f"## Owner actions (Studio-only, {len(acts)} pending: python -m studio.owner_actions)")
+        L.extend(f"- {x}" for x in acts[:8])
+        caps = ytcaps.load()
+        if caps:
+            L.append("## Channel capabilities (python -m studio.ytcaps)")
+            L.extend(f"- {x}" for x in ytcaps.lines(caps))
+    except Exception as e:  # noqa: BLE001 - never breaks the status screen
+        L.append(f"(owner actions unavailable: {e})")
     L.append("")
     text = "\n".join(L)
     (LEARN / "status.md").write_text(text + "\n")

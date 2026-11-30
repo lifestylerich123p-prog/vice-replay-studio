@@ -1,6 +1,6 @@
 # Owner-only tasks: one list (updated 2026-11-29 evening, in the owner's priority order)
 
-Only things the system cannot do itself (no access, owner login, or a decision). Nothing here is marked done until
+Only things the system cannot do itself (no access, owner login, or a decision). YouTube Studio actions with no public API (pin, Related video, Test & Compare, channel verification) are tracked one per video/channel in `content/learn/owner-actions.json` (`python -m studio.owner_actions`); channel permissions in `content/learn/channel-capabilities.json` (`python -m studio.ytcaps`). Nothing here is marked done until
 it's verified. The 1 PM report repeats this list only on Sundays or when something changes. Everything else runs on
 its own.
 
@@ -29,7 +29,7 @@ its own.
 | 7m | GitHub: keep your email private | the repos are public; one Nov 22 merge commit made on github.com carries your Gmail address as its author (no file contains it) | GitHub → Settings → Emails → turn on "Keep my email addresses private" (and "Block command line pushes that expose my email"). Future web merges then use a noreply address. The old commit stays unless you decide to rewrite history (not recommended without a reason; we won't do it) | optional |
 | 7o | Website acquisition steps (Nov 29) | Google recorded ZERO impressions for the map, the progress tracker and every Spanish page (Nov 15-27), although all are in the sitemaps; our two best Shorts (shoe store 1,220 views, storage 981) have no clickable route to the site | docs/ACQUISITION-PLAN-2026-11-29.md section 3: request indexing for 6 URLs in Search Console, set the top Related videos, add the counted profile links (/v/channel-progress/, /v/ig/, /v/tt/), decide where the two demo videos go, file the map-directory issue (draft in your private record) | open |
 | 7p | Traffic follow-ups (Nov 29) | Facebook sent 12 visits, most likely Instagram posts shared to Facebook (captions clickable there); the long map walkthrough (EN/ES) is ready for you to post | Confirm whether Instagram shares your posts to Facebook (Instagram settings: Accounts Center, Sharing across profiles). Post output/gta6-map-walkthrough/*-en.mp4 / *-es.mp4 as normal (long) videos with the title/description in the matching .txt; tell me the time and I record the placement. Optional: give Windsor the Instagram insights permission so traffic can be compared with reach | open |
-| 8 | Pin our comment on new Shorts | the API can post our comment but can't pin it | YouTube Studio → Comments → our comment → Pin (Shorts since Nov 27; content/learn/our-comments.json lists them) | ongoing |
+| 8 | Pin our comment on new Shorts (now one entry per video in `content/learn/owner-actions.json`, added automatically when a comment is posted; `python -m studio.owner_actions`) | the API can post our comment but can't pin it | YouTube Studio → Comments → our comment → Pin (Shorts since Nov 27; content/learn/our-comments.json lists them) | ongoing |
 | 9 | Bing Webmaster (optional, free) | second search engine's data | docs/BING-WEBMASTER-STEPS.md (Windsor is on its free Trial; never upgrade) | optional |
 | 10 | Decision: Windsor after its trial | Search Console + TikTok data come through Windsor's free Trial; when it ends they may stop | nothing now; if data stops, the report says "unavailable" and asks once | info |
 

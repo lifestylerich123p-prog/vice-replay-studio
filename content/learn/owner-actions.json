@@ -1,0 +1,71 @@
+{
+ "_note": "see studio/owner_actions.py",
+ "actions": {
+  "pin:i8oDacRQUK8": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on the English tracker tutorial",
+   "link": "https://studio.youtube.com/video/i8oDacRQUK8/comments",
+   "steps": "open the link, our comment 'What should the tracker add next?...' > ⋮ > Pin",
+   "priority": 2,
+   "why": "comment posted Nov 30 7:10 AM",
+   "status": "pending",
+   "added": "2026-11-30"
+  },
+  "pin:dsulSfhR5TY": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on the Spanish tracker tutorial",
+   "link": "https://studio.youtube.com/video/dsulSfhR5TY/comments",
+   "steps": "open the link, our comment '¿Qué le agregamos al tracker?...' > ⋮ > Pin",
+   "priority": 2,
+   "why": "comment posted Nov 30 7:10 AM",
+   "status": "pending",
+   "added": "2026-11-30"
+  },
+  "related:nfn91uxsX2k": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Set the English tracker promo Short's Related video to the tracker tutorial",
+   "link": "https://studio.youtube.com/video/nfn91uxsX2k/edit",
+   "steps": "Details > Related video > pick 'How to Track Your GTA 6 Progress' (i8oDacRQUK8) > Save",
+   "priority": 1,
+   "why": "the only clickable step from a Short to the long tutorial",
+   "status": "pending",
+   "added": "2026-11-30"
+  },
+  "related:hW1sv8E97RU": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Set the Spanish tracker promo Short's Related video to the Spanish tutorial",
+   "link": "https://studio.youtube.com/video/hW1sv8E97RU/edit",
+   "steps": "Detalles > Video relacionado > 'Cómo llevar el control de tu progreso en GTA 6' (dsulSfhR5TY) > Guardar",
+   "priority": 1,
+   "why": "the only clickable step from a Short to the long tutorial",
+   "status": "pending",
+   "added": "2026-11-30"
+  },
+  "testcompare:i8oDacRQUK8": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Optional: start a Test & Compare on the English tracker tutorial's thumbnail",
+   "link": "https://studio.youtube.com/video/i8oDacRQUK8/edit",
+   "steps": "Thumbnail > Test & compare > upload the A/B/C files from output/gta6-progress-tutorial/ (if offered for this channel)",
+   "priority": 3,
+   "why": "YouTube's native thumbnail testing has no public API",
+   "status": "pending",
+   "added": "2026-11-30"
+  },
+  "verify:es": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Verify the channel (phone) to unlock custom thumbnails and intermediate features",
+   "link": "https://www.youtube.com/verify",
+   "steps": "sign in as this channel, verify with a phone number; the system then re-tries its blocked thumbnails by itself",
+   "priority": 1,
+   "why": "YouTube API longUploadsStatus=api: longUploadsStatus=eligible",
+   "status": "pending",
+   "added": "2026-11-30"
+  }
+ }
+}

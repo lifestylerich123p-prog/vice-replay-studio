@@ -1,0 +1,84 @@
+{
+ "en": {
+  "channel_id": "UCzk9Wts3WFynOHZQJRWOQIw",
+  "title": "Vice Replay",
+  "read_at": "2026-11-30T12:19:17+00:00",
+  "verified": {
+   "value": true,
+   "source": "api: longUploadsStatus=allowed"
+  },
+  "custom_thumbnails": {
+   "value": true,
+   "source": "observed: thumbnails.set SUCCESS on 2026-11-30 (i8oDacRQUK8)"
+  },
+  "monetization_enabled": {
+   "value": false,
+   "source": "api"
+  },
+  "intermediate_features": {
+   "value": null,
+   "source": "manual: Studio > Settings > Channel > Feature eligibility (no public API)"
+  },
+  "advanced_features": {
+   "value": null,
+   "source": "manual: Studio > Settings > Channel > Feature eligibility (no public API)"
+  },
+  "related_video_on_shorts": {
+   "value": null,
+   "source": "manual: Studio > Shorts > Details > Related video (no public API)"
+  },
+  "comment_pinning": {
+   "value": null,
+   "source": "manual: Studio or the watch page: pin our comment (the API can post comments, not pin them)"
+  },
+  "external_links": {
+   "value": null,
+   "source": "manual: depends on advanced features / channel standing (no public API); Shorts description links are not clickable, so never rely on them"
+  },
+  "test_and_compare": {
+   "value": null,
+   "source": "manual: Studio > video > Test & compare (title/thumbnail testing; no public API endpoint found)"
+  }
+ },
+ "es": {
+  "channel_id": "UCWPnqYqYu9_CLsJ8Bk1MPgQ",
+  "title": "Vice Replay en Español",
+  "read_at": "2026-11-30T12:19:17+00:00",
+  "verified": {
+   "value": false,
+   "source": "api: longUploadsStatus=eligible"
+  },
+  "custom_thumbnails": {
+   "value": false,
+   "source": "observed: thumbnails.set BLOCKED on 2026-11-30 (dsulSfhR5TY)"
+  },
+  "monetization_enabled": {
+   "value": false,
+   "source": "api"
+  },
+  "intermediate_features": {
+   "value": null,
+   "source": "manual: Studio > Settings > Channel > Feature eligibility (no public API)"
+  },
+  "advanced_features": {
+   "value": null,
+   "source": "manual: Studio > Settings > Channel > Feature eligibility (no public API)"
+  },
+  "related_video_on_shorts": {
+   "value": null,
+   "source": "manual: Studio > Shorts > Details > Related video (no public API)"
+  },
+  "comment_pinning": {
+   "value": null,
+   "source": "manual: Studio or the watch page: pin our comment (the API can post comments, not pin them)"
+  },
+  "external_links": {
+   "value": null,
+   "source": "manual: depends on advanced features / channel standing (no public API); Shorts description links are not clickable, so never rely on them"
+  },
+  "test_and_compare": {
+   "value": null,
+   "source": "manual: Studio > video > Test & compare (title/thumbnail testing; no public API endpoint found)"
+  }
+ }
+}

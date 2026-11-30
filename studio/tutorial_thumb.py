@@ -22,13 +22,27 @@ W, H = 1280, 720
 COPY = {
     "en": {"page": "/progress/", "kicker": "FREE · NO ACCOUNT", "h1": "TRACK YOUR", "h2": "GTA 6 PROGRESS",
            "chips": ["✓ Mark found", "➜ Nearest spot", "Works on your phone"]},
-    "es": {"page": "/es/progreso/", "kicker": "GRATIS · SIN CUENTA", "h1": "LLEVA TU", "h2": "PROGRESO EN GTA 6",
+    "es": {"page": "/es/progreso/", "kicker": "GRATIS · SIN CUENTA", "h1": "TU PROGRESO", "h2": "EN GTA 6",
            "chips": ["✓ Marca lo encontrado", "➜ El más cercano", "En tu teléfono"]},
 }
 
 
-def html(lang, shot):
-    c = COPY[lang]
+# Owner Nov 30: "up to three original thumbnail concepts for important long-form tutorials" (for YouTube's own
+# Test & Compare in Studio: no public API, so the owner uploads them; see studio.owner_actions). A = COPY above.
+VARIANTS = {
+    "B": {"en": {"kicker": "FREE GTA 6 MAP TOOL", "h1": "WHAT DID", "h2": "YOU MISS?",
+                 "chips": ["✓ Every spot you found", "➜ What's left", "No account"]},
+          "es": {"kicker": "HERRAMIENTA GRATIS", "h1": "¿QUÉ TE", "h2": "FALTA EN GTA 6?",
+                 "chips": ["✓ Lo que ya encontraste", "➜ Lo que falta", "Sin cuenta"]}},
+    "C": {"en": {"kicker": "GTA 6 · FREE CHECKLIST", "h1": "EVERY SPOT.", "h2": "ONE CHECKLIST.",
+                 "chips": ["✓ Tap to mark", "➜ Nearest next", "Phone + PC"]},
+          "es": {"kicker": "GTA 6 · LISTA GRATIS", "h1": "CADA LUGAR.", "h2": "UNA SOLA LISTA.",
+                 "chips": ["✓ Toca para marcar", "➜ El siguiente", "Teléfono + PC"]}},
+}
+
+
+def html(lang, shot, variant="A"):
+    c = COPY[lang] if variant == "A" else {**COPY[lang], **VARIANTS[variant][lang]}
     f = lambda n: base64.b64encode((SITE / "fonts" / n).read_bytes()).decode()   # noqa: E731
     chips = "".join(f'<span>{x}</span>' for x in c["chips"])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
@@ -49,7 +63,7 @@ body{{background:radial-gradient(ellipse at 75% 45%,#4a1160 0%,#1a0a28 50%,#0704
 <div class="c">{chips}</div></div><div class="ph"><img src="data:image/png;base64,{base64.b64encode(shot).decode()}"></div></body></html>"""
 
 
-def render(ep_path, langs=("en", "es")):
+def render(ep_path, langs=("en", "es"), variants=("A",)):
     ep = json.loads(Path(ep_path).read_text())
     out = ROOT / "output" / ep["slug"]
     out.mkdir(parents=True, exist_ok=True)
@@ -57,14 +71,17 @@ def render(ep_path, langs=("en", "es")):
     with promo.serve_site(SITE) as base:
         igstory.shots([{"url": base + COPY[lang]["page"], "viewport": [390, 700], "dpr": 2, "mobile": True, "found": SEED,
                         "no_count": True, "wait_ms": 700, "scroll_to": "#vr-me", "out": str(phone[lang])} for lang in langs])
-    jobs, made = [], []
+    jobs, made, names = [], [], []
     for lang in langs:
-        h = out / f"thumb-{lang}.html"
-        h.write_text(html(lang, phone[lang].read_bytes()))
-        jobs.append({"html_file": str(h), "viewport": [W, H], "dpr": 1, "wait_ms": 400, "out": str(out / f"thumb-{lang}.png")})
+        for v in variants:
+            name = f"thumb-{lang}" + ("" if v == "A" else f"-{v}")   # A keeps its old name (already in use)
+            h = out / f"{name}.html"
+            h.write_text(html(lang, phone[lang].read_bytes(), v))
+            jobs.append({"html_file": str(h), "viewport": [W, H], "dpr": 1, "wait_ms": 400, "out": str(out / f"{name}.png")})
+            names.append(name)
     igstory.shots(jobs)
-    for lang in langs:
-        png, jpg = out / f"thumb-{lang}.png", out / f"thumb-{lang}.jpg"
+    for name in names:
+        png, jpg = out / f"{name}.png", out / f"{name}.jpg"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(png), "-q:v", "2", str(jpg)], check=True)
         png.unlink()
         made.append(jpg)
@@ -74,8 +91,9 @@ def render(ep_path, langs=("en", "es")):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("episode")
+    ap.add_argument("--variants", default="A", help="A (default, in use), or e.g. ABC for the Test & Compare set")
     a = ap.parse_args(argv)
-    for p in render(a.episode):
+    for p in render(a.episode, variants=tuple(a.variants.upper())):
         print(p.relative_to(ROOT), f"{p.stat().st_size // 1024} KB")
     return 0
 

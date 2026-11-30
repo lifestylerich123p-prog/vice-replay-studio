@@ -10,6 +10,10 @@ Rules (stateless, so it's safe to run from any session):
 - Only swaps once: the current title must still be the original (option 1). New title = option 2 from
   `title_options` (main video), `short_title_options` (main Short) or `title_options` inside a `shorts` item.
 - Keeps description, tags, category and language exactly as they are.
+- Owner Nov 30: "Do not automatically change titles based solely on one view or a very small sample": a swap also
+  needs MIN_COMPARE_N+ same-kind uploads in the comparison window and a median pace that would have given at least
+  MIN_EXPECTED_VIEWS views by this age (so a shortfall is a real gap, not noise). Every swap is logged with its
+  numbers in content/learn/title-changes.jsonl (the history used to judge whether swaps help).
 """
 import argparse
 import datetime as dt
@@ -20,6 +24,23 @@ from pathlib import Path
 from .youtube_upload import req, token
 
 ROOT = Path(__file__).resolve().parent.parent
+MIN_COMPARE_N = 5          # same-kind uploads in the last 7 days needed for a median worth comparing against
+MIN_EXPECTED_VIEWS = 30    # median pace x this video's age must reach this, or the "shortfall" is noise
+HISTORY = ROOT / "content" / "learn" / "title-changes.jsonl"
+
+
+def should_swap(views, hours, vph, med, n):
+    """(swap?, reason). Pure: tested without YouTube."""
+    if n < MIN_COMPARE_N:
+        return False, f"only {n} comparable uploads (need {MIN_COMPARE_N})"
+    if not (24 <= hours <= 96):
+        return False, "outside the 24-96 h window"
+    expected = med * hours
+    if expected < MIN_EXPECTED_VIEWS:
+        return False, f"sample too small: the median pace gives {expected:.0f} views by now (need {MIN_EXPECTED_VIEWS})"
+    if views >= 1000 or vph >= 0.4 * med:
+        return False, "not underperforming"
+    return True, f"{views} views vs ~{expected:.0f} expected at the median pace (n={n})"
 YT = "https://youtube.googleapis.com/youtube/v3/"
 
 
@@ -70,15 +91,16 @@ def main():
     changed = 0
     for kind in ("short", "long"):
         recent = [r["vph"] for r in rows if r["kind"] == kind and r["hours"] <= 24 * 7]
-        if len(recent) < 3:
+        if not recent:
             continue
         med = statistics.median(recent)
         for r in rows:
             x = r["x"]
             c = cands.get(x["id"])
-            if not c or r["kind"] != kind or not (24 <= r["hours"] <= 96):
+            if not c or r["kind"] != kind:
                 continue
-            if r["views"] >= 1000 or r["vph"] >= 0.4 * med:
+            ok, why = should_swap(r["views"], r["hours"], r["vph"], med, len(recent))
+            if not ok:
                 continue
             sn = x["snippet"]
             if sn["title"].strip() != c["options"][0].strip():
@@ -94,6 +116,11 @@ def main():
                     body["snippet"]["defaultAudioLanguage"] = sn["defaultAudioLanguage"]
                 req("PUT", YT + "videos?part=snippet", tok, body)
                 changed += 1
+                with HISTORY.open("a") as f:
+                    f.write(json.dumps({"date": now.date().isoformat(), "video": x["id"], "lang": "en", "kind": kind,
+                                        "from": sn["title"], "to": new, "why": "automatic title swap: " + why,
+                                        "views": r["views"], "hours": round(r["hours"], 1), "median_vph": round(med, 2),
+                                        "compared": len(recent)}, ensure_ascii=False) + "\n")
     print(f"{changed} title(s) swapped" if not a.dry_run else "dry run done")
 
 
