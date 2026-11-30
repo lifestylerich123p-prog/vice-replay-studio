@@ -4,6 +4,7 @@ recordings and useful demonstrations... separate English and Spanish versions...
 
     python -m studio.walkthrough render episodes/gta6-map-walkthrough.json [--lang en|es]
     python -m studio.walkthrough qa episodes/gta6-map-walkthrough.json [--lang en|es]
+    python -m studio.walkthrough publish episodes/<slug>.json --lang en --at "2026-11-30 07:00"   # ET; owner-approved only
 
 Why a long video at all: Shorts description links can't be clicked; a long video's description links can, so this is
 the measured test of "YouTube -> website" (campaign paths /v/map-yt-en/, /v/map-yt-es/; the end card's spoken
@@ -343,12 +344,86 @@ def qa(ep_path, lang, live=False):
     return out
 
 
+LONG_TAGS = {"en": ["GTA 6", "GTA VI", "Grand Theft Auto VI"],
+             "es": ["GTA 6", "GTA 6 español", "GTA 6 en español", "GTA VI", "Grand Theft Auto VI"]}
+
+
+def publish(ep_path, lang, at_et, now=None):
+    """Upload a finished tutorial PRIVATE with a scheduled publish time (only when the owner asked for it in chat:
+    long videos aren't part of the automatic Shorts gate). Refuses unless QA passed on this exact file, the time is
+    20+ minutes ahead, the token belongs to the right channel, and the channel/registry don't already have it.
+    Registers the id before anything else can fail, so a retry can never upload it twice."""
+    import datetime as dt
+    from . import postguard, youtube_es
+    from .youtube_upload import (ET, channel_ids, clean_tags, register_upload, req, set_thumbnail, token, token_for,
+                                 upload)
+    ep = json.loads(Path(ep_path).read_text())
+    slug, w = ep["slug"], ep["walkthrough"][lang]
+    video, thumb = OUT / slug / f"{slug}-{lang}.mp4", OUT / slug / f"thumb-{lang}.jpg"
+    qf = OUT / slug / f"qa-{lang}.json"
+    if not (video.exists() and qf.exists()):
+        raise SystemExit(f"{lang}: render + QA first ({video.name}, {qf.name})")
+    q = json.loads(qf.read_text())
+    if not q.get("passed") or qf.stat().st_mtime < video.stat().st_mtime:
+        raise SystemExit(f"{lang}: QA must pass on this exact file (run: python -m studio.walkthrough qa {ep_path} --lang {lang})")
+    when = dt.datetime.strptime(at_et, "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if when <= now + dt.timedelta(minutes=20):
+        raise SystemExit(f"{at_et} ET is not 20+ minutes ahead")
+    publish_at = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if lang == "es":
+        tok = token_for(channel_ids()["es"], youtube_es.ENV)
+        youtube_es.check_channel(tok)
+        reg_file = youtube_es.REGISTRY
+    else:
+        tok = token()
+        reg_file = ROOT / "content" / "learn" / "uploads.json"
+    reg = json.loads(reg_file.read_text()) if reg_file.exists() else {}
+    if lang == "en":
+        reg = {**postguard.registry_entries(), **reg}
+    key = f"long-{lang}"
+    dup = postguard.youtube_duplicate(slug, key, [w["title"]], reg, postguard.channel_titles(tok, req))
+    if dup:
+        raise SystemExit(f"{lang}: not uploaded: {dup}")
+    plan = json.loads((OUT / slug / f"work-{lang}" / "plan.json").read_text())
+    desc = w["description"].replace("{CHAPTERS}", chapters(plan, ep, lang))
+    tags = clean_tags(ep.get("tags", []) + (["GTA 6 mapa", "GTA 6 progreso"] if lang == "es" else []), base=LONG_TAGS[lang])
+    res = upload(tok, video, w["title"], desc, tags, publish_at=publish_at, lang=lang)
+    vid = res["id"]
+    if lang == "es":
+        reg = json.loads(reg_file.read_text()) if reg_file.exists() else {}
+        reg[vid] = {"slug": slug, "item": key, "title": w["title"], "kind": "long",
+                    "uploaded": dt.datetime.now(dt.timezone.utc).isoformat()[:19], "publish_at": publish_at}
+        reg_file.write_text(json.dumps(reg, indent=1, ensure_ascii=False))
+    else:
+        register_upload(slug, key, vid, w["title"])
+    thumb_ok = None
+    if thumb.exists():
+        try:
+            set_thumbnail(tok, vid, thumb)
+            thumb_ok = True
+        except SystemExit as e:                       # e.g. the channel can't use custom thumbnails yet
+            thumb_ok = f"not set: {str(e)[:120]}"
+    r, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={vid}", tok)
+    it = (r.get("items") or [{}])[0]
+    return {"lang": lang, "id": vid, "url": f"https://youtu.be/{vid}", "channel": it.get("snippet", {}).get("channelTitle"),
+            "title": it.get("snippet", {}).get("title"), "privacy": it.get("status", {}).get("privacyStatus"),
+            "publish_at": it.get("status", {}).get("publishAt"), "thumbnail": thumb_ok}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["render", "qa"])
+    ap.add_argument("cmd", choices=["render", "qa", "publish"])
     ap.add_argument("episode")
     ap.add_argument("--lang", choices=["en", "es"], action="append")
+    ap.add_argument("--at", help='publish: ET date and time, e.g. "2026-11-30 07:00"')
     a = ap.parse_args(argv)
+    if a.cmd == "publish":
+        if not a.at:
+            ap.error("publish needs --at")
+        for lang in a.lang or ["en", "es"]:
+            print(json.dumps(publish(a.episode, lang, a.at), ensure_ascii=False))
+        return 0
     for lang in a.lang or ["en", "es"]:
         if a.cmd == "render":
             video, plan = render(a.episode, lang)

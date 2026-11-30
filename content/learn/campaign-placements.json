@@ -112,5 +112,53 @@
   "platform": "yt-en",
   "topic": "site",
   "lang": "en"
+ },
+ {
+  "id": "tracker-yt-en",
+  "paths": [
+   "/v/tracker-yt-en/"
+  ],
+  "placed_utc": "2026-11-30T12:00:00Z",
+  "where": "EN long tutorial description (i8oDacRQUK8)",
+  "platform": "yt-en",
+  "topic": "tracker",
+  "lang": "en",
+  "note": "scheduled publish 7:00 AM ET; owner asked Nov 29"
+ },
+ {
+  "id": "map-yt-en",
+  "paths": [
+   "/v/map-yt-en/"
+  ],
+  "placed_utc": "2026-11-30T12:00:00Z",
+  "where": "EN long tutorial description (i8oDacRQUK8)",
+  "platform": "yt-en",
+  "topic": "map",
+  "lang": "en",
+  "note": "scheduled publish 7:00 AM ET; owner asked Nov 29"
+ },
+ {
+  "id": "tracker-yt-es",
+  "paths": [
+   "/v/tracker-yt-es/"
+  ],
+  "placed_utc": "2026-11-30T12:00:00Z",
+  "where": "ES long tutorial description (dsulSfhR5TY)",
+  "platform": "yt-es",
+  "topic": "tracker",
+  "lang": "es",
+  "note": "scheduled publish 7:00 AM ET; owner asked Nov 29"
+ },
+ {
+  "id": "map-yt-es",
+  "paths": [
+   "/v/map-yt-es/"
+  ],
+  "placed_utc": "2026-11-30T12:00:00Z",
+  "where": "ES long tutorial description (dsulSfhR5TY)",
+  "platform": "yt-es",
+  "topic": "map",
+  "lang": "es",
+  "note": "scheduled publish 7:00 AM ET; owner asked Nov 29"
  }
 ]

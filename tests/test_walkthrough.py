@@ -129,6 +129,19 @@ class ProgressTutorial(unittest.TestCase):
             self.assertIn("can't set it", walkthrough.related_steps(vid, lang))
 
 
+class PublishGuards(unittest.TestCase):
+    def test_refuses_a_time_that_is_not_20_minutes_ahead(self):
+        import datetime as dt
+        ep = ROOT / "episodes" / "gta6-progress-tutorial.json"
+        qa = ROOT / "output" / "gta6-progress-tutorial" / "qa-en.json"
+        if not qa.exists():
+            self.skipTest("no render on this checkout")
+        now = dt.datetime(2026, 11, 30, 11, 50, tzinfo=dt.timezone.utc)          # 6:50 AM ET
+        with self.assertRaises(SystemExit) as e:
+            walkthrough.publish(ep, "en", "2026-11-30 07:00", now=now)
+        self.assertIn("20+ minutes", str(e.exception))
+
+
 class StoryAndThumbnail(unittest.TestCase):
     def test_story_link_is_counted_apart_from_the_bio(self):
         from studio import igstory, sitelinks
