@@ -161,7 +161,46 @@ def summary(rows=None, snaps=None, now=None):
             bal.update(verified=True, remaining=last["remaining"])
         else:
             bal["estimate"] = last["remaining"] - since
-    return {"balance": bal, "ledger": led, "reconcile": reconcile(snaps, led["spends"]), "ledger_error": err}
+    try:
+        au = audit_check()
+    except Exception as e:  # noqa: BLE001 - a broken audit file is reported, never hides the balance
+        au = {"closes": False, "problems": [f"audit unreadable: {e}"], "spent_since_start": 0, "start": "?",
+              "end": "?", "by_project": {}, "plan": [], "failed": "?", "open": []}
+    return {"balance": bal, "ledger": led, "reconcile": reconcile(snaps, led["spends"]), "ledger_error": err,
+            "audit": au}
+
+
+AUDIT = ROOT / "content" / "learn" / "everygen-audit.json"
+
+
+def audit_check(path=None):
+    """The Nov 30 provider-history audit (content/learn/everygen-audit.json): does its balance chain close at the
+    verified end reading, do the project splits add up, and does the plan split total the plan? Missing file = None."""
+    p = Path(path or AUDIT)
+    if not p.exists():
+        return None
+    a = json.loads(p.read_text())
+    ch = a["chain"]
+    problems = []
+    bal = ch["start"]["balance"]
+    for st in ch["steps"]:
+        bal -= st["credits"]
+        if st.get("after") is not None and st["after"] != bal:
+            problems.append(f"step {st['t']}: after {st['after']} but the arithmetic gives {bal}")
+        if st.get("split") and sum(st["split"].values()) != st["credits"]:
+            problems.append(f"step {st['t']}: split {sum(st['split'].values())} != {st['credits']}")
+    if bal != ch["end"]["balance"]:
+        problems.append(f"chain ends at {bal}, the verified reading is {ch['end']['balance']}")
+    spent = ch["start"]["balance"] - ch["end"]["balance"]
+    if sum(a["by_project_since_nov19"].values()) != spent:
+        problems.append(f"projects since Nov 19 add to {sum(a['by_project_since_nov19'].values())}, not {spent}")
+    plan = a["plan_cycle"]
+    if sum(x["credits"] for x in plan["by_project"]) != plan["credits"]:
+        problems.append("plan-cycle split doesn't add up to the plan")
+    return {"closes": not problems, "problems": problems, "spent_since_start": spent, "start": ch["start"]["t"],
+            "end": ch["end"]["t"], "by_project": a["by_project_since_nov19"], "plan": plan["by_project"],
+            "failed": a["failures_and_retries"]["failed_generations"],
+            "open": a.get("open_questions_for_owner", [])}
 
 
 def lines(s):
@@ -195,6 +234,16 @@ def lines(s):
                    f"{r['ledger_spent']}: {r['note']}")
     if s["ledger_error"]:
         out.append(f"  ledger unreachable: {s['ledger_error'][:100]}")
+    au = s.get("audit")
+    if au:
+        out.append(f"  provider-history audit ({au['start'][:10]} -> {au['end'][:10]}): "
+                   + ("chain CLOSES at the verified reading" if au["closes"] else "DOES NOT CLOSE: " + "; ".join(au["problems"]))
+                   + f"; {au['spent_since_start']} purchased credits: "
+                   + ", ".join(f"{k} {v}" for k, v in au["by_project"].items())
+                   + f"; plan 500: " + ", ".join(f"{x['project']} {x['credits']}" for x in au["plan"])
+                   + f"; failed generations {au['failed']}")
+        for q in au["open"]:
+            out.append(f"  open (owner): {q[:110]}")
     return out
 
 
