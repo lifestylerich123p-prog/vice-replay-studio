@@ -96,6 +96,17 @@
    "status": "pending",
    "added": "2026-11-30",
    "reported": "2026-11-30"
+  },
+  "pin:L40wbOLcOYU": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on L40wbOLcOYU",
+   "link": "https://studio.youtube.com/video/L40wbOLcOYU/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did you think fishing paid? Reply ✅ yes '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-11-30"
   }
  }
 }
