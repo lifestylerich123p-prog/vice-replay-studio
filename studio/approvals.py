@@ -572,9 +572,38 @@ def upload_result(ok, note="", platform="youtube-en"):
         _set_cfg(platform, consecutive_failures=n)
 
 
-def verify(now=None):
+VERIFY_LOG = ROOT / "content" / "learn" / "publish-verify.jsonl"
+_STATUS_READ_ONLY = {"uploadStatus", "failureReason", "rejectionReason", "publishAt", "madeForKids"}
+
+
+def diagnose(v, now):
+    """Why a video that should be public isn't, from YouTube's own fields (owner Nov 30: "If something fails to
+    publish, investigate and correct it immediately without compromising quality")."""
+    if not v:
+        return "missing", "not found on the channel (deleted, or the id is wrong): reconcile the registry; never re-upload blindly"
+    st = v.get("status", {})
+    up, pa = st.get("uploadStatus"), st.get("publishAt")
+    if up in ("rejected", "failed", "deleted"):
+        return "upload-" + up, (f"YouTube {up} it ({st.get('rejectionReason') or st.get('failureReason')}): don't re-upload "
+                                "automatically; fix the cause, re-render, re-run the gate and book a free slot")
+    if up == "uploaded":
+        return "processing", "still processing on YouTube: check again in 15 minutes"
+    if st.get("privacyStatus") == "private" and pa:
+        late = (now - dt.datetime.fromisoformat(pa.replace("Z", "+00:00")).astimezone(ET)).total_seconds() / 60
+        if late < 10:
+            return "not-yet", f"publish time was {late:.0f} min ago: YouTube flips it within minutes, check again in 10"
+        return "missed-schedule", f"still private {late:.0f} min after its publish time (processed): safe fix = make it public"
+    if st.get("privacyStatus") == "private":
+        return "unscheduled", "private with no publish time (unscheduled by hand?): ask the owner before publishing"
+    return st.get("privacyStatus") or "unknown", "unexpected state: report it"
+
+
+def verify(now=None, fix=False):
     """Directive section 6: never report a video as published without checking the platform. SCHEDULED videos whose
-    slot passed are looked up on YouTube; public ones become PUBLISHED. Returns report lines."""
+    slot passed are looked up on YouTube; public ones become PUBLISHED. Not public: diagnosed from YouTube's fields;
+    with fix=True ONLY the safe correction runs (a processed, gate-approved video still private 10+ minutes after its
+    publish time is made public, then read back). Every result is appended to content/learn/publish-verify.jsonl.
+    Returns report lines."""
     from .youtube_upload import req, token
     d, now = _load(), now or dt.datetime.now(ET)
     due = {k: r for k, r in d.items() if r.get("platform") in ("youtube-en", "youtube-es") and r.get("state") == "SCHEDULED"
@@ -582,7 +611,7 @@ def verify(now=None):
     lines = []
     if not due:
         return lines
-    live = {}
+    live, toks = {}, {}
     for plat in ("youtube-en", "youtube-es"):  # each channel is read with its own key (Nov 28: Spanish was skipped)
         ids = ",".join(r["video_id"] for r in due.values() if r.get("platform") == plat)
         if not ids:
@@ -594,16 +623,33 @@ def verify(now=None):
             tok = token()
         res, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={ids}", tok)
         live.update({v["id"]: v for v in res.get("items", [])})
+        toks[plat] = tok
     for k, r in due.items():
         v = live.get(r["video_id"])
         status = (v or {}).get("status", {}).get("privacyStatus")
+        entry = {"at": now.isoformat()[:16], "platform": r.get("platform"), "video": r["video_id"], "title": r.get("title"),
+                 "slot": " ".join(r.get("publish") or [])}
+        if status != "public":
+            kind, why = diagnose(v, now)
+            entry.update(result="NOT PUBLIC", kind=kind, why=why)
+            if fix and kind == "missed-schedule":
+                tok = toks[r["platform"]]
+                body = {"id": r["video_id"], "status": {kk: vv for kk, vv in v["status"].items() if kk not in _STATUS_READ_ONLY}}
+                body["status"]["privacyStatus"] = "public"
+                req("PUT", "https://youtube.googleapis.com/youtube/v3/videos?part=status", tok, body)
+                back, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status&id={r['video_id']}", tok)
+                status = ((back.get("items") or [{}])[0].get("status") or {}).get("privacyStatus")
+                entry.update(fix="made public (missed schedule)", after=status)
         if status == "public":
             transition(r, "PUBLISHED", "verified public on YouTube")
             r["published_verified"] = now.strftime("%Y-%m-%d %H:%M ET")
+            entry["result"] = "PUBLIC" if "fix" not in entry else "PUBLIC after fix"
             lines.append(f"PUBLISHED {r['publish'][0]} {r['publish'][1]} ET  https://youtube.com/shorts/{r['video_id']}  "
-                         f"{r.get('title')}")
+                         f"{r.get('title')}" + ("  (fixed: missed schedule, made public)" if "fix" in entry else ""))
         else:
-            lines.append(f"! NOT PUBLIC YET ({status or 'not found'}): {r.get('title')} ({r['video_id']})")
+            lines.append(f"! NOT PUBLIC ({entry.get('kind')}): {r.get('title')} ({r['video_id']}): {entry.get('why')}")
+        with open(VERIFY_LOG, "a") as fh:
+            fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
     _save(d)
     return lines
 
@@ -619,6 +665,7 @@ def stamp_factcheck(ep_path, note):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["evaluate", "factcheck", "tests", "status", "pause", "resume", "verify"])
+    ap.add_argument("--fix", action="store_true", help="verify: apply the one safe correction (missed schedule -> public)")
     ap.add_argument("target", nargs="?")
     ap.add_argument("--item", default="short")
     ap.add_argument("--platform", default="youtube-en")
@@ -644,7 +691,7 @@ def main():
         print(("PASSED: " if ok else "FAILED: ") + tail)
         sys.exit(0 if ok else 1)
     elif a.cmd == "verify":
-        for line in verify() or ["nothing due to verify"]:
+        for line in verify(fix=a.fix) or ["nothing due to verify"]:
             print(line)
     elif a.cmd == "pause":
         _set_cfg(a.platform, on=False, paused_reason=a.target or "paused by hand")
