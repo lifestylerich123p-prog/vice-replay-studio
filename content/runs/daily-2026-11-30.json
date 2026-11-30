@@ -37,6 +37,12 @@
    "step": "render",
    "message": "Renders: gta6-ufo-where, gta6-ps5-pro-worth-it-buy, gta6-mod-shops, gta6-ultimate-cars-where re-rendered after the claims pass (QA 0 blockers)",
    "files": 2
+  },
+  {
+   "at": "2026-11-30T10:54:38.362769+00:00",
+   "step": "render",
+   "message": "Renders: gta6-black-panther-where, gta6-early-helicopter, gta6-alligators-where re-rendered after the claims pass (QA 0 blockers)",
+   "files": 2
   }
  ],
  "files": {
@@ -48,11 +54,11 @@
   "episodes/gta6-ps5-pro-worth-it-buy.json": "cccd5c33e67c8170f17ad51c9b7368371c500b0fe457b1b18450ba220959b024",
   "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98",
   "content/INDEX.md": "ced913c36f2994ae6270b74aeff449c4e23a5fac559f89d563297929a8b7bedf",
-  "content/learn/quota.json": "997177b2504ab21c1f34080c3b960506a2a1e1498ecb57f43321fa28511eb203",
+  "content/learn/quota.json": "81f79da0d36e71e77f8165ce3d4a9ff2f596964c74f92b6f4cd679ce8cea58a2",
   "episodes/gta6-mod-shops.json": "a722132f7745ff622681db3cdc2c54d2e80c0ff3a34424c261c8a8a71e4c20d9",
   "episodes/gta6-ultimate-cars-where.json": "351abe1d9b50c98fc7e521247fe83d6896c92364986129943d3cb34894e7a9fe",
   "content/learn/topic-backlog.json": "a5ce64bc51c120ae21d7c575de6ac65c2a59f682bf414819ad03b22998bdbd69",
-  "database/vice.db": "e86734b2423327840df1073169220a4a020ac52763a5c4886f08426ed7fd631e",
+  "database/vice.db": "dc85042a9c3cb06bec9e9e8eb03d09f1d1c34eb50a432fc03ea9c3416637342b",
   "episodes/gta6-alligators-where.json": "c3ba5b89d891b56aeac2a4044851f5c9160ea3d8dfd3b41765ba1a4be775f908",
   "episodes/gta6-black-panther-where.json": "8550c1e8499c768281518a3ce7ee21781da28b2d0607a61a26274658f68d66a1",
   "episodes/gta6-early-helicopter.json": "73acb29352a2bc377c0237ce750a4777b96a510c657063fe6a69a775846cc56e",
