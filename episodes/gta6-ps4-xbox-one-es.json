@@ -1,0 +1,522 @@
+{
+ "title": "¿Se puede jugar GTA 6 en PS4 o Xbox One?",
+ "slug": "gta6-ps4-xbox-one-es",
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "music": "none",
+ "sfx": false,
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-ps4-xbox-one; RESERVE, not booked)",
+ "short_title": "GTA 6: can you play it on PS4 or Xbox One? #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-ps4-xbox-one, Nov 30). Reserve video: not booked.",
+ "short_es": {
+  "title": "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
+  "title_options": [
+   "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
+   "GTA 6 en PS4 y Xbox One: lo que sí se puede #GTA6",
+   "Cómo jugar GTA 6 en Xbox One (por la nube) #GTA6"
+  ],
+  "description": "¿Se puede jugar GTA 6 en PS4 o Xbox One? En PS4, no: PlayStation dice que GTA 6 solo se puede jugar en consolas PS5 y que no estará disponible para PS4. Su streaming en la nube (con PlayStation Plus Premium) aparece solo para PS5 y PS Portal.\n\nEn Xbox One, sí, pero solo por la nube: Rockstar y Xbox Wire dicen que se juega con Xbox Cloud Gaming, con la configuración gráfica de la Xbox Series S. Tienes que comprar el juego aparte (Xbox dice que se compra por separado y la tienda de Xbox no lo incluye en Game Pass), necesitas internet y algunos planes de Game Pass incluyen hasta 15 horas de nube al mes. Revisa si la nube está disponible en tu país: Xbox dice que la disponibilidad cambia según el mercado y el dispositivo.\n\nCualquier \"GTA 6 para PS4\" que te ofrezcan para descargar es falso.\n\nFuentes (leídas el 30 de noviembre de 2026): PlayStation (página de GTA VI), Rockstar Newswire (10 y 19 de noviembre), Xbox Wire (10 y 23 de noviembre), tienda de Xbox.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 PS4",
+   "GTA 6 Xbox One",
+   "se puede jugar GTA 6 en PS4",
+   "GTA 6 Xbox Cloud Gaming",
+   "GTA 6 nube",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "short_pinned_comment_es": "¿Juegas GTA 6 en la nube? Responde ✅ o ❌ 👇",
+ "pinned_comment": "Playing GTA 6 through the cloud? Reply ✅ or ❌ 👇",
+ "tags": [
+  "GTA 6 PS4",
+  "GTA 6 Xbox One",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "site_target_es": "/es/guias/donde-se-puede-jugar-gta-6/",
+ "proposal_id": "es-ps4-xbox-one",
+ "hook_type": "myth-reality",
+ "hook_type_es": "myth-reality",
+ "first_frame": "PS4: NO · XBOX ONE: SÍ, POR LA NUBE (kinetic answer card on the official Vice City sign picture, 'GTA 6' sub line)",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "claim_status": "confirmed",
+ "sources": [
+  "PlayStation - Grand Theft Auto VI (compatibility notice): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "Rockstar Newswire - Grand Theft Auto VI Now Available: https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+  "Rockstar Newswire - Pre-Load Grand Theft Auto VI Now (Nov 10): https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+  "Xbox Wire - GTA VI comes to Xbox One and Xbox Series X|S through Xbox Cloud Gaming (Nov 10): https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+  "Xbox Wire - GTA VI on Xbox Cloud and Remote Play (Nov 23): https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+  "Xbox Store - Grand Theft Auto VI: https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+ ],
+ "facts_note": "All facts read directly on official pages Nov 30 (quotes in content/research/2026-11-30/official-verification.md/.json, claim ids 1-6). Each condition kept with its own fact: PlayStation cloud = PS5 + PS Portal with PlayStation Plus Premium only (not PS4); Xbox One = Xbox Cloud Gaming only, Series S graphics settings, game bought separately (no Game Pass on the store listing), 'select Game Pass plans' up to 15 cloud hours a month (no per-tier figures: not official), availability varies by market and device (no country list). 'Fake PS4 download' follows from PlayStation's own 'It will not be available for PlayStation 4 consoles'. Nothing about PC, Switch 2 or phones is said (not needed; the guide covers it).",
+ "claims": [
+  {
+   "claim": "GTA 6 is only on PS5 and Xbox Series X|S; there is no PS4 version",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "solo se juega en PS5",
+    "PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "platform list as of Nov 30, 2026; says nothing about a future PC version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'Grand Theft Auto VI will only be playable on PlayStation 5 consoles. It will not be available for PlayStation 4 consoles.'",
+     "copies": null
+    },
+    {
+     "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.'",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "PlayStation cloud streaming for GTA 6 is on PS5 and PS Portal only, with PlayStation Plus Premium (not PS4)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "nube en ps4",
+    "ps portal",
+    "plus premium"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page lists the devices; it doesn't say whether the stream is available in every country",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'PS5 and PS Portal cloud streaming supported only with Premium subscription' (compatibility notice); PS4 isn't listed",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "On Xbox One GTA 6 is played only through Xbox Cloud Gaming, at Xbox Series S graphics settings",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "xbox one",
+    "series s",
+    "cloud gaming"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "picture quality depends on the connection; no native Xbox One version exists",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+     "type": "official",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'available via XBOX Cloud Gaming on XBOX Series X|S and XBOX One consoles, utilizing XBOX Series S graphics settings.'",
+     "copies": null
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "type": "official",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'playable on day one through XBOX Cloud Gaming on XBOX One and XBOX Series X|S'; 'uses XBOX Series S graphics settings when cloud-streamed'",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "To stream GTA 6 you must buy the game separately; the Xbox Store lists it in no Game Pass plan",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "compras el juego",
+    "game pass"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "no official sentence literally says 'not in Game Pass': it rests on 'must be purchased separately' plus the store listing showing no pass (Nov 30)",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "type": "official",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'Grand Theft Auto VI must be purchased separately.'",
+     "copies": null
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'a copy of Grand Theft Auto VI from the XBOX Store is required'",
+     "copies": null
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "store data: includedWithPassesProductIds = [] (no Game Pass badge on the page)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Select Game Pass plans include up to 15 cloud play hours a month",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "15 h"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "'select plans' only: which plans and per-tier hours are not official (press figures 15/10/5 not used); cloud playtime can also be bought in supported markets",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'Select Game Pass plans include a monthly allotment of up to 15 play hours, and you can buy more cloud playtime'",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Cloud play needs an internet connection and its availability varies by country",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "internet",
+    "tu país"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "no country list is given or implied; internet follows from cloud streaming itself",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+     "type": "official",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'Cloud gaming availability, purchasing options, supported devices, account eligibility, and features may vary by market and device.'",
+     "copies": null
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'streaming it straight from the cloud to your XBOX One, or XBOX Series X|S' (streamed over the internet)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Any 'GTA 6 for PS4' download is fake (no PS4 version exists)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "falso",
+    "para ps4"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "follows from the official platform statement; we don't name or link any fake site",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-11-30",
+     "supports": "'It will not be available for PlayStation 4 consoles.'",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS4: NO",
+   "headline_es": "PS4: NO",
+   "text": "PS4: no. Xbox One: yes, through the cloud.",
+   "text_es": "PS4, no. Xbox One, sí: por la nube.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS4: NO",
+     "XBOX ONE: YES",
+     "VIA THE CLOUD"
+    ],
+    "pink": [
+     "VIA THE CLOUD"
+    ],
+    "sub": "GTA 6",
+    "seed": 611,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS4: NO",
+     "XBOX ONE: SÍ",
+     "POR LA NUBE"
+    ],
+    "pink": [
+     "POR LA NUBE"
+    ],
+    "sub": "GTA 6",
+    "seed": 611,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  },
+  {
+   "headline": "SOLO PS5",
+   "headline_es": "SOLO PS5",
+   "text": "PlayStation says GTA 6 only plays on PS5.",
+   "text_es": "PlayStation dice que GTA seis solo se juega en PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "bg": "photo:media/official/vice-city-09.jpg",
+    "title": "PLAYSTATION",
+    "items": [
+     [
+      "PS5",
+      "YES"
+     ],
+     [
+      "PS4",
+      "NO"
+     ],
+     [
+      "Cloud on PS4",
+      "NO"
+     ]
+    ],
+    "note": "PlayStation cloud: PS5 and PS Portal only, with PlayStation Plus Premium · playstation.com"
+   },
+   "chart_es": {
+    "type": "list",
+    "bg": "photo:media/official/vice-city-09.jpg",
+    "title": "PLAYSTATION",
+    "items": [
+     [
+      "PS5",
+      "SÍ"
+     ],
+     [
+      "PS4",
+      "NO"
+     ],
+     [
+      "Nube en PS4",
+      "NO"
+     ]
+    ],
+    "note": "Nube de PlayStation: solo PS5 y PS Portal, con PlayStation Plus Premium · playstation.com"
+   }
+  },
+  {
+   "headline": "XBOX ONE",
+   "headline_es": "XBOX ONE",
+   "text": "Xbox One uses Xbox's cloud, with Series S graphics.",
+   "text_es": "Xbox One usa la nube de Xbox, con gráficos de Series S.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Xbox One: Xbox Cloud Gaming, Series S graphics",
+    "pink": [
+     "Xbox Cloud Gaming"
+    ],
+    "src": "Rockstar · Xbox Wire",
+    "seed": 612,
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Xbox One: Xbox Cloud Gaming, con gráficos de Series S",
+    "pink": [
+     "Xbox Cloud Gaming"
+    ],
+    "src": "Rockstar · Xbox Wire",
+    "seed": 612,
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
+   }
+  },
+  {
+   "headline": "LO QUE NECESITAS",
+   "headline_es": "LO QUE NECESITAS",
+   "text": "But you buy the game separately and you need internet.",
+   "text_es": "Pero compras el juego aparte y necesitas internet.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "bg": "photo:media/official/grassrivers-03.jpg",
+    "title": "XBOX ONE VIA THE CLOUD",
+    "items": [
+     [
+      "Buy the game",
+      "YES"
+     ],
+     [
+      "In Game Pass",
+      "NO"
+     ],
+     [
+      "Internet",
+      "YES"
+     ]
+    ],
+    "note": "Select Game Pass plans: up to 15 h of cloud play a month · Xbox Wire"
+   },
+   "chart_es": {
+    "type": "list",
+    "bg": "photo:media/official/grassrivers-03.jpg",
+    "title": "XBOX ONE POR LA NUBE",
+    "items": [
+     [
+      "Compras el juego",
+      "SÍ"
+     ],
+     [
+      "Viene en Game Pass",
+      "NO"
+     ],
+     [
+      "Internet",
+      "SÍ"
+     ]
+    ],
+    "note": "Algunos planes de Game Pass: hasta 15 h de nube al mes · Xbox Wire"
+   }
+  },
+  {
+   "headline": "TU PAÍS",
+   "headline_es": "TU PAÍS",
+   "text": "Check if the cloud is available in your country.",
+   "text_es": "Revisa si la nube está disponible en tu país.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Check the cloud is available in your country",
+    "pink": [
+     "your country"
+    ],
+    "src": "Xbox Wire: varies by market and device",
+    "seed": 613,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Revisa si la nube está disponible en tu país",
+    "pink": [
+     "tu país"
+    ],
+    "src": "Xbox Wire: varía según el mercado y el dispositivo",
+    "seed": 613,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   }
+  },
+  {
+   "headline": "FALSO",
+   "headline_es": "FALSO",
+   "text": "Any GTA 6 for PS4 is fake.",
+   "text_es": "Cualquier GTA seis para PS4 es falso.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 FOR PS4",
+     "= FAKE"
+    ],
+    "pink": [
+     "= FAKE"
+    ],
+    "sub": "There is no PS4 version",
+    "seed": 614,
+    "bg": "photo:media/official/port-gellhorn-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 PARA PS4",
+     "= FALSO"
+    ],
+    "pink": [
+     "= FALSO"
+    ],
+    "sub": "No existe versión de PS4",
+    "seed": 614,
+    "bg": "photo:media/official/port-gellhorn-01.jpg"
+   }
+  },
+  {
+   "headline": "¿EN LA NUBE?",
+   "headline_es": "¿EN LA NUBE?",
+   "text": "Playing in the cloud? Answer yes or no.",
+   "text_es": "¿Juegas en la nube? Responde sí o no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IN THE CLOUD?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 615,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EN LA NUBE?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 615,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  }
+ ]
+}

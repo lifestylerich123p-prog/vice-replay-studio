@@ -278,5 +278,64 @@
   "terms": {
    "Rockstar": true
   }
+ },
+ "4845479c268828af": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "PS4, no. Équisbox One, sí: por la nube.",
+  "heard": "PS4 no, Xbox Tone, si, por la nube.",
+  "match": 0.88,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "78f1c7616f47d6fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pléisteishon dice que GTA seis solo se juega en pe ese cinco.",
+  "heard": "Playstation dice que GTA 6 solo se juega en P, S5.",
+  "match": 0.76,
+  "terms": {
+   "PlayStation": true,
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "551d558119d7fcf1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Équisbox One usa la nube de Équisbox, con gráficos de Series S.",
+  "heard": "Xbox pone usa la nube de Xbox con gráficos de series S.",
+  "match": 0.92,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "371e46fc1ab4d428": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pero compras el juego aparte y necesitas internet.",
+  "heard": "pero compras el juego aparte y necesitas internet.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "78c876fdf1193958": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Revisa si la nube está disponible en tu país.",
+  "heard": "Previsa si la nube está disponible en tu país.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "23fcc22c7e9a3688": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cualquier GTA seis para PS4 es falso.",
+  "heard": "Cualquier GTA 6 para PS4 es falso.",
+  "match": 0.86,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "7e920ada0f3bee01": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegas en la nube? Responde sí o no.",
+  "heard": "juegas en la nube, responde si o no.",
+  "match": 1.0,
+  "terms": {}
  }
 }

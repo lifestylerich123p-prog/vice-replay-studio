@@ -1,0 +1,127 @@
+{
+ "_note": "Amazon link status on vicereplay.com (owner Nov 30 'RESEARCH, CONVERSION AND REVENUE PRIORITIES' #4). Source: content/research/2026-11-30/affiliate-link-verification.md (amazon.com read directly, no tag, no clicks recorded) + main-chat changes the same day. A blocked request is never 'broken'.",
+ "checked": "2026-11-30",
+ "categories": {
+  "verified_active": [
+   {
+    "link": "/dp/B0H6K928WL",
+    "what": "GTA VI PS5 (Code in Box)",
+    "note": "in stock, sold by Amazon.com; listing: code only, US/Canada PlayStation account, non-returnable"
+   },
+   {
+    "link": "/dp/B0H6K49W6Y",
+    "what": "GTA VI Xbox Series X|S (Code in Box)",
+    "note": "in stock, sold by Amazon.com, non-returnable"
+   },
+   {
+    "link": "/dp/B0C47ZX1WB",
+    "what": "WD_BLACK SN850P 2 TB, licensed for PS5",
+    "note": "in stock, sold by Amazon.com; replaces the PS5 SSD searches"
+   },
+   {
+    "link": "/dp/B0H8YDQQKW",
+    "what": "SanDisk Optimus GX C50 2 TB Xbox expansion card",
+    "note": "in stock, 'officially licensed'; replaces the Xbox card searches"
+   },
+   {
+    "link": "/dp/B0HNMCHPBB",
+    "what": "PlayStation PULSE wireless headset",
+    "note": "in stock, sold by Amazon.com"
+   },
+   {
+    "link": "/dp/B0DH689JGY",
+    "what": "Xbox Wireless Headset",
+    "note": "in stock, sold by Amazon.com (agent check); added Nov 30"
+   },
+   {
+    "link": "/tryprimefree",
+    "what": "Prime 30-day trial",
+    "note": "page shows the free trial; label now 'fast delivery on eligible items'"
+   },
+   {
+    "link": "/s?k=PS5+DualSense+(wireless+)controller",
+    "what": "DualSense searches",
+    "note": "relevant results"
+   },
+   {
+    "link": "/s?k=Xbox+Wireless+Controller",
+    "what": "Xbox controller search",
+    "note": "relevant results"
+   },
+   {
+    "link": "/s?k=external+SSD+USB+3.2+for+PS5",
+    "what": "PS5 USB storage search",
+    "note": "relevant; label keeps 'stores PS5 games, can't play them'"
+   },
+   {
+    "link": "/s?k=capture+card+PS5+1080p and 4K60",
+    "what": "capture card searches (/gear/ only)",
+    "note": "relevant, mostly unbranded results"
+   },
+   {
+    "link": "/s?k=gaming+headset+PS5+Xbox",
+    "what": "headset search (gear advisor only)",
+    "note": "relevant but mixed PS5/Xbox versions; guides now use one headset per console"
+   }
+  ],
+  "bot_verification_required": [
+   {
+    "link": "/s?k=external+hard+drive+USB+3+for+Xbox+Series+X",
+    "note": "Amazon bot check twice; not retried further"
+   },
+   {
+    "link": "/s?k=PS5+Pro",
+    "note": "Amazon bot check twice"
+   },
+   {
+    "link": "/s?k=external+hard+drive+for+PS5+Xbox+2TB",
+    "note": "Amazon bot check once; not retried (request budget)"
+   }
+  ],
+  "temporarily_inaccessible": [],
+  "out_of_stock": [],
+  "incompatible": [
+   {
+    "link": "/s?k=Xbox+Series+X+S+storage+expansion+card(+2TB)",
+    "note": "results included unofficial M.2/CFexpress adapters that can't play Series games: REMOVED, replaced by /dp/B0H8YDQQKW"
+   }
+  ],
+  "broken": [],
+  "removed": [
+   {
+    "link": "/deals ('Amazon's full Black Friday sale')",
+    "why": "store-wide page, label tied to a sale period; not a GTA 6 product"
+   },
+   {
+    "link": "/s?k=PlayStation+Pulse+Elite+wireless+headset",
+    "why": "only refurbished results; replaced by /dp/B0HNMCHPBB"
+   },
+   {
+    "link": "/s?k=GTA+6+DualSense+controller",
+    "why": "surfaced a third-party 'GTA 6 custom' controller, implying an official GTA 6 controller exists"
+   },
+   {
+    "link": "/s?k=PS5+compatible+2TB+NVMe+SSD+with+heatsink",
+    "why": "couldn't be checked (bot check); replaced by the verified licensed listing"
+   }
+  ],
+  "not_affiliate": [
+   {
+    "link": "/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+    "note": "Amazon privacy notice on our privacy pages; untagged"
+   }
+  ]
+ },
+ "prices": {
+  "rule": "No Amazon retail prices typed anywhere (Amazon shows its own current price). Official edition list prices only with the store and date: PlayStation Store US $79.99 / $99.99, Spain 79,99 € / 99,99 €, Mexico 1,292.24 / 1,619.83 MXN before tax (1,499 / 1,879 with 16% IVA), Colombia and Argentina US$79.99 / US$99.99 (read Nov 30).",
+  "pages_fixed": [
+   "gta-6-ultimate-edition (store + date note)",
+   "gta-6-vs-gta-5 (store + date)",
+   "gta-6-black-friday (deal-tracker price removed)",
+   "gta-6-deals + ofertas-gta-6 (list price attributed)",
+   "precio-gta-6 (all prices from PlayStation's regional stores; unverified Colombian peso retail price removed)",
+   "gta-6-physical-edition (install-size attribution fixed; no price)"
+  ]
+ },
+ "performance": "clicks, ordered items, shipped items, returns and commissions: unavailable until an Associates report is imported (docs/AMAZON-REPORT-IMPORT.md); never estimated from clicks"
+}

@@ -433,7 +433,11 @@ STORAGE = [("PS5 SSD with heatsink: WD_BLACK SN850P 2 TB (licensed for PS5)", "h
 # directly on amazon.com (in stock, sold by Amazon.com) and match PlayStation's M.2 rules / Xbox's expansion-card rule
 GAME = [("GTA 6 for PS5", "https://www.amazon.com/dp/B0H6K928WL"), ("GTA 6 for Xbox Series X|S", "https://www.amazon.com/dp/B0H6K49W6Y")]
 
-GEAR = [("PS5 DualSense controller", "PS5 DualSense controller"), ("Gaming headset (PS5 / Xbox)", "gaming headset PS5 Xbox")]
+GEAR = [("PS5 DualSense controller", "PS5 DualSense wireless controller"), ("Xbox Wireless Controller", "Xbox Wireless Controller"),
+        ("PS5 headset: PlayStation PULSE wireless", "https://www.amazon.com/dp/B0HNMCHPBB"),
+        ("Xbox headset: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY")]
+# Nov 30 (affiliate-link-verification.md): one console-matched headset each instead of a mixed PS5/Xbox search;
+# both listings read directly on amazon.com (in stock, sold by Amazon.com); an Xbox controller added for Xbox owners
 
 def sources(lst):  # Amazon listings cited as a source are affiliate links: rel="sponsored" (Nov 24 review)
     return '<div class="sources"><h2>Sources</h2><ul class="list">' + "".join(
@@ -456,8 +460,20 @@ CHEATS = [  # verified: GameSpot, PC Gamer, GamesRadar, Screen Rant, Vice (Nov 1
  ("Maibatsu Boomazoom", "Maibatsu Boomazoom", "← ↑ → ↓ ← ← ↑ ←", "Complete 5 shopping challenges", "Completa 5 retos de compras"),
  ("Raise wanted level", "Subir nivel de búsqueda", "← ↓ → ↓ ↑ ↓ ↑", "Lose or escape a 3-star wanted level 25 times", "Pierde o escapa de 3 estrellas 25 veces"),
 ]
+# Nov 30 (owner "RESEARCH, CONVERSION AND REVENUE PRIORITIES": actionable gameplay instructions need the original
+# source, not search summaries). The codes and steps were cross-checked on Nov 19 through search results; until the
+# outlets can be opened directly (owner checklist item 5) the codes are withheld, not shown as verified.
+CHEATS_WITHHELD = True
+
+
 def cheat_table(lang="en"):
     en = lang == "en"
+    if CHEATS_WITHHELD:
+        return ('<div class="box"><h3>' + ("Codes on hold while we re-check them" if en else "Códigos en revisión") + '</h3><p style="margin:0">'
+                + ("We removed the code list and button steps for now: on Nov 30 we could only confirm them through search summaries, "
+                   "and Rockstar hasn't published a cheat list. They come back here once we've read the original sources directly."
+                   if en else "Quitamos la lista de códigos y los pasos por ahora: el 30 de noviembre solo pudimos confirmarlos con resúmenes de búsqueda, "
+                   "y Rockstar no ha publicado una lista. Vuelven aquí cuando leamos las fuentes originales directamente.") + '</p></div>')
     unlock = "Unlock" if en else "Se desbloquea"
     code = 'style="font-family:system-ui,-apple-system,\'Segoe UI Symbol\',\'Noto Sans Symbols 2\',sans-serif;color:var(--cyan);font-size:24px;letter-spacing:6px;line-height:1.3;margin:4px 0 6px;word-break:break-word"'
     return '<div class="cheats">' + "".join(
@@ -815,7 +831,7 @@ CARDS.update({
  "gta-6-lanzamiento-en-vivo": ("LANZAMIENTO GTA 6", "EN VIVO", "vice-city-21.jpg"),
 })
 FAQS = {
- "gta-6-cheats": [("Are there GTA 6 cheat codes?", "Yes. Launch guides from GameSpot, GamesRadar and PC Gamer list them, but they only unlock after you finish the main story. Open the phone, hold L1 + R1 (LB + RB) and enter the code on the D-pad."),
+ "gta-6-cheats": [("Are there GTA 6 cheat codes?", "Yes. Launch guides from GameSpot, GamesRadar and PC Gamer list them, but they only unlock after you finish the main story. We've put the exact codes and button steps on hold until we can check them at the original sources."),
                   ("Do GTA 6 cheats disable trophies?", "Yes. While a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back."),
                   ("Is there a GTA 6 money cheat?", "Yes: up, right, down, left, up, left, down, right gives $250,000 once you finish the story, according to GameSpot, PC Gamer and GamesRadar. Cheats block saving, so the cash doesn't stay in your save. 'Money generator' sites are scams.")],
  "gta-6-storage": [("How much space does GTA 6 need?", "PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size."),
@@ -918,25 +934,23 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS
 {sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: how to add M.2 SSD storage to PS5","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""")
 
 # 6. Cheats tracker
-guide("gta-6-cheats", "GTA 6 Cheat Codes: Money, Armor, Ammo + How to Unlock",
- "Cross-checked GTA 6 cheat codes for PS5 and Xbox: the $250,000 money cheat, body armor, infinite ammo, no reload and more, how to unlock each one, and the catch (no saves, no trophies).",
- "2026-11-19", f"""<h1>GTA 6 cheat codes: <span>the cross-checked list</span></h1>
-<p class="meta">Updated November 19, 2026, 4:30 PM ET · Vice Replay · We add codes once two sources agree on them</p>
-<p class="lede">Short answer: <b>yes, GTA 6 has cheats</b>, including a <b>$250,000 money cheat</b>. The catch: <b>they only unlock after you finish the main story</b>, most need their own challenge, and using one turns off saving and trophies for that session.</p>
-<div class="box"><h3>How GTA 6 cheats work</h3><ul class="list" style="margin:0"><li><b>Finish the story first:</b> cheats unlock after the main story is done (Eurogamer found the cheat menu appears after the credits). PC Gamer says the unlock only counts for that save file.</li><li><b>Earn each one:</b> many cheats also have their own unlock challenge, so knowing a code isn't enough.</li><li><b>No saves, no trophies:</b> while a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back.</li><li><b>Entering a code:</b> according to Screen Rant, open the phone (D-pad up), then hold L1 + R1 on PS5 (LB + RB on Xbox) and enter the code.</li></ul></div>
-<h2>Cross-checked GTA 6 cheat codes (PS5 and Xbox)</h2>
-<p>Open the phone (D-pad up), hold <b>L1 + R1</b> (<b>LB + RB</b> on Xbox) and press the arrows on the D-pad. Every code below is listed the same way by at least two of GameSpot, PC Gamer, GamesRadar, Screen Rant and Vice. Rockstar hasn't published a cheat list, and we haven't tested these codes ourselves.</p>
+guide("gta-6-cheats", "GTA 6 Cheats: What's Confirmed and What We're Re-Checking",
+ "GTA 6 cheats on PS5 and Xbox: what guides report (a $250,000 money cheat after the story, no saves or trophies while one is active), why we've put the code list on hold until we can check the original sources, and the scams to avoid.",
+ "2026-11-19", f"""<h1>GTA 6 cheats: <span>what we can confirm</span></h1>
+<p class="meta">Updated November 30, 2026 · Vice Replay · Codes on hold until we read the original sources directly</p>
+<p class="lede">Short answer: guides report that <b>GTA 6 has cheats</b>, including a <b>$250,000 money cheat</b>, that they <b>only unlock after the main story</b> and that using one turns off saving and trophies for that session. Rockstar hasn't published a cheat list, so treat all of this as reported, not confirmed. <b>Save in a separate slot before you try anything.</b></p>
+<div class="box"><h3>How GTA 6 cheats work</h3><ul class="list" style="margin:0"><li><b>Finish the story first:</b> cheats unlock after the main story is done (Eurogamer found the cheat menu appears after the credits). PC Gamer says the unlock only counts for that save file.</li><li><b>Earn each one:</b> many cheats also have their own unlock challenge, so knowing a code isn't enough.</li><li><b>No saves, no trophies:</b> while a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back.</li><li><b>Entering a code:</b> guides describe using the in-game phone; we've put the exact button steps on hold until we can check them at the original sources.</li></ul></div>
+<h2>GTA 6 cheat codes (on hold)</h2>
 {cheat_table("en")}
 <h2>Which cheat lists to trust</h2>
 <p>Launch-day guides list around 60 cheats, but they don't all agree on every code or unlock. We left out codes where guides disagree (like the weather cheat's unlock) or that only one guide lists. Before launch, most "GTA 6 cheat" lists were GTA 5 codes with a new name, so check the date on any list you use.</p>
 <h2>Is there a money cheat?</h2>
-<p>Yes: <b>↑ → ↓ ← ↑ ← ↓ →</b> gives <b>$250,000</b> once you finish the story. But cheats block saving, so the cash doesn't stay in your save. GTA 5 never had a money cheat. Any site offering a GTA 6 "money generator" is a scam.</p>
+<p>Guides report a cheat worth <b>$250,000</b> once you finish the story (code on hold, see above). They also report that you can't save while a cheat is active, so don't count on keeping that cash. GTA 5 never had a money cheat. Any site offering a GTA 6 "money generator" is a scam.</p>
 <h2>Trophy hunting? Do this</h2>
 <ul class="list"><li>Make a manual save before trying cheats.</li><li>Play with cheats, then quit and reload your clean save to keep earning trophies.</li><li>Cheats are a story-mode feature: GTA 5's never worked online, and GTA Online for GTA 6 isn't expected until 2027.</li></ul>
 <h2>Scam alert</h2>
 <p>Any site or video asking for your PlayStation or Xbox login, or offering a "money generator" download, is a scam. Never type your password anywhere except the official store or console.</p>
 {gearbox(GAME + STORAGE, "Getting GTA 6 or making room for the 212 GB install? These searches show current options and prices:")}
-{watchmore("vlPV5Yre8T8")}
 {sources([("GameSpot: all GTA 6 cheats and how to unlock them","https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"),("Vice: all GTA 6 cheat codes","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("GamesRadar: all GTA 6 cheats and how to unlock them","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PC Gamer: all GTA 6 cheats and how to unlock them","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("Insider Gaming: all GTA 6 cheats","https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/"),("VGTimes on Eurogamer's testing: cheats locked behind the story","https://vgtimes.com/gaming-news/175043-gta-6-locks-cheats-behind-the-main-story-and-disables-saving.html"),("Screen Rant: GTA 6 cheats for PS5 and Xbox","https://screenrant.com/gta-6-cheats-ps5-xbox/")])}""")
 
 # 7-10. News articles (Nov 17)
@@ -1392,7 +1406,8 @@ ALT.update({"es/equipo/": "gear/"})
 ES_GEAR = [("Más espacio para PS5: SSD WD_BLACK SN850P de 2 TB con disipador (licenciado para PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
            ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
            ("Control DualSense de PS5", "PS5 DualSense controller"),
-           ("Audífonos gamer (PS5 / Xbox)", "gaming headset PS5 Xbox"),
+           ("Audífonos para PS5: PlayStation PULSE inalámbricos", "https://www.amazon.com/dp/B0HNMCHPBB"),
+           ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
            ("Capturadora para grabar tu gameplay", "capture card 4K60 PS5"),
            ("Prueba gratis de Amazon Prime (30 días)", "https://www.amazon.com/tryprimefree")]

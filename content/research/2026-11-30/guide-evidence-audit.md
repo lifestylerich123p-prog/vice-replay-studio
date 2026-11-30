@@ -1,5 +1,7 @@
 > **Update Nov 30, ~3:30 PM ET:** after the owner approved read-only access to official sites, content/research/2026-11-30/official-verification.md re-read the claims directly: of the 37 claims, 13 are now official-direct (was 4), 5 conflicting (both sides stated on the pages), 17 still search-summary-only (cheats, garages, property, outfit storage, shop mechanics: no official text exists), 2 unconfirmed; 5 new official claims (storage rules, PS5 install size, PlayStation gifting). One page error corrected: PlayStation cloud streaming exists (PS5 + PS Portal, PlayStation Plus Premium). Applied and live.
 
+> **Nov 30, ~4 PM ET (owner: search summaries are insufficient for actionable gameplay instructions):** cheat codes and activation steps WITHHELD on /guides/gta-6-cheats/ and /es/guias/trucos-gta-6/ (tools/site_guides.py CHEATS_WITHHELD) until the outlets can be opened directly; non-actionable reports stay labelled as reported. Lower-risk UI hints (mask: hold L1/LB; map filters) stay attributed to guides.
+
 # Guide evidence audit: 12 GTA 6 guide pages (2026-11-30)
 
 Audit of the priority claims on the 12 guide pages published Nov 30 (site/guides/*.json). Nothing under site/, tools/, episodes/ or content/learn/ was edited; nothing committed. Machine-readable copy with every exact edit: `guide-evidence-audit.json` (same folder).

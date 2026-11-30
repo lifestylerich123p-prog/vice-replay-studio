@@ -1,20 +1,73 @@
-# Owner checklist: one list, highest impact first (updated 2026-11-30, 2:45 PM ET)
+# Owner checklist: one list, highest impact first (updated 2026-11-30, 3:45 PM ET)
 
 Only things the system can't do (owner login, no API, or a decision). Each item says why it matters with today's
 numbers. Tell the main chat "done: <number>" and it is checked and ticked; nothing is marked done until verified.
 Per-video Studio actions (pins, Related video) also live in `content/learn/owner-actions.json`
 (`python -m studio.owner_actions`). The 1 PM report shows only what changed; the full list is here.
 
-## Do first (traffic and revenue; about 30 minutes in total)
+## Do first (time-limited first, then traffic and revenue)
 
-| # | Task | Why it matters (evidence) | Exact steps | Time |
+### 1. Rakuten: activate the login BEFORE Tue Dec 1, 9:33 AM ET (link expires; time read from the link's own expiry)
+- **Email:** subject **"Activate your Rakuten Advertising Login"**, sender **Rakuten Advertising <noreply@rakutenadvertising.com>**,
+  received Sun Nov 29, 9:33 AM ET. In Gmail search: `from:noreply@rakutenadvertising.com subject:activate`.
+- **Safe steps:** before tapping "Activate Login", hover (desktop) or long-press (phone) it and check the address starts
+  with `https://auth.rakutenmarketing.com/` (Rakuten's sign-in; it returns you to publisher.rakutenadvertising.com).
+  Set a strong unique password and turn on two-step verification if offered. Don't reply to the email.
+- **Don't accept anything new:** only activate and look. Don't accept program or advertiser terms, don't apply to
+  advertisers (Newegg stays on hold), don't add payment details unless you decide to later.
+- **Then tell the main chat:** account status, any partnered/pending advertisers, tax form (W-9) status, payment method set or not.
+- If the link has already expired: sign in at publisher.rakutenadvertising.com and use its activation/password-reset
+  option; never ask anyone to send you a new link by email reply.
+
+### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
+Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were
+scanners, 0 likely human). Open each link → Details → **Related video** → search the title → Save.
+
+| # | Short (views) | Open | Select this Related video | Why |
 |---|---|---|---|---|
-| 1 | **Set "Related video" on our public Shorts** | It's the only clickable link a Short has. Links in Shorts descriptions and comments are not clickable, which is the main reason our tracked video links got **0 likely-human clicks** (79 of 137 link hits were automated scanners; content/research/2026-11-30/zero-click-diagnosis.md) | Open https://studio.youtube.com → Content → Shorts → the Short → Details → **Related video** → pick the video named in `content/learn/related-videos.md` → Save. Start with the two tracker promos: https://studio.youtube.com/video/nfn91uxsX2k/edit (→ "How to Track Your GTA 6 Progress") and https://studio.youtube.com/video/hW1sv8E97RU/edit (→ "Cómo llevar el control de tu progreso en GTA 6"), then the rows marked NEW from the top | 1 min per Short |
-| 2 | **Channel links on both YouTube channels** | A clickable route for Shorts viewers who tap the channel name | English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details → Links → add "Guides + interactive map" = https://vicereplay.com/v/channel-map/ → Publish. Spanish: https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → Enlaces → "Guías y mapa" = https://vicereplay.com/es/ → Publicar | 3 min |
-| 3 | **Search Console: Spanish sitemap + indexing requests** | 0 Spanish pages had search impressions in 28 days (not proof they aren't indexed: only you can check). The new Spanish hub and 2 new Spanish guides went live today | https://search.google.com/search-console → property vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`. Then URL inspection → "Request indexing" for: https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ , https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). Screenshot the Pages report filtered by sitemap-es.xml (docs/SEARCH-CONSOLE-STEPS.md) | 10 min |
-| 4 | **Rakuten: activate the login before about Dec 1, 9:30 AM ET** (time-limited) | The 48-hour activation link from Rakuten's Nov 29 email expires; without it nobody can see which advertisers approved Vice Replay | Open Rakuten's Nov 29 email → activation link. Then note: account status, partnered/pending advertisers, tax form (W-9) status, payment method; tell the main chat. Don't apply to Newegg there | 5 min |
-| 5 | **Allow the independent gaming sites (one change)** | Today you approved 6 official sites (Xbox, PlayStation, Amazon, Rockstar's article server). The second part of the request, 12 independent publications, was rejected by the environments service (not by you), so 23 gameplay claims (cheats, garages, outfits, shops) can only be checked through search summaries | Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains, add: `www.gamespot.com`, `www.ign.com`, `www.eurogamer.net`, `www.pcgamer.com`, `www.windowscentral.com`, `www.videogameschronicle.com`, `www.shacknews.com`, `kotaku.com`, `gamerant.com`, `insider-gaming.com`, `game8.co`, `www.powerpyx.com` (keep "Allow package managers" ticked). Docs: https://code.claude.com/docs/en/cloud-environments#network-access | 2 min |
-| 6 | **Amazon Associates: sign-up date + report export** | Without an exported report every revenue number stays "unavailable"; Amazon reviews the account after 3 shipped sales within 180 days of sign-up (dashboard: 1 ordered, 0 shipped) | https://affiliate-program.amazon.com/home/reports → download the Earnings and Orders reports (CSV) for the last 30 days → put them in the Drive "Creator HQ" folder or attach them here; note the sign-up date. Never buy through our own links | 5 min |
+| 1 | Shoe store (1,258) | https://studio.youtube.com/video/CGAd-LB82d4/edit | "GTA 6 mask location: your first one is here" (YlVyesTxTZg) | same shopping question cluster, our best Short's audience gets the next answer |
+| 2 | Backrooms (1,046) | https://studio.youtube.com/video/yBc7KGUJWsc/edit | "GTA 6 Map: Every Secret and Exactly Where..." (long, nbxIU7S67c4) | long video: its description link to the map guide IS clickable |
+| 3 | Not enough space (981) | https://studio.youtube.com/video/Wl6K3f5FtVU/edit | "GTA 6 vs GTA 5 on PS5: 30 FPS vs 60" (sEg8EWL2XPA) | same hardware question cluster |
+| 4 | Don't grind money in Chapter 1 (580) | https://studio.youtube.com/video/vkvg5KPqb70/edit | "GTA 6 ATM Robbery Guide..." (long, n78uk6y2gKE) | long video with a clickable link to the ATM guide |
+| 5 | Easiest early money is underwater (403) | https://studio.youtube.com/video/Ocu-HYE9Ygw/edit | "GTA 6 ATM Robbery Guide..." (long, n78uk6y2gKE) | same money cluster, clickable long video |
+The rest (content/learn/related-videos.md, incl. the two tracker promos) can wait.
+
+### 3. Channel links on both YouTube channels (3 min)
+Clickable route for people who tap the channel name. English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details
+→ Links → "Guides + interactive map" = https://vicereplay.com/v/channel-map/ → Publish. Spanish:
+https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → Enlaces → "Guías y mapa" = https://vicereplay.com/es/ → Publicar.
+
+### 4. Search Console: Spanish sitemap + indexing requests (10 min)
+0 Spanish pages had search impressions in 28 days (not proof they aren't indexed). https://search.google.com/search-console
+→ vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`; then URL inspection → "Request indexing" for
+https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ ,
+https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). Steps: docs/SEARCH-CONSOLE-STEPS.md.
+
+### 5. Allow the research sites (one change, 2 min)
+Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains
+(keep "Allow package managers" ticked). Docs: https://code.claude.com/docs/en/cloud-environments#network-access.
+Each one is read-only, to check a claim at its original source (several summaries are not independent evidence):
+
+| Domain | Publisher | Used to verify |
+|---|---|---|
+| `content.support.xboxlive.com` | Microsoft | the text of Xbox Support articles (support.xbox.com loads its articles from here): USB vs expansion-card rules, gifting, cloud regions |
+| `www.gamespot.com` | Fandom | cheat lists + unlock steps, garages, shops |
+| `www.ign.com` | Ziff Davis | cheats, wiki-style walkthrough facts (counts with Eurogamer as one publisher group) |
+| `www.eurogamer.net` | Ziff Davis (IGN Entertainment) | cheats vs saves/trophies testing, original reporting |
+| `www.pcgamer.com` | Future | cheats, mask location, store guides (counts with Windows Central as one group) |
+| `www.windowscentral.com` | Future | Xbox cloud and Game Pass details |
+| `www.videogameschronicle.com` | VGC (independent) | property/garages, wardrobe, outfit changes |
+| `www.shacknews.com` | Shacknews (independent) | cheat activation steps, controls |
+| `kotaku.com` | Kotaku | outfits, police memory of clothes, weight system |
+| `gamerant.com` | Valnet | outfit storage in the trunk, grillz, tattoos, fences |
+| `insider-gaming.com` | Insider Gaming | cheats, Remote Play/cloud reporting |
+| `game8.co` | Game8 (guide site) | store menus, mask list, prices shown in game |
+| `www.powerpyx.com` | PowerPyx (guide site) | store counts and locations, luxury watches |
+
+### 6. Amazon Associates: report export (5 min)
+Revenue stays "unavailable" until Amazon's own export is imported; Amazon reviews the account after 3 shipped sales
+within 180 days of sign-up. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
+docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 
 ## Then (quality and reach)
 
