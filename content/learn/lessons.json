@@ -671,7 +671,7 @@
    "correction": "committed the build (31f0056) and re-ran release site",
    "prevention": {
     "kind": "gate",
-    "ref": "studio/release.py site_built_committed + tests/test_release_site.py"
+    "ref": "tests/test_release_site.py::SiteCommitted"
    },
    "measurement": "release site stops at site-committed whenever the site checkout is dirty",
    "repeats": [],
