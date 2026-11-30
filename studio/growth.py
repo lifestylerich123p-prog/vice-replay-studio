@@ -240,7 +240,11 @@ def patterns(r):
     for dim, groups in out.items():
         table[dim] = {k: {"n": len(vs), "views_72h": _med([x["at_72h"] for x in vs]), "views": _med([x["views"] for x in vs]),
                           "stayed_pct": _med([x["stayed_pct"] for x in vs]), "avg_pct": _med([x["avg_pct"] for x in vs]),
-                          "subs_per_1k": _med([x["subs_per_1k"] for x in vs])} for k, vs in groups.items()}
+                          "subs_per_1k": _med([x["subs_per_1k"] for x in vs]),
+                          # owner Nov 30: engagement next to retention (likes + comments + shares per 1,000 views)
+                          "eng_per_1k": _med([round(1000 * ((x.get("likes") or 0) + (x.get("comments") or 0) + (x.get("shares") or 0))
+                                                    / x["views"], 1) for x in vs if x.get("views") and x.get("likes") is not None])}
+                 for k, vs in groups.items()}
     return table
 
 
@@ -271,10 +275,10 @@ def md(r):
     lines += [f"| {v['title'][:55]} | {v['views']} | {v['at_72h']} | {v['stayed_pct']} | {v['avg_pct']} | "
               f"{v.get('hook_kept_pct')} | {v.get('problem')} |" for v in r["bottom"]]
     for dim, rows in (r.get("patterns") or {}).items():
-        lines += ["", f"| By {dim} | n | median views | at 72 h | stayed | % viewed | subs/1k |", "|---|---|---|---|---|---|---|"]
+        lines += ["", f"| By {dim} | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |", "|---|---|---|---|---|---|---|---|"]
         for k, m in sorted(rows.items(), key=lambda kv: -(kv[1]["views"] or 0)):
             lines.append(f"| {k}{' (prelim.)' if m['n'] < 5 else ''} | {m['n']} | {m['views']} | {m['views_72h']} | "
-                         f"{m['stayed_pct']} | {m['avg_pct']} | {m['subs_per_1k']} |")
+                         f"{m['stayed_pct']} | {m['avg_pct']} | {m['subs_per_1k']} | {m.get('eng_per_1k')} |")
     lines += ["", "Unavailable through the API: " + "; ".join(r["unavailable"]) + "."]
     return "\n".join(lines) + "\n"
 
