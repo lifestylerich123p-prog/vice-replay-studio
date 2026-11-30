@@ -1,0 +1,93 @@
+{
+ "t": "2026-11-30T12:27:00+00:00",
+ "mode": "daily",
+ "pages": [
+  {
+   "path": "/",
+   "status": 200,
+   "ms": 130,
+   "bytes": 16226
+  },
+  {
+   "path": "/es/",
+   "status": 200,
+   "ms": 60,
+   "bytes": 25897
+  },
+  {
+   "path": "/guides/gta-6-map-leonida-places/",
+   "status": 200,
+   "ms": 74,
+   "bytes": 63121
+  },
+  {
+   "path": "/es/guias/mapa-gta-6/",
+   "status": 200,
+   "ms": 121,
+   "bytes": 70165
+  },
+  {
+   "path": "/progress/",
+   "status": 200,
+   "ms": 61,
+   "bytes": 23601
+  },
+  {
+   "path": "/es/progreso/",
+   "status": 200,
+   "ms": 119,
+   "bytes": 24157
+  },
+  {
+   "path": "/js/vr-map.js",
+   "status": 200,
+   "ms": 73,
+   "bytes": 20657
+  },
+  {
+   "path": "/js/leaflet.js",
+   "status": 200,
+   "ms": 112,
+   "bytes": 147552
+  },
+  {
+   "path": "/gear/",
+   "status": 200,
+   "ms": 63,
+   "bytes": 22808
+  },
+  {
+   "path": "/es/equipo/",
+   "status": 200,
+   "ms": 66,
+   "bytes": 27437
+  },
+  {
+   "path": "/sitemap.xml",
+   "status": 200,
+   "ms": 62,
+   "bytes": 8522
+  },
+  {
+   "path": "/sitemap-es.xml",
+   "status": 200,
+   "ms": 103,
+   "bytes": 3434
+  },
+  {
+   "path": "/robots.txt",
+   "status": 200,
+   "ms": 59,
+   "bytes": 128
+  }
+ ],
+ "daily": {
+  "ssl_days_left": "unavailable: [Errno -2] Name or service not known",
+  "domain_days_left": "unavailable: RDAP URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network sett",
+  "sitemap_pages": 83,
+  "internal_targets_checked": 270
+ },
+ "problems": [],
+ "critical": 0,
+ "ok": true
+}
