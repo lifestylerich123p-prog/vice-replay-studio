@@ -125,7 +125,7 @@
     "https://www.gtabase.com/gta-6/map/?feature=clothing"
    ],
    "status": "verified",
-   "notes": "Nov 26 research: 67 stores (PowerPyx, TheClick) vs 77 GTABase pins: say 'guides count 67'. Change clothes at safehouses. Prices single-source (Game8): leave out.",
+   "notes": "Nov 26 research: 67 stores (PowerPyx, TheClick) vs 77 GTABase pins: say 'guides count 67'. Change clothes at safehouses. Prices single-source (Game8): leave out. Nov 30: 'Bargain World, cheapest' is unverified (no source says cheapest; county disputed: Gamertweak Mariana vs PowerPyx Kelly): don't say cheapest. Improved draft: content/drafts/guides/gta-6-clothing-stores.improved.json.",
    "langs": [
     "en",
     "es"
@@ -192,13 +192,13 @@
     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
    ],
    "status": "researching",
-   "notes": "Only the Ultimate Edition items are verified (Macca the Gator gear at the Wonder Whale; Stock 305). Tommy Vercetti shirt, Mario hats, missable Chapter 1 items: single source, not verified. Overlaps gta6-ultimate-edition-shops: check before making.",
+   "notes": "Only the Ultimate Edition items are verified (Macca the Gator gear at the Wonder Whale; Stock 305). Tommy Vercetti shirt, Mario hats, missable Chapter 1 items: single source, not verified. Overlaps gta6-ultimate-edition-shops: check before making. Nov 30: still nothing verifiable beyond Ultimate/pre-order items (chapter they unlock is disputed, 4 vs 5); one-off pickups (Snakeskin Bucket Hat) single-source. No separate page; covered by the UE guide and the customization draft.",
    "langs": [
     "en",
     "es"
    ],
    "credits": 0,
-   "checked": "2026-11-26"
+   "checked": "2026-11-30"
   },
   {
    "key": "car-dealership",
@@ -797,6 +797,213 @@
    "sources": [],
    "status": "RESEARCH_REQUIRED",
    "why": "Nov 30 search_demand: score 16; /guides/gta-6-radio-stations/ covers stations and hosts, not the tracklist. Website text section only (official tracklist from Rockstar or 2+ outlets); never game music in a video (Content ID)."
+  },
+  {
+   "key": "magazine-styles",
+   "family": "shopping",
+   "title_en": "GTA 6 secret hairstyles: scan these magazines",
+   "title_es": "Peinados secretos de GTA 6: escanea estas revistas",
+   "search": [
+    "gta 6 hairstyle magazines",
+    "gta 6 hair magazines",
+    "gta 6 tattoo magazine locations",
+    "gta 6 tattoo unlocks"
+   ],
+   "keywords": [
+    "magazine",
+    "magazines",
+    "hairstyle",
+    "makeup",
+    "revista",
+    "peinado"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gamespot.com/articles/gta-6-magazine-styles-jason-lucia/",
+    "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html",
+    "https://gamerant.com/gta-6-all-lucia-magazine-styles-locations-where-find/",
+    "https://www.sportskeeda.com/esports/all-special-hairstyles-gta-6-unlock"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. WAiNK scan of style magazines unlocks hair/facial hair/makeup/tattoos at salons/parlors. Counts 13 Jason/15 Lucia/17 tattoos/34 watches = 79 (Notebookcheck community count): say 'guides count'. Per-magazine spots single-source: no pins. Related: gta6-waink-app (approved queue).",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ghost-cat-tattoo",
+   "family": "shopping",
+   "title_en": "GTA 6 secret tattoo location: follow the ghost cat",
+   "title_es": "Tatuaje secreto de GTA 6: sigue al gato fantasma",
+   "search": [
+    "gta 6 secret tattoo",
+    "gta 6 ghost cat",
+    "gta 6 zombie deer tattoo",
+    "gta 6 rare tattoo"
+   ],
+   "keywords": [
+    "ghost cat",
+    "zombie deer",
+    "pet sematary",
+    "gato fantasma"
+   ],
+   "place": "Grayson",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/",
+    "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/pet-sematery-easter-egg/"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Guides differ: GameSpot says the building opens after the Pet Cemetery mystery; Game Rant just follows the cat to the building NE of the bait shop. The Short must say guides differ. Grayson is a map label.",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "trunk-outfits",
+   "family": "shopping",
+   "title_en": "GTA 6 how to change outfits from your car",
+   "title_es": "GTA 6: cómo cambiarte de ropa desde el carro",
+   "search": [
+    "gta 6 how to change outfit in car",
+    "gta 6 store clothes in car",
+    "gta 6 save outfits"
+   ],
+   "keywords": [
+    "trunk",
+    "outfit",
+    "wardrobe",
+    "maletero",
+    "ropa"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/638732",
+    "https://gamerant.com/gta-6-how-to-store-outfits-in-car-vehicle/",
+    "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Up to 5 outfits in a registered personal vehicle's trunk; wardrobe/changing rooms; police remember outfits. Saved-outfit cap disputed (10 vs 15): leave out. Not a repeat of gta6-cops-remember (fact Short): this is the how-to.",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "lucia-shoes",
+   "family": "shopping",
+   "title_en": "GTA 6 heels for Lucia: where to buy designer shoes",
+   "title_es": "Dónde comprar tacones para Lucia en GTA 6",
+   "search": [
+    "gta 6 shoes for lucia",
+    "gta 6 lucia heels",
+    "gta 6 designer shoes"
+   ],
+   "keywords": [
+    "heels",
+    "designer shoes",
+    "tacones"
+   ],
+   "place": "Capri (Nola, Ferruccio Tucci, Callus); Decor District (not a map label)",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/640049",
+    "https://www.sportskeeda.com/esports/best-clothing-stores-gta-6",
+    "https://www.powerpyx.com/?p=371145"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Follow-up to the shoe-store winner answering a new question. Draft: content/drafts/guides/gta-6-shoe-stores.improved.json.",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mask-shops",
+   "family": "shopping",
+   "title_en": "GTA 6 where to buy a ski mask (every mask shop)",
+   "title_es": "GTA 6: dónde comprar pasamontañas y más máscaras",
+   "search": [
+    "gta 6 ski mask",
+    "gta 6 stores with masks",
+    "gta 6 masks list",
+    "gta 6 where to buy masks"
+   ],
+   "keywords": [
+    "ski mask",
+    "hockey mask",
+    "mask shop",
+    "pasamontañas"
+   ],
+   "place": "Hamlet (Big Shots), Downtown (Suburban), Key Lento (Chuck's, first)",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/638735",
+    "https://www.sportskeeda.com/gta/where-buy-masks-gta-6-all-mask-locations",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Follow-up to gta6-mask-where (first mask). Prices approximate (two tables differ). Draft: content/drafts/guides/gta-6-masks.json.",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "buy-jewelry",
+   "family": "shopping",
+   "title_en": "GTA 6 jewelry: where to buy chains for Jason",
+   "title_es": "GTA 6: dónde comprar cadenas y joyas",
+   "search": [
+    "gta 6 where to buy chains",
+    "gta 6 where to buy jewelry for jason",
+    "gta 6 can you buy jewelry",
+    "gta 6 watch locations"
+   ],
+   "keywords": [
+    "chains",
+    "jewelry",
+    "watch",
+    "cadenas",
+    "joyas"
+   ],
+   "place": "Key Lento (jewelry store next to Barnacle Beauties)",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/640155",
+    "https://www.sportskeeda.com/esports/best-clothing-stores-gta-6",
+    "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+    "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "status": "researching",
+   "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Store name disputed (PowerPyx 'The Siren's Chest' vs GamesRadar 'Siren's Cove'). Watches: 34 (PowerPyx, Notebookcheck) vs 9 mapped (Dexerto). Pairs with gta6-sell-jewelry-where. Draft: content/drafts/guides/gta-6-jewelry.json.",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "credits": 0,
+   "checked": "2026-11-30"
   }
  ],
  "spanish_seeds_2026_11_26": [

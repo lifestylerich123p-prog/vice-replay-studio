@@ -177,5 +177,19 @@ class MerchantFlag(unittest.TestCase):
         self.assertIn("click.linksynergy.com", cfg["unapproved_link_hosts"])
 
 
+class SecretPatternTest(unittest.TestCase):
+    """Nov 30: the masks guide's heading id "what-a-mask-does-and-doesn-x27-t" was read as an API key."""
+    def test_words_ending_in_sk_are_not_keys(self):
+        from studio.sitecheck import SECRET
+        for text in ('id="what-a-mask-does-and-doesn-x27-t"', "how-to-get-a-mask-in-grand-theft-auto-6", "desk-lamp-buying-guide-2026-extra"):
+            self.assertIsNone(SECRET.search(text), text)
+
+    def test_key_shaped_strings_still_caught(self):
+        from studio.sitecheck import SECRET
+        fake = "sk-" + "Ab1" * 8   # synthetic, not a real key
+        for text in (f'key="{fake}"', f"OPENAI={fake}", fake):
+            self.assertIsNotNone(SECRET.search(text), text)
+
+
 if __name__ == "__main__":
     unittest.main()

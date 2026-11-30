@@ -1028,24 +1028,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
  modified="2026-11-24")
 
 # Spanish guides (es/guias/)
-guide("trucos-gta-6", "Trucos de GTA 6: dinero, chaleco, munición y cómo desbloquearlos",
- "Trucos de GTA 6 para PS5 y Xbox cotejados en varias fuentes: el truco de 250.000 $, chaleco, munición infinita, sin recargar y más, cómo se desbloquea cada uno y la trampa (sin guardar ni trofeos).",
- "2026-11-19", f"""<h1>Trucos de GTA 6: <span>la lista cotejada</span></h1>
-<p class="meta">Actualizado el 19 de noviembre de 2026, 4:30 PM (hora del Este) · Vice Replay</p>
-<p class="lede">Respuesta corta: <b>sí, GTA 6 tiene trucos</b>, incluido uno de <b>250.000 $</b>. La trampa: <b>solo se desbloquean al terminar la historia principal</b>, y usar uno desactiva el guardado y los trofeos durante esa sesión.</p>
-<div class="box"><h3>Cómo funcionan</h3><ul class="list" style="margin:0"><li><b>Primero termina la historia:</b> los trucos se desbloquean al completar la historia principal (Eurogamer vio que el menú aparece después de los créditos), y solo en esa partida, según PC Gamer.</li><li><b>Gánate cada uno:</b> muchos trucos piden además su propio desafío.</li><li><b>Sin guardar ni trofeos:</b> con un truco activo no puedes guardar y los trofeos/logros se apagan el resto de esa sesión. Carga una partida limpia para recuperarlos.</li><li><b>Cómo se introducen:</b> según Screen Rant, abre el teléfono (cruceta arriba), mantén L1 + R1 en PS5 (LB + RB en Xbox) e introduce el código.</li></ul></div>
-<h2>Trucos de GTA 6 cotejados (PS5 y Xbox)</h2>
-<p>Abre el teléfono (cruceta arriba), mantén <b>L1 + R1</b> (<b>LB + RB</b> en Xbox) y marca las flechas con la cruceta. Cada código aparece igual en al menos dos de estas fuentes: GameSpot, PC Gamer, GamesRadar, Screen Rant y Vice. Rockstar no ha publicado una lista de trucos y no los hemos probado nosotros.</p>
-{cheat_table("es")}
-<h2>¿Qué listas creer?</h2>
-<p>Las guías de lanzamiento hablan de unos 60 trucos, pero no coinciden en todos los códigos ni en cómo se desbloquean. Dejamos fuera los que no coinciden o que solo aparecen en una guía.</p>
-<h2>¿Truco de dinero?</h2>
-<p>Sí: <b>↑ → ↓ ← ↑ ← ↓ →</b> da <b>250.000 $</b> al terminar la historia. Pero los trucos bloquean el guardado, así que el dinero no se queda en tu partida. Cualquier sitio que te pida tu cuenta de PlayStation o Xbox, o que ofrezca un "generador de dinero", es una estafa.</p>
-{gearbox(GAME + STORAGE, "¿Vas a comprar GTA 6 o necesitas espacio? Enlaces (en inglés, Amazon EE. UU.):")}
-{sources([("GameSpot","https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"),("Vice","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("GamesRadar","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PC Gamer","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("Insider Gaming","https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/"),("VGTimes (pruebas de Eurogamer)","https://vgtimes.com/gaming-news/175043-gta-6-locks-cheats-behind-the-main-story-and-disables-saving.html")])}""",
- faq=[("¿Hay trucos en GTA 6?", "Sí. Según Polygon, GamesRadar y PC Gamer, GTA 6 tiene trucos, pero solo se desbloquean al terminar la historia principal."),
-      ("¿Los trucos de GTA 6 desactivan los trofeos?", "Sí. Con un truco activo no puedes guardar y los trofeos/logros se apagan el resto de esa sesión. Carga una partida limpia para recuperarlos."),
-      ("¿Hay truco de dinero en GTA 6?", "Sí: arriba, derecha, abajo, izquierda, arriba, izquierda, abajo, derecha da 250.000 $ al terminar la historia, según GameSpot, PC Gamer y GamesRadar. Los trucos bloquean el guardado, así que el dinero no se queda. Los 'generadores de dinero' son estafas.")], lang="es")
+# trucos-gta-6: since Nov 30 a data guide (site/guides/trucos-gta-6.json: step by step, what you lose, PS4/Xbox One)
 
 guide("espacio-gta-6", "¿Sin espacio para GTA 6? Cómo liberar espacio en PS5 y Xbox (212 GB)",
  "GTA 6 necesita hasta 212 GB. Primero las soluciones gratis para liberar espacio en PS5 y Xbox Series X|S, y luego qué buscar si necesitas más almacenamiento.",

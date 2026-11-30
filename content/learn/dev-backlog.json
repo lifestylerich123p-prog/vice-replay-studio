@@ -30,23 +30,55 @@
    "priority": 1,
    "status": "in_progress",
    "title": "Shopping & customization cluster: verified research (shoes, clothes, rare outfits, jewelry, masks, accessories, customization, tattoos, unlock requirements, Jason vs Lucia clothing, shopping districts) -> EN guides + new (non-repetitive) Shorts + map pins + related videos",
-   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/shopping-cluster.md, drafts in content/drafts/guides/); evidence: shoe-store TikTok 24,051 views, 'gta 6 shoe store' 2,324 YouTube search views/28 d"
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/shopping-cluster.md, drafts in content/drafts/guides/); evidence: shoe-store TikTok 24,051 views, 'gta 6 shoe store' 2,324 YouTube search views/28 d; Nov 30 PM: research done (content/research/2026-11-30/shopping-cluster.md); 5 new EN guides + 2 improved published; 6 map candidates added (researching). Next: 2-3 non-repetitive Shorts (magazine hairstyles, ghost-cat tattoo, outfits from your car, every mask shop) after a claims ledger each; pins once 2+ guides agree (Stockyard/Decor District need a grid square first)"
   },
   {
    "id": "es-guides-week",
    "kind": "content",
    "priority": 1,
-   "status": "in_progress",
+   "status": "done",
    "title": "Spanish guides from Spanish demand: compatibilidad de consolas, cómo activar trucos, zapatos/máscaras, comprar casas y cocheras / guardar carros, + SEO check (canonical, hreflang, sitemap-es, internal links)",
-   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/es-demand-and-guides.md); 0 ES pages with Search Console impressions (not proof of non-indexing)"
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/es-demand-and-guides.md); 0 ES pages with Search Console impressions (not proof of non-indexing)",
+   "done_at": "2026-11-30T18:43:30+00:00",
+   "record": {
+    "problem": "0 Spanish pages with Search Console impressions; recurring Spanish questions (PS4/Xbox One/PC, trucos ps5, comprar casas) had no page",
+    "dev_time_min": 95,
+    "cost": "$0 (research agent + local build; no paid tools)",
+    "verification": "built + studio.sitecheck 0 problems; every page in sitemap-es.xml, /es/ list and /js/search-es.json; live check after release",
+    "usage": "unavailable yet (pages new Nov 30; Search Console lags ~2 days): measure page views per page at 7 d via studio.webstats, impressions via Search Console",
+    "next": "/es/guias/ hub page + Spanish breadcrumb to /es/, og:locale, ropa inbound links, money page 'carros' + 'dinero infinito' FAQ (ES agent flags)"
+   }
   },
   {
    "id": "guides-target-week",
    "kind": "content",
    "priority": 1,
-   "status": "todo",
+   "status": "in_progress",
    "title": "5-10 useful new or substantially improved guides Nov 30-Dec 6 (shopping hub, rare outfits, vehicle ownership/registration, garages, safehouses/property, ES platform compatibility, ES cheats, gift guide + accessories refresh)",
-   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; no thin pages, no unsupported claims on cheats/platforms/property; internal links + map pins where they apply"
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; no thin pages, no unsupported claims on cheats/platforms/property; internal links + map pins where they apply",
+   "progress": {
+    "2026-11-30": {
+     "new": [
+      "gta-6-shopping-guide",
+      "gta-6-masks",
+      "gta-6-tattoo-shops",
+      "gta-6-jewelry",
+      "gta-6-character-customization",
+      "donde-se-puede-jugar-gta-6",
+      "comprar-casas-gta-6"
+     ],
+     "substantially_improved": [
+      "gta-6-clothing-stores",
+      "gta-6-shoe-stores",
+      "tiendas-de-ropa-gta-6",
+      "tienda-de-zapatos-gta-6",
+      "trucos-gta-6"
+     ],
+     "count": 12,
+     "review": "main chat read every claim against the agents' per-claim tables; cut or hedged: Vintage pack 'pre-order only' (Rockstar page still lists it), trunk outfit count (guides differ: 'a few', Game Rant says 5), clothes-change effect on wanted level (not confirmed), cheat money persistence (hedged), Stock 305 'priciest' (single source), a leak-intent section on the ES shoe page (dropped)",
+     "left": "rare outfits (too little verified for a page), gift guide + accessories refresh, vehicle registration page"
+    }
+   }
   },
   {
    "id": "guide-map-video-links",

@@ -30,7 +30,7 @@ OUT = ROOT / "content" / "learn" / "sitecheck.json"
 DOMAIN = "https://vicereplay.com"
 TAG = "vicereplay-20"
 SCRIPT_HOSTS = {"static.cloudflareinsights.com"}
-SECRET = re.compile(r"AIza[0-9A-Za-z_\-]{35}|sk-[A-Za-z0-9_\-]{20,}|ghp_[A-Za-z0-9]{36}|gh[ousr]_[A-Za-z0-9]{36}"
+SECRET = re.compile(r"AIza[0-9A-Za-z_\-]{35}|(?<![A-Za-z0-9])sk-[A-Za-z0-9_\-]{20,}|ghp_[A-Za-z0-9]{36}|gh[ousr]_[A-Za-z0-9]{36}"
                     r"|-----BEGIN [A-Z ]*PRIVATE KEY|\"refresh_token\"\s*:|\bEAA[A-Za-z0-9]{40,}")
 DISCLOSURE = ("Amazon Associate", "afiliado de Amazon")
 

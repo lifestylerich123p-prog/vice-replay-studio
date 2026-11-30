@@ -1,9 +1,9 @@
 {
  "slug": "tienda-de-zapatos-gta-6",
  "lang": "es",
- "title": "Tienda de zapatos de GTA 6: dónde comprar zapatos (mapa)",
+ "title": "Tienda de zapatos de GTA 6: dónde comprar tenis (mapa)",
  "h1": "¿Dónde está la <span>zapatería</span> de GTA 6?",
- "desc": "La primera tienda de zapatos de GTA 6 es Flip Flop House, en Key Lento. Cómo encontrar las demás con el filtro del mapa y cuántas hay.",
+ "desc": "La primera tienda de zapatos de GTA 6 es Flip Flop House, en Key Lento. Cómo encontrar las demás con el filtro del mapa, cuántas hay y dónde te pones los tenis.",
  "date": "2026-11-24",
  "video": null,
  "card": [
@@ -11,25 +11,38 @@
   "ZAPATERÍAS",
   "leonida-keys-01.jpg"
  ],
- "lede": "La primera tienda de zapatos es <b>Flip Flop House</b>, junto a Sunbelt Highway en <b>Key Lento</b>, a la izquierda si vienes del norte. Aquí la tienes en el mapa oficial de Rockstar, y cómo encontrar las demás.",
+ "lede": "La primera tienda de zapatos es <b>Flip Flop House</b>, junto a Sunbelt Highway en <b>Key Lento</b>, a la izquierda si vienes del norte. Aquí la tienes en el mapa oficial de Rockstar, cómo encontrar las demás y dónde te cambias los tenis.",
  "sections": [
   [
    "Dónde está",
-   "<a href=\"/img/maps/gta-6-shoe-store-map.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"/img/maps/gta-6-shoe-store-map.jpg\" width=\"1600\" height=\"2068\" alt=\"Zapatería Flip Flop House de GTA 6 en el mapa oficial de Key Lento\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0\"></a><p>También en nuestro <a href=\"/es/guias/mapa-gta-6/#flip-flop-house-shoe-store\">mapa interactivo de GTA 6</a>.</p>"
+   "<a href=\"/img/maps/gta-6-shoe-store-map.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"/img/maps/gta-6-shoe-store-map.jpg\" width=\"1600\" height=\"2068\" alt=\"Zapatería Flip Flop House de GTA 6 en el mapa oficial de Key Lento\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0\"></a><p>Según PowerPyx y Playnews, está junto a Sunbelt Highway, al suroeste de la casa de Jason. También en nuestro <a href=\"/es/guias/mapa-gta-6/#flip-flop-house-shoe-store\">mapa interactivo de GTA 6</a>.</p>"
   ],
   [
    "Cómo encontrar todas",
-   "<p>Abre el mapa del juego, elige <b>Estilo</b> y luego el filtro <b>Calzado</b>. Cada zapatería tiene un icono de zapatos.</p>"
+   "<p>Abre el mapa del juego, elige <b>Estilo</b> y luego el filtro <b>Calzado</b>. Cada zapatería tiene un icono de zapatos, y el filtro te muestra las que ya encontraste.</p>"
   ],
   [
    "¿Cuántas hay?",
-   "<p>Las guías cuentan <b>17</b> (PowerPyx, Gamertweak).</p>"
+   "<p><b>17</b> según PowerPyx y Gamertweak. El mapa de GTABase lista 14 por ahora en Calzado, así que la cifra todavía puede cambiar. Algunas tiendas de ropa también venden calzado: <a href=\"/es/guias/tiendas-de-ropa-gta-6/\">las 67 tiendas de ropa</a>.</p>"
+  ],
+  [
+   "Dónde te pones los zapatos que compras",
+   "<p>Lo que compras queda en el <b>armario de tu refugio</b>, junto con la ropa (VGC, Gfinity). Según las guías, también puedes cambiarte en las tiendas de ropa. <a href=\"/es/guias/tiendas-de-ropa-gta-6/\">Cómo cambiarte de ropa</a>.</p>"
   ]
  ],
+ "note": "Ubicación y cifras de guías publicadas tras el lanzamiento (nov. 2026), que no coinciden del todo. Secciones de cuántas hay y de dónde te los pones ampliadas el 30 de noviembre de 2026.",
  "faq": [
   [
    "¿Dónde está la tienda de zapatos en GTA 6?",
    "La primera es Flip Flop House, junto a Sunbelt Highway en Key Lento. Para las demás: mapa, Estilo, Calzado."
+  ],
+  [
+   "¿Cuántas zapaterías hay en GTA 6?",
+   "17 según PowerPyx y Gamertweak; el mapa de GTABase lista 14 por ahora."
+  ],
+  [
+   "¿Dónde me pongo los tenis que compré en GTA 6?",
+   "En el armario de tu refugio, junto con la ropa. Según las guías, también puedes cambiarte en las tiendas de ropa."
   ]
  ],
  "sources": [
@@ -48,6 +61,16 @@
   [
    "Playnews: Flip Flop House in Key Lento",
    "https://www.playnews.gg/guides/magasin-de-chaussures-gta-6-ou-trouver-le-flip-flop-house-a-key-lento-au-debut-du-jeu"
+  ],
+  [
+   "VGC: how to change clothes in GTA 6",
+   "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+  ],
+  [
+   "Gfinity: GTA 6, how to change clothes",
+   "https://www.gfinityesports.com/article/gta-6-how-to-change-clothes"
   ]
- ]
+ ],
+ "pair": "gta-6-shoe-stores",
+ "modified": "2026-11-30"
 }

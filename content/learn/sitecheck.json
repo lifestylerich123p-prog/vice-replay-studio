@@ -1,7 +1,7 @@
 {
- "pages": 269,
- "indexable": 84,
- "sitemap": 84,
+ "pages": 276,
+ "indexable": 91,
+ "sitemap": 91,
  "weakly_linked": [],
  "problems": [],
  "warnings": [
@@ -27,8 +27,9 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "site checkout has uncommitted changes (78 file(s)): publish or discard them"
  ],
  "site_commit": "ab696501eb0f",
- "checked_at": "2026-11-30T18:15"
+ "checked_at": "2026-11-30T18:43"
 }
