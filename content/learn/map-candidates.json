@@ -738,6 +738,65 @@
    "status": "research",
    "added": "2026-11-30",
    "note": "Lead from the Nov 30 news radar. Needs 2+ independent non-fan sources (IGN + one more) before production; GTABase says a locked 2nd-floor room in the Evergreen cabin, west side of Lake Tallaloko; unverified. Weapon topic: keep openings calm (no violence in the first 7 s)."
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "family": "map",
+   "title_en": "GTA 6 Ocelot Jugular location",
+   "title_es": "Dónde encontrar el Ocelot Jugular en GTA 6",
+   "search": [
+    "gta 6 where to find ocelot jugular"
+   ],
+   "keywords": [
+    "ocelot",
+    "jugular"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "theory",
+   "sources": [],
+   "status": "RESEARCH_REQUIRED",
+   "why": "Nov 30 search_demand GAP (Google+Bing autocomplete score 17, EN). Needs 2+ independent sources for the spawn spot before any Short or pin; no fan wiki as confirmation."
+  },
+  {
+   "key": "bank-vault-how",
+   "family": "howto",
+   "title_en": "GTA 6 how to open a bank vault",
+   "title_es": "Cómo abrir una bóveda de banco en GTA 6",
+   "search": [
+    "gta 6 how to open bank vault"
+   ],
+   "keywords": [
+    "bank",
+    "vault",
+    "bóveda"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "theory",
+   "sources": [],
+   "status": "RESEARCH_REQUIRED",
+   "why": "Nov 30 search_demand: score 15, only partly answered by /guides/gta-6-make-money/. Check it isn't a story-mission spoiler before scripting; how-to only, calm opening (no violence in the first 7 s)."
+  },
+  {
+   "key": "radio-songs-list",
+   "family": "guide",
+   "title_en": "GTA 6 radio songs list",
+   "title_es": "Lista de canciones de la radio de GTA 6",
+   "search": [
+    "gta 6 radio songs list"
+   ],
+   "keywords": [
+    "radio",
+    "songs",
+    "canciones"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "theory",
+   "sources": [],
+   "status": "RESEARCH_REQUIRED",
+   "why": "Nov 30 search_demand: score 16; /guides/gta-6-radio-stations/ covers stations and hosts, not the tracklist. Website text section only (official tracklist from Rockstar or 2+ outlets); never game music in a video (Content ID)."
   }
  ],
  "spanish_seeds_2026_11_26": [
