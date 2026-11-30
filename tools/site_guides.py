@@ -72,6 +72,8 @@ footer{margin-top:44px;color:var(--muted);font-size:13px;border-top:1px solid va
 .banner{position:relative;display:flex;align-items:flex-end;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin:0 0 16px;background:var(--panel)}
 .banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
 .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,7,23,.88) 0%,rgba(13,7,23,.5) 42%,rgba(13,7,23,0) 72%)}
+.ill{position:absolute;right:8px;bottom:6px;z-index:2;font:600 11px/1.4 var(--body);color:#e9def7;background:rgba(13,7,23,.62);padding:2px 8px;border-radius:999px;letter-spacing:.02em}
+.artfig{margin:18px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}.artfig picture,.artfig img{display:block;width:100%;height:auto}.artfig figcaption{padding:8px 12px;font-size:13px;color:#b7a9cf}
 .banner h1{position:relative;z-index:1;margin:0;padding:18px 20px;max-width:68%}
 .related{margin-top:34px}
 .watch{display:flex;flex-direction:column;background:#d6006f;color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:12px;padding:12px 16px;margin:0 0 22px}
@@ -131,11 +133,12 @@ def shop_bg(slug):
             return bg
 
 
-def card(name, line1, line2, shot=None, bg=None):
+def card(name, line1, line2, shot=None, bg=None, note=None):
     """1200x630 share image (og:image) in the channel style. Returns its URL. bg = one of our AI backgrounds."""
     W, H = 1200, 630
     im = Image.new("RGB", (W, H), "#0d0717")
-    src = os.path.join(AI_BG, bg + ".jpg") if bg else None
+    src = next((x for x in (os.path.join(AI_BG, (bg or "") + ".jpg"), os.path.join(OWNER_ART, (bg or "") + ".jpg"))
+                if bg and os.path.exists(x)), None)
     if src and os.path.exists(src) or shot and os.path.exists(os.path.join(OFFICIAL, shot)):
         _hd = os.path.join(STUDIO, "media", "official-hd", shot or "")  # Nov 24: 4K original when present (studio.officialhd)
         ph = Image.open(src if src and os.path.exists(src) else _hd if shot and os.path.exists(_hd)
@@ -161,6 +164,8 @@ def card(name, line1, line2, shot=None, bg=None):
     f2 = fit(line2, 1040, 104); w2 = d.textlength(line2, font=f2)
     d.rectangle([48, y2 - 6, 60 + w2 + 18, y2 + f2.size + 22], fill="#ff1f8e"); d.text((60, y2), line2, font=f2, fill="#ffffff")
     d.text((60, H - 70), "vicereplay.com", font=ImageFont.truetype(FONT_B, 28), fill="#b7a9cf")
+    if note:  # Nov 30: illustrations are labelled as such
+        fn = ImageFont.truetype(FONT_B, 22); d.text((W - 60 - d.textlength(note, font=fn), H - 64), note, font=fn, fill="#e9def7")
     os.makedirs(os.path.join(SITE, "og"), exist_ok=True)
     im.save(os.path.join(SITE, "og", name + ".jpg"), quality=85)
     os.makedirs(os.path.join(SITE, "og", "t"), exist_ok=True)  # small copy for the picture cards on the guide lists
@@ -178,6 +183,57 @@ def banner_img(name):
             src.resize((w, round(w * src.height / src.width)), Image.LANCZOS).save(out, quality=80, method=6)
     return (f'<img src="/img/{name}-720.webp" srcset="/img/{name}-720.webp 720w, /img/{name}-1440.webp 1440w" '
             f'sizes="(min-width: 760px) 720px, 100vw" width="1440" height="810" alt="" fetchpriority="high">')
+
+# Nov 30 (owner: "VISUAL ASSETS AND WEBSITE DESIGN IMPROVEMENTS"): the owner's AI-assisted illustrations
+# (rights/registry.json owner-ai-art-2026-11-30). Each is cropped to keep its subject, then served as AVIF + WebP in
+# several widths through <picture> with its real width/height (no layout shift); always labelled as an illustration.
+OWNER_ART = os.path.join(STUDIO, "assets/owner-art")
+ART = {  # name: (crop as fractions of the original: left, top, right, bottom)
+    "skyline-tools": (0.111, 0, 1, 1),         # 16:9 from 2:1, right-aligned: open sky for text, skyline + car kept
+    "boulevard-panorama": (0.4075, 0, 1, 1),   # 16:9 from 3:1, right-aligned: neon street, car, skyline
+    "community-map": (0, 0, 1, 1),
+    "coastal-map-dusk": (0, 0, 1, 1),
+    "coastal-aerial": (0.2311, 0.1353, 1, 1),  # 16:9, drops the baked-in English badge (we add a translated label)
+}
+ART_WIDTHS = (480, 800, 1120, 1600)
+ILL = {"en": "Illustration", "es": "Ilustración"}
+
+def art_files(name):
+    """Writes /img/art/<name>-<w>.avif|.webp once per source change. Returns (widths, width, height) of the crop."""
+    src = os.path.join(OWNER_ART, name + ".jpg")
+    im = Image.open(src).convert("RGB")
+    l, t, r, b = ART[name]
+    im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
+    out_dir = os.path.join(SITE, "img", "art"); os.makedirs(out_dir, exist_ok=True)
+    widths = [w for w in ART_WIDTHS if w <= im.width] or [im.width]
+    for w in widths:
+        h = round(w * im.height / im.width)
+        for ext, kw in (("avif", {"quality": 52, "speed": 4}), ("webp", {"quality": 78, "method": 6})):
+            out = os.path.join(out_dir, f"{name}-{w}.{ext}")
+            if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(src):
+                im.resize((w, h), Image.LANCZOS).save(out, **kw)
+    return widths, im.width, im.height
+
+def art_picture(name, alt, sizes, eager=False):
+    """<picture>: AVIF first, WebP fallback, real width/height; eager + high priority only for the page's top image."""
+    widths, W, H = art_files(name)
+    srcset = lambda ext: ", ".join(f"/img/art/{name}-{w}.{ext} {w}w" for w in widths)
+    mid = widths[min(1, len(widths) - 1)]
+    load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'  # the top image decodes in step with paint
+    return (f'<picture><source type="image/avif" srcset="{srcset("avif")}" sizes="{sizes}">'
+            f'<source type="image/webp" srcset="{srcset("webp")}" sizes="{sizes}">'
+            f'<img src="/img/art/{name}-{mid}.webp" width="{W}" height="{H}" alt="{alt}" {load}></picture>')
+
+def art_banner(h1_html, name, alt, lang="en"):
+    """Page header on one of the owner's illustrations, labelled as an illustration."""
+    # phones get ~2x density (3x screens would pull the 1120px file: slower first paint, no visible gain)
+    return (f'<div class="banner">{art_picture(name, alt, "(min-width: 760px) 720px, 67vw", eager=True)}'
+            f'<span class="ill">{ILL[lang]}</span><h1>{h1_html}</h1></div>')
+
+def art_figure(name, alt, caption, lang="en"):
+    """Below-the-fold illustration with a caption (lazy)."""
+    return (f'<figure class="artfig">{art_picture(name, alt, "(min-width: 760px) 720px, 100vw")}'
+            f'<figcaption>{caption}</figcaption></figure>')
 
 def banner(h1_html, name):
     """Page header: the h1 over a neon illustration (dark left side, art on the right)."""
@@ -273,7 +329,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
     body = disclose_first(light_maps(body), lang)
     body = __import__("re").sub(r"<h1>(.*?)</h1>", lambda m: "<h1>" + m.group(1).replace("GTA 6", "GTA&nbsp;6") + "</h1>", body, flags=16)  # never split "GTA 6" (16 = re.S)
     url = f"{DOMAIN}/{path}" if path else DOMAIN + "/"
-    image = image or f"{DOMAIN}/og/default.jpg"
+    image = image or f"{DOMAIN}/og/default{'-es' if lang == 'es' else ''}.jpg"
     alt = ""
     if path in ALT:
         en, es = (path, ALT[path]) if lang == "en" else (ALT[path], path)
@@ -1227,7 +1283,7 @@ SEARCH_JS = ('<script>(function(){var q=document.getElementById("q");if(!q)retur
              'hs.forEach(function(h){var g=h.nextElementSibling;var any=g&&[].some.call(g.children,function(c){return c.style.display!=="none";});h.style.display=any?"":"none";});});})();</script>')
 GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 page("es/", "Guías de GTA 6 en español · Vice Replay", "Guías de GTA 6 en español: el mapa oficial de Leonida con los secretos marcados, trucos, consejos, precios y noticias. Sin spoilers y actualizado cada día.",
-     banner('Guías de GTA&nbsp;6 <span>en español</span>', 'swamp-nature') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" placeholder="Busca entre ' + str(len(GUIDES_ES)) + ' guías: trucos, precio, online..." aria-label="Buscar guías" autocomplete="off"><span id="qn"></span></div>'
+     art_banner('Guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" placeholder="Busca entre ' + str(len(GUIDES_ES)) + ' guías: trucos, precio, online..." aria-label="Buscar guías" autocomplete="off"><span id="qn"></span></div>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS, lang="es")
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
@@ -1252,12 +1308,13 @@ page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA
 # guides index
 GUIDES.sort(key=lambda g: (g[0] != "gta-6-launch-live", g[3]), reverse=False)
 GUIDES[1:] = sorted(GUIDES[1:], key=lambda g: g[3], reverse=True)
-card("default", "GTA'S WILDEST MOMENTS.", "ON REPLAY.", None, bg="night-streets")  # Nov 29: our own illustration (the home page has affiliate links)
+card("default", "GTA'S WILDEST MOMENTS.", "ON REPLAY.", None, bg="coastal-map-dusk", note="Illustration")  # Nov 30: owner's illustration (owner-ai-art-2026-11-30)
+card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map-dusk", note="Ilustración")  # Nov 30: Spanish pages get Spanish text
 
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     banner('GTA&nbsp;6 <span>guides</span>', 'news-skyline') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" placeholder="Search {len(GUIDES)} guides: money, radio, cheats..." aria-label="Search guides" autocomplete="off"><span id="qn"></span></div><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" placeholder="Search {len(GUIDES)} guides: money, radio, cheats..." aria-label="Search guides" autocomplete="off"><span id="qn"></span></div><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS)
 
 # links page
 latest = GUIDES[0]
@@ -1384,6 +1441,7 @@ page("about/", "About Vice Replay: How We Check GTA 6 News", "Who makes Vice Rep
 <li>Sources are listed at the bottom of every guide, with links.</li>
 <li>Reports and rumors are labeled ("reportedly", "not confirmed by Rockstar").</li>
 <li>No story spoilers in titles or thumbnails, and we never use leaked material.</li></ul>
+{art_figure("community-map", "Illustration: friends gathered around a screen with a map, checklists and a video", "Illustration, not real people or a real Vice Replay screen. Your corrections help: every report is checked in 2+ sources before we change a page.")}
 <h2>When something changes</h2>
 <p>GTA 6 news moves fast. When a fact changes we update the page and its date; when an older page is out of date we add a dated note at the top instead of quietly rewriting history. Spotted a mistake? <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>
 <h2>How the site makes money</h2>
@@ -1397,6 +1455,7 @@ page("es/acerca/", "Quiénes somos: así revisa Vice Replay las noticias de GTA 
 <p class="lede">Vice Replay es un canal y sitio de fans de GTA 6, independiente: noticias diarias, streamers, guías y Shorts, en inglés y en español.</p>
 <h2 id="como-revisamos">Cómo revisamos los datos</h2>
 <ul class="list"><li>Cada cifra, fecha y cita se revisa en <b>al menos dos fuentes confiables</b> antes de publicar.</li><li>Las fuentes están al final de cada guía, con enlaces.</li><li>Los rumores se marcan como tales ("según reportes", "sin confirmar").</li><li>Sin spoilers de la historia en títulos ni miniaturas, y nunca usamos material filtrado.</li></ul>
+{art_figure("community-map", "Ilustración: amigos frente a una pantalla con un mapa, listas y un video", "Ilustración: no son personas reales ni una pantalla real de Vice Replay. Tus correcciones ayudan: revisamos cada aviso en 2+ fuentes antes de cambiar una página.", "es")}
 <h2>Cuando algo cambia</h2>
 <p>Actualizamos la página y su fecha; si una página vieja quedó desactualizada, ponemos una nota fechada arriba. ¿Viste un error? <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>
 <h2>Cómo se financia</h2>
@@ -1675,6 +1734,22 @@ def refresh_home():
         doc2 = doc2.replace('>About us</a></p>', '>About us</a> · <a href="/guides/gta-6-map-leonida-places/" style="color:#00e5d2">'
                             'GTA 6 map</a> · <a href="/privacy/" style="color:#00e5d2">Privacy</a> · <a href="/terms/" '
                             'style="color:#00e5d2">Terms</a></p>', 1)
+    # Nov 30 (owner: "VISUAL ASSETS AND WEBSITE DESIGN IMPROVEMENTS"): the hero is the owner's skyline illustration
+    # (AVIF/WebP, sized, high priority, labelled) instead of the intro clip, which cost ~690 KB on desktop
+    hero = ('<div class="hero">' + art_picture("coastal-aerial", "Illustration: an aerial view of a neon coastal city at sunset "
+            "with a bay, beach, highway and glowing map pins", "(min-width: 600px) 560px, calc((100vw - 32px) * .67)", eager=True)
+            + '<span class="ill">Illustration</span><div class="brand">VICE <b>REPLAY</b></div></div>')
+    doc2 = _re.sub(r'<div class="hero">.*?<div class="brand">VICE <b>REPLAY</b></div></div>', lambda m: hero, doc2, count=1, flags=_re.S)
+    doc2 = _re.sub(r"<script>\(function\(\)\{var v=document\.querySelector\('\.hero video'\).*?</script>\s*", "", doc2, count=1, flags=_re.S)
+    doc2 = doc2.replace('<link rel="preload" as="image" href="/img/hero-poster.webp">', "")
+    doc2 = _re.sub(r"background:#0d0717 url\(/img/hero-poster\.webp\)[^;]*;", "background:#0d0717;", doc2, count=1)
+    doc2 = _re.sub(r'\s*<style id="vr-hero-art">.*?</style>', "", doc2, flags=_re.S)
+    doc2 = doc2.replace("</head>", '<style id="vr-hero-art">.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;'
+                        'object-fit:cover;object-position:right center}.hero::after{content:"";position:absolute;inset:0;'
+                        'background:linear-gradient(90deg,rgba(13,7,23,.55),rgba(13,7,23,0) 60%)}.hero{place-items:center start}'
+                        '.hero .brand{z-index:1;margin-left:7%}'
+                        '.ill{position:absolute;right:8px;bottom:6px;z-index:2;font:600 11px/1.4 var(--body);color:#e9def7;'
+                        'background:rgba(13,7,23,.62);padding:2px 8px;border-radius:999px;letter-spacing:.02em}</style>\n</head>', 1)
     if doc2 != doc:
         open(path, "w").write(doc2)
 

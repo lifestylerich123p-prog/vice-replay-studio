@@ -1,0 +1,64 @@
+"""Owner Nov 30 ("VISUAL ASSETS AND WEBSITE DESIGN IMPROVEMENTS"): the owner's illustrations are registered, only the
+publishable ones are in the repo, and every page that shows one labels it as an illustration (EN/ES), with alt text,
+real width/height and modern formats."""
+import json
+import os
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
+
+
+def entry():
+    d = json.loads((ROOT / "rights/registry.json").read_text())
+    def find(o):
+        if isinstance(o, dict):
+            if o.get("id") == "owner-ai-art-2026-11-30":
+                return o
+            o = list(o.values())
+        if isinstance(o, list):
+            for v in o:
+                r = find(v)
+                if r:
+                    return r
+    return find(d)
+
+
+class OwnerArt(unittest.TestCase):
+    def test_every_file_in_owner_art_is_registered_and_published(self):
+        e = entry()
+        self.assertIsNotNone(e)
+        published = {Path(i["file"]).name for i in e["items"] if i.get("file") and i["status"] == "published"}
+        on_disk = {p.name for p in (ROOT / "assets/owner-art").glob("*")}
+        self.assertEqual(on_disk, published)          # reference-only images are never stored in the public repo
+        for i in e["items"]:
+            self.assertRegex(i["sha256_original"], r"^[0-9a-f]{64}$")
+            if i["status"] != "published":
+                self.assertIsNone(i["file"])
+
+    def test_builder_crops_only_registered_art(self):
+        src = (ROOT / "tools/site_guides.py").read_text()
+        names = set(re.findall(r'^\s+"([a-z-]+)": \(\d', src[src.index("ART = {"):src.index("ART_WIDTHS")], re.M))
+        self.assertTrue(names)
+        for n in names:
+            self.assertTrue((ROOT / "assets/owner-art" / f"{n}.jpg").exists(), n)
+
+    @unittest.skipUnless((SITE / "index.html").exists(), "site checkout not present")
+    def test_pages_label_the_illustrations(self):
+        for path, label in (("index.html", "Illustration"), ("guides/index.html", "Illustration"),
+                            ("es/index.html", "Ilustración"), ("about/index.html", "Illustration, not real people"),
+                            ("es/acerca/index.html", "Ilustración: no son personas reales")):
+            html = (SITE / path).read_text()
+            if "/img/art/" not in html:
+                continue
+            self.assertIn(label, html, path)
+            for img in re.findall(r'<img src="/img/art/[^>]+>', html):
+                self.assertRegex(img, r'width="\d+" height="\d+"', path)
+                self.assertRegex(img, r'alt="[^"]{20,}"', path)
+            self.assertIn('type="image/avif"', html, path)
+
+
+if __name__ == "__main__":
+    unittest.main()
