@@ -277,7 +277,7 @@ async function measure(browser, url, dev) {
   return { lcp: m.lcp, cls: +m.cls.toFixed(3), kb: Math.round(bytes / 1024) };
 }
 async function perfBudget(browser) {
-  if (!BUDGETS) return 'NOT CHECKED: config/perf-budgets.json missing';
+  if (!BUDGETS) throw new Error('config/perf-budgets.json missing: the performance budget could not be checked');
   const over = [], seen = [];
   for (const [dev, cfg] of [['phone', BUDGETS.phone], ['desktop', BUDGETS.desktop]]) {
     for (const [p, b] of Object.entries(cfg.pages)) {
