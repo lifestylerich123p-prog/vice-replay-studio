@@ -4,7 +4,8 @@
     python -m studio.release site        # vicereplay-site    -> origin main (the live website)
 
 Order, and any failure stops everything after it (exit code 1, nothing pushed):
-  0. committed  no uncommitted code in vice-replay-studio (the tests must check what is pushed; Nov 29 lesson)
+  0. committed  no uncommitted code in vice-replay-studio (the tests must check what is pushed; Nov 29 lesson);
+               site: every built file in the site checkout is committed (Nov 30 lesson)
   1. sync      git pull --rebase (so the checks run on exactly what will be pushed)
   2. tests     the full test suite passes on the current code (studio.approvals; the site reuses a passing run
                on the same code from the last 36 h)
@@ -67,6 +68,19 @@ def committed(repo=ROOT):
     if dirty:
         return False, f"uncommitted code changes ({', '.join(dirty[:4])}{'...' if len(dirty) > 4 else ''}): commit them first, so the tests check what is pushed"
     return True, "no uncommitted code changes"
+
+
+def site_built_committed(repo=None):
+    """Nov 30 lesson (L-site-release-uncommitted): `release site` reported PASS + "push" while the freshly built pages
+    sat uncommitted in the site checkout, so nothing new went live. Every built file must be committed first."""
+    code, out = _run(["git", "status", "--porcelain"], repo or SITE)
+    if code:
+        return False, "git status failed in the site checkout"
+    dirty = [ln[3:] for ln in out.splitlines() if ln.strip()]
+    if dirty:
+        return False, (f"{len(dirty)} built file(s) not committed in the site checkout ({', '.join(dirty[:3])}"
+                       f"{'...' if len(dirty) > 3 else ''}): commit them ('Website: ...') first, or nothing new goes live")
+    return True, "every built file is committed"
 
 
 def tests(reuse=False):
@@ -153,7 +167,8 @@ def main(argv=None):
                  ("security", lambda: security(ROOT)), ("verify", lambda: verify_studio(ROOT))]
         ok = gate(steps, push(ROOT))
     elif target == "site":
-        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)),
+        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("site-committed", site_built_committed),
+                 ("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)),
                  ("security", lambda: security(SITE)), ("verify", verify_site)]
         ok = gate(steps, push(SITE))
     else:

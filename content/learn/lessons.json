@@ -652,6 +652,30 @@
    "measurement": "Spanish lines flagged LISTEN or BLOCK by python -m studio.pronounce_check per rendered Short (target 0 at upload); words heard wrong in published Spanish Shorts",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-site-release-uncommitted",
+   "date": "2026-11-30",
+   "areas": [
+    "website",
+    "publishing"
+   ],
+   "title": "Site release reported a push while built pages were uncommitted",
+   "what_happened": "Nov 30 8:25: python -m studio.release site printed PASS + push origin/main = 73f197a8 (the old HEAD) while 90 rebuilt files sat uncommitted in vicereplay-site; nothing new went live",
+   "expected": "release site refuses or publishes the new build",
+   "evidence": "git status in vicereplay-site after the release showed 90 modified/new files; HEAD unchanged",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "the gate's committed step only checks the studio repo; the site commit is a manual step in /publish-site"
+   },
+   "correction": "committed the build (31f0056) and re-ran release site",
+   "prevention": {
+    "kind": "gate",
+    "ref": "studio/release.py site_built_committed + tests/test_release_site.py"
+   },
+   "measurement": "release site stops at site-committed whenever the site checkout is dirty",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
