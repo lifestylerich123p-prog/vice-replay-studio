@@ -88,31 +88,33 @@
    }
   },
   {
-   "headline": "BUGGY · CHAPTER 2",
-   "headline_es": "BUGGY · CAP. 2",
-   "text": "The buggy: Paradise RV Park, from Chapter 2.",
-   "text_es": "El buggy: Paradise RV Park, desde el capítulo dos.",
+   "headline": "THE BUGGY",
+   "headline_es": "EL BUGGY",
+   "text": "According to guides, the buggy is at Paradise RV Park, from Chapter 2.",
+   "text_es": "Según las fuentes, el buggy está en Paradise RV Park, desde el capítulo dos.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Paradise RV Park",
     "label": "Dominator Buggy",
     "n": 1,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "reportedly: GTABase · GamesRadar · GameSpot"
    },
    "chart_es": {
     "type": "map",
     "at": "Paradise RV Park",
     "label": "Dominator Buggy",
     "n": 1,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "según GTABase · GamesRadar · GameSpot"
    }
   },
   {
-   "headline": "SQUALO · CHAPTER 4",
-   "headline_es": "SQUALO · CAP. 4",
-   "text": "The Squalo: a canal south of Washington Beach, Chapter 4.",
-   "text_es": "La Squalo: un canal al sur de Washington Beach, capítulo cuatro.",
+   "headline": "THE SQUALO",
+   "headline_es": "LA SQUALO",
+   "text": "Reportedly the Squalo is in a canal south of Washington Beach, Chapter 4.",
+   "text_es": "Según las fuentes, la Squalo está en un canal al sur de Washington Beach, capítulo cuatro.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -121,7 +123,8 @@
     "n": 2,
     "dx": -0.006,
     "dy": 0.014,
-    "side": "left"
+    "side": "left",
+    "src": "reportedly: GTABase · GamesRadar · GameSpot"
    },
    "chart_es": {
     "type": "map",
@@ -130,14 +133,15 @@
     "n": 2,
     "dx": -0.006,
     "dy": 0.014,
-    "side": "left"
+    "side": "left",
+    "src": "según GTABase · GamesRadar · GameSpot"
    }
   },
   {
-   "headline": "CHEETAH · CHAPTER 5",
-   "headline_es": "CHEETAH · CAP. 5",
-   "text": "The Cheetah: a garage on Tequesta Retreat, Chapter 5.",
-   "text_es": "El Cheetah: un garaje en Tequesta Retreat, capítulo cinco.",
+   "headline": "THE CHEETAH",
+   "headline_es": "EL CHEETAH",
+   "text": "And reportedly the Cheetah is in a garage on Tequesta Retreat, Chapter 5.",
+   "text_es": "Y según las fuentes, el Cheetah está en un garaje en Tequesta Retreat, capítulo cinco.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -145,7 +149,7 @@
     "label": "'95 Grotti Cheetah",
     "n": 3,
     "dy": -0.009,
-    "src": "GTABase · GamesRadar · Red Bull"
+    "src": "reportedly: GTABase · GamesRadar · GameSpot"
    },
    "chart_es": {
     "type": "map",
@@ -153,7 +157,7 @@
     "label": "Grotti Cheetah 95",
     "n": 3,
     "dy": -0.009,
-    "src": "GTABase · GamesRadar · Red Bull"
+    "src": "según GTABase · GamesRadar · GameSpot"
    }
   },
   {
@@ -188,10 +192,126 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger from the Nov 24 pins (3-4 guides each, search summaries); lines and map cards attributed; headlines no longer carry the chapter numbers.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 14,
  "cta": "SPOT #15 NEXT: FOLLOW",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
- "series_id": "gps"
+ "series_id": "gps",
+ "claims": [
+  {
+   "claim": "The Ultimate Edition Dominator Buggy is at Paradise RV Park from Chapter 2",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Paradise RV",
+    "Chapter 2",
+    "capítulo dos"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "buggy at Paradise RV Park",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "claim location, Chapter 2",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "buggy location",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The Squalo boat is in a canal south of Washington Beach, Chapter 4",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Washington Beach",
+    "Chapter 4",
+    "capítulo cuatro"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Squalo near Washington Beach",
+     "copies": null
+    },
+    {
+     "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Squalo location",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Squalo, Chapter 4",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Tequesta",
+    "Chapter 5",
+    "capítulo cinco"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Cheetah garage, Tequesta Retreat",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Cheetah location",
+     "copies": null
+    },
+    {
+     "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Cheetah, Chapter 5",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

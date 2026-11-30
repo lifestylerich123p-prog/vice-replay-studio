@@ -13,6 +13,12 @@
    "step": "episode",
    "message": "Backlog Dec 3: claims ledgers + attributed wording for gta6-ufo-where, gta6-ps5-pro-worth-it-buy, gta6-map-easter-eggs-filter",
    "files": 4
+  },
+  {
+   "at": "2026-11-30T10:21:24.381339+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 4-5: claims ledgers + attributed wording for gta6-mod-shops, gta6-ultimate-cars-where",
+   "files": 4
   }
  ],
  "files": {
@@ -22,6 +28,10 @@
   "episodes/gta6-comprar-casas-es.json": "42673be364c388d2d212961501c6b0e4be4ece31b343e368b9a5d838d074fe69",
   "episodes/gta6-map-easter-eggs-filter.json": "2e424ada9fb49cedbfc3effbc0e827f2b2625f8c41a59fbee8f6654f1940cefe",
   "episodes/gta6-ps5-pro-worth-it-buy.json": "cccd5c33e67c8170f17ad51c9b7368371c500b0fe457b1b18450ba220959b024",
-  "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98"
+  "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98",
+  "content/INDEX.md": "ced913c36f2994ae6270b74aeff449c4e23a5fac559f89d563297929a8b7bedf",
+  "content/learn/quota.json": "6f657aaca2ebaf5239a24de661e4c4410ee9a11836b283ddab80a7a69c8ccd4a",
+  "episodes/gta6-mod-shops.json": "a722132f7745ff622681db3cdc2c54d2e80c0ff3a34424c261c8a8a71e4c20d9",
+  "episodes/gta6-ultimate-cars-where.json": "351abe1d9b50c98fc7e521247fe83d6896c92364986129943d3cb34894e7a9fe"
  }
 }
