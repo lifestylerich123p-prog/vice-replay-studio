@@ -1,0 +1,30 @@
+# vicereplay.com uptime (owner Nov 30: lightweight scheduled checks, no AI session). Every 15 minutes: key pages, the
+# map scripts, sitemaps and robots.txt. A failure opens ONE issue labelled site-down (GitHub emails the owner); the
+# next passing run closes it. Read-only checks; the token can only read code and write issues.
+name: site-uptime
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: site-uptime
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio
+      - id: mon
+        continue-on-error: true
+        run: python3 -m studio.monitor --mode quick --out /tmp/monitor.json
+      - name: Open or close the site-down issue
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m studio.monitor --issue site-down --result /tmp/monitor.json

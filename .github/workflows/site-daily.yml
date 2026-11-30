@@ -1,0 +1,30 @@
+# vicereplay.com daily check (owner Nov 30): SSL days left, domain expiry (RDAP), sitemap/robots validity, broken
+# internal links and images on every sitemap page, EN/ES language pairs. Problems open ONE issue labelled
+# site-check; a clean run closes it. Read-only checks.
+name: site-daily
+on:
+  schedule:
+    - cron: "41 10 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: site-daily
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio
+      - id: mon
+        continue-on-error: true
+        run: python3 -m studio.monitor --mode daily --out /tmp/monitor.json
+      - name: Open or close the site-check issue
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m studio.monitor --issue site-check --result /tmp/monitor.json
