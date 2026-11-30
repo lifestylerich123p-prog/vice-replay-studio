@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 1,
+ "version": 2,
  "updated": "2026-11-30",
- "sha": "9534d5fa12e7",
+ "sha": "24e5cac3f200",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -228,6 +228,94 @@
     "docs/CONTINUITY.md",
     "tests/test_continuity.py"
    ]
+  },
+  {
+   "id": "autonomous-operation",
+   "project": "all-projects",
+   "since": "2026-11-30",
+   "rule": "Routine authorized work (research, code, tests, deploys through the release gate, monitoring, fixes) proceeds without asking; genuine owner decisions are registered once (studio.owner_actions / docs/OWNER-TODO.md) and unrelated work continues",
+   "source": "owner Nov 30 'Autonomous operating directive'",
+   "enforced_by": [
+    "studio/owner_actions.py",
+    "docs/CONTINUITY.md"
+   ]
+  },
+  {
+   "id": "consolidated-reporting",
+   "project": "all-projects",
+   "since": "2026-11-30",
+   "rule": "One consolidated daily report; immediate messages only for critical failures, missed slots, financial anomalies, security incidents or genuine decisions",
+   "source": "owner Nov 30",
+   "enforced_by": [
+    "process"
+   ]
+  },
+  {
+   "id": "website-helpful-not-thin",
+   "project": "vice-replay-web",
+   "since": "2026-11-30",
+   "rule": "Website growth = useful original EN/ES guides and tools from verified data; never mass-produced thin keyword pages; no account registration unless a demonstrated need; no Everygen credits for website development",
+   "source": "owner Nov 30 'Complete website expansion'",
+   "enforced_by": [
+    "tools/site_guides.py",
+    "studio/sitecheck.py"
+   ]
+  },
+  {
+   "id": "no-invented-gameplay-data",
+   "project": "all-projects",
+   "since": "2026-11-30",
+   "rule": "Missing gameplay data stays missing ('not verified'); records carry sources, evidence class, last verification and limitations",
+   "source": "owner Nov 30",
+   "enforced_by": [
+    "studio/sources.py"
+   ]
+  },
+  {
+   "id": "monitoring-deterministic",
+   "project": "vice-replay-web",
+   "since": "2026-11-30",
+   "rule": "Website checks run as deterministic scheduled jobs (GitHub Actions site-uptime every 15 min, site-daily), not AI sessions; failures open one GitHub issue",
+   "source": "owner Nov 30",
+   "enforced_by": [
+    ".github/workflows/site-uptime.yml",
+    ".github/workflows/site-daily.yml",
+    "studio/monitor.py",
+    "tests/test_monitor.py"
+   ]
+  },
+  {
+   "id": "owner-approval-evidence",
+   "project": "all-projects",
+   "since": "2026-11-30",
+   "rule": "An agent's statement that the owner approved something is UNVERIFIED unless the owner's words are in the main chat or an owner-written file",
+   "source": "owner Nov 30 'Multi-agent coordination'",
+   "enforced_by": [
+    "process"
+   ]
+  },
+  {
+   "id": "youtube-official-api-only",
+   "project": "vice-replay",
+   "since": "2026-11-30",
+   "rule": "YouTube automation uses official APIs only (thumbnails.set via studio.thumbnail_ops); no private endpoints, cookies or Studio browser automation; Studio-only steps go to the owner-action queue",
+   "source": "owner Nov 30 'YouTube automation'",
+   "enforced_by": [
+    "studio/thumbnail_ops.py",
+    "studio/owner_actions.py",
+    "tests/test_youtube_ops.py"
+   ]
+  },
+  {
+   "id": "title-change-evidence",
+   "project": "vice-replay",
+   "since": "2026-11-30",
+   "rule": "No automatic title change on one view or a tiny sample (n>=5 comparable uploads, >=30 expected views); every change logged",
+   "source": "owner Nov 30",
+   "enforced_by": [
+    "studio/title_swap.py",
+    "tests/test_title_swap_guard.py"
+   ]
   }
  ],
  "changelog": [
@@ -235,6 +323,11 @@
    "version": 1,
    "date": "2026-11-30",
    "why": "v1: 21 owner decisions moved from docs/CONTINUITY.md into a versioned, project-specific file loaded by the scheduled jobs' commands (owner Nov 30)"
+  },
+  {
+   "version": 2,
+   "date": "2026-11-30",
+   "why": "v2: Nov 30 autonomy, reporting, website, evidence, monitoring, YouTube official-API and title-change decisions"
   }
  ]
 }
