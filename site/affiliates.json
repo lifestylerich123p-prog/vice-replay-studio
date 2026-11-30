@@ -85,10 +85,11 @@
  "networks": {
   "rakuten": {
    "name": "Rakuten Advertising",
-   "publisher_account": "created by the owner Nov 29; login activation email received (link valid 48 h); status otherwise unverified (no access from the chat)",
-   "partnered_advertisers": "none verified",
-   "pending_applications": "none known (Newegg: NOT applied)",
-   "note": "an active publisher account does not mean any advertiser approved Vice Replay"
+   "publisher_account": "ACTIVE: owner activated the login and opened the Publisher Dashboard on Nov 30, 2026; profile 1 of 4 sections complete",
+   "partnered_advertisers": "none (no applications sent)",
+   "pending_applications": "none (Newegg: NOT applied; on hold)",
+   "note": "an active publisher account does not mean any advertiser approved Vice Replay; no advertiser terms accepted; applying, tax/payment forms and agreements are the owner's decisions",
+   "links_allowed": false
   },
   "impact": {
    "name": "Impact",

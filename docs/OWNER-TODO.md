@@ -7,17 +7,11 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 
 ## Do first (time-limited first, then traffic and revenue)
 
-### 1. Rakuten: activate the login BEFORE Tue Dec 1, 9:33 AM ET (link expires; time read from the link's own expiry)
-- **Email:** subject **"Activate your Rakuten Advertising Login"**, sender **Rakuten Advertising <noreply@rakutenadvertising.com>**,
-  received Sun Nov 29, 9:33 AM ET. In Gmail search: `from:noreply@rakutenadvertising.com subject:activate`.
-- **Safe steps:** before tapping "Activate Login", hover (desktop) or long-press (phone) it and check the address starts
-  with `https://auth.rakutenmarketing.com/` (Rakuten's sign-in; it returns you to publisher.rakutenadvertising.com).
-  Set a strong unique password and turn on two-step verification if offered. Don't reply to the email.
-- **Don't accept anything new:** only activate and look. Don't accept program or advertiser terms, don't apply to
-  advertisers (Newegg stays on hold), don't add payment details unless you decide to later.
-- **Then tell the main chat:** account status, any partnered/pending advertisers, tax form (W-9) status, payment method set or not.
-- If the link has already expired: sign in at publisher.rakutenadvertising.com and use its activation/password-reset
-  option; never ask anyone to send you a new link by email reply.
+### 1. ~~Rakuten: activate the login~~ DONE (owner, Nov 30)
+Login active, Publisher Dashboard opens, profile 1 of 4 complete. Nothing applied for or accepted. **Optional, your decision
+only:** finish the remaining profile sections (website/promotional methods, tax form, payment) when you want to; then
+look up the advertisers listed in content/research/2026-11-30/rakuten-advertisers.md and tell the main chat which you'd
+consider. We never apply or accept terms for you.
 
 ### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were
