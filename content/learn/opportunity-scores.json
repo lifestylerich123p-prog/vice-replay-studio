@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T19:51",
+ "at": "2026-11-30T18:07",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -13,14 +13,14 @@
   {
    "key": "vehicle-ownership",
    "lang": "en",
-   "score": 70,
+   "score": 69,
    "coverage_pct": 85,
-   "rank_value": 60,
+   "rank_value": 59,
    "gate": "READY",
    "factors": {
     "search": 0.5,
     "freshness": 1.0,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -31,14 +31,14 @@
   {
    "key": "safehouses",
    "lang": "en",
-   "score": 62,
+   "score": 64,
    "coverage_pct": 85,
-   "rank_value": 53,
+   "rank_value": 54,
    "gate": "READY",
    "factors": {
     "search": 0.45,
-    "freshness": 0.8,
-    "history": 0.53,
+    "freshness": 0.9,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -56,7 +56,7 @@
    "factors": {
     "search": 0.45,
     "freshness": 0.0,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -85,13 +85,13 @@
   {
    "key": "safehouses",
    "lang": "es",
-   "score": 78,
+   "score": 82,
    "coverage_pct": 40,
-   "rank_value": 31,
+   "rank_value": 33,
    "gate": "READY",
    "factors": {
     "search": null,
-    "freshness": 0.8,
+    "freshness": 0.9,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
@@ -121,15 +121,123 @@
   {
    "key": "map-scale",
    "lang": "en",
-   "score": 74,
+   "score": 73,
    "coverage_pct": 85,
-   "rank_value": 63,
+   "rank_value": 62,
    "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
    "factors": {
-    "search": 0.7,
+    "search": 0.68,
     "freshness": 1.0,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "lang": "en",
+   "score": 65,
+   "coverage_pct": 85,
+   "rank_value": 55,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": 0.42,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "bank-vault-how",
+   "lang": "en",
+   "score": 59,
+   "coverage_pct": 85,
+   "rank_value": 50,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": 0.5,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "en",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "miami-la-perle",
+   "lang": "en",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fast-travel-skip",
+   "lang": "en",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "radio-songs-list",
+   "lang": "en",
+   "score": 46,
+   "coverage_pct": 85,
+   "rank_value": 39,
+   "gate": "COVERED by gta6-bad-bunny-radio-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.7,
+    "freshness": 0.2,
+    "history": 0.5,
+    "usefulness": 0.5,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -139,14 +247,14 @@
   {
    "key": "clothing-stores",
    "lang": "en",
-   "score": 62,
+   "score": 64,
    "coverage_pct": 60,
-   "rank_value": 37,
+   "rank_value": 38,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.5,
-    "history": 0.53,
+    "freshness": 0.6,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -157,18 +265,72 @@
   {
    "key": "rare-outfits",
    "lang": "en",
-   "score": 62,
+   "score": 61,
    "coverage_pct": 60,
    "rank_value": 37,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.5,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "es",
+   "score": 88,
+   "coverage_pct": 40,
+   "rank_value": 35,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "miami-la-perle",
+   "lang": "es",
+   "score": 88,
+   "coverage_pct": 40,
+   "rank_value": 35,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fast-travel-skip",
+   "lang": "es",
+   "score": 88,
+   "coverage_pct": 40,
+   "rank_value": 35,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -191,6 +353,24 @@
    "explore": false
   },
   {
+   "key": "ocelot-jugular-where",
+   "lang": "es",
+   "score": 88,
+   "coverage_pct": 40,
+   "rank_value": 35,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "sharks",
    "lang": "en",
    "score": 72,
@@ -229,18 +409,54 @@
   {
    "key": "clothing-stores",
    "lang": "es",
-   "score": 66,
+   "score": 71,
    "coverage_pct": 40,
-   "rank_value": 26,
+   "rank_value": 28,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.5,
+    "freshness": 0.6,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "bank-vault-how",
+   "lang": "es",
+   "score": 69,
+   "coverage_pct": 40,
+   "rank_value": 28,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "tallaloko-knife",
+   "lang": "en",
+   "score": 45,
+   "coverage_pct": 60,
+   "rank_value": 27,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -265,32 +481,14 @@
   {
    "key": "map-legend-howto",
    "lang": "en",
-   "score": 43,
+   "score": 42,
    "coverage_pct": 60,
-   "rank_value": 26,
+   "rank_value": 25,
    "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
     "search": null,
     "freshness": 0.0,
-    "history": 0.53,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fishing-spots",
-   "lang": "en",
-   "score": 64,
-   "coverage_pct": 40,
-   "rank_value": 26,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -301,14 +499,14 @@
   {
    "key": "hunting-spots",
    "lang": "en",
-   "score": 43,
+   "score": 42,
    "coverage_pct": 60,
-   "rank_value": 26,
+   "rank_value": 25,
    "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.0,
-    "history": 0.53,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -317,34 +515,16 @@
    "explore": false
   },
   {
-   "key": "miami-la-perle",
-   "lang": "en",
-   "score": 64,
+   "key": "tallaloko-knife",
+   "lang": "es",
+   "score": 42,
    "coverage_pct": 40,
-   "rank_value": 26,
+   "rank_value": 17,
    "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
-    "freshness": null,
-    "history": 0.53,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "en",
-   "score": 64,
-   "coverage_pct": 40,
-   "rank_value": 26,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.53,
+    "freshness": 0.1,
+    "history": null,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -371,24 +551,6 @@
    "explore": false
   },
   {
-   "key": "fishing-spots",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "hunting-spots",
    "lang": "es",
    "score": 38,
@@ -407,35 +569,17 @@
    "explore": false
   },
   {
-   "key": "miami-la-perle",
+   "key": "radio-songs-list",
    "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "RESEARCH_REQUIRED (status research)",
+   "score": 29,
+   "coverage_pct": 40,
+   "rank_value": 12,
+   "gate": "COVERED by gta6-bad-bunny-radio-es (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": null,
+    "freshness": 0.2,
     "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "es",
-   "score": 75,
-   "coverage_pct": 20,
-   "rank_value": 15,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": null,
-    "usefulness": 1.0,
+    "usefulness": 0.5,
     "competition": null,
     "website": null,
     "monetization": 0.0
