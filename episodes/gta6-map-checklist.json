@@ -122,7 +122,7 @@
   {
    "claim": "Vice Replay's free interactive map tracks 40 spots, remembers the ones you mark as found in this browser (no account) and 'Next unfound' jumps to one you haven't found",
    "material": false,
-   "kind": "real-world",
+   "kind": "first-party",
    "keywords": [
     "trackable",
     "no account",
@@ -134,19 +134,21 @@
    "evidence": [
     {
      "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
-     "type": "guide",
+     "type": "first-party",
      "published": "2026-11-29",
      "checked": "direct",
      "supports": "our own page: 'Found: 0/40', Mark as found, Next unfound; progress saved with localStorage (js/vr-map.js)",
-     "copies": null
+     "copies": null,
+     "accessed": "2026-11-29"
     },
     {
      "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
-     "type": "guide",
+     "type": "first-party",
      "published": "2026-11-29",
-     "checked": "visual",
+     "checked": "direct",
      "supports": "Spanish page, same tracker: 'Encontrados: 0/40' (re-recorded Nov 29)",
-     "copies": null
+     "copies": null,
+     "accessed": "2026-11-29"
     }
    ]
   },

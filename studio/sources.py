@@ -23,6 +23,21 @@ Rules (evaluate()):
     video (BLOCKED) until it is cut or sourced;
   - wiki/community-only claims are "theory" at best: hedged wording, never stated as fact.
 
+Evidence classes (owner Nov 30, "first-party evidence ... approved as a concept, subject to implementation review and
+passing tests"): every claim is shown as ONE of official / first-party / gameplay-verified / corroborated / reported /
+disputed / unverified (evidence_class()):
+  - official: an authoritative page (Rockstar, platform holders) that we inspected ourselves (search summaries of an
+    official page don't count);
+  - first-party: evidence type "first-party" (our own site, repo, channel), valid ONLY for claims about our own products
+    ("kind": "first-party", e.g. "the map has 52 pins", "progress stays in your browser"); it never verifies a game fact;
+  - gameplay-verified: our own complete first-hand test record (first_hand_problems() empty);
+  - corroborated: 2+ independent sources, at least one read directly (same-origin repeats count once: independent());
+  - reported: 2+ independent non-fan outlets known only from search summaries (natural attribution required);
+  - disputed: sources contradict each other: a material disputed claim is held or cut; a non-material one must state
+    the uncertainty in every line;
+  - unverified: anything else (fan-only, one source, missing evidence): never publishable as a material claim, hedge or
+    not. Each evidence item should record "accessed" (date we read it) and the claim its "limitations" (advice).
+
     python -m studio.sources episodes/<slug>.json      # the ledger, verdict per claim, wording problems
 """
 import json
@@ -103,6 +118,15 @@ def verdict(c):
     for e in bad:  # owner Nov 29: an incomplete test record is no test at all
         probs.append("first-hand test record incomplete (not counted): " + "; ".join(first_hand_problems(e.get("test") or {})))
     ev = [e for e in ev if e not in bad]
+    fp = [e for e in ev if e.get("type") == "first-party"]
+    if fp and c.get("kind") != "first-party":
+        # owner Nov 30: "first-party verifies only our own products": never a game or real-world fact
+        probs.append("first-party evidence only verifies claims about our own products (\"kind\": \"first-party\"): not counted")
+        ev = [e for e in ev if e not in fp]
+    elif fp:
+        if not any(e.get("contradicts") for e in ev) and any(e.get("checked") in INSPECTED and e.get("url") for e in fp):
+            return "confirmed", "high", probs
+        probs.append("first-party claim needs our own page/file read directly (checked: direct) with its url")
     if any(e.get("type") == "first-hand" for e in ev) and not any(e.get("contradicts") for e in ev):
         return "confirmed", "high", probs  # we recorded it ourselves: platform, version, date, action, result, footage
     for e in ev:
@@ -149,6 +173,8 @@ def basis(c, status):
     conflicting information, unverified."""
     if status == "confirmed":
         ev = c.get("evidence") or []
+        if c.get("kind") == "first-party" and any(e.get("type") == "first-party" for e in ev):
+            return "first-party (our own product, read directly)"
         if any(OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official" for e in ev):
             return "official"
         if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):
@@ -157,6 +183,37 @@ def basis(c, status):
             return "gameplay footage reviewed (not our own test)"
         return "corroborated (one source read directly)" if c.get("kind") != "real-world" else "real-world fact, 2+ outlets"
     return BASIS.get(status, status)
+
+
+CLASSES = ("official", "first-party", "gameplay-verified", "corroborated", "reported", "disputed", "unverified")
+
+
+def evidence_class(c, status):
+    """The owner's Nov 30 evidence class for a claim (see the module doc)."""
+    if status == "conflicting":
+        return "disputed"
+    if status in ("theory", "unsupported"):
+        return "unverified"
+    if status == "reported":
+        return "reported"
+    ev = c.get("evidence") or []
+    if c.get("kind") == "first-party" and any(e.get("type") == "first-party" for e in ev):
+        return "first-party"
+    if any((OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official") and e.get("checked") in INSPECTED
+           for e in ev):
+        return "official"
+    if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):
+        return "gameplay-verified"
+    return "corroborated"
+
+
+def record_advice(c):
+    """Owner Nov 30: "Record URLs, access dates, evidence and limitations" (advice; the gate's rules are unchanged)."""
+    out = [f"evidence without an access date ('accessed'): {e.get('url', '?')}" for e in c.get("evidence") or []
+           if e.get("type") not in ("first-hand",) and not e.get("accessed")]
+    if c.get("material", True) and not c.get("limitations") and c.get("kind") != "first-party":
+        out.append("no 'limitations' recorded (what the sources don't show: version, platform, untested parts)")
+    return out
 
 
 def script_lines(ep):
@@ -191,7 +248,8 @@ def evaluate(ep):
     for c in ep.get("claims") or []:
         status, conf, probs = verdict(c)
         wp = wording_problems(ep, c)
-        rows.append({"claim": c.get("claim"), "status": status, "basis": basis(c, status), "confidence": conf,
+        rows.append({"claim": c.get("claim"), "status": status, "class": evidence_class(c, status),
+                     "basis": basis(c, status), "confidence": conf,
                      "inspected": sum(1 for e in c.get("evidence", []) if e.get("checked") in INSPECTED),
                      "independent": len(independent(c.get("evidence") or [])), "problems": probs + wp})
         if c.get("material", True) and status == "unsupported":
@@ -203,6 +261,9 @@ def evaluate(ep):
         elif probs or wp:
             (block if c.get("material", True) else advice).extend(f"{c.get('claim')!r}: {p}" for p in probs + wp)
         advice.extend(f"{c.get('claim')!r}: {n}" for n in ownership_notes(c.get("evidence")))
+        advice.extend(f"{c.get('claim')!r}: {n}" for n in record_advice(c))
+        if not c.get("material", True) and status == "conflicting" and not wp and c.get("wording") != "hedged":
+            advice.append(f"{c.get('claim')!r}: disputed: every line that states it must disclose the uncertainty")
     # Nov 29 (advanced-tracker correction): a claim a fact-check cut (content/learn/cut-claims.json) can't come back in
     # the narration, cards, titles OR descriptions (the old absolute was still in both descriptions)
     for where, t in public_text(ep):
@@ -344,7 +405,7 @@ def main(argv=None):
     if not r["claims"]:
         print("no claim ledger in this episode (\"claims\": [...]); see python -m studio.sources --help")
     for c in r["claims"]:
-        print(f"- {c['status'].upper():11} [{c['basis']}] conf {c['confidence']:6} {c['independent']} independent, "
+        print(f"- {c['class'].upper():17} {c['status']:11} [{c['basis']}] conf {c['confidence']:6} {c['independent']} independent, "
               f"{c['inspected']} inspected: {c['claim']}")
         for p in c["problems"]:
             print(f"    ! {p}")

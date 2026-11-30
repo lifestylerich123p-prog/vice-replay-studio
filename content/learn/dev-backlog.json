@@ -1,6 +1,6 @@
 {
  "_note": "Persistent prioritized development backlog (owner Nov 30: 'Maintain a persistent prioritized backlog and continue executing authorized work'). Scheduled work blocks take the first 'todo' item by priority, ship it through tests + studio.release, set status 'done' with the commit, and continue; 'blocked' items list why. Production (slots, wake-ups, 3:45/2:04/10:23/1:05 runs) always wins. Source of the website ranking: docs/WEBSITE-BACKLOG-2026-11-30.md.",
- "updated": "2026-11-30T13:37:59+00:00",
+ "updated": "2026-11-30T13:47:05+00:00",
  "done": [
   {
    "id": "site-monitor-http",
@@ -80,8 +80,17 @@
    "title": "Fact-check classes official/first-party/gameplay-verified/corroborated/reported/disputed/unverified; accessed + limitations required at stamp",
    "kind": "verification",
    "priority": 1,
-   "status": "todo",
-   "notes": "task #144; helper b574f35 is input"
+   "status": "done",
+   "notes": "task #144; helper b574f35 is input",
+   "done_at": "2026-11-30T13:47:05+00:00",
+   "record": {
+    "problem": "claims about our own products (map, tracker) had no valid evidence type and showed as 'unverified'; no single label per claim matching the owner's 7 classes",
+    "dev_time_min": 25,
+    "cost": "$0",
+    "verification": "studio.sources shows official / first-party / gameplay-verified / corroborated / reported / disputed / unverified per claim; first-party only for kind first-party (else not counted); official only when inspected; same-origin repeats count once; hedges never unblock; access-date + limitations advice; 9 tests + 42 existing ledger tests pass; map-checklist own-map claim retyped first-party",
+    "usage": "n/a (internal gate)",
+    "next": "the 2:04 AM re-checks add 'accessed' and 'limitations' as they refresh ledgers"
+   }
   },
   {
    "id": "unified-search",
