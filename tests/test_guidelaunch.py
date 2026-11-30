@@ -5,7 +5,7 @@ from studio import guidelaunch as gl
 
 WEB = {
     "2026-12-01": {"complete": True, "pages": {"/guides/x/": [5, 3]},
-                   "funnel": [["h", "/guides/x/", "vicereplay.com", "/", 2, 0],
+                   "funnel": [["h", "/guides/x/", "vicereplay.com", "/", 2, 0], ["h", "/guides/x/", "vicereplay.com", "/v/x-short/", 4, 0],
                               ["h", "/guides/gta-6-map-leonida-places/", "vicereplay.com", "/guides/x/", 1, 0]]},
     "2026-12-02": {"complete": False, "pages": {"/guides/x/": [9, 9]}},
 }
@@ -22,6 +22,7 @@ class GuideLaunchTest(unittest.TestCase):
         r = gl.evaluate(BATCH, WEB, None, dt.date(2026, 12, 2))[0]["checkpoints"]["24 h"]
         self.assertEqual(r["site"]["page_views"], 5)          # the partial Dec 2 day is never counted
         self.assertEqual(r["site"]["internal_arrivals"], 2)
+        self.assertEqual(r["site"]["from_video_links"], 4)     # video links are not internal navigation
         self.assertEqual(r["site"]["to_map_or_tracker"], 1)
         self.assertIn("not yet", r["search_28d"])             # no Search Console snapshot: lag, not zero
 

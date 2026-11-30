@@ -35,17 +35,19 @@ def page_window(web, path, first, last):
     days = _days(web, first, last)
     if not days:
         return None
-    pv = arr = internal = to_map = 0
+    pv = arr = internal = from_videos = to_map = 0
     for k in days:
         v = (web[k].get("pages") or {}).get(path) or [0, 0]
         pv, arr = pv + v[0], arr + v[1]
         for row in web[k].get("funnel") or []:
             _, dest, host, refpath = row[0], row[1], row[2], row[3]
-            if dest == path and host == "vicereplay.com" and refpath and refpath != path:
+            if dest == path and host == "vicereplay.com" and refpath.startswith("/v/"):
+                from_videos += row[4]   # our counted video/social links (/v/<topic>/); likely-human split: studio.webquality
+            elif dest == path and host == "vicereplay.com" and refpath and refpath != path:
                 internal += row[4]
             if refpath == path and ("map" in dest or "mapa" in dest or "progress" in dest or "progreso" in dest):
                 to_map += row[4]
-    return {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "to_map_or_tracker": to_map,
+    return {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
             "days": f"{days[0]}..{days[-1]}"}
 
 

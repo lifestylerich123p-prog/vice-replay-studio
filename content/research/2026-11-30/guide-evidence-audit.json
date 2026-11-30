@@ -1,0 +1,1528 @@
+[
+ {
+  "id": 1,
+  "priority_group": 1,
+  "claim": "GTA 6 is only on PS5 and Xbox Series X|S (no PS4, PC, Switch 2 or phone version)",
+  "pages": [
+   "donde-se-puede-jugar-gta-6",
+   "trucos-gta-6"
+  ],
+  "class": "official-direct",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI",
+    "publisher": "Rockstar Games",
+    "quote": "Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Platform badges list only 'PlayStation 5' and 'Xbox Series X|S' (same server HTML as /VI)",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [],
+  "independence": "Rockstar's own page (curl, HTTP 200, 2026-11-30). 'No PS4/PC/phone version' is by omission from the official platform list.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 2,
+  "priority_group": 1,
+  "claim": "No PlayStation cloud streaming has been announced for GTA 6",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI",
+    "publisher": "Rockstar Games",
+    "quote": "Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.giga.de/games/gta-6-auf-ps4-und-xbox-one-spielen-geht-das--01M75M937K0KFX8XRDJAX7W23X",
+    "publisher": "Giga",
+    "says": "not opened; summary: no PS4 version, no PlayStation cloud"
+   },
+   {
+    "url": "https://www.svg.com/2315770/gta-6-remote-play-explained-playstation-xbox-support/",
+    "publisher": "SVG",
+    "says": "summary: Sony hasn't announced a cloud option"
+   }
+  ],
+  "independence": "Negative claim; Rockstar's page names no PlayStation cloud. Worded as 'no se ha anunciado', which the evidence supports.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 3,
+  "priority_group": 1,
+  "claim": "Xbox One can play GTA 6 through Xbox Cloud Gaming, at Xbox Series S settings",
+  "pages": [
+   "donde-se-puede-jugar-gta-6",
+   "trucos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+    "publisher": "Xbox Wire",
+    "quote": "WebFetch: getaddrinfo ENOTFOUND news.xbox.com (host not allowed in this session)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+    "publisher": "Rockstar Newswire",
+    "quote": "curl HTTP 200: title 'Pre-Load Grand Theft Auto VI Now'; body loads from graph.rockstargames.com (curl: CONNECT 403); WebFetch: ENOTFOUND",
+    "ok": false,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/VI",
+    "publisher": "Rockstar Games",
+    "quote": "No cloud, Xbox One or Remote Play text anywhere in the /VI page HTML",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://gamingbolt.com/gta-6-supports-xbox-cloud-gaming-including-on-xbox-one-and-remote-play",
+    "publisher": "GamingBolt",
+    "says": "quotes Rockstar: 'available via XBOX Cloud Gaming on XBOX Series X|S and XBOX One consoles, utilizing XBOX Series S graphics settings'"
+   },
+   {
+    "url": "https://www.tweaktown.com/news/114599/rockstar-confirms-gta-6-playable-on-xbox-one-at-xbox-series-s-settings-via-cloud-gaming/index.html",
+    "publisher": "TweakTown",
+    "says": "same (headline)"
+   },
+   {
+    "url": "https://notebookcheck.net/GTA-6-comes-to-Xbox-One-via-cloud-gaming-but-PC-players-are-left-out.1447209.0.html",
+    "publisher": "Notebookcheck",
+    "says": "same; cites 'a new Xbox Wire announcement'"
+   },
+   {
+    "url": "https://www.keengamer.com/articles/news/gta-6-to-be-playable-on-xbox-one-through-cloud-gaming/",
+    "publisher": "Keengamer",
+    "says": "same"
+   }
+  ],
+  "independence": "Many outlets, but all relay one origin (Rockstar's Nov 10 Newswire post, whose existence and title we confirmed directly; its body is blocked). Consistent, no dissent, not read first-hand.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "En Xbox One, Rockstar dice que se juega por la nube (Xbox Cloud Gaming); en PS4 y PC, no."
+  },
+  "edits": [
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "En Xbox One se juega por la nube (Xbox Cloud Gaming); en PS4 y PC, no.",
+    "new": "En Xbox One, Rockstar dice que se juega por la nube (Xbox Cloud Gaming); en PS4 y PC, no."
+   },
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "En <b>Xbox One</b> sí se puede jugar, pero <b>por la nube</b> (Xbox Cloud Gaming) y comprando el juego.",
+    "new": "En <b>Xbox One</b> sí se puede jugar, pero <b>por la nube</b> (Xbox Cloud Gaming) y comprando el juego, según el anuncio de Rockstar del 10 de noviembre y medios como GameSpot."
+   },
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "<td>Xbox Cloud Gaming, con los gráficos de la Series S. Tienes que comprar el juego.</td>",
+    "new": "<td>Xbox Cloud Gaming, con los gráficos de la Series S, según el anuncio de Rockstar citado por la prensa. Tienes que comprar el juego.</td>"
+   },
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "Sí, pero solo por la nube: con Xbox Cloud Gaming,",
+    "new": "Sí, pero solo por la nube, según el anuncio de Rockstar del 10 de noviembre citado por la prensa: con Xbox Cloud Gaming,"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "priority_group": 1,
+  "claim": "You must buy the game to stream it; GTA 6 is not in Game Pass",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+    "publisher": "Xbox Wire",
+    "quote": "WebFetch: getaddrinfo ENOTFOUND news.xbox.com (host not allowed in this session)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches",
+    "publisher": "Windows Central",
+    "says": "summary: not in Game Pass; buy separately"
+   },
+   {
+    "url": "https://digitaltrends.com/gaming/gta-6-will-be-playable-on-xbox-one-and-lands-support-for-xbox-cloud-gaming",
+    "publisher": "Digital Trends",
+    "says": "summary: must own the game"
+   }
+  ],
+  "independence": "Windows Central is Future plc (same owner as PC Gamer/GamesRadar). Page sec1 and FAQ2 already attribute it (GameSpot, Windows Central, Digital Trends); the lede is covered by the #3 edit.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 5,
+  "priority_group": 1,
+  "claim": "Cloud streams only to Xbox consoles (not PC, phone or TV)",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+    "publisher": "Xbox Wire",
+    "quote": "WebFetch: getaddrinfo ENOTFOUND news.xbox.com (host not allowed in this session)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://godisageek.com/2026/10/xbox-denies-gta-vi-cloud-streaming/",
+    "publisher": "GodisaGeek",
+    "says": "Matthew Ball: 'will not be streaming exclusively or to PC'"
+   },
+   {
+    "url": "https://shacknews.com/article/150935/xbox-clarifies-that-cloud-gaming-will-not-allow-gta-6-to-be-streamed-on-pc",
+    "publisher": "Shacknews",
+    "says": "Xbox clarifies: no PC streaming"
+   },
+   {
+    "url": "https://www.dexerto.com/gta/xbox-confirms-gta-6-wont-stream-on-pc-3416221/",
+    "publisher": "Dexerto",
+    "says": "no PC streaming"
+   },
+   {
+    "url": "https://mp1st.com/news/gta-6-to-be-playable-on-pc-and-other-devices-via-xbox-cloud-gaming",
+    "publisher": "MP1st",
+    "says": "early (Oct) report: playable on PC via cloud; superseded"
+   }
+  ],
+  "independence": "Ball's quote covers PC only; phone/TV exclusion comes from outlet summaries (Notebookcheck, Windows Central). The page attributes all three devices to Ball, which the evidence doesn't show.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "<li><b>Solo en consolas Xbox:</b> Matthew Ball, de Xbox, dijo que GTA 6 no se transmitiría a PC (citado por GodisaGeek y Shacknews). Windows Central y otros medios dicen que la nube es solo para consolas Xbox, así que no cuentes con jugarlo por la nube en el celular o la tele.</li>"
+  },
+  "edits": [
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "<li><b>Solo en consolas Xbox:</b> según Matthew Ball, de Xbox (citado por GodisaGeek), y Windows Central, GTA 6 no se transmite a PC, celular ni tele por Xbox Cloud Gaming.</li>",
+    "new": "<li><b>Solo en consolas Xbox:</b> Matthew Ball, de Xbox, dijo que GTA 6 no se transmitiría a PC (citado por GodisaGeek y Shacknews). Windows Central y otros medios dicen que la nube es solo para consolas Xbox, así que no cuentes con jugarlo por la nube en el celular o la tele.</li>"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "priority_group": 1,
+  "claim": "Cloud hour caps / prices per Game Pass tier (not stated on the page)",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "conflicting",
+  "opened": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+    "publisher": "Xbox Wire",
+    "quote": "WebFetch: getaddrinfo ENOTFOUND news.xbox.com (host not allowed in this session)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.newsbytesapp.com/news/science/gta-6-will-be-available-on-xbox-cloud-gaming/story",
+    "publisher": "NewsBytes",
+    "says": "15/10/5 h by tier"
+   },
+   {
+    "url": "https://notebookcheck.net/GTA-6-comes-to-Xbox-One-via-cloud-gaming-but-PC-players-are-left-out.1447209.0.html",
+    "publisher": "Notebookcheck",
+    "says": "different tier figures"
+   }
+  ],
+  "independence": "Figures differ between outlets. The page already gives no numbers ('revísalo en la app de Xbox').",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 7,
+  "priority_group": 1,
+  "claim": "Remote Play is supported on PlayStation and Xbox (and works on Portal / PC / phone)",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+    "publisher": "Rockstar Newswire",
+    "quote": "curl HTTP 200: title 'Pre-Load Grand Theft Auto VI Now'; body loads from graph.rockstargames.com (curl: CONNECT 403); WebFetch: ENOTFOUND",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://gamingbolt.com/gta-6-supports-xbox-cloud-gaming-including-on-xbox-one-and-remote-play",
+    "publisher": "GamingBolt",
+    "says": "quotes Rockstar: 'GTA VI will also fully support Remote Play on PlayStation and XBOX'"
+   },
+   {
+    "url": "https://www.dexerto.com/gta/gta-6-confirms-xbox-cloud-gaming-support-but-pc-players-face-a-catch-3427015/",
+    "publisher": "Dexerto",
+    "says": "Rockstar hasn't specifically confirmed PC or handheld Remote Play"
+   },
+   {
+    "url": "https://www.player.one/gta-6-supports-remote-play-playstation-portal-phones-you-still-need-console-running-game-164541",
+    "publisher": "Player.one",
+    "says": "Remote Play on Portal and phones, console required"
+   }
+  ],
+  "independence": "Support itself: one origin (Rockstar Nov 10), quoted consistently. Devices: generic platform behaviour, not stated by Rockstar (Dexerto).",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "se transmite a otro aparato. Rockstar no dijo cuáles; en general, el Remote Play de PlayStation y Xbox funciona en el PlayStation Portal, en una PC o en un celular con la app de PS Remote Play o la app de Xbox."
+  },
+  "edits": [
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "se transmite a otro aparato, como el PlayStation Portal, una PC o un celular con la app de Remote Play o la app de Xbox.",
+    "new": "se transmite a otro aparato. Rockstar no dijo cuáles; en general, el Remote Play de PlayStation y Xbox funciona en el PlayStation Portal, en una PC o en un celular con la app de PS Remote Play o la app de Xbox."
+   },
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "Puedes jugar en el celular con Remote Play desde tu propia PS5 o Xbox Series, que Rockstar dice que es compatible.",
+    "new": "Rockstar dice que GTA 6 es compatible con Remote Play, así que puedes jugar en el celular desde tu propia PS5 o Xbox Series con la app de PS Remote Play o la app de Xbox."
+   },
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "Con Remote Play puedes verlo en una PC desde tu propia consola.",
+    "new": "Con Remote Play, que Rockstar confirma, puedes jugarlo en una PC desde tu propia consola con la app de PS Remote Play o la de Xbox."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "priority_group": 1,
+  "claim": "Page note says Xbox Wire quotes Rockstar's announcement; Xbox Wire URL listed as a source",
+  "pages": [
+   "donde-se-puede-jugar-gta-6"
+  ],
+  "class": "unconfirmed",
+  "opened": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+    "publisher": "Xbox Wire",
+    "quote": "WebFetch: getaddrinfo ENOTFOUND news.xbox.com (host not allowed in this session)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://notebookcheck.net/GTA-6-comes-to-Xbox-One-via-cloud-gaming-but-PC-players-are-left-out.1447209.0.html",
+    "publisher": "Notebookcheck",
+    "says": "mentions 'a new Xbox Wire announcement'"
+   }
+  ],
+  "independence": "No search today returned the news.xbox.com URL; the page was never opened by anyone. Also drop the Xbox Wire line from 'sources' until it is opened.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "tal como lo citan GameSpot, Windows Central y otros medios;"
+  },
+  "edits": [
+   {
+    "file": "site/guides/donde-se-puede-jugar-gta-6.json",
+    "lang": "es",
+    "old": "tal como lo citan Xbox Wire, GameSpot y otros medios;",
+    "new": "tal como lo citan GameSpot, Windows Central y otros medios;"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "priority_group": 2,
+  "claim": "Cheats work only after the main story; most (not all) also need their own challenge",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://support.rockstargames.com/",
+    "publisher": "Rockstar Support",
+    "quote": "curl: HTTP/2 stream INTERNAL_ERROR (no page)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html",
+    "publisher": "TweakTown",
+    "says": "headline: beat the story before using any"
+   },
+   {
+    "url": "https://www.dexerto.com/wikis/gta-6/cheat-codes/",
+    "publisher": "Dexerto",
+    "says": "$250,000 cheat: unlock = finish story"
+   },
+   {
+    "url": "https://alcasthq.com/?p=87523",
+    "publisher": "AlcastHQ",
+    "says": "61 cheats unlock after the story, each with its own challenge"
+   },
+   {
+    "url": "https://www.player.one/gta-6-has-61-cheats-players-must-finish-story-before-they-can-use-them-164534",
+    "publisher": "Player.one",
+    "says": "same"
+   }
+  ],
+  "independence": "Several publishers, consistent; none opened; no Rockstar statement (one summary: Rockstar's site and support say nothing on cheats). Internal inconsistency: lede says each cheat has a challenge, but the page's own table lists the $250,000 cheat as story-only.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "Pero, según las guías, <b>solo funcionan después de terminar la historia principal</b>, casi todos piden además su propio reto y, mientras usas uno, no puedes guardar ni ganar trofeos o logros (Rockstar no lo ha explicado)."
+  },
+  "edits": [
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "Pero <b>solo funcionan después de terminar la historia principal</b>, cada uno pide su propio reto, y mientras usas uno no puedes guardar ni ganar trofeos o logros.",
+    "new": "Pero, según las guías, <b>solo funcionan después de terminar la historia principal</b>, casi todos piden además su propio reto y, mientras usas uno, no puedes guardar ni ganar trofeos o logros (Rockstar no lo ha explicado)."
+   },
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "No. Los trucos se desbloquean después de los créditos, y casi todos piden además su propio reto.",
+    "new": "No, según las guías: los trucos se desbloquean después de los créditos, y casi todos piden además su propio reto."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "priority_group": 2,
+  "claim": "Activation: D-pad up opens the phone, hold L1 and press R1 (LB/RB), then the D-pad sequence",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.redbull.com/us-en/gta-6-cheat-codes",
+    "publisher": "Red Bull",
+    "says": "phone, D-pad only"
+   },
+   {
+    "url": "https://www.dexerto.com/wikis/gta-6/cheat-codes/",
+    "publisher": "Dexerto",
+    "says": "Up on D-pad, hold L1/LB, press R1/RB, enter code"
+   },
+   {
+    "url": "https://alcasthq.com/?p=87523",
+    "publisher": "AlcastHQ",
+    "says": "same sequence"
+   },
+   {
+    "url": "https://www.shacknews.com/article/151400/gta6-how-unlock-cheats",
+    "publisher": "Shacknews",
+    "says": "cited on page; not returned in today's searches"
+   }
+  ],
+  "independence": "3+ publishers agree, no dissent found, none opened, no official source. Section 0 is attributed; FAQ0 states it as fact.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "Según las guías (Shacknews, Insider Gaming, Red Bull): termina la historia principal y cumple el reto del truco. Luego abre el teléfono"
+  },
+  "edits": [
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "Termina la historia principal y cumple el reto del truco. Luego abre el teléfono",
+    "new": "Según las guías (Shacknews, Insider Gaming, Red Bull): termina la historia principal y cumple el reto del truco. Luego abre el teléfono"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "priority_group": 3,
+  "claim": "No saving while a cheat is active",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "conflicting",
+  "opened": [
+   {
+    "url": "https://support.rockstargames.com/",
+    "publisher": "Rockstar Support",
+    "quote": "curl: HTTP/2 stream INTERNAL_ERROR (no page)",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://beebom.com/do-cheats-disable-trophies-in-gta-6/",
+    "publisher": "Beebom",
+    "says": "saving blocked for the session"
+   },
+   {
+    "url": "https://www.slashgear.com/2322296/gta-6-cheat-code-for-250000-dollars-disables-session-save/",
+    "publisher": "SlashGear",
+    "says": "headline: cheat disables session save"
+   },
+   {
+    "url": "https://support.rockstargames.com/articles/4ewFY12QOE4O7V1uWDEekt/information-about-saving-and-achievements-while-using-gta-v-cheat-codes",
+    "publisher": "Rockstar Support (GTA V)",
+    "says": "GTA V precedent: saving allowed, achievements disabled (title/summary only)"
+   }
+  ],
+  "independence": "Most guides: no saving. One guide (per Nov 30 research): saving still works. Rockstar has said nothing for GTA 6.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "<li><b>No puedes guardar</b> mientras el truco está activo, según la mayoría de las guías.</li>"
+  },
+  "edits": [
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "<li><b>No puedes guardar</b> mientras el truco está activo.</li>",
+    "new": "<li><b>No puedes guardar</b> mientras el truco está activo, según la mayoría de las guías.</li>"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "priority_group": 3,
+  "claim": "Trophies/achievements off for the rest of the session; reload an earlier save (or restart) to get them back",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "conflicting",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/do-gta-6-cheats-turn-off-trophies-and-achievements/",
+    "publisher": "games.gg",
+    "says": "off for the session"
+   },
+   {
+    "url": "https://bloxodes.com/articles/gta-6-cheats-disable-trophies",
+    "publisher": "Bloxodes",
+    "says": "session"
+   },
+   {
+    "url": "https://www.ofzenandcomputing.com/do-gta-6-cheats-disable-trophies-and-achievements-answered/",
+    "publisher": "Of Zen and Computing",
+    "says": "one guide: block follows the save file"
+   }
+  ],
+  "independence": "All agree trophies go off; they disagree on duration (session vs save file). No official statement.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "<li><b>Los trofeos (PS5) y logros (Xbox) se apagan</b>: casi todas las guías dicen que solo en esa sesión, pero una dice que el bloqueo sigue a la partida guardada. Rockstar no lo ha explicado.</li>"
+  },
+  "edits": [
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "<li><b>Los trofeos (PS5) y logros (Xbox) se apagan</b> el resto de esa sesión.</li>",
+    "new": "<li><b>Los trofeos (PS5) y logros (Xbox) se apagan</b>: casi todas las guías dicen que solo en esa sesión, pero una dice que el bloqueo sigue a la partida guardada. Rockstar no lo ha explicado.</li>"
+   },
+   {
+    "file": "site/guides/trucos-gta-6.json",
+    "lang": "es",
+    "old": "Sí. Con un truco activo no puedes guardar y los trofeos o logros se apagan el resto de esa sesión. Carga una partida guardada antes del truco o reinicia el juego para recuperarlos.",
+    "new": "Según la mayoría de las guías, sí: con un truco activo no puedes guardar y los trofeos o logros se apagan, casi siempre solo en esa sesión. Rockstar no lo ha explicado. Guarda antes de usar trucos y, para recuperarlos, carga esa partida."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "priority_group": 4,
+  "claim": "$250,000 cheat money isn't kept (page: 'no cuentes con conservar ese dinero')",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.slashgear.com/2322296/gta-6-cheat-code-for-250000-dollars-disables-session-save/",
+    "publisher": "SlashGear",
+    "says": "'there's a catch': session save disabled"
+   },
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-money-cheat",
+    "publisher": "Mobalytics",
+    "says": "summary: cheat cash never carries over to a normal save"
+   },
+   {
+    "url": "https://www.theclick.gg/gta-6-money-cheat/",
+    "publisher": "TheClick",
+    "says": "progress after a cheat is lost on quit"
+   }
+  ],
+  "independence": "Consistent across guides; nobody says the money can be kept. The page's hedge matches the evidence.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 14,
+  "priority_group": 4,
+  "claim": "61 cheats in total",
+  "pages": [
+   "trucos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html",
+    "publisher": "TweakTown",
+    "says": "61"
+   },
+   {
+    "url": "https://www.ibtimes.com.au/gta-6-cheat-codes-how-unlock-use-cheats-1878899",
+    "publisher": "IBTimes",
+    "says": "61"
+   }
+  ],
+  "independence": "Attributed on the page ('según Red Bull, TweakTown e Insider Gaming').",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 15,
+  "priority_group": 5,
+  "claim": "Each bought garage adds one vehicle slot",
+  "pages": [
+   "comprar-casas-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://mobalytics.gg/gamebase/profile/mobalytics/guides/gta-6-garage-guide-locations-prices-and-vehicle-capacity",
+    "publisher": "Mobalytics",
+    "says": "each purchase adds one spot; pricier ones don't add capacity"
+   },
+   {
+    "url": "https://www.powerpyx.com/?p=370534",
+    "publisher": "PowerPyx",
+    "says": "each adds a single parking spot"
+   },
+   {
+    "url": "https://www.gtabase.com/gta-6/properties/store-n-bolt",
+    "publisher": "GTABase (fan DB)",
+    "says": "Store 'N' Bolt: 1 vehicle; Atlantic Court: 1"
+   },
+   {
+    "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414",
+    "publisher": "Xboxplay",
+    "says": "dissent: each garage stores one or two vehicles"
+   }
+  ],
+  "independence": "Majority of guides agree (Mobalytics, games.gg, PowerPyx, Bloxodes); one low-tier guide dissents; a story garage (Thompson Court) is reported at 2 spots. Capacity number = actionable: not enough to state flatly.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "<p>Según varias guías (Mobalytics, games.gg, PowerPyx), <b>cada garaje que compras suma un espacio</b> para un vehículo registrado, así que uno caro no guardaría más carros. Una guía habla de uno o dos, y no lo hemos comprobado en el juego."
+  },
+  "edits": [
+   {
+    "file": "site/guides/comprar-casas-gta-6.json",
+    "lang": "es",
+    "old": "<p>Según Mobalytics y games.gg, <b>cada garaje que compras suma un espacio</b> para un vehículo registrado: un garaje caro no guarda más carros, solo está en otra parte del mapa.",
+    "new": "<p>Según varias guías (Mobalytics, games.gg, PowerPyx), <b>cada garaje que compras suma un espacio</b> para un vehículo registrado, así que uno caro no guardaría más carros. Una guía habla de uno o dos, y no lo hemos comprobado en el juego."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "priority_group": 5,
+  "claim": "8 garages for sale through the Vice City Real Estate app, from Chapter 2 (after 'Daily Driver')",
+  "pages": [
+   "comprar-casas-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/",
+    "publisher": "games.gg",
+    "says": "app after Chapter 2 mission Daily Driver"
+   },
+   {
+    "url": "https://bloxodes.com/articles/gta-6-garage-prices",
+    "publisher": "Bloxodes",
+    "says": "same; 8 garages, $160,000 total"
+   },
+   {
+    "url": "https://beebom.com/gta-6-garage-locations/",
+    "publisher": "Beebom",
+    "says": "12 total = 8 purchasable + 4 story"
+   }
+  ],
+  "independence": "Consistent on 8 purchasable; totals differ (10 vs 12) but that's story garages. Lede and sec1 are hedged; FAQ1 isn't.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "Según las guías, desde el Capítulo 2, después de la misión Daily Driver, abres la app Vice City Real Estate del teléfono, eliges uno de los ocho garajes y lo pagas."
+  },
+  "edits": [
+   {
+    "file": "site/guides/comprar-casas-gta-6.json",
+    "lang": "es",
+    "old": "Desde el Capítulo 2, después de la misión Daily Driver, abre la app Vice City Real Estate del teléfono, elige uno de los ocho garajes y págalo.",
+    "new": "Según las guías, desde el Capítulo 2, después de la misión Daily Driver, abres la app Vice City Real Estate del teléfono, eliges uno de los ocho garajes y lo pagas."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "priority_group": 5,
+  "claim": "Garage prices: Mitchell Auto Center $4,000, 7th Avenue $12,000, Store 'N' Bolt $16,800, Atlantic Court $40,000",
+  "pages": [
+   "comprar-casas-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+    "publisher": "Mobalytics",
+    "says": "$4,000-$40,000"
+   },
+   {
+    "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414",
+    "publisher": "Xboxplay",
+    "says": "'Mitchel Auto Center' $4,000"
+   },
+   {
+    "url": "https://www.gtabase.com/gta-6/properties/7th-avenue-garage",
+    "publisher": "GTABase (fan DB)",
+    "says": "7th Avenue $12,000; Store 'N' Bolt $16,800"
+   }
+  ],
+  "independence": "Four prices agree across guides; other four garages differ (page already says 'revisa la app'). Spelling: Mobalytics/Xboxplay write 'Mitchel' with one L; check before the next edit.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 18,
+  "priority_group": 6,
+  "claim": "Outfits can be stored in the personal vehicle's trunk",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-clothing-stores",
+   "tiendas-de-ropa-gta-6",
+   "gta-6-masks"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://beebom.com/gta-6-car-trunk-mechanic-store-weapons-and-clothes/",
+    "publisher": "Beebom",
+    "says": "trunk stores weapons and clothes"
+   },
+   {
+    "url": "https://allthings.how/gta-6-trunk-storage-how-weapons-and-clothes-help-you-escape-the-cops/",
+    "publisher": "All Things How",
+    "says": "swap outfits at the trunk; doesn't instantly clear wanted level"
+   }
+  ],
+  "independence": "Consistent; all pages hedge it ('guides say').",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 19,
+  "priority_group": 6,
+  "claim": "How many outfits fit in the trunk (Game Rant 'up to 5')",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-clothing-stores"
+  ],
+  "class": "conflicting",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://gamerant.com/gta-6-how-to-store-outfits-in-car-vehicle/",
+    "publisher": "Game Rant",
+    "says": "up to 5 (per Nov 30 research)"
+   },
+   {
+    "url": "",
+    "publisher": "unnamed guide in a search summary",
+    "says": "5 per character = 10 total"
+   },
+   {
+    "url": "https://www.gtabase.com/vehicles/gta-6/",
+    "publisher": "GTABase",
+    "says": "no number"
+   }
+  ],
+  "independence": "5 per vehicle vs 5 per character; several give no number. Pages already say 'Game Rant says up to 5; guides differ'; ES page gives no number.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 20,
+  "priority_group": 6,
+  "claim": "How many outfits the wardrobe saves",
+  "pages": [
+   "gta-6-shopping-guide"
+  ],
+  "class": "conflicting",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.powerpyx.com/?p=371144",
+    "publisher": "PowerPyx",
+    "says": "save 15 favourite outfits"
+   },
+   {
+    "url": "https://game8.co/games/GTA-6/archives/638225",
+    "publisher": "Game8",
+    "says": "10 + current (per Nov 30 research)"
+   }
+  ],
+  "independence": "Pages give no number ('differs between guides'): correct.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 21,
+  "priority_group": 7,
+  "claim": "No houses, apartments or businesses for sale in story mode; only garages",
+  "pages": [
+   "comprar-casas-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Ultimate page lists 'Jason's Safehouse Vehicles' (a motorcycle and kayak), not a purchasable home; no property-buying text",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+    "publisher": "Bloxodes",
+    "says": "can't buy a house; only garages"
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+    "publisher": "VGC",
+    "says": "cited on page; not returned today"
+   },
+   {
+    "url": "https://gtabase.com/gta-6/properties/",
+    "publisher": "GTABase",
+    "says": "Rockstar hasn't confirmed a property system"
+   }
+  ],
+  "independence": "No source says you can buy houses; nothing official either way. Lede/FAQ are attributed; desc isn't.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": null,
+   "es": "Según las guías, en el modo historia de GTA 6 no se compran casas:"
+  },
+  "edits": [
+   {
+    "file": "site/guides/comprar-casas-gta-6.json",
+    "lang": "es",
+    "old": "En el modo historia de GTA 6 no se compran casas:",
+    "new": "Según las guías, en el modo historia de GTA 6 no se compran casas:"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "priority_group": 8,
+  "claim": "Vintage Vice City Pack: only with digital purchases by Nov 19 vs still sold as an add-on",
+  "pages": [
+   "tiendas-de-ropa-gta-6",
+   "comprar-casas-gta-6",
+   "gta-6-character-customization"
+  ],
+  "class": "conflicting",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "'Digital Add-On … Purchase this add-on to get unique benefits that flash back to when the neon burned brightest.' Button: 'Buy Add-On'. No price, no deadline.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://store.playstation.com/product/EP1004-PPSA01547_00-GTAVISTANDARD001",
+    "publisher": "PlayStation Store",
+    "quote": "not attempted: WebFetch could not resolve any host in this session",
+    "ok": false,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.technobezz.com/news/gta-6-vintage-vice-city-pack-deadline",
+    "publisher": "Technobezz",
+    "says": "included with digital purchases before 11:59:59 pm Nov 19; cites PS Store"
+   },
+   {
+    "url": "https://hypebeast.com/2026/6/everything-you-need-to-know-grand-theft-auto-gta-6-vi-pre-order-information-announcement",
+    "publisher": "Hypebeast",
+    "says": "also physical pre-orders while supplies last"
+   },
+   {
+    "url": "https://www.dexerto.com/wikis/gta-6/how-to-get-pre-order-bonuses/",
+    "publisher": "Dexerto",
+    "says": "pre-order any edition before Nov 20"
+   }
+  ],
+  "independence": "Official page (read) still sells it; press/store summaries (not opened) say a Nov 19 cutoff, and disagree on physical copies. Pages already state both sides and send readers to the console store.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 23,
+  "priority_group": 8,
+  "claim": "Vintage pack contents: Jason's pastel linen suit, Lucia's red sequin dress, '55 Vapid Stanier + Shore Court garage",
+  "pages": [
+   "tiendas-de-ropa-gta-6",
+   "comprar-casas-gta-6",
+   "gta-6-character-customization"
+  ],
+  "class": "official-direct",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Jason's effortlessly chic linen suit in vintage pastel … Lucia's red sequin mini dress and curls.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "store it in the Shore Court personal garage that's just a stone's throw from … Ocean Beach.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [],
+  "independence": "First-hand read of Rockstar's page.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 24,
+  "priority_group": 8,
+  "claim": "Ultimate-only shops: Stock 305, Electric Fang Tattoo (50+ FAILE designs), Sara's Unisex Salon, plus two mod shops",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-tattoo-shops",
+   "gta-6-character-customization",
+   "gta-6-clothing-stores",
+   "tiendas-de-ropa-gta-6",
+   "gta-6-masks"
+  ],
+  "class": "official-direct",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Stockyard's most iconic ink bar, with over 50 signature tattoos for both Jason and Lucia — all designed by the artist collective FAILE.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Stock 305 / Sara's Unisex Salon / Rideout Customs / One-Eyed Willie's: each 'Only open for business with the Ultimate Edition.'",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [],
+  "independence": "First-hand read. The 'two mod shops' are Rideout Customs and One-Eyed Willie's (Lake Leonida).",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 25,
+  "priority_group": 8,
+  "claim": "Paradise Garage (Watson Bay) and Shore Court (Ocean Beach) have a weapon locker and a place to deposit stolen goods to be fenced",
+  "pages": [
+   "comprar-casas-gta-6",
+   "gta-6-jewelry"
+  ],
+  "class": "official-direct",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "It features a weapon locker plus a secure place to deposit stolen goods to be fenced.",
+    "ok": true,
+    "accessed": "2026-11-30"
+   },
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "Conveniently store it at the Paradise Garage in Watson Bay ('67 Vapid Dominator Buggy)",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [],
+  "independence": "First-hand read.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 26,
+  "priority_group": 9,
+  "claim": "First mask is at Chuck's Tackle & Shot, east of Jason's house in Key Lento",
+  "pages": [
+   "gta-6-masks",
+   "tiendas-de-ropa-gta-6",
+   "gta-6-shopping-guide"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+    "publisher": "games.gg",
+    "says": "first mask: bandana at Chuck's Tackle & Shot, east of Jason's house"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+    "publisher": "PC Gamer",
+    "says": "cited on page; not returned today"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+    "publisher": "GamesRadar",
+    "says": "cited on page; not returned today"
+   }
+  ],
+  "independence": "PC Gamer and GamesRadar share an owner (Future plc): count once. Only games.gg came back today. ES page attributes it; EN masks lede doesn't.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "Guides agree your first face covering is at <b>Chuck's Tackle &amp; Shot</b>",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-masks.json",
+    "lang": "en",
+    "old": "Your first face covering is at <b>Chuck's Tackle &amp; Shot</b>",
+    "new": "Guides agree your first face covering is at <b>Chuck's Tackle &amp; Shot</b>"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "priority_group": 9,
+  "claim": "A mask doesn't clear/lower your wanted level",
+  "pages": [
+   "gta-6-masks",
+   "tiendas-de-ropa-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
+    "publisher": "GamesRadar",
+    "says": "police track face, clothes, car"
+   },
+   {
+    "url": "https://gmtreks.com/gta6/page/01M7Q1521K4RV2A6ZR9R09VP55",
+    "publisher": "gmtreks",
+    "says": "masks don't block clothing/vehicle/companion tracking"
+   },
+   {
+    "url": "https://allthings.how/gta-6-trunk-storage-how-weapons-and-clothes-help-you-escape-the-cops/",
+    "publisher": "All Things How",
+    "says": "outfit swap doesn't instantly clear wanted level"
+   }
+  ],
+  "independence": "No source says a mask lowers the level; none says it flatly can't. ES page hedges ('Rockstar no lo ha explicado'); EN FAQ answers 'No.'",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "Guides say no: it hides your face from witnesses, but police also track your clothes and car, so change those too. Rockstar hasn't explained it.",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-masks.json",
+    "lang": "en",
+    "old": "No. It hides your face from witnesses, but police also track your clothes and car, so change those too.",
+    "new": "Guides say no: it hides your face from witnesses, but police also track your clothes and car, so change those too. Rockstar hasn't explained it."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "priority_group": 9,
+  "claim": "Equip a mask: hold L1/LB for the wheel, Items tab",
+  "pages": [
+   "gta-6-masks",
+   "tiendas-de-ropa-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "publisher": "All Things How",
+    "says": "cited (Nov 30 research); not re-found today"
+   },
+   {
+    "url": "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+    "publisher": "Shacknews",
+    "says": "cited (Nov 30 research)"
+   }
+  ],
+  "independence": "Two publishers per earlier summaries; button press = actionable. ES attributes it; EN doesn't.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "<p>Guides say to hold <b>L1</b> (PS5) or <b>LB</b> (Xbox) for the wheel,",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-masks.json",
+    "lang": "en",
+    "old": "<p>Hold <b>L1</b> (PS5) or <b>LB</b> (Xbox) for the wheel,",
+    "new": "<p>Guides say to hold <b>L1</b> (PS5) or <b>LB</b> (Xbox) for the wheel,"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "priority_group": 9,
+  "claim": "Store counts: 67 clothing / 17 shoe stores",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-clothing-stores",
+   "gta-6-shoe-stores",
+   "tiendas-de-ropa-gta-6",
+   "tienda-de-zapatos-gta-6",
+   "gta-6-character-customization"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/",
+    "publisher": "PowerPyx",
+    "says": "67 clothing; 17 footwear"
+   },
+   {
+    "url": "https://gamertweak.com/where-to-buy-clothes-in-gta-6-all-clothing-stores/",
+    "publisher": "Gamertweak",
+    "says": "67 clothing; 17 footwear"
+   }
+  ],
+  "independence": "Two guide sites agree; GTABase fan map shows 77/14 (pages say so). Every page hedges ('guides count').",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 30,
+  "priority_group": 9,
+  "claim": "Store counts: 18 hair & beauty salons / 11 tattoo parlors",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-tattoo-shops",
+   "gta-6-character-customization"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-18-hair-salon-locations-and-hairstyles/",
+    "publisher": "Keengamer",
+    "says": "18 salons (title)"
+   },
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+    "publisher": "games.gg",
+    "says": "11 tattoo studios"
+   },
+   {
+    "url": "https://www.powerpyx.com/?p=371147",
+    "publisher": "PowerPyx",
+    "says": "11 (summary)"
+   }
+  ],
+  "independence": "11 parlors: 2 guides. 18 salons: thin (Keengamer title; one search found no source for 18). Hedged on every page.",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 31,
+  "priority_group": 9,
+  "claim": "WAiNK magazine scans unlock styles/tattoos; 79 Discovered Styles (13 / 15 / 17 / 34)",
+  "pages": [
+   "gta-6-character-customization",
+   "gta-6-tattoo-shops",
+   "gta-6-shopping-guide"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-all-collectibles",
+    "publisher": "Mobalytics",
+    "says": "79 Discovered Styles; 34 luxury watches; 45 magazine items scanned with WAiNK; labels 13/15 as Jason's/Lucia's magazine tattoos"
+   },
+   {
+    "url": "https://www.gamespot.com/articles/gta-6-magazine-styles-jason-lucia/",
+    "publisher": "GameSpot",
+    "says": "cited on page; not returned today"
+   },
+   {
+    "url": "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html",
+    "publisher": "Notebookcheck",
+    "says": "cited on page; not returned today"
+   }
+  ],
+  "independence": "Total 79 and 34 watches reproduced; the 13/15 groups are labelled 'styles' by us and 'tattoos' by today's summary. One other search found no support for hair/makeup unlocks. Keep the mechanism hedged, soften the breakdown.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "Guides count <b>79</b> Discovered Styles: 34 luxury watches plus 45 magazine finds (13 for Jason, 15 for Lucia and 17 tattoos), though they label the groups differently.",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-character-customization.json",
+    "lang": "en",
+    "old": "Guides count <b>79</b> Discovered Styles: 13 magazine styles for Jason, 15 for Lucia, 17 magazine tattoos and 34 luxury watches.",
+    "new": "Guides count <b>79</b> Discovered Styles: 34 luxury watches plus 45 magazine finds (13 for Jason, 15 for Lucia and 17 tattoos), though they label the groups differently."
+   },
+   {
+    "file": "site/guides/gta-6-character-customization.json",
+    "lang": "en",
+    "old": "Guides count 13 for Jason and 15 for Lucia.",
+    "new": "Guides count 13 magazine finds for Jason and 15 for Lucia so far."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "priority_group": 9,
+  "claim": "Grillz: five sets, about $1,260 to $22,000",
+  "pages": [
+   "gta-6-tattoo-shops",
+   "gta-6-jewelry"
+  ],
+  "class": "unconfirmed",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://meowdb.com/gta6/tattoos",
+    "publisher": "meowdb (fan DB)",
+    "says": "parlor menu has Tattoos / Piercings / Grillz tabs; no grillz prices"
+   },
+   {
+    "url": "https://gamerant.com/gta-6-grillz-teeth-jewelry-location/",
+    "publisher": "Game Rant",
+    "says": "cited (Nov 30 research); not found in 2 searches today"
+   }
+  ],
+  "independence": "Two targeted searches today found no GTA 6 grillz price. Price = actionable.",
+  "recommendation": "WITHHOLD",
+  "replacement": {
+   "en": "Guides list five grillz sets, from partial gold up to a full diamond set; check the parlor menu for the price.",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-tattoo-shops.json",
+    "lang": "en",
+    "old": "Grillz come in five sets, from about <b>$1,260</b> for partial gold to about <b>$22,000</b> for a full diamond set.",
+    "new": "Guides list five grillz sets, from partial gold up to a full diamond set; check the parlor menu for the price."
+   },
+   {
+    "file": "site/guides/gta-6-tattoo-shops.json",
+    "lang": "en",
+    "old": "Guides list five sets, from about $1,260 to about $22,000, sold at tattoo parlors.",
+    "new": "Guides list five sets sold at tattoo parlors, from partial gold to full diamond; check the parlor menu for current prices."
+   },
+   {
+    "file": "site/guides/gta-6-jewelry.json",
+    "lang": "en",
+    "old": "five sets from about $1,260 to about $22,000, according to guides.",
+    "new": "five sets, from partial gold to full diamond, according to guides; check the parlor menu for prices."
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "priority_group": 9,
+  "claim": "Tattoo removal costs about $250",
+  "pages": [
+   "gta-6-tattoo-shops"
+  ],
+  "class": "unconfirmed",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://allthings.how/gta-5-how-to-get-and-remove-tattoos-in-story-mode/",
+    "publisher": "All Things How",
+    "says": "GTA 5 (not 6): removal free"
+   },
+   {
+    "url": "https://game8.co/games/GTA-6/archives/640512",
+    "publisher": "Game8",
+    "says": "cited (Nov 30 research); not found today"
+   }
+  ],
+  "independence": "Nothing found for GTA 6 today; series precedent varies (free in GTA 5, $400 in San Andreas).",
+  "recommendation": "WITHHOLD",
+  "replacement": {
+   "en": "Game8 and Sportskeeda say you can remove a tattoo at a parlor; check the price in the parlor menu.",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-tattoo-shops.json",
+    "lang": "en",
+    "old": "Removing a tattoo costs about <b>$250</b> (Game8, Sportskeeda).",
+    "new": "Game8 and Sportskeeda say you can remove a tattoo at a parlor; check the price in the parlor menu."
+   },
+   {
+    "file": "site/guides/gta-6-tattoo-shops.json",
+    "lang": "en",
+    "old": "Yes, at a tattoo parlor, for about $250 each according to guides.",
+    "new": "Guides say yes, at a tattoo parlor; check the price in the parlor menu."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "priority_group": 9,
+  "claim": "Key Lento jewelry store name (The Siren's Chest vs Siren's Cove); $475 necklace",
+  "pages": [
+   "gta-6-jewelry"
+  ],
+  "class": "conflicting",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.powerpyx.com/?p=369732",
+    "publisher": "PowerPyx",
+    "says": "The Siren's Chest, southern Key Lento, next to the barbershop; $475"
+   },
+   {
+    "url": "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
+    "publisher": "GTABase",
+    "says": "$475; side mission"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/i-cant-believe-i-let-jason-spend-usd475-on-a-gold-plated-piece-of-tin-in-gta-6-but-its-such-a-boy-move-that-i-cant-even-be-angry/",
+    "publisher": "GamesRadar",
+    "says": "'Siren's Cove' (per Nov 30 research)"
+   }
+  ],
+  "independence": "$475 consistent. Name: today's summaries all say The Siren's Chest; the Cove reading rests on one earlier summary. Page gives both names: fine. Keep the engraving detail out (story).",
+  "recommendation": "KEEP",
+  "replacement": null,
+  "edits": []
+ },
+ {
+  "id": 35,
+  "priority_group": 9,
+  "claim": "Yasmani (Little Cuba, from Chapter 3) pays best for stolen jewelry, ahead of Tyrone; Dunk pays less",
+  "pages": [
+   "gta-6-jewelry"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+    "publisher": "games.gg",
+    "says": "Yasmani highest jewelry rating"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+    "publisher": "PC Gamer",
+    "says": "fence list"
+   },
+   {
+    "url": "https://bloxodes.com/articles/gta-6-best-fence-to-sell",
+    "publisher": "Bloxodes",
+    "says": "Dunk is the only other buyer above very low; Tyrone's jewelry rate absent in one table, 'medium' in another"
+   }
+  ],
+  "independence": "Yasmani-best: consistent. Tyrone's rank: guides disagree.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "once you meet him in Chapter 3; before that, Dunk in Port Gellhorn buys it for less (guides differ on where Tyrone ranks)",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-jewelry.json",
+    "lang": "en",
+    "old": "once you meet him in Chapter 3, ahead of Tyrone; before that, Dunk in Port Gellhorn buys it for less",
+    "new": "once you meet him in Chapter 3; before that, Dunk in Port Gellhorn buys it for less (guides differ on where Tyrone ranks)"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "priority_group": 10,
+  "claim": "Map UI path: Map > Style > filter (Footwear / Calzado, T-shirt icon)",
+  "pages": [
+   "gta-6-shopping-guide",
+   "gta-6-shoe-stores",
+   "tienda-de-zapatos-gta-6"
+  ],
+  "class": "search-summary-only",
+  "opened": [],
+  "search_summary": [
+   {
+    "url": "https://www.powerpyx.com/?p=371145",
+    "publisher": "PowerPyx",
+    "says": "Map > Style > Footwear (Nov 30 research)"
+   }
+  ],
+  "independence": "Guide-only, button path = actionable; no first-hand gameplay record in the repo.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "Guides say to open the map, pick <b>Style</b> (the T-shirt icon) and filter by store type.",
+   "es": "<p>Según las guías, abre el mapa del juego, elige <b>Estilo</b> y luego el filtro <b>Calzado</b>."
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-shopping-guide.json",
+    "lang": "en",
+    "old": "Open the map, pick <b>Style</b> (the T-shirt icon) and filter by store type.",
+    "new": "Guides say to open the map, pick <b>Style</b> (the T-shirt icon) and filter by store type."
+   },
+   {
+    "file": "site/guides/gta-6-shoe-stores.json",
+    "lang": "en",
+    "old": "<p>Open the in-game map, pick <b>Style</b>, then the <b>Footwear</b> filter.",
+    "new": "<p>Guides say to open the in-game map, pick <b>Style</b>, then the <b>Footwear</b> filter."
+   },
+   {
+    "file": "site/guides/tienda-de-zapatos-gta-6.json",
+    "lang": "es",
+    "old": "<p>Abre el mapa del juego, elige <b>Estilo</b> y luego el filtro <b>Calzado</b>.",
+    "new": "<p>Según las guías, abre el mapa del juego, elige <b>Estilo</b> y luego el filtro <b>Calzado</b>."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "priority_group": 10,
+  "claim": "Ultimate/pre-order outfits appear in the wardrobe automatically, some only in later chapters",
+  "pages": [
+   "gta-6-shopping-guide"
+  ],
+  "class": "search-summary-only",
+  "opened": [
+   {
+    "url": "https://www.rockstargames.com/VI/ultimate-edition",
+    "publisher": "Rockstar Games",
+    "quote": "No unlock timing on the official page",
+    "ok": true,
+    "accessed": "2026-11-30"
+   }
+  ],
+  "search_summary": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-ultimate-edition-how-to-claim-your-ultimate-edition-benefits-in-gta-6/",
+    "publisher": "VGC",
+    "says": "Vice City style pack from Chapter 4; Stock 305 from Chapter 1"
+   },
+   {
+    "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+    "publisher": "PowerPyx",
+    "says": "Chapter 5 (per Nov 30 research)"
+   }
+  ],
+  "independence": "Chapter disputed (4 vs 5); page says 'later chapters' but doesn't hedge the sentence.",
+  "recommendation": "QUALIFY",
+  "replacement": {
+   "en": "Guides say Ultimate Edition and pre-order outfits appear in your wardrobe on their own, some only in later chapters.",
+   "es": null
+  },
+  "edits": [
+   {
+    "file": "site/guides/gta-6-shopping-guide.json",
+    "lang": "en",
+    "old": "Ultimate Edition and pre-order outfits appear in your wardrobe on their own, some only in later chapters.",
+    "new": "Guides say Ultimate Edition and pre-order outfits appear in your wardrobe on their own, some only in later chapters."
+   },
+   {
+    "file": "site/guides/gta-6-shopping-guide.json",
+    "lang": "en",
+    "old": "Yes, store items cost in-game cash. Ultimate Edition and pre-order outfits turn up in your wardrobe instead.",
+    "new": "Yes, store items cost in-game cash. Guides say Ultimate Edition and pre-order outfits turn up in your wardrobe instead."
+   }
+  ]
+ }
+]

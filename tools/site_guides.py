@@ -12,7 +12,7 @@ import re as _re
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
-DEALS_CHECKED = "Nov 28"
+DEALS_CHECKED = "Nov 30"  # Nov 30: expired Black Friday/Cyber Monday offers removed; no typed deal prices left
 DEALS = [("🛍️ Amazon's full Black Friday sale", "Amazon's own deals page: see what is on sale today", "https://www.amazon.com/deals"),
          ("🎮 PS5 DualSense controller", "see today's price on Amazon", "PS5 DualSense wireless controller"),
          ("🎧 PlayStation Pulse Elite headset", "see today's price on Amazon", "PlayStation Pulse Elite wireless headset"),
