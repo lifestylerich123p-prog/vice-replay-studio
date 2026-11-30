@@ -13,19 +13,20 @@ import re as _re
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
 DEALS_CHECKED = "Nov 30"  # Nov 30: expired Black Friday/Cyber Monday offers removed; no typed deal prices left
-DEALS = [("🛍️ Amazon's full Black Friday sale", "Amazon's own deals page: see what is on sale today", "https://www.amazon.com/deals"),
-         ("🎮 PS5 DualSense controller", "see today's price on Amazon", "PS5 DualSense wireless controller"),
-         ("🎧 PlayStation Pulse Elite headset", "see today's price on Amazon", "PlayStation Pulse Elite wireless headset"),
-         ("💾 2 TB PS5 SSD with heatsink", "GTA 6 is 212 GB: the upgrade that fits", "PS5 compatible 2TB NVMe SSD with heatsink"),
+# Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
+# Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
+DEALS = [("🎮 PS5 DualSense controller", "see today's price on Amazon", "PS5 DualSense wireless controller"),
+         ("🎧 PlayStation PULSE wireless headset (PS5)", "see today's price on Amazon", "https://www.amazon.com/dp/B0HNMCHPBB"),
+         ("💾 PS5 SSD with heatsink: WD_BLACK SN850P 2 TB", "licensed for PS5; PlayStation says to clear at least 212 GB", "https://www.amazon.com/dp/B0C47ZX1WB"),
          ("🌴 GTA 6 for PS5", "see today's price on Amazon", "https://www.amazon.com/dp/B0H6K928WL"),
-         ("📦 Free 30-day Amazon Prime trial", "fast delivery on all of the above", "https://www.amazon.com/tryprimefree")]
+         ("📦 Free 30-day Amazon Prime trial", "fast delivery on eligible items", "https://www.amazon.com/tryprimefree")]
 
 
-def deals_html(heading="🔥 Black Friday deals on Amazon"):
+def deals_html(heading="🎮 GTA 6 gear on Amazon"):
     items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(t)}<small>{html.escape(sub)}</small><span aria-hidden="true">→</span></a>' for t, sub, q in DEALS)
     return (f'<div class="box"><h3>{heading}</h3><div class="btns">{items}</div><p class="sources" style="margin:10px 0 0">'
-            f'List reviewed {DEALS_CHECKED}: we don\'t quote prices or sale claims, Amazon shows today\'s price. Affiliate links: as an Amazon Associate we earn from qualifying '
-            f'purchases, at no extra cost to you. <a href="/guides/gta-6-black-friday/">All GTA 6 Black Friday deals</a></p></div>')
+            f'List reviewed {DEALS_CHECKED}: we don\'t quote prices or sale claims, Amazon shows today\'s price. Affiliate links: As an Amazon Associate I earn from qualifying '
+            f'purchases, at no extra cost to you. <a href="/guides/gta-6-deals/">What\'s real in GTA 6 deals</a></p></div>')
 
 
 def tag_amazon(doc):
@@ -426,8 +427,10 @@ def gearbox(items, intro="If you're short on space for the 212 GB install, these
     # Nov 29 affiliate audit: the disclosure sits ABOVE the links (it used to follow them)
     return f'<div class="box"><h3>Gear for GTA 6 (affiliate links)</h3><p class="sources" style="margin:0 0 8px">Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven\'t tested these products; check reviews and compatibility before you buy.</p><p>{intro}</p><div class="btns">{lis}</div><p class="sources" style="margin:10px 0 0"><a href="/gear/">All gear picks</a></p></div>'
 
-STORAGE = [("PS5 storage upgrade (2TB NVMe SSD with heatsink)", "PS5 compatible 2TB NVMe SSD with heatsink"),
-           ("Xbox Series X|S storage expansion card", "Xbox Series X S storage expansion card 2TB")]
+STORAGE = [("PS5 SSD with heatsink: WD_BLACK SN850P 2 TB (licensed for PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
+           ("Xbox Series X|S expansion card: SanDisk Optimus GX C50 2 TB (officially licensed)", "https://www.amazon.com/dp/B0H8YDQQKW")]
+# Nov 30: the two search queries returned unofficial adapters (Xbox) or a bot check (PS5); these listings were read
+# directly on amazon.com (in stock, sold by Amazon.com) and match PlayStation's M.2 rules / Xbox's expansion-card rule
 GAME = [("GTA 6 for PS5", "https://www.amazon.com/dp/B0H6K928WL"), ("GTA 6 for Xbox Series X|S", "https://www.amazon.com/dp/B0H6K49W6Y")]
 
 GEAR = [("PS5 DualSense controller", "PS5 DualSense controller"), ("Gaming headset (PS5 / Xbox)", "gaming headset PS5 Xbox")]
@@ -1386,8 +1389,8 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
-ES_GEAR = [("Más espacio para PS5: SSD NVMe de 2 TB con disipador", "PS5 compatible 2TB NVMe SSD with heatsink"),
-           ("Tarjeta de expansión para Xbox Series X|S", "Xbox Series X S storage expansion card 2TB"),
+ES_GEAR = [("Más espacio para PS5: SSD WD_BLACK SN850P de 2 TB con disipador (licenciado para PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
+           ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
            ("Control DualSense de PS5", "PS5 DualSense controller"),
            ("Audífonos gamer (PS5 / Xbox)", "gaming headset PS5 Xbox"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
@@ -1580,7 +1583,7 @@ page("es/acerca/", "Quiénes somos: así revisa Vice Replay las noticias de GTA 
 <h2>Cuando algo cambia</h2>
 <p>Actualizamos la página y su fecha; si una página vieja quedó desactualizada, ponemos una nota fechada arriba. ¿Viste un error? <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>
 <h2>Cómo se financia</h2>
-<p>Algunos enlaces son de afiliado de Amazon: como Asociado de Amazon ganamos con las compras que califican, sin costo extra para ti. Los patrocinios siempre se indican.</p>
+<p>Algunos enlaces son de afiliado de Amazon: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. Los patrocinios siempre se indican.</p>
 <h2>No oficial</h2>
 <p>Vice Replay es un proyecto de fans, no afiliado con Rockstar Games ni con Take-Two Interactive.</p>""",
      jsonld=[_ORG, {"@context": "https://schema.org", "@type": "AboutPage", "name": "Quiénes somos", "url": DOMAIN + "/es/acerca/"}], lang="es")
@@ -1772,7 +1775,7 @@ def refresh_home():
     doc = open(path).read()
     deals = "".join(f'\n    <li><a class="item big" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(t)}<span aria-hidden="true">→</span></a></li>'
                     for t, sub, q in DEALS)
-    deals_sec = (f'<section class="group" id="deals"><h2>🔥 Black Friday deals on Amazon</h2><p>Reviewed {DEALS_CHECKED} · no prices quoted, Amazon shows the current price · '
+    deals_sec = (f'<section class="group" id="deals"><h2>🎮 GTA 6 gear on Amazon</h2><p>Reviewed {DEALS_CHECKED} · no prices quoted, Amazon shows the current price · '
                  f'<a href="/guides/gta-6-deals/" style="color:#00e5d2">every real GTA 6 deal</a></p>'
                  '<p style="font-size:13px;opacity:.75">Affiliate links: As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>'
                  f'<ul class="links">{deals}\n  </ul></section>')  # Nov 29: disclosure before the links, Amazon's exact wording
