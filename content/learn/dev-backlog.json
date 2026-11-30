@@ -1,6 +1,6 @@
 {
  "_note": "Persistent prioritized development backlog (owner Nov 30: 'Maintain a persistent prioritized backlog and continue executing authorized work'). Scheduled work blocks take the first 'todo' item by priority, ship it through tests + studio.release, set status 'done' with the commit, and continue; 'blocked' items list why. Production (slots, wake-ups, 3:45/2:04/10:23/1:05 runs) always wins. Source of the website ranking: docs/WEBSITE-BACKLOG-2026-11-30.md.",
- "updated": "2026-11-30T14:55:12+00:00",
+ "updated": "2026-11-30T18:27:40+00:00",
  "done": [
   {
    "id": "site-monitor-http",
@@ -24,6 +24,30 @@
   }
  ],
  "items": [
+  {
+   "id": "shopping-cluster",
+   "kind": "content",
+   "priority": 1,
+   "status": "in_progress",
+   "title": "Shopping & customization cluster: verified research (shoes, clothes, rare outfits, jewelry, masks, accessories, customization, tattoos, unlock requirements, Jason vs Lucia clothing, shopping districts) -> EN guides + new (non-repetitive) Shorts + map pins + related videos",
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/shopping-cluster.md, drafts in content/drafts/guides/); evidence: shoe-store TikTok 24,051 views, 'gta 6 shoe store' 2,324 YouTube search views/28 d"
+  },
+  {
+   "id": "es-guides-week",
+   "kind": "content",
+   "priority": 1,
+   "status": "in_progress",
+   "title": "Spanish guides from Spanish demand: compatibilidad de consolas, cómo activar trucos, zapatos/máscaras, comprar casas y cocheras / guardar carros, + SEO check (canonical, hreflang, sitemap-es, internal links)",
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; research running Nov 30 (content/research/2026-11-30/es-demand-and-guides.md); 0 ES pages with Search Console impressions (not proof of non-indexing)"
+  },
+  {
+   "id": "guides-target-week",
+   "kind": "content",
+   "priority": 1,
+   "status": "todo",
+   "title": "5-10 useful new or substantially improved guides Nov 30-Dec 6 (shopping hub, rare outfits, vehicle ownership/registration, garages, safehouses/property, ES platform compatibility, ES cheats, gift guide + accessories refresh)",
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; no thin pages, no unsupported claims on cheats/platforms/property; internal links + map pins where they apply"
+  },
   {
    "id": "guide-map-video-links",
    "title": "Guide <-> map <-> video links: PIN_GUIDES into pin data, '📍 On the map' on guides that answer a spot",
@@ -81,6 +105,14 @@
    "notes": "owner Nov 30: mobile homepage looks good: preserve it; only existing features and data; no fictional stats, player counts, spots or features; stay within config/perf-budgets.json; reversible steps"
   },
   {
+   "id": "tracker-promo-v2",
+   "kind": "promotion",
+   "priority": 2,
+   "status": "todo",
+   "title": "Benefit-led tracker promotion (find the spots you haven't found yet, what's left per category, hide later-chapter spots, no account) with an answer-first opening; measure at 24 h/72 h/7 d",
+   "notes": "owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE'; diagnosis in content/learn/tiktok-learnings.md (promo full-watch 0.7% vs 12.7% for location answers)"
+  },
+  {
    "id": "helper-handoff",
    "title": "Helper handoff protocol in studio.runsafe + safe merge procedure",
    "kind": "process",
@@ -119,14 +151,6 @@
    "priority": 3,
    "status": "todo",
    "notes": "backlog #7"
-  },
-  {
-   "id": "business-outcomes-windows",
-   "title": "Baselines + 7/28/90-day windows: organic clicks, indexed pages, returning visitors (unavailable from Cloudflare = say so, never 0), search success, map interactions, tracker use, guide->map navigation, YouTube referrals, affiliate clicks/earnings, expenses",
-   "kind": "analytics",
-   "priority": 3,
-   "status": "todo",
-   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': 'Do not mistake development activity for business growth'"
   },
   {
    "id": "actions-usage-watch",
@@ -199,6 +223,23 @@
    "priority": 5,
    "status": "blocked",
    "notes": "no verified list in repo"
+  },
+  {
+   "id": "business-outcomes-windows",
+   "title": "Baselines + 7/28/90-day windows: organic clicks, indexed pages, returning visitors (unavailable from Cloudflare = say so, never 0), search success, map interactions, tracker use, guide->map navigation, YouTube referrals, affiliate clicks/earnings, expenses",
+   "kind": "analytics",
+   "priority": 1,
+   "status": "done",
+   "notes": "owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': 'Do not mistake development activity for business growth'; owner Nov 30 'GROWTH, CONTENT AND CONVERSION DIRECTIVE': separate EN/ES/TikTok/IG growth, website search + visits, guide + tracker engagement, affiliate (clicks/ordered/shipped/commissions/refunds by source and period), production costs, publishing consistency; consistent periods; automated traffic excluded where possible",
+   "done_at": "2026-11-30T18:27:40+00:00",
+   "record": {
+    "problem": "no single, consistent business baseline to judge growth against (technical tests were the main measurement)",
+    "dev_time_min": 20,
+    "cost": "$0",
+    "verification": "studio.outcomes now shows EN/ES channel growth, TikTok, Instagram, search, visits, guide engagement, tracker counts, affiliate (owner snapshot labelled), costs and verified publishing, each with source + window; --save stores daily snapshots in content/learn/business-baselines.json (baseline Nov 30) and reports the 7/28/90-day checkpoints; tests/test_outcomes_baselines.py",
+    "usage": "n/a (measurement)",
+    "next": "the 1 PM report runs python -m studio.outcomes --save daily; compare at Dec 7, Dec 28, Feb 28"
+   }
   },
   {
    "id": "privacy-counts-6-to-11",

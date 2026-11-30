@@ -1,0 +1,75 @@
+{
+ "_note": "studio.outcomes --save; baseline = 2026-11-30",
+ "snapshots": {
+  "2026-11-30": {
+   "English channel growth": {
+    "value": "15 subscribers; views 24 h 1328, 7 d 7740; total 45070; median views per public Short (48 h+) 308.0",
+    "source": "studio.growth (2026-11-30T18:07+00:00)"
+   },
+   "Spanish channel growth": {
+    "value": "0 subscribers; views 24 h unavailable, 7 d unavailable; total 115; median views per public Short (48 h+) 1",
+    "source": "studio.growth (2026-11-30T18:07+00:00)"
+   },
+   "TikTok": {
+    "value": "15 videos in the snapshot; top views 24051; new followers (listed videos, 30 d) 13",
+    "source": "tiktok-2026-11-30.json"
+   },
+   "Instagram": {
+    "value": "50 posts; median likes 8; views/reach unavailable",
+    "source": "studio.ig_stats"
+   },
+   "Organic search": {
+    "value": "25 clicks / 558 impressions (Nov 22-28); Spanish pages with impressions (28 d): 0",
+    "source": "searchconsole-2026-11-30.json"
+   },
+   "Visits (arrivals)": {
+    "value": "141 visits, 220 page views (2026-11-23..2026-11-29 ET)",
+    "source": "Cloudflare Web Analytics, complete ET days"
+   },
+   "Guide engagement": {
+    "value": "guide page views 87 EN / 8 ES (2026-11-23..2026-11-29)",
+    "source": "Cloudflare, complete ET days"
+   },
+   "Referrals": {
+    "value": "Direct / none 65, Google 46, Instagram 17, Facebook 12, YouTube 1",
+    "source": "Cloudflare referrer groups"
+   },
+   "Spanish page views": {
+    "value": 18,
+    "source": "Cloudflare, /es/ paths"
+   },
+   "Tracker interactions": {
+    "value": "0 counted (window starts before counting began: partial)",
+    "source": "feature counts /e/<name>/ (live since Nov 29 ~5:55 PM ET)"
+   },
+   "Affiliate clicks -> orders -> commissions": {
+    "value": "40 clicks, 1 ordered, 0 shipped, $0.0",
+    "source": "owner dashboard snapshot 2026-11-29 (November 2026 to date (Summary for This Month; the last-30-days box also shows $0.00 commissions, $0.00 bounties, 40 clicks))"
+   },
+   "Subscriber conversion": {
+    "value": "median subs per 1,000 engaged views per Short (studio.growth): EN 0.0, ES 0.0",
+    "source": "studio.growth audit (matched ages)"
+   },
+   "First-pass quality": {
+    "value": "12/19 (63%) approved items never hit a quality hold (quality holds: QA 2, title doesn't start with GTA 6 2, gta6-mask-where-short-es.mp4 1)",
+    "source": "approvals.json history"
+   },
+   "Corrections after production": {
+    "value": "21 claims cut after production (content/learn/cut-claims.json)",
+    "source": "cut-claims.json"
+   },
+   "Repeated errors": {
+    "value": "1 lessons repeated (L-walkthrough-blind-qa); recurrence rate 0/1 (0%) of lessons 7+ days old recurred; 28 newer not counted",
+    "source": "lessons.json"
+   },
+   "Operating costs": {
+    "value": "Everygen: 56 credits VERIFIED (provider reading 2026-11-30T08:14:58Z, 56 purchased + 0 plan) / Shared ledger (all projects): today 0, this month 28 credits; 6 p",
+    "source": "studio.credits (verified balance or UNVERIFIED)"
+   },
+   "Published content consistency": {
+    "value": "youtube-en 2, youtube-es 2 verified public since 2026-11-23 (slots: 2 a day per channel = up to 14 each)",
+    "source": "publish-verify.jsonl (YouTube status read back)"
+   }
+  }
+ }
+}

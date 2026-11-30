@@ -4,6 +4,8 @@ commissions, first-pass quality, operating costs, repeated errors).
 
     python -m studio.outcomes          # the scorecard; every row names its source and window
     python -m studio.outcomes --json
+    python -m studio.outcomes --save   # also stores today's snapshot in content/learn/business-baselines.json and
+                                       # shows the change vs the Nov 30 baseline at 7 / 28 / 90 days when reached
 
 Nothing here is new measurement: it reads what the other tools already store (Search Console snapshots, Cloudflare
 daily store, feature counts, growth audit, Associates import/snapshot, approvals, credits, lessons). A row that can't
@@ -78,8 +80,74 @@ def visits_and_referrals():
     ]
 
 
+def channel_growth(lang):
+    g = json.loads((LEARN / "growth-audit.json").read_text())[lang]
+    med = (g.get("medians") or {}).get("views")
+    name = "English channel" if lang == "en" else "Spanish channel"
+    return _row(f"{name} growth",
+                f"{g.get('subscribers', NA)} subscribers; views 24 h {g.get('views_24h') if g.get('views_24h') is not None else NA}, "
+                f"7 d {g.get('views_7d') if g.get('views_7d') is not None else NA}; total {g.get('total_views', NA)}; "
+                f"median views per public Short (48 h+) {med if med is not None else NA}",
+                f"studio.growth ({g.get('at', '?')})", "YouTube Data/Analytics API; views are views, not people")
+
+
+def tiktok_growth():
+    snaps = sorted(LEARN.glob("tiktok-*.json"))
+    if not snaps:
+        return _row("TikTok", NA, "Windsor tiktok_organic", "no snapshot saved yet")
+    d = json.loads(snaps[-1].read_text())
+    rows = d.get("rows") or []
+    views = [r[2] for r in rows if isinstance(r, list) and len(r) > 2]
+    fol = d.get("total_new_followers_30d_listed")
+    return _row("TikTok", f"{len(rows)} videos in the snapshot; top views {max(views) if views else NA}; "
+                f"new followers (listed videos, 30 d) {fol if fol is not None else NA}",
+                snaps[-1].name, "comments/shares/saves/profile visits: unavailable through the connector")
+
+
+def instagram_growth():
+    d = json.loads((LEARN / "ig-stats.json").read_text())
+    likes = sorted(r.get("likes") or 0 for r in d)
+    return _row("Instagram", f"{len(d)} posts; median likes {likes[len(likes) // 2] if likes else NA}; views/reach {NA}",
+                "studio.ig_stats", "views and reach need the instagram_manage_insights permission (not granted)")
+
+
+def guide_engagement(days=7):
+    w = json.loads((LEARN / "web-daily.json").read_text())["days"]
+    done = sorted(k for k, v in w.items() if v.get("complete"))[-days:]
+    en = es = 0
+    for k in done:
+        for path, n in (w[k].get("pages") or {}).items():
+            n = n[0] if isinstance(n, list) else n
+            if path.startswith("/es/guias/"):
+                es += n
+            elif path.startswith("/guides/"):
+                en += n
+    return _row("Guide engagement", f"guide page views {en} EN / {es} ES ({done[0] if done else '?'}..{done[-1] if done else '?'})",
+                "Cloudflare, complete ET days", "page views incl. owner/test visits; not people")
+
+
+def publishing_consistency(days=7):
+    import datetime as dt
+    since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    rows = [json.loads(x) for x in (LEARN / "publish-verify.jsonl").read_text().splitlines() if x.strip()]
+    first = min((str(r.get("at", ""))[:10] for r in rows if r.get("at")), default="?")
+    pub = {}
+    for r in rows:
+        if r.get("result") == "PUBLIC" and str(r.get("slot", ""))[:10] >= since:
+            pub.setdefault(r["platform"], set()).add(r["video"])
+    return _row("Published content consistency",
+                ", ".join(f"{k} {len(v)}" for k, v in sorted(pub.items())) + f" verified public since {since} "
+                f"(slots: 2 a day per channel = up to {2 * days} each)",
+                "publish-verify.jsonl (YouTube status read back)",
+                f"verification log starts {first}: earlier days are not counted (unavailable, not zero); "
+                "owner-posted videos not counted")
+
+
 def scorecard():
-    rows = [_safe("Organic search", "Search Console", organic_search)]
+    rows = [_safe("English channel growth", "studio.growth", lambda: channel_growth("en")),
+            _safe("Spanish channel growth", "studio.growth", lambda: channel_growth("es")),
+            _safe("TikTok", "Windsor", tiktok_growth), _safe("Instagram", "studio.ig_stats", instagram_growth),
+            _safe("Organic search", "Search Console", organic_search)]
     r = _safe("Visits", "Cloudflare", visits_and_referrals)
     rows += r if isinstance(r, list) else [r]
     m = lessons.metrics()
@@ -91,14 +159,40 @@ def scorecard():
         _row("Operating costs", m["operating_costs"], "studio.credits (verified balance or UNVERIFIED)",
              "development spend authorised: $0"),
     ]
+    rows.insert(rows.index(next(r for r in rows if r["outcome"].startswith("Visits"))) + 1 if any(
+        r["outcome"].startswith("Visits") for r in rows) else len(rows), _safe("Guide engagement", "Cloudflare", guide_engagement))
+    rows.append(_safe("Published content consistency", "publish-verify.jsonl", publishing_consistency))
     return rows
+
+
+BASELINES = LEARN / "business-baselines.json"
+BASELINE_DAY = "2026-11-30"   # owner Nov 30: baselines, then 7 / 28 / 90-day comparisons
+
+
+def save(rows, today=None, path=None):
+    """Stores today's scorecard (one snapshot per day) and returns the checkpoints reached vs the baseline."""
+    import datetime as dt
+    path = Path(path or BASELINES)
+    today = today or dt.date.today().isoformat()
+    d = json.loads(path.read_text()) if path.exists() else {"_note": "studio.outcomes --save; baseline = " + BASELINE_DAY,
+                                                             "snapshots": {}}
+    d["snapshots"][today] = {r["outcome"]: {"value": r["value"], "source": r["source"]} for r in rows}
+    path.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
+    base = dt.date.fromisoformat(BASELINE_DAY)
+    age = (dt.date.fromisoformat(today) - base).days
+    return [n for n in (7, 28, 90) if age >= n and (base + dt.timedelta(days=n)).isoformat() in d["snapshots"]]
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--save", action="store_true")
     a = ap.parse_args(argv)
     rows = scorecard()
+    if a.save:
+        reached = save(rows)
+        print(f"saved to {BASELINES.name}; checkpoints reached vs the {BASELINE_DAY} baseline: "
+              f"{', '.join(f'{n} d' for n in reached) or 'none yet'}")
     if a.json:
         print(json.dumps(rows, indent=1, ensure_ascii=False))
         return 0
