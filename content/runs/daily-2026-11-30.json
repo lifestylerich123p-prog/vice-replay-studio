@@ -1,0 +1,81 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-11-30",
+ "checkpoints": [
+  {
+   "at": "2026-11-30T10:17:06.852157+00:00",
+   "step": "episode",
+   "message": "New Short (proposal es-comprar-casas, produce_on Nov 30): episodes/gta6-comprar-casas-es.json with claims ledger + pronunciation check",
+   "files": 4
+  },
+  {
+   "at": "2026-11-30T10:20:31.226521+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 3: claims ledgers + attributed wording for gta6-ufo-where, gta6-ps5-pro-worth-it-buy, gta6-map-easter-eggs-filter",
+   "files": 4
+  },
+  {
+   "at": "2026-11-30T10:21:24.381339+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 4-5: claims ledgers + attributed wording for gta6-mod-shops, gta6-ultimate-cars-where",
+   "files": 4
+  },
+  {
+   "at": "2026-11-30T10:25:12.433177+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 5-6: claims ledgers + attributed wording for gta6-black-panther-where, gta6-early-helicopter, gta6-alligators-where",
+   "files": 8
+  },
+  {
+   "at": "2026-11-30T10:25:35.931915+00:00",
+   "step": "render",
+   "message": "New Short rendered: gta6-comprar-casas-es (ES, QA 0 blockers) + bookings",
+   "files": 1
+  },
+  {
+   "at": "2026-11-30T10:40:12.725558+00:00",
+   "step": "render",
+   "message": "Renders: gta6-ufo-where, gta6-ps5-pro-worth-it-buy, gta6-mod-shops, gta6-ultimate-cars-where re-rendered after the claims pass (QA 0 blockers)",
+   "files": 2
+  },
+  {
+   "at": "2026-11-30T10:54:38.362769+00:00",
+   "step": "render",
+   "message": "Renders: gta6-black-panther-where, gta6-early-helicopter, gta6-alligators-where re-rendered after the claims pass (QA 0 blockers)",
+   "files": 2
+  },
+  {
+   "at": "2026-11-30T10:54:41.143871+00:00",
+   "step": "report",
+   "message": "Daily run report",
+   "files": 0
+  },
+  {
+   "at": "2026-11-30T11:18:03.573634+00:00",
+   "step": "report",
+   "message": "studio.sources: first-party evidence (owner Nov 30 claim_gate) passes only for scope own_product, read directly; otherwise not counted / blocks; map-filter claims retyped; tests/test_sources_first_party.py",
+   "files": 3
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "d3b061170357fe95eca60430ceed4023e72dba4940731b34dc9596792b70f870",
+  "content/learn/backlog-demand.json": "c957afa668a2c95fc70d9d01ad54e7addecbc493caf9d859c26fed633a493a75",
+  "content/learn/pronounce-cache.json": "478471e1d3bac272200b538140b09364b644740d38f126df5af847fd48e5f44f",
+  "episodes/gta6-comprar-casas-es.json": "4afe1d5cde77a1700b5a4126f3b5d295417bef3b4a4e9baf51faefed7360edfe",
+  "episodes/gta6-map-easter-eggs-filter.json": "1232415da35882f6e2fc0ec960387bf60efaa3486845de9fcd8d8939dfa80b21",
+  "episodes/gta6-ps5-pro-worth-it-buy.json": "cccd5c33e67c8170f17ad51c9b7368371c500b0fe457b1b18450ba220959b024",
+  "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98",
+  "content/INDEX.md": "ced913c36f2994ae6270b74aeff449c4e23a5fac559f89d563297929a8b7bedf",
+  "content/learn/quota.json": "81f79da0d36e71e77f8165ce3d4a9ff2f596964c74f92b6f4cd679ce8cea58a2",
+  "episodes/gta6-mod-shops.json": "a722132f7745ff622681db3cdc2c54d2e80c0ff3a34424c261c8a8a71e4c20d9",
+  "episodes/gta6-ultimate-cars-where.json": "351abe1d9b50c98fc7e521247fe83d6896c92364986129943d3cb34894e7a9fe",
+  "content/learn/topic-backlog.json": "a5ce64bc51c120ae21d7c575de6ac65c2a59f682bf414819ad03b22998bdbd69",
+  "database/vice.db": "dc85042a9c3cb06bec9e9e8eb03d09f1d1c34eb50a432fc03ea9c3416637342b",
+  "episodes/gta6-alligators-where.json": "c3ba5b89d891b56aeac2a4044851f5c9160ea3d8dfd3b41765ba1a4be775f908",
+  "episodes/gta6-black-panther-where.json": "8550c1e8499c768281518a3ce7ee21781da28b2d0607a61a26274658f68d66a1",
+  "episodes/gta6-early-helicopter.json": "73acb29352a2bc377c0237ce750a4777b96a510c657063fe6a69a775846cc56e",
+  "content/runs/daily-2026-11-30-bookings.json": "35372fb701cd472e30cab58963aa65934a6172ecb3e95358679f69909b67aad4",
+  "studio/sources.py": "6254ea862bf339ec33a2c587a0a44d6ba923d9e0d2a0dab67a3e7b11b0fd9217",
+  "tests/test_sources_first_party.py": "6b31f4f8cd3d197d70d75b9ba979947010fbd1e8d5e547f7a84fa7aaa3de43ab"
+ }
+}

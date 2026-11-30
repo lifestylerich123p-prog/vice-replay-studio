@@ -57,13 +57,13 @@
   "Pro-Gamer - All 11 Snapmatic and legendary animal locations: https://pro-gamer.gg/all-snapmatic-animal-locations-gta-6-legendary-animals-bret-clues-rewards-guide/",
   "Keylento wiki - All Snapmatic animal locations: https://keylento.app/en/wiki/all-snapmatic-animal-locations-legendary-animals"
  ],
- "facts_note": "Nov 26 research: Belpoint Island west of Capri, payout $8,600-15,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki agree); needs Bret's clue. 'Belpoint' is printed on Rockstar's map (pin nudged onto the island). One guide calls it a saber-tooth panther: not said. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload.",
+ "facts_note": "Nov 26 research: Belpoint Island west of Capri, payout $8,600-15,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki agree); needs Bret's clue. 'Belpoint' is printed on Rockstar's map (pin nudged onto the island). One guide calls it a saber-tooth panther: not said. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger added (Keylento wiki not counted: wiki); lines/cards attributed; headlines no longer state claims.",
  "short": [
   {
    "headline": "BLACK PANTHER",
    "headline_es": "PANTERA NEGRA",
-   "text": "GTA 6 has a black panther, and it hides on this island.",
-   "text_es": "GTA seis tiene una pantera negra, y se esconde en esta isla.",
+   "text": "GTA 6 has a black panther, and guides say it hides on this island.",
+   "text_es": "GTA seis tiene una pantera negra, y según las fuentes se esconde en esta isla.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -91,10 +91,10 @@
    }
   },
   {
-   "headline": "BELPOINT",
-   "headline_es": "BELPOINT",
-   "text": "Belpoint Island, just west of Capri.",
-   "text_es": "Belpoint Island, justo al oeste de Capri.",
+   "headline": "THE ISLAND",
+   "headline_es": "LA ISLA",
+   "text": "According to guides, Belpoint Island, just west of Capri.",
+   "text_es": "Según las fuentes, Belpoint Island, justo al oeste de Capri.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -103,7 +103,7 @@
     "dy": 0.01,
     "label": "Panther",
     "n": 1,
-    "src": "Insider Gaming · Mobalytics"
+    "src": "reportedly: Insider Gaming · Mobalytics"
    },
    "chart_es": {
     "type": "map",
@@ -112,19 +112,19 @@
     "dy": 0.01,
     "label": "Pantera",
     "n": 1,
-    "src": "Insider Gaming · Mobalytics",
+    "src": "según Insider Gaming · Mobalytics",
     "locale": "es"
    }
   },
   {
-   "headline": "BRET'S CLUE",
-   "headline_es": "LA PISTA DE BRET",
-   "text": "It only spawns after Bret texts you its clue.",
-   "text_es": "Solo aparece después de que Bret te mande su pista.",
+   "headline": "WAIT FOR THE TEXT",
+   "headline_es": "ESPERA EL MENSAJE",
+   "text": "Reportedly it only spawns after Bret texts you its clue.",
+   "text_es": "Según las fuentes, solo aparece después de que Bret te mande su pista.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Only after Bret's clue text",
+    "text": "Reportedly only after Bret's clue text",
     "pink": [
      "Bret's clue"
     ],
@@ -134,7 +134,7 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Solo tras la pista de Bret",
+    "text": "Según las fuentes: solo tras la pista de Bret",
     "pink": [
      "pista de Bret"
     ],
@@ -144,14 +144,14 @@
    }
   },
   {
-   "headline": "$15,000",
-   "headline_es": "15.000 $",
-   "text": "It can pay up to fifteen thousand dollars.",
-   "text_es": "Puede pagar hasta quince mil dólares.",
+   "headline": "THE PAYOUT",
+   "headline_es": "LA PAGA",
+   "text": "Guides say it can pay up to fifteen thousand dollars, reportedly.",
+   "text_es": "Según las fuentes, puede pagar hasta quince mil dólares.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Pays $8,600 to $15,000",
+    "text": "Reportedly pays $8,600 to $15,000",
     "pink": [
      "$15,000"
     ],
@@ -161,9 +161,9 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Paga de 8.600 a 15.000 $",
+    "text": "Según las fuentes: de $8,600 a $15,000",
     "pink": [
-     "15.000 $"
+     "$15,000"
     ],
     "src": "Mobalytics · Pro-Gamer",
     "seed": 253,
@@ -206,5 +206,102 @@
  "series_id": "hidden",
  "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: leonida-keys-03 -> leonida-keys-01 (guns / character close-ups / swimwear / drinking are not allowed).",
  "spot_es": 46,
- "title_note": " | Nov 29: title starts with the phrase people search (YouTube autocomplete: 'gta 6 black panther'), owner rule: map titles START with the search phrase."
+ "title_note": " | Nov 29: title starts with the phrase people search (YouTube autocomplete: 'gta 6 black panther'), owner rule: map titles START with the search phrase.",
+ "claims": [
+  {
+   "claim": "The black panther is on Belpoint Island, west of Capri",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Belpoint"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Belpoint Island",
+     "copies": null
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Belpoint Island, west of Capri",
+     "copies": null
+    },
+    {
+     "url": "https://pro-gamer.gg/all-snapmatic-animal-locations-gta-6-legendary-animals-bret-clues-rewards-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Belpoint",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "It only spawns after Bret's clue text",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Bret"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "needs Bret's clue",
+     "copies": null
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "after Bret's clue",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "It pays $8,600 to $15,000",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "fifteen thousand",
+    "quince mil",
+    "$15,000",
+    "8,600"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "$8,600-15,000",
+     "copies": null
+    },
+    {
+     "url": "https://pro-gamer.gg/all-snapmatic-animal-locations-gta-6-legendary-animals-bret-clues-rewards-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "$8,600-15,000",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

@@ -52,19 +52,21 @@
  ],
  "sources": [
   "PowerPyx - All mod shop locations: https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
-  "Game8 - Mod shops: https://game8.co/games/GTA-6/archives/638824"
+  "Game8 - Mod shops: https://game8.co/games/GTA-6/archives/638824",
+  "Gamesfuze - all 14 mod shop locations: https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/",
+  "Beebom - Ultimate Edition locks 5 shops: https://beebom.com/gta-6-locked-shops-ultimate-edition/"
  ],
  "short": [
   {
-   "headline": "14 MOD SHOPS",
-   "headline_es": "14 TALLERES",
-   "text": "GTA 6 has fourteen mod shops. Start with these three.",
-   "text_es": "GTA seis tiene catorce talleres. Empieza por estos tres.",
+   "headline": "START WITH 3",
+   "headline_es": "EMPIEZA POR 3",
+   "text": "Reportedly, GTA 6 has fourteen mod shops. Start with these three.",
+   "text_es": "Según las fuentes, GTA seis tiene catorce talleres. Empieza por estos tres.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "14 MOD SHOPS",
+     "MOD SHOPS:",
      "START WITH 3"
     ],
     "pink": [
@@ -75,7 +77,7 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "14 TALLERES",
+     "TALLERES:",
      "EMPIEZA POR 3"
     ],
     "pink": [
@@ -87,8 +89,8 @@
   {
    "headline": "LITTLE CUBA",
    "headline_es": "LITTLE CUBA",
-   "text": "Euro-form Automotive, in Little Cuba.",
-   "text_es": "Euroform Automotive, en Little Cuba.",
+   "text": "According to guides, Euro-form Automotive, in Little Cuba.",
+   "text_es": "Según las fuentes, Euroform Automotive, en Little Cuba.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -97,7 +99,7 @@
     "n": 1,
     "dx": 0.004,
     "dy": 0.012,
-    "src": "PowerPyx · Game8"
+    "src": "reportedly: PowerPyx · Game8"
    },
    "chart_es": {
     "type": "map",
@@ -106,35 +108,37 @@
     "n": 1,
     "dx": 0.004,
     "dy": 0.012,
-    "src": "PowerPyx · Game8"
+    "src": "según PowerPyx · Game8"
    }
   },
   {
    "headline": "CROSSTOWN",
    "headline_es": "CROSSTOWN",
-   "text": "Ride-out Customs, in Cross-town, with the Ultimate Edition.",
-   "text_es": "Rideout Customs en Crosstown, si tienes la Ultimate Edition.",
+   "text": "Ride-out Customs, reportedly in Cross-town, with the Ultimate Edition.",
+   "text_es": "Rideout Customs, según las fuentes en Crosstown, si tienes la Ultimate Edition.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Crosstown",
     "label": "Rideout Customs",
     "n": 2,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "reportedly: PowerPyx · Game8"
    },
    "chart_es": {
     "type": "map",
     "at": "Crosstown",
     "label": "Rideout Customs",
     "n": 2,
-    "dy": -0.009
+    "dy": -0.009,
+    "src": "según PowerPyx · Game8"
    }
   },
   {
    "headline": "OFF-ROAD",
    "headline_es": "TODOTERRENO",
-   "text": "Off-road? Port Gellhorn has two, because",
-   "text_es": "¿Todoterreno? Port Gellhorn tiene dos, porque",
+   "text": "Off-road? Reportedly Port Gellhorn has two, because",
+   "text_es": "¿Todoterreno? Según las fuentes, Port Gellhorn tiene dos, porque",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -142,7 +146,8 @@
     "label": "Dirt Merchants + Wasteland",
     "n": 3,
     "dx": -0.012,
-    "dy": 0.012
+    "dy": 0.012,
+    "src": "reportedly: PowerPyx · Game8"
    },
    "chart_es": {
     "type": "map",
@@ -150,14 +155,151 @@
     "label": "Dirt Merchants + Wasteland",
     "n": 3,
     "dx": -0.012,
-    "dy": 0.012
+    "dy": 0.012,
+    "src": "según PowerPyx · Game8"
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: 14 re-confirmed (PowerPyx, Gamesfuze); shop locations rest on our Nov 24 pins (PowerPyx + Game8); Ultimate lock (Beebom, Dexerto). Claims ledger added, lines attributed, hook card no longer states the number unhedged.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 13,
  "cta": "SPOT #14 NEXT: FOLLOW",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
- "series_id": "gps"
+ "series_id": "gps",
+ "claims": [
+  {
+   "claim": "GTA 6 has 14 mod shops",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "fourteen",
+    "catorce"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "14 mod shop locations",
+     "copies": null
+    },
+    {
+     "url": "https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "covers all 14 mod shop locations",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Euroform Automotive is in Little Cuba",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Euro-form",
+    "Euroform"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Euroform Automotive, Little Cuba (Nov 24 map research)",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Euroform Automotive, Little Cuba (Nov 24 map research)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Rideout Customs is in Crosstown and needs the Ultimate Edition",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Ride-out",
+    "Rideout"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rideout Customs, Crosstown",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rideout Customs location",
+     "copies": null
+    },
+    {
+     "url": "https://beebom.com/gta-6-locked-shops-ultimate-edition/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rideout Customs only with the Ultimate Edition",
+     "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-locks-in-game-stores-behind-100-ultimate-edition-3379059/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Ultimate Edition locks Rideout Customs",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Port Gellhorn has two off-road mod shops (Dirt Merchants, Wasteland Off-Road)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Dirt Merchants",
+    "Wasteland",
+    "Port Gellhorn has two",
+    "tiene dos"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Dirt Merchants + Wasteland Off-Road, Port Gellhorn (Nov 24)",
+     "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "off-road shops in Port Gellhorn (Nov 24)",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

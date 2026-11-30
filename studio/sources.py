@@ -29,7 +29,8 @@ disputed / unverified (evidence_class()):
   - official: an authoritative page (Rockstar, platform holders) that we inspected ourselves (search summaries of an
     official page don't count);
   - first-party: evidence type "first-party" (our own site, repo, channel), valid ONLY for claims about our own products
-    ("kind": "first-party", e.g. "the map has 52 pins", "progress stays in your browser"); it never verifies a game fact;
+    ("kind": "first-party" or "scope": "own_product", e.g. "the map has 52 pins", "progress stays in your browser");
+    it never verifies a game fact;
   - gameplay-verified: our own complete first-hand test record (first_hand_problems() empty);
   - corroborated: 2+ independent sources, at least one read directly (same-origin repeats count once: independent());
   - reported: 2+ independent non-fan outlets known only from search summaries (natural attribution required);
@@ -110,6 +111,12 @@ def ownership_notes(evidence):
             for g, hs in groups.items() if len(hs) > 1]
 
 
+def own_product(c):
+    """A claim about our own product (map, site, counts). Two spellings exist: "kind": "first-party" (main chat, Nov 30)
+    and "scope": "own_product" (5 AM helper, Nov 30 claim_gate); both mean the same and are both accepted."""
+    return c.get("kind") == "first-party" or c.get("scope") == "own_product"
+
+
 def verdict(c):
     """(status, confidence, problems) for one claim."""
     ev = c.get("evidence") or []
@@ -119,12 +126,13 @@ def verdict(c):
         probs.append("first-hand test record incomplete (not counted): " + "; ".join(first_hand_problems(e.get("test") or {})))
     ev = [e for e in ev if e not in bad]
     fp = [e for e in ev if e.get("type") == "first-party"]
-    if fp and c.get("kind") != "first-party":
+    if fp and not own_product(c):
         # owner Nov 30: "first-party verifies only our own products": never a game or real-world fact
         probs.append("first-party evidence only verifies claims about our own products (\"kind\": \"first-party\"): not counted")
         ev = [e for e in ev if e not in fp]
     elif fp:
-        if not any(e.get("contradicts") for e in ev) and any(e.get("checked") in INSPECTED and e.get("url") for e in fp):
+        if not c.get("conflicting") and not any(e.get("contradicts") for e in ev) and \
+                any(e.get("checked") in INSPECTED and e.get("url") for e in fp):
             return "confirmed", "high", probs
         probs.append("first-party claim needs our own page/file read directly (checked: direct) with its url")
     if any(e.get("type") == "first-hand" for e in ev) and not any(e.get("contradicts") for e in ev):
@@ -173,7 +181,7 @@ def basis(c, status):
     conflicting information, unverified."""
     if status == "confirmed":
         ev = c.get("evidence") or []
-        if c.get("kind") == "first-party" and any(e.get("type") == "first-party" for e in ev):
+        if own_product(c) and any(e.get("type") == "first-party" for e in ev):
             return "first-party (our own product, read directly)"
         if any(OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official" for e in ev):
             return "official"
@@ -197,7 +205,7 @@ def evidence_class(c, status):
     if status == "reported":
         return "reported"
     ev = c.get("evidence") or []
-    if c.get("kind") == "first-party" and any(e.get("type") == "first-party" for e in ev):
+    if own_product(c) and any(e.get("type") == "first-party" for e in ev):
         return "first-party"
     if any((OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official") and e.get("checked") in INSPECTED
            for e in ev):
@@ -211,7 +219,7 @@ def record_advice(c):
     """Owner Nov 30: "Record URLs, access dates, evidence and limitations" (advice; the gate's rules are unchanged)."""
     out = [f"evidence without an access date ('accessed'): {e.get('url', '?')}" for e in c.get("evidence") or []
            if e.get("type") not in ("first-hand",) and not e.get("accessed")]
-    if c.get("material", True) and not c.get("limitations") and c.get("kind") != "first-party":
+    if c.get("material", True) and not c.get("limitations") and not own_product(c):
         out.append("no 'limitations' recorded (what the sources don't show: version, platform, untested parts)")
     return out
 
