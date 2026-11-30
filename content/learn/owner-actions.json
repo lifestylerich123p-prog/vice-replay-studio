@@ -66,6 +66,17 @@
    "why": "YouTube API longUploadsStatus=api: longUploadsStatus=eligible",
    "status": "pending",
    "added": "2026-11-30"
+  },
+  "pin:cz0qm5w73AE": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on cz0qm5w73AE",
+   "link": "https://studio.youtube.com/video/cz0qm5w73AE/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('How many have you found so far? Reply wi'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-11-30"
   }
  }
 }
