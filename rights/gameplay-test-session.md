@@ -15,7 +15,7 @@ apply, and several are covered below.
    Settings → System → game version), your story chapter.
 2. **Protect your save:** make a manual save in a **new slot** (name it "VR TEST"). Make sure cloud saves are on
    (PS Plus cloud storage / Xbox cloud saves sync automatically). Play all tests from the VR TEST save.
-3. **Recording:** PS5 Create button → "Start new recording" (or Xbox: Win+G / capture), 1080p+.
+3. **Recording:** PS5: Create → "Start New Recording" … Create → "Stop Recording" (Settings → Captures and Broadcasts → Captures: MP4, mic/voice chat audio off). Xbox: Xbox button → Capture & share → Start recording. One recording per test. Turn on **Do Not Disturb** (PS button → Notifications) so pop-ups stay out of the clips.
    **Radio and music OFF** (Audio settings) so the footage can be used. HUD **on**. No cutscenes or story missions.
 4. **One recording per test** if possible, named with the test id ("T3-garage-capacity.mp4").
 5. **Note per test (one line, phone notes is fine):** what you did, what happened, and the time in the clip where it
@@ -105,7 +105,8 @@ your main save untouched, and do this last. If anything looks risky, stop: no re
 - **Videos:** EN "GTA 6 cheats: what happens to your save (tested)" · ES "Trucos de GTA 6: qué pasa con tu partida (probado)". Site: the codes come back on /guides/gta-6-cheats/ + /es/guias/trucos-gta-6/ only after this.
 
 ## Sending the recordings
-Put the files (and your notes) in Drive → **Gameplay Drop Zone**. Don't edit or trim them: we keep the originals as the
+**Easiest free path (full quality):** PS5 Media Gallery → Select Multiple → Copy to USB Drive (stick formatted exFAT/FAT32) → on a computer rename each file with its test id (e.g. "T3-garage-capacity.mp4", or put them in folders named "T3 garage") → drag them into the Drive folder **Vice Replay Gameplay**. Without a computer: PS App auto-upload works only for clips under 3 minutes at 1080p (kept 14 days), so record T3 in parts. Details and sources: content/research/2026-11-30/capture-transfer-guide.md.
+Put the files (and your notes) in Drive → **Vice Replay Gameplay** (the Gameplay Drop Zone). Don't edit or trim them: we keep the originals as the
 evidence. The main chat then: logs each file in rights/gameplay-clips.json (source "owner-capture", SHA-256, date,
 console, version), writes one first-hand test record per test (platform, version, date, chapter, prerequisites,
 action, result, footage, timestamp, limitations: studio.sources first_hand_problems must be empty), updates the
