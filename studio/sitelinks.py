@@ -46,7 +46,8 @@ RETIRED_EVENTS = ("first", "catdone")
 
 def event_page(name):
     if name in RETIRED_EVENTS:
-        return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'
+        return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+                f'<meta name="robots" content="noindex,nofollow">'
                 f'<link rel="canonical" href="{DOMAIN}/privacy/"><title>{name}</title></head><body></body></html>')
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="robots" content="noindex,nofollow"><link rel="canonical" href="{DOMAIN}/privacy/">'
