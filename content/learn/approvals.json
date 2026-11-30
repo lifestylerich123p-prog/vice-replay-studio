@@ -2336,7 +2336,7 @@
   "slug": "gta6-shoe-store-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:49 ET",
@@ -2391,6 +2391,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-11-30 03:49 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-30 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-30 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-30 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-01 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -2399,16 +2429,14 @@
   ],
   "title": "GTA 6 tienda de ZAPATOS: dónde está 👟 #GTA6 #Shorts",
   "video": "output/gta6-shoe-store-where/gta6-shoe-store-where-short-es.mp4",
-  "duration": 16.8,
-  "spec_hash": "658a08bb9a36098e094ad32b80031d67c18c6aa9299712a949847dfc116a9f0b",
-  "evaluated_at": "2026-11-29 03:47 ET",
+  "duration": 15.6,
+  "spec_hash": "c59d6fe5607013033f30c2a2f1fc3affd31cd403ae44186aaafba93f2f78a044",
+  "evaluated_at": "2026-11-30 03:49 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "1c5c800fae1abf227ca6f5bd14515803f32caeb9baaa231c6821cfca6e48485b"
+  "video_sha256": "46060963746702e3100041a5d6fe93f2a635ab57e5ca7b42a96bebbfe85c0dbd",
+  "video_id": "WvWchuwOPws"
  },
  "gta6-giant-crab:short:youtube-es": {
   "slug": "gta6-giant-crab",
@@ -2807,7 +2835,7 @@
   "slug": "gta6-tattoo-shops-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:55 ET",
@@ -2862,24 +2890,52 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-01 7:00 PM ET"
    ]
   ],
   "publish": [
    "2026-12-01",
    "7:00 PM"
   ],
-  "title": "GTA 6: dónde están los TATUAJES 🖋️ #GTA6 #Shorts",
+  "title": "Dónde hacerse tatuajes en GTA 6 #GTA6",
   "video": "output/gta6-tattoo-shops-where/gta6-tattoo-shops-where-short-es.mp4",
-  "duration": 20.7,
-  "spec_hash": "5ba6a81765ea91cc90317bccb12bbddfcaaaf5a72ac348aa3e3a390ba06c925f",
-  "evaluated_at": "2026-11-29 03:48 ET",
+  "duration": 21.1,
+  "spec_hash": "dad956cbd38d37a8df7c0df9af48a6d9042b7f36dc1df1812da1fc1d064f91fc",
+  "evaluated_at": "2026-11-30 03:50 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-28: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "2765a37d1c90f0989de5273283430a3571688b6852b2863e459966189159ad1e"
+  "video_sha256": "abfb13b286e789c89b10bb5e12be37c245024f4b18f433d2bfc7eeac7e577c6e",
+  "video_id": "y5GdfhrwDvM"
  },
  "gta6-map-checklist:short:youtube-es": {
   "slug": "gta6-map-checklist",
@@ -3125,7 +3181,7 @@
   "slug": "gta6-sahara-arena-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:56 ET",
@@ -3180,6 +3236,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-30 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-30 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-30 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-01 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -3190,13 +3276,12 @@
   "video": "output/gta6-sahara-arena-where/gta6-sahara-arena-where-short.mp4",
   "duration": 16.9,
   "spec_hash": "8dfcc6db4776b7cf787730e94c824e60afb98843b486347113838fb3ee8649a5",
-  "evaluated_at": "2026-11-29 03:52 ET",
+  "evaluated_at": "2026-11-30 03:50 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "3d71a455293d21bde70ea1a211054ef2cac544f2ff5b511a0cf82272812e4065"
+  "video_sha256": "3d71a455293d21bde70ea1a211054ef2cac544f2ff5b511a0cf82272812e4065",
+  "video_id": "ZLwBq7i72Hs"
  },
  "gta6-sahara-arena-where:short:youtube-es": {
   "slug": "gta6-sahara-arena-where",
@@ -3279,7 +3364,7 @@
   "slug": "gta6-sell-jewelry-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -3370,6 +3455,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-30 03:51 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-11-30 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-11-30 03:53 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-11-30 03:53 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-01 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -3380,14 +3495,15 @@
   "video": "output/gta6-sell-jewelry-where/gta6-sell-jewelry-where-short.mp4",
   "duration": 20.2,
   "spec_hash": "b7ed1224ade60bee8ae022167d9ca6ce627049758ef0a922bc0f725cada636a3",
-  "evaluated_at": "2026-11-29 08:50 ET",
+  "evaluated_at": "2026-11-30 03:51 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 sell jewelry to Yasmani: the best rate 💎' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "3e30799520d11c04b39c732e7b2857de9e832dbcdd6093a105e863d9106678de"
+  "video_sha256": "3e30799520d11c04b39c732e7b2857de9e832dbcdd6093a105e863d9106678de",
+  "video_id": "tvpqPOgIyJY"
  },
  "gta6-sell-jewelry-where:short:youtube-es": {
   "slug": "gta6-sell-jewelry-where",

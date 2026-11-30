@@ -385,8 +385,8 @@ def upload(horizon_h=HORIZON_H, budget_min=BUDGET_MIN, now=None, run=subprocess.
     # Nov 24: the backup titles (option 2, a "catch" angle on the map Shorts) were never used because nothing ran the
     # swap. Underperformers 24-96 h old get their option-2 title once (owner's standing approval; ~60 units each).
     try:
-        from . import quota
-        if quota.left_today() > 800:
+        if quota.left_today() > 800:   # module-level import: a local "from . import quota" here made quota local to the
+            # whole function and crashed upload() at its first line (UnboundLocalError, Nov 30 3:45 AM run)
             print("$ python -m studio.title_swap")
             run(["python", "-m", "studio.title_swap"], cwd=ROOT)
         else:

@@ -603,6 +603,30 @@
    "measurement": "Booked Spanish Piper lines containing 'guía(s)': target 0 (test); Whisper WER of new Spanish Shorts' attribution lines.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-upload-untested-path",
+   "date": "2026-11-30",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "The 3:45 AM upload crashed on its first line; no test ran upload()",
+   "what_happened": "Nov 30 3:45 AM: python -m studio.spend upload died with UnboundLocalError (a 'from . import quota' added inside upload() on Nov 29 made quota local to the whole function). Nothing uploaded; 422 tests passed because none calls upload().",
+   "expected": "A code change that breaks the publishing run fails the test suite before release.",
+   "evidence": "spend-upload.log Nov 30 08:46 UTC: UnboundLocalError at studio/spend.py:309; commit 8989dfc added the local import.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Python scoping: a local import anywhere in a function makes the name local everywhere in it; the release gate only runs tests, and upload() had none."
+   },
+   "correction": "Local import removed (module import already existed); a test parses every studio module and fails on any name used before a local import binds it; run re-started at once.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_no_shadowed_imports.py::ShadowedImports"
+   },
+   "measurement": "Publishing runs that fail on a Python error: target 0 (spend-run.json / 3:45 reports).",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
