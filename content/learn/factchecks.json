@@ -8,12 +8,12 @@
   "note": "Nov 26: Lake Tallaloko east-shore dig site, open orange container: GAMES.GG, Xbox Play, Final Boss, GTA6 Track, Game Rant"
  },
  "gta6-tattoo-shops-where": {
-  "date": "2026-11-28",
-  "note": "Nov 28 2:10 AM ET: 11 tattoo shops (1 Mariana, 8 Vice-Dale, 2 Kelly), The Inked Mermaid in Key Lento (games.gg + Dexerto/meowdb), Electric Fang in Stockyard = Ultimate Edition (Dexerto + meowdb), orange heart map icon. Search summaries; one site lists other shop names (not used in the Short)."
+  "date": "2026-11-30",
+  "note": "Nov 30 2:15 AM ET: 11 tattoo shops (games.gg + PowerPyx); Inked Mermaid = the Mariana County shop, Key Lento (games.gg + PowerPyx; Dexerto/TechWiser/TheClick Nov 28); orange heart icon (games.gg + PowerPyx per summary); Electric Fang Stockyard = Ultimate Edition only (Dexerto + games.gg). CUT county"
  },
  "gta6-sell-jewelry-where": {
-  "date": "2026-11-29",
-  "note": "Nov 29 main chat: Yasmani Little Cuba top jewelry rating, Chapter 3, Dunk earlier/lower, pawn shops refuse: games.gg, PC Gamer, Sportskeeda, Game8, Libertycity, GTABase (search summaries); no payout amounts claimed"
+  "date": "2026-11-30",
+  "note": "Nov 30 2:15 AM ET re-check: Yasmani (Little Cuba) top jewelry rating, Chapter 3 unlock, Dunk (Port Gellhorn) lower rate still in PC Gamer / Beebom / games.gg / PowerPyx; pawn-shop line not re-found tonight, Nov 29 evidence (Sportskeeda + Game8) stands, nothing contradicts. Search summaries."
  },
  "gta6-ninja-turtles-where": {
   "date": "2026-11-26",
@@ -72,8 +72,8 @@
   "note": "Nov 29 owner-directed correction: cut 'many 1994 rafters settled in Hialeah' (no reliable source) and the fan 'Balsero = Hialeah' reading (fan wiki + fan database; GTApedia disagrees); kept: no Hialeah label + BALSERO label on the official map (visual), 1994 balseros (Wikipedia + UM, summaries), no "
  },
  "gta6-sahara-arena-where": {
-  "date": "2026-11-26",
-  "note": "Nov 26: Sahara Arena label on Rockstar's official map (marker test); Kaseya Center reading: GTA Wiki (X), Yardbarker, GTA6 Intel; Heat 'A Night in Vice City' Nov 18 2026 at Kaseya Center with Vice City jerseys + court: NBA.com, ABC7/AP, GTABoom; score not used. Web search summaries."
+  "date": "2026-11-30",
+  "note": "Nov 30 2:15 AM ET re-check: Sahara Arena label on Rockstar's official map (direct); Kaseya Center = Sahara Arena in game, Heat 'A Night in Vice City' Nov 18 with Vice City uniforms + court (ABC7, VGC, Shacknews). Search summaries + official map."
  },
  "gta6-nombres-espanol-mapa-es": {
   "date": "2026-11-26",
@@ -110,5 +110,9 @@
  "gta6-tracker-promo": {
   "date": "2026-11-29",
   "note": "Product claims re-checked Nov 29: every action in both renders is a real click on /progress/ and /es/progreso/ (render-report.json: counts 12-14/40, 2-3/6 read from the page); progress-in-browser-only covered by tests/test_progress.py; privacy page states cookieless page counts"
+ },
+ "gta6-shoe-store-where": {
+  "date": "2026-11-30",
+  "note": "Nov 30 2:15 AM ET: Flip Flop House = first shoe store, Key Lento by Sunbelt Highway (Playnews + Xboxplay + PowerPyx); map Style > Footwear (PowerPyx + Gamertweak). CUT '14 to 17 stores' (low end only from GTABase, a community tracker; PowerPyx + Gamertweak count 17): segment removed, ES re-voiced wi"
  }
 }

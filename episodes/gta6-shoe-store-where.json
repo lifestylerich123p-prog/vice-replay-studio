@@ -19,10 +19,10 @@
   "GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts",
   "Where is the shoe store in GTA 6? Here #GTA6 #Shorts"
  ],
- "short_description": "Where is the shoe store in GTA 6? The first one is Flip Flop House, off Sunbelt Highway in Key Lento (on the left coming from the north). To find the rest, open the map, pick Style, then the Footwear filter: guides count 14 to 17 shoe stores. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Gamertweak, GTABase, Xboxplay, Playnews.",
+ "short_description": "Where is the shoe store in GTA 6? The first one is Flip Flop House, off Sunbelt Highway in Key Lento (on the left coming from the north). To find the rest, open the map, pick Style, then the Footwear filter: guides count 17 shoe stores. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Gamertweak, GTABase, Xboxplay, Playnews.",
  "short_es": {
   "title": "GTA 6 tienda de ZAPATOS: dónde está 👟 #GTA6 #Shorts",
-  "description": "La primera tienda de zapatos de GTA 6 es Flip Flop House, junto a Sunbelt Highway en Key Lento. Para ver las demás: mapa, Estilo, filtro Calzado (las guías cuentan entre 14 y 17). Fuentes: PowerPyx, Gamertweak, GTABase.\n\n📍 Lugar #28 de nuestra serie del mapa de GTA 6.",
+  "description": "La primera tienda de zapatos de GTA 6 es Flip Flop House, junto a Sunbelt Highway en Key Lento. Para ver las demás: mapa, Estilo, filtro Calzado (las guías cuentan 17). Fuentes: PowerPyx, Gamertweak, Playnews.\n\n📍 Lugar #28 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 tienda de zapatos",
    "GTA 6 zapatos",
@@ -66,8 +66,8 @@
   {
    "headline": "THE SHOE STORE",
    "headline_es": "LA ZAPATERÍA",
-   "text": "The first shoe store in GTA 6 is in Key Lento.",
-   "text_es": "La primera tienda de zapatos de GTA seis está en Key Lento.",
+   "text": "Guides agree: the first shoe store in GTA 6 is in Key Lento.",
+   "text_es": "Según las guías, la primera tienda de zapatos de GTA seis está en Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -92,14 +92,13 @@
     ],
     "sub": "dónde comprar",
     "seed": 141
-   },
-   "audio_es": "media/voice/gta6-shoe-store-where/es/seg1.wav"
+   }
   },
   {
    "headline": "FLIP FLOP HOUSE",
    "headline_es": "FLIP FLOP HOUSE",
-   "text": "Flip Flop House, right off Sunbelt Highway.",
-   "text_es": "Flip Flop House, junto a Sunbelt Highway.",
+   "text": "Guides say it's Flip Flop House, next to Sunbelt Highway.",
+   "text_es": "Las guías coinciden: es Flip Flop House, junto a Sunbelt Highway.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -116,14 +115,13 @@
     "n": 1,
     "dx": -0.006,
     "dy": -0.022
-   },
-   "audio_es": "media/voice/gta6-shoe-store-where/es/seg2.wav"
+   }
   },
   {
    "headline": "THE REST",
    "headline_es": "LAS DEMÁS",
-   "text": "For the rest, open the map, pick Style, then Footwear.",
-   "text_es": "Para las demás, abre el mapa, elige Estilo y luego Calzado.",
+   "text": "For the rest, guides say: open the map, pick Style, then Footwear.",
+   "text_es": "Para las demás, según las guías: abre el mapa, elige Estilo y luego Calzado.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -131,7 +129,7 @@
     "pink": [
      "Footwear"
     ],
-    "src": "PowerPyx · GTABase · Gamertweak",
+    "src": "PowerPyx · Gamertweak",
     "seed": 142,
     "bg": "photo:media/official/leonida-keys-01.jpg"
    },
@@ -141,48 +139,123 @@
     "pink": [
      "Calzado"
     ],
-    "src": "PowerPyx · GTABase · Gamertweak",
+    "src": "PowerPyx · Gamertweak",
     "seed": 142,
     "bg": "photo:media/official/leonida-keys-01.jpg"
-   },
-   "audio_es": "media/voice/gta6-shoe-store-where/es/seg3.wav"
-  },
-  {
-   "headline": "14 TO 17 STORES",
-   "headline_es": "DE 14 A 17",
-   "text": "There are fourteen to seventeen of them, because",
-   "text_es": "Hay entre catorce y diecisiete, porque",
-   "keep_media": true,
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "14 TO 17",
-     "SHOE STORES"
-    ],
-    "pink": [
-     "14 TO 17"
-    ],
-    "sub": "Map → Style → Footwear",
-    "seed": 143
-   },
-   "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "DE 14 A 17",
-     "ZAPATERÍAS"
-    ],
-    "pink": [
-     "DE 14 A 17"
-    ],
-    "sub": "Mapa → Estilo → Calzado",
-    "seed": 143
-   },
-   "audio_es": "media/voice/gta6-shoe-store-where/es/seg4.wav"
+   }
   }
  ],
  "site_target": "/guides/gta-6-shoe-stores/",
  "site_target_es": "/es/guias/tienda-de-zapatos-gta-6/",
  "series_id": "gps",
  "spot_es": 28,
- "cta_es": "LUGAR #29 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #29 PRONTO: SÍGUENOS",
+ "claims": [
+  {
+   "claim": "The first shoe store you can reach is Flip Flop House in Key Lento",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "first shoe store",
+    "primera tienda de zapatos"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.playnews.gg/guides/magasin-de-chaussures-gta-6-ou-trouver-le-flip-flop-house-a-key-lento-au-debut-du-jeu",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Flip Flop House in Key Lento is the shoe store you can reach at the start",
+     "copies": null
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Flip Flop House, Key Lento, an early budget shoe store",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Flip Flop House listed among footwear stores, Key Lento",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Flip Flop House is next to Sunbelt Highway",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "next to Sunbelt Highway",
+    "junto a Sunbelt Highway"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.playnews.gg/guides/magasin-de-chaussures-gta-6-ou-trouver-le-flip-flop-house-a-key-lento-au-debut-du-jeu",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "along Sunbelt Highway in Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Key Lento along Sunbelt Highway",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The other shoe stores show on the in-game map under Style, then Footwear",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pick Style",
+    "elige Estilo"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Map > Style (T-shirt icon) > Footwear lists the stores",
+     "copies": null
+    },
+    {
+     "url": "https://gamertweak.com/where-to-buy-clothes-in-gta-6-all-clothing-stores/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "open the map, select Style, choose the Footwear filter",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "cut_segment": {
+    "headline": "14 TO 17 STORES",
+    "text": "There are fourteen to seventeen of them, because",
+    "text_es": "Hay entre catorce y diecisiete, porque"
+   },
+   "why": "'14 to 17' rests on GTABase (a community tracker) for the low end; PowerPyx + Gamertweak count 17. No line voiced again (paid voice), the segment is removed."
+  }
+ ]
 }

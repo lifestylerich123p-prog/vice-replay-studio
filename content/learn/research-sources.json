@@ -637,6 +637,94 @@
    "checked": "2026-11-29",
    "access": "snippet-only: web-search summaries, page not opened by us (lead only, not used yet)",
    "limitations": "fan map: never import its data"
+  },
+  {
+   "name": "PowerPyx",
+   "url": "https://www.powerpyx.com/",
+   "class": "secondary",
+   "independence_group": "powerpyx",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "guide site: location lists per category (footwear, tattoo studios)"
+  },
+  {
+   "name": "Gamertweak",
+   "url": "https://gamertweak.com/",
+   "class": "secondary",
+   "independence_group": "gamertweak",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "guide site: clothing/footwear stores and map filters"
+  },
+  {
+   "name": "Playnews",
+   "url": "https://www.playnews.gg/",
+   "class": "secondary",
+   "independence_group": "playnews",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "French guide site: Flip Flop House location"
+  },
+  {
+   "name": "Xboxplay",
+   "url": "https://xboxplay.games/",
+   "class": "secondary",
+   "independence_group": "xboxplay",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "guide site: shoe stores"
+  },
+  {
+   "name": "Dexerto (wikis)",
+   "url": "https://www.dexerto.com/wikis/gta-6/",
+   "class": "secondary",
+   "independence_group": "dexerto",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "outlet-written wiki pages (not user-edited): tattoo shops, Electric Fang"
+  },
+  {
+   "name": "TechWiser",
+   "url": "https://techwiser.com/",
+   "class": "secondary",
+   "independence_group": "techwiser",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "guide site: tattoo parlor locations"
+  },
+  {
+   "name": "TheClick",
+   "url": "https://www.theclick.gg/",
+   "class": "secondary",
+   "independence_group": "theclick",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "guide site: tattoo shop locations"
+  },
+  {
+   "name": "ABC7 (ABC owned stations)",
+   "url": "https://abc7.com/",
+   "class": "secondary",
+   "independence_group": "abc-owned-stations",
+   "author": null,
+   "published": null,
+   "checked": "2026-11-30",
+   "access": "search summaries only (this environment can't open most guide sites)",
+   "limitations": "news: Miami Heat Vice City night (real-world event)"
   }
  ]
 }

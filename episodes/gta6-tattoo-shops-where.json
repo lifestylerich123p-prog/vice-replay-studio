@@ -19,10 +19,10 @@
   "Where are the tattoo shops in GTA 6? #GTA6 #Shorts"
  ],
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete: 'gta 6 tattoo shops', 'gta 6 tattoo shop locations')",
- "short_description": "GTA 6 tattoo shop locations: there are 11 tattoo studios. The first one you can reach is The Inked Mermaid in Key Lento (the only one in Mariana County). Eight more are in Vice-Dale County and two in Kelly County; on the map they show as an orange heart icon (or use the map's Style filter). Electric Fang Tattoo in Stockyard is for Ultimate Edition owners only. No story spoilers.\n\n📍 Map Spot #7 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Dexerto, TechWiser, TheClick, GAMES.GG, Libertycity.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "GTA 6 tattoo shop locations: there are 11 tattoo studios. The first one you can reach is The Inked Mermaid in Key Lento (the only one in Mariana County). Guides say they show on the map as an orange heart icon (or use the map's Style filter). Electric Fang Tattoo in Stockyard is for Ultimate Edition owners only. No story spoilers.\n\n📍 Map Spot #7 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Dexerto, TechWiser, TheClick, GAMES.GG, Libertycity.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde hacerse tatuajes en GTA 6 #GTA6",
-  "description": "GTA 6 tiene 11 tiendas de tatuajes. La primera es The Inked Mermaid, en Key Lento (la única de Mariana County). Hay ocho más en Vice-Dale County y dos en Kelly County; en el mapa salen con un corazón naranja. Electric Fang, en Stockyard, es solo para la Ultimate Edition. Fuentes: Dexerto, TechWiser, TheClick, GAMES.GG.\n\n📍 Lugar #29 de nuestra serie del mapa de GTA 6.",
+  "description": "GTA 6 tiene 11 tiendas de tatuajes. La primera es The Inked Mermaid, en Key Lento (la única de Mariana County). En el mapa salen con un corazón naranja, según las guías. Electric Fang, en Stockyard, es solo para la Ultimate Edition. Fuentes: Dexerto, TechWiser, TheClick, GAMES.GG.\n\n📍 Lugar #29 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 tatuajes",
    "GTA 6 tienda de tatuajes",
@@ -62,13 +62,13 @@
   {
    "headline": "11 TATTOO SHOPS",
    "headline_es": "11 TATUAJES",
-   "text": "GTA 6 has eleven tattoo shops. The first one is here.",
-   "text_es": "GTA seis tiene once tiendas de tatuajes. La primera está aquí.",
+   "text": "Guides agree: GTA 6 has 11 tattoo shops. The first one is here.",
+   "text_es": "Según las guías, GTA seis tiene once tiendas de tatuajes. La primera está aquí.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "GTA 6 HAS",
+     "GUIDES COUNT",
      "11 TATTOO SHOPS"
     ],
     "pink": [
@@ -80,7 +80,7 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "GTA 6 TIENE",
+     "SEGÚN LAS GUÍAS",
      "11 TATUAJES"
     ],
     "pink": [
@@ -93,8 +93,8 @@
   {
    "headline": "KEY LENTO",
    "headline_es": "KEY LENTO",
-   "text": "The Inked Mermaid, in Key Lento, the closest at the start.",
-   "text_es": "The Inked Mermaid, en Key Lento, la más cercana al empezar.",
+   "text": "Guides say The Inked Mermaid, in Key Lento, is the closest at the start.",
+   "text_es": "Las guías coinciden: The Inked Mermaid, en Key Lento, es la más cercana al empezar.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -115,8 +115,8 @@
   {
    "headline": "ORANGE HEART",
    "headline_es": "CORAZÓN NARANJA",
-   "text": "On the map, look for the orange heart icon.",
-   "text_es": "En el mapa, busca el icono del corazón naranja.",
+   "text": "Guides say they show on the map as an orange heart.",
+   "text_es": "Según las guías, en el mapa salen con un corazón naranja.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -140,39 +140,10 @@
    }
   },
   {
-   "headline": "10 MORE",
-   "headline_es": "10 MÁS",
-   "text": "Eight more are in Vice-Dale, two in Kelly County.",
-   "text_es": "Hay ocho más en Vice-Dale y dos en Kelly County.",
-   "keep_media": true,
-   "chart": {
-    "type": "text",
-    "text": "8 in Vice-Dale · 2 in Kelly County",
-    "pink": [
-     "8",
-     "2"
-    ],
-    "src": "TechWiser · Libertycity",
-    "seed": 233,
-    "bg": "photo:media/official/vice-city-03.jpg"
-   },
-   "chart_es": {
-    "type": "text",
-    "text": "8 en Vice-Dale · 2 en Kelly County",
-    "pink": [
-     "8",
-     "2"
-    ],
-    "src": "TechWiser · Libertycity",
-    "seed": 233,
-    "bg": "photo:media/official/vice-city-03.jpg"
-   }
-  },
-  {
    "headline": "ULTIMATE ONLY",
    "headline_es": "SOLO ULTIMATE",
-   "text": "Electric Fang in Stockyard is Ultimate Edition only.",
-   "text_es": "Electric Fang, en Stockyard, es solo para la Ultimate Edition.",
+   "text": "And guides say Electric Fang, in Stockyard, is Ultimate Edition only.",
+   "text_es": "Y según las guías, Electric Fang, en Stockyard, es solo para la Ultimate Edition.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -180,7 +151,7 @@
     "pink": [
      "Ultimate Edition"
     ],
-    "src": "Dexerto · TechWiser",
+    "src": "Dexerto · GAMES.GG",
     "seed": 234,
     "bg": "photo:media/official/vice-city-27.jpg"
    },
@@ -190,7 +161,7 @@
     "pink": [
      "Ultimate Edition"
     ],
-    "src": "Dexerto · TechWiser",
+    "src": "Dexerto · GAMES.GG",
     "seed": 234,
     "bg": "photo:media/official/vice-city-27.jpg"
    }
@@ -235,5 +206,158 @@
  "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: electric-fang-tattoo-01 -> vice-city-27 (guns / character close-ups / swimwear / drinking are not allowed).",
  "spot_es": 29,
  "hook_type_es": "immediate-answer",
- "first_frame_es": "kinetic answer card 'GTA 6 TIENE 11 TATUAJES · empieza aquí'; the first pin (Key Lento) follows in segment 2"
+ "first_frame_es": "kinetic answer card 'GTA 6 TIENE 11 TATUAJES · empieza aquí'; the first pin (Key Lento) follows in segment 2",
+ "claims": [
+  {
+   "claim": "GTA 6 has 11 tattoo shops",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "has 11 tattoo shops",
+    "tiene once tiendas"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "there are 11 tattoo shops",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "11 tattoo studio locations",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The Inked Mermaid in Key Lento is the closest tattoo shop at the start (the one in Mariana County)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "closest at the start",
+    "más cercana al empezar"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the Mariana County shop is The Inked Mermaid",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "The Inked Mermaid listed under Mariana County",
+     "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "The Inked Mermaid, Key Lento (recorded Nov 28)",
+     "copies": null
+    },
+    {
+     "url": "https://techwiser.com/gta-6-tattoo-parlor-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Inked Mermaid in Key Lento (recorded Nov 28)",
+     "copies": null
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-tattoo-shop-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Inked Mermaid in Key Lento (recorded Nov 28)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Tattoo shops show on the map with an orange heart icon",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "show on the map as an orange heart",
+    "salen con un corazón naranja"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "tattoo studios appear with an orange heart icon as the map is uncovered",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "map icon for tattoo studios (search summary: the guides agree on the orange heart)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Electric Fang in Stockyard is only for Ultimate Edition owners",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "is Ultimate Edition only",
+    "solo para la Ultimate Edition"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Electric Fang Tattoo is exclusive to the Ultimate Edition",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Electric Fang: Ultimate Edition exclusive, Stockyard pop-up",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "cut_segment": {
+    "headline": "10 MORE",
+    "text": "Eight more are in Vice-Dale, two in Kelly County.",
+    "text_es": "Hay ocho más en Vice-Dale y dos en Kelly County."
+   },
+   "why": "County split 8 Vice-Dale / 2 Kelly: one guide, another conflicts (Blood Sugar / Freedom county). Owner Nov 29: conflicting material claim = cut."
+  }
+ ]
 }
