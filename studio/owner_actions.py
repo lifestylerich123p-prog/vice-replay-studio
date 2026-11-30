@@ -65,10 +65,29 @@ def report_lines(path=None):
     return out
 
 
+def report_new(path=None, today=None):
+    """Owner Nov 30 ("Do not repeatedly report the same pending requests"): the pending actions never put in a report
+    yet (each is then stamped "reported"), plus one count line for the older ones that are unchanged."""
+    d = _load(path)
+    today = today or dt.date.today().isoformat()
+    new, old = [], 0
+    for k, v in pending(path):
+        if v.get("reported"):
+            old += 1
+            continue
+        new.append(f"[P{v['priority']}] {v['channel_name']}: {v['title']} -> {v['link']} ({v['steps']}) [{k}]")
+        d["actions"][k]["reported"] = today
+    if new:
+        _save(d, path)
+    if old:
+        new.append(f"{old} earlier owner action(s) still pending, unchanged (not repeated; full list: python -m studio.owner_actions)")
+    return new
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.owner_actions", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", nargs="?", choices=["list", "done", "add"], default="list")
+    ap.add_argument("cmd", nargs="?", choices=["list", "done", "add", "report"], default="list")
     ap.add_argument("key", nargs="?")
     ap.add_argument("--note", default="")
     ap.add_argument("--channel", default="en")
@@ -82,6 +101,9 @@ def main(argv=None):
         print(f"done: {a.key}")
     elif a.cmd == "add":
         print("added" if add(a.key, a.channel, a.title, a.link, a.steps, a.priority) else "already in the queue")
+    elif a.cmd == "report":
+        rows = report_new()
+        print("\n".join(rows) if rows else "no new owner actions")
     else:
         rows = report_lines()
         print("\n".join(rows) if rows else "no pending owner actions")

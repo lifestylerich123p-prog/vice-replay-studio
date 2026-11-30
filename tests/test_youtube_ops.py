@@ -97,3 +97,19 @@ def test_owner_actions_dedupe_and_done(tmp_path):
     assert owner_actions.pending(path=p) == []
     assert not owner_actions.add("pin:x", "en", "Pin", "link", "steps", 2, path=p)   # done = never asked again
     assert json.loads(p.read_text())["actions"]["pin:x"]["status"] == "done"
+
+def test_owner_actions_pending_items_are_reported_once_then_only_counted(tmp_path):
+    if True:
+        from studio import owner_actions as oa
+        if True:
+            f = tmp_path / "oa.json"
+            oa.add("verify:es", "es", "Verify", "https://www.youtube.com/verify", "phone", 1, path=f)
+            first = oa.report_new(f, today="2026-11-30")
+            assert len(first) == 1
+            assert "[verify:es]" in first[0]
+            again = oa.report_new(f, today="2026-12-01")
+            assert again == ["1 earlier owner action(s) still pending, unchanged (not repeated; full list: python -m studio.owner_actions)"]
+            oa.add("pin:x", "en", "Pin", "https://studio.youtube.com", "pin it", 2, path=f)
+            third = oa.report_new(f, today="2026-12-01")
+            assert len(third) == 2
+            assert "[pin:x]" in third[0]
