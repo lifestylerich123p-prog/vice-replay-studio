@@ -851,13 +851,13 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS
 
 # 6. Cheats tracker
 guide("gta-6-cheats", "GTA 6 Cheat Codes: Money, Armor, Ammo + How to Unlock",
- "Verified GTA 6 cheat codes for PS5 and Xbox: the $250,000 money cheat, body armor, infinite ammo, no reload and more, how to unlock each one, and the catch (no saves, no trophies).",
- "2026-11-19", f"""<h1>GTA 6 cheat codes: <span>the verified list</span></h1>
+ "Cross-checked GTA 6 cheat codes for PS5 and Xbox: the $250,000 money cheat, body armor, infinite ammo, no reload and more, how to unlock each one, and the catch (no saves, no trophies).",
+ "2026-11-19", f"""<h1>GTA 6 cheat codes: <span>the cross-checked list</span></h1>
 <p class="meta">Updated November 19, 2026, 4:30 PM ET · Vice Replay · We add codes once two sources agree on them</p>
 <p class="lede">Short answer: <b>yes, GTA 6 has cheats</b>, including a <b>$250,000 money cheat</b>. The catch: <b>they only unlock after you finish the main story</b>, most need their own challenge, and using one turns off saving and trophies for that session.</p>
 <div class="box"><h3>How GTA 6 cheats work</h3><ul class="list" style="margin:0"><li><b>Finish the story first:</b> cheats unlock after the main story is done (Eurogamer found the cheat menu appears after the credits). PC Gamer says the unlock only counts for that save file.</li><li><b>Earn each one:</b> many cheats also have their own unlock challenge, so knowing a code isn't enough.</li><li><b>No saves, no trophies:</b> while a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back.</li><li><b>Entering a code:</b> according to Screen Rant, open the phone (D-pad up), then hold L1 + R1 on PS5 (LB + RB on Xbox) and enter the code.</li></ul></div>
-<h2>Verified GTA 6 cheat codes (PS5 and Xbox)</h2>
-<p>Open the phone (D-pad up), hold <b>L1 + R1</b> (<b>LB + RB</b> on Xbox) and press the arrows on the D-pad. Every code below is listed the same way by at least two of GameSpot, PC Gamer, GamesRadar, Screen Rant and Vice.</p>
+<h2>Cross-checked GTA 6 cheat codes (PS5 and Xbox)</h2>
+<p>Open the phone (D-pad up), hold <b>L1 + R1</b> (<b>LB + RB</b> on Xbox) and press the arrows on the D-pad. Every code below is listed the same way by at least two of GameSpot, PC Gamer, GamesRadar, Screen Rant and Vice. Rockstar hasn't published a cheat list, and we haven't tested these codes ourselves.</p>
 {cheat_table("en")}
 <h2>Which cheat lists to trust</h2>
 <p>Launch-day guides list around 60 cheats, but they don't all agree on every code or unlock. We left out codes where guides disagree (like the weather cheat's unlock) or that only one guide lists. Before launch, most "GTA 6 cheat" lists were GTA 5 codes with a new name, so check the date on any list you use.</p>
@@ -966,13 +966,13 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 
 # Spanish guides (es/guias/)
 guide("trucos-gta-6", "Trucos de GTA 6: dinero, chaleco, munición y cómo desbloquearlos",
- "Trucos verificados de GTA 6 para PS5 y Xbox: el truco de 250.000 $, chaleco, munición infinita, sin recargar y más, cómo se desbloquea cada uno y la trampa (sin guardar ni trofeos).",
- "2026-11-19", f"""<h1>Trucos de GTA 6: <span>la lista verificada</span></h1>
+ "Trucos de GTA 6 para PS5 y Xbox cotejados en varias fuentes: el truco de 250.000 $, chaleco, munición infinita, sin recargar y más, cómo se desbloquea cada uno y la trampa (sin guardar ni trofeos).",
+ "2026-11-19", f"""<h1>Trucos de GTA 6: <span>la lista cotejada</span></h1>
 <p class="meta">Actualizado el 19 de noviembre de 2026, 4:30 PM (hora del Este) · Vice Replay</p>
 <p class="lede">Respuesta corta: <b>sí, GTA 6 tiene trucos</b>, incluido uno de <b>250.000 $</b>. La trampa: <b>solo se desbloquean al terminar la historia principal</b>, y usar uno desactiva el guardado y los trofeos durante esa sesión.</p>
 <div class="box"><h3>Cómo funcionan</h3><ul class="list" style="margin:0"><li><b>Primero termina la historia:</b> los trucos se desbloquean al completar la historia principal (Eurogamer vio que el menú aparece después de los créditos), y solo en esa partida, según PC Gamer.</li><li><b>Gánate cada uno:</b> muchos trucos piden además su propio desafío.</li><li><b>Sin guardar ni trofeos:</b> con un truco activo no puedes guardar y los trofeos/logros se apagan el resto de esa sesión. Carga una partida limpia para recuperarlos.</li><li><b>Cómo se introducen:</b> según Screen Rant, abre el teléfono (cruceta arriba), mantén L1 + R1 en PS5 (LB + RB en Xbox) e introduce el código.</li></ul></div>
-<h2>Trucos verificados de GTA 6 (PS5 y Xbox)</h2>
-<p>Abre el teléfono (cruceta arriba), mantén <b>L1 + R1</b> (<b>LB + RB</b> en Xbox) y marca las flechas con la cruceta. Cada código aparece igual en al menos dos de estas guías: GameSpot, PC Gamer, GamesRadar, Screen Rant y Vice.</p>
+<h2>Trucos de GTA 6 cotejados (PS5 y Xbox)</h2>
+<p>Abre el teléfono (cruceta arriba), mantén <b>L1 + R1</b> (<b>LB + RB</b> en Xbox) y marca las flechas con la cruceta. Cada código aparece igual en al menos dos de estas fuentes: GameSpot, PC Gamer, GamesRadar, Screen Rant y Vice. Rockstar no ha publicado una lista de trucos y no los hemos probado nosotros.</p>
 {cheat_table("es")}
 <h2>¿Qué listas creer?</h2>
 <p>Las guías de lanzamiento hablan de unos 60 trucos, pero no coinciden en todos los códigos ni en cómo se desbloquean. Dejamos fuera los que no coinciden o que solo aparecen en una guía.</p>
@@ -1286,7 +1286,7 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>$250K money, armor, ammo: the verified list</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>$250K money, armor, ammo: the cross-checked list</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/contact/">Work with us<small>contact@vicereplay.com</small><span aria-hidden="true">→</span></a>
 </div>""")
@@ -1395,21 +1395,21 @@ def tracker_html(lang, n_spots, n_veh):
     vurl = "/es/guias/carros-robados-gta-6/" if es else "/guides/gta-6-stolen-cars-guide/"
     if es:
         rows = (("Historia", "vrme-tr-chap", "tu capítulo (lo eliges tú arriba; no leemos tu partida)"),
-                ("Lugares del mapa", "vrme-tr-loc", f"{n_spots} lugares que confirman 2+ guías, por categoría abajo"),
+                ("Lugares del mapa", "vrme-tr-loc", f"{n_spots} lugares que aparecen en 2+ guías, por categoría abajo"),
                 ("Vehículos", "vrme-tr-veh", f"{n_veh} vehículos con fuentes, de <a href=\"{vurl}\">nuestra guía de carros</a>"))
         head, total, note, nt = ("Registro de progreso", "Total en este sitio",
-            "Esto cuenta lo que hemos verificado, no el 100% oficial del juego: Rockstar no ha publicado la lista completa "
+            "Esto cuenta lo que hemos cotejado en varias fuentes, no el 100% oficial del juego: Rockstar no ha publicado la lista completa "
             "y no la inventamos.",
-            "Todavía no se registra (sin una lista verificada): coleccionables, actividades secundarias, misiones, trofeos. "
+            "Todavía no se registra (sin una lista cotejada): coleccionables, actividades secundarias, misiones, trofeos. "
             "Los añadimos cuando 2+ fuentes coincidan.")
     else:
         rows = (("Story", "vrme-tr-chap", "your chapter (you set it above; we can't read your save)"),
-                ("Map spots", "vrme-tr-loc", f"{n_spots} spots confirmed by 2+ guides, by category below"),
+                ("Map spots", "vrme-tr-loc", f"{n_spots} spots listed by 2+ guides, by category below"),
                 ("Vehicles", "vrme-tr-veh", f"{n_veh} sourced vehicles from <a href=\"{vurl}\">our vehicles guide</a>"))
         head, total, note, nt = ("Completion tracker", "Tracked on this site",
-            "This counts what we've verified, not the game's official 100%: Rockstar hasn't published the full list and "
+            "This counts what we've cross-checked in 2+ sources, not the game's official 100%: Rockstar hasn't published the full list and "
             "we don't make one up.",
-            "Not tracked yet (no verified list): collectibles, side activities, missions, trophies. We add them when 2+ "
+            "Not tracked yet (no cross-checked list): collectibles, side activities, missions, trophies. We add them when 2+ "
             "sources agree.")
     trs = "".join(f'<tr><th scope="row">{a}</th><td><b id="{i}">–</b></td><td><small>{d}</small></td></tr>' for a, i, d in rows)
     return (f'<h2 id="vrme-tracker">{head}</h2><p class="fine">{note}</p>'
@@ -1594,13 +1594,13 @@ def refresh_home():
     doc2 = doc2[:k] + "\n  " + latest_sec + doc2[k:]
     # Nov 24 review: no menu on the homepage, the YouTube link sat ~2,960 px down, and the deals came before the guides.
     doc2 = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Free tools for GTA 6 players: Rockstar\'s official Leonida map with every '
-                   'verified spot pinned, a progress tracker that remembers what you found, and quick sourced guides. No account needed.</p>',
+                   'cross-checked spot pinned, a progress tracker that remembers what you found, and quick sourced guides. No account needed.</p>',
                    doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r'\s*<div class="hrow">.*?</nav></div>', "", doc2, count=1, flags=_re.S)
     # Nov 29 (owner: traffic + conversion): the first phone screen shows the three things a player comes for. The
     # YouTube button moved to a secondary link: the site is a companion, not a channel landing page.
     hrow = ('<div class="hrow"><nav class="hact" aria-label="Start here">'
-            f'<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>{SPOTS_N} verified spots, filters, your chapter</small></a>'
+            f'<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>{SPOTS_N} cross-checked spots, filters, your chapter</small></a>'
             '<a class="hbtn" href="/progress/">✅ Track your progress<small>Found, saved, completion: kept on this device</small></a>'
             '<a class="hbtn" href="/guides/">📚 Find a guide<small>Quick answers with sources</small></a></nav>'
             '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a>'
