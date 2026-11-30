@@ -24,7 +24,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: plan.dpr,
     locale: plan.lang === 'es' ? 'es-419' : 'en-US' });
-  await ctx.route(/cloudflareinsights|googletagmanager/, r => r.abort());   // never count our own renders
+  await ctx.route(/cloudflareinsights|googletagmanager|\/e\/[a-z-]+\//, r => r.abort());   // never count our own renders
   await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(plan.url).origin });  // Copy link
   const page = await ctx.newPage();
   await page.clock.install({ time: new Date(plan.clock) });

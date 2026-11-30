@@ -42,6 +42,7 @@ const CLOCK = `(() => {
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 432, height: 768 }, deviceScaleFactor: 2.5 });
   await ctx.addInitScript(CLOCK);
+  await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own renders (Nov 30 privacy rule)
   const p = await ctx.newPage();
   const cdp = await ctx.newCDPSession(p);
   const frames = [];

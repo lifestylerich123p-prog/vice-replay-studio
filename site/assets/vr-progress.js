@@ -12,9 +12,10 @@
   // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
   // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
-  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
-  // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
-  var EVENTS = {first: 1, mark: 1, uncompleted: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
+  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting.
+  // Nov 30 privacy gate: "first" and "catdone" were RETIRED because they were derived from the progress saved in
+  // the browser (no tracker progress may leave the device without consent). Only the action itself is counted.
+  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -131,7 +132,6 @@
     if (vb) {
       read();
       var vid = vb.getAttribute("data-veh");
-      if (!Object.keys(found).length && !Object.keys(owned).length) vrEvent("first");
       if (owned[vid]) delete owned[vid]; else owned[vid] = 1;
       if (!save(VEH, owned)) $("vrme-msg").textContent = T.noStorage;
       if (owned[vid]) vrEvent("vehicle");
@@ -144,14 +144,11 @@
     if (b) {
       read();
       var id = b.getAttribute("data-id");
-      if (!Object.keys(found).length && !Object.keys(owned).length) vrEvent("first");
       if (found[id]) delete found[id]; else found[id] = 1;
       if (!save(KEY, found)) $("vrme-msg").textContent = T.noStorage;
       if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
-        var pin = D.pins.filter(function (x) { return x.id === id; })[0];
-        if (pin && D.pins.every(function (x) { return x.cat !== pin.cat || found[x.id]; })) vrEvent("catdone");
       }
       render();
       var again = root.querySelector('.vrme-mark[data-id="' + id + '"]');

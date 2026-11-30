@@ -35,9 +35,10 @@
   // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
   // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
-  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting. "first" = the first thing
-  // marked or saved in a browser with no progress yet (read from the progress the player already keeps).
-  var EVENTS = {first: 1, mark: 1, uncompleted: 1, filter: 1, catdone: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
+  // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting.
+  // Nov 30 privacy gate: "first" and "catdone" were RETIRED because they were derived from the progress saved in
+  // the browser (no tracker progress may leave the device without consent). Only the action itself is counted.
+  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -167,21 +168,18 @@
       t.textContent = "✓ " + T.copied;
     } else if (t.hasAttribute("data-fav")) {
       var fid = t.getAttribute("data-fav");
-      if (!Object.keys(found).length && !Object.keys(fav).length) vrEvent("first");
       if (fav[fid]) delete fav[fid]; else fav[fid] = 1;
       save(FAV, fav);
       t.textContent = fav[fid] ? "★ " + T.faved : "☆ " + T.fav;
       refresh();
     } else {
       var id = t.getAttribute("data-found");
-      if (!Object.keys(found).length && !Object.keys(fav).length) vrEvent("first");
       if (found[id]) delete found[id]; else found[id] = 1;
       save(KEY, found);
       var pin = D.pins.filter(function (x) { return x.id === id; })[0];
       if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
-        if (pin && D.pins.every(function (x) { return x.cat !== pin.cat || found[x.id]; })) vrEvent("catdone");
       }
       if (pin && markers[pin.n]) markers[pin.n].getPopup().setContent(popupHtml(pin));
       map.closePopup();

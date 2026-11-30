@@ -1,41 +1,76 @@
-# Privacy assessment: feature counts and the "don't count me" switch (Nov 29, 2026)
+# Privacy assessment: feature counts and site analytics
 
-Owner directive (Nov 29, "Promotional performance and continuous learning" #7): measure actual feature use, not only
-page loads; aggregate, no unnecessary personal information, no paid analytics. Earlier rule kept: never collect
-individual tracker progress without explicit consent and an updated privacy assessment. This is that assessment.
+Nov 29, 2026: first assessment (6 counts). **Nov 30, 2026: full inventory of all 11 counts** (owner, "NEXT AUTONOMOUS
+DEVELOPMENT PHASE" #1: exact payloads, destinations, retention, purpose; whether IPs/identifiers are processed; whether
+consent or disclosure is needed; disable anything that fails; keep synthetic tests out; "Do not describe analytics as
+anonymous without verifying the underlying implementation").
 
-## What is counted
-| Count | When (at most once per page view) | Page loaded |
-|---|---|---|
-| first | the first spot marked/saved or vehicle owned in a browser with no saved progress yet | /e/first/ |
-| mark | a spot marked found (map or tracker) | /e/mark/ |
-| filter | a layer, "hide found", "only saved", chapter or search change | /e/filter/ |
-| catdone | a category just became fully found | /e/catdone/ |
-| reset | progress reset on the map | /e/reset/ |
-| vehicle | a vehicle marked owned | /e/vehicle/ |
-| map <-> tracker moves | already visible as page views with our own page as referrer | (no extra request) |
+## Result (Nov 30)
+- **11 counts inventoried: 9 kept, 2 retired** (`first`, `catdone`): both were worked out from the progress saved in
+  the visitor's browser ("had no saved progress before", "a category is now complete"), so they failed the standing
+  rule *no tracker progress leaves the device without consent*. Their `/e/` pages stay (an old cached script may still
+  load them) but carry no counter, so nothing is recorded. Tests: tests/test_progress.py FeatureCounts.
+- **We never create or receive an identifier**: no cookies, nothing stored for counting, no query strings, no spot ids.
+- **IP addresses are processed by third parties**, as with any web request: GitHub Pages (our host) receives and logs
+  them; Cloudflare receives them with the counter's request. We can't see either. So the site's wording is
+  "cookieless, totals only, no identifiers from us", **never "anonymous"**.
+- **Disclosure: needed and done**: /privacy/ (EN) and the new /es/privacidad/ (ES) now name the host, the counter, what
+  each receives and the feature counts in plain words, with the "don't count my visits" switch on both.
+- **Consent banner: not added.** Reasoning (an assessment, not legal advice): nothing is stored on or read from the
+  device for counting except the visitor's own opt-out flag; no identifier, no cross-site tracking, no ads, no sale, no
+  combination with other data; we receive totals only. If the owner ever wants EU-proof certainty, Cloudflare's
+  dashboard can exclude EU visitor data; that is a setting change, not needed for this assessment.
 
-## What is NOT collected
-- Which spot, category, chapter or vehicle; totals; the progress itself; any identifier, cookie or fingerprint.
-- Nothing extra is stored on the device for counting: the once-per-page-view limit lives in memory; "first" is
-  read from the progress the player already keeps for themselves.
-- No query strings, no free text; tests (tests/test_progress.py FeatureCounts) fail if a non-literal name or any
-  other URL is used.
+## Inventory (what each count sends)
+Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
+blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
+Cloudflare counter every page has. Nothing else is sent.
 
-## How
-A hidden frame loads a blank page /e/<name>/ (noindex, disallowed in robots.txt) that carries only Cloudflare Web
-Analytics, the same cookieless counter every page already uses. Cloudflare records a page view of that path with
-the referring page (/progress/ or a map page), country and device class, as for any page view. Results:
-`python -m studio.webstats` (events rows), reported as feature counts, never as people.
+| Count | Exact trigger | Purpose | Status |
+|---|---|---|---|
+| mark | a spot marked found (map popup or tracker) | is the tracker used? | kept |
+| uncompleted | a found spot unmarked | do people correct mistakes? | kept |
+| filter | a layer, "hide found", "only saved", chapter or search change | are filters/search used? | kept |
+| reset | progress reset on the map | reset use (and accidental resets) | kept |
+| vehicle | a vehicle marked owned (tracker) | vehicle checklist use | kept |
+| guide | a guide link opened from a map popup | map -> guide navigation | kept |
+| export | a progress backup downloaded | backup use | kept |
+| import | a progress backup restored | restore use | kept |
+| route | the approximate route shown | route feature use | kept |
+| first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
+| catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
+| test | our own end-to-end checks only | monitoring | never reported as use |
+
+## Where the data goes
+| Receiver | What it receives | Retention | Our access |
+|---|---|---|---|
+| GitHub Pages (host) | the normal request for `/e/<name>/`: IP address, browser type (User-Agent), the referring page (path + query such as `?layer=cars` or our own `utm_*` tags; never the `#spot` part, browsers don't send it) | not stated in what we could read | none |
+| Cloudflare Web Analytics | the counter's report for that blank page: page URL, referrer, browser performance timings, a random per-page-load id (not stored on the device), the site token; the IP arrives with the request | not verified (see "Evidence") | totals only, via the read-only GraphQL key (`python -m studio.webstats`) |
+| Our repo | daily totals per path from `studio.webstats` | kept in git | public repo: totals only, no personal data |
+
+## Evidence and limits
+- **Our implementation (verified Nov 30):** source review of site/assets/vr-map.js + vr-progress.js (only fixed
+  literal names reach `/e/`; tests enforce it), and a browser run of the built site: no cookies, the only stored keys
+  are the player's own progress keys, the `/e/` URLs carry no query string, and the retired names are no longer sent.
+- **The counter's real payload:** captured by the "privacy-probe" step of tools/functional_check.js on GitHub Actions
+  (every 6 h): it loads the real counter but replaces its send functions inside the page and answers the collector
+  URL locally, so **nothing reaches Cloudflare**; it fails if the payload contains a spot id or saved progress, if a
+  cookie or extra storage key appears, or if a retired event is sent. The field list goes to the run's log. (This
+  container's network can't load the counter, so it reports NOT VERIFIED here.)
+- **Provider statements (search-summary level, pages not opened: docs.github.com and developers.cloudflare.com are
+  blocked from this network):** GitHub Pages docs: visitor IP addresses are logged for security; Cloudflare: Web
+  Analytics uses no cookies, localStorage or fingerprinting, and the IP is discarded at the edge rather than stored.
+  Re-read the live pages before relying on exact wording or retention periods.
+
+## Our own tests never count
+tools/functional_check.js blocks the counter and `/e/` (the privacy probe answers locally instead);
+tools/promo_render.js, record_map_demo.js, shots.js and walk_render.js block both. tests/test_progress.py fails if any
+browser script in tools/ loads pages without that block.
 
 ## Switch ("Don't count my visits")
-On /privacy/ (#dont-count) a visitor can switch off ALL counting for that browser (page views and feature counts).
-The choice is the only thing saved (localStorage `vr-no-count`), at the visitor's request. The owner uses it on each
-phone/browser they test with (including Instagram's in-app browser) so testing stops inflating the numbers.
+/privacy/#dont-count and /es/privacidad/#no-contar switch off ALL counting for that browser (page views and feature
+counts). The choice is the only thing saved (localStorage `vr-no-count`), at the visitor's request.
 
-## Risks and limits
-- Counts are page-view based: one person can produce several "mark" counts across page views; they are feature-use
-  counts, not users.
-- A blocker that stops Cloudflare's script stops these counts too (under-count, never over-count).
-- Legal basis: no personal data is processed by us; the counting uses Cloudflare's cookieless analytics (documented
-  on /privacy/); no device storage is added for analytics. Re-assess before adding any new event or any field.
+## Rules for any new count
+Fixed literal name; describes the action just taken, never anything read from saved progress; no query string; no
+new storage; re-assess here first; add it to studio/sitelinks.py EVENTS and the /privacy/ + /es/privacidad/ lists.

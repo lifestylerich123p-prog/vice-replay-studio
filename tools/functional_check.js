@@ -155,6 +155,74 @@ async function mobileCheck(page, lang) {
   return `home + map fit a 390px screen; menu ${await menu.count() ? 'opens' : 'n/a'}`;
 }
 
+
+// Nov 30 privacy probe (owner: "Do not describe analytics as anonymous without verifying the underlying
+// implementation"): load the real counter exactly as a visitor's browser would, but capture what it would send instead
+// of sending it. Two barriers keep it out of the numbers: sendBeacon/fetch/XHR to the collector are replaced inside the
+// page (every frame), and the collector URL is answered locally by the test. Then check: no cookie, nothing stored for
+// counting, /e/ pages carry no query string, and the payload carries no spot id and no saved progress.
+const RUM = /cloudflareinsights\.com\/cdn-cgi\/rum/;
+async function privacyProbe(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await ctx.addInitScript(() => {
+    const keep = (u, b) => {
+      const push = t => { try { (window.top.__rum = window.top.__rum || []).push({ u: String(u), frame: location.pathname, body: String(t) }); } catch (e) { /* cross-origin top */ } };
+      if (b && typeof b.text === 'function') b.text().then(push); else push(b);
+    };
+    const isRum = u => /cloudflareinsights\.com\/cdn-cgi\/rum/.test(String(u));
+    const sb = navigator.sendBeacon ? navigator.sendBeacon.bind(navigator) : null;
+    navigator.sendBeacon = (u, b) => { if (isRum(u)) { keep(u, b); return true; } return sb ? sb(u, b) : false; };
+    const f = window.fetch.bind(window);
+    window.fetch = (u, o) => { const url = u && u.url ? u.url : u; if (isRum(url)) { keep(url, o && o.body); return Promise.resolve(new Response('', { status: 204 })); } return f(u, o); };
+    const open = XMLHttpRequest.prototype.open, send = XMLHttpRequest.prototype.send;
+    XMLHttpRequest.prototype.open = function (m, u) { this.__u = u; return open.apply(this, arguments); };
+    XMLHttpRequest.prototype.send = function (b) { if (isRum(this.__u)) { keep(this.__u, b); return; } return send.apply(this, arguments); };
+  });
+  const leaked = [];
+  await ctx.route(RUM, r => { leaked.push(r.request().postData() || ''); return r.fulfill({ status: 204, body: '' }); });
+  const ev = [];
+  ctx.on('request', q => { if (/\/e\/[a-z-]+\//.test(q.url())) ev.push(q.url()); });
+  const page = await ctx.newPage();
+  let beacon = false;
+  page.on('response', r => { if (/beacon\.min\.js/.test(r.url()) && r.status() === 200) beacon = true; });
+  await page.goto(BASE + MAP.en, { waitUntil: 'networkidle' });
+  await page.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 20000 });
+  // open spots until one has a "mark found" button (some categories, e.g. places, aren't trackable)
+  let hasFound = false;
+  for (let i = 0; i < 25 && !hasFound; i++) {
+    await page.evaluate(k => document.querySelectorAll('[data-pin]')[k].click(), i);
+    await page.waitForTimeout(250);
+    hasFound = await page.locator('.leaflet-popup-content [data-found]').count() > 0;
+  }
+  if (!hasFound) throw new Error('no trackable spot found to mark');
+  const pin = await page.$eval('.leaflet-popup-content [data-found]', b => b.getAttribute('data-found'));
+  await page.evaluate(() => document.querySelector('.leaflet-popup-content [data-found]').click());
+  await page.waitForTimeout(7000);
+  const rum = (await page.evaluate(() => window.__rum || [])).concat(leaked.map(b => ({ u: 'route', frame: '?', body: b })));
+  const cookies = await ctx.cookies();
+  const keys = await page.evaluate(() => Object.keys(localStorage));
+  await ctx.close();
+  const problems = [];
+  if (cookies.length) problems.push(`cookies set: ${cookies.map(c => c.name).join(', ')}`);
+  const extra = keys.filter(k => !/^vr-(map-(found|hide-found|saved|chapter)|track-vehicles|me(-[a-z-]+)?)$/.test(k));
+  if (extra.length) problems.push(`storage keys besides the player's own progress: ${extra.join(', ')}`);
+  if (!ev.some(u => /\/e\/mark\/$/.test(u))) problems.push('marking a spot did not load /e/mark/');
+  for (const u of ev) if (/[?#]/.test(u)) problems.push(`event URL carries extra data: ${u}`);
+  for (const u of ev) if (/\/e\/(first|catdone)\//.test(u)) problems.push(`retired event still sent: ${u}`);
+  const all = rum.map(r => r.body).join('\n');
+  if (all.includes(pin)) problems.push(`the payload contains the spot id "${pin}"`);
+  if (/vr-map-found|giant-crab/.test(all)) problems.push('the payload contains saved progress');
+  if (leaked.length) problems.push(`${leaked.length} payload(s) got past the in-page stub (answered locally, never sent)`);
+  const fields = new Set();
+  for (const r of rum) { try { Object.keys(JSON.parse(r.body)).forEach(k => fields.add(k)); } catch (e) { /* not JSON */ } }
+  const note = beacon
+    ? `counter verified: ${rum.length} payload(s) captured, none sent; fields: ${[...fields].sort().join(', ') || 'n/a'}; events: ${ev.map(u => u.replace(/^.*\/e\//, '/e/')).join(' ')}`
+    : 'NOT VERIFIED: the counter script could not be loaded from this network';
+  fs.writeFileSync(path.join(OUT, 'privacy-probe.json'), JSON.stringify({ beacon, fields: [...fields].sort(), events: ev, payloads: rum.map(r => ({ frame: r.frame, body: r.body.slice(0, 4000) })), cookies: cookies.length, keys }, null, 1));
+  if (problems.length) throw new Error(problems.join('; '));
+  return note;
+}
+
 (async () => {
   const browser = await chromium.launch();
   for (const lang of ['en', 'es']) {
@@ -162,6 +230,7 @@ async function mobileCheck(page, lang) {
     await run(`progress-${lang}`, browser, { found: SEED }, p => progressCheck(p, lang));
     await run(`mobile-${lang}`, browser, { mobile: true }, p => mobileCheck(p, lang));
   }
+  await run('privacy-probe', browser, {}, () => privacyProbe(browser));
   await browser.close();
   const res = { t: new Date().toISOString().slice(0, 19) + '+00:00', mode: 'functional', base: BASE,
     ok: problems.length === 0, problems, checks };

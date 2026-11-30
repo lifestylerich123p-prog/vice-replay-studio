@@ -77,6 +77,32 @@ class FeatureCounts(unittest.TestCase):
             self.assertEqual(re.sub(r"<script>.*?</script>|<!--.*?-->", "", page, flags=re.S).count("<script"), 0)
             self.assertIn("<body></body>", page)
 
+    def test_retired_events_never_leave_and_their_pages_count_nothing(self):
+        """Nov 30 privacy inventory: "first" and "catdone" were derived from saved progress -> retired."""
+        from studio import sitelinks
+        self.assertEqual(set(sitelinks.RETIRED_EVENTS), {"first", "catdone"})
+        self.assertFalse(set(sitelinks.RETIRED_EVENTS) & set(sitelinks.EVENTS))
+        for js in (MAP, DASH):
+            for n in sitelinks.RETIRED_EVENTS:
+                self.assertNotIn(f'vrEvent("{n}")', js)
+                self.assertNotRegex(js, rf"var EVENTS = \{{[^}}]*\b{n}:")
+        for n in sitelinks.RETIRED_EVENTS:
+            page = sitelinks.event_page(n)
+            self.assertNotIn("cloudflareinsights", page)
+            self.assertNotIn("<script", page)
+            self.assertIn('content="noindex,nofollow"', page)
+
+    def test_our_own_browser_runs_are_never_counted(self):
+        """Nov 30 (owner: "prevent synthetic browser tests from being recorded"): every script that drives a browser
+        blocks the counter (or, for the privacy probe, captures it locally)."""
+        root = Path(__file__).resolve().parent.parent / "tools"
+        for f in sorted(root.glob("*.js")):
+            js = f.read_text()
+            if "chromium" not in js or "goto(" not in js:
+                continue
+            self.assertRegex(js, r"route\(/cloudflareinsights", f.name)
+            self.assertRegex(js, r"\\/e\\/\[a-z-\]\+", f.name)
+
     def test_every_page_counter_has_the_switch(self):
         from studio import sitelinks
         self.assertIn('localStorage.getItem("vr-no-count")', sitelinks.BEACON)

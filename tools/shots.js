@@ -10,6 +10,7 @@ const fs = require('fs');
   for (const j of jobs) {
     const ctx = await b.newContext({ viewport: { width: j.viewport[0], height: j.viewport[1] }, deviceScaleFactor: j.dpr || 1,
                                      isMobile: !!j.mobile, hasTouch: !!j.mobile });
+    await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own screenshots (Nov 30 privacy rule)
     const pg = await ctx.newPage();
     if (j.html_file) await pg.goto('file://' + j.html_file);
     else {

@@ -287,10 +287,10 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
             {"@type": "ListItem", "position": 3, "name": title, "item": url}]})
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     if lang == "es":
-        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/">Guías</a><a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
-        foot = 'Negocios y patrocinios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/privacy/" hreflang="en">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
+        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/">Guías</a><a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
+        foot = 'Negocios y patrocinios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
     else:
-        menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/guides/">Guides</a><a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
+        menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a><a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
         foot = 'Business &amp; sponsors: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/contact/">Work with us</a> · <a href="/about/">About us</a> · <a href="/guides/gta-6-map-leonida-places/">GTA 6 map</a> · <a href="/links/">All our links</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br>Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive. As an Amazon Associate I earn from qualifying purchases: some links on this site are affiliate links, at no extra cost to you.'
     doc = f"""<!doctype html>
 <html lang="{lang}">
@@ -1302,12 +1302,14 @@ page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and 
 
 # Privacy policy + terms (Nov 22, 2026): Google needs both links on its Branding page before the YouTube upload app
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
+ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated November 29, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible.</p>
+<p class="lede">Last updated November 30, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
-<li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites.</li>
-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> a feature was used (for example "a spot was marked" or "a filter was used"), at most once per page view for each kind, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
+<li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
+<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown. Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
@@ -1318,7 +1320,7 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 function show(){{var off=false;try{{off=!!localStorage.getItem("vr-no-count")}}catch(e){{}}
 b.textContent=off?"Count my visits again":"Don't count my visits on this browser";st.textContent=off?"Counting is off on this browser.":"Counting is on (cookieless).";}}
 b.addEventListener("click",function(){{try{{if(localStorage.getItem("vr-no-count"))localStorage.removeItem("vr-no-count");else localStorage.setItem("vr-no-count","1")}}catch(e){{st.textContent="This browser blocks site storage, so the switch can't be saved."}}show()}});show();}})();</script>
-<h2>Creator HQ (our YouTube tool)</h2>
+<h2 id="creator-hq">Creator HQ (our YouTube tool)</h2>
 <p>Creator HQ is a private tool that uploads and manages videos on <b>the owner's own</b> YouTube channels (Vice Replay, Vice Replay en Español, What If Arena and ClipCircuit) through the <b>YouTube API Services</b>.
 It is used only by the channel owner. When the owner signs in with Google, the tool receives access to those channels to upload and schedule videos, add them to playlists, post and reply to comments on the owner's own videos, and read those channels' statistics.</p>
 <ul class="list"><li>To plan videos, the tool also reads <b>public</b> YouTube information about popular gaming videos (titles, channel names, view counts) through the YouTube API Services. It is used only inside the tool, never published or shared, and deleted or refreshed within 30 days.</li>
@@ -1328,6 +1330,27 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <li>Access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. To have data deleted, write to the contact address below; we answer within 30 days.</li></ul>
 <h2>Children</h2><p>This site and our channels are not directed to children under 13.</p>
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
+
+page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
+<p class="lede">Actualizado el 30 de noviembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<h2>Este sitio</h2>
+<ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
+<li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
+<li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
+<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta. Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
+<li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
+<h2 id="no-contar">No contar mis visitas</h2>
+<p>Puedes desactivar todo conteo (visitas y funciones) en este navegador. Solo se guarda en este navegador: hazlo en cada teléfono o navegador que uses.</p>
+<p><button type="button" id="vr-nocount" style="min-height:44px;padding:8px 16px;border-radius:10px;font:600 16px var(--body)">No contar mis visitas en este navegador</button> <span id="vr-nocount-state" role="status"></span></p>
+<script>(function(){{var b=document.getElementById("vr-nocount"),st=document.getElementById("vr-nocount-state");
+function show(){{var off=false;try{{off=!!localStorage.getItem("vr-no-count")}}catch(e){{}}
+b.textContent=off?"Volver a contar mis visitas":"No contar mis visitas en este navegador";st.textContent=off?"El conteo está desactivado en este navegador.":"El conteo está activado (sin cookies).";}}
+b.addEventListener("click",function(){{try{{if(localStorage.getItem("vr-no-count"))localStorage.removeItem("vr-no-count");else localStorage.setItem("vr-no-count","1")}}catch(e){{st.textContent="Este navegador bloquea el almacenamiento del sitio; no se puede guardar."}}show()}});show();}})();</script>
+<h2>Creator HQ (nuestra herramienta de YouTube)</h2>
+<p>Creator HQ es una herramienta privada que solo usa el dueño de los canales para subir y gestionar videos en sus propios canales mediante los servicios de la API de YouTube. Los detalles completos están en la <a href="/privacy/#creator-hq" hreflang="en">versión en inglés</a>.</p>
+<h2>Menores</h2><p>Este sitio y nuestros canales no están dirigidos a menores de 13 años.</p>
+<h2>Contacto</h2><p>Preguntas sobre privacidad: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""", lang="es")
 
 page("terms/", "Terms of Use · Vice Replay", "Terms of use for vicereplay.com and Vice Replay.", f"""<h1>Terms <span>of use</span></h1>
 <p class="lede">Last updated November 22, 2026.</p>
@@ -1554,7 +1577,7 @@ def progress_page(lang="en"):
 progress_page("en")
 progress_page("es")
 
-urls = [("", _newest), ("guides/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-23"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+urls = [("", _newest), ("guides/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;

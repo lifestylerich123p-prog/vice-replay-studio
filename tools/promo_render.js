@@ -27,6 +27,7 @@ const lerp = (a, b, k) => a + (b - a) * k;
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: plan.dpr, isMobile: false,
     hasTouch: true, locale: plan.lang === 'es' ? 'es-419' : 'en-US', reducedMotion: 'reduce' });
+  await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own renders (Nov 30 privacy rule)
   const page = await ctx.newPage();
   await page.clock.setFixedTime(new Date(plan.clock));   // Today's spot depends on the date: freeze it
   await page.goto(plan.url, { waitUntil: 'load' });

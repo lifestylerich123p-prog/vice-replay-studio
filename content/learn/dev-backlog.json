@@ -1,6 +1,6 @@
 {
  "_note": "Persistent prioritized development backlog (owner Nov 30: 'Maintain a persistent prioritized backlog and continue executing authorized work'). Scheduled work blocks take the first 'todo' item by priority, ship it through tests + studio.release, set status 'done' with the commit, and continue; 'blocked' items list why. Production (slots, wake-ups, 3:45/2:04/10:23/1:05 runs) always wins. Source of the website ranking: docs/WEBSITE-BACKLOG-2026-11-30.md.",
- "updated": "2026-11-30T13:09:18+00:00",
+ "updated": "2026-11-30T13:21:31+00:00",
  "done": [
   {
    "id": "site-monitor-http",
@@ -29,8 +29,17 @@
    "title": "Privacy inventory of all 11 feature-count events: exact payload, destination, retention, purpose, whether IPs/identifiers/other identifying data are processed (site, GitHub Pages, Cloudflare), whether consent or disclosure is needed; disable any event that fails the privacy gate; confirm synthetic browser tests are never recorded; update docs/PRIVACY-FEATURE-COUNTS.md + /privacy/ (EN+ES)",
    "kind": "compliance",
    "priority": 1,
-   "status": "todo",
-   "notes": "audit F3 + owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': never call analytics 'anonymous' without verifying the implementation; first item of the loop"
+   "status": "done",
+   "notes": "audit F3 + owner Nov 30 'NEXT AUTONOMOUS DEVELOPMENT PHASE': never call analytics 'anonymous' without verifying the implementation; first item of the loop",
+   "done_at": "2026-11-30T13:21:31+00:00",
+   "record": {
+    "problem": "players' privacy: counts derived from saved progress could leave the device; analytics wording unverified",
+    "dev_time_min": 50,
+    "cost": "$0, 0 Everygen credits",
+    "verification": "11 counts inventoried; first + catdone retired (pages without counter); local browser run: no cookies, only progress keys stored, /e/ URLs without query; privacy-probe on GitHub Actions captures the real payload without sending it; /privacy/ + new /es/privacidad/ disclose host + counter + IPs",
+    "usage": "n/a (compliance)",
+    "next": "read the first GitHub privacy-probe field list; re-read GitHub/Cloudflare pages when reachable for retention wording"
+   }
   },
   {
    "id": "roadmap-statuses",
@@ -45,8 +54,17 @@
    "title": "Progress/Progreso in the site menu (EN/ES); later Search",
    "kind": "website",
    "priority": 1,
-   "status": "todo",
-   "notes": "backlog #5, S cost"
+   "status": "done",
+   "notes": "backlog #5, S cost",
+   "done_at": "2026-11-30T13:21:31+00:00",
+   "record": {
+    "problem": "the progress tracker wasn't reachable from guide pages' menu",
+    "dev_time_min": 5,
+    "cost": "$0",
+    "verification": "menu link on every generated EN/ES page; mobile check: no sideways scroll at 390 px",
+    "usage": "measure /progress/ + /es/progreso/ visits with our own page as referrer, 7 days after release",
+    "next": "compare tracker page views before/after Nov 30"
+   }
   },
   {
    "id": "factcheck-classes",
