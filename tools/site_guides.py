@@ -133,6 +133,13 @@ def shop_bg(slug):
             return bg
 
 
+def pin_class(p):
+    """How a map pin is known (Nov 29 labels; Nov 30: public counts come from this same function):
+    first = our own first-hand test record; official = a place name printed on Rockstar's map; reported = listed by
+    2+ guides (not tested by us); unconfirmed = fewer than 2."""
+    return ("first" if p.get("first_hand") else "official" if p["cat"] == "places"
+            else "reported" if len(p.get("src") or []) >= 2 else "unconfirmed")
+
 def card(name, line1, line2, shot=None, bg=None, note=None):
     """1200x630 share image (og:image) in the channel style. Returns its URL. bg = one of our AI backgrounds."""
     W, H = 1200, 630
@@ -1123,8 +1130,7 @@ def pin_meta(p):
     m = {"id": p.get("id") or _re.sub(r"[^a-z0-9]+", "-", p["en"]["t"].lower().replace("'", "")).strip("-")}  # permanent id
     # Nov 29 (owner: "Clearly label locations"): how each spot is known; nothing says "verified in our gameplay"
     # until a pin carries a first-hand test record ("first_hand": true is set only from studio.sources test records)
-    m["vs"] = ("first" if p.get("first_hand") else "official" if p["cat"] == "places"
-               else "reported" if len(p.get("src") or []) >= 2 else "unconfirmed")
+    m["vs"] = pin_class(p)
     m["r"] = p.get("at", "")  # region / place name: searchable
     if p.get("old_ids"):
         m["old"] = p["old_ids"]
@@ -1319,15 +1325,36 @@ page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: t
 # links page
 latest = GUIDES[0]
 _PINS = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))["pins"]
-SPOTS_N = sum(1 for p in _PINS if p.get("cat") != "places")     # spots to find (2+ guides); "places" = map labels
+SPOTS_N = sum(1 for p in _PINS if p.get("cat") != "places")     # trackable spots; "places" = map labels (not tracked)
 PLACES_N = len(_PINS) - SPOTS_N
+# Nov 30 (owner: "Generate public location counts directly from the existing structured database. Preserve
+# distinctions between verified, cross-checked, provisional and other evidence classifications"): 52 pins = SPOTS_N
+# spots to find + PLACES_N official place names; every public number comes from site/map-pins.json via pin_class().
+PIN_CLASS_N = {k: sum(1 for p in _PINS if pin_class(p) == k) for k in ("first", "official", "reported", "unconfirmed")}
+
+def spots_line(lang="en"):
+    """'40 spots listed by 2+ guides' (+ tested / unconfirmed parts only when they exist). Never says 'verified'."""
+    n = PIN_CLASS_N
+    if lang == "es":
+        parts = [f"{n['reported']} lugares que aparecen en 2+ guías"]
+        if n["first"]:
+            parts.append(f"{n['first']} probados por nosotros")
+        if n["unconfirmed"]:
+            parts.append(f"{n['unconfirmed']} sin confirmar")
+        return ", ".join(parts)
+    parts = [f"{n['reported']} spots listed by 2+ guides"]
+    if n["first"]:
+        parts.append(f"{n['first']} tested by us")
+    if n["unconfirmed"]:
+        parts.append(f"{n['unconfirmed']} unconfirmed")
+    return ", ".join(parts)
 page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map and progress tracker, guides in English and Spanish, gear, YouTube, TikTok and Instagram.", f"""<h1>Vice Replay <span>links</span></h1>
 <p class="lede">The free GTA 6 map and progress tracker, plus quick guides. No account, no spoilers. <a href="/es/" hreflang="es" lang="es">En español</a></p>
 <div class="btns">
 <a class="item" href="/progress/">✅ Free GTA 6 progress tracker<small>Mark spots you found, hide later-chapter spoilers, track your vehicles. No account.</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/es/progreso/" hreflang="es" lang="es">✅ Controla tu progreso en GTA 6 (español)<small>Gratis y sin registrarte</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-map-leonida-places/">🗺️ Interactive GTA 6 map<small>{SPOTS_N} spots to find, each in 2+ guides, plus {PLACES_N} official place names</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/es/guias/mapa-gta-6/" hreflang="es" lang="es">🗺️ Mapa interactivo de GTA 6 (español)<small>{SPOTS_N} lugares para encontrar, sin spoilers</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-map-leonida-places/">🗺️ Interactive GTA 6 map<small>{spots_line()}, plus {PLACES_N} official place names</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/es/guias/mapa-gta-6/" hreflang="es" lang="es">🗺️ Mapa interactivo de GTA 6 (español)<small>{spots_line('es')}, sin spoilers</small><span aria-hidden="true">→</span></a>
 </div>
 <h2>Latest</h2>
 <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
@@ -1682,7 +1709,7 @@ def refresh_home():
     # Nov 29 (owner: traffic + conversion): the first phone screen shows the three things a player comes for. The
     # YouTube button moved to a secondary link: the site is a companion, not a channel landing page.
     hrow = ('<div class="hrow"><nav class="hact" aria-label="Start here">'
-            f'<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>{SPOTS_N} cross-checked spots, filters, your chapter</small></a>'
+            f'<a class="hbtn hbtn-1" href="/guides/gta-6-map-leonida-places/">🗺️ Explore the map<small>{spots_line()} + {PLACES_N} official place names</small></a>'
             '<a class="hbtn" href="/progress/">✅ Track your progress<small>Found, saved, completion: kept on this device</small></a>'
             '<a class="hbtn" href="/guides/">📚 Find a guide<small>Quick answers with sources</small></a></nav>'
             '<nav class="hmenu" aria-label="Menu"><a href="/guides/gta-6-launch-live/">News</a><a href="/gear/">Gear</a>'
@@ -1691,7 +1718,7 @@ def refresh_home():
                    "<h1>Your GTA&nbsp;6 companion. <span>Find it. Track it.</span></h1>", doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r"<title>[^<]*</title>", "<title>Vice Replay: GTA 6 Map, Progress Tracker &amp; Guides</title>", doc2, count=1)
     doc2 = _re.sub(r'<meta name="description" content="[^"]*"',
-                   f'<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with {SPOTS_N} verified spots, a progress and completion tracker saved on your device, and quick sourced guides. No account, no spoilers."',
+                   f'<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with {spots_line()}, a progress and completion tracker saved on your device, and quick sourced guides. No account, no spoilers."',
                    doc2, count=1)
     doc2 = _re.sub(r'\s*<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
     head, sep, rest = doc2.partition("</head>")  # Nov 29: earlier builds left blank lines in the head; keep it tidy

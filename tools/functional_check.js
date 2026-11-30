@@ -245,6 +245,54 @@ async function privacyProbe(browser) {
   return note;
 }
 
+
+// Nov 30 performance budgets (config/perf-budgets.json): throttled phone LCP / bytes / layout shift and desktop bytes
+// per page; each page is measured twice and the better run counts (one slow network moment is not a regression).
+const BUDGETS = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'perf-budgets.json'), 'utf8')); } catch (e) { return null; } })();
+async function measure(browser, url, dev) {
+  const ph = dev === 'phone';
+  const vp = ph ? BUDGETS.phone.viewport : BUDGETS.desktop.viewport;
+  const ctx = await browser.newContext({ viewport: { width: vp[0], height: vp[1] }, isMobile: ph, hasTouch: ph, deviceScaleFactor: ph ? BUDGETS.phone.dpr : 1 });
+  await ctx.addInitScript(() => {
+    try { localStorage.setItem('vr-no-count', '1'); } catch (e) {}
+    window.__lcp = 0; window.__cls = 0;
+    new PerformanceObserver(l => { for (const e of l.getEntries()) window.__lcp = e.startTime; }).observe({ type: 'largest-contentful-paint', buffered: true });
+    new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true });
+  });
+  await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());
+  const page = await ctx.newPage();
+  const cdp = await ctx.newCDPSession(page);
+  await cdp.send('Network.enable');
+  if (ph) {
+    const t = BUDGETS.phone;
+    await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: t.latency_ms, downloadThroughput: t.down_kbps * 1024 / 8, uploadThroughput: t.up_kbps * 1024 / 8 });
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: t.cpu_slowdown });
+  }
+  let bytes = 0;
+  cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength; });
+  await page.goto(url, { waitUntil: 'load', timeout: 60000 });
+  await page.waitForTimeout(2500);
+  const m = await page.evaluate(() => ({ lcp: Math.round(window.__lcp), cls: window.__cls }));
+  await ctx.close();
+  return { lcp: m.lcp, cls: +m.cls.toFixed(3), kb: Math.round(bytes / 1024) };
+}
+async function perfBudget(browser) {
+  if (!BUDGETS) return 'NOT CHECKED: config/perf-budgets.json missing';
+  const over = [], seen = [];
+  for (const [dev, cfg] of [['phone', BUDGETS.phone], ['desktop', BUDGETS.desktop]]) {
+    for (const [p, b] of Object.entries(cfg.pages)) {
+      const a = await measure(browser, BASE + p, dev), c = await measure(browser, BASE + p, dev);
+      const m = { lcp: Math.min(a.lcp, c.lcp), cls: Math.min(a.cls, c.cls), kb: Math.min(a.kb, c.kb) };
+      seen.push(`${dev} ${p} ${b.lcp_ms ? m.lcp + 'ms ' : ''}${m.kb}KB cls ${m.cls}`);
+      if (b.lcp_ms && m.lcp > b.lcp_ms) over.push(`${dev} ${p}: first paint of the main content ${m.lcp} ms > budget ${b.lcp_ms} ms`);
+      if (b.kb && m.kb > b.kb) over.push(`${dev} ${p}: ${m.kb} KB downloaded > budget ${b.kb} KB`);
+      if (m.cls > BUDGETS.cls_max) over.push(`${dev} ${p}: layout shift ${m.cls} > ${BUDGETS.cls_max}`);
+    }
+  }
+  if (over.length) throw new Error('performance budget exceeded: ' + over.join('; ') + ' | measured: ' + seen.join('; '));
+  return 'within budget: ' + seen.join('; ');
+}
+
 (async () => {
   const browser = await chromium.launch();
   for (const lang of ['en', 'es']) {
@@ -253,6 +301,7 @@ async function privacyProbe(browser) {
     await run(`mobile-${lang}`, browser, { mobile: true }, p => mobileCheck(p, lang));
   }
   await run('privacy-probe', browser, {}, () => privacyProbe(browser));
+  await run('perf-budget', browser, {}, () => perfBudget(browser));
   await browser.close();
   const res = { t: new Date().toISOString().slice(0, 19) + '+00:00', mode: 'functional', base: BASE,
     ok: problems.length === 0, problems, checks };

@@ -59,6 +59,18 @@ class OwnerArt(unittest.TestCase):
                 self.assertRegex(img, r'alt="[^"]{20,}"', path)
             self.assertIn('type="image/avif"', html, path)
 
+    def test_provenance_is_recorded_without_overclaiming(self):
+        """Owner Nov 30: generator OpenAI ChatGPT image generation, model version not confirmed, 0 Everygen credits,
+        not Rockstar art / gameplay / the game map, commercial use subject to OpenAI terms, never 'exclusive'."""
+        e = entry()
+        self.assertIn("OpenAI ChatGPT", e["generator"])
+        self.assertEqual(e["generator_model_version"], "not confirmed")
+        self.assertEqual(e["everygen_credits_consumed"], 0)
+        for k in ("official_rockstar_artwork", "verified_gameplay_screenshot", "actual_game_map", "paid_third_party_generator"):
+            self.assertIs(e[k], False, k)
+        self.assertIn("https://openai.com/policies/terms-of-use/", e["terms_urls"])
+        self.assertIn("not guaranteed exclusive", e["copyright_status"])
+
 
 if __name__ == "__main__":
     unittest.main()

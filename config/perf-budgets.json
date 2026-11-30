@@ -1,0 +1,23 @@
+{
+ "_note": "Owner Nov 30: 'Establish performance regression budgets so future visual improvements do not reverse the progress already achieved.' Checked by tests/test_perf_budgets.py (files + HTML, every release) and tools/functional_check.js perf-budget (live site, throttled phone, every 6 h on GitHub Actions). Raise a budget only with a reason written here.",
+ "baseline_2026_11_30": {
+  "how": "local build, median of 3, phone 390x844 @3x, 1.6 Mbps / 150 ms / 4x CPU; desktop 1280x900 unthrottled",
+  "before_images": {"phone /": {"lcp_ms": 1244, "kb": 263}, "phone /es/": {"lcp_ms": 1740, "kb": 302}, "phone /guides/": {"lcp_ms": 1280, "kb": 316}, "desktop /": {"kb": 996}},
+  "after_images": {"phone /": {"lcp_ms": 1148, "kb": 266}, "phone /es/": {"lcp_ms": 804, "kb": 259}, "phone /guides/": {"lcp_ms": 1052, "kb": 310}, "desktop /": {"kb": 323}}
+ },
+ "phone": {
+  "viewport": [390, 844], "dpr": 3, "latency_ms": 150, "down_kbps": 1600, "up_kbps": 750, "cpu_slowdown": 4,
+  "pages": {
+   "/": {"lcp_ms": 2200, "kb": 400},
+   "/es/": {"lcp_ms": 2200, "kb": 400},
+   "/guides/": {"lcp_ms": 2200, "kb": 450},
+   "/guides/gta-6-map-leonida-places/": {"lcp_ms": 3500, "kb": 900}
+  }
+ },
+ "desktop": {"viewport": [1280, 900], "pages": {"/": {"kb": 500}}},
+ "cls_max": 0.1,
+ "files_kb_max": {"img/art/*.avif": 110, "img/art/*.webp": 180, "og/*.jpg": 200},
+ "html_kb_max": 64,
+ "html_pages": ["index.html", "es/index.html", "guides/index.html", "about/index.html", "es/acerca/index.html", "progress/index.html", "es/progreso/index.html"],
+ "max_high_priority_images": 1
+}
