@@ -26,5 +26,93 @@
   "heard": "es gratis y 50, así que...",
   "match": 0.77,
   "terms": {}
+ },
+ "643b09d60ce94ebe": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las guías, en GTA seis no puedes comprar casas.",
+  "heard": "Según las guilas, en GTA 6 no puedes comprar casas.",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "bf186643a15e012e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los refugios te los da la historia.",
+  "heard": "Los refugios te los da la historia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "89a580abdc37580d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo que sí puedes comprar, según las guías, son garajes.",
+  "heard": "Lo que sí puedes comprar, según las vidas, son carajes.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "793e858422ce5eb0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las guías, con la app de bienes raíces del teléfono, desde el capítulo dos.",
+  "heard": "Según las guidas, con la app debienes raíces del teléfono, desde el capítulo 2.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "dc59038709a097d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: compra un garaje antes de robar otro carro.",
+  "heard": "Nuestra opinión, compra un carajer antes de robar otro carro.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "8f910693392e8b71": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Comprarías casa si se pudiera? Comenta, porque",
+  "heard": "Comprarí las casas si se pudiera. Comenta ¿Por qué?",
+  "match": 0.5,
+  "terms": {}
+ },
+ "fa38ed1f9206e026": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, en GTA seis no puedes comprar casas.",
+  "heard": "Según las fuentes, en GTA 6 no puedes comprar casas.",
+  "match": 0.9,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "fe98160af0ddcbe0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo que sí puedes comprar, según las fuentes, son cocheras para tus carros.",
+  "heard": "Lo que sí puedes comprar, según las fuentes, son cocheras para tus carros.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "26a152da1441ee96": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes dicen que se compran con una app del teléfono, desde el capítulo dos.",
+  "heard": "Las fuentes dicen que se compran con una app del teléfono, desde el capítulo 2.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "010b798dd260e73d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: primero la cochera, después roba otro carro.",
+  "heard": "Nuestra opinión. Primero la cochera. Después roba otro carro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b15592f34904c33c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tú comprarías una casa? Comenta, porque",
+  "heard": "Tú comprarías una casa. ¡Conenta! ¿Por qué?",
+  "match": 0.62,
+  "terms": {}
+ },
+ "84b0a6458956a325": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tú comprarías una casa? Dímelo abajo, porque",
+  "heard": "¿Tú comprarías una casa? Dímelo abajo, ¿por qué?",
+  "match": 0.8,
+  "terms": {}
  }
 }

@@ -1,0 +1,354 @@
+{
+ "title": "GTA 6: ¿se pueden comprar casas? (garajes y refugios)",
+ "slug": "gta6-comprar-casas-es",
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-comprar-casas)",
+ "short_title": "GTA 6: can you buy houses? #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-comprar-casas, Nov 29).",
+ "short_es": {
+  "title": "¿Se pueden comprar casas en GTA 6? #GTA6",
+  "title_options": [
+   "¿Se pueden comprar casas en GTA 6? #GTA6",
+   "GTA 6: comprar casas y garajes, lo que sí puedes #GTA6",
+   "GTA 6: no hay casas en venta, pero sí garajes #GTA6"
+  ],
+  "description": "¿Se pueden comprar casas en GTA 6? En el modo historia no, según las guías (VGC, gta.guide, HappyGamer): los refugios vienen con la historia y lo único que puedes comprar son garajes. Según las guías, se compran con la app de bienes raíces del teléfono (Vice City Real Estate) desde el capítulo 2. Los precios cambian según el garaje: míralos en la app. Rockstar no ha publicado una lista oficial. Sin spoilers.\n\nGuía completa (garajes, carros robados y cómo guardarlos): vicereplay.com/es/guias/carros-robados-gta-6/\n\nFuentes: VGC, Mobalytics, Beebom, Bloxodes, Cyber.sports.ru.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 comprar casas",
+   "GTA 6 casas",
+   "GTA 6 garajes",
+   "GTA 6 refugios",
+   "GTA 6 propiedades",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "short_pinned_comment_es": "¿Te gustaría comprar casa en GTA 6? Responde ✅ o ❌ 👇",
+ "pinned_comment": "Would you buy a house in GTA 6? ✅ or ❌ 👇",
+ "tags": [
+  "GTA 6 buy houses",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "site_target_es": "/es/guias/carros-robados-gta-6/",
+ "proposal_id": "es-comprar-casas",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'NO HAY CASAS EN VENTA' (the answer) on a Vice City photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "claim_status": "community-found",
+ "sources": [
+  "VGC - Can you buy houses in GTA 6? Property, garages and safehouses: https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+  "Mobalytics - GTA 6 garages, locations and prices: https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+  "Beebom - All GTA 6 garage locations and prices: https://beebom.com/gta-6-garage-locations/",
+  "Bloxodes - GTA 6 can you buy houses: https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+  "Cyber.sports.ru - GTA 6 property guide (RU): https://cyber.sports.ru/games/blogs/3639437.html"
+ ],
+ "facts_note": "Nov 30 5 AM re-check (web search summaries; page fetches blocked here): no houses/apartments for sale in story mode, garages are the only property (Bloxodes, Cyber.sports.ru; VGC/gta.guide/HappyGamer per the main chat's Nov 29 research and our published ES guide); bought in the Vice City Real Estate phone app (Bloxodes, Cyber.sports.ru, Mobalytics lists 'Buy (Real Estate app)'); Chapter 2 unlock (Bloxodes + main chat's sources). Garage PRICES left out on purpose: today's searches didn't reproduce the $4,000 Mitchell Auto Center figure and showed other prices ($34K-$40K), so no number is spoken. Several older pages say Rockstar hasn't confirmed property buying: pre-launch, but the Short says 'según las guías'.",
+ "claims": [
+  {
+   "claim": "In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "comprar casas",
+    "no puedes comprar",
+    "garajes",
+    "cocheras"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "no houses for sale; garages only (main chat Nov 29)",
+     "copies": null
+    },
+    {
+     "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "can't buy a house or apartment; only garages",
+     "copies": null
+    },
+    {
+     "url": "https://cyber.sports.ru/games/blogs/3639437.html",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "houses can't be bought in story mode; only garages",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Garages are bought in the Vice City Real Estate phone app",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "app"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "bought through a phone app",
+     "copies": null
+    },
+    {
+     "url": "https://cyber.sports.ru/games/blogs/3639437.html",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Vice City Real Estate app",
+     "copies": null
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "'Buy (Real Estate app)' per garage",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Garage buying opens in Chapter 2",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "capítulo dos",
+    "capítulo 2"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "after a Chapter 2 mission",
+     "copies": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Chapter 2, after Daily Driver (main chat Nov 29)",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NO HAY CASAS",
+   "headline_es": "NO HAY CASAS",
+   "text": "Can you buy houses in GTA 6?",
+   "text_es": "Según las fuentes, en GTA seis no puedes comprar casas.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO HAY CASAS",
+     "EN VENTA"
+    ],
+    "pink": [
+     "EN VENTA"
+    ],
+    "sub": "GTA 6 modo historia",
+    "seed": 331,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO HAY CASAS",
+     "EN VENTA"
+    ],
+    "pink": [
+     "EN VENTA"
+    ],
+    "sub": "GTA 6 modo historia",
+    "seed": 331,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   }
+  },
+  {
+   "headline": "REFUGIOS",
+   "headline_es": "REFUGIOS",
+   "text": "Safehouses come with the story.",
+   "text_es": "Los refugios te los da la historia.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Safehouses come with the story",
+    "pink": [
+     "story"
+    ],
+    "src": "VGC · Bloxodes",
+    "seed": 332,
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Los refugios vienen con la historia",
+    "pink": [
+     "historia"
+    ],
+    "src": "VGC · Bloxodes",
+    "seed": 332,
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   }
+  },
+  {
+   "headline": "LO QUE SÍ HAY",
+   "headline_es": "LO QUE SÍ HAY",
+   "text": "What you can buy, according to guides, is garages.",
+   "text_es": "Lo que sí puedes comprar, según las fuentes, son cocheras para tus carros.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "bg": "vice",
+    "title": "PROPERTY IN GTA 6",
+    "items": [
+     [
+      "Houses",
+      "NO"
+     ],
+     [
+      "Apartments",
+      "NO"
+     ],
+     [
+      "Garages",
+      "YES"
+     ]
+    ]
+   },
+   "chart_es": {
+    "type": "list",
+    "bg": "vice",
+    "title": "PROPIEDADES EN GTA 6",
+    "items": [
+     [
+      "Casas",
+      "NO"
+     ],
+     [
+      "Apartamentos",
+      "NO"
+     ],
+     [
+      "Garajes",
+      "SÍ"
+     ]
+    ]
+   }
+  },
+  {
+   "headline": "EN EL TELÉFONO",
+   "headline_es": "EN EL TELÉFONO",
+   "text": "Reportedly with the real estate app on your phone, from Chapter 2.",
+   "text_es": "Las fuentes dicen que se compran con una app del teléfono, desde el capítulo dos.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Reportedly: phone app, from Chapter 2",
+    "pink": [
+     "Chapter 2"
+    ],
+    "src": "Bloxodes · Mobalytics",
+    "seed": 333,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Según las fuentes: app del teléfono, capítulo 2",
+    "pink": [
+     "capítulo 2"
+    ],
+    "src": "Bloxodes · Mobalytics",
+    "seed": 333,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+   }
+  },
+  {
+   "headline": "NUESTRA OPINIÓN",
+   "headline_es": "NUESTRA OPINIÓN",
+   "text": "Our take: buy a garage before you steal another car.",
+   "text_es": "Nuestra opinión: primero la cochera, después roba otro carro.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Garage first, then steal",
+    "pink": [
+     "Garage first"
+    ],
+    "seed": 334,
+    "bg": "photo:media/official/wyman-car-collection-03.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Primero el garaje, luego el carro",
+    "pink": [
+     "Primero el garaje"
+    ],
+    "seed": 334,
+    "bg": "photo:media/official/wyman-car-collection-03.jpg"
+   }
+  },
+  {
+   "headline": "¿COMPRARÍAS?",
+   "headline_es": "¿COMPRARÍAS?",
+   "text": "Would you buy a house? Comment, because",
+   "text_es": "¿Tú comprarías una casa? Dímelo abajo, porque",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WOULD YOU BUY?",
+     "COMMENT"
+    ],
+    "pink": [
+     "COMMENT"
+    ],
+    "seed": 335
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿COMPRARÍAS?",
+     "COMENTA"
+    ],
+    "pink": [
+     "COMENTA"
+    ],
+    "seed": 335
+   }
+  }
+ ]
+}
