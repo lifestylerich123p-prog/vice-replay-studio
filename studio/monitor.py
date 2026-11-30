@@ -220,15 +220,19 @@ def gh(method, path, token, body=None):
         return json.loads(raw) if raw else {}
 
 
+ISSUE_TITLES = {"site-down": "site down", "site-check": "daily check problems",
+                "site-functional": "a feature is broken (browser test)"}
+
+
 def sync_issue(result, label, repo, token, api=gh):
     """ONE open issue per label: open it on failure, comment once per state change, close it on recovery."""
     issues = api("GET", f"/repos/{repo}/issues?state=open&labels={label}&per_page=5", token)
     open_ = issues[0] if issues else None
     lines = "\n".join(f"- [{p['level']}] {p['what']}" for p in result["problems"]) or "- all checks passed"
-    failing = (not result["ok"]) if label == "site-down" else bool(result["problems"])
+    failing = (not result["ok"]) if label in ("site-down", "site-functional") else bool(result["problems"])
     if failing and not open_:
         api("POST", f"/repos/{repo}/issues", token, {
-            "title": f"vicereplay.com: {'site down' if label == 'site-down' else 'daily check problems'} ({result['t'][:16]}Z)",
+            "title": f"vicereplay.com: {ISSUE_TITLES.get(label, label)} ({result['t'][:16]}Z)",
             "labels": [label], "body": f"Automatic check ({result['mode']}) found:\n\n{lines}\n\nThis issue closes itself "
                                       "when the check passes again."})
         return "opened"
@@ -245,7 +249,7 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--mode", choices=["quick", "daily"], default="quick")
     ap.add_argument("--out", default=str(OUT))
-    ap.add_argument("--issue", choices=["site-down", "site-check"])
+    ap.add_argument("--issue", choices=["site-down", "site-check", "site-functional"])
     ap.add_argument("--result")
     a = ap.parse_args(argv)
     if a.issue:

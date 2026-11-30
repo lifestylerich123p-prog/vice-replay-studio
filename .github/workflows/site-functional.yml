@@ -1,0 +1,49 @@
+# vicereplay.com functional browser checks (owner Nov 30: "HTTP availability alone is insufficient"). Every 6 hours a
+# headless browser uses the live map (markers, search, popups, share + guide links, saved spots after reload, language
+# switch), the progress tracker (synthetic progress persists, export, import) and the phone layout, in throwaway
+# browser sessions with analytics blocked (never touches visitor progress or counts as a visit). A failure opens ONE
+# issue labelled site-functional and uploads screenshots + JS errors for 7 days; a passing run closes the issue.
+name: site-functional
+on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: site-functional
+  cancel-in-progress: false
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            studio
+            tools/functional_check.js
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Playwright (pinned) + Chromium
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - id: run
+        continue-on-error: true
+        run: node tools/functional_check.js --out functional-out
+      - name: Keep screenshots of failures (7 days)
+        if: steps.run.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: functional-failures
+          path: functional-out
+          retention-days: 7
+      - name: Open or close the site-functional issue
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m studio.monitor --issue site-functional --result functional-out/result.json

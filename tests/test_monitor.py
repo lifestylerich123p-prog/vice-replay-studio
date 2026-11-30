@@ -68,3 +68,22 @@ def test_issue_opened_once_and_closed_on_recovery():
     assert M.sync_issue(bad, "site-down", "o/r", "t", api) == "unchanged"     # never a second issue
     assert M.sync_issue(good, "site-down", "o/r", "t", api) == "closed"
     assert sum(1 for m, p in calls if m == "POST" and p.endswith("/issues")) == 1
+
+
+def test_functional_label_opens_on_failure_only():
+    state = {"open": []}
+
+    def api(method, path, token, body=None):
+        if method == "GET":
+            return state["open"]
+        if method == "POST" and path.endswith("/issues"):
+            state["open"] = [{"number": 9}]
+            assert "browser test" in body["title"]
+        if method == "PATCH":
+            state["open"] = []
+        return {}
+    bad = {"ok": False, "mode": "functional", "t": "2026-11-30T13:00:00+00:00",
+           "problems": [{"level": "critical", "what": "map-en: only 3 markers drawn"}]}
+    good = {"ok": True, "mode": "functional", "t": "2026-11-30T19:00:00+00:00", "problems": []}
+    assert M.sync_issue(bad, "site-functional", "o/r", "t", api) == "opened"
+    assert M.sync_issue(good, "site-functional", "o/r", "t", api) == "closed"
