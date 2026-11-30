@@ -7,12 +7,21 @@
    "step": "episode",
    "message": "New Short (proposal es-comprar-casas, produce_on Nov 30): episodes/gta6-comprar-casas-es.json with claims ledger + pronunciation check",
    "files": 4
+  },
+  {
+   "at": "2026-11-30T10:20:31.226521+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 3: claims ledgers + attributed wording for gta6-ufo-where, gta6-ps5-pro-worth-it-buy, gta6-map-easter-eggs-filter",
+   "files": 4
   }
  ],
  "files": {
   "content/learn/backlog-classes.md": "d3b061170357fe95eca60430ceed4023e72dba4940731b34dc9596792b70f870",
   "content/learn/backlog-demand.json": "c957afa668a2c95fc70d9d01ad54e7addecbc493caf9d859c26fed633a493a75",
-  "content/learn/pronounce-cache.json": "c0de991efc977623a5cc24eb1a14921862cdf128ae726ecce959e33076919435",
-  "episodes/gta6-comprar-casas-es.json": "42673be364c388d2d212961501c6b0e4be4ece31b343e368b9a5d838d074fe69"
+  "content/learn/pronounce-cache.json": "cca3ef7bba86c26ceb3893cf8a1d66d48f3ced1559d1cfd38fb893a343b5fea7",
+  "episodes/gta6-comprar-casas-es.json": "42673be364c388d2d212961501c6b0e4be4ece31b343e368b9a5d838d074fe69",
+  "episodes/gta6-map-easter-eggs-filter.json": "2e424ada9fb49cedbfc3effbc0e827f2b2625f8c41a59fbee8f6654f1940cefe",
+  "episodes/gta6-ps5-pro-worth-it-buy.json": "cccd5c33e67c8170f17ad51c9b7368371c500b0fe457b1b18450ba220959b024",
+  "episodes/gta6-ufo-where.json": "37ed4438e86c875c4c5ded24ff2857029a53b3215fff54568577ceafc1d0af98"
  }
 }

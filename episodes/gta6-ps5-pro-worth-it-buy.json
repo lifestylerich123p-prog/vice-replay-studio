@@ -48,32 +48,31 @@
  ],
  "short": [
   {
-   "headline": "SHARPER, NOT 60 FPS",
-   "headline_es": "MÁS NÍTIDA, NO 60 FPS",
+   "headline": "SHARPER, NOT FASTER",
+   "headline_es": "MÁS NÍTIDA, NO MÁS RÁPIDA",
    "text": "GTA 6 on PS5 Pro is sharper, not faster.",
    "text_es": "GTA 6 en PS5 Pro se ve más nítido, pero no va más rápido.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "SHARPER,",
-     "NOT 60 FPS"
+     "NOT FASTER"
     ],
     "pink": [
      "NOT",
-     "60",
-     "FPS"
+     "FASTER"
     ]
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "MÁS NÍTIDA,",
-     "NO 60 FPS"
+     "NO MÁS RÁPIDA"
     ],
     "pink": [
      "NO",
-     "60",
-     "FPS"
+     "MÁS",
+     "RÁPIDA"
     ],
     "locale": "es"
    }
@@ -81,8 +80,8 @@
   {
    "headline": "PS5 vs PS5 PRO",
    "headline_es": "PS5 vs PS5 PRO",
-   "text": "Both run thirty FPS at about 1440p. The Pro upscales it close to 4K.",
-   "text_es": "Las dos van a treinta FPS y unos 1440p. La Pro lo escala casi a 4K.",
+   "text": "Reportedly, both run thirty FPS at about 1440p, and the Pro upscales it close to 4K.",
+   "text_es": "Según las fuentes, las dos van a treinta FPS y unos 1440p, y la Pro lo escala casi a 4K.",
    "chart": {
     "type": "list",
     "title": "PS5 vs PS5 PRO",
@@ -104,7 +103,7 @@
       "PRO"
      ]
     ],
-    "src": "Sony · Digital Foundry (reported)"
+    "src": "reportedly: Sony · Digital Foundry"
    },
    "chart_es": {
     "type": "list",
@@ -127,7 +126,7 @@
       "PRO"
      ]
     ],
-    "src": "Sony · Digital Foundry (prensa)",
+    "src": "según Sony · Digital Foundry",
     "locale": "es"
    }
   },
@@ -191,5 +190,112 @@
   }
  ],
  "claim_status": "confirmed",
- "claim_note": "30 FPS target: Rockstar (Kotaku/TechRadar); PS5 Pro Enhanced + PSSR + ray-traced shadows: Sony's GTA VI page; ~1440p internal / near-4K output: Digital Foundry testing as reported (worded 'about')."
+ "claim_note": "30 FPS target: Rockstar (Kotaku/TechRadar); PS5 Pro Enhanced + PSSR + ray-traced shadows: Sony's GTA VI page; ~1440p internal / near-4K output: Digital Foundry testing as reported (worded 'about'). | Nov 30 5 AM backlog pass: claims ledger added; official pages can't be opened from the helper container (proxy 403), so all three claims are worded 'reportedly'/'según las fuentes'; hook changed from 'NOT 60 FPS' to 'NOT FASTER' (same meaning, no unhedged number on the first frame).",
+ "claims": [
+  {
+   "claim": "GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "30 FPS",
+    "thirty FPS",
+    "treinta FPS",
+    "60 FPS"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar confirms 30fps limit",
+     "copies": null
+    },
+    {
+     "url": "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar confirms 30 FPS target on PS5 Pro",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/GTAVIfeatures/",
+     "type": "official",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "PS5 Pro Enhanced features page (not inspected directly: host blocked here)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Both render around 1440p internally; the Pro upscales to near 4K (PSSR)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "1440p",
+    "4K"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.youtube.com/watch?v=lhx-NZmGAdQ",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Digital Foundry console comparison (as reported by coverage)",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "GTA Boom on Digital Foundry: best on PS5 Pro",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/GTAVIfeatures/",
+     "type": "official",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "PSSR on PS5 Pro",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Ray-traced shadows are a PS5 Pro feature",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "RT shadows",
+    "Sombras RT"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "30 FPS on PS5 Pro with PSSR and ray-traced shadows",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/GTAVIfeatures/",
+     "type": "official",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "ray-traced shadows listed for PS5 Pro",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

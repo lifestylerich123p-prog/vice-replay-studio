@@ -114,5 +114,78 @@
   "heard": "¿Tú comprarías una casa? Dímelo abajo, ¿por qué?",
   "match": 0.8,
   "terms": {}
+ },
+ "bca1592ea8e1cccb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, el ovni de GTA seis aparece aquí.",
+  "heard": "Según las fuentes, el Omni de GTA C desaparece aquí.",
+  "match": 0.7,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a4f429b03fe7daba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, en caminos rurales al este de Port Guéljorn, en Keli Caunti.",
+  "heard": "según las fuentes en caminos rurales al de este deporte que el horn en Kelly County.",
+  "match": 0.73,
+  "terms": {
+   "Kelly County": true,
+   "Port Gellhorn": false
+  }
+ },
+ "aa8b889a91e24229": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, después de las dos de la mañana, solo, desde el capítulo dos.",
+  "heard": "Según las fuentes, después de las 2 de la mañana, solo desde el capítulo 2.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "080f461ffd40f14e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, busca un carro abandonado con las luces parpadeando.",
+  "heard": "Según las fuentes, busca un carro abandonado con las luces parpadeando.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "63fe3d8f749ec017": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No está? Según las fuentes, no pasa todas las noches. Vuelve, porque",
+  "heard": "No está, según las fuentes. No pasa todas las noches. Vuelve, porque...",
+  "match": 1.0,
+  "terms": {}
+ },
+ "abbdb4d05491ec3f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 en pe ese cinco Pro se ve más nítido, pero no va más rápido.",
+  "heard": "que te haces en P. S5 Pro se ve más mítido, pero no va más rápido.",
+  "match": 0.67,
+  "terms": {
+   "PS5": true,
+   "GTA": false
+  }
+ },
+ "0d7017353ebf71d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, las dos van a treinta FPS y unos 1440p, y la Pro lo escala casi a 4K.",
+  "heard": "Según las fuentes, las dos van a 30 fps, ir unos 1440p y la proloescala casi a 4K.",
+  "match": 0.79,
+  "terms": {}
+ },
+ "58524b61e94f9388": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Vas a comprar consola? La Pro. ¿Ya tienes pe ese cinco? Estás bien.",
+  "heard": "Vas a comprar consola, la Pro, ya tienes PS5, estás bien.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "f818e13350645f25": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así que, en corto:",
+  "heard": "así que en corto",
+  "match": 1.0,
+  "terms": {}
  }
 }
