@@ -7363,7 +7363,7 @@
   "slug": "gta6-ps4-xbox-one-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "NEEDS_REVIEW",
   "history": [
    [
     "2026-11-30 15:26 ET",
@@ -7376,6 +7376,24 @@
     "RENDERED",
     "BLOCKED",
     "English words on the Spanish Short's screen: segment 1 chart_es: 'XBOX ONE: SÍ'; segment 3 headline_es: 'XBOX ONE'; segment 3 chart_es: 'Xbox One: Xbox Cloud Gaming, con gráfico'"
+   ],
+   [
+    "2026-11-30 15:28 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 15:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-30 15:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -7386,14 +7404,15 @@
   "video": "output/gta6-ps4-xbox-one-es/gta6-ps4-xbox-one-es-short-es.mp4",
   "duration": 24.4,
   "spec_hash": "a5d0be16927145830e8bf567325885d6dadda684426776bd3892b7a06db66467",
-  "evaluated_at": "2026-11-30 15:26 ET",
-  "blockers": [
-   "English words on the Spanish Short's screen: segment 1 chart_es: 'XBOX ONE: SÍ'; segment 3 headline_es: 'XBOX ONE'; segment 3 chart_es: 'Xbox One: Xbox Cloud Gaming, con gráfico'"
-  ],
+  "evaluated_at": "2026-11-30 15:28 ET",
+  "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
-  "advice": [],
+  "advice": [
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
   "video_sha256": "65fb5e7ecd66a1adaea280128df520d5997b047d538cd097ac8052b95ee09f13"
  }
 }

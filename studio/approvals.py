@@ -294,7 +294,8 @@ _EN_WORDS = re.compile(r"\b(the|and|where|how|your|you|what|this|that|next|find|
                        r"spots?|airport|store|shop|money|cars?|map|secret|location|guides?|follow|comment|according|"
                        r"reportedly|is|are|it|its|to|of|in|on|for|not|one|only|near|after|before|still|says?)\b", re.I)
 _NAMES = re.compile(r"\b(little cuba|downtown|port vice city|vice city|vice-dale|vice beach|key lento|leonida|"
-                    r"chuck's tackle (and|&) shot|gta|vcia|vice replay|ultimate|mod shops?)\b", re.I)
+                    r"chuck's tackle (and|&) shot|gta|vcia|vice replay|ultimate|mod shops?|"
+                    r"xbox one|xbox series x\|s|xbox series [xs]|ps portal|playstation plus premium|game pass|remote play)\b", re.I)  # Nov 30: product names
 
 
 def english_on_spanish(segs):

@@ -75,3 +75,9 @@ class ChannelLinksTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_spanish_only_short_with_spanish_target_gets_a_link():
+    """Nov 30: gta6-comprar-casas-es / gta6-ps4-xbox-one-es had only site_target_es and got no counted /v/ link."""
+    from studio import sitelinks
+    assert sitelinks.wants_link({"es_only": True, "site_target_es": "/es/guias/donde-se-puede-jugar-gta-6/"})

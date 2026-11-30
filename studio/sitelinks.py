@@ -133,7 +133,8 @@ def channel_url(key):
 
 def wants_link(ep):
     from . import mix
-    return bool(ep.get("site_target")) or mix.category(ep) in ("location", "map_tutorial", "secrets")
+    # Nov 30: a Spanish-only Short with only site_target_es also gets its counted /v/<slug>-es/ link
+    return bool(ep.get("site_target") or ep.get("site_target_es")) or mix.category(ep) in ("location", "map_tutorial", "secrets")
 
 
 def target(ep, lang):
