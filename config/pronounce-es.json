@@ -1,5 +1,5 @@
 {
- "_note": "Phase 3 (Nov 26): how the Spanish voice should say GTA terms. Captions keep the real spelling. Edit, then check with python -m studio.voice_eval. Nov 26 voice check: Piper already says 'GTA' right (respelling it as 'ge te a' made Whisper hear 'JETA'); 'Bigfut' was worse than the raw word: both removed. Jason, Key Lento and Vice City respellings sounded closer to the real names.",
+ "_note": "Phase 3 (Nov 26): how the Spanish voice should say GTA terms. Captions keep the real spelling. Edit, then check with python -m studio.voice_eval. Nov 26 voice check: Piper already says 'GTA' right (respelling it as 'ge te a' made Whisper hear 'JETA'); 'Bigfut' was worse than the raw word: both removed. Jason, Key Lento and Vice City respellings sounded closer to the real names. Nov 30: Piper can't say 'guías' clearly (heard 'vidas', 0/22 takes): write 'según las fuentes' / 'las fuentes dicen' instead (the gate blocks 'guía(s)' in Piper lines). English shop names (Sunbelt Highway, Inked Mermaid) stay as written: no respelling tested better.",
  "terms": {
   "Vice City": "Váis Síti",
   "Vice Beach": "Váis Bich",

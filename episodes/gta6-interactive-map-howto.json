@@ -78,7 +78,7 @@
    "headline": "44 SPOTS",
    "headline_es": "44 LUGARES",
    "text": "Forty-four spots so far, each from two or more guides.",
-   "text_es": "Cuarenta y cuatro lugares por ahora, cada uno de dos o más guías.",
+   "text_es": "Cuarenta y cuatro lugares por ahora, cada uno de dos o más fuentes.",
    "keep_media": true,
    "chart": {
     "type": "counter",
@@ -125,5 +125,11 @@
   }
  ],
  "claim_status": "community-found",
- "series_id": "map-school"
+ "series_id": "map-school",
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

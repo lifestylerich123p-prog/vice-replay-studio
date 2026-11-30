@@ -66,7 +66,7 @@
    "headline": "SELL JEWELRY",
    "headline_es": "VENDE JOYAS",
    "text": "Guides agree: the best place to sell jewelry in GTA 6 is Little Cuba.",
-   "text_es": "Las guías coinciden: el mejor sitio para vender joyas en GTA seis está en Little Cuba.",
+   "text_es": "Las fuentes coinciden: el mejor sitio para vender joyas en GTA seis está en Little Cuba.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -97,7 +97,7 @@
    "headline": "LITTLE CUBA",
    "headline_es": "LITTLE CUBA",
    "text": "Yasmani, in Little Cuba, has the top jewelry rating, guides say.",
-   "text_es": "Yasmani, en Little Cuba, tiene la mejor tarifa por joyas, según las guías.",
+   "text_es": "Yasmani, en Little Cuba, tiene la mejor tarifa por joyas, según las fuentes.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -119,7 +119,7 @@
    "headline": "CHAPTER 3",
    "headline_es": "CAPÍTULO 3",
    "text": "Reportedly, he opens up in Chapter 3.",
-   "text_es": "Según las guías, se abre en el capítulo tres.",
+   "text_es": "Según las fuentes, se abre en el capítulo tres.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -146,7 +146,7 @@
    "headline": "BEFORE THAT",
    "headline_es": "ANTES",
    "text": "Before that, guides list Dunk in Port Gellhorn, who pays less.",
-   "text_es": "Antes, según las guías, Dunk en Port Gellhorn las compra por menos.",
+   "text_es": "Antes, según las fuentes, Dunk en Port Gellhorn las compra por menos.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -173,7 +173,7 @@
    "headline": "NOT PAWN SHOPS",
    "headline_es": "NO EN EMPEÑOS",
    "text": "Pawn shops reportedly won't take stolen jewelry at all.",
-   "text_es": "Y según las guías, las casas de empeño no aceptan joyas robadas.",
+   "text_es": "Y según las fuentes, las casas de empeño no aceptan joyas robadas.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -387,5 +387,11 @@
   }
  ],
  "hook_type_es": "immediate-answer",
- "first_frame_es": "kinetic card 'VENDE TUS JOYAS AQUÍ · el mejor perista'; first line names Little Cuba (según las guías)"
+ "first_frame_es": "kinetic card 'VENDE TUS JOYAS AQUÍ · el mejor perista'; first line names Little Cuba (según las guías)",
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

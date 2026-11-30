@@ -79,7 +79,7 @@
    "headline": "11 EASTER EGGS",
    "headline_es": "11 EASTER EGGS",
    "text": "Eleven so far, each from two or more guides.",
-   "text_es": "Once por ahora, cada uno de dos o más guías.",
+   "text_es": "Once por ahora, cada uno de dos o más fuentes.",
    "keep_media": true,
    "chart": {
     "type": "counter",
@@ -139,5 +139,11 @@
  "voice_es": "em_alex",
  "rate_es": "-8%",
  "voice_ab": "Phase 4 A2 (Nov 26): Kokoro em_alex at -8% vs Piper es_MX claude vs recorded Viral Adam on comparable Spanish Shorts; compare % viewed at 72 h (studio.xplat 'by voice')",
- "series_id": "map-school"
+ "series_id": "map-school",
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

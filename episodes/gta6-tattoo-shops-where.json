@@ -63,7 +63,7 @@
    "headline": "11 TATTOO SHOPS",
    "headline_es": "11 TATUAJES",
    "text": "Guides agree: GTA 6 has 11 tattoo shops. The first one is here.",
-   "text_es": "Según las guías, GTA seis tiene once tiendas de tatuajes. La primera está aquí.",
+   "text_es": "Según las fuentes, GTA seis tiene once tiendas de tatuajes. La primera está aquí.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -80,7 +80,7 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "SEGÚN LAS GUÍAS",
+     "SEGÚN LAS FUENTES",
      "11 TATUAJES"
     ],
     "pink": [
@@ -94,7 +94,7 @@
    "headline": "KEY LENTO",
    "headline_es": "KEY LENTO",
    "text": "Guides say The Inked Mermaid, in Key Lento, is the closest at the start.",
-   "text_es": "Las guías coinciden: The Inked Mermaid, en Key Lento, es la más cercana al empezar.",
+   "text_es": "Las fuentes dicen: The Inked Mermaid, en Key Lento, es la más cercana al empezar.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -116,7 +116,7 @@
    "headline": "ORANGE HEART",
    "headline_es": "CORAZÓN NARANJA",
    "text": "Guides say they show on the map as an orange heart.",
-   "text_es": "Según las guías, en el mapa salen con un corazón naranja.",
+   "text_es": "Según las fuentes, en el mapa salen con un corazón naranja.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -143,7 +143,7 @@
    "headline": "ULTIMATE ONLY",
    "headline_es": "SOLO ULTIMATE",
    "text": "And guides say Electric Fang, in Stockyard, is Ultimate Edition only.",
-   "text_es": "Y según las guías, Electric Fang, en Stockyard, es solo para la Ultimate Edition.",
+   "text_es": "Y según las fuentes, Electric Fang, en Stockyard, es solo para la Ultimate Edition.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -358,6 +358,10 @@
     "text_es": "Hay ocho más en Vice-Dale y dos en Kelly County."
    },
    "why": "County split 8 Vice-Dale / 2 Kelly: one guide, another conflicts (Blood Sugar / Freedom county). Owner Nov 29: conflicting material claim = cut."
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'según las guías' -> 'según las fuentes' / 'las fuentes dicen': Piper es_MX says 'guías' so it's heard as 'vidas/guidas' (Whisper, 0/22 takes Nov 30); 'fuentes' heard 2/2"
   }
  ]
 }

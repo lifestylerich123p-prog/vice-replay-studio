@@ -249,7 +249,7 @@
    "headline": "VICE CITY ALONE",
    "headline_es": "SOLO VICE CITY",
    "text": "Vice City alone is reportedly double Los Santos.",
-   "text_es": "Y Vice City sola sería el doble que Los Santos, según las guías.",
+   "text_es": "Y Vice City sola sería el doble que Los Santos, según las fuentes.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -358,5 +358,11 @@
  "spot": 28,
  "cta": "SPOT #29 NEXT: FOLLOW",
  "cta_es": "LUGAR #41 PRONTO: SÍGUENOS",
- "spot_es": 40
+ "spot_es": 40,
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

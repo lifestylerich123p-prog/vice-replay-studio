@@ -184,7 +184,7 @@
    "headline": "SWITCH TO LUCIA",
    "headline_es": "CAMBIA A LUCIA",
    "text": "Guides say GTA 6 won't let you switch characters at the start. Here's when.",
-   "text_es": "Según las guías, GTA seis no te deja cambiar de personaje al empezar. Así es cuándo.",
+   "text_es": "Según las fuentes, GTA seis no te deja cambiar de personaje al empezar. Así es cuándo.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -217,7 +217,7 @@
    "headline": "HOLD RIGHT",
    "headline_es": "MANTÉN DERECHA",
    "text": "According to guides: hold Right on the D-pad, then press R1 or RB.",
-   "text_es": "Según las guías: mantén derecha en la cruceta y pulsa R1 o RB.",
+   "text_es": "Según las fuentes: mantén derecha en la cruceta y pulsa R1 o RB.",
    "keep_media": true,
    "chart": {
     "type": "list",
@@ -289,7 +289,7 @@
    "headline": "WHEN?",
    "headline_es": "¿CUÁNDO?",
    "text": "According to guides, it opens in Chapter 2, and the story may lock it.",
-   "text_es": "Según las guías, se abre en el capítulo dos, y la historia podría bloquearlo.",
+   "text_es": "Según las fuentes, se abre en el capítulo dos, y la historia podría bloquearlo.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -370,5 +370,11 @@
  "cta": "MORE HOW-TOS: FOLLOW",
  "experiment": [
   "en-howto-connected-set"
+ ],
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
  ]
 }

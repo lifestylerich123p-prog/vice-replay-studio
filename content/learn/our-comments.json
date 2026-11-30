@@ -169,6 +169,56 @@
    "step": "duplicate",
    "why": "already commented on n78uk6y2gKE (content/learn/our-comments.json)",
    "at": "2026-11-26T21:26:04"
+  },
+  {
+   "video": "3BaP7cJUbNI",
+   "lang": "en",
+   "step": "confirm",
+   "why": "edited comment UgzcvHvUcVvgaYVYLmp4AaABAg doesn't read back with the correction: \"Found it? Reply ✅ — or 😭 if you're still looking 👇\"",
+   "at": "2026-11-30T07:51:14",
+   "resolved": "false alarm: the edit landed (read back 07:51 UTC)"
+  },
+  {
+   "video": "CGAd-LB82d4",
+   "lang": "en",
+   "step": "confirm",
+   "why": "edited comment UgxeQmAIL-VM9jR6vqd4AaABAg doesn't read back with the correction: 'What shoes is Jason wearing right now? 👟👇'",
+   "at": "2026-11-30T07:51:15",
+   "resolved": "false alarm: the edit landed (read back 07:51 UTC)"
+  }
+ ],
+ "corrections": [
+  {
+   "video": "3BaP7cJUbNI",
+   "comment_id": "UgzcvHvUcVvgaYVYLmp4AaABAg",
+   "action": "edited (correction first, old text kept)",
+   "text": "📌 Correction: this Short says 8 of the tattoo shops are in Vice-Dale and 2 in Kelly County. Guides disagree on that split, so don't rely on it. What the guides agree on: 11 shops, The Inked Mermaid in Key Lento is the first one, and Electric Fang in Stockyard is Ultimate Edition only.\n\nFound it? Reply ✅ — or 😭 if you're still looking 👇",
+   "url": "https://www.youtube.com/watch?v=3BaP7cJUbNI&lc=UgzcvHvUcVvgaYVYLmp4AaABAg",
+   "lang": "en",
+   "at": "2026-11-30T07:51:15",
+   "pinned": "not verified (YouTube's API can't pin; pin it in YouTube Studio)",
+   "note": "read back 20 s later: the tool's first read was stale and recorded a false 'confirm' failure (fixed: read-back retries)"
+  },
+  {
+   "video": "CGAd-LB82d4",
+   "comment_id": "UgxeQmAIL-VM9jR6vqd4AaABAg",
+   "action": "edited (correction first, old text kept)",
+   "text": "📌 Correction: this Short says there are 14 to 17 shoe stores. The guides that count them list 17 (PowerPyx, Gamertweak); the 14 came from a community map, so treat 17 as the guide count. Flip Flop House in Key Lento is still the first one.\n\nWhat shoes is Jason wearing right now? 👟👇",
+   "url": "https://www.youtube.com/watch?v=CGAd-LB82d4&lc=UgxeQmAIL-VM9jR6vqd4AaABAg",
+   "lang": "en",
+   "at": "2026-11-30T07:51:15",
+   "pinned": "not verified (YouTube's API can't pin; pin it in YouTube Studio)",
+   "note": "read back 20 s later: the tool's first read was stale and recorded a false 'confirm' failure (fixed: read-back retries)"
+  },
+  {
+   "video": "instagram:DgQPnL4PvLO",
+   "comment_id": "18061362125564737",
+   "action": "posted (Instagram can't edit comments by API)",
+   "text": "📌 Correction: this Reel says there are 14 to 17 shoe stores in GTA 6. The guides that count them list 17 (PowerPyx, Gamertweak); the 14 came from a community map. Flip Flop House in Key Lento is still the first one.",
+   "url": "https://www.instagram.com/reel/DgQPnL4PvLO/",
+   "lang": "en",
+   "at": "2026-11-30T07:53:25",
+   "pinned": "not verified (pin it in the Instagram app)"
   }
  ]
 }

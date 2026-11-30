@@ -74,7 +74,7 @@
    "headline": "A REAL UFO",
    "headline_es": "OVNI AQUÍ",
    "text": "GTA 6 has a real UFO. Here's exactly where.",
-   "text_es": "Según las guías, el ovni de GTA seis aparece aquí.",
+   "text_es": "Según las fuentes, el ovni de GTA seis aparece aquí.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -213,5 +213,11 @@
  "series_id": "hidden",
  "spot_es": 34,
  "hook_type_es": "location-info",
- "first_frame_es": "map pin (zoom) on Rockstar's official map east of Port Gellhorn, label 'OVNI · según las guías'; first line says where it appears (9 words)"
+ "first_frame_es": "map pin (zoom) on Rockstar's official map east of Port Gellhorn, label 'OVNI · según las guías'; first line says where it appears (9 words)",
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

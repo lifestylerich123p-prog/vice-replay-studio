@@ -578,6 +578,31 @@
     }
    ],
    "status": "fixed"
+  },
+  {
+   "id": "L-piper-guias",
+   "date": "2026-11-30",
+   "areas": [
+    "spanish",
+    "scripting",
+    "editing"
+   ],
+   "title": "The free Spanish voice says 'guías' so it's heard as 'vidas'",
+   "what_happened": "Nov 30: the attribution 'según las guías' (added to Spanish Shorts for the claims gate) is spoken by Piper es_MX as 'guidas/guiras/vidas'; 13 booked Spanish Shorts and today's two uploaded ones used it.",
+   "expected": "Attribution that every viewer hears clearly.",
+   "evidence": "Whisper small on Piper takes: 0/22 heard 'guías' across 12 phrasings/respellings; 'según las fuentes' 2/2, 'según PowerPyx' 2/2 (scratch test Nov 30 ~3 AM ET); mask Short WER 25% with 5 'guías' lines.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Piper es_MX renders the soft g in 'guías' as a different consonant; the owner's example wording was written before the voice was measured on it."
+   },
+   "correction": "Spanish Piper narration says 'según las fuentes' / 'las fuentes dicen' (cards still name the sources); 29 booked lines rewritten; the gate blocks 'guía(s)' in Piper lines; pre-recorded paid-voice lines are unaffected.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_comment_corrections.py::PiperUnclearWords"
+   },
+   "measurement": "Booked Spanish Piper lines containing 'guía(s)': target 0 (test); Whisper WER of new Spanish Shorts' attribution lines.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

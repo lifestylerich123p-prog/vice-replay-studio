@@ -67,7 +67,7 @@
    "headline": "THE SHOE STORE",
    "headline_es": "LA ZAPATERÍA",
    "text": "Guides agree: the first shoe store in GTA 6 is in Key Lento.",
-   "text_es": "Según las guías, la primera tienda de zapatos de GTA seis está en Key Lento.",
+   "text_es": "Según las fuentes, la primera tienda de zapatos de GTA seis está en Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -98,7 +98,7 @@
    "headline": "FLIP FLOP HOUSE",
    "headline_es": "FLIP FLOP HOUSE",
    "text": "Guides say it's Flip Flop House, next to Sunbelt Highway.",
-   "text_es": "Las guías coinciden: es Flip Flop House, junto a Sunbelt Highway.",
+   "text_es": "Las fuentes dicen: es Flip Flop House, junto a Sunbelt Highway.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -121,7 +121,7 @@
    "headline": "THE REST",
    "headline_es": "LAS DEMÁS",
    "text": "For the rest, guides say: open the map, pick Style, then Footwear.",
-   "text_es": "Para las demás, según las guías: abre el mapa, elige Estilo y luego Calzado.",
+   "text_es": "Para las demás, según las fuentes: abre el mapa, elige Estilo y luego Calzado.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -256,6 +256,10 @@
     "text_es": "Hay entre catorce y diecisiete, porque"
    },
    "why": "'14 to 17' rests on GTABase (a community tracker) for the low end; PowerPyx + Gamertweak count 17. No line voiced again (paid voice), the segment is removed."
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'según las guías' -> 'según las fuentes' / 'las fuentes dicen': Piper es_MX says 'guías' so it's heard as 'vidas/guidas' (Whisper, 0/22 takes Nov 30); 'fuentes' heard 2/2"
   }
  ]
 }

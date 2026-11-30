@@ -6,6 +6,7 @@ pinning has actually been verified.").
     python -m studio.comments check <video_id> [--lang en|es]                  # preflight only, posts nothing
     python -m studio.comments post <video_id> --slug <episode> [--lang en|es]   # the episode's pinned-comment text
     python -m studio.comments post <video_id> --text "..." [--lang en|es]
+    python -m studio.comments correct <video_id> --text "Correction: ..." [--lang en|es]   # owner Nov 30
 
 Steps (stops at the first failure, prints COMMENT FAILED: <step>: <why>, records it, exits 1):
   1 token: the token belongs to the expected channel (English: Vice Replay, Spanish: Vice Replay en Español)
@@ -153,9 +154,74 @@ def post(vid, text, lang="en", topic="", req=None, tok=None, dry=False):
     return rec
 
 
+def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
+    """A correction on a video that's already public (owner Nov 30: "a clear pinned correction ... do not delete or
+    reupload"). Our existing top-level comment is EDITED so the correction comes first and the old text follows (a
+    comment the owner already pinned stays pinned); with no comment of ours yet, one is posted. Channel, ownership and
+    read-back as in post(); recorded under "corrections" in content/learn/our-comments.json. Never says "pinned"."""
+    req = req or _req()
+    want = channel_id(lang)
+    try:
+        tok = tok or token(lang)
+    except SystemExit as e:
+        raise Fail("token", str(e))
+    mine, _ = req("GET", f"{API}/channels?part=id&mine=true", tok)
+    if (mine.get("items") or [{}])[0].get("id") != want:
+        raise Fail("token", f"the {lang.upper()} token isn't the {lang.upper()} channel")
+    v, _ = req("GET", f"{API}/videos?part=status,snippet&id={vid}", tok)
+    items = v.get("items") or []
+    if not items or items[0]["snippet"].get("channelId") != want:
+        raise Fail("video", f"{vid} isn't one of our videos on this channel")
+    if not correction.lower().startswith(("correction", "corrección", "📌 correction", "📌 corrección")):
+        raise Fail("text", "start with 'Correction:' / 'Corrección:' so viewers see it's a correction")
+    check_text(correction, items[0]["snippet"].get("title", ""))
+    threads, _ = req("GET", f"{API}/commentThreads?part=snippet&maxResults=100&order=time&videoId={vid}", tok)
+    ours = [t["snippet"]["topLevelComment"] for t in threads.get("items", [])
+            if (t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId") or {}).get("value") == want]
+    led = ledger()
+    if any(c.get("video") == vid and c.get("text", "").startswith(correction[:40]) for c in led.get("corrections", [])):
+        raise Fail("duplicate", f"this correction is already on {vid}")
+    if not ours:
+        if dry:
+            return {"video": vid, "would_post": correction}
+        rec = post(vid, correction, lang=lang, req=req, tok=tok)
+        rec = {"video": vid, "comment_id": rec["comment_id"], "action": "posted", "text": rec["text"]}
+    else:
+        c = ours[-1]                                    # the oldest of ours (the one that may be pinned)
+        old = c["snippet"].get("textOriginal", "")
+        if old.startswith(correction[:40]):
+            raise Fail("duplicate", f"our comment on {vid} already starts with this correction")
+        new = (correction.rstrip() + "\n\n" + old).strip()
+        if len(new) > 500:
+            new = correction.strip()
+        if dry:
+            return {"video": vid, "would_edit": c["id"], "new_text": new}
+        try:
+            req("PUT", f"{API}/comments?part=snippet", tok, {"id": c["id"], "snippet": {"textOriginal": new}})
+        except SystemExit as e:
+            raise Fail("post", str(e))
+        got = ""
+        for wait in (0, 4, 8, 16):          # Nov 30: an edit reads back stale for ~10-20 s (it did land)
+            time.sleep(wait)
+            back, _ = req("GET", f"{API}/comments?part=snippet&id={c['id']}", tok)
+            got = ((back.get("items") or [{}])[0].get("snippet") or {}).get("textOriginal", "")
+            if got.startswith(correction.strip()[:40]):
+                break
+        if not got.startswith(correction.strip()[:40]):
+            raise Fail("confirm", f"edited comment {c['id']} doesn't read back with the correction: {got[:80]!r}")
+        rec = {"video": vid, "comment_id": c["id"], "action": "edited (correction first, old text kept)", "text": got}
+    rec.update(url=f"https://www.youtube.com/watch?v={vid}&lc={rec['comment_id']}", lang=lang,
+               at=dt.datetime.now(dt.timezone.utc).isoformat()[:19],
+               pinned="not verified (YouTube's API can't pin; pin it in YouTube Studio)")
+    led = ledger()
+    led.setdefault("corrections", []).append(rec)
+    save(led)
+    return rec
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.comments")
-    ap.add_argument("cmd", choices=["check", "post"])
+    ap.add_argument("cmd", choices=["check", "post", "correct"])
     ap.add_argument("video")
     ap.add_argument("--lang", choices=["en", "es"], default="en")
     ap.add_argument("--slug")
@@ -173,6 +239,15 @@ def main(argv=None):
                 check_text(text, topic or sn.get("title", ""))
             print(f"PREFLIGHT OK: {a.video} is public on our {a.lang.upper()} channel, no comment of ours yet"
                   + (f"; text ok: {text!r}" if text else ""))
+            return
+        if a.cmd == "correct":
+            if not a.text:
+                raise Fail("text", "correct needs --text \"Correction: ...\"")
+            rec = correct(a.video, a.text, a.lang, dry=a.dry_run)
+            if a.dry_run:
+                print(f"DRY RUN OK: {json.dumps(rec, ensure_ascii=False)}")
+                return
+            print(f"CORRECTION ON YOUTUBE ({rec['action']}): {rec['url']}\n  text: {rec['text']!r}\n  pinned: {rec['pinned']}")
             return
         rec = post(a.video, text, a.lang, topic, dry=a.dry_run)
         if a.dry_run:

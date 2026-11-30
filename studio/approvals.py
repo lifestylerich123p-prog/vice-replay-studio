@@ -312,6 +312,24 @@ def english_on_spanish(segs):
     return out
 
 
+# Words the free Piper es_MX voice says unclearly (Nov 30: "según las guías" heard as "según las vidas/guidas" in
+# 0 of 22 Whisper takes; "según las fuentes" 2/2). Lines a pre-recorded voice file says (audio_es) aren't affected.
+PIPER_UNCLEAR = {r"\bgu[ií]as?\b": "Piper says 'guía(s)' unclearly (heard 'vidas'): write 'según las fuentes' / 'las fuentes dicen'"}
+
+
+def piper_unclear(segs, voice_es):
+    if not str(voice_es or "").startswith("piper:"):
+        return []
+    out = []
+    for i, s in enumerate(segs or []):
+        if s.get("audio_es"):
+            continue
+        for pat, why in PIPER_UNCLEAR.items():
+            if re.search(pat, s.get("text_es") or "", re.I):
+                out.append(f"segment {i + 1}: {why}")
+    return out
+
+
 def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None, run_gate=True, store=None):
     """The 10 conditions. Returns (blockers, reviews, info): blockers = must be fixed; reviews = must be decided."""
     ep_path = Path(ep_path)
@@ -385,6 +403,10 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         eng = english_on_spanish(segs)  # owner Nov 29: "THE AIRPORT" reached a Spanish render
         if eng:
             block.append("English words on the Spanish Short's screen: " + "; ".join(eng[:3]))
+        cfg_voice = json.loads((ROOT / "config" / "channel.json").read_text()).get("voice_es")
+        unclear = piper_unclear(segs, ep.get("voice_es") or cfg_voice)   # lesson L-piper-guias (Nov 30)
+        if unclear:
+            block.append("Spanish narration the free voice can't say clearly: " + "; ".join(unclear[:2]))
     if not video.exists():
         block.append(f"no rendered video {video.name}")
     else:

@@ -144,7 +144,7 @@
    "headline": "NOT SAID",
    "headline_es": "SIN DECIR",
    "text": "Guides say Rockstar hasn't said which real area inspired Balsero.",
-   "text_es": "Según las guías, Rockstar no ha dicho qué barrio real inspiró Balsero.",
+   "text_es": "Según las fuentes, Rockstar no ha dicho qué barrio real inspiró Balsero.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -322,5 +322,11 @@
  "first_frame": "map (zoom on Vice City, official map): the question's answer 'Sin Hialeah' on screen",
  "hook_test": "Phase 6 #3 Spanish hook test: question + answer-on-screen; compare % viewed with immediate-answer (Little Cuba) and comparison (Sahara ES) in studio.xplat 'Spanish hooks'",
  "spot_es": 32,
- "cta_es": "LUGAR #33 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #33 PRONTO: SÍGUENOS",
+ "factcheck_log": [
+  {
+   "date": "2026-11-30",
+   "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ]
 }

@@ -46,7 +46,7 @@ SAME_OWNER = {"pcgamer.com": "future-plc", "gamesradar.com": "future-plc", "tech
               "cbr.com": "valnet", "dualshockers.com": "valnet"}
 INSPECTED = {"direct", "visual"}
 HEDGE = re.compile(r"\b(guides? (say|agree|show|list|put|report)|players (say|report|found)|testers? (found|report)|"
-                   r"las guías (dicen|coinciden|indican|ponen)|reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
+                   r"las (guías|fuentes) (dicen|coinciden|indican|ponen|cuentan)|reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
                    r"hasn'?t confirmed|may|might|seems?|appears?|theory|según|dicen|los fans|se rumorea|no (lo )?ha "
                    r"confirmado|no (lo )?confirma|parece|podría|teoría|supuestamente)(?!\w)", re.I)  # "FANS:" ends in a colon
 
@@ -126,7 +126,7 @@ def verdict(c):
         status, conf = "confirmed", "high" if len(strong) >= 2 else "medium"
     elif len(strong) >= 2:
         # Nov 29: corroborated reporting = 2+ independent non-fan outlets (was 1 + a wiki), read as search summaries:
-        # publishable only with natural attribution ("guides say", "según las guías")
+        # publishable only with natural attribution ("guides say", "según las fuentes")
         status, conf = "reported", "medium"
     elif ev and all(e.get("type") in WEAK_TYPES for e in ev):
         status, conf = "theory", "low"
