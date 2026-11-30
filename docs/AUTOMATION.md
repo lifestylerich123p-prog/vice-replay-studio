@@ -63,6 +63,9 @@ Recurring jobs were renamed "Vice Replay · <time ET> <what it does>" (names onl
 Breaking news (trig_01MTxMGMgd8nF44C6VxmmFHZ, ends Nov 30 anyway), momentum (trig_01BDJUjM9FysWFCqmPJsfA4s) and 9:13 PM
 comment replies (trig_01T8agB7rbk9ewL6C1w314Zr) are off; the 2:04 AM run and the 1 PM report cover their work.
 trig_01HQkXuqynQDcEhJPVHzDJKL (Mon Nov 30 12:50 PM ET) re-enables momentum + replies. Everything else runs as listed.
+**Re-enabled Mon Nov 30 12:51 PM ET**: momentum (next run today 2:47 PM) and 9:13 PM comment replies (next run tonight). The replies
+job's prompt now pushes replied.json only through `python -m studio.release studio` (owner Nov 29 push rule). Breaking news
+stays off (its window ended Nov 30; owner Phase 10 #12).
 
 ## Nov 29 (owner: "Sunday morning operations and corrections")
 - **3:45 AM upload = immediate obligations only**: `python -m studio.spend upload --budget-min 20` renders/evaluates/uploads
