@@ -84,6 +84,17 @@
    "status": "pending",
    "added": "2026-11-30",
    "reported": "2026-11-30"
+  },
+  "pin:2W1-Kq9EaXc": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on 2W1-Kq9EaXc",
+   "link": "https://studio.youtube.com/video/2W1-Kq9EaXc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Qué lugar de Miami buscamos ahora? 🌴👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-11-30"
   }
  }
 }

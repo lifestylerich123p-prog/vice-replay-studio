@@ -1944,7 +1944,7 @@
   "slug": "gta6-vice-city-real-miami",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-26 15:24 ET",
@@ -2077,6 +2077,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-11-30 12:30 PM ET"
+   ],
+   [
+    "2026-11-30 12:41 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -2095,7 +2101,8 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "ce2c08dee16a0c93d38de296f3ac1c1c8dd6a8720906eabdc993f9ae5418d4f8",
-  "video_id": "2W1-Kq9EaXc"
+  "video_id": "2W1-Kq9EaXc",
+  "published_verified": "2026-11-30 12:41 ET"
  },
  "gta6-fishing-pays:short:youtube-en": {
   "slug": "gta6-fishing-pays",
