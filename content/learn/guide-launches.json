@@ -1,0 +1,135 @@
+{
+ "_note": "python -m studio.guidelaunch evaluates each batch at 24 h / 72 h / 7 d / 28 d (owner Nov 30 'CONTENT DISTRIBUTION AND GROWTH PHASE' #8). Affiliate clicks: none of these pages carry affiliate links. Confirmed revenue: only from an Associates report import.",
+ "batches": [
+  {
+   "id": "guides-2026-11-30",
+   "published_at": "2026-11-30T13:47:00-05:00",
+   "release": {
+    "studio": "fce035a0",
+    "site": "88681411"
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-shopping-guide/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-masks/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-tattoo-shops/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-jewelry/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-character-customization/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-clothing-stores/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": {
+      "page_views_7d_before": 2,
+      "search_28d_before": "no impressions in the Nov 30 snapshot (not proof of non-indexing)",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-shoe-stores/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": {
+      "page_views_7d_before": 6,
+      "search_28d_before": "no impressions in the Nov 30 snapshot (not proof of non-indexing)",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/es/guias/donde-se-puede-jugar-gta-6/",
+     "lang": "es",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/es/guias/comprar-casas-gta-6/",
+     "lang": "es",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/es/guias/tiendas-de-ropa-gta-6/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": {
+      "page_views_7d_before": 0,
+      "search_28d_before": "no impressions in the Nov 30 snapshot (not proof of non-indexing)",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/es/guias/tienda-de-zapatos-gta-6/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": {
+      "page_views_7d_before": 0,
+      "search_28d_before": "no impressions in the Nov 30 snapshot (not proof of non-indexing)",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    },
+    {
+     "path": "/es/guias/trucos-gta-6/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": {
+      "page_views_7d_before": 0,
+      "search_28d_before": "no impressions in the Nov 30 snapshot (not proof of non-indexing)",
+      "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
+     }
+    }
+   ]
+  }
+ ]
+}

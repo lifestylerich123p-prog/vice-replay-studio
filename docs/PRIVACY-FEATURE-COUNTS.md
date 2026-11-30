@@ -61,6 +61,8 @@ Cloudflare counter every page has. Nothing else is sent.
   type, `versions` = the counter's own version, `st`/`n` = small internal counters). No spot
   id, no saved progress, no cookie, no storage key besides the player's own progress; marking a spot sent only
   `/e/mark/`.
+- **Re-verified Nov 30 18:55 UTC on GitHub Actions (run 46489140094, dispatched after the 12-guide release):** 22
+  payloads captured, none sent, same field list; no spot id, saved progress, cookie or extra storage key.
 - **How it's captured:** the "privacy-probe" step of tools/functional_check.js on GitHub Actions
   (every 6 h): it loads the real counter but replaces its send functions inside the page and answers the collector
   URL locally, so **nothing reaches Cloudflare**; it fails if the payload contains a spot id or saved progress, if a

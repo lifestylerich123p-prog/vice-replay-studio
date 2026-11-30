@@ -112,7 +112,7 @@ OFFICIAL = os.path.join(STUDIO, "media/official")
 # English page path -> Spanish page path (hreflang pairs)
 ALT = {"guides/gta-6-cheats/": "es/guias/trucos-gta-6/", "guides/gta-6-storage/": "es/guias/espacio-gta-6/",
        "guides/gta-6-unlock-time/": "es/guias/hora-de-lanzamiento-gta-6/", "guides/gta-6-pc-release-date/": "es/guias/gta-6-pc/",
-       "guides/gta-6-launch-live/": "es/guias/gta-6-lanzamiento-en-vivo/", "guides/": "es/"}
+       "guides/gta-6-launch-live/": "es/guias/gta-6-lanzamiento-en-vivo/", "guides/": "es/guias/"}  # Nov 30: Spanish hub = /es/guias/
 ALT.update({v: k for k, v in list(ALT.items())})
 
 def _shop_pages():
@@ -343,14 +343,16 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
         alt = f'<link rel="alternate" hreflang="en" href="{DOMAIN}/{en}"><link rel="alternate" hreflang="es" href="{DOMAIN}/{es}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/{en}">'
     jsonld = list(jsonld or [])
     if path.startswith(("guides/", "es/guias/")) and path not in ("guides/", "es/guias/"):  # breadcrumbs for guide pages
-        hub = ("Guías", f"{DOMAIN}/es/") if lang == "es" else ("Guides", f"{DOMAIN}/guides/")
+        # Nov 30 (Spanish SEO audit): Spanish pages start at the Spanish home and go through the Spanish hub /es/guias/
+        hub = ("Guías", f"{DOMAIN}/es/guias/") if lang == "es" else ("Guides", f"{DOMAIN}/guides/")
+        home = ("Vice Replay en español", f"{DOMAIN}/es/") if lang == "es" else ("Vice Replay", DOMAIN + "/")
         jsonld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Vice Replay", "item": DOMAIN + "/"},
+            {"@type": "ListItem", "position": 1, "name": home[0], "item": home[1]},
             {"@type": "ListItem", "position": 2, "name": hub[0], "item": hub[1]},
             {"@type": "ListItem", "position": 3, "name": title, "item": url}]})
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     if lang == "es":
-        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/">Guías</a><a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
+        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a><a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
         foot = 'Negocios y patrocinios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
     else:
         menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a><a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
@@ -365,7 +367,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
 <link rel="canonical" href="{DOMAIN + "/" + canonical if canonical else url}">{alt}
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="{'article' if 'guid' in path else 'website'}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(tag_desc(desc, 200))}">
-<meta property="og:url" content="{url}"><meta property="og:site_name" content="Vice Replay"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="{url}"><meta property="og:site_name" content="Vice Replay"><meta property="og:locale" content="{"es_MX" if lang == "es" else "en_US"}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(title)}"><meta name="twitter:description" content="{html.escape(tag_desc(desc, 200))}"><meta name="twitter:image" content="{image}">
 <meta name="theme-color" content="#0d0717">
 <link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Vice Replay: GTA 6 news and guides" href="/feed.xml">
@@ -1030,7 +1032,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 # Spanish guides (es/guias/)
 # trucos-gta-6: since Nov 30 a data guide (site/guides/trucos-gta-6.json: step by step, what you lose, PS4/Xbox One)
 
-guide("espacio-gta-6", "¿Sin espacio para GTA 6? Cómo liberar espacio en PS5 y Xbox (212 GB)",
+guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
  "GTA 6 necesita hasta 212 GB. Primero las soluciones gratis para liberar espacio en PS5 y Xbox Series X|S, y luego qué buscar si necesitas más almacenamiento.",
  "2026-11-18", f"""<h1>¿Sin espacio? <span>Primero lo gratis</span></h1>
 <p class="meta">Actualizado el 18 de noviembre de 2026 · Vice Replay</p>
@@ -1242,6 +1244,33 @@ for _g in _JSON:  # "pair": slug of the same guide in the other language (EN gui
     if _g.get("pair") and _g.get("lang", "en") == "en":
         ALT[f"guides/{_g['slug']}/"] = f"es/guias/{_g['pair']}/"
         ALT[f"es/guias/{_g['pair']}/"] = f"guides/{_g['slug']}/"
+# Nov 30 (owner "CONTENT DISTRIBUTION AND GROWTH PHASE" #2 + #4): the shopping & customization guides link to each other,
+# to the shop pins on the map and to the tracker, near the top. Only features that exist: the map's "shops" layer
+# (count from the pin data) and the browser-only tracker. Spanish has its own set (Spanish demand: ropa + zapatos).
+SHOP_EN = ["gta-6-shopping-guide", "gta-6-clothing-stores", "gta-6-shoe-stores", "gta-6-masks", "gta-6-tattoo-shops",
+           "gta-6-jewelry", "gta-6-character-customization"]
+SHOP_ES = ["tiendas-de-ropa-gta-6", "tienda-de-zapatos-gta-6"]
+
+
+def shop_box(slug, lang):
+    n = sum(1 for p in json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))["pins"] if p.get("cat") == "shops")
+    if lang == "es":
+        items = [("tiendas-de-ropa-gta-6", "/es/guias/tiendas-de-ropa-gta-6/", "Ropa, máscaras y ropa exclusiva: dónde comprar"),
+                 ("tienda-de-zapatos-gta-6", "/es/guias/tienda-de-zapatos-gta-6/", "Zapatos y tenis: la primera zapatería")]
+        lis = "".join(f'<li><a href="{u}">{t}</a></li>' for s, u, t in items if s != slug)
+        lis += (f'<li><a href="/es/guias/mapa-gta-6/?layer=shops">Las tiendas en el mapa</a> ({n} marcadas por ahora)</li>'
+                '<li><a href="/es/progreso/">Guarda los lugares que ya encontraste</a> (sin cuenta, en tu navegador)</li>')
+        return f'<div class="box"><h3>Estilo en GTA 6</h3><ul class="list" style="margin:0">{lis}</ul></div>'
+    items = [("gta-6-shopping-guide", "See every store type and where to go"), ("gta-6-clothing-stores", "Clothing stores"),
+             ("gta-6-shoe-stores", "Shoe stores"), ("gta-6-masks", "Masks"), ("gta-6-tattoo-shops", "Tattoo shops"),
+             ("gta-6-jewelry", "Jewelry"), ("gta-6-character-customization", "Everything you can customize")]
+    first = "".join(f'<li><a href="/guides/{s}/">{t}</a></li>' for s, t in items[:1] if s != slug)
+    rest = " · ".join(f'<a href="/guides/{s}/">{t}</a>' for s, t in items[1:] if s != slug)
+    return (f'<div class="box"><h3>Shopping in GTA 6</h3><ul class="list" style="margin:0">{first}<li>{rest}</li>'
+            f'<li><a href="/guides/gta-6-map-leonida-places/?layer=shops">The shops on the map</a> ({n} pinned so far)</li>'
+            '<li><a href="/progress/">Save the spots you\'ve found</a> (no account, kept in your browser)</li></ul></div>')
+
+
 for g in _JSON:
     if g.get("card"): CARDS[g["slug"]] = tuple(g["card"])
     items = (GAME if "game" in g.get("gear", []) else []) + (STORAGE if "storage" in g.get("gear", []) else []) + (GEAR if "gear" in g.get("gear", []) else [])
@@ -1253,6 +1282,7 @@ for g in _JSON:
     g = json.loads(json.dumps(g).replace("{PINS}", str(pins_n)).replace("{SPOTS}", str(spots_n))
                    .replace("{PLACES}", str(pins_n - spots_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
     body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
+    body += shop_box(g["slug"], g.get("lang", "en")) if g["slug"] in SHOP_EN + SHOP_ES else ""
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
@@ -1333,9 +1363,26 @@ def vs_box(lang, kinds="guide,spot,place,vehicle", input_id="vs", chips=True):
             f'autocomplete="off" enterkeyhint="search">{ch}<ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul></div>')
 
 GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
-page("es/", "Guías de GTA 6 en español · Vice Replay", "Guías de GTA 6 en español: el mapa oficial de Leonida con los secretos marcados, trucos, consejos, precios y noticias. Sin spoilers y actualizado cada día.",
-     art_banner('Guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
+# Nov 30 (owner "CONTENT DISTRIBUTION AND GROWTH PHASE" #5: Spanish guides hub + breadcrumbs): /es/guias/ is the full
+# Spanish hub (all guides by topic, pairs with /guides/); /es/ is the Spanish home: search, map, tracker and the guides
+# Spanish searchers ask for most (es-demand-and-guides.md), linking to the hub. No duplicate full listing on both.
+page("es/guias/", "Todas las guías de GTA 6 en español · Vice Replay", "Todas las guías de GTA 6 en español por tema: mapa y lugares, consejos, trucos, dinero, carros, ropa, consolas y noticias. Con fuentes y sin spoilers.",
+     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
+ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta-6", "como-ganar-dinero-gta-6", "carros-robados-gta-6",
+              "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6"]   # order = Spanish demand ranking, Nov 30
+_es_by = {g[0]: g for g in GUIDES_ES}
+_es_pop = "".join(f'<a class="card pic" href="/es/guias/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(_es_by[s][1])}" '
+                  f'loading="lazy"><span><b>{html.escape(_es_by[s][1])}</b><small>{html.escape(_es_by[s][2])}</small></span></a>' for s in ES_POPULAR if s in _es_by)
+page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en español: el mapa de Leonida con los lugares marcados, tu progreso, trucos, ropa, dinero, carros y en qué consolas se juega. Con fuentes y sin spoilers.",
+     art_banner('GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es')
+     + '<p class="lede">Respuestas rápidas y con fuentes para jugar GTA 6. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día.</p>'
+     + vs_box("es")
+     + '<div class="box"><h3>Empieza aquí</h3><ul class="list" style="margin:0"><li><a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a>: los lugares marcados en el mapa oficial de Rockstar, con filtros y búsqueda.</li>'
+       '<li><a href="/es/progreso/">Tu progreso</a>: marca lo que ya encontraste; se guarda en tu navegador, sin cuenta, con copia de seguridad.</li>'
+       '<li><a href="/es/guias/mapa-gta-6/?layer=shops">Tiendas en el mapa</a>: ropa, zapatos, máscaras, tatuajes y salón.</li></ul></div>'
+     + f'<h2 class="cat">Lo más buscado</h2><div class="cards">{_es_pop}</div>'
+     + f'<p><a href="/es/guias/">Ver todas las guías en español ({len(GUIDES_ES)}) →</a></p>' + VS_CSS + VS_JS, lang="es")
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
@@ -1710,7 +1757,7 @@ def progress_page(lang="en"):
 progress_page("en")
 progress_page("es")
 
-urls = [("", _newest), ("guides/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
