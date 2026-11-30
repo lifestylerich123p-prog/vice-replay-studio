@@ -1,31 +1,25 @@
 {
- "at": "2026-11-30T18:07:47.776004+00:00",
+ "at": "2026-11-30T18:29:31.991278+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "cz0qm5w73AE",
    "title": "GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shorts",
-   "age_h": 5.1,
+   "age_h": 5.5,
    "views": 132,
    "format": "other",
    "slug": "gta6-map-checklist",
    "sufficient": true,
-   "at_h": 5.1,
+   "at_h": 5.5,
    "views_at": 132,
    "baseline": 20,
    "baseline_n": 25,
    "baseline_group": "same format",
    "ratio": 6.6,
    "family": "map",
-   "ready": [
-    "garages",
-    "safehouses"
-   ],
-   "scores": {
-    "garages": 0.729,
-    "safehouses": 0.679
-   },
+   "ready": [],
+   "scores": {},
    "research_next": [
     "miami-la-perle",
     "ocelot-jugular-where"
@@ -44,20 +38,13 @@
      "potential_score": 0.719
     }
    ],
-   "related_existing": [
-    "gta6-2021-house",
-    "gta6-4-secrets",
-    "gta6-car-dealership",
-    "gta6-keep-stolen-car",
-    "gta6-sell-cars-where",
-    "gta6-skip-time-sleep"
-   ]
+   "related_existing": []
   },
   {
    "platform": "youtube-en",
    "id": "yBc7KGUJWsc",
    "title": "GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts",
-   "age_h": 53.1,
+   "age_h": 53.5,
    "views": 1046,
    "format": "map",
    "slug": "gta6-backrooms-where",
@@ -69,14 +56,8 @@
    "baseline_group": "same format",
    "ratio": 3.3,
    "family": "map",
-   "ready": [
-    "garages",
-    "safehouses"
-   ],
-   "scores": {
-    "garages": 0.641,
-    "safehouses": 0.591
-   },
+   "ready": [],
+   "scores": {},
    "research_next": [
     "miami-la-perle",
     "ocelot-jugular-where"
@@ -95,20 +76,13 @@
      "potential_score": 0.631
     }
    ],
-   "related_existing": [
-    "gta6-2021-house",
-    "gta6-4-secrets",
-    "gta6-car-dealership",
-    "gta6-keep-stolen-car",
-    "gta6-sell-cars-where",
-    "gta6-skip-time-sleep"
-   ]
+   "related_existing": []
   },
   {
    "platform": "youtube-en",
    "id": "UEZZx84mzQI",
    "title": "GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts",
-   "age_h": 51.1,
+   "age_h": 51.5,
    "views": 390,
    "format": "other",
    "slug": "gta-tier-list-maps",
@@ -120,14 +94,8 @@
    "baseline_group": "same format",
    "ratio": 7.3,
    "family": "map",
-   "ready": [
-    "garages",
-    "safehouses"
-   ],
-   "scores": {
-    "garages": 0.709,
-    "safehouses": 0.659
-   },
+   "ready": [],
+   "scores": {},
    "research_next": [
     "miami-la-perle",
     "ocelot-jugular-where"
@@ -146,20 +114,13 @@
      "potential_score": 0.699
     }
    ],
-   "related_existing": [
-    "gta6-2021-house",
-    "gta6-4-secrets",
-    "gta6-car-dealership",
-    "gta6-keep-stolen-car",
-    "gta6-sell-cars-where",
-    "gta6-skip-time-sleep"
-   ]
+   "related_existing": []
   },
   {
    "platform": "youtube-en",
    "id": "Isga_2KMNTc",
    "title": "Rockstar's games ranked: Red Dead 2 isn't S tier 😤 #GTA6 #Shorts",
-   "age_h": 74.1,
+   "age_h": 74.5,
    "views": 402,
    "format": "other",
    "slug": "gta6-atm-robbery-guide",
@@ -181,7 +142,7 @@
    "platform": "youtube-en",
    "id": "iUMOzeRaG7A",
    "title": "Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts",
-   "age_h": 75.6,
+   "age_h": 76.0,
    "views": 233,
    "format": "other",
    "slug": "gta6-money-tier-list",
@@ -197,226 +158,6 @@
    "scores": {},
    "research_next": [],
    "research_required": [],
-   "related_existing": []
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6: dónde vender joyas 💎 Yasmani en Little Cuba, desde el capítulo 3 #gta6 #g",
-   "posted": "2026-11-29T17:42:18",
-   "age_h": 24.4,
-   "views": 409,
-   "lang": "es",
-   "sufficient": true,
-   "baseline": 123.5,
-   "baseline_n": 4,
-   "ratio": 3.3,
-   "family": "map",
-   "ready": [
-    "garages",
-    "safehouses"
-   ],
-   "scores": {
-    "garages": 0.673,
-    "safehouses": 0.623
-   },
-   "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
-   ],
-   "research_required": [
-    {
-     "key": "miami-la-perle",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.734
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.663
-    }
-   ],
-   "related_existing": [
-    "gta6-2021-house",
-    "gta6-4-secrets",
-    "gta6-car-dealership",
-    "gta6-keep-stolen-car",
-    "gta6-sell-cars-where",
-    "gta6-skip-time-sleep"
-   ]
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6: where to sell jewelry 💎 Yasmani in Little Cuba has the best rate in the g",
-   "posted": "2026-11-29T17:41:48",
-   "age_h": 24.4,
-   "views": 834,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 130.0,
-   "baseline_n": 10,
-   "ratio": 6.4,
-   "family": "shopping",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "rare-outfits"
-   ],
-   "research_required": [
-    {
-     "key": "rare-outfits",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.787
-    }
-   ],
-   "related_existing": []
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Sahara Arena location 🏀 Downtown Vice City on the bay; fans call it Vice C",
-   "posted": "2026-11-29T15:58:39",
-   "age_h": 26.2,
-   "views": 869,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 130.0,
-   "baseline_n": 10,
-   "ratio": 6.7,
-   "family": "map",
-   "ready": [
-    "garages",
-    "safehouses"
-   ],
-   "scores": {
-    "garages": 0.731,
-    "safehouses": 0.681
-   },
-   "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
-   ],
-   "research_required": [
-    {
-     "key": "miami-la-perle",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.792
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.721
-    }
-   ],
-   "related_existing": [
-    "gta6-2021-house",
-    "gta6-4-secrets",
-    "gta6-car-dealership",
-    "gta6-keep-stolen-car",
-    "gta6-sell-cars-where",
-    "gta6-skip-time-sleep"
-   ]
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 clothing store location: buy clothes here 👕 #GTA6 #gtavi #gta6tips",
-   "posted": "2026-11-28T21:06:46",
-   "age_h": 45.0,
-   "views": 371,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 124.5,
-   "baseline_n": 8,
-   "ratio": 3.0,
-   "family": "shopping",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "rare-outfits"
-   ],
-   "research_required": [
-    {
-     "key": "rare-outfits",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.729
-    }
-   ],
-   "related_existing": []
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Backrooms location: here it is 🚪 #GTA6 #gtavi #gta6secrets #gta6tips",
-   "posted": "2026-11-28T21:05:33",
-   "age_h": 45.0,
-   "views": 483,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 124.5,
-   "baseline_n": 8,
-   "ratio": 3.9,
-   "family": "easter-eggs",
-   "ready": [],
-   "scores": {},
-   "research_next": [],
-   "research_required": [],
-   "related_existing": []
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 mask location: your first one is here 🎭 Save this for when you play 📌 #gta",
-   "posted": "2026-11-28T14:46:52",
-   "age_h": 51.3,
-   "views": 1309,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 124.5,
-   "baseline_n": 8,
-   "ratio": 10.5,
-   "family": "shopping",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "rare-outfits"
-   ],
-   "research_required": [
-    {
-     "key": "rare-outfits",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.816
-    }
-   ],
-   "related_existing": []
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 shoe store: where to buy shoes 👟 Flip Flop House, Key Lento. Save this for",
-   "posted": "2026-11-25T02:21:55",
-   "age_h": 135.8,
-   "views": 21750,
-   "lang": "en",
-   "sufficient": true,
-   "baseline": 120.0,
-   "baseline_n": 18,
-   "ratio": 181.2,
-   "family": "shopping",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "rare-outfits"
-   ],
-   "research_required": [
-    {
-     "key": "rare-outfits",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.816
-    }
-   ],
    "related_existing": []
   }
  ]
