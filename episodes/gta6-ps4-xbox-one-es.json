@@ -339,7 +339,7 @@
       "NO"
      ]
     ],
-    "note": "PlayStation cloud: PS5 and PS Portal only, with PlayStation Plus Premium · playstation.com"
+    "note": "Cloud: PS5 and PS Portal only, with PlayStation Plus Premium"
    },
    "chart_es": {
     "type": "list",
@@ -359,20 +359,20 @@
       "NO"
      ]
     ],
-    "note": "Nube de PlayStation: solo PS5 y PS Portal, con PlayStation Plus Premium · playstation.com"
+    "note": "Nube: solo PS5 y PS Portal, con PlayStation Plus Premium"
    }
   },
   {
    "headline": "XBOX ONE",
    "headline_es": "XBOX ONE",
-   "text": "Xbox One uses Xbox's cloud, with Series S graphics.",
-   "text_es": "Xbox One usa la nube de Xbox, con gráficos de Series S.",
+   "text": "Xbox One uses the cloud, with Series S graphics.",
+   "text_es": "Xbox One usa la nube, con gráficos de Series S.",
    "keep_media": true,
    "chart": {
     "type": "text",
     "text": "Xbox One: Xbox Cloud Gaming, Series S graphics",
     "pink": [
-     "Xbox Cloud Gaming"
+     "Cloud Gaming"
     ],
     "src": "Rockstar · Xbox Wire",
     "seed": 612,
@@ -382,7 +382,7 @@
     "type": "text",
     "text": "Xbox One: Xbox Cloud Gaming, con gráficos de Series S",
     "pink": [
-     "Xbox Cloud Gaming"
+     "Cloud Gaming"
     ],
     "src": "Rockstar · Xbox Wire",
     "seed": 612,
@@ -392,8 +392,8 @@
   {
    "headline": "LO QUE NECESITAS",
    "headline_es": "LO QUE NECESITAS",
-   "text": "But you buy the game separately and you need internet.",
-   "text_es": "Pero compras el juego aparte y necesitas internet.",
+   "text": "You buy the game separately and you need internet.",
+   "text_es": "Compras el juego aparte y necesitas internet.",
    "keep_media": true,
    "chart": {
     "type": "list",
@@ -413,7 +413,7 @@
       "YES"
      ]
     ],
-    "note": "Select Game Pass plans: up to 15 h of cloud play a month · Xbox Wire"
+    "note": "Select Game Pass plans: up to 15 h of cloud play a month"
    },
    "chart_es": {
     "type": "list",
@@ -433,7 +433,7 @@
       "SÍ"
      ]
     ],
-    "note": "Algunos planes de Game Pass: hasta 15 h de nube al mes · Xbox Wire"
+    "note": "Algunos planes de Game Pass: hasta 15 h de nube al mes"
    }
   },
   {

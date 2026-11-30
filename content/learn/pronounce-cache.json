@@ -358,5 +358,22 @@
    "Xbox": true,
    "Xbox One": true
   }
+ },
+ "641e73fc632aaa96": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Équisbox Uan usa la nube, con gráficos de Series S.",
+  "heard": "Xbox One usa la nube, con gráficos de series S.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true,
+   "Xbox One": true
+  }
+ },
+ "a09840f0aace66d9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Compras el juego aparte y necesitas internet.",
+  "heard": "Compras el juego aparte y necesitas internet.",
+  "match": 1.0,
+  "terms": {}
  }
 }
