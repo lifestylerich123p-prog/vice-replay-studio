@@ -244,6 +244,17 @@ def lines(s):
                    + f"; failed generations {au['failed']}")
         for q in au["open"]:
             out.append(f"  open (owner): {q[:110]}")
+    try:  # owner Nov 30: production vs experiment vs development, and credits per published video
+        at = json.loads((ROOT / "content" / "learn" / "everygen-attribution.json").read_text())
+        for prj, c in at["summary_by_project_and_purpose"].items():
+            out.append(f"  attributed {prj}: " + ", ".join(f"{k} {v}" for k, v in c.items() if k != "total")
+                       + f" (total {c['total']})")
+        pv = at["per_published_video"]
+        out.append(f"  per published video: What If Arena {pv['what-if-arena']['credits_per_published_video']} "
+                   f"({pv['what-if-arena']['public_videos_matched']} public videos), Vice Replay Spanish voice "
+                   f"{pv['vice-replay']['credits_per_published_video']} (4 public Shorts)")
+    except (OSError, ValueError, KeyError):
+        pass
     return out
 
 

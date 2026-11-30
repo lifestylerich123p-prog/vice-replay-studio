@@ -135,15 +135,25 @@ def push(repo):
     return _p
 
 
+def decisions_ok():
+    """Owner Nov 30: decisions are versioned and loaded by every job; a push never carries an unversioned change."""
+    from . import decisions
+    probs = decisions.problems()
+    if not decisions.in_sync():
+        probs.append("docs/CONTINUITY.md section 1 is out of step (python -m studio.decisions render)")
+    d = decisions.load()
+    return (not probs, f"v{d.get('version')} sha {d.get('sha')}" if not probs else "; ".join(probs)[:300])
+
+
 def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
     target = a[0] if a else "studio"
     if target == "studio":
-        steps = [("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)),
+        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)),
                  ("security", lambda: security(ROOT)), ("verify", lambda: verify_studio(ROOT))]
         ok = gate(steps, push(ROOT))
     elif target == "site":
-        steps = [("committed", lambda: committed(ROOT)), ("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)),
+        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(SITE)), ("tests", lambda: tests(True)),
                  ("security", lambda: security(SITE)), ("verify", verify_site)]
         ok = gate(steps, push(SITE))
     else:

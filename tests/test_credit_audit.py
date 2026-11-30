@@ -29,7 +29,7 @@ class CommittedAudit(unittest.TestCase):
              "reconcile": [], "ledger_error": "", "audit": credits.audit_check()}
         text = "\n".join(credits.lines(s))
         self.assertIn("chain CLOSES", text)
-        self.assertIn("what-if-arena 698", text)
+        self.assertIn("what-if-arena 700", text)
 
 
 class BrokenAudit(unittest.TestCase):

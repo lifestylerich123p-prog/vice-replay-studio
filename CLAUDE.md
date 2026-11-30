@@ -102,14 +102,17 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
 - **No official GTA 6 music** (radio, trailer songs, score): Content ID. Game sound only from the owner's gameplay
   recorded with radio/music off. Audio is our generated synthwave theme + SFX (`"music": "none"`, `"sfx": false`).
 - **Cheap**: free Kokoro voice (English `af_heart`, grade A, owner Nov 22; set in config/channel.json `voice`); no paid
-  APIs unless the owner says so. **Spanish Shorts: Everygen's Viral Adam** (owner Nov 23, ~1 credit per line): when a
-  Short is approved, the chat making it generates one line per segment (`generate_voiceover_batch`, voice `viral-adam`, write
-  "GTA seis" / numbers as words), saves them to `media/voice/<slug>/es/segN.wav`, sets each segment's `audio_es`,
-  re-renders `--short --es` and logs the credits in the Channel Map; Kokoro `em_alex` is only the fallback.
+  APIs unless the owner says so. **Spanish narration: the free local Piper voice** (since Nov 26; owner Nov 30:
+  improve it, don't replace it). Existing Viral Adam lines (`audio_es`) may be reused; a NEW paid line needs the
+  owner's explicit yes (decision `vice-replay-zero-spend`, config/decisions.json); Kokoro `em_alex` is the fallback.
 - **Everygen: claim before you spend** (owner Nov 24, after two chats made the same voice twice: "that double
   spending can't happen again, so both chats must work together"): EVERY paid Everygen call (voice, image, video,
-  find_clips) starts with `python -m studio.everygen_claim claim <job> --credits N --what "..."` (job e.g.
-  `voice:<slug>:es`). It claims the job on GitHub (branch `claude/everygen-ledger`, one winner even if two chats try at
+  find_clips) starts with `python -m studio.everygen_claim claim <job> --credits N --what "..." --balance-now B --episode <slug> --asset "..."
+  --purpose production|experiment|research|development --justify "why not a free local tool" [--content "<exact text or
+  prompt>" --model m]` (job e.g. `voice:<slug>:es`; Vice Replay has NO paid budget: any exception needs the owner's words
+  in `--authorization`; identical assets are refused, redos capped at 1 per asset, `done` needs `--balance` and
+  reconciles; buying credits/changing the plan is always blocked; policy in config/budgets.json `everygen_policy`;
+  attribution of every past credit: content/learn/everygen-attribution.json). It claims the job on GitHub (branch `claude/everygen-ledger`, one winner even if two chats try at
   once) and refuses if the other chat holds it, already did it, or the voice already exists on any branch: then don't
   spend, use theirs. Afterwards `... done <job> --credits N --balance B`; `... list` shows every chat's claims. A hook
   in `.claude/settings.json` blocks paid Everygen calls without a fresh claim (active from each chat's next start).

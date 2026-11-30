@@ -687,6 +687,8 @@ def stamp_factcheck(ep_path, note):
 
 
 def main():
+    from . import decisions
+    decisions.loaded()  # owner Nov 30: every scheduled job loads the versioned decisions (prints one line)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["evaluate", "factcheck", "tests", "status", "pause", "resume", "verify"])
     ap.add_argument("--fix", action="store_true", help="verify: apply the one safe correction (missed schedule -> public)")

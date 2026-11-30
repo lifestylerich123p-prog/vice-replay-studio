@@ -2,7 +2,7 @@
  "hooks": {
   "PreToolUse": [
    {
-    "matcher": "^mcp__Everygen__(generate_.*|find_clips|change_voice|clone_voice|lip_sync|upscale_.*|clone_swap|compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*)$",
+    "matcher": "^mcp__Everygen__(generate_.*|find_clips|change_voice|clone_voice|lip_sync|upscale_.*|clone_swap|compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*|manage_credits|cancel_subscription)$",
     "hooks": [
      {
       "type": "command",
@@ -20,6 +20,11 @@
      {
       "type": "command",
       "command": "sh \"$CLAUDE_PROJECT_DIR/tools/install_hooks.sh\"",
+      "timeout": 15
+     },
+     {
+      "type": "command",
+      "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m studio.decisions --brief",
       "timeout": 15
      }
     ]

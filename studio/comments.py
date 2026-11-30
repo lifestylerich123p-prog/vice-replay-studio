@@ -220,6 +220,8 @@ def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
 
 
 def main(argv=None):
+    from . import decisions
+    decisions.loaded()  # owner Nov 30: versioned decisions loaded by every job that posts
     ap = argparse.ArgumentParser(prog="python -m studio.comments")
     ap.add_argument("cmd", choices=["check", "post", "correct"])
     ap.add_argument("video")

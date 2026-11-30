@@ -20,11 +20,19 @@ same minute): 10 credits lost from a balance of ~94. A rule in CLAUDE.md didn't 
 * Redoing a glitched line is allowed on purpose: `claim <job> --again "seg3 glitched"` (logged with the reason).
 * Can't reach GitHub = no claim = no spend (fail closed).
 
+Nov 30 (owner, "Financial efficiency improvements"): a paid claim must say what it's for (--episode, --asset,
+--purpose production|experiment|research|development, --justify why not a free local tool); a project whose authorized
+paid budget is 0 (config/budgets.json everygen_policy: Vice Replay) needs the owner's words in --authorization; redos
+are capped per asset; --content "<exact text or prompt>" (+ --model) gives the asset a key, and the same key already
+generated anywhere is refused (reuse it: `find --content ...` checks first); `done` needs the provider balance and
+reconciles it against the ledger; the billing tools (buy credits, change plan) are always blocked by the hook.
+
 Job keys: voice:<slug>:<lang> (Viral Adam lines), image:<slug>:<what>, video:<slug>:<what>, clips:<name>, or any
 lowercase key with letters, digits, ':', '-', '_'. Several keys in one claim = one atomic commit (a batch).
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -54,7 +62,39 @@ KNOWN_CHATS = {  # session id tail -> name shown in messages
     "01CJRsWQE1kt7hsB4ZMNfXcZ": "Spanish chat",
 }
 PAID = re.compile(r"^mcp__Everygen__(generate_.*|find_clips|change_voice|clone_voice|lip_sync|upscale_.*|clone_swap|"
-                  r"compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*)$")
+                  r"compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*|"
+                  r"manage_credits|cancel_subscription)$")
+PURCHASE = re.compile(r"^mcp__Everygen__(manage_credits|cancel_subscription)$")  # always blocked: owner decides billing
+PURPOSES = ("production", "experiment", "research", "development")
+POLICY_FILE = Path("config") / "budgets.json"
+
+
+def policy():
+    """everygen_policy from config/budgets.json (this checkout, else the module's own repo). {} if none."""
+    for base in (ROOT, Path(__file__).resolve().parent.parent):
+        p = base / POLICY_FILE
+        if p.exists():
+            try:
+                return json.loads(p.read_text()).get("everygen_policy") or {}
+            except ValueError:
+                continue
+    return {}
+
+
+def content_key(content, model=None):
+    """Same text/prompt + same model = the same asset, whatever chat asks for it."""
+    norm = re.sub(r"\s+", " ", (content or "").strip().lower())
+    return hashlib.sha256(f"{(model or '').strip().lower()}|{norm}".encode()).hexdigest()[:16] if norm else None
+
+
+def live_asset_hits(rows, ck):
+    """Jobs holding this content key whose last word isn't release (claimed, done, or failed but charged)."""
+    if not ck:
+        return []
+    last = state(rows)
+    jobs = {r["job"] for r in rows if r.get("content_key") == ck}
+    return [last[j] for j in jobs if j in last and last[j]["act"] != "release"
+            and not (last[j]["act"] == "failed" and not int(last[j].get("credits") or 0))]
 
 
 class Refused(Exception):
@@ -204,11 +244,13 @@ def cmd_claim(a):
                 raise Refused(f"{k}: the voice already exists ({where}). Use it. A real redo needs --again \"why\".")
     if a.project not in PROJECTS:
         raise Refused(f"--project must be one of {', '.join(PROJECTS)}")
+    _, ledger_rows = fetch_ledger()
+    extra = policy_check(a, keys, ledger_rows, policy())
     if a.credits > 0 and a.balance_now is None:
         raise Refused("a paid claim needs a fresh provider reading: run Everygen get_credit_balance now and pass its "
                       "remaining credits as --balance-now N (never an estimate)")
     rows = [{"t": iso(), "job": k, "act": "claim", "chat": me, "credits": a.credits, "what": a.what,
-             "project": a.project, **({"balance_seen": a.balance_now} if a.balance_now is not None else {}),
+             "project": a.project, **extra, **({"balance_seen": a.balance_now} if a.balance_now is not None else {}),
              **({"again": a.again} if a.again else {})} for k in keys]
 
     def check(last):
@@ -231,6 +273,62 @@ def cmd_claim(a):
           f"{FRESH_MIN} min. After: python -m studio.everygen_claim done {' '.join(keys)} --credits N --balance B")
 
 
+def policy_check(a, keys, rows, pol):
+    """Owner Nov 30: attribution, authorization, project limits, retry limits, no duplicate assets. Returns the fields
+    recorded on the claim. Free claims (0 credits) only get the duplicate-asset check."""
+    ck = content_key(getattr(a, "content", None), getattr(a, "model", None))
+    if ck and not a.again:
+        hits = [h for h in live_asset_hits(rows, ck) if h["job"] not in keys]
+        if hits:
+            h = hits[0]
+            raise Refused(f"the same asset already exists or is being made: {h['job']} ({h['act']} by "
+                          f"{chat_name(h['chat'])} at {h['t']}). Reuse it; a real redo needs --again \"why\".")
+    rec = {**({"content_key": ck} if ck else {}), **({"model": a.model} if getattr(a, "model", None) else {})}
+    if a.credits <= 0:
+        return rec
+    missing = [f"--{f}" for f in ("episode", "asset", "purpose", "justify") if not getattr(a, f, None)]
+    if missing:
+        raise Refused("a paid claim must say what it is for (owner Nov 30: attribute every generation, protect the "
+                      f"remaining credits): add {', '.join(missing)} (purpose = {' | '.join(PURPOSES)}; justify = why a "
+                      "free local tool won't do)")
+    if a.purpose not in PURPOSES:
+        raise Refused(f"--purpose must be one of {', '.join(PURPOSES)}")
+    proj = (pol.get("projects") or {}).get(a.project, {})
+    cap = proj.get("authorized_credits")
+    if cap == 0 and not getattr(a, "authorization", None):
+        raise Refused(f"{a.project} has no authorized paid budget ({proj.get('note', 'owner rule')}). Use a free local "
+                      "method, or ask the owner and pass their words as --authorization \"<what the owner said, date>\".")
+    if isinstance(cap, int) and cap > 0:
+        owner_of = {r["job"]: r.get("project") for r in rows if r.get("act") == "claim"}
+        since = proj.get("period_start", "")
+        spent = sum(int(r.get("credits") or 0) for r in rows if r.get("act") in ("done", "failed", "external")
+                    and (r.get("project") or owner_of.get(r["job"])) == a.project and r["t"] >= since)
+        if spent + a.credits * len(keys) > cap:
+            raise Refused(f"{a.project}'s authorized budget is {cap} credits since {since or 'the start'}; {spent} "
+                          f"spent + {a.credits * len(keys)} asked would pass it. Ask the owner.")
+    if a.again:
+        max_redo = int(proj.get("max_redos_per_asset", pol.get("max_redos_per_asset", 1)))
+        for k in keys:
+            n = sum(1 for r in rows if r["job"] == k and r.get("act") == "claim" and r.get("again"))
+            if n >= max_redo:
+                raise Refused(f"{k} was already redone {n} time(s): the limit is {max_redo} per asset. Switch to a "
+                              "free method or a different approach, or ask the owner.")
+    return {**rec, "episode": a.episode, "asset": a.asset, "purpose": a.purpose, "justify": a.justify,
+            **({"authorization": a.authorization} if getattr(a, "authorization", None) else {})}
+
+
+def reconcile_row(rows, key, credits, balance):
+    """After a paid job: what the balance should be from the claim's provider reading minus every spend logged since,
+    vs what the provider says now. Returns the fields recorded on the done row."""
+    claim = next((r for r in reversed(rows) if r["job"] == key and r["act"] == "claim"), None)
+    if not claim or claim.get("balance_seen") is None:
+        return {}
+    since = [r for r in rows if (r.get("spent_at") or r["t"]) > claim["t"] and r["job"] != key
+             and r["act"] in ("done", "failed", "external")]
+    expected = int(claim["balance_seen"]) - sum(int(r.get("credits") or 0) for r in since) - credits
+    return {"expected_balance": expected, "unexplained": expected - int(balance)}
+
+
 def cmd_close(a, act):
     me, keys = chat_id(), [k.lower() for k in a.jobs]
 
@@ -242,7 +340,14 @@ def cmd_close(a, act):
             if row["chat"] != me:
                 raise Refused(f"{k} is claimed by {chat_name(row['chat'])}, not this chat")
 
-    extra = ({"credits": a.credits, "balance": a.balance} if act == "done" else
+    if act == "done" and a.credits > 0 and not str(a.balance).isdigit():
+        raise Refused("a paid job needs the provider balance after it: read Everygen get_credit_balance and pass its "
+                      "remaining credits as --balance N (owner Nov 30: reconcile after every paid operation)")
+    recon = {}
+    if act == "done" and a.credits > 0:
+        _, ledger_rows = fetch_ledger()
+        recon = reconcile_row(ledger_rows, keys[0], a.credits, int(a.balance)) if len(keys) == 1 else {}
+    extra = ({"credits": a.credits, "balance": a.balance, **recon} if act == "done" else
              {"reason": a.reason, "credits": a.charged} if act == "failed" else {"reason": a.reason})
     push_rows([{"t": iso(), "job": k, "act": act, "chat": me, **extra} for k in keys], mine)
     local = read_local() or {}
@@ -252,6 +357,12 @@ def cmd_close(a, act):
     else:
         LOCAL.unlink(missing_ok=True)
     print(f"{act.upper()}: {', '.join(keys)}" + (f" ({a.credits} credits, balance {a.balance})" if act == "done" else ""))
+    if recon:
+        u = recon["unexplained"]
+        print("RECONCILED: provider balance matches the ledger" if u == 0 else
+              f"RECONCILE MISMATCH: the ledger expects {recon['expected_balance']}, the provider says {a.balance} "
+              f"({'unlogged spend of ' + str(u) if u > 0 else str(-u) + ' more than expected'}). Find it before the next "
+              "paid job (python -m studio.everygen_claim list; other projects' chats; python -m studio.credits show).")
     if act == "done":
         print("Log it in the Channel Map's Shared log and content/channels.md: "
               f"\"{dt.date.today()} · Vice Replay ({chat_name(me)}) · Everygen: {a.credits} credits for "
@@ -279,6 +390,22 @@ def cmd_external(a):
     print(f"EXTERNAL spend logged: {a.credits} credits by {a.project} ({a.reason}); balance after {a.balance}")
 
 
+def cmd_find(a):
+    """Check before authorizing a generation: does this exact asset (or this voice) exist already?"""
+    _, rows = fetch_ledger()
+    ck = content_key(a.content, a.model)
+    hits = live_asset_hits(rows, ck)
+    for h in hits:
+        print(f"EXISTS: {h['job']} ({h['act']} by {chat_name(h['chat'])} at {h['t']}): reuse it")
+    for k in a.jobs or []:
+        where = voice_exists(k.lower())
+        if where:
+            print(f"EXISTS: {k}: {where}")
+    if not hits and not any(voice_exists(k.lower()) for k in (a.jobs or [])):
+        print("not found: no claim/done row has this content key" + (" and no voice files exist" if a.jobs else ""))
+    return 0
+
+
 def cmd_list(_a):
     _, rows = fetch_ledger()
     last = state(rows)
@@ -297,6 +424,11 @@ def cmd_hook(_a):
         tool = json.load(sys.stdin).get("tool_name", "")
     except ValueError:
         tool = ""
+    if tool and PURCHASE.match(tool):
+        sys.stderr.write(f"BLOCKED: {tool} buys credits or changes the plan/billing. The owner decides that (Nov 30: "
+                         "\"Do not purchase additional credits or upgrade subscriptions without authorization\"). "
+                         "Tell the owner what you'd need and why instead.\n")
+        return 2
     if tool and not PAID.match(tool):
         return 0
     local, me = read_local(), chat_id()
@@ -327,6 +459,13 @@ def main(argv=None):
     c.add_argument("--take-over", action="store_true", help=f"take an open claim older than {TAKEOVER_H} h")
     c.add_argument("--balance-now", type=int, help="remaining credits Everygen's get_credit_balance just returned")
     c.add_argument("--project", default="vice-replay", help="vice-replay | what-if-arena | clipcircuit")
+    c.add_argument("--episode", help="the video/post/series this asset is for (slug or title)")
+    c.add_argument("--asset", help="what is made, e.g. 'Spanish voice seg1-5', 'thumbnail background'")
+    c.add_argument("--purpose", help=" | ".join(PURPOSES))
+    c.add_argument("--justify", help="why paid instead of a free local tool")
+    c.add_argument("--authorization", help="the owner's words + date, when the project has no authorized paid budget")
+    c.add_argument("--content", help="exact narration text or prompt: identical assets are refused (reuse them)")
+    c.add_argument("--model", help="voice/model name, part of the asset key")
     d = sub.add_parser("done")
     d.add_argument("jobs", nargs="+")
     d.add_argument("--credits", type=int, required=True)
@@ -347,13 +486,25 @@ def main(argv=None):
     f.add_argument("jobs", nargs="+")
     f.add_argument("--reason", required=True)
     f.add_argument("--charged", type=int, required=True)
+    fd = sub.add_parser("find", help="before authorizing: does this asset already exist? find [voice:<slug>:<lang>] "
+                                     "--content \"<text or prompt>\" [--model m]")
+    fd.add_argument("jobs", nargs="*")
+    fd.add_argument("--content", default="")
+    fd.add_argument("--model", default="")
     sub.add_parser("list")
     sub.add_parser("hook")
     a = ap.parse_args(argv)
+    if a.cmd in ("claim", "done", "failed", "external"):
+        try:  # owner Nov 30: spending runs on the versioned decisions (works from a bare checkout too)
+            sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+            from studio import decisions
+            decisions.loaded()
+        except Exception:  # noqa: BLE001 - a missing module never blocks closing a claim
+            pass
     try:
         if a.cmd == "hook":
             return cmd_hook(a)
-        {"claim": cmd_claim, "list": cmd_list,
+        {"claim": cmd_claim, "list": cmd_list, "find": cmd_find,
          "done": lambda x: cmd_close(x, "done"), "release": lambda x: cmd_close(x, "release"),
          "failed": lambda x: cmd_close(x, "failed"), "external": cmd_external}[a.cmd](a)
     except Refused as e:

@@ -46,6 +46,10 @@ def run(clone, session, *args, stdin=None):
     if args and args[0] == "claim" and "--balance-now" not in args and "--no-balance" not in args:
         args = (*args, "--balance-now", "500")  # Phase 4: paid claims carry a fresh provider reading
     args = tuple(x for x in args if x != "--no-balance")
+    if args and args[0] == "claim" and "--purpose" not in args and "--bare" not in args:
+        args = (*args, "--episode", "test-ep", "--asset", "test-asset", "--purpose", "production",
+                "--justify", "test", "--authorization", "test fixture")  # Nov 30: paid claims carry attribution
+    args = tuple(x for x in args if x != "--bare")
     env = {**os.environ, "EVERYGEN_CLAIM_REPO": str(clone), "CLAUDE_CODE_REMOTE_SESSION_ID": session}
     r = subprocess.run([sys.executable, str(MOD), *args], env=env, capture_output=True, text=True, input=stdin)
     return r.returncode, r.stdout + r.stderr
@@ -147,3 +151,57 @@ def test_account_wide_reservations_and_fresh_balance(chats):
     assert run(chats["main"], MAIN, "claim", "voice:p4:es", "--credits", "9", "--what", "x", "--balance-now", "74")[0] == 0
     # a failed provider call that still charged is recorded as spent
     assert run(chats["es"], SPANISH, "failed", "video:wia-1:x", "--reason", "provider error", "--charged", "4")[0] == 0
+
+
+# ---- Nov 30 (owner, "Financial efficiency improvements") ----
+
+def test_paid_claim_needs_attribution(chats):
+    code, out = run(chats["main"], MAIN, "claim", "image:fx:a", "--credits", "2", "--what", "x", "--bare")
+    assert code == 1 and "--episode" in out and "--purpose" in out
+
+
+def test_vice_replay_needs_owner_authorization_other_projects_keep_their_budget(chats):
+    base = ("--episode", "e", "--asset", "a", "--purpose", "production", "--justify", "no free tool")
+    code, out = run(chats["main"], MAIN, "claim", "image:fx:b", "--credits", "2", "--what", "x", *base)
+    assert code == 1 and "no authorized paid budget" in out
+    assert run(chats["main"], MAIN, "claim", "image:fx:b", "--credits", "2", "--what", "x", *base,
+               "--authorization", "owner: yes, 2 credits for the thumbnail, Dec 1")[0] == 0
+    assert run(chats["es"], SPANISH, "claim", "video:wia-fx:c", "--credits", "4", "--what", "x", "--project",
+               "what-if-arena", *base)[0] == 0
+
+
+def test_same_asset_is_refused_across_chats_and_find_sees_it(chats):
+    txt = ("--content", "Está en Vice City, cerca de la costa.", "--model", "viral-adam")
+    assert run(chats["main"], MAIN, "claim", "voice:fx-a:es", "--credits", "1", "--what", "x", *txt)[0] == 0
+    code, out = run(chats["es"], SPANISH, "claim", "voice:fx-b:es", "--credits", "1", "--what", "x",
+                    "--content", "  está en VICE CITY,  cerca de la costa. ", "--model", "Viral-Adam")
+    assert code == 1 and "already exists or is being made" in out and "voice:fx-a:es" in out
+    code, out = run(chats["es"], SPANISH, "find", *txt)
+    assert code == 0 and "EXISTS: voice:fx-a:es" in out
+    # a different model is a different asset
+    assert run(chats["es"], SPANISH, "claim", "voice:fx-c:es", "--credits", "1", "--what", "x",
+               "--content", "Está en Vice City, cerca de la costa.", "--model", "other")[0] == 0
+
+
+def test_redo_limit_per_asset(chats):
+    assert run(chats["main"], MAIN, "claim", "voice:fx-r:es", "--credits", "1", "--what", "x")[0] == 0
+    assert run(chats["main"], MAIN, "done", "voice:fx-r:es", "--credits", "1", "--balance", "499")[0] == 0
+    assert run(chats["main"], MAIN, "claim", "voice:fx-r:es", "--credits", "1", "--what", "x", "--again", "glitch")[0] == 0
+    assert run(chats["main"], MAIN, "done", "voice:fx-r:es", "--credits", "1", "--balance", "498")[0] == 0
+    code, out = run(chats["main"], MAIN, "claim", "voice:fx-r:es", "--credits", "1", "--what", "x", "--again", "again")
+    assert code == 1 and "limit is 1 per asset" in out
+
+
+def test_done_needs_balance_and_reconciles(chats):
+    assert run(chats["main"], MAIN, "claim", "image:fx-z:a", "--credits", "2", "--what", "x")[0] == 0
+    code, out = run(chats["main"], MAIN, "done", "image:fx-z:a", "--credits", "2")
+    assert code == 1 and "provider balance" in out
+    code, out = run(chats["main"], MAIN, "done", "image:fx-z:a", "--credits", "2", "--balance", "495")
+    assert code == 0 and "RECONCILE MISMATCH" in out and "unlogged spend of 3" in out  # 500 - 2 = 498 expected
+
+
+def test_billing_tools_always_blocked(chats):
+    assert hook(chats["main"], MAIN, tool="mcp__Everygen__manage_credits") == 2
+    assert run(chats["main"], MAIN, "claim", "image:fx-h:a", "--credits", "2", "--what", "x")[0] == 0
+    assert hook(chats["main"], MAIN, tool="mcp__Everygen__cancel_subscription") == 2  # even with a fresh claim
+    assert hook(chats["main"], MAIN, tool="mcp__Everygen__generate_image") == 0

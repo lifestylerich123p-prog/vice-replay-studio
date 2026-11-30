@@ -2,52 +2,241 @@
  "_note": "Everygen credit audit (owner Nov 30: account for the 2 unexplained credits and the 500 plan credits, by project/model/operation where records permit; purchased vs plan; credits per published video; failures and retries; never invent missing records; no spending). Built 2026-11-30 from three sources only: (1) the provider's generation history, read with the free browse_library tool (every image and video generation on the account, oldest first: 141 rows, Nov 13 to Nov 28; raw rows are NOT stored in git because they hold the account's media paths and other projects' prompts); (2) the provider balance readings in content/learn/credits.jsonl and the dated balances logged in the Channel Map (content/channels.md); (3) the spends logged by each chat. browse_library does not list voiceovers, clip searches (find_clips) or other non-generation operations, and no purchase history is readable with the free tools: those parts are marked logged-only or unidentified, never filled in. Project labels for history rows come from the prompt content ('by prompt') or a logged spend ('logged'). Checked by tests/test_credit_audit.py and shown by python -m studio.credits show.",
  "audited_at": "2026-11-30T09:45:00Z",
  "sources": {
-  "provider_history": {"tool": "everygen browse_library (read-only, free)", "rows": 141, "first": "2026-11-13", "last": "2026-11-28", "credits": 1203, "failed": 0, "statuses": {"succeeded": 98, "completed": 43}},
-  "not_in_provider_history": ["voiceovers (Viral Adam)", "find_clips moment search", "purchase / top-up records"]
+  "provider_history": {
+   "tool": "everygen browse_library (read-only, free)",
+   "rows": 141,
+   "first": "2026-11-13",
+   "last": "2026-11-28",
+   "credits": 1203,
+   "failed": 0,
+   "statuses": {
+    "succeeded": 98,
+    "completed": 43
+   }
+  },
+  "not_in_provider_history": [
+   "voiceovers (Viral Adam)",
+   "find_clips moment search",
+   "purchase / top-up records"
+  ]
  },
  "plan_cycle": {
   "_note": "500 plan credits per month, reset on the 12th (next Dec 12); the account spends plan credits before purchased top-ups. The Nov 20 billing page showed plan 0/500 and purchased 987, and the balance was 989 before the Nov 19 cheat-sheet image, so the whole 500 was used before Nov 19 22:06 UTC. History has nothing from Nov 15 to Nov 18. Whether any purchased credits were also used before Nov 19 can't be read with the free tools (purchase date and amount not visible), so this split assumes none were.",
   "credits": 500,
   "by_project": [
-   {"project": "vice-replay", "credits": 277, "basis": "history, by prompt", "what": "Nov 13: 14 Kling 3.0 Turbo 'game concept art' clips at 19 credits (266) + 2 thumbnail images (5); Nov 14: 3 streamer/skyline images (6). No episode or media file in this repo references the 14 clips: no evidence they reached a published video"},
-   {"project": "unattributed", "credits": 186, "basis": "history, by prompt", "what": "Nov 14: live-action horror/thriller test scenes, not GTA content: 14 images at 3 (42), 8 MiniMax H3 Max clips (60), 4 Kling 4.0 clips (80), 2 caption renders (4). Not in any Vice Replay record; the owner can say which project it was"},
-   {"project": "unidentified", "credits": 37, "basis": "balance arithmetic only", "what": "500 minus the 463 the history shows: operations the history tool doesn't list (voice, clip search) or purchased credits used earlier than assumed. No record says which"}
+   {
+    "project": "vice-replay",
+    "credits": 277,
+    "basis": "history, by prompt",
+    "what": "Nov 13: 14 Kling 3.0 Turbo 'game concept art' clips at 19 credits (266) + 2 thumbnail images (5); Nov 14: 3 streamer/skyline images (6). No episode or media file in this repo references the 14 clips: no evidence they reached a published video"
+   },
+   {
+    "project": "what-if-arena",
+    "credits": 89,
+    "basis": "history: prompt content + public upload",
+    "what": "'What If Your Reflection Stopped Copying You?' (experiment): 9 stills, 8 clips, 1 caption render on Nov 14 02:52-03:04 UTC; the video went public at 03:07 UTC"
+   },
+   {
+    "project": "what-if-arena (probable, unverified)",
+    "credits": 97,
+    "basis": "owner statement + prompt content",
+    "what": "'What If Everyone Disappeared for 24 Hours?' (experiment, owner-named): 5 stills, 4 clips, 1 caption render on Nov 14 03:26-03:40 UTC; no prompt names the episode and no public video has that title"
+   },
+   {
+    "project": "unidentified",
+    "credits": 37,
+    "basis": "balance arithmetic only",
+    "what": "500 minus the 463 the history shows: operations the history tool doesn't list (voice, clip search) or purchased credits used earlier than assumed. No record says which"
+   }
   ]
  },
  "chain": {
   "_note": "Provider balance step by step from the last known pre-audit balance to today. Every step is a provider history row, a logged spend, or a provider/logged reading; 'computed' balances are arithmetic between them. The chain closes exactly at the verified Nov 30 reading.",
-  "start": {"t": "2026-11-19T22:00:00Z", "balance": 989, "basis": "logged (Channel Map Nov 19: 'balance was 989 before')"},
+  "start": {
+   "t": "2026-11-19T22:00:00Z",
+   "balance": 989,
+   "basis": "logged (Channel Map Nov 19: 'balance was 989 before')"
+  },
   "steps": [
-   {"t": "2026-11-19T22:06Z", "credits": 2, "project": "vice-replay", "op": "image x1 (cheat-sheet background)", "basis": "history + logged", "after": 987},
-   {"t": "2026-11-20T22:38Z", "credits": 6, "project": "vice-replay", "op": "image x3 (thumbnail backgrounds)", "basis": "history + logged", "after": 981, "reading": "logged 981 at 5:40 PM ET"},
-   {"t": "2026-11-20T23:00-23:46Z", "credits": 402, "project": "mixed", "split": {"what-if-arena": 370, "vice-replay": 32}, "op": "WIA: 37 Kling 3.0 Turbo clips at 10 (6 concepts x 6 shots + 1 redo); VR: 11 images at 2 + 1 intro sting clip at 10", "basis": "history + logged", "after": 579, "reading": "logged 579 at 6:45 PM ET"},
-   {"t": "2026-11-20T23:51Z-2026-11-21T00:00Z", "credits": 310, "project": "what-if-arena", "op": "31 Kling 3.0 Turbo clips at 10 (5 concepts x 6 shots + 1 redo)", "basis": "history", "after": 269, "computed": true},
-   {"t": "2026-11-21", "credits": 37, "project": "clipcircuit (inferred)", "op": "no image/video generation in this window; the only logged operation is the Lacy campaign find_clips run (its exact cost wasn't visible at the time)", "basis": "balance arithmetic + logged reading", "after": 232, "reading": "logged 232 after the find_clips run"},
-   {"t": "2026-11-22T21:43-21:59Z", "credits": 2, "project": "unattributed", "op": "image edit x2 (seedream 5.5, 1 each): a 'Pulse' fighting-character sprite, not GTA, not a WIA animal video", "basis": "history", "after": 230, "resolves": "the 2 credits unmatched between Nov 21 and Nov 26"},
-   {"t": "2026-11-23", "credits": 117, "project": "vice-replay", "op": "Viral Adam Spanish voice lines (10 Cuban Short incl. a second voice, 65 for 14 queued Shorts, 12 for 2 Shorts, 30 for 5 Shorts incl. 1 glitched line redone)", "basis": "logged", "after": 113, "computed": true},
-   {"t": "2026-11-24", "credits": 19, "project": "vice-replay", "op": "Viral Adam: Ibai 5, Ibai duplicate 5 (wasted), IlloJuan 4, Mapa oficial 5", "basis": "logged", "after": 94, "reading": "logged 94 after the Mapa oficial spend"},
-   {"t": "2026-11-24T23:26Z", "credits": 10, "project": "vice-replay", "op": "Viral Adam: Bad Bunny 5 + duplicate 5 (wasted)", "basis": "logged", "after": 84, "computed": true},
-   {"t": "2026-11-25", "credits": 2, "project": "vice-replay", "op": "Viral Adam: Bad Bunny lines 1 and 5 re-voiced (creative change)", "basis": "logged (claim ledger)", "after": 82, "computed": true},
-   {"t": "2026-11-26", "credits": 8, "project": "vice-replay", "op": "Viral Adam: shoe store 4 + giant crab 4", "basis": "logged (claim ledger)", "after": 74, "reading": "VERIFIED 74 (get_credit_balance 2026-11-26T19:03Z)"},
-   {"t": "2026-11-26T20:05-20:10Z", "credits": 10, "project": "what-if-arena", "op": "Professor Cluck: 2 reference images on 2 models (1+1) + the same motion prompt on 2 models (3+5)", "basis": "history + claim ledger", "after": 64, "reading": "VERIFIED 64 (2026-11-26T20:27Z)"},
-   {"t": "2026-11-26T23:59Z-2026-11-28T15:38Z", "credits": 8, "project": "what-if-arena", "op": "mantis shrimp reef image 2 + motion 4; Komodo still 1 + crowd still 1", "basis": "history + claim ledger", "after": 56, "reading": "VERIFIED 56 (2026-11-28T19:31Z; unchanged Nov 29 and Nov 30 08:14Z)"}
+   {
+    "t": "2026-11-19T22:06Z",
+    "credits": 2,
+    "project": "vice-replay",
+    "op": "image x1 (cheat-sheet background)",
+    "basis": "history + logged",
+    "after": 987
+   },
+   {
+    "t": "2026-11-20T22:38Z",
+    "credits": 6,
+    "project": "vice-replay",
+    "op": "image x3 (thumbnail backgrounds)",
+    "basis": "history + logged",
+    "after": 981,
+    "reading": "logged 981 at 5:40 PM ET"
+   },
+   {
+    "t": "2026-11-20T23:00-23:46Z",
+    "credits": 402,
+    "project": "mixed",
+    "split": {
+     "what-if-arena": 370,
+     "vice-replay": 32
+    },
+    "op": "WIA: 37 Kling 3.0 Turbo clips at 10 (6 concepts x 6 shots + 1 redo); VR: 11 images at 2 + 1 intro sting clip at 10",
+    "basis": "history + logged",
+    "after": 579,
+    "reading": "logged 579 at 6:45 PM ET"
+   },
+   {
+    "t": "2026-11-20T23:51Z-2026-11-21T00:00Z",
+    "credits": 310,
+    "project": "what-if-arena",
+    "op": "31 Kling 3.0 Turbo clips at 10 (5 concepts x 6 shots + 1 redo)",
+    "basis": "history",
+    "after": 269,
+    "computed": true
+   },
+   {
+    "t": "2026-11-21",
+    "credits": 37,
+    "project": "clipcircuit (inferred)",
+    "op": "no image/video generation in this window; the only logged operation is the Lacy campaign find_clips run (its exact cost wasn't visible at the time)",
+    "basis": "balance arithmetic + logged reading",
+    "after": 232,
+    "reading": "logged 232 after the find_clips run"
+   },
+   {
+    "t": "2026-11-22T21:43-21:59Z",
+    "credits": 2,
+    "project": "what-if-arena",
+    "op": "image edit x2 (seedream 5.5, 1 each): Pulse sprite poses for the Pulse vs Shard fighting animation (development)",
+    "basis": "history + owner statement Nov 30",
+    "after": 230,
+    "resolves": "the 2 credits unmatched between Nov 21 and Nov 26"
+   },
+   {
+    "t": "2026-11-23",
+    "credits": 117,
+    "project": "vice-replay",
+    "op": "Viral Adam Spanish voice lines (10 Cuban Short incl. a second voice, 65 for 14 queued Shorts, 12 for 2 Shorts, 30 for 5 Shorts incl. 1 glitched line redone)",
+    "basis": "logged",
+    "after": 113,
+    "computed": true
+   },
+   {
+    "t": "2026-11-24",
+    "credits": 19,
+    "project": "vice-replay",
+    "op": "Viral Adam: Ibai 5, Ibai duplicate 5 (wasted), IlloJuan 4, Mapa oficial 5",
+    "basis": "logged",
+    "after": 94,
+    "reading": "logged 94 after the Mapa oficial spend"
+   },
+   {
+    "t": "2026-11-24T23:26Z",
+    "credits": 10,
+    "project": "vice-replay",
+    "op": "Viral Adam: Bad Bunny 5 + duplicate 5 (wasted)",
+    "basis": "logged",
+    "after": 84,
+    "computed": true
+   },
+   {
+    "t": "2026-11-25",
+    "credits": 2,
+    "project": "vice-replay",
+    "op": "Viral Adam: Bad Bunny lines 1 and 5 re-voiced (creative change)",
+    "basis": "logged (claim ledger)",
+    "after": 82,
+    "computed": true
+   },
+   {
+    "t": "2026-11-26",
+    "credits": 8,
+    "project": "vice-replay",
+    "op": "Viral Adam: shoe store 4 + giant crab 4",
+    "basis": "logged (claim ledger)",
+    "after": 74,
+    "reading": "VERIFIED 74 (get_credit_balance 2026-11-26T19:03Z)"
+   },
+   {
+    "t": "2026-11-26T20:05-20:10Z",
+    "credits": 10,
+    "project": "what-if-arena",
+    "op": "Professor Cluck: 2 reference images on 2 models (1+1) + the same motion prompt on 2 models (3+5)",
+    "basis": "history + claim ledger",
+    "after": 64,
+    "reading": "VERIFIED 64 (2026-11-26T20:27Z)"
+   },
+   {
+    "t": "2026-11-26T23:59Z-2026-11-28T15:38Z",
+    "credits": 8,
+    "project": "what-if-arena",
+    "op": "mantis shrimp reef image 2 + motion 4; Komodo still 1 + crowd still 1",
+    "basis": "history + claim ledger",
+    "after": 56,
+    "reading": "VERIFIED 56 (2026-11-28T19:31Z; unchanged Nov 29 and Nov 30 08:14Z)"
+   }
   ],
-  "end": {"t": "2026-11-30T08:14:58Z", "balance": 56, "purchased": 56, "plan": 0, "basis": "VERIFIED provider reading"}
+  "end": {
+   "t": "2026-11-30T08:14:58Z",
+   "balance": 56,
+   "purchased": 56,
+   "plan": 0,
+   "basis": "VERIFIED provider reading"
+  }
  },
- "by_project_since_nov19": {"what-if-arena": 698, "vice-replay": 196, "clipcircuit (inferred)": 37, "unattributed": 2},
+ "by_project_since_nov19": {
+  "what-if-arena": 700,
+  "vice-replay": 196,
+  "clipcircuit (inferred)": 37
+ },
  "purchased_vs_plan": "Before Nov 19 22:06 UTC: the 500 plan credits (split above). From then to now: 933 purchased (top-up) credits, 989 -> 56; plan credits 0 until the Dec 12 reset. Purchased credits left: 56 (expire Feb 17, 2027 per the owner's billing page).",
  "vice_replay": {
   "total": 473,
-  "images_and_clips": {"credits": 317, "note": "277 in the plan cycle (Nov 13-14) + 40 on Nov 19-20 (thumbnail/Instagram card backgrounds + an intro sting). Since Nov 22 the footage rules allow official Rockstar pictures, the owner's gameplay and our lettering cards only, so none of these AI images or clips can appear in new videos"},
-  "spanish_voice": {"credits": 156, "wasted_duplicates": 10, "glitch_redo": 1, "creative_revoice": 2, "shorts_voiced": 27, "voice_files_on_disk": 132},
+  "images_and_clips": {
+   "credits": 317,
+   "note": "277 in the plan cycle (Nov 13-14) + 40 on Nov 19-20 (thumbnail/Instagram card backgrounds + an intro sting). Since Nov 22 the footage rules allow official Rockstar pictures, the owner's gameplay and our lettering cards only, so none of these AI images or clips can appear in new videos"
+  },
+  "spanish_voice": {
+   "credits": 156,
+   "wasted_duplicates": 10,
+   "glitch_redo": 1,
+   "creative_revoice": 2,
+   "shorts_voiced": 27,
+   "voice_files_on_disk": 132
+  },
   "per_published_video": {
    "_note": "YouTube status read 2026-11-30 ~09:40Z (Spanish channel token). TikTok uploads of the Spanish files are posted by the owner by hand and are not verified here.",
    "public_on_spanish_youtube_with_paid_voice": 4,
    "videos": [
-    {"slug": "gta6-bad-bunny-radio-es", "lines": 5, "extra": "5 duplicate + 2 re-voice", "credits": 12, "views_at_read": 20},
-    {"slug": "gta6-precio-por-pais-es", "lines": 4, "credits": 4, "views_at_read": 12},
-    {"slug": "gta6-ibai-cero-espectadores-es", "lines": 5, "extra": "5 duplicate", "credits": 10, "views_at_read": 1},
-    {"slug": "gta6-illojuan-vs-rubius-es", "lines": 4, "credits": 4, "views_at_read": 0}
+    {
+     "slug": "gta6-bad-bunny-radio-es",
+     "lines": 5,
+     "extra": "5 duplicate + 2 re-voice",
+     "credits": 12,
+     "views_at_read": 20
+    },
+    {
+     "slug": "gta6-precio-por-pais-es",
+     "lines": 4,
+     "credits": 4,
+     "views_at_read": 12
+    },
+    {
+     "slug": "gta6-ibai-cero-espectadores-es",
+     "lines": 5,
+     "extra": "5 duplicate",
+     "credits": 10,
+     "views_at_read": 1
+    },
+    {
+     "slug": "gta6-illojuan-vs-rubius-es",
+     "lines": 4,
+     "credits": 4,
+     "views_at_read": 0
+    }
    ],
    "credits_on_public_videos": 30,
    "credits_per_public_video": 7.5,
@@ -58,15 +247,35 @@
  "failures_and_retries": {
   "failed_generations": 0,
   "redos": [
-   {"project": "what-if-arena", "credits": 20, "what": "2 Kling clips re-made with a portrait/horizon fix (mammoth shield wall, serpent broadside)"},
-   {"project": "what-if-arena", "credits": 10, "what": "Professor Cluck: one image and one motion prompt each run on 2 models (a deliberate comparison: one of each pair is surplus)", "surplus_estimate_label": "comparison, not a failure"},
-   {"project": "vice-replay", "credits": 10, "what": "2 Viral Adam voices made twice by two chats in the same minute (Nov 24); prevented since by the claim ledger + hook"},
-   {"project": "vice-replay", "credits": 1, "what": "1 glitched Viral Adam line redone (Nov 23)"}
+   {
+    "project": "what-if-arena",
+    "credits": 20,
+    "what": "2 Kling clips re-made with a portrait/horizon fix (mammoth shield wall, serpent broadside)"
+   },
+   {
+    "project": "what-if-arena",
+    "credits": 10,
+    "what": "Professor Cluck: one image and one motion prompt each run on 2 models (a deliberate comparison: one of each pair is surplus)",
+    "surplus_estimate_label": "comparison, not a failure"
+   },
+   {
+    "project": "vice-replay",
+    "credits": 10,
+    "what": "2 Viral Adam voices made twice by two chats in the same minute (Nov 24); prevented since by the claim ledger + hook"
+   },
+   {
+    "project": "vice-replay",
+    "credits": 1,
+    "what": "1 glitched Viral Adam line redone (Nov 23)"
+   }
   ],
   "exact_duplicate_prompts_in_history": 0
  },
- "open_questions_for_owner": [
-  "Nov 14 horror/thriller test scenes (186 plan credits) and the Nov 22 'Pulse' sprite edits (2): which project? Not Vice Replay records.",
-  "37 plan credits before Nov 19 not in the generation history: only Everygen's billing/usage page can itemize them (voice or clip-search jobs, or top-ups used earlier)."
- ]
+ "open_questions_for_owner": [],
+ "resolved": [
+  "Nov 30 (owner): the Nov 22 Pulse sprite edits (2) are What If Arena's Pulse vs Shard animation development.",
+  "Nov 30 (owner + records): the Nov 14 scenes are What If Arena experiments: 'Your Reflection' (89, matched to the public upload) and probably 'Everyone Disappeared' (97, unverified: not public, not named in any prompt).",
+  "Still unverifiable from the records: 37 plan credits the history doesn't list, and the 37 credits around the Nov 21 Lacy find_clips run."
+ ],
+ "attribution": "content/learn/everygen-attribution.json (per generation: project, episode, asset, purpose, outcome)"
 }
