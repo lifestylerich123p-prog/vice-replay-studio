@@ -52,7 +52,14 @@ Cloudflare counter every page has. Nothing else is sent.
 - **Our implementation (verified Nov 30):** source review of site/assets/vr-map.js + vr-progress.js (only fixed
   literal names reach `/e/`; tests enforce it), and a browser run of the built site: no cookies, the only stored keys
   are the player's own progress keys, the `/e/` URLs carry no query string, and the retired names are no longer sent.
-- **The counter's real payload:** captured by the "privacy-probe" step of tools/functional_check.js on GitHub Actions
+- **The counter's real payload, verified Nov 30 13:35 UTC on GitHub Actions (run 46429549522):** 22 reports
+  captured, none sent. Fields: `bi, cls, eventType, fcp, firstContentfulPaint, firstPaint, lcp, location, memory, n,
+  nt, ntapi, pageloadId, referrer, siteToken, st, startTime, timingsV2, ttfb, versions` = page URL, referrer, paint and
+  load timings, a random per-page-load id, the site token and a few technical fields (`bi`, `memory`, `n`, `nt`, `st`,
+  `versions`: the next run logs sample values from the synthetic browser so their meaning can be confirmed). No spot
+  id, no saved progress, no cookie, no storage key besides the player's own progress; marking a spot sent only
+  `/e/mark/`.
+- **How it's captured:** the "privacy-probe" step of tools/functional_check.js on GitHub Actions
   (every 6 h): it loads the real counter but replaces its send functions inside the page and answers the collector
   URL locally, so **nothing reaches Cloudflare**; it fails if the payload contains a spot id or saved progress, if a
   cookie or extra storage key appears, or if a retired event is sent. The field list goes to the run's log. (This

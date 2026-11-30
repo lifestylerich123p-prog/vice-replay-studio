@@ -75,34 +75,160 @@ def collect(lang, pause=0.25):
     return score
 
 
-def our_pages():
-    """[(path, words)] for every guide we have, from the JSON guides and the titles in tools/site_guides.py."""
-    pages = []
+import html as _html
+import unicodedata
+
+SITE = Path(__file__).resolve().parent.parent.parent / "vicereplay-site"
+# Nov 30 (owner: "an English page must not satisfy a Spanish requirement ... natural Spanish terms (carros, coches,
+# autos, garajes, cocheras)"): words that mean the same thing to a searcher, per language, folded to one token.
+SYNONYMS = {
+    "es": {"carro": "car", "coche": "car", "auto": "car", "automovil": "car", "vehiculo": "car", "carros": "car",
+           "coches": "car", "autos": "car", "vehiculos": "car", "garaje": "garage", "garajes": "garage",
+           "cochera": "garage", "cocheras": "garage", "dinero": "money", "plata": "money", "lana": "money",
+           "truco": "cheat", "trucos": "cheat", "clave": "cheat", "claves": "cheat", "codigo": "cheat",
+           "codigos": "cheat", "casa": "house", "casas": "house", "propiedad": "house", "propiedades": "house",
+           "mapa": "map", "ubicacion": "where", "ubicaciones": "where", "encontrar": "where", "conseguir": "get",
+           "obtener": "get", "robados": "stolen", "robado": "stolen", "robar": "steal", "vender": "sell",
+           "venta": "sell", "tienda": "store", "tiendas": "store", "ropa": "clothes", "zapatos": "shoes",
+           "tenis": "shoes", "tatuaje": "tattoo", "tatuajes": "tattoo", "cajero": "atm", "cajeros": "atm"},
+    "en": {"cars": "car", "vehicle": "car", "vehicles": "car", "garages": "garage", "cheats": "cheat",
+           "codes": "cheat", "code": "cheat", "houses": "house", "property": "house", "properties": "house",
+           "find": "where", "location": "where", "locations": "where", "stores": "store", "shop": "store",
+           "shops": "store", "clothing": "clothes", "shoe": "shoes", "tattoos": "tattoo", "atms": "atm",
+           "selling": "sell", "stealing": "steal"},
+}
+
+
+def fold(text):
+    """Lower case, no accents (cómo = como), letters/digits only."""
+    t = unicodedata.normalize("NFKD", text.lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def tokens(text, lang):
+    syn = SYNONYMS.get(lang, {})
+    out = set()
+    for w in re.findall(r"[a-z0-9$]+", fold(text)):
+        w = syn.get(w, w)
+        if lang == "en" and len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+            w = syn.get(w[:-1], w[:-1])
+        if lang == "es":
+            m = re.match(r"^(\w+(?:ar|er|ir))(?:los|las|lo|la|les|le|se)$", w)   # venderlos -> vender
+            if m:
+                w = syn.get(m.group(1), m.group(1))
+            elif len(w) > 4 and w.endswith("s"):
+                w = syn.get(w[:-1], w[:-1])
+        out.add(w)
+    return out
+
+
+def _page_text(html_text):
+    """(title + h1, description) of a built page."""
+    t = re.search(r"<title>(.*?)</title>", html_text, re.S)
+    d = re.search(r'<meta name="description" content="([^"]*)"', html_text)
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", html_text, re.S)
+    clean = lambda x: _html.unescape(re.sub(r"<[^>]+>", " ", x.group(1))) if x else ""
+    return clean(t) + " " + clean(h), clean(d)
+
+
+# hubs and utility pages list many topics but answer none: they never count as covering a search
+NOT_ANSWERS = {"/", "/es/", "/guides/", "/es/guias/", "/privacy/", "/es/privacidad/", "/terms/", "/contact/", "/links/",
+               "/about/", "/es/acerca/"}
+
+
+def our_pages(site=None):
+    """[(path, lang, tokens)] for every indexable page, read from the BUILT site (what is really live) when the
+    checkout exists, else from the guide JSONs + titles in tools/site_guides.py. Language from the path (/es/)."""
+    site = Path(site) if site else SITE
+    pages, seen = [], set()
+    if (site / "sitemap.xml").exists():
+        for sm in ("sitemap.xml", "sitemap-es.xml"):
+            f = site / sm
+            if not f.exists():
+                continue
+            for loc in re.findall(r"<loc>https://vicereplay\.com(/[^<]*)</loc>", f.read_text()):
+                if loc in NOT_ANSWERS or loc.rstrip("/").count("/") == 0:
+                    continue
+                page = site / loc.strip("/") / "index.html"
+                if not page.exists():
+                    continue
+                if loc in seen:
+                    continue
+                seen.add(loc)
+                lang = "es" if loc.startswith("/es/") else "en"
+                head, desc = _page_text(page.read_text(errors="ignore"))
+                slug = tokens(loc.replace("-", " ").replace("/", " "), lang)
+                pages.append((loc, lang, (slug, slug | tokens(head, lang), tokens(desc, lang))))
+        if pages:
+            return pages
     for f in (ROOT / "site" / "guides").glob("*.json"):
         g = json.loads(f.read_text())
-        base = "es/guias" if g.get("lang") == "es" else "guides"
-        pages.append((f"/{base}/{g['slug']}/", f"{g['slug']} {g.get('title', '')} {g.get('desc', '')}".lower()))
+        lang = "es" if g.get("lang") == "es" else "en"
+        base = "es/guias" if lang == "es" else "guides"
+        slug = tokens(g["slug"].replace("-", " "), lang)
+        pages.append((f"/{base}/{g['slug']}/", lang, (slug, slug | tokens(g.get("title", ""), lang),
+                                                       tokens(g.get("desc", ""), lang))))
     src = (ROOT / "tools" / "site_guides.py").read_text()
     for m in re.finditer(r'guide\("([a-z0-9-]+)", "([^"]+)",\s*\n?\s*"([^"]+)"', src):
-        pages.append((f"/guides/{m.group(1)}/", f"{m.group(1)} {m.group(2)} {m.group(3)}".lower()))
+        slug = tokens(m.group(1).replace("-", " "), "en")
+        pages.append((f"/guides/{m.group(1)}/", "en", (slug, slug | tokens(m.group(2), "en"), tokens(m.group(3), "en"))))
     return pages
 
 
-def keywords(q):
-    return [w for w in re.findall(r"[a-záéíóúñ0-9$]+", q.lower()) if w not in STOP and len(w) > 1]
+def keywords(q, lang="en"):
+    return [w for w in tokens(q, lang) if w not in STOP and len(w) > 1]
 
 
-def best_match(q, pages):
-    """The page whose slug/title/desc contains the most of the query's key words (all of them = covered)."""
-    kw = keywords(q)
+def best_match(q, pages, lang="en"):
+    """(page, fraction of the query's key words in its slug/title/H1), ONLY among pages in the query's own language: an
+    English page never covers a Spanish search. Whole words after accent folding, plurals and synonyms, never
+    substrings. A word only in the meta description counts half (the page mentions it; it isn't about it).
+    Ties: more words in the slug, then the shorter path."""
+    kw = keywords(q, lang)
     if not kw:
         return None, 1.0
-    best, frac = None, 0.0
-    for path, words in pages:
-        hit = sum(1 for w in kw if w in words) / len(kw)
-        if hit > frac:
-            best, frac = path, hit
-    return best, frac
+    best, key = None, (-1, -1, 0)
+    for path, plang, (slug, head, desc) in pages:
+        if plang != lang:
+            continue
+        frac = sum(1 if w in head else 0.5 if w in desc else 0 for w in kw) / len(kw)
+        k = (frac, sum(1 for w in kw if w in slug), -len(path))
+        if k > key:
+            best, key = path, k
+    return (best, key[0]) if key[0] > 0 else (None, 0.0)
+
+
+ES_WORDS = {"donde", "como", "cuando", "que", "se", "para", "con", "del", "los", "las", "una", "tendra", "podra", "puede",
+            "jugar", "precio", "preventa", "sale", "salio", "fecha", "lanzamiento", "dinero", "trucos", "mapa", "carros",
+            "coches", "autos", "casas", "comprar", "vender", "conseguir", "mejor", "mejores", "personajes", "requisitos",
+            "descargar", "gratis", "cuanto", "cuantos", "hay", "esta", "es", "y", "el", "la", "en", "de", "ubicacion"}
+EN_WORDS = {"how", "where", "when", "what", "release", "date", "price", "buy", "order", "pre", "find", "get", "best",
+            "the", "is", "to", "does", "can", "you", "many", "much", "cost", "songs", "list", "open", "set", "left",
+            "online", "shirt", "download", "free", "requirements", "characters", "cars", "money", "map"}
+
+
+def query_lang(q, market):
+    """The language the searcher typed in. Spanish-market autocomplete also returns English phrases ("gta 6 price"):
+    those are English needs, answered by an English page, never a reason for a Spanish page."""
+    w = set(re.findall(r"[a-z0-9]+", fold(q))) - {"gta", "6", "vi"}
+    if re.search(r"[ñ¿¡]|[áéíóú]", q.lower()):
+        return "es"
+    es, en = len(w & ES_WORDS), len(w & EN_WORDS)
+    if market == "es" and en > es:
+        return "en"
+    if market == "en" and es > en:
+        return "es"
+    return market
+
+
+def classify(q, pages, lang):
+    """COVERED / PARTLY / GAP for the query's language, plus the other language's best page as a hint only."""
+    page, frac = best_match(q, pages, lang)
+    other = "en" if lang == "es" else "es"
+    opage, ofrac = best_match(q, pages, other) if lang == "es" else (None, 0.0)
+    verdict = "COVERED" if frac >= 0.99 else "PARTLY" if frac >= 0.5 else "GAP"
+    return {"verdict": verdict, "page": page, "frac": round(frac, 2),
+            "other_lang_page": opage if ofrac >= 0.99 and verdict != "COVERED" else None}
 
 
 def report(langs=("en", "es"), top=60):
@@ -110,7 +236,8 @@ def report(langs=("en", "es"), top=60):
     today = dt.date.today().isoformat()
     lines = [f"# GTA 6 search demand ({today}, `python -m studio.search_demand`)", "",
              "Google + Bing autocomplete (US English, Mexico Spanish). Score = rank weight summed across seeds and engines:",
-             "a rough popularity order, not search volume. COVERED = a page of ours has every key word; GAP = page idea.", ""]
+             "a rough popularity order, not search volume. COVERED = a page IN THE SAME LANGUAGE has every key word (accents,",
+             "plurals and synonyms folded: carros/coches/autos, garajes/cocheras); an English page never covers a Spanish search; GAP = page idea.", ""]
     gaps_all = []
     for lang in langs:
         score = collect(lang)
@@ -118,10 +245,16 @@ def report(langs=("en", "es"), top=60):
         lines += [f"## {'English' if lang == 'en' else 'Spanish'}: top {len(rows)} searches", "",
                   "| # | Search | Score | Our page |", "|---|---|---|---|"]
         for i, (q, s) in enumerate(rows, 1):
-            page, frac = best_match(q, pages)
-            mark = f"COVERED {page}" if frac >= 0.99 else (f"partly {page}" if frac >= 0.5 else "**GAP**")
-            if frac < 0.5:
-                gaps_all.append((lang, q, s))
+            qlang = query_lang(q, lang)
+            c = classify(q, pages, qlang)
+            mark = (f"COVERED {c['page']}" if c["verdict"] == "COVERED" else
+                    f"partly {c['page']}" if c["verdict"] == "PARTLY" else "**GAP**")
+            if c["other_lang_page"]:
+                mark += f" (only in English: {c['other_lang_page']})"
+            if qlang != lang:
+                mark += f" [typed in {'English' if qlang == 'en' else 'Spanish'}: matched to {qlang.upper()} pages]"
+            if c["verdict"] == "GAP":
+                gaps_all.append((qlang, q, s))
             lines.append(f"| {i} | {q} | {s} | {mark} |")
         lines.append("")
     lines += ["## Gaps (no page answers these yet), most searched first", ""]

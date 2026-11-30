@@ -213,10 +213,18 @@ async function privacyProbe(browser) {
   if (all.includes(pin)) problems.push(`the payload contains the spot id "${pin}"`);
   if (/vr-map-found|giant-crab/.test(all)) problems.push('the payload contains saved progress');
   if (leaked.length) problems.push(`${leaked.length} payload(s) got past the in-page stub (answered locally, never sent)`);
-  const fields = new Set();
-  for (const r of rum) { try { Object.keys(JSON.parse(r.body)).forEach(k => fields.add(k)); } catch (e) { /* not JSON */ } }
+  const fields = new Set(), small = {};
+  for (const r of rum) {
+    try {
+      const o = JSON.parse(r.body);
+      for (const [k, v] of Object.entries(o)) {
+        fields.add(k);
+        if (['bi', 'n', 'nt', 'st', 'memory', 'versions'].includes(k) && !(k in small)) small[k] = JSON.stringify(v).slice(0, 120);
+      }
+    } catch (e) { /* not JSON */ }
+  }
   const note = beacon
-    ? `counter verified: ${rum.length} payload(s) captured, none sent; fields: ${[...fields].sort().join(', ') || 'n/a'}; events: ${ev.map(u => u.replace(/^.*\/e\//, '/e/')).join(' ')}`
+    ? `counter verified: ${rum.length} payload(s) captured, none sent; fields: ${[...fields].sort().join(', ') || 'n/a'}; sample values (synthetic browser): ${JSON.stringify(small)}; events: ${ev.map(u => u.replace(/^.*\/e\//, '/e/')).join(' ')}`
     : 'NOT VERIFIED: the counter script could not be loaded from this network';
   fs.writeFileSync(path.join(OUT, 'privacy-probe.json'), JSON.stringify({ beacon, fields: [...fields].sort(), events: ev, payloads: rum.map(r => ({ frame: r.frame, body: r.body.slice(0, 4000) })), cookies: cookies.length, keys }, null, 1));
   if (problems.length) throw new Error(problems.join('; '));
