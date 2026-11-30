@@ -1856,8 +1856,44 @@ def write_feeds_404_manifest():
               open(os.path.join(SITE, "site.webmanifest"), "w"))
 
 
+def write_search_index():
+    """Nov 30 (owner: universal search over existing structured data, language-specific, spoiler-safe, free, client-side):
+    /js/search-<lang>.json = every indexable guide + map pin + vehicle IN THAT LANGUAGE, as [kind, category, title, url,
+    keywords]. Built from GUIDES/GUIDES_ES, site/map-pins.json and site/vehicles.json; nothing is invented. Pins and
+    vehicles carry only what the map and tracker already show (names, aliases, region, category: no story text)."""
+    src = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))
+    cats = {c["id"]: c for c in src["cats"]}
+    vdata = json.load(open(os.path.join(STUDIO, "site", "vehicles.json")))
+    strip = lambda x: _re.sub(r"^[^\w¿¡]+", "", x).strip()  # "🗺️ Map & locations" -> "Map & locations"
+    for lang in ("en", "es"):
+        items = []
+        for slug, title, desc, _d in (GUIDES if lang == "en" else GUIDES_ES):
+            if slug in CANONICAL:
+                continue
+            items.append(["guide", strip(TOPIC_NAMES[lang][topic(slug)]), title,
+                          f"/guides/{slug}/" if lang == "en" else f"/es/guias/{slug}/", desc])
+        map_url = "/guides/gta-6-map-leonida-places/" if lang == "en" else "/es/guias/mapa-gta-6/"
+        for p in src["pins"]:
+            al = p.get("aliases") or []
+            al = al.get(lang, []) if isinstance(al, dict) else al
+            items.append(["place" if p["cat"] == "places" else "spot", cats[p["cat"]][lang], p[lang]["t"],
+                          f"{map_url}#{p['id']}", " ".join([p.get("at", ""), *al])])
+        prog = "/progress/" if lang == "en" else "/es/progreso/"
+        for v in vdata.get("vehicles", []):
+            items.append(["vehicle", (v.get("category") or {}).get(lang, ""), v["name"], prog + "#vrme-veh", ""])
+        out = {"v": 1, "lang": lang, "kinds": {"guide": ("Guides" if lang == "en" else "Guías"),
+                                                "spot": ("Map spots" if lang == "en" else "Lugares del mapa"),
+                                                "place": ("Map places" if lang == "en" else "Zonas del mapa"),
+                                                "vehicle": ("Vehicles" if lang == "en" else "Vehículos")},
+               "items": items}
+        os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
+        with open(os.path.join(SITE, "js", f"search-{lang}.json"), "w") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
 add_related()
 write_feeds_404_manifest()
+write_search_index()
 
 refresh_home()
 try:
