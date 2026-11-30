@@ -32,3 +32,17 @@ class Diagnose(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RecoveryHold(unittest.TestCase):
+    def test_recovery_needs_switch_on_scheduled_state_and_the_booked_slot(self):
+        from unittest import mock
+        r = {"platform": "youtube-en", "state": "SCHEDULED", "publish": ["2026-11-30", "8:00 AM"], "slug": "x"}
+        v = vid(publish_at="2026-11-30T13:00:00Z")                                   # 8:00 AM ET
+        on = {"on": True, "paused_reason": None, "max_per_day": 2, "failures": 0, "slots": []}
+        with mock.patch.object(approvals, "auto_cfg", lambda p: on):
+            self.assertIsNone(approvals.recovery_hold(r, v, NOW))
+            self.assertIn("SCHEDULED", approvals.recovery_hold(dict(r, state="NEEDS_REVIEW"), v, NOW))
+            self.assertIn("booked slot", approvals.recovery_hold(r, vid(publish_at="2026-11-30T15:00:00Z"), NOW))
+        with mock.patch.object(approvals, "auto_cfg", lambda p: dict(on, on=False, paused_reason="2 failures")):
+            self.assertIn("off", approvals.recovery_hold(r, v, NOW))

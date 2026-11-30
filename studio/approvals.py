@@ -598,6 +598,27 @@ def diagnose(v, now):
     return st.get("privacyStatus") or "unknown", "unexpected state: report it"
 
 
+def recovery_hold(r, v, now):
+    """Owner Nov 30: "Before performing automatic visibility recovery, verify the current authorization, eligibility,
+    intended publication time and absence of an applicable hold." Returns why NOT to recover, or None."""
+    cfg = auto_cfg(r.get("platform", "youtube-en"))
+    if not cfg["on"]:
+        return f"auto-publishing is off for {r.get('platform')} ({cfg['paused_reason'] or 'switched off'})"
+    if r.get("state") != "SCHEDULED":
+        return f"gate state is {r.get('state')}, not SCHEDULED"
+    pa = (v or {}).get("status", {}).get("publishAt")
+    want = _when(r.get("publish"))
+    if not pa or not want or abs((dt.datetime.fromisoformat(pa.replace("Z", "+00:00")).astimezone(ET) - want).total_seconds()) > 120:
+        return f"YouTube's publish time {pa} isn't the booked slot {' '.join(r.get('publish') or [])}"
+    try:
+        q = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())
+        if any((p.get("slug") if isinstance(p, dict) else p) == r.get("slug") for p in q.get("paused") or []):
+            return "the item is on the queue's paused list"
+    except (OSError, ValueError):
+        pass
+    return None
+
+
 def verify(now=None, fix=False):
     """Directive section 6: never report a video as published without checking the platform. SCHEDULED videos whose
     slot passed are looked up on YouTube; public ones become PUBLISHED. Not public: diagnosed from YouTube's fields;
@@ -632,7 +653,10 @@ def verify(now=None, fix=False):
         if status != "public":
             kind, why = diagnose(v, now)
             entry.update(result="NOT PUBLIC", kind=kind, why=why)
-            if fix and kind == "missed-schedule":
+            hold = recovery_hold(r, v, now) if fix and kind == "missed-schedule" else None
+            if hold:
+                entry.update(fix_refused=hold)
+            if fix and kind == "missed-schedule" and not hold:
                 tok = toks[r["platform"]]
                 body = {"id": r["video_id"], "status": {kk: vv for kk, vv in v["status"].items() if kk not in _STATUS_READ_ONLY}}
                 body["status"]["privacyStatus"] = "public"
