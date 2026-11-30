@@ -77,19 +77,24 @@ docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 | 8 | **Pin our 4 comments** | The pinned comment carries the one-tap prompt; the API can post it but not pin it | https://studio.youtube.com/video/cz0qm5w73AE/comments , https://studio.youtube.com/video/i8oDacRQUK8/comments , https://studio.youtube.com/video/2W1-Kq9EaXc/comments , https://studio.youtube.com/video/dsulSfhR5TY/comments → our comment → ⋮ → Pin | 2 min |
 | 9 | **TikTok website link (only if the field exists)** | The Instagram bio link is already set (/v/ig/ since Nov 29, done); TikTok has no clickable route to the site yet | TikTok → Edit profile → look for a "Website" field → https://vicereplay.com/v/tt/ . If the field isn't there, leave it (switching to a Business account limits sounds) | 1 min |
 | 10 | **One gameplay test session (the one list, Nov 30)** | Turns the 24 claims that still rest on search summaries (garage capacity, outfit storage, property, shop mechanics, cheats) into "gameplay-verified" or corrected ones, and gives us original footage for Shorts, guides and map pins | Drive → Vice Replay Gameplay → "✅ Gameplay TEST session (the one list, Nov 30)": https://docs.google.com/document/d/1M83whhpxtq01yqcOVDrJAh4TlTIva5PiRLbvd4Ml35A/edit (same as rights/gameplay-test-session.md). Part A first (garages, property, outfits, shops); cheats only in a separate save after the story | 60-90 min |
+| 11 | **Post the long map walkthrough (EN + ES), ready since Nov 29** | A long video's description links ARE clickable (Shorts' aren't); it's the natural "Related video" target for our map/location Shorts | Upload output/gta6-map-walkthrough/gta6-map-walkthrough-en.mp4 to the English channel and -es.mp4 to the Spanish one as normal (long) videos, title/description from the matching .txt; tell the main chat the time so the link placement is recorded | 10 min |
+| 12 | **Instagram → Facebook sharing: check one setting** | Facebook sent 12 visits last week, most likely from Instagram posts shared there (Facebook captions are clickable) | Instagram → Settings → Accounts Center → Sharing across profiles: note whether posts are shared to Facebook; tell the main chat (don't change anything unless you want to) | 1 min |
+| 13 | **Instagram insights permission (only if a report says it's missing)** | Reel views/reach show as "unavailable" without it | Reconnect the Instagram app with insights access only when the 1 PM report names the missing permission | 2 min |
 
 ## Decisions (reply with one line)
 
 | # | Decision | Context |
 |---|---|---|
-| 11 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
-| 12 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
-| 13 | Razer terms | Links stay off until you send Impact → Razer contract/terms (website allowed? disclosure wording? countries?) |
-| 14 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
+| 14 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
+| 15 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
+| 16 | Razer terms | Links stay off until you send Impact → Razer contract/terms (website allowed? disclosure wording? countries?) |
+| 17 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
+| 18 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 
 ## Optional
 
 - GitHub → https://github.com/settings/emails → "Keep my email addresses private".
+- Cloudflare proxy in front of vicereplay.com for security headers (HSTS, CSP): a free DNS change, only if you want it (HTTPS is already enforced).
 - Bing Webmaster Tools (docs/BING-WEBMASTER-STEPS.md); Test & Compare on the English tutorial thumbnail; Miami landmark filming (docs/COMPETITOR-AUDIT.md section 5).
 
 ## Waiting, nothing to do
