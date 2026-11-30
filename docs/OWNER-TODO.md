@@ -7,11 +7,13 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 
 ## Do first (time-limited first, then traffic and revenue)
 
-### 1. ~~Rakuten: activate the login~~ DONE (owner, Nov 30)
-Login active, Publisher Dashboard opens, profile 1 of 4 complete. Nothing applied for or accepted. **Optional, your decision
-only:** finish the remaining profile sections (website/promotional methods, tax form, payment) when you want to; then
-look up the advertisers listed in content/research/2026-11-30/rakuten-advertisers.md and tell the main chat which you'd
-consider. We never apply or accept terms for you.
+### 1. Rakuten: profile 3 of 4 done (owner, Nov 30)
+Done: login activation, channel details, company details, payment method. **Not confirmed: the tax form** (tell the main
+chat when it's submitted; we don't assume it). **Remaining onboarding step: partner with one advertiser**, your decision
+only; we never apply or accept terms. Best candidate on Rakuten so far: GameStop (look up: Advertisers → Find
+Advertisers → search "GameStop"; read the terms, don't click Apply until you decide). Comparison of all candidates:
+content/research/2026-11-30/affiliate-partners-2026-11-30.md. If Rakuten emails you about moving to impact.com,
+which Impact account to link (you already have one for Razer) is your call.
 
 ### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were

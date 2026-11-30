@@ -85,11 +85,12 @@
  "networks": {
   "rakuten": {
    "name": "Rakuten Advertising",
-   "publisher_account": "ACTIVE: owner activated the login and opened the Publisher Dashboard on Nov 30, 2026; profile 1 of 4 sections complete",
+   "publisher_account": "ACTIVE: profile 3 of 4 complete (owner, Nov 30): login activation, channel details, company details and payment method done; remaining onboarding step: partner with an advertiser",
    "partnered_advertisers": "none (no applications sent)",
    "pending_applications": "none (Newegg: NOT applied; on hold)",
    "note": "an active publisher account does not mean any advertiser approved Vice Replay; no advertiser terms accepted; applying, tax/payment forms and agreements are the owner's decisions",
-   "links_allowed": false
+   "links_allowed": false,
+   "tax_verification": "NOT confirmed (owner hasn't reported a completed tax form; don't assume it)"
   },
   "impact": {
    "name": "Impact",

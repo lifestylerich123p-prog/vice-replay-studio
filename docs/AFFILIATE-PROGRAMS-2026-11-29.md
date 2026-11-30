@@ -1,3 +1,5 @@
+> **Owner, Nov 30: Best Buy and Best Buy Mobile Solutions removed from active research; do not investigate further.**
+
 # Affiliate programs for vicereplay.com: research shortlist
 
 **Date: 2026-11-29.** Read-only research. Nothing was applied for, no account was created, no terms were accepted and nobody was contacted. Cost: $0 (free web search only).

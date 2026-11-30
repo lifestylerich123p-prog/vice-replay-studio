@@ -1,3 +1,5 @@
+> **Owner, Nov 30: Best Buy and Best Buy Mobile Solutions are removed from active research (not working for the owner). Ko-fi and website advertising are ON HOLD pending licensing clarification.**
+
 # Additional zero-cost monetization options (research, Nov 30, 2026)
 
 Research only. Nothing was applied for, signed up for, accepted, bought or created, and nobody was contacted.

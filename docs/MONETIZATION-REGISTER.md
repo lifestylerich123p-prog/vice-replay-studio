@@ -33,9 +33,9 @@ no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon ea
 | YPP both tiers, Spanish | not-eligible-yet (P3) | Grow per docs/ES-RECOVERY.md; separate application later | Us |
 | Razer Affiliate Program (Impact) | **ACTIVE (owner confirmed Nov 29)**; site links OFF until promotional terms are verified | Owner created tracking link razer.a9yw.net/xJgQa1 (Nov 29). Impact invitation email Nov 29. Commission, allowed methods, approved properties and regions not visible to us (no Impact access); owner sends them (OWNER-TODO 7h) and the links then go live without another routine approval. Integration built and preview-tested. Measured only from Impact exports (`studio.revenue import-impact` / `snapshot razer` / `report`). Terms + money: private Drive record | Owner → us |
 | Newegg (Rakuten) | ON_HOLD_FLORIDA_ELIGIBILITY | Not joined, agreement not accepted, no tracking link, no links allowed. Eligibility email sent Nov 29 (owner; seen in Sent), no reply yet. Wait for the written answer; owner decides. Offer details + concerns + follow-up draft: private Drive record (repos are public) | Owner |
-| Rakuten Advertising (network) | **LOGIN ACTIVE (owner, Nov 30)**; profile 1/4 complete | Owner activated the login and opened the Publisher Dashboard on Nov 30. No advertiser applications, no agreements accepted, no links. Remaining profile sections, tax form and payment method are the owner's decisions. Candidate advertisers: content/research/2026-11-30/rakuten-advertisers.md (research only). Account details: private Drive record | Owner (applications) |
+| Rakuten Advertising (network) | **PROFILE 3/4 (owner, Nov 30)**: login, channel details, company details and payment method done; tax verification NOT confirmed | Remaining onboarding step: partner with an advertiser (owner's decision; we never apply). Candidates: content/research/2026-11-30/rakuten-advertisers.md + affiliate-partners-2026-11-30.md. Rakuten announced (Apr 28, 2026) a move of publishers onto impact.com: which account to link is the owner's call. Account details: private Drive record | Owner (applications) |
 | SteelSeries | APPLICATIONS_CLOSED | Owner's Nov 29 attempt: applications unavailable. Re-check occasionally; no repeat applications or extra accounts | None now |
-| Best Buy (Impact) | not-eligible-yet (P3) | Reapply once traffic is steady (Impact declined Nov 18). Nov 29 note: the Nov 18 Impact email declined the earlier Impact partner-account application itself; a new Impact account exists since Nov 29 (Razer invitation) | Owner |
+| Best Buy + Best Buy Mobile Solutions | **REMOVED from research (owner, Nov 30)** | Not working for the owner; no further investigation (history: Impact declined Nov 18) | None |
 | AdSense (site) | research (P3) | Decide whether to run ads at all, and only on pages without Rockstar map/screenshots | Owner |
 | Mediavine Journey | not-eligible-yet (P3) | Create a GA4 property so sessions can be measured (needs 5,000/month from 7 countries, domain 4+ months) | Owner, then us (tag) |
 | PlayStation Direct (Partnerize) | research (P4) | Optional application once traffic is steady | Owner |
@@ -167,3 +167,7 @@ only, never "PS5 Pro certified". Commission/cookie/region terms: private Drive r
 from Impact exports (`import-impact` / `snapshot razer`); `python -m studio.revenue report` prints each merchant on its
 own and "Not available" until a report exists. The site sends no click events, links aren't cloaked or redirected, and
 our tests never request a tracking URL (checked in the preview run: 0 requests to Razer or Amazon hosts).
+
+
+## Removed from research (owner, Nov 30)
+Best Buy and Best Buy Mobile Solutions: not working for the owner; do not investigate further.
