@@ -898,9 +898,10 @@
     "8:00 AM"
    ],
    "es": [
-    "2026-12-03",
+    "2026-12-17",
     "12:30 PM"
-   ]
+   ],
+   "moved_by": "2026-11-30: studio.schedule gave 2026-12-03 12:30 PM to gta6-comprar-casas-es (evergreen, experimental); this one is map_tutorial (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-map-checklist",
@@ -1125,6 +1126,14 @@
    "es": [
     "2026-12-17",
     "7:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-comprar-casas-es",
+   "item": "short",
+   "es": [
+    "2026-12-03",
+    "12:30 PM"
    ]
   }
  ],
