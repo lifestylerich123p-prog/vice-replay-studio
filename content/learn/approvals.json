@@ -7219,5 +7219,58 @@
   ],
   "advice": [],
   "video_sha256": "21623f404d809a430ee74e3ca61d09bc598e599b1d2f841e64b136b792afd6eb"
+ },
+ "gta6-comprar-casas-es:short:youtube-es": {
+  "slug": "gta6-comprar-casas-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-30 13:47 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 13:47 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-comprar-casas-es-short-es.mp4"
+   ],
+   [
+    "2026-11-30 13:50 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 13:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-30 13:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-03",
+   "12:30 PM"
+  ],
+  "title": "¿Se pueden comprar casas en GTA 6? #GTA6",
+  "video": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
+  "duration": 25.1,
+  "spec_hash": "06ab0cfea8031150fdc67e2c0604304b59ee2bed6fbd74d95258ab422b676801",
+  "evaluated_at": "2026-11-30 13:50 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "6d2e9cb7689b2b63e668cd1974bed84948171348b12d7c9d0ec3e6af147a848d"
  }
 }
