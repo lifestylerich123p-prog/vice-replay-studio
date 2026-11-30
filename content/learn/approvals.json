@@ -3015,6 +3015,18 @@
     "RENDERED",
     "BLOCKED",
     "gta6-map-checklist-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-map-checklist.json --short --es)"
+   ],
+   [
+    "2026-11-30 10:27 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 10:27 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-map-checklist-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-map-checklist.json --short --es)"
    ]
   ],
   "publish": [
@@ -3025,13 +3037,12 @@
   "video": "output/gta6-map-checklist/gta6-map-checklist-short-es.mp4",
   "duration": 13.6,
   "spec_hash": "33af6eea783855ed47a0ed3a53c89fbf28959504c7b0a70fa295f4b0c27a47d3",
-  "evaluated_at": "2026-11-30 08:46 ET",
+  "evaluated_at": "2026-11-30 10:27 ET",
   "blockers": [
    "gta6-map-checklist-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-map-checklist.json --short --es)"
   ],
   "reviews": [
-   "facts last re-checked 2026-11-29: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
   ],
   "advice": [],
   "video_sha256": "b53b11f7c4f870ea8488785980735a55eb286a8963d1b8318cac63174f616b15"
@@ -3793,7 +3804,7 @@
   "slug": "gta6-mapa-oficial-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "BLOCKED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -3866,6 +3877,18 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-11-30 10:27 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 10:27 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-mapa-oficial-es-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-mapa-oficial-es.json --short --es)"
    ]
   ],
   "publish": [
@@ -3875,9 +3898,11 @@
   "title": "Mapa oficial de GTA 6: descárgalo gratis #GTA6",
   "video": "output/gta6-mapa-oficial-es/gta6-mapa-oficial-es-short-es.mp4",
   "duration": 24.2,
-  "spec_hash": "ef1f6251c83baf4a87090b5c72d5824e24d2e0b25ab9efa4714ef9e5ec3e6b4e",
-  "evaluated_at": "2026-11-29 11:11 ET",
-  "blockers": [],
+  "spec_hash": "051fbabfb002aba2dd8447d1f4df544f2fccbf004d371cb9a636718158f52488",
+  "evaluated_at": "2026-11-30 10:27 ET",
+  "blockers": [
+   "gta6-mapa-oficial-es-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-mapa-oficial-es.json --short --es)"
+  ],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],

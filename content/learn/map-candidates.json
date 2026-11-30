@@ -878,6 +878,70 @@
    "sources": [],
    "why_now": "Spanish outlier 'GTA VI truco de la grúa para ganar DINERO' 30K in 28 h (5.8x a 144-subscriber channel)",
    "needs": "verification first"
+  },
+  {
+   "added": "2026-11-30",
+   "topic": "Where GTA 6 can be played: PS5 and Xbox Series X|S only; no PS4 version; Xbox One only through Xbox Cloud Gaming (stream, game bought, Series S quality, Xbox consoles only, no PC/mobile cloud); PC has no announced date; single-player at launch, no online mode yet",
+   "title_es": "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
+   "hook_es": "before-you-buy: first frame = platform card 'PS5 SÍ / SERIES X|S SÍ / XBOX ONE: SOLO EN LA NUBE / PS4 NO / PC: SIN FECHA'; first line: 'En PS4 no. En Xbox One, solo por la nube.' (answer in the first frame, so the question title is allowed)",
+   "category": "tutorial",
+   "status": "verified (search summaries, Nov 30): platforms PS5 + Xbox Series X|S agree across 4+ outlets (TechRadar ES, Gfinity, GamesRadar, Vandal, LevelUp); Xbox One via Xbox Cloud Gaming reported as a Rockstar announcement by Windows Central, GamingBolt, KeenGamer, Dexerto (Buscapé says no Xbox One at all = disputed until a direct read); single-player at launch per Take-Two/Zelnick (PC Gamer, MassivelyOP, GGRecon). BEFORE producing: read Rockstar's support page or Xbox Wire directly (rockstargames.com and these outlets don't resolve from cloud sessions: use an allowed host or the owner) and word the cloud line 'según Rockstar' with the catches; no Game Pass claim (reports conflict on hour caps); no crossplay claim (Rockstar hasn't said)",
+   "sources": [
+    "https://global.techradar.com/es-es/gaming/consoles-pc/gta-6-llegara-a-ps5-y-xbox-series-xors-pero-no-se-sabe-nada-de-su-lanzamiento-en-pc",
+    "https://www.gfinityesports.com/article/gta-6-platforms-confirmed-coming-to-ps5-and-xbox-series-xs-no-pc-ps4-and-xbox-one-yet",
+    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/saldra-en-ps4-y-xbox-one",
+    "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches",
+    "https://gamingbolt.com/gta-6-supports-xbox-cloud-gaming-including-on-xbox-one-and-remote-play",
+    "https://www.keengamer.com/articles/news/gta-6-to-be-playable-on-xbox-one-through-cloud-gaming/",
+    "https://www.xataka.com.mx/videojuegos/oficial-gta-6-correra-a-30-cuadros-ps5-xbox-series-tambien-se-podra-jugar-xbox-one",
+    "https://massivelyop.com/2026/06/24/take-two-all-but-confirms-that-online-multiplayer-for-grand-theft-auto-6-isnt-coming-at-launch/",
+    "https://pcgamer.com/games/action/gta-6-is-a-singleplayer-experience-leaving-me-to-question-whats-going-on-with-gta-online/"
+   ],
+   "why_now": "Spanish demand on 2 days from 2 sources: YouTube suggest Nov 29 ('gta 6 se puede jugar en ps4 / play 4 / xbox one / pc / online / con amigos', topic-backlog.json) + Google/Bing Mexico Nov 30 ('gta 6 donde se podra jugar' 17, 'donde se puede jugar' 12, 'online tendra crossplay' 13: all GAP, search-demand-2026-11-30.md); Black Friday/holiday gift buyers with older consoles; no Spanish page or Short answers it",
+   "needs": "free: Piper voice + lettering cards (official console names only, no console-maker logos); website pair /es/guias/ (site stream owns it)",
+   "folds_in": "'gta 6 preventa' (game is out since Nov 19; PC has no announced date, so no PC pre-order) and 'gta 6 online tendra crossplay' (Rockstar hasn't confirmed: one hedged line at most)"
+  },
+  {
+   "added": "2026-11-30",
+   "topic": "How to turn on cheats in GTA 6: they unlock after the main story; open the phone (D-pad up) -> cheats list; save before using them (guide advice); not usable online",
+   "title_es": "Cómo activar los trucos en GTA 6 #GTA6",
+   "hook_es": "immediate-answer: first frame = phone card 'TELÉFONO > LISTA DE TRUCOS'; first line: 'Los trucos se activan desde el teléfono, después de la historia.'",
+   "category": "tutorial",
+   "status": "verified (guide-reported, search summaries Nov 30: LevelUp, Vandal, Red Bull, VidaExtra, GTABase ES agree on unlock-after-story + phone menu); details differ (60+ cheats per LevelUp; button combos vs menu): re-read 2 guides directly and word details 'según las guías'. Spanish lines exist in EN episodes gta6-cheats-catch / gta6-cheat-codes-that-work (short_es, never on the Spanish channel): ADAPT (Spanish hook, cards, title), don't just re-voice; check studio dedupe vs those EN uploads",
+   "sources": [
+    "https://www.levelup.com/noticias/lista-completa-con-todos-los-cheats-oficiales-de-gta-6-como-desbloquear-e-introducir-los-trucos-para-conseguir-municion-infinita-dinero-y-mucho-mas/",
+    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/trucos",
+    "https://www.redbull.com/cl-es/gta-6-desbloquea-codigos",
+    "https://www.vidaextra.com/guias-y-trucos/trucos-gta-6-para-ps5-xbox-series",
+    "https://www.gtabase.com/es/gta-6/trucos-de-gta-6-para-pc-lista-completa-de-codigos-de-trucos"
+   ],
+   "why_now": "Spanish searches 'gta 6 trucos ps5' (only 'partly' covered by /es/guias/trucos-gta-6/), 'trucos' is a top Spanish seed (growth-plan); Spanish mix next 14 days: tutorial 3% vs 25% target (studio.mix Nov 30)",
+   "needs": "free: Piper voice + lettering cards; no gameplay; avoid the word 'guías' in Piper narration (use 'fuentes')"
+  },
+  {
+   "added": "2026-11-30",
+   "topic": "Literal easter egg: a nest of coloured eggs on a radio/communications tower; throwing one off reportedly triggers a secret scene",
+   "title_es": null,
+   "hook_es": null,
+   "category": "secrets",
+   "status": "research: 2 reports (IBTimes UK, GameOverdrive BR) but the tower's location is not established; secrets are already over target (30% vs 15%). Needs 2 guides naming the same tower + no story spoiler in the scene before any production",
+   "sources": [
+    "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342",
+    "https://gameoverdrive.com.br/gta-6-ovo-de-pascoa-torre/"
+   ],
+   "why_now": "Spanish search seeds 'easter egg', 'secretos'; post-launch discovery coverage in ES/PT outlets",
+   "needs": "verification first"
+  },
+  {
+   "added": "2026-11-30",
+   "topic": "Search-demand Spanish gaps checked and NOT queued (Nov 30)",
+   "title_es": null,
+   "hook_es": null,
+   "category": "n/a",
+   "status": "rejected/covered: 'gta 6 a cuantos fps ira' = COVERED (Spanish Short gta6-no-60fps-ps5-pro, Nov 22, + /es/guias/guia-lanzamiento-gta-6/); 'online tendra crossplay' = not producible (Rockstar hasn't confirmed; GTA 6 Online not announced): one hedged line in the platforms Short at most; 'preventa' = stale (out since Nov 19); garages/'cocheras' = covered by proposal es-comprar-casas (gta6-comprar-casas-es, built by the Nov 30 5 AM helper on claude/daily-2026-11-30; follow-up 'Cómo comprar garajes' waits for its 72 h readout); 'como sacar el final bueno' = story spoiler, skip; Spanish competitor outliers 'MARIO Bros en GTA 6' (MrRelevante) and 'Shakira NO ESTÁ en GTA 6' (Gasti Obeide): no Mario easter egg found in any source, Shakira = entertainment/meme, not verified -> skip",
+   "sources": [],
+   "why_now": "content/learn/search-demand-2026-11-30.md + YouTube search Nov 30",
+   "needs": "nothing"
   }
  ]
 }

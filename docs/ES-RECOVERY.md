@@ -37,10 +37,13 @@ RESUELTO EL EASTER EGG", "DETALLES ALUCINANTES", "¿Qué pasa si...?"), 30-60 s,
 ## Results (fill in at 24 h / 72 h / 7 days)
 | Video | Slot | Views 24 h | Views 7 d | Notes |
 |---|---|---|---|---|
-| Precio por país (z6DxRDo3eSA) | Fri Nov 27 12:30 PM | 12 at 46 h | | 25 s; CAPS + emoji title; read Nov 29 |
-| Tortugas Ninja (ErpD84UKr20) | Fri Nov 27 7:00 PM | 1 at 40 h | | 16 s, Piper; map/secret; lowest of the line-up so far |
-| Silent Hill, clave 955214 (UICiUaDoCDg) | Sat Nov 28 12:30 PM | 10 at 22 h | | 22 s, Piper; secret |
-| Backrooms (3N6MvIZAN1Q) | Sat Nov 28 7:00 PM | 13 at 16 h, 2 likes | | 17 s, Piper; secret / "así se entra" |
+| Precio por país (z6DxRDo3eSA) | Fri Nov 27 12:30 PM | 12 at 46 h | | 25 s; CAPS + emoji title; read Nov 29; 12 at 70 h (Nov 30) |
+| Tortugas Ninja (ErpD84UKr20) | Fri Nov 27 7:00 PM | 1 at 40 h | | 16 s, Piper; map/secret; lowest of the line-up so far; 1 at 63 h (Nov 30) |
+| Silent Hill, clave 955214 (UICiUaDoCDg) | Sat Nov 28 12:30 PM | 10 at 22 h | | 22 s, Piper; secret; 13 at 46 h (Nov 30) |
+| Backrooms (3N6MvIZAN1Q) | Sat Nov 28 7:00 PM | 13 at 16 h, 2 likes | | 17 s, Piper; secret / "así se entra"; 47 at 39 h (Nov 30) |
+| Little Cuba (zZqDI8Gou10) | Sun Nov 29 12:30 PM | 9 at 22 h | | 15 s, Piper; Latino angle (claims cut Nov 28); CAPS + emoji title |
+| Dónde comprar ROPA (_JbXp_B8p1g) | Sun Nov 29 7:00 PM | 109 at 15 h | | 20 s, Piper; location / "dónde comprar" how-to (Spanish version of the EN clothing follow-up); CAPS + emoji title (control style); channel record, 5x the old best (Bad Bunny 20 at 135 h); traffic source not in Analytics yet |
+| Tracker promo (hW1sv8E97RU) | Mon Nov 30 2:51 AM ET (YouTube publish time) | 6 at 8 h | | 20 s, Piper; website tracker promo |
 | Reference: Bad Bunny (fLmdQepmNpw) | Tue Nov 24 7:24 PM (by hand) | | 20 at 112 h | best of the 12 pre-line-up videos (their lifetime median: 1 view) |
 
 ## Distribution diagnosis (Phase 8, Nov 26; YouTube Analytics, 28 days, both channels' own data)
