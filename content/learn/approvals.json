@@ -7272,5 +7272,128 @@
   ],
   "advice": [],
   "video_sha256": "6d2e9cb7689b2b63e668cd1974bed84948171348b12d7c9d0ec3e6af147a848d"
+ },
+ "gta6-vintage-pack-still:short:youtube-en": {
+  "slug": "gta6-vintage-pack-still",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-30 15:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 15:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-30 15:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-19",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Vintage Vice City Pack: still available 🌴 #GTA6",
+  "video": "output/gta6-vintage-pack-still/gta6-vintage-pack-still-short.mp4",
+  "duration": 17.7,
+  "spec_hash": "77b6356b34f79564dd036dd4703509e3a58b061052d54493678f0d3875ecfae3",
+  "evaluated_at": "2026-11-30 15:24 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Vintage Vice City Pack: still available 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "817041a7ab2164cca625876667e6955d7ee988818ee3f9303fe8c4f75deda2a9"
+ },
+ "gta6-remote-play-phone:short:youtube-en": {
+  "slug": "gta6-remote-play-phone",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-11-30 15:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 15:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-30 15:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-19",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 on phone: play it with Remote Play 📱 #GTA6",
+  "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short.mp4",
+  "duration": 20.7,
+  "spec_hash": "0b6ad06461be5d6bb7820a0fef43e710b47aae43806d4b30c6dfc1c430148910",
+  "evaluated_at": "2026-11-30 15:24 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "258c2475c8fb7bdf5c3fbe33dbc86bdbd556f5244e3c1413f1f036cba3b842f1"
+ },
+ "gta6-ps4-xbox-one-es:short:youtube-es": {
+  "slug": "gta6-ps4-xbox-one-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "BLOCKED",
+  "history": [
+   [
+    "2026-11-30 15:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 15:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "English words on the Spanish Short's screen: segment 1 chart_es: 'XBOX ONE: SÍ'; segment 3 headline_es: 'XBOX ONE'; segment 3 chart_es: 'Xbox One: Xbox Cloud Gaming, con gráfico'"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "12:30 PM"
+  ],
+  "title": "¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6",
+  "video": "output/gta6-ps4-xbox-one-es/gta6-ps4-xbox-one-es-short-es.mp4",
+  "duration": 24.4,
+  "spec_hash": "a5d0be16927145830e8bf567325885d6dadda684426776bd3892b7a06db66467",
+  "evaluated_at": "2026-11-30 15:26 ET",
+  "blockers": [
+   "English words on the Spanish Short's screen: segment 1 chart_es: 'XBOX ONE: SÍ'; segment 3 headline_es: 'XBOX ONE'; segment 3 chart_es: 'Xbox One: Xbox Cloud Gaming, con gráfico'"
+  ],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "65fb5e7ecd66a1adaea280128df520d5997b047d538cd097ac8052b95ee09f13"
  }
 }
