@@ -450,6 +450,10 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
                 block.append("title longer than 100 characters")
             if want and title.strip() != want.strip() and postguard_norm(title) != postguard_norm(want):
                 block.append(f"rendered title {title!r} differs from the episode's {want!r}: re-render")
+            from . import affscan  # Dec 1: no Amazon link on a channel that isn't a listed Associates property
+            aff = affscan.gate_problem(desc, "es" if platform == "youtube-es" else "en")
+            if aff:
+                block.append(aff)
         info["title"], info["description"] = title, desc
     # 7: duplicates
     reg = _registry(platform)

@@ -498,8 +498,9 @@ def main():
         pin_main = ep.get("pinned_comment")
         aff_cfg = ROOT / "content" / "affiliate.json"
         if pin_main and ep.get("pin_affiliate", True) and aff_cfg.exists():
+            from . import affiliate  # Dec 1: same property gate as descriptions (YouTube isn't a listed property)
             cfg = json.loads(aff_cfg.read_text())
-            names = ep.get("affiliate", cfg.get("default_sets", []))
+            names = affiliate.sets_for(ep, cfg, prop="youtube-en")
             first = next((it for n in names for it in cfg["sets"].get(n, [])), None) if cfg.get("enabled") else None
             if first:
                 url = first[1] + ("&" if "?" in first[1] else "?") + "tag=" + cfg["tag"]
