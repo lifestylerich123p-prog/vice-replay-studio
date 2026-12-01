@@ -351,8 +351,17 @@
    "kind": "proper name",
    "status": "respelled",
    "say_as": "Port Guéljorn",
-   "tests": [],
-   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "variant": "Port Guéljorn (current respelling), mid-sentence",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "deporte que el horn",
+     "how": "pronounce_check --whisper gta6-ufo-where (match 0.73)"
+    }
+   ],
+   "note": "respelled 'Port Guéljorn'; Dec 1 Whisper heard 'deporte que el horn' once: run one bounded variant test (e.g. 'Port Guélhorn', 'el puerto de Gellhorn') before relying on it; the line is unchanged from the version already used in earlier Spanish Shorts"
   },
   {
    "word": "PS5",

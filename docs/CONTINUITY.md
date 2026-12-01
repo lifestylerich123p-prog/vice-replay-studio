@@ -144,6 +144,19 @@ en-length, en-map-zoom, en-benefit-headline, en-tip-after-reveal, en-cta-save-sh
 alongside; es-opening-map-first after es-title-natural. Readout: `python -m studio.expreadout`.
 
 ## 8. End-of-day checkpoint, Mon Nov 30, 2026 (continue from here; don't rebuild)
+* Dec 1 late morning (owner allowed the 19 research hosts; verified: 13 readable, 6 site bot-checks): direct-read
+  audit of the 19 booked episodes (Dec 2-16, 25 slots). Tool: `python -m studio.sourcecheck` (a source counts as
+  "direct" only if its quote is found on the fetched page; `adopt` merges helper audits and re-verifies; audit verdicts
+  can only tighten a claim). Results: 5 verified as booked (2 Dec 2 Spanish uploads, comprar casas, 3 lugares, mod
+  shops), 11 corrected + re-rendered (white fox = field with ponds near Emerald Springs, Bret's final target; UFO "late
+  at night"; jewelry pawn line; trackers = Pay 'n' Spray from Ch. 3 / after Randy's Mamba GT; buggy "from Chapter 2",
+  garage disputed; helicopter = Southwind coast helipad; alligators attributed to guides/screenshots/trailer; barber =
+  Key Lento salon, 18 salons; jets "by the hangars"; dealership "you can't shop for cars"; hunting line about fishing
+  cut), 3 held (black panther = purple Unique Panther; fishing catch-and-release single-source; photo mode single-source:
+  owner gameplay Part D would clear them). Freed slots re-filled: white fox EN Dec 5 6 PM, comprar casas ES Dec 13,
+  jewelry ES Dec 16 12:30, con amigos ES Dec 16 7 PM, UFO EN Dec 18. $500 hunting payout removed everywhere (site
+  pins + money guides). Cut claims now "rejected" (shown false) vs "unverified" (kept out of future assets only).
+  12 verified opportunities queued as `dec1-*` in content/learn/map-candidates.json (Randy's Wish List held).
 * Affiliate state: Amazon ACTIVE (vicereplay.com only; payment info submitted by the owner; sign-up date/deadline unknown).
   Razer ACTIVE_CONTRACT_CONFIRMED, links LIVE on /gear/ + /es/equipo/ only (generic Impact store link, text, gate in
   `studio/affiliate.py` razer_gate; auto-off on expiry, notice, or no contract re-check in 35 days). GameStop

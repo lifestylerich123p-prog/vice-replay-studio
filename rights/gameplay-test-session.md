@@ -104,6 +104,15 @@ your main save untouched, and do this last. If anything looks risky, stop: no re
   you made before and check you can save normally again. **1 min.**
 - **Videos:** EN "GTA 6 cheats: what happens to your save (tested)" · ES "Trucos de GTA 6: qué pasa con tu partida (probado)". Site: the codes come back on /guides/gta-6-cheats/ + /es/guias/trucos-gta-6/ only after this.
 
+## Part D (added Dec 1): three held Shorts these clips would unlock (optional, ~5 min total)
+After the Dec 1 direct-read audit these claims have only ONE independent written source, so their Shorts are held:
+- **D1. Fishing pays?** Catch one fish anywhere (not during a story mission). Film the moment after the catch: is it
+  released automatically, and does any money appear? **1 min.** Unlocks the held "Does fishing pay in GTA 6?" Short.
+- **D2. Photo Studio:** in the pause menu, film where Photo Studio is (which tab), open it, and show whether it lets
+  you change the weather or the time of day. Note the chapter you're in. **1-2 min.** Unlocks the held photo-mode Short.
+- **D3. Randy's Wish List:** Map → Robberies (or wherever the game lists it) → Randy's Wish List: one screenshot or
+  a 10-second clip showing how many cars it lists. Settles the 15/16/longer conflict. **30 s.**
+
 ## Sending the recordings
 **Easiest free path (full quality):** PS5 Media Gallery → Select Multiple → Copy to USB Drive (stick formatted exFAT/FAT32) → on a computer rename each file with its test id (e.g. "T3-garage-capacity.mp4", or put them in folders named "T3 garage") → drag them into the Drive folder **Vice Replay Gameplay**. Without a computer: PS App auto-upload works only for clips under 3 minutes at 1080p (kept 14 days), so record T3 in parts. Details and sources: content/research/2026-11-30/capture-transfer-guide.md.
 Put the files (and your notes) in Drive → **Vice Replay Gameplay** (the Gameplay Drop Zone). Don't edit or trim them: we keep the originals as the
