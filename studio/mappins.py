@@ -11,6 +11,7 @@ Where it can be used (Nov 24: the owner approved the official map in videos): we
 carousels (studio/ig_cards.py map pages) and Shorts (the `map` chart card in studio/charts.py). Locations must come
 from 2+ reputable guides (site/map-pins.json); when guides disagree, pin the area and say so in the text.
 """
+import re
 import subprocess
 from pathlib import Path
 
@@ -71,6 +72,36 @@ PLACES = {
 }
 COLS = {str(i + 1): x for i, x in enumerate([88, 193, 299, 405, 511, 617, 723, 829, 935])}
 ROWS = {r: y for r, y in zip("ABCDEFGHIJKLM", [76, 168, 274, 380, 487, 593, 698, 805, 912, 1018, 1124, 1231, 1327])}
+
+
+_DIRS = {"north": (0, -1), "south": (0, 1), "east": (1, 0), "west": (-1, 0), "norte": (0, -1), "sur": (0, 1),
+         "este": (1, 0), "oeste": (-1, 0), "northeast": (1, -1), "northwest": (-1, -1), "southeast": (1, 1),
+         "southwest": (-1, 1), "noreste": (1, -1), "noroeste": (-1, -1), "sureste": (1, 1), "suroeste": (-1, 1)}
+_DIR_RE = re.compile(r"\b(north(?:east|west)?|south(?:east|west)?|east|west)\s+of\s+(?:the\s+)?([A-Z][\w.'-]*(?:\s+[A-Z][\w.'-]*)*)"
+                     r"|\bal\s+(nor(?:te|este|oeste)|sur(?:este|oeste)?|este|oeste)\s+de\s+(?:la\s+|el\s+)?([A-Z][\w.'-]*(?:\s+[A-Z][\w.'-]*)*)")
+
+
+def direction_problems(text, subject, slack=10):
+    """Dec 1 (Mile Zero was called 'southeast of Key Lento'; Rockstar's map has it west): "<direction> of <Place>" /
+    "al <dirección> de <Lugar>" checked against the printed label positions above. Only places in PLACES are checked;
+    a component under `slack` px either way isn't judged."""
+    sk = next((k for k in PLACES if k.lower() == str(subject).lower()), None)
+    if not sk:
+        return []
+    out = []
+    for m in _DIR_RE.finditer(text or ""):
+        if re.search(r"\b(the|far|en el|extremo)\s+$", (text or "")[:m.start()], re.I):
+            continue  # "in the far north of X" / "en el norte de X" = inside X, not beside it
+        word, ref = (m.group(1) or m.group(3)).lower(), (m.group(2) or m.group(4))
+        rk = next((k for k in sorted(PLACES, key=len, reverse=True) if ref.lower().startswith(k.lower())), None)
+        if not rk or rk == sk:
+            continue
+        dx, dy = PLACES[sk][0] - PLACES[rk][0], PLACES[sk][1] - PLACES[rk][1]
+        wx, wy = _DIRS[word]
+        if (wx and dx * wx < -slack) or (wy and dy * wy < -slack):
+            out.append(f"'{m.group(0)}': on Rockstar's map {sk} is {'west' if dx < 0 else 'east'}"
+                       f"{' and ' + ('north' if dy < 0 else 'south') if abs(dy) > slack else ''} of {rk}")
+    return out
 
 
 def where(at):

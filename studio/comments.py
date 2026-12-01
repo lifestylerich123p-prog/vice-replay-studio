@@ -19,6 +19,7 @@ Pinning: YouTube's API has no pin call, so this never says "pinned"; the owner p
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -154,6 +155,16 @@ def post(vid, text, lang="en", topic="", req=None, tok=None, dry=False):
     return rec
 
 
+def keep_old_text(old, lang="en", c=None):
+    """Dec 1: an edit re-publishes the old text, so it must pass today's rules: lines with an Amazon link are dropped
+    while that YouTube channel isn't a listed Associates property (comments from before the Nov 26 affiliate gate)."""
+    from . import affiliate
+    if affiliate.active(c, prop=f"youtube-{lang}"):
+        return old
+    lines = [ln for ln in old.splitlines() if not affiliate.LINK.search(ln)]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
 def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
     """A correction on a video that's already public (owner Nov 30: "a clear pinned correction ... do not delete or
     reupload"). Our existing top-level comment is EDITED so the correction comes first and the old text follows (a
@@ -191,6 +202,7 @@ def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
         old = c["snippet"].get("textOriginal", "")
         if old.startswith(correction[:40]):
             raise Fail("duplicate", f"our comment on {vid} already starts with this correction")
+        old = keep_old_text(old, lang)
         new = (correction.rstrip() + "\n\n" + old).strip()
         if len(new) > 500:
             new = correction.strip()

@@ -747,6 +747,31 @@
    "measurement": "next GitHub 'tests' runs conclude success; end-of-day health check reads the Actions conclusions",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-map-direction-unchecked",
+   "date": "2026-12-01",
+   "areas": [
+    "research",
+    "website",
+    "scripting"
+   ],
+   "title": "Wrong compass direction (Mile Zero 'southeast of Key Lento') reached a pin, a script and a published long video",
+   "what_happened": "The Mile Zero Air Station map pin (EN+ES), the booked Dec 7 military-base Short and the published trivia long video (kSufP4pt08I, Nov 25) said the base is southeast of Key Lento; Rockstar's official map has it on Goose Key, west of Key Lento. The same video also said guides count fourteen to seventeen shoe stores (spelled out, so the '14 to 17' cut claim didn't match it)",
+   "expected": "Place directions match Rockstar's map before publishing; cut claims match spelled-out numbers too",
+   "evidence": "Dec 1 5 AM helper crop of media/official-hd/leonida-map-print.jpg + main-chat re-check of the same crop (Mile Zero far west of Key Lento along Highway 1A); studio.mappins label positions: Mile Zero (281,1218), Key Lento (581,1165)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Direction words were copied from guides/search summaries and never compared with the official map; nothing checked directions mechanically"
+   },
+   "correction": "Pin fixed EN+ES and site republished; Short re-scripted and re-rendered; correction comment (Amazon link dropped: YouTube links are off) + dated description line on kSufP4pt08I; phrases added to cut-claims.json incl. 'fourteen to seventeen'; studio.mappins.direction_problems checks every pin's '<direction> of <Place>' against the official map labels",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_map_directions.py::test_every_map_pin_points_the_right_way"
+   },
+   "measurement": "test_map_directions passes in every release; sitecheck shows 0 Key Lento direction problems; no new direction correction in 30 days",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

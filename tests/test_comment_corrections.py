@@ -63,6 +63,20 @@ class Corrections(unittest.TestCase):
             comments.correct("V1", "Correction: one.", req=FakeYT(stale_reads=0), tok="t")
 
 
+    def test_kept_text_drops_amazon_lines_while_youtube_links_are_off(self):
+        # Dec 1: a pre-gate comment carried an Amazon link; editing it must not re-publish the link
+        old = "Score out of 20? 👇\n\nGTA 6 for PS5: https://www.amazon.com/dp/B000TEST00?tag=x-20 (affiliate link)"
+        off = {"enabled": True, "account_status": "active", "properties": {"youtube-en": {"status": "unverified"}}}
+        on = {"enabled": True, "account_status": "active", "properties": {"youtube-en": {"status": "listed"}}}
+        self.assertEqual(comments.keep_old_text(old, "en", c=off), "Score out of 20? 👇")
+        self.assertEqual(comments.keep_old_text(old, "en", c=on), old)
+        yt = FakeYT(stale_reads=0)
+        yt.text = old
+        with mock.patch("studio.affiliate.cfg", lambda: off):
+            rec = comments.correct("V2", "📌 Correction: west, not southeast.", req=yt, tok="t")
+        self.assertNotIn("amazon", rec["text"].lower())
+        self.assertIn("Score out of 20?", rec["text"])
+
 if __name__ == "__main__":
     unittest.main()
 

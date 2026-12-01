@@ -227,6 +227,15 @@
    "why": "wrong direction: on Rockstar's official map Mile Zero Air Station is on Goose Key, west of Key Lento (beside Southwind)",
    "evidence": "Dec 1 5 AM: Rockstar's Leonida map poster viewed (crop of media/official-hd/leonida-map-print.jpg); Beebom also says west of Key Lento",
    "checked": "2026-12-01"
+  },
+  {
+   "phrase": "fourteen to seventeen",
+   "status": "unsupported",
+   "from": "gta6-trivia-night (published long video kSufP4pt08I, narration)",
+   "claim": "guides count fourteen to seventeen shoe stores",
+   "why": "spelled-out form of '14 to 17': the 14 comes only from GTABase (a community tracker); PowerPyx + Gamertweak count 17",
+   "evidence": "content/learn/cut-claims.json '14 to 17' (Nov 30 re-check); found in the trivia narration Dec 1",
+   "checked": "2026-12-01"
   }
  ]
 }
