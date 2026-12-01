@@ -3496,7 +3496,7 @@
   "slug": "gta6-sell-jewelry-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -3617,6 +3617,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-01 6:00 PM ET"
+   ],
+   [
+    "2026-12-01 18:12 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -3635,7 +3641,8 @@
    "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "3e30799520d11c04b39c732e7b2857de9e832dbcdd6093a105e863d9106678de",
-  "video_id": "tvpqPOgIyJY"
+  "video_id": "tvpqPOgIyJY",
+  "published_verified": "2026-12-01 18:12 ET"
  },
  "gta6-sell-jewelry-where:short:youtube-es": {
   "slug": "gta6-sell-jewelry-where",

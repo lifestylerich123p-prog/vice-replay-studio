@@ -49,6 +49,32 @@
    "attempts": 0,
    "last_error": null,
    "retry_after": null
+  },
+  "verify:tvpqPOgIyJY": {
+   "input": "541fb39a05b24f51",
+   "status": "done",
+   "started": "2026-12-01T23:12:16Z",
+   "deps": [],
+   "output": "public",
+   "verification": "YouTube privacyStatus=public",
+   "last_success": "2026-12-01T23:12:17Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:tvpqPOgIyJY": {
+   "input": "541fb39a05b24f51",
+   "status": "done",
+   "started": "2026-12-01T23:12:17Z",
+   "deps": [],
+   "output": "decisions v11 (2026-12-01, 43 rules, sha 475f18397119) loaded",
+   "verification": null,
+   "last_success": "2026-12-01T23:12:21Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
   }
  }
 }

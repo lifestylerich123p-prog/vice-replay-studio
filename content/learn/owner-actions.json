@@ -156,6 +156,17 @@
    "status": "pending",
    "added": "2026-12-01",
    "reported": "2026-12-01"
+  },
+  "pin:tvpqPOgIyJY": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on tvpqPOgIyJY",
+   "link": "https://studio.youtube.com/video/tvpqPOgIyJY/comments",
+   "steps": "open the link (signed in as this channel), find our comment (\"Found him? Reply ✅ — or 😭 if you're stil\"...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-01"
   }
  }
 }
