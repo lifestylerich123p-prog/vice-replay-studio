@@ -55,13 +55,13 @@
   "GTABase - GTA 6 interactive map, haircut layer: https://www.gtabase.com/gta-6/map/?feature=haircut"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out.",
+ "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out. | Dec 1 5 AM backlog pass: claims ledger added; lines and map cards attributed ('según las fuentes'); 'Las fuentes nuevas cuentan' -> 'Las fuentes cuentan' (natural hedge).",
  "short": [
   {
    "headline": "CLOSEST BARBER",
    "headline_es": "LA MÁS CERCANA",
-   "text": "The closest GTA 6 barber is next to Jason's house.",
-   "text_es": "La barbería más cercana en GTA seis está junto a la casa de Jason.",
+   "text": "Guides say the closest GTA 6 barber is next to Jason's house.",
+   "text_es": "Según las fuentes, la barbería más cercana en GTA seis está junto a la casa de Jason.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -91,8 +91,8 @@
   {
    "headline": "KEY LENTO",
    "headline_es": "KEY LENTO",
-   "text": "Barnacle Beauties, in southern Key Lento.",
-   "text_es": "Barnacle Beauties, en el sur de Key Lento.",
+   "text": "According to guides, Barnacle Beauties, in southern Key Lento.",
+   "text_es": "Según las fuentes, Barnacle Beauties, en el sur de Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -100,7 +100,7 @@
     "dy": 0.014,
     "label": "Barnacle Beauties",
     "n": 1,
-    "src": "Sportskeeda · TheClick"
+    "src": "reportedly: Sportskeeda · TheClick"
    },
    "chart_es": {
     "type": "map",
@@ -108,15 +108,15 @@
     "dy": 0.014,
     "label": "Barnacle Beauties",
     "n": 1,
-    "src": "Sportskeeda · TheClick",
+    "src": "según Sportskeeda · TheClick",
     "locale": "es"
    }
   },
   {
-   "headline": "18 SALONS",
-   "headline_es": "18 PELUQUERÍAS",
-   "text": "Newer guides count eighteen, from Hamlet to Little Cuba and Capri.",
-   "text_es": "Las fuentes nuevas cuentan dieciocho, de Hamlet a Little Cuba y Capri.",
+   "headline": "MORE SALONS",
+   "headline_es": "MÁS SALONES",
+   "text": "Newer guides say there are eighteen, from Hamlet to Little Cuba and Capri.",
+   "text_es": "Las fuentes cuentan dieciocho, de Hamlet a Little Cuba y Capri.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -135,7 +135,7 @@
       "label": "Hair By Clair"
      }
     ],
-    "src": "PowerPyx · GTABase"
+    "src": "reportedly: Sportskeeda · PowerPyx"
    },
    "chart_es": {
     "type": "map",
@@ -154,7 +154,7 @@
       "label": "Hair By Clair"
      }
     ],
-    "src": "PowerPyx · GTABase",
+    "src": "según Sportskeeda · PowerPyx",
     "locale": "es"
    }
   },
@@ -198,6 +198,113 @@
   {
    "date": "2026-11-30",
    "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Barnacle Beauties in southern Key Lento is the salon closest to Jason's house",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Barnacle",
+    "next to Jason",
+    "junto a la casa"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-get-the-chop/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Get the Chop: Barnacle Beauties, Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Barnacle Beauties, Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "salon list incl. Key Lento",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Newer guides count 18 salons (an older Dexerto page said 7)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "eighteen",
+    "dieciocho"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "18 barber shops",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "18 hair & beauty salons",
+     "copies": null
+    }
+   ],
+   "note": "older Dexterto count (7) is pre-launch; the Short says 'newer guides'"
+  },
+  {
+   "claim": "Salons include Kurt's Barber Shop (Hamlet), Salon Pérez (Little Cuba) and one in Capri",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Kurt",
+    "Pérez"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "salon names and places",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "salon names and places",
+     "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "haircut layer on GTABase's map",
+     "copies": null
+    }
+   ]
   }
  ]
 }

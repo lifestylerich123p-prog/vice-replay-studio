@@ -1,0 +1,22 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-01",
+ "checkpoints": [
+  {
+   "at": "2026-12-01T10:17:45.765462+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 7: military-base-jets CORRECTION (Mile Zero is WEST of Key Lento, checked on Rockstar's map; map pin EN/ES fixed; phrase added to cut-claims) + claims ledger; interactive-map-howto (44 -> more than 50, 'verified' -> 'cross-checked', first-party ledger); barber-shop-where ledger",
+   "files": 8
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "39592f849dc2a4914657d85866f3965e030c0be1071701d8158554237c5f7480",
+  "content/learn/backlog-demand.json": "e7314367ba341e468eb7c7e4141018ddc6ac911c5cc7d8d0b6de5aafb2e8dbd1",
+  "content/learn/cut-claims.json": "7beb16ae8cf0b55084d5006724a07a0b261e32fe3ff193ce5b7930e4be84fa84",
+  "content/learn/pronounce-cache.json": "fea2abb915df25686aead2c3e2e5d2ea4033da8e172cf0b78b3c4fe7932d581c",
+  "episodes/gta6-barber-shop-where.json": "fae56db6d62bda6dc7acea50942d31df2264b8894bdf994388bb9e7e57d68c45",
+  "episodes/gta6-interactive-map-howto.json": "030eff11c3080e29d0dd47e0d48fd220a09f39410e1474561af58b4f7934cc97",
+  "episodes/gta6-military-base-jets.json": "40e2ca87a3c31e01c9b71b0586da289edd72d608f917e543be248b421c00d034",
+  "site/map-pins.json": "fabd1871756dc1621c123087f557ea1ff626b80d8f9e4b5303c78bb924f94540"
+ }
+}
