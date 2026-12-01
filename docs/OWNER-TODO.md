@@ -8,6 +8,7 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 ## Do first (time-limited first, then traffic and revenue)
 
 ### 1. Razer + Impact + Rakuten: three checks left before Razer links can switch on (10 min)
+**Impact website ownership verification (Dec 1):** the tag you sent is live in vicereplay.com's homepage <head> (plain HTML, next to the earlier Impact tag, which stays). In Impact, press **Verify** for vicereplay.com, then tell the main chat the result. Every build keeps the tag (site/site-verification.json; the site check fails if it goes missing). Razer links stay off until 1a-1c below are done.
 **Razer: contract ACTIVE and terms reviewed by you (Nov 30), done ✅.** You authorized conditional activation on the
 gear pages. Links switch on automatically only when these three remaining checks are marked done (tell the main chat
 "done: 1a/1b/1c" with what you saw). If one can't be confirmed, those links stay off:

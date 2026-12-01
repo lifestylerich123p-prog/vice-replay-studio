@@ -169,6 +169,16 @@ def _razer_compliance(url, doc):
     return out
 
 
+def verification_problems(home_doc, cfg_file=None):
+    """Owner Dec 1: every tag in site/site-verification.json must be in the homepage <head> as plain HTML."""
+    try:
+        tags = [t["tag"] for t in json.loads(Path(cfg_file or ROOT / "site" / "site-verification.json").read_text())["homepage_meta"]]
+    except (OSError, ValueError, KeyError):
+        return []
+    head = home_doc.split("</head>", 1)[0] if "</head>" in home_doc else ""
+    return [f"site verification tag missing from the homepage <head>: {t}" for t in tags if t not in head]
+
+
 def check_site(site=SITE):
     problems, warnings = [], []
     pages = {}
@@ -177,6 +187,8 @@ def check_site(site=SITE):
         if rel.startswith(".git"):
             continue
         pages[url_of(rel)] = f.read_text(errors="ignore")
+    if Path(site).resolve() == Path(SITE).resolve():  # owner Dec 1: ownership tags stay in the real homepage <head>
+        problems += verification_problems(pages.get("/", ""))
     titles = {}
     canon = {}
     inbound = {}  # Nov 29: internal links pointing at each page (orphans / weakly linked pages)

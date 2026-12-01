@@ -1793,6 +1793,28 @@ open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding
 # submitted separately in Search Console it shows how many Spanish pages Google has indexed.
 open(os.path.join(SITE, "sitemap-es.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls if u.startswith("es/")) + "</urlset>\n")
+def verification_tags():
+    """Owner Dec 1: site-ownership verification tags (site/site-verification.json) live in the homepage <head> as plain
+    HTML (no JavaScript). Every build re-adds any that are missing, right after <meta charset>, and never removes one."""
+    try:
+        tags = [t["tag"] for t in json.load(open(os.path.join(STUDIO, "site", "site-verification.json")))["homepage_meta"]]
+    except (OSError, ValueError, KeyError):
+        return 0
+    path = os.path.join(SITE, "index.html")
+    doc = open(path).read()
+    missing = [t for t in tags if t not in doc]
+    if not missing:
+        return 0
+    head_end = doc.find("</head>")
+    anchor = doc.find('<meta charset="utf-8">')
+    if head_end < 0:
+        raise SystemExit("homepage has no </head>: can't place the verification tags")
+    at = anchor + len('<meta charset="utf-8">') if 0 <= anchor < head_end else doc.find(">", doc.find("<head")) + 1
+    doc = doc[:at] + "".join("\n" + t for t in missing) + doc[at:]
+    open(path, "w").write(doc)
+    return len(missing)
+
+
 def refresh_home():
     """Homepage (hand-written index.html): rebuild its deals list and 'Latest GTA 6 news' on every build (Nov 24), so it
     can't keep showing launch-night links or old prices. Latest news = picture cards right under the intro, so a phone
@@ -2027,6 +2049,7 @@ write_feeds_404_manifest()
 write_search_index()
 
 refresh_home()
+verification_tags()
 try:
     import sys as _sys
     _sys.path.insert(0, STUDIO)

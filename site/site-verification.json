@@ -1,0 +1,7 @@
+{
+ "_note": "Public site-ownership verification tags for the homepage <head> (owner-provided; these values are public by design, not credentials). tools/site_guides.py keeps every tag in index.html on each build; studio.sitecheck fails if one is missing. Never remove an entry without the owner's say-so.",
+ "homepage_meta": [
+  {"tag": "<meta name='impact-site-verification' value='804e4303-f71b-40b3-be0e-724b2c608ae2'>", "for": "Impact (added Nov 18, 2026)"},
+  {"tag": "<meta name='impact-site-verification' value='ffda7e60-59c9-4388-8f9e-6f8818f8a615'>", "for": "Impact website ownership verification (owner, Dec 1, 2026)"}
+ ]
+}
