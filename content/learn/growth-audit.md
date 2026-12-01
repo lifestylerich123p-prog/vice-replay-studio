@@ -60,7 +60,7 @@
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-01T14:07+00:00)
+## Spanish channel (2026-12-01T15:26+00:00)
 - Subscribers 0, total views 267, videos 33 (public 22, scheduled 4, private 7, unlisted 0)
 - Views last 24 h / 48 h / 7 d (our snapshots): None / None / None
 - Public Shorts 48 h+: 16. Medians: views 1.5, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 35.5%; % viewed 85.1; subs per 1,000 engaged views 0.0
