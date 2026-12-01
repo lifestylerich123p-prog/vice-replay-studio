@@ -128,12 +128,24 @@ GAMESTOP_REQUIRED_CHECKS = (
 GAMESTOP_ALLOWED_PAGES = ("/gear/", "/es/equipo/", "/guides/gta-6-gift-guide/")
 
 
+# Owner Dec 1, 2026 (permanent, decision rakuten-discontinued): Rakuten terminated the account; the owner will not appeal,
+# reapply, migrate or contact Rakuten. Every Rakuten-network merchant (GameStop, Newegg) is closed for good and must never
+# be recommended again (tests/test_gamestop_gate.py, .claude/agents/vice-replay-monetization.md).
+DISCONTINUED_NETWORKS = {"rakuten advertising": "owner Dec 1, 2026 permanent decision rakuten-discontinued"}
+
+
+def network_discontinued(info):
+    """Why a merchant/network may never be used or recommended again, or None."""
+    return DISCONTINUED_NETWORKS.get(str((info or {}).get("network") or (info or {}).get("name") or "").strip().lower())
+
+
 def gamestop_gate(info=None, today=None):
-    """(ok, reasons) for GameStop links; closed while the application is pending or any check is missing."""
+    """Always closed: GameStop ran through Rakuten, permanently discontinued (owner Dec 1, 2026). The checks below are
+    kept only so a stray configuration still reports every gap; nothing can open this gate."""
     import datetime as _dt
+    why = ["DISCONTINUED permanently: Rakuten network (owner Dec 1, 2026, decision rakuten-discontinued)"]
     info = merchants().get("gamestop", {}) if info is None else info
     today = today or _dt.date.today()
-    why = []
     if not info.get("enabled"):
         why.append("switched off (site/affiliates.json merchants.gamestop.enabled=false)")
     if not str(info.get("status", "")).startswith("APPROVED"):
@@ -369,7 +381,7 @@ def main(argv=None):
         for w in why:
             print(f"  - {w}")
         gok, gwhy = gamestop_gate()
-        print("GameStop gate (prepared, owner Nov 30): " + ("PASS" if gok else "CLOSED (links stay off)"))
+        print("GameStop + Newegg (Rakuten network): DISCONTINUED permanently (owner Dec 1, 2026); gate " + ("PASS?!" if gok else "CLOSED"))
         for w in gwhy:
             print(f"  - {w}")
         warn = razer_inactivity_warning()

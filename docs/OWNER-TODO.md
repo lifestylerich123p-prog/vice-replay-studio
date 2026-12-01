@@ -30,12 +30,7 @@ Razer commissions can only be paid once these are set: Settings → Finance → 
 the older second Impact login from Nov 18 (check its To Do "Publisher Applied" and that its balance is $0; keep, link
 under one username, or close: your call; an account that can't be paid for 6 months starts a monthly fee).
 
-### 3. Rakuten → impact.com linking email (only when it arrives; time-sensitive)
-Watch for "Action Required: Connect or Create Your impact.com Account" (inbox + spam; our daily mail check tells you when
-it arrives). Decide which Impact login it goes to **before** using it: a link can only be undone by Impact support, and an
-unlinked account gets a separate Impact account whose payouts stay there permanently. GameStop is APPLICATION_PENDING
-(decision watched daily); its links stay off after approval until its exclusions and rules are read. Rakuten tax form:
-not confirmed (tell the main chat when it's submitted).
+### 3. (closed Dec 1) Rakuten discontinued permanently by the owner: nothing to watch or do (decision rakuten-discontinued).
 
 ### 4. Optional: 3 Razer product links (3 min, in Impact)
 Today the Razer links open the store home page (labels say so). Impact → **Create a link** → paste each product page →

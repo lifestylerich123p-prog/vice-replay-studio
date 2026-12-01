@@ -177,11 +177,12 @@ class MerchantFlag(unittest.TestCase):
             text = " | ".join(check_site(site)["problems"])
         self.assertIn("affiliate network link for an unapproved program on /gear/: click.linksynergy.com", text)
 
-    def test_real_config_keeps_newegg_on_hold(self):
+    def test_real_config_keeps_newegg_off(self):
+        """Newegg ran through Rakuten: discontinued permanently (owner Dec 1, 2026, decision rakuten-discontinued)."""
         cfg = json.loads((Path(__file__).resolve().parent.parent / "site" / "affiliates.json").read_text())
         n = cfg["merchants"]["newegg"]
-        self.assertEqual(n["status"], "ON_HOLD_FLORIDA_ELIGIBILITY")
-        self.assertFalse(n["enabled"] or n["joined"] or n["may_publish_links"] or n["tracking_link_available"])
+        self.assertEqual(n["status"], "DISCONTINUED_PERMANENTLY")
+        self.assertFalse(n.get("enabled") or n.get("joined") or n.get("may_publish_links") or n.get("tracking_link_available"))
         self.assertEqual(cfg["merchants"]["steelseries"]["status"], "APPLICATIONS_CLOSED")
         self.assertIn("click.linksynergy.com", cfg["unapproved_link_hosts"])
 

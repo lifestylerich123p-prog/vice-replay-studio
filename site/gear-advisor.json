@@ -256,20 +256,6 @@
      "label_en": "Razer US store (home page, not the product page): then search “Quick Charging Stand for PS5”",
      "label_es": "Tienda Razer de EE. UU. (página principal, no la del producto; solo envíos en EE. UU.): luego busca “Quick Charging Stand for PS5”",
      "basis": "razer.com US product page read directly Dec 1, 2026 (content/research/2026-11-30/razer-recommendations.md); US store ships to US addresses only; links stay off until the activation gate passes (studio.affiliate.razer_gate)"
-    },
-    {
-     "merchant": "gamestop",
-     "link_key": "dualsense-refurb",
-     "label_en": "GameStop (US): refurbished DualSense, a lower-cost spare with a store warranty",
-     "label_es": "GameStop (solo EE. UU.): DualSense reacondicionado, un control extra más barato con garantía de la tienda",
-     "basis": "prepared Nov 30; renders only after approval and the studio.affiliate.gamestop_gate checks"
-    },
-    {
-     "merchant": "gamestop",
-     "link_key": "dualsense-charger",
-     "label_en": "GameStop (US): Sony DualSense charging station",
-     "label_es": "GameStop (solo EE. UU.): estación de carga DualSense de Sony",
-     "basis": "prepared Nov 30; renders only after approval and the studio.affiliate.gamestop_gate checks"
     }
    ]
   },
@@ -307,13 +293,6 @@
      "label_en": "Razer US store (home page, not the product page): then search “Wolverine V3 Pro” (Designed for Xbox; Xbox Series X|S and PC)",
      "label_es": "Tienda Razer de EE. UU. (página principal, no la del producto; solo envíos en EE. UU.): luego busca “Wolverine V3 Pro” (Designed for Xbox; Xbox Series X|S y PC)",
      "basis": "razer.com US product page read directly Dec 1, 2026 (content/research/2026-11-30/razer-recommendations.md); US store ships to US addresses only; links stay off until the activation gate passes (studio.affiliate.razer_gate)"
-    },
-    {
-     "merchant": "gamestop",
-     "link_key": "xbox-controller-refurb",
-     "label_en": "GameStop (US): refurbished Xbox Wireless Controller",
-     "label_es": "GameStop (solo EE. UU.): control inalámbrico de Xbox reacondicionado",
-     "basis": "prepared Nov 30; renders only after approval and the studio.affiliate.gamestop_gate checks"
     }
    ]
   },
@@ -359,13 +338,6 @@
      "label_en": "Razer US store (home page, not the product page): then search “BlackShark V3 Pro” and pick the PlayStation or Xbox edition",
      "label_es": "Tienda Razer de EE. UU. (página principal, no la del producto; solo envíos en EE. UU.): luego busca “BlackShark V3 Pro” y elige la edición PlayStation o Xbox",
      "basis": "razer.com US product page read directly Dec 1, 2026 (content/research/2026-11-30/razer-recommendations.md); US store ships to US addresses only; links stay off until the activation gate passes (studio.affiliate.razer_gate)"
-    },
-    {
-     "merchant": "gamestop",
-     "link_key": "pulse-elite-refurb",
-     "label_en": "GameStop (US): refurbished PlayStation PULSE Elite (PS5)",
-     "label_es": "GameStop (solo EE. UU.): PlayStation PULSE Elite reacondicionado (PS5)",
-     "basis": "prepared Nov 30; renders only after approval and the studio.affiliate.gamestop_gate checks"
     }
    ]
   }

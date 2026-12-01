@@ -116,18 +116,14 @@
   "newegg": {
    "name": "Newegg",
    "network": "Rakuten Advertising",
-   "status": "ON_HOLD_FLORIDA_ELIGIBILITY",
+   "status": "DISCONTINUED_PERMANENTLY",
    "enabled": false,
-   "joined": false,
-   "agreement_accepted": false,
-   "tracking_link_available": false,
-   "eligibility_email_sent": "yes: owner confirmed; also seen in the connected Gmail's Sent folder (Nov 29 14:48 UTC); no bounce seen",
-   "response_received": "no (checked Nov 29)",
-   "commission_rate": "in the private record (offer reviewed, not an active agreement)",
+   "links_allowed": false,
    "may_publish_links": false,
-   "requires_owner_approval": true,
-   "private_record": "Drive > Creator HQ > 'Vice Replay — website business record (private)' (offer details, concerns, follow-up draft; the repos are public, so no agreement text here)",
-   "next": "wait for Newegg's written answer; a follow-up draft is ready for owner review if there's no answer by about Dec 11-17; never send it or accept terms automatically"
+   "link_domains": [],
+   "links": {},
+   "decision": "owner Dec 1, 2026 permanent decision rakuten-discontinued (config/decisions.json): Rakuten terminated the account; no appeal, reapplication, migration or contact; never recommend Rakuten-network merchants again",
+   "history": "eligibility email Nov 29; never joined; no links published; details only in the private Drive record"
   },
   "steelseries": {
    "name": "SteelSeries",
@@ -139,46 +135,23 @@
   "gamestop": {
    "name": "GameStop",
    "network": "Rakuten Advertising",
-   "status": "APPLICATION_PENDING (owner applied Nov 30, 2026)",
+   "status": "DISCONTINUED_PERMANENTLY",
    "enabled": false,
    "links_allowed": false,
-   "note": "links stay OFF until approval is confirmed AND eligibility, the SKU exclusion list and promotional restrictions are verified, and the owner confirms; offer terms and IDs live only in the private Drive record (public repo); US store only",
+   "may_publish_links": false,
    "link_domains": [],
-   "commission_rate": "in the private record (offer reported by the owner Nov 30; application pending, not an active agreement)",
-   "verification": {
-    "approval_confirmed": {
-     "ok": null,
-     "date": null
-    },
-    "sku_exclusions_read": {
-     "ok": null,
-     "date": null
-    },
-    "promo_restrictions_read": {
-     "ok": null,
-     "date": null
-    },
-    "us_only_confirmed": {
-     "ok": null,
-     "date": null
-    }
-   },
-   "channels": [
-    "website"
-   ],
    "links": {},
-   "links_note": "product links only from Rakuten's link tool (made_in_network true) with the SKU checked against the offer's exclusions; planned: refurbished DualSense, DualSense charging station, refurbished/pre-owned Xbox controller, refurbished PULSE Elite (content/research/2026-11-30/gamestop-strategy.md)"
+   "decision": "owner Dec 1, 2026 permanent decision rakuten-discontinued (config/decisions.json): Rakuten terminated the account; no appeal, reapplication, migration or contact; never recommend Rakuten-network merchants again",
+   "history": "application sent Nov 30 (owner); never approved; no links published; details only in the private Drive record"
   }
  },
  "networks": {
   "rakuten": {
    "name": "Rakuten Advertising",
-   "publisher_account": "ACTIVE: profile 3 of 4 complete (owner, Nov 30): login activation, channel details, company details and payment method done; remaining onboarding step: partner with an advertiser",
-   "partnered_advertisers": "none approved yet",
-   "pending_applications": "GameStop: APPLICATION_PENDING (owner applied personally, Nov 30, 2026; decision checked read-only by email daily). Newegg: NOT applied; on hold",
-   "note": "an active publisher account does not mean any advertiser approved Vice Replay; no advertiser terms accepted; applying, tax/payment forms and agreements are the owner's decisions",
+   "status": "DISCONTINUED_PERMANENTLY",
    "links_allowed": false,
-   "tax_verification": "NOT confirmed (owner hasn't reported a completed tax form; don't assume it)"
+   "decision": "owner Dec 1, 2026 permanent decision rakuten-discontinued (config/decisions.json): Rakuten terminated the account; no appeal, reapplication, migration or contact; never recommend Rakuten-network merchants again",
+   "history": "publisher account Nov 29-Dec 1 (profile 3/4; no advertiser approved; no links ever published); details only in the owner's private Drive record"
   },
   "impact": {
    "name": "Impact",

@@ -63,11 +63,9 @@ force it, never edit the switch by hand, never retry more than once the same day
 main chat's 1:05 PM report, which sees it in studio.status).
 
 ## affiliate-mail (MAIN CHAT ONLY, inside the 1:05 PM report; studio.status reminds it)
-Read-only, Gmail connector: search `(from:rakutenadvertising.com OR from:impact.com OR gamestop OR razer
-   OR from:amazon.com) newer_than:2d`; never click links, never reply, never copy IDs/codes/financial details into the
-   repos. GameStop decision (approve/decline) -> set site/affiliates.json merchants.gamestop status (no IDs/rates) and log
-   needs_owner true. Razer contract/terms notice -> append {date, what, resolved:false} to merchants.razer.contract.notices,
+Read-only, Gmail connector: search `(from:impact.com OR razer OR from:amazon.com) newer_than:2d`; never click links, never reply, never copy IDs/codes/financial details into the
+   repos. Razer contract/terms notice -> append {date, what, resolved:false} to merchants.razer.contract.notices,
    rebuild (python tools/site_guides.py) and publish (python -m studio.release site); the activation gate turns links off;
-   log needs_owner true. Rakuten "connect Impact account" mail -> log needs_owner true. Also `python -m studio.affiliate
+   log needs_owner true. Rakuten/GameStop: discontinued permanently (owner Dec 1), ignore their mail. Also `python -m studio.affiliate
    status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth`.
    In the main chat, owner-facing results go straight into the 1:05 PM report (no separate message unless urgent).

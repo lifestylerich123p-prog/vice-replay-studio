@@ -1,5 +1,12 @@
 # Vice Replay monetization register (Phase 6, Nov 26, 2026)
 
+> **Dec 1, 2026 (permanent owner decision rakuten-discontinued):** Rakuten Advertising and its merchants (GameStop, Newegg)
+> are discontinued for good: never recommend, apply, migrate or contact. Amazon Associates and Razer continue.
+> Compliance check Dec 1: Amazon links only on vicereplay.com (YouTube/Instagram off), 24 pages with Amazon links all carry
+> the disclosure, 0 affiliate links on the map pages (licensing hold); Razer gate PASS, links only on /gear/ + /es/equipo/,
+> contract re-checked Nov 30, 0 notices; site check 0 problems. Open risk: Amazon still needs 3 qualifying sales within
+> 180 days of sign-up (none confirmed yet).
+
 The full data is in `content/monetization/register.json`: 28 programs with eligibility, our real numbers, geo, cost,
 disclosure, payment and sources.
 
