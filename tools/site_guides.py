@@ -1419,6 +1419,29 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
+# Dec 1 (gear-content-draft.md, monetization research): what's worth buying / not needed + compatibility FAQ, facts only,
+# each from the console/product maker; no prices; Razer stays in the gated advisor only (never hand-pasted here)
+_ES_FAQ = [("¿Qué necesito para jugar GTA 6 y cuánto espacio?", "Una PS5 (cualquier modelo, también la PS5 Pro) o una Xbox Series X|S. No se puede jugar en PS4 (PlayStation); en Xbox One solo se puede jugar en la nube con Xbox Cloud Gaming si compraste el juego (Xbox Wire). Todavía no hay versión para PC. PlayStation pide liberar al menos 212 GB en una PS5; en Xbox, revisa el tamaño en la página del juego en la tienda de Xbox antes de comprar espacio."),
+           ("¿Puedo jugar GTA 6 desde un disco USB externo?", "No. En PS5, el almacenamiento USB puede guardar juegos de PS5, pero hay que copiarlos de vuelta para jugar; en Xbox Series X|S, los juegos de Series X|S solo se juegan desde el SSD interno o una tarjeta de expansión (PlayStation, Xbox Wire)."),
+           ("¿Qué SSD M.2 sirve para PS5 o PS5 Pro?", "Las reglas de Sony: M.2 NVMe PCIe Gen4 x4, de 250 GB a 8 TB, tamaños 2230 a 22110, 5,500 MB/s o más recomendado, y disipador o lámina térmica de máximo 25 mm de ancho y 11.25 mm de grosor. La PS5 Pro (CFI-7000) sigue los mismos pasos que la PS5 Slim. Sony dice que no puede garantizar que funcione cada unidad que cumpla las especificaciones."),
+           ("¿Hay un control oficial de GTA 6? ¿Lo necesito, o un DualSense Edge?", "Sony vende el DualSense Grand Theft Auto VI Limited Edition (negro o blanco) en playstation.com. No hace falta, ni el Edge, para las funciones del control en GTA 6: la página de GTA VI de Sony indica vibración y efectos de gatillo con el DualSense normal."),
+           ("¿Qué audífonos funcionan con GTA 6 en PS5 o Xbox?", "Unos hechos para tu consola: los PlayStation PULSE inalámbricos son para PS5, PC y Mac (Sony); los Xbox Wireless Headset para Xbox Series X|S, Xbox One y PC con Windows (Xbox). Cualquier audífono con cable de 3.5 mm funciona conectado al control."),
+           ("¿Necesito una PS5 Pro o una TV de 120 Hz para GTA 6?", "No. GTA 6 apunta a 30 FPS en todas las consolas, también en la PS5 Pro (Rockstar, según TechRadar y TweakTown). Sony la lista como PS5 Pro Enhanced: imagen más nítida, no más cuadros por segundo.")]
+ES_WORTH_FAQ = ('<div class="box" id="vale-la-pena"><h3>Qué vale la pena para GTA 6 (y qué no)</h3>'
+    '<p class="sources" style="margin:0 0 8px">No hemos probado estos productos: los datos vienen de los fabricantes de la consola y del producto.</p>'
+    '<p><b>Vale la pena si te resuelve un problema:</b></p><ul class="list">'
+    '<li><b>Espacio, si tu consola está llena.</b> En PS5 o PS5 Pro, el espacio extra que sirve para jugar es un SSD M.2 NVMe (PCIe Gen4) con disipador, de 250 GB a 8 TB (PlayStation). En Xbox Series X|S solo una tarjeta de expansión juega juegos de Series X|S (Xbox Wire).</li>'
+    '<li><b>Audífonos, si juegas de noche o compartes el cuarto.</b> En PS5, GTA 6 es compatible con el audio 3D Tempest (página de GTA VI de Sony). Elige unos hechos para tu consola.</li>'
+    '<li><b>Un segundo control, si juegan dos o uno siempre se está cargando.</b> El control de Xbox usa pilas AA (Xbox); el DualSense se carga por USB-C mientras juegas (Sony).</li></ul>'
+    '<p><b>No hace falta para GTA 6:</b></p><ul class="list">'
+    '<li><b>Una PS5 Pro si ya tienes PS5:</b> GTA 6 apunta a 30 FPS en todas las consolas (Rockstar, según TechRadar y TweakTown). <a href="/es/guias/ps5-pro-gta-6-vale-la-pena/">PS5 Pro para GTA 6</a>.</li>'
+    '<li><b>Una TV de 120 Hz solo para GTA 6:</b> el objetivo en consola es 30 FPS.</li>'
+    '<li><b>Un DualSense Edge o un control "de GTA 6" para tener los efectos del control:</b> el DualSense normal ya los tiene (Sony).</li>'
+    '<li><b>Un disco USB como solución:</b> guarda el juego, pero no lo juega.</li>'
+    '<li><b>Lector de discos:</b> GTA 6 en caja trae un código de descarga, sin disco (Rockstar).</li></ul></div>'
+    '<div class="box" id="preguntas-equipo"><h3>Equipo para GTA 6: preguntas de compatibilidad</h3>'
+    + "".join(f"<p><b>{html.escape(q)}</b><br>{html.escape(a)}</p>" for q, a in _ES_FAQ)
+    + '<p class="sources">Fuentes: páginas de soporte de PlayStation (SSD M.2 y almacenamiento USB) y página de Grand Theft Auto VI de PlayStation (leídas el 1 de diciembre de 2026); Xbox Wire; páginas de xbox.com del control y los audífonos; página de Samsung del 990 PRO con disipador; cuadros por segundo: Rockstar, según TechRadar y TweakTown.</p></div>')
 ES_GEAR_ITEMS = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
            ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
            ("Control DualSense de PS5 (Midnight Black)", "https://www.amazon.com/dp/B0FY6Y9WZT"),
@@ -1426,17 +1449,18 @@ ES_GEAR_ITEMS = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (c
            ("Audífonos para PS5: PlayStation PULSE inalámbricos", "https://www.amazon.com/dp/B0HNMCHPBB"),
            ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
-           ("Capturadora para grabar tu gameplay", "capture card 4K60 PS5"),
+           # Dec 1: capture-card search removed (no model verified on a maker page; mostly unbranded results)
            ("Prueba gratis de Amazon Prime (30 días)", "https://www.amazon.com/tryprimefree")]
 _es_items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in ES_GEAR_ITEMS)
 page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA 6: espacio para PS5 y Xbox, control, audífonos y el juego. Enlaces de Amazon.",
      banner('Equipo para <span>GTA&nbsp;6</span>', 'deals-gear')
-     + '<p class="lede">Lo que más nos preguntan: espacio para instalar GTA 6, control, audífonos y el juego. Los botones buscan en Amazon.com con precios actuales.</p>'
+     + '<p class="lede">Lo que más nos preguntan: espacio para instalar GTA 6, control, audífonos y el juego. Los botones llevan a productos exactos que vende Amazon.com (revisados el 1 de diciembre); Amazon muestra el precio actual.</p>'
      + f'<div class="box"><h3>Equipo para GTA 6 (enlaces de afiliado)</h3><div class="btns">{_es_items}</div>'
      + '<p class="sources" style="margin:10px 0 0">Enlaces de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. '
        'No hemos probado estos productos: revisa reseñas y compatibilidad antes de comprar. Los enlaces llevan a Amazon.com (Estados Unidos); '
        'desde México u otros países revisa el envío y el precio final.</p></div>'
-     + '<p>¿Sin espacio para GTA 6? Antes de comprar, prueba lo gratis: <a href="/es/guias/espacio-gta-6/">nuestra guía de espacio</a>.</p>', lang="es")
+     + '<p>¿Sin espacio para GTA 6? Antes de comprar, prueba lo gratis: <a href="/es/guias/espacio-gta-6/">nuestra guía de espacio</a>.</p>'
+     + ES_WORTH_FAQ, lang="es")
 
 # guides index
 GUIDES.sort(key=lambda g: (g[0] != "gta-6-launch-live", g[3]), reverse=False)

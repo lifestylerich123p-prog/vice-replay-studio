@@ -57,13 +57,13 @@
   "GTABase - Bret's Hunting Decks: https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
   "AllThings.How - fishing and hunting, catch and release explained: https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/"
  ],
- "facts_note": "Nov 27 re-check (web search): Bret texts Jason in Chapter 2, mission Veteran Hunted in the far north of Lummox County near Mount Kalaga, Jason only and alone (GTABase, PowerPyx, eGamers); $500 via BuckMe for the first hunt (GTABase, PowerPyx); more Bret jobs after (GTABase Bret's Hunting Decks); fishing is catch-and-release, hunting sells (AllThings.How + map-candidates fishing note, 3 sources). Exact pin not given: map card uses the 'area' style. The rifle is a gun: never shown. Per-animal prices single-source: left out.",
+ "facts_note": "Nov 27 re-check (web search): Bret texts Jason in Chapter 2, mission Veteran Hunted in the far north of Lummox County near Mount Kalaga, Jason only and alone (GTABase, PowerPyx, eGamers); $500 via BuckMe for the first hunt (GTABase, PowerPyx); more Bret jobs after (GTABase Bret's Hunting Decks); fishing is catch-and-release, hunting sells (AllThings.How + map-candidates fishing note, 3 sources). Exact pin not given: map card uses the 'area' style. The rifle is a gun: never shown. Per-animal prices single-source: left out. Dec 1 (main chat): direct pages blocked here (gtabase, egamers, powerpyx); search summaries agree on Chapter 2 after Coffee Break, far north of Lummox County near Mount Kalaga, Jason alone; the $500 now appears in only one summary (Nov 27: GTABase + PowerPyx), so it's hedged and low confidence; lines attributed ('Guides say' / 'Según las fuentes'); claims ledger added.",
  "short": [
   {
    "headline": "HUNT HERE",
    "headline_es": "CAZA AQUÍ",
-   "text": "Hunting in GTA 6 starts at Mount Kalaga.",
-   "text_es": "La caza en GTA seis empieza en Mount Kalaga.",
+   "text": "Guides say hunting in GTA 6 starts at Mount Kalaga.",
+   "text_es": "Según las fuentes, la caza en GTA seis empieza en Mount Kalaga.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -121,8 +121,8 @@
   {
    "headline": "CHAPTER 2",
    "headline_es": "CAPÍTULO 2",
-   "text": "Bret texts Jason in Chapter 2. Go alone.",
-   "text_es": "Bret le escribe a Jason en el capítulo dos. Ve solo.",
+   "text": "Guides say Bret texts Jason in Chapter 2. Go alone.",
+   "text_es": "Según las fuentes, Bret le escribe a Jason en el capítulo dos. Ve solo.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -148,8 +148,8 @@
   {
    "headline": "FIRST $500",
    "headline_es": "PRIMEROS $500",
-   "text": "The first hunt pays five hundred dollars.",
-   "text_es": "La primera caza paga quinientos dólares.",
+   "text": "Guides say the first hunt pays five hundred dollars.",
+   "text_es": "Según las fuentes, la primera caza paga quinientos dólares.",
    "keep_media": true,
    "chart": {
     "type": "counter",
@@ -171,14 +171,14 @@
   {
    "headline": "FISHING? $0",
    "headline_es": "¿PESCAR? $0",
-   "text": "Our take: fishing pays zero. Hunting pays.",
-   "text_es": "Nuestra opinión: pescar paga cero. Cazar sí paga.",
+   "text": "Our take: guides say fishing is catch and release, so it pays nothing. Hunting pays.",
+   "text_es": "Nuestra opinión: según las fuentes, pescar es atrapa y suelta y no paga. Cazar sí paga.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Fishing: catch and release. Hunting: cash.",
+    "text": "Our take: hunting pays, fishing doesn't.",
     "pink": [
-     "cash"
+     "pays"
     ],
     "src": "AllThings.How · GTABase",
     "seed": 273,
@@ -228,5 +228,155 @@
  "spot": 31,
  "cta": "SPOT #32 NEXT: FOLLOW",
  "cta_es": "LUGAR #48 PRONTO: SÍGUENOS",
- "spot_es": 47
+ "spot_es": 47,
+ "claims": [
+  {
+   "claim": "Bret's first hunt (Veteran Hunted) starts in the far north of Lummox County near Mount Kalaga",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "starts at Mount Kalaga",
+    "empieza en Mount Kalaga"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "mission in the far north of Lummox County near Mount Kalaga",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Veteran Hunted near Mount Kalaga",
+     "copies": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Bret's hunting mission start, Lummox County",
+     "copies": null
+    },
+    {
+     "url": "https://www.theclick.gg/?p=119780",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Veteran Hunted location",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Bret texts Jason in Chapter 2 (after Coffee Break); Jason only, alone",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "texts Jason",
+    "le escribe a Jason"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Chapter 2, after Coffee Break, Jason only",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Bret's text after Coffee Break",
+     "copies": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Jason alone, not with Lucia",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The first hunt pays $500 (BuckMe)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "pays five hundred",
+    "paga quinientos"
+   ],
+   "wording": "hedged",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "$500 via BuckMe for the first hunt (Nov 27 re-check)",
+     "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "$500 reward (Nov 27 re-check)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "GTA 6 fishing is catch and release: caught fish are released and fishing earns no money",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "catch and release",
+    "atrapa y suelta"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "catch and release; THROW BACK on the result screen",
+     "copies": null
+    },
+    {
+     "url": "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "fishing is catch and release; hunting is the earning activity",
+     "copies": null
+    },
+    {
+     "url": "https://www.notebookcheck.net/Fishing-in-GTA-6-will-be-as-extensive-as-in-RDR2-but-there-s-a-catch.1391730.0.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "developer-interview reporting: catch and release, not an income source (preview era)",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }
