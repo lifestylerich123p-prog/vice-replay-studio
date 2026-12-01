@@ -13,9 +13,14 @@ long-form watch hours. Spanish channel 0 subscribers, 40 views. Site: 230 search
 no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon earnings: unknown (not recorded).
 
 ## Fix first (compliance, us = main chat)
-1. Amazon prices still live in two places: the `content/affiliate.json` set `deals` ("about $54 this week", "about
-   $110") and the description of the public video S_H61BzbFKA (episodes/gta6-black-friday-deals.json: "$54 (usually $74)").
-   Amazon allows prices only from Amazon-served links or API data refreshed within 24 h.
+1. DONE (re-checked Dec 1): no typed prices left in `content/affiliate.json`, tools/site_guides.py or the live
+   description of S_H61BzbFKA (read back from YouTube). Amazon allows prices only from Amazon-served links or API data
+   refreshed within 24 h.
+1b. DONE Dec 1: Amazon links from before the Nov 26 gate removed from our top comments on 4 public English videos
+   (kSufP4pt08I, S_H61BzbFKA, rHaMTePDRUQ, EJOdYW3sx44) with `python -m studio.comments clean` (read back; originals in
+   content/learn/our-comments.json `affiliate_cleanup`). YouTube isn't a listed Associates property. Still in the
+   descriptions of 4 PRIVATE videos (RmONg7-uN4w, MIvka1jBpJ0, 3T1de9Fnygg, PJgR2lmq_Nc): not visible; remove the link
+   before any of them is made public. Lesson L-legacy-affiliate-links.
 2. After Nov 30, take down the Black Friday "on sale" and "best deal this week" lines (tools/site_guides.py DEALS).
 3. Owner decision: 6 Lacy campaign clips (12,422 views) are still public on Vice Replay. The owner's Nov 20 rule says
    campaign clips go on ClipCircuit, and the YPP review judges the whole channel for reused content. Set them private

@@ -150,4 +150,11 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
 * Held for Dec 2: gta6-mapa-oficial-es (re-rendered Nov 30; needs only the 2:04 AM fact re-check) and gta6-2021-house
   (needs a claims ledger + fact re-check: the 2:04 AM run or the 1 PM report).
 * Owner checklist re-prioritized (docs/OWNER-TODO.md): A revenue/payout, B traffic, C quality, D decisions.
+* Dec 1 early (main chat): daily helper branch merged. CORRECTION: Mile Zero Air Station is on Goose Key, WEST of Key
+  Lento (Rockstar's map, checked twice). Fixed on the map pin (EN+ES, site live), in the Dec 7 military Short (re-rendered)
+  and on the published trivia video kSufP4pt08I (correction comment + dated description line; it also said "fourteen to
+  seventeen" shoe stores). New check: `studio.mappins.direction_problems` + tests/test_map_directions.py. Interactive-map
+  demo clips re-recorded from the current site (52 spots, no "13-16"); interactive-map, hunting (ES wording "en el
+  extremo norte"), military and barber Shorts re-rendered here, vice publish 0 blockers. 4 legacy Amazon links removed
+  from public YouTube comments (`studio.comments clean`). White fox (Dec 2 8 AM) still HELD for the 1 PM run.
 

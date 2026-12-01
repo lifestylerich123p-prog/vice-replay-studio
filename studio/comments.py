@@ -7,6 +7,7 @@ pinning has actually been verified.").
     python -m studio.comments post <video_id> --slug <episode> [--lang en|es]   # the episode's pinned-comment text
     python -m studio.comments post <video_id> --text "..." [--lang en|es]
     python -m studio.comments correct <video_id> --text "Correction: ..." [--lang en|es]   # owner Nov 30
+    python -m studio.comments clean <video_id> [--dry-run]   # Dec 1: drop Amazon-link lines (channel not a listed property)
 
 Steps (stops at the first failure, prints COMMENT FAILED: <step>: <why>, records it, exits 1):
   1 token: the token belongs to the expected channel (English: Vice Replay, Spanish: Vice Replay en Español)
@@ -231,11 +232,60 @@ def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
     return rec
 
 
+def clean(vid, lang="en", req=None, tok=None, dry=False):
+    """Dec 1: comments posted before the Nov 26 affiliate gate can still carry Amazon links on a YouTube channel that
+    isn't a listed Associates property. Our own top-level comment is edited to drop ONLY the lines with an Amazon link
+    (keep_old_text); nothing else changes, nothing is deleted, the original text is kept in the ledger, read back."""
+    req = req or _req()
+    want = channel_id(lang)
+    try:
+        tok = tok or token(lang)
+    except SystemExit as e:
+        raise Fail("token", str(e))
+    mine, _ = req("GET", f"{API}/channels?part=id&mine=true", tok)
+    if (mine.get("items") or [{}])[0].get("id") != want:
+        raise Fail("token", f"the {lang.upper()} token isn't the {lang.upper()} channel")
+    threads, _ = req("GET", f"{API}/commentThreads?part=snippet&maxResults=100&order=time&videoId={vid}", tok)
+    ours = [t["snippet"]["topLevelComment"] for t in threads.get("items", [])
+            if (t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId") or {}).get("value") == want]
+    done = []
+    for c in ours:
+        old = c["snippet"].get("textOriginal", "")
+        new = keep_old_text(old, lang)
+        if new == old:
+            continue
+        if not new:
+            raise Fail("text", f"comment {c['id']} is only an affiliate link; left as is (decide by hand)")
+        if dry:
+            done.append({"video": vid, "would_edit": c["id"], "new_text": new})
+            continue
+        try:
+            req("PUT", f"{API}/comments?part=snippet", tok, {"id": c["id"], "snippet": {"textOriginal": new}})
+        except SystemExit as e:
+            raise Fail("post", str(e))
+        got = ""
+        for wait in (0, 4, 8, 16):
+            time.sleep(wait)
+            back, _ = req("GET", f"{API}/comments?part=snippet&id={c['id']}", tok)
+            got = ((back.get("items") or [{}])[0].get("snippet") or {}).get("textOriginal", "")
+            if got == new:
+                break
+        if got != new:
+            raise Fail("confirm", f"edited comment {c['id']} doesn't read back without the link: {got[:80]!r}")
+        rec = {"video": vid, "comment_id": c["id"], "action": "affiliate line removed (property not listed)",
+               "before": old, "after": got, "lang": lang, "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19]}
+        led = ledger()
+        led.setdefault("affiliate_cleanup", []).append(rec)
+        save(led)
+        done.append(rec)
+    return done
+
+
 def main(argv=None):
     from . import decisions
     decisions.loaded()  # owner Nov 30: versioned decisions loaded by every job that posts
     ap = argparse.ArgumentParser(prog="python -m studio.comments")
-    ap.add_argument("cmd", choices=["check", "post", "correct"])
+    ap.add_argument("cmd", choices=["check", "post", "correct", "clean"])
     ap.add_argument("video")
     ap.add_argument("--lang", choices=["en", "es"], default="en")
     ap.add_argument("--slug")
@@ -253,6 +303,12 @@ def main(argv=None):
                 check_text(text, topic or sn.get("title", ""))
             print(f"PREFLIGHT OK: {a.video} is public on our {a.lang.upper()} channel, no comment of ours yet"
                   + (f"; text ok: {text!r}" if text else ""))
+            return
+        if a.cmd == "clean":
+            res = clean(a.video, a.lang, dry=a.dry_run)
+            for r in res or [{"video": a.video, "note": "nothing to remove"}]:
+                print(("DRY RUN: " if a.dry_run else "CLEANED: ") + json.dumps(
+                    {k: r[k] for k in r if k not in ("before",)}, ensure_ascii=False))
             return
         if a.cmd == "correct":
             if not a.text:

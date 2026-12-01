@@ -483,5 +483,63 @@
   "heard": "¡Corte nuevo sin desdido por qué!",
   "match": 0.55,
   "terms": {}
+ },
+ "d048bdeab1f3d463": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La caza en GTA seis empieza en Maunt Kalaga.",
+  "heard": "La casa en GTA 6 empieza en Mount Kalara.",
+  "match": 0.67,
+  "terms": {
+   "Mount Kalaga": true,
+   "GTA": true
+  }
+ },
+ "db15e2e02f7218a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el extremo norte de Lámox Caunti.",
+  "heard": "en el extremo norte del Amox County.",
+  "match": 0.71,
+  "terms": {
+   "Lummox County": true
+  }
+ },
+ "be0cec42556d0e68": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Bret le escribe a Yéison en el capítulo dos. Ve solo.",
+  "heard": "Brett, le escribe a Jason en el capítulo 2, ve solo.",
+  "match": 0.82,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "096af5eb0490afae": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La primera caza paga quinientos dólares.",
+  "heard": "La primera casa paga 500 dólares.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "e6d6e84bf0a72c74": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: pescar paga cero. Cazar sí paga.",
+  "heard": "Nuestra opinión. Scar para cero. Casar sipada.",
+  "match": 0.4,
+  "terms": {}
+ },
+ "49a56f6e3799837e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste a Bret? Comenta sí, porque",
+  "heard": "Encontraste a Belet, comenta así por qué.",
+  "match": 0.46,
+  "terms": {}
+ },
+ "3a11b5a77a9af47a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mile Zero Air Station, al oeste de Ki Lento.",
+  "heard": "Milesero Air Station, al oeste de Quilento.",
+  "match": 0.62,
+  "terms": {
+   "Key Lento": false
+  }
  }
 }

@@ -772,6 +772,30 @@
    "measurement": "test_map_directions passes in every release; sitecheck shows 0 Key Lento direction problems; no new direction correction in 30 days",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-legacy-affiliate-links",
+   "date": "2026-12-01",
+   "areas": [
+    "promotion",
+    "operations"
+   ],
+   "title": "Amazon links from before the Nov 26 affiliate gate were still live in YouTube comments",
+   "what_happened": "Dec 1 audit (read-only, ~94 API units) of all 126 uploads: 4 of our top comments on public English videos (trivia kSufP4pt08I, Black Friday S_H61BzbFKA, length rHaMTePDRUQ, first week EJOdYW3sx44) still had an Amazon affiliate line although YouTube isn't a listed Associates property; 4 private videos (RmONg7-uN4w, MIvka1jBpJ0, 3T1de9Fnygg, PJgR2lmq_Nc) have one in the description",
+   "expected": "No affiliate links on properties that aren't listed in Associates Central (owner Nov 26)",
+   "evidence": "commentThreads/videos.list read-back Dec 1; content/learn/our-comments.json affiliate_cleanup (before/after text)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The Nov 26 gate checked NEW comments only; earlier comments were never re-audited, and a correction edit would have re-published the old text"
+   },
+   "correction": "Amazon lines removed from the 4 public comments (python -m studio.comments clean, read back; originals kept in the ledger); correct() now drops affiliate lines from the kept text; private descriptions left as is (not visible) and listed here",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_comment_corrections.py::test_kept_text_drops_amazon_lines_while_youtube_links_are_off"
+   },
+   "measurement": "a re-audit finds 0 Amazon links in our public YouTube comments and descriptions while the channels aren't listed; any private video with a description link is cleaned before it's made public",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

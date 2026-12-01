@@ -288,5 +288,34 @@
    "text": "📌 Correction (Dec 1): the video says Mile Zero Air Station is southeast of Key Lento. On Rockstar's official map it's on Goose Key, west of Key Lento. It also says guides count 14 to 17 shoe stores: the guides that count them list 17 (the 14 came from a community map).",
    "read_back": true
   }
+ ],
+ "affiliate_cleanup": [
+  {
+   "video": "S_H61BzbFKA",
+   "comment_id": "UgyknAKEB2-W_Br-MXR4AaABAg",
+   "action": "affiliate line removed (property not listed)",
+   "before": "What are you buying this Black Friday: CONTROLLER, HEADSET, SSD or NOTHING? Links in the description ⬇️\n\nPS5 DualSense controller (about $55 this week): https://www.amazon.com/s?k=PS5+DualSense+wireless+controller&tag=vicereplay-20 (affiliate link)",
+   "after": "What are you buying this Black Friday: CONTROLLER, HEADSET, SSD or NOTHING? Links in the description ⬇️",
+   "lang": "en",
+   "at": "2026-12-01T10:55:48"
+  },
+  {
+   "video": "rHaMTePDRUQ",
+   "comment_id": "UgxnfXiQnmnVLF03kZV4AaABAg",
+   "action": "affiliate line removed (property not listed)",
+   "before": "How many hours are you into GTA 6 right now? Drop the number 👇 (no spoilers please)\n\nPS5 storage upgrade (2TB SSD): https://www.amazon.com/s?k=PS5+compatible+2TB+NVMe+SSD+with+heatsink&tag=vicereplay-20 (affiliate link)",
+   "after": "How many hours are you into GTA 6 right now? Drop the number 👇 (no spoilers please)",
+   "lang": "en",
+   "at": "2026-12-01T10:55:53"
+  },
+  {
+   "video": "EJOdYW3sx44",
+   "comment_id": "UgxiY1ff0qpLy_nqsKJ4AaABAg",
+   "action": "affiliate line removed (property not listed)",
+   "before": "Biggest moment of GTA 6's first week? Reply MONEY, 99 or STREAMS 👇 (no spoilers please)\n\nPS5 storage upgrade (2TB SSD): https://www.amazon.com/s?k=PS5+compatible+2TB+NVMe+SSD+with+heatsink&tag=vicereplay-20 (affiliate link)",
+   "after": "Biggest moment of GTA 6's first week? Reply MONEY, 99 or STREAMS 👇 (no spoilers please)",
+   "lang": "en",
+   "at": "2026-12-01T10:55:58"
+  }
  ]
 }

@@ -77,6 +77,21 @@ class Corrections(unittest.TestCase):
         self.assertNotIn("amazon", rec["text"].lower())
         self.assertIn("Score out of 20?", rec["text"])
 
+    def test_clean_drops_only_the_amazon_line_and_keeps_the_original(self):
+        old = "Quiz score? 👇\nGet it: https://www.amazon.com/dp/B000TEST00?tag=x-20 (affiliate link)"
+        off = {"enabled": True, "account_status": "active", "properties": {"youtube-en": {"status": "unverified"}}}
+        yt = FakeYT(stale_reads=1)
+        yt.text = old
+        with mock.patch("studio.affiliate.cfg", lambda: off):
+            self.assertEqual(comments.clean("V3", req=yt, tok="t", dry=True)[0]["new_text"], "Quiz score? 👇")
+            recs = comments.clean("V3", req=yt, tok="t")
+        self.assertEqual(recs[0]["after"], "Quiz score? 👇")
+        self.assertEqual(recs[0]["before"], old)              # the original stays in the ledger
+        yt2 = FakeYT(stale_reads=0)                             # nothing to remove -> no edit
+        with mock.patch("studio.affiliate.cfg", lambda: off):
+            self.assertEqual(comments.clean("V4", req=yt2, tok="t"), [])
+        self.assertEqual(yt2.puts, [])
+
 if __name__ == "__main__":
     unittest.main()
 
