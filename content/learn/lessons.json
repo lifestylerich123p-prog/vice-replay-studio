@@ -840,7 +840,7 @@
    "correction": "Lines rewritten to the verified wording; 3 Shorts held (black panther, fishing, photo mode); pins and vehicle record corrected; cut claims added",
    "prevention": {
     "kind": "gate",
-    "ref": "studio/sources.py _seen (direct reads need a machine-checked quote) + audit verdict can only tighten; tests/test_sourcecheck.py"
+    "ref": "tests/test_sourcecheck.py::AuditOverride"
    },
    "measurement": "share of booked gameplay claims with 2+ independent quotes found on fetched pages (python -m studio.sourcecheck episode <slug>)",
    "repeats": [],
