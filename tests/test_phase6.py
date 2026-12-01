@@ -157,7 +157,7 @@ class SourcesTest(unittest.TestCase):
         self.assertEqual(sources.verdict({"evidence": ev, "material": True})[0], "unsupported")
 
     def test_summary_only_game_claim_must_be_hedged_everywhere(self):
-        claim = {"claim": "X is Y", "kind": "game", "wording": "hedged", "keywords": ["kaseya"],
+        claim = {"claim": "X is Y", "kind": "reporting", "wording": "hedged", "keywords": ["kaseya"],
                  "evidence": [G("https://a.com/x"), G("https://b.com/y", "news")]}
         ep = {"claims": [claim], "short": [{"text": "Fans say it's the Kaseya Center.",
                                             "chart": {"type": "text", "text": "Sahara Arena = Kaseya Center"}}]}

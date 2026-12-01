@@ -46,8 +46,10 @@ class EvidenceClasses(unittest.TestCase):
     def test_corroborated_reported_disputed(self):
         corr = {"claim": "x", "evidence": [ev("https://ign.com/a", checked="direct"), ev("https://gamespot.com/b")]}
         self.assertEqual(cls(corr)[0], "corroborated")
-        rep = {"claim": "x", "evidence": [ev("https://ign.com/a"), ev("https://polygon.com/b")]}
+        rep = {"claim": "x", "kind": "reporting", "evidence": [ev("https://ign.com/a"), ev("https://polygon.com/b")]}
         self.assertEqual(cls(rep)[0], "reported")
+        game = dict(rep, kind="game")  # Dec 1: a gameplay claim on search summaries only is held as unverified
+        self.assertEqual(cls(game)[0], "unverified")
         dis = {"claim": "x", "evidence": [ev("https://ign.com/a", checked="direct"), ev("https://polygon.com/b", contradicts=True)]}
         self.assertEqual(cls(dis)[0], "disputed")
 

@@ -32,6 +32,7 @@ TOPICS = {
     "controls": r"\b(d-?pad|press|hold|r1|rb|l1|lb|photo mode|sleep|switch\w*|settings?|accessibility|fast travel|button)\b",
 }
 STATUS = {"confirmed": "CONFIRMED", "reported": "REPORTED (guides)", "theory": "FAN THEORY", "conflicting": "CONFLICTING",
+          "unverified": "UNVERIFIED (held: gameplay claim on search summaries only)",
           "unsupported": "UNSUPPORTED"}
 
 

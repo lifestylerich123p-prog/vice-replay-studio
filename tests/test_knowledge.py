@@ -28,7 +28,8 @@ class Knowledge(unittest.TestCase):
                 {"phrase": "tracker can't be removed", "claim": "Advanced trackers can never be removed", "status": "wrong"}]})
             rs = knowledge.rows(root)
             veh = {r["claim"]: r["status"] for r in rs if r["topic"] == "vehicles"}
-            self.assertEqual(veh["Register stolen cars at Moses' garage"], "REPORTED (guides)")
+            # Dec 1 (owner): a gameplay instruction on search summaries only is held, not "reported"
+            self.assertTrue(veh["Register stolen cars at Moses' garage"].startswith("UNVERIFIED"))
             self.assertTrue(veh["Advanced trackers can never be removed"].startswith("CUT"))
             self.assertIn("FAN THEORY", {r["status"] for r in rs if "UFO" in r["claim"]})
             self.assertIn("money", {r["topic"] for r in rs if r["claim"].startswith("Yasmani")})

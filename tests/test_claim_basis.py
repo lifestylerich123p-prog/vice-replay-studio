@@ -33,17 +33,22 @@ class ClaimBasis(unittest.TestCase):
         self.assertEqual(sources.verdict(c)[0], "unsupported")
         self.assertTrue(sources.evaluate(ep(c, "Guides say the rods are at the pier."))["blockers"])
 
-    def test_two_outlets_with_natural_attribution_pass(self):
-        c = {"claim": "rods at the pier", "wording": "hedged", "keywords": ["rods"],
+    def test_two_outlets_with_natural_attribution_pass_for_reporting_only(self):
+        # Dec 1 (owner): a GAMEPLAY claim on search summaries is held whatever the wording; reporting claims (what
+        # outlets/players said) still pass with natural attribution (Nov 29 rule)
+        c = {"claim": "outlets report the rods are at the pier", "wording": "hedged", "keywords": ["rods"],
+             "kind": "reporting",
              "evidence": [G("https://games.gg/a"), G("https://www.shacknews.com/b", "news")]}
         r = sources.evaluate(ep(c, "Guides say the rods are on the pier by Jason's house."))
         self.assertEqual(r["blockers"], [])
         self.assertEqual(r["claims"][0]["basis"], "corroborated reporting")
         r = sources.evaluate(ep(c, "The rods are on the pier by Jason's house."))
         self.assertTrue(r["blockers"])  # corroborated reporting stated as plain fact
+        game = dict(c, kind="game")
+        self.assertTrue(sources.evaluate(ep(game, "Guides say the rods are on the pier."))["blockers"])
 
     def test_spanish_natural_attribution(self):
-        c = {"claim": "x", "wording": "hedged", "keywords": ["cañas"],
+        c = {"claim": "x", "wording": "hedged", "keywords": ["cañas"], "kind": "reporting",
              "evidence": [G("https://games.gg/a"), G("https://www.shacknews.com/b", "news")]}
         self.assertEqual(sources.evaluate(ep(c, "Las guías coinciden: las cañas están en el muelle."))["blockers"], [])
 
