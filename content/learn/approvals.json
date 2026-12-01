@@ -7552,7 +7552,7 @@
   "slug": "gta6-remote-play-phone",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "NEEDS_REVIEW",
   "history": [
    [
     "2026-11-30 15:24 ET",
@@ -7643,6 +7643,24 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-01 08:45 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 08:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-01 08:45 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -7652,10 +7670,12 @@
   "title": "GTA 6 on phone: play it with Remote Play 📱 #GTA6",
   "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short.mp4",
   "duration": 20.7,
-  "spec_hash": "0b6ad06461be5d6bb7820a0fef43e710b47aae43806d4b30c6dfc1c430148910",
-  "evaluated_at": "2026-12-01 08:36 ET",
+  "spec_hash": "9b85dd354de7e601f3343d14a3708242e01d74cdeb48c398a2a14f5046798020",
+  "evaluated_at": "2026-12-01 08:45 ET",
   "blockers": [],
-  "reviews": [],
+  "reviews": [
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
   "advice": [
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
@@ -7767,5 +7787,42 @@
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "65fb5e7ecd66a1adaea280128df520d5997b047d538cd097ac8052b95ee09f13"
+ },
+ "gta6-remote-play-phone:short:youtube-es": {
+  "slug": "gta6-remote-play-phone",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "BLOCKED",
+  "history": [
+   [
+    "2026-12-01 08:45 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 08:45 ET",
+    "RENDERED",
+    "BLOCKED",
+    "English words on the Spanish Short's screen: segment 2 headline_es: 'PS5 + XBOX ONLY'; segment 6 headline_es: 'ON YOUR PHONE?'"
+   ]
+  ],
+  "publish": [
+   "2026-12-03",
+   "7:00 PM"
+  ],
+  "title": "GTA 6 para celular: la única forma real 📱 #GTA6",
+  "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short-es.mp4",
+  "duration": 26.3,
+  "spec_hash": "63528f26440b0e1f9089f6917d59189a601dd9911b207388e5e7eca895c5629b",
+  "evaluated_at": "2026-12-01 08:45 ET",
+  "blockers": [
+   "English words on the Spanish Short's screen: segment 2 headline_es: 'PS5 + XBOX ONLY'; segment 6 headline_es: 'ON YOUR PHONE?'"
+  ],
+  "reviews": [
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [],
+  "video_sha256": "6f8e49d10e28f418740a0bdf236ee7711cd1d01eaaa19af6f2e49d040c70a2c2"
  }
 }
