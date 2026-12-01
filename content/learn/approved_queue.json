@@ -286,10 +286,6 @@
   {
    "slug": "gta6-ufo-where",
    "item": "short",
-   "en": [
-    "2026-12-03",
-    "8:00 AM"
-   ],
    "es": [
     "2026-12-05",
     "7:00 PM"
@@ -298,7 +294,15 @@
    "moved": "Nov 25 3 AM swap fallback (unschedule blocked): UFO to Mon Dec 7 12:30 PM (its Sat Nov 28 12:30 slot now belongs to gta6-impound-app); Spanish moved after it (winners-only).",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-07', '12:30 PM']",
-   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)"
+   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
+   "en_held": {
+    "slot": [
+     "2026-12-03",
+     "8:00 AM"
+    ],
+    "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-vercetti-portal",
@@ -728,11 +732,15 @@
    "approved": "Nov 26 (owner \"DO IT\": map Shorts replace the parked versus/fact Shorts, \"as I confirm them\"): where to sell jewelry (search 'gta 6 where to sell jewelry'), in the vs-Red-Dead slot moved to the 8 AM test; 6 guides; re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-01', '8:00 AM']",
-   "es": [
-    "2026-12-03",
-    "7:00 PM"
-   ],
-   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)"
+   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
+   "es_held": {
+    "slot": [
+     "2026-12-03",
+     "7:00 PM"
+    ],
+    "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-black-panther-where",
@@ -1135,10 +1143,14 @@
   {
    "slug": "gta6-comprar-casas-es",
    "item": "short",
-   "es": [
-    "2026-12-03",
-    "12:30 PM"
-   ]
+   "es_held": {
+    "slot": [
+     "2026-12-03",
+     "12:30 PM"
+    ],
+    "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-remote-play-phone",
@@ -1146,6 +1158,22 @@
    "en": [
     "2026-12-02",
     "8:00 AM"
+   ]
+  },
+  {
+   "slug": "gta6-vintage-pack-still",
+   "item": "short",
+   "en": [
+    "2026-12-03",
+    "8:00 AM"
+   ]
+  },
+  {
+   "slug": "gta6-ps4-xbox-one-es",
+   "item": "short",
+   "es": [
+    "2026-12-03",
+    "12:30 PM"
    ]
   }
  ],

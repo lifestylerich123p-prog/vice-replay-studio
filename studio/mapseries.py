@@ -100,6 +100,11 @@ def members(queue_items, uploads, load, lang="en"):
     for it in queue_items:
         item = it.get("item", "short")
         slot = it.get(lang)
+        held = it.get(f"{lang}_held")
+        if not slot and isinstance(held, dict) and held.get("slot"):
+            # Dec 1: a Short the gate HOLDS keeps its place (and number) in the series until it's formally dropped, so
+            # the numbers already rendered on later Shorts (some uploaded) stay right; a held number shows as a gap
+            slot = held["slot"]
         if item == "main" or not slot or (lang == "en" and it.get("es_only")):
             continue
         try:
