@@ -164,6 +164,16 @@ def verdict(c):
         status, conf = "theory", "low"
     else:
         status, conf = "unsupported", "low"
+    # "game" (the default kind) counts as a gameplay instruction; reporting about players/outlets/Rockstar statements is
+    # kind "reporting", real-world facts "real-world" (owner Dec 1: the standard isn't lowered by relabelling)
+    if c.get("kind", "game") in ("instruction", "game") and status == "reported" and not inspected and not official:
+        # owner Nov 30 + Dec 1: "Search summaries alone are insufficient for gameplay instructions; hedges are never a
+        # gate bypass" / "Four search summaries do not establish four independently verified sources ... Do not lower
+        # the evidence standard simply because a website is blocked." Where / how / unlock / payout claims need at
+        # least one source read directly (checked: direct|visual), an official source, or our own gameplay record.
+        return "unverified", "low", probs + [
+            "gameplay instruction backed only by search summaries: read an original source (checked: direct), use "
+            "an official one, or record gameplay; until then HOLD the claim (no wording makes it publishable)"]
     order = ["low", "medium", "high"]
     if c.get("confidence") and order.index(c["confidence"]) > order.index(conf):
         probs.append(f"confidence '{c['confidence']}' is higher than the evidence allows ('{conf}')")
@@ -173,6 +183,7 @@ def verdict(c):
 
 
 BASIS = {"confirmed": "officially confirmed / directly verified", "reported": "corroborated reporting",
+         "unverified": "gameplay instruction without a directly read source (held)",
          "theory": "fan interpretation", "conflicting": "conflicting information", "unsupported": "unverified claim"}
 
 
@@ -200,7 +211,7 @@ def evidence_class(c, status):
     """The owner's Nov 30 evidence class for a claim (see the module doc)."""
     if status == "conflicting":
         return "disputed"
-    if status in ("theory", "unsupported"):
+    if status in ("theory", "unsupported", "unverified"):
         return "unverified"
     if status == "reported":
         return "reported"

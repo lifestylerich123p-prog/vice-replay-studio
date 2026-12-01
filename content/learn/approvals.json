@@ -7537,20 +7537,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-01 08:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 08:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-01 08:22 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-19",
+   "2026-12-02",
    "8:00 AM"
   ],
   "title": "GTA 6 on phone: play it with Remote Play 📱 #GTA6",
   "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short.mp4",
   "duration": 20.7,
   "spec_hash": "0b6ad06461be5d6bb7820a0fef43e710b47aae43806d4b30c6dfc1c430148910",
-  "evaluated_at": "2026-11-30 15:24 ET",
+  "evaluated_at": "2026-12-01 08:22 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"

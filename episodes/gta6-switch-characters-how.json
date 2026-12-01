@@ -61,7 +61,7 @@
   {
    "claim": "Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "R1",
     "RB"
@@ -98,7 +98,7 @@
   {
    "claim": "Free switching unlocks in Chapter 2",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "Chapter 2",
     "al empezar",
@@ -137,7 +137,7 @@
   {
    "claim": "Story moments can block switching (Rockstar's Rob Nelson)",
    "material": true,
-   "kind": "game",
+   "kind": "reporting",
    "keywords": [
     "story"
    ],

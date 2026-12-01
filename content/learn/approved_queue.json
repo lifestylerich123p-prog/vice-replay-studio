@@ -673,10 +673,6 @@
   {
    "slug": "gta6-white-fox-where",
    "item": "short",
-   "en": [
-    "2026-12-02",
-    "8:00 AM"
-   ],
    "approved": "Nov 26 (owner: \"Aprove\", after the research Shorts were sent): map spot answering 'gta 6 legendary animals / white fox' (Insider Gaming, Mobalytics); re-check right before upload",
    "moved_8am": "Nov 26 owner \"DO IT\": 8:00 AM map test week (was 2026-12-04 9:30 AM; the 8 AM sunken-treasure map Short hit ~100 views/h)",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
@@ -686,7 +682,15 @@
     "12:30 PM"
    ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "moved_by": "2026-11-26: studio.schedule gave 2026-12-03 12:30 PM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet"
+   "moved_by": "2026-11-26: studio.schedule gave 2026-12-03 12:30 PM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet",
+   "en_held": {
+    "slot": [
+     "2026-12-02",
+     "8:00 AM"
+    ],
+    "why": "Dec 1: location, Bret clue and payout not confirmed by 2 independent sources read directly (gate holds it); slot given to a qualified reserve",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-precio-por-pais-es",
@@ -1134,6 +1138,14 @@
    "es": [
     "2026-12-03",
     "12:30 PM"
+   ]
+  },
+  {
+   "slug": "gta6-remote-play-phone",
+   "item": "short",
+   "en": [
+    "2026-12-02",
+    "8:00 AM"
    ]
   }
  ],

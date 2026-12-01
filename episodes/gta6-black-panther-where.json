@@ -211,7 +211,7 @@
   {
    "claim": "The black panther is on Belpoint Island, west of Capri",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "Belpoint"
    ],
@@ -247,7 +247,7 @@
   {
    "claim": "It only spawns after Bret's clue text",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "Bret"
    ],
@@ -275,7 +275,7 @@
   {
    "claim": "It pays $8,600 to $15,000",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "fifteen thousand",
     "quince mil",

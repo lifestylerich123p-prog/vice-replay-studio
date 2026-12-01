@@ -169,7 +169,7 @@
   {
    "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "Southwind"
    ],
@@ -205,7 +205,7 @@
   {
    "claim": "Turn at the Sherwin Boatworks and Chicki's Tiki Bar signs",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "Sherwin",
     "Chicki"
@@ -234,7 +234,7 @@
   {
    "claim": "The dock is east of the parking lot and the helicopter isn't always there",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
     "parking lot",
     "al este del"

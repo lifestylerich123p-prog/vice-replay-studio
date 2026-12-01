@@ -32,7 +32,9 @@ def test_first_party_must_be_read_directly():
 def test_first_party_not_counted_for_game_claims():
     guides = [{"url": f"https://{h}/x", "type": "guide", "checked": "search-summary", "supports": "s"}
               for h in ("a.com", "b.com")]
-    status, _, probs = sources.verdict(_claim(extra=guides))
+    c = _claim(extra=guides)
+    c["kind"] = "reporting"  # Dec 1: a gameplay ("game") claim on search summaries alone is now 'unverified' (held)
+    status, _, probs = sources.verdict(c)
     assert status == "reported" and any("not counted" in p for p in probs)
 
 
@@ -40,3 +42,19 @@ def test_conflict_beats_first_party():
     c = _claim("own_product")
     c["conflicting"] = True
     assert sources.verdict(c)[0] == "conflicting"
+
+
+def test_gameplay_instruction_needs_a_directly_read_source():
+    """Owner Nov 30 + Dec 1: search summaries alone never carry a gameplay instruction, however many and however
+    the line is worded; one directly read source (or official / first-hand) is required."""
+    ss = [{"url": f"https://{h}/x", "type": "guide", "checked": "search-summary", "supports": "s"}
+          for h in ("a.com", "b.com", "c.com", "d.com")]
+    c = {"claim": "The first hunt starts at Mount Kalaga", "material": True, "keywords": ["Mount Kalaga"],
+         "wording": "hedged", "evidence": ss}
+    status, _, probs = sources.verdict(c)
+    assert status == "unverified" and any("search summaries" in p for p in probs)
+    ev = sources.evaluate({"claims": [c], "short": [{"text": "Guides say it starts at Mount Kalaga."}]})
+    assert ev["blockers"]                                  # 'Guides say' doesn't make it publishable
+    direct = dict(ss[0], checked="direct")
+    assert sources.verdict(dict(c, evidence=[direct] + ss[1:]))[0] == "confirmed"
+    assert sources.verdict(dict(c, kind="reporting"))[0] == "reported"   # reporting about players/outlets
