@@ -174,3 +174,6 @@ Best Buy and Best Buy Mobile Solutions: not working for the owner; do not invest
 
 ## Impact consolidation (owner, Nov 30: "make existing accounts profitable")
 Impact Trackonomics, Nov 29 (owner): 1 tracked click across Impact, 0 sales, 0 leads, $0. Not attributed to Razer until the click report names the program. The Razer contract isn't in email; the owner reads it in Impact (path in OWNER-TODO 1). Microsoft/Logitech G/Corsair/Lenovo are looked up through the existing Impact login only (no new networks). Research: content/research/2026-11-30/impact-consolidation.md.
+
+## GameStop (Rakuten): APPLICATION_PENDING (owner applied Nov 30, 2026)
+US network, 24-hour referral window. Offer terms and IDs: private Drive record only (public repo). Links stay OFF until approval is confirmed and eligibility, the SKU exclusion list and promotional restrictions are verified, and the owner confirms. Decision email checked read-only daily (12:41 PM ET run). Amazon stays the primary partner (payment info submitted by the owner Nov 30; tax interview status not stated). Product strategy: content/research/2026-11-30/gamestop-strategy.md.

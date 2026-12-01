@@ -12,7 +12,8 @@
    "link_domains": [
     "amazon.com",
     "www.amazon.com"
-   ]
+   ],
+   "payment_info": "submitted (owner, Nov 30); tax interview status not stated, not assumed"
   },
   "razer": {
    "name": "Razer",
@@ -80,14 +81,24 @@
    "enabled": false,
    "joined": false,
    "note": "owner's application attempt Nov 29: applications unavailable. Don't re-apply repeatedly or create extra accounts."
+  },
+  "gamestop": {
+   "name": "GameStop",
+   "network": "Rakuten Advertising",
+   "status": "APPLICATION_PENDING (owner applied Nov 30, 2026)",
+   "enabled": false,
+   "links_allowed": false,
+   "note": "links stay OFF until approval is confirmed AND eligibility, the SKU exclusion list and promotional restrictions are verified, and the owner confirms; offer terms and IDs live only in the private Drive record (public repo); US store only",
+   "link_domains": [],
+   "commission_rate": "in the private record (offer reported by the owner Nov 30; application pending, not an active agreement)"
   }
  },
  "networks": {
   "rakuten": {
    "name": "Rakuten Advertising",
    "publisher_account": "ACTIVE: profile 3 of 4 complete (owner, Nov 30): login activation, channel details, company details and payment method done; remaining onboarding step: partner with an advertiser",
-   "partnered_advertisers": "none (no applications sent)",
-   "pending_applications": "none (Newegg: NOT applied; on hold)",
+   "partnered_advertisers": "none approved yet",
+   "pending_applications": "GameStop: APPLICATION_PENDING (owner applied personally, Nov 30, 2026; decision checked read-only by email daily). Newegg: NOT applied; on hold",
    "note": "an active publisher account does not mean any advertiser approved Vice Replay; no advertiser terms accepted; applying, tax/payment forms and agreements are the owner's decisions",
    "links_allowed": false,
    "tax_verification": "NOT confirmed (owner hasn't reported a completed tax form; don't assume it)"

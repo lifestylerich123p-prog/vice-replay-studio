@@ -29,11 +29,11 @@ after that.
 "Action Required: Connect or Create Your impact.com Account" (inbox + spam). Decide which Impact login it goes to
 **before** you use it: a link can only be undone by Impact support, and if nothing is linked before a brand migrates,
 Impact creates a separate account whose payouts stay there permanently. Linked accounts keep their contracts, and old
-links redirect for at least a year. Last onboarding step (partner with one advertiser) stays your decision: search
-Find Advertisers for "GameStop": **confirmed on Rakuten** (your screenshot, Nov 30: GameStop, Inc., US network, located
-in US, 1 return day = 1-day referral window, not partnered). Next: open **View offer** and read the commission per
-category, exclusions, allowed promotion methods and any state limits; close any Apply pop-up.
-If nothing suitable is listed, staying at 3/4 is fine (no deadline found). Microsoft's US network is conflicting
+links redirect for at least a year. Last onboarding step (partner with one advertiser):
+GameStop: **APPLICATION_PENDING** (you applied Nov 30; offer terms saved in your private Drive record). We check the
+connected Gmail read-only every day at 12:41 PM ET for the decision and tell you when it arrives. Links stay off after
+approval until the SKU exclusion list and promotional rules are read (Rakuten → the GameStop offer → terms/exclusions).
+Microsoft's US network is conflicting
 (Impact or Rakuten): your two dashboards settle it. Details: content/research/2026-11-30/impact-consolidation.md.
 
 ### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
