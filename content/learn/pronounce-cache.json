@@ -756,5 +756,46 @@
   "terms": {
    "online": true
   }
+ },
+ "70ee9f458348aedb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, de noche, solo, desde el capítulo dos.",
+  "heard": "Según las fuentes, de noche, solo, desde el capítulo 2.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "764108232bc032df": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, casi todos los caimanes de GTA seis viven en un pantano. Es este.",
+  "heard": "Según las fuentes, casi todos los caimanes de GTA 6 viven en un pantano, es este.",
+  "match": 0.94,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a7524241079424f2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes los ubican en humedales, así que quédate cerca del agua.",
+  "heard": "Las fuentes los ubican en humedales, así que quédate cerca del agua.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b6f8c0d2236bddd0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las capturas de Rocstar del pantano muestran aerobotes. Usa uno.",
+  "heard": "Las capturas de rockstar del pantano muestran a aerobotes, o sea, uno.",
+  "match": 0.82,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "347ca099a4f20dfa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dato curioso: el primer tráiler de Rocstar mostró uno en la piscina de una casa.",
+  "heard": "Dato curioso, el primer trailer de Rockstar mostró uno en la piscina de una casa.",
+  "match": 1.0,
+  "terms": {
+   "Rockstar": true
+  }
  }
 }
