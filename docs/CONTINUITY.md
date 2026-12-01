@@ -148,6 +148,13 @@ en-length, en-map-zoom, en-benefit-headline, en-tip-after-reveal, en-cta-save-sh
 alongside; es-opening-map-first after es-title-natural. Readout: `python -m studio.expreadout`.
 
 ## 8. End-of-day checkpoint, Mon Nov 30, 2026 (continue from here; don't rebuild)
+* Dec 1 2 PM (owner "MASTER OWNER DIRECTIVE — FULL AUTONOMY AND RESOURCE EFFICIENCY", decision master-autonomy-efficiency,
+  decisions v10): conservation mode at the owner-reported 67% weekly use (content/learn/usage-budget.json; resets Sun Dec 6
+  6 AM; never invent a %). Routine jobs now run in the OPS WORKER session session_01CJRsWQGJvJCLhcnwhfBZM3 (Sonnet):
+  wake-ups, Instagram queue, footage intake, tracker-promo, Spanish director (docs/OPS-JOBS.md, docs/AUTOMATION.md "Ops
+  worker"); notes in content/learn/ops-alerts.jsonl, printed by studio.status in the 1:05 PM report (the one daily
+  report). Stays here: 1:05 PM report + affiliate mail (Gmail only here), 8:20 PM report, 2:04/3:45 AM runs (3:45 AM now
+  books wake-ups on the worker). Review the worker trial Dec 7 (docs/DECEMBER-PLAN.md). What If Arena untouched.
 * Dec 1 afternoon (owner "MAP INTELLIGENCE PHASE 2"): semantic evidence rule live (only quotes that EXPLICITLY state the
   claim count: studio.locintel + studio.sources._seen; labels from independent audits in content/research/2026-12-01/
   semantic-*.jsonl; bundled claims split into atomic ones). All 27 guide-only pins re-verified (research/.../pins/), 19 pin
