@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T14:22",
+ "at": "2026-12-01T18:07",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -31,13 +31,13 @@
   {
    "key": "safehouses",
    "lang": "en",
-   "score": 66,
+   "score": 64,
    "coverage_pct": 85,
-   "rank_value": 56,
+   "rank_value": 54,
    "gate": "READY",
    "factors": {
     "search": 0.45,
-    "freshness": 1.0,
+    "freshness": 0.9,
     "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
@@ -85,13 +85,13 @@
   {
    "key": "safehouses",
    "lang": "es",
-   "score": 88,
+   "score": 82,
    "coverage_pct": 40,
-   "rank_value": 35,
+   "rank_value": 33,
    "gate": "READY",
    "factors": {
     "search": null,
-    "freshness": 1.0,
+    "freshness": 0.9,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
@@ -247,31 +247,13 @@
   {
    "key": "trunk-outfits",
    "lang": "en",
-   "score": 49,
-   "coverage_pct": 85,
+   "score": 64,
+   "coverage_pct": 65,
    "rank_value": 42,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": 0.6,
-    "freshness": 0.0,
-    "history": 0.5,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "lucia-shoes",
-   "lang": "en",
-   "score": 68,
-   "coverage_pct": 60,
-   "rank_value": 41,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.7,
+    "freshness": null,
     "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
@@ -313,6 +295,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "lucia-shoes",
+   "lang": "en",
+   "score": 64,
+   "coverage_pct": 60,
+   "rank_value": 38,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.6,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -461,24 +461,6 @@
    "explore": false
   },
   {
-   "key": "lucia-shoes",
-   "lang": "es",
-   "score": 76,
-   "coverage_pct": 40,
-   "rank_value": 30,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.7,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
    "key": "mask-shops",
    "lang": "es",
    "score": 76,
@@ -529,6 +511,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "lucia-shoes",
+   "lang": "es",
+   "score": 71,
+   "coverage_pct": 40,
+   "rank_value": 28,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.6,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -659,6 +659,420 @@
    "explore": false
   },
   {
+   "key": "dec1-en-1",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-10",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-11",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-2",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status HOLD)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-4",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-6",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-7",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-1",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-2",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-3",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-4",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-5",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-6",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-garages-en",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-site-pins",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY_AFTER_FREEZE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-shipwreck-en-es",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status CANDIDATE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-cards-pawn",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-trading-cards (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-1",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-10",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-11",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-2",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-4",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-5",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "tallaloko-knife",
    "lang": "es",
    "score": 42,
@@ -715,13 +1129,13 @@
   {
    "key": "trunk-outfits",
    "lang": "es",
-   "score": 41,
-   "coverage_pct": 40,
+   "score": 82,
+   "coverage_pct": 20,
    "rank_value": 16,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.0,
+    "freshness": null,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
@@ -794,6 +1208,420 @@
    "factors": {
     "search": null,
     "freshness": 0.1,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-1",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-10",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-11",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-2",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status HOLD)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-4",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-6",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-7",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-1",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-2",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-3",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-4",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-5",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-6",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-vs-gta5-leads (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-garages-en",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-site-pins",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY_AFTER_FREEZE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-shipwreck-en-es",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status CANDIDATE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-cards-pawn",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "COVERED by gta6-trading-cards (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-1",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-10",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-11",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-2",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-4",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": null,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-es-5",
+   "lang": "es",
+   "score": 38,
+   "coverage_pct": 20,
+   "rank_value": 8,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
     "history": null,
     "usefulness": 0.5,
     "competition": null,

@@ -1,15 +1,15 @@
-# System health (2026-12-01 01:34 UTC, `python -m studio.doctor`)
+# System health (2026-12-01 18:07 UTC, `python -m studio.doctor`)
 
+- 🟡 No map Short booked on 2026-12-03 (owner Nov 25: at least one map video a day): move one in from a day with two or more, or make a new "where is X" Short
+- 🟡 Map series numbers out of order (a Short was moved): EN gta6-mod-shops is #11, says #13, EN gta6-ultimate-cars-where is #12, says #14, EN gta6-ufo-where is #13, says #12, EN gta6-white-fox-where is #14, says #10: run `python -m studio.mapseries number`, then re-render with `python -m studio.ship`
 - 🟢 YouTube connection works
-- 🟢 A map Short is booked every day for the next 7 days
-- 🟢 Map series numbers match the schedule
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
-- 🟢 Learner fresh (7 h old)
+- 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (54 posts, 29 followers; 4/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (55 posts, 32 followers; 3/100 posts used today)
 - 🟢 Website is up
-- 🟢 Website check: 281 pages, links/canonical/hreflang/sitemap/affiliate OK
+- 🟢 Website check: 282 pages, links/canonical/hreflang/sitemap/affiliate OK
 - 🟢 Today's daily run is saved on GitHub and merged
-- 🟢 Disk: 21.0 GB free
+- 🟢 Disk: 19.8 GB free
