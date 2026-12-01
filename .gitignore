@@ -44,3 +44,4 @@ content/revenue/*.json
 *credentials*.json
 secrets/
 private/
+.claude/worktrees/
