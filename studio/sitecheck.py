@@ -162,6 +162,9 @@ def _razer_compliance(url, doc):
         href = html.unescape((re.search(r'href="([^"]+)"', tag) or [None, ""])[1])
         if href not in approved:
             out.append(f"Razer link on {url} isn't an Impact-generated URL we recorded: {href[:80]}")
+    for a in re.findall(r'(?s)<a\s[^>]*data-merchant="razer"[^>]*>(.*?)</a>', doc):  # Razer policy: never "official"
+        if re.search(r"(?i)\boficial|\bofficial", re.sub(r"<[^>]+>", " ", a)):
+            out.append(f"Razer link text on {url} uses 'official' (Razer policy: no language that suggests representing Razer)")
     text = re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", doc))
     bad = RAZER_FORBIDDEN.search(text)
     if bad:

@@ -7,22 +7,14 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 
 ## Do first (time-limited first, then traffic and revenue)
 
-### 1. Razer + Impact + Rakuten: three checks left before Razer links can switch on (10 min)
-**Impact website ownership verification (Dec 1):** the tag you sent is live in vicereplay.com's homepage <head> (plain HTML, next to the earlier Impact tag, which stays). In Impact, press **Verify** for vicereplay.com, then tell the main chat the result. Every build keeps the tag (site/site-verification.json; the site check fails if it goes missing). Razer links stay off until 1a-1c below are done.
-**Razer: contract ACTIVE and terms reviewed by you (Nov 30), done ✅.** You authorized conditional activation on the
-gear pages. Links switch on automatically only when these three remaining checks are marked done (tell the main chat
-"done: 1a/1b/1c" with what you saw). If one can't be confirmed, those links stay off:
-- **1a. Website allowed:** Impact → Settings → Media Properties shows vicereplay.com **Connected**, and Razer's
-  contract/brand profile allows content websites.
-- **1b. Florida/US:** Razer's brand profile ("Where we service") or contract shows no exclusion for a Florida publisher;
-  the store is Razer's US store.
-- **1c. Stand-down policy:** read the full policy in the contract/brand resources (we run no browser extensions,
-  toolbars or coupon tools).
-- **For each product link (later, 1 min each):** Impact → Create a Link for the product page + check it isn't on the
-  ineligible-SKU list. Product shortlist: content/research/2026-11-30/razer-recommendations.md. Website only: no Razer
-  links on YouTube, Instagram or TikTok.
-Still open from before: Finance (Tax Documents, bank, 2FA, phone, USD); the Nov 29 click report (1 click across Impact,
-not attributed to Razer); the older second Impact login (To Do "Publisher Applied", balance $0; keep/link/close is your call).
+### 1. Razer (done) + Impact finance + Rakuten
+**Razer: DONE ✅ (Dec 1).** vicereplay.com verified in Impact; Razer text links are live on /gear/ and /es/equipo/
+(website only). Razer's program policy and Impact's stand-down policy were read: nothing restricts a content website or a
+Florida publisher, and stand-down applies only to extensions/toolbars, which we don't use. The gate switches the links off
+by itself if the contract expires, a notice arrives or it isn't re-checked within 35 days (we'll remind you).
+Optional, only if you want product pages instead of the store home page: Impact → Create a Link for the Wolverine V3 Pro,
+Quick Charging Stand for PS5 and BlackShark V3 Pro (PlayStation) pages, and check them against the ineligible-SKU list.
+Still open in Impact (from before): Finance (Tax Documents, bank, 2FA, phone, USD); the older second login (keep/link/close).
 
 **Rakuten (profile 3/4; tax form not confirmed).** Rakuten is moving publishers to impact.com. Watch for the email
 "Action Required: Connect or Create Your impact.com Account" (inbox + spam). Decide which Impact login it goes to
@@ -107,7 +99,7 @@ docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 |---|---|---|
 | 14 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
 | 15 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
-| 16 | Razer terms | Reviewed by you Nov 30 ✅ (terms in your private record). Remaining: item 1a-1c |
+| 16 | Razer terms | Done ✅ (reviewed Nov 30; links live Dec 1) |
 | 17 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
 | 18 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 

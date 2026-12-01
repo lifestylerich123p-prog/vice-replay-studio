@@ -161,12 +161,12 @@ class MerchantFlag(unittest.TestCase):
         bare = self.RAZER.replace('rel="sponsored noopener noreferrer"', 'rel="noopener"')
         self.assertIn('without rel="sponsored"', self.run_check(self.GENERAL + bare, self.razer(True)))
 
-    def test_real_config_keeps_razer_off(self):
+    def test_real_razer_config_is_gated_and_private(self):
+        # Dec 1: Razer may be switched on; links still render only while studio.affiliate.razer_gate passes (tested in
+        # tests/test_razer_compliance.py), so a stale or expired contract turns them off without breaking releases.
         cfg = json.loads((Path(__file__).resolve().parent.parent / "site" / "affiliates.json").read_text())["merchants"]
-        self.assertFalse(cfg["razer"]["enabled"], "Razer must stay off until the owner verifies the Impact contract")
         self.assertNotRegex(str(cfg["razer"]["commission_rate"]), r"\d\s*%")  # no rates in the public repo (private record)
-        from studio import affiliate
-        self.assertFalse(affiliate.razer_gate(cfg["razer"])[0], "activation gate must be closed until the checks pass")
+        self.assertEqual(cfg["razer"]["channels"], ["website"])
         self.assertEqual(cfg["razer"]["tracking_url"], "https://razer.a9yw.net/xJgQa1")
 
     def test_unapproved_network_link_is_a_problem(self):

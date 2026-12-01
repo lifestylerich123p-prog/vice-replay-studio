@@ -32,10 +32,13 @@ class Gate(unittest.TestCase):
     def test_complete_configuration_passes(self):
         self.assertEqual(gate(), (True, []))
 
-    def test_real_config_is_closed_today(self):
-        ok, why = affiliate.razer_gate()
-        self.assertFalse(ok)
-        self.assertTrue(why)
+    def test_real_config_has_evidence_for_every_check(self):
+        info = affiliate.merchants()["razer"]
+        for k in affiliate.RAZER_REQUIRED_CHECKS:  # Dec 1: each check records how it was verified
+            e = info["verification"][k]
+            if e.get("ok"):
+                self.assertTrue(e.get("how") and e.get("date"), k)
+        self.assertEqual(info["channels"], ["website"])
 
     def test_each_missing_condition_closes_it(self):
         c = copy.deepcopy(GOOD["contract"])

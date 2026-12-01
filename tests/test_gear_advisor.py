@@ -34,7 +34,10 @@ class GearAdvisorData(unittest.TestCase):
                 self.assertIn(m["merchant"], M)
                 if m["merchant"] == "amazon":
                     self.assertTrue(m.get("query"))
-        self.assertFalse(M["razer"]["enabled"])
+        for c in D["categories"]:  # Razer policy: never "official" in Razer link text
+            for m in c["merchants"]:
+                if m["merchant"] == "razer":
+                    self.assertNotRegex(m["label_en"] + m["label_es"], r"(?i)oficial|official")
 
     def test_no_invented_prices_or_gta6_size(self):
         text = json.dumps(D, ensure_ascii=False)
