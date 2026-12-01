@@ -1,0 +1,222 @@
+{
+ "id": "loc-c13",
+ "kind": "candidate",
+ "name_en": "Vice Vinyl",
+ "name_es": "Taller Vice Vinyl (envinilados y liveries)",
+ "category": "vehicle mod shop (vinyl wraps and liveries)",
+ "priority": "A",
+ "district": "south of Stockyard, near the edge of Bayside (Game8); Vice City",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics for the specialty vehicle type (GTABase, PowerPyx and Game8 agree on the specialty).",
+ "facts": [
+  {
+   "fact": "Vice Vinyl exists as a vehicle mod shop in GTA 6.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#7 Vice Vinyl Vice City Mod shop known for its custom wraps and liveries",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Vice Vinyl (Vinyl Custom Wraps)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Vinyl wraps named; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Vice Vinyl Specialty: Vinyl Location Details: Located south of Stockyard, near the edge of Bayside",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Specialty only; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact name: Vice Vinyl.",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#7 Vice Vinyl Vice City Mod shop known for its custom wraps and liveries",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Vice Vinyl (Vinyl Custom Wraps)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Vice Vinyl Specialty: Vinyl Location Details: Located south of Stockyard, near the edge of Bayside",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Category and specialty: vehicle mod shop (vinyl wraps and liveries).",
+   "axis": "category",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#7 Vice Vinyl Vice City Mod shop known for its custom wraps and liveries",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Vice Vinyl (Vinyl Custom Wraps)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Vinyl wraps named; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Broad area: Vice City / Vice-Dale County.",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#7 Vice Vinyl Vice City Mod shop known for its custom wraps and liveries",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Vice Vinyl (Vinyl Custom Wraps)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "District-level description: south of Stockyard, near the edge of Bayside (Game8).",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Vice Vinyl Specialty: Vinyl Location Details: Located south of Stockyard, near the edge of Bayside",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact coordinates (street or landmark).",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices and parts menu: no source read quotes them.",
+  "Street/landmark: not given.",
+  "Only Game8 gives a district-level description (south of Stockyard, near Bayside); GTABase says only Vice City and PowerPyx only Vice-Dale County, so the district is single-source."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "Ultimate Edition not required per sources read; no unlock stated.",
+ "time_dependent": false,
+ "content_potential": {
+  "short_en": "GTA 6 mod shop location: Vice Vinyl (south of Stockyard, near the edge of Bayside)",
+  "short_es": "Dónde está Vice Vinyl en GTA 6",
+  "notes": "Map-series candidate; area only, needs a gameplay screenshot of the exact spot before a numbered pin."
+ },
+ "gameplay_test": "Visit the branch, screenshot the shop sign, the street and the map pin; note the nearest cross street.",
+ "checked": "2026-12-01"
+}

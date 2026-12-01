@@ -229,7 +229,7 @@
  "claims": [
   {
    "claim": "The GTA 6 UFO event appears on country roads east of Port Gellhorn, Kelly County (near the Starlet Motel)",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "Port Gellhorn"
@@ -274,7 +274,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "03e89b9a448208d7"
-     }
+     },
+     "support": "partial",
+     "support_why": "East of Port Gellhorn roads; Starlet Motel absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
@@ -289,7 +292,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1505638fb04f2f16"
-     }
+     },
+     "support": "partial",
+     "support_why": "Roads east of Port Gellhorn; Kelly County, motel absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
@@ -304,7 +310,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "0540c81eafd3f986"
-     }
+     },
+     "support": "partial",
+     "support_why": "East of Port Gellhorn, Kelly County; country roads/motel absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
@@ -319,7 +328,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "201a67380e5c32c3"
-     }
+     },
+     "support": "partial",
+     "support_why": "Northwest of Starlet Motel; not east of Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639367",
@@ -334,7 +346,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc2c7962482b1ac0"
-     }
+     },
+     "support": "partial",
+     "support_why": "Northwest of Starlet Motel; not east of Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
@@ -349,7 +364,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5f4fab041e61a441"
-     }
+     },
+     "support": "partial",
+     "support_why": "Northwest of motel after 2 PM; location differs.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
@@ -364,7 +382,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a95bb74afa4438ba"
-     }
+     },
+     "support": "partial",
+     "support_why": "West of Starlet Motel; not east of Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
@@ -379,7 +400,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f1da181f6e5b7c6f"
-     }
+     },
+     "support": "context",
+     "support_why": "Motel in Port Gellhorn; UFO not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -387,11 +411,13 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-ufo-where.json",
     "conflicts": "(1) Direction from the motel: north-west (PowerPyx, Game8, Dexerto) vs west (GTABase stat-boost page). (2) Fixed spot vs several: PowerPyx/Game8/Dexerto give one spot near the Starlet Motel; GTABase mission page says 'several spots, all of them in Kelly County'; VGC says 'a large variety of locations around Leonida'; PC Gamer says 'a number of locations'. The Short's wording ('according to guides... country roads east of Port Gellhorn, in Kelly County') fits all of them."
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
   },
   {
    "claim": "It happens late at night, when you're alone, from Chapter 2",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "2 AM",
@@ -439,7 +465,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "201a67380e5c32c3"
-     }
+     },
+     "support": "partial",
+     "support_why": "Night after 2 AM; alone and Chapter 2 absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639367",
@@ -454,7 +483,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc2c7962482b1ac0"
-     }
+     },
+     "support": "partial",
+     "support_why": "After 2AM only; alone, Chapter 2 absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
@@ -469,7 +501,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1505638fb04f2f16"
-     }
+     },
+     "support": "partial",
+     "support_why": "Night after 10 PM; alone and Chapter 2 absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
@@ -484,7 +519,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a95bb74afa4438ba"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
@@ -499,7 +537,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5f4fab041e61a441"
-     }
+     },
+     "support": "contradicts",
+     "support_why": "Says after 2 PM, not late at night.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
@@ -514,7 +555,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "03e89b9a448208d7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Night, Chapter 2; alone not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -524,7 +568,9 @@
     "conflicts": "START TIME: PowerPyx 'after 2:00 AM' and Game8 'after 2AM' vs GTABase 'after 10 PM' (mission page) and 'from midnight' (its stat-boost page), and Dexerto 'after 2 PM' (no night wording on Dexerto's page). VGC and PC Gamer say only 'at night'. ALONE: PowerPyx, Dexerto, GTABase agree. CHAPTER 2: Dexerto, VGC, GTABase agree.",
     "audit_verdict": "conflicting",
     "rejudged": "start hour conflicts (2 AM / 10 PM / midnight); the line now says only 'late at night', which every direct source supports"
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=1"
   },
   {
    "claim": "The sign is an abandoned car with flashing lights",
@@ -566,7 +612,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc2c7962482b1ac0"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
@@ -581,7 +630,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5f4fab041e61a441"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
@@ -596,7 +648,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "03e89b9a448208d7"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
@@ -611,7 +666,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a95bb74afa4438ba"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
@@ -626,7 +684,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "201a67380e5c32c3"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -676,7 +737,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "201a67380e5c32c3"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
@@ -691,7 +755,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "03e89b9a448208d7"
-     }
+     },
+     "support": "partial",
+     "support_why": "No guaranteed spawn; nightly frequency implied.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
@@ -706,7 +773,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a95bb74afa4438ba"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -734,7 +804,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "201a67380e5c32c3"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
@@ -749,7 +822,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "03e89b9a448208d7"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
@@ -764,7 +840,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1505638fb04f2f16"
-     }
+     },
+     "support": "partial",
+     "support_why": "Mystery start described; UFO not named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -773,6 +852,497 @@
     "file": "content/research/2026-12-01/audit/gta6-ufo-where.json",
     "conflicts": null
    }
+  },
+  {
+   "claim": "The UFO event happens in Kelly County",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "it can spawn in a number of locations. For me, it was a little ways east of Port Gellhorn in Kelly County.",
+     "quote": "it can spawn in a number of locations. For me, it was a little ways east of Port Gellhorn in Kelly County.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0540c81eafd3f986"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "quote": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "201a67380e5c32c3"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "quote": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dc2c7962482b1ac0"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "quote": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a95bb74afa4438ba"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It appears on roads east of Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "A good place to start looking is the quiet roads to the East of Port Gellhorn and North Kelly County.",
+     "quote": "A good place to start looking is the quiet roads to the East of Port Gellhorn and North Kelly County.",
+     "publisher": "VGC (1981 Media)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "03e89b9a448208d7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "the woods of central Gellhorn and the roads east of Port Gellhorn",
+     "quote": "the woods of central Gellhorn and the roads east of Port Gellhorn",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1505638fb04f2f16"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "it can spawn in a number of locations. For me, it was a little ways east of Port Gellhorn in Kelly County.",
+     "quote": "it can spawn in a number of locations. For me, it was a little ways east of Port Gellhorn in Kelly County.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0540c81eafd3f986"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It appears near the Starlet Motel (guides say north-west/west of it)",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "quote": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "201a67380e5c32c3"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "quote": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dc2c7962482b1ac0"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "quote": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5f4fab041e61a441"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "quote": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a95bb74afa4438ba"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The Starlet Motel is in Port Gellhorn, Kelly County",
+   "material": false,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
+     "type": "guide",
+     "published": "2025-10-16",
+     "checked": "direct",
+     "supports": "It's a Hotel located in Port Gellhorn, Kelly County",
+     "quote": "It's a Hotel located in Port Gellhorn, Kelly County",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f1da181f6e5b7c6f"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim | not stated: the motel's town isn't stated in the narration"
+  },
+  {
+   "claim": "The UFO happens only at night",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "quote": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "201a67380e5c32c3"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "quote": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dc2c7962482b1ac0"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "It only spawns at night, after 10 PM , and it can turn up in several spots, all of them in Kelly County",
+     "quote": "It only spawns at night, after 10 PM , and it can turn up in several spots, all of them in Kelly County",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1505638fb04f2f16"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "quote": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a95bb74afa4438ba"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "quote": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "publisher": "VGC (1981 Media)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "03e89b9a448208d7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "quote": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5f4fab041e61a441"
+     },
+     "support": "contradicts",
+     "support_why": "Says after 2 PM, not late at night.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "You must be alone",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "quote": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a95bb74afa4438ba"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "quote": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5f4fab041e61a441"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You have to come solo. It’s slightly random and not a guaranteed spawn.",
+     "quote": "You have to come solo. It’s slightly random and not a guaranteed spawn.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "201a67380e5c32c3"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Possible from Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "quote": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a95bb74afa4438ba"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "quote": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "publisher": "VGC (1981 Media)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "03e89b9a448208d7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
   }
  ]
 }

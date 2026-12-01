@@ -28,7 +28,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "41353fabd65d9a6d"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
@@ -36,13 +37,16 @@
      "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
      "published": "2026-11-29 (page: last updated)",
      "quote": "#18 Pearl House Friseursalon Port Gellhorn Das Beste, was Port Gellhorn zu bieten hat: ein Salon für unkomplizierte, fransige Haarschnitte. Stil: Unisex",
-     "support": "explicit",
+     "support": "partial",
      "quality": "guide-text",
      "note": "German-language page",
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_helper": "explicit",
+     "support_why": "Translated German name differs from claim name",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -62,7 +66,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371146",
@@ -76,7 +81,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "41353fabd65d9a6d"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -102,7 +108,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   }

@@ -24,7 +24,7 @@
  "short_description": "Bought GTA 6's Ultimate Edition? When the bonus rides unlock: the '67 Dominator Buggy from Chapter 2 (guides disagree on the exact garage, so we don't pin it); the Squalo speedboat on a Washington Beach canal from Chapter 4 (Map index → Personal); the '95 Grotti Cheetah in a garage on Tequesta Retreat, Chapter 5. No story spoilers.\n\n📍 Map Spot #12 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 1): PowerPyx, GamesRadar, GTABase.",
  "short_es": {
   "title": "GTA 6 Ultimate: dónde están tus CARROS de regalo 🏎️ #GTA6 #Shorts",
-  "description": "Cuándo se desbloquean los carros de la Ultimate Edition de GTA 6: el Dominator Buggy desde el capítulo 2 (las guías no coinciden en el garaje exacto), la lancha Squalo en un canal de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: PowerPyx, GamesRadar, GTABase.",
+  "description": "Cuándo se desbloquean los carros de la Ultimate Edition de GTA 6: el Dominator Buggy desde el capítulo 2 (en el Paradise Garage de Watson Bay), la lancha Squalo en un canal de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: PowerPyx, GamesRadar, GTABase.",
   "tags": [
    "GTA 6 Ultimate Edition",
    "GTA 6 Grotti Cheetah",
@@ -228,7 +228,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc1c27afa27a941f"
-     }
+     },
+     "support": "context",
+     "support_why": "Garage with buggy; Chapter 2 unlock absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
@@ -242,7 +245,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92a1df5a03f44013"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
@@ -257,7 +263,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "96ad113a836efa10"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -293,7 +302,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92a1df5a03f44013"
-     }
+     },
+     "support": "partial",
+     "support_why": "Boat in canal south of Washington Beach; Chapter 4 absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -324,7 +336,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc1c27afa27a941f"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638292",
@@ -339,7 +354,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "66cdca5cda230f1c"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -383,7 +401,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92a1df5a03f44013"
-     }
+     },
+     "support": "partial",
+     "support_why": "Chapter 5 Pegassi garage; Tequesta Retreat absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -406,7 +427,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "96ad113a836efa10"
-     }
+     },
+     "support": "partial",
+     "support_why": "Tequesta Retreat garage; Chapter 5 absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -421,7 +445,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -449,7 +476,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "aa8da6beaac5e902"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
@@ -464,7 +494,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4c4bb6d9edda186b"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

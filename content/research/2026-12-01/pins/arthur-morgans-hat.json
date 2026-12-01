@@ -1,0 +1,217 @@
+{
+ "name_en": "Arthur Morgan's hat (Genuine Cowboy Hat)",
+ "name_es": "El sombrero de Arthur Morgan",
+ "category": "eggs",
+ "priority": "medium",
+ "district": "Port Gellhorn (southern edge)",
+ "region": "Port Gellhorn",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "In-game 'Genuine Cowboy Hat' that matches Arthur Morgan's RDR2 hat, bought at a yard sale",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639186",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21 01:32:17 -0500",
+     "quote": "The hat is named Genuine Cowboy Hat in the game, but it looks exactly like the hat of Arthur Morgan from Red Dead Redemption 2",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hat name only; no yard sale or Arthur match fully",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T14:44:15+00:00",
+     "quote": "only obliquely refers to it as the Genuine Cowboy Hat",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hat name only; no yard sale or Arthur match fully",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
+     "publisher": "PC Gamer",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T17:05:50+00:00",
+     "quote": "It's called a \"Genuine Cowboy Hat\"",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hat name only; no yard sale or Arthur match fully",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Yard sale in the south of Port Gellhorn",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T14:44:15+00:00",
+     "quote": "you need to go to a yard sale in the South of Port Gellhorn",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T17:59:43.616Z",
+     "quote": "Find the yard sale at the southern end of Port Gellhorn",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T19:36:38+00:00",
+     "quote": "on the Southern edge of Port Gellhorn",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Southern edge of Port Gellhorn; no yard sale named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact spot: blue house with US flag / south of Moses' chop shop / west of Buck's Pawn Shop",
+   "axis": "coordinates",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T17:59:43.616Z",
+     "quote": "it's at a blue house with the US flag out front",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled exact-spot claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T19:36:38+00:00",
+     "quote": "a short distance South of Moses",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled exact-spot claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639186",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21 01:32:17 -0500",
+     "quote": "yard sale west of Buck's Pawn Shop in Port Gellhorn",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled exact-spot claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Available from Chapter 2",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T17:59:43.616Z",
+     "quote": "after reaching Chapter 2",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T19:36:38+00:00",
+     "quote": "The yard sale is available from Chapter 2 or later",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Price differs by guide ($5 vs $35)",
+   "axis": "price",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
+     "publisher": "PC Gamer",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T17:05:50+00:00",
+     "quote": "it only cost $5",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Gives one price only, not the discrepancy",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T19:36:38+00:00",
+     "quote": "You can buy it for just $35",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Gives one price only, not the discrepancy",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Price: PC Gamer $5 (Game8 relay article also $5, Orchard Avenue) vs VGC $35",
+  "Landmark: Dexerto blue house, VGC south of Moses' chop shop, Game8 west of Buck's Pawn Shop"
+ ],
+ "left_out": [
+  "TheGamer (not readable)"
+ ],
+ "spoiler_risk": "low (Chapter 2 only, no plot)",
+ "unlock": "Chapter 2 (Dexerto, VGC)",
+ "time_dependent": true,
+ "content_potential": "medium",
+ "gameplay_test": "needed (VGC says daytime only)",
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate"
+ },
+ "kind": "pin",
+ "pin_id": "arthur-morgans-hat",
+ "id": "arthur-morgans-hat",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 13
+}

@@ -168,7 +168,7 @@
  "claims": [
   {
    "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "Southwind"
@@ -188,7 +188,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3dc585ada950eaf5"
-     }
+     },
+     "support": "partial",
+     "support_why": "Helicopter at dock; Southwind not named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
@@ -219,7 +222,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "620c0369a551193c"
-     }
+     },
+     "support": "partial",
+     "support_why": "Southwind coast helipad; not a dock or early helicopter.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -227,11 +233,13 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-early-helicopter.json",
     "conflicts": null
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
   },
   {
    "claim": "The helicopter is at a helipad on the Southwind coast",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "Sherwin",
@@ -252,7 +260,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3dc585ada950eaf5"
-     }
+     },
+     "support": "context",
+     "support_why": "Parking lot landmarks; Southwind not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
@@ -270,7 +281,115 @@
     "conflicts": null,
     "audit_verdict": "single-source",
     "rejudged": "Game8 ('Located on the coast in the Southwind area') + PC Gamer; the sign directions were PC Gamer alone and are dropped"
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=1"
+  },
+  {
+   "claim": "A Buckingham Maverick helicopter sits at a dock (PC Gamer's parking-lot route)",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "type": "news",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "first helicopter in Southwind",
+     "copies": null,
+     "quote": "look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3dc585ada950eaf5"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The location is in the Southwind area on the coast",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638692",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
+     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "620c0369a551193c"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The dock helicopter and Southwind are the same spot",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It is far southwest / early and easy",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "A helipad is on the Southwind coast",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638692",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
+     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "620c0369a551193c"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
   }
  ]
 }

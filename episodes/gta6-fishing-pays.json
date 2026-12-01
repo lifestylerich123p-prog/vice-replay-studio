@@ -228,7 +228,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1185195b9f5f72e4"
-     }
+     },
+     "support": "partial",
+     "support_why": "Catch and release; no statement about earning money.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/side-missions/gta-6/fishing",
@@ -243,7 +246,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1c0ba9f457945df8"
-     }
+     },
+     "support": "partial",
+     "support_why": "Catch and release; no money statement.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-fishing-guide-how-to-unlock-cals-challenge-all-35-fish-and-the-related-trophies/",
@@ -258,7 +264,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "43c16fe7001cd053"
-     }
+     },
+     "support": "partial",
+     "support_why": "Catch and release attributed to others; no money.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-fishing-how-to-start-cast-reel/",
@@ -273,7 +282,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3d1ed150d3682525"
-     }
+     },
+     "support": "partial",
+     "support_why": "Fish returned; no money statement.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -307,7 +319,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4a2308ccc4cc347e"
-     }
+     },
+     "support": "context",
+     "support_why": "Tackle shop sells lures; not rods on pier.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
@@ -330,7 +345,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "0b7ebc72ac4e4b99"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
@@ -345,7 +363,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1185195b9f5f72e4"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

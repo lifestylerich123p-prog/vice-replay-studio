@@ -190,7 +190,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f7babf1a4f0ce3f3"
-     }
+     },
+     "support": "partial",
+     "support_why": "Skunk Ape in Grassrivers; giant crab and Gullet Marsh absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
@@ -203,7 +206,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "909217435045a246"
-     }
+     },
+     "support": "partial",
+     "support_why": "Giant crab in swamp facility; Gullet Marsh and Skunk Ape absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ]
   }

@@ -1,0 +1,308 @@
+{
+ "name_en": "Unique Panther (purple, Bret target)",
+ "name_es": "Pantera única (morada, objetivo de Bret)",
+ "category": "legendary / unique animal",
+ "priority": "high",
+ "district": "Belpoint Island",
+ "region": "west of Capri, Vice City coast",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "Bret Deck 13 / standalone clue: hunt with SM-69, photo to Bret",
+ "facts": [
+  {
+   "fact": "A unique (legendary) panther exists as one of Bret's targets",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "Bret first wants the Unique Panther (around $15,000)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-27T19:00:19+00:00",
+     "quote": "Target Deck #13: Snapmatic Panther Reward: $15,000~ Required Animals: Unique Panther",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks )",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "In-game name: Unique Panther (purple). The \"Leonida Black Panther\" is a different, rare animal",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-panther/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-26T17:54:51.341Z",
+     "quote": "This uncanny, purple-furred panther resembles a saber-toothed ancestor",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Purple/black panther descriptions; naming distinction not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "This Unique Panther is purple",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Purple/black panther descriptions; naming distinction not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-23T00:06:40Z",
+     "quote": "A rare variant of the more common Leonida panther with a darker, spotted coat.",
+     "support": "context",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Rare variant of Leonida panther; unclear which animal",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "Deck 5: Black Fur and Predator Glands",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Purple/black panther descriptions; naming distinction not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Belpoint Island, west of Capri",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "The island can be found to the West of Capri.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "West of Capri; Belpoint Island not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-27T19:00:19+00:00",
+     "quote": "It is located on Belpoint Island, which is on the west side of the map directly west of Capri.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "which lives on Belpoint Island , west of Capri",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Main road through the middle of the island; or south edge to north shack",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "you can run along the main road running down the middle of the island",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "One of the two routes only",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "the edge of the grindset retreat on the South side of the island",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "One of the two routes only",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Deck 13 after earlier decks; clue text from Bret; reach by boat or helicopter",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Bret mentioned it has been seen stalking on Belpoint Island.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled deck/clue/travel claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "Get there by boat or helicopter",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled deck/clue/travel claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Hunt with SM-69, hostile, photo to Bret; reward about $15,000",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "take it down with a headshot from the SM-69",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled hunt claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-27T19:00:19+00:00",
+     "quote": "Reward: $15,000~",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled hunt claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Regular black panther (Leonida Black Panther, Deck 5) best spot Grassrivers, not Belpoint",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-23T00:06:40Z",
+     "quote": "The best spot is Grassrivers.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Black panther spot without Belpoint contrast; fragmentary",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "Leonida Black Panther : there's usually just one, in the most densely wooded part of the zone.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Black panther spot without Belpoint contrast; fragmentary",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Naming only: \"black panther\" (Leonida Black Panther, rare variant, Bret Deck 5, heatmap Grassrivers) vs \"Unique Panther\" (purple, Deck 13, Belpoint Island). Sources agree these are two separate animals; the pin id/name mixed them. No source puts the black panther on Belpoint, and none says the unique one is black."
+ ],
+ "left_out": [
+  "Price range PowerPyx standalone page $8,600-$15,000 (single source); only the ~$15,000 deck reward is double-sourced."
+ ],
+ "spoiler_risk": "low",
+ "unlock": "Chapter 2 Veteran Hunted, then Bret target decks",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"not the rarer black panther\" has no explicit source (sources say the black panther and the Unique Panther are separate animals; GTABase tags the black one Rare). Belpoint Island west of Capri, purple, Bret target and about $15,000 are all explicit (VGC, PowerPyx, GTABase).",
+  "es": "unsupported-detail: \"no la pantera negra (más rara)\" sin fuente explícita; el resto (Belpoint Island, morada, Bret, 15.000 $) está confirmado por VGC, PowerPyx y GTABase.",
+  "proposed_en": "Belpoint Island, just west of Capri: the purple Unique Panther, a separate animal from the regular Leonida Black Panther. One of Bret's hunting targets; guides list about $15,000. Take it from range with the SM-69.",
+  "proposed_es": "Belpoint Island, justo al oeste de Capri: la pantera única morada, un animal distinto de la pantera negra de Leonida. Es uno de los encargos de caza de Bret; las guías dicen unos 15.000 $. Cázala de lejos con el SM-69."
+ },
+ "content_potential": "high",
+ "gameplay_test": "optional",
+ "kind": "pin",
+ "pin_id": "black-panther-legendary-animal",
+ "id": "black-panther-legendary-animal",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 18
+}

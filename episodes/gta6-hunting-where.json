@@ -209,7 +209,7 @@
  "claims": [
   {
    "claim": "Bret's first hunt (Veteran Hunted) starts in the far north of Lummox County near Mount Kalaga",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "starts at Mount Kalaga",
@@ -238,7 +238,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a236a1bcc213bc87"
-     }
+     },
+     "support": "partial",
+     "support_why": "Far north Lummox County; no Mount Kalaga or mission name.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
@@ -269,7 +272,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "43e9bb5e16fa626e"
-     }
+     },
+     "support": "partial",
+     "support_why": "Lummox near Mount Kalaga; 'far north' and mission name absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
@@ -284,7 +290,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8d9131917bde03c7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Lummox County hunts; no start point details.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -292,11 +301,13 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
     "conflicts": "No conflict, but 'far north OF Lummox County' slightly misreads the sources: PowerPyx says the mission is 'in the very north, in Lummox County' (north of the map), GTABase 'his Killtelligence Provisions cabin in northern Lummox County', Game8 'Bret Vogel's house in Dawson Dam, Lummox County'."
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
   },
   {
    "claim": "Bret texts Jason in Chapter 2 (after Coffee Break); Jason only, alone",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "texts Jason",
@@ -325,7 +336,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a236a1bcc213bc87"
-     }
+     },
+     "support": "partial",
+     "support_why": "Text after Coffee Break Chapter 2; Jason-only alone not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
@@ -348,7 +362,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "43e9bb5e16fa626e"
-     }
+     },
+     "support": "partial",
+     "support_why": "Jason only, without Lucia; text and chapter absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
@@ -363,7 +380,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8d9131917bde03c7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Chapter 2, Jason only; no text or Coffee Break.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -371,7 +391,9 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
     "conflicts": null
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=1"
   },
   {
    "claim": "Hunting pays: Bret buys the animals you hunt (script line 4, 'Hunting pays.')",
@@ -391,7 +413,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8d9131917bde03c7"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/641445",
@@ -406,7 +431,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bea78d00d78c6370"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
@@ -421,7 +449,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f910bbf8b897df8e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -430,6 +461,351 @@
     "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
     "conflicts": null
    }
+  },
+  {
+   "claim": "Bret's hunting missions are in Lummox County",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Veteran Hunted near Mount Kalaga",
+     "copies": null,
+     "quote": "The mission then gets marked on the map in the very north, in Lummox County.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "quote": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "quote": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The marker is in the very north",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Veteran Hunted near Mount Kalaga",
+     "copies": null,
+     "quote": "The mission then gets marked on the map in the very north, in Lummox County.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It is near Mount Kalaga",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "quote": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The first hunt is called Veteran Hunted",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It happens in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Bret's text after Coffee Break",
+     "copies": null,
+     "quote": "At some point after Chapter 2 “ Coffee Break “, while accumulating $15,000 for “ Prepare for Vice City “, Jason will get a text message from Bret Vogel that marks this on the map.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "quote": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "quote": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "It follows the mission Coffee Break",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Bret's text after Coffee Break",
+     "copies": null,
+     "quote": "At some point after Chapter 2 “ Coffee Break “, while accumulating $15,000 for “ Prepare for Vice City “, Jason will get a text message from Bret Vogel that marks this on the map.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "quote": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Bret contacts Jason by text",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Bret's text after Coffee Break",
+     "copies": null,
+     "quote": "At some point after Chapter 2 “ Coffee Break “, while accumulating $15,000 for “ Prepare for Vice City “, Jason will get a text message from Bret Vogel that marks this on the map.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "The missions are Jason only",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "quote": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "quote": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Go without Lucia",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "quote": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
   }
  ]
 }

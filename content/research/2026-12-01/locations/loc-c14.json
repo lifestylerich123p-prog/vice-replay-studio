@@ -1,0 +1,237 @@
+{
+ "id": "loc-c14",
+ "kind": "candidate",
+ "name_en": "Stockyard Speedshop",
+ "name_es": "Taller Stockyard Speedshop (hot rods)",
+ "category": "vehicle mod shop (hot rods)",
+ "priority": "A",
+ "district": "north of Stockyard, near the edge of Decor District (Game8); Vice City",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics for the specialty vehicle type (GTABase, PowerPyx and Game8 agree on the specialty).",
+ "facts": [
+  {
+   "fact": "Stockyard Speedshop exists as a vehicle mod shop in GTA 6.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#11 Stockyard Speedshop Vice City Mod shop offering a range of custom parts and old-school cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #9 – Stockyard Speedshop (Hot Rods)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Name/specialty only; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Stockyard Speedshop Specialty: Hot Rods Location Details: Located north of Stockyard, near the edge of Decor District",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Name/specialty only; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact name: Stockyard Speedshop.",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#11 Stockyard Speedshop Vice City Mod shop offering a range of custom parts and old-school cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #9 – Stockyard Speedshop (Hot Rods)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Stockyard Speedshop Specialty: Hot Rods Location Details: Located north of Stockyard, near the edge of Decor District",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Category and specialty: vehicle mod shop (hot rods).",
+   "axis": "category",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#11 Stockyard Speedshop Vice City Mod shop offering a range of custom parts and old-school cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Custom parts, not hot rods",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #9 – Stockyard Speedshop (Hot Rods)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hot rods noted; mod shop not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Broad area: Vice City / Vice-Dale County.",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-11-22",
+     "quote": "#11 Stockyard Speedshop Vice City Mod shop offering a range of custom parts and old-school cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #9 – Stockyard Speedshop (Hot Rods)",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "District-level description: north of Stockyard, near the edge of Decor District (Game8).",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-20",
+     "quote": "Stockyard Speedshop Specialty: Hot Rods Location Details: Located north of Stockyard, near the edge of Decor District",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact coordinates (street or landmark).",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-12-01",
+     "quote": "in the building between Lot6 bar and Stockyard Speedshop Rentals",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices and parts menu: no source read quotes them.",
+  "Street/landmark: not given.",
+  "Game8 describes it north of Stockyard near Decor District; PowerPyx's magazine guide mentions a \"Stockyard Speedshop Rentals\" in Stockyard (related name, not stated to be this shop). GTABase says only Vice City."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "Ultimate Edition not required per sources read; no unlock stated.",
+ "time_dependent": false,
+ "content_potential": {
+  "short_en": "GTA 6 mod shop location: Stockyard Speedshop (north of Stockyard, near the edge of Decor District)",
+  "short_es": "Dónde está Stockyard Speedshop en GTA 6",
+  "notes": "Map-series candidate; area only, needs a gameplay screenshot of the exact spot before a numbered pin."
+ },
+ "gameplay_test": "Visit the branch, screenshot the shop sign, the street and the map pin; note the nearest cross street.",
+ "checked": "2026-12-01"
+}

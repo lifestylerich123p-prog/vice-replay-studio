@@ -1,0 +1,374 @@
+{
+ "gta6-3-lugares-secretos-es#1": {
+  "claim": "A house in Belville appeared in a photo hidden in the 2021 San Andreas remaster",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "A Belville house in Leonida County was found by a GTA mapping-community member (Dexerto, Kotaku, partial)"
+  ],
+  "unsupported_part": "the house appeared in a photo hidden in the 2021 San Andreas remaster (no quote links Belville to that photo)"
+ },
+ "gta6-3-lugares-secretos-es#2": {
+  "claim": "Arthur Morgan's hat is at a yard sale in Port Gellhorn from Chapter 2",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "A yard sale in the south of Port Gellhorn exists, available from Chapter 2 (partial: GamesRadar, Dexerto, VGC)"
+  ],
+  "unsupported_part": "Arthur Morgan's hat (no quote mentions the hat)"
+ },
+ "gta6-alligators-where#0": {
+  "claim": "Grassrivers (the southern swamp) is GTA 6's alligator region",
+  "explicit_publishers": [
+   "egamers"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "only eGamers states Grassrivers as the alligator region; GTABase quote says 'it can be found' without naming the animal"
+ },
+ "gta6-alligators-where#1": {
+  "claim": "Guides list alligators as wetland animals",
+  "explicit_publishers": [
+   "dexerto"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "alligators listed as wetland animals: only Dexerto names the animal and habitat; GTABase quote omits the animal name"
+ },
+ "gta6-alligators-where#2": {
+  "claim": "Rockstar's official Grassrivers screenshots show airboats",
+  "explicit_publishers": [],
+  "atomic_supported": [],
+  "unsupported_part": "'official Grassrivers screenshots show airboats': eGamers says official screenshots show airboats but does not name Grassrivers"
+ },
+ "gta6-alligators-where#3": {
+  "claim": "Rockstar's first trailer showed an alligator in a residential pool (trivia, not a spawn tip)",
+  "explicit_publishers": [],
+  "atomic_supported": [],
+  "unsupported_part": "first trailer alligator in a residential pool (quotes say Rockstar showed a pool gator, not that it was the first trailer)"
+ },
+ "gta6-barber-shop-where#0": {
+  "claim": "Barnacle Beauties, a hair salon, is in Key Lento (Jason's first home town)",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Key Lento has the Barnacle Beauties salon (Dexerto only, with PowerPyx giving Key Lento without the name)"
+  ],
+  "unsupported_part": "that Key Lento is Jason's first home town, and the salon name tied to Key Lento by a second publisher"
+ },
+ "gta6-black-panther-where#0": {
+  "claim": "The black panther is on Belpoint Island, west of Capri",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "The unique panther is on Belpoint Island, west of Capri (GTA Base, VGC, partial: colour purple not black)"
+  ],
+  "unsupported_part": "'black' (VGC and Dexerto call the unique panther purple); only the island and west-of-Capri parts are stated"
+ },
+ "gta6-black-panther-where#1": {
+  "claim": "It only spawns after Bret's clue text",
+  "explicit_publishers": [
+   "powerpyx"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "the spawn-only-after-clue condition is stated by PowerPyx only"
+ },
+ "gta6-black-panther-where#2": {
+  "claim": "It pays $8,600 to $15,000",
+  "explicit_publishers": [
+   "powerpyx"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "the $8,600 to $15,000 range is stated by PowerPyx only; GTA Base says around $15,000"
+ },
+ "gta6-black-panther-where#3": {
+  "claim": "(hook, script line 1 + title) GTA 6 has a black panther, and guides say it hides on this island",
+  "explicit_publishers": [],
+  "atomic_supported": [],
+  "unsupported_part": "'black panther' (sources say purple) and the island statement in the same quote"
+ },
+ "gta6-car-dealership#1": {
+  "claim": "Registration first happens at Moses' garage (Port Gellhorn, Chapter 2); Pay 'n' Spray registration unlocks early in Chapter 3",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Registration is taught in Chapter 2 with Moses (GamesRadar, Game8, GTA Base), partial"
+  ],
+  "unsupported_part": "Moses' garage in Port Gellhorn together with early Chapter 3 Pay 'n' Spray registration; no single quote states both"
+ },
+ "gta6-car-dealership#2": {
+  "claim": "Guides count nineteen Pay 'n' Spray locations, from Key Lento to Port Gellhorn",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "There are 19 Pay 'n' Spray locations (PowerPyx, Game8, GTA Base)"
+  ],
+  "unsupported_part": "'from Key Lento to Port Gellhorn' range"
+ },
+ "gta6-comprar-casas-es#0": {
+  "claim": "In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "story-mode no-houses is VGC only (partial: GTABase says garages only); both parts explicit from one publisher at most"
+ },
+ "gta6-con-amigos-es#0": {
+  "claim": "GTA 6 has no multiplayer: PlayStation's official page calls it a single-player experience",
+  "explicit_publishers": [
+   "playstation"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "both rows are the same publisher (PlayStation, EN and ES)"
+ },
+ "gta6-con-amigos-es#1": {
+  "claim": "PlayStation's listing shows 1 player and offline play enabled",
+  "explicit_publishers": [
+   "playstation"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "only one publisher (PlayStation) states 1 player and offline"
+ },
+ "gta6-early-helicopter#0": {
+  "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Buckingham Maverick at a dock (PC Gamer, partial); Southwind coast helipad (Game8, partial)"
+  ],
+  "unsupported_part": "early helicopter at a dock in Southwind, far southwest; no quote joins dock and Southwind"
+ },
+ "gta6-early-helicopter#1": {
+  "claim": "The helicopter is at a helipad on the Southwind coast",
+  "explicit_publishers": [],
+  "atomic_supported": [],
+  "unsupported_part": "helipad on the Southwind coast: Game8 quote is generic, PC Gamer quote does not name Southwind"
+ },
+ "gta6-fishing-pays#0": {
+  "claim": "GTA 6 fishing is catch and release: caught fish are released and fishing earns no money",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Fishing is catch and release (GTABase, eGamers, partial)"
+  ],
+  "unsupported_part": "'earns no money' (no quote states fishing pays nothing)"
+ },
+ "gta6-garage-locations#3": {
+  "claim": "According to guides, eight garages can be bought in the Vice City Real Estate app",
+  "explicit_publishers": [
+   "vgc"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "eight purchasable garages through the app: only VGC states it; GTABase says eight of 15 cost money"
+ },
+ "gta6-hunting-where#0": {
+  "claim": "Bret's first hunt (Veteran Hunted) starts in the far north of Lummox County near Mount Kalaga",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Bret's hunting missions are in Lummox County (PowerPyx, Game8, PC Gamer, partial)"
+  ],
+  "unsupported_part": "far north near Mount Kalaga and the name Veteran Hunted"
+ },
+ "gta6-hunting-where#1": {
+  "claim": "Bret texts Jason in Chapter 2 (after Coffee Break); Jason only, alone",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Jason only (Game8, PC Gamer, partial)",
+   "After Coffee Break in Chapter 2 (PowerPyx, Game8)"
+  ],
+  "unsupported_part": "the text message from Bret as one claim stated by two publishers; 'alone' wording"
+ },
+ "gta6-keep-stolen-car#0": {
+  "claim": "Stolen cars are kept by registering them at Moses' garage in Port Gellhorn, unlocked in Chapter 2",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Chapter 2 Moses registration (PowerPyx, Game8, GamesRadar, GTABase, partial)"
+  ],
+  "unsupported_part": "Moses' garage specifically in Port Gellhorn together with Chapter 2 unlock in one quote; PowerPyx names the garage place only"
+ },
+ "gta6-keep-stolen-car#2": {
+  "claim": "Advanced-tracker cars can be registered only after delivering Randy's '64 Declasse Mamba GT",
+  "explicit_publishers": [
+   "shacknews"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "'only after delivering Randy's '64 Declasse Mamba GT': Shacknews only; Game8 says 15 wishlist cars in Chapter 4 and GTABase says Chapter 4 Photo/Shoot"
+ },
+ "gta6-map-checklist#1": {
+  "claim": "The map's spots include the giant crab outpost (Gullet Marsh) and the Skunk Ape, GTA 6's Bigfoot easter egg; each pin has 2+ guides in site/map-pins.json",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Skunk Ape in Grassrivers swamps (GTABase, partial)",
+   "Giant crab in a swamp research facility (Dexerto, partial)"
+  ],
+  "unsupported_part": "Gullet Marsh and the pairing of both spots with 2+ guides each"
+ },
+ "gta6-mapa-oficial-es#0": {
+  "claim": "Rockstar's official Leonida map (the whole state, Vice City to the Keys) is a free, high-resolution download on Rockstar's GTA VI site",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Rockstar offers the official Leonida map as a free download (Rockstar, Dexerto, partial)"
+  ],
+  "unsupported_part": "'high-resolution' and 'whole state, Vice City to the Keys'"
+ },
+ "gta6-mapa-oficial-es#1": {
+  "claim": "The map was posted on Nov 19, launch day",
+  "explicit_publishers": [
+   "gamesradar"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "Nov 19 date: GamesRadar announces it in future tense; PC Gamer gives no date"
+ },
+ "gta6-military-base-jets#0": {
+  "claim": "GTA 6's military base is Mile Zero Air Station on Goose Key, west of Key Lento",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Mile Zero Air Station is in the southwest on Goose Key (PC Gamer, Game8, GTA Base, partial)"
+  ],
+  "unsupported_part": "'west of Key Lento'"
+ },
+ "gta6-military-base-jets#1": {
+  "claim": "Guides say the jets are by the hangars on the airfield",
+  "explicit_publishers": [
+   "gamesradar"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "jets next to hangars: GamesRadar only; PowerPyx and eGamers say northern half of airfield"
+ },
+ "gta6-military-base-jets#2": {
+  "claim": "A stunt jump at the southeast corner gets you in; stealing a jet brings a very high wanted level",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Stunt jump at the southeast gives access (PC Gamer, GTA Base, PowerPyx, partial)"
+  ],
+  "unsupported_part": "stealing a jet brings a very high wanted level combined with the jump (Game8 states 5 stars, one publisher)"
+ },
+ "gta6-mod-shops#2": {
+  "claim": "Rideout Customs is in Crosstown and needs the Ultimate Edition",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Rideout Customs is in Crosstown (GTA Base, GamesRadar)"
+  ],
+  "unsupported_part": "needs the Ultimate Edition (no quote states it)"
+ },
+ "gta6-mod-shops#3": {
+  "claim": "Port Gellhorn has two off-road mod shops (Dirt Merchants, Wasteland Off-Road)",
+  "explicit_publishers": [
+   "game8"
+  ],
+  "atomic_supported": [
+   "Dirt Merchants south of Port Gellhorn (Game8, PC Gamer, partial)"
+  ],
+  "unsupported_part": "two shops in Port Gellhorn confirmed by two publishers; Wasteland Off-Road by Game8 and VGC only as a landmark"
+ },
+ "gta6-mod-shops#4": {
+  "claim": "Description: Capri Classic is in Capri; Coastal Auto Care is in Mariana County",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "Capri Classic is in Capri (Game8, Dexerto)"
+  ],
+  "unsupported_part": "Coastal Auto Care in Mariana County"
+ },
+ "gta6-photo-mode-how#0": {
+  "claim": "GTA 6's photo mode is called Photo Studio and opens from the pause menu",
+  "explicit_publishers": [
+   "egamers"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "Photo Studio via the pause menu is eGamers only; GTABase names the mode without the pause menu"
+ },
+ "gta6-photo-mode-how#1": {
+  "claim": "Photo Studio is available from the prologue with no unlock",
+  "explicit_publishers": [
+   "egamers"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "available from the prologue: eGamers only"
+ },
+ "gta6-photo-mode-how#2": {
+  "claim": "Photo Studio can't change the weather or time of day",
+  "explicit_publishers": [
+   "egamers"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "no weather/time change: eGamers only (both rows)"
+ },
+ "gta6-photo-mode-how#3": {
+  "claim": "Sleeping in a bed changes the time of day (script line 4, 'Sleep in a bed first.')",
+  "explicit_publishers": [
+   "vgc"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "sleeping changes the time of day: VGC explicit, GamesRadar quote omits time of day"
+ },
+ "gta6-sell-jewelry-where#0": {
+  "claim": "Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [
+   "Yasmani pays high for jewelry (Game8, GamesRadar, GTABase, partial)"
+  ],
+  "unsupported_part": "Yasmani in Little Cuba having the top rating among fences"
+ },
+ "gta6-sell-jewelry-where#2": {
+  "claim": "Before Yasmani, Dunk in Port Gellhorn buys jewelry at a lower rate",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [
+   "Dunk pays low prices (Game8, GTABase)"
+  ],
+  "unsupported_part": "Dunk in Port Gellhorn buying jewelry specifically"
+ },
+ "gta6-sell-jewelry-where#3": {
+  "claim": "Stolen jewelry goes to a fence; pawn shops are for legit collectibles",
+  "explicit_publishers": [
+   "gamesradar"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "stolen jewelry to fences: GamesRadar only; Game8 covers the pawn-shop half"
+ },
+ "gta6-ufo-where#0": {
+  "claim": "The GTA 6 UFO event appears on country roads east of Port Gellhorn, Kelly County (near the Starlet Motel)",
+  "explicit_publishers": [],
+  "atomic_supported": [
+   "UFO near Starlet Motel, Kelly County (PowerPyx, Game8, GTABase, partial)"
+  ],
+  "unsupported_part": "'country roads east of Port Gellhorn' as a place for the event"
+ },
+ "gta6-ufo-where#1": {
+  "claim": "It happens late at night, when you're alone, from Chapter 2",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [
+   "Night, Chapter 2 (VGC, GTABase)"
+  ],
+  "unsupported_part": "when you're alone together with late night and Chapter 2 in one quote; Dexerto says 2 PM"
+ },
+ "gta6-ultimate-cars-where#2": {
+  "claim": "The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "Chapter 5 and the Pegassi garage is GamesRadar; Tequesta Retreat in PowerPyx; GTABase explicit for both"
+ },
+ "gta6-white-fox-where#0": {
+  "claim": "GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "unique white fox exists: GTABase explicit; VGC quote omits the word unique"
+ },
+ "gta6-white-fox-where#1": {
+  "claim": "Location: near Emerald Springs, in the field by the highway (line 2)",
+  "explicit_publishers": [
+   "gtabase"
+  ],
+  "atomic_supported": [
+   "Field between highway and Emerald Springs amusement park (GTABase, PowerPyx)"
+  ],
+  "unsupported_part": "stated as one claim; PowerPyx quote is explicit for the field, GTABase for the highway field and amusement park"
+ },
+ "gta6-white-fox-where#3": {
+  "claim": "It's Bret's final hunting target (line 4)",
+  "explicit_publishers": [
+   "powerpyx"
+  ],
+  "atomic_supported": [],
+  "unsupported_part": "Bret's final target: PowerPyx explicit; GTABase mentions it in a different row only"
+ }
+}

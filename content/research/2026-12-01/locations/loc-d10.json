@@ -28,7 +28,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "41353fabd65d9a6d"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
@@ -42,7 +43,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -62,7 +64,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
@@ -75,7 +78,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a43c3ee33f943bde"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371146",
@@ -83,13 +87,16 @@
      "origin": "PowerPyx (own in-game map filter list)",
      "published": "2026-11-18",
      "quote": "Vice-Dale County ... #6 – AU Courant (Unisex)",
-     "support": "explicit",
+     "support": "context",
      "quality": "guide-text",
      "note": "county level only (Vice-Dale County); not a district",
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "41353fabd65d9a6d"
-     }
+     },
+     "support_helper": "explicit",
+     "support_why": "No area stated for this salon",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -115,7 +122,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ba74e1390a9e708"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   }

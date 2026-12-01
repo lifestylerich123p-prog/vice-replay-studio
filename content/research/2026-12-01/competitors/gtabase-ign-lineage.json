@@ -1,0 +1,37 @@
+{
+ "verdict": "independent-likely",
+ "checked": "2026-12-01",
+ "scope_note": "Verdict covers IGN's map vs GTABase only. IGN's data is MapGenie's; whether MapGenie itself copies GTABase could not be tested (map sites are off limits) and no credit either way was found. IGN's marker names are not in readable page text, so no name/typo comparison against GTABase was possible. Matching totals (Mod Shop 14, Footwear 17, Pay 'n' Spray 19) were NOT counted as evidence.",
+ "evidence": [
+  {
+   "url": "https://www.ign.com/maps/gta-6/leonida",
+   "quote": "\"mapType\":\"mapgenie\",\"mapGenieGameId\":353",
+   "what it shows": "IGN's embedded page data declares its Leonida map a MapGenie map and its tiles load from mapgenie.io. IGN credits MapGenie as the map engine, not GTABase. (Read from the raw page HTML with curl; sourcecheck only reads rendered text, so `quote` does not match this string.)",
+   "verified_via": "raw HTML, 2026-12-01"
+  },
+  {
+   "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+   "quote": "Mod shop offering a range of custom parts and retro cosmetics (Image credit Buckacherz)",
+   "what it shows": "GTABase runs its own map with its own descriptions, image credits ('Buckacherz'), its own structured data ('creditText':'GTABase') and a community submissions folder for marker photos. No 'data from' line pointing to IGN or MapGenie on the pages read.",
+   "verified_via": "raw HTML 2026-12-01; the quoted '#5 Lowballers Customs Vice City' list passes sourcecheck"
+  },
+  {
+   "url": "https://www.gtabase.com/gta-6/map/",
+   "quote": "Train & Metro Stations 31",
+   "what it shows": "Category counts differ between the two maps (GTABase train/metro stations 31 vs IGN 'Train Station 25'; GTABase vehicle rentals 7 vs IGN 'Rental Vehicle 3'). Context only: different counts fit separate datasets but are not proof, and equal totals elsewhere are not counted.",
+   "paired_url": "https://www.ign.com/maps/gta-6/leonida",
+   "paired_quote": "Train Station 25"
+  },
+  {
+   "url": "https://game8.co/games/GTA-6/archives/638824",
+   "quote": "Lowallers Customs Specialty: Lowriders",
+   "what it shows": "The only misspelling found in the mod-shop lists read is Game8's 'Lowallers'. GTABase ('Lowballers Customs') and PowerPyx ('Lowballers Customs') spell it correctly, so GTABase shares no idiosyncratic typo with the sources compared. GTABase also writes 'Two Wheel Fury Motorsports' where PowerPyx and Game8 write 'Motorsport'. IGN's names could not be read.",
+   "verified_via": "sourcecheck quote FOUND (Game8 and GTABase lines)"
+  },
+  {
+   "url": "https://www.gtabase.com/about",
+   "quote": "unique game databases",
+   "what it shows": "GTABase describes its databases as its own work; the About page names no external data provider. IGN's page names MapGenie as the provider. Nothing read links the two."
+  }
+ ]
+}

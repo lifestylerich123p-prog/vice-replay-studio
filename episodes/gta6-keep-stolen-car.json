@@ -19,7 +19,7 @@
   "GTA 6 advanced tracker: can you remove it? #GTA6",
   "How to register a car in GTA 6 #GTA6"
  ],
- "short_description": "How to keep a stolen car in GTA 6: register it at Moses' garage in Port Gellhorn (unlocks in Chapter 2). A yellow tracker is handled by a Pay 'n' Spray or registering; for a red (advanced) tracker, guides say Pay 'n' Sprays can only register the car after you deliver the Mamba GT Randy asks for in Chapter 4. Full guide with trackers, selling and garage slots: vicereplay.com (Stolen cars guide). Sources: games.gg, KeenGamer, GTABase, Shacknews, Destructoid, VICE, Gamer Guides. Not affiliated with Rockstar Games.",
+ "short_description": "How to keep a stolen car in GTA 6: register it at Moses' garage in Port Gellhorn (unlocks in Chapter 2). A yellow tracker is handled by a Pay 'n' Spray or registering; for a red (advanced) tracker, registration comes later in the story and guides disagree on exactly when (one says after Randy's Mamba GT, others say Chapter 4).",
  "short_es": {
   "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
   "description": "Cómo quedarte un carro robado en GTA 6: regístralo en el taller de Moses en Port Gellhorn (se desbloquea en el Capítulo 2). El localizador (rastreador) amarillo se resuelve en un Pay 'n' Spray o al registrarlo; con el rojo (avanzado), según las guías, los Pay 'n' Spray solo registran el carro después de entregar el Mamba GT que Randy te pide en el Capítulo 4. Guía completa en vicereplay.com/es/ (Carros robados). Fuentes: games.gg, KeenGamer, GTABase, Shacknews, Destructoid, VICE, Gamer Guides. No afiliado con Rockstar Games.",
@@ -101,8 +101,8 @@
   {
    "headline": "TRACKERS",
    "headline_es": "LOCALIZADORES",
-   "text": "Standard tracker? Guides say a Pay 'n' Spray registers it, from Chapter 3. Advanced? Only after Randy's Mamba GT job.",
-   "text_es": "¿Localizador normal? Según las fuentes, un Pay 'n' Spray lo registra desde el capítulo tres. ¿Avanzado? Solo después del encargo del Mamba GT de Randy.",
+   "text": "Standard tracker? Guides say a Pay 'n' Spray registers it, from Chapter 3. Advanced? That comes later in the story; guides disagree on when.",
+   "text_es": "¿Localizador normal? Según las fuentes, un Pay 'n' Spray lo registra desde el capítulo tres. ¿Avanzado? Eso llega más adelante en la historia; las fuentes no coinciden en cuándo.",
    "chart": {
     "type": "list",
     "title": "TRACKER",
@@ -162,7 +162,7 @@
  "claims": [
   {
    "claim": "Stolen cars are kept by registering them at Moses' garage in Port Gellhorn, unlocked in Chapter 2",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "moses' garage",
@@ -210,7 +210,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c1441fb56b415dc7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Moses' garage Port Gellhorn; Chapter 2 unlock not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638109",
@@ -225,7 +228,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c85f635caae75676"
-     }
+     },
+     "support": "partial",
+     "support_why": "Chapter 2 Moses registration; Port Gellhorn absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
@@ -240,7 +246,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "675180e7276c5cfc"
-     }
+     },
+     "support": "partial",
+     "support_why": "Moses Chapter 2 register; no Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -255,7 +264,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "partial",
+     "support_why": "Register via Moses in Chapter 2; no Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -263,7 +275,9 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-keep-stolen-car.json",
     "conflicts": "Not a conflict but a limit: in Chapter 2 Moses registers only cars WITHOUT a tracker (PowerPyx, Game8); GTABase says Moses turns away cars with trackers (as a buyer)."
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
   },
   {
    "claim": "Standard-tracker cars are registered at a Pay 'n' Spray from Chapter 3",
@@ -296,7 +310,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "91869795d59ff6d0"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
@@ -311,7 +328,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1b204557cb762e24"
-     }
+     },
+     "support": "context",
+     "support_why": "Standard tracker colour; no registration info.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
@@ -326,7 +346,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c1441fb56b415dc7"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638109",
@@ -341,7 +364,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c85f635caae75676"
-     }
+     },
+     "support": "context",
+     "support_why": "Pay'n'Spray registers standard trackers; chapter not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
@@ -356,7 +382,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "e58952795760ae64"
-     }
+     },
+     "support": "context",
+     "support_why": "Tracker advice; chapter 3 not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
@@ -371,7 +400,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f20c534e75f1f27a"
-     }
+     },
+     "support": "context",
+     "support_why": "Standard tracker needs registration; no Pay 'n' Spray chapter.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
@@ -386,7 +418,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5978be15405b6c10"
-     }
+     },
+     "support": "context",
+     "support_why": "Moses restrictions; not Pay 'n' Spray.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -400,7 +435,7 @@
   },
   {
    "claim": "Advanced-tracker cars can be registered only after delivering Randy's '64 Declasse Mamba GT",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "mamba gt"
@@ -428,7 +463,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "91869795d59ff6d0"
-     }
+     },
+     "support": "context",
+     "support_why": "Registering at Pay 'n' Spray; no Mamba condition.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
@@ -451,7 +489,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c1441fb56b415dc7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Mission unlocks Advanced registration; Mamba not named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
@@ -466,7 +507,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "826a3ed47a4f8893"
-     }
+     },
+     "support": "context",
+     "support_why": "Randy chapter 3 requirement; Mamba not named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/dale-mamba",
@@ -481,7 +525,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ea53bd03b126464"
-     }
+     },
+     "support": "context",
+     "support_why": "Randy mission details; Mamba not named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
@@ -496,7 +543,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9e0e01a9d8c6625d"
-     }
+     },
+     "support": "context",
+     "support_why": "Says Chapter 4 Photo/Shoot plus wishlist deliveries instead.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
@@ -511,7 +561,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1b204557cb762e24"
-     }
+     },
+     "support": "context",
+     "support_why": "Says reach Chapter 4; no Mamba.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638109",
@@ -526,7 +579,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c85f635caae75676"
-     }
+     },
+     "support": "contradicts",
+     "support_why": "Says 15 wishlist cars in Chapter 4, not Mamba delivery.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
@@ -541,7 +597,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "e58952795760ae64"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Mamba GT for Randy needed; says 'buy', not register.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
@@ -556,7 +615,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "aec09b243c56b6be"
-     }
+     },
+     "support": "context",
+     "support_why": "Randy takes advanced-tracker cars; no Mamba condition.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -566,7 +628,445 @@
     "conflicts": "CHAPTER: PowerPyx (Dale Mamba = Chapter 3, after ~5 Wish List cars) and GTABase's own Dale Mamba page (Chapter 3, ~5 cars) vs GTABase's sell-cars article (after the Chapter 4 mission Photo/Shoot), GTABase's tracker article (reach Chapter 4; 22 cars) and Game8 (Chapter 4, after 15 total Wish List cars, no Mamba GT mentioned). GamesRadar: Randy himself takes advanced-tracker cars from Chapter 3 (selling, not registering).",
     "audit_verdict": "conflicting",
     "rejudged": "requirement verified by PowerPyx, GTABase and Shacknews; the chapter (3 vs 4) conflicts, so it is no longer said"
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=2"
+  },
+  {
+   "claim": "Stolen cars are registered at Moses' garage (to keep them)",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "quote": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars.",
+     "quote": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars.",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c85f635caae75676"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "675180e7276c5cfc"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses",
+     "quote": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Moses' garage is in Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "quote": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers.",
+     "quote": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5978be15405b6c10"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "quote": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ba15a594ef192b47"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Registering at Moses is unlocked in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars.",
+     "quote": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars.",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c85f635caae75676"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "675180e7276c5cfc"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses",
+     "quote": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Advanced-tracker cars can be registered once a story step is done",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Completing this mission then lets you register Advanced Tracker Cars.",
+     "quote": "Completing this mission then lets you register Advanced Tracker Cars.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c85f635caae75676"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "That step is delivering Randy's '64 Declasse Mamba GT",
+   "material": false,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "quote": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "e58952795760ae64"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist",
+     "quote": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9e0e01a9d8c6625d"
+     },
+     "support": "contradicts",
+     "support_why": "Says Chapter 4 Photo/Shoot plus wishlist deliveries instead.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c85f635caae75676"
+     },
+     "support": "contradicts",
+     "support_why": "Says 15 wishlist cars in Chapter 4, not Mamba delivery.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "no longer stated: narration says 'guides disagree on when' (Dec 1)"
+  },
+  {
+   "claim": "Advanced-tracker registration is not possible before that step",
+   "material": false,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "quote": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "e58952795760ae64"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim | not stated: narration now says guides disagree on when"
+  },
+  {
+   "claim": "Guides disagree on when advanced-tracker cars can be registered (Mamba GT for Randy vs Chapter 4)",
+   "material": true,
+   "kind": "instruction",
+   "wording": "attributed",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Completing this mission then lets you register Advanced Tracker Cars.",
+     "quote": "Completing this mission then lets you register Advanced Tracker Cars.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c85f635caae75676"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "quote": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "e58952795760ae64"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist",
+     "quote": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9e0e01a9d8c6625d"
+     },
+     "support": "contradicts",
+     "support_why": "Says Chapter 4 Photo/Shoot plus wishlist deliveries instead.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "note": "the disagreement itself is the claim (Shacknews vs Game8/GTABase)"
   }
  ],
  "facts_note": "Nov 29 re-check (main chat): 'a red tracker can't be removed' CUT (guides disagree: one says fences remove trackers later), now advice only ('sell it to be safe'); narration attributed to guides; ledger added. Nov 29 (owner research): advanced trackers CAN be cleared later (Randy's Mamba GT request, Chapter 4; Destructoid, Shacknews, VICE); line 2 and both descriptions corrected; the earlier 'sell it to be safe' wording replaced. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-keep-stolen-car.json; quotes machine-checked by studio.sourcecheck): standard trackers go to a Pay 'n' Spray from Chapter 3 (not Moses); advanced after Randy's Mamba GT (chapter disputed: not said); Spanish narration says 'localizador' (es-term-localizador).",

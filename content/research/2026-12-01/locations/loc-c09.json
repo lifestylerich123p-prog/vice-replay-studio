@@ -1,0 +1,202 @@
+{
+ "id": "loc-c09",
+ "kind": "candidate",
+ "name_en": "WHS – Ocean Beach",
+ "name_es": "Zapatería WHS (We Have Shoes) (Ocean Beach)",
+ "category": "shoe store",
+ "priority": "A",
+ "district": "Ocean Beach, Vice Beach",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Buy shoes at this footwear branch (per the footwear category lists).",
+ "facts": [
+  {
+   "fact": "WHS – Ocean Beach exists as a footwear store in GTA 6 under this in-game name.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 WHS - Ocean Beach Vice Beach Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #12 – WHS – Ocean Beach",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Name only; no footwear category in quote",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640667",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-26",
+     "quote": "WHS - Downtown Branch 1 WHS - Downtown Branch 2 WHS - Little Cuba WHS - Ocean Beach WHS - Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Bare list; no footwear context, branch naming differs",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact name and branch label: WHS – Ocean Beach.",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 WHS - Ocean Beach Vice Beach Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #12 – WHS – Ocean Beach",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "WHS branch is a shoe store (discount sneakers, boots, sandals).",
+   "axis": "category",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 WHS - Ocean Beach Vice Beach Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "There are 17 Footwear Store Locations in GTA 6",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Area: Ocean Beach, Vice Beach; region Vice-Dale County (PowerPyx).",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 WHS - Ocean Beach Vice Beach Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #12 – WHS – Ocean Beach",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640667",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide, map screenshots)",
+     "published": "2026-11-26",
+     "quote": "WHS - Downtown Branch 1 WHS - Downtown Branch 2 WHS - Little Cuba WHS - Ocean Beach WHS - Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Bare list; no area stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact coordinates (street or landmark) for this branch.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices and stock: not quoted for this branch by two sources.",
+  "Street/landmark: not given for this branch (list entries name an area only).",
+  "Unlock/chapter requirement: not stated by sources read.",
+  "Area evidence = the branch-name suffix in both lists plus GTABase's area label (and PowerPyx's county heading); no source describes the district in prose."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "Ultimate Edition not required per sources read; no unlock stated.",
+ "time_dependent": false,
+ "content_potential": {
+  "short_en": "GTA 6 shoe store location: WHS – Ocean Beach (Ocean Beach, Vice Beach)",
+  "short_es": "Dónde está WHS – Ocean Beach en GTA 6",
+  "notes": "Map-series candidate; area only, needs a gameplay screenshot of the exact spot before a numbered pin."
+ },
+ "gameplay_test": "Visit the branch, screenshot the shop sign, the street and the map pin; note the nearest cross street.",
+ "checked": "2026-12-01"
+}

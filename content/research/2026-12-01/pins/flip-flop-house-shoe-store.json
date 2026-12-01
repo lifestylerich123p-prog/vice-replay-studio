@@ -1,0 +1,173 @@
+{
+ "name_en": "Flip Flop House (shoe store)",
+ "name_es": "Flip Flop House (zapatería)",
+ "category": "shop (footwear)",
+ "priority": "medium",
+ "district": "Key Lento",
+ "region": "Mariana County",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "shop exists; 17 footwear stores total",
+ "facts": [
+  {
+   "fact": "Flip Flop House shoe store exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Flip Flop House Key Lento Low-end shoe store selling sandals, sneakers, and accessories",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T12:00:52+00:00",
+     "quote": "Mariana County #1 – Flip Flop House",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Mariana County list only; not Key Lento",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Flip Flop House",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Flip Flop House Key Lento",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T12:00:52+00:00",
+     "quote": "#1 – Flip Flop House",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Key Lento (GTABase); PowerPyx only gives Mariana County",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Flip Flop House Key Lento",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T12:00:52+00:00",
+     "quote": "Mariana County #1 – Flip Flop House",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Off Sunbelt Highway, left coming from the north",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "17 footwear stores; find them via Map > Style > Footwear",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "GTA 6 has 17 footwear stores",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of count/menu claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T12:00:52+00:00",
+     "quote": "There are 17 Footwear Store Locations in GTA 6",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of count/menu claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T12:00:52+00:00",
+     "quote": "Map > Style (T-Shirt Icon) > Footwear",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of count/menu claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "\"off Sunbelt Highway ... on the left coming from the north\": only in sources the proxy blocks (Playnews, Xboxplay); no readable explicit quote."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none (Chapter 1 area)",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"off Sunbelt Highway ... on the left coming from the north\" has no explicit readable source; Key Lento is single-source (GTABase; PowerPyx says Mariana County only).",
+  "es": "unsupported-detail: \"junto a Sunbelt Highway ... a la izquierda viniendo del norte\" sin fuente explícita legible.",
+  "proposed_en": "The first shoe store, in Key Lento. For the rest (guides count 17), open the in-game map: Style, then Footwear.",
+  "proposed_es": "La primera tienda de zapatos, en Key Lento. Para las demás: mapa del juego, Estilo, Calzado."
+ },
+ "content_potential": "medium (search demand \"gta 6 shoe store\")",
+ "gameplay_test": "needed to confirm street",
+ "kind": "pin",
+ "pin_id": "flip-flop-house-shoe-store",
+ "id": "flip-flop-house-shoe-store",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 8
+}

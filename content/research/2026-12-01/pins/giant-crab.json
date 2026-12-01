@@ -1,0 +1,177 @@
+{
+ "name_en": "Giant Crab easter egg (abandoned research outpost)",
+ "name_es": "Cangrejo gigante (puesto de investigación abandonado)",
+ "category": "easter egg",
+ "priority": "high",
+ "district": "Gullet Marsh",
+ "region": "Pelican Valley / Grassrivers swamps",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "power -> password -> computer triggers scripted crab attack (2 sources)",
+ "facts": [
+  {
+   "fact": "Giant Crab encounter exists at an abandoned research outpost/station",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-21T22:23:16.839Z",
+     "quote": "abandoned Pelican Valley research outpost in Gullet Marsh",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Outpost in Gullet Marsh; no giant crab",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "The Giant Crab can be found at an abandoned research station in Pelican Valley",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Gullet Marsh (Pelican Valley)",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-21T22:23:16.839Z",
+     "quote": "research outpost in Gullet Marsh , southwest of Pelican Valley and just north of the Leonida Keys",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Gullet Marsh southwest of Pelican Valley, not inside",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "research station in Pelican Valley, Gullet Marsh",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Boat access, fracking tower as landmark",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-21T22:23:16.839Z",
+     "quote": "The easiest way to reach it is by boat",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one step of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-21T22:23:16.839Z",
+     "quote": "using the nearby fracking tower as a landmark",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one step of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Restore power, find password, use computer; exiting triggers giant crab ambush",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-21T22:23:16.839Z",
+     "quote": "restore power to the facility",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one step of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "Restore power to the facility, investigate the scientist's bedroom for a password clue",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one step of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "Exiting the computer triggers a cutscene where a giant mutated crab attacks",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one step of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "PowerPyx lists the Gullet Marsh collectible card area as Grassrivers; Dexerto/Game8 call the outpost Pelican Valley. Gullet Marsh itself is consistent."
+ ],
+ "left_out": [
+  "\"crab research\" as the outpost label, \"channels\": no readable source uses these words.",
+  "Passwords/codes (not needed on pin)."
+ ],
+ "spoiler_risk": "low-medium (jump-scare cutscene)",
+ "unlock": "none stated (needs power + password in-world)",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"crab research outpost\" and \"channels\" have no explicit source (sources say abandoned research outpost/station in Gullet Marsh); \"reached by boat\" is single-source (Dexerto).",
+  "es": "unsupported-detail: \"puesto de investigación de cangrejos\" and \"canales\" have no explicit source.",
+  "proposed_en": "An abandoned research outpost in Gullet Marsh, southwest of Pelican Valley; the easiest way in is by boat. Restore the power and find the password to see what happens.",
+  "proposed_es": "Un puesto de investigación abandonado en Gullet Marsh, al suroeste de Pelican Valley; lo más fácil es llegar en barco. Devuelve la luz y encuentra la contraseña para ver qué pasa."
+ },
+ "content_potential": "high",
+ "gameplay_test": "needed for boat route",
+ "kind": "pin",
+ "pin_id": "giant-crab",
+ "id": "giant-crab",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

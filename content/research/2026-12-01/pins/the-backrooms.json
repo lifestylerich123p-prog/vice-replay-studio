@@ -1,0 +1,164 @@
+{
+ "name_en": "Mushroom / Backrooms Easter egg (Lake Tallaloko)",
+ "name_es": "Los Backrooms (huevo de la seta)",
+ "category": "eggs",
+ "priority": "high",
+ "district": "Construction camp on the southeast shore of Lake Tallaloko, north of Millport",
+ "region": "Lummox County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "Open orange shipping container at a construction site on Lake Tallaloko, near Millport",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/mushroom-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T16:08:47.567Z",
+     "quote": "inside an open orange shipping container at the construction site on the southeast shore of Lake Tallaloko, just north of Millport in Lummox County",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T20:50:35+00:00",
+     "quote": "go to the construction site on the north side of Millport, on the southeast edge of Lake Tallaloko",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Interact with the '???' item on the table/workbench inside",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/mushroom-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T16:08:47.567Z",
+     "quote": "item on the workbench inside the orange container",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Workbench item; '???' label not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T20:50:35+00:00",
+     "quote": "Enter the open orange shipping container and interact with the ... item on the table",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Readable guides name it the 'Mushroom Easter egg'; 'Backrooms' name not found in readable sources",
+   "axis": "name",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/mushroom-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T16:08:47.567Z",
+     "quote": "You'll find the Mushroom Easter egg",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Cannot confirm Backrooms name absent from guides",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T20:50:35+00:00",
+     "quote": "After eating the mushroom you are taken to a hallucination area",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Cannot confirm Backrooms name absent from guides",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Maze of floating containers, permanent Stamina boost reward",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/mushroom-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T16:08:47.567Z",
+     "quote": "survive a maze of floating containers, and you'll walk out with a permanent Stamina boost",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Which item: 'mystery snack' (Dexerto) vs mushroom (PowerPyx)",
+   "axis": "functionality",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/mushroom-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T16:08:47.567Z",
+     "quote": "hides a mystery snack",
+     "support": "partial",
+     "quality": "guide-text"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T20:50:35+00:00",
+     "quote": "After eating the mushroom",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Item described as 'mystery snack' (Dexerto) vs mushroom (PowerPyx); GTABase lists a separate 'Mushroom Trip' (lick a mushroom) under Waning Sands"
+ ],
+ "left_out": [
+  "GAMES.GG, Xbox Play, Final Boss, GTA6 Track, Game Rant (blocked/not readable); search summary mentioning 'dig site' not usable"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "needs-correction: 'small dig site' (Dexerto and PowerPyx both say construction site/camp) and 'east shore' (Dexerto: southeast shore; PowerPyx: southeast edge); 'table at the back' and 'Guides disagree on what the item is' are unsupported (sources say workbench/table inside, and only differ in snack vs mushroom wording)",
+  "es": "needs-correction: 'excavación' y 'orilla este' (mismo problema)",
+  "proposed_en": "A construction site on the southeast shore of Lake Tallaloko, just north of Millport: go into the open orange shipping container and use the '???' item on the workbench. Guides call it the Mushroom Easter egg.",
+  "proposed_es": "Una obra en la orilla sureste de Lake Tallaloko, justo al norte de Millport: entra en el contenedor naranja abierto y usa el objeto '???' de la mesa de trabajo. Las guías lo llaman el huevo de pascua de la seta."
+ },
+ "kind": "pin",
+ "pin_id": "the-backrooms",
+ "id": "the-backrooms",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 7
+}

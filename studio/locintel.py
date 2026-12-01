@@ -297,8 +297,22 @@ def pin_records(root=ROOT, pairs=None):
                 classes.append(cls)
                 if cls == "corroborated":
                     n_ind = max(n_ind, len(sources.independent(seen, pairs)))
+        # Dec 1 phase 2: a pin re-verified from direct reads (content/research/<date>/pins/<id>.json) is judged on that
+        # evidence (quotes re-checked, explicit support only, helper status as a ceiling); the newest file wins
+        rv = sorted((root / "content" / "research").glob(f"*/pins/{pid}.json"))
+        reverified = None
+        if rv:
+            r = _load(rv[-1], {}) or {}
+            rfacts = [judge_fact(x, {}, pairs) for x in r.get("facts") or []]
+            rloc, rmech = status_from(rfacts, r.get("coordinate_precision") or "unknown")
+            reverified = {"file": str(rv[-1].relative_to(root)), "status": stricter(rloc, r.get("location_status")),
+                          "mechanic": stricter(rmech, r.get("mechanic_status")) if rmech != "NOT_RECORDED" else rmech,
+                          "precision": r.get("coordinate_precision"), "public_text_check": r.get("public_text_check"),
+                          "facts": rfacts}
         if p.get("first_hand"):
             st = "GAMEPLAY_CONFIRMED"
+        elif reverified and p["cat"] != "places":
+            st = reverified["status"]
         elif p["cat"] == "places" or "official" in classes:
             st = "OFFICIAL_CONFIRMED"
         elif "gameplay-verified" in classes:
@@ -324,8 +338,10 @@ def pin_records(root=ROOT, pairs=None):
         out[pid] = {
             "id": pid, "kind": "pin", "name_en": p["en"]["t"], "name_es": p["es"]["t"], "in_game_name": None,
             "category": p["cat"], "priority": priority_of(p["cat"] + " " + p["en"]["t"]), "district": p.get("at"),
-            "region": None, "coord": coord, "status": st, "mechanic": {"status": "NOT_RECORDED", "what": None},
+            "region": None, "coord": coord, "status": st,
+            "mechanic": {"status": (reverified or {}).get("mechanic") or "NOT_RECORDED", "what": None},
             "evidence_classes": sorted(set(classes)), "independent_n": n_ind, "sources_named": p.get("src") or [],
+            "reverified": {k: v for k, v in (reverified or {}).items() if k != "facts"} or None,
             "game_mode": "story", "platform": None, "game_version": None,
             "guide": g or None, "video_en": (v.get("en") or {}).get("id"), "video_es": (v.get("es") or {}).get("id"),
             "episodes": [s for s in p.get("videos") or [] if not s.startswith("yt:")],

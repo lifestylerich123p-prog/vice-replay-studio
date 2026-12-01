@@ -1,0 +1,211 @@
+{
+ "name_en": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
+ "name_es": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
+ "category": "vehicle + garage (Ultimate Edition)",
+ "priority": "medium",
+ "district": "Watson Bay (Paradise Garage)",
+ "region": "Grassrivers, Mariana County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "unlock Chapter 2 after Dirt Track Race at Thrillbilly Mud Club; buggy + garage via map index task",
+ "facts": [
+  {
+   "fact": "'67 Vapid Dominator Buggy and Paradise Garage are Ultimate Edition content",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition",
+     "publisher": "Rockstar Games",
+     "origin": "official Rockstar",
+     "published": null,
+     "quote": "’67 Vapid Dominator Buggy",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Item named; Ultimate Edition not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation Store (Rockstar description)",
+     "origin": "official Rockstar description",
+     "published": null,
+     "quote": "Conveniently store it at the Paradise Garage in Watson Bay",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Item named; Ultimate Edition not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Paradise Garage is in Watson Bay",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation Store (Rockstar description)",
+     "origin": "official Rockstar description",
+     "published": null,
+     "quote": "Conveniently store it at the Paradise Garage in Watson Bay",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-23 02:51:37 -0500",
+     "quote": "Paradise Garage Area : Watson Bay Parking Slots : 1",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-22T21:46:04Z",
+     "quote": "Collecting the buggy also gives you the Paradise Garage in Watson Bay",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://kotaku.com/exclusive-vehicles-guns-and-more-heres-everything-included-in-the-grand-theft-auto-6-ultimate-edition-2000709941",
+     "publisher": "Kotaku (relays Rockstar)",
+     "origin": "independent",
+     "published": "2026-06-24T12:12:58+00:00",
+     "quote": "Conveniently store it at the Paradise Garage in Watson Bay",
+     "support": "explicit",
+     "quality": "relay",
+     "quote_check": "FOUND",
+     "relays": "Rockstar",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Watson Bay and Paradise Garage sit inside the Grassrivers region (so PowerPyx \"Grassrivers\" is not a real disagreement)",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-grassrivers-guide-airboats-alligators-and-every-named-location/",
+     "publisher": "eGamers",
+     "origin": "independent",
+     "published": "2026-11-24T22:11:56+02:00",
+     "quote": "Watson Bay Town, Port Watson and Paradise Garage are on Rockstar’s list of the region’s main areas",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "relays": "Rockstar/Beebom",
+     "support_helper": "explicit",
+     "support_why": "Needs inference to place Watson Bay inside Grassrivers",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:10:27+00:00",
+     "quote": "Found in Mariana County > Grassrivers, inside a garage.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Needs inference to place Watson Bay inside Grassrivers",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Chapter 2; Dirt Track Race at Thrillbilly Mud Club, then map index Exploration task",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-18T15:38:24+00:00",
+     "quote": "Available from: Chapter 2 Location: Thrillbilly Mud Club / Exploration Task",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled chapter/race/map claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-22T21:46:04Z",
+     "quote": "Complete a Dirt Track Race there, then open the map index and look for the buggy",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled chapter/race/map claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Purple map icon marks the buggy",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:10:27+00:00",
+     "quote": "Gets marked on map with purple icon shortly after Chapter 2",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled chapter/race/map claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact garage position / \"Paradise RV Park\" label",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Pin sits on \"Paradise RV Park\" label: no source says the garage is at the RV park (Game8 card guide puts that park in east Watson Bay; egamers says the garage is northeastern Watson Bay)."
+ ],
+ "spoiler_risk": "low",
+ "unlock": "Chapter 2",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "needs-correction: \"Guides disagree on the garage\" is not supported. Rockstar's own description (PlayStation Store/Kotaku), Game8 and GTABase all say Paradise Garage is in Watson Bay; PowerPyx's \"Grassrivers\" is the wider region that lists Watson Bay and Paradise Garage (egamers relaying Rockstar). Pin label \"Paradise RV Park\" has no explicit source.",
+  "es": "needs-correction: no hay desacuerdo real; el Paradise Garage está en Watson Bay (descripción de Rockstar, Game8, GTABase), dentro de la región Grassrivers.",
+  "proposed_en": "Ultimate Edition bonus buggy, from Chapter 2: finish a Dirt Track Race at the Thrillbilly Mud Club, then follow the Exploration task. Its Paradise Garage is in Watson Bay, in the Grassrivers swamps; follow the purple icon on your map.",
+  "proposed_es": "Buggy de regalo de la Ultimate Edition, desde el capítulo 2: termina una Dirt Track Race en el Thrillbilly Mud Club y sigue la tarea de Exploración. Su Paradise Garage está en Watson Bay, en los pantanos de Grassrivers; sigue el ícono morado de tu mapa."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "recommended to place pin",
+ "kind": "pin",
+ "pin_id": "dominator-buggy-paradise-garage-ultimate-edition",
+ "id": "dominator-buggy-paradise-garage-ultimate-edition",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 11
+}

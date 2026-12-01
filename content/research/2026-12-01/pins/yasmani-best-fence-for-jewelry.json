@@ -1,0 +1,209 @@
+{
+ "name_en": "Yasmani (jewelry fence)",
+ "name_es": "Yasmani (perista de joyas)",
+ "category": "fence",
+ "priority": "high",
+ "district": "Little Cuba",
+ "region": "Vice City",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "fence from Chapter 3 (mission Boobie Time); pays highest for jewelry and marked bills",
+ "facts": [
+  {
+   "fact": "Yasmani is a fence",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "Yasmani is also unlocked by following the Chapter 3 main story, and will pay highly for jewelry and marked bills.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "Yasmani works in Little Cuba, Vice City, from Chapter 3",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Location and chapter; fence role not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Little Cuba, Vice City",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T18:00:00+00:00",
+     "quote": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "Yasmani works in Little Cuba, Vice City",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Chapter 3, after Boobie Time",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T18:00:00+00:00",
+     "quote": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "Yasmani is also unlocked by following the Chapter 3 main story",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Chapter 3 only; Boobie Time not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Best for jewelry and marked bills; rates not amounts",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "and he pays high for jewelry and marked bills",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "will pay highly for jewelry and marked bills",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Early on Dunk in Port Gellhorn buys jewelry at low rates (Chapter 2)",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "Dunk works in Port Gellhorn in Chapter 2, after Slam Dunk , and he pays low prices across the board.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Dunk chapter 2 detail; jewelry or Port Gellhorn missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "Dunk can take narcotics, jewelry, and marked bills from Chapter 2 onwards",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Dunk chapter 2 detail; jewelry or Port Gellhorn missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Pawn shops do not take stolen jewelry",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Pawn shops buy your duplicate collectible cards",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Exact street",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "\"Pawn shops don't take stolen jewelry\": GTABase says pawn shops buy duplicate collectible cards and fences buy jewelry; no readable source states pawn shops refuse jewelry."
+ ],
+ "spoiler_risk": "low (mission name is public in guides; keep off thumbnails)",
+ "unlock": "Chapter 3",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"Pawn shops don't take stolen jewelry\" has no explicit source (GTABase only says pawn shops buy duplicate cards). Little Cuba, Chapter 3, top jewelry rate and Dunk in Port Gellhorn at low rates are explicit (GamesRadar, PC Gamer, GTABase).",
+  "es": "unsupported-detail: \"Las casas de empeño no aceptan joyas robadas\" sin fuente explícita (GTABase solo dice que compran cartas repetidas).",
+  "proposed_en": "Little Cuba, Vice City: pays high for jewelry and marked bills, from Chapter 3 (guides give rates, not amounts). Early on, Dunk in Port Gellhorn buys jewelry at low rates.",
+  "proposed_es": "Little Cuba, Vice City: paga mucho por joyas y billetes marcados, desde el capítulo 3 (las guías dan tarifas, no cantidades). Antes, Dunk en Port Gellhorn compra joyas a tarifas bajas."
+ },
+ "content_potential": "high",
+ "gameplay_test": "optional",
+ "kind": "pin",
+ "pin_id": "yasmani-best-fence-for-jewelry",
+ "id": "yasmani-best-fence-for-jewelry",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 10
+}

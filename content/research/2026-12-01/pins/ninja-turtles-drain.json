@@ -1,0 +1,126 @@
+{
+ "name_en": "Teenage Mutant Ninja Turtles Easter egg",
+ "name_es": "Referencia a las Tortugas Ninja",
+ "category": "eggs",
+ "priority": "medium",
+ "district": "Water treatment facility north of Millport (Dexerto); GTABase lists it under Waning Sands",
+ "region": "Leonard County (Dexerto)",
+ "location_status": "CONFLICTING",
+ "coordinate_precision": "district",
+ "mechanic_status": "SINGLE_SOURCE",
+ "facts": [
+  {
+   "fact": "A TMNT reference exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T11:58:27.943Z",
+     "quote": "GTA 6 has a clear reference to the Teenage Mutant Ninja Turtles",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Teenage Mutant Ninja Turtles Reference Waning Sands",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "At a water treatment facility north of Millport, at night only",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T11:58:27.943Z",
+     "quote": "found at a water treatment facility north of Millport in Leonard County at nighttime",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Four turtles and a rat beside pizza boxes; green substance is the Ooze",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T11:58:27.943Z",
+     "quote": "you'll see four turtles and a rat beside some pizza boxes",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only one half of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T11:58:27.943Z",
+     "quote": "the green substance going into the water is the Ooze",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only one half of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "A storm drain by Lake Tallaloko and the dam; under a staircase",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T11:58:27.943Z",
+     "quote": "water treatment facility",
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Dexerto: water treatment facility north of Millport; GTABase map lists the TMNT reference under Waning Sands (no description); a Game8 reader comment says 'sewers' (not a source)"
+ ],
+ "left_out": [
+  "VGTimes, Middle East Gamer, Complex, GTA Culture (not readable)",
+  "Game8 reader comment (not evidence)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "night only (Dexerto)",
+ "time_dependent": true,
+ "content_potential": "medium",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'storm drain', 'by Lake Tallaloko and the Tallaloko Dam', 'under a staircase', 'tiny', 'Not confirmed by Rockstar' (Dexerto, the only readable source with a location, says a water treatment facility north of Millport; the 'guides differ' note is true only because GTABase lists Waning Sands)",
+  "es": "unsupported-detail: 'desagüe', 'junto a Lake Tallaloko y la presa', 'bajo una escalera'",
+  "proposed_en": "A water treatment facility north of Millport has a Teenage Mutant Ninja Turtles nod, but only at night: four turtles and a rat beside pizza boxes, with green ooze going into the water. Only one guide gives a location.",
+  "proposed_es": "Una planta de tratamiento de agua al norte de Millport tiene un guiño a las Tortugas Ninja, solo de noche: cuatro tortugas y una rata junto a cajas de pizza, con baba verde que cae al agua. Solo una guía da la ubicación."
+ },
+ "kind": "pin",
+ "pin_id": "ninja-turtles-drain",
+ "id": "ninja-turtles-drain",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 4
+}

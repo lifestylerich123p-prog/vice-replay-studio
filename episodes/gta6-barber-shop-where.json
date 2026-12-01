@@ -180,7 +180,7 @@
  "claims": [
   {
    "claim": "Barnacle Beauties, a hair salon, is in Key Lento (Jason's first home town)",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "Barnacle",
@@ -227,7 +227,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4292801dc2258d29"
-     }
+     },
+     "support": "partial",
+     "support_why": "Key Lento location only; salon name absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
@@ -242,7 +245,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a43c3ee33f943bde"
-     }
+     },
+     "support": "partial",
+     "support_why": "Salon in Key Lento; Jason's hometown not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/properties/gta-6/leonida-keys-safehouse",
@@ -257,7 +263,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "70aa37d4b973e545"
-     }
+     },
+     "support": "context",
+     "support_why": "Jason's home chapter 1; no salon.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
@@ -272,7 +281,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "300e7eec9328167c"
-     }
+     },
+     "support": "context",
+     "support_why": "Safehouse remark; no salon or Key Lento.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -282,7 +294,9 @@
     "conflicts": null,
     "audit_verdict": "not-found",
     "rejudged": "Key Lento verified (PowerPyx + Dexerto); Jason's Key Lento home (GTABase + Shacknews); 'closest to Jason's house' and 'southern' cut"
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
   },
   {
    "claim": "Guides count 18 salons",
@@ -315,7 +329,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "41353fabd65d9a6d"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
@@ -330,7 +347,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a43c3ee33f943bde"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
@@ -345,7 +365,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3a431293de2a6ada"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "note": "older Dexterto count (7) is pre-launch; the Short says 'newer guides'",
@@ -355,6 +378,84 @@
     "file": "content/research/2026-12-01/audit/gta6-barber-shop-where.json",
     "conflicts": null
    }
+  },
+  {
+   "claim": "Barnacle Beauties is a hair salon in Key Lento",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "quote": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a43c3ee33f943bde"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Jason has a home/safehouse in Key Lento",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "pier at Jason's house holds the rods",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
+     "quote": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0b7ebc72ac4e4b99"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Key Lento is Jason's first home town (Chapter 1 home)",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [],
+   "from_claim": 0,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
   }
  ]
 }

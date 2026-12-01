@@ -1,0 +1,166 @@
+{
+ "name_en": "Chuck's Tackle & Shot (first mask)",
+ "name_es": "Chuck's Tackle & Shot (primera máscara)",
+ "category": "shop (Ammu-Nation type, mask/neckwear)",
+ "priority": "medium",
+ "district": "Key Lento",
+ "region": "Mariana County (Chapter 1 start)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "sells masks from the start; any Ammu-Nation stocks them",
+ "facts": [
+  {
+   "fact": "Chuck's Tackle & Shot sells masks",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-20T16:22:53+00:00",
+     "quote": "The earliest mask you can buy is at Chuck's Tackle & Shot just down the road from Jason's house in Key Lento",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-21T16:35:00+00:00",
+     "quote": "Chuck's Tackle & Shot in Key Lento sells them",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Key Lento, near Jason's house",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-20T16:22:53+00:00",
+     "quote": "just down the road from Jason's house in Key Lento",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-19 12:22:11 -0500",
+     "quote": "Chuck's Tackle & Shot in Key Lento",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Key Lento named; Jason's house not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Central stand with an alligator head on top",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-21T16:35:00+00:00",
+     "quote": "look at the central stand with the alligator head atop of it",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Available from the beginning of the game",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-21T16:35:00+00:00",
+     "quote": "from the beginning of the game",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Any Ammu-Nation stocks masks",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-20T16:22:53+00:00",
+     "quote": "Any Ammu-Nation store should stock masks for purchase.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-21T16:35:00+00:00",
+     "quote": "You can buy a mask in GTA 6 from any of the gun stores.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Gun stores, not Ammu-Nation by name",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "\"just east of Jason's house\"",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "\"just east of Jason's house\" and \"many are out of reach early on\": no explicit source (PC Gamer: just down the road; GamesRadar: any Ammu-Nation)."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "from game start",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"just east of Jason's house\" (sources say \"just down the road\") and \"many are out of reach early on\" have no explicit source.",
+  "es": "unsupported-detail: \"justo al este de la casa de Jason\" no tiene fuente explícita (las guías dicen \"calle abajo\").",
+  "proposed_en": "The first place to buy a face covering: just down the road from Jason's house in Key Lento. Look for the central stand with the alligator head on top. Any Ammu-Nation sells masks too.",
+  "proposed_es": "El primer sitio para comprar algo con que taparte la cara: calle abajo de la casa de Jason, en Key Lento. Busca el puesto central con la cabeza de caimán encima. En cualquier Ammu-Nation también venden máscaras."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "not needed",
+ "kind": "pin",
+ "pin_id": "chucks-tackle-shot-first-mask",
+ "id": "chucks-tackle-shot-first-mask",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 8
+}

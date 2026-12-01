@@ -257,7 +257,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "143a13e24a07bc59"
-     }
+     },
+     "support": "partial",
+     "support_why": "Official map poster download; free and high-res not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/gta/gta-6-physical-map-confirmed-as-rockstar-reveals-new-preload-date-and-launch-time-3424439/",
@@ -271,7 +274,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5c9e01bb6a36e9ea"
-     }
+     },
+     "support": "partial",
+     "support_why": "Free map download confirmed; site and high-res not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "confidence": "high",
@@ -322,7 +328,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "e1c51da9dc7b0907"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Says Nov 19 addition; announced in future tense.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
@@ -336,7 +345,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "99ac86f8bc905123"
-     }
+     },
+     "support": "partial",
+     "support_why": "Hi-res map posted; no date stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "confidence": "medium",

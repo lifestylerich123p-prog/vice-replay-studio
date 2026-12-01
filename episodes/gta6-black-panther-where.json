@@ -255,7 +255,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "Belpoint west of Capri, but panther described as purple, not black.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
@@ -270,7 +273,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "partial",
+     "support_why": "Panther on Belpoint; 'west of Capri' absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -285,7 +291,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "partial",
+     "support_why": "Belpoint west of Capri; colour not black stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -334,7 +343,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -349,7 +361,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "context",
+     "support_why": "Panther location only; no spawn condition.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -364,7 +379,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "context",
+     "support_why": "Bret gives vague hints; nothing on panther spawning.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -416,7 +434,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -431,7 +452,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "partial",
+     "support_why": "About $15,000, not $8,600 to $15,000.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -459,7 +483,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "Island supported; quote calls panther purple, not black.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-panther/",
@@ -474,7 +501,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "622b76ffe9040d95"
-     }
+     },
+     "support": "contradicts",
+     "support_why": "Says purple-furred panther; no island, not black.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
@@ -489,7 +519,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "7a0a20021a8296ae"
-     }
+     },
+     "support": "partial",
+     "support_why": "Darker spotted panther variant; no island.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

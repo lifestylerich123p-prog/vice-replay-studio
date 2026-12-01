@@ -1,0 +1,170 @@
+{
+ "name_en": "Cool Dog (Jet Ski Dog)",
+ "name_es": "Cool Dog (perro en moto de agua)",
+ "category": "eggs",
+ "priority": "high",
+ "district": "Gambit Bay",
+ "region": "Leonida Keys (west of Key Lento)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "A dog on a jet ski rescues you when you float out to sea",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-ski-dog/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T14:18:46+00:00",
+     "quote": "The GTA 6 Cool Dog will help you out of the ocean",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T12:15:23.481Z",
+     "quote": "You can be rescued by a dog riding a jet ski in GTA 6",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Gambit Bay",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T12:15:23.481Z",
+     "quote": "The Jet Ski Dog is found in Gambit Bay",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638747",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19 12:13:49 -0500",
+     "quote": "The Jetski Dog can be found in the waters of Gambit Bay",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-ski-dog/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T14:18:46+00:00",
+     "quote": "have reported finding the GTA 6 Jet Ski Dog at various locations",
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Directly west of Key Lento",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638747",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19 12:13:49 -0500",
+     "quote": "directly west of Key Lento",
+     "support": "partial",
+     "quality": "guide-text"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Swim westward, then wait",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Swim away from the boat, away from other boats/islands, and wait a few minutes",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-22T12:15:23.481Z",
+     "quote": "Swim away from the boat, keeping away from any other boats or islands",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of swim/wait instructions",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-ski-dog/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T14:18:46+00:00",
+     "quote": "it can take several minutes before they arrive",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of swim/wait instructions",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Spot varies per player (not described as random)",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638747",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19 12:13:49 -0500",
+     "quote": "This may vary from player to player",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GamesRadar tested in 'Leonida Bay' and says players find the dog at various locations; GTABase lists a 'Hidden Dog Island' at night in the Gulf of Leonida (same or similar encounter)"
+ ],
+ "left_out": [
+  "The Click, TheGamer, VICE (not readable)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'most-cited spot' (no source counts citations; GamesRadar says players report various locations) and 'it's random' (no source uses random; Game8 says the spot may vary and spawn can be reset)",
+  "es": "unsupported-detail: 'la zona más citada' y 'es aleatorio'",
+  "proposed_en": "Swim far from land and other boats and a dog on a jet ski comes to rescue you. Dexerto and Game8 put it in Gambit Bay, west of Key Lento; GamesRadar says players report it in other places too, and it can take several minutes.",
+  "proposed_es": "Nada lejos de la costa y de otros barcos y un perro en moto de agua viene a rescatarte. Dexerto y Game8 lo sitúan en Gambit Bay, al oeste de Key Lento; GamesRadar dice que otros jugadores lo ven en otros sitios y puede tardar varios minutos."
+ },
+ "kind": "pin",
+ "pin_id": "cool-dog-on-a-jet-ski",
+ "id": "cool-dog-on-a-jet-ski",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 6
+}

@@ -1,0 +1,203 @@
+{
+ "name_en": "Paul Walker tribute car (Maibatsu Penumbra FF)",
+ "name_es": "Coche homenaje a Paul Walker (Maibatsu Penumbra FF)",
+ "category": "vehicle / easter egg",
+ "priority": "high",
+ "district": "Vespucci Island",
+ "region": "Rialto Islands, Vice City",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "steal from garage; register free via Moses (sources)",
+ "facts": [
+  {
+   "fact": "Green Fast & Furious tribute car in a garage",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-20T11:55:40+00:00",
+     "quote": "based on the bright green Mitsubishi Eclipse in the original Fast and Furious movie",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Movie car reference; garage not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "The shade of green, decals, and black hood are an obvious reference to Walker’s vehicle",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Movie car reference; garage not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Maibatsu Penumbra FF (1997)",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "referenced with the legally distinct Maibatsu 1997 Penumbra FF",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/penumbra-ff",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-09-06T21:06:00Z",
+     "quote": "Penumbra (Paul Walker Tribute)",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-20T11:55:40+00:00",
+     "quote": "Maibatsu Penumbra",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Vespucci Island, between Vice City and Vice Beach",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "You can find this on Vespucci Island",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-20T11:55:40+00:00",
+     "quote": "The car is locked in a garage on Vespucci Island",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Garage of the mansion north of the crossroads, centre of Vespucci Island",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "the car will be in the garage of the mansion directly to",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "It’s basically in the center of Vespucci Island.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Break in via door on right side of garage, disable alarm on left",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-25T14:23:22+00:00",
+     "quote": "Break in through the door on the right side of the garage",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-20T11:55:40+00:00",
+     "quote": "This triggers an alarm, but you can switch that off pretty quickly on the wall to your left",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only one fragment of bundled location/entry claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "\"villa\" (VGC says mansion), \"side door next to the garage\" (VGC: door on the right side of the garage; entrance on the west side of the building)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "free roam / Chapter 1 onward (GamesRadar: steal before Moses at start of Chapter 2)",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"villa\" (VGC says mansion); \"side door next to the garage\" and \"Guides say\" rest on one guide (VGC: door on the right side of the garage, entrance on the west side).",
+  "es": "unsupported-detail: \"villa\" y \"puerta lateral\" solo tienen una guía (VGC: puerta en el lado derecho del garaje).",
+  "proposed_en": "A green tuner modelled on his Eclipse from the first Fast & Furious (in-game: Maibatsu Penumbra FF), in a mansion garage near the middle of Vespucci Island. Break in through the door on the right side of the garage and switch off the alarm.",
+  "proposed_es": "Un deportivo verde inspirado en su Eclipse de la primera Rápidos y Furiosos (en el juego: Maibatsu Penumbra FF), en el garaje de una mansión cerca del centro de Vespucci Island. Entra por la puerta del lado derecho del garaje y apaga la alarma."
+ },
+ "content_potential": "high",
+ "gameplay_test": "recommended",
+ "kind": "pin",
+ "pin_id": "paul-walkers-car",
+ "id": "paul-walkers-car",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

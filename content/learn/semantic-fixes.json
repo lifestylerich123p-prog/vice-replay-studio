@@ -1,0 +1,117 @@
+{
+ "_note": "Dec 1 phase 2 semantic-audit worklist (durable): each booked Short whose narration states a part no two sources state explicitly. The 2:04 AM fact re-check and the 5:13 AM helper read this; fix = reword to the supported atomic facts (episode claims from_claim=...), re-render that language, re-run the gate. Never re-word with a hedge to get past the gate.",
+ "items": [
+  {
+   "slug": "gta6-hunting-where",
+   "langs": [
+    "es",
+    "en"
+   ],
+   "slots": [
+    "Dec 13 7:00 PM ES",
+    "Dec 15 8:00 AM EN"
+   ],
+   "fix_by": "2026-12-12",
+   "unsupported": [
+    "'starts at Mount Kalaga' (Game8 only)",
+    "'far north' (PowerPyx only)",
+    "'Bret texts Jason' (PowerPyx only)",
+    "'Veteran Hunted' (no source)"
+   ],
+   "supported": [
+    "Lummox County",
+    "Chapter 2 after Coffee Break",
+    "Jason only"
+   ],
+   "suggested_en": "Guides say hunting starts in Lummox County, from Chapter 2 after Coffee Break. Jason goes alone."
+  },
+  {
+   "slug": "gta6-barber-shop-where",
+   "langs": [
+    "es"
+   ],
+   "slots": [
+    "Dec 7 12:30 PM ES"
+   ],
+   "fix_by": "2026-12-06",
+   "unsupported": [
+    "'Jason's first town' (no source)",
+    "'Barnacle Beauties in Key Lento' (Dexerto only in the ledger; look for a second explicit source, e.g. GTABase's salon list)"
+   ],
+   "supported": [
+    "18 salons (PowerPyx, GTABase)"
+   ],
+   "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'"
+  },
+  {
+   "slug": "gta6-tattoo-shops-where",
+   "langs": [
+    "es"
+   ],
+   "slots": [
+    "held from Dec 1 7:00 PM (video y5GdfhrwDvM private, no publish time)"
+   ],
+   "fix_by": "next free ES slot",
+   "unsupported": [
+    "'the first one is here' / 'closest at the start' (no source)",
+    "'orange heart icon' (PowerPyx only)",
+    "'Inked Mermaid in Key Lento' (GTABase only; PowerPyx: Mariana County)"
+   ],
+   "supported": [
+    "11 tattoo shops (PowerPyx, GTABase, Dexerto)",
+    "Electric Fang in Stockyard is Ultimate Edition only (Dexerto, GTABase, Shacknews relays Rockstar)",
+    "Black Spot Tattoo, Vice Beach; Blood Sugar Tattoo, Ambrosia (corroborated)"
+   ],
+   "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)"
+  },
+  {
+   "slug": "gta6-early-helicopter",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "slots": [
+    "held (was EN Dec 6 8:00 AM)"
+   ],
+   "fix_by": "when 2 explicit sources or gameplay exist",
+   "unsupported": [
+    "Southwind helipad / dock / parking lot: each from a single source"
+   ],
+   "action": "owner gameplay or two explicit sources naming the same spot"
+  },
+  {
+   "slug": "gta6-ninja-turtles-where",
+   "langs": [
+    "en"
+   ],
+   "slots": [
+    "held (was EN Dec 12 8:00 AM)"
+   ],
+   "fix_by": "after gameplay test E6 or two explicit sources",
+   "action": "resolve the location, then rewrite + render"
+  },
+  {
+   "slug": "gta6-ninja-turtles-where",
+   "langs": [
+    "es"
+   ],
+   "slots": [
+    "public since Nov 27 (ErpD84UKr20)"
+   ],
+   "fix_by": "next main-chat run",
+   "action": "PUBLIC_CLARIFY: dated description line: guides disagree on the location (Dexerto: water treatment facility north of Millport; GTABase files it under Waning Sands); 'desagüe'/'presa'/'escalera' have no source. The video itself is unchanged."
+  },
+  {
+   "slug": "gta6-backrooms-where",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "slots": [
+    "public (yBc7KGUJWsc, 3N6MvIZAN1Q)"
+   ],
+   "fix_by": "next main-chat run",
+   "action": "PUBLIC_CLARIFY: dated description line: sources say a construction site on the southeast shore of Lake Tallaloko and call it the Mushroom Easter egg. Video unchanged."
+  }
+ ]
+}

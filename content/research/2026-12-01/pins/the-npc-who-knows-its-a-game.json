@@ -1,0 +1,195 @@
+{
+ "name_en": "Self-aware NPC house (San Andreas photo house)",
+ "name_es": "La casa del NPC consciente",
+ "category": "eggs",
+ "priority": "high",
+ "district": "Belville",
+ "region": "Leonard County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "A house matching the 2021 San Andreas Definitive Edition photo exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T14:17:14.000Z",
+     "quote": "discovered the house in Belville",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "House in Belville; photo/county link missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "publisher": "Kotaku",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-18T21:00:32+00:00",
+     "quote": "a lovely house in Belville, a neighborhood in Leonida",
+     "support": "partial",
+     "quality": "news",
+     "support_helper": "explicit",
+     "support_why": "House in Belville; photo/county link missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640222",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 04:57:45 -0500",
+     "quote": "matching a mysterious photograph added to GTA: San Andreas ... Definitive Edition in 2021",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Belville, Leonard County",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T14:17:14.000Z",
+     "quote": "discovered the house in Belville",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "House in Belville; photo/county link missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "publisher": "Kotaku",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-18T21:00:32+00:00",
+     "quote": "a lovely house in Belville, a neighborhood in Leonida",
+     "support": "partial",
+     "quality": "news",
+     "support_helper": "explicit",
+     "support_why": "House in Belville; photo/county link missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640222",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 04:57:45 -0500",
+     "quote": "in Belville, Leonard County in GTA 6",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Street / exact lot of the house",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640222",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 04:57:45 -0500",
+     "quote": "is a cream-colored house with two palm trees in its front yard",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Garage hideout of a conspiracy theorist who believes he lives in a video game",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T14:17:14.000Z",
+     "quote": "Inside is the hideout of a conspiracy theorist who has seemingly figured out that he ... living inside a video game",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640222",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 04:57:45 -0500",
+     "quote": "Enter the garage to discover a conspiracy theorist's hideout",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hideout or entry only; video-game belief missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "You break into the garage (entrance via garage)",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T14:17:14.000Z",
+     "quote": "players who break into the garage will discover",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Hideout or entry only; video-game belief missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "The house itself is locked",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-19T14:17:14.000Z",
+     "quote": "buildings with nothing behind their locked doors",
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "VICE, The Click (not readable); GTABase lists the garage notes too but relays the same discovery"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'The house itself is locked' (Dexerto says you break into the garage, Game8 says approach the garage to find an entrance; neither says the house is locked)",
+  "es": "unsupported-detail: 'La casa está cerrada'",
+  "proposed_en": "The house from a photo hidden in GTA San Andreas' 2021 Definitive Edition. Its garage holds notes from a man who believes he lives in a video game.",
+  "proposed_es": "La casa de una foto escondida en GTA San Andreas Definitive Edition (2021). En su garaje hay notas de un hombre que cree que vive en un videojuego."
+ },
+ "kind": "pin",
+ "pin_id": "the-npc-who-knows-its-a-game",
+ "id": "the-npc-who-knows-its-a-game",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

@@ -1,0 +1,193 @@
+{
+ "name_en": "Easter egg nest on the radio tower",
+ "name_es": "Nido de huevos en la torre de radio",
+ "category": "eggs",
+ "priority": "medium",
+ "district": "Bluegrass (per Dexerto); Hamlet area (GTABase)",
+ "region": "Southern Vice-Dale County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "A nest of Easter eggs is at the top of a radio tower",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "find a bird's nest filled with colorful Easter eggs",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "Climb all the way to the top to find a nest filled with literal Easter eggs",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Climb the mast all the way up to find a nest with an egg",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "One egg in nest; radio tower not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Tower is in southern Vice-Dale County near Hamlet",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "located at the top of a radio tower in Bluegrass ... just north of Hamlet",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Different area wording than claim's Hamlet/Vice-Dale",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "Head to South Vice-Dail County and look for a radio tower",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Different area wording than claim's Hamlet/Vice-Dale",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Easter Egg: Bird Nest on the Mast Hamlet",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "The tower sits in Bluegrass specifically",
+   "axis": "name",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "located at the top of a radio tower in Bluegrass",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact tower position (street/landmark)",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "look for a massive red-and-white communications tower dominating the skyline",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Pick up an egg and throw it off the platform to trigger a hidden cutscene",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "throw it over the edge of the platform and let it fall to the ground below",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "You can pick one up and throw it to trigger a cutscene!",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Throw egg triggers cutscene; platform edge missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Climb time (our text: about 7 minutes)",
+   "axis": "functionality",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T18:58:12.774Z",
+     "quote": "which takes approximately five to eight minutes depending on your speed",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Climb time: Dexerto 'five to eight minutes' (our text says ~7, no readable source says 7)",
+  "Name of area: Dexerto Bluegrass vs Game8 South Vice-Dale vs GTABase Hamlet"
+ ],
+ "left_out": [
+  "GameSpot, The Click, Red Bull (blocked); other guides not readable under the rules"
+ ],
+ "spoiler_risk": "low (cutscene content not described)",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "medium",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'painted eggs' (sources say colorful/literal Easter eggs; GTABase 'a nest with an egg'), 'about 7 minutes' (Dexerto: five to eight), 'at full power' (no source states throw force)",
+  "es": "unsupported-detail: 'pintados', 'unos 7 minutos', 'con toda la fuerza' (same gaps as EN)",
+  "proposed_en": "A nest of colorful eggs at the top of a tall radio tower in Bluegrass, just north of Hamlet in southern Vice-Dale County. Climb to the top, pick up an egg and throw it off the platform to trigger a cutscene.",
+  "proposed_es": "Un nido con huevos de colores en lo alto de una torre de radio en Bluegrass, justo al norte de Hamlet, en el sur del condado de Vice-Dale. Sube hasta arriba, recoge un huevo y lánzalo desde la plataforma para activar una escena."
+ },
+ "kind": "pin",
+ "pin_id": "egg-tower",
+ "id": "egg-tower",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 8
+}

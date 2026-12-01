@@ -252,7 +252,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -267,7 +270,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "White fox location; 'unique' and 'hides' not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
@@ -282,7 +288,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e73f7fe3a8a15f0"
-     }
+     },
+     "support": "context",
+     "support_why": "Raceway area spot; not the claim.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -310,7 +319,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "partial",
+     "support_why": "Near Howe Dairy; 'field by highway' absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -325,7 +337,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "Ponds west Emerald Springs; field by highway absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -340,7 +355,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
@@ -355,7 +373,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e73f7fe3a8a15f0"
-     }
+     },
+     "support": "context",
+     "support_why": "Spot near raceway; different from claimed location.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -385,7 +406,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -400,7 +424,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9385cb3447038a4c"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Field location; ponds absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
@@ -415,7 +442,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -430,7 +460,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "Ponds west Emerald Springs; 'that field' not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-white-fox/",
@@ -445,7 +478,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "b92039d67ada05a1"
-     }
+     },
+     "support": "context",
+     "support_why": "Habitat listing only.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -475,7 +511,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "context",
+     "support_why": "Clue needed before spawn; not final target.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -490,7 +529,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "context",
+     "support_why": "Bret texts next deck; final target absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -505,7 +547,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "partial",
+     "support_why": "Fox after coyote; 'final' not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -520,7 +565,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9385cb3447038a4c"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -550,7 +598,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "080a1ecde5aab65e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -565,7 +616,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9385cb3447038a4c"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -580,7 +634,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
@@ -595,7 +652,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ca1f5bef8034f885"
-     }
+     },
+     "support": "context",
+     "support_why": "Rebel truck reward; no price stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

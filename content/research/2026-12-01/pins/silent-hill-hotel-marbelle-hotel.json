@@ -1,0 +1,257 @@
+{
+ "name_en": "Marbelle Hotel (Silent Hill hotel)",
+ "name_es": "Hotel Marbelle (hotel de Silent Hill)",
+ "category": "eggs",
+ "priority": "high",
+ "district": "Southern Crosstown",
+ "region": "Vice City",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "Marbelle Hotel hides a Silent Hill-style event",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "The Marbelle Hotel hides a disturbing Silent Hill",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "it contains strange symbols and events similar to the game",
+     "support": "context",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Generic symbols; hotel and Silent Hill not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Southern Crosstown, Vice City",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "The Marbelle Hotel is located in southern Crosstown, in Vice City",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "is located in the southern area of Crosstown",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "NW 8th Street, close to the Nine1Nine nightclub",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "on NW 8th Street, close to the Nine1Nine nightclub",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "just beside Pizza Pete",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Enter by the rear/back door (Game8: south door)",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "through the unlocked rear entrance",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "You need to enter through the south door of the building",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Upstairs: lights go out, fog covers the city",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "The lights will begin flickering before going out completely",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "One of three bundled upstairs effects",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "that Vice City is covered in fog",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "One of three bundled upstairs effects",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "you'll notice a thick fog everywhere",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "One of three bundled upstairs effects",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Safe code 955214",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "the six-digit code is 955214",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25 00:06:20 -0500",
+     "quote": "the same six numbers written on it: 955214",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "a member found 955214",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Code found by member; 'safe' not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Safe location: downstairs (VGC) / basement (GTABase); not stated as ground floor",
+   "axis": "functionality",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-25T18:33:36+00:00",
+     "quote": "to open the safe downstairs",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Single location term; claim contrasts two sources",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "There is a safe in the basement",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Single location term; claim contrasts two sources",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Landmark: VGC NW 8th Street/Nine1Nine vs Game8 beside Pizza Pete",
+  "Safe: downstairs vs basement; no source says ground floor"
+ ],
+ "left_out": [
+  "Dexerto page not found; Hold to Reset, TheClick, Playnews (not readable)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'ground-floor safe' (VGC says downstairs, GTABase says basement; none says ground floor). Rest matches VGC (NW 8th Street, Nine1Nine, rear entrance, fog, 955214); Game8 gives a different landmark (beside Pizza Pete)",
+  "es": "unsupported-detail: 'caja fuerte de la planta baja'",
+  "proposed_en": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The safe downstairs opens with code 955214.",
+  "proposed_es": "Un hotel abandonado en el sur de Crosstown, en NW 8th Street, cerca del club Nine1Nine. Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La caja fuerte de abajo se abre con el código 955214."
+ },
+ "kind": "pin",
+ "pin_id": "silent-hill-hotel-marbelle-hotel",
+ "id": "silent-hill-hotel-marbelle-hotel",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 14
+}

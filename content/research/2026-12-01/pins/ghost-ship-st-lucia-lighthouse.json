@@ -1,0 +1,193 @@
+{
+ "name_en": "Ghost ship (St. Lucia Lighthouse)",
+ "name_es": "Barco fantasma (faro de St. Lucia)",
+ "category": "eggs",
+ "priority": "high",
+ "district": "St. Lucia Lighthouse, Little Hardin Island",
+ "region": "Northeast Leonard County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "Starts at the St. Lucia Lighthouse on Little Hardin Island",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "The Ghost Ship Easter egg begins at the St. Lucia lighthouse on Little Hardin Island",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-26T14:29:26+00:00",
+     "quote": "This easter egg takes place on Little Hardin Island, which is at the Northeast point of Leonard County",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Island NE of Leonard County; lighthouse not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Starts at night (VGC: 10 PM or later)",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "At nighttime, head to the St. Lucia lighthouse",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-26T14:29:26+00:00",
+     "quote": "simply approach the lighthouse from 10 PM or later",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Climb the lighthouse",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "Climb the lighthouse to see the same scene up close",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "A journal in a ruined house northwest of the lighthouse",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-26T14:29:26+00:00",
+     "quote": "the journal, which is found in the ruined house on a small island Northwest of the lighthouse",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "Climb back down and head to the house northwest of the light house",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Northwest house; journal not mentioned",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Boat at 1:30 AM; Cursed Knife on a wreck directly east of the lighthouse",
+   "axis": "functionality",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "At 1.30am, take a boat with scuba gear to the eastern point of the island",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled timing/knife claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-26T14:29:26+00:00",
+     "quote": "directly East of the lighthouse",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled timing/knife claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-26T14:29:26+00:00",
+     "quote": "Head to the lighthouse after 1 AM",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "'Keeper's' journal",
+   "axis": "name",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T18:07:09.241Z",
+     "quote": "inspect the blue book on the floor of the fireplace",
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Timing: Dexerto 1:30 AM boat; VGC ghost ship visible after 1 AM; GTABase house window 10 PM-4 AM and lists the lighthouse under Waning Sands"
+ ],
+ "left_out": [
+  "VICE, TechWiser, The Click, gta6.house (not readable)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "night; needs boat with scuba gear (VGC)",
+ "time_dependent": true,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'keeper's journal' (sources say 'the journal' / 'blue book'; nobody says the lighthouse keeper's). Rest matches Dexerto/VGC; start-time difference is real",
+  "es": "unsupported-detail: 'diario del farero'",
+  "proposed_en": "Start at night at the St. Lucia Lighthouse on Little Hardin Island: climb it, then find the journal in the ruined house northwest of it. Take a boat east of the lighthouse around 1:30 AM and dive to the wreck for the Cursed Knife. Guides differ on the timing.",
+  "proposed_es": "Empieza de noche en el faro de St. Lucia, en Little Hardin Island: sube, luego busca el diario en la casa en ruinas al noroeste. Sal en barco al este del faro hacia la 1:30 y bucea hasta el naufragio por el Cuchillo Maldito. Las guías difieren en la hora."
+ },
+ "kind": "pin",
+ "pin_id": "ghost-ship-st-lucia-lighthouse",
+ "id": "ghost-ship-st-lucia-lighthouse",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

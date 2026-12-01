@@ -1,0 +1,204 @@
+{
+ "name_en": "Dexter's apartment (Trinity Apartments)",
+ "name_es": "El apartamento de Dexter",
+ "category": "eggs",
+ "priority": "medium",
+ "district": "Washington Island, Vice City",
+ "region": "Vice City",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "A Dexter-themed apartment exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20T10:53:25+00:00",
+     "quote": "a nod or two to righteous serial killer Dexter",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Dexter nod; apartment not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "Dexter's apartment is located at Trinity Apartments",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "It is on Washington Island",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "Dexter's apartment is located at Trinity Apartments on Washington Island",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
+     "publisher": "GamesRadar",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20T10:53:25+00:00",
+     "quote": "Dexter's apartment is found in a complex on Washington Island",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-dexter-morgans-apartment-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T23:48:33Z",
+     "quote": "head over to Vice City, specifically Washington Island",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Washington Island; Dexter apartment not named",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639297",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21 11:16:39 -0500",
+     "quote": "in the northern part of Washington Island",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Trinity Apartments (building name)",
+   "axis": "name",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "Dexter's apartment is located at Trinity Apartments",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Between the Pay 'N' Spray and Vice Beach Top Fun Drones map markers",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "between the Pay 'N' Spray and Vice Beach Top Fun Drones markers",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-dexter-morgans-apartment-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T23:48:33Z",
+     "quote": "near Vice Beach",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Light-blue building with a spiral staircase near the waterfront",
+   "axis": "category",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "Look for a light-blue building with a spiral staircase near the waterfront",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "The apartment door is locked",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "While the apartment is locked",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Accessible after the Prologue",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-21T17:49:46.822Z",
+     "quote": "The location is accessible after completing the Prologue",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Game8: northern Washington Island, northeast of Vice City; Dexerto: between Pay 'N' Spray and Top Fun Drones markers (not checked against each other)"
+ ],
+ "left_out": [
+  "TheGamer, The Click (not readable)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "after the Prologue (Dexerto)",
+ "time_dependent": false,
+ "content_potential": "medium",
+ "gameplay_test": "done by Dexerto per its page; ours needed",
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate"
+ },
+ "kind": "pin",
+ "pin_id": "dexters-apartment",
+ "id": "dexters-apartment",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 10
+}

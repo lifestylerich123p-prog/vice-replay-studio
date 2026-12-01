@@ -1,0 +1,251 @@
+{
+ "name_en": "Tommy Vercetti portal (T.H. Power Station)",
+ "name_es": "El portal de Tommy Vercetti",
+ "category": "eggs",
+ "priority": "high",
+ "district": "Turtle Head (T.H.) Power Station, east of Hamlet",
+ "region": "Southern Vice-Dale County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "VERIFIED_BY_2_SOURCES",
+ "facts": [
+  {
+   "fact": "Puzzle begins at the Badger R&D radio tower in Key Lento",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "The Tommy Vercetti Easter egg begins at the Badger R&D radio tower in Key Lento",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "by first flicking a power switch in Key Lento",
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "12 LPL substations must be activated",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "there are 12 substations run by LPL",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24 10:09:22 -0500",
+     "quote": "Activate All 12 LPL Substations",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Portal is at Reactor 2 of the Turtle Head (T.H.) Power Station",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "located inside Reactor 2 at the LPL Turtle Head (T.H.) Power Station",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "The T.H. Power Station (Turtle Head Power Station)",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Station name only; Reactor 2 not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Power station east of Hamlet / South Vice Dale County",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "east of Hamlet in southern Vice-Dale County",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "can be found on an island East of Hamlet",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of Hamlet/Vice-Dale claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24 10:09:22 -0500",
+     "quote": "T.H. Power Station in South Vice Dale County",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of Hamlet/Vice-Dale claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Enter between 7 PM and 6 AM",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "Enter the facility between 7 PM and 6 AM in-game time",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24 10:09:22 -0500",
+     "quote": "between 7 PM and 6 AM",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "Reactor 2 between 7 PM and 6 AM",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Fast travel breaks/resets progress",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "fast traveling, and switching characters while completing the puzzle, as doing so resets your progress",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24 10:09:22 -0500",
+     "quote": "Note that you cannot fast travel while doing this",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Reward: Tommy's Hawaiian shirt and a motorcycle",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "publisher": "Dexerto",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-23T13:58:15.536Z",
+     "quote": "unlock his signature Hawaiian shirt and motorcycle",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-24T19:35:02+00:00",
+     "quote": "an exclusive Malibu motorcycle",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Dexerto says switch on the left side per Game8 vs portal on reactor per Dexerto (minor); bike name Western Malibu Zombie Bobber vs Malibu Zombie Bobber"
+ ],
+ "left_out": [
+  "PCGamesN, TheGamer, The Click, GameSpot (not readable); exact substation list not copied"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "start: none; end: 7 PM-6 AM (night)",
+ "time_dependent": true,
+ "content_potential": "high",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate"
+ },
+ "kind": "pin",
+ "pin_id": "tommy-vercettis-portal",
+ "id": "tommy-vercettis-portal",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 15
+}

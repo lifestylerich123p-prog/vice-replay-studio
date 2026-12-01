@@ -84,7 +84,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5cf370d8751511bd"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
@@ -98,7 +101,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "23966a49b6e58993"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ]
   },
@@ -126,7 +132,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5cf370d8751511bd"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ]
   }

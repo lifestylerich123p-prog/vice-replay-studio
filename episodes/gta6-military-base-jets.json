@@ -203,7 +203,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "d0e9c23b9b3b4b86"
-     }
+     },
+     "support": "partial",
+     "support_why": "Goose Key southwest; 'west of Key Lento' absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://beebom.com/gta-6-military-base-location/",
@@ -226,7 +229,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dcac3d3aef1023b9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Southwest Goose Key; not west of Key Lento.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
@@ -241,7 +247,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3dd0af1c563e1faf"
-     }
+     },
+     "support": "partial",
+     "support_why": "Goose Key southwest Keys; Key Lento absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -291,7 +300,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "0eb109491ea6b125"
-     }
+     },
+     "support": "partial",
+     "support_why": "Jets around airfield; hangars not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/how-to-steal-a-tank-and-a-fighter-jet-in-gta-6-at-mile-zero-air-station/",
@@ -306,7 +318,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "df5d176224c1bd93"
-     }
+     },
+     "support": "partial",
+     "support_why": "Jets around airfield; hangars not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/",
@@ -321,7 +336,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "b9d0b8f36283ebc3"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -335,7 +353,7 @@
   },
   {
    "claim": "A stunt jump at the southeast corner gets you in; stealing a jet brings a very high wanted level",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "southeast corner",
@@ -358,7 +376,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "d0e9c23b9b3b4b86"
-     }
+     },
+     "support": "partial",
+     "support_why": "Stunt jump southeast corner; jets and wanted level absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.bgr.com/2321153/gta-6-how-to-get-into-military-base-mile-zero-guide/",
@@ -389,7 +410,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "3dd0af1c563e1faf"
-     }
+     },
+     "support": "partial",
+     "support_why": "Stunt jump gives access; wanted level absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
@@ -404,7 +428,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "0eb109491ea6b125"
-     }
+     },
+     "support": "partial",
+     "support_why": "Stunt jump over fence; wanted level absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638780",
@@ -419,7 +446,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dcac3d3aef1023b9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Jet theft gives 5 stars; stunt jump absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -427,7 +457,9 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-military-base-jets.json",
     "conflicts": "Star count differs: PowerPyx 'Taking a fighter jet will instantly give you a 4-star wanted level.' (eGamers copies: 'A stolen jet brings 4 stars') vs Game8 'Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.', GamesRadar 'at least a five-star GTA 6 Wanted Level with this theft' and GTABase 'being spotted within the base will give you an immediate 5-star Wanted Level'."
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=2"
   },
   {
    "claim": "Guides send you to one base (Mile Zero) for fighter jets",
@@ -447,7 +479,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dcac3d3aef1023b9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Only base; fighter jets not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638764",
@@ -462,7 +497,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "04788061d475e6bb"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
@@ -477,7 +515,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "0eb109491ea6b125"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -488,6 +529,146 @@
     "audit_verdict": "single-source",
     "rejudged": "every guide sends you to Mile Zero; 'parked in one place' overstated it"
    }
+  },
+  {
+   "claim": "A stunt jump is at the base's southeast corner",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
+     "type": "news",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "stunt jump entrance on the southeastern side",
+     "copies": null,
+     "quote": "this jump is on the southeast corner of the base along the southern access road",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "d0e9c23b9b3b4b86"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3dd0af1c563e1faf"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0eb109491ea6b125"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "That stunt jump gets you into the base",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3dd0af1c563e1faf"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0eb109491ea6b125"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Stealing a jet gives a 5-star wanted level",
+   "material": false,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
+     "quote": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dcac3d3aef1023b9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim | not stated: narration says 'huge wanted level', not 5 stars"
   }
  ]
 }

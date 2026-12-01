@@ -1,0 +1,208 @@
+{
+ "name_en": "Unique Coyote (Bret Deck 14)",
+ "name_es": "Coyote único (baraja 14 de Bret)",
+ "category": "legendary / unique animal",
+ "priority": "medium",
+ "district": "farmland north of Belville",
+ "region": "Leonard County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "Bret Deck 14 / clue; carry carcass to Bret's shop",
+ "facts": [
+  {
+   "fact": "Unique Coyote exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "The Unique Coyote (around $16,750) has been killing pets north of Belville.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-27T19:00:19+00:00",
+     "quote": "Target Deck #14: Snapmatic Coyote Reward: $16,750~ Required Animals: Unique Coyote",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Farmland north of Belville",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "in the farmland North of Belville",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Bret said it might be prowling around some farms north of Belville.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "north of Belville",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "North of Belville; farmland not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Ditch/water east of the field; strip of water north of the airstrip",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "It seems to typically stay around the water in the ditch east of the field",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Different water spots; each states only half",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "It always hangs around a strip of water directly North of the airstrip",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Different water spots; each states only half",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "After the Unique Panther; clue from Bret",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "After you’ve successfully hunted the Unique Panther, Bret will call Jason about a Unique Coyote",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Clue requirement only; not tied to Unique Panther",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Upper bound ~$16,750 (2 sources); lower bound $9,500 only PowerPyx",
+   "axis": "price",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:30:15Z",
+     "quote": "The Unique Coyote (around $16,750)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-27T19:00:19+00:00",
+     "quote": "Reward: $16,750~",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Reward: $9,500 – $16,750",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "$9,500 lower bound: single source."
+ ],
+ "spoiler_risk": "low",
+ "unlock": "after Unique Panther",
+ "time_dependent": true,
+ "public_text_check": {
+  "en": "unsupported-detail: \"$9,500 to $16,750\" - only the ~$16,750 top figure has 2 sources (GTABase, PowerPyx); the $9,500 low end is PowerPyx only. Farmland north of Belville and the Bret-clue gating are explicit.",
+  "es": "unsupported-detail: \"de 9.500 a 16.750 $\" - el mínimo de 9.500 tiene una sola fuente (PowerPyx); el máximo (~16.750) tiene dos.",
+  "proposed_en": "Farmland north of Belville, around the water in the ditch east of the field. Only spawns after Bret's clue text. Guides list about $16,750.",
+  "proposed_es": "Tierras de cultivo al norte de Belville, cerca del agua de la zanja al este del campo. Solo aparece tras la pista de Bret. Las guías dicen unos 16.750 $."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "optional",
+ "kind": "pin",
+ "pin_id": "coyote-legendary-animal",
+ "id": "coyote-legendary-animal",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 12
+}

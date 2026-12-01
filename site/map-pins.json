@@ -1,6 +1,6 @@
 {
  "about": "Pins for the interactive map (tools/site_guides.py interactive_map). 'at' = a place name printed on Rockstar's official map or its grid cell (studio.mappins.where); dx/dy nudge the pin (fractions of the map). Every spot needs 2+ guides in 'src'; say so in the text when guides disagree. No story spoilers, nothing from leaks, nothing sexualized. 'videos' = our episode slugs about the spot, best first ('yt:<id>' for an upload under another slug); studio.related writes site/pin-videos.json with the first one YouTube reports PUBLIC per language, and the map links it (never a scheduled or private video). 'id' = the pin's permanent link id (#id); never change it, even when the title changes; a retired id goes into the new pin's 'old_ids' so old links still open it.",
- "checked": "2026-11-28",
+ "checked": "2026-12-01",
  "cats": [
   {
    "id": "places",
@@ -155,14 +155,21 @@
    ],
    "en": {
     "t": "Egg tower",
-    "d": "A bird's nest of painted eggs on top of a tall radio mast in Bluegrass, north of Hamlet (some guides say South Vice-Dale). The climb takes about 7 minutes; throw an egg at full power."
+    "d": "A nest of colorful eggs at the top of a tall radio tower in Bluegrass, just north of Hamlet in southern Vice-Dale County. Climb to the top, pick up an egg and throw it off the platform to trigger a cutscene."
    },
    "es": {
     "t": "Torre del huevo",
-    "d": "Un nido con huevos pintados en lo alto de una antena de radio en Bluegrass, al norte de Hamlet (algunas guías dicen South Vice-Dale). La subida dura unos 7 minutos; lanza un huevo con toda la fuerza."
+    "d": "Un nido con huevos de colores en lo alto de una torre de radio en Bluegrass, justo al norte de Hamlet, en el sur del condado de Vice-Dale. Sube hasta arriba, recoge un huevo y lánzalo desde la plataforma para activar una escena."
    },
    "videos": [
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/egg-tower.json): unsupported-detail: 'painted eggs' (sources say colorful/literal Easter eggs; GTABase 'a nest with an egg'), 'about 7 minutes' (Dexerto: five to eight), 'at full power' (no source ",
+     "from_en": "A bird's nest of painted eggs on top of a tall radio mast in Bluegrass, north of Hamlet (some guides say South Vice-Dale). The climb takes about 7 minutes; throw an egg at full power."
+    }
    ]
   },
   {
@@ -202,12 +209,19 @@
    ],
    "en": {
     "t": "Cool Dog on a jet ski",
-    "d": "Swim far from land and boats and a dog on a jet ski comes to rescue you. Gambit Bay, west of Key Lento, is the most-cited spot; it's random, so give it time."
+    "d": "Swim far from land and other boats and a dog on a jet ski comes to rescue you. Dexerto and Game8 put it in Gambit Bay, west of Key Lento; GamesRadar says players report it in other places too, and it can take several minutes."
    },
    "es": {
     "t": "Cool Dog en moto de agua",
-    "d": "Nada lejos de la costa y de los barcos y un perro en moto de agua viene a rescatarte. Gambit Bay, al oeste de Key Lento, es la zona más citada; es aleatorio, ten paciencia."
-   }
+    "d": "Nada lejos de la costa y de otros barcos y un perro en moto de agua viene a rescatarte. Dexerto y Game8 lo sitúan en Gambit Bay, al oeste de Key Lento; GamesRadar dice que otros jugadores lo ven en otros sitios y puede tardar varios minutos."
+   },
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/cool-dog-on-a-jet-ski.json): unsupported-detail: 'most-cited spot' (no source counts citations; GamesRadar says players report various locations) and 'it's random' (no source uses random; Game8 says the spot m",
+     "from_en": "Swim far from land and boats and a dog on a jet ski comes to rescue you. Gambit Bay, west of Key Lento, is the most-cited spot; it's random, so give it time."
+    }
+   ]
   },
   {
    "id": "the-npc-who-knows-its-a-game",
@@ -220,14 +234,21 @@
    ],
    "en": {
     "t": "The NPC who knows it's a game",
-    "d": "The house from a photo hidden in GTA San Andreas' 2021 remaster. Its garage holds notes from a man who believes he lives in a video game. The house itself is locked."
+    "d": "The house from a photo hidden in GTA San Andreas' 2021 Definitive Edition. Its garage holds notes from a man who believes he lives in a video game."
    },
    "es": {
     "t": "El NPC que sabe que es un juego",
-    "d": "La casa de una foto escondida en el remaster de GTA San Andreas de 2021. En su garaje hay notas de un hombre que cree que vive en un videojuego. La casa está cerrada."
+    "d": "La casa de una foto escondida en GTA San Andreas Definitive Edition (2021). En su garaje hay notas de un hombre que cree que vive en un videojuego."
    },
    "videos": [
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/the-npc-who-knows-its-a-game.json): unsupported-detail: 'The house itself is locked' (Dexerto says you break into the garage, Game8 says approach the garage to find an entrance; neither says the house is locked)",
+     "from_en": "The house from a photo hidden in GTA San Andreas' 2021 remaster. Its garage holds notes from a man who believes he lives in a video game. The house itself is locked."
+    }
    ]
   },
   {
@@ -266,15 +287,22 @@
    ],
    "en": {
     "t": "A Red Dead book",
-    "d": "Inside Jacob's Tavern in Millport: a Western novel about a cowboy from New Austin."
+    "d": "Inside Jacob's Tavern in Millport, on a table: a collectible book called The Cowboy's Prayer is to Die Young."
    },
    "es": {
     "t": "Un libro de Red Dead",
-    "d": "Dentro de Jacob's Tavern, en Millport: una novela del oeste sobre un vaquero de New Austin."
+    "d": "Dentro de Jacob's Tavern, en Millport, sobre una mesa: un libro coleccionable llamado The Cowboy's Prayer is to Die Young."
    },
    "videos": [
     "gta6-red-dead-easter-eggs",
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/a-red-dead-book.json): unsupported-detail: 'a Western novel about a cowboy from New Austin' (PowerPyx gives only the title and place; Game8 describes the New Austin novel generally, no source ties it to ",
+     "from_en": "Inside Jacob's Tavern in Millport: a Western novel about a cowboy from New Austin."
+    }
    ]
   },
   {
@@ -346,12 +374,12 @@
    ],
    "en": {
     "t": "Skunk Ape",
-    "d": "Leonida's Bigfoot. The easiest spot is the lakeside road at Cottonmouth Lake, south of Hamlet; look for a deer carcass. Guides also name Gullet Marsh.",
+    "d": "Leonida's Bigfoot. The easiest spot is the lakeside road at Cottonmouth Lake, south of Hamlet; look for a deer carcass. Guides also point to the swamp south of Watson Bay.",
     "when": "Night is best"
    },
    "es": {
     "t": "Skunk Ape",
-    "d": "El Pie Grande de Leonida. El sitio más fácil es la carretera junto a Cottonmouth Lake, al sur de Hamlet; busca un ciervo muerto. Las guías también citan Gullet Marsh.",
+    "d": "El Pie Grande de Leonida. El sitio más fácil es la carretera junto a Cottonmouth Lake, al sur de Hamlet; busca un ciervo muerto. Algunas guías también mencionan el pantano al sur de Watson Bay.",
     "when": "Mejor de noche"
    },
    "aliases": [
@@ -362,6 +390,13 @@
    "videos": [
     "gta6-skunk-ape-where",
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/skunk-ape.json): unsupported-detail: \"Guides also name Gullet Marsh\" has no explicit source (GTABase/Game8/GamesRadar/VGC never name Gullet Marsh for Bigfoot). GTABase also lists Watson Bay area an",
+     "from_en": "Leonida's Bigfoot. The easiest spot is the lakeside road at Cottonmouth Lake, south of Hamlet; look for a deer carcass. Guides also name Gullet Marsh."
+    }
    ]
   },
   {
@@ -376,11 +411,11 @@
    ],
    "en": {
     "t": "Giant crab",
-    "d": "An abandoned crab research outpost in the Gullet Marsh channels, reached by boat. Restore the power and find the password to see what's inside."
+    "d": "An abandoned research outpost in Gullet Marsh, southwest of Pelican Valley; the easiest way in is by boat. Restore the power and find the password to see what happens."
    },
    "es": {
     "t": "Cangrejo gigante",
-    "d": "Un puesto de investigación de cangrejos abandonado en los canales de Gullet Marsh; se llega en barco. Devuelve la luz y encuentra la contraseña para ver qué hay dentro."
+    "d": "Un puesto de investigación abandonado en Gullet Marsh, al suroeste de Pelican Valley; lo más fácil es llegar en barco. Devuelve la luz y encuentra la contraseña para ver qué pasa."
    },
    "aliases": [
     "cangrejo",
@@ -389,6 +424,13 @@
    "videos": [
     "gta6-giant-crab",
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/giant-crab.json): unsupported-detail: \"crab research outpost\" and \"channels\" have no explicit source (sources say abandoned research outpost/station in Gullet Marsh); \"reached by boat\" is single-sou",
+     "from_en": "An abandoned crab research outpost in the Gullet Marsh channels, reached by boat. Restore the power and find the password to see what's inside."
+    }
    ]
   },
   {
@@ -403,15 +445,22 @@
    ],
    "en": {
     "t": "Paul Walker's car",
-    "d": "A green tuner modelled on his Eclipse from the first Fast & Furious (in-game: Maibatsu Penumbra FF), in a villa garage near the middle of Vespucci Island. Guides say the side door next to the garage gets you in."
+    "d": "A green tuner modelled on his Eclipse from the first Fast & Furious (in-game: Maibatsu Penumbra FF), in a mansion garage near the middle of Vespucci Island."
    },
    "es": {
     "t": "El coche de Paul Walker",
-    "d": "Un deportivo verde inspirado en su Eclipse de la primera Rápidos y Furiosos (en el juego: Maibatsu Penumbra FF), en el garaje de una villa en el centro de Vespucci Island. Según las guías, se entra por la puerta lateral."
+    "d": "Un deportivo verde inspirado en su Eclipse de la primera Rápidos y Furiosos (en el juego: Maibatsu Penumbra FF), en el garaje de una mansión cerca del centro de Vespucci Island."
    },
    "videos": [
     "yt:ChmiOLulOvo",
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/paul-walkers-car.json): unsupported-detail: \"villa\" (VGC says mansion); \"side door next to the garage\" and \"Guides say\" rest on one guide (VGC: door on the right side of the garage, entrance on the west s",
+     "from_en": "A green tuner modelled on his Eclipse from the first Fast & Furious (in-game: Maibatsu Penumbra FF), in a villa garage near the middle of Vespucci Island. Guides say the side door next to the garage g"
+    }
    ]
   },
   {
@@ -439,7 +488,7 @@
   {
    "id": "dominator-buggy-paradise-garage-ultimate-edition",
    "cat": "cars",
-   "at": "Paradise RV Park",
+   "at": "Watson Bay",
    "src": [
     "GTABase",
     "PowerPyx",
@@ -447,14 +496,21 @@
    ],
    "en": {
     "t": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
-    "d": "Ultimate Edition bonus buggy, from Chapter 2. Guides disagree on the garage: GTABase puts the Paradise Garage in Watson Bay (pin: the nearest printed map label), PowerPyx a garage in Grassrivers. Follow the purple icon on your map."
+    "d": "Ultimate Edition bonus buggy, from Chapter 2. Its Paradise Garage is in Watson Bay, in the Grassrivers swamps."
    },
    "es": {
     "t": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
-    "d": "Buggy de regalo de la Ultimate Edition, desde el capítulo 2. Las guías no coinciden en el garaje: GTABase pone el Paradise Garage en Watson Bay (el pin va en la etiqueta impresa más cercana), PowerPyx un garaje en Grassrivers. Sigue el ícono morado de tu mapa."
+    "d": "Buggy de regalo de la Ultimate Edition, desde el capítulo 2. Su Paradise Garage está en Watson Bay, en los pantanos de Grassrivers."
    },
    "videos": [
     "gta6-ultimate-cars-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/dominator-buggy-paradise-garage-ultimate-edition.json): needs-correction: \"Guides disagree on the garage\" is not supported. Rockstar's own description (PlayStation Store/Kotaku), Game8 and GTABase all say Paradise Garage is in Watson Ba",
+     "from_en": "Ultimate Edition bonus buggy, from Chapter 2. Guides disagree on the garage: GTABase puts the Paradise Garage in Watson Bay (pin: the nearest printed map label), PowerPyx a garage in Grassrivers. Foll"
+    }
    ]
   },
   {
@@ -755,11 +811,11 @@
    ],
    "en": {
     "t": "Flip Flop House (shoe store)",
-    "d": "The first shoe store: off Sunbelt Highway in Key Lento, on the left coming from the north. For the rest (guides count 17), open the in-game map: Style, then Footwear."
+    "d": "A shoe store in Key Lento (Mariana County). For the rest (guides count 17), open the in-game map: Style, then Footwear."
    },
    "es": {
     "t": "Flip Flop House (zapatería)",
-    "d": "La primera tienda de zapatos: junto a Sunbelt Highway en Key Lento, a la izquierda viniendo del norte. Para las demás: mapa del juego, Estilo, Calzado."
+    "d": "Una tienda de zapatos en Key Lento (Mariana County). Para las demás (las guías cuentan 17): mapa del juego, Estilo, Calzado."
    },
    "aliases": [
     "shoes",
@@ -771,6 +827,13 @@
    "videos": [
     "gta6-shoe-store-where",
     "gta6-map-secrets-guide"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/flip-flop-house-shoe-store.json): unsupported-detail: \"off Sunbelt Highway ... on the left coming from the north\" has no explicit readable source; Key Lento is single-source (GTABase; PowerPyx says Mariana County o",
+     "from_en": "The first shoe store: off Sunbelt Highway in Key Lento, on the left coming from the north. For the rest (guides count 17), open the in-game map: Style, then Footwear."
+    }
    ]
   },
   {
@@ -788,11 +851,11 @@
    ],
    "en": {
     "t": "The Backrooms",
-    "d": "A small dig site on the east shore of Lake Tallaloko, north of Millport: walk into the open orange shipping container and use the item on the table at the back. Guides disagree on what the item is."
+    "d": "A construction site on the southeast shore of Lake Tallaloko, just north of Millport: go into the open orange shipping container and use the '???' item on the workbench. Guides call it the Mushroom Easter egg."
    },
    "es": {
     "t": "Los Backrooms",
-    "d": "Una pequeña excavación en la orilla este de Lake Tallaloko, al norte de Millport: entra en el contenedor naranja abierto y usa el objeto de la mesa del fondo. Las guías no coinciden en qué objeto es."
+    "d": "Una construcción en la orilla sureste de Lake Tallaloko, justo al norte de Millport: entra en el contenedor naranja abierto y usa el objeto '???' de la mesa de trabajo. Las guías lo llaman el easter egg del hongo."
    },
    "aliases": [
     "backrooms",
@@ -801,6 +864,13 @@
    ],
    "videos": [
     "gta6-backrooms-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/the-backrooms.json): needs-correction: 'small dig site' (Dexerto and PowerPyx both say construction site/camp) and 'east shore' (Dexerto: southeast shore; PowerPyx: southeast edge); 'table at the back'",
+     "from_en": "A small dig site on the east shore of Lake Tallaloko, north of Millport: walk into the open orange shipping container and use the item on the table at the back. Guides disagree on what the item is."
+    }
    ]
   },
   {
@@ -816,11 +886,11 @@
    ],
    "en": {
     "t": "Silent Hill hotel (Marbelle Hotel)",
-    "d": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The ground-floor safe code is 955214."
+    "d": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The safe downstairs opens with code 955214."
    },
    "es": {
     "t": "Hotel de Silent Hill (Marbelle Hotel)",
-    "d": "Un hotel abandonado en el sur de Crosstown, en NW 8th Street, cerca del club Nine1Nine. Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La clave de la caja fuerte de la planta baja es 955214."
+    "d": "Un hotel abandonado en el sur de Crosstown, en NW 8th Street, cerca del club Nine1Nine. Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La caja fuerte de abajo se abre con el código 955214."
    },
    "aliases": [
     "silent hill",
@@ -831,6 +901,13 @@
    ],
    "videos": [
     "gta6-silent-hill-hotel"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/silent-hill-hotel-marbelle-hotel.json): unsupported-detail: 'ground-floor safe' (VGC says downstairs, GTABase says basement; none says ground floor). Rest matches VGC (NW 8th Street, Nine1Nine, rear entrance, fog, 955214",
+     "from_en": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The ground-floor safe code is 955214."
+    }
    ]
   },
   {
@@ -846,12 +923,12 @@
     "GTA Culture"
    ],
    "en": {
-    "t": "Ninja Turtles drain",
-    "d": "A storm drain just north of Millport, by Lake Tallaloko and the Tallaloko Dam (guides differ: between the town and the lake, or at the dam's pumping station). At night: green ooze under a staircase, four tiny turtles and pizza boxes. Not confirmed by Rockstar."
+    "t": "Ninja Turtles easter egg",
+    "d": "A water treatment facility north of Millport has a Teenage Mutant Ninja Turtles nod, but only at night: four turtles and a rat beside pizza boxes, with green ooze going into the water. Only one guide gives a location."
    },
    "es": {
-    "t": "Desagüe de las Tortugas Ninja",
-    "d": "Un desagüe justo al norte de Millport, junto a Lake Tallaloko y la presa (las guías difieren en el punto exacto). De noche: baba verde bajo una escalera, cuatro tortuguitas y cajas de pizza. Rockstar no lo ha confirmado."
+    "t": "Easter egg de las Tortugas Ninja",
+    "d": "Una planta de tratamiento de agua al norte de Millport tiene un guiño a las Tortugas Ninja, solo de noche: cuatro tortugas y una rata junto a cajas de pizza, con baba verde que cae al agua. Solo una guía da la ubicación."
    },
    "aliases": [
     "tmnt",
@@ -861,6 +938,13 @@
    ],
    "videos": [
     "gta6-ninja-turtles-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/ninja-turtles-drain.json): unsupported-detail: 'storm drain', 'by Lake Tallaloko and the Tallaloko Dam', 'under a staircase', 'tiny', 'Not confirmed by Rockstar' (Dexerto, the only readable source with a loc",
+     "from_en": "A storm drain just north of Millport, by Lake Tallaloko and the Tallaloko Dam (guides differ: between the town and the lake, or at the dam's pumping station). At night: green ooze under a staircase, f"
+    }
    ]
   },
   {
@@ -878,11 +962,11 @@
    ],
    "en": {
     "t": "Ghost ship (St. Lucia Lighthouse)",
-    "d": "Start at night at the St. Lucia Lighthouse on Little Hardin Island: climb it, find the keeper's journal, then take a boat east of the lighthouse around 1:30 AM. Dive to the wreck for the Cursed Knife. Guides differ on the start time."
+    "d": "Start at night at the St. Lucia Lighthouse on Little Hardin Island: climb it, then find the journal in the ruined house northwest of it. Take a boat east of the lighthouse around 1:30 AM and dive to the wreck for the Cursed Knife. Guides differ on the timing."
    },
    "es": {
     "t": "Barco fantasma (faro de St. Lucia)",
-    "d": "Empieza de noche en el faro de St. Lucia, en Little Hardin Island: sube, busca el diario del farero y sal en barco al este del faro hacia la 1:30. Bucea hasta el naufragio por el Cuchillo Maldito."
+    "d": "Empieza de noche en el faro de St. Lucia, en Little Hardin Island: sube, luego busca el diario en la casa en ruinas al noroeste. Sal en barco al este del faro hacia la 1:30 y bucea hasta el naufragio por el Cuchillo Maldito. Las guías difieren en la hora."
    },
    "aliases": [
     "ghost ship",
@@ -893,6 +977,13 @@
    ],
    "videos": [
     "gta6-ghost-ship-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/ghost-ship-st-lucia-lighthouse.json): unsupported-detail: 'keeper's journal' (sources say 'the journal' / 'blue book'; nobody says the lighthouse keeper's). Rest matches Dexerto/VGC; start-time difference is real",
+     "from_en": "Start at night at the St. Lucia Lighthouse on Little Hardin Island: climb it, find the keeper's journal, then take a boat east of the lighthouse around 1:30 AM. Dive to the wreck for the Cursed Knife."
+    }
    ]
   },
   {
@@ -963,11 +1054,11 @@
    ],
    "en": {
     "t": "Purple panther (unique animal)",
-    "d": "Belpoint Island, just west of Capri: VGC and Dexerto describe this one as the purple Unique Panther, not the rarer black panther. One of Bret's hunting targets; guides list about $15,000."
+    "d": "Belpoint Island, just west of Capri: the purple Unique Panther, a separate animal from the regular Leonida Black Panther. One of Bret's hunting targets."
    },
    "es": {
     "t": "Pantera morada (animal único)",
-    "d": "Belpoint Island, justo al oeste de Capri: VGC y Dexerto la describen como la pantera morada única, no la pantera negra (más rara). Es uno de los encargos de caza de Bret; las guías dicen unos 15.000 $."
+    "d": "Belpoint Island, justo al oeste de Capri: la pantera única morada, un animal distinto de la pantera negra de Leonida. Es uno de los encargos de caza de Bret."
    },
    "aliases": [
     "panther",
@@ -976,6 +1067,13 @@
    ],
    "videos": [
     "gta6-black-panther-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/black-panther-legendary-animal.json): unsupported-detail: \"not the rarer black panther\" has no explicit source (sources say the black panther and the Unique Panther are separate animals; GTABase tags the black one Rare",
+     "from_en": "Belpoint Island, just west of Capri: VGC and Dexerto describe this one as the purple Unique Panther, not the rarer black panther. One of Bret's hunting targets; guides list about $15,000."
+    }
    ]
   },
   {
@@ -991,11 +1089,11 @@
    ],
    "en": {
     "t": "Black bear (legendary animal)",
-    "d": "The southern edge of Hamlet. Only spawns after Bret's clue text. Guides list $6,800 to $12,000."
+    "d": "South of Hamlet, near the Pay 'n' Spray. Only spawns after Bret's clue text, and not in rain."
    },
    "es": {
     "t": "Oso negro (animal legendario)",
-    "d": "El borde sur de Hamlet. Solo aparece tras la pista de Bret. Las guías dicen de 6.800 a 12.000 $."
+    "d": "Al sur de Hamlet, cerca del Pay 'n' Spray. Solo aparece tras la pista de Bret, y no cuando llueve."
    },
    "aliases": [
     "bear",
@@ -1004,6 +1102,13 @@
    ],
    "videos": [
     "gta6-black-bear-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/black-bear-legendary-animal.json): unsupported-detail: \"Guides list $6,800 to $12,000\" has only one explicit source (PowerPyx; prices need 2). \"Southern edge of Hamlet\" is close to \"south of Hamlet / just south of t",
+     "from_en": "The southern edge of Hamlet. Only spawns after Bret's clue text. Guides list $6,800 to $12,000."
+    }
    ]
   },
   {
@@ -1017,15 +1122,22 @@
    ],
    "en": {
     "t": "Coyote (legendary animal)",
-    "d": "Farmland north of Belville. Only spawns after Bret's clue text. Guides list $9,500 to $16,750."
+    "d": "Farmland north of Belville, around the water in the ditch east of the field. Only spawns after Bret's clue text. Guides list about $16,750."
    },
    "es": {
     "t": "Coyote (animal legendario)",
-    "d": "Tierras de cultivo al norte de Belville. Solo aparece tras la pista de Bret. Las guías dicen de 9.500 a 16.750 $."
+    "d": "Tierras de cultivo al norte de Belville, cerca del agua de la zanja al este del campo. Solo aparece tras la pista de Bret. Las guías dicen unos 16.750 $."
    },
    "aliases": [
     "coyote",
     "legendary animals"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/coyote-legendary-animal.json): unsupported-detail: \"$9,500 to $16,750\" - only the ~$16,750 top figure has 2 sources (GTABase, PowerPyx); the $9,500 low end is PowerPyx only. Farmland north of Belville and the Br",
+     "from_en": "Farmland north of Belville. Only spawns after Bret's clue text. Guides list $9,500 to $16,750."
+    }
    ]
   },
   {
@@ -1042,11 +1154,11 @@
    ],
    "en": {
     "t": "Chuck's Tackle & Shot (first mask)",
-    "d": "The first place to buy a face covering: just east of Jason's house in Key Lento. Look for the stand with the alligator head on top. Most Ammu-Nations sell masks too, but many are out of reach early on."
+    "d": "The first place to buy a face covering: just down the road from Jason's house in Key Lento. Look for the central stand with the alligator head on top. Any Ammu-Nation sells masks too."
    },
    "es": {
     "t": "Chuck's Tackle & Shot (primera máscara)",
-    "d": "El primer sitio para comprar algo con que taparte la cara: justo al este de la casa de Jason, en Key Lento. Busca el puesto con la cabeza de caimán encima."
+    "d": "El primer sitio para comprar algo con que taparte la cara: calle abajo de la casa de Jason, en Key Lento. Busca el puesto central con la cabeza de caimán encima. En cualquier Ammu-Nation también venden máscaras."
    },
    "aliases": [
     "mask",
@@ -1056,6 +1168,13 @@
    ],
    "videos": [
     "gta6-mask-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/chucks-tackle-shot-first-mask.json): unsupported-detail: \"just east of Jason's house\" (sources say \"just down the road\") and \"many are out of reach early on\" have no explicit source.",
+     "from_en": "The first place to buy a face covering: just east of Jason's house in Key Lento. Look for the stand with the alligator head on top. Most Ammu-Nations sell masks too, but many are out of reach early on"
+    }
    ]
   },
   {
@@ -1072,11 +1191,11 @@
    ],
    "en": {
     "t": "The Inked Mermaid (tattoo shop)",
-    "d": "The closest of GTA 6's 11 tattoo shops at the start, in Key Lento (guides list it as the Mariana County shop). Electric Fang in Stockyard is Ultimate Edition only. Map icon: an orange heart."
+    "d": "One of GTA 6's 11 tattoo shops, in Key Lento (Mariana County). Electric Fang in Stockyard is Ultimate Edition only."
    },
    "es": {
     "t": "The Inked Mermaid (tatuajes)",
-    "d": "La más cercana de las 11 tiendas de tatuajes al empezar, en Key Lento. Electric Fang (Stockyard) es solo Ultimate Edition."
+    "d": "Una de las 11 tiendas de tatuajes de GTA 6, en Key Lento (Mariana County). Electric Fang (Stockyard) es solo para la Ultimate Edition."
    },
    "aliases": [
     "tattoo",
@@ -1085,6 +1204,13 @@
    ],
    "videos": [
     "gta6-tattoo-shops-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/the-inked-mermaid-tattoo-shop.json): unsupported-detail: \"closest of the 11 at the start\" has no explicit source; Key Lento itself is GTABase-only (PowerPyx says Mariana County). \"11 shops\", \"orange heart\" and \"Electr",
+     "from_en": "The closest of GTA 6's 11 tattoo shops at the start, in Key Lento (guides list it as the Mariana County shop). Electric Fang in Stockyard is Ultimate Edition only. Map icon: an orange heart."
+    }
    ]
   },
   {
@@ -1135,11 +1261,11 @@
    ],
    "en": {
     "t": "Yasmani (best fence for jewelry)",
-    "d": "Little Cuba, Vice City: the top jewelry rating in the guides, from Chapter 3 (they give rates, not amounts). Early on, Dunk in Port Gellhorn buys it for less. Pawn shops don't take stolen jewelry."
+    "d": "Little Cuba, Vice City: pays high for jewelry and marked bills, from Chapter 3 (guides give rates, not amounts)."
    },
    "es": {
     "t": "Yasmani (el mejor perista para joyas)",
-    "d": "Little Cuba, Vice City: la mejor tarifa por joyas según las guías, desde el capítulo 3 (dan tarifas, no cantidades). Antes, Dunk en Port Gellhorn las compra por menos. Las casas de empeño no aceptan joyas robadas."
+    "d": "Little Cuba, Vice City: paga mucho por joyas y billetes marcados, desde el capítulo 3 (las guías dan tarifas, no cantidades)."
    },
    "aliases": [
     "fence",
@@ -1150,6 +1276,13 @@
    ],
    "videos": [
     "gta6-sell-jewelry-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-01",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/yasmani-best-fence-for-jewelry.json): unsupported-detail: \"Pawn shops don't take stolen jewelry\" has no explicit source (GTABase only says pawn shops buy duplicate cards). Little Cuba, Chapter 3, top jewelry rate and D",
+     "from_en": "Little Cuba, Vice City: the top jewelry rating in the guides, from Chapter 3 (they give rates, not amounts). Early on, Dunk in Port Gellhorn buys it for less. Pawn shops don't take stolen jewelry."
+    }
    ]
   },
   {

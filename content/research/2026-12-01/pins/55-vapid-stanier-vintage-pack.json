@@ -1,0 +1,198 @@
+{
+ "name_en": "'55 Vapid Stanier (Vintage pack)",
+ "name_es": "Vapid Stanier del 55 (pack Vintage)",
+ "category": "vehicle (pre-order Vintage Vice City Pack)",
+ "priority": "medium",
+ "district": "Ocean Beach (Ocean View Hotel)",
+ "region": "Vice City / Vice Beach area",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "unlocks Chapter 3; map index Exploration task",
+ "facts": [
+  {
+   "fact": "Pre-order classic car",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T11:00:00+00:00",
+     "quote": "It includes the '55 Vapid Stanier car, some 80s outfits and hair styles",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Car included; pre-order not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-18T15:38:24+00:00",
+     "quote": "Once you've collected the vehicle from outside the Ocean View Hotel",
+     "support": "context",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Hotel pickup only; no pre-order or classic car",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "'55 Vapid Stanier (GamesRadar misspells it Stainer)",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T11:00:00+00:00",
+     "quote": "Grab the '55 Vapid Stanier",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:10:27+00:00",
+     "quote": "’55 Vapid Stanier Found in Vice City",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Outside the Ocean View Hotel",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T11:00:00+00:00",
+     "quote": "directing you to head to Ocean View Hotel to collect the '55 Vapid Stanier",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-18T15:38:24+00:00",
+     "quote": "Once you've collected the vehicle from outside the Ocean View Hotel",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "District: Ocean Beach (PowerPyx); GamesRadar says Vice Beach (the wider east-side area)",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:10:27+00:00",
+     "quote": "Found in Vice City > Ocean Beach, parked on the side of the road.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-18T15:38:24+00:00",
+     "quote": "vehicle from Vice Beach",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Says Vice Beach; 'wider east-side area' is gloss",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T19:31:29Z",
+     "quote": "Ocean View Hotel in Ocean Beach",
+     "support": "context",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Chapter 3; Exploration section of map index",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T11:00:00+00:00",
+     "quote": "a new task in the Exploration section of the map index",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Exploration section only; no Chapter 3",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-18T15:38:24+00:00",
+     "quote": "Available from: Chapter 3",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Chapter 3 only; no Exploration section",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Vice Beach (GamesRadar, broader area) vs Ocean Beach (PowerPyx, district). Not contradictory: Ocean Beach is inside the Vice Beach side of the city."
+ ],
+ "left_out": [],
+ "spoiler_risk": "low",
+ "unlock": "Chapter 3",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate",
+  "proposed_en": "The pre-order classic, parked outside the Ocean View Hotel in Ocean Beach (Vice Beach). Chapter 3 (Map index, Exploration).",
+  "proposed_es": "El clásico de la reserva, aparcado frente al Ocean View Hotel en Ocean Beach (Vice Beach). Capítulo 3 (índice del mapa, Exploración)."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "not needed",
+ "kind": "pin",
+ "pin_id": "55-vapid-stanier-vintage-pack",
+ "id": "55-vapid-stanier-vintage-pack",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 10
+}

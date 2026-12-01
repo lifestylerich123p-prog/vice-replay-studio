@@ -351,6 +351,53 @@
    "checked": "2026-12-01",
    "why": "Dec 1 direct-read audit: salon names by neighborhood: no readable source ties them to those places",
    "scope": "barber"
+  },
+  {
+   "phrase": "Guides disagree on the garage",
+   "variants": [
+    "guides disagree on which garage",
+    "las guías no coinciden en el garaje"
+   ],
+   "status": "rejected",
+   "checked": "2026-12-01",
+   "why": "Dec 1 phase 2 pin re-verification: Rockstar's own description (PlayStation Store, relayed by Kotaku), Game8 and GTABase all put Paradise Garage in Watson Bay",
+   "scope": "ultimate buggy"
+  },
+  {
+   "phrase": "dig site on Lake Tallaloko",
+   "variants": [
+    "small dig site",
+    "excavación junto al lago Tallaloko",
+    "pequeña excavación"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Dexerto and PowerPyx (read directly) say a construction site on the southeast shore of Lake Tallaloko; 'dig site' has no explicit source",
+   "scope": "backrooms / mushroom easter egg"
+  },
+  {
+   "phrase": "the east shore of Lake Tallaloko",
+   "variants": [
+    "la orilla este de Lake Tallaloko"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "sources say the southeast shore/edge",
+   "scope": "backrooms / mushroom easter egg"
+  },
+  {
+   "phrase": "storm drain",
+   "variants": [
+    "desagüe",
+    "Tallaloko Dam",
+    "presa de Tallaloko",
+    "under the staircase",
+    "bajo la escalera"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Ninja Turtles egg: the only readable source with a location (Dexerto) says a water treatment facility north of Millport; GTABase lists Waning Sands; nothing states a storm drain, the dam or a staircase",
+   "scope": "ninja turtles"
   }
  ]
 }

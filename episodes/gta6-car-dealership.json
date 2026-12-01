@@ -218,7 +218,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "850a9de59cd74f3a"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639287",
@@ -232,7 +235,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ba15a594ef192b47"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -246,7 +252,7 @@
   },
   {
    "claim": "Registration first happens at Moses' garage (Port Gellhorn, Chapter 2); Pay 'n' Spray registration unlocks early in Chapter 3",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "moses",
@@ -295,7 +301,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "850a9de59cd74f3a"
-     }
+     },
+     "support": "partial",
+     "support_why": "Chapter 2 Moses registration; no garage place or Chapter 3.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
@@ -310,7 +319,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ee036e628a841de0"
-     }
+     },
+     "support": "context",
+     "support_why": "Chapter 2 mission timing only.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
@@ -325,7 +337,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "675180e7276c5cfc"
-     }
+     },
+     "support": "partial",
+     "support_why": "Moses in Chapter 2; no Port Gellhorn.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639287",
@@ -340,7 +355,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ba15a594ef192b47"
-     }
+     },
+     "support": "partial",
+     "support_why": "Moses's Garage in Gellhorn; no chapter.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-garage-guide-how-to-register-store-and-call-your-own-car/",
@@ -355,7 +373,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "25a6b86383e356f7"
-     }
+     },
+     "support": "partial",
+     "support_why": "Pay 'n' Spray Chapter 3 only; Moses part missing.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -363,11 +384,13 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
     "conflicts": null
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=1"
   },
   {
    "claim": "Guides count nineteen Pay 'n' Spray locations, from Key Lento to Port Gellhorn",
-   "material": true,
+   "material": false,
    "kind": "instruction",
    "keywords": [
     "nineteen",
@@ -405,7 +428,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "44da36f635943152"
-     }
+     },
+     "support": "partial",
+     "support_why": "19 locations; Key Lento to Port Gellhorn not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639272",
@@ -420,7 +446,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "18e252705411ce08"
-     }
+     },
+     "support": "partial",
+     "support_why": "Supports only part of the claim; rest needs inference.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
@@ -435,7 +464,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af08f74cf26413e1"
-     }
+     },
+     "support": "partial",
+     "support_why": "Supports only part of the claim; rest needs inference.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -443,7 +475,343 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
     "conflicts": null
-   }
+   },
+   "split_into_atomic": true,
+   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=2"
+  },
+  {
+   "claim": "Cars are registered at Moses' garage",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "quote": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "850a9de59cd74f3a"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "675180e7276c5cfc"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "quote": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ba15a594ef192b47"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Moses' garage is in Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "quote": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ba15a594ef192b47"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "quote": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers.",
+     "quote": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5978be15405b6c10"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "That registration starts in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "quote": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "850a9de59cd74f3a"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster.",
+     "quote": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ee036e628a841de0"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "675180e7276c5cfc"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "Pay 'n' Spray registration unlocks early in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-garage-guide-how-to-register-store-and-call-your-own-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray.",
+     "quote": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "25a6b86383e356f7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Standard Tracker Cars = Automatically unlocked early in Chapter 3, after the first few main missions in the Chapter you can register Standard Tracker Cars at any Pay ‘n’ Spray",
+     "quote": "Standard Tracker Cars = Automatically unlocked early in Chapter 3, after the first few main missions in the Chapter you can register Standard Tracker Cars at any Pay ‘n’ Spray",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c1441fb56b415dc7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "news",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "how to disable standard vehicle trackers",
+     "copies": null,
+     "quote": "you must progress the story so that Pay ‘n’ Sprays will register vehicles with Standard trackers. This will not happen until you meet Randy in Chapter 3",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "91869795d59ff6d0"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 1,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "There are 19 Pay 'n' Spray locations",
+   "material": true,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI).",
+     "quote": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6).",
+     "quote": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6).",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "quote": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af08f74cf26413e1"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+  },
+  {
+   "claim": "They run from Key Lento to Port Gellhorn",
+   "material": false,
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [],
+   "from_claim": 2,
+   "note": "Dec 1 phase 2: atomic restatement of a bundled claim | not stated: narration names no range"
   }
  ],
  "factcheck_log": [

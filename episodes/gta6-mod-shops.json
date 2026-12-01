@@ -190,7 +190,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dbc3f2cc96555432"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/",
@@ -213,7 +216,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4dcad4f2fd4eb815"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -246,7 +252,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dbc3f2cc96555432"
-     }
+     },
+     "support": "context",
+     "support_why": "List heading puts Euroform under Vice-Dale County, no district.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638824",
@@ -260,7 +269,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-grotti-itali-rsx-locations-where-to-find-all-three-versions/",
@@ -275,7 +287,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4241977897fbbd28"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -341,7 +356,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "7dda1bac398eabfb"
-     }
+     },
+     "support": "context",
+     "support_why": "Menu-style list; nothing on Crosstown or Ultimate.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
@@ -356,7 +374,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dc1c27afa27a941f"
-     }
+     },
+     "support": "partial",
+     "support_why": "Crosstown location; Ultimate Edition requirement absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
@@ -371,7 +392,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92a1df5a03f44013"
-     }
+     },
+     "support": "partial",
+     "support_why": "Crosstown location; Ultimate Edition requirement absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -414,7 +438,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
@@ -429,7 +456,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f1cf3d126c59ebf5"
-     }
+     },
+     "support": "partial",
+     "support_why": "Dirt Merchants in south Port Gellhorn; second shop absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
@@ -444,7 +474,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "d77bb456dbcb4f91"
-     }
+     },
+     "support": "partial",
+     "support_why": "Mentions Wasteland shop north; Dirt Merchants absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -472,7 +505,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "partial",
+     "support_why": "Capri Classic in Capri; Coastal Auto Care absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
@@ -487,7 +523,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "82f6568585b5a241"
-     }
+     },
+     "support": "partial",
+     "support_why": "Capri Classic in Capri; Coastal Auto Care absent.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

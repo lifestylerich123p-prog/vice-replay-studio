@@ -1,0 +1,369 @@
+{
+ "gta6-keep-stolen-car#0": [
+  {
+   "atomic": "Stolen cars are registered at Moses' garage (to keep them)",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#0.3",
+    "gta6-keep-stolen-car#0.4",
+    "gta6-keep-stolen-car#0.5",
+    "gta6-keep-stolen-car#0.6"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Moses' garage is in Port Gellhorn",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#0.3",
+    "gta6-keep-stolen-car#1.7",
+    "gta6-car-dealership#1.6"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Registering at Moses is unlocked in Chapter 2",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#0.4",
+    "gta6-keep-stolen-car#0.5",
+    "gta6-keep-stolen-car#0.6"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-keep-stolen-car#2": [
+  {
+   "atomic": "Advanced-tracker cars can be registered once a story step is done",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#2.3",
+    "gta6-keep-stolen-car#2.8"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "That step is delivering Randy's '64 Declasse Mamba GT",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#2.9"
+   ],
+   "contradicting_refs": [
+    "gta6-keep-stolen-car#2.6",
+    "gta6-keep-stolen-car#2.8"
+   ]
+  },
+  {
+   "atomic": "Advanced-tracker registration is not possible before that step",
+   "explicit_refs": [
+    "gta6-keep-stolen-car#2.9"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-ufo-where#0": [
+  {
+   "atomic": "The UFO event happens in Kelly County",
+   "explicit_refs": [
+    "gta6-ufo-where#0.5",
+    "gta6-ufo-where#0.6",
+    "gta6-ufo-where#0.7",
+    "gta6-ufo-where#0.9"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "It appears on roads east of Port Gellhorn",
+   "explicit_refs": [
+    "gta6-ufo-where#0.3",
+    "gta6-ufo-where#0.4",
+    "gta6-ufo-where#0.5"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "It appears near the Starlet Motel (guides say north-west/west of it)",
+   "explicit_refs": [
+    "gta6-ufo-where#0.6",
+    "gta6-ufo-where#0.7",
+    "gta6-ufo-where#0.8",
+    "gta6-ufo-where#0.9"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The Starlet Motel is in Port Gellhorn, Kelly County",
+   "explicit_refs": [
+    "gta6-ufo-where#0.10"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-ufo-where#1": [
+  {
+   "atomic": "The UFO happens only at night",
+   "explicit_refs": [
+    "gta6-ufo-where#1.3",
+    "gta6-ufo-where#1.4",
+    "gta6-ufo-where#1.5",
+    "gta6-ufo-where#1.6",
+    "gta6-ufo-where#1.8"
+   ],
+   "contradicting_refs": [
+    "gta6-ufo-where#1.7"
+   ]
+  },
+  {
+   "atomic": "You must be alone",
+   "explicit_refs": [
+    "gta6-ufo-where#1.6",
+    "gta6-ufo-where#1.7",
+    "gta6-ufo-where#3.2"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Possible from Chapter 2",
+   "explicit_refs": [
+    "gta6-ufo-where#1.6",
+    "gta6-ufo-where#1.8"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-early-helicopter#0": [
+  {
+   "atomic": "A Buckingham Maverick helicopter sits at a dock (PC Gamer's parking-lot route)",
+   "explicit_refs": [
+    "gta6-early-helicopter#0.0"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The location is in the Southwind area on the coast",
+   "explicit_refs": [
+    "gta6-early-helicopter#0.3"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The dock helicopter and Southwind are the same spot",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "It is far southwest / early and easy",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-early-helicopter#1": [
+  {
+   "atomic": "A helipad is on the Southwind coast",
+   "explicit_refs": [
+    "gta6-early-helicopter#0.3"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-barber-shop-where#0": [
+  {
+   "atomic": "Barnacle Beauties is a hair salon in Key Lento",
+   "explicit_refs": [
+    "gta6-barber-shop-where#0.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Jason has a home/safehouse in Key Lento",
+   "explicit_refs": [
+    "gta6-fishing-pays#1.1",
+    "gta6-fishing-pays#1.2"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Key Lento is Jason's first home town (Chapter 1 home)",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-military-base-jets#2": [
+  {
+   "atomic": "A stunt jump is at the base's southeast corner",
+   "explicit_refs": [
+    "gta6-military-base-jets#2.0",
+    "gta6-military-base-jets#2.3",
+    "gta6-military-base-jets#2.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "That stunt jump gets you into the base",
+   "explicit_refs": [
+    "gta6-military-base-jets#2.3",
+    "gta6-military-base-jets#2.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Stealing a jet gives a 5-star wanted level",
+   "explicit_refs": [
+    "gta6-military-base-jets#2.5"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-car-dealership#1": [
+  {
+   "atomic": "Cars are registered at Moses' garage",
+   "explicit_refs": [
+    "gta6-car-dealership#1.3",
+    "gta6-car-dealership#1.5",
+    "gta6-car-dealership#1.6"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Moses' garage is in Port Gellhorn",
+   "explicit_refs": [
+    "gta6-car-dealership#1.6",
+    "gta6-keep-stolen-car#0.3",
+    "gta6-keep-stolen-car#1.7"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "That registration starts in Chapter 2",
+   "explicit_refs": [
+    "gta6-car-dealership#1.3",
+    "gta6-car-dealership#1.4",
+    "gta6-car-dealership#1.5"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Pay 'n' Spray registration unlocks early in Chapter 3",
+   "explicit_refs": [
+    "gta6-car-dealership#1.7",
+    "gta6-keep-stolen-car#1.3",
+    "gta6-keep-stolen-car#1.1"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-car-dealership#2": [
+  {
+   "atomic": "There are 19 Pay 'n' Spray locations",
+   "explicit_refs": [
+    "gta6-car-dealership#2.2",
+    "gta6-car-dealership#2.3",
+    "gta6-car-dealership#2.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "They run from Key Lento to Port Gellhorn",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-3-lugares-secretos-es#2": [
+  {
+   "atomic": "A yard sale is in the south of Port Gellhorn",
+   "explicit_refs": [
+    "gta6-3-lugares-secretos-es#2.0",
+    "gta6-3-lugares-secretos-es#2.2"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The yard sale is available from Chapter 2",
+   "explicit_refs": [
+    "gta6-3-lugares-secretos-es#2.2",
+    "gta6-3-lugares-secretos-es#2.3"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Arthur Morgan's hat is sold there",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-hunting-where#0": [
+  {
+   "atomic": "Bret's hunting missions are in Lummox County",
+   "explicit_refs": [
+    "gta6-hunting-where#0.1",
+    "gta6-hunting-where#0.4",
+    "gta6-hunting-where#0.5"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The marker is in the very north",
+   "explicit_refs": [
+    "gta6-hunting-where#0.1"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "It is near Mount Kalaga",
+   "explicit_refs": [
+    "gta6-hunting-where#0.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The first hunt is called Veteran Hunted",
+   "explicit_refs": [],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-hunting-where#1": [
+  {
+   "atomic": "It happens in Chapter 2",
+   "explicit_refs": [
+    "gta6-hunting-where#1.1",
+    "gta6-hunting-where#1.4",
+    "gta6-hunting-where#0.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "It follows the mission Coffee Break",
+   "explicit_refs": [
+    "gta6-hunting-where#1.1",
+    "gta6-hunting-where#0.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Bret contacts Jason by text",
+   "explicit_refs": [
+    "gta6-hunting-where#1.1"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "The missions are Jason only",
+   "explicit_refs": [
+    "gta6-hunting-where#1.3",
+    "gta6-hunting-where#1.4"
+   ],
+   "contradicting_refs": []
+  },
+  {
+   "atomic": "Go without Lucia",
+   "explicit_refs": [
+    "gta6-hunting-where#1.3"
+   ],
+   "contradicting_refs": []
+  }
+ ],
+ "gta6-shoe-store-where#0": [],
+ "gta6-shoe-store-where#1": [],
+ "gta6-shoe-store-where#2": [],
+ "gta6-tattoo-shops-where#0": [],
+ "gta6-tattoo-shops-where#1": [],
+ "gta6-tattoo-shops-where#2": [],
+ "gta6-tattoo-shops-where#3": [],
+ "gta6-switch-characters-how#0": [],
+ "gta6-switch-characters-how#1": []
+}

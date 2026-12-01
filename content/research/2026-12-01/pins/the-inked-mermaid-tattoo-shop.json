@@ -1,0 +1,192 @@
+{
+ "name_en": "The Inked Mermaid (tattoo shop)",
+ "name_es": "The Inked Mermaid (tatuajes)",
+ "category": "shop (tattoo)",
+ "priority": "medium",
+ "district": "Key Lento",
+ "region": "Mariana County",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "11 tattoo studios; orange heart icon; Electric Fang is Ultimate Edition only",
+ "facts": [
+  {
+   "fact": "The Inked Mermaid tattoo parlor exists",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "The Inked Mermaid Key Lento A tattoo parlor in Key Lento.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T11:58:53+00:00",
+     "quote": "Mariana County The Inked Mermaid (American Traditional)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Key Lento (GTABase); PowerPyx: Mariana County",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "A tattoo parlor in Key Lento.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T11:58:53+00:00",
+     "quote": "Mariana County The Inked Mermaid (American Traditional)",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "11 tattoo studios; orange heart map icon",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T11:58:53+00:00",
+     "quote": "There are 11 Tattoo Studio Locations in GTA 6",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Count or icon only; not both",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-24T15:47:23.323Z",
+     "quote": "All 11 tattoo parlors found in GTA 6 so far",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Count or icon only; not both",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T11:58:53+00:00",
+     "quote": "they get marked automatically with an orange heart icon",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Count or icon only; not both",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Electric Fang (Stockyard) is Ultimate Edition only",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T11:58:53+00:00",
+     "quote": "Electric Fang Tattoo (New School) (Ultimate Edition Exclusive)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-10-06T10:24:48Z",
+     "quote": "Only open with the Ultimate Edition.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Studio unnamed or edition exclusivity not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "publisher": "Dexerto",
+     "origin": "independent",
+     "published": "2026-11-24T15:47:23.323Z",
+     "quote": "Electric Fang Tattoo Stockyard’s most iconic ink bar",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Studio unnamed or edition exclusivity not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact street",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "\"Closest of the 11 at the start\"",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "\"The closest ... at the start\": no source states it (inference from Key Lento being the Chapter 1 area)."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"closest of the 11 at the start\" has no explicit source; Key Lento itself is GTABase-only (PowerPyx says Mariana County). \"11 shops\", \"orange heart\" and \"Electric Fang in Stockyard is Ultimate Edition only\" are explicit.",
+  "es": "unsupported-detail: \"la más cercana ... al empezar\" sin fuente explícita.",
+  "proposed_en": "One of GTA 6's 11 tattoo shops, in Key Lento (Mariana County). Electric Fang in Stockyard is Ultimate Edition only. Map icon: an orange heart.",
+  "proposed_es": "Una de las 11 tiendas de tatuajes de GTA 6, en Key Lento (Mariana County). Electric Fang (Stockyard) es solo Ultimate Edition. Ícono del mapa: un corazón naranja."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "not needed",
+ "kind": "pin",
+ "pin_id": "the-inked-mermaid-tattoo-shop",
+ "id": "the-inked-mermaid-tattoo-shop",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

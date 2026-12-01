@@ -261,7 +261,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "60cc060d77f07053"
-     }
+     },
+     "support": "partial",
+     "support_why": "Found in Grassrivers; animal 'it' not named in quote.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alligators-where-to-find-them-in-leonida/",
@@ -284,7 +287,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4ff69f1b8c28f05a"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/locations/grassrivers/",
@@ -299,7 +305,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5d6e27f7724145da"
-     }
+     },
+     "support": "context",
+     "support_why": "Gators as attraction; no region named.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -334,7 +343,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "60cc060d77f07053"
-     }
+     },
+     "support": "partial",
+     "support_why": "Wetland habitat listed; alligator not named in quote.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
@@ -357,7 +369,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4ff69f1b8c28f05a"
-     }
+     },
+     "support": "context",
+     "support_why": "Advice on gator spots; does not list them as wetland animals.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/american-alligator/",
@@ -372,7 +387,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "91a51d48d74e43eb"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -424,7 +442,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4ff69f1b8c28f05a"
-     }
+     },
+     "support": "partial",
+     "support_why": "Airboats in official screenshots; Grassrivers not stated.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-grassrivers-guide-airboats-alligators-and-every-named-location/",
@@ -439,7 +460,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d0e133f5ae76619"
-     }
+     },
+     "support": "context",
+     "support_why": "Airboat availability, not official screenshots.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/locations/grassrivers/",
@@ -454,7 +478,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5d6e27f7724145da"
-     }
+     },
+     "support": "context",
+     "support_why": "Boat advice; not about official screenshots.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.rockstargames.com/VI/downloads",
@@ -503,7 +530,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4ff69f1b8c28f05a"
-     }
+     },
+     "support": "partial",
+     "support_why": "Rockstar showed gators in pool; not tied to first trailer.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://kotaku.com/gta-6-vi-setting-florida-leonida-miami-vice-city-1851074199",
@@ -518,7 +548,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "d18a8e5db0c3e54d"
-     }
+     },
+     "support": "partial",
+     "support_why": "Gator in in-ground pool; no trailer mention.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-screenshots/",
@@ -533,7 +566,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "732446f031ed178e"
-     }
+     },
+     "support": "context",
+     "support_why": "Speculates about trailer gator; no pool.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

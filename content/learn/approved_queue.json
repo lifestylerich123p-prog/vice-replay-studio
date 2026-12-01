@@ -347,10 +347,6 @@
   {
    "slug": "gta6-early-helicopter",
    "item": "short",
-   "en": [
-    "2026-12-06",
-    "8:00 AM"
-   ],
    "approved": "Nov 24 ~12:15 PM (owner: \"Do what you think will help the channel, all is approved\"); map series, 2+ guides per spot; RE-CHECK facts before upload (owner rule)",
    "moved": "Nov 24 data (scorecard: tips/discovery 6.3 v/h, morning slots best): map Shorts take the 9:30/10:00 slots",
    "moved_8am": "Nov 26 owner \"DO IT\": 8:00 AM map test week (was 2026-12-02 9:30 AM; the 8 AM sunken-treasure map Short hit ~100 views/h)",
@@ -360,7 +356,15 @@
     "2026-12-03",
     "1:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "en_held": {
+    "slot": [
+     "2026-12-06",
+     "8:00 AM"
+    ],
+    "why": "Dec 1 phase 2 semantic audit: the Southwind helipad premise rests on pieces from different single sources (Game8 dock, PC Gamer parking lot); no two sources state the same spot. Hold until two explicit sources or owner gameplay.",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-dexter-apartment-map",
@@ -731,11 +735,15 @@
    "approved": "Nov 26 (owner \"DO IT\": map Shorts replace the parked versus/fact Shorts, \"as I confirm them\"): tattoo shops (search 'gta 6 tattoo shops'; shoe-store family), in the stream-wars slot; 5 guides; re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-11-28', '11:00 AM']",
-   "es": [
-    "2026-12-01",
-    "7:00 PM"
-   ],
-   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)"
+   "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
+   "es_held": {
+    "slot": [
+     "2026-12-01",
+     "7:00 PM"
+    ],
+    "why": "Dec 1 phase 2 semantic audit, ~5 h before its 7 PM slot: 2 of 4 material lines lack sources that state them ('Inked Mermaid is the closest at the start': none; 'orange heart map icon': PowerPyx only). Uploaded video y5GdfhrwDvM set back to private, publish time removed (read back: private, no publishAt). Fix: drop/qualify the two lines, re-render ES, book a free ES slot through the gate.",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-sell-jewelry-where",
@@ -801,10 +809,6 @@
   {
    "slug": "gta6-ninja-turtles-where",
    "item": "short",
-   "en": [
-    "2026-12-12",
-    "8:00 AM"
-   ],
    "approved": "Nov 26 (owner \"CONTINUE TO DO IT\": map finds replace the parked Shorts; viral ones go earlier): Ninja Turtles drain north of Millport (viral find: 30K+ likes; 5 sources); re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-01', '12:30 PM']",
@@ -813,7 +817,15 @@
     "7:00 PM"
    ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "moved_by": "2026-11-26: studio.schedule gave 2026-11-29 8:00 AM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet"
+   "moved_by": "2026-11-26: studio.schedule gave 2026-11-29 8:00 AM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet",
+   "en_held": {
+    "slot": [
+     "2026-12-12",
+     "8:00 AM"
+    ],
+    "why": "Dec 1 phase 2: location conflicting (Dexerto: water treatment facility north of Millport; GTABase: Waning Sands); hold until owner gameplay (Part E) or two explicit sources",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-ghost-ship-where",

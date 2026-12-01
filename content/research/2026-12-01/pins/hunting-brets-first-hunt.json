@@ -1,0 +1,160 @@
+{
+ "name_en": "Hunting: Bret's first hunt (Veteran Hunted)",
+ "name_es": "Caza: la primera caza de Bret (Veteran Hunted)",
+ "category": "stranger mission / hunting",
+ "priority": "medium",
+ "district": "Mount Kalaga area",
+ "region": "Lummox County (far north)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "mechanic_status": "text from Bret after Coffee Break (Chapter 2); Jason only",
+ "facts": [
+  {
+   "fact": "Veteran Hunted is Bret's first mission",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T12:36:05Z",
+     "quote": "It's the first mission for Bret Vogel.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:17:14+00:00",
+     "quote": "Veteran Hunted (Meet Bret) is a Strangers and Freaks side mission",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Side mission named; not stated as first",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Far north, Lummox County, near Mount Kalaga",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T12:36:05Z",
+     "quote": "The mission is marked in Lummox County in the far north",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:17:14+00:00",
+     "quote": "The mission then gets marked on the map in the very north, in Lummox County.",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T12:36:05Z",
+     "quote": "hunting business near Mount Kalaga",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Chapter 2 text from Bret after Coffee Break; Jason only",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-18T12:36:05Z",
+     "quote": "The mission is unlocked by a text message from Bret Vogel",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-18T10:17:14+00:00",
+     "quote": "At some point after Chapter 2",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+     "publisher": "eGamers",
+     "origin": "independent",
+     "published": "2026-11-19T22:50:08+02:00",
+     "quote": "Bret sends you a text after Coffee Break",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Covers only part of bundled location/timing claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact spot",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [],
+ "left_out": [],
+ "spoiler_risk": "low",
+ "unlock": "Chapter 2 (after Coffee Break)",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate",
+  "proposed_en": "",
+  "proposed_es": ""
+ },
+ "content_potential": "medium",
+ "gameplay_test": "not needed",
+ "kind": "pin",
+ "pin_id": "hunting-brets-first-hunt",
+ "id": "hunting-brets-first-hunt",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 8
+}

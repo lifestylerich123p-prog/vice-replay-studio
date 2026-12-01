@@ -83,7 +83,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "partial",
+     "support_why": "No houses in story mode; garages not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
@@ -114,7 +117,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Garages only property; the no-houses part is implied.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -171,7 +177,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/properties/",
@@ -186,7 +195,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "partial",
+     "support_why": "App installed after mission; garages not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -201,7 +213,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
@@ -216,7 +231,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "19c35a7a92ee9993"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -257,7 +275,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/properties/",
@@ -272,7 +293,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "partial",
+     "support_why": "Same app-install sentence; garages not mentioned.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639430",
@@ -287,7 +311,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {
@@ -315,7 +342,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/properties/",
@@ -330,7 +360,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
     }
    ],
    "audit": {

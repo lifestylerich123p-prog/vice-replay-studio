@@ -23,12 +23,15 @@
      "origin": "PowerPyx (own in-game map filter list)",
      "published": "2026-11-18",
      "quote": "Hyper Ink (Illustrative)",
-     "support": "explicit",
+     "support": "partial",
      "quality": "guide-text",
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support_helper": "explicit",
+     "support_why": "Name and style only; tattoo studio not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -41,7 +44,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -62,7 +66,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371147",
@@ -76,7 +81,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]
   },
@@ -103,7 +109,8 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371147",

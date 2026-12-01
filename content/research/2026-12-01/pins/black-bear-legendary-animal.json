@@ -1,0 +1,156 @@
+{
+ "name_en": "Unique Black Bear (Bret clue)",
+ "name_es": "Oso negro único (pista de Bret)",
+ "category": "legendary / unique animal",
+ "priority": "medium",
+ "district": "south of Hamlet",
+ "region": "Mariana County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "spawns only after Bret's clue text; disappears in rain",
+ "facts": [
+  {
+   "fact": "Unique Black Bear exists (Snapmatic Black Bear)",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Unique Animal #2: Snapmatic Black Bear",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "Hamlet, Unique Black Bear location – GTA 6",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "South of Hamlet",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Bret mentioned it has been sighted south of Hamlet.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "lurking to the South of Hamlet",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "South of the Pay ’n’ Spray in Hamlet / rocky treeline just south of town",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-27T20:05:07+00:00",
+     "quote": "You should search the area South of the Pay ‘n’ Spray – Hamlet",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "scan the rocky treeline just south of town",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Only after Bret's clue text",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "$6,800-$12,000",
+   "axis": "price",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "origin": "independent",
+     "published": "2026-11-30T01:29:04+00:00",
+     "quote": "Reward: $6,800 – $12,000",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Price range: single source (PowerPyx)."
+ ],
+ "spoiler_risk": "low",
+ "unlock": "Bret decks completed, then clue text",
+ "time_dependent": true,
+ "public_text_check": {
+  "en": "unsupported-detail: \"Guides list $6,800 to $12,000\" has only one explicit source (PowerPyx; prices need 2). \"Southern edge of Hamlet\" is close to \"south of Hamlet / just south of town\" (VGC, PowerPyx).",
+  "es": "unsupported-detail: \"las guías dicen de 6.800 a 12.000 $\" tiene una sola fuente explícita (PowerPyx).",
+  "proposed_en": "South of Hamlet, near the Pay 'n' Spray. Only spawns after Bret's clue text, and not in rain.",
+  "proposed_es": "Al sur de Hamlet, cerca del Pay 'n' Spray. Solo aparece tras la pista de Bret, y no cuando llueve."
+ },
+ "content_potential": "medium",
+ "gameplay_test": "optional",
+ "kind": "pin",
+ "pin_id": "black-bear-legendary-animal",
+ "id": "black-bear-legendary-animal",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 8
+}

@@ -1,0 +1,199 @@
+{
+ "name_en": "Skunk Ape (Bigfoot)",
+ "name_es": "Skunk Ape (Pie Grande)",
+ "category": "wildlife / secret encounter",
+ "priority": "high",
+ "district": "Cottonmouth Lake / south of Hamlet",
+ "region": "Mariana County (Grassrivers swamp area)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "encounter exists (deer carcass sighting, then effigy); Gullet Marsh claim has no source",
+ "facts": [
+  {
+   "fact": "Bigfoot / Skunk Ape encounter is in the game",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-20T18:14:01Z",
+     "quote": "Kirk ’s “Have You Seen Skunk Ape???” flyers",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Flyers mention Skunk Ape; encounter not stated",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-20T15:16:03+00:00",
+     "quote": "you’ll see Bigfoot fleeing into the marshland after eating a deer",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "In-game name Skunk Ape (Kirk calls it Leonida’s Bigfoot; later Mr. Mangrove)",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-20T18:14:01Z",
+     "quote": "The flyer describes the creature as Leonida’s answer to Bigfoot",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of naming claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-20T18:14:01Z",
+     "quote": "Kirk ’s “Have You Seen Skunk Ape???” flyers",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of naming claim",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Early sighting at Cottonmouth Lake / marsh south of Hamlet",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-20T18:14:01Z",
+     "quote": "The easiest place to check is Cottonmouth Lake , just south of Hamlet",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled sighting detail",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "make your way south of Cottonmouth Lake",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled sighting detail",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-bigfoot-explained-how-to-find-bigfoot-in-gta-6/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-19T18:30:42+00:00",
+     "quote": "driving towards the Kingfishers camp near the water south of Hamlet",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Lakeside road, animal carcass (dead deer) by the roadside",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-20T18:14:01Z",
+     "quote": "Drive the road by the lake and keep an eye out for an animal carcass, usually a dead deer",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled sighting detail",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "Follow the path until you find him eating a deer carcass",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Only part of bundled sighting detail",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Available after the first Chapter 1 mission; no time limit",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "publisher": "Game8",
+     "origin": "independent",
+     "published": "2026-11-20 02:01:06 -0500",
+     "quote": "the encounter becomes accessible after completing the first mission",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Gullet Marsh named for the Skunk Ape",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [
+  "GTABase: at Cottonmouth Lake just south of Hamlet. Game8: south of Cottonmouth Lake (across from the Key Lento start). Same general marsh; exact road differs."
+ ],
+ "left_out": [
+  "\"Guides also name Gullet Marsh\": in the readable sources Gullet Marsh appears only for the giant crab outpost and animal spawns, never for Bigfoot."
+ ],
+ "spoiler_risk": "low (no story beat; effigy/blackout mentioned by guides, not by us)",
+ "unlock": "after first Chapter 1 mission",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "unsupported-detail: \"Guides also name Gullet Marsh\" has no explicit source (GTABase/Game8/GamesRadar/VGC never name Gullet Marsh for Bigfoot). GTABase also lists Watson Bay area and Shoeless Keys.",
+  "es": "unsupported-detail: \"Las guias tambien citan Gullet Marsh\" has no explicit source.",
+  "proposed_en": "Leonida's Bigfoot. The easiest spot is the lakeside road at Cottonmouth Lake, south of Hamlet; look for a deer carcass. Guides also point to the swamp south of Watson Bay.",
+  "proposed_es": "El Pie Grande de Leonida. El sitio más fácil es la carretera junto a Cottonmouth Lake, al sur de Hamlet; busca un ciervo muerto. Algunas guías también mencionan el pantano al sur de Watson Bay."
+ },
+ "content_potential": "high (strong search demand, free, early-game)",
+ "gameplay_test": "needed: confirm road and carcass position",
+ "kind": "pin",
+ "pin_id": "skunk-ape",
+ "id": "skunk-ape",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}

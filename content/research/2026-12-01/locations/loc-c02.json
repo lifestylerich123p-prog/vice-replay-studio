@@ -1,0 +1,172 @@
+{
+ "id": "loc-c02",
+ "kind": "candidate",
+ "name_en": "Podium Sports – Tequesta",
+ "name_es": "Zapatería Podium Sports (Tequesta)",
+ "category": "shoe store",
+ "priority": "A",
+ "district": "Tequesta, Gloriana Key (GTABase label)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Buy shoes at this footwear branch (per the footwear category lists).",
+ "facts": [
+  {
+   "fact": "Podium Sports – Tequesta exists as a footwear store in GTA 6 under this in-game name.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#3 Podium Sports - Tequesta Gloriana Key Shoe store specializing in sneakers and accessories",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #4 – Podium Sports – Tequesta",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Name only; no footwear category in quote",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Exact name and branch label: Podium Sports – Tequesta.",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#3 Podium Sports - Tequesta Gloriana Key Shoe store specializing in sneakers and accessories",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #4 – Podium Sports – Tequesta",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Podium Sports branch is a shoe store (sneakers and accessories).",
+   "axis": "category",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#3 Podium Sports - Tequesta Gloriana Key Shoe store specializing in sneakers and accessories",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "There are 17 Footwear Store Locations in GTA 6",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Area: Tequesta, Gloriana Key (GTABase label); region Vice-Dale County (PowerPyx).",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#3 Podium Sports - Tequesta Gloriana Key Shoe store specializing in sneakers and accessories",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #4 – Podium Sports – Tequesta",
+     "quote_verified": {
+      "at": "2026-12-01"
+     },
+     "support": "partial",
+     "quality": "guide-text"
+    }
+   ]
+  },
+  {
+   "fact": "Exact coordinates (street or landmark) for this branch.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "conflicts": [
+  "GTABase gives the area label Gloriana Key; PowerPyx gives the store suffix Tequesta. No source says whether Tequesta is a district of Gloriana Key, so the area is stated with both names and not merged."
+ ],
+ "left_out": [
+  "Prices and stock: not quoted for this branch by two sources.",
+  "Street/landmark: not given for this branch (list entries name an area only).",
+  "Unlock/chapter requirement: not stated by sources read."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "Ultimate Edition not required per sources read; no unlock stated.",
+ "time_dependent": false,
+ "content_potential": {
+  "short_en": "GTA 6 shoe store location: Podium Sports – Tequesta (Tequesta, Gloriana Key)",
+  "short_es": "Dónde está Podium Sports – Tequesta en GTA 6",
+  "notes": "Map-series candidate; area only, needs a gameplay screenshot of the exact spot before a numbered pin."
+ },
+ "gameplay_test": "Visit the branch, screenshot the shop sign, the street and the map pin; note the nearest cross street.",
+ "checked": "2026-12-01"
+}

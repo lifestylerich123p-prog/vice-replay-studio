@@ -1,0 +1,85 @@
+{
+ "name_en": "Red Dead book (The Cowboy's Prayer is to Die Young)",
+ "name_es": "Un libro de Red Dead",
+ "category": "eggs",
+ "priority": "low",
+ "district": "Millport",
+ "region": "Lummox County",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "landmark/street",
+ "mechanic_status": "SINGLE_SOURCE",
+ "facts": [
+  {
+   "fact": "A Western novel about a cowboy in New Austin exists in the game",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/articles/latest/gta-6-hidden-red-dead-easter-eggs-all-but-confirm-rockstars-shared-universe-theory",
+     "publisher": "Game8",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-11-20T03:25:36-05:00",
+     "quote": "GTA 6 also scatters copies of a Western novel across the map about a cowboy in New Austin",
+     "support": "explicit",
+     "quality": "guide-text",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "A collectible book titled The Cowboy's Prayer is to Die Young is inside Jacob's Tavern in Millport, on a table",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-12-01T15:00:08+00:00",
+     "quote": "Lummox County > Millport, inside Jacob ... Tavern, on a table",
+     "support": "partial",
+     "quality": "guide-text",
+     "support_helper": "explicit",
+     "support_why": "Tavern and table; book title not in quote",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "That the Jacob's Tavern book is the New Austin Western novel",
+   "axis": "name",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+     "publisher": "PowerPyx",
+     "origin": "sourcecheck fetch (readable page)",
+     "published": "2026-12-01T15:00:08+00:00",
+     "quote": "Tavern, on a table",
+     "support": "context",
+     "quality": "guide-text"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Red Bull, GameSpot, The Click (blocked/not readable); Kotaku's RDR book is a different book (Brian's Marina)"
+ ],
+ "spoiler_risk": "low",
+ "unlock": "none found",
+ "time_dependent": false,
+ "content_potential": "low",
+ "gameplay_test": "needed",
+ "public_text_check": {
+  "en": "unsupported-detail: 'a Western novel about a cowboy from New Austin' (PowerPyx gives only the title and place; Game8 describes the New Austin novel generally, no source ties it to Jacob's Tavern)",
+  "es": "unsupported-detail: 'una novela del oeste sobre un vaquero de New Austin' (misma razon)",
+  "proposed_en": "Inside Jacob's Tavern in Millport, on a table: a collectible book called The Cowboy's Prayer is to Die Young.",
+  "proposed_es": "Dentro de Jacob's Tavern, en Millport, sobre una mesa: un libro coleccionable llamado The Cowboy's Prayer is to Die Young."
+ },
+ "kind": "pin",
+ "pin_id": "a-red-dead-book",
+ "id": "a-red-dead-book",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 2
+}

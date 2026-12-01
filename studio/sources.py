@@ -180,7 +180,10 @@ def verdict(c):
     ev = [e for e in ev if e not in bad]
     contra = [e for e in ev if e.get("support") == "contradicts"]
     if contra:  # owner Dec 1 phase 2: a source we cite says something different from our claim
-        return "conflicting", "low", probs + [f"quote contradicts the claim (semantic audit): {contra[0].get('url')}"]
+        backing = independent([e for e in ev if e.get("support") == "explicit" and _seen(e)])
+        if len(backing) < 2:
+            return "conflicting", "low", probs + [f"quote contradicts the claim (semantic audit): {contra[0].get('url')}"]
+        probs.append(f"one source disagrees (outlier vs {len(backing)} explicit independent sources): {contra[0].get('url')}")
     fp = [e for e in ev if e.get("type") == "first-party"]
     if fp and not own_product(c):
         # owner Nov 30: "first-party verifies only our own products": never a game or real-world fact

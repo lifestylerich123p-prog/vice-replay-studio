@@ -1,0 +1,178 @@
+{
+ "name_en": "Moses: sell stolen cars",
+ "name_es": "Moses: vende coches robados",
+ "category": "fence (cars)",
+ "priority": "high",
+ "district": "Port Gellhorn",
+ "region": "Kelly County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "sell untracked cars from Chapter 2; garage on the outskirts of town (VGC)",
+ "facts": [
+  {
+   "fact": "Moses buys stolen cars",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "In Chapter 2, you’ll unlock the ability to fence stolen cars when you meet Moses.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-24T21:50:08Z",
+     "quote": "Once you complete Moses, you just need to bring any vehicle without a tracker to him.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Port Gellhorn (Kelly County)",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "publisher": "PC Gamer",
+     "origin": "independent",
+     "published": "2026-11-18T18:00:00+00:00",
+     "quote": "Moses (vehicles) Port Gellhorn, Kelly County Chapter 2: Moses",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "Moses buys cars only, in Port Gellhorn from Chapter 2",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Chapter 2 mission Moses; untracked cars (Standard tracker allowed in Chapter 3)",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar",
+     "origin": "independent",
+     "published": "2026-11-25T15:15:06+00:00",
+     "quote": "He won’t take anything with a tracker",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Untracked rule only; chapter/mission detail missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-24T21:50:08Z",
+     "quote": "Moses only takes untracked vehicles in Chapter 2",
+     "support": "partial",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_helper": "explicit",
+     "support_why": "Untracked rule only; chapter/mission detail missing",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Garage on the outskirts of the town",
+   "axis": "coordinates",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/",
+     "publisher": "VGC",
+     "origin": "independent",
+     "published": "2026-11-19T22:38:25+00:00",
+     "quote": "Moses Watkins, who has a garage on the outskirts of the town",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Refuses cars stolen too close to his garage",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-19T20:46:39Z",
+     "quote": "he turns away cars stolen too close to his garage and cars with trackers",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  },
+  {
+   "fact": "Better condition = more money",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "independent",
+     "published": "2026-11-24T21:50:08Z",
+     "quote": "You get more money if the vehicle is in good condition.",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_check": "FOUND",
+     "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "VGC also says Moses will not take a car that has an alarm (single source, not on pin)."
+ ],
+ "spoiler_risk": "low",
+ "unlock": "Chapter 2",
+ "time_dependent": false,
+ "public_text_check": {
+  "en": "accurate",
+  "es": "accurate",
+  "proposed_en": "",
+  "proposed_es": ""
+ },
+ "content_potential": "high",
+ "gameplay_test": "optional",
+ "kind": "pin",
+ "pin_id": "moses-sell-stolen-cars",
+ "id": "moses-sell-stolen-cars",
+ "checked": "2026-12-01",
+ "explicit_quote_count": 9
+}
