@@ -1,0 +1,34 @@
+{
+ "_note": "Owner-reported Claude usage (no programmatic account access; never scrape it, never invent a percentage). Mode from the owner's thresholds (decision master-autonomy-efficiency). studio.usage measures this container's tokens separately (workload, not the account %).",
+ "readings": [
+  {
+   "reported_at": "2026-12-01T19:05Z",
+   "weekly_used_pct": 67,
+   "resets": "Sun 2026-12-06 6:00 AM (owner's local time)",
+   "source": "owner message"
+  }
+ ],
+ "thresholds": {
+  "normal": "<50",
+  "conservation": "50-70",
+  "essential": "70-85",
+  "critical_only": "85-95",
+  "emergency_reserve": ">95"
+ },
+ "mode": "conservation (67%; next band 70% = essential + critical only)",
+ "deferred": [
+  "Dec 7 staging merge review (agent result kept, reviewed after the reset unless trivial)",
+  "competitor re-audits (daily incremental job only)",
+  "new location research batches",
+  "cosmetic site work",
+  "new agents"
+ ],
+ "continuing": [
+  "gate-qualified publishing",
+  "nightly fact re-check + 3:45 AM uploads",
+  "factual corrections",
+  "backups",
+  "affiliate compliance",
+  "one daily report"
+ ]
+}
