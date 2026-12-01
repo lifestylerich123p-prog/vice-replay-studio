@@ -1,0 +1,175 @@
+{
+ "id": "lead-2",
+ "topic": "Safes and safe cracking",
+ "verdict": "READY",
+ "why": "READY for a how-to on opening store safes (clerk prompt, Focus notes, loud bomb, random codes per robbery). NOT usable: safe count (GamesRadar says 50+, Dexerto 46 pinned) and typical payouts (no direct source gives amounts). The drilling / camera-cable minigame is taught in the Chapter 3 story mission Safe Word (heist prep for The Cartel Heist: GTABase, Game8, VGC agree) so it is left out as spoiler. GamesRadar also says sticky bombs unlock only at Credit Checked in Chapter 3 (single source): do not say a bomb is available early. The 'drilling' feature outside that mission was not found.",
+ "facts": [
+  {
+   "fact": "At store/shop safes, threaten the clerk and the prompt turns into a safe code option",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-21",
+     "quote": "the threaten option will turn into"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "Threaten an employee and pick the Safe Code? option"
+    },
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-29",
+     "quote": "Point your weapon at the clerk, hit the Safe Code prompt"
+    }
+   ]
+  },
+  {
+   "fact": "If that fails, use Focus to highlight written codes near the safe (notes, screens)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-21",
+     "quote": "highlight the location of the safe code"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "look for the code on notes, computer screens, and noticeboards"
+    }
+   ]
+  },
+  {
+   "fact": "Shop and bank safe codes are random and change every robbery",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "the combination changes every robbery"
+    },
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-29",
+     "quote": "Store safe codes are random per robbery"
+    }
+   ]
+  },
+  {
+   "fact": "A sticky bomb or other explosive opens any safe but is loud and brings guards and police",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "it's loud and brings guards and the police"
+    },
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-29",
+     "quote": "A sticky bomb opens any safe in the game, and the price is a higher criminal profile"
+    }
+   ]
+  },
+  {
+   "fact": "Some safe codes are fixed for every player, e.g. the trailer south of Grassrivers = 44017",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-21",
+     "quote": "Trailer south of Grassrivers safe code: 44017"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "Cottonmouth Lake trailer safe Grassrivers 44017"
+    }
+   ]
+  },
+  {
+   "fact": "Brooks Boatworks safe = 6823",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-21",
+     "quote": "Brooks Boatworks safe code: 6823"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/",
+     "publisher": "VideoGamesChronicle",
+     "published": "2026-11-30",
+     "quote": "Enter 6823 to unlock it"
+    }
+   ]
+  },
+  {
+   "fact": "How many safes are in the game",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-21",
+     "quote": "scattered throughout the GTA 6 map"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-26",
+     "quote": "All 46 safes found in GTA 6 so far"
+    }
+   ]
+  },
+  {
+   "fact": "Typical safe payout",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "spoiler_risk": "Medium if the Safe Word mission, The Cartel Heist or bank vaults are named. Draft keeps to store/open-world safes only. Brooks Boatworks (Kolt gang, Port Gellhorn) is mid-story: not in the draft.",
+ "map_pins": [
+  {
+   "place": "Trailer south of Grassrivers (Cottonmouth Lake)",
+   "verified_by": [
+    "GamesRadar+",
+    "Dexerto"
+   ]
+  }
+ ],
+ "draft_en": {
+  "title": "GTA 6 safe codes: how to open any store safe",
+  "lines": [
+   "Store safes in GTA 6 never use the same code twice. The code changes every robbery.",
+   "Step one: point your weapon at the clerk and pick the Safe Code option.",
+   "If they won't talk, use Focus to light up notes and papers near the safe.",
+   "Last resort: explosives open any safe, but it's loud and brings guards and the police.",
+   "A few safes are fixed for everyone, like the trailer south of Grassrivers: 44017. Which safe paid best for you?"
+  ]
+ },
+ "draft_es": {
+  "title_es": "Cómo abrir cualquier caja fuerte en GTA 6",
+  "lines_es": [
+   "Las cajas fuertes de las tiendas en GTA 6 no repiten código. Cambia en cada robo.",
+   "Primero: apunta al cajero y elige la opción de código de la caja fuerte.",
+   "Si no habla, usa Focus para iluminar notas y papeles cerca de la caja.",
+   "Último recurso: los explosivos abren cualquier caja, pero hacen ruido y traen guardias y policía.",
+   "Según las fuentes, hay cajas con código fijo, como el tráiler al sur de Grassrivers: 44017. ¿Cuál te pagó más?"
+  ]
+ }
+}

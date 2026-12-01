@@ -1,0 +1,141 @@
+{
+ "id": "lead-3",
+ "topic": "Collectible cards",
+ "verdict": "HOLD",
+ "why": "We already have episodes/gta6-trading-cards.json ('GTA 6 Has 480 Trading Cards'). The 480 total is PowerPyx + GTABase (GTABase wording mirrors PowerPyx = one source) while Dexerto pins 483, so '480' needs a hedge or removal. '15 of 18 sets for 100%' and '3 sets for the trophy' are PowerPyx/GTABase family only. Only the 18 sets and pawn-shop selling ($20 up to $1,000+) have 2 independent direct sources. No verified 'first card' location or reward for completing a set beyond trophy/100%. Many sets are strip-club/sexualized (Dancers, Hooker): name only neutral sets.",
+ "facts": [
+  {
+   "fact": "There are 18 collectible card sets",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "includes 18 Collectible Card Sets, which contain a total of 480 unique cards"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Vice City Flamingos Vice City Narcos Vice City Manatees Vice City Club de Futbol"
+    }
+   ]
+  },
+  {
+   "fact": "Cards are sports trading cards that pawn shops buy",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Collectible Cards are sports trading cards"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Pawnshops located all throughout Leonida will be eager to buy off the cards"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "sold at any of the Pawn Shops present in the game"
+    }
+   ]
+  },
+  {
+   "fact": "Cards sell from $20 up to more than $1,000",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "ranging from $20 to upwards of $1000+"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Jude Flores - Standard ( $20 )"
+    }
+   ]
+  },
+  {
+   "fact": "Cards cannot be farmed; finite pickups",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "they can only be obtained by picking them up"
+    }
+   ]
+  },
+  {
+   "fact": "480 cards in total",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "480 unique cards"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/",
+     "publisher": "Dexerto",
+     "published": "2026-11-24",
+     "quote": "All 483 collectible cards found in GTA 6 so far"
+    }
+   ]
+  },
+  {
+   "fact": "100% completion needs 15 of 18 sets; any 3 sets give the Don't Touch My Deck trophy",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "Collecting at least 3 complete sets is required for the trophy/achievement"
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+     "publisher": "GTABase (wording near-identical to PowerPyx: counted once)",
+     "published": "2026-11-18",
+     "quote": "15 of 18 Collectible Card Sets Found"
+    }
+   ]
+  },
+  {
+   "fact": "Where the first cards are",
+   "verdict": "not-found",
+   "evidence": []
+  }
+ ],
+ "spoiler_risk": "Low. Avoid the Dancers/Hooker sets (sexualized). Selling prices up to $4,800 appear on Game8 for single cards.",
+ "map_pins": [],
+ "draft_en": {
+  "title": "GTA 6 collectible cards: what they are + what they pay",
+  "lines": [
+   "GTA 6 has 18 collectible card sets, and they're sports trading cards.",
+   "Pawn shops buy them, from about 20 dollars to over a thousand for rare ones.",
+   "Some turn up on balconies, in garages and even in safes, so scan every corner.",
+   "Which card did you sell first?"
+  ]
+ },
+ "draft_es": {
+  "title_es": "Cartas coleccionables de GTA 6: qué son y cuánto pagan",
+  "lines_es": [
+   "GTA 6 tiene 18 sets de cartas coleccionables, y son cartas deportivas.",
+   "Las casas de empeño las compran, desde unos 20 dólares hasta más de mil las raras.",
+   "Según las fuentes, algunas están en balcones, garajes e incluso en cajas fuertes.",
+   "¿Cuál fue la primera carta que vendiste?"
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "lead-6",
+ "topic": "Bank limit / BuckMe",
+ "verdict": "READY",
+ "why": "READY for the narrowed 'cash cap vs bank limit' draft only. The headline mechanism CONFLICTS: GTABase and PowerPyx say each Family Savings goal ($5,000 -> $15,000, $10,000 -> $100,000, $100,000 -> $500,000) raises the checking limit; Game8 says the limit rises with story progress (Regular $15,000 after Buck Me, Silver $100,000 after Coffee Break, Gold $500,000 after Credit Check, Premium $2,000,000 in Chapter 4) and the savings goal itself also rises by chapter; GamesRadar says balance limits rise over time with upgrades in Chapters 2-4. So draft says 'the limit grows as you progress' and does not claim savings goals raise it. Ending-linked savings and Chapter 4+ details are spoiler: skipped; bank vaults not covered.",
+ "facts": [
+  {
+   "fact": "Each of Jason and Lucia can carry up to $20,000 in pocket cash; this cap does not increase",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-19",
+     "quote": "Both Jason and Lucia can individually carry up to $20,000 in pocket cash"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-26",
+     "quote": "Both Jason and Lucia can carry up to $20,000 in cash in their wallets"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "up to $20,000 each"
+    }
+   ]
+  },
+  {
+   "fact": "Pocket cash is lost if you are Wasted or Busted; BuckMe money is safe",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-19",
+     "quote": "All of your Pocket Cash will be lost if you are Wasted or Busted"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "Money in the bank stays safe"
+    }
+   ]
+  },
+  {
+   "fact": "BuckMe checking limit starts at $15,000",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-26",
+     "quote": "Jason and Lucia's shared checking account limit starts at $15,000 and increases as you progress through the story"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "Buckin’ Broke – $5000 Family Savings Checking Account Limit: $15,000"
+    }
+   ]
+  },
+  {
+   "fact": "The checking limit grows as you progress through the story (upgrades in later chapters)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-19",
+     "quote": "balance limits will increase over time as you progress through the story"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-26",
+     "quote": "Silver $100,000 After Coffee Break"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "Your BuckMe checking account has a limit that grows as the story goes on"
+    }
+   ]
+  },
+  {
+   "fact": "When checking is full, incoming payments are held until you spend or move money to savings",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-19",
+     "quote": "all incoming transactions will be pending until there's space for a full deposit"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-26",
+     "quote": "any new transfers you receive will be put on hold"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "new pay is held back until you spend some money or move it into savings"
+    }
+   ]
+  },
+  {
+   "fact": "Money put into Family Savings can never be withdrawn",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-19",
+     "quote": "once money has been transferred in, it can never be transferred out"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "Money you put in can never be withdrawn"
+    }
+   ]
+  },
+  {
+   "fact": "Saving $5,000 / $10,000 / $100,000 in Family Savings raises the checking limit to $15,000 / $100,000 / $500,000",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "Each savings goal you reach raises your checking limit"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "The maximum checking account limit is $2 Million"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-26",
+     "quote": "Silver $100,000 After Coffee Break"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "Medium if savings goals/endings or Chapter 4-5 tiers are mentioned (Game8 says the savings goal is tied to which ending you get). Draft names no chapter after 2.",
+ "map_pins": [],
+ "draft_en": {
+  "title": "GTA 6 bank limit: why your pay gets stuck",
+  "lines": [
+   "In GTA 6, your pocket cash maxes out at 20,000 dollars for each of Jason and Lucia.",
+   "Die or get busted, and you lose all the cash you're carrying. Money in your BuckMe account stays safe.",
+   "But BuckMe has a limit too. It starts at 15,000 and grows as you progress through the story.",
+   "Hit the limit and new payments sit on hold until you spend money or move it into Family Savings.",
+   "Heads up: nothing comes back out of Family Savings. How much are you carrying right now?"
+  ]
+ },
+ "draft_es": {
+  "title_es": "Límite del banco en GTA 6: por qué se traba tu pago",
+  "lines_es": [
+   "En GTA 6, el efectivo en el bolsillo llega máximo a 20,000 dólares para Jason y para Lucia.",
+   "Si mueres o te arrestan, pierdes todo el efectivo que llevas. El dinero en BuckMe se queda a salvo.",
+   "Pero BuckMe también tiene límite. Empieza en 15,000 y, según las fuentes, sube conforme avanzas en la historia.",
+   "Si lo llenas, los pagos nuevos quedan en espera hasta que gastes o lo muevas a Family Savings.",
+   "Ojo: de Family Savings no se puede sacar nada. ¿Cuánto llevas ahora?"
+  ]
+ }
+}

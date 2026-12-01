@@ -1302,6 +1302,278 @@
     "That 'max Focus in 5 seconds' loop? Only one guide backs it, so we're not calling it real. Tried it? Reply ✅ or ❌"
    ],
    "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-lead-1",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Kenton's treasures / sunken treasure hunt (new angle: how it starts + metal detector)",
+   "status": "READY",
+   "why": "READY only for the narrowed draft (start, scuba gear, metal detector red/green, sell to Kenton, 7 sets / 5 needed). Not usable: payout ($200 per treasure is GTABase only) and treasure/wreck totals, which conflict (GTABase lists 6 sets = 40 treasures; Search-the-Dive-Sites page says 41 treasures in 7 sites; map pages say 45-47; eGamers says six wrecks). The existing Short gta6-sunken-treasure should not repeat these numbers either. Maritime Dispute (Chapter 3) kept out.",
+   "verified_facts": [
+    "Treasure hunting begins with the Chapter 1 mission Island Dreams, which starts with Kenton in his shop in Key Lento",
+    "Scuba gear is on a boat (Jason's boat at the Key Lento dock, or Kenton's boat)",
+    "Metal detector: red light = no treasure that way, green = treasure ahead; spin around to find green",
+    "Picking up treasure does not pay; you must sell it to Kenton at his shop",
+    "Kenton has 7 treasure sets (dive sites) after the story wreck; 100% checklist needs 5 of 7"
+   ],
+   "left_out": [
+    "Pays $200 per treasure delivered (single-source)",
+    "Total treasures / wrecks (conflicting)"
+   ],
+   "spoiler_risk": "Low. Island Dreams is Chapter 1. Do not mention Maritime Dispute / trophy (Chapter 3) or the sets unlocked later.",
+   "map_pins": [
+    {
+     "place": "Kenton's shop, Key Lento",
+     "verified_by": [
+      "PowerPyx",
+      "Game8"
+     ]
+    }
+   ],
+   "audit_file": "content/research/2026-12-01/audit/lead-1.json",
+   "title_en": "GTA 6 Kenton treasure hunt: how to start it",
+   "lines_en": [
+    "Kenton's treasure hunt starts in Chapter 1, with the Island Dreams mission at his shop in Key Lento.",
+    "Grab the scuba gear from the boat, then pull out the metal detector.",
+    "Red light means nothing that way. Green means treasure ahead, so spin around until it turns green.",
+    "Picking it up pays nothing yet. Take the loot back to Kenton at his shop to sell it.",
+    "Kenton has seven treasure sets, and the 100 percent checklist only needs five. Which wreck did you clear first?"
+   ],
+   "title_es": "Cómo empezar la caza de tesoros de Kenton en GTA 6",
+   "lines_es": [
+    "La caza de tesoros de Kenton empieza en el Capítulo 1, con la misión Island Dreams en su tienda de Key Lento.",
+    "Agarra el equipo de buceo del bote y saca el detector de metales.",
+    "Luz roja: nada por ahí. Luz verde: hay tesoro adelante, así que gira hasta que se ponga verde.",
+    "Recogerlo no paga todavía. Según las fuentes, hay que llevárselo a Kenton a su tienda para venderlo.",
+    "Kenton tiene siete sets de tesoros, y el 100 por ciento solo pide cinco. ¿Cuál naufragio limpiaste primero?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
+  },
+  {
+   "key": "dec1-lead-2",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Safes and safe cracking",
+   "status": "READY",
+   "why": "READY for a how-to on opening store safes (clerk prompt, Focus notes, loud bomb, random codes per robbery). NOT usable: safe count (GamesRadar says 50+, Dexerto 46 pinned) and typical payouts (no direct source gives amounts). The drilling / camera-cable minigame is taught in the Chapter 3 story mission Safe Word (heist prep for The Cartel Heist: GTABase, Game8, VGC agree) so it is left out as spoiler. GamesRadar also says sticky bombs unlock only at Credit Checked in Chapter 3 (single source): do not say a bomb is available early. The 'drilling' feature outside that mission was not found.",
+   "verified_facts": [
+    "At store/shop safes, threaten the clerk and the prompt turns into a safe code option",
+    "If that fails, use Focus to highlight written codes near the safe (notes, screens)",
+    "Shop and bank safe codes are random and change every robbery",
+    "A sticky bomb or other explosive opens any safe but is loud and brings guards and police",
+    "Some safe codes are fixed for every player, e.g. the trailer south of Grassrivers = 44017",
+    "Brooks Boatworks safe = 6823"
+   ],
+   "left_out": [
+    "How many safes are in the game (conflicting)",
+    "Typical safe payout (not-found)"
+   ],
+   "spoiler_risk": "Medium if the Safe Word mission, The Cartel Heist or bank vaults are named. Draft keeps to store/open-world safes only. Brooks Boatworks (Kolt gang, Port Gellhorn) is mid-story: not in the draft.",
+   "map_pins": [
+    {
+     "place": "Trailer south of Grassrivers (Cottonmouth Lake)",
+     "verified_by": [
+      "GamesRadar+",
+      "Dexerto"
+     ]
+    }
+   ],
+   "audit_file": "content/research/2026-12-01/audit/lead-2.json",
+   "title_en": "GTA 6 safe codes: how to open any store safe",
+   "lines_en": [
+    "Store safes in GTA 6 never use the same code twice. The code changes every robbery.",
+    "Step one: point your weapon at the clerk and pick the Safe Code option.",
+    "If they won't talk, use Focus to light up notes and papers near the safe.",
+    "Last resort: explosives open any safe, but it's loud and brings guards and the police.",
+    "A few safes are fixed for everyone, like the trailer south of Grassrivers: 44017. Which safe paid best for you?"
+   ],
+   "title_es": "Cómo abrir cualquier caja fuerte en GTA 6",
+   "lines_es": [
+    "Las cajas fuertes de las tiendas en GTA 6 no repiten código. Cambia en cada robo.",
+    "Primero: apunta al cajero y elige la opción de código de la caja fuerte.",
+    "Si no habla, usa Focus para iluminar notas y papeles cerca de la caja.",
+    "Último recurso: los explosivos abren cualquier caja, pero hacen ruido y traen guardias y policía.",
+    "Según las fuentes, hay cajas con código fijo, como el tráiler al sur de Grassrivers: 44017. ¿Cuál te pagó más?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
+  },
+  {
+   "key": "dec1-lead-3",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Collectible cards",
+   "status": "HOLD",
+   "why": "We already have episodes/gta6-trading-cards.json ('GTA 6 Has 480 Trading Cards'). The 480 total is PowerPyx + GTABase (GTABase wording mirrors PowerPyx = one source) while Dexerto pins 483, so '480' needs a hedge or removal. '15 of 18 sets for 100%' and '3 sets for the trophy' are PowerPyx/GTABase family only. Only the 18 sets and pawn-shop selling ($20 up to $1,000+) have 2 independent direct sources. No verified 'first card' location or reward for completing a set beyond trophy/100%. Many sets are strip-club/sexualized (Dancers, Hooker): name only neutral sets.",
+   "verified_facts": [
+    "There are 18 collectible card sets",
+    "Cards are sports trading cards that pawn shops buy",
+    "Cards sell from $20 up to more than $1,000"
+   ],
+   "left_out": [
+    "Cards cannot be farmed; finite pickups (single-source)",
+    "480 cards in total (conflicting)",
+    "100% completion needs 15 of 18 sets; any 3 sets give the Don't Touch My Deck trophy (single-source)",
+    "Where the first cards are (not-found)"
+   ],
+   "spoiler_risk": "Low. Avoid the Dancers/Hooker sets (sexualized). Selling prices up to $4,800 appear on Game8 for single cards.",
+   "map_pins": [],
+   "audit_file": "content/research/2026-12-01/audit/lead-3.json",
+   "title_en": "GTA 6 collectible cards: what they are + what they pay",
+   "lines_en": [
+    "GTA 6 has 18 collectible card sets, and they're sports trading cards.",
+    "Pawn shops buy them, from about 20 dollars to over a thousand for rare ones.",
+    "Some turn up on balconies, in garages and even in safes, so scan every corner.",
+    "Which card did you sell first?"
+   ],
+   "title_es": "Cartas coleccionables de GTA 6: qué son y cuánto pagan",
+   "lines_es": [
+    "GTA 6 tiene 18 sets de cartas coleccionables, y son cartas deportivas.",
+    "Las casas de empeño las compran, desde unos 20 dólares hasta más de mil las raras.",
+    "Según las fuentes, algunas están en balcones, garajes e incluso en cajas fuertes.",
+    "¿Cuál fue la primera carta que vendiste?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
+  },
+  {
+   "key": "dec1-lead-4",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Garages / properties",
+   "status": "READY",
+   "why": "Eight buyable garages, $4,000-$40,000, cheapest $4,000, app unlocked by Chapter 2 Daily Driver: confirmed by GTABase, VGC, eGamers, Game8. Caveats: GTABase has a second page with $5,000-$50,000 and a $15,000 7th Avenue entry (internal conflict, newer pages and 3 others say $4,000-$40,000); cheapest garage is spelled Mitchell (VGC, eGamers) / Mitchel (Game8) and its area differs (Port Gellhorn vs Kelly County): do not name the area. Parking slots conflict (Game8: 1 each, GTABase: 1-3): do not state. Free garages are later-chapter content: left out. Total 15 garages = GTABase + eGamers list.",
+   "verified_facts": [
+    "Garages are the only property you can buy; houses are not for sale",
+    "Buying garages needs the Vice City Real Estate app, unlocked by the Chapter 2 mission Daily Driver",
+    "Eight garages are purchasable, $4,000 to $40,000",
+    "Cheapest is Mitchell (Mitchel) Auto Center at $4,000",
+    "Most expensive is Atlantic Court Garage at $40,000 (Ocean Beach)",
+    "All eight cost about $160,000"
+   ],
+   "left_out": [],
+   "spoiler_risk": "Low for buying. Free garages come from Chapters 4-5 missions: not in draft.",
+   "map_pins": [
+    {
+     "place": "Atlantic Court Garage, Ocean Beach",
+     "verified_by": [
+      "Game8",
+      "eGamers"
+     ]
+    }
+   ],
+   "audit_file": "content/research/2026-12-01/audit/lead-4.json",
+   "title_en": "GTA 6 garages: how to buy one + the cheapest",
+   "lines_en": [
+    "You can't buy houses in GTA 6, but you can buy garages.",
+    "Finish the Chapter 2 mission Daily Driver, and the Vice City Real Estate app shows up on your phone.",
+    "There are eight garages for sale, from 4,000 to 40,000 dollars.",
+    "The cheapest is Mitchell Auto Center at 4,000. Buying all eight costs about 160,000.",
+    "Which garage are you buying first?"
+   ],
+   "title_es": "Cómo comprar garajes en GTA 6 y cuál es el más barato",
+   "lines_es": [
+    "En GTA 6 no puedes comprar casas, pero sí garajes.",
+    "Termina la misión Daily Driver del Capítulo 2 y te llega la app Vice City Real Estate al teléfono.",
+    "Según las fuentes, hay ocho garajes a la venta, de 4,000 a 40,000 dólares.",
+    "El más barato es Mitchell Auto Center, a 4,000. Comprar los ocho cuesta unos 160,000.",
+    "¿Cuál garaje compras primero?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply",
+   "caution": "garage prices conflict inside GTABase ($4,000-$40,000 vs $5,000-$50,000): re-check before stating any price"
+  },
+  {
+   "key": "dec1-lead-5",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Standout vehicles and Moses' vehicle requests",
+   "status": "READY",
+   "why": "READY for the Moses' vehicle requests -> Moses' Sultan gift angle (Chapter 2). Verified by GTABase + PowerPyx (list, order, payouts) and GTABase + Game8 (Sultan gift, where). The standout TOTAL conflicts (GTABase db 281 in 25 sets, Dexerto 284 spawns, GTABase map 259, Game8 map): do not state a number. Only one early standout with a verified place (Moses' Sultan); no 2-3 'easy early ones' with places reached 2 independent sources. Payouts per car are base payouts, bonus for condition (GTABase).",
+   "verified_facts": [
+    "After Chapter 2's Daily Driver, Moses has a list of six vehicles he wants stolen and delivered to his shop in Port Gellhorn, one at a time",
+    "First request: Declasse Yosemite 1500 on Bastion St., pays $1,850",
+    "Last request: Western Nightblade in Ambrosia, pays $6,310",
+    "Finishing the list unlocks a gift: Moses' Sultan, a custom Emperor Sultan (Street Racer standout), Chapter 2",
+    "The Sultan sits in the separate garage south of Moses' garage in Port Gellhorn",
+    "Standout Vehicles are custom/unique versions of regular vehicles with their own parts, stats or liveries, found at fixed spots or as rewards"
+   ],
+   "left_out": [
+    "How many standout vehicles there are (conflicting)",
+    "2-3 easy early standouts with places (single-source)"
+   ],
+   "spoiler_risk": "Low (Chapter 2 side quest). Do not mention the Final Chapter gang detail, KVGA-12 shotgun, or the Vamos keypad code in the draft.",
+   "map_pins": [
+    {
+     "place": "Moses' shop / Watkins Auto Parts, Port Gellhorn",
+     "verified_by": [
+      "GTABase",
+      "Game8"
+     ]
+    },
+    {
+     "place": "Bastion St., SW Port Gellhorn (Yosemite 1500)",
+     "verified_by": [
+      "PowerPyx",
+      "GTABase"
+     ]
+    }
+   ],
+   "audit_file": "content/research/2026-12-01/audit/lead-5.json",
+   "title_en": "GTA 6 Moses' Sultan: how to get it free",
+   "lines_en": [
+    "In Chapter 2, after Daily Driver, Moses starts texting you cars to steal.",
+    "Six cars in the same order, one at a time, all delivered to his shop in Port Gellhorn.",
+    "The first is a Yosemite 1500 on Bastion Street for 1,850 dollars. The last is a Western Nightblade that pays 6,310.",
+    "Finish the list and he gifts you Moses' Sultan, a custom Emperor Sultan, in the garage by his shop.",
+    "Did you get the Sultan yet?"
+   ],
+   "title_es": "Cómo conseguir el Moses' Sultan gratis en GTA 6",
+   "lines_es": [
+    "En el Capítulo 2, después de Daily Driver, Moses empieza a mandarte carros para robar.",
+    "Son seis carros, siempre en el mismo orden, y los entregas uno por uno en su taller de Port Gellhorn.",
+    "El primero es un Yosemite 1500 en Bastion Street por 1,850 dólares. El último, una Western Nightblade, paga 6,310.",
+    "Según las fuentes, al terminar la lista te regala el Moses' Sultan, un Emperor Sultan personalizado, en el garaje junto a su taller.",
+    "¿Ya tienes el Sultan?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
+  },
+  {
+   "key": "dec1-lead-6",
+   "added": "2026-12-01",
+   "origin": "competitor category lead (gta6map.io, search summary) verified from independent sources; the competitor is NOT a source",
+   "topic": "Bank limit / BuckMe",
+   "status": "READY",
+   "why": "READY for the narrowed 'cash cap vs bank limit' draft only. The headline mechanism CONFLICTS: GTABase and PowerPyx say each Family Savings goal ($5,000 -> $15,000, $10,000 -> $100,000, $100,000 -> $500,000) raises the checking limit; Game8 says the limit rises with story progress (Regular $15,000 after Buck Me, Silver $100,000 after Coffee Break, Gold $500,000 after Credit Check, Premium $2,000,000 in Chapter 4) and the savings goal itself also rises by chapter; GamesRadar says balance limits rise over time with upgrades in Chapters 2-4. So draft says 'the limit grows as you progress' and does not claim savings goals raise it. Ending-linked savings and Chapter 4+ details are spoiler: skipped; bank vaults not covered.",
+   "verified_facts": [
+    "Each of Jason and Lucia can carry up to $20,000 in pocket cash; this cap does not increase",
+    "Pocket cash is lost if you are Wasted or Busted; BuckMe money is safe",
+    "BuckMe checking limit starts at $15,000",
+    "The checking limit grows as you progress through the story (upgrades in later chapters)",
+    "When checking is full, incoming payments are held until you spend or move money to savings",
+    "Money put into Family Savings can never be withdrawn"
+   ],
+   "left_out": [
+    "Saving $5,000 / $10,000 / $100,000 in Family Savings raises the checking limit to $15,000 / $100,000 / $500,000 (conflicting)"
+   ],
+   "spoiler_risk": "Medium if savings goals/endings or Chapter 4-5 tiers are mentioned (Game8 says the savings goal is tied to which ending you get). Draft names no chapter after 2.",
+   "map_pins": [],
+   "audit_file": "content/research/2026-12-01/audit/lead-6.json",
+   "title_en": "GTA 6 bank limit: why your pay gets stuck",
+   "lines_en": [
+    "In GTA 6, your pocket cash maxes out at 20,000 dollars for each of Jason and Lucia.",
+    "Die or get busted, and you lose all the cash you're carrying. Money in your BuckMe account stays safe.",
+    "But BuckMe has a limit too. It starts at 15,000 and grows as you progress through the story.",
+    "Hit the limit and new payments sit on hold until you spend money or move it into Family Savings.",
+    "Heads up: nothing comes back out of Family Savings. How much are you carrying right now?"
+   ],
+   "title_es": "Límite del banco en GTA 6: por qué se traba tu pago",
+   "lines_es": [
+    "En GTA 6, el efectivo en el bolsillo llega máximo a 20,000 dólares para Jason y para Lucia.",
+    "Si mueres o te arrestan, pierdes todo el efectivo que llevas. El dinero en BuckMe se queda a salvo.",
+    "Pero BuckMe también tiene límite. Empieza en 15,000 y, según las fuentes, sube conforme avanzas en la historia.",
+    "Si lo llenas, los pagos nuevos quedan en espera hasta que gastes o lo muevas a Family Savings.",
+    "Ojo: de Family Savings no se puede sacar nada. ¿Cuánto llevas ahora?"
+   ],
+   "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
   }
  ],
  "spanish_seeds_2026_11_26": [

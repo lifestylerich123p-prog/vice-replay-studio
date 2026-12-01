@@ -66,3 +66,9 @@ for usage.
 A job moves to a cheaper tier only if, over its trial window, it has zero accuracy regressions (fact checks, gate
 results, published facts), no missed or duplicate posts, and no new owner interventions. Usage savings are reported in
 measured tokens per day and per job, never estimated as dollars.
+
+## Results
+- Dec 1, first model benchmark (research verification): a Sonnet-class helper verified 6 competitor leads in 6.7 min,
+  67 tool calls, ~230k tokens; 90/90 quotes re-verified on the fetched pages by the main chat; it caught conflicts
+  (counts, prices) and spoilers on its own. Earlier Opus helpers (same task type, 4-5 episodes each): ~260k-330k tokens,
+  11-13 min, all quotes valid. Not yet a fair A/B (different tasks); repeat on the same task type in Week 2 before switching.

@@ -1,0 +1,170 @@
+{
+ "id": "lead-1",
+ "topic": "Kenton's treasures / sunken treasure hunt (new angle: how it starts + metal detector)",
+ "verdict": "READY",
+ "why": "READY only for the narrowed draft (start, scuba gear, metal detector red/green, sell to Kenton, 7 sets / 5 needed). Not usable: payout ($200 per treasure is GTABase only) and treasure/wreck totals, which conflict (GTABase lists 6 sets = 40 treasures; Search-the-Dive-Sites page says 41 treasures in 7 sites; map pages say 45-47; eGamers says six wrecks). The existing Short gta6-sunken-treasure should not repeat these numbers either. Maritime Dispute (Chapter 3) kept out.",
+ "facts": [
+  {
+   "fact": "Treasure hunting begins with the Chapter 1 mission Island Dreams, which starts with Kenton in his shop in Key Lento",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "Starting Location: Mariana County > Key Lento"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638657",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-19",
+     "quote": "talk to him inside the shop to begin the Island Dreams mission"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "Kenton's dive shop and Treasure Hunting are unlocked after completing the mission Island Dreams early in Chapter 1"
+    }
+   ]
+  },
+  {
+   "fact": "Scuba gear is on a boat (Jason's boat at the Key Lento dock, or Kenton's boat)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "You can get scuba gear from Jason's boat in Key Lento or from Kenton's dive shop"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "interact with the yellow scuba gear on the back of the boat"
+    }
+   ]
+  },
+  {
+   "fact": "Metal detector: red light = no treasure that way, green = treasure ahead; spin around to find green",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-23",
+     "quote": "Green Light on Metal Detector: This means that you will find treasure in the direction you're going"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18",
+     "quote": "red to green"
+    }
+   ]
+  },
+  {
+   "fact": "Picking up treasure does not pay; you must sell it to Kenton at his shop",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-23",
+     "quote": "The treasure you collect doesn't automatically become money"
+    },
+    {
+     "url": "https://egamers.io/gta-6-scuba-diving-where-and-what-you-find/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-28",
+     "quote": "selling is a separate step"
+    }
+   ]
+  },
+  {
+   "fact": "Kenton has 7 treasure sets (dive sites) after the story wreck; 100% checklist needs 5 of 7",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-26",
+     "quote": "There are 7 Kenton Sets / Shipwrecks in GTA 6"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-26",
+     "quote": "Completing at least 5 of 7 Kenton Sets is needed for the 100% Completion Checklist"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-23",
+     "quote": "There are seven sets of Kenton's Treasures in GTA 6"
+    }
+   ]
+  },
+  {
+   "fact": "Pays $200 per treasure delivered",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-23",
+     "quote": "you should get $200 per treasure delivered to him"
+    }
+   ]
+  },
+  {
+   "fact": "Total treasures / wrecks",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-23",
+     "quote": "There are seven sets of Kenton's Treasures in GTA 6"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "published": "2026-11-24",
+     "quote": "7 more dive sites"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "Low. Island Dreams is Chapter 1. Do not mention Maritime Dispute / trophy (Chapter 3) or the sets unlocked later.",
+ "map_pins": [
+  {
+   "place": "Kenton's shop, Key Lento",
+   "verified_by": [
+    "PowerPyx",
+    "Game8"
+   ]
+  }
+ ],
+ "draft_en": {
+  "title": "GTA 6 Kenton treasure hunt: how to start it",
+  "lines": [
+   "Kenton's treasure hunt starts in Chapter 1, with the Island Dreams mission at his shop in Key Lento.",
+   "Grab the scuba gear from the boat, then pull out the metal detector.",
+   "Red light means nothing that way. Green means treasure ahead, so spin around until it turns green.",
+   "Picking it up pays nothing yet. Take the loot back to Kenton at his shop to sell it.",
+   "Kenton has seven treasure sets, and the 100 percent checklist only needs five. Which wreck did you clear first?"
+  ]
+ },
+ "draft_es": {
+  "title_es": "Cómo empezar la caza de tesoros de Kenton en GTA 6",
+  "lines_es": [
+   "La caza de tesoros de Kenton empieza en el Capítulo 1, con la misión Island Dreams en su tienda de Key Lento.",
+   "Agarra el equipo de buceo del bote y saca el detector de metales.",
+   "Luz roja: nada por ahí. Luz verde: hay tesoro adelante, así que gira hasta que se ponga verde.",
+   "Recogerlo no paga todavía. Según las fuentes, hay que llevárselo a Kenton a su tienda para venderlo.",
+   "Kenton tiene siete sets de tesoros, y el 100 por ciento solo pide cinco. ¿Cuál naufragio limpiaste primero?"
+  ]
+ }
+}

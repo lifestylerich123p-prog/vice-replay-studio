@@ -58,8 +58,14 @@ states it isn't affiliated with gta6map.io.
 ## Research leads from their category list
 Ranked by our own demand data (topic backlog, search terms, Dec 1 Spanish research): banks/bank limit (64 mentions),
 Kenton's treasures (11), garages (6), safe cracking (3), collectible cards (2, Spanish), weapons by chapter (Spanish).
-Six leads are being verified from independent readable sources (content/research/2026-12-01/audit/lead-*.json);
-verified ones join content/learn/map-candidates.json, unverified stay leads.
+Six leads verified Dec 1 from independent readable sources (content/research/2026-12-01/audit/lead-*.json; 90/90 quotes
+re-checked on the fetched pages), queued as `dec1-lead-*` in content/learn/map-candidates.json:
+- READY: Kenton's treasure hunt (how it starts, detector, 7 sets; totals conflict, not stated), store safes how-to (codes
+  change per robbery; two fixed codes verified; safe count and payouts conflict/absent), garages (8 buyable, via the Real
+  Estate app after Daily Driver; prices conflict inside GTABase, re-check first), Moses' vehicle requests + the free
+  Moses' Sultan, BuckMe limit basics ($20,000 cash cap; checking limit grows with the story).
+- HOLD: collectible cards (we already have gta6-trading-cards; '480' rests on one source family; Dexerto pins 483).
+- Spoilers kept out: Chapter 3+ heist prep, ending-linked savings, bank vaults.
 
 ## Map expansion plan (reuse what exists; feature freeze until Dec 7)
 

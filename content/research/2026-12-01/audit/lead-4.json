@@ -1,0 +1,158 @@
+{
+ "id": "lead-4",
+ "topic": "Garages / properties",
+ "verdict": "READY",
+ "why": "Eight buyable garages, $4,000-$40,000, cheapest $4,000, app unlocked by Chapter 2 Daily Driver: confirmed by GTABase, VGC, eGamers, Game8. Caveats: GTABase has a second page with $5,000-$50,000 and a $15,000 7th Avenue entry (internal conflict, newer pages and 3 others say $4,000-$40,000); cheapest garage is spelled Mitchell (VGC, eGamers) / Mitchel (Game8) and its area differs (Port Gellhorn vs Kelly County): do not name the area. Parking slots conflict (Game8: 1 each, GTABase: 1-3): do not state. Free garages are later-chapter content: left out. Total 15 garages = GTABase + eGamers list.",
+ "facts": [
+  {
+   "fact": "Garages are the only property you can buy; houses are not for sale",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "published": "2026-11-24",
+     "quote": "While you can’t buy houses in GTA 6"
+    },
+    {
+     "url": "https://egamers.io/gta-6-buy-properties-safehouses-businesses/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-28",
+     "quote": "no houses, no apartments, no safehouses for sale in GTA 6"
+    }
+   ]
+  },
+  {
+   "fact": "Buying garages needs the Vice City Real Estate app, unlocked by the Chapter 2 mission Daily Driver",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-20",
+     "quote": "Buying garages in GTA 6 requires the Vice City Real Estate app"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "published": "2026-11-24",
+     "quote": "you’ll first need to complete the Daily Driver mission in Chapter 2"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "complete the Chapter 2 mission Daily Driver"
+    }
+   ]
+  },
+  {
+   "fact": "Eight garages are purchasable, $4,000 to $40,000",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-20",
+     "quote": "Eight of the 15 garages cost in-game money, from $4,000 to $40,000"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "published": "2026-11-24",
+     "quote": "There are eight purchasable garages available through the Vice City Real Estate app, with prices ranging from $4,000 to $40,000"
+    },
+    {
+     "url": "https://egamers.io/gta-6-buy-properties-safehouses-businesses/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-28",
+     "quote": "You can buy garages, eight of them, in the Vice City Real Estate app"
+    }
+   ]
+  },
+  {
+   "fact": "Cheapest is Mitchell (Mitchel) Auto Center at $4,000",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "published": "2026-11-24",
+     "quote": "The cheapest option is Mitchell Auto Center, which costs just $4,000"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Mitchel Auto Center"
+    }
+   ]
+  },
+  {
+   "fact": "Most expensive is Atlantic Court Garage at $40,000 (Ocean Beach)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-25",
+     "quote": "Price : $40,000"
+    },
+    {
+     "url": "https://egamers.io/gta-6-buy-properties-safehouses-businesses/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-28",
+     "quote": "The full set costs $160,000"
+    }
+   ]
+  },
+  {
+   "fact": "All eight cost about $160,000",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-buy-properties-safehouses-businesses/",
+     "publisher": "eGamers (relays others; noted)",
+     "published": "2026-11-28",
+     "quote": "The full set costs $160,000"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-20",
+     "quote": "about $160,000 for all of them"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "Low for buying. Free garages come from Chapters 4-5 missions: not in draft.",
+ "map_pins": [
+  {
+   "place": "Atlantic Court Garage, Ocean Beach",
+   "verified_by": [
+    "Game8",
+    "eGamers"
+   ]
+  }
+ ],
+ "draft_en": {
+  "title": "GTA 6 garages: how to buy one + the cheapest",
+  "lines": [
+   "You can't buy houses in GTA 6, but you can buy garages.",
+   "Finish the Chapter 2 mission Daily Driver, and the Vice City Real Estate app shows up on your phone.",
+   "There are eight garages for sale, from 4,000 to 40,000 dollars.",
+   "The cheapest is Mitchell Auto Center at 4,000. Buying all eight costs about 160,000.",
+   "Which garage are you buying first?"
+  ]
+ },
+ "draft_es": {
+  "title_es": "Cómo comprar garajes en GTA 6 y cuál es el más barato",
+  "lines_es": [
+   "En GTA 6 no puedes comprar casas, pero sí garajes.",
+   "Termina la misión Daily Driver del Capítulo 2 y te llega la app Vice City Real Estate al teléfono.",
+   "Según las fuentes, hay ocho garajes a la venta, de 4,000 a 40,000 dólares.",
+   "El más barato es Mitchell Auto Center, a 4,000. Comprar los ocho cuesta unos 160,000.",
+   "¿Cuál garaje compras primero?"
+  ]
+ }
+}
