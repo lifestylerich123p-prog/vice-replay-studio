@@ -222,7 +222,7 @@ class Categories(unittest.TestCase):
         vids = {"p0": {"en": {"id": "abcdefghijk", "long": False}}, "p1": {"en": {"id": "zzzzzzzzzzz", "long": False}}}
         body = mapv2.category_body(s, "en", vids, lambda v: True, "2026-12-01")
         self.assertIn('data-reliable="5" data-total="6"', body)
-        self.assertIn("5 of 6 mod shops confirmed</b>. Labels: Confirmed by 2+ sources (5), Approximate area (1).", body)
+        self.assertIn("5 of 6 mod shops confirmed</b>. Labels: Confirmed by 2+ sources (5) · Approximate area (1).", body)
         self.assertNotIn("Official", re.sub(r"<[^>]+>", "", body.split('class="vrcat-labels"')[0]))  # no label it doesn't carry
         self.assertIn('href="/guides/gta-6-map-leonida-places/?layer=mods"', body)
         self.assertIn('href="/guides/gta-6-map-leonida-places/#p0"', body)

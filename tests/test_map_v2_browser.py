@@ -134,6 +134,8 @@ class MapV2InTheBrowser(unittest.TestCase):
     def test_approximate_pins_get_a_dashed_ring(self):
         d = self.check("approximate-pin-ring")
         self.assertEqual((d["ring"], d["dot"], d["exact"]), ("dashed", "dashed", "solid"))
+        self.assertEqual(d["approxMarkers"], d["approxPins"])     # every approximate pin, and only those
+        self.assertIn("(approximate area)", d["title"])
 
     def test_a_backup_exported_today_imports_into_the_v2_site(self):
         d = self.check("backup-from-today-imports-into-v2")

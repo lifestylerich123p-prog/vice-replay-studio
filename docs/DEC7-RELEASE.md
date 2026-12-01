@@ -22,12 +22,15 @@ Saved progress needs no rollback: v2 reads and writes exactly the same browser s
    guides, not yet re-checked (plus Outdated / Not verified yet for the two statuses with 0 pins today). The old
    guide-count label ("Reported by 2+ guides") is not shown in v2. Pins whose registry precision is `district` say "The
    pin marks the district, not the exact spot." **Approximate pins** (status APPROXIMATE or precision region/unknown) get
-   a dashed ring, a dashed dot and "(approximate area)" in the marker title. Today 0 published pins are approximate (the
-   8 approximate locations are candidates), so the ring is verified on a synthetic copy of the page.
+   a dashed ring, a dashed dot and "(approximate area)" in the marker title. With main's registry (Dec 1 Phase 2 data)
+   5 published pins are APPROXIMATE (egg tower, '95 Cheetah, Flip Flop House, Chuck's Tackle, The Inked Mermaid).
 2. **Category pages** `/map/<category>/` + `/es/mapa/<categoria>/` for map categories with 5+ reliable *published* pins
-   (OFFICIAL / GAMEPLAY / CORROBORATED). Today: **places** (12 of 12, Official) -> `/map/places/` +
-   `/es/mapa/lugares/`; **mod shops** (7 of 7, Confirmed by 2+ sources) -> `/map/mod-shops/` + `/es/mapa/talleres-de-tuneo/`.
-   Our own text, every pin with its label, district, sources and a `#pin-id` map link, "open the map with only this
+   (OFFICIAL / GAMEPLAY / CORROBORATED). With main's data (5 of 6 qualify; shops has 1): places 12/12
+   (`/map/places/`, `/es/mapa/lugares/`), mod shops 7/7 (`/map/mod-shops/`, `/es/mapa/talleres-de-tuneo/`), easter eggs
+   5/11 (`/map/easter-eggs/`, `/es/mapa/easter-eggs/`), wildlife 5/9 (`/map/wildlife/`, `/es/mapa/fauna/`), vehicles 5/8
+   (`/map/vehicles/`, `/es/mapa/vehiculos/`). The count line names exactly the labels the list carries
+   ("5 of 11 easter eggs confirmed. Labels: Confirmed by 2+ sources (5) · Approximate area (1) · ..."); unconfirmed pins
+   are listed under "Not confirmed yet". Our own text, every pin with its label, district, sources and a `#pin-id` map link, "open the map with only this
    layer" (`?layer=`), our videos only where `site/pin-videos.json` has a public id (and the pin lists episode
    `videos`), canonical + hreflang EN/ES/x-default, BreadcrumbList, in both sitemaps (ES in `sitemap-es.xml`), in the
    search index, linked from the map pages ("Map categories: ..."). No affiliate links, no images (licensing hold).
@@ -64,35 +67,39 @@ byte-identical for production), `site/assets/vr-fold.js`, `tools/map_v2_check.js
   link on any map page, no cut claim, every internal link resolves; (6) ids/numbers/keys identical on and off.
 - `test_map_v2_browser.py` (11): Playwright + Chromium, iPhone 13 viewport, `python3 -m http.server` on the flag-on and
   flag-off builds: popups show the label (EN + ES), accent/typo search, fullscreen (API + CSS fallback + Esc), tap
-  targets >= 24 px with a hit test, crowded-pin tap, copy link + fallback, `#pin-id` links, dashed ring, a backup
-  exported on today's site imports into v2 (3 found spots, counter 3/40), no console errors or failed requests.
+  targets >= 24 px with a hit test, crowded-pin tap, copy link + fallback, `#pin-id` links, dashed ring on every
+  approximate pin (a synthetic copy only if the data has none), a backup exported on today's site imports into v2
+  (3 found spots, counter 3/40), no console errors or failed requests.
   Skips cleanly without node/playwright/chromium. **axe-core is not installed locally: no automated accessibility scan.**
 - Runtime: about 2 min for the three files (the three parallel builds dominate). `VR_SKIP_SITE_BUILDS=1` skips the
   build and browser tests; `VR_KEEP_BUILDS=1` keeps the temp builds; `VR_SITE_SEED` points at another site checkout.
 
-Results (Dec 1): the three files **48 passed, 0 skipped** (116 s); full suite `python3 -m pytest -q tests` (paid keys
-blanked) **676 passed, 13 skipped** (275 s; the 13 skips are existing checks of the built live site, which isn't next to
-a worktree checkout). Note: the existing suite rewrites `database/vice.db` and `rights/provenance.json` in a worktree
-(no music files there); those side effects were reverted, not committed.
+Results (Dec 1, branch rebased on main 2f2998b, so the baseline is main itself): the three files **48 passed,
+0 skipped** (83 s); full suite `python3 -m pytest -q tests` (paid keys blanked) **682 passed, 13 skipped** (259 s; the
+13 skips are existing checks of the built live site, which isn't next to a worktree checkout). Note: the existing suite
+rewrites `database/vice.db` and `rights/provenance.json` in a worktree (no music files there); those side effects were
+reverted, not committed.
 
 ## Staging
 `/tmp/vr-map-v2-staging` (VR_MAP_V2=1 build of a copy of the site checkout). Serve:
 `python3 -m http.server 8803 --directory /tmp/vr-map-v2-staging` -> http://127.0.0.1:8803/guides/gta-6-map-leonida-places/
-Phone screenshots with a popup open: `_review/map-en-iphone.png` (Capri Classic: Confirmed by 2+ sources),
-`_review/map-es-iphone.png` (Pantera morada: Las fuentes no coinciden); `_review/synthetic-approximate-pin-demo.png`
-(the dashed ring on a synthetic flag); `_review/result.json` (every browser check). Re-run:
+Phone screenshots (iPhone 13 viewport) with a popup open: `_review/map-en-iphone.png` (Capri Classic: Confirmed by 2+
+sources), `_review/map-es-iphone.png` (Torre del huevo: Zona aproximada); `_review/approximate-pin-iphone.png` (the
+dashed ring on the egg tower); `_review/result.json` (every browser check). Re-run:
 `node tools/map_v2_check.js --base http://127.0.0.1:8803 --out /tmp/vr-map-v2-staging/_review`.
 
 ## Known gaps
-- Category pages exist only for **places** and **mod shops**. Shoe stores, tattoo, garages (plan) need the reliable
-  candidates promoted to pins with new stable ids, which the plan puts after Dec 7; the pages then appear by themselves.
-- No published pin is APPROXIMATE today, so no real pin shows the dashed ring yet.
+- Category pages follow the map's 6 layers. Shoe stores, tattoo, garages (plan) need the reliable candidates promoted
+  to pins with new stable ids, which the plan puts after Dec 7; a "shops" page appears by itself at 5 reliable shops.
+- The staging build was seeded from the live checkout (`/home/user/vicereplay-site`, built from slightly older data);
+  every page the builder makes is regenerated, hand-made pages (home, gear) come from that copy.
 - `vr-map-v2.js` is a fork: a fix to `vr-map.js` before the release must be ported (the sha256 test fails until it is).
   After the release, fold v2 back into `vr-map.js` and drop the flag.
-- No marker clustering: zoomed out on a phone, 26 of 52 pins are partly covered by a neighbour; the tap-to-zoom handles
+- No marker clustering: zoomed out on a phone, 25 of 52 pins are partly covered by a neighbour; the tap-to-zoom handles
   it, but there are no cluster count bubbles.
 - The crowded-pin tap swaps Leaflet's internal `_openPopup` click handler (Leaflet 1.9.4 is self-hosted, so it can't
   change under us); if Leaflet is upgraded, re-run the browser test.
 - No individual location pages (plan Phase 1 item "only where a pin has a video or a guide") and no spoiler filter.
 - Accessibility: no axe-core scan (not installed); tap targets and hit tests are checked, screen-reader text was not.
-- `studio.sitecheck`, `studio.monitor` and the sitemap counts in reports will see 4 new URLs after the release.
+- `studio.sitecheck`, `studio.monitor` and the sitemap counts in reports will see 10 new URLs after the release
+  (5 categories x EN/ES with today's data).

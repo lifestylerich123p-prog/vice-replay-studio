@@ -84,7 +84,7 @@ async function boxes(page, sel) {
   if (!BASE) { console.error('--base is required'); process.exit(2); }
   const browser = await chromium.launch();
 
-  for (const [lang, id] of [['en', 'capri-classic'], ['es', 'black-panther-legendary-animal']]) {
+  for (const [lang, id] of [['en', 'capri-classic'], ['es', 'egg-tower']]) {
     await run(`popup-${lang}`, browser, {}, async page => {
       const info = await openPin(page, BASE + MAP[lang], id);
       if (!info.copy) throw new Error('no Copy link button in the popup');
@@ -259,33 +259,41 @@ async function boxes(page, sel) {
     return { value: v };
   });
 
-  // No published pin is APPROXIMATE today (the 8 approximate locations are candidates, not pins), so the dashed ring
-  // is checked on a SYNTHETIC copy of the page where one pin carries the flag the build sets ("ap": 1).
+  // Approximate pins (the build sets "ap": 1 from the registry) get a dashed ring. A real one when the data has any;
+  // otherwise a SYNTHETIC copy of the page where one pin carries the flag.
   await run('approximate-pin-ring', browser, {}, async (page, ctx) => {
-    await ctx.route(BASE + MAP.en, async r => {
-      const res = await r.fetch();
-      const body = (await res.text()).replace('"id": "giant-crab",', '"id": "giant-crab", "ap": 1,');
-      await r.fulfill({ response: res, body });
-    });
-    await page.goto(BASE + MAP.en + '#giant-crab', { waitUntil: 'load' });
-    await page.waitForSelector('#vrmap .leaflet-marker-icon.vrapprox');
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    const real = await page.evaluate(() => JSON.parse(document.getElementById('vrpins').textContent).pins.filter(p => p.ap).map(p => p.id));
+    const synthetic = !real.length, id = real[0] || 'giant-crab';
+    if (synthetic) {
+      await ctx.route(BASE + MAP.en, async r => {
+        const res = await r.fetch();
+        await r.fulfill({ response: res, body: (await res.text()).replace('"id": "giant-crab",', '"id": "giant-crab", "ap": 1,') });
+      });
+    }
+    await page.goto('about:blank');
+    await page.goto(BASE + MAP.en + '#' + id, { waitUntil: 'load' });
     await page.waitForSelector('.leaflet-popup-content .vrst');
     await page.waitForTimeout(500);
-    const r = await page.evaluate(() => {
-      const m = document.querySelector('#vrmap .leaflet-marker-icon.vrapprox');
-      return { n: document.querySelectorAll('#vrmap .vrapprox').length, title: m.getAttribute('title'),
-               ring: getComputedStyle(m, '::after').borderTopStyle, dot: getComputedStyle(m.querySelector('b')).borderTopStyle,
-               exact: getComputedStyle(document.querySelector('#vrmap .leaflet-marker-icon:not(.vrapprox) b')).borderTopStyle };
-    });
+    const r = await page.evaluate(pid => {
+      const D = JSON.parse(document.getElementById('vrpins').textContent), p = D.pins.filter(x => x.id === pid)[0];
+      const m = [].slice.call(document.querySelectorAll('#vrmap .leaflet-marker-icon')).filter(e => e.getAttribute('title') === p.t + ' (approximate area)')[0];
+      const exact = document.querySelector('#vrmap .leaflet-marker-icon:not(.vrapprox) b');
+      return { approxPins: D.pins.filter(x => x.ap).length, approxMarkers: document.querySelectorAll('#vrmap .vrapprox').length,
+               found: !!m, cls: !!m && m.classList.contains('vrapprox'), title: m ? m.getAttribute('title') : null,
+               ring: m ? getComputedStyle(m, '::after').borderTopStyle : null, dot: m ? getComputedStyle(m.querySelector('b')).borderTopStyle : null,
+               exact: exact ? getComputedStyle(exact).borderTopStyle : null };
+    }, id);
     await page.click('.leaflet-popup-close-button');   // the ring is under the open popup
     await page.focus('#vrmap');
     for (let i = 0; i < 3; i++) await page.keyboard.press('ArrowDown');   // Leaflet keyboard pan: the pin moves up into view
     await page.waitForTimeout(400);
-    await page.screenshot({ path: path.join(SHOTS, 'synthetic-approximate-pin-demo.png') });
-    if (r.n !== 1 || !/approximate area/.test(r.title) || r.ring !== 'dashed' || r.dot !== 'dashed' || r.exact !== 'solid') {
+    await page.screenshot({ path: path.join(SHOTS, synthetic ? 'synthetic-approximate-pin-demo.png' : 'approximate-pin-iphone.png') });
+    if (!r.cls || r.ring !== 'dashed' || r.dot !== 'dashed' || r.exact !== 'solid' || r.approxMarkers !== r.approxPins) {
       throw new Error('approximate pin not drawn as approximate: ' + JSON.stringify(r));
     }
-    return r;
+    return Object.assign({ id, synthetic }, r);
   });
 
   await run('old-pin-link', browser, {}, async page => {   // shared #pin-id links keep opening the pin

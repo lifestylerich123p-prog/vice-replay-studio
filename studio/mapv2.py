@@ -308,7 +308,7 @@ def category_body(s, lang, pin_videos, video_ok, built):
     out = [f"<h1>{C['h1']}</h1>",
            f'<p class="lede">{html.escape(C["intro"])}</p>' if C.get("intro") else "",
            f'<p class="vrcat-count" data-reliable="{n}" data-total="{m}"><b>{html.escape(count)}</b>. {T["by_label"]}: '
-           + ", ".join(f"{html.escape(STATUS_LABELS[st][lang])} ({k})" for st, k in by_label) + ".</p>",
+           + " · ".join(f"{html.escape(STATUS_LABELS[st][lang])} ({k})" for st, k in by_label) + ".</p>",
            f'<div class="btns"><a class="item" href="{map_url}?layer={s["cat"]}">{html.escape(T["open"].format(noun=noun))}'
            f'<small>{html.escape(C.get("open_sub", T["open_sub"]))}</small><span aria-hidden="true">→</span></a></div>',
            f'<h2>{html.escape(C.get("all", T["all"]).format(m=m, noun=noun))}</h2>',
