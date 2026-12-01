@@ -250,6 +250,24 @@
    "why": "spelled-out form of '14 to 17': the 14 comes only from GTABase (a community tracker); PowerPyx + Gamertweak count 17",
    "evidence": "content/learn/cut-claims.json '14 to 17' (Nov 30 re-check); found in the trivia narration Dec 1",
    "checked": "2026-12-01"
+  },
+  {
+   "phrase": "first hunt pays $500",
+   "variants": [
+    "hunt pays $500",
+    "hunting pays $500",
+    "and pays $500",
+    "first $500",
+    "caza paga 500",
+    "y paga 500 dólares",
+    "paga <b>500 dólares</b>",
+    "pays <b>$500</b>",
+    "primeros 500 dólares"
+   ],
+   "status": "rejected",
+   "checked": "2026-12-01",
+   "why": "Owner Dec 1: the first-hunt $500 payout rests only on search summaries; removed from the hunting Short and the site until 2 independent direct sources agree",
+   "scope": "hunting (Bret, Veteran Hunted)"
   }
  ]
 }
