@@ -106,6 +106,11 @@ def ops_lines(now, hours=26):
     if not rows:
         out.append("- no notes (a job that ran silently had nothing to report)")
     out.append("- Main chat only: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only here)")
+    try:  # owner Dec 1: the Dec 7 map switch-on runs unattended; a missed or blocked run shows up here
+        from . import mapv2_release
+        out.append(mapv2_release.status_line())
+    except Exception as e:  # noqa: BLE001 - the status screen must never fail on this
+        out.append(f"- Map v2: status unavailable ({str(e)[:80]})")
     return out + [""]
 
 

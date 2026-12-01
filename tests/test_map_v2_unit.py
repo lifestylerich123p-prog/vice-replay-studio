@@ -262,13 +262,16 @@ class FlagAndFork(unittest.TestCase):
         for v in ("1", "true", "YES", " on "):
             self.assertTrue(mapv2.enabled({"VR_MAP_V2": v}), v)
         src = (ROOT / "tools/site_guides.py").read_text()
-        m = re.search(r'MAP_V2 = os\.environ\.get\("VR_MAP_V2", "([^"]*)"\)\.strip\(\)\.lower\(\) in \("1", "true", "yes", "on"\)', src)
-        self.assertTrue(m, "the flag line in tools/site_guides.py changed shape")
+        self.assertIn('v = os.environ.get("VR_MAP_V2")', src, "the switch in tools/site_guides.py changed shape")
+        self.assertIn('"config", "map-v2.json"', src)
         self.assertEqual(src.count("from studio import mapv2"), 1)
         self.assertRegex(src, r"if MAP_V2:\n    from studio import mapv2 as _mapv2")   # not even imported with the flag off
         import datetime as dt
-        if dt.date.today() < dt.date(2026, 12, 7):   # website feature freeze: the default stays OFF until the release
-            self.assertFalse(mapv2.enabled({"VR_MAP_V2": m.group(1)}), "VR_MAP_V2 may default to on only from Dec 7")
+        import json
+        cfg = json.loads((ROOT / "config/map-v2.json").read_text())
+        if dt.date.today() < dt.date(2026, 12, 7):   # website feature freeze: the switch stays OFF until the release
+            self.assertFalse(cfg.get("enabled"), "config/map-v2.json may be switched on only from Dec 7 (studio.mapv2_release)")
+            self.assertFalse(mapv2.enabled({}), "no VR_MAP_V2 in the environment = the config switch (off before Dec 7)")
 
     def test_vr_map_js_is_unchanged_since_the_fork(self):
         """vr-map-v2.js is a fork: if vr-map.js changed before the release, port the change into vr-map-v2.js and

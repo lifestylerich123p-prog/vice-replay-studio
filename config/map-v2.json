@@ -1,0 +1,5 @@
+{
+ "enabled": false,
+ "release_date": "2026-12-07",
+ "note": "Dec 7 map release switch (docs/DEC7-RELEASE.md). Set only by python -m studio.mapv2_release activate (all mandatory checks) or its rollback. VR_MAP_V2 in the environment overrides it for tests/staging."
+}

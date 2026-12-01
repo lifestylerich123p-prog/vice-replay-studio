@@ -36,8 +36,16 @@ ABOUT = {"en": "/about/#how-we-check", "es": "/es/acerca/#como-revisamos"}
 
 
 def enabled(env=None):
-    """The build flag: VR_MAP_V2=1 (also true/yes/on). Anything else, or unset, = today's site."""
-    return str((os.environ if env is None else env).get("VR_MAP_V2", "")).strip().lower() in ("1", "true", "yes", "on")
+    """The build flag: VR_MAP_V2=1 (also true/yes/on) when set in the environment; unset = config/map-v2.json "enabled"
+    (switched on Dec 7 by studio.mapv2_release after every mandatory check). Anything else = today's site."""
+    env = os.environ if env is None else env
+    v = env.get("VR_MAP_V2")
+    if v is None:
+        try:
+            v = "1" if json.loads((Path(__file__).resolve().parent.parent / "config" / "map-v2.json").read_text()).get("enabled") else ""
+        except (OSError, ValueError):
+            v = ""
+    return str(v).strip().lower() in ("1", "true", "yes", "on")
 
 
 # ---- 1. verification labels (plain words; nothing here may say more than the registry status) ----

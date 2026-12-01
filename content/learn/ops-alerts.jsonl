@@ -1,1 +1,2 @@
 {"at":"2026-12-01T15:12-05:00","job":"ig-queue gta6-secrets-map","what":"cards rendered (7) but instagram_upload --queue failed: host_many needs sibling checkout /home/user/vicereplay-site (missing in ops worker); nothing posted; not retried","needs_owner":true}
+{"at": "2026-12-01T15:15-05:00", "job": "map-v2", "what": "Dec 7 map release automated; first precheck READY (9/9 checks; an earlier dev-run blocker was a test of the new scanner, fixed)", "needs_owner": false}

@@ -5,10 +5,21 @@ flag unset or `0`, `tools/site_guides.py` builds today's site byte for byte (tes
 pages, equals a build of main's code). Nothing here is published; the main chat reviews and merges.
 Plan: docs/MAP-INTELLIGENCE-2.md "Map expansion implementation plan", Phase 1 (+ the Phase 2 mobile items).
 
-## Turn it on (one line)
-In `tools/site_guides.py`, change the flag's default from `""` to `"1"`:
-`MAP_V2 = os.environ.get("VR_MAP_V2", "1").strip().lower() in ("1", "true", "yes", "on")`
-then build and release as usual (`python tools/site_guides.py`, `python -m studio.release site`).
+## Automatic switch-on (owner Dec 1: "I should not need to remind you on December 7")
+`python -m studio.mapv2_release activate` runs Mon Dec 7, 7:37 AM ET in the ops worker (docs/OPS-JOBS.md
+map-v2-activate). Until then `python -m studio.mapv2_release precheck` runs every day at 11:17 AM ET (Dec 2-6). First precheck Dec 1, 2:55 PM ET: READY (all 9 checks passed; axe: 12 pages, no critical/serious issue). Mandatory
+checks (all must pass; any failure keeps today's site and logs the blocker to content/learn/ops-alerts.jsonl):
+regression (full suite + the map tests with no hidden skips), staging builds on/off with EN + ES category pages,
+factual accuracy (studio.sitecheck: no new problem on the v2 build: cut claims, links, EN/ES pairs), saved progress (a
+backup exported on today's map imports into v2), mobile usability (tools/map_v2_check.js on an iPhone 13 viewport),
+accessibility (axe-core 4.10.2 WCAG 2.1 A/AA via tools/map_v2_axe.js: no critical/serious issue that today's map pages
+don't already have), security (no new third-party script host, secrets scan), then a backup (site commit + tar.gz read
+back) before the switch. After the push: both map pages must serve v2 and every category page 200 within 15 min, or
+the switch goes back off and today's site is republished (ROLLED_BACK). The switch is `config/map-v2.json` "enabled"
+(VR_MAP_V2 in the environment still overrides it for tests/staging). studio.status shows the state in the 1:05 PM report.
+
+## Turn it on by hand (only if the automatic run can't)
+Run `python -m studio.mapv2_release activate` (never flip `config/map-v2.json` by hand: the checks and the backup come with the command) and read the result in content/learn/map-v2-release.json.
 A one-off `VR_MAP_V2=1 python tools/site_guides.py` is for staging only: the daily runs rebuild the site and would
 switch it back. `tests/test_map_v2_unit.py` refuses a default-on flag before Dec 7 (freeze guard).
 

@@ -40,6 +40,21 @@ ahead only with verified topics through the gate: claims ledger with EXPLICIT qu
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest. Results -> ops-alerts.jsonl (one line).
 
+## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only; trig_01EUaxzDQ3cSEEeTVf2RxbZ2)
+`python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,
+browser checks on an iPhone viewport incl. saved progress, axe-core accessibility, script hosts + secrets scan). It
+publishes nothing and logs a blocker itself. Commit content/learn (map-v2-release.json) with the job's normal release.
+A FAIL that a small, safe code fix clears (e.g. a test expectation, an a11y label) may be fixed in this session only
+through the normal release gates; anything bigger: leave it logged for the main chat.
+
+## map-v2-activate (Mon Dec 7, 7:37 AM ET, one shot; trig_01PZgMJyz2xXQdpwZE7GRMFp)
+`python -m studio.mapv2_release activate`. It refuses before Dec 7, re-runs every mandatory check, backs up the live
+site (commit + tar.gz read back), switches config/map-v2.json on, rebuilds, releases studio + site, waits up to 15 min
+for both map pages (EN + ES) to serve v2 and every category page to answer 200; any failure before the push keeps
+today's site, any failure after it restores today's site. It logs ACTIVATED / BLOCKED / ROLLED_BACK itself. Never
+force it, never edit the switch by hand, never retry more than once the same day (a second failure = leave it for the
+main chat's 1:05 PM report, which sees it in studio.status).
+
 ## affiliate-mail (MAIN CHAT ONLY, inside the 1:05 PM report; studio.status reminds it)
 Read-only, Gmail connector: search `(from:rakutenadvertising.com OR from:impact.com OR gamestop OR razer
    OR from:amazon.com) newer_than:2d`; never click links, never reply, never copy IDs/codes/financial details into the

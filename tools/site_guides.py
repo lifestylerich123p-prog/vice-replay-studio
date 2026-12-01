@@ -110,7 +110,17 @@ PIN_GUIDES = {
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
 # Dec 7 map release (website freeze until then; docs/DEC7-RELEASE.md): registry labels, category pages, better search,
 # copy link, full screen. Built ONLY with VR_MAP_V2=1; unset or 0 builds today's site byte for byte (tests/test_map_v2_build.py)
-MAP_V2 = os.environ.get("VR_MAP_V2", "").strip().lower() in ("1", "true", "yes", "on")  # same rule as studio.mapv2.enabled()
+def _map_v2_switch():  # VR_MAP_V2 in the environment wins (tests, staging); otherwise config/map-v2.json "enabled"
+    v = os.environ.get("VR_MAP_V2")
+    if v is None:
+        try:
+            v = "1" if json.loads(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "map-v2.json")).read()).get("enabled") else ""
+        except (OSError, ValueError):
+            v = ""
+    return v.strip().lower() in ("1", "true", "yes", "on")
+
+
+MAP_V2 = _map_v2_switch()  # same rule as studio.mapv2.enabled(); switched on Dec 7 by python -m studio.mapv2_release activate
 if MAP_V2:
     from studio import mapv2 as _mapv2
     _REG = _mapv2.load_registry()

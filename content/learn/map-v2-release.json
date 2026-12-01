@@ -1,0 +1,111 @@
+{
+ "prechecks": [
+  {
+   "at": "2026-12-01T14:55-05:00",
+   "ok": false,
+   "failed": [
+    "regression: full test suite"
+   ],
+   "checks": [
+    {
+     "name": "regression: full test suite",
+     "ok": false,
+     "detail": "1 failed, 407 passed, 3 skipped in 179.70s (0:02:59)"
+    },
+    {
+     "name": "regression: map v2 + map data tests",
+     "ok": true,
+     "detail": "78 passed, 3 skipped in 42.31s"
+    },
+    {
+     "name": "build: staging (on) + today's site (off)",
+     "ok": true,
+     "detail": "10 category pages"
+    },
+    {
+     "name": "build: EN + ES category pages",
+     "ok": true,
+     "detail": "/es/mapa/easter-eggs/, /es/mapa/fauna/, /es/mapa/lugares/, /es/mapa/talleres-de-tuneo/, /es/mapa/vehiculos/, /map/easter-eggs/, /map/mod-shops/, /map/places/, /map/vehicles/, /map/wildlife/"
+    },
+    {
+     "name": "factual accuracy: site check (cut claims, links, EN/ES pairs)",
+     "ok": true,
+     "detail": "no new problems (0 already on today's site)"
+    },
+    {
+     "name": "saved progress: a backup from today's map imports into v2",
+     "ok": true,
+     "detail": "3/3 spots kept"
+    },
+    {
+     "name": "mobile usability: popups, search, full screen, tap targets, crowded pins, copy link, no console errors",
+     "ok": true,
+     "detail": "12 checks OK"
+    },
+    {
+     "name": "accessibility: axe-core WCAG 2.1 A/AA (no new critical/serious issue)",
+     "ok": true,
+     "detail": "12 pages scanned; already on today's site (not blocking): none"
+    },
+    {
+     "name": "security: no new script hosts + secrets scan",
+     "ok": true,
+     "detail": "clean (private denylist: 5 entries)"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T15:13-05:00",
+   "ok": true,
+   "failed": [],
+   "checks": [
+    {
+     "name": "regression: full test suite",
+     "ok": true,
+     "detail": "703 passed, 3 skipped in 234.73s (0:03:54)"
+    },
+    {
+     "name": "regression: map v2 + map data tests",
+     "ok": true,
+     "detail": "78 passed, 3 skipped in 42.42s"
+    },
+    {
+     "name": "build: staging (on) + today's site (off)",
+     "ok": true,
+     "detail": "10 category pages"
+    },
+    {
+     "name": "build: EN + ES category pages",
+     "ok": true,
+     "detail": "/es/mapa/easter-eggs/, /es/mapa/fauna/, /es/mapa/lugares/, /es/mapa/talleres-de-tuneo/, /es/mapa/vehiculos/, /map/easter-eggs/, /map/mod-shops/, /map/places/, /map/vehicles/, /map/wildlife/"
+    },
+    {
+     "name": "factual accuracy: site check (cut claims, links, EN/ES pairs)",
+     "ok": true,
+     "detail": "no new problems (0 already on today's site)"
+    },
+    {
+     "name": "saved progress: a backup from today's map imports into v2",
+     "ok": true,
+     "detail": "3/3 spots kept"
+    },
+    {
+     "name": "mobile usability: popups, search, full screen, tap targets, crowded pins, copy link, no console errors",
+     "ok": true,
+     "detail": "12 checks OK"
+    },
+    {
+     "name": "accessibility: axe-core WCAG 2.1 A/AA (no new critical/serious issue)",
+     "ok": true,
+     "detail": "12 pages scanned; already on today's site (not blocking): none"
+    },
+    {
+     "name": "security: no new script hosts + secrets scan",
+     "ok": true,
+     "detail": "clean (private denylist: 5 entries)"
+    }
+   ]
+  }
+ ],
+ "activation": null
+}
