@@ -7,16 +7,32 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 
 ## Do first (time-limited first, then traffic and revenue)
 
-### 1. Rakuten: profile 3 of 4 done (owner, Nov 30)
-Done: login activation, channel details, company details, payment method. **Not confirmed: the tax form** (tell the main
-chat when it's submitted; we don't assume it). **Remaining onboarding step: partner with one advertiser**, your decision
-only; we never apply or accept terms. Best fit: **GameStop**, but whether it's on Rakuten is only inferred (look up:
-Advertisers → Find Advertisers → search "GameStop"; read the terms, don't click Apply until you decide). Logitech G,
-Lenovo, Microsoft and Corsair are on Impact, SanDisk on CJ, ASUS on Awin, so none of them can be your Rakuten partner;
-if GameStop isn't listed, nothing is worth picking just to finish the profile. Comparison:
-content/research/2026-11-30/affiliate-partners-2026-11-30.md. **Rakuten → impact.com:** Impact's FAQ says partnerships
-carry over only if you link accounts through Rakuten's emailed link; otherwise Impact makes a separate account. Which
-Impact account to link (you already have one for Razer) is your call.
+### 1. Impact (Razer) + Rakuten: read-only account checks (15 min), first step of making the existing accounts pay
+**Impact, Razer first.** Razer links stay off until the contract is read. It isn't in your email (we searched the
+connected Gmail read-only: only the invitation, codes and digests), so it's inside Impact:
+1. In the login Razer invited you to: Manage → My Brands → My Brands → Razer tile → [More] → **View And Manage Contract**;
+   save a PDF via [More] → Contract History → [More] → Download PDF into your private Drive. Not accepted yet? Manage →
+   Invitations → Received → **View Terms** (read only: Accept and Counter sit on the same menu).
+2. Manage → More → Resources: any Razer brand guide (promotional methods, disclosure, countries live there or in
+   Razer's brand profile, not in the standard contract fields).
+3. Settings → Media Properties: is vicereplay.com listed, Connected or Pending?
+4. Finance: Tax Documents status, bank account, 2FA, phone verified, currency USD (it can't be changed later).
+5. The Nov 29 click (1 click, 0 sales, $0 across Impact): Reports → Individual Click Action Listing shows which program
+   and page it came from. We don't attribute it to Razer until that report says so.
+6. Gmail shows **two Impact logins** (the declined Nov 18 application and the Nov 29 Razer one). In the older one, check
+   its To Do list ("Publisher Applied") and that its balance is $0. Keeping, linking or closing it is your call (an
+   Impact account that can't be paid for 6 months starts a monthly fee).
+Then tell the main chat what the contract says (website allowed? disclosure wording? countries?). We turn links on only
+after that.
+
+**Rakuten (profile 3/4; tax form not confirmed).** Rakuten is moving publishers to impact.com. Watch for the email
+"Action Required: Connect or Create Your impact.com Account" (inbox + spam). Decide which Impact login it goes to
+**before** you use it: a link can only be undone by Impact support, and if nothing is linked before a brand migrates,
+Impact creates a separate account whose payouts stay there permanently. Linked accounts keep their contracts, and old
+links redirect for at least a year. Last onboarding step (partner with one advertiser) stays your decision: search
+Find Advertisers for "GameStop" (whether its US program is on Rakuten is still unconfirmed); close any Apply pop-up.
+If nothing suitable is listed, staying at 3/4 is fine (no deadline found). Microsoft's US network is conflicting
+(Impact or Rakuten): your two dashboards settle it. Details: content/research/2026-11-30/impact-consolidation.md.
 
 ### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were
@@ -90,7 +106,7 @@ docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 |---|---|---|
 | 14 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
 | 15 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
-| 16 | Razer terms | Links stay off until you send Impact → Razer contract/terms (website allowed? disclosure wording? countries?) |
+| 16 | Razer terms | Links stay off until you send the Razer contract/terms (website allowed? disclosure wording? countries?); where to find it: item 1 steps 1-3 |
 | 17 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
 | 18 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 
