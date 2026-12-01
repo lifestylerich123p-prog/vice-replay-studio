@@ -1,0 +1,59 @@
+{
+ "_note": "Permanent registry of competitor WEBSITES (YouTube channels: content/learn/competitor-channels.json). Basis tags: P = page read directly (studio.sourcecheck), S = search summary of the site's own pages, T = third-party coverage (summary). Competitors are research LEADS only: never a source for a fact, never copied (tiles, images, descriptions, code, icons, databases). Public availability is not permission (owner Dec 1). Update 'last_researched' when re-checked.",
+ "rules": [
+  "never copy or scrape their data, tiles, text, code or icons",
+  "their categories/counts are leads: verify each fact from independent readable sources, official pages or our own gameplay",
+  "no automated crawling; one access test per host, recorded in content/learn/research-access.json"
+ ],
+ "sites": {
+  "gta6map.io": {
+   "added": "2026-12-01",
+   "last_researched": "2026-12-01",
+   "access": "proxy-refused (not on the environment allowlist; owner told once Dec 1)",
+   "basis": "S",
+   "audit": "docs/COMPETITOR-GTA6MAP-2026-12-01.md",
+   "leads": "content/research/2026-12-01/audit/lead-*.json",
+   "summary": "Community fan map ('unofficial fan project'), community-made base map; 8 category groups (collectibles, activities, properties, vehicles, weapons, style, food & drink, local places) + robberies; per-category SEO landing pages ('All 59 on the Map'), region pages, per-vehicle pages with registration cost/sell value; pages in Spanish, Polish, Japanese and more; counts disagree between its own pages. No data licence found; terms: info 'as is', compiled from public announcements and reporting."
+  },
+  "www.gtabase.com": {
+   "added": "2026-11-29",
+   "last_researched": "2026-12-01",
+   "access": "readable (since Dec 1)",
+   "basis": "S (Nov 29), P for individual guide pages (Dec 1 audit)",
+   "audit": "docs/COMPETITORS-2026-11-29.md",
+   "summary": "Scale leader: thousands of locations / 100+ categories, MyBase dashboard, VIP tier, vehicle DB with compare; some guide pages copy PowerPyx wording (Dec 1 audit)."
+  },
+  "gamemapa.com": {
+   "added": "2026-11-29",
+   "last_researched": "2026-11-29",
+   "access": "not tested since Nov 29 (DNS failed then)",
+   "basis": "S",
+   "audit": "docs/COMPETITORS-2026-11-29.md",
+   "summary": "Official Rockstar poster as base layer, ~322-359 own markers, browser-only tracking, trackers for trophies/cards/cheats/garages/stunts, AdSense."
+  },
+  "www.progressbar.gg": {
+   "added": "2026-11-29",
+   "last_researched": "2026-11-29",
+   "access": "not tested since Nov 29",
+   "basis": "S",
+   "audit": "docs/COMPETITORS-2026-11-29.md",
+   "summary": "100% checklist product (35 in-game progress lines), account sync, OBS overlay, Pro tier."
+  },
+  "leonidatool.com": {
+   "added": "2026-11-29",
+   "last_researched": "2026-11-29",
+   "access": "not tested since Nov 29",
+   "basis": "S",
+   "audit": "docs/COMPETITORS-2026-11-29.md",
+   "summary": "Database + calculators; per-vehicle pages with sources and verification status."
+  },
+  "gta6maps.io": {
+   "added": "2026-11-29",
+   "last_researched": "2026-11-29",
+   "access": "not tested since Nov 29",
+   "basis": "S",
+   "audit": "docs/COMPETITORS-2026-11-29.md",
+   "summary": "798 pins, free Google-sync tracking, public verification log (0 checked in game at the time); states it is not gta6map.io."
+  }
+ }
+}

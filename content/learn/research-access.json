@@ -175,6 +175,12 @@
    "http": 0,
    "tested": "2026-12-01",
    "server": null
+  },
+  "gta6map.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "note": "not on the environment allowlist; reported to the owner once (Dec 1); researched from search summaries only"
   }
  },
  "owner_change": {
