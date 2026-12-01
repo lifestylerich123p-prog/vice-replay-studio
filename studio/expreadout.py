@@ -28,7 +28,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 ET = ZoneInfo("America/New_York")
-AGES = (24, 72, 168)
+AGES = (24, 72, 168, 672)  # owner Dec 1 (Autopilot #7): 24 h, 72 h, 7 d and 28 d
 SLOTS = {"en": ("8:00 AM", "6:00 PM"), "es": ("12:30 PM", "7:00 PM")}
 ANALYTICS_LAG_D = 2
 PRELIM_N, DECIDE_N = 5, 10

@@ -541,5 +541,70 @@
   "terms": {
    "Key Lento": false
   }
+ },
+ "0692d315f7b07538": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la caza en GTA seis empieza en Maunt Kalaga.",
+  "heard": "Según las fuentes, la casa en GTA VI empieza en Mount Kalara.",
+  "match": 0.75,
+  "terms": {
+   "Mount Kalaga": true,
+   "GTA": true
+  }
+ },
+ "5ba1c0fb93996c46": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, Bret le escribe a Yéison en el capítulo dos. Ve solo.",
+  "heard": "Según las fuentes, Brett le escribe a Jason en el capítulo 2, ve solo.",
+  "match": 0.86,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "08b5236381d21b5e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la primera caza paga quinientos dólares.",
+  "heard": "Según las fuentes, la primera casa para 500 dólares.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "6f0eb3a7f330e61c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: según las fuentes, pescar es atrapa y suelta y no paga. Cazar sí paga.",
+  "heard": "Nuestra opinión, según las fuentes, pescar es atrapa y suelta y no paga, casar si paga.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "4a2bbf960dc08981": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quedarte un carro robado en GTA 6, según las fuentes, regístralo en el taller de Moses.",
+  "heard": "Para quedarte un carro robado en GTA 6, según las fuentes, registralo en el taller de moces.",
+  "match": 0.94,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "be81d831306779de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Su taller está en Port Guéljorn y, según las fuentes, se desbloquea en el Capítulo 2.",
+  "heard": "Su taller está en port que el jorní, según las fuentes, se desbloquea en el capítulo 2.",
+  "match": 0.85,
+  "terms": {
+   "Port Gellhorn": false
+  }
+ },
+ "686365ec5e4ee5f5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Amarillo? Según las fuentes, registrarlo lo resuelve. ¿Rojo? Solo después del encargo del Mamba GT de Randy, en el capítulo cuatro.",
+  "heard": "Amarillo, según las fuentes, registrarlo lo resuelve, lo ojo, solo después del encargo del mamma GT de Randy, en el capítulo 4.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "348740ef64c7e9c4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres quedarte el próximo? Así se hace:",
+  "heard": "Quieres que date el próximo, así se hace.",
+  "match": 0.8,
+  "terms": {}
  }
 }

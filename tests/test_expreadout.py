@@ -68,3 +68,9 @@ class Verdict(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Ages(unittest.TestCase):
+    def test_readout_covers_24h_72h_7d_and_28d(self):  # owner Dec 1 (Autopilot #7)
+        from studio import expreadout
+        self.assertEqual(expreadout.AGES, (24, 72, 168, 672))

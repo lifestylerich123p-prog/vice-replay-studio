@@ -3280,7 +3280,7 @@
   "slug": "gta6-sahara-arena-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:56 ET",
@@ -3365,6 +3365,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-01 8:00 AM ET"
+   ],
+   [
+    "2026-12-01 08:02 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -3380,7 +3386,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "3d71a455293d21bde70ea1a211054ef2cac544f2ff5b511a0cf82272812e4065",
-  "video_id": "ZLwBq7i72Hs"
+  "video_id": "ZLwBq7i72Hs",
+  "published_verified": "2026-12-01 08:02 ET"
  },
  "gta6-sahara-arena-where:short:youtube-es": {
   "slug": "gta6-sahara-arena-where",
