@@ -1,33 +1,52 @@
-# Owner checklist: one list, highest impact first (updated 2026-11-30, 4:30 PM ET)
+# Owner checklist: one prioritized list (updated 2026-11-30, 9 PM ET)
 
-Only things the system can't do (owner login, no API, or a decision). Each item says why it matters with today's
-numbers. Tell the main chat "done: <number>" and it is checked and ticked; nothing is marked done until verified.
-Per-video Studio actions (pins, Related video) also live in `content/learn/owner-actions.json`
-(`python -m studio.owner_actions`). The 1 PM report shows only what changed; the full list is here.
+Only things the system can't do (your login, no API, or your decision). Highest revenue impact first. Tell the main chat
+"done: <number>" and it is checked and ticked; nothing is marked done until verified. Per-video Studio actions also live in
+`content/learn/owner-actions.json` (`python -m studio.owner_actions`). The 1 PM report shows only what changed.
+Done since Nov 30: Rakuten profile 3/4 · GameStop application sent · Razer contract reviewed · Impact site verified ·
+Razer links live on the gear pages · Amazon payment info.
 
-## Do first (time-limited first, then traffic and revenue)
+## A. Revenue and getting paid (do first)
 
-### 1. Razer (done) + Impact finance + Rakuten
-**Razer: DONE ✅ (Dec 1).** vicereplay.com verified in Impact; Razer text links are live on /gear/ and /es/equipo/
-(website only). Razer's program policy and Impact's stand-down policy were read: nothing restricts a content website or a
-Florida publisher, and stand-down applies only to extensions/toolbars, which we don't use. The gate switches the links off
-by itself if the contract expires, a notice arrives or it isn't re-checked within 35 days (we'll remind you).
-Optional, only if you want product pages instead of the store home page: Impact → Create a Link for the Wolverine V3 Pro,
-Quick Charging Stand for PS5 and BlackShark V3 Pro (PlayStation) pages, and check them against the ineligible-SKU list.
-Still open in Impact (from before): Finance (Tax Documents, bank, 2FA, phone, USD); the older second login (keep/link/close).
+### 1. Amazon Associates: sign-up date + report export (5 min), our top revenue priority
+**Tell the main chat your sign-up date** (Associates Central; the deadline is that date + 180 days, and we don't know it):
+just the date and the qualifying-sales count, no IDs. We searched the connected Gmail read-only on Nov 30: it has **no
+Amazon Associates email at all**, so the account was probably opened with another email address. The fastest route is the
+"Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
+Amazon reviews the account after 3 shipped sales within 180 days of sign-up (Nov 29 snapshot: 40 clicks, 1 ordered,
+0 shipped). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
+docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 
-**Rakuten (profile 3/4; tax form not confirmed).** Rakuten is moving publishers to impact.com. Watch for the email
-"Action Required: Connect or Create Your impact.com Account" (inbox + spam). Decide which Impact login it goes to
-**before** you use it: a link can only be undone by Impact support, and if nothing is linked before a brand migrates,
-Impact creates a separate account whose payouts stay there permanently. Linked accounts keep their contracts, and old
-links redirect for at least a year. Last onboarding step (partner with one advertiser):
-GameStop: **APPLICATION_PENDING** (you applied Nov 30; offer terms saved in your private Drive record). We check the
-connected Gmail read-only every day at 12:41 PM ET for the decision and tell you when it arrives. Links stay off after
-approval until the SKU exclusion list and promotional rules are read (Rakuten → the GameStop offer → terms/exclusions).
-Microsoft's US network is conflicting
-(Impact or Rakuten): your two dashboards settle it. Details: content/research/2026-11-30/impact-consolidation.md.
+### 2. Impact payout settings (5 min, in Impact)
+Razer commissions can only be paid once these are set: Settings → Finance → **Tax Documents** status, **bank account**
+(Autopay needs 2FA), **2FA** on, phone verified, currency **USD** (it can't be changed later). Also decide what to do with
+the older second Impact login from Nov 18 (check its To Do "Publisher Applied" and that its balance is $0; keep, link
+under one username, or close: your call; an account that can't be paid for 6 months starts a monthly fee).
 
-### 2. Related video on the 5 highest-opportunity Shorts (1 minute each)
+### 3. Rakuten → impact.com linking email (only when it arrives; time-sensitive)
+Watch for "Action Required: Connect or Create Your impact.com Account" (inbox + spam; our daily mail check tells you when
+it arrives). Decide which Impact login it goes to **before** using it: a link can only be undone by Impact support, and an
+unlinked account gets a separate Impact account whose payouts stay there permanently. GameStop is APPLICATION_PENDING
+(decision watched daily); its links stay off after approval until its exclusions and rules are read. Rakuten tax form:
+not confirmed (tell the main chat when it's submitted).
+
+### 4. Optional: 3 Razer product links (3 min, in Impact)
+Today the Razer links open the store home page (labels say so). Impact → **Create a link** → paste each product page →
+copy: https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5 ,
+https://www.razer.com/console-controllers/razer-wolverine-v3-pro ,
+https://www.razer.com/console-headsets/razer-blackshark-v3-pro-for-playstation ; paste the three links in the chat (we
+check each against the ineligible-SKU list in your contract view, if you tell us it isn't listed). Why manual: Impact
+makes product links only through your login (content/research/2026-12-01/impact-deep-links.md).
+
+## B. Traffic to the buying pages
+
+### 5. Search Console: Spanish sitemap + indexing requests (10 min)
+0 Spanish pages had search impressions in 28 days (not proof they aren't indexed). https://search.google.com/search-console
+→ vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`; then URL inspection → "Request indexing" for
+https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ ,
+https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). **Amazon first:** also https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ and https://vicereplay.com/guides/gta-6-gift-guide/ (our two buying pages just off Google's first page, position ~11; both updated Nov 30). Steps: docs/SEARCH-CONSOLE-STEPS.md. Also request https://vicereplay.com/gear/ (updated Dec 1).
+
+### 6. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were
 scanners, 0 likely human). Open each link → Details → **Related video** → search the title → Save.
 
@@ -40,18 +59,12 @@ scanners, 0 likely human). Open each link → Details → **Related video** → 
 | 5 | Easiest early money is underwater (403) | https://studio.youtube.com/video/Ocu-HYE9Ygw/edit | "GTA 6 ATM Robbery Guide..." (long, n78uk6y2gKE) | same money cluster, clickable long video |
 The rest (content/learn/related-videos.md, incl. the two tracker promos) can wait.
 
-### 3. Channel links on both YouTube channels (3 min)
+### 7. Channel links on both YouTube channels (3 min)
 Clickable route for people who tap the channel name. English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details
 → Links → "Guides + interactive map" = https://vicereplay.com/v/channel-map/ → Publish. Spanish:
 https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → Enlaces → "Guías y mapa" = https://vicereplay.com/es/ → Publicar.
 
-### 4. Search Console: Spanish sitemap + indexing requests (10 min)
-0 Spanish pages had search impressions in 28 days (not proof they aren't indexed). https://search.google.com/search-console
-→ vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`; then URL inspection → "Request indexing" for
-https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ ,
-https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). **Amazon first:** also https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ and https://vicereplay.com/guides/gta-6-gift-guide/ (our two buying pages just off Google's first page, position ~11; both updated Nov 30). Steps: docs/SEARCH-CONSOLE-STEPS.md.
-
-### 5. Allow the research sites (one change, 2 min)
+### 8. Allow the research sites (one change, 2 min)
 Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains
 (keep "Allow package managers" ticked). Docs: https://code.claude.com/docs/en/cloud-environments#network-access.
 Each one is read-only, to check a claim at its original source (several summaries are not independent evidence):
@@ -72,36 +85,26 @@ Each one is read-only, to check a claim at its original source (several summarie
 | `game8.co` | Game8 (guide site) | store menus, mask list, prices shown in game |
 | `www.powerpyx.com` | PowerPyx (guide site) | store counts and locations, luxury watches |
 
-### 6. Amazon Associates: sign-up date + report export (5 min), our top revenue priority
-**Tell the main chat your sign-up date** (Associates Central; the deadline is that date + 180 days, and we don't know it):
-just the date and the qualifying-sales count, no IDs. We searched the connected Gmail read-only on Nov 30: it has **no
-Amazon Associates email at all**, so the account was probably opened with another email address. The fastest route is the
-"Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
-Amazon reviews the account after 3 shipped sales within 180 days of sign-up (Nov 29 snapshot: 40 clicks, 1 ordered,
-0 shipped). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
-docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
-
-## Then (quality and reach)
+## C. Quality and reach
 
 | # | Task | Why it matters | Exact steps | Time |
 |---|---|---|---|---|
-| 7 | **Verify the Spanish channel by phone** | Custom thumbnails are blocked on Vice Replay en Español (the Spanish tutorial has none) | Sign in as the Spanish channel → https://www.youtube.com/verify → phone number → code. The system re-tries the blocked thumbnails by itself | 3 min |
-| 8 | **Pin our 4 comments** | The pinned comment carries the one-tap prompt; the API can post it but not pin it | https://studio.youtube.com/video/cz0qm5w73AE/comments , https://studio.youtube.com/video/i8oDacRQUK8/comments , https://studio.youtube.com/video/2W1-Kq9EaXc/comments , https://studio.youtube.com/video/dsulSfhR5TY/comments → our comment → ⋮ → Pin | 2 min |
-| 9 | **TikTok website link (only if the field exists)** | The Instagram bio link is already set (/v/ig/ since Nov 29, done); TikTok has no clickable route to the site yet | TikTok → Edit profile → look for a "Website" field → https://vicereplay.com/v/tt/ . If the field isn't there, leave it (switching to a Business account limits sounds) | 1 min |
-| 10 | **One gameplay test session (the one list, Nov 30)** | Turns the 24 claims that still rest on search summaries (garage capacity, outfit storage, property, shop mechanics, cheats) into "gameplay-verified" or corrected ones, and gives us original footage for Shorts, guides and map pins | Drive → Vice Replay Gameplay → "✅ Gameplay TEST session (the one list, Nov 30)": https://docs.google.com/document/d/1M83whhpxtq01yqcOVDrJAh4TlTIva5PiRLbvd4Ml35A/edit (same as rights/gameplay-test-session.md). Part A first (garages, property, outfits, shops); cheats only in a separate save after the story | 60-90 min |
-| 11 | **Post the long map walkthrough (EN + ES), ready since Nov 29** | A long video's description links ARE clickable (Shorts' aren't); it's the natural "Related video" target for our map/location Shorts | Upload output/gta6-map-walkthrough/gta6-map-walkthrough-en.mp4 to the English channel and -es.mp4 to the Spanish one as normal (long) videos, title/description from the matching .txt; tell the main chat the time so the link placement is recorded | 10 min |
-| 12 | **Instagram → Facebook sharing: check one setting** | Facebook sent 12 visits last week, most likely from Instagram posts shared there (Facebook captions are clickable) | Instagram → Settings → Accounts Center → Sharing across profiles: note whether posts are shared to Facebook; tell the main chat (don't change anything unless you want to) | 1 min |
-| 13 | **Instagram insights permission (only if a report says it's missing)** | Reel views/reach show as "unavailable" without it | Reconnect the Instagram app with insights access only when the 1 PM report names the missing permission | 2 min |
+| 9 | **Verify the Spanish channel by phone** | Custom thumbnails are blocked on Vice Replay en Español (the Spanish tutorial has none) | Sign in as the Spanish channel → https://www.youtube.com/verify → phone number → code. The system re-tries the blocked thumbnails by itself | 3 min |
+| 10 | **Pin our 4 comments** | The pinned comment carries the one-tap prompt; the API can post it but not pin it | https://studio.youtube.com/video/cz0qm5w73AE/comments , https://studio.youtube.com/video/i8oDacRQUK8/comments , https://studio.youtube.com/video/2W1-Kq9EaXc/comments , https://studio.youtube.com/video/dsulSfhR5TY/comments → our comment → ⋮ → Pin | 2 min |
+| 11 | **TikTok website link (only if the field exists)** | The Instagram bio link is already set (/v/ig/ since Nov 29, done); TikTok has no clickable route to the site yet | TikTok → Edit profile → look for a "Website" field → https://vicereplay.com/v/tt/ . If the field isn't there, leave it (switching to a Business account limits sounds) | 1 min |
+| 12 | **One gameplay test session (the one list, Nov 30)** | Turns the 24 claims that still rest on search summaries (garage capacity, outfit storage, property, shop mechanics, cheats) into "gameplay-verified" or corrected ones, and gives us original footage for Shorts, guides and map pins | Drive → Vice Replay Gameplay → "✅ Gameplay TEST session (the one list, Nov 30)": https://docs.google.com/document/d/1M83whhpxtq01yqcOVDrJAh4TlTIva5PiRLbvd4Ml35A/edit (same as rights/gameplay-test-session.md). Part A first (garages, property, outfits, shops); cheats only in a separate save after the story | 60-90 min |
+| 13 | **Post the long map walkthrough (EN + ES), ready since Nov 29** | A long video's description links ARE clickable (Shorts' aren't); it's the natural "Related video" target for our map/location Shorts | Upload output/gta6-map-walkthrough/gta6-map-walkthrough-en.mp4 to the English channel and -es.mp4 to the Spanish one as normal (long) videos, title/description from the matching .txt; tell the main chat the time so the link placement is recorded | 10 min |
+| 14 | **Instagram → Facebook sharing: check one setting** | Facebook sent 12 visits last week, most likely from Instagram posts shared there (Facebook captions are clickable) | Instagram → Settings → Accounts Center → Sharing across profiles: note whether posts are shared to Facebook; tell the main chat (don't change anything unless you want to) | 1 min |
+| 15 | **Instagram insights permission (only if a report says it's missing)** | Reel views/reach show as "unavailable" without it | Reconnect the Instagram app with insights access only when the 1 PM report names the missing permission | 2 min |
 
-## Decisions (reply with one line)
+## D. Decisions (reply with one line)
 
 | # | Decision | Context |
 |---|---|---|
-| 14 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
-| 15 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
-| 16 | Razer terms | Done ✅ (reviewed Nov 30; links live Dec 1) |
-| 17 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
-| 18 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
+| 16 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
+| 17 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
+| 18 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
+| 19 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 
 ## Optional
 

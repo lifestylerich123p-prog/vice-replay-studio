@@ -116,6 +116,47 @@ def razer_gate(info=None, today=None):
     return (not why), why
 
 
+# ---- GameStop (Rakuten), prepared Nov 30, DISABLED until approval -------------------------------------------------
+# Owner: "Prepare GameStop integration but keep it disabled until approval is confirmed." Same idea as Razer: links
+# render only while every condition holds; product links only from Rakuten's own link tool, never hand-built.
+GAMESTOP_REQUIRED_CHECKS = (
+    "approval_confirmed",          # Rakuten shows GameStop as an active partner for vicereplay.com
+    "sku_exclusions_read",         # the offer's exclusion list read (refurbished/pre-owned buckets, exclusives, gift cards)
+    "promo_restrictions_read",     # content sites allowed; naming, price/deal wording, disclosure, deep links
+    "us_only_confirmed",           # US store / US buyers; Spanish pages say "solo EE. UU."
+)
+GAMESTOP_ALLOWED_PAGES = ("/gear/", "/es/equipo/", "/guides/gta-6-gift-guide/")
+
+
+def gamestop_gate(info=None, today=None):
+    """(ok, reasons) for GameStop links; closed while the application is pending or any check is missing."""
+    import datetime as _dt
+    info = merchants().get("gamestop", {}) if info is None else info
+    today = today or _dt.date.today()
+    why = []
+    if not info.get("enabled"):
+        why.append("switched off (site/affiliates.json merchants.gamestop.enabled=false)")
+    if not str(info.get("status", "")).startswith("APPROVED"):
+        why.append(f"status is {info.get('status', 'unknown')!r}, not APPROVED")
+    v = info.get("verification") or {}
+    for k in GAMESTOP_REQUIRED_CHECKS:
+        e = v.get(k) or {}
+        if not (e.get("ok") is True and _d(e.get("date"))):
+            why.append(f"not verified yet: {k}")
+    if tuple(info.get("channels") or ()) != ("website",):
+        why.append("channels must be exactly ['website']")
+    if not any(gamestop_link_ok(k, info) for k in (info.get("links") or {})):
+        why.append("no product link made in Rakuten's link tool with its SKU checked")
+    return (not why), why
+
+
+def gamestop_link_ok(key, info=None):
+    info = merchants().get("gamestop", {}) if info is None else info
+    e = (info.get("links") or {}).get(key) or {}
+    return bool(e.get("url") and e.get("made_in_network") is True and e.get("sku_eligible") is True
+                and _d(e.get("sku_checked")))
+
+
 def razer_link_ok(key, info=None):
     """A product link: an Impact-generated deep link (never hand-built) whose SKU was checked against the ineligible
     list. Without one, only the generic store link (tracking_url) is used."""
@@ -326,6 +367,10 @@ def main(argv=None):
         print("Razer activation gate (owner Nov 30): " + ("PASS: links may show on " + ", ".join(RAZER_ALLOWED_PAGES)
                                                           if ok else "CLOSED (links stay off)"))
         for w in why:
+            print(f"  - {w}")
+        gok, gwhy = gamestop_gate()
+        print("GameStop gate (prepared, owner Nov 30): " + ("PASS" if gok else "CLOSED (links stay off)"))
+        for w in gwhy:
             print(f"  - {w}")
         warn = razer_inactivity_warning()
         if warn:

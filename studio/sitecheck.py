@@ -221,6 +221,13 @@ def check_site(site=SITE):
             if "sponsored" not in (re.search(r'rel="([^"]*)"', tag) or [None, ""])[1]:
                 problems.append(f"affiliate link without rel=\"sponsored\" on {url}: {host}")
         problems += _razer_compliance(url, doc)  # owner Nov 30: Razer contract rules, checked on every page
+        if any(m == "gamestop" for m, h, t in _merchant_links(doc)):  # prepared Nov 30: off until approved + verified
+            from . import affiliate as _aff
+            gok, gwhy = _aff.gamestop_gate(_merchants().get("gamestop") or {})
+            if not gok:
+                problems.append(f"GameStop link on {url} while its gate is closed: {'; '.join(gwhy)}")
+            if url not in _aff.GAMESTOP_ALLOWED_PAGES:
+                problems.append(f"GameStop link on {url}: only {', '.join(_aff.GAMESTOP_ALLOWED_PAGES)} may carry them")
         for host in _unapproved_hosts(doc):  # Nov 29: no tracking links for programs we aren't approved in
             problems.append(f"affiliate network link for an unapproved program on {url}: {host} "
                             "(site/affiliates.json unapproved_link_hosts; e.g. Newegg via Rakuten is on hold)")

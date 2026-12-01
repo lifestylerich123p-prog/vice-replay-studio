@@ -105,7 +105,13 @@
     "last_referral_or_sale": null,
     "source": "Impact export (python -m studio.revenue import-impact); six months without one can end the contract"
    },
-   "sku_eligibility": "the ineligible-SKU list is inside the Impact contract (not readable here); the generic store link earns on whatever eligible items are bought, so eligibility affects commission only, never compliance: never assume 5%"
+   "sku_eligibility": "the ineligible-SKU list is inside the Impact contract (not readable here); the generic store link earns on whatever eligible items are bought, so eligibility affects commission only, never compliance: never assume 5%",
+   "watch_products": [
+    "https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5",
+    "https://www.razer.com/console-controllers/razer-wolverine-v3-pro",
+    "https://www.razer.com/console-headsets/razer-blackshark-v3-pro-for-playstation",
+    "https://www.razer.com/console-headsets/razer-blackshark-v3-pro-for-xbox"
+   ]
   },
   "newegg": {
    "name": "Newegg",
@@ -138,7 +144,30 @@
    "links_allowed": false,
    "note": "links stay OFF until approval is confirmed AND eligibility, the SKU exclusion list and promotional restrictions are verified, and the owner confirms; offer terms and IDs live only in the private Drive record (public repo); US store only",
    "link_domains": [],
-   "commission_rate": "in the private record (offer reported by the owner Nov 30; application pending, not an active agreement)"
+   "commission_rate": "in the private record (offer reported by the owner Nov 30; application pending, not an active agreement)",
+   "verification": {
+    "approval_confirmed": {
+     "ok": null,
+     "date": null
+    },
+    "sku_exclusions_read": {
+     "ok": null,
+     "date": null
+    },
+    "promo_restrictions_read": {
+     "ok": null,
+     "date": null
+    },
+    "us_only_confirmed": {
+     "ok": null,
+     "date": null
+    }
+   },
+   "channels": [
+    "website"
+   ],
+   "links": {},
+   "links_note": "product links only from Rakuten's link tool (made_in_network true) with the SKU checked against the offer's exclusions; planned: refurbished DualSense, DualSense charging station, refurbished/pre-owned Xbox controller, refurbished PULSE Elite (content/research/2026-11-30/gamestop-strategy.md)"
   }
  },
  "networks": {

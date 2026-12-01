@@ -2115,6 +2115,12 @@ def merchant_link(m, lang, cat):
                 return ""
             key = m.get("link_key")
             href = info["links"][key]["url"] if key and affiliate.razer_link_ok(key, info) else info.get("tracking_url")
+        elif m["merchant"] == "gamestop":  # prepared Nov 30; only approved, network-made product links (never generic)
+            from studio import affiliate
+            key = m.get("link_key")
+            if not (affiliate.gamestop_gate(info)[0] and key and affiliate.gamestop_link_ok(key, info)):
+                return ""
+            href = info["links"][key]["url"]
         else:
             href = info.get("tracking_url")
         label = m.get("label_es" if es else "label_en") or info.get("name", m["merchant"])
