@@ -433,11 +433,14 @@ STORAGE = [("PS5 SSD with heatsink: Samsung 990 PRO 1 TB (Samsung lists it as PS
 # directly on amazon.com (in stock, sold by Amazon.com) and match PlayStation's M.2 rules / Xbox's expansion-card rule
 GAME = [("GTA 6 for PS5", "https://www.amazon.com/dp/B0H6K928WL"), ("GTA 6 for Xbox Series X|S", "https://www.amazon.com/dp/B0H6K49W6Y")]
 
-GEAR = [("PS5 DualSense controller", "PS5 DualSense wireless controller"), ("Xbox Wireless Controller", "Xbox Wireless Controller"),
+GEAR = [("PS5 controller: DualSense wireless (Midnight Black)", "https://www.amazon.com/dp/B0FY6Y9WZT"),
+        ("Xbox controller: Xbox Wireless Controller + USB-C cable", "https://www.amazon.com/dp/B0F1J1JTKP"),
         ("PS5 headset: PlayStation PULSE wireless", "https://www.amazon.com/dp/B0HNMCHPBB"),
         ("Xbox headset: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY")]
 # Nov 30 (affiliate-link-verification.md): one console-matched headset each instead of a mixed PS5/Xbox search;
 # both listings read directly on amazon.com (in stock, sold by Amazon.com); an Xbox controller added for Xbox owners
+# Dec 1 (buying-guides-improvements.md C3): the two controller SEARCHES became the verified listings (Amazon.com seller,
+# read Dec 1 01:30 UTC in merchant-comparison.md); a search shows mixed sellers and no compatibility note
 
 def sources(lst):  # Amazon listings cited as a source are affiliate links: rel="sponsored" (Nov 24 review)
     return '<div class="sources"><h2>Sources</h2><ul class="list">' + "".join(
@@ -598,6 +601,10 @@ ES_GEAR = [  # Nov 24 review: Spanish pages showed the English affiliate box, di
     ("Xbox Series X|S expansion card: SanDisk Optimus GX C50 2 TB (officially licensed)",
      "Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)"),
     ("PS5 DualSense controller", "Mando DualSense de PS5"), ("Gaming headset (PS5 / Xbox)", "Auriculares gaming (PS5 / Xbox)"),
+    ("PS5 controller: DualSense wireless (Midnight Black)", "Control de PS5: DualSense inalámbrico (Midnight Black)"),
+    ("Xbox controller: Xbox Wireless Controller + USB-C cable", "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
+    ("PS5 headset: PlayStation PULSE wireless", "Audífonos para PS5: PlayStation PULSE inalámbricos"),
+    ("Xbox headset: Xbox Wireless Headset", "Audífonos para Xbox: Xbox Wireless Headset"),
     ("Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these "
      "products; check reviews and compatibility before you buy.", "Enlaces de afiliado: como afiliado de Amazon, gano una comisión por "
      "las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. "
@@ -1412,16 +1419,16 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
-ES_GEAR = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
+ES_GEAR_ITEMS = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
            ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
            ("Control DualSense de PS5 (Midnight Black)", "https://www.amazon.com/dp/B0FY6Y9WZT"),
-           ("Control inalámbrico de Xbox", "Xbox Wireless Controller"),
+           ("Control de Xbox: Xbox Wireless Controller + cable USB-C", "https://www.amazon.com/dp/B0F1J1JTKP"),
            ("Audífonos para PS5: PlayStation PULSE inalámbricos", "https://www.amazon.com/dp/B0HNMCHPBB"),
            ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
            ("Capturadora para grabar tu gameplay", "capture card 4K60 PS5"),
            ("Prueba gratis de Amazon Prime (30 días)", "https://www.amazon.com/tryprimefree")]
-_es_items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in ES_GEAR)
+_es_items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in ES_GEAR_ITEMS)
 page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA 6: espacio para PS5 y Xbox, control, audífonos y el juego. Enlaces de Amazon.",
      banner('Equipo para <span>GTA&nbsp;6</span>', 'deals-gear')
      + '<p class="lede">Lo que más nos preguntan: espacio para instalar GTA 6, control, audífonos y el juego. Los botones buscan en Amazon.com con precios actuales.</p>'
