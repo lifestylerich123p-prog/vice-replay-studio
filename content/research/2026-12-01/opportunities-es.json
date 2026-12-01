@@ -1,0 +1,1343 @@
+{
+ "_note": "Research-only run 2026-12-01 for Vice Replay en Español (owner Dec 1: research real Spanish search phrasing; Spanish is not a translation of English). Nothing booked, produced or published. Autocomplete = what people type, NOT search volume; YouTube views = competition/interest, NOT search volume. All third-party sources are search-summary unless 'leido' says direct. Raw evidence: es-demand-raw-2026-12-01.json. Each item has a proposal_draft for content/learn/proposals.json (main chat adds the remaining fields and runs python -m studio.backlog proposals).",
+ "date": "2026-12-01",
+ "method": {
+  "autocomplete": "138 seeds x YouTube suggest (ds=yt, hl=es, gl=mx/es/us) + Google suggest (hl=es, gl=mx/es/us), plus alphabet expansion of 'gta 6 como|donde|que|se puede' (gl=mx). Google gl=mx/es/us returned near-identical lists for most seeds: regions are one signal.",
+  "youtube_api": "6 search.list calls (relevanceLanguage=es, regionCode=MX, publishedAfter=2026-11-19, order=viewCount, OR-queries) + videos.list for stats: 232 videos, 158 Spanish.",
+  "coverage_check": "uploads-es.json (31), approved_queue.json es bookings (46), 134 episodes with short_es, 26 Spanish site guides, topic-backlog.json, proposals.json.",
+  "network": "www.gtabase.com not reachable from this session (WebFetch host not allowed); outlets read via search summaries only."
+ },
+ "opportunities": [
+  {
+   "rank": 1,
+   "key": "es-dinero-del-loro",
+   "cobertura": "NEW",
+   "tema": "El dinero del loro: el escondite de efectivo junto al generador (licorería Three Sheets, Key Lento)",
+   "intencion_busqueda": "ubicación + cómo conseguir dinero temprano (dónde encontrar dinero)",
+   "frase_real": [
+    {
+     "frase": "gta 6 loro dinero generador",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 dinero del loro",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx"
+    },
+    {
+     "frase": "gta 6 dinero en el generador",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx"
+    },
+    {
+     "frase": "gta 6 lugares con dinero / ubicaciones de dinero / donde hay dinero",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20loro",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20dinero",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20donde%20h",
+    "https://www.youtube.com/watch?v=UMMeI5M9oZU (Weariest Barrel, 'GTA 6: 10 Ubicaciones de DINERO GRATIS', 226,759 vistas, 17 min: interés, no volumen)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=UMMeI5M9oZU (video largo de 17 min; ningún Short en español sobre el loro en la muestra de 158 videos de la API)"
+   ],
+   "que_falta": "Nadie en español responde 'el dinero del loro' en menos de 30 s, con el punto en el mapa.",
+   "valor_original": "Respuesta en la primera imagen (pin en el mapa oficial de Key Lento + 'detrás del generador'); la frase la inventaron los jugadores hispanos ('el dinero del loro') y no existe en inglés.",
+   "fuentes": [
+    {
+     "url": "https://beebom.com/gta-6-best-money-spots/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "loro en la licorería, generador, rejilla"
+    },
+    {
+     "url": "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "Three Sheets, Key Lento, escondite del loro"
+    },
+    {
+     "url": "https://insider-gaming.com/how-to-complete-strange-noises-in-gta-6-shirley-house-liquor-store-location-guide/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "licorería y misión relacionada"
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/best-early-money-spots-in-gta-6/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "lugares de dinero temprano"
+    },
+    {
+     "url": "https://www.screenhype.co.uk/where-to-find-the-secret-cash-in-gta-6-get-shirleys-rum-walkthrough/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "dinero secreto en la zona"
+    }
+   ],
+   "estado_fuentes": "RESEARCH_REQUIRED: 5 guías coinciden en el lugar, pero todo es search-summary. La cantidad está en disputa (1,200 / ~1,300 / casi 1,500 dólares): no se dice cifra. El lugar tiene guardias y 'productos ilegales' según una guía: no se mencionan.",
+   "formato": "Short 20-25 s, tarjeta de mapa (pin Key Lento) + 2 tarjetas de pasos; hook_type_es location-info; first_frame: mapa oficial con pin en Key Lento y 'EL DINERO DEL LORO: JUNTO AL GENERADOR'",
+   "costo_produccion": "gratis: voz Piper es_MX, mapa oficial + tarjetas; 0 créditos; pin nuevo en site/map-pins.json (2+ guías)",
+   "potencial_web": "medio: sección 'Dinero escondido' + FAQ en /es/guias/como-ganar-dinero-gta-6/ y pin en /es/guias/mapa-gta-6/",
+   "titulo_borrador": "Dónde está el dinero del loro en GTA 6",
+   "titulos_alternativos": [
+    "El dinero del loro en GTA 6: junto al generador",
+    "GTA 6: el loro que te dice dónde hay dinero"
+   ],
+   "riesgos": "Pelea con guardias: abrir en calma (sin violencia en los primeros 7 s). No prometer cantidades.",
+   "proposal_draft": {
+    "audience": "ES: jugadores al inicio del juego buscando dinero fácil",
+    "question": "¿Dónde está el dinero del loro en GTA 6?",
+    "search_phrase": "gta 6 loro dinero generador",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 'gta 6 loro dinero generador', 'gta 6 loro generador', 'gta 6 dinero del loro'. Interest, not volume."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: cerca de la mediana del canal ES a la misma edad (n < 5 comparables)"
+   }
+  },
+  {
+   "rank": 2,
+   "key": "es-lugares-meditar",
+   "cobertura": "NEW (tampoco hay página EN ni ES; topic-backlog EN 'how to meditate' recurrente 3 días sin cubrir)",
+   "tema": "Lugares para meditar: 10 puntos, 18 meditaciones, para qué sirve (Focus) y el trofeo",
+   "intencion_busqueda": "ubicación + cómo hacerlo",
+   "frase_real": [
+    {
+     "frase": "gta 6 lugares para meditar",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 lugares de meditacion",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 meditar con lucia",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 como meditar / gta 6 donde meditar",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx"
+    },
+    {
+     "frase": "gta 6 yoga / gta 6 como hacer yoga",
+     "fecha": "2026-12-01",
+     "motor": "YouTube + Google suggest hl=es"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20lugares",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20meditar",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20como%20m",
+    "content/learn/topic-backlog.json: 'meditate' recurrente 2026-11-29/30/12-01 (EN)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=Bzcfg2Tce3U (PS5Trophies, inglés, 9 min, 63,257 vistas); ningún video en español sobre meditar en la muestra de la API"
+   ],
+   "que_falta": "Ningún Short en español; los que existen son listas largas en inglés.",
+   "valor_original": "Mapa oficial con los 10 puntos numerados + la única meditación que se pierde (enlaza con la oportunidad 3).",
+   "fuentes": [
+    {
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "lista de puntos (cuenta 18 puntos: discrepa)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=370569",
+     "tipo": "guía (trofeos)",
+     "leido": "search-summary",
+     "apoya": "puntos y trofeo"
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-meditation-spot-locations/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "10 lugares / 18 meditaciones"
+    },
+    {
+     "url": "https://bloxodes.com/wiki/gta-6/meditation-spots",
+     "tipo": "wiki",
+     "leido": "search-summary",
+     "apoya": "el juego dice que meditar mejora el Focus, sin cifra"
+    },
+    {
+     "url": "https://www.theclick.gg/?p=118554",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "punto de casa de Jason, perdible"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+     "tipo": "guía (trofeos)",
+     "leido": "search-summary",
+     "apoya": "trofeo de meditación"
+    }
+   ],
+   "estado_fuentes": "corroborado en guías (search-summary): 10 lugares / 18 meditaciones / trofeo con las 18 / 1 perdible en el capítulo 1. Beebom cuenta 18 lugares: se dice 'según la mayoría de las guías'. Wikis cuentan una vez. Leer 2 directamente antes del factcheck.",
+   "formato": "Short 25-30 s, carrusel de mapa con 10 pines (studio.mappins) + tarjeta 'para qué sirve'; hook_type_es location-info; first_frame: mapa oficial con 10 pines y '10 LUGARES PARA MEDITAR'",
+   "costo_produccion": "gratis; pines nuevos (necesitan nombres impresos en el mapa o cuadrícula; solo los que 2+ guías ubiquen igual)",
+   "potencial_web": "alto: página nueva /es/guias/meditar-gta-6/ (tampoco existe en inglés) + filtro en el mapa interactivo",
+   "titulo_borrador": "Lugares para meditar en GTA 6: los 10 en el mapa",
+   "titulos_alternativos": [
+    "Dónde meditar en GTA 6 (y para qué sirve)",
+    "Cómo meditar en GTA 6 con Lucía y Jason"
+   ],
+   "riesgos": "Nombres de los lugares en la versión en español del juego: desconocidos; usar nombres impresos en el mapa oficial o la cuadrícula.",
+   "proposal_draft": {
+    "audience": "ES: jugadores que buscan actividades y el 100%",
+    "question": "¿Dónde se puede meditar en GTA 6?",
+    "search_phrase": "gta 6 lugares para meditar",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 'gta 6 lugares para meditar', 'gta 6 lugares de meditacion', 'gta 6 meditar con lucia'."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: mediana del canal ES o algo más (poca competencia en español)"
+   }
+  },
+  {
+   "rank": 3,
+   "key": "es-perdibles-capitulo-1",
+   "cobertura": "PARTIAL: el Short publicado 'NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa)' cubre solo el dinero; los perdibles no",
+   "tema": "Lo que se pierde al cerrar el capítulo 1: la meditación del balcón, la partida guardada aparte",
+   "intencion_busqueda": "antes de avanzar / evitar un error",
+   "frase_real": [
+    {
+     "frase": "gta 6 perdibles capitulo 1",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 trofeos perdibles capitulo 1",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 capitulo 1 perdibles",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es"
+    },
+    {
+     "frase": "gta 6 que hacer antes de terminar el capitulo 1",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx (expansión 'gta 6 que h')"
+    },
+    {
+     "frase": "gta 6 cosas perdibles",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20perdibles",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20capitulo%201",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20que%20h",
+    "https://www.youtube.com/watch?v=_pITvKBh4xU (359,181 vistas)",
+    "https://www.youtube.com/watch?v=logxs2U1Ymo (356,744)",
+    "https://www.youtube.com/watch?v=eWJSodle_yE (191,318)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=_pITvKBh4xU (Eiva Juega, 12 min)",
+    "https://www.youtube.com/watch?v=logxs2U1Ymo (2 PLAYER MX, 12 min, '9 cosas')",
+    "https://www.youtube.com/watch?v=eWJSodle_yE (Eiva07, 11 min)",
+    "https://www.youtube.com/watch?v=FfU6o1xfUP4 (Ray Snakeyes, 15 min)",
+    "https://www.youtube.com/watch?v=FdLKL42zVFs (Rayi19, 22 min)",
+    "https://www.youtube.com/watch?v=utKJ0tq1zY8 (GTASCOPE, 62 s, 106,825)"
+   ],
+   "que_falta": "Casi todo en español son videos de 11-22 min; un solo Short (62 s). Falta la respuesta en 20 s con lo único que de verdad se pierde.",
+   "valor_original": "Lista corta y verificada (lo que las guías coinciden en que se pierde) en vez de '9 cosas'; sin spoilers del final.",
+   "fuentes": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "punto de no retorno del capítulo 1"
+    },
+    {
+     "url": "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
+     "tipo": "wiki/guía",
+     "leido": "search-summary",
+     "apoya": "único trofeo perdible: meditación del capítulo 1"
+    },
+    {
+     "url": "https://game8.jp/gta6/843937",
+     "tipo": "guía (japonés)",
+     "leido": "search-summary",
+     "apoya": "tabla de perdibles; marca el trofeo como no confirmado"
+    },
+    {
+     "url": "https://www.theclick.gg/?p=118540",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "perdibles del capítulo 1"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "trofeos"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary) en lo central: hay un punto de no retorno al final del capítulo 1 y la meditación de casa de Jason solo existe en ese capítulo. Disputado: si saltarla bloquea el trofeo (Game8 no lo confirma) -> 'según varias guías'. Nombres de misiones = spoiler leve: no se dicen.",
+   "formato": "Short 20-25 s, tarjeta de checklist; hook_type_es before-you-buy; first_frame: checklist 'ANTES DE CERRAR EL CAPÍTULO 1' con 2 casillas",
+   "costo_produccion": "gratis; tarjetas + captura oficial de Key Lento",
+   "potencial_web": "alto: sección/FAQ 'Qué se pierde en el capítulo 1' en /es/guias/consejos-gta-6-principiantes/ o página nueva",
+   "titulo_borrador": "Lo que pierdes si terminas el capítulo 1 de GTA 6",
+   "titulos_alternativos": [
+    "GTA 6: haz esto antes de terminar el capítulo 1",
+    "Perdibles del capítulo 1 de GTA 6 (sin spoilers)"
+   ],
+   "riesgos": "Spoiler: no nombrar las últimas misiones ni qué pasa con la casa. No repetir la tesis del dinero sin re-verificarla (ya está en otro Short).",
+   "proposal_draft": {
+    "audience": "ES: jugadores todavía en el capítulo 1",
+    "question": "¿Qué me pierdo si termino el capítulo 1 de GTA 6?",
+    "search_phrase": "gta 6 perdibles capitulo 1",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 'gta 6 perdibles capitulo 1', 'gta 6 trofeos perdibles capitulo 1'; 6 videos en español 106K-359K vistas (competencia)."
+    },
+    "primary": "connected-tutorial",
+    "expected": "conjetura etiquetada: por encima de la mediana ES si sale pronto (la demanda cae cuando la gente pasa el capítulo 1)"
+   }
+  },
+  {
+   "rank": 4,
+   "key": "es-primera-persona",
+   "cobertura": "PARTIAL: el Short EN 'GTA 6 te quitó 4 cosas que GTA 5 te daba' lo menciona como 1 de 4; no está en el canal ES",
+   "tema": "¿Primera persona en GTA 6? No hay modo completo; lo que sí se puede (cámara de inspección, al apuntar)",
+   "intencion_busqueda": "cómo hacerlo / mito o realidad",
+   "frase_real": [
+    {
+     "frase": "gta 6 como poner primera persona",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx (expansión 'gta 6 como p')"
+    },
+    {
+     "frase": "gta 6 como cambiar a primera persona",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 truco primera persona",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es"
+    },
+    {
+     "frase": "gta 6 no tendra primera persona",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 primera persona vehiculos",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20primera%20persona",
+    "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=es&gl=mx&q=gta%206%20primera%20persona",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20como%20p",
+    "https://www.youtube.com/watch?v=5oy7Euknn-4 (Vandal, 34 s, 1,182,002 vistas)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=5oy7Euknn-4 (Vandal 'TRUCO para JUGAR a GTA 6 en PRIMERA PERSONA', 34 s)"
+   ],
+   "que_falta": "Vandal lo vende como 'truco'; nadie en español dice claro qué NO existe (modo completo, manejar en primera persona) y qué sí.",
+   "valor_original": "Mito vs realidad en una tarjeta: 'modo completo: no' / 'al apuntar y quieto: sí'.",
+   "fuentes": [
+    {
+     "url": "https://www.tweaktown.com/news/113322/rockstar-confirms-gta-6-will-skip-a-dedicated-first-person-mode-at-launch/index.html",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "Rockstar: sin modo primera persona dedicado al lanzamiento"
+    },
+    {
+     "url": "https://insider-gaming.com/gta-6-drops-first-person-mode-at-launch/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "sin modo primera persona al lanzamiento"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "explicación"
+    },
+    {
+     "url": "https://dotesports.com/?p=1651042",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "cámara de inspección en primera persona (L2/LT)"
+    },
+    {
+     "url": "https://www.engadget.com/2321960/gta-6-how-to-switch-camera-views/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "ajuste de cámara con el teléfono (disputado por games.gg)"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary): no hay modo completo al lanzamiento. Controles de la cámara oculta: una fuente cada uno -> RESEARCH_REQUIRED antes de decir botones en pantalla.",
+   "formato": "Short 15-20 s; hook_type_es myth-reality; first_frame: tarjeta 'PRIMERA PERSONA: NO (SOLO AL APUNTAR)'",
+   "costo_produccion": "gratis; 2 tarjetas",
+   "potencial_web": "medio: FAQ en /es/guias/como-hacer-gta-6/",
+   "titulo_borrador": "GTA 6 en primera persona: lo que sí se puede",
+   "titulos_alternativos": [
+    "Cómo poner primera persona en GTA 6 (la verdad)",
+    "GTA 6 no tiene primera persona: haz esto"
+   ],
+   "riesgos": "Si un parche agrega el modo, el Short queda viejo: studio.patchwatch lo marca.",
+   "proposal_draft": {
+    "audience": "ES: jugadores que vienen de GTA 5 con primera persona",
+    "question": "¿Cómo pongo GTA 6 en primera persona?",
+    "search_phrase": "gta 6 como poner primera persona",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "YouTube + Google suggest (hl=es) Dec 1; Vandal 1.18M vistas (competencia)."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: mediana ES"
+   }
+  },
+  {
+   "rank": 5,
+   "key": "es-relacion-lucia",
+   "cobertura": "NEW",
+   "tema": "Cómo subir la relación entre Jason y Lucía (y qué cambia: casi nada en la historia)",
+   "intencion_busqueda": "cómo hacerlo",
+   "frase_real": [
+    {
+     "frase": "gta 6 relacion con lucia",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 como subir la relacion",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 relacion",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx + Google"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20relacion",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20como%20subir",
+    "https://www.youtube.com/watch?v=OPn_OCRYoss (3DJuegos, 27 s, 217,786 vistas)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=OPn_OCRYoss (3DJuegos 'Cómo MEJORAR la relación con LUCÍA en GTA VI', 27 s)"
+   ],
+   "que_falta": "Un solo Short en español; no explica qué la baja ni que es opcional (Rockstar).",
+   "valor_original": "Qué la sube, qué la baja y qué NO te da (sin ventajas de estadísticas, según varios medios).",
+   "fuentes": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "4 niveles; descuidarla la baja"
+    },
+    {
+     "url": "https://www.techradar.com/gaming/rockstar-says-if-you-want-gta-6s-romance-between-jason-and-lucia-to-flourish-you-have-to-nurture-it-but-its-completely-optional-its-not-something-that-we-want-to-foist-upon-players",
+     "tipo": "medio (cita de Rockstar)",
+     "leido": "search-summary",
+     "apoya": "es opcional"
+    },
+    {
+     "url": "https://insider-gaming.com/how-relationship-works-gta-6-explained/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "cómo funciona"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "pasar tiempo juntos fuera de misiones"
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "se ve en el menú del personaje"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary) en lo básico; nombres de los 4 niveles solo de VGC y en inglés: no se ponen en pantalla (la versión en español tendrá otros nombres: RESEARCH_REQUIRED).",
+   "formato": "Short 20 s; hook_type_es immediate-answer; first_frame: tarjeta con barra de 4 niveles y 'PASEN TIEMPO JUNTOS'",
+   "costo_produccion": "gratis; captura oficial de Jason y Lucía (sin primeros planos de personajes: usar lugar/auto)",
+   "potencial_web": "medio: FAQ en /es/guias/como-hacer-gta-6/",
+   "titulo_borrador": "Cómo subir la relación con Lucía en GTA 6",
+   "titulos_alternativos": [
+    "Relación de Jason y Lucía en GTA 6: cómo subirla",
+    "GTA 6: lo que sube (y baja) la relación con Lucía"
+   ],
+   "riesgos": "Evitar el ángulo sexual que aparece en el autocompletado ('relaciones con lucia'): no se usa.",
+   "proposal_draft": {
+    "audience": "ES: jugadores con Jason y Lucía en pareja",
+    "question": "¿Cómo subo la relación con Lucía en GTA 6?",
+    "search_phrase": "gta 6 relacion con lucia",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 'gta 6 relacion con lucia', 'gta 6 como subir la relacion'."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: mediana ES"
+   }
+  },
+  {
+   "rank": 6,
+   "key": "es-cocoteo-fm-latinos",
+   "cobertura": "PARTIAL: Short publicado 'En el MIAMI de GTA 6 el DJ es Bad Bunny' (fLmdQepmNpw, mejor video ES antes del line-up); no hay lista de canciones ni página de radios en español",
+   "tema": "Cocoteo FM, la radio latina: Bad Bunny de locutor y los artistas latinos (reguetón, dembow, bachata, merengue)",
+   "intencion_busqueda": "lista / información (ángulo latino real)",
+   "frase_real": [
+    {
+     "frase": "gta 6 cocoteo fm lista de canciones",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 cocoteo fm canciones",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 bad bunny canciones confirmadas",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 artistas latinos",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 canciones latinas / gta 6 dembow dominicano",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx/es/us"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20cocoteo",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20bad%20bunny",
+    "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=es&gl=mx&q=gta%206%20dembow",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20latinos",
+    "https://www.youtube.com/watch?v=VbgSbq08UGg (106,328 vistas)",
+    "https://www.youtube.com/watch?v=NF_n25xCS5Q (122,411)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=NF_n25xCS5Q (SoyDevilEx, Bad Bunny en Cocoteo, 144 s)",
+    "https://www.youtube.com/watch?v=VbgSbq08UGg (SoyDevilEx 'reunió a los MÁS DUROS del reggaetón', 82 s)",
+    "https://www.youtube.com/watch?v=k7c9D_ZlUDw (Danix 'Así se pone la RADIO de BAD BUNNY', 69 s, 38,763)",
+    "https://www.youtube.com/watch?v=q9bGrNokLy0 (Los 3Carnales 'Fuerza Regida sí salió', 21 s)"
+   ],
+   "que_falta": "Los Shorts existentes reproducen la música (riesgo Content ID para ellos); nadie da la lista confirmada vs la que circula.",
+   "valor_original": "Lista con lo que Rockstar adelantó vs lo que circula (sin poner audio de las canciones), en español, con el ángulo Puerto Rico / República Dominicana del género.",
+   "fuentes": [
+    {
+     "url": "https://www.univision.com/noticias/trending/bad-bunny-tendra-su-propia-estacion-de-radio-en-gta-vi-estas-son-las-otras-emisoras-del-videojuego",
+     "tipo": "medio (español)",
+     "leido": "search-summary",
+     "apoya": "Bad Bunny con emisora propia"
+    },
+    {
+     "url": "https://www.thefader.com/2026/10/08/grand-theft-auto-iv-radio-station-hosts",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "locutores de las radios anunciados por Rockstar"
+    },
+    {
+     "url": "https://www.hola.com/us/entertainment/20261118935908/bad-bunny-rauw-alejandro-latinos-join-gta-6-soundtrack/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "artistas latinos; lista filtrada corroborada vía Billboard, no publicada completa por Rockstar"
+    },
+    {
+     "url": "https://www.latintimes.com/bad-bunny-gta-vi-cast-cocoteo-fm-miami-launch-601577",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "Bad Bunny / Cocoteo FM"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "3 canciones adelantadas: EoO; Si Es Trucho Es Trucho (Remix) Axel Rulay ft. Farruko y El Alfa; Canalla de Romeo Santos y El Chaval de la Bachata"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary): Cocoteo FM = radio latina, Bad Bunny locutor, géneros. Las 3 canciones adelantadas: 1 guía + menciones; lista completa (~15) RESEARCH_REQUIRED (pre-lanzamiento; falta fuente post-lanzamiento o el anuncio de Rockstar leído directo). Co-locutora (RaiNao / 'La Gata') inconsistente: no se dice.",
+   "formato": "Short 25 s, tarjeta lista + tarjeta géneros; hook_type_es immediate-answer; first_frame: 'COCOTEO FM' + 'BAD BUNNY · EL ALFA · ROMEO SANTOS' sobre captura oficial de Vice City (sin clubes)",
+   "costo_produccion": "gratis; SIN audio de canciones (Content ID; regla del canal: nada de música oficial de GTA 6)",
+   "potencial_web": "alto: no existe página de radios en español (existe /guides/gta-6-radio-stations/ en inglés); página nueva /es/guias/radios-gta-6/",
+   "titulo_borrador": "Cocoteo FM en GTA 6: canciones y artistas latinos",
+   "titulos_alternativos": [
+    "La radio latina de GTA 6: Cocoteo FM",
+    "Cocoteo FM: lista de canciones de GTA 6"
+   ],
+   "riesgos": "Derechos: no mostrar portadas de discos ni fotos de artistas; solo nombres. No afirmar la lista completa como oficial.",
+   "proposal_draft": {
+    "audience": "ES: fans latinos de reguetón / dembow (LatAm + EE. UU.)",
+    "question": "¿Qué canciones tiene Cocoteo FM en GTA 6?",
+    "search_phrase": "gta 6 cocoteo fm lista de canciones",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 'gta 6 cocoteo fm lista de canciones', 'gta 6 bad bunny canciones confirmadas', 'gta 6 artistas latinos'."
+    },
+    "primary": "experiment",
+    "expected": "conjetura etiquetada: por encima de la mediana ES (el ángulo Bad Bunny fue el mejor antes del line-up, n = 1: no prueba nada)"
+   }
+  },
+  {
+   "rank": 7,
+   "key": "es-mandy-casa-teoria",
+   "cobertura": "NEW (sin menciones de Mandy en episodios ni páginas)",
+   "tema": "Dónde vive Mandy y la teoría de fans de que es asesina (Rockstar no lo confirma)",
+   "intencion_busqueda": "ubicación + teoría",
+   "frase_real": [
+    {
+     "frase": "gta 6 donde vive mandy",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx (expansión 'gta 6 donde v')"
+    },
+    {
+     "frase": "gta 6 donde esta la casa de mandy",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=es"
+    },
+    {
+     "frase": "gta 6 mandy casa / gta 6 ubicacion casa de mandy",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx"
+    },
+    {
+     "frase": "gta 6 mandy es una asesina",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/us"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20mandy",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20donde%20v",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20ubicacion",
+    "https://www.youtube.com/watch?v=WakFZ58TNVQ (Filete de Games 'Mandy Es Una Asesina en Serie?', 55 s, 12,630,116 vistas)",
+    "https://www.youtube.com/watch?v=XUUV0WRUPu8 (EdgarFtw 'LA VERDAD DE MANDY', 3,665,416)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=WakFZ58TNVQ",
+    "https://www.youtube.com/watch?v=XUUV0WRUPu8",
+    "https://www.youtube.com/watch?v=XiRQj93RT_0 (NovaPowers Lab, 21 s, 485,839)"
+   ],
+   "que_falta": "Los virales venden la teoría como hecho; nadie da la ubicación con el aviso 'teoría, sin confirmar'.",
+   "valor_original": "Pin en el mapa + qué es pista y qué es interpretación, con la etiqueta de teoría que el canal exige.",
+   "fuentes": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-players-are-thirsting-over-character-who-might-actually-be-a-serial-killer-3429730/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "teoría y pistas"
+    },
+    {
+     "url": "https://insider-gaming.com/who-is-mandy-gta-6-when-do-you-meet-serial-killer/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "quién es y cuándo aparece"
+    },
+    {
+     "url": "https://beebom.com/gta-6-mandy-serial-killer/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "teoría"
+    },
+    {
+     "url": "https://www.svg.com/2321803/mandy-gta-6-character-explained/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "personaje"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/characters/mandy/",
+     "tipo": "wiki (misma casa que Dexerto: cuenta una vez)",
+     "leido": "search-summary",
+     "apoya": "casa en los Cayos, Mariana County"
+    }
+   ],
+   "estado_fuentes": "RESEARCH_REQUIRED: ubicación exacta (solo 'los Cayos, Mariana County') y si la casa sigue accesible después del capítulo 1. Teoría = claim_status theory, 'fans dicen' en pantalla y voz.",
+   "formato": "Short 20-25 s; hook_type_es location-info (pin) con etiqueta 'TEORÍA DE FANS'; first_frame: mapa oficial con pin en los Cayos y 'LA CASA DE MANDY'",
+   "costo_produccion": "gratis; mapa + tarjetas (sin imágenes del personaje: no hay captura oficial verificada de Mandy en media/official)",
+   "potencial_web": "bajo: pin en /es/guias/mapa-gta-6/ (sin página de teoría)",
+   "titulo_borrador": "Dónde vive Mandy en GTA 6 (y la teoría de los fans)",
+   "titulos_alternativos": [
+    "La casa de Mandy en GTA 6: dónde está",
+    "Mandy en GTA 6: lo que dicen los fans"
+   ],
+   "riesgos": "Spoiler leve (misión secundaria del capítulo 1) y pistas truculentas (lo del fregadero): no describir restos humanos ni objetos en los primeros 7 s; nada de bikini/escena del fregadero; título sin spoiler.",
+   "proposal_draft": {
+    "audience": "ES: público de los virales de Mandy (12.6M vistas en un Short)",
+    "question": "¿Dónde vive Mandy en GTA 6?",
+    "search_phrase": "gta 6 donde vive mandy",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1 + Shorts en español de 0.5-12.6M vistas (competencia)."
+    },
+    "primary": "competitor",
+    "expected": "conjetura etiquetada: muy variable; posible por encima de la mediana ES"
+   }
+  },
+  {
+   "rank": 8,
+   "key": "es-isla-sos",
+   "cobertura": "NEW (topic-backlog ES 'ubicacion misteriosa' recurrente Nov 29-30, sin cubrir)",
+   "tema": "La isla del SOS (#sendbeer): dónde está el islote con el SOS y el teléfono, como misterio etiquetado",
+   "intencion_busqueda": "ubicación + misterio",
+   "frase_real": [
+    {
+     "frase": "gta 6 isla sos",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 sos island location",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us (escrito en inglés)"
+    },
+    {
+     "frase": "gta 6 ubicacion misteriosa",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us; topic-backlog ES recurrente"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20isla",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20sos",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20ubicacion",
+    "https://www.youtube.com/watch?v=YlEUHPKmQxs (OnlyGOD, 61 s, 1,903,907 vistas)",
+    "https://www.youtube.com/watch?v=Kmn0rSB-SzA (MISSAFLOW, 75 s, 1,716,731)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=YlEUHPKmQxs ('LA PAREJA DESAPARECIDA EN GTA VI?')",
+    "https://www.youtube.com/watch?v=Kmn0rSB-SzA ('¿Qué vio esta pareja en la isla del SOS?')"
+   ],
+   "que_falta": "Los virales no dicen dónde está la isla; las guías no se ponen de acuerdo en el lugar.",
+   "valor_original": "Ubicación con pin solo cuando 2 fuentes coincidan + qué está confirmado (el SOS, el teléfono) y qué es teoría.",
+   "fuentes": [
+    {
+     "url": "https://prodigygamers.com/?p=37892",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "islote frente a la costa de Marina County; SOS, #sendbeer, teléfono"
+    },
+    {
+     "url": "https://gameshorizon.com/?p=82355",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "islote en Leonida Bay (discrepa en el lugar)"
+    }
+   ],
+   "estado_fuentes": "RESEARCH_REQUIRED: solo 2 guías, discrepan en la ubicación; ningún medio grande. No producir hasta tener 2 fuentes que coincidan en el lugar.",
+   "formato": "Short 20-25 s; hook_type_es visual-reveal; first_frame: tarjeta 'SOS · #SENDBEER' sobre el mar (captura oficial de costa) con el pin",
+   "costo_produccion": "gratis; mapa + tarjetas",
+   "potencial_web": "medio: entrada nueva en /es/guias/secretos-gta-6/",
+   "titulo_borrador": "La isla del SOS en GTA 6: dónde está",
+   "titulos_alternativos": [
+    "GTA 6: el misterio de la isla del SOS",
+    "Isla SOS de GTA 6: ubicación y lo que se sabe"
+   ],
+   "riesgos": "El video del teléfono muestra un ataque a dos personas: no describirlo con detalle ni abrir con eso; etiqueta 'misterio / teoría'.",
+   "proposal_draft": {
+    "audience": "ES: fans de misterios y easter eggs",
+    "question": "¿Dónde está la isla del SOS en GTA 6?",
+    "search_phrase": "gta 6 isla sos",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1 'gta 6 isla sos'; 2 Shorts en español de 1.7-1.9M vistas (competencia)."
+    },
+    "primary": "competitor",
+    "expected": "conjetura etiquetada: variable"
+   }
+  },
+  {
+   "rank": 9,
+   "key": "es-jugar-con-amigos",
+   "cobertura": "PARTIAL: página /es/guias/gta-6-online-cuando-sale/ (Nov 24); Short EN 'GTA 6 Online NO tiene fecha' con short_es, no publicado en ES. topic-backlog ES 'jugar amigos' y 'jugar online' recurrentes 3 días, sin cubrir",
+   "tema": "¿Se puede jugar GTA 6 con amigos? Hoy es solo un jugador; GTA Online sigue en GTA 5",
+   "intencion_busqueda": "antes de comprar / sí o no",
+   "frase_real": [
+    {
+     "frase": "gta 6 se puede jugar con amigos",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx/es/us (recurrente desde 2026-11-29)"
+    },
+    {
+     "frase": "gta 6 se puede jugar de 2",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/us"
+    },
+    {
+     "frase": "gta 6 se puede jugar 2 personas",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=es"
+    },
+    {
+     "frase": "gta 6 se puede jugar online",
+     "fecha": "2026-12-01",
+     "motor": "YouTube + Google suggest hl=es"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=es&gl=mx&q=gta%206%20se%20puede",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20se%20puede",
+    "content/learn/topic-backlog.json: 'jugar amigos', 'jugar online' recurrentes 2026-11-29/30/12-01 (ES)"
+   ],
+   "competencia": [
+    "ningún Short en español sobre 'con amigos' en la muestra de la API (6 búsquedas, 158 videos en español)"
+   ],
+   "que_falta": "La pregunta exacta no tiene Short en español.",
+   "valor_original": "Respuesta en la primera imagen + qué SÍ puedes hacer hoy (GTA Online de GTA 5) sin prometer fechas.",
+   "fuentes": [
+    {
+     "url": "https://www.pcgamer.com/games/action/gta-6-is-a-singleplayer-experience-leaving-me-to-question-whats-going-on-with-gta-online/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "Rockstar lo describe como experiencia de un jugador"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-looks-unlikely-for-launch-as-rockstar-refers-to-the-game-as-a-single-player-experience/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "sin online al lanzamiento"
+    },
+    {
+     "url": "https://insider-gaming.com/does-gta-6-have-gta-online-or-multiplayer-at-launch/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "sin multijugador al lanzamiento"
+    },
+    {
+     "url": "https://beebom.com/gta-6-wont-launch-with-gta-online/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "'single-player'"
+    },
+    {
+     "url": "site/guides/gta-6-online-cuando-sale.json",
+     "tipo": "nuestra página (Nov 24)",
+     "leido": "direct (repo)",
+     "apoya": "lo confirmado sobre GTA 6 Online"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary), pero son fuentes de antes del 19 de nov: RESEARCH_REQUIRED una confirmación posterior al lanzamiento de que no se agregó modo en línea (y studio.patchwatch).",
+   "formato": "Short 15 s; hook_type_es myth-reality; first_frame: tarjeta 'CON AMIGOS: TODAVÍA NO · SOLO UN JUGADOR'",
+   "costo_produccion": "gratis; 2 tarjetas",
+   "potencial_web": "medio: enlazar /es/guias/gta-6-online-cuando-sale/ (+ FAQ '¿se puede jugar con amigos?')",
+   "titulo_borrador": "¿Se puede jugar GTA 6 con amigos?",
+   "titulos_alternativos": [
+    "GTA 6 con amigos: lo que tienes que saber",
+    "GTA 6 no tiene multijugador (todavía)"
+   ],
+   "riesgos": "Si Rockstar anuncia el online, actualizar o retirar. No citar la fecha 2027 (solo una predicción de Twitch).",
+   "proposal_draft": {
+    "audience": "ES: quien decide si comprar / jugar con su grupo",
+    "question": "¿Se puede jugar GTA 6 con amigos?",
+    "search_phrase": "gta 6 se puede jugar con amigos",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "YouTube suggest (hl=es) Nov 29-Dec 1, recurrente (topic-backlog)."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: mediana ES; tráfico de búsqueda constante"
+   }
+  },
+  {
+   "rank": 10,
+   "key": "es-carro-paul-walker",
+   "cobertura": "PARTIAL: en la web ES (/es/guias/secretos-gta-6/, pin paul-walkers-car) y como ítem de Shorts EN (tier list de autos especiales, '4 secretos'); sin Short dedicado en el canal ES",
+   "tema": "Dónde está el carro de Paul Walker (Maibatsu Penumbra FF, homenaje a Rápido y furioso): garaje de una villa en Vespucci Island",
+   "intencion_busqueda": "ubicación",
+   "frase_real": [
+    {
+     "frase": "gta 6 coche paul walker ubicacion",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 carro de paul walker",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 paul walker car location map",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es (escrito en inglés)"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20coche%20paul%20walker",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20paul%20walker",
+    "https://www.youtube.com/watch?v=LK4lPByj0Bk (Vandal, 25 s, 365,715 vistas)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=LK4lPByj0Bk (Vandal)",
+    "https://www.youtube.com/watch?v=rF2HHqay6jE (eliaas, 29 s, 242,556)",
+    "https://www.youtube.com/watch?v=z6Ny8ZF6QfM (Salvatretzzo, 32 s, 149,205)"
+   ],
+   "que_falta": "Los Shorts en español muestran gameplay pero no el punto en el mapa oficial ni cuándo se puede registrar.",
+   "valor_original": "Pin en el mapa oficial + 'se registra desde el capítulo 2' (enlaza con el Short del 4 de dic de quedarte un carro).",
+   "fuentes": [
+    {
+     "url": "https://www.jalopnik.com/2322396/gta-6-grand-theft-auto-paul-walker-fast-and-furious-toyota-supra-turbo-tribute/",
+     "tipo": "medio (mismo grupo que BGR: cuentan una vez)",
+     "leido": "search-summary",
+     "apoya": "villa en Vespucci Island"
+    },
+    {
+     "url": "https://www.bgr.com/2322463/gta-6-hidden-fast-and-furious-paul-walker-car/",
+     "tipo": "medio (mismo grupo que Jalopnik)",
+     "leido": "search-summary",
+     "apoya": "homenaje oculto"
+    },
+    {
+     "url": "https://insider-gaming.com/paul-walker-gta-6-easter-egg/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "easter egg y ubicación"
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-paul-walker-car-location-how-to-get/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "cómo conseguirlo"
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-fast-furious-1995-mitsubishi-eclipse",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "Eclipse del 95 / ubicación"
+    }
+   ],
+   "estado_fuentes": "corroborado (search-summary; re-verificado Nov 25 en el episodio EN y pin de site/map-pins.json). Re-check antes del gate (2 días).",
+   "formato": "Short 15-20 s; hook_type_es location-info; first_frame: mapa oficial con zoom al pin de Vespucci Island y 'CARRO DE PAUL WALKER: AQUÍ'",
+   "costo_produccion": "gratis y rápido: el pin ya existe",
+   "potencial_web": "bajo (ya cubierto en /es/guias/secretos-gta-6/); el Short enlaza ahí",
+   "titulo_borrador": "Dónde está el carro de Paul Walker en GTA 6",
+   "titulos_alternativos": [
+    "El carro de Paul Walker en GTA 6: ubicación",
+    "GTA 6: el homenaje a Rápido y furioso está aquí"
+   ],
+   "riesgos": "Competencia alta y vieja (Nov 20-23): el valor es de búsqueda a largo plazo, no de feed. No decir 'Mitsubishi' en pantalla como si fuera el nombre del juego.",
+   "proposal_draft": {
+    "audience": "ES: fans de autos y de Rápido y furioso",
+    "question": "¿Dónde está el carro de Paul Walker en GTA 6?",
+    "search_phrase": "gta 6 coche paul walker ubicacion",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1 + 3 Shorts en español de 149K-366K vistas (competencia)."
+    },
+    "primary": "search-demand",
+    "expected": "conjetura etiquetada: mediana ES"
+   }
+  },
+  {
+   "rank": 11,
+   "key": "es-ponerse-fuerte-gimnasio",
+   "cobertura": "NEW en ES (opportunities-en.json del mismo día tiene 'gym locations': compartir hechos, no guion)",
+   "tema": "Cómo ponerte fuerte (o engordar) en GTA 6: el gimnasio de la casa de Jason, membresía compartida, fuerza = más vida",
+   "intencion_busqueda": "cómo hacerlo + ubicación",
+   "frase_real": [
+    {
+     "frase": "gta 6 donde estan los gimnasios",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx (expansión 'gta 6 donde e')"
+    },
+    {
+     "frase": "gta 6 gimnasio ubicacion / gta 6 gimnasios ubicacion",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx / es,us"
+    },
+    {
+     "frase": "gta 6 gimnasio port gellhorn",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 engordar",
+     "fecha": "2026-12-01",
+     "motor": "YouTube + Google suggest hl=es"
+    },
+    {
+     "frase": "gta 6 sistema de peso",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx/es/us"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20gimnasio",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20donde%20e",
+    "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=es&gl=mx&q=gta%206%20peso",
+    "https://www.youtube.com/watch?v=72IEtK4FrUw (FAZZGTA, 36 s, 5,239,907 vistas)"
+   ],
+   "competencia": [
+    "https://www.youtube.com/watch?v=72IEtK4FrUw (FAZZGTA 'Como Hacer a JASON MÁS FUERTE... (ENTRENAMIENTO SECRETO)')",
+    "https://www.youtube.com/watch?v=kaMDZYFGezU (GTA en Leonida 'Cómo ENGORDAR o ponerte fuerte', 40 s, 98,003)"
+   ],
+   "que_falta": "Los virales no dicen qué te da la fuerza ni dónde entrenar.",
+   "valor_original": "Qué sube cada cosa (fuerza -> vida, cardio -> resistencia) + dónde entrenar gratis al inicio.",
+   "fuentes": [
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "gimnasio en la terraza de la casa de Jason (Key Lento); membresía compartida; terminar la rutina"
+    },
+    {
+     "url": "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "tipo": "medio (cita de Rockstar, pre-lanzamiento)",
+     "leido": "search-summary",
+     "apoya": "comida y ejercicio cambian el cuerpo"
+    },
+    {
+     "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/",
+     "tipo": "medio",
+     "leido": "search-summary",
+     "apoya": "fuerza, cardio, Focus"
+    },
+    {
+     "url": "https://allthings.how/gta-6-gym-system-how-working-out-changes-jason-and-lucia/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "sistema de gimnasio"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-stamina-guide-how-to-work-out-and-increase-cardio/",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "cardio"
+    }
+   ],
+   "estado_fuentes": "mecánica corroborada (search-summary). Lista de gimnasios: RESEARCH_REQUIRED (GTABase muestra 1 en su mapa; Port Gellhorn sin fuente). Fuerza -> vida máxima: 1 medio + guías.",
+   "formato": "Short 20-25 s; hook_type_es immediate-answer; first_frame: tarjeta 'FUERZA = MÁS VIDA · ENTRENA EN CASA DE JASON'",
+   "costo_produccion": "gratis; tarjetas + captura oficial (gimnasio/playa, sin poses reveladoras)",
+   "potencial_web": "medio: sección en /es/guias/consejos-gta-6-principiantes/ o página nueva con el mapa de gimnasios cuando haya 2 fuentes",
+   "titulo_borrador": "Cómo ponerte fuerte en GTA 6: gimnasio y peso",
+   "titulos_alternativos": [
+    "Dónde están los gimnasios en GTA 6",
+    "Cómo engordar o ponerte fuerte en GTA 6"
+   ],
+   "riesgos": "El gimnasio de la casa de Jason puede desaparecer después del capítulo 1 (ver oportunidad 3): verificar antes de decirlo.",
+   "proposal_draft": {
+    "audience": "ES: público del viral de FAZZGTA (5.2M)",
+    "question": "¿Cómo pongo a Jason más fuerte en GTA 6?",
+    "search_phrase": "gta 6 donde estan los gimnasios",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google + YouTube suggest (hl=es) Dec 1: 'gta 6 donde estan los gimnasios', 'gta 6 gimnasio port gellhorn', 'gta 6 engordar'."
+    },
+    "primary": "connected-tutorial",
+    "expected": "conjetura etiquetada: mediana ES o algo más"
+   }
+  },
+  {
+   "rank": 12,
+   "key": "es-efigies-kirk",
+   "cobertura": "NEW (sigue al Short del Pie Grande, gta6-skunk-ape-where, ES Dec 12)",
+   "tema": "Dónde están las 3 efigies talladas (misión 'Search for Tree Effigies' de Kirk, pantanos de Pelican Valley)",
+   "intencion_busqueda": "ubicación (coleccionable de misión secundaria)",
+   "frase_real": [
+    {
+     "frase": "gta 6 efigies ubicacion",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 ubicacion de las efigies",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/us"
+    },
+    {
+     "frase": "gta 6 efigies en arboles / gta 6 efigies talladas",
+     "fecha": "2026-12-01",
+     "motor": "Google suggest hl=es gl=mx/es/us"
+    },
+    {
+     "frase": "gta 6 efigies",
+     "fecha": "2026-12-01",
+     "motor": "YouTube suggest hl=es gl=mx/es"
+    }
+   ],
+   "evidencia_demanda": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20efigies",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=mx&q=gta%206%20ubicacion",
+    "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=es&gl=mx&q=gta%206%20efigies"
+   ],
+   "competencia": [
+    "ningún video en español sobre efigies en la muestra de la API"
+   ],
+   "que_falta": "No hay respuesta corta en español; dos de las tres son difíciles de ver según las guías.",
+   "valor_original": "Las 3 en el mapa en una imagen + el orden de las misiones de Kirk (Pie Grande -> efigies -> Mr. Mangrove).",
+   "fuentes": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "misión de Kirk, 3 efigies, pantanos de Pelican Valley, después de la del Pie Grande"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=372182",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "3 efigies en cualquier orden; se completa al ver la tercera"
+    },
+    {
+     "url": "https://gameshorizon.com/?p=82335",
+     "tipo": "guía",
+     "leido": "search-summary",
+     "apoya": "primera al norte, cerca de Gullet Marsh"
+    }
+   ],
+   "estado_fuentes": "RESEARCH_REQUIRED: la misión está corroborada (3 guías, search-summary); las posiciones exactas no salieron en los resúmenes y www.gtabase.com no es accesible desde esta sesión (WebFetch: host no permitido).",
+   "formato": "Short 20 s; hook_type_es location-info; first_frame: mapa oficial con zoom a los pantanos y 3 pines numerados",
+   "costo_produccion": "gratis; 3 pines (solo los que 2+ guías ubiquen igual)",
+   "potencial_web": "bajo-medio: entrada en /es/guias/secretos-gta-6/ junto al Pie Grande",
+   "titulo_borrador": "Dónde están las efigies de GTA 6 (misión de Kirk)",
+   "titulos_alternativos": [
+    "Las 3 efigies de GTA 6: ubicación",
+    "GTA 6: efigies talladas en los árboles, dónde están"
+   ],
+   "riesgos": "Publicar después del Short del Pie Grande (Dec 12) para no adelantar la cadena de misiones.",
+   "proposal_draft": {
+    "audience": "ES: quien sigue las misiones de Kirk",
+    "question": "¿Dónde están las efigies en GTA 6?",
+    "search_phrase": "gta 6 efigies ubicacion",
+    "demand": {
+     "type": "observed: YouTube autocomplete",
+     "detail": "Google suggest (hl=es) Dec 1: 8 variantes ('efigies ubicacion', 'en arboles', 'talladas')."
+    },
+    "primary": "connected-tutorial",
+    "expected": "conjetura etiquetada: bajo en feed, búsqueda estable"
+   }
+  }
+ ],
+ "covered": [
+  {
+   "tema": "dinero / dinero infinito / rápido",
+   "frases": [
+    "gta 6 dinero infinito",
+    "gta 6 como ganar dinero"
+   ],
+   "donde": "/es/guias/como-ganar-dinero-gta-6/, Short 'Cómo hacer DINERO en GTA 6, de peor a mejor'"
+  },
+  {
+   "tema": "trucos",
+   "frases": [
+    "gta 6 trucos ps5",
+    "gta 6 truco dinero infinito"
+   ],
+   "donde": "/es/guias/trucos-gta-6/ + 3 Shorts de trucos"
+  },
+  {
+   "tema": "PS4 / Xbox One / dónde se puede jugar / APK",
+   "frases": [
+    "gta 6 se puede jugar en play 4",
+    "gta 6 donde se podra jugar"
+   ],
+   "donde": "/es/guias/donde-se-puede-jugar-gta-6/ + proposal gta6-ps4-xbox-one-es"
+  },
+  {
+   "tema": "comprar casas / garajes / cuántos coches puedo tener",
+   "frases": [
+    "gta 6 cuantos coches puedo tener"
+   ],
+   "donde": "gta6-comprar-casas-es (Dec 3) + /es/guias/comprar-casas-gta-6/"
+  },
+  {
+   "tema": "registrar / guardar / vender carros robados, localizador",
+   "frases": [
+    "gta 6 como hacer que un coche sea tuyo",
+    "gta 6 como quitar localizador avanzado"
+   ],
+   "donde": "gta6-keep-stolen-car (Dec 4), gta6-sell-cars-where (Dec 15), /es/guias/carros-robados-gta-6/ (vocabulario: ver mejoras)"
+  },
+  {
+   "tema": "comprar carros",
+   "frases": [
+    "gta 6 como comprar coches",
+    "gta 6 como comprar carros"
+   ],
+   "donde": "gta6-car-dealership (Dec 7)"
+  },
+  {
+   "tema": "máscaras / ropa / zapatos / tatuajes / barbería",
+   "frases": [
+    "gta 6 donde comprar mascaras",
+    "gta 6 mejores tiendas de ropa"
+   ],
+   "donde": "Shorts publicados/booked + páginas ES"
+  },
+  {
+   "tema": "mapa oficial / interactivo / tamaño / dónde está ambientado",
+   "frases": [
+    "gta 6 mapa interactivo",
+    "gta 6 donde esta ambientado",
+    "gta 6 que tan grande es el mapa"
+   ],
+   "donde": "/es/guias/mapa-gta-6/, gta6-mapa-oficial-es (Dec 2), gta6-map-size-scale (Dec 10), 'Lugares reales de Miami' (publicado)"
+  },
+  {
+   "tema": "perfil criminal",
+   "frases": [
+    "gta 6 como bajar el perfil criminal"
+   ],
+   "donde": "/es/guias/perfil-criminal-gta-6/"
+  },
+  {
+   "tema": "pasar el tiempo, cambiar de personaje, pescar, cazar, modo foto, viaje rápido",
+   "frases": [
+    "gta 6 como hacer que pase el tiempo",
+    "gta 6 como cambiar de personaje",
+    "gta 6 como pescar"
+   ],
+   "donde": "booked Dec 14-17 + gta6-hunting-where (Dec 13)"
+  },
+  {
+   "tema": "cajeros, clonador de llaves, depósito/incautado",
+   "frases": [
+    "gta 6 como robar cajeros",
+    "gta 6 como conseguir el clonador de llaves",
+    "gta 6 como recuperar coche incautado"
+   ],
+   "donde": "/es/guias/robar-cajeros-gta-6/, /es/guias/como-hacer-gta-6/"
+  },
+  {
+   "tema": "OVNI, cangrejo, portal Vice City, Pie Grande, caimanes, pantera, zorro",
+   "frases": [
+    "gta 6 easter egg alien",
+    "gta 6 easter egg cangrejo"
+   ],
+   "donde": "booked Dec 5-13"
+  },
+  {
+   "tema": "cuánto dura / capítulos",
+   "frases": [
+    "gta 6 cuantos capitulos tiene"
+   ],
+   "donde": "/es/guias/cuanto-dura-gta-6/"
+  },
+  {
+   "tema": "precio por país, físico sin disco, cuánto pesa",
+   "frases": [
+    "gta 6 cuanto cuesta",
+    "gta 6 cuanto pesa"
+   ],
+   "donde": "/es/guias/precio-gta-6/, xbox-almacenamiento, Shorts publicados"
+  }
+ ],
+ "improve_booked": [
+  {
+   "slug": "gta6-keep-stolen-car",
+   "es_slot": "2026-12-04 12:30 PM",
+   "hallazgo": "Los jugadores escriben 'localizador', no 'rastreador': 'gta 6 como quitar localizador', 'gta 6 como quitar localizador avanzado', 'gta 6 carros sin localizador', 'gta 6 coches con localizador' (Google hl=es mx/es/us, Dec 1). El Short y /es/guias/carros-robados-gta-6/ dicen 'rastreador'.",
+   "accion": "slot del experimento (título natural ya aplicado: 'Cómo quedarte un carro robado en GTA 6'); cambiar solo texto en pantalla/descripción/tags a 'localizador' (y la página); re-evaluar en el gate (la huella cambia)"
+  },
+  {
+   "slug": "gta6-car-dealership",
+   "es_slot": "2026-12-07 7:00 PM",
+   "hallazgo": "'gta 6 como comprar coches' es la 4.a sugerencia de YouTube MX para 'gta 6 como'; Google MX: 'gta 6 como comprar carros', 'gta 6 donde comprar carros'. Título actual: 'GTA 6: NO hay concesionario, haz esto 🚗'.",
+   "accion": "Dec 7 no es slot del experimento es-title-natural (termina Dec 6): cualquier estilo vale; la frase buscada sugiere 'Cómo comprar carros en GTA 6' y decirlo en la primera línea"
+  },
+  {
+   "slug": "gta6-barber-shop-where",
+   "es_slot": "2026-12-07 12:30 PM",
+   "hallazgo": "es-search-phrases.json (Nov): 'gta 6 peluqueria' tiene sugerencia; 'gta 6 barberia' no.",
+   "accion": "agregar 'peluquería' a descripción/tags (título puede quedar)"
+  },
+  {
+   "slug": "gta6-sell-jewelry-where",
+   "es_slot": "2026-12-03 7:00 PM",
+   "hallazgo": "Google MX: 'gta 6 donde llevar billetes marcados', 'gta 6 donde vender billetes marcados'. KeenGamer dice que Yasmani (Little Cuba) paga mejor por billetes marcados (1 guía).",
+   "accion": "solo si una 2.a fuente lo confirma: una línea en la descripción; si no, nada (fuera del gate de 2 días)"
+  },
+  {
+   "slug": "gta6-sin-doblaje-es",
+   "es_slot": "2026-12-15 7:00 PM",
+   "hallazgo": "Frases: 'gta 6 subtitulos español', 'gta 6 tendrá subtitulos en español', 'gta 6 como poner subtitulos en español', 'gta 6 como poner en español', 'gta 6 se puede poner en español latino', 'gta 6 idioma español'.",
+   "accion": "más adelante (fuera de 3-6 días): título natural con 'en español' + paso de cómo activarlos"
+  },
+  {
+   "slug": "gta6-fishing-pays",
+   "es_slot": "2026-12-16 12:30 PM",
+   "hallazgo": "'gta 6 como pescar' es la 1.a-2.a sugerencia de YouTube ES/MX para 'gta 6 como'.",
+   "accion": "más adelante: título 'Cómo pescar en GTA 6 (y si da dinero)'"
+  }
+ ],
+ "watchlist_research": [
+  {
+   "tema": "Cómo voltear el carro",
+   "frases": [
+    "gta 6 como voltear un carro",
+    "gta 6 como dar la vuelta al coche",
+    "gta 6 voltear carro"
+   ],
+   "nota": "Kotaku (post-lanzamiento) dice clic al stick izquierdo junto al auto; PCGames (pre-lanzamiento) dice lo contrario. Falta 2.a fuente. Competencia: https://www.youtube.com/watch?v=s6fo5fQuACo (Skynex, 42 s, 325,847)"
+  },
+  {
+   "tema": "Armas legendarias",
+   "frases": [
+    "gta 6 armas legendarias",
+    "gta 6 armas legendarias mapa",
+    "gta 6 armas legendarias capitulo 1"
+   ],
+   "nota": "guías escasas y contradictorias; imágenes de armas no permitidas en tarjetas. Competencia https://www.youtube.com/watch?v=-VWOaSWdRVw"
+  },
+  {
+   "tema": "Compartir el juego en PS5 / jugar sin internet",
+   "frases": [
+    "gta 6 se puede compartir en ps5",
+    "gta 6 se puede jugar sin internet"
+   ],
+   "nota": "recurrente en topic-backlog; política de plataforma (PlayStation/Xbox): leer soporte oficial directo"
+  },
+  {
+   "tema": "Capítulo 2: personas desaparecidas",
+   "frases": [
+    "gta 6 capitulo 2 personas desaparecidas"
+   ],
+   "nota": "posible relación con la teoría de Mandy / 'Missing Tourists'; riesgo de spoiler"
+  }
+ ],
+ "excluded": [
+  {
+   "tema": "El Tacón, Jack of Hearts, 'puticlub', 'lugares nudistas'",
+   "por_que": "clubes de striptease / contenido sexual (owner.md lista de exclusión); El Tacón es el Short más visto en español (29M) y es comedia de club"
+  },
+  {
+   "tema": "finales, Arnold, Yago, Nicole, 'final bueno'",
+   "por_que": "spoilers de historia"
+  },
+  {
+   "tema": "dónde vender droga / narcóticos",
+   "por_que": "temas de drogas filtrados (topicscan)"
+  },
+  {
+   "tema": "filtraciones, 'gratis', APK, piratear",
+   "por_que": "leaks / piratería"
+  },
+  {
+   "tema": "'¿Lucía es dominicana?'",
+   "por_que": "ninguna fuente lo dice (Vandal: herencia hispana; nacionalidad no confirmada): no se produce"
+  },
+  {
+   "tema": "dinero real, recaudado, invertido; comprar a meses sin intereses",
+   "por_que": "mundo real / comercial; licencia con Take-Two pendiente: nada de uso comercial nuevo"
+  }
+ ]
+}
