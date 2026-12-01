@@ -1,0 +1,346 @@
+// Browser checks of the Dec 7 map release (VR_MAP_V2=1 staging build; docs/DEC7-RELEASE.md), phone-sized.
+//
+//   node tools/map_v2_check.js --base http://127.0.0.1:8801 [--old http://127.0.0.1:8802] --out DIR [--shots DIR]
+//
+// --base serves a VR_MAP_V2=1 build, --old (optional) a build of today's site: a backup exported there must import into
+// the v2 site. Every check runs in a fresh context (empty storage; synthetic progress only) with the "don't count me"
+// switch set and the analytics beacon + /e/ counters blocked, so test runs never count as visits or feature use.
+// Writes DIR/result.json ({ok, checks: [{name, ok, error, data}]}); screenshots of the EN + ES popups go to --shots.
+// Used by tests/test_map_v2_browser.py; exit 1 on any failed check.
+const { chromium, devices } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+
+const args = process.argv.slice(2);
+const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
+const BASE = (opt('--base', '') || '').replace(/\/$/, '');
+const OLD = (opt('--old', '') || '').replace(/\/$/, '');
+const OUT = opt('--out', 'map-v2-out');
+const SHOTS = opt('--shots', OUT);
+const MAP = { en: '/guides/gta-6-map-leonida-places/', es: '/es/guias/mapa-gta-6/' };
+const PROGRESS = { en: '/progress/', es: '/es/progreso/' };
+const PHONE = (() => { const d = Object.assign({}, devices['iPhone 13']); delete d.defaultBrowserType; return d; })();
+const BLOCKED = /cloudflareinsights|\/e\/[a-z-]+\//;
+
+fs.mkdirSync(OUT, { recursive: true });
+fs.mkdirSync(SHOTS, { recursive: true });
+const checks = [];
+const consoleErrors = [];
+
+async function context(browser, extra = {}) {
+  const ctx = await browser.newContext(Object.assign({}, PHONE, extra.ctx || {}));
+  await ctx.addInitScript(() => { try { localStorage.setItem('vr-no-count', '1'); } catch (e) { /* storage blocked */ } });
+  if (extra.noClipboard) {
+    await ctx.addInitScript(() => { try { Object.defineProperty(navigator, 'clipboard', { value: undefined, configurable: true }); } catch (e) {} });
+  }
+  await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own test runs (Nov 30 privacy rule)
+  return ctx;
+}
+
+function watch(page, name) {
+  page.on('pageerror', e => consoleErrors.push(`${name}: ${String(e).slice(0, 300)}`));
+  page.on('console', m => {
+    if (m.type() === 'error' && !BLOCKED.test(m.text()) && !/ERR_FAILED|ERR_BLOCKED/.test(m.text())) consoleErrors.push(`${name}: ${m.text().slice(0, 300)}`);
+  });
+  page.on('response', r => { if (r.status() >= 400 && !BLOCKED.test(r.url())) consoleErrors.push(`${name}: HTTP ${r.status()} ${r.url()}`); });
+}
+
+async function run(name, browser, extra, fn) {
+  const ctx = await context(browser, extra);
+  const page = await ctx.newPage();
+  watch(page, name);
+  try {
+    const data = await fn(page, ctx);
+    checks.push({ name, ok: true, data: data || {} });
+  } catch (e) {
+    const shot = path.join(OUT, name.replace(/[^a-z0-9-]+/gi, '_') + '-fail.png');
+    try { await page.screenshot({ path: shot }); } catch (x) { /* page gone */ }
+    checks.push({ name, ok: false, error: String(e.message || e).slice(0, 500) });
+  }
+  await ctx.close();
+}
+
+async function openPin(page, url, id) {
+  await page.goto('about:blank');   // a fresh load: the map reads #pin-id once, when it starts
+  await page.goto(url + '#' + id, { waitUntil: 'load' });
+  await page.waitForSelector('#vrmap .leaflet-marker-icon');
+  await page.waitForSelector('.leaflet-popup-content .vrst', { timeout: 8000 });
+  await page.waitForTimeout(400);  // fly-to animation settles
+  return page.evaluate(() => {
+    const c = document.querySelector('.leaflet-popup-content');
+    const st = c.querySelector('.vrst');
+    return { status: st.getAttribute('data-status'), label: st.textContent.replace(/^\S+\s/, '').trim(),
+             title: c.querySelector('b').textContent, copy: !!c.querySelector('[data-copy]'), hash: location.hash };
+  });
+}
+
+async function boxes(page, sel) {
+  return page.$$eval(sel, els => els.filter(e => e.offsetParent !== null || getComputedStyle(e).position === 'fixed')
+    .map(e => { const r = e.getBoundingClientRect(); return { w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 }; })
+    .filter(r => r.w > 0 && r.h > 0));
+}
+
+(async () => {
+  if (!BASE) { console.error('--base is required'); process.exit(2); }
+  const browser = await chromium.launch();
+
+  for (const [lang, id] of [['en', 'capri-classic'], ['es', 'black-panther-legendary-animal']]) {
+    await run(`popup-${lang}`, browser, {}, async page => {
+      const info = await openPin(page, BASE + MAP[lang], id);
+      if (!info.copy) throw new Error('no Copy link button in the popup');
+      await page.screenshot({ path: path.join(SHOTS, `map-${lang}-iphone.png`) });
+      return Object.assign({ id }, info);
+    });
+  }
+
+  await run('search-es-accents-typo', browser, {}, async page => {
+    await page.goto(BASE + MAP.es, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.click('.vrlegend .vrtoggle');
+    const all = await page.locator('#vrmap .leaflet-marker-icon').count();
+    const out = { all };
+    for (const q of ['peluqueria', 'PELUQEURIA', 'peluqeria']) {
+      await page.fill('.vrsearch', '');
+      await page.fill('.vrsearch', q);
+      await page.waitForTimeout(150);
+      out[q] = await page.$$eval('#vrmap .leaflet-marker-icon', els => els.map(e => e.getAttribute('title')));
+      if (!out[q].some(t => /Barnacle Beauties/.test(t))) throw new Error(`"${q}" did not find Barnacle Beauties: ${out[q].join(', ')}`);
+      if (out[q].length >= all) throw new Error(`"${q}" did not filter (${out[q].length}/${all})`);
+      if (!(await page.locator('.vrlegend').evaluate(e => e.classList.contains('open')))) await page.click('.vrlegend .vrtoggle');
+    }
+    await page.fill('.vrsearch', 'gta 6');
+    await page.waitForTimeout(150);
+    out.fillerOnly = await page.locator('#vrmap .leaflet-marker-icon').count();
+    if (out.fillerOnly !== all) throw new Error('filler words alone should not filter the map');
+    return out;
+  });
+
+  await run('search-en-typo', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.click('.vrlegend .vrtoggle');
+    await page.fill('.vrsearch', 'tatoo');   // one letter missing
+    await page.waitForTimeout(150);
+    const titles = await page.$$eval('#vrmap .leaflet-marker-icon', els => els.map(e => e.getAttribute('title')));
+    if (!titles.some(t => /Inked Mermaid/.test(t))) throw new Error('"tatoo" did not find The Inked Mermaid: ' + titles.join(', '));
+    return { titles };
+  });
+
+  await run('fullscreen', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .vrfs');
+    const vp = page.viewportSize();
+    await page.click('#vrmap .vrfs');
+    await page.waitForTimeout(500);
+    const on = await page.evaluate(() => {
+      const el = document.getElementById('vrmap'), r = el.getBoundingClientRect();
+      return { native: document.fullscreenElement === el, css: el.classList.contains('vrfull'), w: r.width, h: r.height,
+               top: r.top, pressed: document.querySelector('#vrmap .vrfs').getAttribute('aria-pressed') };
+    });
+    if (!(on.native || on.css)) throw new Error('full screen did not turn on');
+    if (on.w < vp.width * 0.95 || on.h < vp.height * 0.95) throw new Error(`map not full screen: ${on.w}x${on.h} in ${vp.width}x${vp.height}`);
+    await page.click('#vrmap .vrfs');
+    await page.waitForTimeout(500);
+    const off = await page.evaluate(() => {
+      const el = document.getElementById('vrmap'), r = el.getBoundingClientRect();
+      return { native: !!document.fullscreenElement, css: el.classList.contains('vrfull'), h: r.height,
+               scroll: document.body.classList.contains('vrnoscroll') };
+    });
+    if (off.native || off.css || off.scroll) throw new Error('full screen did not turn off: ' + JSON.stringify(off));
+    // CSS fallback (no Fullscreen API, like iPhone Safari)
+    await page.evaluate(() => { const el = document.getElementById('vrmap'); el.requestFullscreen = undefined; el.webkitRequestFullscreen = undefined; });
+    await page.click('#vrmap .vrfs');
+    await page.waitForTimeout(300);
+    const fb = await page.evaluate(() => { const el = document.getElementById('vrmap'), r = el.getBoundingClientRect();
+      return { css: el.classList.contains('vrfull'), native: !!document.fullscreenElement, w: r.width, h: r.height }; });
+    if (!fb.css || fb.native || fb.w < vp.width * 0.95 || fb.h < vp.height * 0.95) throw new Error('CSS fallback failed: ' + JSON.stringify(fb));
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(200);
+    const esc = await page.evaluate(() => document.getElementById('vrmap').classList.contains('vrfull'));
+    if (esc) throw new Error('Escape did not leave the CSS full screen');
+    return { on, off, fallback: fb };
+  });
+
+  await run('tap-targets', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.waitForTimeout(300);
+    const zoomedOut = await page.evaluate(() => document.getElementById('vrmap').classList.contains('vrsmall'));
+    const icons = await boxes(page, '#vrmap .leaflet-marker-icon');
+    const dots = await boxes(page, '#vrmap .leaflet-marker-icon b');
+    const controls = await boxes(page, '#vrmap .vrfs, #vrmap .leaflet-control-zoom a, #vrmap .vrtoggle');
+    // reported, not failed: zoomed out, pins whose centre another pin covers (no clustering yet: zoom in to separate them)
+    await page.locator('#vrmap').scrollIntoViewIfNeeded();
+    const coveredMarkers = await page.evaluate(() => {
+      const m = document.getElementById('vrmap').getBoundingClientRect();
+      return [].slice.call(document.querySelectorAll('#vrmap .leaflet-marker-icon')).filter(e => {
+        const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+        if (x < m.left || x > m.right || y < m.top || y > m.bottom) return false;
+        const h = document.elementFromPoint(x, y);
+        return h && !(h === e || e.contains(h)) && !!h.closest('.leaflet-marker-icon');
+      }).length;
+    });
+    await page.evaluate(() => { location.hash = ''; });
+    await openPin(page, BASE + MAP.en, 'giant-crab');
+    const popup = await boxes(page, '.leaflet-popup-content button');
+    const min = l => l.reduce((m, b) => Math.min(m, b.w, b.h), Infinity);   // smaller side of the smallest target
+    // hit test (lesson L-walkthrough-blind-qa): what a finger at the centre of each control hits must be that control
+    const covered = await page.evaluate(() => [].slice.call(document.querySelectorAll(
+      '#vrmap .vrfs, #vrmap .leaflet-control-zoom a, #vrmap .vrtoggle, .leaflet-popup-content button')).filter(e => {
+        const r = e.getBoundingClientRect(), h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+        return !(h && (h === e || e.contains(h)));
+      }).map(e => e.className || e.tagName));
+    const r = { zoomedOut, markers: icons.length, minMarker: min(icons), minDot: min(dots), minControl: min(controls),
+                minPopupButton: min(popup), coveredControls: covered, coveredMarkersZoomedOut: coveredMarkers };
+    if (!zoomedOut) throw new Error('expected the zoomed-out (clustered) view on a phone');
+    for (const k of ['minMarker', 'minDot', 'minControl', 'minPopupButton']) if (!(r[k] >= 24)) throw new Error(`${k} = ${r[k]} px < 24`);
+    if (covered.length) throw new Error('covered controls: ' + covered.join(', '));
+    return r;
+  });
+
+  // zoomed out on a phone many pins overlap: a tap there must zoom in (no popup for whichever pin is on top), and
+  // after at most a few taps the covered pin itself is what a finger hits, and its popup opens
+  await run('crowded-pin-tap', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.locator('#vrmap').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(300);
+    const where = title => page.evaluate(t => {
+      const e = [].slice.call(document.querySelectorAll('#vrmap .leaflet-marker-icon')).filter(x => x.getAttribute('title') === t)[0];
+      if (!e) return null;
+      const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, h = document.elementFromPoint(x, y);
+      return { x, y, hit: !!h && (h === e || e.contains(h)) };
+    }, title);
+    const covered = await page.evaluate(() => {
+      const m = document.getElementById('vrmap').getBoundingClientRect();
+      const e = [].slice.call(document.querySelectorAll('#vrmap .leaflet-marker-icon')).filter(x => {
+        const r = x.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        if (cx < m.left + 40 || cx > m.right - 40 || cy < m.top + 80 || cy > m.bottom - 30) return false;
+        const h = document.elementFromPoint(cx, cy);
+        return h && !(h === x || x.contains(h)) && h.closest('.leaflet-marker-icon');
+      })[0];
+      return e ? e.getAttribute('title') : null;
+    });
+    if (!covered) return { note: 'no overlapping pins in the zoomed-out view' };
+    const taps = [];
+    for (let i = 0; i < 4; i++) {
+      const w = await where(covered);
+      if (!w) throw new Error('pin vanished: ' + covered);
+      await page.mouse.click(w.x, w.y);
+      await page.waitForTimeout(700);
+      const popup = await page.evaluate(() => { const b = document.querySelector('.leaflet-popup-content b'); return b ? b.textContent : null; });
+      taps.push({ hitTarget: w.hit, popup });
+      if (popup) break;
+      await page.locator('#vrmap').scrollIntoViewIfNeeded();
+    }
+    const last = taps[taps.length - 1];
+    if (taps[0].popup) throw new Error('the first tap on overlapping pins opened a popup (' + taps[0].popup + ') instead of zooming in');
+    if (!last.popup || last.popup.indexOf(covered.replace(/ \(approximate area\)$/, '')) < 0) throw new Error(`covered pin "${covered}" never opened: ` + JSON.stringify(taps));
+    return { covered, taps };
+  });
+
+  await run('copy-link', browser, { ctx: { permissions: ['clipboard-read', 'clipboard-write'] } }, async page => {
+    await openPin(page, BASE + MAP.en, 'ufo-abduction');
+    await page.click('.leaflet-popup-content [data-copy]');
+    await page.waitForTimeout(300);
+    const r = await page.evaluate(async () => ({ clip: await navigator.clipboard.readText(),
+      btn: document.querySelector('.leaflet-popup-content [data-copy]').textContent }));
+    if (!/\/guides\/gta-6-map-leonida-places\/#ufo-abduction$/.test(r.clip)) throw new Error('clipboard has ' + r.clip);
+    if (!/✓/.test(r.btn)) throw new Error('button says ' + r.btn);
+    return r;
+  });
+
+  await run('copy-link-fallback', browser, { noClipboard: true }, async page => {
+    await openPin(page, BASE + MAP.es, 'ufo-abduction');
+    await page.click('.leaflet-popup-content [data-copy]');
+    await page.waitForTimeout(300);
+    const v = await page.evaluate(() => { const b = document.querySelector('.leaflet-popup-content .vrcopybox'); return b ? b.value : null; });
+    if (!v || !/\/es\/guias\/mapa-gta-6\/#ufo-abduction$/.test(v)) throw new Error('no text fallback with the link: ' + v);
+    return { value: v };
+  });
+
+  // No published pin is APPROXIMATE today (the 8 approximate locations are candidates, not pins), so the dashed ring
+  // is checked on a SYNTHETIC copy of the page where one pin carries the flag the build sets ("ap": 1).
+  await run('approximate-pin-ring', browser, {}, async (page, ctx) => {
+    await ctx.route(BASE + MAP.en, async r => {
+      const res = await r.fetch();
+      const body = (await res.text()).replace('"id": "giant-crab",', '"id": "giant-crab", "ap": 1,');
+      await r.fulfill({ response: res, body });
+    });
+    await page.goto(BASE + MAP.en + '#giant-crab', { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon.vrapprox');
+    await page.waitForSelector('.leaflet-popup-content .vrst');
+    await page.waitForTimeout(500);
+    const r = await page.evaluate(() => {
+      const m = document.querySelector('#vrmap .leaflet-marker-icon.vrapprox');
+      return { n: document.querySelectorAll('#vrmap .vrapprox').length, title: m.getAttribute('title'),
+               ring: getComputedStyle(m, '::after').borderTopStyle, dot: getComputedStyle(m.querySelector('b')).borderTopStyle,
+               exact: getComputedStyle(document.querySelector('#vrmap .leaflet-marker-icon:not(.vrapprox) b')).borderTopStyle };
+    });
+    await page.click('.leaflet-popup-close-button');   // the ring is under the open popup
+    await page.focus('#vrmap');
+    for (let i = 0; i < 3; i++) await page.keyboard.press('ArrowDown');   // Leaflet keyboard pan: the pin moves up into view
+    await page.waitForTimeout(400);
+    await page.screenshot({ path: path.join(SHOTS, 'synthetic-approximate-pin-demo.png') });
+    if (r.n !== 1 || !/approximate area/.test(r.title) || r.ring !== 'dashed' || r.dot !== 'dashed' || r.exact !== 'solid') {
+      throw new Error('approximate pin not drawn as approximate: ' + JSON.stringify(r));
+    }
+    return r;
+  });
+
+  await run('old-pin-link', browser, {}, async page => {   // shared #pin-id links keep opening the pin
+    const info = await openPin(page, BASE + MAP.en, 'giant-crab');
+    if (!/Giant Crab|crab/i.test(info.title)) throw new Error('#giant-crab opened ' + info.title);
+    return info;
+  });
+
+  if (OLD) {
+    await run('backup-from-today-imports-into-v2', browser, {}, async (page, ctx) => {
+      const ids = ['ufo-abduction', 'giant-crab', 'capri-classic'];
+      for (const id of ids) {   // today's site: mark found through the real popup button
+        await page.goto('about:blank');
+        await page.goto(OLD + MAP.en + '#' + id, { waitUntil: 'load' });
+        await page.waitForSelector(`.leaflet-popup-content [data-found="${id}"]`, { timeout: 8000 });
+        await page.click(`.leaflet-popup-content [data-found="${id}"]`);
+        await page.waitForTimeout(150);
+      }
+      await page.goto(OLD + PROGRESS.en, { waitUntil: 'load' });
+      const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#vrme-export')]);
+      const file = path.join(OUT, 'backup-today.json');
+      await dl.saveAs(file);
+      const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
+      const v2 = await ctx.browser().newContext(PHONE);
+      await v2.addInitScript(() => { try { localStorage.setItem('vr-no-count', '1'); } catch (e) {} });
+      await v2.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());
+      const p2 = await v2.newPage();
+      watch(p2, 'backup-import');
+      await p2.goto(BASE + PROGRESS.en, { waitUntil: 'load' });
+      await p2.setInputFiles('#vrme-import', file);
+      await p2.waitForFunction(() => /import/i.test(document.getElementById('vrme-msg').textContent));
+      const msg = await p2.textContent('#vrme-msg');
+      await p2.goto(BASE + MAP.en, { waitUntil: 'load' });
+      await p2.waitForSelector('#vrmap .leaflet-marker-icon');
+      await p2.waitForTimeout(300);
+      const after = await p2.evaluate(() => ({ stored: Object.keys(JSON.parse(localStorage.getItem('vr-map-found') || '{}')).sort(),
+        counter: (document.querySelector('.vrlegend .vrcount') || {}).textContent, done: document.querySelectorAll('#vrmap .vrdone').length }));
+      await v2.close();
+      const want = ids.slice().sort();
+      if (JSON.stringify(backup.found.slice().sort()) !== JSON.stringify(want)) throw new Error('export from today has ' + backup.found);
+      if (JSON.stringify(after.stored) !== JSON.stringify(want)) throw new Error('v2 storage has ' + after.stored);
+      if (!/\b3\//.test(after.counter || '')) throw new Error('v2 counter says ' + after.counter);
+      if (after.done !== 3) throw new Error('v2 shows ' + after.done + ' found markers, want 3');
+      return { backup: { app: backup.app, v: backup.v, found: backup.found }, msg, after };
+    });
+  }
+
+  let axe = null;
+  try { axe = require.resolve('axe-core'); } catch (e) { axe = null; }
+  checks.push({ name: 'axe-core', ok: true, data: { skipped: !axe, note: axe ? 'available but not run by this script' : 'axe-core is not installed locally: accessibility scan not run' } });
+  checks.push({ name: 'console-errors', ok: consoleErrors.length === 0, error: consoleErrors.join(' | ').slice(0, 1500), data: { errors: consoleErrors } });
+
+  await browser.close();
+  const ok = checks.every(c => c.ok);
+  fs.writeFileSync(path.join(OUT, 'result.json'), JSON.stringify({ ok, base: BASE, old: OLD || null, checks }, null, 1));
+  console.log(JSON.stringify({ ok, failed: checks.filter(c => !c.ok).map(c => c.name + ': ' + c.error) }));
+  process.exit(ok ? 0 : 1);
+})().catch(e => { console.error(e); process.exit(1); });

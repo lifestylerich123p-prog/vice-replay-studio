@@ -1,0 +1,152 @@
+"""(d) Dec 7 map release in a real browser: Playwright + Chromium (pre-installed for Node), iPhone 13-sized, against the
+VR_MAP_V2=1 build served by `python3 -m http.server` from a temp dir (tests/_mapv2_site.py). The checks themselves are
+tools/map_v2_check.js (it blocks the analytics beacon and /e/ counters: test runs are never counted).
+
+Skips cleanly when node, the playwright package or its Chromium is missing. axe-core is not installed locally, so no
+automated accessibility scan runs (the result says so). Screenshots: $VR_MAP_V2_SHOTS, else the temp build dir."""
+import json
+import os
+import shutil
+import socket
+import subprocess
+import sys
+import time
+import unittest
+from pathlib import Path
+
+from studio import mapv2
+from tests import _mapv2_site as S
+
+ROOT = Path(__file__).resolve().parent.parent
+CHECK = ROOT / "tools" / "map_v2_check.js"
+
+
+def chromium_ready():
+    node = shutil.which("node")
+    if not node:
+        return "node is not installed"
+    try:
+        subprocess.run([node, "-e", "const {chromium}=require('playwright');chromium.launch().then(b=>b.close())"
+                        ".catch(e=>{console.error(e.message);process.exit(3)})"], check=True, capture_output=True, timeout=90)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as e:
+        return f"playwright/chromium not available: {getattr(e, 'stderr', b'') or e}"[:300]
+    return ""
+
+
+def free_port():
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
+def serve(directory):
+    port = free_port()
+    p = subprocess.Popen([sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1", "--directory", str(directory)],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for _ in range(100):
+        try:
+            socket.create_connection(("127.0.0.1", port), timeout=0.2).close()
+            return p, f"http://127.0.0.1:{port}"
+        except OSError:
+            time.sleep(0.05)
+    p.kill()
+    raise RuntimeError("http.server did not start")
+
+
+class MapV2InTheBrowser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        why = chromium_ready()
+        if why:
+            raise unittest.SkipTest(why)
+        b = S.builds()
+        cls.servers = []
+        try:
+            p_on, on = serve(b["on"])
+            cls.servers.append(p_on)
+            p_off, off = serve(b["off"])
+            cls.servers.append(p_off)
+            out = Path(os.environ.get("VR_MAP_V2_SHOTS") or (b["tmp"] / "browser"))
+            cls.out = out
+            run = subprocess.run(["node", str(CHECK), "--base", on, "--old", off, "--out", str(out), "--shots", str(out)],
+                                 capture_output=True, text=True, timeout=600)
+            res = out / "result.json"
+            if not res.exists():
+                raise AssertionError("map_v2_check.js wrote no result: " + (run.stderr or run.stdout)[-1500:])
+            cls.r = {c["name"]: c for c in json.loads(res.read_text())["checks"]}
+        except Exception:
+            cls.tearDownClass()
+            raise
+        cls.reg = {loc["id"]: loc for loc in mapv2.load_registry()["locations"]}
+
+    @classmethod
+    def tearDownClass(cls):
+        for p in getattr(cls, "servers", []):
+            p.kill()
+            p.wait()
+
+    def check(self, name):
+        c = self.r.get(name)
+        self.assertIsNotNone(c, f"check {name} did not run")
+        self.assertTrue(c["ok"], f"{name}: {c.get('error')}")
+        return c.get("data") or {}
+
+    def test_popup_shows_the_registry_status_in_plain_words_en_and_es(self):
+        for lang in ("en", "es"):
+            d = self.check(f"popup-{lang}")
+            st = self.reg[d["id"]]["status"]
+            self.assertEqual(d["status"], st)
+            self.assertEqual(d["label"], mapv2.STATUS_LABELS[st][lang])
+            self.assertTrue(d["copy"])
+            self.assertTrue((self.out / f"map-{lang}-iphone.png").stat().st_size > 20000)
+
+    def test_search_is_accent_insensitive_and_typo_tolerant(self):
+        d = self.check("search-es-accents-typo")
+        self.assertEqual(d["fillerOnly"], d["all"])
+        self.check("search-en-typo")
+
+    def test_full_screen_toggle_works_with_the_api_and_the_css_fallback(self):
+        d = self.check("fullscreen")
+        self.assertTrue(d["on"]["native"] or d["on"]["css"])
+        self.assertTrue(d["fallback"]["css"])
+
+    def test_tap_targets_are_at_least_24_px_when_pins_cluster(self):
+        d = self.check("tap-targets")
+        self.assertTrue(d["zoomedOut"])
+        for k in ("minMarker", "minDot", "minControl", "minPopupButton"):
+            self.assertGreaterEqual(d[k], 24, k)
+
+    def test_a_tap_on_overlapping_pins_zooms_in_until_each_pin_is_reachable(self):
+        d = self.check("crowded-pin-tap")
+        if "note" in d:
+            self.skipTest(d["note"])
+        self.assertIsNone(d["taps"][0]["popup"])
+        self.assertTrue(d["taps"][-1]["hitTarget"])
+        self.assertIn(d["covered"], d["taps"][-1]["popup"])
+
+    def test_copy_link_and_its_fallback(self):
+        self.assertTrue(self.check("copy-link")["clip"].endswith("#ufo-abduction"))
+        self.assertTrue(self.check("copy-link-fallback")["value"].endswith("#ufo-abduction"))
+
+    def test_shared_pin_links_keep_working(self):
+        self.assertEqual(self.check("old-pin-link")["hash"], "#giant-crab")
+
+    def test_approximate_pins_get_a_dashed_ring(self):
+        d = self.check("approximate-pin-ring")
+        self.assertEqual((d["ring"], d["dot"], d["exact"]), ("dashed", "dashed", "solid"))
+
+    def test_a_backup_exported_today_imports_into_the_v2_site(self):
+        d = self.check("backup-from-today-imports-into-v2")
+        self.assertEqual(d["backup"]["app"], "vicereplay-progress")
+        self.assertEqual(sorted(d["backup"]["found"]), d["after"]["stored"])
+
+    def test_no_console_errors(self):
+        self.check("console-errors")
+
+    def test_accessibility_scan_status_is_reported(self):
+        d = self.check("axe-core")
+        self.assertIn("note", d)
+
+
+if __name__ == "__main__":
+    unittest.main()
