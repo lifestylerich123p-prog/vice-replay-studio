@@ -1,23 +1,23 @@
 {
- "day": "2026-11-30",
+ "day": "2026-12-01",
  "runs": [
   {
-   "started": "03:46 ET",
+   "started": "03:48 ET",
    "uploaded": [
-    "gta6-shoe-store-where:youtube-es",
-    "gta6-tattoo-shops-where:youtube-es",
-    "gta6-sahara-arena-where:youtube-en",
-    "gta6-sell-jewelry-where:youtube-en"
+    "gta6-map-checklist:youtube-es",
+    "gta6-mapa-oficial-es:youtube-es",
+    "gta6-2021-house:youtube-en"
    ],
-   "held": [],
-   "later": 45,
+   "held": [
+    "gta6-white-fox-where:youtube-en"
+   ],
+   "later": 44,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-shoe-store-where:youtube-es": "uploaded",
-  "gta6-tattoo-shops-where:youtube-es": "uploaded",
-  "gta6-sahara-arena-where:youtube-en": "uploaded",
-  "gta6-sell-jewelry-where:youtube-en": "uploaded"
+  "gta6-map-checklist:youtube-es": "uploaded",
+  "gta6-mapa-oficial-es:youtube-es": "uploaded",
+  "gta6-2021-house:youtube-en": "uploaded"
  }
 }

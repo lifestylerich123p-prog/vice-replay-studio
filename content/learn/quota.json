@@ -183,5 +183,17 @@
    "POST commentThreads": 6
   },
   "registry_est": 300
+ },
+ "2026-12-01": {
+  "used": 354,
+  "calls": {
+   "GET channels": 20,
+   "GET playlistItems": 25,
+   "GET playlists": 4,
+   "POST playlistItems": 3,
+   "GET videos": 5,
+   "PUT playlistItems": 3
+  },
+  "registry_est": 150
  }
 }
