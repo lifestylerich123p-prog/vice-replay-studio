@@ -113,6 +113,32 @@ After the Dec 1 direct-read audit these claims have only ONE independent written
 - **D3. Randy's Wish List:** Map → Robberies (or wherever the game lists it) → Randy's Wish List: one screenshot or
   a 10-second clip showing how many cars it lists. Settles the 15/16/longer conflict. **30 s.**
 
+## Part E (added Dec 1, Map Intelligence 2.0): map checks nobody can settle from the web (~25-35 min, optional)
+Only what written sources can't settle: places where guides disagree or give one source, and totals that differ
+between maps. Grouped by area so one drive covers each group; skip any group you're not near. **Proof for a place:**
+one screenshot of the shop sign + one of the pause map with the cursor on its icon (the map shows the area name). No
+recording needed unless noted. Name files "E1-lowballers.jpg" etc. Ranked by value (search demand, content, conflicts).
+- **E0. Menus only, no travel (5 min, highest value).** Pause → Map → legend/filters: screenshot the list that shows
+  how many stunt jumps, fishing spots, bus stops and garages the game itself counts (if it shows numbers), and any
+  completion/progress screen (Stats or Collectibles). Settles: bus stops 276-278 vs 287, fishing 35 vs 36, garages
+  18/19/21/22, the "397 stunts vs 130 stunt jumps" split. (T2 already covers the Real Estate garage list and prices.)
+- **E1. South Vice City loop (10 min drive): Balsero → Salton → Rockridge → Southside → Crosstown → Downtown.**
+  Lowballers Customs (Balsero/Salton edge?), Vice Auto Customs (Balsero/Rockridge edge?), Two Wheel Fury Motorsport
+  (west of Southside?), Crosstown Cutz barber (which district?), the Crosstown pawn shop (exact name on the sign:
+  guides say Vice City Pawn / Pawn City / Pawn Stash), Pay 'n' Spray Downtown (is it there?). Settles 6 places now
+  "approximate" or one-source.
+- **E2. Hamlet (5 min).** Layin' Ink tattoo (Hamlet, or Vice-Dale as another guide says?), Kurt's Barber Shop (on
+  Route 61?), Hamlet Pawn sign. If fishing is unlocked: the Great Barracuda hotspot near Hamlet (screenshot the
+  hotspot marker). Settles 3-4 places.
+- **E3. Key Lento (adds 3 min to Part B, same trip).** Pay 'n' Spray Key Lento (is there one?), and while there: the
+  Flip Flop House, The Inked Mermaid and Chuck's Tackle & Shot signs (our map pins rest on guide names only).
+- **E4. Port Gellhorn (optional, 5 min).** Freedom Tattoo sign + map cursor (Port Gellhorn vs wider Kelly County), the
+  Mitchel/Mitchell Auto Center sign (spelling).
+- **Not needed:** anything already corroborated by 2+ independent sources (13 of today's 30), spoiler-gated places
+  (Bobcat Dive Site), or hunting spots (low demand).
+The footage intake job files these as first-hand records; a confirmed place becomes "Tested by us" on the map
+(GAMEPLAY_CONFIRMED), a rejected one is corrected. We never ask for the same check twice.
+
 ## Sending the recordings
 **Easiest free path (full quality):** PS5 Media Gallery → Select Multiple → Copy to USB Drive (stick formatted exFAT/FAT32) → on a computer rename each file with its test id (e.g. "T3-garage-capacity.mp4", or put them in folders named "T3 garage") → drag them into the Drive folder **Vice Replay Gameplay**. Without a computer: PS App auto-upload works only for clips under 3 minutes at 1080p (kept 14 days), so record T3 in parts. Details and sources: content/research/2026-11-30/capture-transfer-guide.md.
 Put the files (and your notes) in Drive → **Vice Replay Gameplay** (the Gameplay Drop Zone). Don't edit or trim them: we keep the originals as the

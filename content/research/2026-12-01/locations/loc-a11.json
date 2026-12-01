@@ -1,0 +1,177 @@
+{
+ "id": "loc-a11",
+ "lead": "Whisler Motorsport (vehicle mod shop), Port Gellhorn",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "mod shop",
+ "priority": "A",
+ "name_en": "Whisler Motorsport",
+ "name_es": "Taller Whisler Motorsport",
+ "district": "Port Gellhorn (southern side)",
+ "region": "Kelly County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "South side of Port Gellhorn / Gellport area, southeast of the Gellhorn Raceway grounds (VGC places a substation just outside the raceway, northwest of the shop). No street given.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics (performance upgrades and visual modifications) specialized for the shop's vehicle type; no unlock requirement stated in any source and not on the Ultimate Edition lock list; specialty: racing cars (track-racing cosmetics)",
+ "unlock": {
+  "requirement": "none stated by any source (not one of the two Ultimate Edition-only shops: Rideout Customs, One-Eyed Willie's Auto Shop)",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (any playable character; no source restricts it)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "Whisler Motorsport exists as a racing-car mod shop, in Kelly County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County #10 – Whisler Motorsport (Racing Cars) Offers a range of custom parts and track-racing cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Whisler Motorsport Specialty: Racing Location Details: Located in Gellport, near the edge of the southern area of Port Gellport",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Kelly Whisler Motorsport (racing cars), Dirt Merchants (dirt bikes)",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: south side of Port Gellhorn",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639222",
+     "publisher": "Game8",
+     "origin": "Game8 (own page)",
+     "published": "2026-11-21",
+     "quote": "scan the Vapid Dominator at the parking lot of the Whisler Motorsport Mod Shop at the south side of Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "91ff544170b147f8"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "VGC (own walkthrough)",
+     "published": "2026-11-24",
+     "quote": "The Me substation is just outside of the grounds of the Gellhorn Raceway, a touch Northwest of the Whisler Motorsport mod shop",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "47bb1a3124d4fe24"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mod shops sell performance upgrades and visual modifications; each specializes in a vehicle type",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "You can buy performance upgrades as well as visual modifications there",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "different mod shops offering different options depending on its speciality",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Only Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition exclusive (so this shop is not edition-locked)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Game8 writes 'Gellport'/'Port Gellport' (Game8 typo for Port Gellhorn; its own Dominator page says Port Gellhorn). Game8 Dominator page and Game8 mod-shop page are the same publisher: counted once."
+ ],
+ "left_out": [
+  "Exact street/coordinates: not given by any source",
+  "Prices of parts: no source quotes any"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 racing-car mod shop: where Whisler Motorsport is (Port Gellhorn)",
+  "short_es": "Dónde está el taller Whisler Motorsport en GTA 6 (Port Gellhorn)",
+  "site": "pin + mod shop category page (all 14 mod shops by county)",
+  "notes": "Part of a 14-shop series; Game8 and PowerPyx disagree on count (Game8 page lists 12 specialists + notes), so do series as 'mod shops by county' not a ranking."
+ },
+ "gameplay_test": "Drive to the south side of Port Gellhorn near Gellhorn Raceway. Open the in-game Index > Vehicles > Mod Shops and confirm 'Whisler Motorsport' is listed, set GPS, then screenshot the shop entrance plus the minimap showing the nearest street name. Drive in with a race car (blue wrench icon on the list = specialty match) and screenshot the Cosmetics tab.",
+ "checked": "2026-12-01"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "loc-a04",
+ "lead": "Blood Sugar Tattoo (tattoo parlour), lead area: Ambrosia",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "tattoo parlour",
+ "priority": "A",
+ "name_en": "Blood Sugar Tattoo",
+ "name_es": "Tienda de tatuajes Blood Sugar Tattoo",
+ "district": "Ambrosia",
+ "region": "Kelly County (PowerPyx)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buy tattoos for Jason and Lucia; shop style: Lettering (GTABase + PowerPyx).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A tattoo parlour named Blood Sugar Tattoo exists (Lettering style).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 Blood Sugar Tattoo Ambrosia Tattoo parlor known for stylized text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County Blood Sugar Tattoo (Lettering)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Blood Sugar Tattoo is in Ambrosia.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#10 Blood Sugar Tattoo Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki map list",
+     "published": "2026-11-24",
+     "quote": "Blood Sugar Tattoo Tattoo parlor in Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "b2526613ebdb40cd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Region: Kelly County.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County Blood Sugar Tattoo (Lettering)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices of tattoos: no source read quotes any price.",
+  "Facial jewelry offered: GTABase only (single-source).",
+  "Street/landmark inside Ambrosia: not given."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Blood Sugar Tattoo location: Ambrosia (lettering tattoos)",
+  "short_es": "Dónde está Blood Sugar Tattoo en GTA 6: Ambrosia (tatuajes de letras)",
+  "site": "pin (Ambrosia, district-level) + tattoo parlours category page",
+  "notes": "Say 'in Ambrosia'; no street claim."
+ },
+ "gameplay_test": "In Ambrosia, locate Blood Sugar Tattoo; screenshot storefront, nearest street sign and the map pin to upgrade to landmark precision.",
+ "checked": "2026-12-01"
+}

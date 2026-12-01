@@ -1,0 +1,121 @@
+{
+ "id": "loc-b03",
+ "lead": "Legendary deer (unique animal) location",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "unique/legendary animal",
+ "priority": "B",
+ "name_en": "Legendary Deer",
+ "name_es": "Ciervo legendario",
+ "district": "Ambrosia (GTABase pin label; single source)",
+ "region": "unknown",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "GTABase lists one pin 'Legendary Deer' with area label Ambrosia and no description. No readable article names a legendary deer or any legendary animal. Rockstar has only confirmed that a Legendary tier exists and has not named its animals.",
+ "mechanic_status": "UNVERIFIED",
+ "mechanic": "Nothing verified about how to find or hunt it. Verified only: the game has Rare, Discoverable and Legendary animal tiers; Rockstar hasn't revealed which animals are Legendary. Separately, a different deer variant (Piebald Whitetail Buck) is a Bret Target Deck 11 animal (GTABase).",
+ "unlock": "unknown",
+ "character": "unknown",
+ "time_dependent": "unknown",
+ "price_or_reward": "none",
+ "facts": [
+  {
+   "fact": "A 'Legendary Deer' pin exists on GTABase's hunting map in Ambrosia.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Legendary Deer Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "GTA 6 has a Legendary animal tier, and Rockstar has not named the Legendary animals.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-will-feature-over-170-different-animals-including-legendary-ones-3413584/",
+     "publisher": "Dexerto",
+     "origin": "Game Informer preview of Rockstar's statements",
+     "published": "2026-09-29",
+     "quote": "some animals fall into special Rare, Discoverable, and Legendary categories",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "245245971faf8861"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-will-feature-over-170-different-animals-including-legendary-ones-3413584/",
+     "publisher": "Dexerto",
+     "origin": "Game Informer preview of Rockstar's statements",
+     "published": "2026-09-29",
+     "quote": "Rockstar is keeping these creatures under wraps for now",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "245245971faf8861"
+     }
+    },
+    {
+     "url": "https://kotaku.com/grand-theft-auto-6-will-include-over-170-species-of-animals-as-well-as-hurricanes-wind-will-blow-ripples-over-the-water-surface-2000738371",
+     "publisher": "Kotaku",
+     "origin": "Game Informer preview of Rockstar's statements",
+     "published": "2026-09-29",
+     "quote": "We don’t know what those animals will be",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ec2c61eebbe6b44f"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+     "publisher": "GamesRadar",
+     "origin": "Game Informer / Rockstar",
+     "published": "2026-10-30",
+     "quote": "they want players to make surprising discoveries for themselves",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4787204e0e29c121"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "A Legendary Deer exists as a named animal in GTA 6.",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-animals-list-confirmed-species-study-tiers-and-what-you-can-do-with-them/",
+     "publisher": "eGamers",
+     "origin": "eGamers synthesis (cites GTABase and GTA Boss)",
+     "published": "2026-11-23",
+     "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d547ee76c732253"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Any claim that the deer exists, where it spawns, or how to kill/photograph it",
+  "Payout",
+  "Whether the GTABase pin is a confirmed in-game animal or a placeholder"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none",
+  "notes": "Do not make content. Unconfirmed; the only support is a bare pin on the same dataset family as the lead. Not independent of the lead."
+ },
+ "gameplay_test": "Go to the Ambrosia pin on the GTABase hunting map (screenshot the map marker first), look around with binoculars and Focus; if an animal is tagged Legendary, screenshot the study card showing its name and tier, plus the surrounding landmark. If nothing is there, screenshot the empty spot and the map.",
+ "checked": "2026-12-01"
+}

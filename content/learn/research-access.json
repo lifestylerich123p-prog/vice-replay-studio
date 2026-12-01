@@ -181,6 +181,84 @@
    "http": 0,
    "tested": "2026-12-01",
    "note": "not on the environment allowlist; reported to the owner once (Dec 1); researched from search summaries only"
+  },
+  "mapgenie.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gamemapa.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gtaafterdark.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "sixintelhq.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gta6maps.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "thegta6map.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "vicecityhispano.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "map.stateofleonida.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gta6.guide": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "vicepulse.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "fbritoferreira.github.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gtadb.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.rockstargames.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
   }
  },
  "owner_change": {

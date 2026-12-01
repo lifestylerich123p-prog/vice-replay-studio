@@ -1,0 +1,176 @@
+{
+ "id": "loc-a15",
+ "lead": "Mitchel Auto Center (garage), Port Gellhorn",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "garage",
+ "priority": "A",
+ "name_en": "Mitchel Auto Center (GTABase article and properties page spell it 'Mitchell')",
+ "name_es": "Garaje Mitchel Auto Center",
+ "district": "Port Gellhorn",
+ "region": "Kelly County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "Port Gellhorn, Kelly County (Game8, GTABase map). GTABase properties page alone adds 'Historic Route 628' (single-source street).",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buyable garage with 1 parking spot: one of the 8 garages bought through the Vice City Real Estate app (app arrives with the Chapter 2 mission 'Daily Driver'); register vehicles (at Moses' place or a Pay 'n' Spray) to keep them",
+ "unlock": {
+  "requirement": "Chapter 2 mission 'Daily Driver' gives the Vice City Real Estate app; then buy with in-game cash",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (shared)",
+ "time_dependent": false,
+ "price_or_reward": "Cheapest garage per all sources (price differs by source; do not state a number until tested).",
+ "facts": [
+  {
+   "fact": "Mitchel Auto Center is one of the 8 buyable garages (Real Estate app, after Daily Driver)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn Price : $4,000 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "Mitchell Auto Center Kelly County 1 $4,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: Port Gellhorn, Kelly County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "Mitchell Auto Center Kelly County 1 $4,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Street: Historic Route 628",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "origin": "GTABase properties page (own list)",
+     "published": "n/a (undated)",
+     "quote": "Mitchell Auto Center Location: Historic Route 628, Kelly County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "57a4fde8b0c656af"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Price",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn Price : $4,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "origin": "GTABase properties page (own list)",
+     "published": "n/a (undated)",
+     "quote": "Mitchell Auto Center in Kelly County is the cheapest at $5,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "57a4fde8b0c656af"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GTABase's own pages disagree with each other: its map intro and article give $4,000-$40,000; its map list and properties page give $5,000-$50,000. GTABase's properties page says the lower figures are what you pay after a 20% BuckMe Gold discount (single-source explanation, not confirmed elsewhere); Game8 and Dexerto quote the lower figures without saying whether they are discounted.",
+  "Name spelling: 'Mitchel' (Game8, GTABase map) vs 'Mitchell' (GTABase article/properties page). Use 'Mitchel' only after an in-game check."
+ ],
+ "left_out": [
+  "Price ($4,000 vs $5,000): keep out of drafts",
+  "Street 'Historic Route 628' (single-source GTABase)"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 cheapest garage: where to buy it in Port Gellhorn",
+  "short_es": "Dónde está el garaje más barato de GTA 6 (Port Gellhorn)",
+  "site": "pin + garages category page (8 buyable garages)",
+  "notes": "Disputed $4,000 vs $5,000: leave out of drafts until tested in game"
+ },
+ "gameplay_test": "Open the Vice City Real Estate app (after Daily Driver), find Mitchel/Mitchell Auto Center, screenshot the exact spelling, price shown and whether BuckMe Gold is active (note price with and without). Drive to the pin in Port Gellhorn and screenshot the street sign.",
+ "checked": "2026-12-01"
+}

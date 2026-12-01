@@ -1,0 +1,166 @@
+{
+ "id": "loc-a14",
+ "lead": "Vice Auto Customs (mod shop), Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "mod shop",
+ "priority": "A",
+ "name_en": "Vice Auto Customs",
+ "name_es": "Taller Vice Auto Customs",
+ "district": "southeast of Balsero, near the edge of Rockridge (Game8)",
+ "region": "Vice-Dale County",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "location_detail": "Game8: southeast of Balsero near the edge of Rockridge. PowerPyx/eGamers: Vice-Dale County. No street.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics (performance upgrades and visual modifications) specialized for the shop's vehicle type; no unlock requirement stated in any source and not on the Ultimate Edition lock list; specialty: tuner cars (street-racing cosmetics)",
+ "unlock": {
+  "requirement": "none stated by any source (not one of the two Ultimate Edition-only shops: Rideout Customs, One-Eyed Willie's Auto Shop)",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (any playable character; no source restricts it)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "Vice Auto Customs exists as a tuner mod shop in Vice-Dale County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #5 – Vice Auto Customs (Tuner) Offers a range of custom parts and street-racing cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Vice Auto Customs Specialty: Tuner Location Details: Located southeast of Balsero, near the edge of Rockridge",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Vice Auto Customs (tuner)",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "District: southeast of Balsero near Rockridge",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Located southeast of Balsero, near the edge of Rockridge",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mod shops sell performance upgrades and visual modifications; each specializes in a vehicle type",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "You can buy performance upgrades as well as visual modifications there",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "different mod shops offering different options depending on its speciality",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Only Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition exclusive (so this shop is not edition-locked)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Game8 does not itself name the county for this shop; county comes from PowerPyx only (Game8 location is consistent with Vice-Dale via Balsero)."
+ ],
+ "left_out": [
+  "Street/landmark: none",
+  "Prices: none"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 tuner shop location: Vice Auto Customs",
+  "short_es": "Dónde tunear tu carro en GTA 6: Vice Auto Customs",
+  "site": "pin + mod shop category page",
+  "notes": ""
+ },
+ "gameplay_test": "Index > Vehicles > Mod Shops > Vice Auto Customs, set GPS. Screenshot entrance and minimap district (Balsero/Rockridge). Visit with a tuner-style car and screenshot the Cosmetics tab.",
+ "checked": "2026-12-01"
+}

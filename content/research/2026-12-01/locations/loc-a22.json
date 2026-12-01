@@ -1,0 +1,184 @@
+{
+ "id": "loc-a22",
+ "lead": "Hamlet Pawn (pawn shop / possible fence), lead area: Hamlet",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "pawn shop (legit buyer for collectible cards; NOT a stolen-goods fence per sources)",
+ "priority": "A",
+ "name_en": "Hamlet Pawn",
+ "name_es": "Hamlet Pawn (casa de empeño en Hamlet)",
+ "district": "Hamlet",
+ "region": "Hamlet (Leonida; larger region not stated by sources)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "A pawn shop in Hamlet. Game8 calls it the closest pawn shop (to the start of the game). No street or landmark given by either source.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Sell your duplicate collectible cards here; selling a card does not remove it from your collection. Game8 explicitly points non-stolen collectibles to 'a legitimate Pawn Shop such as Hamlet Pawn', while stolen robbery loot goes to drop-offs/fences.",
+ "unlock": "not stated by sources (Game8 calls it the closest pawn shop, so likely available early; no requirement stated)",
+ "character": "any (not specified)",
+ "time_dependent": "not stated",
+ "price_or_reward": "Cards start at about $20 (GTABase and Game8); upper range conflicts ($1,000+ vs $2000+), so no top-end figure is quotable.",
+ "facts": [
+  {
+   "fact": "A pawn shop named 'Hamlet Pawn' exists in Hamlet.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Hamlet Pawn Hamlet A pawn shop in Hamlet.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Hamlet has the closest pawn shop (to the start).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "the closest one being in Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Pawn shops buy the player's duplicate collectible cards (selling a card does not remove it from the collection).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Pawn shops buy your duplicate collectible cards",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Selling a card doesn't remove it from your collection",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "You should sell Collectible Cards at pawnshops",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "Even if you sell your cards, your progress does not reset",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Stolen robbery loot (jewelry, narcotics, marked bills, cars) is sold to fences/drop-offs, not to pawn shops: Game8 says drop-offs only buy stolen loot and sends non-stolen collectibles to a 'legitimate' pawn shop; GTABase lists pawn shops as buying cards only. No source states outright that a pawn shop refuses stolen goods.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Drop-Offs only buy stolen robbery loot",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Fences are black-market contacts who turn stolen goods into cash.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Card price ceiling: GTABase 'over $1,000 a card' vs Game8 'more than $2000'. Both start at $20."
+ ],
+ "left_out": [
+  "Any price above $20 per card (sources conflict)",
+  "Claim that Hamlet Pawn buys stolen jewelry (no source; Game8 says the opposite for 'legitimate' collectibles)",
+  "Street/landmark, opening hours, shop interior"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "Don't sell your GTA 6 collectible cards cheap: Hamlet Pawn is the closest place to cash in spares (and stolen jewelry goes to Yasmani, not here).",
+  "short_es": "Dónde vender tus cartas coleccionables repetidas en GTA 6: Hamlet Pawn (la joyería robada va con Yasmani, no aquí).",
+  "site": "pin + category page (pawn shops vs fences); this one is the best-supported of the pawn shops",
+  "notes": "Strong 'pawn shop vs fence' clarification angle that fixes the earlier jewelry confusion. Keep prices out until the in-game offer is seen."
+ },
+ "gameplay_test": "Go to the Hamlet pawn shop. Screenshot the exterior sign and the map pin, then the sell menu with a duplicate card and the offered price per rarity. Offer a stolen item and screenshot whether it is refused. Note the street/landmark for a pin.",
+ "checked": "2026-12-01"
+}

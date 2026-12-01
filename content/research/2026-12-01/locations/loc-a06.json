@@ -1,0 +1,122 @@
+{
+ "id": "loc-a06",
+ "lead": "WHS shoe store, lead: Port Gellhorn branch",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "shoe store",
+ "priority": "A",
+ "name_en": "WHS – Port Gellhorn",
+ "name_es": "Zapatería WHS (Port Gellhorn)",
+ "district": "Port Gellhorn",
+ "region": "Kelly County (PowerPyx)",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buy shoes (footwear store). Discount sneakers, boots, sandals (store description from GTABase only).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia (sources say 'Jason and Lucia' only for tattoos; footwear pages do not name a character)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "WHS – Port Gellhorn exists as a footwear store in GTA 6 with this in-game name and branch.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#15 WHS - Port Gellhorn Port Gellhorn Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd52be93c00b2ef0"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County #17 – WHS – Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a02d003d80313003"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Branch area as listed.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#15 WHS - Port Gellhorn Port Gellhorn Shoe store selling discount sneakers, boots, and sandals",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd52be93c00b2ef0"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County #17 – WHS – Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a02d003d80313003"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Footwear stores are shops that sell shoes.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Footwear Stores are shops that sell shoes",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a02d003d80313003"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "GTA 6 has 17 footwear stores",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd52be93c00b2ef0"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices: none quoted by any source read.",
+  "Stock details (e.g. 'dress shoes', 'discount sneakers'): GTABase only (single-source).",
+  "Street/landmark: not given.",
+  "What 'WHS' stands for: not stated in any page read; not used."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 shoe store location: WHS – Port Gellhorn (Port Gellhorn)",
+  "short_es": "Dónde comprar zapatos en GTA 6: Zapatería WHS (Port Gellhorn)",
+  "site": "pin + footwear stores category page",
+  "notes": "Series-friendly: the 17-store footwear map lists exactly four brands (GTABase)."
+ },
+ "gameplay_test": "Go to the Port Gellhorn branch, screenshot the shop sign, the street and the map pin; confirm you can buy shoes there.",
+ "checked": "2026-12-01"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "loc-a20",
+ "lead": "Pay 'n' Spray, Downtown Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "pay n spray",
+ "priority": "A",
+ "name_en": "Pay 'n' Spray (Downtown (Vice City))",
+ "name_es": "Pay 'n' Spray (Downtown (Vice City))",
+ "district": "Downtown (Vice City)",
+ "region": "Vice-Dale County",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "district",
+ "location_detail": "Listed under Vice-Dale County as #8 'Downtown' (PowerPyx; eGamers relays the same list). No street or landmark.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Repairs the vehicle and changes its colour so police no longer recognise it; costs cash (GamesRadar: BuckMe balance); you cannot enter while the cops have a visual on you (GamesRadar). Vehicle-tracker removal from Chapter 3 is already verified separately.",
+ "unlock": {
+  "requirement": "none stated",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A Pay 'n' Spray is listed at Downtown, Vice-Dale County",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County #5 – Hamlet #6 – Salton #7 – West-Vice Dale County #8 – Downtown #9 – Balsero",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Vice-Dale: Hamlet, Salton, West Vice-Dale County, Downtown, Balsero",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "What a Pay 'n' Spray does (repair + respray, loses vehicle heat)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Pay 'n' Sprays are special shops where you can repair your vehicle and change its color to evade the police",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-21",
+     "quote": "Pay 'N' Spray branches offer repairs and resprays to your vehicle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "You can visit any Pay 'n' Spray location in GTA 6 to have your vehicle resprayed",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "There are 19 Pay 'n' Spray locations",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "There are 19 Pay 'n' Spray Locations in GTA 6",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-21",
+     "quote": "There are 19 Pay 'N' Spray branches found all over Leonida",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+     "publisher": "GTABase",
+     "origin": "GTABase map",
+     "published": "2026-10-06",
+     "quote": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af08f74cf26413e1"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "The lead says Vice City; PowerPyx's county heading for this branch is Vice-Dale County (the county that contains Vice City per the same list). GTABase/Game8 per-branch lists not readable."
+ ],
+ "left_out": [
+  "Exact street in Downtown: none",
+  "Respray price: none"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Pay 'n' Spray in Downtown Vice City: find it fast",
+  "short_es": "Dónde está el Pay 'n' Spray del Downtown en GTA 6",
+  "site": "pin + Pay 'n' Spray category page (19 branches by county)",
+  "notes": "Same as loc-a19."
+ },
+ "gameplay_test": "In Downtown Vice City open Index > Vehicles > Pay 'n' Spray, confirm a 'Downtown' entry, set GPS and screenshot the shop front plus street name. Compare against the neighbouring Pay 'n' Spray entries (Salton, Balsero) to check spacing.",
+ "checked": "2026-12-01"
+}

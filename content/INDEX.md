@@ -343,3 +343,5 @@ Read this first instead of searching the repo.
 
 ## Screenshot groups in media/official/
 ambrosia, boobie-ike, brian-heder, cal-hampton, car-canis-one-eyed-willie, car-electric-fang, car-grotti-cheetah, car-squalo, car-vapid-buggy, car-vapid-ganado, car-vapid-stanier, drequan-priest, electric-fang-tattoo, goodtime-gear, grassrivers, jason-and-lucia, jason-and-lucia-ultimate, jason-duval, leonida-keys, leonida-map-poster, lucia-caminos, mount-kalaga, port-gellhorn, raul-bautista, real-dimez, rideout-customs, safehouse-vehicles, saras-salon, stock-305, vice-city, vice-city-style, vintage-vice-city-pack, vintage-vice-city-pack-exclusive-looks, vintage-vice-city-pack-vapid-stanier, vintage-vice-city-weapon-pattern, wyman-car-collection
+
+- **Map intelligence (Dec 1):** `python -m studio.locintel` (registry: content/learn/location-registry.json, generated), lineage content/learn/source-lineage.json, video leads content/research/videos-registry.json, plan docs/MAP-INTELLIGENCE-2.md, owner map tests rights/gameplay-test-session.md Part E.

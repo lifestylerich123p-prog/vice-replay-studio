@@ -29,6 +29,11 @@ governs how runs save):** the calendar is full until mid-December, so the daily 
    Short: don't make another (Nov 30: gta6-comprar-casas-es). Facts cut by a re-check live in content/learn/cut-claims.json:
    the gate blocks them in narration, cards, titles and descriptions, so never reuse them.
 3. **Website:** one roadmap item only if it improves an existing page with search impressions or a cluster hub.
+3b. **Map intelligence (owner Dec 1, decision map-intelligence-2):** `python -m studio.locintel daily` (re-fetches up to
+   15 unsettled source pages with sha compare + ONE YouTube search for new guide videos; deterministic, no model work).
+   Sundays also `python -m studio.locintel weekly`. Changed pages in content/learn/locintel-changes.jsonl: re-verify
+   that location (`python -m studio.locintel verify <file> --apply`). Never treat a video title as proof; never copy a
+   competitor's total.
 4. Report to the main chat: backlog Shorts improved (slug: what changed), cuts + reasons, any new Short with its proposal.
 
 **PHASE 3 (owner Nov 26, "Data-driven growth and autonomous optimization"; wins over EVERYTHING below):**

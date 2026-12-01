@@ -1,0 +1,158 @@
+{
+ "id": "loc-a16",
+ "lead": "7th Avenue Garage (garage), Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "garage",
+ "priority": "A",
+ "name_en": "7th Avenue Garage",
+ "name_es": "Garaje 7th Avenue Garage",
+ "district": "Salton",
+ "region": "Vice City",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "Salton, Vice City (Game8, Dexerto, GTABase article). No street.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buyable garage with 1 parking spot: one of the 8 garages bought through the Vice City Real Estate app (app arrives with the Chapter 2 mission 'Daily Driver'); register vehicles (at Moses' place or a Pay 'n' Spray) to keep them",
+ "unlock": {
+  "requirement": "Chapter 2 mission 'Daily Driver' gives the Vice City Real Estate app; then buy with in-game cash",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (shared)",
+ "time_dependent": false,
+ "price_or_reward": "The one garage where two independent sources (Game8, Dexerto) quote the same price; still hold until tested.",
+ "facts": [
+  {
+   "fact": "7th Avenue Garage is one of the 8 buyable garages (Real Estate app, after Daily Driver)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "7th Avenue Garage Area : Salton Price : $12,000 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "7th Avenue Garage Salton, Vice City 1 $12,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: Salton",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "7th Avenue Garage Area : Salton",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (own list)",
+     "published": "2026-11-24",
+     "quote": "7th Avenue Garage Garage in Salton.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "82f6568585b5a241"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "7th Avenue Garage Salton, Vice City 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Price",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "7th Avenue Garage Area : Salton Price : $12,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (own list)",
+     "published": "2026-11-24",
+     "quote": "7th Avenue Garage Garage in Salton. Price: $12,000.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "82f6568585b5a241"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "7th Avenue Garage Vice City Price: $15,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GTABase's own pages disagree with each other: its map intro and article give $4,000-$40,000; its map list and properties page give $5,000-$50,000. GTABase's properties page says the lower figures are what you pay after a 20% BuckMe Gold discount (single-source explanation, not confirmed elsewhere); Game8 and Dexerto quote the lower figures without saying whether they are discounted. Here Game8 and Dexerto agree on $12,000, GTABase's map list says $15,000 (= $12,000 / 0.8).",
+  "Area: GTABase map says only 'Vice City'; Game8, Dexerto, GTABase article say Salton (no real conflict)."
+ ],
+ "left_out": [
+  "Price ($12,000 vs $15,000): keep out of drafts"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 7th Avenue Garage location (Salton) and how to buy it",
+  "short_es": "Dónde comprar el garaje 7th Avenue en GTA 6 (Salton)",
+  "site": "pin + garages category page",
+  "notes": "Disputed $12,000 (Game8, Dexerto) vs $15,000 (GTABase map): leave out of drafts"
+ },
+ "gameplay_test": "Open the Real Estate app, find 7th Avenue Garage, screenshot the price (note BuckMe Gold status). Drive to the pin and screenshot the street sign at Salton.",
+ "checked": "2026-12-01"
+}

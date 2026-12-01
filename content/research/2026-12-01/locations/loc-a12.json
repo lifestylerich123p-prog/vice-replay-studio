@@ -1,0 +1,166 @@
+{
+ "id": "loc-a12",
+ "lead": "Two Wheel Fury Motorsports (mod shop, likely motorcycles), Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "mod shop",
+ "priority": "A",
+ "name_en": "Two Wheel Fury Motorsport (singular 'Motorsport' in every source; lead says 'Motorsports')",
+ "name_es": "Taller Two Wheel Fury Motorsport",
+ "district": "west of Southside (Game8)",
+ "region": "Vice-Dale County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "region",
+ "location_detail": "Vice-Dale County (PowerPyx, Game8). Game8 adds 'west of Southside' (single-source detail). No street.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics (performance upgrades and visual modifications) specialized for the shop's vehicle type; no unlock requirement stated in any source and not on the Ultimate Edition lock list; specialty: sports bikes (custom bike parts and track-racing cosmetics)",
+ "unlock": {
+  "requirement": "none stated by any source (not one of the two Ultimate Edition-only shops: Rideout Customs, One-Eyed Willie's Auto Shop)",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (any playable character; no source restricts it)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "Two Wheel Fury Motorsport exists as a sports-bike mod shop in Vice-Dale County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County #3 – Two Wheel Fury Motorsport (Sports Bikes) Offers a range of custom bike parts and track-racing cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Two Wheel Fury Motorsport Specialty: Sports Bikes Location Details: Located west of Southside in Vice-Dale County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Vice-Dale Two Wheel Fury Motorsport (sports bikes)",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Finer location: west of Southside",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Located west of Southside in Vice-Dale County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mod shops sell performance upgrades and visual modifications; each specializes in a vehicle type",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "You can buy performance upgrades as well as visual modifications there",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "different mod shops offering different options depending on its speciality",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Only Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition exclusive (so this shop is not edition-locked)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Lead name 'Two Wheel Fury Motorsports' (plural): all readable sources say 'Motorsport'. Use the singular."
+ ],
+ "left_out": [
+  "District/landmark: only Game8 says 'west of Southside' (Southside is not defined on any other page read)",
+  "Parts prices: none"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 bike mod shop location: Two Wheel Fury Motorsport",
+  "short_es": "Dónde personalizar tu moto en GTA 6: Two Wheel Fury Motorsport",
+  "site": "pin + mod shop category page",
+  "notes": "Good fit for a 'where to customize your bike' map Short once the district is confirmed in game."
+ },
+ "gameplay_test": "Open Index > Vehicles > Mod Shops, select Two Wheel Fury Motorsport, set GPS. Screenshot the entrance, the street sign / minimap district name, and the Cosmetics tab while riding a motorcycle (the blue wrench icon should show for bikes).",
+ "checked": "2026-12-01"
+}

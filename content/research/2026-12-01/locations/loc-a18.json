@@ -1,0 +1,197 @@
+{
+ "id": "loc-a18",
+ "lead": "Starlet Motel (safehouse), Port Gellhorn",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "safehouse",
+ "priority": "A",
+ "name_en": "Starlet Motel",
+ "name_es": "Motel Starlet (refugio de Jason y Lucia)",
+ "district": "Port Gellhorn",
+ "region": "Kelly County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "Port Gellhorn, Kelly County (GTABase, Game8, VGC). No street or landmark in any source.",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Story safehouse (not purchasable): GTABase says you can save your game progress there. General safehouse use (Game8): wardrobe/outfit change, bathroom trimming and shaving, sleep to pass time and restore stats, kitchen snacks. Not stated per safehouse, so treat as general.",
+ "unlock": {
+  "requirement": "Story-given, automatic and free. Start of Chapter 2 (GTABase, Game8); VGC says the pair flee there at the end of Chapter 1. Leaving it is story-tied.",
+  "spoiler": true
+ },
+ "character": "Jason and Lucia (residents per GTABase)",
+ "time_dependent": true,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "Starlet Motel exists as a safehouse in Port Gellhorn, Kelly County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
+     "publisher": "GTABase",
+     "origin": "GTABase (own page; modified 2026-11-20)",
+     "published": "2025-10-16",
+     "quote": "The Starlet Motel Safehouse is a Safehouse property that can be obtained in GTA 6. It's a Hotel located in Port Gellhorn, Kelly County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f1da181f6e5b7c6f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "Starlet Motel Port Gellhorn Unlocked through story progression in Chapter 2",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "VGC (own guide)",
+     "published": "2026-11-24",
+     "quote": "Starlet Motel in Port Gellhorn How to unlock: Jason and Lucia flee here at the end of Chapter 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-safehouses-explained-when-each-one-unlocks-and-what-you-can-do-inside/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Starlet Motel Safehouse Port Gellhorn Start of Chapter 2",
+     "relays": "a German fan guide (eGamers: 'We found no other source for this list') - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "35796edefe2f3343"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Unlock timing (story)",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
+     "publisher": "GTABase",
+     "origin": "GTABase (own page; modified 2026-11-20)",
+     "published": "2025-10-16",
+     "quote": "Unlocked at the start of Chapter 2",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f1da181f6e5b7c6f"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "VGC (own guide)",
+     "published": "2026-11-24",
+     "quote": "Jason and Lucia flee here at the end of Chapter 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "You can save your game there",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
+     "publisher": "GTABase",
+     "origin": "GTABase (own page; modified 2026-11-20)",
+     "published": "2025-10-16",
+     "quote": "As a safe house, you can save your game progress at this location",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f1da181f6e5b7c6f"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Safehouses in general: change outfits, sleep to pass time and restore stats",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "You can access your wardrobe in your safehouse",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "You can also sleep in your bed to advance time and restore stats",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Safehouses are not purchasable; they unlock automatically in story chapters",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "Jason and Lucia unlock new safehouses automatically during specific story chapters",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "VGC (own guide)",
+     "published": "2026-11-24",
+     "quote": "Boobie allows Jason and Lucia to live here from the beginning of Chapter 3",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Unlock timing: GTABase and Game8 say Chapter 2; VGC says they flee there at the end of Chapter 1 (probably the same moment, sources word it differently). Keep it as 'early story' in any draft.",
+  "eGamers repeats the Chapter 2 timing from one German fan guide: not independent.",
+  "Vehicle parking at safehouses: eGamers relays a fan guide saying none, and a reported Rockstar comment saying vehicles can be kept: unresolved."
+ ],
+ "left_out": [
+  "Exact street/landmark: none given",
+  "Mission names and the motel's story role (spoiler)",
+  "Whether it has a gym by the pool (GTABase reader comment only)",
+  "Parking: contradicted by sources"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": "Where is the Starlet Motel in GTA 6 (Port Gellhorn) - the first motel safehouse",
+  "short_es": "Dónde está el Motel Starlet en GTA 6 (Port Gellhorn)",
+  "site": "pin on map + safehouses page (no story detail)",
+  "notes": "Use only the location, keep story context out; it appears in official trailer/screenshot material per GTABase (single-source)."
+ },
+ "gameplay_test": "In Chapter 2 open the map in Port Gellhorn, screenshot the Starlet Motel label and the nearest street/landmark on the map; inside, open the pause menu and screenshot the Save option to confirm saving works there. Do not capture story scenes.",
+ "checked": "2026-12-01"
+}

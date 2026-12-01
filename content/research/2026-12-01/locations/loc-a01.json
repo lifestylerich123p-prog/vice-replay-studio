@@ -1,0 +1,176 @@
+{
+ "id": "loc-a01",
+ "lead": "Electric Fang Tattoo (tattoo parlour), lead area: Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "tattoo parlour",
+ "priority": "A",
+ "name_en": "Electric Fang Tattoo",
+ "name_es": "Tienda de tatuajes Electric Fang",
+ "district": "Stockyard (Vice City)",
+ "region": "Vice City / Vice-Dale County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buy tattoos for Jason and Lucia: over 50 signature tattoos designed by the artist collective FAILE (text originates with Rockstar; carried by Shacknews, Dexerto, GTABase). New School style (PowerPyx).",
+ "unlock": "Ultimate Edition only (Rockstar edition page lists the parlor as an Ultimate Edition item; Shacknews, Dexerto, PowerPyx, GTABase agree). Not story-gated.",
+ "character": "Jason and Lucia",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A tattoo parlour named 'Electric Fang Tattoo (Parlor)' exists in GTA 6 and is an Ultimate Edition item.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+     "publisher": "Rockstar Games",
+     "origin": "Rockstar (official)",
+     "published": "not shown on page",
+     "quote": "Electric Fang Tattoo Parlor",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f08cc8d3f4359f59"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Electric Fang Tattoo (New School) (Ultimate Edition Exclusive)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Location: Stockyard, in Vice City.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (copy matches Rockstar's text)",
+     "published": "2026-10-07",
+     "quote": "Electric Fang Tattoo is located in the Stockyard in Vice City",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92863154dba47726"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#8 Electric Fang Tattoo Vice City A tattoo parlor in Stockyard",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "publisher": "Shacknews",
+     "origin": "Rockstar Games (page credits 'Source: Rockstar Games')",
+     "published": "not shown on page (pre-launch)",
+     "quote": "Tattoo Shop - Electric Fang Tattoo Source: Rockstar Games Stockyard’s most iconic ink bar",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4c4bb6d9edda186b"
+     },
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')"
+    }
+   ]
+  },
+  {
+   "fact": "Unlock: only open with the Ultimate Edition.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-10-07",
+     "quote": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92863154dba47726"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "publisher": "Shacknews",
+     "origin": "Rockstar Games",
+     "published": "not shown on page (pre-launch)",
+     "quote": "Only open for business with the Ultimate Edition",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4c4bb6d9edda186b"
+     },
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "Only open with the Ultimate Edition",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mechanic: tattoo studios sell tattoos for Jason and Lucia.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Tattoo Studios are shops where you can buy tattoos for Jason and Lucia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "Tattoo studios sell tattoos for Jason and Lucia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices: none quoted by any source read.",
+  "Exact street/landmark inside Stockyard: no source gives one.",
+  "Dexerto/Shacknews/GTABase wording is the same Rockstar text, so their agreement shows reporting of the Rockstar blurb, not three separate in-game checks."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Electric Fang Tattoo location: Stockyard, Vice City (Ultimate Edition only)",
+  "short_es": "Dónde está Electric Fang Tattoo en GTA 6: Stockyard, Vice City (solo Ultimate Edition)",
+  "site": "pin (Stockyard, approximate) + tattoo parlours category page",
+  "notes": "Only Ultimate Edition owners can use it; say so in the title/first line. Do not claim a street."
+ },
+ "gameplay_test": "Edition-gated: on an Ultimate Edition save, go to Stockyard in Vice City, enter Electric Fang Tattoo and screenshot the shop sign plus the FAILE tattoo menu. Use the map pin screenshot to prove the exact block/street.",
+ "checked": "2026-12-01",
+ "review": [
+  "Dec 1 main chat: Rockstar's Ultimate Edition page names the shop but its readable text has no location; Shacknews relays Rockstar's blurb ('Stockyard's most iconic ink bar'), so location rests on GTABase + Dexerto."
+ ]
+}

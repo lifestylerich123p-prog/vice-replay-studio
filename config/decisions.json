@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 6,
+ "version": 7,
  "updated": "2026-12-01",
- "sha": "c0eda7e2a3af",
+ "sha": "f6f7d06da4e1",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -455,6 +455,21 @@
     "docs/COMPETITOR-GTA6MAP-2026-12-01.md",
     "studio/sourcecheck.py"
    ]
+  },
+  {
+   "id": "map-intelligence-2",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "Goal: a reliable, original, bilingual GTA 6 map + guide + discovery platform, not another fan site. One central location registry REBUILT from existing records (studio.locintel: map pins, research location files, claims ledgers, lineage, corrections), never a competing database; stable ids survive data updates. Location status = OFFICIAL_CONFIRMED / GAMEPLAY_CONFIRMED / INDEPENDENTLY_CORROBORATED / COMMUNITY_REPORTED / APPROXIMATE / CONFLICTING / OUTDATED / UNVERIFIED, re-computed from evidence (quotes found on fetched pages), coordinates and mechanics judged separately. Source lineage: a site importing another's data counts as its origin (content/learn/source-lineage.json; GameMapa and Open GTA 6 Map = GTABase). Targets 100 -> 250 -> 500 -> 1,000 RELIABLE locations (official, gameplay or corroborated only); never inflate with unverified imports, never publish a competitor's total as the in-game total. Priority A shops/services, B collectibles/activities, C transport/landmarks, revised by search and channel data. YouTube videos are research leads: title/description/transcript is not visual proof; no downloading or reusing creators' footage. Open data: only commercially authorized parts, immutable snapshot (commit + sha256); Rockstar-derived geometry and screenshots excluded. Incremental daily/weekly research with hashes and task records; blocked domains recorded once. Website changes respect the feature freeze (Dec 7). $0 spend; What If Arena independent.",
+   "source": "owner Dec 1, 'VICE REPLAY — GTA 6 MAP INTELLIGENCE SYSTEM 2.0'",
+   "scope": "map, website, guides, EN + ES Shorts, research jobs",
+   "enforced_by": [
+    "studio/locintel.py",
+    "tests/test_locintel.py",
+    "content/learn/source-lineage.json",
+    "tests/test_source_lineage.py",
+    "docs/MAP-INTELLIGENCE-2.md"
+   ]
   }
  ],
  "changelog": [
@@ -487,6 +502,11 @@
    "version": 6,
    "date": "2026-12-01",
    "why": "competitors are leads only (owner Dec 1)"
+  },
+  {
+   "version": 7,
+   "date": "2026-12-01",
+   "why": "map-intelligence-2: central location registry (studio.locintel), lineage, status classes, targets (owner Dec 1)"
   }
  ]
 }

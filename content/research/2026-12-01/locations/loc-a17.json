@@ -1,0 +1,165 @@
+{
+ "id": "loc-a17",
+ "lead": "Wyatt Motors (garage), Ambrosia",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "garage",
+ "priority": "A",
+ "name_en": "Wyatt Motors",
+ "name_es": "Garaje Wyatt Motors",
+ "district": "Allied Crystal (GTABase), Ambrosia",
+ "region": "Ambrosia, Kelly County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "Ambrosia (Game8, GTABase map); GTABase article and properties page add 'Allied Crystal, Ambrosia'. No street.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buyable garage with 1 parking spot: one of the 8 garages bought through the Vice City Real Estate app (app arrives with the Chapter 2 mission 'Daily Driver'); register vehicles (at Moses' place or a Pay 'n' Spray) to keep them",
+ "unlock": {
+  "requirement": "Chapter 2 mission 'Daily Driver' gives the Vice City Real Estate app; then buy with in-game cash",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (shared)",
+ "time_dependent": false,
+ "price_or_reward": "Ambrosia garages are fewer in guides: good for the Spanish map series.",
+ "facts": [
+  {
+   "fact": "Wyatt Motors is one of the 8 buyable garages (Real Estate app, after Daily Driver)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Wyatt Motors Area : Ambrosia Price : $21,600 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "Wyatt Motors Allied Crystal, Ambrosia 1 $21,600",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: Ambrosia",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Wyatt Motors Area : Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Wyatt Motors Ambrosia Price: $27,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Finer area: Allied Crystal",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "Wyatt Motors Allied Crystal, Ambrosia 1 $21,600",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Price",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Wyatt Motors Area : Ambrosia Price : $21,600",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Wyatt Motors Ambrosia Price: $27,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "origin": "GTABase properties page (own list)",
+     "published": "n/a (undated)",
+     "quote": "Wyatt Motors Location: Allied Crystal, Ambrosia Parking spots: 1 Price: $27,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "57a4fde8b0c656af"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GTABase's own pages disagree with each other: its map intro and article give $4,000-$40,000; its map list and properties page give $5,000-$50,000. GTABase's properties page says the lower figures are what you pay after a 20% BuckMe Gold discount (single-source explanation, not confirmed elsewhere); Game8 and Dexerto quote the lower figures without saying whether they are discounted. Wyatt: $21,600 (Game8, GTABase article) vs $27,000 (GTABase map list, properties page).",
+  "Dexerto's page (search summary only, not read as evidence) was not used for Wyatt."
+ ],
+ "left_out": [
+  "Price ($21,600 vs $27,000): keep out of drafts",
+  "'Next to the local Pay n Spray' claim from a search summary: not verified"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Wyatt Motors garage location in Ambrosia",
+  "short_es": "Dónde está el garaje Wyatt Motors en GTA 6 (Ambrosia)",
+  "site": "pin + garages category page",
+  "notes": "Disputed $21,600 vs $27,000: leave out of drafts"
+ },
+ "gameplay_test": "Open the Real Estate app, find Wyatt Motors, screenshot price and BuckMe Gold status. Drive to Ambrosia (Allied Crystal), screenshot the garage and the street sign.",
+ "checked": "2026-12-01"
+}

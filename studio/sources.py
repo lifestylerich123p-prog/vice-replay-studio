@@ -85,9 +85,47 @@ def host(u):
     return h[4:] if h.startswith("www.") else h
 
 
-def independent(evidence):
+LINEAGE_FILE = Path(__file__).resolve().parent.parent / "content" / "learn" / "source-lineage.json"
+
+
+def lineage(path=None):
+    """{derived host or host/path prefix: origin host} from content/learn/source-lineage.json (owner Dec 1, Map
+    Intelligence 2.0: a site importing GTABase's markers is not independent of GTABase). Missing file = no pairs."""
+    p = Path(path or LINEAGE_FILE)
+    try:
+        key = (str(p), p.stat().st_mtime_ns)
+        if key in _LINEAGE_CACHE:
+            return _LINEAGE_CACHE[key]
+        pairs = json.loads(p.read_text()).get("pairs") or []
+    except (OSError, ValueError):
+        return {}
+    out = {x["derived"].lower().removeprefix("www."): x["origin"].lower().removeprefix("www.")
+           for x in pairs if x.get("derived") and x.get("origin")}
+    _LINEAGE_CACHE[key] = out
+    return out
+
+
+_LINEAGE_CACHE = {}
+
+
+def origin_host(url, pairs=None):
+    """The host whose work this URL republishes (itself when no lineage is known). Matches a bare host
+    ("gamemapa.com") or a host + path prefix ("github.com/fbritoferreira/gta6")."""
+    pairs = lineage() if pairs is None else pairs
+    h = host(url)
+    path = urlparse(url if "://" in url else "https://" + url).path.strip("/").lower()
+    for key in (f"{h}/{path}", h):
+        for derived, origin in pairs.items():
+            if key == derived or key.startswith(derived + "/"):
+                return origin
+    return h
+
+
+def independent(evidence, pairs=None):
     """Evidence items that count as separate confirmations: one per site, copies of another listed URL removed,
-    wiki/community sources count once together."""
+    wiki/community sources count once together, and a site that imports another's data counts as that origin
+    (content/learn/source-lineage.json)."""
+    pairs = lineage() if pairs is None else pairs
     urls = {e["url"] for e in evidence}
     out, sites, weak, synd, shared = [], set(), False, False, set()
     for e in evidence:
@@ -97,7 +135,7 @@ def independent(evidence):
             if e["same_reporting"] in shared:
                 continue
             shared.add(e["same_reporting"])
-        h = host(e["url"])
+        h = origin_host(e["url"], pairs)
         if h in sites:
             continue
         if SYNDICATORS.search(host(e["url"])):

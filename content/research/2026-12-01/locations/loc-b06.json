@@ -1,0 +1,118 @@
+{
+ "id": "loc-b06",
+ "lead": "Bobcat Dive Site treasure (dive site), lead: unknown",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "shipwreck treasure (Kenton's dive sites, late set)",
+ "priority": "B",
+ "name_en": "Bobcat Dive Site",
+ "name_es": "Sitio de buceo Bobcat Dive Site (tesoros de Kenton)",
+ "district": "Watson Bay (GTABase map label; single source)",
+ "region": "Mariana County coast (Watson Bay is in Mariana County per Game8)",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "Only GTABase names this dive site. Its map files the treasures under Watson Bay; its questline page says the last two dive sites are 'further west along the coast of Mariana County'. Game8's Kenton page does not list Bobcat Dive Site at all.",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Same as Kenton's other sites per GTABase: boat with scuba gear, metal detector, dig up the treasures, sell to Kenton. It is in the last batch, marked after the mission Maritime Disputes.",
+ "unlock": "Marked after Kenton's mission Maritime Disputes, between the end of Chapter 2 and early Chapter 3 (GTABase). Story-gated: keep out of drafts.",
+ "character": "Jason only (GTABase)",
+ "time_dependent": "no; not time-sensitive",
+ "price_or_reward": "none quoted by two sources (GTABase alone: 6 treasures, e.g. Captain's Whistle, Pirate's Buckle, Naval Hourglass)",
+ "facts": [
+  {
+   "fact": "A Kenton dive site named 'Bobcat Dive Site' exists, with 6 treasures, marked after Maritime Disputes.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "6. Bobcat Dive Site Marked after Maritime Disputes (6 treasures).",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Bobcat Dive Site) Watson Bay A solid brass whistle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd16f7888ad2b82c"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "The last dive sites lie further west along the coast of Mariana County.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "marks the last two dive sites, further west along the coast of Mariana County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Kenton's later dive sites return in Chapter 3 after a pause in Chapter 2 (Game8); Game8's page lists only the first batches.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Search the Dive Sites quests become temporarily inaccessible during Chapter 2",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Watson Bay is in Mariana County.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Located in front of a porch in Watson Bay, Mariana County.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Only GTABase names it; Game8 and eGamers cover fewer wrecks and do not mention it. Not a contradiction, but no second source."
+ ],
+ "left_out": [
+  "Location beyond the Watson Bay label",
+  "Treasure values/payouts",
+  "Everything story-tied (Maritime Disputes) for drafts"
+ ],
+ "spoiler_risk": "high",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none for now (story-gated, single source)",
+  "notes": "Unlock requires a Chapter 2/3 mission, so keep it out of public drafts. Revisit once a second independent source names it."
+ },
+ "gameplay_test": "Only after the unlock: screenshot Kenton's map marker named Bobcat Dive Site and its position (relative to Watson Bay and Bobcat Key), then the dive site and the treasure counter. Note the exact story point at which it appeared.",
+ "checked": "2026-12-01"
+}

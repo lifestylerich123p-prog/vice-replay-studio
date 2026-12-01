@@ -1,0 +1,101 @@
+{
+ "id": "loc-b01",
+ "lead": "Grassrivers hunting spot (hunting area), lead: Watson Bay side",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "hunting area (in-game hunting magazine hint)",
+ "priority": "B",
+ "name_en": "Grassrivers Hunting Spot",
+ "name_es": "Punto de caza de Grassrivers",
+ "district": "Watson Bay (GTABase pin label; single source)",
+ "region": "Grassrivers (name only; pin label is Watson Bay)",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "GTABase lists a 'Grassrivers Hunting Spot' with the area label Watson Bay and no landmark. No other readable source names this spot. The pin label (Watson Bay) and the spot name (Grassrivers) do not obviously match; the map region Grassrivers itself is confirmed by Kotaku's swamp coverage only in passing.",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Per GTABase, an in-game hunting magazine says this is a good place to find Leonida panthers. Hunting flow: track an animal, study it with binoculars, take a clean shot to the head or heart for a pristine carcass, sell to Bret Vogel.",
+ "unlock": "Hunting is Bret Vogel's job line (Veteran Hunted, Chapter 2, Jason only per GTABase); whether the magazine hint needs that is not stated.",
+ "character": "Jason (Bret's hunts); free hunting not specified",
+ "time_dependent": "not stated",
+ "price_or_reward": "none quoted by two sources",
+ "facts": [
+  {
+   "fact": "A hunting spot named 'Grassrivers Hunting Spot' exists, hinted by an in-game hunting magazine as a place for Leonida panthers.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Grassrivers Hunting Spot Watson Bay A hunting magazine said this is a good place to find Leonida panthers.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "GTABase's hunting category lists 27 hunting-spot pins, mixing magazine hunting spots, unique animals and Bret targets.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "There are currently 27 places listed in the Hunting Spot category",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Leonida panthers exist as a huntable animal.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-20",
+     "quote": "Leonida Panther",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bc898a8708607e5a"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "A hunting magazine said this is a good place to find Leonida panthers.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Spot name (Grassrivers) vs pin label (Watson Bay) disagree in kind; unresolved."
+ ],
+ "left_out": [
+  "Exact coordinates/landmark",
+  "Any payout for panthers",
+  "Whether magazines must be collected first"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none until a 2nd source or in-game check; at most a line on a future 'hunting magazine spots' page",
+  "notes": "Weak lead: one source, no landmark. Part of a family of magazine-hinted hunting spots (Pelican Valley, Big Pine, Gellhorn, Grayson, Moreau, Bobcat Key, Grassrivers) that could become one 'hunting magazine spots' piece if the owner confirms them in game."
+ },
+ "gameplay_test": "Find and read the hunting magazine that mentions Grassrivers (screenshot the page text). Open the map and screenshot the hunting-spot marker named Grassrivers with its surroundings/nearest town. Hunt there and screenshot a panther encounter.",
+ "checked": "2026-12-01"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "loc-a13",
+ "lead": "Lowballers Customs (mod shop), Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "mod shop",
+ "priority": "A",
+ "name_en": "Lowballers Customs",
+ "name_es": "Taller Lowballers Customs",
+ "district": "Balsero, near the edge of Salton (Game8)",
+ "region": "Vice-Dale County",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "location_detail": "Game8: south in Balsero, near the edge of Salton. PowerPyx/eGamers: Vice-Dale County. No street.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Custom parts and cosmetics (performance upgrades and visual modifications) specialized for the shop's vehicle type; no unlock requirement stated in any source and not on the Ultimate Edition lock list; specialty: lowriders (custom rims and interiors, classic and antique sedans)",
+ "unlock": {
+  "requirement": "none stated by any source (not one of the two Ultimate Edition-only shops: Rideout Customs, One-Eyed Willie's Auto Shop)",
+  "spoiler": false
+ },
+ "character": "Jason and Lucia (any playable character; no source restricts it)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "Lowballers Customs exists as a lowrider mod shop in Vice-Dale County",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #6 – Lowballers Customs (Lowriders) Offers custom rims and interiors, focusing on classic and antique sedans",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Lowallers Customs Specialty: Lowriders Location Details: Located south in Balsero, near the edge of Salton",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Lowballers Customs (lowriders)",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "District: Balsero / edge of Salton",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Located south in Balsero, near the edge of Salton",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mod shops sell performance upgrades and visual modifications; each specializes in a vehicle type",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "You can buy performance upgrades as well as visual modifications there",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "different mod shops offering different options depending on its speciality",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Only Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition exclusive (so this shop is not edition-locked)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Spelling: Game8 prints 'Lowallers Customs' (apparent typo); PowerPyx and eGamers print 'Lowballers Customs'. Using PowerPyx spelling; confirm in game.",
+  "Balsero and Salton are both listed as Vice-Dale in PowerPyx's Pay 'n' Spray list (inference, not a statement about this shop)."
+ ],
+ "left_out": [
+  "Street/landmark: none",
+  "Prices: none"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 lowrider shop location: Lowballers Customs",
+  "short_es": "Dónde está el taller de lowriders Lowballers Customs en GTA 6",
+  "site": "pin + mod shop category page",
+  "notes": "Wait for in-game name check before publishing (Game8 spelling conflict)."
+ },
+ "gameplay_test": "Open Index > Vehicles > Mod Shops and read the exact spelling of the lowrider shop name (Lowballers vs Lowallers). Set GPS, screenshot the shop sign and the district name on the minimap (Balsero/Salton edge).",
+ "checked": "2026-12-01"
+}

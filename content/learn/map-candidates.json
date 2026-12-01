@@ -1574,6 +1574,79 @@
     "Ojo: de Family Savings no se puede sacar nada. ¿Cuánto llevas ahora?"
    ],
    "evidence_rule": "copy the evidence with quotes into the episode claims, then python -m studio.sourcecheck episode <slug> --apply"
+  },
+  {
+   "key": "dec1-loc-garages-en",
+   "topic": "GTA 6 garage locations: where to buy one (EN; ES already covered by gta6-comprar-casas-es)",
+   "status": "READY",
+   "priority": 1,
+   "locations": [
+    "mitchel-auto-center-gtabase-article-and-properties-page-spell-it-mitchell-port-gellhorn",
+    "7th-avenue-garage-salton",
+    "wyatt-motors-allied-crystal-gtabase-ambrosia"
+   ],
+   "why": "3 buyable garages independently corroborated with district (Port Gellhorn, Salton, Ambrosia) + 8 buyable via the Real Estate app after Daily Driver (dec1-lead-4); demand: garages 6 mentions, CROWNED 'All 20 Garage Locations' video lead",
+   "caution": "NO prices: GTABase's lower range is reportedly a 20% BuckMe Gold discount (one source); 'Mitchel' vs 'Mitchell' spelling: say 'Mitchel Auto Center' only after owner test T2 or keep it off-screen",
+   "formats": {
+    "short_en": "map-first: 3 garages you can buy, pinned",
+    "site": "3 garage pins + garages category page (Phase 1)",
+    "instagram": "map carousel after the Short"
+   },
+   "added_on": "2026-12-01",
+   "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
+   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
+  },
+  {
+   "key": "dec1-loc-site-pins",
+   "topic": "11 new map pins from today's reliable candidates (Phase 1, after the Dec 7 freeze)",
+   "status": "READY_AFTER_FREEZE",
+   "priority": 2,
+   "locations": [
+    "electric-fang-tattoo-stockyard-vice-city",
+    "blood-sugar-tattoo-ambrosia",
+    "callus-capri-capri",
+    "whs-port-gellhorn-port-gellhorn",
+    "podium-sports-ocean-beach-two-branches-ocean-beach-1-and-ocean-beach-2-ocean-beach-vice-beach",
+    "whs-little-cuba-little-cuba-vice-city",
+    "whisler-motorsport-port-gellhorn-southern-side",
+    "mitchel-auto-center-gtabase-article-and-properties-page-spell-it-mitchell-port-gellhorn",
+    "7th-avenue-garage-salton",
+    "wyatt-motors-allied-crystal-gtabase-ambrosia",
+    "hamlet-pawn-hamlet"
+   ],
+   "why": "shoe stores x4, tattoo x2, mod shop x1, garages x3, Hamlet Pawn: each 2+ independent origins with district; new stable ids; category pages shoe/tattoo/mods/garages reach 5+ reliable pins",
+   "caution": "Starlet Motel (safehouse, early-story unlock) and Urca de Cinco Torres are reliable too but carry low spoiler risk: pin text without story detail; Electric Fang is Ultimate Edition only (say so)",
+   "added_on": "2026-12-01",
+   "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
+   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
+  },
+  {
+   "key": "dec1-loc-shipwreck-en-es",
+   "topic": "GTA 6 shipwreck location: Urca de Cinco Torres (Key Lento) EN + ES",
+   "status": "CANDIDATE",
+   "priority": 3,
+   "locations": [
+    "urca-de-cinco-torres-key-lento-southeast-among-the-eastern-islets"
+   ],
+   "why": "location + mechanic corroborated (17 quotes); follow-up to gta6-sunken-treasure (generic) only if studio.opportunities shows it took off (owner: follow-ups only via studio.opportunities)",
+   "caution": "no treasure totals (sources disagree: 7 sets/41 vs six wrecks); no later sets (spoiler)",
+   "added_on": "2026-12-01",
+   "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
+   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
+  },
+  {
+   "key": "dec1-loc-cards-pawn",
+   "topic": "Where to sell duplicate collectible cards: Hamlet Pawn (site + description line)",
+   "status": "READY",
+   "priority": 4,
+   "locations": [
+    "hamlet-pawn-hamlet"
+   ],
+   "why": "mechanic corroborated: pawn shops buy duplicate cards (Game8 + GTABase); stolen loot goes to fences, not pawn shops; improves the trading-cards guide wording",
+   "caution": "card price top end conflicts ($1,000+ vs $2,000+): no top price; the '480 cards' count stays on HOLD (dec1-lead-3)",
+   "added_on": "2026-12-01",
+   "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
+   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
   }
  ],
  "spanish_seeds_2026_11_26": [

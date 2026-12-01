@@ -1,0 +1,197 @@
+{
+ "id": "loc-b07",
+ "lead": "Mount Kalaga BASE jump, lead area: Mount Kalaga",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "BASE jump (stunt)",
+ "priority": "B",
+ "name_en": "Mount Kalaga Base Jump",
+ "name_es": "Salto BASE del Monte Kalaga (Mount Kalaga Base Jump)",
+ "district": "Mount Kalaga National Park (GTABase pin label: Ambrosia)",
+ "region": "Mount Kalaga National Park, northern edge of Leonida",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "GTABase lists 'Mount Kalaga Base Jump' (#23) and a separate 'Kalaga Outcrop Base Jump' (#24), both with area label Ambrosia. Mount Kalaga National Park itself is confirmed as the northern region by eGamers. No other readable source lists any base-jump location by name: eGamers says none of its material gave base-jump locations, and Game8's collectibles list only shows two (Bluegrass Antenna Mast, Health Bank), neither near Kalaga.",
+ "mechanic_status": "APPROXIMATE",
+ "mechanic": "BASE jumps are one of four stunt types (25 base jumps in all per GTABase and eGamers). You need a parachute (buy at Ammu-Nation, Equipment), jump from the tall spot and land on the target; cash reward varies with accuracy and checkpoints. Specifics for the Kalaga jumps are not documented.",
+ "unlock": "Not stated for individual jumps; parachute must be bought first (GTABase).",
+ "character": "any (not stated)",
+ "time_dependent": "not stated",
+ "price_or_reward": "Variable cash (GTABase); no amounts quoted by two sources",
+ "facts": [
+  {
+   "fact": "A BASE jump named 'Mount Kalaga Base Jump' exists.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Mount Kalaga Base Jump Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "A second jump named 'Kalaga Outcrop Base Jump' exists near it.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Kalaga Outcrop Base Jump Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "GTA 6 has 25 base jumps.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "All 25 GTA 6 BASE jump locations on the map",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-stunt-guide-all-397-stunts-the-cunning-stunts-trophy-and-the-100-target/",
+     "publisher": "eGamers",
+     "origin": "eGamers (source of the figure not stated)",
+     "published": "2026-11-20",
+     "quote": "25 base jumps",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "abc00e43f567a562"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "BASE jumping needs a parachute bought at Ammu-Nation, then you jump and land on a target for variable cash.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "You need a parachute first: buy one at Ammu-Nation under Equipment",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/parachuting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-08-27",
+     "quote": "Each jump requires the player to parachute and land on a specific target.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1d3a44c943ac5190"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/parachuting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-08-27",
+     "quote": "Variable amounts of money",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1d3a44c943ac5190"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Base-jump locations are not listed by other readable guides.",
+   "verdict": "not-found",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-stunt-guide-all-397-stunts-the-cunning-stunts-trophy-and-the-100-target/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-20",
+     "quote": "None of the material we read gave locations for under the bridges, knife flights or base jumps.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "abc00e43f567a562"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Bluegrass Antenna Mast Base Jumps Area : Bluegrass",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Mount Kalaga National Park exists as the northern region.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-mount-kalaga-national-park-hunting-off-road-trails-and-life-on-leonidas-northern-edge/",
+     "publisher": "eGamers",
+     "origin": "eGamers synthesis of Rockstar description",
+     "published": "2026-11-24",
+     "quote": "GTA 6’s northern region is Mount Kalaga National Park, on Leonida’s border.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5612e0f50e42e13c"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Kalaga Lookout Landmarks Area : Mount Kalaga National Park",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GTABase's area label for both Kalaga jumps is Ambrosia, while the park itself is Mount Kalaga National Park; unresolved whether Ambrosia is a sub-area or a label quirk. Game8's base-jump list is partial (2 entries), so it neither supports nor contradicts."
+ ],
+ "left_out": [
+  "Exact start point/landing target",
+  "Cash reward and par time",
+  "Whether 'Mount Kalaga' and 'Kalaga Outcrop' are two different jumps (single-source)",
+  "Anything about difficulty"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none yet; at most a base-jump list page after a second source or in-game check",
+  "notes": "Single source for the jump name; park is real. Not enough for a location Short. A 'all 25 base jumps' piece is a later candidate."
+ },
+ "gameplay_test": "Buy a parachute, open the map, find the base-jump icons near Mount Kalaga National Park and screenshot the pin names (do they read 'Mount Kalaga Base Jump' and 'Kalaga Outcrop Base Jump'?), the jump start spot with a nearby landmark, and the landing target and result screen with cash. Note if both jumps are separate.",
+ "checked": "2026-12-01"
+}

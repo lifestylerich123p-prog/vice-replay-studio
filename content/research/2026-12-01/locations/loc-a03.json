@@ -1,0 +1,99 @@
+{
+ "id": "loc-a03",
+ "lead": "Freedom Tattoo (tattoo parlour), lead area: Port Gellhorn",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "tattoo parlour",
+ "priority": "A",
+ "name_en": "Freedom Tattoo",
+ "name_es": "Tienda de tatuajes Freedom Tattoo",
+ "district": "Port Gellhorn (GTABase only)",
+ "region": "Kelly County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buy tattoos for Jason and Lucia; shop style: Stick & Poke (GTABase + PowerPyx).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A tattoo parlour named Freedom Tattoo exists (Stick & Poke style).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#11 Freedom Tattoo Port Gellhorn Tattoo parlor known for delicate, hand-inked designs",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County Blood Sugar Tattoo (Lettering) Freedom Tattoo (Stick & Poke)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Freedom Tattoo is in Port Gellhorn.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#11 Freedom Tattoo Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Freedom Tattoo is in Kelly County (region only).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County Blood Sugar Tattoo (Lettering) Freedom Tattoo (Stick & Poke)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices of tattoos: no source read quotes any price.",
+  "Facial jewelry offered: GTABase only (single-source).",
+  "That Port Gellhorn lies inside Kelly County is consistent across the two sources (Pearl House and WHS also sit in both), but no page read states it directly."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Freedom Tattoo location (Port Gellhorn) - after in-game check",
+  "short_es": null,
+  "site": "tattoo parlours category page; pin only after in-game check",
+  "notes": "Port Gellhorn comes from GTABase alone."
+ },
+ "gameplay_test": "Go to Port Gellhorn, find Freedom Tattoo, screenshot storefront + street + map pin; confirm Stick & Poke menu.",
+ "checked": "2026-12-01"
+}

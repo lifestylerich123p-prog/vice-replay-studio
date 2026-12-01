@@ -1,0 +1,159 @@
+{
+ "id": "loc-b08",
+ "lead": "Great Barracuda fishing hotspot, lead area: Hamlet",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "fishing hotspot",
+ "priority": "B",
+ "name_en": "Great Barracuda fishing hotspot",
+ "name_es": "Punto de pesca de la Great Barracuda (barracuda)",
+ "district": "Hamlet (GTABase pin label; single source)",
+ "region": "unknown",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "The Great Barracuda is a confirmed fish (GTABase and Dexerto lists). Its hotspot is pinned by GTABase only ('Hotspot - Great Barracuda', Hamlet). Dexerto says 36 fishing hotspots are pinned, matching GTABase's 36, but the Dexerto page text we could read shows only five hotspot entries and none for the barracuda, so the Hamlet label is not independently confirmed.",
+ "mechanic_status": "APPROXIMATE",
+ "mechanic": "General fishing is confirmed: use a fishing rod and lures near water; each hotspot is named after the species it is known for; fish are caught and released. Barracuda-specific lure, depth and time are not verified.",
+ "unlock": "Fishing is available immediately as Jason (Shacknews); the barracuda hotspot itself has no stated requirement.",
+ "character": "Jason (fishing is introduced with Jason; Lucia not stated)",
+ "time_dependent": "not stated",
+ "price_or_reward": "none (fish are released; no payouts quoted)",
+ "facts": [
+  {
+   "fact": "A fish named 'Great Barracuda' exists in GTA 6.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Great Barracuda",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fishing-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-24",
+     "quote": "Great Barracuda Green Moray Eel",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "47e5c637a49673c7"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "A fishing hotspot for the Great Barracuda is pinned in Hamlet.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "#14 Hotspot - Great Barracuda Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "756501fc7d52cdf4"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Each hotspot is named after the species it is known for; GTABase lists 36 hotspots.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Each fishing hotspot is named after the species it's known for.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "756501fc7d52cdf4"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "There are currently 36 places listed in the Fishing Spot category",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "756501fc7d52cdf4"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Fishing is unlocked immediately and fish are catch-and-release.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "publisher": "Shacknews",
+     "origin": "Shacknews first-hand guide",
+     "published": "2026-11-18",
+     "quote": "Fishing is unlocked immediately in GTA 6.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4a2308ccc4cc347e"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Fish are catch and release",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Large Saltwater Lure costs $125 (GTABase); which lure the barracuda needs is not stated by a readable source.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Large Saltwater Lure: $125",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Hotspot count: GTABase map 36 and Dexerto 36, but a GTABase guide says 'all 35 fishing hotspots' (same 35 fish). Likely 35 fish vs 36 hotspots (Atlantic Spadefish and Stoplight Parrotfish appear twice); not resolved by a source.",
+  "Area labels can disagree between sources (GTABase puts the Atlantic Herring hotspot in Key Lento; Dexerto says Grassrivers), so pin area labels are weak."
+ ],
+ "left_out": [
+  "Barracuda-specific lure/time/depth",
+  "Weight/size records",
+  "Exact position within Hamlet",
+  "Any claim that 'Hamlet' is a region vs a town"
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none yet; fits a future 'all 36 fishing hotspots' page once locations are double-sourced",
+  "notes": "Good search term but one-source location. Fishing guides are the stronger Short topic once two sources place several hotspots."
+ },
+ "gameplay_test": "Open the map and screenshot the fishing marker named Great Barracuda (hover text) with the nearest town/landmark (Hamlet?). Go there, equip the rod with different lures, and screenshot the first barracuda catch screen (name, weight) plus the lure used and time of day.",
+ "checked": "2026-12-01"
+}

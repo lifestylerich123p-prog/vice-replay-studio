@@ -1,0 +1,661 @@
+{
+ "checked": "2026-12-01",
+ "maps": [
+  {
+   "site": "GTABase",
+   "url": "https://www.gtabase.com/gta-6/map/",
+   "access": "direct",
+   "operator": "GTABase.com (fansite run by a small team; managers Andy and Simone per About page). No legal entity named on pages read.",
+   "terms_quote": "No site-wide Terms of Use page found (/terms, /terms-of-use = 404; only Privacy Policy & Cookies read). Footer: © 2014-2026 GTABase.com. All Rights Reserved.",
+   "licence": "None stated. All rights reserved; no data licence or reuse permission found on pages read.",
+   "data_origin": "Not stated on the map page. Locations from own team plus community: 'Suggest it with a screenshot and our team will review it. Approved locations appear on the map with your name next to them.'",
+   "derived_from": null,
+   "base_map": "Not stated on page (page title calls it 'Official Interactive Map', which is marketing, not a statement of base art). Not verified by us.",
+   "categories_n": "116 categories / 6864 locations (page, 'Last updated on December 1, 2026')",
+   "features": {
+    "search": true,
+    "filters": true,
+    "completion_tracking": "free, unlimited; guests in browser, MyBase members synced",
+    "accounts_login": "optional MyBase (Google/Discord/username)",
+    "offline": "no; 'add the map to your home screen' (PWA-style)",
+    "languages": "English, Deutsch, Espanol, Francais, Italiano, Portugues",
+    "routes": "not seen",
+    "share_links": "yes (marker details can be shared)",
+    "user_submissions": "yes, screenshot suggestions + contributor leaderboard, contest prizes",
+    "personal_markers": "5 free / 100 VIP",
+    "profiles": "up to 4 VIP",
+    "hide_found": true,
+    "comments": "78 comments on page"
+   },
+   "monetization": "Ads (Google AdSense per Privacy page) + VIP: $2.99/mo billed yearly ($35.99) or $4.99/mo; VIP removes ads, adds 100 markers, 4 profiles, 8 saved filters",
+   "updated": "Map page 'Last updated on December 1, 2026'; page modified 2026-11-22 per metadata",
+   "notes": "Several recent comments complain about the icons changing to squares. Same-day count fetched 2026-12-01 17:12Z.",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "currently lists 6864 locations in 116 categories",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "Last updated on December 1, 2026",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "Tracking what you have found is free",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "Approved locations appear on the map with your name next to them",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "VIP members get even more: no ads across the website",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/",
+     "quote": "© 2014-2026 GTABase.com. All Rights Reserved.",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/privacy-policy-cookies",
+     "quote": "The Google AdSense and advertising services we use",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/membership/",
+     "quote": "VIP (1 Year) $2.99 per month ($35.99 paid Yearly)",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.gtabase.com/about",
+     "quote": "Note: We are a GTA fansite",
+     "basis": "direct"
+    }
+   ]
+  },
+  {
+   "site": "IGN GTA 6 Interactive Map",
+   "url": "https://www.ign.com/maps/gta-6/leonida",
+   "access": "direct",
+   "operator": "IGN Entertainment, Inc. ('IGN a brand of IGN Entertainment, Inc.' in footer)",
+   "terms_quote": "No map-specific terms read (/terms and /about pages 404 on www.ign.com; Terms of Use is a footer link only). Footer: No part of this website or its content may be reproduced without the copyright owner’s permission.",
+   "licence": "None; all rights reserved, reproduction needs permission.",
+   "data_origin": "Not stated on map page. Guide hub calls it 'Official Grand Theft Auto VI Strategy Guide and Map' (editorial, 27+ editors credited on guide; data origin not credited).",
+   "derived_from": null,
+   "base_map": "Not stated on page; not verified by us.",
+   "categories_n": "~150 marker categories in sidebar (not counted exactly; includes 18 card sets, AHOL 11 types, heatmaps for animals/vehicles)",
+   "features": {
+    "search": "on guide",
+    "filters": "yes, Quick Filters + Create Filter",
+    "completion_tracking": "yes (Complete/Incomplete counters, 'Reset Completed Markers'); 'Create a free account or Log in'",
+    "accounts_login": "free IGN account",
+    "my_notes_markers_checklists": true,
+    "heatmaps": "animals (hunting, fishing, mammals...), vehicles (cars by class, bikes, boats, planes...)",
+    "languages": "IGN regional editions (many); map labels English",
+    "routes": "not seen",
+    "offline": "no",
+    "user_submissions": "not seen"
+   },
+   "monetization": "Ads (AdChoices link in footer); no paid map tier seen",
+   "updated": "Guide hub 'Updated : Dec 1, 2026 1:31am UTC'; map page published 2026-11-19 (metadata)",
+   "notes": "Splits categories more finely than GTABase (Purchasable Garage vs Garage, Fishing Hotspot, Low/High-End Jewelry Store, Big Bank). Uses 'Fishing Hotspot' wording.",
+   "evidence": [
+    {
+     "url": "https://www.ign.com/maps/gta-6/leonida",
+     "quote": "Start tracking progress Create a free account or Log in.",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.ign.com/maps/gta-6/leonida",
+     "quote": "Heatmaps Animals - Hunting",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.ign.com/maps/gta-6/leonida",
+     "quote": "No part of this website or its content may be reproduced without the copyright owner’s permission",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.ign.com/wikis/gta-6",
+     "quote": "Welcome to the Official Grand Theft Auto VI Strategy Guide and Map",
+     "basis": "direct"
+    },
+    {
+     "url": "https://www.ign.com/wikis/gta-6",
+     "quote": "Updated : Dec 1, 2026",
+     "basis": "direct"
+    }
+   ]
+  },
+  {
+   "site": "MapGenie",
+   "url": "https://mapgenie.io (GTA 6 page not located)",
+   "access": "S",
+   "operator": "MapGenie (not read; not stated in any summary)",
+   "terms_quote": null,
+   "licence": "unknown (not read)",
+   "data_origin": "unknown. One unnamed third-party site's summary says its own data is 'from MapGenie (community data): mapgenie.io' (collectibles, activities, robberies, stunts, races, shops).",
+   "derived_from": null,
+   "base_map": "unknown",
+   "categories_n": null,
+   "features": {
+    "note": "No search summary described MapGenie's GTA 6 features; only that Spanish/French guides say a MapGenie GTA 6 map exists. Typical MapGenie free/Pro tiers NOT confirmed for GTA 6."
+   },
+   "monetization": "not found",
+   "updated": "not found",
+   "notes": "Searches could not reach any mapgenie.io page (domain filter on search is refused). No counts found. Treat as unknown.",
+   "evidence": [
+    {
+     "url": "https://www.vidaextra.com/guias-y-trucos/mapa-interactivo-gta-6-todas-ubicaciones-coches-coleccionables-carreras-armas-para-completar-100",
+     "quote": "summary: guide says 'el estupendo mapa que han creado desde MapGenie'",
+     "basis": "S"
+    },
+    {
+     "url": "https://www.dexerto.fr/gta/gta-6-carte-interactive-1664364/",
+     "quote": "summary: carte interactive 'réalisée par Map Genie'",
+     "basis": "S"
+    },
+    {
+     "url": "(unnamed result URL in the 'GTA 6 Interactive Map: 6,500+...' / theleonidamap / op.gg result set)",
+     "quote": "summary: 'Collectibles, activities, robberies, stunts, races and shops from MapGenie (community data): mapgenie.io'",
+     "basis": "S"
+    }
+   ]
+  },
+  {
+   "site": "GameMapa",
+   "url": "https://gamemapa.com/en/gta-6/guides/gta-6-interactive-map/",
+   "access": "S",
+   "operator": "not stated in summaries (Ukrainian/Polish-first guide network per earlier audit)",
+   "terms_quote": null,
+   "licence": "No public licence found. Credits GTABase 'with the owner's permission' (permission to GameMapa, not a public licence).",
+   "data_origin": "English map page (322 markers): collectibles from The Big Lead guide (18 Nov 2026), clothing/gun stores from PowerPyx, other stores from Gamer Tweak. Ukrainian page (5,211 markers): 148 own + 5,063 from GTABase community map, with owner's permission.",
+   "derived_from": "www.gtabase.com",
+   "base_map": "Rockstar's official Leonida map published 19 Nov 2026, 'cropped and compressed' (S)",
+   "categories_n": "322 markers (EN page) or 5,211 (UK page, 104 categories) per two summaries; pages disagree",
+   "features": {
+    "tracking": "browser only (earlier audit)",
+    "accounts": "none (earlier audit)",
+    "languages": "en, uk, pl and more (S)",
+    "tools": "animals list, vehicles catalog, properties tool, stunts tracker (S)"
+   },
+   "monetization": "AdSense (earlier audit, S)",
+   "updated": "EN map page cites sources dated 18-19 Nov 2026",
+   "notes": "The two marker totals show GameMapa itself runs two different data states depending on page/language.",
+   "evidence": [
+    {
+     "url": "https://gamemapa.com/en/gta-6/map/",
+     "quote": "summary: base layer is the Leonida map published by Rockstar Games on 19 Nov 2026; page 'has 322 markers'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gamemapa.com/uk/gta-6/guides/gta-6-usi-instrumenty/",
+     "quote": "summary of Ukrainian page: '5211 позначок: 148 наших ... і 5063 зі спільнотної карти GTABase у 104 категоріях'; sources list 'GTABase — ... (фон і шар позначок спільноти, з дозволу власника)' (exact Ukrainian page not identified within the gamemapa.com/uk/gta-6 result set)",
+     "basis": "S"
+    },
+    {
+     "url": "https://gamemapa.com/en/gta-6/tools/animals/",
+     "quote": "summary: animals data 'from GTABase.com, used with the site owner's permission' (exact page within result set not confirmed)",
+     "basis": "S"
+    }
+   ]
+  },
+  {
+   "site": "gta6map.io",
+   "url": "https://gta6map.io/",
+   "access": "S",
+   "operator": "not stated in summaries ('community project, not a Rockstar product'); gta6maps.io (with s) is a different site",
+   "terms_quote": null,
+   "licence": "unknown (not read)",
+   "data_origin": "Stated: 'locations are compiled from actual gameplay since launch'; per-category counts 'known so far'. No credit to GTABase seen.",
+   "derived_from": null,
+   "base_map": "Community-made base map (S); it notes Rockstar announced a printable official map separately",
+   "categories_n": "8 groups + robberies; location pages per category (see docs/COMPETITOR-GTA6MAP-2026-12-01.md)",
+   "features": {
+    "see": "docs/COMPETITOR-GTA6MAP-2026-12-01.md (not repeated)",
+    "list_pages_per_category": "yes, 'Show on map' per entry",
+    "regional_breakdown": "yes (Vice City, Vice Beach, Mariana, Kelly, Leonard, Lummox counties)"
+   },
+   "monetization": "not measured",
+   "updated": "not dated in summaries",
+   "notes": "Its own pages disagree: bus stops 278 on home/location index but 276 on /location/bus-stop; its Safe page 59 vs GTABase 306.",
+   "evidence": [
+    {
+     "url": "https://gta6map.io/location/bus-stop",
+     "quote": "title: 'GTA 6 Bus Stop Locations — Where to Find All 276 Bus Stops'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/location",
+     "quote": "summary: 'Bus stops 278'; 'Bus stops — all 278 locations'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/location/fishing",
+     "quote": "title: 'GTA 6 Fishing Spot Locations: All 35 on the Map'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/location/garage",
+     "quote": "title: 'GTA 6 Garage Locations: All 18 on the Map'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/location/footwear",
+     "quote": "title: 'GTA 6 Shoe Store Locations — Where to Find All 17'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/location",
+     "quote": "summary: 'Stunt jumps 130'",
+     "basis": "S"
+    },
+    {
+     "url": "https://gta6map.io/",
+     "quote": "summary: community-made base map; locations compiled from actual gameplay since launch",
+     "basis": "S"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "Footwear / shoe shops": {
+   "gtabase": {
+    "n": 17,
+    "definition": "Style group: 'Footwear' (separate from Casual & Streetwear 17, Sportswear 11, etc.); only a per-category list, group has no total",
+    "quote": "Electronics 18 Footwear 17 Hair",
+    "url": "https://www.gtabase.com/gta-6/map/",
+    "basis": "direct",
+    "total_given": "only overall 6864 locations / 116 categories; no per-group total"
+   },
+   "ign": {
+    "n": 17,
+    "definition": "Style group 'Footwear'",
+    "quote": "Thrift 5 Footwear 17 Hair & Beauty 18",
+    "url": "https://www.ign.com/maps/gta-6/leonida",
+    "basis": "direct",
+    "total_given": "no total anywhere on page; category list only"
+   },
+   "gta6map.io": {
+    "n": 17,
+    "definition": "'Shoe Store' (footwear) page; 7 Vice City, 5 Vice Beach, 1 Kelly, 2 Leonard (S)",
+    "quote": "title: 'GTA 6 Shoe Store Locations — Where to Find All 17'",
+    "url": "https://gta6map.io/location/footwear",
+    "basis": "S"
+   },
+   "mapgenie": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "gamemapa": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "open_gta6_map_a1eda8d": {
+    "n": 17,
+    "label": "shoe shops"
+   },
+   "explanation": "All four sources agree on 17. An older GTABase snapshot was summarised by search as 14 (S, stale/partial). No discrepancy now."
+  },
+  "Stunt jumps": {
+   "gtabase": {
+    "n": 130,
+    "definition": "Activities > 'Stunt Jumps'; separate categories for Under the Bridge 202, Knife Flights 40, BASE Jumps 25",
+    "quote": "Stunt Jumps 130",
+    "url": "https://www.gtabase.com/gta-6/map/",
+    "basis": "direct",
+    "total_given": "no combined 'stunts' total on page (130+202+40+25=397 is our arithmetic)"
+   },
+   "ign": {
+    "n": 130,
+    "definition": "Stunts > 'Stunt Jump'; Base Jump 25, Knife Flight 40, Under the Bridge 202 listed apart",
+    "quote": "Stunt Jump 130",
+    "url": "https://www.ign.com/maps/gta-6/leonida",
+    "basis": "direct",
+    "total_given": "no total"
+   },
+   "gta6map.io": {
+    "n": 130,
+    "definition": "'Stunt jumps' category on its location index (S)",
+    "quote": "summary: 'Stunt jumps130 is the category count'",
+    "url": "https://gta6map.io/location",
+    "basis": "S"
+   },
+   "mapgenie": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "gamemapa": {
+    "n": 130,
+    "definition": "A GameMapa Ukrainian stunts guide is summarised as 397 stunts = 130 jumps + 202 bridges + 40 knife flights + 25 base jumps (S; the exact page was not identified)",
+    "quote": "summary of GameMapa stunts guide: '397 stunts in total: 130 jumps, 202 bridges, 40 knife flights, 25 base jumps'",
+    "url": "https://gamemapa.com/uk/gta-6/guides/gta-6-stribky-ta-tryuky-vsi-lokatsii/",
+    "basis": "S"
+   },
+   "open_gta6_map_a1eda8d": {
+    "n": 130,
+    "label": "stunt jumps"
+   },
+   "explanation": "All agree on 130 jumps. Risk is wording: 'stunts' elsewhere = 397 (jumps + bridges + knife + base) and another guide says 300 needed for 100%. Never mix the 130 with the 397."
+  },
+  "Bus stops": {
+   "gtabase": {
+    "n": 287,
+    "definition": "Vehicles > 'Bus Stops'; separate 'Train & Metro Stations 31', 'Ferry Terminals 2'",
+    "quote": "Bus Stops 287 Car Washes",
+    "url": "https://www.gtabase.com/gta-6/map/",
+    "basis": "direct",
+    "total_given": "no group total shown"
+   },
+   "ign": {
+    "n": 287,
+    "definition": "Vehicles > 'Bus Stop'; Train Station listed separately (25)",
+    "quote": "Bus Stop 287",
+    "url": "https://www.ign.com/maps/gta-6/leonida",
+    "basis": "direct",
+    "total_given": "no total"
+   },
+   "gta6map.io": {
+    "n": 278,
+    "definition": "'Bus stops' on home + location index = 278; its own /location/bus-stop page says 276; 'Public Transport' is another page (43) (S)",
+    "quote": "summary: 'Bus stops278' and 'Bus stops — all 278 locations'; subpage title 'All 276 Bus Stops'",
+    "url": "https://gta6map.io/location",
+    "basis": "S",
+    "date_shown": "not dated in summary"
+   },
+   "mapgenie": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "gamemapa": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no bus-stop count found"
+   },
+   "open_gta6_map_a1eda8d": {
+    "n": 276,
+    "label": "bus stops"
+   },
+   "other_S": [
+    {
+     "site": "Lostgamer",
+     "n": 287,
+     "url": "https://lostgamer.io/maps/grand-theft-auto-vi/bus-stops",
+     "quote": "GTA 6 Bus Stops Map: All 287 Locations"
+    },
+    {
+     "site": "tracker.gg GTA 6 Database",
+     "n": 276,
+     "url": "https://tracker.gg/gta6/map/bus-stops",
+     "quote": "All 276 on the Map"
+    }
+   ],
+   "explanation": "Two clusters: 276-278 (gta6map.io, Open GTA 6 Map, tracker.gg) vs 287 (GTABase, IGN, Lostgamer). Same definition (street bus stops) so the 9-11 gap looks like later finds or merged duplicates, not a different category; gta6map.io disagrees with itself (276 vs 278), so its page snapshots differ in time. Owner's 278 vs 287 = gta6map.io vs GTABase/IGN. Which is complete is unverified."
+  },
+  "Fishing spots": {
+   "gtabase": {
+    "n": 36,
+    "definition": "Activities > 'Fishing Spots'; category blurb says 'hunting and fishing spots'; Hunting Spots 27 separate",
+    "quote": "Fishing Spots 36 Gang",
+    "url": "https://www.gtabase.com/gta-6/map/",
+    "basis": "direct",
+    "total_given": "no total"
+   },
+   "ign": {
+    "n": 35,
+    "definition": "Stunts/Activities > 'Fishing Hotspot' (IGN wording is hotspot, not spot); Heatmaps layer 'Animals - Fishing' is separate",
+    "quote": "Fishing Hotspot 35 Stunts",
+    "url": "https://www.ign.com/maps/gta-6/leonida",
+    "basis": "direct",
+    "total_given": "no total"
+   },
+   "gta6map.io": {
+    "n": 35,
+    "definition": "'Fishing Spot Locations': Vice City 1, Vice Beach 4, Mariana 17, Kelly 7, Leonard 2, Lummox 4 (S)",
+    "quote": "title: 'GTA 6 Fishing Spot Locations: All 35 on the Map'",
+    "url": "https://gta6map.io/location/fishing",
+    "basis": "S"
+   },
+   "mapgenie": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "gamemapa": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no reliable count (one summary gave '6 fishing spots' from an unnamed post-review guide; not used)"
+   },
+   "open_gta6_map_a1eda8d": {
+    "n": 36,
+    "label": "fishing spots"
+   },
+   "explanation": "One-marker gap: GTABase 36 and Open GTA 6 Map 36 vs IGN 35 and gta6map.io 35. Same concept ('hotspot' = spot), so likely one marker added/removed or one duplicate. Open GTA 6 Map is partly synced from GTABase, so its 36 is not independent."
+  },
+  "Garages": {
+   "gtabase": {
+    "n": 21,
+    "definition": "Personal group 'Garages 21' (own garages that keep your vehicles, next to Safehouses 5). Different from Vehicles > 'Parking Garages 29'",
+    "quote": "Garages 21 Safehouses 5",
+    "url": "https://www.gtabase.com/gta-6/map/",
+    "basis": "direct",
+    "total_given": "no total",
+    "extra": {
+     "parking_garages": 29
+    }
+   },
+   "ign": {
+    "n": 21,
+    "definition": "Two categories: 'Purchasable Garage 17' + 'Garage 4' = 21 (our sum; IGN shows no total)",
+    "quote": "Purchasable Garage 17 Garage 4",
+    "url": "https://www.ign.com/maps/gta-6/leonida",
+    "basis": "direct",
+    "total_given": "no total"
+   },
+   "gta6map.io": {
+    "n": 18,
+    "definition": "Garage page 18: Vice City 7, Vice Beach 4, Mariana 2 (incl. Ultimate Edition Paradise Garage), Kelly 4, Leonard 1; includes a GTA+ garage and story-reward garages (S; listed regional numbers sum to 18)",
+    "quote": "title: 'GTA 6 Garage Locations: All 18 on the Map'",
+    "url": "https://gta6map.io/location/garage",
+    "basis": "S"
+   },
+   "mapgenie": {
+    "n": null,
+    "definition": null,
+    "quote": null,
+    "url": null,
+    "basis": "S",
+    "note": "no summary found"
+   },
+   "gamemapa": {
+    "n": 22,
+    "definition": "Ukrainian guide title: '22 garages, storages and marinas with prices' (so broader than garages); a catalogue summary says 15 garages = 8 purchasable + 4 story + 3 bonus (S)",
+    "quote": "title: 'Нерухомість GTA 6: 22 гаражі, сховища й марини з цінами'",
+    "url": "https://gamemapa.com/uk/gta-6/guides/gta-6-nerukhomist-gid/",
+    "basis": "S"
+   },
+   "open_gta6_map_a1eda8d": {
+    "n": 19,
+    "label": "garages (+6 safehouses)"
+   },
+   "other_S": [
+    {
+     "site": "Beebom",
+     "note": "8 purchasable + 4 story/edition-exclusive",
+     "url": "https://beebom.com/gta-6-garage-locations/"
+    },
+    {
+     "site": "PowerPyx",
+     "note": "12 garages: 8 purchasable + 4 story",
+     "url": "https://www.powerpyx.com/?p=370534"
+    },
+    {
+     "site": "xboxplay.games",
+     "note": "10 total garages",
+     "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"
+    }
+   ],
+   "explanation": "Widest spread (8 to 22) because 'garage' has no common definition: purchasable only (8), + story rewards (12), + edition/GTA+ ones (18-21), + safehouse-attached or storage (22). GTABase 21 and IGN 17+4 agree; gta6map.io 18 probably omits ~3; Open GTA 6 Map 19 + 6 safehouses splits differently. Do not call any the in-game total."
+  }
+ },
+ "other_sites": [
+  {
+   "site": "gtaafterdark.com",
+   "what": "not found in search; nothing indexed",
+   "language": null,
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "sixintelhq.com",
+   "what": "not found in search; nothing indexed",
+   "language": null,
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "thegta6map.com",
+   "what": "not found in search; nothing indexed",
+   "language": null,
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "vicecityhispano.com/en/map",
+   "what": "not found in search; nothing indexed",
+   "language": "presumably Spanish/English (unverified)",
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "map.stateofleonida.net",
+   "what": "fan-made interactive map ('State of Leonida'), ~1,570-1,600+ markers, free, no download, mobile OK, uncertain points tagged 'unconfirmed'. Coverage describes community map versions (v13 Jun 24; v16 Netflix-trailer/leaks reconstruction); not updated data after launch confirmed.",
+   "language": "English",
+   "operator": "community project (maintainer not named in summaries)",
+   "data_origin": "Press: compiled 'from official trailers, pre-order screenshots, leaked RAGE engine coordinates, and months of community analysis'; base map layer credited to 'Yanis', landmark data to GTADB (S, press summary)",
+   "licence": "not found",
+   "leak_flag": true,
+   "basis": "S",
+   "sources": [
+    "https://www.g2a.com/news/features/gta-vi-fans-are-building-a-full-interactive-map-of-leonida/",
+    "https://www.gtaboom.com/fans-have-built-a-fully-interactive-gta-6-map-already-1016",
+    "https://www.notebookcheck.net/Community-GTA-6-map-uses-Netflix-trailer-and-leaks-to-accurately-chart-Leonida.1390940.0.html"
+   ]
+  },
+  {
+   "site": "gta6.guide/map",
+   "what": "not found in search; nothing indexed",
+   "language": null,
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "vicepulse.org/gta-6/map",
+   "what": "not found in search; nothing indexed",
+   "language": null,
+   "operator": null,
+   "data_origin": null,
+   "licence": null,
+   "leak_flag": null,
+   "basis": "S"
+  },
+  {
+   "site": "gtadb.org (map.gtadb.org)",
+   "what": "GTADB fan project: interactive pin map of identified real-life buildings/landmarks; related gtadb.net map has switchable community layers (V17 'wider marker catalogue', V18 marker-free basemap; 31 Oct 2026 update 'added 230 reviewed markers and refined 128')",
+   "language": "English",
+   "operator": "not stated",
+   "data_origin": "community reconstruction from trailers, screenshots and leaks (press); supplied landmark data to State of Leonida (S)",
+   "licence": "not found",
+   "leak_flag": true,
+   "leak_note": "pre-release community versions built partly on leaked/trailer material; whether current layers still use leaks not confirmed",
+   "basis": "S",
+   "sources": [
+    "https://www.gtaboom.com/we-built-an-interactive-gta-6-landmarks-map-so-you-can-explore-vice-city-before-launch-fa6a",
+    "https://gtadb.net/gta-6-map/interactive/"
+   ]
+  }
+ ],
+ "lineage": [
+  {
+   "derived": "gamemapa.com",
+   "origin": "www.gtabase.com",
+   "basis": "S",
+   "quote": "5063 зі спільнотної карти GTABase у 104 категоріях ... з дозволу власника (5,063 markers from GTABase's community map, with the owner's permission)",
+   "url": "https://gamemapa.com/uk/gta-6/guides/gta-6-usi-instrumenty/",
+   "note": "exact Ukrainian page not identified within gamemapa.com/uk/gta-6 result set; EN 322-marker page does not credit GTABase; GameMapa animals data also credited to GTABase 'with permission' (S)"
+  },
+  {
+   "derived": "Open GTA 6 Map repo (CC BY 4.0)",
+   "origin": "www.gtabase.com",
+   "basis": "S (earlier doc, not re-checked)",
+   "quote": "see docs/OPENDATA-2026-11-29.md: partly synced from GTABase",
+   "url": "docs/OPENDATA-2026-11-29.md"
+  },
+  {
+   "derived": "map.stateofleonida.net",
+   "origin": "map.gtadb.org (landmark data) + base map by 'Yanis'",
+   "basis": "S",
+   "quote": "crediting Yanis for the base map layer and GTADB for landmark data",
+   "url": "https://gtadb.net/gta-6-map/interactive/"
+  },
+  {
+   "derived": "unidentified third-party map (in op.gg/theleonidamap/gta6-maps.net result set)",
+   "origin": "mapgenie.io",
+   "basis": "S",
+   "quote": "Collectibles, activities, robberies, stunts, races and shops from MapGenie (community data): mapgenie.io",
+   "url": "(site not identifiable from summary)"
+  },
+  {
+   "derived": "gta6map.io",
+   "origin": null,
+   "basis": "S",
+   "quote": "locations are compiled from actual gameplay since launch (no GTABase credit seen; stunt 130 / footwear 17 match GTABase but bus/garage/fishing differ)",
+   "url": "https://gta6map.io/"
+  }
+ ]
+}

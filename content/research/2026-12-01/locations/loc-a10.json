@@ -1,0 +1,127 @@
+{
+ "id": "loc-a10",
+ "lead": "a barber shop in Hamlet (chosen from sources: Kurt's Barber Shop)",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "barber shop",
+ "priority": "A",
+ "name_en": "Kurt’s Barber Shop",
+ "name_es": "Barbería Kurt’s Barber Shop",
+ "district": "Hamlet (GTABase only)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Change hairstyle at a barber (PowerPyx style label: Barber).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia (sources do not split by character for this shop)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A barber named Kurt’s Barber Shop exists in GTA 6.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors (German-language version of the page)",
+     "published": "updated 2026-11-29",
+     "quote": "#2 Kurts Friseursalon Weiler Ein Friseursalon an der Route 61 in Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "#4 – Kurt’s Barber Shop (Barber)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Kurt’s Barber Shop is in Vice-Dale County.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "#4 – Kurt’s Barber Shop (Barber)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Kurt’s Barber Shop is in Hamlet, on Route 61.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors (German-language version of the page)",
+     "published": "updated 2026-11-29",
+     "quote": "#2 Kurts Friseursalon Weiler Ein Friseursalon an der Route 61 in Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Hair & beauty salons (incl. barbers) are where you change hairstyle.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Hair & Beauty Salons are shops where you can change your hairstyle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-hair-in-gta-6",
+     "publisher": "Video Games Chronicle",
+     "origin": "VGC guide by Jordan Middler",
+     "published": "2026-11-18",
+     "quote": "you have to head to one of the barber shops or stylists that are around Leonida",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "158b0cd7e43c6bc7"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Hamlet/Route 61: GTABase only, so not put in location_detail.",
+  "The German page shows the shop as 'Kurts Friseursalon' (translated); the English name 'Kurt’s Barber Shop' comes from PowerPyx.",
+  "Prices: none."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 barber: Kurt's Barber Shop in Hamlet (Route 61) - after in-game check",
+  "short_es": null,
+  "site": "barber/salon category page; pin after in-game check",
+  "notes": "Sara's Unisex Salon (Ultimate Edition) is also listed in Hamlet by GTABase; do not mix them up."
+ },
+ "gameplay_test": "Go to Hamlet on Route 61, find Kurt's Barber Shop; screenshot sign, route sign and map pin.",
+ "checked": "2026-12-01"
+}

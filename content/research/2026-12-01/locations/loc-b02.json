@@ -1,0 +1,127 @@
+{
+ "id": "loc-b02",
+ "lead": "Bobcat Key hunting spot, lead: Watson Bay side",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "hunting area (in-game hunting magazine hint)",
+ "priority": "B",
+ "name_en": "Bobcat Key Hunting Spot",
+ "name_es": "Punto de caza de Bobcat Key",
+ "district": "Bobcat Key (Watson Bay pin label per GTABase)",
+ "region": "Mariana County coast (Watson Bay is in Mariana County per Game8)",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "unknown",
+ "location_detail": "GTABase pins a 'Bobcat Key Hunting Spot' with area label Watson Bay. Game8 independently shows a place called Bobcat Key exists (landmark 'Bobcat Key Experimental Home'), but does not mention a hunting spot there. The hunting-spot entry itself is single-source.",
+ "mechanic_status": "COMMUNITY_REPORTED",
+ "mechanic": "Per GTABase, an in-game hunting magazine says it is a good place to find Leonida bobcats. Bobcats exist as a huntable animal (Leonida Bobcat and the rarer Leonida Black Bobcat).",
+ "unlock": "not stated; Bret's hunts start in Chapter 2 (Veteran Hunted)",
+ "character": "Jason (Bret's hunts)",
+ "time_dependent": "not stated",
+ "price_or_reward": "none quoted by two sources",
+ "facts": [
+  {
+   "fact": "A hunting spot named 'Bobcat Key Hunting Spot' exists, hinted by a hunting magazine as a place for Leonida bobcats.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Bobcat Key Hunting Spot Watson Bay A hunting magazine said this is a good place to find Leonida bobcats.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "A place called Bobcat Key exists in GTA 6.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Bobcat Key Experimental Home Landmarks Area : Bobcat Key",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=underwater",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Bobcat Key Carcass Watson Bay",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f25415f93260a210"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Leonida Bobcat and Leonida Black Bobcat exist as hunting animals.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-20",
+     "quote": "Leonida Black Bobcat Leonida Bobcat",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bc898a8708607e5a"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Leonida Black Bobcat : the rarest of the three.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Watson Bay is in Mariana County.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Located in front of a porch in Watson Bay, Mariana County.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Exact position on Bobcat Key",
+  "Bobcat payout (no 2-source number)",
+  "Which Target Deck features the black bobcat beyond GTABase's Deck 9"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": null,
+  "short_es": null,
+  "site": "none yet; bundle with b01 in a 'hunting magazine spots' page only after confirmation",
+  "notes": "Bobcat Key itself is a real place, which makes the pin plausible, but the hunting-spot claim rests on GTABase."
+ },
+ "gameplay_test": "Read the hunting magazine that names Bobcat Key (screenshot). Go to Bobcat Key, screenshot the map marker + the island/coast it sits on, then screenshot a bobcat sighting through binoculars (animal name shown).",
+ "checked": "2026-12-01"
+}

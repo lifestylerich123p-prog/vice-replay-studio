@@ -1,0 +1,270 @@
+{
+ "id": "loc-b05",
+ "lead": "Urca de Cinco Torres shipwreck treasure, lead area: Key Lento",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "shipwreck treasure (Kenton's dive sites)",
+ "priority": "B",
+ "name_en": "Urca de Cinco Torres",
+ "name_es": "Urca de Cinco Torres (naufragio del tesoro de Kenton)",
+ "district": "Key Lento (southeast, among the eastern islets)",
+ "region": "Key Lento / Leonida Keys, Mariana County waters",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "location_detail": "Game8: 'Located southeast Key Lento, among the eastern islets' (also Area: Key Lento on its collectibles list). GTABase's map also files the wreck's treasures under Key Lento. No street/landmark or coordinates.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Take a boat carrying scuba gear to the purple chest icon Kenton marks, dive, scan with the yellow metal detector, dig out the treasures and sell them to Kenton. This is one of Kenton's treasure sets.",
+ "unlock": "Kenton's dive-site questline (Search the Dive Sites) opens after the Chapter 1 mission Island Dreams. This wreck is in the second batch (GTABase: marked after the scene 'Check in with Kenton'; Game8: 'second batch of dive site locations'). Nothing missable per GTABase.",
+ "character": "Jason only (GTABase)",
+ "time_dependent": "no; not time-sensitive",
+ "price_or_reward": "No payout confirmed by two sources. GTABase alone: 6 treasures here (Jade-Eye Cup, Rusty Doubloon, Ancient Ceremonial Mask, Golden Glove, Sacred Necklace, Ceremonial Plate).",
+ "facts": [
+  {
+   "fact": "A shipwreck/dive site named 'Urca de Cinco Torres' exists as one of Kenton's treasure sites.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "3. Urca de Cinco Torres Marked after Check in with Kenton (6 treasures).",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Urca De Cinco Torres Located southeast Key Lento, among the eastern islets.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "It lies southeast of Key Lento among the eastern islets (Key Lento area).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Urca De Cinco Torres Located southeast Key Lento, among the eastern islets.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=underwater",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Urca de Cinco Torres Key Lento",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f25415f93260a210"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "It is in the second batch of Kenton's dive sites, not the first two.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "3. Urca de Cinco Torres Marked after Check in with Kenton (6 treasures).",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "This is trackable during the second batch of dive site locations that Kenton will send you.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "How it works: dive with scuba gear, use the metal detector, sell loot to Kenton.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "Pick the yellow metal detector from the weapon wheel",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "bring your loot back to Kenton and sell it to him",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Dive deep into the waters and examine the site with a Metal Detector",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "These treasures can be sold to Kenton for money.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "The questline unlocks after the Chapter 1 mission Island Dreams and is for Jason only.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "It opens up after Island Dreams",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "it's for Jason only",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "These quests are unlocked after completing Island Dreams",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Urca de Cinco Torres holds 6 treasures.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Ancient Ceremonial Mask (Urca de Cinco Torres) Key Lento A golden death mask depicting a deity.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd16f7888ad2b82c"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Total number of Kenton wrecks/sets differs by source.",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "the questline is made of 7 more dive sites",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "first six Search the Dive Sites treasures",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-scuba-diving-where-and-what-you-find/",
+     "publisher": "eGamers",
+     "origin": "eGamers (no outlet cited)",
+     "published": "2026-11-28",
+     "quote": "Six wrecks, Key Lento.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5e73a211bde8bba5"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Wreck count: GTABase says 7 sets plus the story-only first wreck (8 shipwrecks); Game8 and eGamers talk about six wrecks around Key Lento (Game8 'first six'; the later sets are not on its page). GTABase 41 treasures total; GTABase's map says 50 places in its Treasure category and 33 Underwater Discoveries. Different scope, not directly comparable.",
+  "Game8 says the dive-site quests become inaccessible in Chapter 2 and return in Chapter 3; GTABase says the next batches come in between. Chapter timing of the second batch is unclear."
+ ],
+ "left_out": [
+  "Per-treasure values and payouts",
+  "Treasure count of 6 for this wreck (single-source)",
+  "Exact depth/coordinates",
+  "Chapter in which the second batch arrives"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": "GTA 6 Kenton treasure: Urca de Cinco Torres wreck is southeast of Key Lento (second batch of dive sites).",
+  "short_es": "GTA 6: el naufragio Urca de Cinco Torres está al sureste de Key Lento (segunda tanda de sitios de buceo de Kenton).",
+  "site": "pin (district-level, Key Lento SE islets) + add to a Kenton shipwreck list page",
+  "notes": "Best as part of one Kenton shipwreck guide with all named wrecks, not one Short per wreck. Keep the unlock as 'after Island Dreams, second batch' without chapter numbers."
+ },
+ "gameplay_test": "After Kenton's second batch arrives, open the map, screenshot the purple chest marker named Urca de Cinco Torres and its position relative to Key Lento's eastern islets. Dive and screenshot the wreck, the metal-detector prompt and the treasure counter (hover the marker) to confirm the number of treasures.",
+ "checked": "2026-12-01"
+}

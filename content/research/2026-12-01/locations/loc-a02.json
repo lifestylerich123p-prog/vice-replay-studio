@@ -1,0 +1,99 @@
+{
+ "id": "loc-a02",
+ "lead": "Layin' Ink (tattoo parlour), lead area: Hamlet",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "tattoo parlour",
+ "priority": "A",
+ "name_en": "Layin’ Ink",
+ "name_es": "Tienda de tatuajes Layin’ Ink",
+ "district": "Hamlet (GTABase only)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Buy tattoos for Jason and Lucia; shop style: Black & Gray (GTABase + PowerPyx).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A tattoo parlour named Layin’ Ink exists (Black & Gray style).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#2 Layin’ Ink Hamlet Tattoo parlor known for their light and shading work",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County Layin’ Ink (Black & Gray)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Layin’ Ink is in Hamlet.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#2 Layin’ Ink Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Layin’ Ink is in Vice-Dale County (region only).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County Layin’ Ink (Black & Gray)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Prices of tattoos: no source read quotes any price.",
+  "Facial jewelry offered: GTABase only (single-source).",
+  "Hamlet as the district: GTABase only; Dexerto's tattoo list (partly collapsed) does not show Layin’ Ink, PowerPyx gives county only. Do not publish 'Hamlet' as verified."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 Layin' Ink tattoo shop location (Black & Gray) - only if the owner confirms Hamlet in-game",
+  "short_es": null,
+  "site": "tattoo parlours category page; pin only after in-game check",
+  "notes": "Hold a map Short until Hamlet is seen in game."
+ },
+ "gameplay_test": "Drive to Hamlet (Vice-Dale County), find Layin’ Ink, screenshot the storefront with the street and the pinned map position; confirm Black & Gray menu.",
+ "checked": "2026-12-01"
+}

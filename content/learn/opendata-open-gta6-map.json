@@ -25,6 +25,36 @@
   "removed.json": {
    "sha256": "d1f7102afb99f76d358e65a54d7cb3cf5e6d527398e0523c3a6050deec047710",
    "bytes": 5057
+  },
+  "land.json": {
+   "sha256": "d3dd45d38e220b12b2e3047be3b4abd23e59a70e86ba706f854c0736cb8495c3",
+   "bytes": 497469,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
+  },
+  "surface.json": {
+   "sha256": "a714611448bd6ea802e64d3c1f6c594c2725dbc3d7329d51a5e6d4006d83d217",
+   "bytes": 1456800,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
+  },
+  "roads.json": {
+   "sha256": "14b131c906e4e29f69821fe78f3705b5cde40e8c598082ab07009f2ff2501c26",
+   "bytes": 4014882,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
+  },
+  "rails.json": {
+   "sha256": "a09b2c1c19419f4e837f58f585c9c153efd742f8a2d6584b9185ac49d4d564d5",
+   "bytes": 60863,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
+  },
+  "routes.json": {
+   "sha256": "f3176b49ad5719d4aecb4d82d018313466694e40c4c9c347a08203076be79fa0",
+   "bytes": 1801,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
+  },
+  "labels.json": {
+   "sha256": "9e2ee3295d7c901ec16ea16323181a1a887cdf815161f367f821674575c9d780",
+   "bytes": 653,
+   "use": "EXCLUDED: geometry traced from Rockstar's printable Leonida map (repo commit 099e09d9 'built from Rockstar's printable Leonida map'); the repo licence excludes Rockstar's map art, and our Take-Two licensing request is pending"
   }
  },
  "counts": {
@@ -68,5 +98,18 @@
   "fitted_on": "12 shared spots (shops, events) matched by name",
   "median_residual_units": 12.9,
   "poster_px_per_unit": 12.3
- }
+ },
+ "rechecks": [
+  {
+   "date": "2026-12-01",
+   "upstream_head": "a1eda8d82b21e452be02196f0f26a7b120d72d6d",
+   "how": "git ls-remote + fetch (GitHub API needs session access; not requested)",
+   "result": "no new commits since Nov 28; all pinned file hashes unchanged",
+   "road_graph": "9,075 LineStrings (minor 4,595 / highway 2,230 / street 1,960 / main 290), no street names; 458 disconnected pieces when endpoints are snapped to 0.5 map units, the largest holds 76% of segments: NOT reliable for turn-by-turn routing without repair, and excluded anyway (Rockstar-derived)",
+   "districts": "10 outlines estimated by Voronoi from places.json seeds (scripts/build-districts.ts says there is no official boundary data): approximate, research only",
+   "assets_json": "build output of vite.config.ts (an index of public/ files) served only on GitHub Pages, which this environment can't reach; the same list = the repo's public/ tree at the pinned commit",
+   "screenshots": "1,470 in-game screenshots: Rockstar's IP, excluded",
+   "icons": "Lucide icons under ISC (icons/LICENSE): not needed, we draw our own pins"
+  }
+ ]
 }

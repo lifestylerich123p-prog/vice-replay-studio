@@ -1,0 +1,37 @@
+{
+ "_note": "Who copies whose data (owner Dec 1, Map Intelligence 2.0: 'Multiple websites can share the same underlying database ... GTABase and a website importing GTABase cannot automatically count as independent corroboration'). studio.sources.independent() counts a derived host as its origin. Add a pair only with evidence (a quote from the derived site, a commit note, or a direct comparison); basis = direct (we read it) or S (search summary only, still enough to be cautious: lineage only ever REMOVES independence, never adds it). Sister outlets under one owner are a different rule (sources.SAME_OWNER, advice only).",
+ "pairs": [
+  {
+   "derived": "fbritoferreira.github.io",
+   "origin": "gtabase.com",
+   "scope": "partial: synced location categories",
+   "basis": "direct",
+   "evidence": "Open GTA 6 Map commit notes 'Sync new GTA 6 locations' + Nov 29 finding 'synced from another site's categories (gtabase)'; repo at a1eda8d",
+   "recorded": "2026-11-29"
+  },
+  {
+   "derived": "github.com/fbritoferreira/gta6",
+   "origin": "gtabase.com",
+   "scope": "same dataset as fbritoferreira.github.io",
+   "basis": "direct",
+   "evidence": "same repository",
+   "recorded": "2026-12-01"
+  },
+  {
+   "derived": "gamemapa.com",
+   "origin": "gtabase.com",
+   "scope": "thousands of markers",
+   "basis": "owner",
+   "evidence": "owner Dec 1: 'GameMapa explicitly identifies GTABase as the origin of thousands of its markers' (gamemapa.com is not reachable from this environment); S Dec 1: GameMapa's Ukrainian page reportedly credits '5,063 markers from GTABase's community map ... with the owner's permission' (search summary, content/research/2026-12-01/competitors/maps-audit.json)",
+   "recorded": "2026-12-01"
+  },
+  {
+   "derived": "map.stateofleonida.net",
+   "origin": "gtadb.org",
+   "scope": "landmark data (+ base map by 'Yanis')",
+   "basis": "S",
+   "evidence": "search summary, content/research/2026-12-01/competitors/maps-audit.json; press reports both used leaked/trailer material: EXCLUDED as sources",
+   "recorded": "2026-12-01"
+  }
+ ]
+}

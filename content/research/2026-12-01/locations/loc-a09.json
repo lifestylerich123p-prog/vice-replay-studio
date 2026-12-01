@@ -1,0 +1,122 @@
+{
+ "id": "loc-a09",
+ "lead": "a barber shop in Vice City (chosen from sources: Crosstown Cutz)",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "barber shop",
+ "priority": "A",
+ "name_en": "Crosstown Cutz",
+ "name_es": "Barbería Crosstown Cutz",
+ "district": "Vice City (GTABase; district-level not given)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "location_detail": null,
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Change hairstyle at a barber (GTABase style label: Barber; popular barbershop and hangout known for fade and taper cuts - description GTABase only).",
+ "unlock": "none stated by sources (not story-gated in the sources read)",
+ "character": "Jason and Lucia (sources do not split by character for this shop)",
+ "time_dependent": false,
+ "price_or_reward": null,
+ "facts": [
+  {
+   "fact": "A barber named Crosstown Cutz exists in GTA 6.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors (German-language version of the page)",
+     "published": "updated 2026-11-29",
+     "quote": "#10 Crosstown Cutz Vice City Beliebter Friseursalon und Treffpunkt, bekannt für seine Fade- und Taper-Haarschnitte. Stil: Barber",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "#11 – Crosstown Cutz (Barber)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Crosstown Cutz is in Vice City / Vice-Dale County.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors (German-language version of the page)",
+     "published": "updated 2026-11-29",
+     "quote": "#10 Crosstown Cutz Vice City",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "#11 – Crosstown Cutz (Barber)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Hair & beauty salons (incl. barbers) are where you change hairstyle.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Hair & Beauty Salons are shops where you can change your hairstyle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-hair-in-gta-6",
+     "publisher": "Video Games Chronicle",
+     "origin": "VGC guide by Jordan Middler",
+     "published": "2026-11-18",
+     "quote": "you have to head to one of the barber shops or stylists that are around Leonida",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "158b0cd7e43c6bc7"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "Which Vice City district/street: not given by any source read.",
+  "Do NOT infer it is in the Crosstown district from the name (inference only, no source).",
+  "Prices: none.",
+  "Dexerto's barber/salon list is collapsed ('Load More') and did not show this shop."
+ ],
+ "spoiler_risk": "none",
+ "content_potential": {
+  "short_en": "GTA 6 barber: Crosstown Cutz in Vice City (fades and tapers)",
+  "short_es": "Barbería Crosstown Cutz en Vice City, GTA 6",
+  "site": "barber/salon category page (no pin until the owner finds it)",
+  "notes": "Region-level only; keep as a list entry, not a map Short."
+ },
+ "gameplay_test": "Find Crosstown Cutz in Vice City; screenshot the sign, street and map pin; confirm the haircut menu opens.",
+ "checked": "2026-12-01"
+}

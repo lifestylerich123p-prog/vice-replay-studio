@@ -3,7 +3,8 @@
  "rules": [
   "never copy or scrape their data, tiles, text, code or icons",
   "their categories/counts are leads: verify each fact from independent readable sources, official pages or our own gameplay",
-  "no automated crawling; one access test per host, recorded in content/learn/research-access.json"
+  "no automated crawling; one access test per host, recorded in content/learn/research-access.json",
+  "Dec 1 (Map Intelligence 2.0): sites that import another's data count as that origin (content/learn/source-lineage.json); sites reported to use leaked material are excluded."
  ],
  "sites": {
   "gta6map.io": {
@@ -18,18 +19,18 @@
   "www.gtabase.com": {
    "added": "2026-11-29",
    "last_researched": "2026-12-01",
-   "access": "readable (since Dec 1)",
-   "basis": "S (Nov 29), P for individual guide pages (Dec 1 audit)",
-   "audit": "docs/COMPETITORS-2026-11-29.md",
-   "summary": "Scale leader: thousands of locations / 100+ categories, MyBase dashboard, VIP tier, vehicle DB with compare; some guide pages copy PowerPyx wording (Dec 1 audit)."
+   "access": "readable (direct)",
+   "basis": "direct (24/24 audit quotes FOUND)",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "summary": "Map: 6,864 locations, 116 categories, updated Dec 1; free tracking, MyBase accounts, 6 languages, ads + VIP $35.99/yr. All rights reserved; no data licence; no terms page found. ORIGIN of GameMapa's and Open GTA 6 Map's markers (lineage file)."
   },
   "gamemapa.com": {
    "added": "2026-11-29",
-   "last_researched": "2026-11-29",
-   "access": "not tested since Nov 29 (DNS failed then)",
-   "basis": "S",
-   "audit": "docs/COMPETITORS-2026-11-29.md",
-   "summary": "Official Rockstar poster as base layer, ~322-359 own markers, browser-only tracking, trackers for trophies/cards/cheats/garages/stunts, AdSense."
+   "last_researched": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S + owner",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "summary": "Base map = Rockstar's official map (EN page). Credits GTABase as origin of ~5,063 markers 'with the owner's permission' (S). Counts as GTABase in independence checks."
   },
   "www.progressbar.gg": {
    "added": "2026-11-29",
@@ -54,6 +55,87 @@
    "basis": "S",
    "audit": "docs/COMPETITORS-2026-11-29.md",
    "summary": "798 pins, free Google-sync tracking, public verification log (0 checked in game at the time); states it is not gta6map.io."
+  },
+  "www.ign.com/maps/gta-6/leonida": {
+   "added": "2026-12-01",
+   "access": "readable (direct)",
+   "basis": "direct",
+   "summary": "IGN Entertainment. Tracking with free account, heatmaps, notes/checklists, ads. All rights reserved. Counts match GTABase in 4 of 5 checked categories (17/130/287/21; fishing 35 vs 36): agreement is not proof of independence for counts.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "leads": "none used",
+   "last_researched": "2026-12-01"
+  },
+  "mapgenie.io": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S",
+   "summary": "GTA 6 map reportedly exists; no counts or terms found in summaries.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "map.stateofleonida.net": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S",
+   "summary": "Uses GTADB landmark data + a fan base map; press reports leaked/trailer material: EXCLUDED as a source.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "gtadb.org": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S",
+   "summary": "Community database; press reports leaked material: EXCLUDED as a source.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "gtaafterdark.com": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "sixintelhq.com": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "thegta6map.com": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "vicecityhispano.com": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "gta6.guide": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
+  },
+  "vicepulse.org": {
+   "added": "2026-12-01",
+   "access": "proxy-refused",
+   "basis": "S (no results)",
+   "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
+   "audit": "content/research/2026-12-01/competitors/maps-audit.json",
+   "last_researched": "2026-12-01"
   }
  }
 }

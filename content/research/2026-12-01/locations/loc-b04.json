@@ -1,0 +1,179 @@
+{
+ "id": "loc-b04",
+ "lead": "Albino alligator (unique animal) location",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "rare animal (Bret target)",
+ "priority": "B",
+ "name_en": "Albino American Alligator",
+ "name_es": "Caimán albino (Albino American Alligator)",
+ "district": "several swamp/wetland pins (GTABase: Hamlet, Emerald Springs, Watson Bay)",
+ "region": "swamps/wetlands (Grassrivers-style swamps)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "region",
+ "location_detail": "The animal is confirmed in wetlands by Dexerto ('occasionally sighted in Leonida's wetlands') and by Kotaku (a reviewer accidentally shot a rare albino alligator while exploring the Grassrivers swamp). GTABase pins several spawn areas: swamps around Hamlet, in the water across the river from the meditation camp (Emerald Springs) and near Watson Bay. The exact pin sets are single-source (GTABase).",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Hunt it with the Shrewsbury SM-69 (recommended by both GTABase and Dexerto). It floats just under the water surface, so wade in and watch the other alligators. It is one of the animals in Bret Vogel's Target Deck 10.",
+ "unlock": "Bret's Target Decks start after the Chapter 2 mission Veteran Hunted (GTABase); whether it can be killed earlier in free roam is not stated.",
+ "character": "Jason (Bret's decks)",
+ "time_dependent": "not stated",
+ "price_or_reward": "none quoted by two sources (GTABase alone gives 'up to $3,650' for albino gators and ~$5,600 for Deck 10)",
+ "facts": [
+  {
+   "fact": "The Albino American Alligator exists in GTA 6 as a hunting animal in wetlands.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/albino-american-alligator/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-23",
+     "quote": "An uncommon, albino variant of the American alligator, occasionally sighted in Leonida's wetlands.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ce53a23813a1a19"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino American Alligator Hamlet The albino American Alligator can be found in the swamps around this area",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    },
+    {
+     "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+     "publisher": "Kotaku",
+     "origin": "Kotaku first-hand playthrough",
+     "published": "2026-11-30",
+     "quote": "I accidentally shot (and ruined) a rare albino alligator.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "36344cbb8665d3cb"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Recommended weapon is the Shrewsbury SM-69; it is dangerous and best engaged from a distance.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/albino-american-alligator/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-23",
+     "quote": "Dangerous, and best engaged from a distance.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ce53a23813a1a19"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Use the SM-69",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "It floats just under the water surface instead of resting on land (Bret Target Deck 10).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Albino American Alligator : it floats just under the surface rather than resting on land",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Several spawn points exist: Hamlet swamps, across the river from the meditation camp in Emerald Springs, and Watson Bay ('albino gators').",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Alligator Emerald Springs In the water, across the river from the meditation camp.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Gators Watson Bay Good for deer, wild boar and albino gators",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Alligator Emerald Springs A spawn point of the albino alligator.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "The swamp region Grassrivers is where Kotaku's playthrough was set.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+     "publisher": "Kotaku",
+     "origin": "Kotaku first-hand playthrough",
+     "published": "2026-11-30",
+     "quote": "Near the southern end of the Grassrivers",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "36344cbb8665d3cb"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "GTABase lists multiple separate albino-alligator pins in different areas (Hamlet, Emerald Springs x2, Watson Bay): may be several spawn points or an imprecise community list. Not the same as the 'Unique Swamp Alligator' (VGC: Buckskin Swamp), and not the Albino Spectacled Caiman."
+ ],
+ "left_out": [
+  "Exact single coordinate",
+  "Payouts (single-source: 'up to $3,650', Deck 10 ~$5,600)",
+  "Whether it is a Legendary-tier animal (no source says so; GTABase and Dexerto file it as an ordinary hunting animal)"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": "Where to find the albino alligator in GTA 6 (swamp hunting, SM-69): ok only as 'swamps around Hamlet' until a pin is confirmed.",
+  "short_es": "Dónde encontrar al caimán albino en GTA 6 (pantanos cerca de Hamlet; usa el SM-69).",
+  "site": "animal/hunting page entry with 'swamps' level precision; pin only after the owner confirms one spawn",
+  "notes": "Good search hook ('albino alligator'), but do not call it a legendary or give a single spot yet. Kotaku's line proves a rare albino exists in the swamp, not the exact place."
+ },
+ "gameplay_test": "Go to the swamp around Hamlet (GTABase pin), use binoculars/Focus on gators in the water; screenshot the study card reading 'Albino American Alligator' and the surrounding landmark. Repeat at the Emerald Springs and Watson Bay pins and note which actually spawn it. Screenshot Bret's Deck 10 page and the payout shown for a pristine carcass.",
+ "checked": "2026-12-01"
+}

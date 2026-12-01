@@ -1,0 +1,214 @@
+{
+ "id": "loc-a21",
+ "lead": "Vice City Pawn (pawn shop / possible fence), lead area: Vice City",
+ "lead_origin": "Open GTA 6 Map a1eda8d (community; partly GTABase-derived): lead only",
+ "category": "pawn shop (sells/buys legit items; NOT a stolen-goods fence per sources)",
+ "priority": "A",
+ "name_en": "Vice City Pawn",
+ "name_es": "Vice City Pawn (casa de empeño en Crosstown, Vice City)",
+ "district": "Crosstown",
+ "region": "Vice City",
+ "location_status": "COMMUNITY_REPORTED",
+ "coordinate_precision": "district",
+ "location_detail": "GTABase pins a pawn shop called 'Vice City Pawn' in Crosstown, Vice City. Game8 independently confirms pawn shops exist in Crosstown but does not use the name 'Vice City Pawn' and gives no street. Name = single-source (GTABase); area = Crosstown corroborated for 'a pawn shop', not for this exact name. GTABase also lists other Vice City pawn shops (Pawn City in Salton, Pawn Stash in La Perle) and Game8 names yet others (Zenon's Pawn Shop in La Perle, Ernesto's Pawn in Southside), so the names may be map labels, not signs: check the sign.",
+ "mechanic_status": "INDEPENDENTLY_CORROBORATED",
+ "mechanic": "Pawn shops buy your spare (duplicate) collectible cards; selling a card does not remove it from your collection. Stolen loot goes to fences (Yasmani, Tyrone, Dunk etc.), not to pawn shops.",
+ "unlock": "not stated by sources (no chapter or mission requirement given for card selling)",
+ "character": "any (card selling); Jason/Lucia not specified",
+ "time_dependent": "not stated",
+ "price_or_reward": "Cards: both GTABase and Game8 start at about $20 per card; upper range conflicts (GTABase 'over $1,000', Game8 'more than $2000'), so no top-end figure is quotable.",
+ "facts": [
+  {
+   "fact": "A pawn shop named 'Vice City Pawn' exists in GTA 6.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Vice City Pawn Vice City A pawn shop in Crosstown, Vice City.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Pawn shops exist in the Crosstown area of Vice City.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Vice City Pawn Vice City A pawn shop in Crosstown, Vice City.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "Southside, Salton, Crosstown, Rockridge, and many more",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Pawn shops buy the player's duplicate collectible cards (selling a card does not remove it from the collection).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Pawn shops buy your duplicate collectible cards",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Selling a card doesn't remove it from your collection",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "You should sell Collectible Cards at pawnshops",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638746",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-19",
+     "quote": "Even if you sell your cards, your progress does not reset",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2e88e95b34dc6896"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Stolen robbery loot (jewelry, narcotics, marked bills, cars) is sold to fences/drop-offs, not to pawn shops: Game8 says drop-offs only buy stolen loot and sends non-stolen collectibles to a 'legitimate' pawn shop; GTABase lists pawn shops as buying cards only. No source states outright that a pawn shop refuses stolen goods.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Drop-Offs only buy stolen robbery loot",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Fences are black-market contacts who turn stolen goods into cash.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Pawn shops are also robbery targets in the story (e.g. the optional mission 'Hit Avery Pawn' in Port Gellhorn); the stolen jewelry from that job is fenced at Dunk's trailer, not at the pawn shop.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/hit-avery-pawn",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Go to the pawn shop in Port Gellhorn, pull out your gun and threaten the staff",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0ec9a251420c1b90"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/hit-avery-pawn",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Take the bag to Dunk 's trailer in Port Gellhorn to sell the loot.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0ec9a251420c1b90"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "Card price ceiling: GTABase says 'over $1,000 a card'; Game8 says Silver cards go 'more than $2000'. Both start at $20.",
+  "Pawn shop names differ between sources (GTABase: Vice City Pawn/Pawn City/Pawn Stash; Game8: Zenon's Pawn Shop, Ernesto's Pawn shop, Buck's Jewelry and Pawn)."
+ ],
+ "left_out": [
+  "Any price above $20 per card (sources conflict)",
+  "Claim that pawn shops are fences / buy stolen jewelry (no source says so; earlier Short was corrected to fences)",
+  "Exact street or sign name of the Crosstown shop",
+  "Hit Avery Pawn mission details (Chapter 2 story mission, keep out of drafts)"
+ ],
+ "spoiler_risk": "low",
+ "content_potential": {
+  "short_en": "Where to sell your spare collectible cards in GTA 6: pawn shop in Crosstown (not for stolen jewelry: that's Yasmani).",
+  "short_es": "Dónde vender tus cartas repetidas en GTA 6: casa de empeño en Crosstown (la joyería robada va con Yasmani).",
+  "site": "pin + extend the fences/where-to-sell category page with a 'pawn shops = cards only' note; only after the name is checked in-game",
+  "notes": "Do NOT frame a pawn shop as a fence. Safest draft wording: 'pawn shops buy your duplicate collectible cards; stolen loot goes to fences'. Use 'a pawn shop in Crosstown' until the sign is checked."
+ },
+ "gameplay_test": "Go to Crosstown, Vice City, find the pawn shop, screenshot the exterior sign (does it read 'Vice City Pawn'?) and the counter menu. Open the sell screen with a duplicate card and screenshot the offer. Try offering a stolen item (e.g. jewelry) and screenshot whether it is accepted. Screenshot the map pin name.",
+ "checked": "2026-12-01"
+}
