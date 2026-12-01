@@ -117,6 +117,7 @@ Full list with steps: `docs/OWNER-TODO.md`. Open on Nov 30, newest first:
 | Daily 5:13 AM | helper run: one new item on its own branch (merged at 1 PM after review) | `.claude/commands/daily-video.md` |
 | Daily 10:23 AM | Spanish director run | `.claude/agents/vice-replay-es-director.md` |
 | Daily 1:05 PM | owner report (one message), experiment readouts (`python -m studio.expreadout --save`) | trigger prompt |
+| Daily 12:41 PM | footage intake + affiliate mail check (GameStop decision, Razer notices, Rakuten→Impact linking email); Mondays `python -m studio.linkhealth` | trigger prompt |
 | Slot + 10 min | verify public, post our comment, Instagram queue | send_later wake-ups |
 | Dec 3 | Spanish week review (report only) | |
 | Dec 4 | long-form decision (ATM + map-secrets guides' search traction) | |
@@ -132,3 +133,21 @@ Full list with steps: `docs/OWNER-TODO.md`. Open on Nov 30, newest first:
 `content/learn/experiments.json`: en-opening-map-first (Nov 30-Dec 6), es-title-natural, then one variable at a time:
 en-length, en-map-zoom, en-benefit-headline, en-tip-after-reveal, en-cta-save-share; en-pinned-guide-link can run
 alongside; es-opening-map-first after es-title-natural. Readout: `python -m studio.expreadout`.
+
+## 8. End-of-day checkpoint, Mon Nov 30, 2026 (continue from here; don't rebuild)
+* Affiliate state: Amazon ACTIVE (vicereplay.com only; payment info submitted by the owner; sign-up date/deadline unknown).
+  Razer ACTIVE_CONTRACT_CONFIRMED, links LIVE on /gear/ + /es/equipo/ only (generic Impact store link, text, gate in
+  `studio/affiliate.py` razer_gate; auto-off on expiry, notice, or no contract re-check in 35 days). GameStop
+  APPLICATION_PENDING (gate prepared, closed). Newegg on hold; Best Buy removed; Ko-fi/ads on hold (licensing).
+  Terms/IDs only in the private Drive record "Vice Replay — website business record (private)".
+* Built today: Razer gate + sitecheck compliance scan, GameStop gate, `studio.linkhealth` (weekly), Impact
+  pending/approved/locked/reversed/paid split in `studio.revenue`, Impact verification tags kept by every build
+  (`site/site-verification.json`).
+* Next content step (planned, not started): the /gear/ + /es/equipo/ "worth it / not needed" section and 6-question FAQ
+  from `content/research/2026-12-01/merchant-comparison.md` (last section); demand phrases in
+  `content/research/2026-12-01/gear-autocomplete-2026-12-01.json`. SN850P (B0C47ZX1WB) still named on the storage
+  guides next to Samsung: re-check Dec 2-3, replace if still no offer.
+* Held for Dec 2: gta6-mapa-oficial-es (re-rendered Nov 30; needs only the 2:04 AM fact re-check) and gta6-2021-house
+  (needs a claims ledger + fact re-check: the 2:04 AM run or the 1 PM report).
+* Owner checklist re-prioritized (docs/OWNER-TODO.md): A revenue/payout, B traffic, C quality, D decisions.
+
