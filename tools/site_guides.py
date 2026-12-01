@@ -108,6 +108,12 @@ PIN_GUIDES = {
     "moses-sell-stolen-cars": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
 }
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
+# Dec 7 map release (website freeze until then; docs/DEC7-RELEASE.md): registry labels, category pages, better search,
+# copy link, full screen. Built ONLY with VR_MAP_V2=1; unset or 0 builds today's site byte for byte (tests/test_map_v2_build.py)
+MAP_V2 = os.environ.get("VR_MAP_V2", "").strip().lower() in ("1", "true", "yes", "on")  # same rule as studio.mapv2.enabled()
+if MAP_V2:
+    from studio import mapv2 as _mapv2
+    _REG = _mapv2.load_registry()
 FONT_H = os.path.join(STUDIO, "assets/fonts/Anton.ttf"); FONT_B = os.path.join(STUDIO, "assets/fonts/Montserrat.ttf")
 OFFICIAL = os.path.join(STUDIO, "media/official")
 # English page path -> Spanish page path (hreflang pairs)
@@ -1161,6 +1167,60 @@ def pin_meta(p):
     return m
 
 
+MAP_V2_CSS = (  # Dec 7 (VR_MAP_V2 only): status labels, dashed ring for approximate pins, 24 px+ targets, full screen
+    '.vrpin.vrapprox b{border-style:dashed;opacity:.92}.vrpin.vrapprox::after{content:"";position:absolute;left:50%;top:50%;'
+    'width:46px;height:46px;margin:-23px 0 0 -23px;border:2px dashed rgba(255,255,255,.9);border-radius:50%;'
+    'background:rgba(255,197,49,.14);pointer-events:none}.vrsmall .vrpin b{width:24px;height:24px;margin:3px;font-size:11px}'
+    '.vrsmall .vrpin.vrapprox::after{width:36px;height:36px;margin:-18px 0 0 -18px}'
+    '.vrst{font-weight:700}.leaflet-popup .vrst-ok{color:#0a7a45}.leaflet-popup .vrst-approx{color:#8a5a00}'
+    '.leaflet-popup .vrst-conflict{color:#b00040}.leaflet-popup .vrst-reported{color:#5b4b70}.leaflet-popup .vrprec{color:#5b4b70}'
+    '.vrlist .vrst-ok{color:#2fd38a}.vrlist .vrst-approx{color:#ffc531}.vrlist .vrst-conflict{color:#ff7a9c}'
+    '.vrlist .vrst-reported{color:#cfc3e4}.vrlist .vrprec{color:var(--muted)}'
+    '.leaflet-popup-content .vrbtn,.leaflet-popup-content .vrlink,.leaflet-popup-content .vrfav{min-height:32px;padding:4px 8px}'
+    '.vrcopybox{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:6px;font:14px var(--body);'
+    'border:1px solid #b7a9cf;border-radius:6px;color:#0d0717;background:#fff}'
+    '.leaflet-left .vrfs{clear:none;float:left}.vrfs{display:block;width:44px;height:44px;padding:0;border-radius:8px;'
+    'border:2px solid rgba(0,0,0,.25);background:#fff;color:#0d0717;font:700 22px/1 var(--body);cursor:pointer}'
+    '.vrfs:focus-visible{outline:3px solid #00e5d2}'
+    '#vrmap.vrfull{height:100vh!important;height:100dvh!important}#vrmap:fullscreen{width:100vw;height:100vh!important;'
+    'border-radius:0;margin:0}#vrmap.vrfull .leaflet-top{top:env(safe-area-inset-top,0px)}'
+    '#vrmap.vrfull .leaflet-bottom{bottom:env(safe-area-inset-bottom,0px)}#vrmap.vrfull .leaflet-left{left:env(safe-area-inset-left,0px)}'
+    '#vrmap.vrfull .leaflet-right{right:env(safe-area-inset-right,0px)}.vrcats a{font-weight:700}'
+    '.vrtoggle,.vrlegend .vrlink{min-height:28px}')
+
+
+_MAP_V2_QUAL = None
+
+
+def _map_v2_categories():
+    """Dec 7 (VR_MAP_V2 only): map categories with 5+ reliable published pins, from the location registry."""
+    global _MAP_V2_QUAL
+    if _MAP_V2_QUAL is None:
+        src = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))
+        _MAP_V2_QUAL = _mapv2.qualifying(_mapv2.category_summary(src["pins"], src["cats"], _REG))
+    return _MAP_V2_QUAL
+
+
+def map_category_pages():
+    """Dec 7 (VR_MAP_V2 only): /map/<category>/ + /es/mapa/<categoria>/ for categories with 5+ reliable pins: our own
+    text, every pin with its registry label, a link to the map filtered to that layer (?layer=), our public videos only
+    (site/pin-videos.json), hreflang pairs. No affiliate links (licensing hold) and no new map or screenshot images."""
+    try:
+        pv = json.load(open(os.path.join(STUDIO, "site", "pin-videos.json"))).get("pins", {})
+    except (OSError, ValueError):
+        pv = {}
+    made = []
+    for s in _map_v2_categories():
+        en, es_ = _mapv2.category_path(s["cat"], "en"), _mapv2.category_path(s["cat"], "es")
+        ALT[en], ALT[es_] = es_, en
+        for lang, path in (("en", en), ("es", es_)):
+            c = _mapv2.CATEGORY_TEXT[s["cat"]][lang]
+            page(path, c["title"] + " · Vice Replay", c["desc"], _mapv2.category_body(s, lang, pv, video_ok, _REG.get("built", "")),
+                 jsonld=[_mapv2.breadcrumbs(lang, c["title"], path, DOMAIN)], lang=lang)
+            made.append(path)
+    return made
+
+
 def interactive_map(lang="en", only=None):
     """Nov 24 (owner: "research those maps pictures more"): Rockstar's official Leonida map, zoomable to full HD
     (tiles from tools/map_tiles.py), with our pins from site/map-pins.json and category filters. A guide JSON section
@@ -1203,9 +1263,18 @@ def interactive_map(lang="en", only=None):
         v = (vids.get(slug) or {}).get(lang)
         if v:
             pins[-1]["v"], pins[-1]["vl"] = v["id"], 1 if v.get("long") else 0
+        if MAP_V2:  # Dec 7: the registry's status (st), precision note (pr), dashed ring (ap) + its EN/ES names to search
+            loc = _mapv2.pin_records(_REG).get(slug)
+            pins[-1].update(_mapv2.pin_fields(loc, lang))
+            more = [x for x in _mapv2.search_names(loc) if x.lower() not in (t["t"] + " " + pins[-1]["k"]).lower()]
+            pins[-1]["k"] = " ".join([pins[-1]["k"], *more]).strip()
     data = {"lang": lang, "w": 5775, "h": 7900, "cats": cats, "pins": pins}
     if only:  # a category page (<!--MAP:mods-->): opens on that layer, lists only its pins; the rest stay one tap away
         data["only"] = list(only)
+    if MAP_V2:
+        data.update(_mapv2.map_data_extras(lang))
+        for f in ("vr-fold.js", "vr-map-v2.js"):
+            shutil.copy(os.path.join(STUDIO, "site", "assets", f), os.path.join(SITE, "js", f))
     data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     es = lang == "es"
     hint = ("Pellizca o usa la rueda para acercarte hasta las calles; toca un pin para ver qué hay y dónde. Los pines marcan la zona."
@@ -1216,8 +1285,13 @@ def interactive_map(lang="en", only=None):
         url = f"https://www.youtube.com/watch?v={p['v']}" if p.get("vl") else f"https://www.youtube.com/shorts/{p['v']}"
         label = ("▶ ver nuestro video" if es else "▶ watch our video") if not p.get("vl") else ("▶ ver la guía en video" if es else "▶ watch the video guide")
         return f' <a class="vrwatch" href="{url}" target="_blank" rel="noopener">{label}</a>'
+    def label(p):  # Dec 7 (VR_MAP_V2 only): the registry status in plain words on every list row
+        if not MAP_V2 or not p.get("st"):
+            return ""
+        note = _mapv2.PRECISION_NOTE.get(p.get("pr") or "", {}).get(lang)
+        return " " + _mapv2.status_html(p["st"], lang) + (f' <small class="vrprec">{html.escape(note)}</small>' if note else "")
     items = "".join(f'<li id="{p["id"]}-item"><a href="#{p["id"]}" data-pin="{p["n"]}"><b>{p["n"]}. {html.escape(p["t"])}</b></a>: {html.escape(p["d"])}'
-                    + (f' <i>({html.escape(p["when"])})</i>' if p["when"] else "") + watch(p) + "</li>" for p in pins
+                    + (f' <i>({html.escape(p["when"])})</i>' if p["when"] else "") + watch(p) + label(p) + "</li>" for p in pins
                     if not only or p["cat"] in only)
     style = ('<style>#vrmap{height:min(78vh,720px);border-radius:14px;border:1px solid var(--line);margin:12px 0 6px;background:#0d0717}'
              '.vrpin b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#0d0717;'
@@ -1226,13 +1300,18 @@ def interactive_map(lang="en", only=None):
              '.vrlegend{background:rgba(13,7,23,.88);color:#f4eefc;padding:8px 10px;border-radius:10px;font:600 13px/1.5 var(--body);max-height:calc(min(78vh,720px) - 24px);overflow-y:auto;overscroll-behavior:contain}#vrmap.vrfull .vrlegend{max-height:calc(100vh - 24px)}'
              '.vrlegend label{display:flex;align-items:center;gap:6px;cursor:pointer}.vrlegend i{width:12px;height:12px;border-radius:50%;display:inline-block}'
              '.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}.leaflet-popup-content{font:14px/1.45 var(--body)}.vrdone b{opacity:.45;filter:grayscale(.6)}.vrok{color:#0a7a45;font-weight:700}.leaflet-popup .vrlink{color:#5b4b70}.vrbtn{margin-top:8px;padding:6px 10px;border-radius:8px;border:0;background:#d6006f;color:#fff;font:600 13px var(--body);cursor:pointer}.vrprog{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.2)}.vrcount{display:block;color:#00e5d2}.vrlink{background:none;border:0;color:#b7a9cf;text-decoration:underline;font:12px var(--body);padding:0;cursor:pointer}.vrdone-item{opacity:.55;text-decoration:line-through}.vrsearch{width:100%;margin:0 0 6px;padding:6px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f4eefc;font:16px var(--body)}.vrlegend small{color:#cfc3e4;margin-left:2px;font-size:12px}.vrnext{display:block;margin:6px 0 4px;padding:5px 9px}.vrlist li{margin-bottom:8px}.vrwatch{white-space:nowrap;font-weight:600}.vrvs{font-weight:700;color:#5b4b70}.vrvs-first,.vrvs-official{color:#0a7a45}.vrvs-unconfirmed{color:#a04000}.vrfav{background:none;border:0;color:#8a5a00;font:600 13px var(--body);cursor:pointer;padding:0 0 0 6px}.vrtoday{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 8px;border-radius:8px;border:1px solid #00e5d2;background:rgba(0,229,210,.12);color:#f4eefc;font:600 13px/1.35 var(--body);cursor:pointer}.vrtoday small{display:block;color:#b7a9cf;font-weight:400;margin:0}.vrlist{list-style:none;padding-left:0}.vrtoggle{display:none;background:none;border:0;color:#f4eefc;font:700 14px var(--body);padding:2px 0;cursor:pointer}.vrfullbtn{display:block;margin-bottom:6px}.vrhint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:800;background:rgba(13,7,23,.85);color:#fff;font:600 13px var(--body);padding:6px 12px;border-radius:20px;pointer-events:none}#vrmap.vrfull{position:fixed;inset:0;height:100vh!important;width:100vw;z-index:9999;border-radius:0;margin:0}body.vrnoscroll{overflow:hidden}@media(max-width:640px){#vrmap{height:64vh}.vrtoggle{display:block}.vrlegend:not(.open) .vrbody,.vrlegend:not(.open) .vrfullbtn{display:none}.vrlegend{max-width:78vw;max-height:calc(64vh - 24px)}.vrprog .vrlink{font-size:13px}}</style>')
+    script, cats_line = '<script src="/js/vr-map.js"></script>', ""
+    if MAP_V2:  # Dec 7: labels, dashed ring for approximate pins, 24 px pins zoomed out, full screen + safe areas
+        style = style.replace("</style>", MAP_V2_CSS + "</style>")
+        script = '<script src="/js/vr-fold.js"></script><script src="/js/vr-map-v2.js"></script>'
+        cats_line = "" if only else _mapv2.category_links(_map_v2_categories(), lang)
     return (f'<link rel="stylesheet" href="/js/leaflet.css">{style}<div id="vrmap" role="application" '
             f'aria-label="{"Mapa interactivo de Leonida" if es else "Interactive map of Leonida"}"></div>'
-            f'<p class="meta">{hint}</p>'
+            f'<p class="meta">{hint}</p>' + cats_line
             + (f'<p class="meta"><a href="{"/es/progreso/" if es else "/progress/"}">{"✅ Tu progreso: encontrados, guardados y copia de seguridad →" if es else "✅ Your progress: found, saved and a backup →"}</a></p>' if not only else "")
             + f'<ul class="list vrlist">{items}</ul>'
             f'<script type="application/json" id="vrpins">{data}</script>'
-            '<script src="/js/leaflet.js"></script><script src="/js/vr-map.js"></script>')
+            '<script src="/js/leaflet.js"></script>' + script)
 
 
 def vehicle_table(lang="en"):
@@ -1379,6 +1458,8 @@ function none(msg){var li=document.createElement("li");li.className="vs-none";li
 b.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(run,120)});b.addEventListener("focus",function(){load()["catch"](function(){})},{once:true});
 [].forEach.call(document.querySelectorAll("[data-vsk]"),function(c){c.addEventListener("click",function(){kind=c.getAttribute("data-vsk");
 [].forEach.call(document.querySelectorAll("[data-vsk]"),function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});run()})});})();</script>"""
+if MAP_V2:  # Dec 7: one shared matcher (site/assets/vr-fold.js): accents folded, one typo for 5+ letter words
+    SEARCH_JS, VS_JS = _mapv2.search_js_v2(SEARCH_JS), _mapv2.vs_js_v2(VS_JS)
 
 def vs_t(lang):
     t = VS_T[lang]
@@ -1818,8 +1899,11 @@ def progress_page(lang="en"):
 
 progress_page("en")
 progress_page("es")
+MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR_MAP_V2=1)
 
 urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-30"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=1 build
+    urls += [(p, _REG.get("built") or _newest) for p in MAP_CAT_PAGES]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
@@ -2062,8 +2146,14 @@ def write_search_index():
         for p in src["pins"]:
             al = p.get("aliases") or []
             al = al.get(lang, []) if isinstance(al, dict) else al
+            if MAP_V2:  # Dec 7: EN + ES names from the location registry, so either language finds the spot
+                al = [*al, *_mapv2.search_names(_mapv2.pin_records(_REG).get(p["id"]))]
             items.append(["place" if p["cat"] == "places" else "spot", cats[p["cat"]][lang], p[lang]["t"],
                           f"{map_url}#{p['id']}", " ".join([p.get("at", ""), *al])])
+        for path in (MAP_CAT_PAGES if MAP_V2 else []):  # Dec 7: the map category pages are findable too
+            if path.startswith("es/") == (lang == "es"):
+                c = _mapv2.CATEGORY_TEXT[next(k for k in _mapv2.CATEGORY_SLUGS if _mapv2.category_path(k, lang) == path)][lang]
+                items.append(["guide", strip(TOPIC_NAMES[lang]["map"]), c["title"], "/" + path, c["desc"]])
         prog = "/progress/" if lang == "en" else "/es/progreso/"
         for v in vdata.get("vehicles", []):
             items.append(["vehicle", (v.get("category") or {}).get(lang, ""), v["name"], prog + "#vrme-veh", ""])
