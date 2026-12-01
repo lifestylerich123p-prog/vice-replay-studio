@@ -1,10 +1,21 @@
-# Owner checklist: one prioritized list (updated 2026-11-30, 9 PM ET)
+# Owner checklist: one prioritized list (updated 2026-12-01, 9:30 AM ET)
 
 Only things the system can't do (your login, no API, or your decision). Highest revenue impact first. Tell the main chat
 "done: <number>" and it is checked and ticked; nothing is marked done until verified. Per-video Studio actions also live in
 `content/learn/owner-actions.json` (`python -m studio.owner_actions`). The 1 PM report shows only what changed.
 Done since Nov 30: Rakuten profile 3/4 · GameStop application sent · Razer contract reviewed · Impact site verified ·
 Razer links live on the gear pages · Amazon payment info.
+
+## Today at a glance (owner Dec 1: AUTO / HOLD / OWNER / URGENT)
+- **URGENT** (security / financial / account risk): none.
+- **OWNER** (needs your login or decision): **#8 allow the research sites** is now the most valuable 2 minutes: 22 booked
+  Shorts (Dec 3-16) are HELD under the Dec 1 evidence standard because their original sources can't be read from here
+  (my request to add the hosts was rejected by the environments service: nothing changed). Then #1-#3 (getting paid),
+  #5-#7 (traffic), #9-#15, decisions #16-#19.
+- **HOLD** (waiting on evidence, not on you): the held Shorts keep their series numbers; reserves with official sources
+  fill Dec 2-3 (all AUTO_APPROVED). Candidate list: content/research/2026-12-01/candidates.md.
+- **AUTO** (done without you): publishing through the gate, wake-ups (studio.wakeup), Instagram queue, fact audits,
+  affiliate scans, site fixes, research, backups check (1:35 PM).
 
 ## A. Revenue and getting paid (do first)
 
@@ -64,7 +75,8 @@ Clickable route for people who tap the channel name. English: https://studio.you
 → Links → "Guides + interactive map" = https://vicereplay.com/v/channel-map/ → Publish. Spanish:
 https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → Enlaces → "Guías y mapa" = https://vicereplay.com/es/ → Publicar.
 
-### 8. Allow the research sites (one change, 2 min)
+### 8. Allow the research sites (one change, 2 min): unblocks 22 held Shorts
+Dec 1: needed for the evidence standard (a gameplay claim needs a source read directly). Add at least these (the sites our held Shorts cite): `www.gtabase.com`, `www.powerpyx.com`, `egamers.io`, `www.theclick.gg`, `game8.co`, `games.gg`, `www.gamespot.com`, `www.ign.com`, `www.dexerto.com`, `www.videogameschronicle.com`, `www.pcgamer.com`, `www.tweaktown.com`, `kotaku.com`, `www.gamesradar.com`, `www.shacknews.com`, `www.destructoid.com`, `www.polygon.com`, `www.eurogamer.net`, `www.notebookcheck.net` (plus the older rows below). `support.rockstargames.com` is already allowed but its connection is cut after the tunnel opens: if you can, check it loads in a session.
 Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains
 (keep "Allow package managers" ticked). Docs: https://code.claude.com/docs/en/cloud-environments#network-access.
 Each one is read-only, to check a claim at its original source (several summaries are not independent evidence):

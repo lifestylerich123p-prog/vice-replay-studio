@@ -42,7 +42,21 @@ def episode_refs():
     return refs
 
 
-def build():
+KEEP = ("shows_pins",)  # hand-recorded fields the rebuild must carry over (studio.facts reads shows_pins: map pins a
+#                        screen recording shows, so a corrected pin flags the recording)
+
+
+def _kept(path):
+    try:
+        old = json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return {}
+    return {r["file"]: {k: r[k] for k in KEEP if k in r} for r in old.get("files", []) if any(k in r for k in KEEP)}
+
+
+def build(out_path=None):
+    out_path = Path(out_path or OUT)
+    kept = _kept(out_path)
     registry = json.loads(REGISTRY.read_text())
     refs = episode_refs()
     files = []
@@ -66,6 +80,7 @@ def build():
                "license": (r or {}).get("permission"), "license_url": (r or {}).get("license_url"),
                "restrictions": (r or {}).get("creator_restrictions"), "attribution": (r or {}).get("attribution"),
                "status": (r or {}).get("status", "UNREGISTERED")}
+        row.update(kept.get(rel, {}))
         out.append(row)
         if not r:
             unlicensed.append(rel)
@@ -75,7 +90,7 @@ def build():
                    "another creator's gameplay without written permission recorded in rights/registry.json.",
            "files": out, "unregistered": unlicensed, "blocked_in_use": blocked_use,
            "counts": {k: sum(1 for x in out if x["rights_id"] == k) for k in sorted({x["rights_id"] or "-" for x in out})}}
-    OUT.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+    out_path.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
     return res
 
 

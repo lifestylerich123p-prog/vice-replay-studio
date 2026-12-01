@@ -120,3 +120,19 @@ class Variations(unittest.TestCase):
 
     def test_outdated_numbers_are_covered_by_the_map_count_test(self):
         self.assertTrue((Path(__file__).parent / "test_map_counts.py").exists())
+
+
+class ProvenanceKeepsPins(unittest.TestCase):
+    """Dec 1: `python -m studio.provenance` rebuilt the manifest and dropped the hand-recorded shows_pins, which cut the
+    screen recordings out of the fact impact check. The rebuild must carry them over."""
+
+    def test_rebuild_carries_over_shows_pins(self):
+        from studio import provenance
+        d = Path(tempfile.mkdtemp())
+        real = json.loads(provenance.OUT.read_text())
+        rec = next(r for r in real["files"] if r.get("shows_pins"))
+        out = d / "provenance.json"
+        out.write_text(json.dumps({"files": [{"file": rec["file"], "shows_pins": ["pin-x"]}]}))
+        res = provenance.build(out_path=out)
+        got = next(r for r in res["files"] if r["file"] == rec["file"])
+        self.assertEqual(got.get("shows_pins"), ["pin-x"])

@@ -796,6 +796,30 @@
    "measurement": "a re-audit finds 0 Amazon links in our public YouTube comments and descriptions while the channels aren't listed; any private video with a description link is cleaned before it's made public",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-generated-file-hand-fields",
+   "date": "2026-12-01",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "A rebuilt manifest dropped hand-recorded fact links",
+   "what_happened": "python -m studio.provenance rebuilt rights/provenance.json from the registry and removed the shows_pins added Dec 1, so the fact impact check stopped flagging the map-demo screen recordings",
+   "expected": "Regenerating a manifest keeps fields recorded by hand",
+   "evidence": "git diff rights/provenance.json on Dec 1 9 AM: shows_pins gone from map-demo-shoe EN/ES",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "build() wrote every row from the registry only; hand fields had no carry-over"
+   },
+   "correction": "build() carries over KEEP fields (shows_pins) from the previous file; file restored",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_facts.py::ProvenanceKeepsPins::test_rebuild_carries_over_shows_pins"
+   },
+   "measurement": "facts impact for a map pin still lists media/site/map-demo-shoe*.mp4 after any provenance rebuild",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
