@@ -1,6 +1,6 @@
 # Plan modes (switch with one message: "switch to Pro mode" / "switch to Max mode")
 
-The owner is on Claude **Max** for GTA 6 launch month (Nov 2026). When they go back to a smaller plan, apply **Pro mode**
+The owner is on Claude **Max** for GTA 6 launch month (Nov 2026) and, as a TEMPORARY decision (owner Dec 1), for December 2026 only, to finish the machines; the target is Pro from January 2027 subject to measured usage and business results (docs/DECEMBER-PLAN.md, decision `december-max-temporary`; end-of-month comparison before renewal). When they go back to a smaller plan, apply **Pro mode**
 in one go from the main chat (update the scheduled tasks below with update_trigger; the owner's message is the request).
 
 | Setting | Max mode (now) | Pro mode (cheaper) |

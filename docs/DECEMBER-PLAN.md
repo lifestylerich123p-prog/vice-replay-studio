@@ -1,0 +1,68 @@
+# December 2026: finish the machines (Max now, Pro from January if the numbers allow)
+
+Owner, Dec 1: "December's primary mission is to make our businesses sufficiently autonomous and efficient that they
+no longer require an expensive AI subscription to operate reliably." Max for December is a **temporary** operating
+decision (config/decisions.json `december-max-temporary`), not an authorization to renew indefinitely. Publishing
+schedules don't change (EN 8:00 AM + 6:00 PM, ES 12:30 PM + 7:00 PM ET, max 2 a day per channel, gate only). No new paid
+tools, subscriptions or API spend. Quality, accuracy, legal, security, privacy and licensing standards are never traded
+for usage.
+
+## Baseline (measured Dec 1 with `python -m studio.usage`; content/learn/ai-usage.json)
+- Nov 20 - Dec 1 in this container: 384 to 5,498 model calls a day; almost all `claude-opus-5-5` (main session and
+  subagents alike); `claude-haiku-5-5` only for a few dozen subagent calls.
+- Context re-read per call: **~370k-700k tokens**. Cause: nearly every scheduled job (wake-ups, Instagram, reports,
+  nightly runs) fires into ONE long main session, so each routine step re-reads the whole conversation.
+- Output: 0.35M-5.8M tokens a day. These are tokens, not dollars (subscription; no per-token bill).
+- What If Arena is not measured here (it runs on the owner's computer; its own records and budget stay separate).
+- Local models: no Ollama in this cloud container; the owner's "existing local Ollama models" live on the owner's
+  computer, so they can only serve jobs that run there (see Week 2).
+
+## The levers, biggest first (each one benchmarked before it's switched; nothing changes publishing)
+1. **Routine jobs out of the main session.** Wake-ups, Instagram posts, promo tracking, footage/mail checks and comment
+   replies run as fresh, short sessions (`create_new_session_on_fire`) with a tight prompt, instead of re-reading a
+   500k-token conversation. Expected: context per call drops by an order of magnitude for those jobs.
+2. **Deterministic first.** Jobs that are already pure scripts (`studio.wakeup`, `studio.instagram_upload --queue`,
+   `studio.promo track`, `studio.webstats`, `studio.monitor`) need no model reasoning at all: the run is "execute,
+   commit if changed, one line". Candidates for GitHub Actions where the credentials allow (site checks already run
+   there).
+3. **Right-sized models.** Strong model: engineering, hard research, verification audits, architecture, the end-of-day
+   judgment calls. Smaller model (`sonnet` / `haiku`): monitoring, classification, metadata, scheduling, reporting
+   from script output. Subagents get an explicit model instead of inheriting the strongest one.
+4. **No repeated work.** Task ledger (`studio.tasks`), cached reads (`studio.sourcecheck`, pronounce cache), the session
+   brief: a completed step costs 0 calls (measured: a completed wake-up = 0 requests, 0.02 s).
+
+## Job inventory and target tier (Week 2 benchmarks decide; "now" = current setting)
+| Job | When | Now | Target | Notes |
+|---|---|---|---|---|
+| Wake-up after each slot (verify + comment + IG) | 4×/day | main session, strong | fresh session, small model or no model | `studio.wakeup` already deterministic |
+| Instagram queue posts | ~2-4/day | main session | fresh session, small | script-driven |
+| 3:45 AM publishing (gate) | daily | main session, strong | strong (keep) | money/accuracy critical; trim prompt |
+| 2:04 AM fact re-checks + replies | daily | main session, strong | strong for fact checks, small for replies | split in two |
+| 5:13 AM helper production | daily | helper session, strong | Sonnet trial (Week 3) | quality benchmark on 5 Shorts |
+| 10:23 AM Spanish director | daily | main session, strong | fresh session; Sonnet trial | Pro plan: every other day |
+| 12:41 PM footage intake + affiliate mail | daily | main session | fresh session, small; silent when nothing new | |
+| 1:05 PM owner report | daily | main session, strong | fresh session; scripts compose most of it | `studio.brief`-style generator |
+| 4:41 PM tracker promo results | daily until Dec 10 | main session | fresh, small (ends Dec 10) | |
+| 9:13 PM comment replies | daily | fresh session | small model | voice-quality spot check |
+| Momentum / scout / reviews | weekly/one-off | main session | fresh, Sonnet | |
+
+## Milestones (scheduled check-ins create the reports; nothing switches without a benchmark)
+- **Week 1 (Dec 1-7): stabilize.** Production, permanent memory, task recovery, publishing reliability. Usage meter
+  live (done Dec 1). Direct-read audit of booked Shorts (done Dec 1). Reserves stocked from the 12 verified topics.
+- **Week 2 (Dec 8-14): reduce + local.** Move 3 routine jobs to fresh small sessions as an A/B (same job, old vs new
+  for 3 days each): compare outcome correctness (verification result, comment posted, IG posted), failures, context
+  per call. Write the Ollama plan for the owner's computer (classification/metadata only; low-risk). Build qualified
+  reserves (10+ per channel).
+- **Week 3 (Dec 15-21): lower-cost configuration test** without touching publishing: helper and Spanish director on
+  Sonnet for 3 days each with the same gates; quality compared on fact-check results, gate pass rate, owner-visible
+  errors, retention of the resulting Shorts (n small: marked preliminary).
+- **Week 4 (Dec 21-27): seven-day reduced-usage trial** = the planned Pro configuration end to end; daily usage from
+  `studio.usage`, interventions counted, every publish verified.
+- **Before renewal: end-of-month decision report** (owner's list): Claude usage by project, actual operating expenses,
+  verified business revenue, content production efficiency, manual interventions, local AI capabilities, remaining
+  technical dependencies, expected performance on Pro, whether Max remains commercially justified.
+
+## Benchmark rule
+A job moves to a cheaper tier only if, over its trial window, it has zero accuracy regressions (fact checks, gate
+results, published facts), no missed or duplicate posts, and no new owner interventions. Usage savings are reported in
+measured tokens per day and per job, never estimated as dollars.

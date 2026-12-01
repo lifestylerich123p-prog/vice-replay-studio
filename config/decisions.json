@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 4,
+ "version": 5,
  "updated": "2026-12-01",
- "sha": "7394d3071419",
+ "sha": "18c8895b4c7c",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -427,6 +427,21 @@
     "content/learn/research-access.json",
     "studio/sources.py"
    ]
+  },
+  {
+   "id": "december-max-temporary",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "until": "2026-12-31",
+   "rule": "TEMPORARY: stay on Claude Max for December 2026 only, to finish the machines (autonomy, permanent memory, task recovery, deterministic code, local processing, lower-cost mode); target Claude Pro from January 2027 subject to measured usage and business results. NOT a permanent authorization to renew Max. Before the next renewal deliver the end-of-month comparison (usage by project, expenses, verified revenue, production efficiency, manual interventions, local AI, remaining dependencies, expected Pro performance, whether Max is commercially justified). Model allocation: strongest model only for complex engineering, difficult research, verification and architecture; smaller models or deterministic code for routine monitoring, classification, metadata, reporting and scheduling, each replacement benchmarked first. Never trade accuracy, review, originality, legal, security, privacy, data safety, financial protection or licensing standards for usage. Publishing schedules unchanged; no new paid tools/subscriptions/API spend without the owner.",
+   "source": "owner Dec 1, 'DECEMBER — FINAL INTENSIVE DEVELOPMENT MONTH'",
+   "scope": "Claude subscription + AI usage for Vice Replay (What If Arena keeps its own budget and records; measured on its own machine)",
+   "enforced_by": [
+    "docs/DECEMBER-PLAN.md",
+    "studio/usage.py",
+    "content/learn/ai-usage.json",
+    "content/plans.md"
+   ]
   }
  ],
  "changelog": [
@@ -449,6 +464,11 @@
    "version": 4,
    "date": "2026-12-01",
    "why": "owner allowed the 19 research hosts; direct reads need a machine-checked quote"
+  },
+  {
+   "version": 5,
+   "date": "2026-12-01",
+   "why": "owner: December on Max is temporary; Pro target January 2027"
   }
  ]
 }
