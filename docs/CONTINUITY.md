@@ -156,7 +156,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   report). Stays here: 1:05 PM report + affiliate mail (Gmail only here), 8:20 PM report, 2:04/3:45 AM runs (3:45 AM now
   books wake-ups on the worker). Review the worker trial Dec 7 (docs/DECEMBER-PLAN.md). What If Arena untouched.
 * Dec 1 3 PM: Dec 7 map release merged OFF (config/map-v2.json) and automated: studio.mapv2_release precheck daily
-  11:17 AM Dec 2-6 + activate Mon Dec 7 7:37 AM (ops worker); 9 mandatory checks, backup, live EN/ES check, rollback.
+  11:17 AM Dec 2-6 + activate Mon Dec 7 7:37 AM (main chat triggers); 9 mandatory checks, backup, live EN/ES check, rollback.
   First precheck READY. studio.status shows its state. Don't flip the switch by hand.
 * Dec 1 afternoon (owner "MAP INTELLIGENCE PHASE 2"): semantic evidence rule live (only quotes that EXPLICITLY state the
   claim count: studio.locintel + studio.sources._seen; labels from independent audits in content/research/2026-12-01/

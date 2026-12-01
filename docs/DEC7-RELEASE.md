@@ -6,7 +6,7 @@ pages, equals a build of main's code). Nothing here is published; the main chat 
 Plan: docs/MAP-INTELLIGENCE-2.md "Map expansion implementation plan", Phase 1 (+ the Phase 2 mobile items).
 
 ## Automatic switch-on (owner Dec 1: "I should not need to remind you on December 7")
-`python -m studio.mapv2_release activate` runs Mon Dec 7, 7:37 AM ET in the ops worker (docs/OPS-JOBS.md
+`python -m studio.mapv2_release activate` runs Mon Dec 7, 7:37 AM ET in the main chat (docs/OPS-JOBS.md
 map-v2-activate). Until then `python -m studio.mapv2_release precheck` runs every day at 11:17 AM ET (Dec 2-6). First precheck Dec 1, 2:55 PM ET: READY (all 9 checks passed; axe: 12 pages, no critical/serious issue). Mandatory
 checks (all must pass; any failure keeps today's site and logs the blocker to content/learn/ops-alerts.jsonl):
 regression (full suite + the map tests with no hidden skips), staging builds on/off with EN + ES category pages,

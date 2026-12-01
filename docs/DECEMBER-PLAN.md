@@ -91,4 +91,6 @@ measured tokens per day and per job, never estimated as dollars.
   rules are in .claude/agents/vice-replay-es-director.md).
 - The Spanish director on Sonnet is earlier than the Week 3 plan: compare its first 3 runs (Dec 2-4) with Nov 29-Dec 1
   (fact-check outcomes, gate pass/hold reasons, vice publish blockers) in the Dec 7 review; revert on any accuracy regression.
-
+- **Paused the same afternoon (3:20 PM):** CLAUDE.md lets only the main chat post or push main, and widening that is the
+  owner's decision. All jobs are back in the main chat; the owner is asked once in the daily report. The Week 2 plan
+  (helpers on their own branches, main merges) remains the compliant way to cut usage without new permissions.

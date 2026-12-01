@@ -1,4 +1,11 @@
-# Routine ops jobs (run by the ops worker session, owner Dec 1 master directive)
+# Routine ops jobs (owner Dec 1 master directive)
+
+**PAUSED for the ops worker (Dec 1, 3:20 PM ET).** CLAUDE.md "Several chats": only the main control chat posts (YouTube,
+Instagram, comments, site); helper chats work on their own `claude/...` branch and never post. Letting the worker post or
+push main is a publishing-permission change, which the master directive reserves for the owner. Until the owner says
+yes, EVERY job below runs in the main chat (same text, same tools); the worker session stays idle. The first worker run
+(Instagram carousel, 3:10 PM) failed safely (no website checkout, nothing posted); the main chat posted it.
+
 
 The main chat is the supervisor; these jobs run in the dedicated ops worker session (small model, short context) so a
 routine run doesn't re-read the main conversation. Same tools, same gates, same permissions: only the executing session
@@ -40,14 +47,14 @@ ahead only with verified topics through the gate: claims ledger with EXPLICIT qu
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest. Results -> ops-alerts.jsonl (one line).
 
-## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only; trig_01EUaxzDQ3cSEEeTVf2RxbZ2)
+## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only; trig_0174PS8exd7exxytDy7x8Kbo, main chat)
 `python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,
 browser checks on an iPhone viewport incl. saved progress, axe-core accessibility, script hosts + secrets scan). It
 publishes nothing and logs a blocker itself. Commit content/learn (map-v2-release.json) with the job's normal release.
 A FAIL that a small, safe code fix clears (e.g. a test expectation, an a11y label) may be fixed in this session only
 through the normal release gates; anything bigger: leave it logged for the main chat.
 
-## map-v2-activate (Mon Dec 7, 7:37 AM ET, one shot; trig_01PZgMJyz2xXQdpwZE7GRMFp)
+## map-v2-activate (Mon Dec 7, 7:37 AM ET, one shot; trig_01JpPWECTtSuQ8b6dGp1HHoV, main chat)
 `python -m studio.mapv2_release activate`. It refuses before Dec 7, re-runs every mandatory check, backs up the live
 site (commit + tar.gz read back), switches config/map-v2.json on, rebuilds, releases studio + site, waits up to 15 min
 for both map pages (EN + ES) to serve v2 and every category page to answer 200; any failure before the push keeps

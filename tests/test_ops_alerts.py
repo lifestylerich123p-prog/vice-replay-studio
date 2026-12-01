@@ -33,3 +33,14 @@ def test_ops_jobs_doc_keeps_gmail_in_main_chat():
     worker_part = t.split("## affiliate-mail")[0]
     assert "search_threads" not in worker_part and "newer_than:2d" not in worker_part
     assert "MAIN CHAT ONLY" in t
+
+
+def test_worker_jobs_paused_until_owner_allows():
+    """Lesson L-helper-posting-scope: CLAUDE.md lets only the main chat post or push main. The ops worker stays paused
+    until CLAUDE.md itself names it (an owner-approved change)."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    claude = (root / "CLAUDE.md").read_text()
+    jobs = (root / "docs" / "OPS-JOBS.md").read_text()
+    if "ops worker" not in claude.lower():
+        assert "PAUSED for the ops worker" in jobs

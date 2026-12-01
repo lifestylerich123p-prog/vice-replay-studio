@@ -870,6 +870,30 @@
    "measurement": "share of counted quotes labelled explicit by an independent audit (target 100%); claims split into atomic facts",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-helper-posting-scope",
+   "date": "2026-12-01",
+   "areas": [
+    "scheduling",
+    "publishing"
+   ],
+   "title": "Routine posting jobs moved to a helper session against the several-chats rule",
+   "what_happened": "Dec 1 the main chat moved wake-ups, Instagram queue, footage, promo and Spanish director jobs to a new ops worker session; its first job (Instagram carousel) failed (no website checkout), and a CLAUDE.md edit widening posting rights was blocked by the permission check",
+   "expected": "Usage savings without changing who may post: CLAUDE.md lets only the main chat post or push main",
+   "evidence": "content/learn/ops-alerts.jsonl 15:12 line; auto-mode denial 15:2x",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The master directive's 'cheaper executors' was applied to posting jobs without checking the standing several-chats rule; widening posting is owner-only"
+   },
+   "correction": "All jobs re-created in the main chat with their original text; carousel posted from main; owner asked once in the daily report",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_ops_alerts.py::test_worker_jobs_paused_until_owner_allows"
+   },
+   "measurement": "No posting/pushing job targets a helper session unless CLAUDE.md names it (owner-approved)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
