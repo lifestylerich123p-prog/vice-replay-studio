@@ -3642,19 +3642,19 @@
   "2026-12-01": {
    "window_et": [
     "2026-12-01T00:00-05:00",
-    "2026-12-01T13:07-05:00"
+    "2026-12-01T16:42-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-01T13:07-05:00",
+   "read_at_et": "2026-12-01T16:42-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 8,
-   "visits": 5,
+   "page_views": 11,
+   "visits": 8,
    "bot_page_views": 0,
    "pages": {
     "/": [
-     4,
-     4
+     7,
+     7
     ],
     "/guides/gta-6-map-leonida-places/": [
      2,
@@ -3671,13 +3671,13 @@
    },
    "pages_truncated": false,
    "refs": {
+    "": [
+     5,
+     5
+    ],
     "vicereplay.com": [
      3,
      0
-    ],
-    "": [
-     2,
-     2
     ],
     "www.google.com": [
      2,
@@ -3689,17 +3689,17 @@
     ]
    },
    "devices": {
-    "desktop": 6,
+    "desktop": 9,
     "mobile": 2
    },
    "countries": {
+    "PH": [
+     6,
+     4
+    ],
     "US": [
      4,
      3
-    ],
-    "PH": [
-     3,
-     1
     ],
     "TR": [
      1,
@@ -3762,6 +3762,14 @@
      "/v/ig/",
      1,
      0
+    ],
+    [
+     "2026-12-01T18:00:00Z",
+     "/",
+     "",
+     "",
+     3,
+     3
     ]
    ],
    "minutes": [
