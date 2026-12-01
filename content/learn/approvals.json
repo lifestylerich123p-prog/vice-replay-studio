@@ -3825,7 +3825,7 @@
   "slug": "gta6-mapa-oficial-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "NEEDS_REVIEW",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -3910,6 +3910,24 @@
     "RENDERED",
     "BLOCKED",
     "gta6-mapa-oficial-es-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-mapa-oficial-es.json --short --es)"
+   ],
+   [
+    "2026-11-30 20:39 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-11-30 20:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-11-30 20:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -3919,11 +3937,9 @@
   "title": "Mapa oficial de GTA 6: descárgalo gratis #GTA6",
   "video": "output/gta6-mapa-oficial-es/gta6-mapa-oficial-es-short-es.mp4",
   "duration": 24.2,
-  "spec_hash": "051fbabfb002aba2dd8447d1f4df544f2fccbf004d371cb9a636718158f52488",
-  "evaluated_at": "2026-11-30 10:27 ET",
-  "blockers": [
-   "gta6-mapa-oficial-es-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-mapa-oficial-es.json --short --es)"
-  ],
+  "spec_hash": "b86b7e1194a0365390d6c501ca1bbba0c05e80c61c51185c87db6e6e3f36a992",
+  "evaluated_at": "2026-11-30 20:39 ET",
+  "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
