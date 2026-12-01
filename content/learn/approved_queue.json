@@ -296,8 +296,8 @@
    "moved_plan": "was ['2026-12-07', '12:30 PM']",
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
    "en": [
-    "2026-12-18",
-    "8:00 AM"
+    "2026-12-05",
+    "6:00 PM"
    ],
    "en_released": {
     "slot": [
@@ -307,7 +307,8 @@
     "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
     "at": "2026-12-01",
     "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
-   }
+   },
+   "moved_by": "2026-12-01: main chat gave the white fox's Dec 5 6:00 PM slot to the verified UFO Short (white fox EN held: no verifiable map anchor); Dec 18 8:00 AM is free"
   },
   {
    "slug": "gta6-vercetti-portal",
@@ -692,10 +693,6 @@
    ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
    "moved_by": "2026-11-26: studio.schedule gave 2026-12-03 12:30 PM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet",
-   "en": [
-    "2026-12-05",
-    "6:00 PM"
-   ],
    "en_released": {
     "slot": [
      "2026-12-02",
@@ -704,6 +701,14 @@
     "why": "Dec 1: location, Bret clue and payout not confirmed by 2 independent sources read directly (gate holds it); slot given to a qualified reserve",
     "at": "2026-12-01",
     "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
+   },
+   "en_held": {
+    "slot": [
+     "2026-12-05",
+     "6:00 PM"
+    ],
+    "why": "Dec 1: corrected to the verified location (field with small ponds near Emerald Springs), but the English gate needs a map card and Emerald Springs isn't a printed label on Rockstar's map; held until a pin anchor is verified (gameplay, or 2 direct sources naming a printed label). Spanish version stays Dec 11.",
+    "at": "2026-12-01"
    }
   },
   {

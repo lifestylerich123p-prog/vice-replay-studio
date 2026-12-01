@@ -158,6 +158,9 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   jewelry ES Dec 16 12:30, con amigos ES Dec 16 7 PM, UFO EN Dec 18. $500 hunting payout removed everywhere (site
   pins + money guides). Cut claims now "rejected" (shown false) vs "unverified" (kept out of future assets only).
   12 verified opportunities queued as `dec1-*` in content/learn/map-candidates.json (Randy's Wish List held).
+  Gate after re-render (Dec 1 afternoon): every corrected Short passes all conditions except the fact re-stamp due
+  within 2 days of its slot (the 2:04 AM run stamps it). White fox EN held (the English gate needs a map card and
+  Emerald Springs isn't a printed map label); the UFO Short took its Dec 5 6:00 PM slot; EN Dec 18 8:00 AM is free.
 * Affiliate state: Amazon ACTIVE (vicereplay.com only; payment info submitted by the owner; sign-up date/deadline unknown).
   Razer ACTIVE_CONTRACT_CONFIRMED, links LIVE on /gear/ + /es/equipo/ only (generic Impact store link, text, gate in
   `studio/affiliate.py` razer_gate; auto-off on expiry, notice, or no contract re-check in 35 days). GameStop

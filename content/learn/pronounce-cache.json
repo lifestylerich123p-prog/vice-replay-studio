@@ -950,5 +950,30 @@
   "heard": "Nuestra opinión, casar si paga, dred te compra lo que casas.",
   "match": 0.73,
   "terms": {}
+ },
+ "03862db4a61c970b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Localizador normal? Según las fuentes, un Pei an Sprei lo registra desde el capítulo tres. ¿Avanzado? Solo después del encargo del Mamba GT de Randy.",
+  "heard": "Localizador normal, según las fuentes, un pay -in spray lo registra desde el capítulo 3, avanzado solo después del encargo del mama GT de Randy.",
+  "match": 0.88,
+  "terms": {
+   "Pay 'n' Spray": true
+  }
+ },
+ "04f04d041ee91ede": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis se esconde un zorro blanco, y vive justo aquí.",
+  "heard": "En GTA 6 se esconde un zorro blanco y vive justo aquí.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "7f947d38f3dcd6bd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca en los estanques pequeños.",
+  "heard": "busca en los estanques pequeños.",
+  "match": 1.0,
+  "terms": {}
  }
 }
