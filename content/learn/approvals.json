@@ -7552,7 +7552,7 @@
   "slug": "gta6-remote-play-phone",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-30 15:24 ET",
@@ -7661,6 +7661,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7671,12 +7689,11 @@
   "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short.mp4",
   "duration": 20.7,
   "spec_hash": "9b85dd354de7e601f3343d14a3708242e01d74cdeb48c398a2a14f5046798020",
-  "evaluated_at": "2026-12-01 08:45 ET",
+  "evaluated_at": "2026-12-01 08:53 ET",
   "blockers": [],
-  "reviews": [
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
+   "headline: Short 'short' segment 1 (Spanish) headline 'NO HAY VERSIÓN PARA CELULAR' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "258c2475c8fb7bdf5c3fbe33dbc86bdbd556f5244e3c1413f1f036cba3b842f1"
@@ -7792,7 +7809,7 @@
   "slug": "gta6-remote-play-phone",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-01 08:45 ET",
@@ -7805,6 +7822,24 @@
     "RENDERED",
     "BLOCKED",
     "English words on the Spanish Short's screen: segment 2 headline_es: 'PS5 + XBOX ONLY'; segment 6 headline_es: 'ON YOUR PHONE?'"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-01 08:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7814,15 +7849,14 @@
   "title": "GTA 6 para celular: la única forma real 📱 #GTA6",
   "video": "output/gta6-remote-play-phone/gta6-remote-play-phone-short-es.mp4",
   "duration": 26.3,
-  "spec_hash": "63528f26440b0e1f9089f6917d59189a601dd9911b207388e5e7eca895c5629b",
-  "evaluated_at": "2026-12-01 08:45 ET",
-  "blockers": [
-   "English words on the Spanish Short's screen: segment 2 headline_es: 'PS5 + XBOX ONLY'; segment 6 headline_es: 'ON YOUR PHONE?'"
+  "spec_hash": "a15bf3f9359a36b43d49de1c05faed3fc2a0268cf896606b3551115f6cc40d49",
+  "evaluated_at": "2026-12-01 08:53 ET",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 (Spanish) headline 'NO HAY VERSIÓN PARA CELULAR' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "reviews": [
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-  ],
-  "advice": [],
-  "video_sha256": "6f8e49d10e28f418740a0bdf236ee7711cd1d01eaaa19af6f2e49d040c70a2c2"
+  "video_sha256": "c7ad14e98a378e3775430b4e03a829975137357c8699075c8972e9cee4e16264"
  }
 }

@@ -104,6 +104,22 @@ def direction_problems(text, subject, slack=10):
     return out
 
 
+def text_direction_problems(text):
+    """Dec 1: the same direction check for free text (scripts, descriptions): in each sentence the subject is the
+    first printed place name before "<direction> of <Place>" ("Mile Zero Air Station, southeast of Key Lento")."""
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", text or ""):
+        m = _DIR_RE.search(sent)
+        if not m:
+            continue
+        before = sent[:m.start()].lower()
+        names = [k for k in sorted(PLACES, key=len, reverse=True) if k.lower() in before]
+        if names:
+            first = min(names, key=lambda k: before.index(k.lower()))
+            out += direction_problems(sent, first)
+    return out
+
+
 def where(at):
     """(x, y) as 0-1 fractions of the map for a place name, a grid cell like "G7" / "g7", or an (x, y) pair."""
     if isinstance(at, (tuple, list)):

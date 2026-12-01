@@ -2978,7 +2978,10 @@
    "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
    "restrictions": "only recorded with tools/record_map_demo.js from the local site checkout; no third-party pages",
    "attribution": "the map credit shows on screen (Map: Rockstar Games (official) · pins: Vice Replay)",
-   "status": "conditional"
+   "status": "conditional",
+   "shows_pins": [
+    "flip-flop-house-shoe-store"
+   ]
   },
   {
    "file": "media/site/map-demo-shoe-es.mp4",
@@ -2993,7 +2996,10 @@
    "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
    "restrictions": "only recorded with tools/record_map_demo.js from the local site checkout; no third-party pages",
    "attribution": "the map credit shows on screen (Map: Rockstar Games (official) · pins: Vice Replay)",
-   "status": "conditional"
+   "status": "conditional",
+   "shows_pins": [
+    "flip-flop-house-shoe-store"
+   ]
   },
   {
    "file": "media/trailer/extended-look-aerial-bay.mp4",

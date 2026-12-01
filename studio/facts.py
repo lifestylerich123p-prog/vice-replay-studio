@@ -196,18 +196,57 @@ def episode_texts(ep):
             yield lang, k, ep[k]
 
 
+_NUM = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+        "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
+        "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50,
+        "cero": 0, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+        "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16,
+        "diecisiete": 17, "dieciocho": 18, "diecinueve": 19, "veinte": 20, "treinta": 30, "cuarenta": 40,
+        "cincuenta": 50}
+
+
+def normalize(text):
+    """Dec 1 (owner: "a phrase search alone isn't proof that all variations were found"): case, accents, punctuation,
+    hyphens and spelled-out numbers (EN + ES) don't hide a claim: 'South-east of Key Lento' = 'southeast of key lento',
+    'fourteen to seventeen' = '14 to 17', 'entre catorce y diecisiete' = 'entre 14 y 17'."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(text or "")).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"(?<=[a-z])-(?=[a-z])", "", t)          # south-east -> southeast
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return " ".join(str(_NUM[w]) if w in _NUM else w for w in t.split())
+
+
 def _match(text, phrase):
-    return phrase.lower() in (text or "").lower()
+    p = normalize(phrase)
+    return bool(p) and f" {p} " in f" {normalize(text)} "
+
+
+def phrases_for(phrase, root=ROOT):
+    """The phrase plus the paraphrases/translations recorded on its cut-claims entry ("variants")."""
+    out = [phrase]
+    for c in _load(root / "content" / "learn" / "cut-claims.json", {}).get("claims", []):
+        if normalize(c.get("phrase")) == normalize(phrase):
+            out += [v for v in c.get("variants") or [] if v]
+    return out
 
 
 def impact(phrase, root=ROOT, site=SITE, now=None):
-    """Every asset carrying `phrase`, classified. Returns a list of dicts."""
+    """Every asset carrying `phrase` (or a recorded variant), classified. Returns a list of dicts."""
+    variants = phrases_for(phrase, root)
+    hits = []
+    for v in variants[1:]:
+        hits += [dict(h, variant=v) for h in _impact_one(v, root, site, now, phrase)]
+    return _impact_one(phrase, root, site, now, phrase) + hits
+
+
+def _impact_one(phrase, root, site, now, original):
     hits = []
     up = _uploads(root)
     book, paused = _bookings(root)
-    cut_from = " ".join(c.get("first_seen_in") or "" for c in cut_records(root) if c["phrase"].lower() == phrase.lower())
+    cut_from = " ".join(c.get("first_seen_in") or "" for c in cut_records(root)
+                        if normalize(c["phrase"]) in (normalize(phrase), normalize(original)))
     fixed = {(r.get("video") or "") for r in corrections(root)
-             if phrase.lower() in json.dumps(r, ensure_ascii=False).lower() or (r.get("video") and r["video"] in cut_from)}
+             if _match(json.dumps(r, ensure_ascii=False), phrase) or (r.get("video") and r["video"] in cut_from)}
     for f in sorted((root / "episodes").glob("*.json")):
         ep = _load(f, {})
         found = {}
@@ -238,6 +277,18 @@ def impact(phrase, root=ROOT, site=SITE, now=None):
             if not rel.startswith(".git") and _match(h.read_text(errors="ignore"), phrase):
                 hits.append({"asset": f"vicereplay.com/{rel.replace('index.html', '')}", "class": "WEBSITE",
                              "action": "built page: rebuild after fixing the source (tools/site_guides.py)"})
+    led = _load(root / "content" / "learn" / "our-comments.json", {})
+    posted = led.get("posted") or {}
+    for vid, r in (posted.items() if isinstance(posted, dict) else []):
+        if isinstance(r, dict) and _match(r.get("text", ""), phrase):
+            hits.append({"asset": f"comment:{vid}", "video": vid, "class": "PUBLIC_CLARIFY" if vid not in fixed else
+                         "PUBLIC_CORRECTED", "action": "edit our comment: python -m studio.comments correct <video>"})
+    prov = _load(root / "rights" / "provenance.json", {})
+    pins_hit = {h["asset"].split("#", 1)[1] for h in hits if h["asset"].startswith("site/map-pins.json#")}
+    for item in (prov.get("files", prov) if isinstance(prov, dict) else prov) or []:
+        if isinstance(item, dict) and set(item.get("shows_pins") or []) & pins_hit:
+            hits.append({"asset": item["file"], "class": "RECORDING",
+                         "action": "re-record from the current site (tools/record_map_demo.js), then re-render the Shorts using it"})
     for f in (root / "content" / "learn" / "reels_queue.json",):
         if f.exists() and _match(f.read_text(errors="ignore"), phrase):
             hits.append({"asset": str(f.relative_to(root)), "class": "UNPUBLISHED", "action": "fix the caption"})
@@ -255,12 +306,30 @@ ACTION = {
     "PUBLIC_CORRECTED": "already corrected (content/learn/our-comments.json); nothing to do",
     "WEBSITE": "fix the source JSON, python tools/site_guides.py, python -m studio.release site",
     "HISTORICAL": "not shown to viewers; leave",
+    "RECORDING": "screen recording shows the old text: re-record it",
     "PRIVATE": "private/retired upload: fix before it is ever made public (then it's UNPUBLISHED-like); no action now",
 }
 
 
-def audit(root=ROOT, site=SITE, now=None):
+def direction_rows(root=ROOT, now=None):
+    """Compass errors in viewer-facing episode text (studio.mappins: printed labels on Rockstar's map)."""
+    from . import mappins
+    up = _uploads(root)
+    book, paused = _bookings(root)
     rows = []
+    for f in sorted((root / "episodes").glob("*.json")):
+        ep = _load(f, {})
+        for lang, where, t in episode_texts(ep):
+            for prob in mappins.text_direction_problems(t):
+                item = "main" if where.startswith("segments") and ep.get("segments") else "short"
+                cls, vid = episode_status(f.stem, item, lang, root, now, up, book, paused)
+                rows.append({"asset": f"episodes/{f.name}", "lang": lang, "where": where, "class": cls, "video": vid,
+                             "phrase": prob, "fact": "direction"})
+    return rows
+
+
+def audit(root=ROOT, site=SITE, now=None):
+    rows = [r for r in direction_rows(root, now) if r["class"] in ("UNPUBLISHED", "SCHEDULED")]
     for c in cut_records(root):
         for h in impact(c["phrase"], root, site, now):
             if h["class"] in ("UNPUBLISHED", "SCHEDULED", "PUBLIC_CLARIFY", "PUBLIC_MISLEADING"):

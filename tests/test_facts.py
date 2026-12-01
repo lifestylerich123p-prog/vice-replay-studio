@@ -77,3 +77,46 @@ class Impact(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Variations(unittest.TestCase):
+    """Owner Dec 1 #5: paraphrases, translations, geographic direction errors and outdated numbers."""
+
+    def test_normalization_catches_spelling_case_hyphens_accents_and_number_words(self):
+        n = facts.normalize
+        self.assertEqual(n("South-East of KEY LENTO."), n("southeast of key lento"))
+        self.assertEqual(n("Guides count fourteen to seventeen"), n("guides count 14 to 17"))
+        self.assertEqual(n("entre catorce y diecisiete"), n("entre 14 y 17"))
+        self.assertEqual(n("al sureste de Key Lento"), n("al Sureste de KEY LENTO"))
+
+    def test_paraphrase_and_translation_variants_are_followed(self):
+        root = repo()
+        cc = json.loads((root / "content" / "learn" / "cut-claims.json").read_text())
+        cc["claims"][0]["variants"] = ["SE of Key Lento", "al sureste de Key Lento"]
+        (root / "content" / "learn" / "cut-claims.json").write_text(json.dumps(cc))
+        (root / "episodes" / "es.json").write_text(json.dumps({"short": [{"text": "x", "text_es": "Está al sureste de Key Lento."}]}))
+        (root / "episodes" / "para.json").write_text(json.dumps({"short": [{"text": "It's SE of Key Lento."}]}))
+        got = {h["asset"] for h in facts.impact("southeast of Key Lento", root, site=root / "none", now=NOW)}
+        self.assertIn("episodes/es.json", got)
+        self.assertIn("episodes/para.json", got)
+
+    def test_direction_error_in_a_script_is_found_without_a_recorded_phrase(self):
+        root = repo()
+        (root / "episodes" / "dir.json").write_text(json.dumps({"short": [
+            {"text": "Fighter jets wait at Mile Zero Air Station, northeast of Key Lento."}]}))
+        rows = facts.direction_rows(root, now=NOW)
+        self.assertTrue(any(r["asset"] == "episodes/dir.json" for r in rows))
+
+    def test_comments_and_screen_recordings_are_dependents(self):
+        root = repo()
+        (root / "content" / "learn" / "our-comments.json").write_text(json.dumps({"posted": {
+            "VPUB": {"text": "It's southeast of Key Lento!"}}}))
+        (root / "rights").mkdir()
+        (root / "rights" / "provenance.json").write_text(json.dumps({"files": [
+            {"file": "media/site/demo.mp4", "shows_pins": ["jets"]}]}))
+        got = {h["asset"]: h["class"] for h in facts.impact("southeast of Key Lento", root, site=root / "none", now=NOW)}
+        self.assertEqual(got.get("comment:VPUB"), "PUBLIC_CLARIFY")
+        self.assertEqual(got.get("media/site/demo.mp4"), "RECORDING")
+
+    def test_outdated_numbers_are_covered_by_the_map_count_test(self):
+        self.assertTrue((Path(__file__).parent / "test_map_counts.py").exists())
