@@ -598,6 +598,9 @@ ES_GEAR = [  # Nov 24 review: Spanish pages showed the English affiliate box, di
     ("Xbox Series X|S storage expansion card", "Tarjeta de expansión de almacenamiento para Xbox Series X|S"),
     # Nov 30: the STORAGE labels changed to exact listings, so Spanish gearboxes showed them in English
     ("PS5 SSD with heatsink: WD_BLACK SN850P 2 TB (licensed for PS5)", "SSD para PS5 con disipador: WD_BLACK SN850P de 2 TB (licenciado para PS5)"),
+    # Dec 1: STORAGE now lists the 990 PRO (the SN850P had no Amazon.com offer); tests/test_site_es_labels.py keeps these paired
+    ("PS5 SSD with heatsink: Samsung 990 PRO 1 TB (Samsung lists it as PS5-compatible)",
+     "SSD para PS5 con disipador: Samsung 990 PRO de 1 TB (compatible con PS5 según Samsung)"),
     ("Xbox Series X|S expansion card: SanDisk Optimus GX C50 2 TB (officially licensed)",
      "Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)"),
     ("PS5 DualSense controller", "Mando DualSense de PS5"), ("Gaming headset (PS5 / Xbox)", "Auriculares gaming (PS5 / Xbox)"),
