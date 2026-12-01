@@ -54,6 +54,13 @@ def problems(d=None, root=ROOT):
             path = ref.split(" ", 1)[0]
             if path != "process" and not (root / path).exists():
                 out.append(f"{x['id']}: enforcement {path} is missing")
+        if not str(x["source"]).lower().startswith("owner"):
+            # Dec 1 (owner): an agent-generated recommendation never becomes a rule; only the owner's words do
+            out.append(f"{x['id']}: source must be the owner ('owner <date> ...'), got {x['source'][:40]!r}")
+    for x in d.get("decisions", []):  # Dec 1: superseded instructions are named explicitly and must exist
+        for old in x.get("supersedes") or []:
+            if old not in ids:
+                out.append(f"{x.get('id')}: supersedes unknown decision {old!r}")
     if d.get("sha") != sha(d):
         out.append(f"decisions changed without a version bump (sha {d.get('sha')} != {sha(d)}): "
                    "python -m studio.decisions bump \"what changed\"")

@@ -695,6 +695,23 @@
     }
    ],
    "note": "heard right as written; no respelling needed (PS5 keeps its 'pe ese cinco' respelling)"
+  },
+  {
+   "word": "APK",
+   "kind": "acronym",
+   "status": "avoid",
+   "say_as": "a pe ka",
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "variant": "APK",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "pecar",
+     "how": "pronounce_check --whisper (gta6-remote-play-phone)"
+    }
+   ],
+   "note": "Dec 1: Piper reads it as a word; say 'descarga para celular' in narration, keep APK on the card"
   }
  ]
 }

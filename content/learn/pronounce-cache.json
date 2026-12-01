@@ -606,5 +606,68 @@
   "heard": "Quieres que date el próximo, así se hace.",
   "match": 0.8,
   "terms": {}
+ },
+ "e61aecbad6142987": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 no existe para celular. Pero sí puedes jugarlo en tu celular.",
+  "heard": "que TAG 6 no existe para celular, pero si puedes jugarlo en tu celular.",
+  "match": 0.89,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "41b7b4fdfcb16080": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo salió en pe ese cinco y Équisbox Series. Cualquier APK es falso.",
+  "heard": "Solo salió en PS5 y Xbox Series, cualquiera pecar es falso.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true,
+   "Xbox": true
+  }
+ },
+ "db01b2115e4e37f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Rocstar confirmó que funciona con Remote Play en las dos consolas.",
+  "heard": "Pogstar confirmó que funciona con Remote Play en las dos consolas.",
+  "match": 0.91,
+  "terms": {
+   "Rockstar": false
+  }
+ },
+ "0e56b10c871aef1f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde tu Équisbox Series, juega en el navegador del celular.",
+  "heard": "Desde tu Xbox Series, juega en el navegador del celular.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "ce824abe20c5431a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde una pe ese cinco, usa la app PS Remote Play.",
+  "heard": "Desde una PS5, usa la PS Remote Play.",
+  "match": 0.94,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "6c625a76b2bd1553": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo juegas en el celular? Comenta sí, porque",
+  "heard": "Los juegas en el celular. Comenta así por qué.",
+  "match": 0.59,
+  "terms": {}
+ },
+ "e795477e5ad163e6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo salió en pe ese cinco y Équisbox Series. Cualquier descarga para celular es falsa.",
+  "heard": "Solo salió en PS5 y Xbox Series, cualquier descarga para celulares falsa.",
+  "match": 0.88,
+  "terms": {
+   "PS5": true,
+   "Xbox": true
+  }
  }
 }

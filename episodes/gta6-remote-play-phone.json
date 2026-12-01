@@ -50,7 +50,7 @@
   "PlayStation - Grand Theft Auto VI (\"Remote Play supported\"; \"PS5 and PS Portal cloud streaming supported only with Premium subscription\"; PS5 only): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
   "PlayStation - PS Remote Play (stream from your console to your phone, tablet, laptop, desktop): https://www.playstation.com/en-us/remote-play/"
  ],
- "facts_note": "Nov 30: all official, read directly (official-verification.md ids 1, 2, 7; this run re-read Xbox Wire Nov 23, PlayStation's GTA VI page and PlayStation's PS Remote Play page, same wording). Owner rule kept: cloud gaming, Remote Play, subscriptions and regions are separate. Remote Play = from YOUR console (Xbox: Series X|S, not Xbox One; PS5). PlayStation cloud = PS5 + PS Portal only with PS Plus Premium (card sub line + description). Xbox Cloud Gaming is NOT claimed for phones (Xbox lists cloud play only on Xbox consoles and says devices may vary): not mentioned. The 'any APK is fake' line rests on the official platform list (no mobile platform). Not mentioned: Game Pass, cloud hours, Xbox One, prices, connection speeds.",
+ "facts_note": "Nov 30: all official, read directly (official-verification.md ids 1, 2, 7; this run re-read Xbox Wire Nov 23, PlayStation's GTA VI page and PlayStation's PS Remote Play page, same wording). Owner rule kept: cloud gaming, Remote Play, subscriptions and regions are separate. Remote Play = from YOUR console (Xbox: Series X|S, not Xbox One; PS5). PlayStation cloud = PS5 + PS Portal only with PS Plus Premium (card sub line + description). Xbox Cloud Gaming is NOT claimed for phones (Xbox lists cloud play only on Xbox consoles and says devices may vary): not mentioned. The 'any APK is fake' line rests on the official platform list (no mobile platform). Not mentioned: Game Pass, cloud hours, Xbox One, prices, connection speeds. Dec 1: Spanish version for Vice Replay en Español (Spanish demand: 'gta 6 para celular' / APK); same official sources, re-read directly Dec 1 (Xbox Wire Nov 23, playstation.com GTA VI + Remote Play pages).",
  "short": [
   {
    "headline": "NO PHONE VERSION",
@@ -65,6 +65,18 @@
      "STREAM IT"
     ],
     "seed": 321
+   },
+   "text_es": "GTA 6 no existe para celular. Pero sí puedes jugarlo en tu celular.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO HAY VERSIÓN",
+     "PARA CELULAR"
+    ],
+    "pink": [
+     "PARA CELULAR"
+    ],
+    "seed": 331
    }
   },
   {
@@ -89,6 +101,27 @@
     ],
     "src": "Rockstar · PlayStation",
     "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "text_es": "Solo salió en PS5 y Xbox Series. Cualquier descarga para celular es falsa.",
+   "chart_es": {
+    "type": "list",
+    "title": "DÓNDE SE JUEGA GTA 6",
+    "items": [
+     [
+      "PS5",
+      "SÍ"
+     ],
+     [
+      "Xbox Series X|S",
+      "SÍ"
+     ],
+     [
+      "App o APK de celular",
+      "NO"
+     ]
+    ],
+    "src": "Rockstar · PlayStation",
+    "bg": "photo:media/official/vice-city-01.jpg"
    }
   },
   {
@@ -102,6 +135,17 @@
      "Play"
     ],
     "who": "Rockstar Newswire, Nov 10",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "text_es": "Rockstar confirmó que funciona con Remote Play en las dos consolas.",
+   "chart_es": {
+    "type": "quote",
+    "text": "GTA VI también será totalmente compatible con Remote Play en PlayStation y Xbox.",
+    "pink": [
+     "Remote",
+     "Play"
+    ],
+    "who": "Rockstar Newswire, 10 de noviembre (traducido)",
     "bg": "photo:media/official/vice-city-10.jpg"
    }
   },
@@ -131,6 +175,31 @@
     ],
     "note": "play.xbox.com/remoteplay · Xbox Wire, Nov 23",
     "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "text_es": "Desde tu Xbox Series, juega en el navegador del celular.",
+   "chart_es": {
+    "type": "list",
+    "title": "DESDE TU XBOX SERIES X|S",
+    "items": [
+     [
+      "Celular",
+      "NAVEGADOR"
+     ],
+     [
+      "PC o laptop",
+      "APP DE XBOX"
+     ],
+     [
+      "PC portátil",
+      "APP DE XBOX"
+     ]
+    ],
+    "good": [
+     "navegador",
+     "app de xbox"
+    ],
+    "note": "play.xbox.com/remoteplay · Xbox Wire, 23 de noviembre",
+    "bg": "photo:media/official/leonida-keys-01.jpg"
    }
   },
   {
@@ -148,6 +217,20 @@
     "src": "PlayStation",
     "seed": 322,
     "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "text_es": "Desde una PS5, usa la app PS Remote Play.",
+   "chart_es": {
+    "type": "text",
+    "text": "PS5: la app PS Remote Play",
+    "pink": [
+     "PS",
+     "Remote",
+     "Play"
+    ],
+    "sub": "Nube: solo PS5 y PS Portal, con PS Plus Premium",
+    "src": "PlayStation",
+    "seed": 332,
+    "bg": "photo:media/official/vice-city-11.jpg"
    }
   },
   {
@@ -164,6 +247,19 @@
     ],
     "seed": 323,
     "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "text_es": "¿Lo juegas en el celular? Comenta sí, porque",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EN EL CELULAR?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 333,
+    "bg": "photo:media/official/vice-city-01.jpg"
    }
   }
  ],
@@ -176,7 +272,9 @@
    "kind": "game",
    "keywords": [
     "no phone version",
-    "only on PS5 and Xbox Series X and S"
+    "only on PS5 and Xbox Series X and S",
+    "existe para celular",
+    "solo salió en PS5"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -345,5 +443,22 @@
  "site_target": "/guides/gta-6-pc-release-date/",
  "site_target_why": "Nov 30 (main chat brief): no English page covers Remote Play yet; the PC page answers the closest English question. Spanish equivalent /es/guias/donde-se-puede-jugar-gta-6/ (Spanish only).",
  "reserve": true,
- "reserve_note": "Nov 30 (owner 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4): reserve video, rendered and checked but NOT booked (not in approved_queue.json). English channel only: no Spanish version made."
+ "reserve_note": "Nov 30 (owner 'RESEARCH ACCESS AND GROWTH CORRECTIONS' #4): reserve video, rendered and checked but NOT booked (not in approved_queue.json). English channel only: no Spanish version made.",
+ "short_es": {
+  "title": "GTA 6 para celular: la única forma real 📱 #GTA6",
+  "title_options": [
+   "GTA 6 para celular: la única forma real 📱 #GTA6",
+   "Cómo jugar GTA 6 en el celular (sin APK falsos) #GTA6"
+  ],
+  "description": "GTA 6 para celular: no existe una versión para celular. GTA 6 salió solo en PS5 y Xbox Series X|S (Rockstar, PlayStation), así que cualquier \"GTA 6 APK\" o descarga para celular es falsa. Lo que sí funciona es Remote Play desde tu propia consola: Rockstar dice que GTA 6 es totalmente compatible con Remote Play en PlayStation y Xbox.\n\nXbox Series X|S: desde el navegador del celular en play.xbox.com/remoteplay (Xbox Wire). PS5: con la app PS Remote Play (PlayStation). El streaming en la nube de PlayStation para GTA 6 es solo para PS5 y PS Portal, con PS Plus Premium.\n\nFuentes: Rockstar Newswire, PlayStation, Xbox Wire. Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive.",
+  "tags": [
+   "GTA 6 para celular",
+   "GTA 6 celular",
+   "GTA 6 APK",
+   "GTA 6 Remote Play",
+   "GTA 6 español"
+  ]
+ },
+ "short_pinned_comment_es": "¿Jugarías GTA 6 en el celular? Responde 📱 — o 📺 si te quedas en la tele 👇",
+ "hook_type_es": "immediate-answer"
 }

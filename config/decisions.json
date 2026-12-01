@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 2,
- "updated": "2026-11-30",
- "sha": "24e5cac3f200",
+ "version": 3,
+ "updated": "2026-12-01",
+ "sha": "e4b9cf6b17ec",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -316,6 +316,104 @@
     "studio/title_swap.py",
     "tests/test_title_swap_guard.py"
    ]
+  },
+  {
+   "id": "gameplay-evidence-direct",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "A gameplay claim (where / how / unlock / payout / count) needs at least one source read directly, an official source or our own gameplay record; search summaries alone never carry it, however many or however worded; a blocked website doesn't lower the standard (hold the claim)",
+   "source": "owner Nov 30 ('search summaries alone are insufficient for gameplay instructions') + owner Dec 1 'Autonomy 2.0' #6",
+   "scope": "every Short, guide and pin; reporting claims (what players/outlets/Rockstar said) keep the Nov 29 attribution rule",
+   "enforced_by": [
+    "studio/sources.py",
+    "tests/test_sources_first_party.py",
+    "tests/test_claim_basis.py"
+   ]
+  },
+  {
+   "id": "affiliate-scan-gate",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "No Amazon link on a property that isn't listed in Associates Central (today only vicereplay.com); the affiliate scanner is a mandatory publishing condition (descriptions, comments, Instagram, templates, correction tools)",
+   "source": "owner Nov 26 (property listing) + owner Dec 1 'Project Autopilot' #3/#9 + 'Autonomy 2.0' #10",
+   "scope": "YouTube EN/ES, Instagram, TikTok captions; the website follows studio/affiliate.py",
+   "enforced_by": [
+    "studio/affscan.py",
+    "studio/approvals.py",
+    "tests/test_affscan.py"
+   ]
+  },
+  {
+   "id": "emergency-stop",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "One emergency stop halts every posting path (YouTube EN/ES uploads, comments, Instagram) until resumed; per-channel pauses stay independent",
+   "source": "owner Dec 1 'Project Autopilot' #11 + 'Autonomy 2.0' #14",
+   "scope": "all posting",
+   "enforced_by": [
+    "studio/safety.py",
+    "tests/test_safety.py"
+   ]
+  },
+  {
+   "id": "counts-from-data",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "Map and guide counts come from the site's current data (site/map-pins.json), never hand-maintained numbers; unpublished/scheduled Shorts must match it",
+   "source": "owner Dec 1 'Project Autopilot' #3",
+   "scope": "site, Shorts, descriptions",
+   "enforced_by": [
+    "tools/site_guides.py",
+    "tests/test_map_counts.py"
+   ]
+  },
+  {
+   "id": "fact-corrections-traced",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "A factual correction finds every affected asset (studio.facts impact) and is appended to content/learn/corrections-log.jsonl; a description or comment correction never claims to change the video itself",
+   "source": "owner Dec 1 'Project Autopilot' #2 + 'Autonomy 2.0' #5",
+   "scope": "all assets",
+   "enforced_by": [
+    "studio/facts.py",
+    "tests/test_facts.py"
+   ]
+  },
+  {
+   "id": "no-repeat-completed-work",
+   "project": "all-projects",
+   "since": "2026-12-01",
+   "rule": "A task that succeeded with unchanged inputs is skipped (task ledger); keep the one independent post-publication verification; don't commit unchanged state",
+   "source": "owner Dec 1 'Autonomy 2.0' #2",
+   "scope": "scheduled wake-ups, renders, reports",
+   "enforced_by": [
+    "studio/tasks.py",
+    "studio/wakeup.py",
+    "tests/test_autonomy.py"
+   ]
+  },
+  {
+   "id": "readouts-matched-ages",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "Performance is read at 24 h, 72 h, 7 d and 28 d at matched ages, English and Spanish separately; proven vs promising vs insufficient data are kept apart",
+   "source": "owner Dec 1 'Project Autopilot' #7 + 'Autonomy 2.0' #11",
+   "scope": "Shorts, experiments",
+   "enforced_by": [
+    "studio/expreadout.py",
+    "tests/test_expreadout.py"
+   ]
+  },
+  {
+   "id": "spanish-independent",
+   "project": "vice-replay-es",
+   "since": "2026-12-01",
+   "rule": "Spanish research, analytics and editorial decisions are made on their own evidence, not translated from English; one search observation doesn't prove a phrase is preferred (measure wording changes)",
+   "source": "owner Dec 1 'Project Autopilot' #6 + 'Autonomy 2.0' #9",
+   "scope": "Spanish channel and pages",
+   "enforced_by": [
+    "process"
+   ]
   }
  ],
  "changelog": [
@@ -328,6 +426,11 @@
    "version": 2,
    "date": "2026-11-30",
    "why": "v2: Nov 30 autonomy, reporting, website, evidence, monitoring, YouTube official-API and title-change decisions"
+  },
+  {
+   "version": 3,
+   "date": "2026-12-01",
+   "why": "Dec 1 owner directives (Project Autopilot + Autonomy 2.0): gameplay evidence read directly, affiliate scan gate, emergency stop, counts from data, traced corrections, no repeated work, matched-age readouts, independent Spanish; validation: owner-only sources, supersedes references"
   }
  ]
 }

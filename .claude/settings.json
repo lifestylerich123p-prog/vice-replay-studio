@@ -26,6 +26,11 @@
       "type": "command",
       "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m studio.decisions --brief",
       "timeout": 15
+     },
+     {
+      "type": "command",
+      "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m studio.brief",
+      "timeout": 20
      }
     ]
    }
