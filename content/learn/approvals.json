@@ -8320,5 +8320,64 @@
   ],
   "advice": [],
   "video_sha256": "62a82e973a4c19909e020e4d7c9e9a6c734b7febc92cb5b5580733bacfee0015"
+ },
+ "gta6-garage-locations:short:youtube-en": {
+  "slug": "gta6-garage-locations",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-01 13:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 13:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-01 13:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot; facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-01 13:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 13:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-01 13:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 garage locations: where to find 3 🏠 #GTA6 #Shorts",
+  "video": "output/gta6-garage-locations/gta6-garage-locations-short.mp4",
+  "duration": 18.0,
+  "spec_hash": "54500223205906ee39ee1722110de09dcabc0fe891c58473ce3329806225ff76",
+  "evaluated_at": "2026-12-01 13:54 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "7bbd78b56c8f9efc598a1df6edff42037cbd2b34d23291eebe42f2d82d4efa38"
  }
 }
