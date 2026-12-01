@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ce53a23813a1a19"
-     }
+     },
+     "support": "explicit",
+     "support_why": "albino alligator in Leonida wetlands",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "partial",
+     "support_why": "albino alligator in Hamlet swamps; hunting not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
@@ -53,7 +59,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "36344cbb8665d3cb"
-     }
+     },
+     "support": "partial",
+     "support_why": "rare albino alligator shot; wetlands not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5ce53a23813a1a19"
-     }
+     },
+     "support": "partial",
+     "support_why": "dangerous, distance; no SM-69 or species named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -81,7 +93,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "partial",
+     "support_why": "use the SM-69; species not in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -98,7 +113,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "explicit",
+     "support_why": "floats just under surface stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -115,7 +133,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "partial",
+     "support_why": "Emerald Springs spawn only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
@@ -126,7 +147,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "partial",
+     "support_why": "Watson Bay albino gators only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
@@ -137,7 +161,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "partial",
+     "support_why": "Emerald Springs spawn only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -154,9 +181,135 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "36344cbb8665d3cb"
-     }
+     },
+     "support": "partial",
+     "support_why": "southern Grassrivers; playthrough link implied",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "The Albino American Alligator is best engaged from a distance",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b04#1"
+  },
+  {
+   "fact": "Use the Shrewsbury SM-69 on the albino alligator",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b04#1"
+  },
+  {
+   "fact": "The Albino American Alligator can be found in the swamps around Hamlet",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino American Alligator Hamlet The albino American Alligator can be found in the swamps around this area",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b04#3"
+  },
+  {
+   "fact": "An albino alligator spawn point is at Emerald Springs, in the water across the river from the meditation camp",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Alligator Emerald Springs In the water, across the river from the meditation camp.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Alligator Emerald Springs A spawn point of the albino alligator.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b04#3"
+  },
+  {
+   "fact": "Albino gators are found at Watson Bay",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Albino Gators Watson Bay Good for deer, wild boar and albino gators",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b04#3"
+  },
+  {
+   "fact": "A Kotaku writer accidentally shot a rare albino alligator",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+     "publisher": "Kotaku",
+     "origin": "Kotaku first-hand playthrough",
+     "published": "2026-11-30",
+     "quote": "I accidentally shot (and ruined) a rare albino alligator.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "36344cbb8665d3cb"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b04#4"
+  },
+  {
+   "fact": "The Kotaku playthrough was near the southern end of the Grassrivers",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b04#4"
   }
  ],
  "conflicts": [

@@ -118,7 +118,7 @@ Only what written sources can't settle: places where guides disagree or give one
 between maps. Grouped by area so one drive covers each group; skip any group you're not near. **Proof for a place:**
 one screenshot of the shop sign + one of the pause map with the cursor on its icon (the map shows the area name). No
 recording needed unless noted. Name files "E1-lowballers.jpg" etc. Ranked by value (search demand, content, conflicts).
-- **E0. Menus only, no travel (5 min, highest value).** Pause → Map → legend/filters: screenshot the list that shows
+- **E0. Menus only, no travel (5 min, highest value).** Owner Dec 1: write down the EXACT category names and any description the menu shows (e.g. "Stunt Jumps" vs "Stunts", "Fishing Spots" vs "Hotspots") before we compare with any website; a menu total may not include every physical place in the world, so we never treat it as one. Pause → Map → legend/filters: screenshot the list that shows
   how many stunt jumps, fishing spots, bus stops and garages the game itself counts (if it shows numbers), and any
   completion/progress screen (Stats or Collectibles). Settles: bus stops 276-278 vs 287, fishing 35 vs 36, garages
   18/19/21/22, the "397 stunts vs 130 stunt jumps" split. (T2 already covers the Real Estate garage list and prices.)
@@ -134,9 +134,10 @@ recording needed unless noted. Name files "E1-lowballers.jpg" etc. Ranked by val
   Flip Flop House, The Inked Mermaid and Chuck's Tackle & Shot signs (our map pins rest on guide names only).
 - **E4. Port Gellhorn (optional, 5 min).** Freedom Tattoo sign + map cursor (Port Gellhorn vs wider Kelly County), the
   Mitchel/Mitchell Auto Center sign (spelling).
+- **E5 (optional, added Dec 1 phase 2): salons where guides disagree.** AU Courant (Gloriana Key or Peacock Bay?), Bellissima Hair Salon (Emerald Springs or Balsero? Balsero is on the E1 loop), Onyx Salon (Belville: which county?). Sign + map-cursor screenshot each.
 - **Not needed:** anything already corroborated by 2+ independent sources (13 of today's 30), spoiler-gated places
   (Bobcat Dive Site), or hunting spots (low demand).
-The footage intake job files these as first-hand records; a confirmed place becomes "Tested by us" on the map
+One recording per check, reused everywhere (map, guides, both YouTube channels). The footage intake job files these as first-hand records; a confirmed place becomes "Tested by us" on the map
 (GAMEPLAY_CONFIRMED), a rejected one is corrected. We never ask for the same check twice.
 
 ## Sending the recordings

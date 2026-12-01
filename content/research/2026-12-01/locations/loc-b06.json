@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "explicit",
+     "support_why": "name, 6 treasures, Maritime Disputes",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bd16f7888ad2b82c"
-     }
+     },
+     "support": "partial",
+     "support_why": "item at Bobcat Dive Site; no details",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "last two sites west on coast; Bobcat not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "inaccessible in Chapter 2; Chapter 3 return not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -93,9 +105,128 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2819a8a07b8a85a5"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Watson Bay, Mariana County",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "The last two dive sites lie further west along the coast of Mariana County",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "marks the last two dive sites, further west along the coast of Mariana County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b06#1"
+  },
+  {
+   "fact": "Bobcat Dive Site is one of the last two dive sites",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b06#1"
+  },
+  {
+   "fact": "Bobcat Dive Site is in Watson Bay",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Bobcat Dive Site) Watson Bay A solid brass whistle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd16f7888ad2b82c"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b06#1"
+  },
+  {
+   "fact": "Watson Bay is in Mariana County",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Located in front of a porch in Watson Bay, Mariana County.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Located in front of a porch in Watson Bay, Mariana County.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b06#1"
+  },
+  {
+   "fact": "Search the Dive Sites quests become temporarily inaccessible during Chapter 2",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Search the Dive Sites quests become temporarily inaccessible during Chapter 2",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b06#2"
+  },
+  {
+   "fact": "Kenton's later dive sites return in Chapter 3",
+   "axis": "unlock",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b06#2"
   }
  ],
  "conflicts": [

@@ -1,0 +1,121 @@
+{
+ "id": "loc-d17",
+ "kind": "candidate",
+ "category": "hair salon / barber (Beauty Salon)",
+ "priority": "A",
+ "name_en": "Oomph!",
+ "name_es": "Oomph!",
+ "district": "Vice Beach (GTABase only)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "UNVERIFIED",
+ "mechanic": "Change hairstyle; in beauty salons Lucia can also change nail colour and makeup (PowerPyx general rule). Standard hairstyles are at all salons; only signature styles differ.",
+ "facts": [
+  {
+   "fact": "A hair/beauty salon 'Oomph!' (Beauty Salon) exists in GTA 6.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #14 – Oomph! (Beauty Salon)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#14 Oomph! Vice Beach Exklusiver Schönheitssalon mit exklusiven Stylings für anspruchsvolle Kunden. Stil: Schönheitssalon",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "German-language page",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: Vice Beach per GTABase; county Vice-Dale County per PowerPyx. Single source for the district.",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#14 Oomph! Vice Beach Exklusiver Schönheitssalon mit exklusiven Stylings für anspruchsvolle Kunden. Stil: Schönheitssalon",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #14 – Oomph! (Beauty Salon)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "county level only (Vice-Dale County); not a district",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Exact position (street/landmark/map screenshot) of this shop: no readable source gives one; the lists only name an area.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "What it offers: an exclusive beauty salon with exclusive stylings for discerning clients (GTABase, German text).",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "Oomph! Vice Beach Exklusiver Schönheitssalon mit exklusiven Stylings für anspruchsvolle Kunden",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "No coordinates/street inferred from area labels.",
+  "GTABase English haircut page has no list text; its German page (updated Nov 29) was used. Dexerto's barber/salon page shows only 5 of 18 entries (rest behind 'Load More')."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none stated",
+ "time_dependent": false,
+ "content_potential": "Part of a 'where to change your hairstyle' map series; area-only until a map screenshot/street is found.",
+ "gameplay_test": "Open Map > Style > Hair & Beauty, read the pin for this salon and screenshot it.",
+ "checked": "2026-12-01"
+}

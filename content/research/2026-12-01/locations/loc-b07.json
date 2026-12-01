@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4b4eb711b3fc492e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Mount Kalaga Base Jump, Ambrosia",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -48,7 +51,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4b4eb711b3fc492e"
-     }
+     },
+     "support": "partial",
+     "support_why": "Kalaga Outcrop exists in Ambrosia; 'near' inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -65,7 +71,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4b4eb711b3fc492e"
-     }
+     },
+     "support": "explicit",
+     "support_why": "25 BASE jump locations",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-stunt-guide-all-397-stunts-the-cunning-stunts-trophy-and-the-100-target/",
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "abc00e43f567a562"
-     }
+     },
+     "support": "explicit",
+     "support_why": "25 base jumps",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -93,7 +105,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4b4eb711b3fc492e"
-     }
+     },
+     "support": "partial",
+     "support_why": "parachute at Ammu-Nation only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/side-missions/gta-6/parachuting",
@@ -104,7 +119,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1d3a44c943ac5190"
-     }
+     },
+     "support": "partial",
+     "support_why": "parachute and land on target only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/side-missions/gta-6/parachuting",
@@ -115,7 +133,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1d3a44c943ac5190"
-     }
+     },
+     "support": "partial",
+     "support_why": "variable money only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -132,7 +153,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "abc00e43f567a562"
-     }
+     },
+     "support": "partial",
+     "support_why": "eGamers lacks locations; other guides not covered",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639715",
@@ -143,7 +167,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2819a8a07b8a85a5"
-     }
+     },
+     "support": "contradicts",
+     "support_why": "Game8 does list base jump locations",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -160,7 +187,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5612e0f50e42e13c"
-     }
+     },
+     "support": "explicit",
+     "support_why": "northern region Mount Kalaga National Park",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639715",
@@ -171,9 +201,180 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2819a8a07b8a85a5"
-     }
+     },
+     "support": "partial",
+     "support_why": "park named as area; northern not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Kalaga Outcrop Base Jump exists in Ambrosia",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Kalaga Outcrop Base Jump Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#1"
+  },
+  {
+   "fact": "Mount Kalaga Base Jump is in Ambrosia",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Mount Kalaga Base Jump Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#1"
+  },
+  {
+   "fact": "Kalaga Outcrop is near Mount Kalaga Base Jump",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b07#1"
+  },
+  {
+   "fact": "Buy a parachute at Ammu-Nation under Equipment before base jumping",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "You need a parachute first: buy one at Ammu-Nation under Equipment",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#3"
+  },
+  {
+   "fact": "Each jump requires the player to parachute and land on a specific target",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/parachuting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-08-27",
+     "quote": "Each jump requires the player to parachute and land on a specific target.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1d3a44c943ac5190"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#3"
+  },
+  {
+   "fact": "Base jumps pay variable amounts of money",
+   "axis": "price",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b07#3"
+  },
+  {
+   "fact": "eGamers' material gave no locations for under-the-bridge, knife-flight or base-jump spots",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-stunt-guide-all-397-stunts-the-cunning-stunts-trophy-and-the-100-target/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-20",
+     "quote": "None of the material we read gave locations for under the bridges, knife flights or base jumps.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "abc00e43f567a562"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#4"
+  },
+  {
+   "fact": "Game8 lists Bluegrass Antenna Mast Base Jumps in Bluegrass",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639715",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Bluegrass Antenna Mast Base Jumps Area : Bluegrass",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2819a8a07b8a85a5"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#4"
+  },
+  {
+   "fact": "GTABase lists Mount Kalaga Base Jump in Ambrosia",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=base-jump",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Mount Kalaga Base Jump Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4b4eb711b3fc492e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b07#4"
   }
  ],
  "conflicts": [

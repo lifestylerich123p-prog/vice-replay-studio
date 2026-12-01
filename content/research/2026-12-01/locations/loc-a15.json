@@ -34,7 +34,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "partial",
+     "support_why": "area and price listed; 'garage' and '8' not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -45,7 +48,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "partial",
+     "support_why": "spelled Mitchell; garage count not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639430",
@@ -56,7 +62,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Daily Driver unlock stated; place not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -73,7 +82,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Port Gellhorn stated; Kelly County not",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
@@ -84,7 +96,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8bb0fb9eca18bc35"
-     }
+     },
+     "support": "partial",
+     "support_why": "Port Gellhorn stated; Kelly County not",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -95,7 +110,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "partial",
+     "support_why": "Kelly County stated; Port Gellhorn not",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -112,7 +130,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Historic Route 628, Kelly County (Mitchell spelling)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -129,7 +150,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$4,000 stated; conflicts with $5,000 elsewhere",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
@@ -140,7 +164,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8bb0fb9eca18bc35"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$5,000 stated; conflicts with $4,000 elsewhere",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/properties/",
@@ -151,9 +178,184 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$5,000 stated; conflicts with $4,000 elsewhere",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Mitchel Auto Center has 1 parking slot",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn Price : $4,000 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a15#0"
+  },
+  {
+   "fact": "Garages can be bought only after completing the Chapter 2 mission Daily Driver",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a15#0"
+  },
+  {
+   "fact": "Mitchel Auto Center is a buyable garage",
+   "axis": "category",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a15#0"
+  },
+  {
+   "fact": "There are 8 buyable garages",
+   "axis": "exists",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a15#0"
+  },
+  {
+   "fact": "Mitchel Auto Center is in Port Gellhorn",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn Price : $4,000 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Mitchel Auto Center Area : Port Gellhorn",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a15#1"
+  },
+  {
+   "fact": "Mitchel Auto Center is in Kelly County",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own article)",
+     "published": "2026-11-20",
+     "quote": "Mitchell Auto Center Kelly County 1 $4,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "origin": "GTABase properties page (own list)",
+     "published": "n/a (undated)",
+     "quote": "Mitchell Auto Center Location: Historic Route 628, Kelly County",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "57a4fde8b0c656af"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a15#1"
   }
  ],
  "conflicts": [

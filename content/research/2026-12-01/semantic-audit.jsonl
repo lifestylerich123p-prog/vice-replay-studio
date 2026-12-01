@@ -1,0 +1,244 @@
+{"ref": "loc-a01#0.0", "support": "partial", "why": "exists as parlor; no Ultimate Edition mention"}
+{"ref": "loc-a01#0.1", "support": "partial", "why": "UE exclusive and name; 'parlour' only implied by style"}
+{"ref": "loc-a01#1.0", "support": "explicit", "why": "states Stockyard in Vice City"}
+{"ref": "loc-a01#1.1", "support": "explicit", "why": "Stockyard, Vice City stated"}
+{"ref": "loc-a01#1.2", "support": "partial", "why": "Stockyard stated; Vice City not in quote"}
+{"ref": "loc-a01#2.0", "support": "explicit", "why": "UE-only stated for this shop"}
+{"ref": "loc-a01#2.1", "support": "partial", "why": "UE-only stated; shop not named in quote"}
+{"ref": "loc-a01#2.2", "support": "partial", "why": "UE-only stated; shop not named in quote"}
+{"ref": "loc-a01#3.0", "support": "explicit", "why": "tattoo studios sell tattoos for Jason and Lucia"}
+{"ref": "loc-a01#3.1", "support": "explicit", "why": "same mechanic stated"}
+{"ref": "loc-a02#0.0", "support": "partial", "why": "Layin Ink in Hamlet; style only implied (light/shading)"}
+{"ref": "loc-a02#0.1", "support": "explicit", "why": "name plus Black & Gray style"}
+{"ref": "loc-a02#1.0", "support": "explicit", "why": "Hamlet stated"}
+{"ref": "loc-a02#2.0", "support": "explicit", "why": "Vice-Dale County listing stated"}
+{"ref": "loc-a03#0.0", "support": "partial", "why": "name exists; 'delicate hand-inked' only approximates Stick & Poke"}
+{"ref": "loc-a03#0.1", "support": "explicit", "why": "name and Stick & Poke style"}
+{"ref": "loc-a03#1.0", "support": "explicit", "why": "Port Gellhorn stated"}
+{"ref": "loc-a03#2.0", "support": "explicit", "why": "Kelly County listing stated"}
+{"ref": "loc-a04#0.0", "support": "partial", "why": "name exists; 'stylized text' approximates Lettering"}
+{"ref": "loc-a04#0.1", "support": "explicit", "why": "name and Lettering style"}
+{"ref": "loc-a04#1.0", "support": "explicit", "why": "Ambrosia stated"}
+{"ref": "loc-a04#1.1", "support": "explicit", "why": "Ambrosia stated"}
+{"ref": "loc-a04#2.0", "support": "explicit", "why": "Kelly County stated"}
+{"ref": "loc-a05#0.0", "support": "explicit", "why": "Callus - Capri high-end shoe store"}
+{"ref": "loc-a05#0.1", "support": "partial", "why": "list entry only; footwear implied by heading"}
+{"ref": "loc-a05#1.0", "support": "explicit", "why": "Capri branch stated"}
+{"ref": "loc-a05#1.1", "support": "partial", "why": "Mariana County only, not Capri"}
+{"ref": "loc-a05#2.0", "support": "explicit", "why": "footwear stores sell shoes stated"}
+{"ref": "loc-a05#2.1", "support": "partial", "why": "counts footwear stores; does not say they sell shoes"}
+{"ref": "loc-a06#0.0", "support": "explicit", "why": "WHS - Port Gellhorn shoe store stated"}
+{"ref": "loc-a06#0.1", "support": "partial", "why": "list entry only; footwear implied"}
+{"ref": "loc-a06#1.0", "support": "explicit", "why": "Port Gellhorn stated"}
+{"ref": "loc-a06#1.1", "support": "partial", "why": "Kelly County list entry; branch only by name"}
+{"ref": "loc-a06#2.0", "support": "explicit", "why": "footwear stores sell shoes stated"}
+{"ref": "loc-a06#2.1", "support": "partial", "why": "counts footwear stores only"}
+{"ref": "loc-a07#0.0", "support": "explicit", "why": "Podium Sports Ocean Beach 1 shoe store"}
+{"ref": "loc-a07#0.1", "support": "partial", "why": "list entry only; footwear implied"}
+{"ref": "loc-a07#1.0", "support": "explicit", "why": "Vice Beach stated"}
+{"ref": "loc-a07#1.1", "support": "context", "why": "no area in quote"}
+{"ref": "loc-a07#2.0", "support": "explicit", "why": "footwear stores sell shoes stated"}
+{"ref": "loc-a07#2.1", "support": "partial", "why": "counts footwear stores only"}
+{"ref": "loc-a07#3.0", "support": "explicit", "why": "Ocean Beach 2 in Vice Beach stated"}
+{"ref": "loc-a07#3.1", "support": "partial", "why": "Ocean Beach 2 exists; no Vice Beach"}
+{"ref": "loc-a08#0.0", "support": "explicit", "why": "WHS Little Cuba shoe store stated"}
+{"ref": "loc-a08#0.1", "support": "partial", "why": "list entry only; footwear implied"}
+{"ref": "loc-a08#1.0", "support": "explicit", "why": "Vice City stated"}
+{"ref": "loc-a08#1.1", "support": "context", "why": "no area in quote"}
+{"ref": "loc-a08#2.0", "support": "explicit", "why": "footwear stores sell shoes stated"}
+{"ref": "loc-a08#2.1", "support": "partial", "why": "counts footwear stores only"}
+{"ref": "loc-a09#0.0", "support": "explicit", "why": "Crosstown Cutz, barber style stated"}
+{"ref": "loc-a09#0.1", "support": "explicit", "why": "Crosstown Cutz (Barber)"}
+{"ref": "loc-a09#1.0", "support": "partial", "why": "Vice City stated; Vice-Dale County not"}
+{"ref": "loc-a09#1.1", "support": "context", "why": "no location in quote"}
+{"ref": "loc-a09#2.0", "support": "partial", "why": "salons change hairstyle; barbers only implied"}
+{"ref": "loc-a09#2.1", "support": "partial", "why": "barber shops/stylists to change hair; loosely worded"}
+{"ref": "loc-a10#0.0", "support": "partial", "why": "German text, 'Kurts' spelling; barber shop by translation"}
+{"ref": "loc-a10#0.1", "support": "explicit", "why": "Kurt's Barber Shop (Barber)"}
+{"ref": "loc-a10#1.0", "support": "context", "why": "no county in quote"}
+{"ref": "loc-a10#2.0", "support": "explicit", "why": "Hamlet and Route 61 stated (German)"}
+{"ref": "loc-a10#3.0", "support": "partial", "why": "salons change hairstyle; barbers implied"}
+{"ref": "loc-a10#3.1", "support": "partial", "why": "barber shops/stylists; loosely worded"}
+{"ref": "loc-a11#0.0", "support": "explicit", "why": "racing cars, Kelly County stated"}
+{"ref": "loc-a11#0.1", "support": "partial", "why": "racing specialty; Gellport spelling, no county"}
+{"ref": "loc-a11#0.2", "support": "explicit", "why": "Kelly Whisler Motorsport (racing cars)"}
+{"ref": "loc-a11#1.0", "support": "explicit", "why": "south side of Port Gellhorn stated"}
+{"ref": "loc-a11#1.1", "support": "context", "why": "only relative position to a substation"}
+{"ref": "loc-a11#2.0", "support": "partial", "why": "upgrades and visual mods; specialization not stated"}
+{"ref": "loc-a11#2.1", "support": "partial", "why": "parts and specialized cosmetics; no performance upgrades"}
+{"ref": "loc-a11#2.2", "support": "partial", "why": "shops differ by speciality; no upgrades stated"}
+{"ref": "loc-a11#3.0", "support": "partial", "why": "Rideout is UE; 'only' not stated"}
+{"ref": "loc-a11#3.1", "support": "partial", "why": "two UE-only shops; exclusivity of others inferred"}
+{"ref": "loc-a12#0.0", "support": "explicit", "why": "sports bikes, Vice-Dale County stated"}
+{"ref": "loc-a12#0.1", "support": "explicit", "why": "sports bikes, west of Southside, Vice-Dale"}
+{"ref": "loc-a12#0.2", "support": "explicit", "why": "Vice-Dale, sports bikes stated"}
+{"ref": "loc-a12#1.0", "support": "explicit", "why": "west of Southside stated"}
+{"ref": "loc-a12#2.0", "support": "partial", "why": "upgrades and visual mods; specialization not stated"}
+{"ref": "loc-a12#2.1", "support": "partial", "why": "parts and specialized cosmetics; no performance upgrades"}
+{"ref": "loc-a12#2.2", "support": "partial", "why": "shops differ by speciality; no upgrades stated"}
+{"ref": "loc-a12#3.0", "support": "partial", "why": "Rideout is UE; 'only' not stated"}
+{"ref": "loc-a12#3.1", "support": "partial", "why": "two UE-only shops; exclusivity of others inferred"}
+{"ref": "loc-a13#0.0", "support": "explicit", "why": "lowriders, Vice-Dale County stated"}
+{"ref": "loc-a13#0.1", "support": "partial", "why": "'Lowallers' typo; no county"}
+{"ref": "loc-a13#0.2", "support": "partial", "why": "lowriders stated; no county"}
+{"ref": "loc-a13#1.0", "support": "explicit", "why": "Balsero near edge of Salton stated"}
+{"ref": "loc-a13#2.0", "support": "partial", "why": "upgrades and visual mods; specialization not stated"}
+{"ref": "loc-a13#2.1", "support": "partial", "why": "parts and specialized cosmetics; no performance upgrades"}
+{"ref": "loc-a13#2.2", "support": "partial", "why": "shops differ by speciality; no upgrades stated"}
+{"ref": "loc-a13#3.0", "support": "partial", "why": "Rideout is UE; 'only' not stated"}
+{"ref": "loc-a13#3.1", "support": "partial", "why": "two UE-only shops; exclusivity of others inferred"}
+{"ref": "loc-a14#0.0", "support": "explicit", "why": "tuner, Vice-Dale County stated"}
+{"ref": "loc-a14#0.1", "support": "partial", "why": "tuner and location; no county"}
+{"ref": "loc-a14#0.2", "support": "partial", "why": "tuner stated; no county"}
+{"ref": "loc-a14#1.0", "support": "explicit", "why": "southeast of Balsero near Rockridge stated"}
+{"ref": "loc-a14#2.0", "support": "partial", "why": "upgrades and visual mods; specialization not stated"}
+{"ref": "loc-a14#2.1", "support": "partial", "why": "parts and specialized cosmetics; no performance upgrades"}
+{"ref": "loc-a14#2.2", "support": "partial", "why": "shops differ by speciality; no upgrades stated"}
+{"ref": "loc-a14#3.0", "support": "partial", "why": "Rideout is UE; 'only' not stated"}
+{"ref": "loc-a14#3.1", "support": "partial", "why": "two UE-only shops; exclusivity of others inferred"}
+{"ref": "loc-a15#0.0", "support": "partial", "why": "area and price listed; 'garage' and '8' not stated"}
+{"ref": "loc-a15#0.1", "support": "partial", "why": "spelled Mitchell; garage count not stated"}
+{"ref": "loc-a15#0.2", "support": "partial", "why": "Daily Driver unlock stated; place not named"}
+{"ref": "loc-a15#1.0", "support": "partial", "why": "Port Gellhorn stated; Kelly County not"}
+{"ref": "loc-a15#1.1", "support": "partial", "why": "Port Gellhorn stated; Kelly County not"}
+{"ref": "loc-a15#1.2", "support": "partial", "why": "Kelly County stated; Port Gellhorn not"}
+{"ref": "loc-a15#2.0", "support": "explicit", "why": "Historic Route 628, Kelly County (Mitchell spelling)"}
+{"ref": "loc-a15#3.0", "support": "explicit", "why": "$4,000 stated; conflicts with $5,000 elsewhere"}
+{"ref": "loc-a15#3.1", "support": "explicit", "why": "$5,000 stated; conflicts with $4,000 elsewhere"}
+{"ref": "loc-a15#3.2", "support": "explicit", "why": "$5,000 stated; conflicts with $4,000 elsewhere"}
+{"ref": "loc-a16#0.0", "support": "partial", "why": "area, price listed; garage count not stated"}
+{"ref": "loc-a16#0.1", "support": "partial", "why": "listing row; garage count not stated"}
+{"ref": "loc-a16#0.2", "support": "partial", "why": "Daily Driver unlock stated; place not named"}
+{"ref": "loc-a16#1.0", "support": "explicit", "why": "Area: Salton stated"}
+{"ref": "loc-a16#1.1", "support": "explicit", "why": "garage in Salton stated"}
+{"ref": "loc-a16#1.2", "support": "explicit", "why": "Salton, Vice City stated"}
+{"ref": "loc-a16#2.0", "support": "explicit", "why": "$12,000 stated; GTABase says $15,000"}
+{"ref": "loc-a16#2.1", "support": "explicit", "why": "$12,000 stated; GTABase says $15,000"}
+{"ref": "loc-a16#2.2", "support": "explicit", "why": "$15,000 stated; conflicts with $12,000"}
+{"ref": "loc-a17#0.0", "support": "partial", "why": "area, price listed; garage count not stated"}
+{"ref": "loc-a17#0.1", "support": "partial", "why": "listing row; garage count not stated"}
+{"ref": "loc-a17#0.2", "support": "partial", "why": "Daily Driver unlock stated; place not named"}
+{"ref": "loc-a17#1.0", "support": "explicit", "why": "Area: Ambrosia stated"}
+{"ref": "loc-a17#1.1", "support": "explicit", "why": "Ambrosia stated"}
+{"ref": "loc-a17#2.0", "support": "explicit", "why": "Allied Crystal, Ambrosia stated"}
+{"ref": "loc-a17#3.0", "support": "explicit", "why": "$21,600 stated; GTABase says $27,000"}
+{"ref": "loc-a17#3.1", "support": "explicit", "why": "$27,000 stated; conflicts with $21,600"}
+{"ref": "loc-a17#3.2", "support": "explicit", "why": "$27,000 stated; conflicts with $21,600"}
+{"ref": "loc-a18#0.0", "support": "explicit", "why": "safehouse, Port Gellhorn, Kelly County stated"}
+{"ref": "loc-a18#0.1", "support": "partial", "why": "Port Gellhorn and unlock; 'safehouse' and county missing"}
+{"ref": "loc-a18#0.2", "support": "partial", "why": "Port Gellhorn only; safehouse not stated"}
+{"ref": "loc-a18#0.3", "support": "partial", "why": "safehouse, Port Gellhorn; no county"}
+{"ref": "loc-a18#1.0", "support": "partial", "why": "Chapter 2 start stated; motel not named"}
+{"ref": "loc-a18#1.1", "support": "partial", "why": "flee in Chapter 1 end; unlock not stated"}
+{"ref": "loc-a18#2.0", "support": "explicit", "why": "save game at safehouse stated"}
+{"ref": "loc-a18#3.0", "support": "partial", "why": "wardrobe access only"}
+{"ref": "loc-a18#3.1", "support": "partial", "why": "sleep/restore only; outfits missing"}
+{"ref": "loc-a18#4.0", "support": "partial", "why": "auto-unlock stated; 'not purchasable' inferred"}
+{"ref": "loc-a18#4.1", "support": "partial", "why": "one safehouse unlock; not-purchasable inferred"}
+{"ref": "loc-a19#0.0", "support": "partial", "why": "list under Mariana County; Pay n Spray implied by heading"}
+{"ref": "loc-a19#0.1", "support": "partial", "why": "list of areas; Pay n Spray implied"}
+{"ref": "loc-a19#1.0", "support": "partial", "why": "repair and recolor to evade police; heat loss implied"}
+{"ref": "loc-a19#1.1", "support": "partial", "why": "repairs and resprays; heat not mentioned"}
+{"ref": "loc-a19#1.2", "support": "partial", "why": "resprays only"}
+{"ref": "loc-a19#2.0", "support": "explicit", "why": "19 locations stated"}
+{"ref": "loc-a19#2.1", "support": "explicit", "why": "19 branches stated"}
+{"ref": "loc-a19#2.2", "support": "explicit", "why": "19 locations stated"}
+{"ref": "loc-a20#0.0", "support": "partial", "why": "Downtown listed under Vice-Dale; Pay n Spray implied"}
+{"ref": "loc-a20#0.1", "support": "partial", "why": "Downtown in list; Pay n Spray implied"}
+{"ref": "loc-a20#1.0", "support": "partial", "why": "repair and recolor to evade police; heat loss implied"}
+{"ref": "loc-a20#1.1", "support": "partial", "why": "repairs and resprays; heat not mentioned"}
+{"ref": "loc-a20#1.2", "support": "partial", "why": "resprays only"}
+{"ref": "loc-a20#2.0", "support": "explicit", "why": "19 locations stated"}
+{"ref": "loc-a20#2.1", "support": "explicit", "why": "19 branches stated"}
+{"ref": "loc-a20#2.2", "support": "explicit", "why": "19 locations stated"}
+{"ref": "loc-a21#0.0", "support": "explicit", "why": "pawn shop in Crosstown, Vice City"}
+{"ref": "loc-a21#1.0", "support": "explicit", "why": "pawn shop in Crosstown stated"}
+{"ref": "loc-a21#1.1", "support": "partial", "why": "area list; pawn shops not mentioned in quote"}
+{"ref": "loc-a21#2.0", "support": "explicit", "why": "pawn shops buy duplicate cards"}
+{"ref": "loc-a21#2.1", "support": "explicit", "why": "selling card keeps collection"}
+{"ref": "loc-a21#2.2", "support": "partial", "why": "sell cards at pawnshops; duplicates not stated"}
+{"ref": "loc-a21#2.3", "support": "explicit", "why": "progress does not reset after selling"}
+{"ref": "loc-a21#3.0", "support": "partial", "why": "drop-offs buy stolen loot; pawn shops not addressed"}
+{"ref": "loc-a21#3.1", "support": "partial", "why": "legitimate pawn shop for collectibles; inferential"}
+{"ref": "loc-a21#3.2", "support": "partial", "why": "fences buy stolen goods; pawn shops not addressed"}
+{"ref": "loc-a21#3.3", "support": "partial", "why": "fence for jewelry/bills; pawn shops not addressed"}
+{"ref": "loc-a21#4.0", "support": "partial", "why": "pawn shop robbery in Port Gellhorn; mission name absent"}
+{"ref": "loc-a21#4.1", "support": "partial", "why": "loot sold at Dunk's trailer; pawn shop not mentioned"}
+{"ref": "loc-a22#0.0", "support": "explicit", "why": "Hamlet Pawn in Hamlet"}
+{"ref": "loc-a22#0.1", "support": "partial", "why": "Hamlet Pawn named; Hamlet location only by name"}
+{"ref": "loc-a22#1.0", "support": "partial", "why": "closest in Hamlet; 'to the start' not in quote"}
+{"ref": "loc-a22#2.0", "support": "explicit", "why": "pawn shops buy duplicate cards"}
+{"ref": "loc-a22#2.1", "support": "explicit", "why": "selling card keeps collection"}
+{"ref": "loc-a22#2.2", "support": "partial", "why": "sell cards at pawnshops; duplicates not stated"}
+{"ref": "loc-a22#2.3", "support": "explicit", "why": "progress does not reset after selling"}
+{"ref": "loc-a22#3.0", "support": "partial", "why": "drop-offs buy stolen loot; pawn shops not addressed"}
+{"ref": "loc-a22#3.1", "support": "partial", "why": "legitimate pawn shop for collectibles; inferential"}
+{"ref": "loc-a22#3.2", "support": "partial", "why": "fences buy stolen goods; pawn shops not addressed"}
+{"ref": "loc-a22#3.3", "support": "partial", "why": "fence for jewelry/bills; pawn shops not addressed"}
+{"ref": "loc-b01#0.0", "support": "explicit", "why": "hunting magazine says good for Leonida panthers"}
+{"ref": "loc-b01#1.0", "support": "partial", "why": "27 hunting-spot places; mix not stated"}
+{"ref": "loc-b01#2.0", "support": "context", "why": "animal name only; huntable not stated"}
+{"ref": "loc-b01#2.1", "support": "partial", "why": "panthers findable; huntable implied"}
+{"ref": "loc-b02#0.0", "support": "explicit", "why": "hunting magazine hint for Leonida bobcats"}
+{"ref": "loc-b02#1.0", "support": "explicit", "why": "Bobcat Key area stated"}
+{"ref": "loc-b02#1.1", "support": "partial", "why": "Bobcat Key Carcass in Watson Bay"}
+{"ref": "loc-b02#2.0", "support": "partial", "why": "animal names only; hunting not stated"}
+{"ref": "loc-b02#2.1", "support": "partial", "why": "Black Bobcat rarest; hunting not stated"}
+{"ref": "loc-b02#3.0", "support": "explicit", "why": "Watson Bay, Mariana County"}
+{"ref": "loc-b03#0.0", "support": "explicit", "why": "Legendary Deer, Ambrosia pin"}
+{"ref": "loc-b03#1.0", "support": "partial", "why": "Legendary tier stated; unnamed not stated"}
+{"ref": "loc-b03#1.1", "support": "partial", "why": "creatures kept under wraps; tier not named"}
+{"ref": "loc-b03#1.2", "support": "partial", "why": "animals unknown; tier not named"}
+{"ref": "loc-b03#1.3", "support": "context", "why": "Rockstar wants discoveries; no tier or names"}
+{"ref": "loc-b03#2.0", "support": "context", "why": "tiers stated; no Legendary Deer named"}
+{"ref": "loc-b04#0.0", "support": "explicit", "why": "albino alligator in Leonida wetlands"}
+{"ref": "loc-b04#0.1", "support": "partial", "why": "albino alligator in Hamlet swamps; hunting not stated"}
+{"ref": "loc-b04#0.2", "support": "partial", "why": "rare albino alligator shot; wetlands not stated"}
+{"ref": "loc-b04#1.0", "support": "partial", "why": "dangerous, distance; no SM-69 or species named"}
+{"ref": "loc-b04#1.1", "support": "partial", "why": "use the SM-69; species not in quote"}
+{"ref": "loc-b04#2.0", "support": "explicit", "why": "floats just under surface stated"}
+{"ref": "loc-b04#3.0", "support": "partial", "why": "Emerald Springs spawn only"}
+{"ref": "loc-b04#3.1", "support": "partial", "why": "Watson Bay albino gators only"}
+{"ref": "loc-b04#3.2", "support": "partial", "why": "Emerald Springs spawn only"}
+{"ref": "loc-b04#4.0", "support": "partial", "why": "southern Grassrivers; playthrough link implied"}
+{"ref": "loc-b05#0.0", "support": "explicit", "why": "Urca de Cinco Torres, Kenton, 6 treasures"}
+{"ref": "loc-b05#0.1", "support": "partial", "why": "location only; Kenton not mentioned"}
+{"ref": "loc-b05#1.0", "support": "explicit", "why": "southeast Key Lento, eastern islets"}
+{"ref": "loc-b05#1.1", "support": "partial", "why": "Key Lento only; no southeast"}
+{"ref": "loc-b05#2.0", "support": "partial", "why": "marked after Kenton check-in; batch not stated"}
+{"ref": "loc-b05#2.1", "support": "explicit", "why": "second batch stated"}
+{"ref": "loc-b05#3.0", "support": "partial", "why": "metal detector only"}
+{"ref": "loc-b05#3.1", "support": "partial", "why": "sell loot to Kenton only"}
+{"ref": "loc-b05#3.2", "support": "partial", "why": "dive and metal detector; no scuba or selling"}
+{"ref": "loc-b05#3.3", "support": "partial", "why": "sell to Kenton only"}
+{"ref": "loc-b05#4.0", "support": "partial", "why": "unlocks after Island Dreams; Jason not stated"}
+{"ref": "loc-b05#4.1", "support": "partial", "why": "Jason only; unlock not stated"}
+{"ref": "loc-b05#4.2", "support": "partial", "why": "unlocks after Island Dreams; Jason not stated"}
+{"ref": "loc-b05#5.0", "support": "context", "why": "mask item in Key Lento; no treasure count"}
+{"ref": "loc-b05#6.0", "support": "partial", "why": "7 more dive sites; counts differ only by inference"}
+{"ref": "loc-b05#6.1", "support": "partial", "why": "first six treasures; difference inferred"}
+{"ref": "loc-b05#6.2", "support": "partial", "why": "six wrecks in Key Lento; difference inferred"}
+{"ref": "loc-b06#0.0", "support": "explicit", "why": "name, 6 treasures, Maritime Disputes"}
+{"ref": "loc-b06#0.1", "support": "partial", "why": "item at Bobcat Dive Site; no details"}
+{"ref": "loc-b06#1.0", "support": "partial", "why": "last two sites west on coast; Bobcat not named"}
+{"ref": "loc-b06#2.0", "support": "partial", "why": "inaccessible in Chapter 2; Chapter 3 return not stated"}
+{"ref": "loc-b06#3.0", "support": "explicit", "why": "Watson Bay, Mariana County"}
+{"ref": "loc-b07#0.0", "support": "explicit", "why": "Mount Kalaga Base Jump, Ambrosia"}
+{"ref": "loc-b07#1.0", "support": "partial", "why": "Kalaga Outcrop exists in Ambrosia; 'near' inferred"}
+{"ref": "loc-b07#2.0", "support": "explicit", "why": "25 BASE jump locations"}
+{"ref": "loc-b07#2.1", "support": "explicit", "why": "25 base jumps"}
+{"ref": "loc-b07#3.0", "support": "partial", "why": "parachute at Ammu-Nation only"}
+{"ref": "loc-b07#3.1", "support": "partial", "why": "parachute and land on target only"}
+{"ref": "loc-b07#3.2", "support": "partial", "why": "variable money only"}
+{"ref": "loc-b07#4.0", "support": "partial", "why": "eGamers lacks locations; other guides not covered"}
+{"ref": "loc-b07#4.1", "support": "contradicts", "why": "Game8 does list base jump locations"}
+{"ref": "loc-b07#5.0", "support": "explicit", "why": "northern region Mount Kalaga National Park"}
+{"ref": "loc-b07#5.1", "support": "partial", "why": "park named as area; northern not stated"}
+{"ref": "loc-b08#0.0", "support": "partial", "why": "fish name only"}
+{"ref": "loc-b08#0.1", "support": "partial", "why": "fish name in list"}
+{"ref": "loc-b08#1.0", "support": "explicit", "why": "Great Barracuda hotspot in Hamlet"}
+{"ref": "loc-b08#2.0", "support": "explicit", "why": "hotspots named after species"}
+{"ref": "loc-b08#2.1", "support": "explicit", "why": "36 fishing spots listed"}
+{"ref": "loc-b08#3.0", "support": "partial", "why": "fishing unlocked immediately; catch-and-release absent"}
+{"ref": "loc-b08#3.1", "support": "partial", "why": "catch and release only"}
+{"ref": "loc-b08#4.0", "support": "partial", "why": "lure price stated; barracuda requirement unstated"}

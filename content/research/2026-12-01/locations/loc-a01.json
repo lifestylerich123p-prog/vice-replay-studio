@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f08cc8d3f4359f59"
-     }
+     },
+     "support": "partial",
+     "support_why": "exists as parlor; no Ultimate Edition mention",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371147",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "partial",
+     "support_why": "UE exclusive and name; 'parlour' only implied by style",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92863154dba47726"
-     }
+     },
+     "support": "explicit",
+     "support_why": "states Stockyard in Vice City",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Stockyard, Vice City stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
@@ -82,7 +94,10 @@
       "at": "2026-12-01",
       "sha": "4c4bb6d9edda186b"
      },
-     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')"
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')",
+     "support": "partial",
+     "support_why": "Stockyard stated; Vice City not in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -99,7 +114,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "92863154dba47726"
-     }
+     },
+     "support": "explicit",
+     "support_why": "UE-only stated for this shop",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
@@ -111,7 +129,10 @@
       "at": "2026-12-01",
       "sha": "4c4bb6d9edda186b"
      },
-     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')"
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')",
+     "support": "partial",
+     "support_why": "UE-only stated; shop not named in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -122,7 +143,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "partial",
+     "support_why": "UE-only stated; shop not named in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -139,7 +163,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "explicit",
+     "support_why": "tattoo studios sell tattoos for Jason and Lucia",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -150,9 +177,178 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "explicit",
+     "support_why": "same mechanic stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "A shop named Electric Fang Tattoo exists",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+     "publisher": "Rockstar Games",
+     "origin": "Rockstar (official)",
+     "published": "not shown on page",
+     "quote": "Electric Fang Tattoo Parlor",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f08cc8d3f4359f59"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Electric Fang Tattoo (New School) (Ultimate Edition Exclusive)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (copy matches Rockstar's text)",
+     "published": "2026-10-07",
+     "quote": "Electric Fang Tattoo is located in the Stockyard in Vice City",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92863154dba47726"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#8 Electric Fang Tattoo Vice City A tattoo parlor in Stockyard",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "publisher": "Shacknews",
+     "origin": "Rockstar Games (page credits 'Source: Rockstar Games')",
+     "published": "not shown on page (pre-launch)",
+     "quote": "Tattoo Shop - Electric Fang Tattoo Source: Rockstar Games Stockyard’s most iconic ink bar",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4c4bb6d9edda186b"
+     },
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')",
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a01#0"
+  },
+  {
+   "fact": "Electric Fang Tattoo is a tattoo parlour/shop",
+   "axis": "category",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+     "publisher": "Rockstar Games",
+     "origin": "Rockstar (official)",
+     "published": "not shown on page",
+     "quote": "Electric Fang Tattoo Parlor",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f08cc8d3f4359f59"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase community map editors",
+     "published": "updated 2026-12-01",
+     "quote": "#8 Electric Fang Tattoo Vice City A tattoo parlor in Stockyard",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "publisher": "Shacknews",
+     "origin": "Rockstar Games (page credits 'Source: Rockstar Games')",
+     "published": "not shown on page (pre-launch)",
+     "quote": "Tattoo Shop - Electric Fang Tattoo Source: Rockstar Games Stockyard’s most iconic ink bar",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4c4bb6d9edda186b"
+     },
+     "relays": "Rockstar Games (Ultimate Edition blurb, quoted with 'Source: Rockstar Games')",
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a01#0"
+  },
+  {
+   "fact": "Electric Fang Tattoo is Ultimate Edition only",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Electric Fang Tattoo (New School) (Ultimate Edition Exclusive)",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-10-07",
+     "quote": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92863154dba47726"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a01#0"
   }
  ],
  "conflicts": [],

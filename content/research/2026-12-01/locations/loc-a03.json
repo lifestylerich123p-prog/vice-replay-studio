@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "partial",
+     "support_why": "name exists; 'delicate hand-inked' only approximates Stick & Poke",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371147",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "explicit",
+     "support_why": "name and Stick & Poke style",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Port Gellhorn stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Kelly County listing stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   }

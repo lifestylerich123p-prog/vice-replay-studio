@@ -1,0 +1,1137 @@
+{
+ "loc-a01#0": [
+  {
+   "atomic": "A shop named Electric Fang Tattoo exists",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-a01#0.0",
+    "loc-a01#0.1",
+    "loc-a01#1.0",
+    "loc-a01#1.1",
+    "loc-a01#1.2"
+   ]
+  },
+  {
+   "atomic": "Electric Fang Tattoo is a tattoo parlour/shop",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a01#0.0",
+    "loc-a01#1.1",
+    "loc-a01#1.2"
+   ]
+  },
+  {
+   "atomic": "Electric Fang Tattoo is Ultimate Edition only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a01#0.1",
+    "loc-a01#2.0"
+   ]
+  }
+ ],
+ "loc-a09#1": [
+  {
+   "atomic": "Crosstown Cutz is in Vice City",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-a09#1.0"
+   ]
+  },
+  {
+   "atomic": "Crosstown Cutz is in Vice-Dale County",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "no quote states the county"
+  }
+ ],
+ "loc-a09#2": [
+  {
+   "atomic": "Hair & Beauty Salons are shops where you can change your hairstyle",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a09#2.0",
+    "loc-a10#3.0"
+   ]
+  },
+  {
+   "atomic": "Barber shops exist around Leonida",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-a09#2.1",
+    "loc-a10#3.1"
+   ]
+  },
+  {
+   "atomic": "Barber shops let you change your hairstyle",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "VGC quote has no verb for what barbers do; PowerPyx names salons, not barbers"
+  }
+ ],
+ "loc-a10#1": [
+  {
+   "atomic": "Kurt's Barber Shop is in Vice-Dale County",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "quote is '#4 - Kurt's Barber Shop (Barber)', no county"
+  }
+ ],
+ "loc-a10#3": [
+  {
+   "atomic": "Hair & Beauty Salons are shops where you can change your hairstyle",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a10#3.0",
+    "loc-a09#2.0"
+   ]
+  },
+  {
+   "atomic": "Barber shops exist around Leonida",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-a10#3.1",
+    "loc-a09#2.1"
+   ]
+  },
+  {
+   "atomic": "Kurt's Barber Shop is in Hamlet on Route 61",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-a10#2.0"
+   ],
+   "note": "German quote, spelled 'Kurts'"
+  }
+ ],
+ "loc-a11#2": [
+  {
+   "atomic": "Whisler Motorsport specializes in racing cars",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a11#0.0",
+    "loc-a11#0.1",
+    "loc-a11#0.2"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers custom parts",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a11#2.1"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers specialized vehicular cosmetics",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a11#2.1"
+   ]
+  },
+  {
+   "atomic": "Different mod shops offer different options depending on speciality",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a11#2.2"
+   ]
+  },
+  {
+   "atomic": "Mod shops sell performance upgrades",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "PowerPyx says 'buy performance upgrades ... there' with no subject in the quote"
+  }
+ ],
+ "loc-a11#3": [
+  {
+   "atomic": "Rideout Customs is Ultimate Edition exclusive",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a11#3.0",
+    "loc-a11#3.1"
+   ]
+  },
+  {
+   "atomic": "One-Eyed Willie's Auto Shop is Ultimate Edition only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a11#3.1"
+   ]
+  },
+  {
+   "atomic": "Whisler Motorsport is not edition-locked",
+   "axis": "unlock",
+   "explicit_refs": [],
+   "note": "absence is inferred; no quote says it"
+  }
+ ],
+ "loc-a12#2": [
+  {
+   "atomic": "Two Wheel Fury Motorsport specializes in sports bikes",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a12#0.0",
+    "loc-a12#0.1",
+    "loc-a12#0.2"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers custom parts",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a12#2.1"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers specialized vehicular cosmetics",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a12#2.1"
+   ]
+  },
+  {
+   "atomic": "Different mod shops offer different options depending on speciality",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a12#2.2"
+   ]
+  },
+  {
+   "atomic": "Mod shops sell performance upgrades",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "PowerPyx says 'buy performance upgrades ... there' with no subject in the quote"
+  }
+ ],
+ "loc-a12#3": [
+  {
+   "atomic": "Rideout Customs is Ultimate Edition exclusive",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a12#3.0",
+    "loc-a12#3.1"
+   ]
+  },
+  {
+   "atomic": "One-Eyed Willie's Auto Shop is Ultimate Edition only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a12#3.1"
+   ]
+  },
+  {
+   "atomic": "Two Wheel Fury Motorsport is not edition-locked",
+   "axis": "unlock",
+   "explicit_refs": [],
+   "note": "absence is inferred; no quote says it"
+  }
+ ],
+ "loc-a13#2": [
+  {
+   "atomic": "Lowballers Customs specializes in lowriders",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a13#0.0",
+    "loc-a13#0.2"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers custom parts",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a13#2.1"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers specialized vehicular cosmetics",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a13#2.1"
+   ]
+  },
+  {
+   "atomic": "Different mod shops offer different options depending on speciality",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a13#2.2"
+   ]
+  },
+  {
+   "atomic": "Mod shops sell performance upgrades",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "PowerPyx says 'buy performance upgrades ... there' with no subject in the quote"
+  }
+ ],
+ "loc-a13#3": [
+  {
+   "atomic": "Rideout Customs is Ultimate Edition exclusive",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a13#3.0",
+    "loc-a13#3.1"
+   ]
+  },
+  {
+   "atomic": "One-Eyed Willie's Auto Shop is Ultimate Edition only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a13#3.1"
+   ]
+  },
+  {
+   "atomic": "Lowballers Customs is not edition-locked",
+   "axis": "unlock",
+   "explicit_refs": [],
+   "note": "absence is inferred; no quote says it"
+  }
+ ],
+ "loc-a14#2": [
+  {
+   "atomic": "Vice Auto Customs specializes in tuner cars",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a14#0.0",
+    "loc-a14#0.1",
+    "loc-a14#0.2"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers custom parts",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a14#2.1"
+   ]
+  },
+  {
+   "atomic": "Each Mod Shop offers specialized vehicular cosmetics",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a14#2.1"
+   ]
+  },
+  {
+   "atomic": "Different mod shops offer different options depending on speciality",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a14#2.2"
+   ]
+  },
+  {
+   "atomic": "Mod shops sell performance upgrades",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "PowerPyx says 'buy performance upgrades ... there' with no subject in the quote"
+  }
+ ],
+ "loc-a14#3": [
+  {
+   "atomic": "Rideout Customs is Ultimate Edition exclusive",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a14#3.0",
+    "loc-a14#3.1"
+   ]
+  },
+  {
+   "atomic": "One-Eyed Willie's Auto Shop is Ultimate Edition only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a14#3.1"
+   ]
+  },
+  {
+   "atomic": "Vice Auto Customs is not edition-locked",
+   "axis": "unlock",
+   "explicit_refs": [],
+   "note": "absence is inferred; no quote says it"
+  }
+ ],
+ "loc-a15#0": [
+  {
+   "atomic": "Mitchel Auto Center has 1 parking slot",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a15#0.0",
+    "loc-a15#3.1"
+   ]
+  },
+  {
+   "atomic": "Garages can be bought only after completing the Chapter 2 mission Daily Driver",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a15#0.2"
+   ],
+   "note": "general garage mechanic, Game8"
+  },
+  {
+   "atomic": "Mitchel Auto Center is a buyable garage",
+   "axis": "category",
+   "explicit_refs": [],
+   "note": "no quote calls it a garage"
+  },
+  {
+   "atomic": "There are 8 buyable garages",
+   "axis": "exists",
+   "explicit_refs": []
+  }
+ ],
+ "loc-a15#1": [
+  {
+   "atomic": "Mitchel Auto Center is in Port Gellhorn",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-a15#0.0",
+    "loc-a15#1.0",
+    "loc-a15#1.1",
+    "loc-a15#3.1"
+   ]
+  },
+  {
+   "atomic": "Mitchel Auto Center is in Kelly County",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-a15#1.2",
+    "loc-a15#2.0"
+   ],
+   "note": "GTABase spells it 'Mitchell'"
+  }
+ ],
+ "loc-a16#0": [
+  {
+   "atomic": "7th Avenue Garage is a garage in Salton",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-a16#1.1"
+   ]
+  },
+  {
+   "atomic": "7th Avenue Garage has 1 parking slot",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a16#0.0",
+    "loc-a16#2.2"
+   ]
+  },
+  {
+   "atomic": "Garages can be bought only after completing the Chapter 2 mission Daily Driver",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a16#0.2"
+   ]
+  },
+  {
+   "atomic": "There are 8 buyable garages",
+   "axis": "exists",
+   "explicit_refs": []
+  }
+ ],
+ "loc-a17#0": [
+  {
+   "atomic": "Wyatt Motors has 1 parking slot",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a17#0.0",
+    "loc-a17#1.1",
+    "loc-a17#3.2"
+   ]
+  },
+  {
+   "atomic": "Garages can be bought only after completing the Chapter 2 mission Daily Driver",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a17#0.2"
+   ]
+  },
+  {
+   "atomic": "Wyatt Motors is a buyable garage",
+   "axis": "category",
+   "explicit_refs": [],
+   "note": "no quote calls it a garage"
+  },
+  {
+   "atomic": "There are 8 buyable garages",
+   "axis": "exists",
+   "explicit_refs": []
+  }
+ ],
+ "loc-a18#1": [
+  {
+   "atomic": "Starlet Motel is unlocked through story progression in Chapter 2",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a18#0.1"
+   ]
+  },
+  {
+   "atomic": "Starlet Motel unlocks at the start of Chapter 2",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a18#0.3"
+   ],
+   "note": "eGamers table row"
+  },
+  {
+   "atomic": "Jason and Lucia flee to Starlet Motel at the end of Chapter 1",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a18#0.2"
+   ],
+   "note": "differs from start-of-Chapter-2 wording"
+  }
+ ],
+ "loc-a18#3": [
+  {
+   "atomic": "You can access your wardrobe in your safehouse",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a18#3.0"
+   ]
+  },
+  {
+   "atomic": "You can sleep in your bed to advance time and restore stats",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a18#3.1"
+   ]
+  }
+ ],
+ "loc-a18#4": [
+  {
+   "atomic": "Jason and Lucia unlock new safehouses automatically during specific story chapters",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-a18#4.0"
+   ]
+  },
+  {
+   "atomic": "Safehouses cannot be purchased",
+   "axis": "unlock",
+   "explicit_refs": [],
+   "note": "inferred only"
+  }
+ ],
+ "loc-a19#0": [
+  {
+   "atomic": "A Pay 'n' Spray exists at Key Lento",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "list quotes do not contain the words Pay 'n' Spray"
+  },
+  {
+   "atomic": "Key Lento is in Mariana County",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "quote lists Key Lento under 'Mariana County' but not as an explicit statement"
+  }
+ ],
+ "loc-a19#1": [
+  {
+   "atomic": "Pay 'n' Sprays repair your vehicle",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a19#1.0",
+    "loc-a19#1.1"
+   ]
+  },
+  {
+   "atomic": "Pay 'n' Sprays respray/change your vehicle's color",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a19#1.0",
+    "loc-a19#1.1",
+    "loc-a19#1.2"
+   ]
+  },
+  {
+   "atomic": "Changing color at a Pay 'n' Spray helps evade the police",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a19#1.0"
+   ]
+  },
+  {
+   "atomic": "A Pay 'n' Spray removes vehicle heat",
+   "axis": "functionality",
+   "explicit_refs": []
+  }
+ ],
+ "loc-a20#1": [
+  {
+   "atomic": "Pay 'n' Sprays repair your vehicle",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a20#1.0",
+    "loc-a20#1.1"
+   ]
+  },
+  {
+   "atomic": "Pay 'n' Sprays respray/change your vehicle's color",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a20#1.0",
+    "loc-a20#1.1",
+    "loc-a20#1.2"
+   ]
+  },
+  {
+   "atomic": "Changing color at a Pay 'n' Spray helps evade the police",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a20#1.0"
+   ]
+  },
+  {
+   "atomic": "A Pay 'n' Spray removes vehicle heat",
+   "axis": "functionality",
+   "explicit_refs": []
+  }
+ ],
+ "loc-a20#0": [
+  {
+   "atomic": "A Pay 'n' Spray exists in Downtown (Vice City)",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "list quotes do not contain the words Pay 'n' Spray"
+  }
+ ],
+ "loc-a21#3": [
+  {
+   "atomic": "Drop-offs only buy stolen robbery loot",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#3.0"
+   ]
+  },
+  {
+   "atomic": "Fences are black-market contacts who turn stolen goods into cash",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#3.2"
+   ]
+  },
+  {
+   "atomic": "Yasmani (Little Cuba) is a contact for jewelry and marked bills",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#3.3"
+   ],
+   "note": "quote is a fragment"
+  },
+  {
+   "atomic": "A legitimate pawn shop such as Hamlet Pawn is where to go instead of a drop-off",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#3.1"
+   ]
+  },
+  {
+   "atomic": "Pawn shops do not buy stolen loot",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "inference; no quote says it"
+  }
+ ],
+ "loc-a22#3": [
+  {
+   "atomic": "Drop-offs only buy stolen robbery loot",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a22#3.0"
+   ]
+  },
+  {
+   "atomic": "Fences are black-market contacts who turn stolen goods into cash",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a22#3.2"
+   ]
+  },
+  {
+   "atomic": "Yasmani (Little Cuba) is a contact for jewelry and marked bills",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a22#3.3"
+   ],
+   "note": "quote is a fragment"
+  },
+  {
+   "atomic": "A legitimate pawn shop such as Hamlet Pawn is where to go instead of a drop-off",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a22#3.1"
+   ]
+  },
+  {
+   "atomic": "Pawn shops do not buy stolen loot",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "inference; no quote says it"
+  }
+ ],
+ "loc-a21#4": [
+  {
+   "atomic": "A story job has you go to the pawn shop in Port Gellhorn, pull out your gun and threaten the staff",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#4.0"
+   ]
+  },
+  {
+   "atomic": "The loot from that job is sold at Dunk's trailer in Port Gellhorn",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-a21#4.1"
+   ]
+  },
+  {
+   "atomic": "The mission is called 'Hit Avery Pawn'",
+   "axis": "name",
+   "explicit_refs": [],
+   "note": "name not in either quote"
+  }
+ ],
+ "loc-a22#1": [
+  {
+   "atomic": "Hamlet Pawn is a pawn shop in Hamlet",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-a22#0.0"
+   ]
+  },
+  {
+   "atomic": "The closest pawn shop to the start is in Hamlet",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "Game8 'the closest one being in Hamlet' has no stated subject or reference point"
+  }
+ ],
+ "loc-b01#1": [
+  {
+   "atomic": "GTABase lists 27 places in the Hunting Spot category",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b01#1.0"
+   ]
+  },
+  {
+   "atomic": "The category mixes magazine hunting spots, unique animals and Bret targets",
+   "axis": "category",
+   "explicit_refs": [],
+   "note": "no quote states the mix"
+  }
+ ],
+ "loc-b01#2": [
+  {
+   "atomic": "Leonida Panther is a named animal",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-b01#2.0"
+   ]
+  },
+  {
+   "atomic": "A hunting magazine says Grassrivers Hunting Spot is a good place to find Leonida panthers",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b01#0.0",
+    "loc-b01#2.1"
+   ]
+  },
+  {
+   "atomic": "Leonida panthers are huntable",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "quotes say 'find', not 'hunt'"
+  }
+ ],
+ "loc-b02#2": [
+  {
+   "atomic": "Leonida Bobcat is a named animal",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-b02#2.0"
+   ]
+  },
+  {
+   "atomic": "Leonida Black Bobcat is a named animal",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-b02#2.0",
+    "loc-b02#2.1"
+   ]
+  },
+  {
+   "atomic": "The Leonida Black Bobcat is the rarest of the three",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-b02#2.1"
+   ]
+  },
+  {
+   "atomic": "A hunting magazine says Bobcat Key Hunting Spot is a good place to find Leonida bobcats",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b02#0.0"
+   ]
+  },
+  {
+   "atomic": "Bobcats are hunting animals",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "hunting not stated in the animal quotes"
+  }
+ ],
+ "loc-b03#1": [
+  {
+   "atomic": "Some animals fall into Rare, Discoverable and Legendary categories",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-b03#1.0",
+    "loc-b03#2.0"
+   ]
+  },
+  {
+   "atomic": "Rockstar has not named the Legendary animals",
+   "axis": "exists",
+   "explicit_refs": [],
+   "note": "Dexerto/Kotaku/GamesRadar quotes use 'these/those/they' with no antecedent in the quote"
+  }
+ ],
+ "loc-b03#2": [
+  {
+   "atomic": "GTABase lists a 'Legendary Deer' at Ambrosia",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-b03#0.0"
+   ]
+  },
+  {
+   "atomic": "Rockstar splits trackable animals into three tiers: Rare, Discoverable, Legendary",
+   "axis": "category",
+   "explicit_refs": [
+    "loc-b03#2.0"
+   ]
+  },
+  {
+   "atomic": "Legendary Deer is an officially named animal",
+   "axis": "name",
+   "explicit_refs": [],
+   "note": "no quote says so"
+  }
+ ],
+ "loc-b04#1": [
+  {
+   "atomic": "The Albino American Alligator is best engaged from a distance",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "Dexerto quote has no species name"
+  },
+  {
+   "atomic": "Use the Shrewsbury SM-69 on the albino alligator",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "GTABase quote 'Use the SM-69' has no species name"
+  }
+ ],
+ "loc-b04#3": [
+  {
+   "atomic": "The Albino American Alligator can be found in the swamps around Hamlet",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b04#0.1"
+   ]
+  },
+  {
+   "atomic": "An albino alligator spawn point is at Emerald Springs, in the water across the river from the meditation camp",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b04#3.0",
+    "loc-b04#3.2"
+   ]
+  },
+  {
+   "atomic": "Albino gators are found at Watson Bay",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b04#3.1"
+   ]
+  }
+ ],
+ "loc-b04#4": [
+  {
+   "atomic": "A Kotaku writer accidentally shot a rare albino alligator",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b04#0.2"
+   ]
+  },
+  {
+   "atomic": "The Kotaku playthrough was near the southern end of the Grassrivers",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "quote has no subject"
+  }
+ ],
+ "loc-b05#3": [
+  {
+   "atomic": "Use the yellow metal detector from the weapon wheel",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-b05#3.0"
+   ]
+  },
+  {
+   "atomic": "Examine the dive site with a Metal Detector",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-b05#3.2"
+   ]
+  },
+  {
+   "atomic": "Bring your loot back to Kenton and sell it to him",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-b05#3.1",
+    "loc-b05#3.3"
+   ]
+  },
+  {
+   "atomic": "You dive with scuba gear",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "scuba gear not in any quote"
+  }
+ ],
+ "loc-b05#4": [
+  {
+   "atomic": "Kenton's dive questline opens after Island Dreams",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-b05#4.0",
+    "loc-b05#4.2"
+   ]
+  },
+  {
+   "atomic": "The questline is for Jason only",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-b05#4.1"
+   ]
+  },
+  {
+   "atomic": "Island Dreams is a Chapter 1 mission",
+   "axis": "unlock",
+   "explicit_refs": []
+  }
+ ],
+ "loc-b05#5": [
+  {
+   "atomic": "Urca de Cinco Torres has 6 treasures",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b05#0.0"
+   ]
+  },
+  {
+   "atomic": "Ancient Ceremonial Mask is a treasure at Urca de Cinco Torres in Key Lento",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b05#5.0"
+   ]
+  }
+ ],
+ "loc-b05#6": [
+  {
+   "atomic": "Kenton's questline is made of 7 more dive sites (after the first batch)",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b05#6.0"
+   ]
+  },
+  {
+   "atomic": "Game8 lists the first six Search the Dive Sites treasures",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b05#6.1"
+   ]
+  },
+  {
+   "atomic": "eGamers: six wrecks at Key Lento",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b05#6.2"
+   ]
+  },
+  {
+   "atomic": "The totals differ between sources",
+   "axis": "exists",
+   "explicit_refs": [],
+   "note": "comparison is the auditor's inference"
+  }
+ ],
+ "loc-b06#1": [
+  {
+   "atomic": "The last two dive sites lie further west along the coast of Mariana County",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b06#1.0"
+   ]
+  },
+  {
+   "atomic": "Bobcat Dive Site is one of the last two dive sites",
+   "axis": "area",
+   "explicit_refs": []
+  },
+  {
+   "atomic": "Bobcat Dive Site is in Watson Bay",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b06#0.1"
+   ]
+  },
+  {
+   "atomic": "Watson Bay is in Mariana County",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b06#3.0",
+    "loc-b02#3.0"
+   ],
+   "note": "same Game8 quote"
+  }
+ ],
+ "loc-b06#2": [
+  {
+   "atomic": "Search the Dive Sites quests become temporarily inaccessible during Chapter 2",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-b06#2.0"
+   ]
+  },
+  {
+   "atomic": "Kenton's later dive sites return in Chapter 3",
+   "axis": "unlock",
+   "explicit_refs": []
+  }
+ ],
+ "loc-b07#1": [
+  {
+   "atomic": "Kalaga Outcrop Base Jump exists in Ambrosia",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b07#1.0"
+   ]
+  },
+  {
+   "atomic": "Mount Kalaga Base Jump is in Ambrosia",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b07#0.0"
+   ]
+  },
+  {
+   "atomic": "Kalaga Outcrop is near Mount Kalaga Base Jump",
+   "axis": "area",
+   "explicit_refs": [],
+   "note": "proximity is inferred from both being in Ambrosia"
+  }
+ ],
+ "loc-b07#3": [
+  {
+   "atomic": "Buy a parachute at Ammu-Nation under Equipment before base jumping",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-b07#3.0"
+   ]
+  },
+  {
+   "atomic": "Each jump requires the player to parachute and land on a specific target",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-b07#3.1"
+   ]
+  },
+  {
+   "atomic": "Base jumps pay variable amounts of money",
+   "axis": "price",
+   "explicit_refs": [],
+   "note": "quote 'Variable amounts of money' has no subject"
+  }
+ ],
+ "loc-b07#4": [
+  {
+   "atomic": "eGamers' material gave no locations for under-the-bridge, knife-flight or base-jump spots",
+   "axis": "exists",
+   "explicit_refs": [
+    "loc-b07#4.0"
+   ]
+  },
+  {
+   "atomic": "Game8 lists Bluegrass Antenna Mast Base Jumps in Bluegrass",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b07#4.1"
+   ],
+   "note": "counter-evidence to 'not listed by other guides'"
+  },
+  {
+   "atomic": "GTABase lists Mount Kalaga Base Jump in Ambrosia",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b07#0.0"
+   ]
+  }
+ ],
+ "loc-b08#0": [
+  {
+   "atomic": "'Great Barracuda' is an in-game name",
+   "axis": "name",
+   "explicit_refs": [
+    "loc-b08#0.0",
+    "loc-b08#0.1",
+    "loc-b08#1.0"
+   ]
+  },
+  {
+   "atomic": "Great Barracuda is a fish",
+   "axis": "category",
+   "explicit_refs": [],
+   "note": "quotes give the name only; category inferred from the fishing context"
+  },
+  {
+   "atomic": "A Great Barracuda fishing hotspot is in Hamlet",
+   "axis": "area",
+   "explicit_refs": [
+    "loc-b08#1.0"
+   ]
+  }
+ ],
+ "loc-b08#3": [
+  {
+   "atomic": "Fishing is unlocked immediately in GTA 6",
+   "axis": "unlock",
+   "explicit_refs": [
+    "loc-b08#3.0"
+   ]
+  },
+  {
+   "atomic": "Fish are catch and release",
+   "axis": "functionality",
+   "explicit_refs": [
+    "loc-b08#3.1"
+   ]
+  }
+ ],
+ "loc-b08#4": [
+  {
+   "atomic": "Large Saltwater Lure costs $125",
+   "axis": "price",
+   "explicit_refs": [
+    "loc-b08#4.0"
+   ]
+  },
+  {
+   "atomic": "The Great Barracuda requires a specific lure",
+   "axis": "functionality",
+   "explicit_refs": [],
+   "note": "no readable quote says which lure"
+  }
+ ]
+}

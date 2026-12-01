@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "explicit",
+     "support_why": "hunting magazine hint for Leonida bobcats",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -48,7 +51,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2819a8a07b8a85a5"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Bobcat Key area stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=underwater",
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f25415f93260a210"
-     }
+     },
+     "support": "partial",
+     "support_why": "Bobcat Key Carcass in Watson Bay",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bc898a8708607e5a"
-     }
+     },
+     "support": "partial",
+     "support_why": "animal names only; hunting not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2fa690316d71eb13"
-     }
+     },
+     "support": "partial",
+     "support_why": "Black Bobcat rarest; hunting not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -104,9 +119,121 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2819a8a07b8a85a5"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Watson Bay, Mariana County",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Leonida Bobcat is a named animal",
+   "axis": "name",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-20",
+     "quote": "Leonida Black Bobcat Leonida Bobcat",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bc898a8708607e5a"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b02#2"
+  },
+  {
+   "fact": "Leonida Black Bobcat is a named animal",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-20",
+     "quote": "Leonida Black Bobcat Leonida Bobcat",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bc898a8708607e5a"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Leonida Black Bobcat : the rarest of the three.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b02#2"
+  },
+  {
+   "fact": "The Leonida Black Bobcat is the rarest of the three",
+   "axis": "category",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-18",
+     "quote": "Leonida Black Bobcat : the rarest of the three.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b02#2"
+  },
+  {
+   "fact": "A hunting magazine says Bobcat Key Hunting Spot is a good place to find Leonida bobcats",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Bobcat Key Hunting Spot Watson Bay A hunting magazine said this is a good place to find Leonida bobcats.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b02#2"
+  },
+  {
+   "fact": "Bobcats are hunting animals",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b02#2"
   }
  ],
  "conflicts": [],

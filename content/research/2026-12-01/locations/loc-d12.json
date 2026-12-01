@@ -1,0 +1,137 @@
+{
+ "id": "loc-d12",
+ "kind": "candidate",
+ "category": "hair salon / barber (Unisex)",
+ "priority": "A",
+ "name_en": "Bellissima Hair Salon",
+ "name_es": "Bellissima Hair Salon",
+ "district": "conflicting: Emerald Springs (GTABase) vs Balsero (Dexerto)",
+ "region": "Vice-Dale County (PowerPyx)",
+ "location_status": "CONFLICTING",
+ "coordinate_precision": "district",
+ "mechanic_status": "UNVERIFIED",
+ "mechanic": "Change hairstyle; in beauty salons Lucia can also change nail colour and makeup (PowerPyx general rule). Standard hairstyles are at all salons; only signature styles differ.",
+ "facts": [
+  {
+   "fact": "A hair/beauty salon 'Bellissima Hair Salon' (Unisex) exists in GTA 6.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Bellissima Hair Salon (Unisex)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#7 Bellissima Friseursalon Emerald Springs Ein kleiner Friseursalon, der schnelle Spitzenschneiden und einfache Haarschnitte anbietet. Stil: Unisex",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "German-language page",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area disagrees: GTABase Emerald Springs vs Dexerto Balsero.",
+   "axis": "area",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#7 Bellissima Friseursalon Emerald Springs Ein kleiner Friseursalon, der schnelle Spitzenschneiden und einfache Haarschnitte anbietet. Stil: Unisex",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (own pins)",
+     "published": "2026-11-24",
+     "quote": "Bellissima Hair Salon Hair and beauty salon in Balsero",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a43c3ee33f943bde"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #8 – Bellissima Hair Salon (Unisex)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "county level only (Vice-Dale County); not a district",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Exact position (street/landmark/map screenshot) of this shop: no readable source gives one; the lists only name an area.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "What it offers: a small hair salon offering quick trims and simple haircuts (GTABase, German text).",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "Bellissima Friseursalon Emerald Springs Ein kleiner Friseursalon, der schnelle Spitzenschneiden und einfache Haarschnitte anbietet",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  "AREA CONFLICT: GTABase (German list) puts Bellissima in Emerald Springs; Dexerto puts it in Balsero; PowerPyx only says Vice-Dale County. Not resolved.",
+  "Name: GTABase German page prints 'Bellissima Friseursalon', others 'Bellissima Hair Salon'; same entry."
+ ],
+ "left_out": [
+  "No coordinates/street inferred from area labels.",
+  "GTABase English haircut page has no list text; its German page (updated Nov 29) was used. Dexerto's barber/salon page shows only 5 of 18 entries (rest behind 'Load More')."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none stated",
+ "time_dependent": false,
+ "content_potential": "Part of a 'where to change your hairstyle' map series; area-only until a map screenshot/street is found.",
+ "gameplay_test": "Open Map > Style > Hair & Beauty, read the pin for this salon and screenshot it.",
+ "checked": "2026-12-01"
+}

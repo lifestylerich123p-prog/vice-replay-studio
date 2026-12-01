@@ -34,7 +34,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "partial",
+     "support_why": "area, price listed; garage count not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
@@ -45,7 +48,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "partial",
+     "support_why": "listing row; garage count not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639430",
@@ -56,7 +62,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "partial",
+     "support_why": "Daily Driver unlock stated; place not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -73,7 +82,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Area: Ambrosia stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
@@ -84,7 +96,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8bb0fb9eca18bc35"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Ambrosia stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -101,7 +116,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "137457d1fe86dbfb"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Allied Crystal, Ambrosia stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -118,7 +136,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6d428225a0b69bb9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$21,600 stated; GTABase says $27,000",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
@@ -129,7 +150,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8bb0fb9eca18bc35"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$27,000 stated; conflicts with $21,600",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/properties/",
@@ -140,9 +164,98 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "57a4fde8b0c656af"
-     }
+     },
+     "support": "explicit",
+     "support_why": "$27,000 stated; conflicts with $21,600",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Wyatt Motors has 1 parking slot",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "Wyatt Motors Area : Ambrosia Price : $21,600 Parking Slots : 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "publisher": "GTABase",
+     "origin": "GTABase map (own list; page says last updated 2026-11-30)",
+     "published": "2026-10-06",
+     "quote": "Wyatt Motors Ambrosia Price: $27,000. Parking spots: 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "origin": "GTABase properties page (own list)",
+     "published": "n/a (undated)",
+     "quote": "Wyatt Motors Location: Allied Crystal, Ambrosia Parking spots: 1 Price: $27,000",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "57a4fde8b0c656af"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a17#0"
+  },
+  {
+   "fact": "Garages can be bought only after completing the Chapter 2 mission Daily Driver",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a17#0"
+  },
+  {
+   "fact": "Wyatt Motors is a buyable garage",
+   "axis": "category",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a17#0"
+  },
+  {
+   "fact": "There are 8 buyable garages",
+   "axis": "exists",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a17#0"
   }
  ],
  "conflicts": [

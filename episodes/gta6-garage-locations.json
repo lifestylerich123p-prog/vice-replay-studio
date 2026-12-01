@@ -1,0 +1,359 @@
+{
+ "series": "Map Spots",
+ "format": "news",
+ "mood": "hype",
+ "use_gameplay": false,
+ "style": "vice (lettering cards + official map zoom, Nov 24)",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "guide": "gta-6-map-leonida-places",
+ "slug": "gta6-garage-locations",
+ "title": "GTA 6 Garage Locations You Can Buy",
+ "short_title": "GTA 6 garage locations: where to find 3 🏠 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 garage locations: where to find 3 🏠 #GTA6 #Shorts",
+  "GTA 6 garages on the map: 3 to find #GTA6 #Shorts",
+  "GTA 6 garages for sale: where to look #GTA6 #Shorts",
+  "Where are the garages in GTA 6? 🏠 #GTA6 #Shorts"
+ ],
+ "title_rule": "Nov 28 owner: map/how-to titles start with the search phrase; natural; mention GTA 6",
+ "short_description": "GTA 6 garage locations: 7th Avenue Garage in Salton (Vice City), Wyatt Motors in Ambrosia and an auto center garage in Port Gellhorn. According to guides, eight garages are for sale in the Vice City Real Estate app once you finish the Chapter 2 mission Daily Driver. No prices on purpose: guides list different prices for the same garages. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #33 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, GTABase, Dexerto, VideoGamesChronicle.",
+ "short_es": null,
+ "pinned_comment": "Bought one yet? Reply ✅ — or 😭 if you're still saving up 👇",
+ "tags": [
+  "GTA 6 garage locations",
+  "GTA 6 garages",
+  "GTA 6 buy garage",
+  "GTA 6 where to buy a garage",
+  "GTA 6 Real Estate app",
+  "GTA 6 map",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#gta6map"
+ ],
+ "sources": [
+  "Game8 - Garages: https://game8.co/games/GTA-6/archives/639430",
+  "GTABase - How to unlock garages: https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+  "Dexerto - Mod shop and garage locations: https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+  "VideoGamesChronicle - Property, garages and safehouses: https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/"
+ ],
+ "facts_note": "Dec 1 Map Intelligence 2.0: the three garages are INDEPENDENTLY_CORROBORATED in content/learn/location-registry.json (content/research/2026-12-01/locations/loc-a15..a17.json). Prices excluded: Game8/Dexerto vs GTABase disagree ($4,000 vs $5,000; $12,000 vs $15,000; $21,600 vs $27,000; GTABase says the lower ones are a BuckMe Gold discount, one source). The Port Gellhorn garage's name is spelled 'Mitchel' (Game8, GTABase map) and 'Mitchell' (GTABase article, VGC): not named on screen until owner test T2. English only: the Spanish channel already covers garages (gta6-comprar-casas-es). Dec 1 semantic audit: per-garage 'one of the 8 you can buy' has no explicit quote (listed with a price is context only), so the Short states locations + 'eight are for sale, according to guides' only.",
+ "hook_type": "answer-first map",
+ "first_frame": "official map zoomed on Salton with the 7th Avenue Garage pin and the headline",
+ "short": [
+  {
+   "headline": "SALTON",
+   "text": "GTA 6 garage locations: 7th Avenue Garage is in Salton.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Salton",
+    "label": "7th Avenue Garage",
+    "n": 1,
+    "src": "Game8 · GTABase · Dexerto"
+   }
+  },
+  {
+   "headline": "AMBROSIA",
+   "text": "Wyatt Motors is in Ambrosia.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Wyatt Motors",
+    "n": 2,
+    "src": "Game8 · GTABase"
+   }
+  },
+  {
+   "headline": "PORT GELLHORN",
+   "text": "And there's an auto center garage in Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Auto center garage",
+    "n": 3,
+    "src": "Game8 · GTABase"
+   }
+  },
+  {
+   "headline": "8 TO BUY",
+   "text": "According to guides, eight garages are for sale in the Real Estate app, after the mission Daily Driver.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "8 GARAGES",
+     "TO BUY"
+    ],
+    "pink": [
+     "TO BUY"
+    ],
+    "sub": "Real Estate app · after Daily Driver",
+    "seed": 301
+   }
+  },
+  {
+   "headline": "GOT ONE?",
+   "text": "Got one? Comment yes, because",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT ONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 302
+   }
+  }
+ ],
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "series_id": "gps",
+ "safety_note": "no prices (conflicting), no ownership/house claims, no story spoilers beyond the mission name",
+ "claims": [
+  {
+   "claim": "7th Avenue Garage is in Salton",
+   "claim_es": null,
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "7th Avenue",
+    "Salton"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "type": "guide",
+     "publisher": "Game8",
+     "checked": "direct",
+     "supports": "listed among purchasable garages, area Salton",
+     "copies": null,
+     "quote": "7th Avenue Garage Area : Salton Price : $12,000 Parking Slots : 1",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "published": "2026-11-23"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "type": "guide",
+     "publisher": "Dexerto",
+     "checked": "direct",
+     "supports": "garage in Salton",
+     "copies": null,
+     "quote": "7th Avenue Garage Garage in Salton.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "82f6568585b5a241"
+     },
+     "published": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "publisher": "GTABase",
+     "checked": "direct",
+     "supports": "listed among the garages you can buy, Salton",
+     "copies": null,
+     "quote": "7th Avenue Garage Salton, Vice City 1 $12,000",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "claim": "Wyatt Motors is in Ambrosia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Wyatt",
+    "Ambrosia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "type": "guide",
+     "publisher": "Game8",
+     "checked": "direct",
+     "supports": "listed among purchasable garages, area Ambrosia",
+     "copies": null,
+     "quote": "Wyatt Motors Area : Ambrosia Price : $21,600 Parking Slots : 1",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "published": "2026-11-23"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "publisher": "GTABase",
+     "checked": "direct",
+     "supports": "listed among the garages you can buy, Ambrosia",
+     "copies": null,
+     "quote": "Wyatt Motors Allied Crystal, Ambrosia 1 $21,600",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "claim": "A garage (auto center) is in Port Gellhorn (Mitchel/Mitchell Auto Center; spelling differs between guides, so not named)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "type": "guide",
+     "publisher": "Game8",
+     "checked": "direct",
+     "supports": "purchasable garage, area Port Gellhorn",
+     "copies": null,
+     "quote": "Mitchel Auto Center Area : Port Gellhorn Price : $4,000 Parking Slots : 1",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "published": "2026-11-23"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "type": "guide",
+     "publisher": "GTABase",
+     "checked": "direct",
+     "supports": "garage in Port Gellhorn (price differs: not used)",
+     "copies": null,
+     "quote": "Mitchel Auto Center Port Gellhorn Price: $5,000",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8bb0fb9eca18bc35"
+     },
+     "published": "2026-10-06"
+    }
+   ]
+  },
+  {
+   "claim": "According to guides, eight garages can be bought in the Vice City Real Estate app",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eight",
+    "Real Estate"
+   ],
+   "wording": "attributed",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "publisher": "GTABase",
+     "checked": "direct",
+     "supports": "eight purchasable garages",
+     "copies": null,
+     "quote": "Eight of the 15 garages cost in-game money",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     },
+     "published": "2026-11-20"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "publisher": "VideoGamesChronicle",
+     "checked": "direct",
+     "supports": "eight purchasable garages in the Real Estate app",
+     "copies": null,
+     "quote": "There are eight purchasable garages available through the Vice City Real Estate app",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     },
+     "published": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "claim": "Buying garages unlocks after the Chapter 2 mission Daily Driver",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Daily Driver"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "publisher": "VideoGamesChronicle",
+     "checked": "direct",
+     "supports": "unlock: Daily Driver, Chapter 2",
+     "copies": null,
+     "quote": "you’ll first need to complete the Daily Driver mission in Chapter 2",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     },
+     "published": "2026-11-24"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "type": "guide",
+     "publisher": "Game8",
+     "checked": "direct",
+     "supports": "unlock: Daily Driver, Chapter 2",
+     "copies": null,
+     "quote": "complete the Chapter 2 mission Daily Driver",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6d428225a0b69bb9"
+     },
+     "published": "2026-11-23"
+    }
+   ]
+  }
+ ],
+ "spot": 33,
+ "cta": "SPOT #34 NEXT: FOLLOW"
+}

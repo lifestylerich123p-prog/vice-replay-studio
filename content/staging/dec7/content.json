@@ -1,0 +1,32 @@
+{
+ "_note": "Staged website content for the Dec 7 map release (owner Dec 1 phase 2: 'Prepare the associated English and Spanish website content in staging'). NOT published. Facts only from content/learn/location-registry.json entries marked reliable; every line lists its basis. Built into pages only by the VR_MAP_V2 release after review.",
+ "items": [
+  {
+   "id": "garages-category",
+   "kind": "category-intro",
+   "status_basis": "3 garages INDEPENDENTLY_CORROBORATED (areas); 'eight for sale' attributed (GTABase, VGC)",
+   "en": {
+    "title": "GTA 6 garage locations",
+    "text": "Garages are where you keep your cars in GTA 6. According to guides, eight garages are for sale in the Vice City Real Estate app once you finish the Chapter 2 mission Daily Driver. Confirmed by two independent guides so far: 7th Avenue Garage in Salton (Vice City), Wyatt Motors in Ambrosia and an auto center garage in Port Gellhorn. We don't list prices yet: guides disagree."
+   },
+   "es": {
+    "title": "Garajes de GTA 6: dónde están",
+    "text": "Los garajes son donde guardas tus carros en GTA 6. Según las guías, hay ocho garajes a la venta en la app Vice City Real Estate cuando terminas la misión Daily Driver del capítulo 2. Confirmados por dos guías independientes hasta ahora: 7th Avenue Garage en Salton (Vice City), Wyatt Motors en Ambrosia y un garaje de taller en Port Gellhorn. Todavía no damos precios: las guías no coinciden."
+   }
+  },
+  {
+   "id": "cards-pawn-faq",
+   "kind": "faq",
+   "target": "/guides/gta-6-trading-cards/ (or the cards section of the collectibles guide) + Spanish pair",
+   "status_basis": "mechanic: 'sell collectible cards at pawn shops' explicit in GTABase + Game8; 'selling doesn't reset collection progress' explicit in GTABase + Game8; Hamlet Pawn's location = one explicit source (GTABase): NOT named as confirmed; 'pawn shops refuse stolen loot' has NO explicit source (semantic-atomic), so it isn't said",
+   "en": {
+    "q": "Where can I sell duplicate trading cards in GTA 6?",
+    "a": "At pawn shops. Two independent guides say pawn shops buy collectible cards, and that selling a card doesn't reset your collection progress. Stolen loot like jewelry is sold to fences instead."
+   },
+   "es": {
+    "q": "¿Dónde vendo las cartas repetidas en GTA 6?",
+    "a": "En las casas de empeño. Dos guías independientes dicen que las casas de empeño compran cartas coleccionables y que vender una carta no borra tu progreso de la colección. El botín robado, como las joyas, se vende a los peristas."
+   }
+  }
+ ]
+}

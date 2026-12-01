@@ -34,7 +34,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "44da36f635943152"
-     }
+     },
+     "support": "partial",
+     "support_why": "list under Mariana County; Pay n Spray implied by heading",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
@@ -46,7 +49,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "332e92775f857a1e"
-     }
+     },
+     "support": "partial",
+     "support_why": "list of areas; Pay n Spray implied",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -63,7 +69,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "44da36f635943152"
-     }
+     },
+     "support": "partial",
+     "support_why": "repair and recolor to evade police; heat loss implied",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639272",
@@ -74,7 +83,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "18e252705411ce08"
-     }
+     },
+     "support": "partial",
+     "support_why": "repairs and resprays; heat not mentioned",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
@@ -85,7 +97,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ccaf64acb68f6991"
-     }
+     },
+     "support": "partial",
+     "support_why": "resprays only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -102,7 +117,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "44da36f635943152"
-     }
+     },
+     "support": "explicit",
+     "support_why": "19 locations stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639272",
@@ -113,7 +131,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "18e252705411ce08"
-     }
+     },
+     "support": "explicit",
+     "support_why": "19 branches stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
@@ -124,9 +145,141 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af08f74cf26413e1"
-     }
+     },
+     "support": "explicit",
+     "support_why": "19 locations stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "A Pay 'n' Spray exists at Key Lento",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a19#0"
+  },
+  {
+   "fact": "Key Lento is in Mariana County",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a19#0"
+  },
+  {
+   "fact": "Pay 'n' Sprays repair your vehicle",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Pay 'n' Sprays are special shops where you can repair your vehicle and change its color to evade the police",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-21",
+     "quote": "Pay 'N' Spray branches offer repairs and resprays to your vehicle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a19#1"
+  },
+  {
+   "fact": "Pay 'n' Sprays respray/change your vehicle's color",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Pay 'n' Sprays are special shops where you can repair your vehicle and change its color to evade the police",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-21",
+     "quote": "Pay 'N' Spray branches offer repairs and resprays to your vehicle",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "You can visit any Pay 'n' Spray location in GTA 6 to have your vehicle resprayed",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a19#1"
+  },
+  {
+   "fact": "Changing color at a Pay 'n' Spray helps evade the police",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Pay 'n' Sprays are special shops where you can repair your vehicle and change its color to evade the police",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a19#1"
+  },
+  {
+   "fact": "A Pay 'n' Spray removes vehicle heat",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a19#1"
   }
  ],
  "conflicts": [

@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bd52be93c00b2ef0"
-     }
+     },
+     "support": "explicit",
+     "support_why": "WHS Little Cuba shoe store stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371145",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a02d003d80313003"
-     }
+     },
+     "support": "partial",
+     "support_why": "list entry only; footwear implied",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bd52be93c00b2ef0"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Vice City stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371145",
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a02d003d80313003"
-     }
+     },
+     "support": "context",
+     "support_why": "no area in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "a02d003d80313003"
-     }
+     },
+     "support": "explicit",
+     "support_why": "footwear stores sell shoes stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=footwear",
@@ -98,7 +113,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bd52be93c00b2ef0"
-     }
+     },
+     "support": "partial",
+     "support_why": "counts footwear stores only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   }

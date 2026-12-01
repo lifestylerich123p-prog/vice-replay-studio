@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "partial",
+     "support_why": "name exists; 'stylized text' approximates Lettering",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.powerpyx.com/?p=371147",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "explicit",
+     "support_why": "name and Lettering style",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "954bfe22373892da"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Ambrosia stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "b2526613ebdb40cd"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Ambrosia stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "06e3537db8658835"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Kelly County stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   }

@@ -71,6 +71,8 @@ def _seen(e):
     their status. A typed "checked": "direct" without the quote doesn't count."""
     if e.get("checked") not in INSPECTED:
         return False
+    if e.get("support") in ("partial", "context", "contradicts"):
+        return False  # owner Dec 1 phase 2: a quote found on the page must also STATE the claim (semantic audit)
     if e.get("checked") == "direct" and (e.get("accessed") or "") >= PROOF_SINCE and e.get("type") not in ("first-party",):
         return bool(e.get("quote_verified"))
     return True
@@ -176,6 +178,9 @@ def verdict(c):
     for e in bad:  # owner Nov 29: an incomplete test record is no test at all
         probs.append("first-hand test record incomplete (not counted): " + "; ".join(first_hand_problems(e.get("test") or {})))
     ev = [e for e in ev if e not in bad]
+    contra = [e for e in ev if e.get("support") == "contradicts"]
+    if contra:  # owner Dec 1 phase 2: a source we cite says something different from our claim
+        return "conflicting", "low", probs + [f"quote contradicts the claim (semantic audit): {contra[0].get('url')}"]
     fp = [e for e in ev if e.get("type") == "first-party"]
     if fp and not own_product(c):
         # owner Nov 30: "first-party verifies only our own products": never a game or real-world fact

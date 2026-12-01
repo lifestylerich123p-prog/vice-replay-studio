@@ -1,0 +1,149 @@
+{
+ "id": "loc-d06",
+ "kind": "candidate",
+ "category": "tattoo parlour",
+ "priority": "A",
+ "name_en": "Black Spot Tattoo",
+ "name_es": "Tienda de tatuajes Black Spot",
+ "district": "Vice Beach (Vice City)",
+ "region": "Vice City / Vice-Dale County",
+ "location_status": "INDEPENDENTLY_CORROBORATED",
+ "coordinate_precision": "district",
+ "mechanic_status": "UNVERIFIED",
+ "mechanic": "Buy tattoos for Jason and Lucia; this studio's style is Geometric & Blackwork (PowerPyx: each studio offers different designs).",
+ "facts": [
+  {
+   "fact": "A tattoo studio named 'Black Spot Tattoo' exists in GTA 6, style Geometric & Blackwork.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Black Spot Tattoo (Geometric & Blackwork)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-12-01 (page: last updated)",
+     "quote": "Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework and shapes, also offering facial jewelry",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "District: Vice Beach (Vice City).",
+   "axis": "area",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-12-01 (page: last updated)",
+     "quote": "Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework and shapes, also offering facial jewelry",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "GTABase pin label: Vice Beach",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki (own pins)",
+     "published": "2026-11-24",
+     "quote": "Black Spot Tattoo Tattoo Parlor in Vice Beach",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "b2526613ebdb40cd"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... Black Spot Tattoo (Geometric & Blackwork)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "county level only (Vice-Dale County); not a district",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Exact position (street/landmark/map screenshot) of this shop: no readable source gives one; the lists only name an area.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "What it offers: tattoos in the Geometric & Blackwork style (PowerPyx + GTABase); GTABase adds that it also offers facial jewelry.",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-12-01 (page: last updated)",
+     "quote": "Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework and shapes, also offering facial jewelry",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "'also offering facial jewelry' is GTABase only",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "954bfe22373892da"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371147",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Black Spot Tattoo (Geometric & Blackwork)",
+     "support": "partial",
+     "quality": "guide-text",
+     "note": "style label only",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06e3537db8658835"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "No coordinates/street inferred from area labels.",
+  "Counts differ across sources (Game8 search snippet says 10 parlors; PowerPyx, GTABase, Dexerto say 11): not relied on."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none stated (not Ultimate Edition)",
+ "time_dependent": false,
+ "content_potential": "Part of a 'where is every tattoo shop' map series; area-only until a map screenshot/street is found.",
+ "gameplay_test": "Open Map > Style > Tattoos and read the pin for this studio; screenshot the map pin to get coordinates.",
+ "checked": "2026-12-01"
+}

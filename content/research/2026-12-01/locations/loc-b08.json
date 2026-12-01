@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1185195b9f5f72e4"
-     }
+     },
+     "support": "partial",
+     "support_why": "fish name only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/fishing-locations/",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "47e5c637a49673c7"
-     }
+     },
+     "support": "partial",
+     "support_why": "fish name in list",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "756501fc7d52cdf4"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Great Barracuda hotspot in Hamlet",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "756501fc7d52cdf4"
-     }
+     },
+     "support": "explicit",
+     "support_why": "hotspots named after species",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "756501fc7d52cdf4"
-     }
+     },
+     "support": "explicit",
+     "support_why": "36 fishing spots listed",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -104,7 +119,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4a2308ccc4cc347e"
-     }
+     },
+     "support": "partial",
+     "support_why": "fishing unlocked immediately; catch-and-release absent",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
@@ -115,7 +133,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1185195b9f5f72e4"
-     }
+     },
+     "support": "partial",
+     "support_why": "catch and release only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -132,9 +153,164 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "1185195b9f5f72e4"
-     }
+     },
+     "support": "partial",
+     "support_why": "lure price stated; barracuda requirement unstated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "'Great Barracuda' is an in-game name",
+   "axis": "name",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Great Barracuda",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fishing-locations/",
+     "publisher": "Dexerto",
+     "origin": "Dexerto wiki",
+     "published": "2026-11-24",
+     "quote": "Great Barracuda Green Moray Eel",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "47e5c637a49673c7"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "#14 Hotspot - Great Barracuda Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "756501fc7d52cdf4"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b08#0"
+  },
+  {
+   "fact": "Great Barracuda is a fish",
+   "axis": "category",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b08#0"
+  },
+  {
+   "fact": "A Great Barracuda fishing hotspot is in Hamlet",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fishing",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "#14 Hotspot - Great Barracuda Hamlet",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "756501fc7d52cdf4"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b08#0"
+  },
+  {
+   "fact": "Fishing is unlocked immediately in GTA 6",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "publisher": "Shacknews",
+     "origin": "Shacknews first-hand guide",
+     "published": "2026-11-18",
+     "quote": "Fishing is unlocked immediately in GTA 6.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4a2308ccc4cc347e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b08#3"
+  },
+  {
+   "fact": "Fish are catch and release",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Fish are catch and release",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b08#3"
+  },
+  {
+   "fact": "Large Saltwater Lure costs $125",
+   "axis": "price",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-20",
+     "quote": "Large Saltwater Lure: $125",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b08#4"
+  },
+  {
+   "fact": "The Great Barracuda requires a specific lure",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b08#4"
   }
  ],
  "conflicts": [

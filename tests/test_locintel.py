@@ -11,7 +11,8 @@ PAIRS = {"gamemapa.com": "gtabase.com"}
 
 
 def fact(text, *urls, verdict="verified", axis=None):
-    f = {"fact": text, "verdict": verdict, "evidence": [{"url": u, "quote": "a quote that is long enough"} for u in urls]}
+    f = {"fact": text, "verdict": verdict,
+         "evidence": [{"url": u, "quote": "a quote that is long enough", "support": "explicit"} for u in urls]}
     if axis:
         f["axis"] = axis
     return f
@@ -43,6 +44,33 @@ class Judge(unittest.TestCase):
         f = fact("X is in Ambrosia", "https://www.gtabase.com/a", "https://egamers.io/b")
         f["evidence"][1]["relays"] = "GTABase"
         self.assertEqual(self.judge(f)["verdict"], "single-source")
+
+
+class SemanticSupport(unittest.TestCase):
+    """Owner Dec 1 phase 2: a quote found on the page is not proof that it states the claim."""
+    def judge(self, f):
+        with mock.patch.object(locintel, "quote_ok", return_value=True):
+            return locintel.judge_fact(f, {}, PAIRS)
+
+    def test_partial_support_does_not_verify(self):
+        f = fact("X is in Salton", "https://www.gtabase.com/a", "https://www.powerpyx.com/b")
+        f["evidence"][1]["support"] = "partial"
+        self.assertEqual(self.judge(f)["verdict"], "partial")
+
+    def test_unrated_support_does_not_verify(self):
+        f = fact("X is in Salton", "https://www.gtabase.com/a", "https://www.powerpyx.com/b")
+        for e in f["evidence"]:
+            e.pop("support")
+        self.assertEqual(self.judge(f)["verdict"], "partial")
+
+    def test_contradicting_quote_marks_conflict(self):
+        f = fact("X is in Salton", "https://www.gtabase.com/a", "https://www.powerpyx.com/b")
+        f["evidence"][0]["support"] = "contradicts"
+        self.assertEqual(self.judge(f)["verdict"], "conflicting")
+
+    def test_owner_axes_map(self):
+        self.assertEqual(locintel.axis_of({"fact": "x", "axis": "area"}), "location")
+        self.assertEqual(locintel.axis_of({"fact": "x", "axis": "functionality"}), "mechanic")
 
 
 class Status(unittest.TestCase):

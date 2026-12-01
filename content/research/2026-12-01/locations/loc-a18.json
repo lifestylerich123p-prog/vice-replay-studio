@@ -34,7 +34,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f1da181f6e5b7c6f"
-     }
+     },
+     "support": "explicit",
+     "support_why": "safehouse, Port Gellhorn, Kelly County stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/640214",
@@ -45,7 +48,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "99f223b8e956aa96"
-     }
+     },
+     "support": "partial",
+     "support_why": "Port Gellhorn and unlock; 'safehouse' and county missing",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
@@ -56,7 +62,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "partial",
+     "support_why": "Port Gellhorn only; safehouse not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-safehouses-explained-when-each-one-unlocks-and-what-you-can-do-inside/",
@@ -68,7 +77,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "35796edefe2f3343"
-     }
+     },
+     "support": "partial",
+     "support_why": "safehouse, Port Gellhorn; no county",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -85,7 +97,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f1da181f6e5b7c6f"
-     }
+     },
+     "support": "partial",
+     "support_why": "Chapter 2 start stated; motel not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
@@ -96,7 +111,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "partial",
+     "support_why": "flee in Chapter 1 end; unlock not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -113,7 +131,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f1da181f6e5b7c6f"
-     }
+     },
+     "support": "explicit",
+     "support_why": "save game at safehouse stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -130,7 +151,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "99f223b8e956aa96"
-     }
+     },
+     "support": "partial",
+     "support_why": "wardrobe access only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/640214",
@@ -141,7 +165,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "99f223b8e956aa96"
-     }
+     },
+     "support": "partial",
+     "support_why": "sleep/restore only; outfits missing",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -158,7 +185,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "99f223b8e956aa96"
-     }
+     },
+     "support": "partial",
+     "support_why": "auto-unlock stated; 'not purchasable' inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
@@ -169,9 +199,152 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "9f243b1d2bc9db93"
-     }
+     },
+     "support": "partial",
+     "support_why": "one safehouse unlock; not-purchasable inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Starlet Motel is unlocked through story progression in Chapter 2",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "Starlet Motel Port Gellhorn Unlocked through story progression in Chapter 2",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#1"
+  },
+  {
+   "fact": "Starlet Motel unlocks at the start of Chapter 2",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-safehouses-explained-when-each-one-unlocks-and-what-you-can-do-inside/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Starlet Motel Safehouse Port Gellhorn Start of Chapter 2",
+     "relays": "a German fan guide (eGamers: 'We found no other source for this list') - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "35796edefe2f3343"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#1"
+  },
+  {
+   "fact": "Jason and Lucia flee to Starlet Motel at the end of Chapter 1",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VideoGamesChronicle",
+     "origin": "VGC (own guide)",
+     "published": "2026-11-24",
+     "quote": "Starlet Motel in Port Gellhorn How to unlock: Jason and Lucia flee here at the end of Chapter 1",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "9f243b1d2bc9db93"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#1"
+  },
+  {
+   "fact": "You can access your wardrobe in your safehouse",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "You can access your wardrobe in your safehouse",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#3"
+  },
+  {
+   "fact": "You can sleep in your bed to advance time and restore stats",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "You can also sleep in your bed to advance time and restore stats",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#3"
+  },
+  {
+   "fact": "Jason and Lucia unlock new safehouses automatically during specific story chapters",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-25",
+     "quote": "Jason and Lucia unlock new safehouses automatically during specific story chapters",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99f223b8e956aa96"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a18#4"
+  },
+  {
+   "fact": "Safehouses cannot be purchased",
+   "axis": "unlock",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a18#4"
   }
  ],
  "conflicts": [

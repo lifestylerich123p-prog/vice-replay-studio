@@ -87,3 +87,21 @@ class AuditOverride(unittest.TestCase):
 
     def test_verified_audit_changes_nothing(self):
         self.assertEqual(sources.verdict(self.base("verified"))[0], "confirmed")
+
+
+class SemanticSupportGate(unittest.TestCase):
+    """Owner Dec 1 phase 2: quotation matching is not proof of semantic accuracy."""
+    def ev(self, url, support):
+        return {"url": url, "type": "guide", "checked": "direct", "accessed": "2026-12-01", "quote": "q" * 20,
+                "quote_verified": {"at": "2026-12-01", "sha": "x"}, "support": support}
+
+    def test_partial_quote_is_not_inspected_evidence(self):
+        from studio import sources
+        self.assertFalse(sources._seen(self.ev("https://www.gtabase.com/a", "partial")))
+        self.assertTrue(sources._seen(self.ev("https://www.gtabase.com/a", "explicit")))
+
+    def test_contradicting_quote_makes_claim_conflicting(self):
+        from studio import sources
+        c = {"claim": "X is in Salton", "kind": "game", "evidence": [self.ev("https://www.gtabase.com/a", "explicit"),
+                                                                     self.ev("https://www.powerpyx.com/b", "contradicts")]}
+        self.assertEqual(sources.verdict(c)[0], "conflicting")

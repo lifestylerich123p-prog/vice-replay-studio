@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Urca de Cinco Torres, Kenton, 6 treasures",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "location only; Kenton not mentioned",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "explicit",
+     "support_why": "southeast Key Lento, eastern islets",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=underwater",
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "f25415f93260a210"
-     }
+     },
+     "support": "partial",
+     "support_why": "Key Lento only; no southeast",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "marked after Kenton check-in; batch not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -98,7 +113,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "explicit",
+     "support_why": "second batch stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -115,7 +133,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "metal detector only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
@@ -126,7 +147,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "sell loot to Kenton only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -137,7 +161,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "dive and metal detector; no scuba or selling",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -148,7 +175,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "sell to Kenton only",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -165,7 +195,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "unlocks after Island Dreams; Jason not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
@@ -176,7 +209,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "Jason only; unlock not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -187,7 +223,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "unlocks after Island Dreams; Jason not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -204,7 +243,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "bd16f7888ad2b82c"
-     }
+     },
+     "support": "context",
+     "support_why": "mask item in Key Lento; no treasure count",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -221,7 +263,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "af7d4258457dd357"
-     }
+     },
+     "support": "partial",
+     "support_why": "7 more dive sites; counts differ only by inference",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639092",
@@ -232,7 +277,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "78502ed13fbb2cb8"
-     }
+     },
+     "support": "partial",
+     "support_why": "first six treasures; difference inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-scuba-diving-where-and-what-you-find/",
@@ -243,9 +291,281 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "5e73a211bde8bba5"
-     }
+     },
+     "support": "partial",
+     "support_why": "six wrecks in Key Lento; difference inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Use the yellow metal detector from the weapon wheel",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "Pick the yellow metal detector from the weapon wheel",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#3"
+  },
+  {
+   "fact": "Examine the dive site with a Metal Detector",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "Dive deep into the waters and examine the site with a Metal Detector",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#3"
+  },
+  {
+   "fact": "Bring your loot back to Kenton and sell it to him",
+   "axis": "functionality",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "bring your loot back to Kenton and sell it to him",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "These treasures can be sold to Kenton for money.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#3"
+  },
+  {
+   "fact": "You dive with scuba gear",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b05#3"
+  },
+  {
+   "fact": "Kenton's dive questline opens after Island Dreams",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "It opens up after Island Dreams",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "These quests are unlocked after completing Island Dreams",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#4"
+  },
+  {
+   "fact": "The questline is for Jason only",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "it's for Jason only",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#4"
+  },
+  {
+   "fact": "Island Dreams is a Chapter 1 mission",
+   "axis": "unlock",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b05#4"
+  },
+  {
+   "fact": "Urca de Cinco Torres has 6 treasures",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "3. Urca de Cinco Torres Marked after Check in with Kenton (6 treasures).",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#5"
+  },
+  {
+   "fact": "Ancient Ceremonial Mask is a treasure at Urca de Cinco Torres in Key Lento",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=treasure",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Ancient Ceremonial Mask (Urca de Cinco Torres) Key Lento A golden death mask depicting a deity.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bd16f7888ad2b82c"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#5"
+  },
+  {
+   "fact": "Kenton's questline is made of 7 more dive sites (after the first batch)",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-11-24",
+     "quote": "the questline is made of 7 more dive sites",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af7d4258457dd357"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#6"
+  },
+  {
+   "fact": "Game8 lists the first six Search the Dive Sites treasures",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639092",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-20",
+     "quote": "first six Search the Dive Sites treasures",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "78502ed13fbb2cb8"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#6"
+  },
+  {
+   "fact": "eGamers: six wrecks at Key Lento",
+   "axis": "exists",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-scuba-diving-where-and-what-you-find/",
+     "publisher": "eGamers",
+     "origin": "eGamers (no outlet cited)",
+     "published": "2026-11-28",
+     "quote": "Six wrecks, Key Lento.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5e73a211bde8bba5"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b05#6"
+  },
+  {
+   "fact": "The totals differ between sources",
+   "axis": "exists",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b05#6"
   }
  ],
  "conflicts": [

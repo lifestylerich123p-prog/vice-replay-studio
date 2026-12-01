@@ -34,7 +34,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dbc3f2cc96555432"
-     }
+     },
+     "support": "explicit",
+     "support_why": "lowriders, Vice-Dale County stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638824",
@@ -45,7 +48,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "partial",
+     "support_why": "'Lowallers' typo; no county",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
@@ -57,7 +63,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "332e92775f857a1e"
-     }
+     },
+     "support": "partial",
+     "support_why": "lowriders stated; no county",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -74,7 +83,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Balsero near edge of Salton stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -91,7 +103,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dbc3f2cc96555432"
-     }
+     },
+     "support": "partial",
+     "support_why": "upgrades and visual mods; specialization not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638824",
@@ -102,7 +117,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4e07db2b8fde2fca"
-     }
+     },
+     "support": "partial",
+     "support_why": "parts and specialized cosmetics; no performance upgrades",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
@@ -113,7 +131,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ccaf64acb68f6991"
-     }
+     },
+     "support": "partial",
+     "support_why": "shops differ by speciality; no upgrades stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -130,7 +151,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "dbc3f2cc96555432"
-     }
+     },
+     "support": "partial",
+     "support_why": "Rideout is UE; 'only' not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
@@ -142,9 +166,189 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "6fd5d5bf4e2dcb70"
-     }
+     },
+     "support": "partial",
+     "support_why": "two UE-only shops; exclusivity of others inferred",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Lowballers Customs specializes in lowriders",
+   "axis": "category",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County ... #6 – Lowballers Customs (Lowriders) Offers custom rims and interiors, focusing on classic and antique sedans",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://egamers.io/gta-6-car-customisation-guide-where-to-find-all-14-mod-shops-19-pay-n-sprays-and-6-car-washes/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-23",
+     "quote": "Lowballers Customs (lowriders)",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "332e92775f857a1e"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#2"
+  },
+  {
+   "fact": "Each Mod Shop offers custom parts",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#2"
+  },
+  {
+   "fact": "Each Mod Shop offers specialized vehicular cosmetics",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "origin": "Game8 (own list)",
+     "published": "2026-11-20",
+     "quote": "Each Mod Shop offers custom parts and specialized vehicular cosmetics",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4e07db2b8fde2fca"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#2"
+  },
+  {
+   "fact": "Different mod shops offer different options depending on speciality",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "publisher": "GamesRadar",
+     "origin": "GamesRadar (own testing guide)",
+     "published": "2026-11-19",
+     "quote": "different mod shops offering different options depending on its speciality",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ccaf64acb68f6991"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#2"
+  },
+  {
+   "fact": "Mod shops sell performance upgrades",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a13#2"
+  },
+  {
+   "fact": "Rideout Customs is Ultimate Edition exclusive",
+   "axis": "unlock",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own list)",
+     "published": "2026-11-18",
+     "quote": "Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dbc3f2cc96555432"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#3"
+  },
+  {
+   "fact": "One-Eyed Willie's Auto Shop is Ultimate Edition only",
+   "axis": "unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-mod-shops-car-customization/",
+     "publisher": "eGamers",
+     "origin": "eGamers",
+     "published": "2026-11-28",
+     "quote": "Rideout Customs and One-Eyed Willie’s Auto Shop are Ultimate Edition only",
+     "relays": "single unnamed guide dated 18 Nov 2026 (eGamers says all its numbers come from one guide; matches PowerPyx date) - not independent",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "6fd5d5bf4e2dcb70"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a13#3"
+  },
+  {
+   "fact": "Lowballers Customs is not edition-locked",
+   "axis": "unlock",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a13#3"
   }
  ],
  "conflicts": [

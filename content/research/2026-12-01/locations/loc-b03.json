@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "c5d56a47778d5cdd"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Legendary Deer, Ambrosia pin",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -48,7 +51,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "245245971faf8861"
-     }
+     },
+     "support": "partial",
+     "support_why": "Legendary tier stated; unnamed not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.dexerto.com/gta/gta-6-will-feature-over-170-different-animals-including-legendary-ones-3413584/",
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "245245971faf8861"
-     }
+     },
+     "support": "partial",
+     "support_why": "creatures kept under wraps; tier not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://kotaku.com/grand-theft-auto-6-will-include-over-170-species-of-animals-as-well-as-hurricanes-wind-will-blow-ripples-over-the-water-surface-2000738371",
@@ -70,7 +79,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "ec2c61eebbe6b44f"
-     }
+     },
+     "support": "partial",
+     "support_why": "animals unknown; tier not named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
@@ -81,7 +93,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "4787204e0e29c121"
-     }
+     },
+     "support": "context",
+     "support_why": "Rockstar wants discoveries; no tier or names",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -98,9 +113,106 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "8d547ee76c732253"
-     }
+     },
+     "support": "context",
+     "support_why": "tiers stated; no Legendary Deer named",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Some animals fall into Rare, Discoverable and Legendary categories",
+   "axis": "category",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-will-feature-over-170-different-animals-including-legendary-ones-3413584/",
+     "publisher": "Dexerto",
+     "origin": "Game Informer preview of Rockstar's statements",
+     "published": "2026-09-29",
+     "quote": "some animals fall into special Rare, Discoverable, and Legendary categories",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "245245971faf8861"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    },
+    {
+     "url": "https://egamers.io/gta-6-animals-list-confirmed-species-study-tiers-and-what-you-can-do-with-them/",
+     "publisher": "eGamers",
+     "origin": "eGamers synthesis (cites GTABase and GTA Boss)",
+     "published": "2026-11-23",
+     "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d547ee76c732253"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b03#1"
+  },
+  {
+   "fact": "Rockstar has not named the Legendary animals",
+   "axis": "exists",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b03#1"
+  },
+  {
+   "fact": "GTABase lists a 'Legendary Deer' at Ambrosia",
+   "axis": "name",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=hunting",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Legendary Deer Ambrosia",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "c5d56a47778d5cdd"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b03#2"
+  },
+  {
+   "fact": "Rockstar splits trackable animals into three tiers: Rare, Discoverable, Legendary",
+   "axis": "category",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-animals-list-confirmed-species-study-tiers-and-what-you-can-do-with-them/",
+     "publisher": "eGamers",
+     "origin": "eGamers synthesis (cites GTABase and GTA Boss)",
+     "published": "2026-11-23",
+     "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d547ee76c732253"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-b03#2"
+  },
+  {
+   "fact": "Legendary Deer is an officially named animal",
+   "axis": "name",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-b03#2"
   }
  ],
  "conflicts": [],

@@ -80,8 +80,9 @@ def priority_of(text):
 def axis_of(fact):
     """exists / location / mechanic / unlock / price / count for a research fact (an explicit "axis" wins).
     Only exists + location decide the location status; count facts ("there are 19") never do."""
-    if fact.get("axis"):
-        return fact["axis"]
+    if fact.get("axis"):  # owner's phase-2 axes map onto the registry's
+        return {"area": "location", "name": "exists", "category": "exists", "functionality": "mechanic",
+                "coordinates": "coordinates"}.get(fact["axis"], fact["axis"])
     t = re.sub(r"pay ?'?n'? ?spray", "paynspray", (fact.get("fact") or "").lower().replace("’", "'"))
     if re.search(r"\bthere (are|is) \d+|\b\d+ (locations|shops|stores|branches|garages|parlou?rs|salons|spots)\b|"
                  r"\btotal\b|\bcount\b", t):
@@ -160,19 +161,27 @@ def verify(paths, apply=False):
 def judge_fact(f, text_cache, pairs):
     from . import sources
     good = [e for e in f.get("evidence") or [] if not e.get("relays") and quote_ok(e, text_cache)]
-    official = any(sources.OFFICIAL_HOSTS.search(sources.host(e["url"])) for e in good)
-    ind = sources.independent(good, pairs)
-    if f.get("verdict") == "conflicting":
+    # owner Dec 1 (phase 2): "Do not treat quotation matching as proof of semantic accuracy": only evidence whose quote
+    # EXPLICITLY states the claim counts toward "verified" (support labels from the helper or the semantic audit);
+    # unrated or partial support caps the fact at "partial".
+    explicit = [e for e in good if e.get("support") == "explicit"]
+    official = any(sources.OFFICIAL_HOSTS.search(sources.host(e["url"])) for e in explicit)
+    ind = sources.independent(explicit, pairs)
+    loose = sources.independent([e for e in good if e.get("support") in (None, "explicit", "partial")], pairs)
+    if f.get("verdict") == "conflicting" or any(e.get("support") == "contradicts" for e in good):
         v = "conflicting"
     elif official or len(ind) >= 2:
         v = "verified"
-    elif ind:
+    elif len(loose) >= 2:
+        v = "partial"
+    elif ind or loose:
         v = "single-source"
     else:
         v = "not-found"
     return {"fact": f.get("fact"), "axis": axis_of(f), "verdict": v, "claimed": f.get("verdict"), "official": official,
             "independent": sorted({sources.origin_host(e["url"], pairs) for e in ind}),
             "quotes_found": len(good), "quotes_recorded": len(f.get("evidence") or []),
+            "explicit": len(explicit), "support": sorted({e.get("support") or "unrated" for e in good}),
             "urls": [e.get("url") for e in f.get("evidence") or []]}
 
 
@@ -192,7 +201,7 @@ def status_from(facts, precision, first_hand=False, outdated=False):
             return "INDEPENDENTLY_CORROBORATED" if fine else "APPROXIMATE"
         if any(x["verdict"] == "verified" for x in exists):
             return "APPROXIMATE"  # it exists; where exactly isn't proven
-        if any(x["verdict"] == "single-source" for x in list(fs) + list(exists)):
+        if any(x["verdict"] in ("single-source", "partial") for x in list(fs) + list(exists)):
             return "COMMUNITY_REPORTED"
         return "UNVERIFIED"
     loc = [x for x in facts if x["axis"] == "location"]

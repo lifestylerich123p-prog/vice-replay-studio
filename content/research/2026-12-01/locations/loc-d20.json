@@ -1,0 +1,121 @@
+{
+ "id": "loc-d20",
+ "kind": "candidate",
+ "category": "hair salon / barber (Unisex)",
+ "priority": "A",
+ "name_en": "Pearl House Hair Salon",
+ "name_es": "Pearl House Hair Salon",
+ "district": "Port Gellhorn (GTABase only)",
+ "region": "Kelly County (PowerPyx)",
+ "location_status": "APPROXIMATE",
+ "coordinate_precision": "district",
+ "mechanic_status": "UNVERIFIED",
+ "mechanic": "Change hairstyle; in beauty salons Lucia can also change nail colour and makeup (PowerPyx general rule). Standard hairstyles are at all salons; only signature styles differ.",
+ "facts": [
+  {
+   "fact": "A hair/beauty salon 'Pearl House Hair Salon' (Unisex) exists in GTA 6.",
+   "axis": "exists",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County #17 – Pearl House Hair Salon (Unisex)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#18 Pearl House Friseursalon Port Gellhorn Das Beste, was Port Gellhorn zu bieten hat: ein Salon für unkomplizierte, fransige Haarschnitte. Stil: Unisex",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "German-language page",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Area: Port Gellhorn per GTABase; county Kelly County per PowerPyx. Single source for the district.",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "#18 Pearl House Friseursalon Port Gellhorn Das Beste, was Port Gellhorn zu bieten hat: ein Salon für unkomplizierte, fransige Haarschnitte. Stil: Unisex",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371146",
+     "publisher": "PowerPyx",
+     "origin": "PowerPyx (own in-game map filter list)",
+     "published": "2026-11-18",
+     "quote": "Kelly County #17 – Pearl House Hair Salon (Unisex)",
+     "support": "explicit",
+     "quality": "guide-text",
+     "note": "county level only (Kelly County); not a district",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
+    }
+   ]
+  },
+  {
+   "fact": "Exact position (street/landmark/map screenshot) of this shop: no readable source gives one; the lists only name an area.",
+   "axis": "coordinates",
+   "verdict": "not-found",
+   "evidence": []
+  },
+  {
+   "fact": "What it offers: a salon for simple, choppy haircuts, billed as the best Port Gellhorn has to offer (GTABase, German text).",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data; German-language page, English page has no list)",
+     "published": "2026-11-29 (page: last updated)",
+     "quote": "Pearl House Friseursalon Port Gellhorn Das Beste, was Port Gellhorn zu bieten hat: ein Salon für unkomplizierte, fransige Haarschnitte",
+     "support": "explicit",
+     "quality": "guide-text",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5ba74e1390a9e708"
+     }
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "left_out": [
+  "No coordinates/street inferred from area labels.",
+  "GTABase English haircut page has no list text; its German page (updated Nov 29) was used. Dexerto's barber/salon page shows only 5 of 18 entries (rest behind 'Load More')."
+ ],
+ "spoiler_risk": "none",
+ "unlock": "none stated",
+ "time_dependent": false,
+ "content_potential": "Part of a 'where to change your hairstyle' map series; area-only until a map screenshot/street is found.",
+ "gameplay_test": "Open Map > Style > Hair & Beauty, read the pin for this salon and screenshot it.",
+ "checked": "2026-12-01"
+}

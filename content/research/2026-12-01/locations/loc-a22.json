@@ -31,7 +31,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2b058f5730bfd9b9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "Hamlet Pawn in Hamlet",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
@@ -42,7 +45,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "eac64735eaa94cff"
-     }
+     },
+     "support": "partial",
+     "support_why": "Hamlet Pawn named; Hamlet location only by name",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -59,7 +65,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2e88e95b34dc6896"
-     }
+     },
+     "support": "partial",
+     "support_why": "closest in Hamlet; 'to the start' not in quote",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -76,7 +85,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2b058f5730bfd9b9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "pawn shops buy duplicate cards",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
@@ -87,7 +99,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2b058f5730bfd9b9"
-     }
+     },
+     "support": "explicit",
+     "support_why": "selling card keeps collection",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638746",
@@ -98,7 +113,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2e88e95b34dc6896"
-     }
+     },
+     "support": "partial",
+     "support_why": "sell cards at pawnshops; duplicates not stated",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638746",
@@ -109,7 +127,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2e88e95b34dc6896"
-     }
+     },
+     "support": "explicit",
+     "support_why": "progress does not reset after selling",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
   },
@@ -126,7 +147,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "eac64735eaa94cff"
-     }
+     },
+     "support": "partial",
+     "support_why": "drop-offs buy stolen loot; pawn shops not addressed",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
@@ -137,7 +161,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "eac64735eaa94cff"
-     }
+     },
+     "support": "partial",
+     "support_why": "legitimate pawn shop for collectibles; inferential",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
@@ -148,7 +175,10 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2b058f5730bfd9b9"
-     }
+     },
+     "support": "partial",
+     "support_why": "fences buy stolen goods; pawn shops not addressed",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
@@ -159,9 +189,136 @@
      "quote_verified": {
       "at": "2026-12-01",
       "sha": "2b058f5730bfd9b9"
-     }
+     },
+     "support": "partial",
+     "support_why": "fence for jewelry/bills; pawn shops not addressed",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
     }
    ]
+  },
+  {
+   "fact": "Drop-offs only buy stolen robbery loot",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "Drop-Offs only buy stolen robbery loot",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a22#3"
+  },
+  {
+   "fact": "Fences are black-market contacts who turn stolen goods into cash",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Fences are black-market contacts who turn stolen goods into cash.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a22#3"
+  },
+  {
+   "fact": "Yasmani (Little Cuba) is a contact for jewelry and marked bills",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a22#3"
+  },
+  {
+   "fact": "A legitimate pawn shop such as Hamlet Pawn is where to go instead of a drop-off",
+   "axis": "functionality",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "publisher": "Game8",
+     "origin": "Game8 (own guide)",
+     "published": "2026-11-23",
+     "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a22#3"
+  },
+  {
+   "fact": "Pawn shops do not buy stolen loot",
+   "axis": "functionality",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a22#3"
+  },
+  {
+   "fact": "Hamlet Pawn is a pawn shop in Hamlet",
+   "axis": "area",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=fence",
+     "publisher": "GTABase",
+     "origin": "GTABase (own map/guide data)",
+     "published": "2026-10-06",
+     "quote": "Hamlet Pawn Hamlet A pawn shop in Hamlet.",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2b058f5730bfd9b9"
+     },
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+    }
+   ],
+   "derived_from": "loc-a22#1"
+  },
+  {
+   "fact": "The closest pawn shop to the start is in Hamlet",
+   "axis": "area",
+   "verdict": "not-found",
+   "evidence": [],
+   "derived_from": "loc-a22#1"
   }
  ],
  "conflicts": [
