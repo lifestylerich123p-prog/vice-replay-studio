@@ -593,6 +593,10 @@ ES_GEAR = [  # Nov 24 review: Spanish pages showed the English affiliate box, di
     ("GTA 6 for Xbox Series X|S", "GTA 6 para Xbox Series X|S"), ("GTA 6 for PS5", "GTA 6 para PS5"),
     ("PS5 storage upgrade (2TB NVMe SSD with heatsink)", "Más espacio para PS5 (SSD NVMe de 2 TB con disipador)"),
     ("Xbox Series X|S storage expansion card", "Tarjeta de expansión de almacenamiento para Xbox Series X|S"),
+    # Nov 30: the STORAGE labels changed to exact listings, so Spanish gearboxes showed them in English
+    ("PS5 SSD with heatsink: WD_BLACK SN850P 2 TB (licensed for PS5)", "SSD para PS5 con disipador: WD_BLACK SN850P de 2 TB (licenciado para PS5)"),
+    ("Xbox Series X|S expansion card: SanDisk Optimus GX C50 2 TB (officially licensed)",
+     "Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)"),
     ("PS5 DualSense controller", "Mando DualSense de PS5"), ("Gaming headset (PS5 / Xbox)", "Auriculares gaming (PS5 / Xbox)"),
     ("Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these "
      "products; check reviews and compatibility before you buy.", "Enlaces de afiliado: como afiliado de Amazon, gano una comisión por "
@@ -835,7 +839,8 @@ FAQS = {
                   ("Do GTA 6 cheats disable trophies?", "Yes. While a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back."),
                   ("Is there a GTA 6 money cheat?", "Yes: up, right, down, left, up, left, down, right gives $250,000 once you finish the story, according to GameSpot, PC Gamer and GamesRadar. Cheats block saving, so the cash doesn't stay in your save. 'Money generator' sites are scams.")],
  "gta-6-storage": [("How much space does GTA 6 need?", "PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size."),
-                   ("Can I play GTA 6 from a USB drive?", "No. On PS5 and Xbox Series X|S, current-gen games have to run from internal storage, a PS5 M.2 SSD or an Xbox storage expansion card. USB drives can only store them.")],
+                   ("Can I play GTA 6 from a USB drive?", "No. On PS5 and Xbox Series X|S, current-gen games have to run from internal storage, a PS5 M.2 SSD or an Xbox storage expansion card. USB drives can only store them."),
+                   ("Can I play PS4 games from a USB drive on PS5?", "Yes. Sony says PS4 games can be played directly from USB extended storage; PS5 games have to be copied back to the console storage or an M.2 SSD first.")],
  "gta-6-unlock-time": [("What time does GTA 6 unlock?", "At midnight local time on November 19, 2026, region by region. New Zealand is first, around 6 AM Eastern on November 18, according to PlayStation Store listings."),
                        ("When does GTA 6 start on Xbox Cloud Gaming?", "At 1 AM Eastern on November 19, according to Forbes.")],
  "gta-6-pc-release-date": [("Is GTA 6 on PC?", "Not at launch. GTA 6 launches November 19, 2026 on PS5 and Xbox Series X|S only."),
@@ -916,7 +921,7 @@ guide("gta-6-launch-checklist", "GTA 6 Launch Checklist: Download Size, Price an
 guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS5 and Xbox",
  "PlayStation says to clear at least 212 GB for GTA 6 on PS5. Free ways to clear space on PS5 and Xbox Series X|S first, then what to look for if you need a storage upgrade.",
  "2026-11-18", f"""<h1>GTA 6 storage full? <span>Free fixes first</span></h1>
-<p class="meta">Updated November 18, 2026 · Vice Replay</p>
+<p class="meta">Updated November 30, 2026 · Vice Replay</p>
 <p class="lede">PlayStation says to clear <b>at least 212 GB</b> on a PS5 for GTA 6 (Xbox: about 210 GB, per the Xbox Store's listing data). On a base console that's a big part of the drive. Try the free fixes first; buy storage only if you still need it.</p>
 <h2>Free fix 1: check what's using space</h2>
 <p><b>PS5:</b> Settings → Storage → Console Storage → Games and Apps, sorted by size. <b>Xbox:</b> My games &amp; apps → Manage → Storage. Big games you finished are the first to go.</p>
@@ -925,13 +930,14 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS
 <h2>Free fix 3: clear captures and extras</h2>
 <p>Old video clips and screenshots add up fast. So do language packs and optional modes some games let you uninstall separately.</p>
 <h2>Free fix 4: park games on a USB drive</h2>
-<p>Both consoles can store games on an external USB drive. PS5 and Xbox Series games need to be moved back to fast storage to play, but parking them outside is quicker than downloading again.</p>
+<p>Both consoles can store games on an external USB drive. PS5 and Xbox Series games need to be moved back to fast storage to play, but parking them outside is quicker than downloading again. Older games are the exception: <b>PS4 games play straight from USB on a PS5</b> (Sony), and Xbox One games play from USB on Series X|S, so moving them out frees internal space for GTA 6.</p>
+<p>PS5 USB rules (Sony): SuperSpeed USB 5 Gbps or faster, 250 GB to 8 TB, plugged in directly (no hub). Xbox's spec sheet lists support for USB 3.1 external drives.</p>
 <h2>If you still need space: the upgrade</h2>
-<p><b>PS5:</b> the console has an expansion slot for an M.2 NVMe SSD (PCIe Gen4). Sony recommends a drive with a heatsink. A 2 TB drive gives you room for GTA 6 and a lot more.</p>
-<p><b>Xbox Series X|S:</b> current-gen games have to run from internal storage or an official storage expansion card, which plugs into the back. A regular USB drive can store them, but can't play them.</p>
-{gearbox(STORAGE + [("External USB drive (to park games)", "external hard drive for PS5 Xbox 2TB")], "These searches show current options and prices. Check compatibility with your exact console before you buy:")}
+<p><b>PS5:</b> the console has an expansion slot for an M.2 NVMe SSD (PCIe Gen4, 250 GB to 8 TB), and Sony says it needs a heatsink or heat transfer sheet. Sony's guide covers the original PS5, the PS5 Slim and the PS5 Pro. A 2 TB drive gives you room for GTA 6 and a lot more; <a href="/guides/gta-6-best-ssd/">our PS5 SSD guide</a> has the size limits and 1 TB vs 2 TB picks.</p>
+<p><b>Xbox Series X|S:</b> current-gen games have to run from internal storage or an official storage expansion card, which plugs into the back. A regular USB drive can store them, but can't play them. Look for "officially licensed" or the Designed for Xbox badge; <a href="/guides/gta-6-xbox-storage-size/">GTA 6 on Xbox</a> has the Series S math.</p>
+{gearbox(STORAGE, "Links go to the exact listings we checked on Nov 30. Check compatibility with your exact console before you buy:")}
 <div class="note">More GTA 6 prep: <a href="/guides/gta-6-launch-checklist/">launch checklist</a> · <a href="/guides/gta-6-unlock-time/">unlock times</a></div>
-{sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: how to add M.2 SSD storage to PS5","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""")
+{sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5) (official, read Nov 30)","https://www.playstation.com/en-us/games/grand-theft-auto-vi/"),("PlayStation: how to add M.2 SSD storage to PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("PlayStation: USB extended storage on PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"),("Xbox: Xbox Series X specs (Storage Expansion Cards, USB 3.1) (official, read Nov 30)","https://www.xbox.com/en-US/consoles/xbox-series-x"),("Xbox Wire: Xbox Series X and Series S storage primer (Xbox One games play from USB)","https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""", modified="2026-11-30")
 
 # 6. Cheats tracker
 guide("gta-6-cheats", "GTA 6 Cheats: What's Confirmed and What We're Re-Checking",
@@ -1052,7 +1058,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
  "PlayStation pide liberar al menos 212 GB para GTA 6 en PS5. Primero las soluciones gratis para liberar espacio en PS5 y Xbox Series X|S, y luego qué buscar si necesitas más almacenamiento.",
  "2026-11-18", f"""<h1>¿Sin espacio? <span>Primero lo gratis</span></h1>
-<p class="meta">Actualizado el 18 de noviembre de 2026 · Vice Replay</p>
+<p class="meta">Actualizado el 30 de noviembre de 2026 · Vice Replay</p>
 <p class="lede">PlayStation pide liberar <b>al menos 212 GB</b> en PS5 para GTA 6 (en Xbox, unos 210 GB según los datos de la tienda de Xbox). Prueba primero lo gratis.</p>
 <h2>1. Mira qué ocupa espacio</h2>
 <p><b>PS5:</b> Ajustes → Almacenamiento → Almacenamiento de la consola → Juegos y aplicaciones. <b>Xbox:</b> Mis juegos y aplicaciones → Administrar → Almacenamiento.</p>
@@ -1061,12 +1067,15 @@ guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
 <h2>3. Borra clips y capturas viejas</h2>
 <p>Los videos y capturas antiguas ocupan mucho más de lo que parece.</p>
 <h2>4. Guarda juegos en un disco USB</h2>
-<p>Ambas consolas pueden guardar juegos en un disco USB externo. Los juegos de PS5 y Xbox Series hay que pasarlos de vuelta para jugarlos, pero es más rápido que descargarlos otra vez.</p>
+<p>Ambas consolas pueden guardar juegos en un disco USB externo. Los juegos de PS5 y Xbox Series hay que pasarlos de vuelta para jugarlos, pero es más rápido que descargarlos otra vez. Los juegos anteriores son la excepción: <b>los de PS4 se juegan directo desde el USB en una PS5</b> (Sony) y los de Xbox One se juegan desde el USB en Series X|S, así que sacarlos libera espacio interno para GTA 6.</p>
+<p>Reglas de Sony para el USB en PS5: SuperSpeed USB de 5 Gbps o más, de 250 GB a 8 TB, conectado directo (sin hub). Las especificaciones de Xbox indican compatibilidad con discos externos USB 3.1.</p>
 <h2>Si aún necesitas espacio</h2>
-<p><b>PS5:</b> tiene una ranura para un SSD M.2 NVMe (PCIe Gen4); Sony recomienda uno con disipador. <b>Xbox Series X|S:</b> los juegos actuales solo funcionan desde el almacenamiento interno o una tarjeta de expansión oficial.</p>
-{gearbox(STORAGE, "Opciones y precios actuales (Amazon EE. UU.). Revisa la compatibilidad con tu consola antes de comprar:")}
-{sources([("PlayStation: SSD M.2 en PS5","https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"),("Xbox: almacenamiento Series X|S","https://support.xbox.com/es-MX/help/hardware-network/console/xbox-series-x-s-storage-options")])}""",
- faq=[("¿Cuánto pesa GTA 6?", "PlayStation pide liberar al menos 212 GB en PS5; en Xbox, unos 210 GB según los datos de la tienda de Xbox. Rockstar no ha publicado un tamaño.")], lang="es")
+<p><b>PS5:</b> tiene una ranura para un SSD M.2 NVMe (PCIe Gen4, de 250 GB a 8 TB) y Sony pide que tenga disipador o lámina térmica. La guía de Sony incluye la PS5 original, la Slim y la PS5 Pro. <a href="/es/guias/mejor-ssd-gta-6/">Nuestra guía de SSD para PS5</a> tiene las medidas máximas y opciones de 1 TB y 2 TB. <b>Xbox Series X|S:</b> los juegos actuales solo funcionan desde el almacenamiento interno o una tarjeta de expansión oficial; busca "licencia oficial" o el sello Designed for Xbox (<a href="/es/guias/gta-6-xbox-almacenamiento/">GTA 6 en Xbox: cuánto espacio ocupa</a>).</p>
+{gearbox(STORAGE, "Enlaces a los productos exactos que revisamos el 30 de noviembre (Amazon EE. UU.). Revisa la compatibilidad con tu consola antes de comprar:")}
+{sources([("PlayStation: SSD M.2 en PS5","https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"),("PlayStation: Grand Theft Auto VI (al menos 212 GB en PS5) (oficial, revisada el 30 de nov.)","https://www.playstation.com/en-us/games/grand-theft-auto-vi/"),("PlayStation: almacenamiento USB extendido en PS5 (oficial, en inglés, revisada el 30 de nov.)","https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"),("Xbox: especificaciones de Xbox Series X (tarjetas de expansión, USB 3.1) (oficial, revisada el 30 de nov.)","https://www.xbox.com/en-US/consoles/xbox-series-x"),("Xbox Wire: guía de almacenamiento de Xbox Series X y Series S (los juegos de Xbox One se juegan desde USB)","https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"),("Xbox: almacenamiento Series X|S","https://support.xbox.com/es-MX/help/hardware-network/console/xbox-series-x-s-storage-options")])}""",
+ faq=[("¿Cuánto pesa GTA 6?", "PlayStation pide liberar al menos 212 GB en PS5; en Xbox, unos 210 GB según los datos de la tienda de Xbox. Rockstar no ha publicado un tamaño."),
+      ("¿Puedo jugar juegos de PS4 desde un USB en la PS5?", "Sí. Sony dice que los juegos de PS4 se juegan directo desde el almacenamiento USB extendido; los de PS5 hay que copiarlos de vuelta al almacenamiento de la consola o a un SSD M.2 para jugarlos.")],
+ lang="es", modified="2026-11-30")
 
 guide("hora-de-lanzamiento-gta-6", "GTA 6: a qué hora se desbloquea en cada país",
  "GTA 6 se desbloquea a la medianoche hora local el 19 de noviembre de 2026. Quién juega primero, la duda de EE. UU., Xbox Cloud Gaming y el truco de Nueva Zelanda.",
@@ -1405,7 +1414,9 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 ALT.update({"es/equipo/": "gear/"})
 ES_GEAR = [("Más espacio para PS5: SSD WD_BLACK SN850P de 2 TB con disipador (licenciado para PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
            ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
+           ("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
            ("Control DualSense de PS5", "PS5 DualSense controller"),
+           ("Control inalámbrico de Xbox", "Xbox Wireless Controller"),
            ("Audífonos para PS5: PlayStation PULSE inalámbricos", "https://www.amazon.com/dp/B0HNMCHPBB"),
            ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
@@ -1775,7 +1786,7 @@ def progress_page(lang="en"):
 progress_page("en")
 progress_page("es")
 
-urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-22"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-30"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;

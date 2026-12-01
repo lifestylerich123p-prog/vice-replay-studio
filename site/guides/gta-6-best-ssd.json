@@ -3,7 +3,7 @@
  "lang": "en",
  "title": "Best SSD for GTA 6 on PS5 (212 GB): What to Buy and What to Skip",
  "h1": "Best SSD for GTA 6: <span>the PS5 upgrade that fits</span>",
- "desc": "GTA 6 reportedly needs about 210 GB (PlayStation says to clear at least 212 GB on a PS5; Rockstar hasn't published an official size). Which PS5 SSD works (Gen4 NVMe, heatsink, 5,500 MB/s), what size to get, the Xbox option, and how to install it. Black Friday 2026 tips.",
+ "desc": "PlayStation says to clear at least 212 GB for GTA 6 on PS5. The SSD that works (Sony's rules), 1 TB vs 2 TB picks, the USB stopgap and the Xbox option.",
  "date": "2026-11-19",
  "video": null,
  "card": [
@@ -11,37 +11,37 @@
   "THE PS5 UPGRADE",
   "car-vapid-stanier-01.jpg"
  ],
- "lede": "GTA 6 is reportedly about 210 GB, so a lot of PS5 owners are seeing \"not enough space\" this week. Try the <a href=\"/guides/gta-6-storage/\">free fixes</a> first. If you still need room, this is the upgrade that actually works, straight from Sony's requirements.",
+ "lede": "PlayStation says to clear <b>at least 212 GB</b> on a PS5 for GTA 6, so a lot of players see \"not enough space\". Try the <a href=\"/guides/gta-6-storage/\">free fixes</a> first. If you still need room, this is the upgrade that actually works, straight from Sony's requirements.",
  "sections": [
   [
    "What your PS5 needs (Sony's requirements)",
-   "<ul class=\"list\"><li><b>Type:</b> M.2 NVMe SSD, PCIe Gen4 x4.</li><li><b>Speed:</b> 5,500 MB/s sequential read or faster is recommended.</li><li><b>Cooling:</b> a heatsink (or heat-dissipating cover) is required.</li><li><b>Size:</b> 250 GB up to 8 TB; lengths from 2230 to 22110 fit.</li></ul><p>Works in the original PS5, PS5 Slim and PS5 Pro (all have the M.2 expansion slot).</p>"
+   "<ul class=\"list\"><li><b>Type:</b> M.2 NVMe SSD, PCIe Gen4 x4 (Socket 3, Key M). M.2 SATA drives aren't supported.</li><li><b>Speed:</b> 5,500 MB/s sequential read or faster is recommended.</li><li><b>Cooling:</b> a heatsink or heat transfer sheet is required. If the drive has one built in, Sony recommends against adding a second one.</li><li><b>Capacity:</b> 250 GB to 8 TB.</li><li><b>Size with the heatsink:</b> lengths 2230 to 22110, up to 25 mm wide and up to 11.25 mm thick (8.0 mm above the board, 2.45 mm below).</li><li><b>One more catch:</b> the PS5 doesn't support Host Memory Buffer, so drives that rely on it may run slower than expected.</li></ul><p>Sony's guide covers the original PS5 (CFI-1000), the PS5 Slim (CFI-2000) and the PS5 Pro (CFI-7000): all have the M.2 expansion slot. Sony also says it can't guarantee every drive that meets the specs will work, so a drive licensed or listed as PS5 compatible by its maker is the safer pick.</p>"
   ],
   [
    "What size to get",
-   "<ul class=\"list\"><li><b>1 TB:</b> GTA 6 plus a few big games.</li><li><b>2 TB:</b> the sweet spot for most people, GTA 6 and a full library.</li><li><b>4 TB:</b> if you never want to delete anything again.</li></ul>"
+   "<ul class=\"list\"><li><b>1 TB:</b> GTA 6 plus a few big games. Example that meets Sony's rules: the <a href=\"https://www.amazon.com/dp/B0BHJGV9WR\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Samsung 990 PRO with Heatsink 1 TB, listed by Samsung as PS5 compatible (affiliate)</a>.</li><li><b>2 TB:</b> the sweet spot for most people, GTA 6 and a full library. Example: the <a href=\"https://www.amazon.com/dp/B0C47ZX1WB\" target=\"_blank\" rel=\"sponsored nofollow noopener\">WD_BLACK SN850P 2 TB, officially licensed for PS5, heatsink fitted (affiliate)</a>.</li><li><b>4 TB:</b> if you never want to delete anything again.</li></ul><p class=\"sources\">Exact model, compatibility and availability checked on Amazon on Nov 30, 2026. We haven't tested these drives and don't quote prices: Amazon shows the current price and seller.</p>"
   ],
   [
    "What to look for in the listing",
-   "<p>The listing should say <b>PCIe Gen4</b>, <b>NVMe</b>, <b>heatsink</b> and <b>PS5 compatible</b>. Skip Gen3 drives, SATA M.2 drives and drives without a heatsink. <a href=\"https://www.amazon.com/dp/B0C47ZX1WB&tag=vicereplay-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See the WD_BLACK SN850P 2 TB, licensed for PS5, with a heatsink (affiliate)</a>.</p>"
+   "<p>The listing should say <b>PCIe Gen4</b>, <b>NVMe</b>, <b>heatsink</b> and <b>PS5 compatible</b> (or officially licensed for PS5). Skip Gen3 drives, SATA M.2 drives and drives without a heatsink, and don't buy a separate heatsink for a drive that already has one.</p>"
+  ],
+  [
+   "Stopgap without tools: a USB drive (stores, doesn't play)",
+   "<p>If you only need room for a while, Sony's USB extended storage needs no screwdriver, with one big limit: <b>PS5 games can't be played from USB</b>; they have to be copied back first. What it's good for:</p><ul class=\"list\"><li><b>Parking PS5 games</b> you've finished, instead of deleting and re-downloading them.</li><li><b>Playing PS4 games</b>, which do run straight from USB, so they stop taking internal space GTA 6 needs.</li></ul><p>Sony's USB rules: SuperSpeed USB 5 Gbps or faster, 250 GB to 8 TB, plugged in directly (no hub), and one USB storage drive in use at a time.</p>"
   ],
   [
    "On Xbox Series X|S",
-   "<p>Current-gen games have to run from internal storage or an <b>official Storage Expansion Card</b> that plugs into the back. A regular USB drive can store games but can't play them. <a href=\"https://www.amazon.com/dp/B0H8YDQQKW&tag=vicereplay-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See the SanDisk Optimus GX C50 2 TB, an officially licensed Xbox expansion card (affiliate)</a>. Full Xbox breakdown (Series S vs X, what to move first): <a href=\"/guides/gta-6-xbox-storage-size/\">GTA 6 Xbox storage size</a>.</p>"
+   "<p>Current-gen games have to run from internal storage or an <b>official Storage Expansion Card</b> that plugs into the back. A regular USB drive can store games but can't play them. Xbox says products with the <b>Designed for Xbox</b> badge are supported, so look for that or \"officially licensed\". <a href=\"https://www.amazon.com/dp/B0H8YDQQKW\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See the SanDisk Optimus GX C50 2 TB, an officially licensed Xbox expansion card (affiliate)</a>. Full Xbox breakdown (Series S vs X, what to move first): <a href=\"/guides/gta-6-xbox-storage-size/\">GTA 6 Xbox storage size</a>.</p>"
   ],
   [
    "Installing it (about 10 minutes)",
    "<p>Turn the PS5 fully off and unplug it, remove the cover, open the M.2 slot, insert the SSD and screw it in, then format it when the console asks. Follow <a href=\"https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/\" target=\"_blank\" rel=\"noopener\">Sony's step-by-step guide</a>.</p>"
-  ],
-  [
-   "Black Friday tip",
-   "<p>Storage is one of the most discounted things on Black Friday (November 27, 2026). If you can wait a week, compare prices then. <a href=\"/guides/gta-6-black-friday/\">Our Black Friday page</a> is updated as deals go live.</p>"
   ]
  ],
  "faq": [
   [
    "What SSD do I need for GTA 6 on PS5?",
-   "An M.2 NVMe PCIe Gen4 SSD with a heatsink; Sony recommends 5,500 MB/s read speed or faster. GTA 6 reportedly needs about 210 GB (PlayStation says to clear at least 212 GB on a PS5; Rockstar hasn't published an official size)."
+   "An M.2 NVMe PCIe Gen4 SSD with a heatsink, 250 GB to 8 TB; Sony recommends 5,500 MB/s read speed or faster. PlayStation says to clear at least 212 GB for GTA 6 on a PS5."
   ],
   [
    "Can I play GTA 6 from a USB drive?",
@@ -49,7 +49,15 @@
   ],
   [
    "Does the PS5 Pro have an SSD slot?",
-   "Yes. The PS5, PS5 Slim and PS5 Pro all have the M.2 expansion slot."
+   "Yes. Sony's M.2 guide covers the original PS5, the PS5 Slim and the PS5 Pro (CFI-7000 model group)."
+  ],
+  [
+   "Do I need a heatsink on a PS5 SSD?",
+   "Yes. Sony says not to use an M.2 SSD without a heat-dissipation mechanism, such as a heatsink or heat transfer sheet. If the drive already has a built-in heatsink, Sony recommends against adding another."
+  ],
+  [
+   "Is a 1 TB SSD enough for GTA 6?",
+   "As extra space, yes for GTA 6 plus a few big games: PlayStation says GTA 6 needs at least 212 GB free. A 2 TB drive leaves room for a full library."
   ]
  ],
  "gear": [
@@ -57,20 +65,24 @@
  ],
  "sources": [
   [
-   "PlayStation: how to add M.2 SSD storage to PS5",
+   "PlayStation: how to add M.2 SSD storage to PS5 (official, read Nov 30)",
    "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
   ],
   [
-   "Forbes: GTA 6 download size",
-   "https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"
+   "PlayStation: USB extended storage on PS5 (official, read Nov 30)",
+   "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
   ],
   [
-   "GTABoom: GTA 6 reportedly a 210 GB download on PS5",
-   "https://www.gtaboom.com/gta-6-is-reportedly-a-210-gb-download-on-ps5-4269"
+   "PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5) (official, read Nov 30)",
+   "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
   ],
   [
-   "Tom's Hardware: PS5 update adds 8 TB SSD support",
-   "https://www.tomshardware.com/news/playstation-5-update-adds-support-for-8tb-ssds"
+   "Xbox: Xbox Series X specs (Storage Expansion Cards, Designed for Xbox) (official, read Nov 30)",
+   "https://www.xbox.com/en-US/consoles/xbox-series-x"
+  ],
+  [
+   "Samsung: 990 PRO with Heatsink 1 TB (PS5 compatible)",
+   "https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-sku-mz-v9p1t0cw/"
   ]
  ],
  "pair": "mejor-ssd-gta-6",

@@ -20,11 +20,11 @@
   ],
   [
    "Series S vs Series X: the storage math",
-   "<ul class=\"list\"><li><b>Xbox Series S (512 GB):</b> about 364 GB is usable for games and apps (the rest is the system), so GTA 6 alone takes well over half of it.</li><li><b>Xbox Series X (1 TB):</b> about 802 GB is usable, so GTA 6 takes roughly a quarter.</li></ul><p>So on a 512 GB Series S most players have to move or delete other games before the download starts.</p>"
+   "<ul class=\"list\"><li><b>Xbox Series S (512 GB):</b> about 364 GB is usable for games and apps (the rest is the system), so GTA 6 alone takes well over half of it.</li><li><b>Xbox Series X (1 TB):</b> about 802 GB is usable, so GTA 6 takes roughly a quarter.</li></ul><p>So on a 512 GB Series S most players have to move or delete other games before the download starts. Xbox also sells a <b>1 TB Series S</b> and a <b>2 TB Series X</b> (Galaxy Black Special Edition), per its spec pages; on those, GTA 6 takes a smaller share.</p>"
   ],
   [
    "What can run it (and what can't)",
-   "<ul class=\"list\"><li><b>Internal SSD:</b> yes.</li><li><b>Official Storage Expansion Card</b> (plugs into the back): yes, at the same speed as the internal SSD.</li><li><b>USB hard drive or USB SSD:</b> it can <b>store</b> GTA 6, but you have to move it back to the internal SSD or the expansion card to play.</li></ul>"
+   "<ul class=\"list\"><li><b>Internal SSD:</b> yes.</li><li><b>Official Storage Expansion Card</b> (plugs into the back): yes, at the same speed as the internal SSD.</li><li><b>USB hard drive or USB SSD:</b> it can <b>store</b> GTA 6, but you have to move it back to the internal SSD or the expansion card to play.</li></ul><p>Xbox's own spec sheet lists support for \"Storage Expansion Cards for Xbox Series X|S which match internal storage performance\" and for \"USB 3.1 external HDD\" (xbox.com, read Nov 30).</p>"
   ],
   [
    "Free space first (costs nothing)",
@@ -32,7 +32,7 @@
   ],
   [
    "If you still need room: the Storage Expansion Card",
-   "<p>The official Xbox Storage Expansion Card is the only add-on that runs Series X|S games like the internal drive. Check that the listing says <b>Storage Expansion Card for Xbox Series X|S</b> (a regular USB drive or an M.2 SSD is not the same thing).</p><p class=\"sources\">Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these products; check reviews and compatibility before you buy.</p><p><a href=\"https://www.amazon.com/dp/B0H8YDQQKW&tag=vicereplay-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See the SanDisk Optimus GX C50 2 TB, an officially licensed Xbox expansion card (affiliate)</a></p>"
+   "<p>The official Xbox Storage Expansion Card is the only add-on that runs Series X|S games like the internal drive. Xbox says the cards come in various sizes and that products with the <b>Designed for Xbox</b> badge are supported. Check that the listing says <b>Storage Expansion Card for Xbox Series X|S</b> and \"officially licensed\" or shows the badge.</p><p><b>Skip:</b> adapters and enclosures that take a separate M.2 SSD (\"M.2 2230 to CFexpress\" and similar). Shopping results show them next to the real cards, but they aren't the Storage Expansion Card Xbox lists.</p><p class=\"sources\">Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these products; check reviews and compatibility before you buy.</p><p><a href=\"https://www.amazon.com/dp/B0H8YDQQKW\" target=\"_blank\" rel=\"sponsored nofollow noopener\">See the SanDisk Optimus GX C50 2 TB, an officially licensed Xbox expansion card (affiliate)</a></p><p class=\"sources\">Checked on Amazon on Nov 30, 2026: exact model, \"officially licensed for Xbox Series X|S\" on the listing, shipped and sold by Amazon.com. We don't quote prices; Amazon shows the current one.</p>"
   ]
  ],
  "faq": [
@@ -51,6 +51,14 @@
   [
    "What's the fastest free way to make room?",
    "Move your Xbox One and older games to a USB drive (they still play from there), then uninstall games you aren't playing."
+  ],
+  [
+   "Does the boxed GTA 6 work on an all-digital Xbox Series S?",
+   "Yes. The Series S has no disc drive, but the boxed GTA 6 for Xbox Series X|S is a download code with no disc in the box, so you redeem the code and download the game."
+  ],
+  [
+   "Which Xbox expansion card works with GTA 6?",
+   "A Storage Expansion Card for Xbox Series X|S: Xbox says the cards match the internal SSD's performance and come in various sizes. Look for \"officially licensed\" or the Designed for Xbox badge; adapters that hold a separate M.2 SSD aren't the same product."
   ]
  ],
  "gear": [],
@@ -90,6 +98,18 @@
   [
    "PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5)",
    "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+  ],
+  [
+   "Xbox: Xbox Series X specs (1 TB / 2 TB, Storage Expansion Cards, USB 3.1, Designed for Xbox) (official, read Nov 30)",
+   "https://www.xbox.com/en-US/consoles/xbox-series-x"
+  ],
+  [
+   "Xbox: Xbox Series S specs (512 GB / 1 TB, all-digital) (official, read Nov 30)",
+   "https://www.xbox.com/en-US/consoles/xbox-series-s"
+  ],
+  [
+   "Rockstar Games: GTA VI editions (Standard Edition: digital or code in box)",
+   "https://www.rockstargames.com/VI"
   ]
  ],
  "pair": "gta-6-xbox-almacenamiento"
