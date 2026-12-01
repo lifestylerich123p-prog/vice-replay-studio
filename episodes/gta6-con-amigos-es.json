@@ -1,0 +1,287 @@
+{
+ "title": "GTA 6: ¿se puede jugar con amigos?",
+ "slug": "gta6-con-amigos-es",
+ "series": "How To",
+ "format": "tips",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": true,
+ "experiment": [
+  "es-direct-answer-official"
+ ],
+ "experiment_note": "Owner Dec 1 Autonomy 2.0 #7 (independent Spanish research, opportunity ES #9): a direct-answer Short to a recurring Spanish question, built only on an official page read directly. Counts toward the ~10% experimental share (content_mix), not the map share.",
+ "style": "vice (lettering cards on official Vice City / Leonida place photos; no character close-ups)",
+ "short_title": "GTA 6: can you play with friends? #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (opportunity ES #9, Dec 1).",
+ "short_es": {
+  "title": "¿Se puede jugar GTA 6 con amigos? #GTA6",
+  "title_options": [
+   "¿Se puede jugar GTA 6 con amigos? #GTA6",
+   "GTA 6 con amigos: la respuesta oficial #GTA6",
+   "¿GTA 6 tiene multijugador? Lo que dice PlayStation #GTA6"
+  ],
+  "description": "¿Se puede jugar GTA 6 con amigos? No. La página oficial de PlayStation responde: \"Grand Theft Auto VI es una experiencia para un solo jugador\". En la ficha del juego aparece \"1 jugador\" y \"Juego offline activado\".\n\nFuente: PlayStation, página oficial de Grand Theft Auto VI (México y Estados Unidos), consultada el 1 de diciembre de 2026.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games, Take-Two ni Sony.",
+  "tags": [
+   "GTA 6 con amigos",
+   "GTA 6 multijugador",
+   "GTA 6 online",
+   "GTA 6 un jugador",
+   "GTA 6 cooperativo",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "short_pinned_comment_es": "¿Te gustaría jugar GTA 6 con amigos? Responde ✅ o ❌ 👇",
+ "pinned_comment": "Would you play GTA 6 with friends? ✅ or ❌ 👇",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "GTA 6 multiplayer",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "title_style_es": "natural (owner Nov 28: natural Latin American search phrase, mentions GTA 6, one hashtag)",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card '¿CON AMIGOS? / NO SE PUEDE' (the answer on screen; narration opens with the statement) on a Vice City photo",
+ "claim_status": "confirmed",
+ "facts_note": "Dec 1 ~9:10 AM ET: playstation.com/es-mx and /en-us Grand Theft Auto VI pages fetched directly. FAQ: '¿Grand Theft Auto VI tiene modos o características multijugador? Grand Theft Auto VI es una experiencia para un solo jugador.' (EN: 'Grand Theft Auto VI is a single-player experience.'). Product facts: '1 jugador' / '1 player', 'Juego offline activado' / 'Offline play enabled'. NOT said on purpose: anything about a future online mode or GTA Online dates (no official source read today; the parked gta6-vs-gta5-online Short covers that angle and stays parked), Xbox wording (store page not readable as text here), prices, Share Play.",
+ "sources": [
+  "PlayStation (México) - Grand Theft Auto VI (FAQ: \"Grand Theft Auto VI es una experiencia para un solo jugador\"; \"1 jugador\"; \"Juego offline activado\"): https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+  "PlayStation (US) - Grand Theft Auto VI (FAQ: \"Grand Theft Auto VI is a single-player experience\"; \"1 player\"; \"Offline play enabled\"): https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has no multiplayer: PlayStation's official page calls it a single-player experience",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "un solo jugador",
+    "No se puede",
+    "Multijugador"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-12-01",
+     "supports": "\"¿Grand Theft Auto VI tiene modos o características multijugador? Grand Theft Auto VI es una experiencia para un solo jugador.\"",
+     "copies": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-12-01",
+     "supports": "\"Does Grand Theft Auto VI have any multiplayer modes or features? Grand Theft Auto VI is a single-player experience.\"",
+     "copies": "same publisher as the es-mx page (one source, two languages)"
+    }
+   ]
+  },
+  {
+   "claim": "PlayStation's listing shows 1 player and offline play enabled",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "un jugador",
+    "sin conexión",
+    "Juego offline"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "accessed": "2026-12-01",
+     "supports": "\"1 jugador\"; \"Juego offline activado\"",
+     "copies": null
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NO MULTIPLAYER",
+   "headline_es": "¿CON AMIGOS? NO SE PUEDE",
+   "text": "You can't play GTA 6 with friends: it's single-player.",
+   "text_es": "En GTA seis no se puede jugar con amigos: es para un solo jugador.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WITH FRIENDS?",
+     "YOU CAN'T"
+    ],
+    "pink": [
+     "YOU CAN'T"
+    ],
+    "sub": "GTA 6",
+    "seed": 911,
+    "bg": "photo:media/official/vice-city-03.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON AMIGOS?",
+     "NO SE PUEDE"
+    ],
+    "pink": [
+     "NO SE PUEDE"
+    ],
+    "sub": "GTA 6",
+    "seed": 911,
+    "bg": "photo:media/official/vice-city-03.jpg"
+   }
+  },
+  {
+   "headline": "PLAYSTATION PAGE",
+   "headline_es": "LA PÁGINA DE PLAYSTATION",
+   "text": "PlayStation's official page lists one player, and offline play.",
+   "text_es": "La página oficial de PlayStation dice: un jugador, y se puede jugar sin conexión.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "GTA 6 ON PLAYSTATION",
+    "items": [
+     [
+      "Players",
+      "1"
+     ],
+     [
+      "Multiplayer",
+      "NO"
+     ],
+     [
+      "Offline play",
+      "YES"
+     ]
+    ],
+    "src": "PlayStation · GTA VI page",
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "GTA 6 EN PLAYSTATION",
+    "items": [
+     [
+      "Jugadores",
+      "1"
+     ],
+     [
+      "Multijugador",
+      "NO"
+     ],
+     [
+      "Juego offline",
+      "SÍ"
+     ]
+    ],
+    "src": "PlayStation · página de GTA VI",
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   }
+  },
+  {
+   "headline": "SINGLE-PLAYER",
+   "headline_es": "UN SOLO JUGADOR",
+   "text": "Its FAQ says it plainly: a single-player experience.",
+   "text_es": "Y en sus preguntas frecuentes lo dice claro: es una experiencia para un solo jugador.",
+   "keep_media": true,
+   "chart": {
+    "type": "quote",
+    "text": "Grand Theft Auto VI is a single-player experience.",
+    "pink": [
+     "single-player"
+    ],
+    "who": "PlayStation, official GTA VI page (FAQ)",
+    "seed": 913,
+    "bg": "photo:media/official/grassrivers-03.jpg"
+   },
+   "chart_es": {
+    "type": "quote",
+    "text": "Grand Theft Auto VI es una experiencia para un solo jugador.",
+    "pink": [
+     "solo",
+     "jugador"
+    ],
+    "who": "PlayStation, página oficial de GTA VI (preguntas frecuentes)",
+    "seed": 913,
+    "bg": "photo:media/official/grassrivers-03.jpg"
+   }
+  },
+  {
+   "headline": "PASS THE CONTROLLER",
+   "headline_es": "PÁSALE EL CONTROL",
+   "text": "Want to play with a friend? Pass the controller.",
+   "text_es": "¿Quieres jugar con un amigo? Pásale el control.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Play together? Pass the controller",
+    "pink": [
+     "controller"
+    ],
+    "seed": 914,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "¿Jugar juntos? Pásale el control",
+    "pink": [
+     "control"
+    ],
+    "seed": 914,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   }
+  },
+  {
+   "headline": "YOUR TAKE",
+   "headline_es": "¿TÚ QUÉ DICES?",
+   "text": "Would you want online? Reply yes or no. Because GTA 6...",
+   "text_es": "¿Te gustaría un modo online? Responde sí o no. Y recuerda:",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONLINE?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 915,
+    "bg": "photo:media/official/vice-city-03.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿MODO ONLINE?",
+     "¿SÍ O NO?"
+    ],
+    "pink": [
+     "¿SÍ O NO?"
+    ],
+    "seed": 915,
+    "bg": "photo:media/official/vice-city-03.jpg"
+   }
+  }
+ ],
+ "reserve": true,
+ "reserve_note": "Dec 1 (owner Autonomy 2.0 #7): Spanish-only reserve, rendered + QA clean (vice publish: no blockers; claims OFFICIAL, read directly Dec 1; Whisper check all lines heard). NOT booked. Use it for the first Spanish slot whose booked Short the gate holds, through python -m studio.schedule place gta6-con-amigos-es --lang es (never displacing an uploaded, approved or numbered Short), then python -m studio.approvals factcheck + evaluate. Keep it 2+ days away from gta6-ps4-xbox-one-es (Dec 3, same '¿Se puede jugar…?' format). Re-read the PlayStation page before booking (owner rule: facts re-checked within 2 days)."
+}

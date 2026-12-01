@@ -129,6 +129,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-01"
+  },
+  "pin:kSufP4pt08I": {
+   "channel": "Vice Replay (English)",
+   "channel_name": "Vice Replay (English)",
+   "title": "Pin the trivia correction comment",
+   "link": "https://studio.youtube.com/video/kSufP4pt08I/comments",
+   "steps": "Open the link → find our comment starting '📌 Correction: this video says Mile Zero Air Station…' → ⋮ → Pin. It carries the Dec 1 correction (Mile Zero is west of Key Lento; guides count 17 shoe stores).",
+   "priority": 2,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-01"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T18:07",
+ "at": "2026-12-01T14:22",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -13,12 +13,12 @@
   {
    "key": "vehicle-ownership",
    "lang": "en",
-   "score": 69,
+   "score": 78,
    "coverage_pct": 85,
-   "rank_value": 59,
+   "rank_value": 66,
    "gate": "READY",
    "factors": {
-    "search": 0.5,
+    "search": 0.8,
     "freshness": 1.0,
     "history": 0.5,
     "usefulness": 1.0,
@@ -31,13 +31,13 @@
   {
    "key": "safehouses",
    "lang": "en",
-   "score": 64,
+   "score": 66,
    "coverage_pct": 85,
-   "rank_value": 54,
+   "rank_value": 56,
    "gate": "READY",
    "factors": {
     "search": 0.45,
-    "freshness": 0.9,
+    "freshness": 1.0,
     "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
@@ -49,12 +49,12 @@
   {
    "key": "garages",
    "lang": "en",
-   "score": 43,
+   "score": 51,
    "coverage_pct": 85,
-   "rank_value": 37,
+   "rank_value": 43,
    "gate": "READY",
    "factors": {
-    "search": 0.45,
+    "search": 0.75,
     "freshness": 0.0,
     "history": 0.5,
     "usefulness": 1.0,
@@ -85,13 +85,13 @@
   {
    "key": "safehouses",
    "lang": "es",
-   "score": 82,
+   "score": 88,
    "coverage_pct": 40,
-   "rank_value": 33,
+   "rank_value": 35,
    "gate": "READY",
    "factors": {
     "search": null,
-    "freshness": 0.9,
+    "freshness": 1.0,
     "history": null,
     "usefulness": 1.0,
     "competition": null,
@@ -121,12 +121,48 @@
   {
    "key": "map-scale",
    "lang": "en",
-   "score": 73,
+   "score": 71,
    "coverage_pct": 85,
-   "rank_value": 62,
+   "rank_value": 60,
    "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
    "factors": {
     "search": 0.68,
+    "freshness": 0.9,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "bank-vault-how",
+   "lang": "en",
+   "score": 68,
+   "coverage_pct": 85,
+   "rank_value": 58,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "en",
+   "score": 66,
+   "coverage_pct": 85,
+   "rank_value": 56,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": 0.45,
     "freshness": 1.0,
     "history": 0.5,
     "usefulness": 1.0,
@@ -155,38 +191,20 @@
    "explore": false
   },
   {
-   "key": "bank-vault-how",
+   "key": "buy-jewelry",
    "lang": "en",
-   "score": 59,
+   "score": 55,
    "coverage_pct": 85,
-   "rank_value": 50,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "rank_value": 47,
+   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
    "factors": {
-    "search": 0.5,
-    "freshness": 1.0,
-    "history": 0.5,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fishing-spots",
-   "lang": "en",
-   "score": 75,
-   "coverage_pct": 60,
-   "rank_value": 45,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
+    "search": 0.8,
+    "freshness": 0.0,
     "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
-    "monetization": 0.0
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -227,17 +245,71 @@
    "explore": false
   },
   {
-   "key": "radio-songs-list",
+   "key": "trunk-outfits",
    "lang": "en",
-   "score": 46,
+   "score": 49,
    "coverage_pct": 85,
-   "rank_value": 39,
-   "gate": "COVERED by gta6-bad-bunny-radio-es (only a genuinely new angle)",
+   "rank_value": 42,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
-    "search": 0.7,
-    "freshness": 0.2,
+    "search": 0.6,
+    "freshness": 0.0,
     "history": 0.5,
-    "usefulness": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "lucia-shoes",
+   "lang": "en",
+   "score": 68,
+   "coverage_pct": 60,
+   "rank_value": 41,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.7,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "mask-shops",
+   "lang": "en",
+   "score": 68,
+   "coverage_pct": 60,
+   "rank_value": 41,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.7,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "es",
+   "score": 65,
+   "coverage_pct": 60,
+   "rank_value": 39,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -247,13 +319,13 @@
   {
    "key": "clothing-stores",
    "lang": "en",
-   "score": 64,
+   "score": 61,
    "coverage_pct": 60,
-   "rank_value": 38,
+   "rank_value": 37,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.6,
+    "freshness": 0.5,
     "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
@@ -281,6 +353,24 @@
    "explore": false
   },
   {
+   "key": "radio-songs-list",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 85,
+   "rank_value": 37,
+   "gate": "COVERED by gta6-bad-bunny-radio-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.7,
+    "freshness": 0.1,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "fishing-spots",
    "lang": "es",
    "score": 88,
@@ -323,24 +413,6 @@
    "coverage_pct": 40,
    "rank_value": 35,
    "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-scale",
-   "lang": "es",
-   "score": 88,
-   "coverage_pct": 40,
-   "rank_value": 35,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 1.0,
@@ -371,6 +443,60 @@
    "explore": false
   },
   {
+   "key": "map-scale",
+   "lang": "es",
+   "score": 82,
+   "coverage_pct": 40,
+   "rank_value": 33,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.9,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "lucia-shoes",
+   "lang": "es",
+   "score": 76,
+   "coverage_pct": 40,
+   "rank_value": 30,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.7,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "mask-shops",
+   "lang": "es",
+   "score": 76,
+   "coverage_pct": 40,
+   "rank_value": 30,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.7,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "sharks",
    "lang": "en",
    "score": 72,
@@ -385,42 +511,6 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "es",
-   "score": 72,
-   "coverage_pct": 40,
-   "rank_value": 29,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": null,
-    "usefulness": 0.6,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "clothing-stores",
-   "lang": "es",
-   "score": 71,
-   "coverage_pct": 40,
-   "rank_value": 28,
-   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.6,
-    "history": null,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
    },
    "explore": false
   },
@@ -461,6 +551,24 @@
    "explore": false
   },
   {
+   "key": "clothing-stores",
+   "lang": "es",
+   "score": 66,
+   "coverage_pct": 40,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.5,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "rare-outfits",
    "lang": "es",
    "score": 66,
@@ -471,6 +579,42 @@
     "search": null,
     "freshness": 0.5,
     "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "magazine-styles",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "RESEARCH_REQUIRED (status researching)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "ghost-cat-tattoo",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-ghost-ship-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -533,6 +677,78 @@
    "explore": false
   },
   {
+   "key": "magazine-styles",
+   "lang": "es",
+   "score": 41,
+   "coverage_pct": 40,
+   "rank_value": 16,
+   "gate": "RESEARCH_REQUIRED (status researching)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "ghost-cat-tattoo",
+   "lang": "es",
+   "score": 41,
+   "coverage_pct": 40,
+   "rank_value": 16,
+   "gate": "COVERED by gta6-ghost-ship-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "trunk-outfits",
+   "lang": "es",
+   "score": 41,
+   "coverage_pct": 40,
+   "rank_value": 16,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "buy-jewelry",
+   "lang": "es",
+   "score": 41,
+   "coverage_pct": 40,
+   "rank_value": 16,
+   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": null,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "map-legend-howto",
    "lang": "es",
    "score": 38,
@@ -571,13 +787,13 @@
   {
    "key": "radio-songs-list",
    "lang": "es",
-   "score": 29,
+   "score": 24,
    "coverage_pct": 40,
-   "rank_value": 12,
+   "rank_value": 10,
    "gate": "COVERED by gta6-bad-bunny-radio-es (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.2,
+    "freshness": 0.1,
     "history": null,
     "usefulness": 0.5,
     "competition": null,

@@ -669,5 +669,92 @@
    "PS5": true,
    "Xbox": true
   }
+ },
+ "c2f7f3d40cc1cdd7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Jugar GTA seis con amigos? No se puede: es para un solo jugador.",
+  "heard": "Cugar GTA 6 con amigos, no se puede, es para un solo jugador.",
+  "match": 0.85,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "e3250e3ae3b0cd88": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La página oficial de Pléisteishon dice: un jugador, y se puede jugar sin conexión.",
+  "heard": "La página oficial de PlayStation dice, un jugador, y se puede jugar sin conexión.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "f24b90e8fa2f3b06": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y en sus preguntas frecuentes lo dice claro: es una experiencia para un solo jugador.",
+  "heard": "Y en sus preguntas frecuentes lo dice claro, es una experiencia para un solo jugador.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "139e6df2e70c1dbb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres jugar con un amigo? Pásale el control.",
+  "heard": "Quieres jugar con un amigo, pásale el control.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a9195aa38feb942d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te gustaría un modo onlain? Responde sí o no. Y si alguien te pregunta si se puede jugar con amigos...",
+  "heard": "¿Te gustaría un modo online?, responde sí o no, y si, alguien te pregunta si se puede jugar con amigos.",
+  "match": 1.0,
+  "terms": {
+   "online": true
+  }
+ },
+ "7455883c6b84c507": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis no se puede jugar con amigos: es para un solo jugador.",
+  "heard": "que te hacéis no se puede jugar con amigos, es para un solo jugador.",
+  "match": 0.81,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "c87336b1c5eb8a73": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te gustaría un modo onlain? Responde sí o no. Porque hoy, GTA seis...",
+  "heard": "¿Te gustaría un modo online?, responde sí o no, porque estoy que te hacéis.",
+  "match": 0.74,
+  "terms": {
+   "online": true,
+   "GTA": false
+  }
+ },
+ "7e6976a0f978ffd6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis no se puede jugar con amigos: es para un solo jugador.",
+  "heard": "En GTA 6 no se puede jugar con amigos, es para un solo jugador.",
+  "match": 0.93,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "222203838eaf40ed": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te gustaría un modo onlain? Responde sí o no. Porque hoy...",
+  "heard": "¿Te gustaría un modo online?, responde sí o no, ¿por qué doy?",
+  "match": 0.78,
+  "terms": {
+   "online": true
+  }
+ },
+ "d216413ff3e3e5b4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te gustaría un modo onlain? Responde sí o no. Y recuerda:",
+  "heard": "te gustaría un modo online, responde si o no, y recuerda",
+  "match": 1.0,
+  "terms": {
+   "online": true
+  }
  }
 }

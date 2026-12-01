@@ -39,7 +39,8 @@
    ],
    "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
    "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent",
-   "readout_note": "Nov 30: the readout counts only fair pairs (variant opens on a map card, control doesn't; n/a days excluded). Nov 30 6 PM (fishing) is n/a; at most 6 fair pairs this week, so the result stays preliminary."
+   "readout_note": "Nov 30: the readout counts only fair pairs (variant opens on a map card, control doesn't; n/a days excluded). Nov 30 6 PM (fishing) is n/a; at most 6 fair pairs this week, so the result stays preliminary.",
+   "readouts": []
   },
   {
    "id": "es-title-natural",
@@ -100,7 +101,8 @@
      "slug": "gta6-ps5-pro-worth-it-buy",
      "change": "booked title already natural: '¿Vale la pena la PS5 Pro para GTA 6? #GTA6' (no change)"
     }
-   ]
+   ],
+   "readouts": []
   },
   {
    "id": "en-length",
@@ -312,6 +314,23 @@
    "applied": [],
    "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
    "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "es-term-localizador",
+   "lang": "es",
+   "started": "2026-12-01",
+   "owner_basis": "Owner Dec 1 Autonomy 2.0 #8: 'measure localizador vs rastreador'",
+   "hypothesis": "Spanish speakers search the car tracker as 'localizador', not 'rastreador'; using their word in Spanish titles, tags, descriptions and guide text gets more Spanish search impressions than our old wording",
+   "variable": "Spanish word for the car tracker in metadata and guide text",
+   "variant": "'localizador' first (gta6-keep-stolen-car Spanish title/tags/description, Spanish site pages with 'localizador (rastreador)')",
+   "control": "'rastreador' (our wording before Dec 1: Spanish Shorts gta6-chapter-1-money-catch and the carros-robados guide)",
+   "baseline": "Dec 1 demand: 'localizador' in 7 Google/YouTube autocomplete phrases (e.g. 'gta 6 carros sin localizador', 'gta 6 como quitar localizador'), 'rastreador' in 0 (content/research/2026-12-01/es-demand-raw-2026-12-01.json). Search Console (14 days to Dec 1): no Spanish query rows at all. YouTube search terms for the Spanish channel: not recorded yet (n/a, not zero).",
+   "applies_to": "gta6-keep-stolen-car (Spanish, booked Dec 4 12:30 PM ET) + /es/guias/carros-robados-gta-6/ and other Spanish pages that name the tracker",
+   "measure": "(1) Search Console queries for Spanish pages containing 'localizador' vs 'rastreador' (impressions, position) at 7 d and 28 d; (2) the Spanish Short's YouTube search-traffic terms (studio.learn search terms) at 72 h / 7 d / 28 d, n/a if YouTube withholds them; (3) views from YouTube search as a share of views vs the Spanish channel's matched-age median (python -m studio.growth, n < 5 = preliminary)",
+   "decision_rule": "Autocomplete is phrasing evidence, not volume. 'Proven' only if Search Console or YouTube search terms show 'localizador' queries reaching our pages and 'rastreador' queries don't, over 28 days; otherwise 'insufficient'. Keep both words on guide pages meanwhile (no ranking risk).",
+   "result": null,
+   "conclusion": "pending (first readout Dec 8: 7 d after the Dec 1 edits; Short readouts from Dec 7)",
+   "status": "running"
   }
  ],
  "results": []

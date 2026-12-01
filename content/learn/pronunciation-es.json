@@ -515,9 +515,25 @@
      "heard_right": 1,
      "heard_as": "GTA",
      "how": "voice_eval Nov 26"
+    },
+    {
+     "date": "2026-12-01",
+     "variant": "GTA seis (first words of a line)",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "que te hacéis",
+     "how": "pronounce_check --whisper gta6-con-amigos-es"
+    },
+    {
+     "date": "2026-12-01",
+     "variant": "En GTA seis (mid-sentence)",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "GTA 6",
+     "how": "pronounce_check --whisper gta6-con-amigos-es"
     }
    ],
-   "note": "write 'GTA seis' (number as a word) in Spanish narration"
+   "note": "write 'GTA seis' (number as a word) in Spanish narration; Dec 1: avoid starting a line with it (Whisper heard 'que te hacéis' twice); put a word before it ('En GTA seis…')"
   },
   {
    "word": "Bigfoot",
