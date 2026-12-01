@@ -53,7 +53,7 @@
   "PC Gamer - Rockstar posted GTA 6's full map online: https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
   "Rockstar Games - GTA VI downloads: https://www.rockstargames.com/VI/downloads"
  ],
- "facts_note": "Official poster posted on launch day Nov 19 (Rockstar Newswire + PC Gamer). We never use or mention leaked maps.",
+ "facts_note": "Official poster posted on launch day Nov 19 (Rockstar Newswire + PC Gamer). We never use or mention leaked maps. Dec 1 audit (hosts open): official downloads page + Dexerto read directly (free download); Rockstar's Nov 19 date read in its own words quoted by GamesRadar + PC Gamer's Nov 19 article (Future group, one source + Rockstar's words). Our map: 52 spots (the Short's '30 secretos' understates; kept: uploaded and scheduled, lower bound).",
  "short": [
   {
    "headline": "MAPA OFICIAL",
@@ -244,6 +244,34 @@
      "checked": "search-summary",
      "supports": "Rockstar announced a printable map of Leonida as a free digital download on its official site",
      "copies": null
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Rockstar's GTA VI downloads page lists the map",
+     "quote": "Leonida Map & Cover Art Poster Get print-ready formats of the official game map and cover art poster.",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "143a13e24a07bc59"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-physical-map-confirmed-as-rockstar-reveals-new-preload-date-and-launch-time-3424439/",
+     "type": "news",
+     "published": "2026-11-03",
+     "checked": "direct",
+     "supports": "free download confirmed by Rockstar",
+     "quote": "Rockstar has also confirmed that a map of Leonida will be available as a free download.",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5c9e01bb6a36e9ea"
+     }
     }
    ],
    "confidence": "high",
@@ -281,6 +309,34 @@
      "checked": "search-summary",
      "supports": "the free files went live on GTA 6's website on Nov 19, 2026",
      "copies": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/the-grand-theft-auto-bonus-that-used-to-be-free-with-every-physical-game-is-now-a-separate-usd1-purchase-for-gta-6/",
+     "type": "news",
+     "published": "2026-11-03",
+     "checked": "direct",
+     "supports": "quotes Rockstar's announcement word for word",
+     "quote": "On November 19 we will be adding an official printable Grand Theft Auto VI cover art poster and map of Leonida as a free digital download to the official site",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "e1c51da9dc7b0907"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "PC Gamer, Nov 19: Rockstar posted the full map",
+     "quote": "Rockstar's gone and posted a mega big resolution version of the full map of Vice City and the greater Leonida state area",
+     "copies": "same group as GamesRadar (Future): counts once; Rockstar's own words are the primary source",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "99ac86f8bc905123"
+     }
     }
    ],
    "confidence": "medium",
@@ -290,7 +346,7 @@
   {
    "claim": "Vicereplay.com has the map interactive with 30+ marked secrets",
    "material": false,
-   "kind": "real-world",
+   "kind": "first-party",
    "keywords": [
     "interactivo",
     "treinta secretos",
@@ -299,11 +355,10 @@
    "evidence": [
     {
      "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
-     "type": "guide",
-     "published": "2026-11-29",
+     "type": "first-party",
      "checked": "direct",
-     "supports": "our own page, built from site/map-pins.json in this repo: 52 pins on Nov 29 (11 easter eggs, 9 wildlife/mysteries, 12 key places, 20 shops/cars/mod shops), so '30 secretos' is a lower bound; description says 'más de 30'",
-     "copies": null
+     "accessed": "2026-12-01",
+     "supports": "Dec 1: site/map-pins.json and the live page list 52 numbered spots (11 easter eggs, 9 wildlife/mysteries, 12 places, 8 cars, 7 mod shops, 5 shops); 'más de 30 secretos' is a lower bound (understated, not false)"
     }
    ],
    "confidence": "high",

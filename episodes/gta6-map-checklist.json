@@ -51,7 +51,7 @@
   "#gta6map",
   "#gta6tips"
  ],
- "facts_note": "Nov 29 2:04 AM: map now tracks 40 spots (52 pins, the 12 'places to know' aren't tracked: js/vr-map.js NOTRACK); demos re-recorded from the current site ('Found: 0/40'); Nov 26 version said 38.",
+ "facts_note": "Nov 29 2:04 AM: map now tracks 40 spots (52 pins, the 12 'places to know' aren't tracked: js/vr-map.js NOTRACK); demos re-recorded from the current site ('Found: 0/40'); Nov 26 version said 38. Dec 1 audit: game facts read directly (GTABase Skunk Ape, Dexerto giant crab); counts are ours: 52 spots now, the Short says '40 y contando' (lower bound; uploaded + scheduled, kept). Known quality issue: it shows the English tracker demo on the Spanish channel (map-demo-progress-es.mp4 exists): use the Spanish clip in any remake.",
  "short": [
   {
    "headline": "TRACK IT",
@@ -149,6 +149,13 @@
      "supports": "Spanish page, same tracker: 'Encontrados: 0/40' (re-recorded Nov 29)",
      "copies": null,
      "accessed": "2026-11-29"
+    },
+    {
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "first-party",
+     "checked": "direct",
+     "accessed": "2026-12-01",
+     "supports": "Dec 1: the tracker now holds 52 spots (site/map-pins.json); the Short's 'cuarenta lugares y contando' is a lower bound"
     }
    ]
   },
@@ -166,36 +173,37 @@
    "confidence": "medium",
    "evidence": [
     {
-     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "giant crab easter egg location",
-     "copies": null
-    },
-    {
-     "url": "https://www.thegamer.com/grand-theft-auto-6-giant-crab-location-crabshack-vf5-legendary-smg-research-code-safe-double-success-guide/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "giant crab research outpost location and codes",
-     "copies": null
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "first-party",
+     "checked": "direct",
+     "accessed": "2026-12-01",
+     "supports": "pins giant-crab (Gullet Marsh) and skunk-ape (Cottonmouth Lake) are on our map"
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Bigfoot / Skunk Ape location",
-     "copies": null
+     "published": "2026-11-20",
+     "checked": "direct",
+     "quote": "Rockstar has hidden an encounter with Leonida's own Sasquatch, the Skunk Ape , in the swamps of Grassrivers.",
+     "supports": "Skunk Ape = GTA 6's Bigfoot",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f7babf1a4f0ce3f3"
+     }
     },
     {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Skunk Ape easter egg",
-     "copies": null
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "quote": "a giant mutant crab is one of the more unexpected discoveries, lurking inside an abandoned research facility deep in the swamps",
+     "supports": "giant crab easter egg in an abandoned research facility",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "909217435045a246"
+     }
     }
    ]
   }

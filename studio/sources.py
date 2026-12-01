@@ -59,8 +59,21 @@ SYNDICATORS = re.compile(r"(^|\.)(msn\.com|yahoo\.com|aol\.com|flipboard\.com|ne
                          r"headtopics\.com|newsnow\.co\.uk)$")
 SAME_OWNER = {"pcgamer.com": "future-plc", "gamesradar.com": "future-plc", "techradar.com": "future-plc",
               "gamespot.com": "fandom-gaming", "gamerant.com": "valnet", "thegamer.com": "valnet", "screenrant.com": "valnet",
-              "cbr.com": "valnet", "dualshockers.com": "valnet"}
+              "cbr.com": "valnet", "dualshockers.com": "valnet", "polygon.com": "valnet",  # Valnet bought Polygon (2025)
+              "ign.com": "ziff-davis", "eurogamer.net": "ziff-davis"}  # Dec 1: IGN + Eurogamer count as one group
 INSPECTED = {"direct", "visual"}
+PROOF_SINCE = "2026-12-01"  # owner Dec 1: "directly inspected sources" = a quote found on the page by studio.sourcecheck
+
+
+def _seen(e):
+    """Counts as inspected? "direct" reads recorded from Dec 1 on need a machine-checked quote (studio.sourcecheck
+    episode --apply writes quote_verified); "visual" (we looked at the official map/image) and older records keep
+    their status. A typed "checked": "direct" without the quote doesn't count."""
+    if e.get("checked") not in INSPECTED:
+        return False
+    if e.get("checked") == "direct" and (e.get("accessed") or "") >= PROOF_SINCE and e.get("type") not in ("first-party",):
+        return bool(e.get("quote_verified"))
+    return True
 HEDGE = re.compile(r"\b(guides? (say|agree|show|list|put|report)|players (say|report|found)|testers? (found|report)|"
                    r"las (guías|fuentes) (dicen|coinciden|indican|ponen|cuentan)|reportedly|according to|fans?:|fans? (say|think|believe|call|compare)|rumou?r|unconfirmed|not confirmed|"
                    r"hasn'?t confirmed|may|might|seems?|appears?|theory|según|dicen|los fans|se rumorea|no (lo )?ha "
@@ -132,7 +145,7 @@ def verdict(c):
         ev = [e for e in ev if e not in fp]
     elif fp:
         if not c.get("conflicting") and not any(e.get("contradicts") for e in ev) and \
-                any(e.get("checked") in INSPECTED and e.get("url") for e in fp):
+                any(_seen(e) and e.get("url") for e in fp):
             return "confirmed", "high", probs
         probs.append("first-party claim needs our own page/file read directly (checked: direct) with its url")
     if any(e.get("type") == "first-hand" for e in ev) and not any(e.get("contradicts") for e in ev):
@@ -143,13 +156,13 @@ def verdict(c):
                 probs.append(f"evidence without '{k}': {e.get('url', '?')}")
     official = [e for e in ev if OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official"]
     ind = independent(ev)
-    inspected = [e for e in ev if e.get("checked") in INSPECTED]
+    inspected = [e for e in ev if _seen(e)]
     strong = [e for e in ind if e.get("type") not in WEAK_TYPES]
     if any(e.get("contradicts") for e in ev) or c.get("conflicting"):
         # owner Nov 29: conflicting information is held (or the claim cut), never worded around
         status, conf = "conflicting", "low"
         return status, conf, probs + ["conflicting sources: hold or cut this claim (a hedge doesn't resolve a conflict)"]
-    if official and any(e.get("checked") in INSPECTED for e in official):
+    if official and any(_seen(e) for e in official):
         status, conf = "confirmed", "high"
     elif len(ind) >= 2 and all(e.get("type") in ("real-world", "news") for e in strong) and len(strong) >= 2 and \
             c.get("kind") == "real-world":
@@ -198,7 +211,7 @@ def basis(c, status):
             return "official"
         if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):
             return "directly verified gameplay (first-hand test by Vice Replay)"
-        if any(e.get("type") == "gameplay" and e.get("checked") in INSPECTED for e in ev):
+        if any(e.get("type") == "gameplay" and _seen(e) for e in ev):
             return "gameplay footage reviewed (not our own test)"
         return "corroborated (one source read directly)" if c.get("kind") != "real-world" else "real-world fact, 2+ outlets"
     return BASIS.get(status, status)
@@ -218,7 +231,7 @@ def evidence_class(c, status):
     ev = c.get("evidence") or []
     if own_product(c) and any(e.get("type") == "first-party" for e in ev):
         return "first-party"
-    if any((OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official") and e.get("checked") in INSPECTED
+    if any((OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official") and _seen(e)
            for e in ev):
         return "official"
     if any(e.get("type") == "first-hand" and not first_hand_problems(e.get("test") or {}) for e in ev):
@@ -269,7 +282,7 @@ def evaluate(ep):
         wp = wording_problems(ep, c)
         rows.append({"claim": c.get("claim"), "status": status, "class": evidence_class(c, status),
                      "basis": basis(c, status), "confidence": conf,
-                     "inspected": sum(1 for e in c.get("evidence", []) if e.get("checked") in INSPECTED),
+                     "inspected": sum(1 for e in c.get("evidence", []) if _seen(e)),
                      "independent": len(independent(c.get("evidence") or [])), "problems": probs + wp})
         if c.get("material", True) and status == "unsupported":
             block.append(f"unsupported material claim: {c.get('claim')!r} (cut it or add 2 independent sources)")

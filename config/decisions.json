@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-01",
- "sha": "e4b9cf6b17ec",
+ "sha": "7394d3071419",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -414,6 +414,19 @@
    "enforced_by": [
     "process"
    ]
+  },
+  {
+   "id": "research-hosts-allowed",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "The owner added the 19 requested research domains to the environment's network allowlist (done; don't ask again). Read original sources directly with python -m studio.sourcecheck (quote must be found on the fetched page before evidence counts as 'direct'). Sites that answer with their own bot check (Cloudflare 403: theclick.gg, gamespot.com, tweaktown.com, destructoid.com, games.gg, notebookcheck.net) are never worked around: use another readable or official source. Hosts outside the allowlist stay search-summary leads; ask the owner for a new host only with a concrete blocked need.",
+   "source": "owner Dec 1 (after Autonomy 2.0): 'The 19 requested domains have now been manually added ... Do not bypass network restrictions or repeatedly retry permanent failures'",
+   "scope": "all research for Vice Replay EN/ES (Shorts, guides, map pins)",
+   "enforced_by": [
+    "studio/sourcecheck.py",
+    "content/learn/research-access.json",
+    "studio/sources.py"
+   ]
   }
  ],
  "changelog": [
@@ -431,6 +444,11 @@
    "version": 3,
    "date": "2026-12-01",
    "why": "Dec 1 owner directives (Project Autopilot + Autonomy 2.0): gameplay evidence read directly, affiliate scan gate, emergency stop, counts from data, traced corrections, no repeated work, matched-age readouts, independent Spanish; validation: owner-only sources, supersedes references"
+  },
+  {
+   "version": 4,
+   "date": "2026-12-01",
+   "why": "owner allowed the 19 research hosts; direct reads need a machine-checked quote"
   }
  ]
 }

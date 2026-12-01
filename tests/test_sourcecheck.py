@@ -1,0 +1,69 @@
+"""Owner Dec 1 (research hosts allowed): evidence counts as read directly only when the quote is on the fetched page."""
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from studio import sourcecheck, sources
+
+
+class Quotes(unittest.TestCase):
+    def test_normalized_match_handles_case_curly_quotes_dashes_and_spacing(self):
+        page = "Rockstar’s gone and posted a  mega big resolution version — of the full map."
+        self.assertTrue(sourcecheck.has_quote(page, "rockstar's gone and posted a mega big resolution version - of the full map"))
+
+    def test_ellipsis_fragments_must_appear_in_order(self):
+        page = "The fox lives near Howe Dairy. Later, Bret texts you a clue about it."
+        self.assertTrue(sourcecheck.has_quote(page, "The fox lives near Howe Dairy ... Bret texts you a clue"))
+        self.assertFalse(sourcecheck.has_quote(page, "Bret texts you a clue ... The fox lives near Howe Dairy"))
+
+    def test_invented_or_too_short_quotes_fail(self):
+        self.assertFalse(sourcecheck.has_quote("It pays $8,600.", "It pays $15,000 to hunters"))
+        self.assertFalse(sourcecheck.has_quote("1 jugador", "1 jugador"))  # too short to prove anything
+
+    def test_bot_check_pages_are_not_readable(self):
+        self.assertEqual(sourcecheck.classify(403, "<html>Just a moment... cloudflare</html>"), "bot-protected")
+        self.assertEqual(sourcecheck.classify(0, "", 56), "proxy-refused")
+        self.assertEqual(sourcecheck.classify(200, "x" * 2000), "readable")
+
+
+class Enforcement(unittest.TestCase):
+    def claim(self, **ev):
+        e = {"url": "https://www.gtabase.com/a", "type": "guide", "checked": "direct", "accessed": "2026-12-01"}
+        e.update(ev)
+        f = dict(e, url="https://www.pcgamer.com/b")
+        return {"claim": "x", "material": True, "kind": "game", "evidence": [e, f]}
+
+    def test_a_typed_direct_without_a_verified_quote_does_not_count(self):
+        status, _, probs = sources.verdict(self.claim())
+        self.assertEqual(status, "unverified", probs)
+
+    def test_verified_quotes_count_as_direct_reads(self):
+        status, _, _ = sources.verdict(self.claim(quote_verified={"at": "2026-12-01", "sha": "abc"}))
+        self.assertEqual(status, "confirmed")
+
+    def test_older_direct_records_keep_their_status(self):
+        status, _, _ = sources.verdict(self.claim(accessed="2026-11-28"))
+        self.assertEqual(status, "confirmed")
+
+    def test_apply_writes_direct_only_when_found(self):
+        root = Path(tempfile.mkdtemp())
+        (root / "episodes").mkdir()
+        ep = {"claims": [{"claim": "c", "evidence": [
+            {"url": "https://a.example/1", "checked": "search-summary", "quote": "the fox appears after the clue text"},
+            {"url": "https://b.example/2", "checked": "search-summary", "quote": "this sentence is not on the page"}]}]}
+        (root / "episodes" / "s.json").write_text(json.dumps(ep))
+        page = "Guide: the fox appears after the clue text from Bret."
+        with mock.patch.object(sourcecheck, "page_text", return_value=({"status": "readable", "sha": "h"}, page)):
+            rows = sourcecheck.verify_episode("s", apply=True, root=root)
+        got = json.loads((root / "episodes" / "s.json").read_text())["claims"][0]["evidence"]
+        self.assertEqual([r["found"] for r in rows], [True, False])
+        self.assertEqual(got[0]["checked"], "direct")
+        self.assertTrue(got[0]["quote_verified"])
+        self.assertEqual(got[1]["checked"], "search-summary")
+        self.assertIs(got[1]["quote_verified"], False)
+
+
+if __name__ == "__main__":
+    unittest.main()

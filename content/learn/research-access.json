@@ -1,0 +1,196 @@
+{
+ "_note": "One test per host (python -m studio.sourcecheck access). readable = pages load as text; bot-protected = the SITE's own bot check (e.g. Cloudflare 403), not our network policy: never worked around, use another source; proxy-refused = this environment's network policy.",
+ "hosts": {
+  "www.gtabase.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.powerpyx.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "egamers.io": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.theclick.gg": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "game8.co": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.gamespot.com": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.ign.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.dexerto.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.videogameschronicle.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.pcgamer.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.tweaktown.com": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "kotaku.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.gamesradar.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.shacknews.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.destructoid.com": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.polygon.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.eurogamer.net": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "games.gg": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.notebookcheck.net": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "support.rockstargames.com": {
+   "status": "unreachable",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null,
+   "note": "allowed by the network policy since Nov 30, but the connection fails (HTTP/2 stream error; HTTP/1.1 timed out). Tested once each on Dec 1; not retried."
+  },
+  "beebom.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.sportskeeda.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.thegamer.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "mobalytics.gg": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.gfinityesports.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "gamesfuze.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "bloxodes.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "insider-gaming.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  },
+  "www.redbull.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-01",
+   "server": null
+  }
+ },
+ "owner_change": {
+  "date": "2026-12-01",
+  "what": "Owner added the 19 requested research hosts to the vice-replay-studio environment's allowed domains (Dec 1 message).",
+  "verified": "2026-12-01: 13 readable, 6 return the site's own Cloudflare bot check (403): www.theclick.gg, www.gamespot.com, www.tweaktown.com, www.destructoid.com, games.gg, www.notebookcheck.net. Those 6 are reachable through the network policy; the sites block automated readers, so they are used only as search-summary leads and replaced by readable or official sources."
+ },
+ "not_allowed": [
+  "beebom.com",
+  "www.sportskeeda.com",
+  "www.thegamer.com",
+  "mobalytics.gg",
+  "www.gfinityesports.com",
+  "gamesfuze.com",
+  "bloxodes.com",
+  "insider-gaming.com",
+  "www.redbull.com"
+ ]
+}

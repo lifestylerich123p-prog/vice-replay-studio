@@ -1,19 +1,15 @@
-# Owner checklist: one prioritized list (updated 2026-12-01, 9:30 AM ET)
+# Owner checklist: one prioritized list (updated 2026-12-01, 10 AM ET)
 
 Only things the system can't do (your login, no API, or your decision). Highest revenue impact first. Tell the main chat
 "done: <number>" and it is checked and ticked; nothing is marked done until verified. Per-video Studio actions also live in
 `content/learn/owner-actions.json` (`python -m studio.owner_actions`). The 1 PM report shows only what changed.
-Done since Nov 30: Rakuten profile 3/4 · GameStop application sent · Razer contract reviewed · Impact site verified ·
+Done since Nov 30: research hosts allowed (Dec 1, verified) · Rakuten profile 3/4 · GameStop application sent · Razer contract reviewed · Impact site verified ·
 Razer links live on the gear pages · Amazon payment info.
 
 ## Today at a glance (owner Dec 1: AUTO / HOLD / OWNER / URGENT)
 - **URGENT** (security / financial / account risk): none.
-- **OWNER** (needs your login or decision): **#8 allow the research sites** is now the most valuable 2 minutes: 22 booked
-  Shorts (Dec 3-16) are HELD under the Dec 1 evidence standard because their original sources can't be read from here
-  (my request to add the hosts was rejected by the environments service: nothing changed). Then #1-#3 (getting paid),
-  #5-#7 (traffic), #9-#15, decisions #16-#19.
-- **HOLD** (waiting on evidence, not on you): the held Shorts keep their series numbers; reserves with official sources
-  fill Dec 2-3 (all AUTO_APPROVED). Candidate list: content/research/2026-12-01/candidates.md.
+- **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#19. (#8 research sites: done Dec 1, verified.)
+- **HOLD** (waiting on evidence, not on you): booked Shorts whose sources are being re-read directly now that the hosts are open (Dec 1 audit); anything that still can't be verified stays held with its series number. Candidate list: content/research/2026-12-01/candidates.md.
 - **AUTO** (done without you): publishing through the gate, wake-ups (studio.wakeup), Instagram queue, fact audits,
   affiliate scans, site fixes, research, backups check (1:35 PM).
 
@@ -75,27 +71,7 @@ Clickable route for people who tap the channel name. English: https://studio.you
 → Links → "Guides + interactive map" = https://vicereplay.com/v/channel-map/ → Publish. Spanish:
 https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → Enlaces → "Guías y mapa" = https://vicereplay.com/es/ → Publicar.
 
-### 8. Allow the research sites (one change, 2 min): unblocks 22 held Shorts
-Dec 1: needed for the evidence standard (a gameplay claim needs a source read directly). Add at least these (the sites our held Shorts cite): `www.gtabase.com`, `www.powerpyx.com`, `egamers.io`, `www.theclick.gg`, `game8.co`, `games.gg`, `www.gamespot.com`, `www.ign.com`, `www.dexerto.com`, `www.videogameschronicle.com`, `www.pcgamer.com`, `www.tweaktown.com`, `kotaku.com`, `www.gamesradar.com`, `www.shacknews.com`, `www.destructoid.com`, `www.polygon.com`, `www.eurogamer.net`, `www.notebookcheck.net` (plus the older rows below). `support.rockstargames.com` is already allowed but its connection is cut after the tunnel opens: if you can, check it loads in a session.
-Cloud environment menu in this session's title bar → **vice-replay-studio** → Edit → Network access → Allowed domains
-(keep "Allow package managers" ticked). Docs: https://code.claude.com/docs/en/cloud-environments#network-access.
-Each one is read-only, to check a claim at its original source (several summaries are not independent evidence):
-
-| Domain | Publisher | Used to verify |
-|---|---|---|
-| `content.support.xboxlive.com` | Microsoft | the text of Xbox Support articles (support.xbox.com loads its articles from here): USB vs expansion-card rules, gifting, cloud regions |
-| `www.gamespot.com` | Fandom | cheat lists + unlock steps, garages, shops |
-| `www.ign.com` | Ziff Davis | cheats, wiki-style walkthrough facts (counts with Eurogamer as one publisher group) |
-| `www.eurogamer.net` | Ziff Davis (IGN Entertainment) | cheats vs saves/trophies testing, original reporting |
-| `www.pcgamer.com` | Future | cheats, mask location, store guides (counts with Windows Central as one group) |
-| `www.windowscentral.com` | Future | Xbox cloud and Game Pass details |
-| `www.videogameschronicle.com` | VGC (independent) | property/garages, wardrobe, outfit changes |
-| `www.shacknews.com` | Shacknews (independent) | cheat activation steps, controls |
-| `kotaku.com` | Kotaku | outfits, police memory of clothes, weight system |
-| `gamerant.com` | Valnet | outfit storage in the trunk, grillz, tattoos, fences |
-| `insider-gaming.com` | Insider Gaming | cheats, Remote Play/cloud reporting |
-| `game8.co` | Game8 (guide site) | store menus, mask list, prices shown in game |
-| `www.powerpyx.com` | PowerPyx (guide site) | store counts and locations, luxury watches |
+(#8 "Allow the research sites" was DONE by the owner on Dec 1 and verified the same morning: 13 of the 19 hosts load; 6 answer with their own bot check and are replaced by other sources. Record: content/learn/research-access.json.)
 
 ## C. Quality and reach
 
