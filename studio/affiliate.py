@@ -48,6 +48,94 @@ def merchants():
         return {}
 
 
+# ---- Razer (Impact) activation gate, owner Nov 30 ("RAZER CONTRACT VERIFIED") ------------------------------------
+# Owner authorized conditional activation of Razer links on the EXISTING website gear pages only, once the remaining
+# checks pass. A link is shown only while EVERY condition holds; anything missing, stale or contradicted switches it
+# off automatically at the next build (and studio.sitecheck flags a live link that no longer qualifies).
+RAZER_REQUIRED_CHECKS = (
+    "website_property_approved",  # vicereplay.com approved as a media property / content site is an allowed method
+    "region_florida_verified",    # Florida/US publisher eligibility and the destination store (US) verified
+    "stand_down_policy_read",     # full stand-down policy read; we run no extensions/toolbars/coupon tools
+    "approved_assets_only",       # text links only, or Razer-approved assets from Impact; no copied Razer images
+)
+RAZER_ALLOWED_PAGES = ("/gear/", "/es/equipo/")  # existing gear pages (owner Nov 30); never next to the official map
+RAZER_CHANNELS = ("website",)  # website permission does not extend to YouTube, Instagram or TikTok
+CONTRACT_MAX_AGE_DAYS = 35     # the contract (and its notices) must have been re-checked recently
+INACTIVITY_WARN_DAYS = 120     # six months without referrals/sales can end the contract: warn well before
+RAZER_PROHIBITED = (  # permanent policy rules (owner Nov 30); none apply to a $0, no-ads, text-link site, kept explicit
+    "paid bidding on Razer trademarks, variations, misspellings or restricted product keywords",
+    "Razer trademarks in paid-ad titles or display URLs",
+    "direct linking from paid search ads",
+    "claims of official representation (no 'official partner'/'authorized' wording)",
+    "unapproved marketing assets (no copied Razer images or logos)",
+    "Razer-branded domain registrations",
+    "iframes or scripted reproduction of Razer website content",
+    "conversion tracking pixels",
+    "unapproved incentives, coupons or discount-code promotions",
+)
+
+
+def _d(v):
+    import datetime as _dt
+    try:
+        return _dt.date.fromisoformat(str(v)[:10])
+    except (TypeError, ValueError):
+        return None
+
+
+def razer_gate(info=None, today=None):
+    """(ok, reasons): whether Razer links may appear on the website right now. Reasons name each failing condition."""
+    import datetime as _dt
+    info = merchants().get("razer", {}) if info is None else info
+    today = today or _dt.date.today()
+    why = []
+    if not info.get("enabled"):
+        why.append("switched off (site/affiliates.json merchants.razer.enabled=false)")
+    c = info.get("contract") or {}
+    if c.get("status") != "ACTIVE_CONTRACT_CONFIRMED":
+        why.append(f"contract status is {c.get('status', 'unknown')!r}, not ACTIVE_CONTRACT_CONFIRMED")
+    exp = _d(c.get("expires"))
+    if exp and exp <= today:
+        why.append(f"contract expired {exp}")
+    chk = _d(c.get("last_checked"))
+    if not chk or (today - chk).days > CONTRACT_MAX_AGE_DAYS:
+        why.append(f"contract not re-checked in the last {CONTRACT_MAX_AGE_DAYS} days (last: {chk or 'never'})")
+    for n in c.get("notices") or []:
+        if not n.get("resolved"):
+            why.append(f"unresolved contract notice from {n.get('date', '?')}: {n.get('what', '?')}")
+    v = info.get("verification") or {}
+    for k in RAZER_REQUIRED_CHECKS:
+        e = v.get(k) or {}
+        if not (e.get("ok") is True and _d(e.get("date"))):
+            why.append(f"not verified yet: {k}")
+    if tuple(info.get("channels") or ()) != RAZER_CHANNELS:
+        why.append(f"channels must be exactly {list(RAZER_CHANNELS)} (got {info.get('channels')})")
+    host = re.sub(r"^https?://([^/]+).*$", r"\1", info.get("tracking_url") or "").lower()
+    if not host or host not in [h.lower() for h in info.get("link_domains", [])]:
+        why.append("no tracking URL from Impact on an approved link domain")
+    return (not why), why
+
+
+def razer_link_ok(key, info=None):
+    """A product link: an Impact-generated deep link (never hand-built) whose SKU was checked against the ineligible
+    list. Without one, only the generic store link (tracking_url) is used."""
+    info = merchants().get("razer", {}) if info is None else info
+    e = (info.get("links") or {}).get(key) or {}
+    return bool(e.get("url") and e.get("made_in_impact") is True and e.get("sku_eligible") is True
+                and _d(e.get("sku_checked")))
+
+
+def razer_inactivity_warning(info=None, today=None):
+    import datetime as _dt
+    info = merchants().get("razer", {}) if info is None else info
+    today = today or _dt.date.today()
+    last = _d((info.get("activity") or {}).get("last_referral_or_sale")) or _d((info.get("contract") or {}).get("effective"))
+    if last and (today - last).days >= INACTIVITY_WARN_DAYS:
+        return (f"no Razer referral/sale recorded since {last} ({(today - last).days} days): six months without one can "
+                "end the contract")
+    return ""
+
+
 def cfg():
     try:
         return json.loads(CFG.read_text())
@@ -234,6 +322,15 @@ def main(argv=None):
             print(f"  {m.get('name', key):8} {'ON ' if m.get('enabled') else 'OFF'}  {m.get('status', '?')}{terms}")
             for step in m.get("verify_before_enabling", []) if not m.get("enabled") else []:
                 print(f"      owner to verify: {step}")
+        ok, why = razer_gate()
+        print("Razer activation gate (owner Nov 30): " + ("PASS: links may show on " + ", ".join(RAZER_ALLOWED_PAGES)
+                                                          if ok else "CLOSED (links stay off)"))
+        for w in why:
+            print(f"  - {w}")
+        warn = razer_inactivity_warning()
+        if warn:
+            print(f"  WARNING: {warn}")
+        print("  never (permanent): " + "; ".join(RAZER_PROHIBITED))
         return
     if a.cmd == "plan":
         rows = plan(a.prop)

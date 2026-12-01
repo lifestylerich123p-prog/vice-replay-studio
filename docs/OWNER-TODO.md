@@ -7,23 +7,21 @@ Per-video Studio actions (pins, Related video) also live in `content/learn/owner
 
 ## Do first (time-limited first, then traffic and revenue)
 
-### 1. Impact (Razer) + Rakuten: read-only account checks (15 min), first step of making the existing accounts pay
-**Impact, Razer first.** Razer links stay off until the contract is read. It isn't in your email (we searched the
-connected Gmail read-only: only the invitation, codes and digests), so it's inside Impact:
-1. In the login Razer invited you to: Manage → My Brands → My Brands → Razer tile → [More] → **View And Manage Contract**;
-   save a PDF via [More] → Contract History → [More] → Download PDF into your private Drive. Not accepted yet? Manage →
-   Invitations → Received → **View Terms** (read only: Accept and Counter sit on the same menu).
-2. Manage → More → Resources: any Razer brand guide (promotional methods, disclosure, countries live there or in
-   Razer's brand profile, not in the standard contract fields).
-3. Settings → Media Properties: is vicereplay.com listed, Connected or Pending?
-4. Finance: Tax Documents status, bank account, 2FA, phone verified, currency USD (it can't be changed later).
-5. The Nov 29 click (1 click, 0 sales, $0 across Impact): Reports → Individual Click Action Listing shows which program
-   and page it came from. We don't attribute it to Razer until that report says so.
-6. Gmail shows **two Impact logins** (the declined Nov 18 application and the Nov 29 Razer one). In the older one, check
-   its To Do list ("Publisher Applied") and that its balance is $0. Keeping, linking or closing it is your call (an
-   Impact account that can't be paid for 6 months starts a monthly fee).
-Then tell the main chat what the contract says (website allowed? disclosure wording? countries?). We turn links on only
-after that.
+### 1. Razer + Impact + Rakuten: three checks left before Razer links can switch on (10 min)
+**Razer: contract ACTIVE and terms reviewed by you (Nov 30), done ✅.** You authorized conditional activation on the
+gear pages. Links switch on automatically only when these three remaining checks are marked done (tell the main chat
+"done: 1a/1b/1c" with what you saw). If one can't be confirmed, those links stay off:
+- **1a. Website allowed:** Impact → Settings → Media Properties shows vicereplay.com **Connected**, and Razer's
+  contract/brand profile allows content websites.
+- **1b. Florida/US:** Razer's brand profile ("Where we service") or contract shows no exclusion for a Florida publisher;
+  the store is Razer's US store.
+- **1c. Stand-down policy:** read the full policy in the contract/brand resources (we run no browser extensions,
+  toolbars or coupon tools).
+- **For each product link (later, 1 min each):** Impact → Create a Link for the product page + check it isn't on the
+  ineligible-SKU list. Product shortlist: content/research/2026-11-30/razer-recommendations.md. Website only: no Razer
+  links on YouTube, Instagram or TikTok.
+Still open from before: Finance (Tax Documents, bank, 2FA, phone, USD); the Nov 29 click report (1 click across Impact,
+not attributed to Razer); the older second Impact login (To Do "Publisher Applied", balance $0; keep/link/close is your call).
 
 **Rakuten (profile 3/4; tax form not confirmed).** Rakuten is moving publishers to impact.com. Watch for the email
 "Action Required: Connect or Create Your impact.com Account" (inbox + spam). Decide which Impact login it goes to
@@ -108,7 +106,7 @@ docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 |---|---|---|
 | 14 | "retitle trivia" | The long video kSufP4pt08I is titled "...Leaks & Spoilers..."; that breaks our no-spoilers/no-leaks rule. Suggested: "GTA 6 Trivia: 50 Questions (Quiz)". Only the title changes |
 | 15 | "actualiza el canal" | Spanish channel page update (trailer + description), proposal in docs/CHANNEL-PAGE-PROPOSAL.md; English was done Nov 29 |
-| 16 | Razer terms | Links stay off until you send the Razer contract/terms (website allowed? disclosure wording? countries?); where to find it: item 1 steps 1-3 |
+| 16 | Razer terms | Reviewed by you Nov 30 ✅ (terms in your private record). Remaining: item 1a-1c |
 | 17 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
 | 18 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 

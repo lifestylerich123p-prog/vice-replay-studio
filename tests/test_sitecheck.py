@@ -141,8 +141,15 @@ class MerchantFlag(unittest.TestCase):
             return " | ".join(check_site(site)["problems"])
 
     def razer(self, enabled):
-        return {"razer": {"name": "Razer", "enabled": enabled, "status": "VERIFY_ACTIVE_AGREEMENT",
-                          "link_domains": ["razer.a9yw.net", "rzr.to"]},
+        import datetime as dt
+        from studio import affiliate
+        today = dt.date.today().isoformat()
+        # Nov 30: a passing configuration also needs the activation gate (studio.affiliate.razer_gate) satisfied
+        return {"razer": {"name": "Razer", "enabled": enabled, "status": "ACTIVE_CONTRACT_CONFIRMED",
+                          "tracking_url": "https://razer.a9yw.net/xJgQa1", "link_domains": ["razer.a9yw.net", "rzr.to"],
+                          "contract": {"status": "ACTIVE_CONTRACT_CONFIRMED", "last_checked": today, "notices": []},
+                          "verification": {k: {"ok": True, "date": today} for k in affiliate.RAZER_REQUIRED_CHECKS},
+                          "channels": ["website"], "links": {}},
                 "amazon": {"enabled": True, "link_domains": ["www.amazon.com", "amazon.com"]}}
 
     def test_disabled_merchant_link_is_a_problem(self):
@@ -157,7 +164,9 @@ class MerchantFlag(unittest.TestCase):
     def test_real_config_keeps_razer_off(self):
         cfg = json.loads((Path(__file__).resolve().parent.parent / "site" / "affiliates.json").read_text())["merchants"]
         self.assertFalse(cfg["razer"]["enabled"], "Razer must stay off until the owner verifies the Impact contract")
-        self.assertIsNone(cfg["razer"]["commission_rate"])
+        self.assertNotRegex(str(cfg["razer"]["commission_rate"]), r"\d\s*%")  # no rates in the public repo (private record)
+        from studio import affiliate
+        self.assertFalse(affiliate.razer_gate(cfg["razer"])[0], "activation gate must be closed until the checks pass")
         self.assertEqual(cfg["razer"]["tracking_url"], "https://razer.a9yw.net/xJgQa1")
 
     def test_unapproved_network_link_is_a_problem(self):

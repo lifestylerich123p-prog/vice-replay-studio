@@ -126,6 +126,49 @@ def _other_affiliate(doc):
     return None
 
 
+RAZER_ASSET_HOSTS = ("razer.com", "razerzone.com", "rzr.to", "a9yw.net", "impact.com", "impactradius.com",
+                     "impactradius-event.com", "sjv.io", "pxf.io", "evyy.net")
+RAZER_FORBIDDEN = re.compile(
+    r"(?i)\bcoupons?\b|promo(tional)? codes?|discount codes?|\d+\s?% off|cup[oó]n(es)?|c[oó]digos? de descuento|"
+    r"official (razer )?(partner|reseller|retailer|store)|authori[sz]ed (razer )?(partner|dealer|reseller|retailer)|"
+    r"razer[- ]approved|endorsed by razer|socio oficial|distribuidor autorizado")
+
+
+def _razer_compliance(url, doc):
+    """Owner Nov 30 (Razer contract): text links only (no Razer/Impact images, iframes, scripts, pixels or embedded
+    content on ANY page); Razer links only on the allowed gear pages, only while studio.affiliate.razer_gate passes,
+    only Impact-generated URLs, and never next to coupon/discount-code or official-representation wording."""
+    out = []
+    for tagname, src in re.findall(r'<(img|iframe|script|embed|object|link|source|video|audio)\b[^>]*?\s(?:src|href|data|srcset)="(https?://[^"\s]+)', doc):
+        host = (urllib.parse.urlparse(html.unescape(src)).hostname or "").lower()
+        if any(host == h or host.endswith("." + h) for h in RAZER_ASSET_HOSTS):
+            out.append(f"Razer/Impact <{tagname}> on {url}: {host} (text links only: no images, iframes, scripts or pixels)")
+    rlinks = [tag for m, host, tag in _merchant_links(doc) if m == "razer"]
+    if not rlinks:
+        return out
+    try:
+        from . import affiliate
+        info = _merchants().get("razer") or {}
+        ok, why = affiliate.razer_gate(info)
+    except Exception as e:  # noqa: BLE001 - a broken gate must never let links through
+        info, ok, why = {}, False, [f"gate error: {e}"]
+    if url not in affiliate.RAZER_ALLOWED_PAGES:
+        out.append(f"Razer link on {url}: only {', '.join(affiliate.RAZER_ALLOWED_PAGES)} may carry them (owner Nov 30)")
+    if not ok:
+        out.append(f"Razer link on {url} while the activation gate is closed: {'; '.join(why)}")
+    approved = {info.get("tracking_url")} | {e.get("url") for k, e in (info.get("links") or {}).items()
+                                            if affiliate.razer_link_ok(k, info)}
+    for tag in rlinks:
+        href = html.unescape((re.search(r'href="([^"]+)"', tag) or [None, ""])[1])
+        if href not in approved:
+            out.append(f"Razer link on {url} isn't an Impact-generated URL we recorded: {href[:80]}")
+    text = re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", doc))
+    bad = RAZER_FORBIDDEN.search(text)
+    if bad:
+        out.append(f"page with Razer links uses {bad.group(0)!r} on {url} (no coupons/discount codes or official-representation claims)")
+    return out
+
+
 def check_site(site=SITE):
     problems, warnings = [], []
     pages = {}
@@ -162,6 +205,7 @@ def check_site(site=SITE):
                                 f"(site/affiliates.json status {info.get('status', '?')}): {host}")
             if "sponsored" not in (re.search(r'rel="([^"]*)"', tag) or [None, ""])[1]:
                 problems.append(f"affiliate link without rel=\"sponsored\" on {url}: {host}")
+        problems += _razer_compliance(url, doc)  # owner Nov 30: Razer contract rules, checked on every page
         for host in _unapproved_hosts(doc):  # Nov 29: no tracking links for programs we aren't approved in
             problems.append(f"affiliate network link for an unapproved program on {url}: {host} "
                             "(site/affiliates.json unapproved_link_hosts; e.g. Newegg via Rakuten is on hold)")

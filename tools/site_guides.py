@@ -2086,7 +2086,14 @@ def merchant_link(m, lang, cat):
     if m["merchant"] == "amazon":
         href, label = amz(m["query"]), ("Buscar en Amazon" if es else "Search on Amazon")
     else:
-        href = info.get("tracking_url")
+        if m["merchant"] == "razer":  # owner Nov 30: on only while every activation check passes (auto-off otherwise)
+            from studio import affiliate
+            if not affiliate.razer_gate(info)[0]:
+                return ""
+            key = m.get("link_key")
+            href = info["links"][key]["url"] if key and affiliate.razer_link_ok(key, info) else info.get("tracking_url")
+        else:
+            href = info.get("tracking_url")
         label = m.get("label_es" if es else "label_en") or info.get("name", m["merchant"])
         if not href:
             return ""

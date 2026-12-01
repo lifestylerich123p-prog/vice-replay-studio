@@ -21,20 +21,19 @@
    "program": "Razer Affiliate Program",
    "tracking_url": "https://razer.a9yw.net/xJgQa1",
    "fallback_destination": "https://rzr.to/Aff-store",
-   "commission_rate": null,
-   "cookie_days": null,
+   "commission_rate": "in the private record (current contract reviewed by the owner Nov 30; terms changed recently, so earlier research is superseded)",
+   "cookie_days": "in the private record",
    "deep_links": "unverified",
    "regions": "unverified",
-   "status": "OWNER_CONFIRMED_ACTIVE - PROMO_TERMS_UNVERIFIED",
+   "status": "ACTIVE_CONTRACT_CONFIRMED (owner reviewed the current contract in Impact, Nov 30, 2026); site links OFF until the activation checks pass",
    "enabled": false,
    "evidence": "Nov 29 owner screenshot (app.impact.com): tracking link razer.a9yw.net/xJgQa1 for the Razer Affiliate Program, landing page rzr.to/Aff-store, created Nov 29 2026 22:21:33, subIds N/A, earnings $0.00. Razer's own affiliate page says the program runs on the Impact marketplace (search summary). Commission and cookie terms seen only on third-party sites and they disagree (3-10%, 14 or 30 days): not used.",
    "verify_before_enabling": [
-    "Impact -> Brands -> Razer -> Contract/Terms: allowed promotional methods include website/content (vicereplay.com)",
-    "approved properties: vicereplay.com listed (and whether YouTube/Instagram are allowed; they stay off until listed)",
-    "required disclosure or brand rules (we already show a general disclosure before every affiliate link)",
-    "countries/stores the program pays on (US only? the Spanish pages need a store their readers can buy from)",
-    "optional: product deep links made in Impact's Create a Link for the products in docs/MONETIZATION-REGISTER.md (never edit the URL by hand)",
-    "one tap on the tracking link from your phone lands on Razer's store (we don't click it from automation: that would be a fake click)"
+    "Impact → Settings → Media Properties: vicereplay.com Connected; contract/brand profile allows content websites (sets verification.website_property_approved)",
+    "Florida/US eligibility and destination store (sets verification.region_florida_verified); if it can't be confirmed, links stay off",
+    "full stand-down policy read (sets verification.stand_down_policy_read)",
+    "for each product link: Impact Create-a-Link deep link + SKU checked against the ineligible list",
+    "website only: no Razer links on YouTube, Instagram or TikTok unless the contract names them"
    ],
    "disclosure_en": "Vice Replay may earn a commission from qualifying purchases through our links. This does not increase your purchase price.",
    "disclosure_es": "Vice Replay puede ganar una comisión por compras que cumplan los requisitos hechas con nuestros enlaces. No sube tu precio.",
@@ -52,12 +51,61 @@
      "date": "2026-11-29",
      "source": "owner (chat)",
      "note": "Owner: 'My Razer affiliate partnership is active.' Recorded as owner-confirmed active. Commission, promotional methods and approved properties not visible to us (no Impact access from the chat; the connected Gmail has only the invitation, a login alert and an Impact digest, no contract terms)."
+    },
+    {
+     "date": "2026-11-30",
+     "source": "owner (chat)",
+     "note": "Owner opened the ACTIVE contract in Impact (effective Nov 29) and reviewed the current commercial terms and program policies (they changed recently). Terms recorded only in the private Drive record. Owner authorized conditional activation on the existing gear pages once the remaining checks pass."
     }
    ],
-   "partnership": "active (owner confirmed in chat, Nov 29)",
    "activation_rule": "Owner, Nov 29: activate eligible Razer links without another routine approval once the applicable promotional terms are verified: (1) vicereplay.com is an approved property / website content is an allowed method, (2) any required disclosure or brand wording, (3) which countries the store link serves (decides whether the Spanish pages get it). Commission and cookie terms are recorded only in the owner's private Drive record (public repo).",
    "geography_rule": "Owner Nov 29: eligibility depends on where the VISITOR is, not on the page language (Spanish readers can be in the US). The static site doesn't geolocate visitors (privacy), so once the program's countries are known: if it pays only on the US store, show Razer on both languages labelled as the US store; if it pays worldwide, show it everywhere; never infer location from language.",
-   "link_type": "store front (tracking link opens Razer's store home page; product deep links only if made in Impact)"
+   "link_type": "store front (tracking link opens Razer's store home page; product deep links only if made in Impact)",
+   "contract": {
+    "status": "ACTIVE_CONTRACT_CONFIRMED",
+    "effective": "2026-11-29",
+    "reviewed_by_owner": "2026-11-30",
+    "last_checked": "2026-11-30",
+    "expires": null,
+    "terms": "private Drive record (confidential; public repo)",
+    "notices": [],
+    "monitor": "contract change/cancellation notices come by email with short notice: the daily 12:41 PM ET mail check records them here as an unresolved notice, which switches links off until the owner reviews it"
+   },
+   "verification": {
+    "website_property_approved": {
+     "ok": null,
+     "date": null,
+     "how": "owner: Impact → Settings → Media Properties shows vicereplay.com Connected, and Razer's contract/brand profile allows content websites"
+    },
+    "region_florida_verified": {
+     "ok": null,
+     "date": null,
+     "how": "owner: Razer brand profile 'Where we service' / contract shows no state exclusion for a Florida publisher; destination = Razer US store"
+    },
+    "stand_down_policy_read": {
+     "ok": null,
+     "date": null,
+     "how": "owner: read the full stand-down policy in the contract/brand resources (we run no browser extensions, toolbars or coupon tools)"
+    },
+    "approved_assets_only": {
+     "ok": true,
+     "date": "2026-11-30",
+     "how": "text links only: no Razer images, logos, banners, iframes, scripts or pixels (studio.sitecheck blocks them)"
+    }
+   },
+   "channels": [
+    "website"
+   ],
+   "allowed_pages": [
+    "/gear/",
+    "/es/equipo/"
+   ],
+   "links": {},
+   "links_note": "product deep links only from Impact's Create-a-Link (made_in_impact true) and only after the SKU is checked against the contract's ineligible-SKU list (sku_eligible true + sku_checked date); otherwise only the generic store link",
+   "activity": {
+    "last_referral_or_sale": null,
+    "source": "Impact export (python -m studio.revenue import-impact); six months without one can end the contract"
+   }
   },
   "newegg": {
    "name": "Newegg",

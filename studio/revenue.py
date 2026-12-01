@@ -191,15 +191,30 @@ def parse_impact(text, today=None):
             probs.append(f"row {i}: date {d} is in the future")
             continue
         b = days.setdefault(d.isoformat(), {"clicks": 0, "actions": 0, "approved": 0, "pending": 0, "reversed": 0,
-                                            "sales": 0.0, "earnings_approved": 0.0, "earnings_pending": 0.0})
+                                            "locked": 0, "paid": 0, "sales": 0.0, "earnings_approved": 0.0,
+                                            "earnings_pending": 0.0, "earnings_locked": 0.0, "earnings_paid": 0.0})
+        for k in ("locked", "paid"):  # days stored before Nov 30 lack the two newer buckets
+            b.setdefault(k, 0)
+            b.setdefault(f"earnings_{k}", 0.0)
         pay = _num(_col(r, "payout", "action earnings", "earnings", "commission"))
         if per_action:
             st = (_col(r, "status", "action status") or "").strip().lower()
             b["actions"] += 1
             b["sales"] = round(b["sales"] + _num(_col(r, "sale amount", "amount", "revenue")), 2)
+            # Owner Nov 30: clicks, pending, approved, locked, reversed and PAID kept apart; only paid is received money.
+            # "approved" stays cumulative (approved + locked + paid); locked includes paid.
+            lock = _date(_col(r, "locking date", "lock date", "locked date") or "")
+            paid = st.startswith(("paid", "cleared")) or bool((_col(r, "paid date", "payment date") or "").strip())
+            locked = paid or st.startswith("locked") or (st.startswith("approved") and lock is not None and lock <= today)
             if st.startswith(("approved", "locked", "paid", "cleared")):
                 b["approved"] += 1
                 b["earnings_approved"] = round(b["earnings_approved"] + pay, 2)
+                if locked:
+                    b["locked"] += 1
+                    b["earnings_locked"] = round(b["earnings_locked"] + pay, 2)
+                if paid:
+                    b["paid"] += 1
+                    b["earnings_paid"] = round(b["earnings_paid"] + pay, 2)
             elif st.startswith("pending"):
                 b["pending"] += 1
                 b["earnings_pending"] = round(b["earnings_pending"] + pay, 2)
@@ -244,13 +259,17 @@ def impact_summary(store=None):
     if not perf and not acts:
         return None
     tot = lambda src, k: round(sum(v[k] for v in src.values()), 2)
+    tot2 = lambda src, k: round(sum(v.get(k, 0) for v in src.values()), 2)  # buckets added Nov 30
     dates = sorted(list(perf) + list(acts))
     return {"clicks": tot(perf, "clicks") if perf else None,
             "actions": tot(acts, "actions") if acts else (tot(perf, "actions") if perf else None),
             "approved": tot(acts, "approved") if acts else None, "pending": tot(acts, "pending") if acts else None,
             "reversed": tot(acts, "reversed") if acts else None,
+            "locked": tot2(acts, "locked") if acts else None, "paid": tot2(acts, "paid") if acts else None,
             "earnings_approved_usd": tot(acts, "earnings_approved") if acts else None,
-            "earnings_pending_usd": tot(acts, "earnings_pending") if acts else None, "dates": [dates[0], dates[-1]]}
+            "earnings_pending_usd": tot(acts, "earnings_pending") if acts else None,
+            "earnings_locked_usd": tot2(acts, "earnings_locked") if acts else None,
+            "earnings_paid_usd": tot2(acts, "earnings_paid") if acts else None, "dates": [dates[0], dates[-1]]}
 
 
 # ---- Dashboard snapshots, Nov 29 ----------------------------------------------------------------------------------
@@ -297,8 +316,11 @@ def report():
                      "(no Impact report imported: python -m studio.revenue import-impact <file.csv>)")
     else:
         lines.append(f"  {i['dates'][0]}..{i['dates'][1]}: clicks {show(i['clicks'])} · conversions {show(i['actions'])} · "
-                     f"approved {show(i['approved'])} · pending {show(i['pending'])} · reversed {show(i['reversed'])} · "
-                     f"approved earnings {show(i['earnings_approved_usd'], True)} · pending {show(i['earnings_pending_usd'], True)}")
+                     f"pending {show(i['pending'])} · approved {show(i['approved'])} · locked {show(i['locked'])} · "
+                     f"reversed {show(i['reversed'])} · paid {show(i['paid'])}")
+        lines.append(f"  commissions: pending {show(i['earnings_pending_usd'], True)} (not revenue) · approved "
+                     f"{show(i['earnings_approved_usd'], True)} · locked {show(i['earnings_locked_usd'], True)} · "
+                     f"PAID (received) {show(i['earnings_paid_usd'], True)}")
     a = summary()
     lines.append("Amazon Associates (vicereplay-20)")
     snap = latest_snapshot("amazon")
