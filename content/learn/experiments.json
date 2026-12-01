@@ -29,6 +29,12 @@
      "slot": "8:00 AM",
      "slug": "gta6-sahara-arena-where",
      "change": "already map-first: segment 1 is a map card on Sahara Arena (Rockstar's official map), headline = the answer; unchanged"
+    },
+    {
+     "date": "2026-12-02",
+     "slot": "8:00 AM",
+     "slug": "gta6-white-fox-where",
+     "change": "n/a: Short HELD by the Dec 1 2 AM fact re-check (white fox location/Bret clue/payout not corroborated by 2+ independent outlets); no variant applied"
     }
    ],
    "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",

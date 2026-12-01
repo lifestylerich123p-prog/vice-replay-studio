@@ -6,7 +6,7 @@
  "mood": "night",
  "use_gameplay": false,
  "style": "vice (lettering cards + official map pin, payoff-first hook, Nov 24)",
- "short_title": "GTA 6 easter egg: this house was in a 2021 game 🏠 #GTA6 #Shorts",
+ "short_title": "GTA 6 easter egg: players found this house in a 2021 game 🏠 #GTA6 #Shorts",
  "short_title_options": [
   "GTA 6 easter egg: this house was in a 2021 game 🏠 #GTA6 #Shorts",
   "GTA 6: Rockstar hid this house in 2021? #GTA6 #Shorts",
@@ -60,30 +60,30 @@
  "facts_note": "Nov 24: the photo was in San Andreas Definitive Edition (2021, not 2004), in the alien-themed bar (VGC, Kotaku); matched to a house in Belville, Leonard County (games.gg, GTA Wiki mapping project via Dexerto); garage holds a conspiracy theorist's notes (Dexerto, Kotaku). Rockstar hasn't said whether it was planned in 2021 (GameSpot/Kotaku): stated. We don't show the 2021 image (not a GTA 6 official screenshot). Possibly the same garage as our 'NPC who knows it's a game' pin; not claimed. Re-check right before posting.",
  "short": [
   {
-   "headline": "HIDDEN IN 2021",
+   "headline": "FANS FOUND IT",
    "headline_es": "ESCONDIDA EN 2021",
-   "text": "This GTA 6 house was hiding in a 2021 game. Here's where.",
-   "text_es": "Esta casa de GTA seis estaba escondida en un juego de 2021. Aquí está.",
+   "text": "Players found this GTA 6 house hiding in a 2021 game. Here's where.",
+   "text_es": "Los fans encontraron esta casa de GTA seis escondida en un juego de 2021. Aquí está.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "THIS GTA 6 HOUSE",
-     "WAS HIDDEN IN 2021"
+     "FANS: THIS GTA 6 HOUSE",
+     "WAS IN A 2021 GAME"
     ],
     "pink": [
-     "HIDDEN IN 2021"
+     "2021 GAME"
     ],
     "seed": 171
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "ESTA CASA DE GTA 6",
-     "SE VIO EN 2021"
+     "LOS FANS: ESTA CASA",
+     "SALIÓ EN UN JUEGO DE 2021"
     ],
     "pink": [
-     "EN 2021"
+     "2021"
     ],
     "seed": 171
    }
@@ -91,8 +91,8 @@
   {
    "headline": "BELVILLE",
    "headline_es": "BELVILLE",
-   "text": "It's in Belville, in Leonard County.",
-   "text_es": "Está en Belville, en Leonard County.",
+   "text": "Reportedly, it's in Belville, in Leonard County.",
+   "text_es": "Según las fuentes, está en Belville, en Leonard County.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -112,8 +112,8 @@
   {
    "headline": "SAN ANDREAS, 2021",
    "headline_es": "SAN ANDREAS, 2021",
-   "text": "A 2021 remaster of San Andreas had a photo of it, in its alien bar.",
-   "text_es": "Un remaster de San Andreas de 2021 tenía una foto de ella, en su bar de aliens.",
+   "text": "A 2021 remaster of San Andreas had a photo of it in its alien bar, players say.",
+   "text_es": "Un remaster de San Andreas de 2021 tenía una foto de ella en su bar de aliens, según los fans.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -137,8 +137,8 @@
   {
    "headline": "THE GARAGE",
    "headline_es": "EL GARAJE",
-   "text": "In the garage: notes from someone sure they're in a video game.",
-   "text_es": "En el garaje: notas de alguien seguro de que vive en un videojuego.",
+   "text": "In the garage, players found notes from someone sure they're in a video game.",
+   "text_es": "En el garaje, según los fans, hay notas de alguien seguro de que vive en un videojuego.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -195,5 +195,157 @@
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
  "series_id": "hidden",
- "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)"
+ "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)",
+ "claims": [
+  {
+   "claim": "Players matched a house in GTA 6 to a photo hidden in a 2021 game (fan discovery; Rockstar hasn't confirmed)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "in a 2021 game",
+    "house hiding",
+    "escondida en un juego de 2021",
+    "en un juego de 2021"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "fans matched the 2021 San Andreas photo to a GTA 6 house",
+     "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the 2021 screenshot house is in GTA 6",
+     "copies": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-was-likely-hidden-in-a-2021-remaster/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "players discovered the first look was likely hidden in a 2021 remaster",
+     "copies": null
+    },
+    {
+     "url": "https://notebookcheck.net/Turns-out-Rockstar-teased-GTA-6-back-in-2021-with-GTA-San-Andreas-re-release.1453634.0.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Rockstar appears to have teased GTA 6 in the 2021 re-release",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The house is in Belville, Leonard County",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "in belville",
+    "en belville"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://games.gg/news/gta-6-belville-house-2021-image/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the house is in Belville",
+     "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the house in Leonard County / Belville area",
+     "copies": null
+    },
+    {
+     "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "location in Leonida reported by the mapping community",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "San Andreas: The Definitive Edition (2021) had a photo of the house in its alien-themed bar",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "photo of it in its alien bar",
+    "foto de ella en su bar de aliens"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gamespot.com/articles/gta-6-rumors-are-flying-again-all-because-of-this-gta-trilogy-photo/1100-6498217/",
+     "type": "news",
+     "published": "2021-11",
+     "checked": "search-summary",
+     "supports": "the photo in the GTA Trilogy (2021) sparked GTA 6 rumors",
+     "copies": null
+    },
+    {
+     "url": "https://www.nme.com/news/gta-the-trilogy-players-think-the-game-has-a-gta-6-easter-egg-3100589",
+     "type": "news",
+     "published": "2021-11",
+     "checked": "search-summary",
+     "supports": "Trilogy players think the photo is a GTA 6 easter egg",
+     "copies": null
+    },
+    {
+     "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the photo hung in the Little Probe Inn",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The garage holds notes from a character convinced they live in a video game",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "notes from someone sure",
+    "notas de alguien seguro"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "the house has a dark secret: conspiracy notes in the garage",
+     "copies": null
+    },
+    {
+     "url": "https://games.gg/news/gta-6-belville-house-2021-image/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "garage notes from someone who thinks they are in a game",
+     "copies": null
+    }
+   ]
+  }
+ ]
 }

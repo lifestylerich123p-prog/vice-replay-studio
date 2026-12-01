@@ -64,8 +64,8 @@
   "note": "Nov 28 2:12 AM ET: our interactive map has 11 easter-egg pins (site/map-pins.json cat=eggs), each from 2+ guides per the pin rule; Rockstar official map. Direct (our own file)."
  },
  "gta6-map-checklist": {
-  "date": "2026-11-29",
-  "note": "Nov 29 2:04 AM: count updated to 40 trackable spots (site: 52 pins minus 12 untracked 'places'; demo re-recorded, 'Found: 0/40'); map features checked directly on vicereplay.com; giant crab + Skunk Ape pins keep 2+ guides each (search summaries). vice publish: no blockers."
+  "date": "2026-12-01",
+  "note": "Dec 1 2:30 AM ET: site/map-pins.json still 52 pins = 40 trackable spots + 12 untracked places; giant crab and Skunk Ape pins present; tracker features (mark, next unfound, no account) unchanged; Spanish re-rendered (Piper), whisper match 0.9-1.0"
  },
  "gta6-hialeah-balsero-es": {
   "date": "2026-11-29",
@@ -114,5 +114,13 @@
  "gta6-shoe-store-where": {
   "date": "2026-11-30",
   "note": "Nov 30 3:05 AM ET: same facts as the 2:15 AM re-check (unchanged sources); Spanish narration re-rendered with 'según las fuentes' / 'las fuentes dicen' (Piper says 'guías' unclearly: heard 'vidas/guidas', 0/22 Whisper takes; 'fuentes' 2/2)."
+ },
+ "gta6-2021-house": {
+  "date": "2026-12-01",
+  "note": "Dec 1 2:15 AM ET: fan discovery (Belville, Leonard County) matched to the 2021 San Andreas DE photo; corroborated reporting by Kotaku, Dexerto, VGC, Notebookcheck, games.gg (search summaries); Rockstar hasn't confirmed: narration + first card now attributed ('players found', 'FANS:'), claims ledger "
+ },
+ "gta6-mapa-oficial-es": {
+  "date": "2026-12-01",
+  "note": "Dec 1 2:20 AM ET: rockstargames.com/VI/downloads read directly: 'Map & Cover Art Poster' + 'Map - Printable' downloads listed (official map, free); launch-day posting per Rockstar Newswire + PC Gamer (unchanged); site count still 52 pins (30 secretos = lower bound, non-material, unchanged since Nov "
  }
 }

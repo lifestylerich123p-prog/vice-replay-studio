@@ -2969,7 +2969,7 @@
   "slug": "gta6-map-checklist",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:55 ET",
@@ -3048,6 +3048,24 @@
     "RENDERED",
     "BLOCKED",
     "gta6-map-checklist-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-map-checklist.json --short --es)"
+   ],
+   [
+    "2026-12-01 02:17 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 02:17 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-01 02:17 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -3056,17 +3074,17 @@
   ],
   "title": "GTA 6: tu LISTA de lugares encontrados ✅ #GTA6 #Shorts",
   "video": "output/gta6-map-checklist/gta6-map-checklist-short-es.mp4",
-  "duration": 13.6,
-  "spec_hash": "33af6eea783855ed47a0ed3a53c89fbf28959504c7b0a70fa295f4b0c27a47d3",
-  "evaluated_at": "2026-11-30 10:27 ET",
-  "blockers": [
-   "gta6-map-checklist-short-es.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-map-checklist.json --short --es)"
+  "duration": 14.5,
+  "spec_hash": "b86cc918beb2450ce77bbe9710f27136591e1b1a2aa9da4def01fa439bebab0e",
+  "evaluated_at": "2026-12-01 02:17 ET",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
+   "title: 'GTA 6 map checklist: track every spot you find ✅' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "reviews": [
-   "facts last re-checked 2026-11-29: re-check within 2 days of the slot"
-  ],
-  "advice": [],
-  "video_sha256": "b53b11f7c4f870ea8488785980735a55eb286a8963d1b8318cac63174f616b15"
+  "video_sha256": "8d804543e3e5dc021a6ef0ea3f214f8c604cceee8d7dc7a6bc78769f525c8982"
  },
  "gta6-vice-city-real-miami:short:youtube-en": {
   "slug": "gta6-vice-city-real-miami",
@@ -3825,7 +3843,7 @@
   "slug": "gta6-mapa-oficial-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -3928,6 +3946,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -3938,11 +3974,9 @@
   "video": "output/gta6-mapa-oficial-es/gta6-mapa-oficial-es-short-es.mp4",
   "duration": 24.2,
   "spec_hash": "b86b7e1194a0365390d6c501ca1bbba0c05e80c61c51185c87db6e6e3f36a992",
-  "evaluated_at": "2026-11-30 20:39 ET",
+  "evaluated_at": "2026-12-01 02:15 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
   "video_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61"
  },
@@ -3950,7 +3984,7 @@
   "slug": "gta6-2021-house",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4005,26 +4039,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-01 02:15 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-02",
    "6:00 PM"
   ],
-  "title": "GTA 6 easter egg: this house was in a 2021 game 🏠 #GTA6 #Shorts",
+  "title": "GTA 6 easter egg: players found this house in a 2021 game 🏠 #GTA6 #Shorts",
   "video": "output/gta6-2021-house/gta6-2021-house-short.mp4",
-  "duration": 18.0,
-  "spec_hash": "8dd8a2f10ce90c8f80a1af98a36f975fc260eb96c11f5c07c76edcbf15fbb4f0",
-  "evaluated_at": "2026-11-29 03:54 ET",
+  "duration": 20.4,
+  "spec_hash": "aecf208fb362a8c02a20e13288aad102f026abaaf8a59d7dd3b6acc659cb5319",
+  "evaluated_at": "2026-12-01 02:15 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
-   "title: 'GTA 6 easter egg: this house was in a 2021 game 🏠' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "title: 'GTA 6 easter egg: players found this house in a 2021 game 🏠' is 59 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "5b09fd1552805388908d2048b9b72cd54bee9e2bd0942da524d82876829e462f"
+  "video_sha256": "6e5524ea0fbaf19aec3d42d7cdbcf6201f50b84e5be8c720053c8719fb183293"
  },
  "gta6-ufo-where:short:youtube-en": {
   "slug": "gta6-ufo-where",
