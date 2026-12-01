@@ -120,6 +120,12 @@ def preflight(vid, lang, req=None, tok=None):
 
 
 def post(vid, text, lang="en", topic="", req=None, tok=None, dry=False):
+    if not dry:
+        from . import safety
+        try:
+            safety.check("comment")
+        except safety.Stopped as e:
+            raise Fail("stopped", str(e))
     req = req or _req()
     tok, sn = preflight(vid, lang, req, tok)
     check_text(text, topic or sn.get("title", "") + " " + sn.get("description", "")[:300])

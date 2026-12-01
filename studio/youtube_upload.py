@@ -247,8 +247,8 @@ def register_upload(slug, key, vid, title):
     reg_file = ROOT / "content" / "learn" / "uploads.json"
     reg = json.loads(reg_file.read_text()) if reg_file.exists() else {}
     reg[vid] = {"slug": slug, "item": key, "title": title, "uploaded": dt.datetime.now(dt.timezone.utc).isoformat()[:19]}
-    reg_file.parent.mkdir(parents=True, exist_ok=True)
-    reg_file.write_text(json.dumps(reg, indent=1, ensure_ascii=False))
+    from .safety import write_json  # Dec 1: atomic
+    write_json(reg_file, reg, trailing_newline=False)
 
 
 def reply(tok, parent_id, text):

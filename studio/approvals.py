@@ -86,8 +86,8 @@ def _load(path=None):
 
 def _save(d, path=None):
     path = path or STORE
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    from .safety import write_json  # Dec 1: atomic (a crash mid-write can't corrupt the gate's state)
+    write_json(path, d)
 
 
 def auto_cfg(platform="youtube-en"):
@@ -507,6 +507,11 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
     d = store if store is not None else _load()
     rec = d.get(key_of(slug, item, platform))
     cfg = auto_cfg(platform)
+    from . import safety  # Dec 1: one emergency stop for every channel
+    try:
+        safety.check(f"upload to {platform}")
+    except safety.Stopped as e:
+        raise Blocked(str(e))
     if not cfg["on"]:
         raise Blocked(f"auto-publishing is paused ({cfg['paused_reason'] or 'switched off'})")
     if not rec:

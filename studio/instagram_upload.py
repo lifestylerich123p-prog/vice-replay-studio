@@ -152,6 +152,11 @@ def unhost(dest):
     subprocess.run(["git", "-C", str(SITE), "push", "-q", "origin", "HEAD"])
 
 
+def _save_queue(q):
+    from .safety import write_json  # Dec 1: atomic
+    write_json(QUEUE, q, trailing_newline=False)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("video", nargs="?")
@@ -162,6 +167,12 @@ def main():
     ap.add_argument("--queue", action="store_true", help="post the next due Reel from content/learn/reels_queue.json")
     ap.add_argument("--carousel", help="post content/carousels/<slug>.json as a carousel (cards built by studio.ig_cards)")
     a = ap.parse_args()
+    if not a.check:
+        from . import safety  # Dec 1: the emergency stop covers Instagram too
+        try:
+            safety.check("Instagram post")
+        except safety.Stopped as e:
+            sys.exit(str(e))
     uid = ig_user_id()
     if a.check:
         print(json.dumps(call("GET", "me", {"fields": "id,name"}), indent=1))
@@ -296,7 +307,7 @@ def run_queue(uid):
                 (x.get("segments") for x in ep.get("shorts", []) if x.get("id") == item), [])
             if viewcheck.footage_segments(ep, segs) or ep.get("paused"):
                 it["posted"] = "skipped: the Short shows trailer images (owner Nov 23: lettering/modern cards only)"
-                QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+                _save_queue(q)
                 print(f"skip {it['episode']}: trailer images (owner Nov 23 rule)")
                 continue
             cap = episode_reel(it["episode"], it.get("item"))[1]
@@ -305,7 +316,7 @@ def run_queue(uid):
         dup = postguard.instagram_duplicate(cap, recent)
         if dup:  # the same caption is already on the account: another chat/run posted it from its own queue copy
             it["posted"], it["found_on_instagram"] = dup, now
-            QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+            _save_queue(q)
             print(f"Already on Instagram (same caption, posted by another chat or run): {dup}. Not re-posted.")
             continue  # nothing was posted by this run, so the next due item may still go
         if it.get("carousel"):
@@ -314,13 +325,13 @@ def run_queue(uid):
             cards = [str(f) for f in build(ROOT / it["carousel"])]
             it["posted"] = post_carousel(uid, cards, spec["caption"], spec.get("first_comment", ""))
             it["posted_at"] = now
-            QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+            _save_queue(q)
             print(f"Posted carousel: {it['posted']}")
             break
         if it.get("image"):  # single-image post: {"image": path, "caption": ..., "comment": ...}
             it["posted"] = post_image(uid, str(ROOT / it["image"]), it["caption"], it.get("comment", ""))
             it["posted_at"] = now
-            QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+            _save_queue(q)
             print(f"Posted image: {it['posted']}")
             break
         video, caption = (episode_reel(it["episode"], it.get("item")) if it.get("episode")
@@ -337,7 +348,7 @@ def run_queue(uid):
         comment = episode_comment(it["episode"], it.get("item")) if it.get("episode") else it.get("comment", "")
         it["posted"] = post_reel(uid, video, caption, comment)
         it["posted_at"] = now
-        QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+        _save_queue(q)
         print(f"Posted Reel ({it.get('campaign') or 'Vice Replay'}): {it['posted']}")
         if it.get("campaign"):
             print(f"CAMPAIGN: submit this Reel on the {it['campaign']} page within 30 minutes.")
@@ -348,7 +359,7 @@ def run_queue(uid):
         print("No Reel due right now.")
     left = [i for i in q if not i.get("posted")]
     print(f"{len(left)} Reel(s) still queued" + (f"; next at {min(i['at'] for i in left)} ET" if left else ""))
-    QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+    _save_queue(q)
 
 
 if __name__ == "__main__":

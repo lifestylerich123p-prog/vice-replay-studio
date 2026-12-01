@@ -302,7 +302,8 @@ def main():
             reg[vid]["voice"] = json.loads(renderdeps.manifest_path(video).read_text()).get("voice")
         except (OSError, ValueError, NameError):
             pass
-        REGISTRY.write_text(json.dumps(reg, indent=1, ensure_ascii=False))
+        from .safety import write_json  # Dec 1: atomic
+        write_json(REGISTRY, reg, trailing_newline=False)
         srt = srt_from_timings(out / f"{name}.timings.json", "text")
         for step, fn in (("subtitles", lambda: srt and shorts_subtitles() and upload_caption(tok, vid, srt, lang="es",
                                                                                          name="Español")),
