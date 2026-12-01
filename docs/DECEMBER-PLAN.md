@@ -72,3 +72,9 @@ measured tokens per day and per job, never estimated as dollars.
   67 tool calls, ~230k tokens; 90/90 quotes re-verified on the fetched pages by the main chat; it caught conflicts
   (counts, prices) and spoilers on its own. Earlier Opus helpers (same task type, 4-5 episodes each): ~260k-330k tokens,
   11-13 min, all quotes valid. Not yet a fair A/B (different tasks); repeat on the same task type in Week 2 before switching.
+- Dec 1 midday, second benchmark (Map Intelligence 2.0, 5 Sonnet-class helpers in parallel): 30 location candidates
+  (3 helpers, 181k-243k tokens, 5.3-8.6 min each), competitor audit (189k, 4.7 min), video discovery (119k, 1.2 min,
+  ~1,013 YouTube units). Quotes: 244/244 + 24/24 re-found by the main chat. Status accuracy: 1 of 30 over-claimed
+  (corroborated with only region precision), caught by the deterministic ceiling rule in studio.locintel; helpers were
+  stricter than the evidence in 3. Verdict so far: Sonnet is adequate for quote-backed research when a deterministic
+  re-check follows; keep Opus for synthesis and rule design. Same-task A/B still to run in Week 2.
