@@ -142,3 +142,33 @@ existing slots; nothing jumps a numbered or approved item.
 
 ## Owner gameplay tests
 One grouped list: rights/gameplay-test-session.md Part E (added Dec 1).
+
+## Phase 2 (Dec 1, afternoon): re-verification, semantic evidence, corrections
+**New evidence rule (owner: "quotation matching is not proof of semantic accuracy").** Every quote now carries a
+`support` label: explicit / partial / context / contradicts. Only EXPLICIT quotes count, in the registry
+(`studio.locintel`) and in the publishing gate (`studio.sources._seen`). A contradicting quote marks a claim CONFLICTING
+unless 2+ independent explicit sources back it (then it's recorded as an outlier). Labels came from independent no-web
+audits: location research 244 rows (95 explicit), episode ledgers 222 rows (88 explicit), helper-labelled rows 479
+(298 confirmed explicit, 181 downgraded). Bundled claims were split into atomic facts (148 + 49) so each part stands on
+its own quotes. Evidence quality is tracked apart from source count.
+**Inventory now: reliable 51** (official 14 + corroborated
+37), approximate 28, conflicting
+4, community-reported 34; 117 locations
+(52 pins + 65 candidates). Gameplay-confirmed: 0.
+**Pins re-verified: 27 of 27** (26 guide-only + panther) from direct reads; 19 public pin texts corrected (site
+8896ed73): Backrooms location (construction site, southeast shore; guides call it the Mushroom Easter egg), buggy garage
+(Paradise Garage in Watson Bay per Rockstar's description + 2 guides; "guides disagree" was wrong), Ninja Turtles
+(location conflicting: qualified), panther (purple Unique Panther on Belpoint Island, separate from the Leonida Black
+Panther), unsupported details removed (prices with one source, "first/closest", directions a guide gave that Rockstar's
+printed map contradicts). Guides (easter eggs EN/ES) and vehicles data corrected the same way.
+**GTABase vs IGN:** IGN's map runs on MapGenie data (page source: mapType mapgenie); no shared typos or credits with
+GTABase; verdict independent-likely (MapGenie's own origin untested: blocked here).
+**Videos:** 56 leads, inspection recorded per video: description inspected 56, chapters 41, transcript 0, gameplay 0
+(no legitimate way to watch from here; vidIQ watch has 0 credits until Dec 15). None counts as visual evidence.
+**Content:** EN "GTA 6 garage locations" Short built (locations only; no prices, no per-garage "you can buy"), booked
+EN Dec 18 8 AM, gate pending render. Hamlet Pawn: the card-selling mechanic is corroborated for pawn shops in general;
+Hamlet Pawn itself rests on one explicit source, so the site text says "pawn shops". Shipwreck follow-up declined
+(sunken-treasure Short 404 views, problem B, not a winner). Staged EN/ES site text: content/staging/dec7/content.json.
+**Holds (gate standard applied):** ES tattoo Short (was 7 PM today; private, publish time removed), EN early helicopter
+(Dec 6), EN Ninja Turtles (Dec 12); worklist with deadlines: content/learn/semantic-fixes.json.
+**Map series:** numbers were stale after the morning's slot moves; renumbered and 21 Shorts re-rendered.

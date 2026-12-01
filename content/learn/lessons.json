@@ -845,6 +845,31 @@
    "measurement": "share of booked gameplay claims with 2+ independent quotes found on fetched pages (python -m studio.sourcecheck episode <slug>)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-quote-found-not-claim-stated",
+   "date": "2026-12-01",
+   "areas": [
+    "research",
+    "publishing",
+    "website"
+   ],
+   "title": "A quote found on the page doesn't prove it states the claim",
+   "what_happened": "Dec 1: 244 location quotes and 222 Short-ledger quotes were all machine-found on their pages, yet independent audits found only 95 and 88 that state their claim; helpers' own 'explicit' labels were wrong 181 of 479 times; 3 quotes contradicted their claims (UFO time, advanced-tracker condition, panther color); one guide's direction contradicted Rockstar's printed map",
+   "expected": "Each counted quote states the exact claim",
+   "evidence": "content/research/2026-12-01/semantic-audit*.jsonl; semantic-episodes-claims.json",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Quote matching proves traceability, not meaning; bundled multi-part claims; helpers grading their own evidence"
+   },
+   "correction": "Explicit-only counting in studio.sources._seen + studio.locintel; independent no-web audit of every label; atomic claims; holds + worklist content/learn/semantic-fixes.json; pins/guides corrected",
+   "prevention": {
+    "kind": "gate",
+    "ref": "tests/test_sourcecheck.py::SemanticSupportGate"
+   },
+   "measurement": "share of counted quotes labelled explicit by an independent audit (target 100%); claims split into atomic facts",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

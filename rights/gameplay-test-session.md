@@ -135,6 +135,8 @@ recording needed unless noted. Name files "E1-lowballers.jpg" etc. Ranked by val
 - **E4. Port Gellhorn (optional, 5 min).** Freedom Tattoo sign + map cursor (Port Gellhorn vs wider Kelly County), the
   Mitchel/Mitchell Auto Center sign (spelling).
 - **E5 (optional, added Dec 1 phase 2): salons where guides disagree.** AU Courant (Gloriana Key or Peacock Bay?), Bellissima Hair Salon (Emerald Springs or Balsero? Balsero is on the E1 loop), Onyx Salon (Belville: which county?). Sign + map-cursor screenshot each.
+- **E6 (added Dec 1 phase 2): Millport + Lake Tallaloko, one stop (~10 min, at night).** (a) Ninja Turtles easter egg: is it at the water treatment facility north of Millport (Dexerto) or elsewhere (GTABase files it under Waning Sands)? Screenshot the spot + map cursor. (b) The 'Backrooms' container on the southeast shore of Lake Tallaloko: screenshot the site and whatever the game calls the item/place (guides call it the Mushroom Easter egg). (c) Jacob's Tavern in Millport: the Red Dead book on the table (title on screen). Settles 2 public pins + 2 public Shorts' wording.
+- **E7 (optional): Southwind coast.** Is there a helicopter (helipad, dock or parking lot)? Screenshot + map cursor. Settles the held early-helicopter Short.
 - **Not needed:** anything already corroborated by 2+ independent sources (13 of today's 30), spoiler-gated places
   (Bobcat Dive Site), or hunting spots (low demand).
 One recording per check, reused everywhere (map, guides, both YouTube channels). The footage intake job files these as first-hand records; a confirmed place becomes "Tested by us" on the map
