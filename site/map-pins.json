@@ -411,11 +411,11 @@
    ],
    "en": {
     "t": "Giant crab",
-    "d": "An abandoned research outpost in Gullet Marsh, southwest of Pelican Valley; the easiest way in is by boat. Restore the power and find the password to see what happens."
+    "d": "An abandoned research outpost in Gullet Marsh; the easiest way in is by boat. Restore the power and find the password to see what happens."
    },
    "es": {
     "t": "Cangrejo gigante",
-    "d": "Un puesto de investigación abandonado en Gullet Marsh, al suroeste de Pelican Valley; lo más fácil es llegar en barco. Devuelve la luz y encuentra la contraseña para ver qué pasa."
+    "d": "Un puesto de investigación abandonado en Gullet Marsh; lo más fácil es llegar en barco. Devuelve la luz y encuentra la contraseña para ver qué pasa."
    },
    "aliases": [
     "cangrejo",
@@ -428,7 +428,7 @@
    "corrections": [
     {
      "date": "2026-12-01",
-     "why": "phase 2 re-verification (content/research/2026-12-01/pins/giant-crab.json): unsupported-detail: \"crab research outpost\" and \"channels\" have no explicit source (sources say abandoned research outpost/station in Gullet Marsh); \"reached by boat\" is single-sou",
+     "why": "phase 2 re-verification (content/research/2026-12-01/pins/giant-crab.json): unsupported-detail: \"crab research outpost\" and \"channels\" have no explicit source (sources say abandoned research outpost/station in Gullet Marsh); \"reached by boat\" is single-sou | direction 'southwest of Pelican Valley' (Dexerto) dropped: Rockstar's printed map disagrees (tests/test_map_directions.py)",
      "from_en": "An abandoned crab research outpost in the Gullet Marsh channels, reached by boat. Restore the power and find the password to see what's inside."
     }
    ]
