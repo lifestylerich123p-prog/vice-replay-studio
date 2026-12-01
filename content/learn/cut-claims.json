@@ -209,6 +209,24 @@
    "why": "PlayStation's own GTA VI page says 'PS5 and PS Portal cloud streaming supported only with Premium subscription'",
    "evidence": "content/research/2026-11-30/official-verification.md (playstation.com read directly Nov 30)",
    "checked": "2026-11-30"
+  },
+  {
+   "phrase": "southeast of Key Lento",
+   "status": "rejected",
+   "from": "gta6-military-base-jets (video, before upload) + site/map-pins.json Mile Zero pin + gta6-trivia-night (published long video kSufP4pt08I)",
+   "claim": "Mile Zero Air Station is southeast of Key Lento",
+   "why": "wrong direction: on Rockstar's official map Mile Zero Air Station is on Goose Key, west of Key Lento (beside Southwind)",
+   "evidence": "Dec 1 5 AM: Rockstar's Leonida map poster viewed (crop of media/official-hd/leonida-map-print.jpg); Beebom also says west of Key Lento",
+   "checked": "2026-12-01"
+  },
+  {
+   "phrase": "sureste de Key Lento",
+   "status": "rejected",
+   "from": "gta6-military-base-jets (video, before upload) + site/map-pins.json Mile Zero pin + gta6-trivia-night (published long video kSufP4pt08I)",
+   "claim": "Mile Zero Air Station is southeast of Key Lento",
+   "why": "wrong direction: on Rockstar's official map Mile Zero Air Station is on Goose Key, west of Key Lento (beside Southwind)",
+   "evidence": "Dec 1 5 AM: Rockstar's Leonida map poster viewed (crop of media/official-hd/leonida-map-print.jpg); Beebom also says west of Key Lento",
+   "checked": "2026-12-01"
   }
  ]
 }

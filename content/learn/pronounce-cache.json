@@ -382,5 +382,106 @@
   "heard": "es gratis y no necesitas cuenta, así que...",
   "match": 1.0,
   "terms": {}
+ },
+ "6a6c2dc6bd9080e2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los cazas de GTA seis están en un solo lugar.",
+  "heard": "Los casas de GTA 6 están en un solo lugar.",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "7c95d9b7e7ab7aa4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mile Zero Air Station, en Goose Key, al oeste de Ki Lento.",
+  "heard": "Millecero a Eustadion en Kosekei, al oeste de Quilento.",
+  "match": 0.38,
+  "terms": {
+   "Key Lento": false
+  }
+ },
+ "a6e7a1c81d8153bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, los cazas están en la mitad norte de la base.",
+  "heard": "Según las fuentes, los casas están en la mitad norte de la base.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "aa063198b90b9420": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes dicen que un salto te mete por la esquina sureste. Espera un nivel de búsqueda enorme, porque",
+  "heard": "Las fuentes dicen que un salto te mete por la esquina sudeste. Espera, un nivel de búsqueda enorme, ¿por qué?",
+  "match": 0.87,
+  "terms": {}
+ },
+ "f29e807b4ef67eb7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Todos los lugares de GTA seis que cotejamos, en un mapa gratis.",
+  "heard": "todos los lugares de GTA 6 que cotejamos en un mapa gratis.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "23293f0c45b117ba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Escribe lo que buscas, como zapatos, y te lleva ahí.",
+  "heard": "Escribe lo que buscas, como zapatos y te lleva ahí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3733eac83c567d71": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Más de cincuenta lugares por ahora, del mapa de Rocstar y de las fuentes.",
+  "heard": "más de 50 lugares por hora del mapa de Rockstar y de las fuentes.",
+  "match": 0.86,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "ca05f0f8c50f5540": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es gratis en vicereplay punto com, y",
+  "heard": "esgratisembicereplay .com y",
+  "match": 0.4,
+  "terms": {}
+ },
+ "b5060a5c6b3cbb1f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la barbería más cercana en GTA seis está junto a la casa de Yéison.",
+  "heard": "Sedun Las Fuentes, la barberila más cercana en GTA 6 está junto a la casa de Jason.",
+  "match": 0.82,
+  "terms": {
+   "Jason": true,
+   "GTA": true
+  }
+ },
+ "9e152041b4aaa6f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, Bárnacol Biútis, en el sur de Ki Lento.",
+  "heard": "según las fuentes Barnacle Beauties en el sur de Quilento.",
+  "match": 0.86,
+  "terms": {
+   "Barnacle Beauties": true,
+   "Key Lento": false
+  }
+ },
+ "96ffb3e8ccfa1b7c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes cuentan dieciocho, de Jámlet a Lítel Cuba y Capri.",
+  "heard": "Las fuentes cuentan 18 de Hamlet Alital Cuba y Capri.",
+  "match": 0.76,
+  "terms": {
+   "Hamlet": true,
+   "Little Cuba": true
+  }
+ },
+ "f207cd02c8ae7c38": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Corte nuevo sin desvío, porque",
+  "heard": "¡Corte nuevo sin desdido por qué!",
+  "match": 0.55,
+  "terms": {}
  }
 }

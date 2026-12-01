@@ -11,16 +11,16 @@
  ],
  "slug": "gta6-interactive-map-howto",
  "title": "GTA 6 Interactive Map: Find Any Spot in Seconds",
- "short_title": "GTA 6 interactive map: every verified spot, free 🗺️ #GTA6 #Shorts",
+ "short_title": "GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6 interactive map: every verified spot, free 🗺️ #GTA6 #Shorts",
+  "GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts",
   "GTA 6 map: find any secret in 5 seconds 🗺️ #GTA6 #Shorts"
  ],
  "title_rule": "Phase 3 10% interactive map tutorials; 'gta 6 interactive map' search phrase; drives the website",
- "short_description": "Our free GTA 6 interactive map: 44 spots so far (stores, easter eggs, wildlife, cars), each from two or more guides, on Rockstar's official map. Type what you need, like shoe, and it flies you to the pin with directions; tick spots as you find them. English: https://vicereplay.com/guides/gta-6-map-leonida-places/ · Español: https://vicereplay.com/es/guias/mapa-gta-6/\n\nMap: Rockstar Games (official map download). Pins and directions: Vice Replay.",
+ "short_description": "Our free GTA 6 interactive map: more than 50 spots so far (stores, easter eggs, wildlife, cars) on Rockstar's official map: place names printed on the map, and spots listed by two or more guides. Type what you need, like shoe, and it flies you to the pin with directions; tick spots as you find them. English: https://vicereplay.com/guides/gta-6-map-leonida-places/ · Español: https://vicereplay.com/es/guias/mapa-gta-6/\n\nMap: Rockstar Games (official map download). Pins and directions: Vice Replay.",
  "short_es": {
   "title": "GTA 6: el MAPA interactivo con todos los lugares 🗺️ #GTA6 #Shorts",
-  "description": "Nuestro mapa interactivo gratis de GTA 6: 44 lugares por ahora (tiendas, easter eggs, animales, coches), cada uno de dos o más guías, sobre el mapa oficial de Rockstar. Escribe lo que buscas, por ejemplo zapatos, y te lleva al pin con indicaciones. https://vicereplay.com/es/guias/mapa-gta-6/",
+  "description": "Nuestro mapa interactivo gratis de GTA 6: más de 50 lugares (tiendas, easter eggs, animales, coches): nombres del mapa de Rockstar y lugares de dos o más fuentes. Escribe lo que buscas, por ejemplo zapatos, y te lleva al pin con indicaciones. https://vicereplay.com/es/guias/mapa-gta-6/",
   "tags": [
    "GTA 6 mapa interactivo",
    "GTA 6 mapa",
@@ -47,16 +47,16 @@
   "#gta6tips"
  ],
  "sources": [
-  "Vice Replay interactive map (44 pins, each from 2+ guides): https://vicereplay.com/guides/gta-6-map-leonida-places/",
+  "Vice Replay interactive map (52 pins on Dec 1: Rockstar map labels + spots from 2+ guides): https://vicereplay.com/guides/gta-6-map-leonida-places/",
   "Rockstar Games - GTA VI official downloads (the Leonida map): https://www.rockstargames.com/VI/downloads"
  ],
- "facts_note": "Nov 26: pin count from site/map-pins.json (44); demo recorded from the local site checkout with tools/record_map_demo.js (EN + ES pages).",
+ "facts_note": "Nov 26: pin count from site/map-pins.json (44); demo recorded from the local site checkout with tools/record_map_demo.js (EN + ES pages). | Dec 1 5 AM backlog pass: '44 spots, each from 2+ guides' was outdated and not exact (52 pins now; 7 are Rockstar map labels with 1 source) -> 'more than fifty, from Rockstar's map and the guides'; 'verified' -> 'cross-checked' (owner Nov 30 wording); first-party claims ledger.",
  "short": [
   {
    "headline": "ONE FREE MAP",
    "headline_es": "UN MAPA GRATIS",
-   "text": "Every GTA 6 spot we've verified, on one free map.",
-   "text_es": "Todos los lugares de GTA seis que verificamos, en un mapa gratis.",
+   "text": "Every GTA 6 spot we've cross-checked, on one free map.",
+   "text_es": "Todos los lugares de GTA seis que cotejamos, en un mapa gratis.",
    "keep_media": true,
    "media": "../media/site/map-demo-shoe-en.mp4",
    "media_start": 3.3,
@@ -75,23 +75,25 @@
    "media_start_es": 1.0
   },
   {
-   "headline": "44 SPOTS",
-   "headline_es": "44 LUGARES",
-   "text": "Forty-four spots so far, each from two or more guides.",
-   "text_es": "Cuarenta y cuatro lugares por ahora, cada uno de dos o más fuentes.",
+   "headline": "50+ SPOTS",
+   "headline_es": "MÁS DE 50",
+   "text": "More than fifty spots so far, from Rockstar's map and the guides.",
+   "text_es": "Más de cincuenta lugares por ahora, del mapa de Rockstar y de las fuentes.",
    "keep_media": true,
    "chart": {
     "type": "counter",
-    "value": 44,
+    "value": 50,
     "label": "spots pinned",
-    "src": "vicereplay.com · 2+ guides each"
+    "src": "vicereplay.com · Rockstar map + 2+ guides",
+    "unit": "+"
    },
    "chart_es": {
     "type": "counter",
-    "value": 44,
+    "value": 50,
     "label": "lugares en el mapa",
-    "src": "vicereplay.com · 2+ guías cada uno",
-    "locale": "es"
+    "src": "vicereplay.com · mapa de Rockstar + 2+ fuentes",
+    "locale": "es",
+    "unit": "+"
    }
   },
   {
@@ -130,6 +132,75 @@
   {
    "date": "2026-11-30",
    "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Vice Replay's interactive map has more than 50 GTA 6 spots, each from Rockstar's map labels or 2+ guides",
+   "material": true,
+   "kind": "game",
+   "scope": "own_product",
+   "keywords": [
+    "fifty",
+    "cincuenta",
+    "50"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "first-party",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "site/map-pins.json counted Dec 1 5 AM: 52 pins; 45 list 2+ sources, 7 are labels printed on Rockstar's official map (source: Rockstar)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "Typing a word (e.g. shoe) flies the map to that spot",
+   "material": false,
+   "kind": "game",
+   "scope": "own_product",
+   "keywords": [
+    "Type",
+    "Escribe"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "first-party",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "search box on the map page (demo recorded from our own site, media/site/map-demo-shoe-en.mp4)",
+     "copies": null
+    }
+   ]
+  },
+  {
+   "claim": "The map is free",
+   "material": false,
+   "kind": "game",
+   "scope": "own_product",
+   "keywords": [
+    "free",
+    "gratis"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://vicereplay.com/guides/gta-6-map-leonida-places/",
+     "type": "first-party",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "no login or payment",
+     "copies": null
+    }
+   ]
   }
  ]
 }
