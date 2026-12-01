@@ -154,6 +154,8 @@ class StoryAndThumbnail(unittest.TestCase):
         self.assertLessEqual(igstory.SAFE_TOP, igstory.STICKER_BAND[0])
         self.assertLessEqual(igstory.STICKER_BAND[1], igstory.H - igstory.SAFE_BOTTOM)   # sticker inside Instagram's safe zone
 
+    @unittest.skipUnless((Path(__file__).resolve().parent.parent.parent / "vicereplay-site" / "fonts" / "anton-latin.woff2").exists(),
+                         "needs the vicereplay-site checkout (self-hosted fonts); CI checks out the studio repo only")
     def test_thumbnail_uses_our_ui_only(self):
         from studio import tutorial_thumb
         h = tutorial_thumb.html("en", b"x")

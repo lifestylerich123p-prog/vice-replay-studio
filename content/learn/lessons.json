@@ -724,6 +724,29 @@
    "measurement": "studio.site_stale freshness warnings on deal pages (must be 0)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-ci-red-unnoticed",
+   "date": "2026-12-01",
+   "areas": [
+    "operations"
+   ],
+   "title": "GitHub CI tests red for ~5 hours while local releases passed",
+   "what_happened": "Nov 30 20:33-01:22 UTC every GitHub 'tests' run failed on one test (tests/test_walkthrough.py thumbnail test) that needs the vicereplay-site checkout's fonts, which CI doesn't have; local studio.release runs passed, so nobody saw it until the end-of-day health check",
+   "expected": "CI green; environment-dependent tests skip cleanly where the dependency is absent; a red CI is reported the same day",
+   "evidence": "gh api actions runs: tests failure x13 since 2026-11-30T20:33Z; log: FileNotFoundError vicereplay-site/fonts/anton-latin.woff2",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "test read a file from the sibling site repo, present locally but not in CI"
+   },
+   "correction": "skipUnless the site checkout's font exists (tests/test_walkthrough.py)",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_walkthrough.py::test_thumbnail_uses_our_ui_only"
+   },
+   "measurement": "next GitHub 'tests' runs conclude success; end-of-day health check reads the Actions conclusions",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }
