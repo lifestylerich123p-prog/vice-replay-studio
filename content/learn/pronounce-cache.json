@@ -797,5 +797,158 @@
   "terms": {
    "Rockstar": true
   }
+ },
+ "2a1303e8eb54fa47": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis esconde un zorro blanco, y vive justo aquí.",
+  "heard": "que te haces esconde un zorro blanco y vive justo aquí.",
+  "match": 0.76,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "dcc77eb916a14543": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, está cerca de Emerald Springs, en el campo junto a la carretera.",
+  "heard": "Según las fuentes, está cerca de Meral Springs en el campo junto a la carretera.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "ebf08e3ab86600ad": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Revisa los estanques pequeños.",
+  "heard": "bebís a los estanques pequeños.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "adaab2b6a2729e62": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el último encargo de caza de Bret: primero termina los anteriores.",
+  "heard": "Es el último encargo de casa de Brett, primero termina los anteriores.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "0bd567af2b9439a2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Puede pagar más de diez mil dólares.",
+  "heard": "Puede pagar más de 10 .000 dólares.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "3fa243c0c2be9894": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes coinciden: el mejor sitio para vender joyas en GTA seis está en Lítel Cuba.",
+  "heard": "Las fuentes coinciden, el mejor sitio para vender joyas en GTA VI está en Little Cuba.",
+  "match": 0.94,
+  "terms": {
+   "Little Cuba": true,
+   "GTA": true
+  }
+ },
+ "2b1f499bba869d89": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Yasmani, en Lítel Cuba, tiene la mejor tarifa por joyas, según las fuentes.",
+  "heard": "Yassmani, en Little Cuba, tiene la mejor tarifa por joyas, según las fuentes.",
+  "match": 0.92,
+  "terms": {
+   "Little Cuba": true
+  }
+ },
+ "a1f21c45e8f360dd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, se abre en el capítulo tres.",
+  "heard": "Según las fuentes, se abre en el capítulo 3.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "241ec48f619378a5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes, según las fuentes, Dunk en Port Guéljorn las compra por menos.",
+  "heard": "Antes, según las fuentes, Dunk Emport Kellhorn las compra por menos.",
+  "match": 0.78,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "55aa03aaba809e0a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, las casas de empeño son para coleccionables legales; las joyas robadas van con estos compradores.",
+  "heard": "Según las fuentes, las casas de empeño son para coleccionables, legales, las joyas probadas van con estos compradores.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "7ab5b32eeab46338": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay una peluquería en Ki Lento, el primer pueblo de Yéison en GTA seis.",
+  "heard": "Según las fuentes, hay una peluquerila en Quilento, el primer pueblo de Jason en GTA VI.",
+  "match": 0.79,
+  "terms": {
+   "Jason": true,
+   "Key Lento": false,
+   "GTA": true
+  }
+ },
+ "ec598df3c44ab417": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, Bárnacol Biútis, en Ki Lento.",
+  "heard": "Según las fuentes Barnacle Beauty en Quilento.",
+  "match": 0.67,
+  "terms": {
+   "Barnacle Beauties": true,
+   "Key Lento": false
+  }
+ },
+ "3d56f309eb6d10de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes cuentan dieciocho en todo Leonida.",
+  "heard": "Las fuentes cuentan 18 en todo Leónida.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "cf9ab653bea575d9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Corte nuevo antes del próximo trabajo, porque",
+  "heard": "Corte nuevo antes del próximo trabajo, ¿por qué?",
+  "match": 0.8,
+  "terms": {}
+ },
+ "b7aeae3bb18740ba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las fuentes coinciden: en GTA seis no puedes comprar carros en un concesionario. Así consigues uno.",
+  "heard": "Las fuentes coinciden. En GTA 6 no puedes comprar carros en un concesionario. Así coincides uno.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "c3c49dea0c54b8f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes: roba uno y regístralo en el taller de Moses, en el capítulo dos.",
+  "heard": "Según las fuentes, roba uno y registralo en el taller de Moses, en el capítulo 2.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "b6a282d3153c5be1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo tres, según las fuentes, también sirven diecinueve Pei an Sprei.",
+  "heard": "Desde el capítulo 3, según las fuentes, también si ven 19 Payans Prey.",
+  "match": 0.54,
+  "terms": {
+   "Pay 'n' Spray": false
+  }
+ },
+ "35086db5288ca603": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así que deja de buscar la tienda, porque",
+  "heard": "Así que deja de buscar la tienda, ¿por qué?",
+  "match": 0.82,
+  "terms": {}
+ },
+ "08ea7597214b10b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: cazar sí paga. Bret te compra lo que cazas.",
+  "heard": "Nuestra opinión, casar si paga, dred te compra lo que casas.",
+  "match": 0.73,
+  "terms": {}
  }
 }
