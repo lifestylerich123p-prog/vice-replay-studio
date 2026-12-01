@@ -14,11 +14,6 @@
     "note": "in stock, sold by Amazon.com, non-returnable; 23:57 UTC re-check: In Stock, shipper/seller Amazon.com, code in box (no disc)"
    },
    {
-    "link": "/dp/B0C47ZX1WB",
-    "what": "WD_BLACK SN850P 2 TB, licensed for PS5",
-    "note": "in stock, sold by Amazon.com; replaces the PS5 SSD searches; 23:55 UTC re-check: exact title 'WD_BLACK 2TB SN850P ... Officially Licensed ... for PS5 Consoles ... with heatsink - WDBBYV0020BNC-WRSN'; NO featured offer at that moment ('See All Buying Options', Amazon 'high price' note); it was In Stock sold by Amazon.com at 19:2x UTC. Kept (exact, licensed model); re-check within 72 h"
-   },
-   {
     "link": "/dp/B0H8YDQQKW",
     "what": "SanDisk Optimus GX C50 2 TB Xbox expansion card",
     "note": "in stock, 'officially licensed'; replaces the Xbox card searches; 23:55 UTC re-check: 'SANDISK Optimus GX C50 2TB Storage Expansion Card for Xbox', 'Officially licensed for Xbox Series X|S', shipper/seller Amazon.com, Add to cart, delivery dates shown"
@@ -67,6 +62,31 @@
     "link": "/dp/B0BHJGV9WR",
     "what": "Samsung 990 PRO with Heatsink 1 TB (MZ-V9P1T0CW), PS5 storage (1 TB option)",
     "note": "added Nov 30 (23:58 UTC): exact title 'Samsung SSD 990 PRO with Heatsink 1TB, NVMe M.2, Up to 7,450MB/s', in stock (low-stock text), shipper/seller Amazon.com; samsung.com product page (read directly) says 'PS5 Compatible'; PCIe 4.0 NVMe M.2 2280 + heatsink match Sony's M.2 rules. Pages: best-ssd, mejor-ssd, ps5-pro-worth-it, ps5-pro (ES), gift guide, /es/equipo/"
+   },
+   {
+    "link": "/dp/B0FY6Y9WZT",
+    "what": "DualSense Midnight Black (gear advisor, homepage, ES gear box)",
+    "note": "Dec 1 01:30-01:33 UTC: product page read without tag; in stock, sold by Amazon.com"
+   },
+   {
+    "link": "/dp/B0DSQQ1P8D",
+    "what": "DualSense Edge Midnight Black",
+    "note": "Dec 1 01:30-01:33 UTC: product page read without tag; in stock, sold by Amazon.com"
+   },
+   {
+    "link": "/dp/B0F1J1JTKP",
+    "what": "Xbox Wireless Controller + USB-C cable, Carbon Black (gear advisor)",
+    "note": "Dec 1 01:30-01:33 UTC: product page read without tag; in stock, sold by Amazon.com"
+   },
+   {
+    "link": "/dp/B08DFB4889",
+    "what": "Xbox Rechargeable Battery + USB-C",
+    "note": "Dec 1 01:30-01:33 UTC: product page read without tag; in stock, sold by Amazon.com"
+   },
+   {
+    "link": "/dp/B0DS6PZL6Z",
+    "what": "Razer Wolverine V3 Pro White (Amazon listing)",
+    "note": "Dec 1 01:30-01:33 UTC: product page read without tag; in stock, sold by Amazon.com"
    }
   ],
   "bot_verification_required": [
@@ -80,6 +100,11 @@
    {
     "link": "/dp/B09BJYFJ6G",
     "note": "Seagate Storage Expansion Card for Xbox Series X|S 512 GB (STJR512400): 'Currently unavailable' (Nov 30, 23:59 UTC). Candidate only, never linked"
+   },
+   {
+    "link": "/dp/B0C47ZX1WB",
+    "what": "WD_BLACK SN850P 2 TB, licensed for PS5",
+    "note": "in stock, sold by Amazon.com; replaces the PS5 SSD searches; 23:55 UTC re-check: exact title 'WD_BLACK 2TB SN850P ... Officially Licensed ... for PS5 Consoles ... with heatsink - WDBBYV0020BNC-WRSN'; NO featured offer at that moment ('See All Buying Options', Amazon 'high price' note); it was In Stock sold by Amazon.com at 19:2x UTC. Kept (exact, licensed model); re-check within 72 h | Dec 1: no featured offer on the 2nd check: replaced by Samsung 990 PRO 1 TB (B0BHJGV9WR) on the homepage, gear advisor, STORAGE and the ES gear box; still named on storage guides next to the Samsung option; re-check weekly (studio.linkhealth)"
    }
   ],
   "incompatible": [
@@ -131,6 +156,20 @@
    {
     "link": "/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
     "note": "Amazon privacy notice on our privacy pages; untagged"
+   }
+  ],
+  "never_link": [
+   {
+    "link": "/dp/B0FY6X2XXY",
+    "why": "Dec 1: featured offer 'Amazon Resale' (used)"
+   },
+   {
+    "link": "/dp/B0HHNZFXL5",
+    "why": "Dec 1: DualSense GTA VI edition White: no featured offer, Amazon 'better prices elsewhere' note"
+   },
+   {
+    "link": "/dp/B08FC6Y4VG",
+    "why": "Dec 1: Sony DualSense charging station: no Amazon.com offer two days running"
    }
   ]
  },

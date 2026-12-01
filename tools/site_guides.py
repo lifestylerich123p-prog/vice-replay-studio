@@ -15,9 +15,9 @@ import re as _re
 DEALS_CHECKED = "Nov 30"  # Nov 30: expired Black Friday/Cyber Monday offers removed; no typed deal prices left
 # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
 # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
-DEALS = [("🎮 PS5 DualSense controller", "see today's price on Amazon", "PS5 DualSense wireless controller"),
+DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),
          ("🎧 PlayStation PULSE wireless headset (PS5)", "see today's price on Amazon", "https://www.amazon.com/dp/B0HNMCHPBB"),
-         ("💾 PS5 SSD with heatsink: WD_BLACK SN850P 2 TB", "licensed for PS5; PlayStation says to clear at least 212 GB", "https://www.amazon.com/dp/B0C47ZX1WB"),
+         ("💾 PS5 SSD with heatsink: Samsung 990 PRO 1 TB", "Samsung lists it as PS5-compatible; PlayStation says to clear at least 212 GB", "https://www.amazon.com/dp/B0BHJGV9WR"),
          ("🌴 GTA 6 for PS5", "see today's price on Amazon", "https://www.amazon.com/dp/B0H6K928WL"),
          ("📦 Free 30-day Amazon Prime trial", "fast delivery on eligible items", "https://www.amazon.com/tryprimefree")]
 
@@ -427,7 +427,7 @@ def gearbox(items, intro="If you're short on space for the 212 GB install, these
     # Nov 29 affiliate audit: the disclosure sits ABOVE the links (it used to follow them)
     return f'<div class="box"><h3>Gear for GTA 6 (affiliate links)</h3><p class="sources" style="margin:0 0 8px">Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven\'t tested these products; check reviews and compatibility before you buy.</p><p>{intro}</p><div class="btns">{lis}</div><p class="sources" style="margin:10px 0 0"><a href="/gear/">All gear picks</a></p></div>'
 
-STORAGE = [("PS5 SSD with heatsink: WD_BLACK SN850P 2 TB (licensed for PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
+STORAGE = [("PS5 SSD with heatsink: Samsung 990 PRO 1 TB (Samsung lists it as PS5-compatible)", "https://www.amazon.com/dp/B0BHJGV9WR"),
            ("Xbox Series X|S expansion card: SanDisk Optimus GX C50 2 TB (officially licensed)", "https://www.amazon.com/dp/B0H8YDQQKW")]
 # Nov 30: the two search queries returned unofficial adapters (Xbox) or a bot check (PS5); these listings were read
 # directly on amazon.com (in stock, sold by Amazon.com) and match PlayStation's M.2 rules / Xbox's expansion-card rule
@@ -1412,10 +1412,9 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 
 # Spanish gear page (Nov 22, 2026): the Amazon link for Vice Replay en Español (channel links, descriptions, comments)
 ALT.update({"es/equipo/": "gear/"})
-ES_GEAR = [("Más espacio para PS5: SSD WD_BLACK SN850P de 2 TB con disipador (licenciado para PS5)", "https://www.amazon.com/dp/B0C47ZX1WB"),
+ES_GEAR = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
            ("Tarjeta de expansión para Xbox Series X|S: SanDisk Optimus GX C50 de 2 TB (licencia oficial)", "https://www.amazon.com/dp/B0H8YDQQKW"),
-           ("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (compatible con PS5 según Samsung)", "https://www.amazon.com/dp/B0BHJGV9WR"),
-           ("Control DualSense de PS5", "PS5 DualSense controller"),
+           ("Control DualSense de PS5 (Midnight Black)", "https://www.amazon.com/dp/B0FY6Y9WZT"),
            ("Control inalámbrico de Xbox", "Xbox Wireless Controller"),
            ("Audífonos para PS5: PlayStation PULSE inalámbricos", "https://www.amazon.com/dp/B0HNMCHPBB"),
            ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
@@ -2107,7 +2106,9 @@ def merchant_link(m, lang, cat):
         return ""
     es = lang == "es"
     if m["merchant"] == "amazon":
-        href, label = amz(m["query"]), ("Buscar en Amazon" if es else "Search on Amazon")
+        exact = m["query"].startswith("http")
+        href = amz(m["query"])
+        label = m.get("label_es" if es else "label_en") or (("Ver en Amazon" if es else "See it on Amazon") if exact else ("Buscar en Amazon" if es else "Search on Amazon"))
     else:
         if m["merchant"] == "razer":  # owner Nov 30: on only while every activation check passes (auto-off otherwise)
             from studio import affiliate

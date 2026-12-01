@@ -133,7 +133,9 @@
    "merchants": [
     {
      "merchant": "amazon",
-     "query": "https://www.amazon.com/dp/B0C47ZX1WB"
+     "query": "https://www.amazon.com/dp/B0BHJGV9WR",
+     "label_en": "Samsung 990 PRO 1 TB with heatsink on Amazon",
+     "label_es": "Samsung 990 PRO de 1 TB con disipador en Amazon EE. UU."
     }
    ]
   },
@@ -245,7 +247,9 @@
    "merchants": [
     {
      "merchant": "amazon",
-     "query": "PS5 DualSense wireless controller"
+     "query": "https://www.amazon.com/dp/B0FY6Y9WZT",
+     "label_en": "DualSense (Midnight Black) on Amazon",
+     "label_es": "DualSense (Midnight Black) en Amazon EE. UU."
     },
     {
      "merchant": "razer",
@@ -294,7 +298,9 @@
    "merchants": [
     {
      "merchant": "amazon",
-     "query": "Xbox Wireless Controller"
+     "query": "https://www.amazon.com/dp/B0F1J1JTKP",
+     "label_en": "Xbox Wireless Controller + USB-C cable on Amazon",
+     "label_es": "Control inalámbrico Xbox + cable USB-C en Amazon EE. UU."
     },
     {
      "merchant": "razer",
@@ -338,7 +344,15 @@
    "merchants": [
     {
      "merchant": "amazon",
-     "query": "gaming headset PS5 Xbox"
+     "query": "https://www.amazon.com/dp/B0HNMCHPBB",
+     "label_en": "PlayStation PULSE wireless headset (PS5) on Amazon",
+     "label_es": "Audífonos PlayStation PULSE (PS5) en Amazon EE. UU."
+    },
+    {
+     "merchant": "amazon",
+     "query": "https://www.amazon.com/dp/B0DH689JGY",
+     "label_en": "Xbox Wireless Headset on Amazon",
+     "label_es": "Audífonos inalámbricos Xbox en Amazon EE. UU."
     },
     {
      "merchant": "razer",
