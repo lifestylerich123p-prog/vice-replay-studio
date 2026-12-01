@@ -83,6 +83,32 @@ def momentum_lines(vph):
             f"(.claude/commands/momentum.md)" for _, rate, views, title in sorted(hot, key=lambda r: -r[1])]
 
 
+def ops_lines(now, hours=26):
+    """Owner Dec 1 master directive: routine jobs run in the ops worker session and leave owner-facing notes in
+    content/learn/ops-alerts.jsonl; the 1:05 PM report (which runs this) is the one place they surface.
+    Also reminds the main chat of the jobs only it can run (Gmail lives only in the main session)."""
+    f = LEARN / "ops-alerts.jsonl"
+    rows = []
+    if f.exists():
+        for line in f.read_text().splitlines():
+            try:
+                r = json.loads(line)
+                t = dt.datetime.fromisoformat(str(r.get("at", "")).replace("Z", "+00:00"))
+                if t.tzinfo is None:
+                    t = t.replace(tzinfo=ET)
+            except (ValueError, TypeError):
+                continue
+            if now - t <= dt.timedelta(hours=hours):
+                rows.append((not r.get("needs_owner"), t, r))
+    out = [f"## Ops worker (last {hours} h, content/learn/ops-alerts.jsonl)"]
+    out += [f"- {'⚠️ OWNER ' if not ok else ''}{t.astimezone(ET):%a %-I:%M %p} {r.get('job', '?')}: "
+            f"{str(r.get('what', ''))[:160]}" for ok, t, r in sorted(rows, key=lambda x: (x[0], x[1]))]
+    if not rows:
+        out.append("- no notes (a job that ran silently had nothing to report)")
+    out.append("- Main chat only: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only here)")
+    return out + [""]
+
+
 def main():
     now = dt.datetime.now(ET)
     L = [f"# Vice Replay status ({now:%a %b %-d, %-I:%M %p} ET, `python -m studio.status`)", ""]
@@ -92,6 +118,10 @@ def main():
         lines = health.read_text().splitlines()
         flags = [l for l in lines if l.startswith(("- 🔴", "- 🟡"))]
         L += ["## Health", lines[0].replace("# System health ", "Last check "), *(flags or ["- 🟢 all good"]), ""]
+    try:
+        L += ops_lines(now)
+    except Exception as e:  # noqa: BLE001 - the status screen must never fail on this
+        L += [f"(ops notes unavailable: {str(e)[:80]})", ""]
 
     reg = json.loads((LEARN / "uploads.json").read_text()) if (LEARN / "uploads.json").exists() else {}
     tracker = (ROOT / "content" / "campaigns" / "tracker.md").read_text()

@@ -19,18 +19,12 @@ If a carousel spec is given: `python -m studio.ig_cards <spec>` (output/ isn't c
 `IG_USER_ID=17841454790873754 python -m studio.instagram_upload --queue` (max 4 posts/day; it posts one due item; run it
 again only if another item is due and the day's count allows). Log the posted link to ops-alerts.jsonl (needs_owner false).
 
-## footage-mail (daily 12:41 PM ET)
+## footage-mail (daily 12:41 PM ET, ops worker: part 1 only)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
    stop this part silently. New recordings: follow rights/gameplay-test-session.md "Sending the recordings" (draft test
    records only from what frames/notes show; first-hand evidence only when studio.sources first_hand_problems is empty;
    never modify originals); log a summary line.
-2. Affiliate mail (read-only, Gmail connector): search `(from:rakutenadvertising.com OR from:impact.com OR gamestop OR razer
-   OR from:amazon.com) newer_than:2d`; never click links, never reply, never copy IDs/codes/financial details into the
-   repos. GameStop decision (approve/decline) -> set site/affiliates.json merchants.gamestop status (no IDs/rates) and log
-   needs_owner true. Razer contract/terms notice -> append {date, what, resolved:false} to merchants.razer.contract.notices,
-   rebuild (python tools/site_guides.py) and publish (python -m studio.release site); the activation gate turns links off;
-   log needs_owner true. Rakuten "connect Impact account" mail -> log needs_owner true. Also `python -m studio.affiliate
-   status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth`.
+2. Affiliate mail: NOT in the ops worker (no Gmail there). See job affiliate-mail below.
 
 ## tracker-promo (daily 4:41 PM ET, until Dec 10)
 `IG_USER_ID=17841454790873754 python -m studio.promo track episodes/gta6-tracker-promo.json`, `python -m
@@ -45,3 +39,13 @@ ahead only with verified topics through the gate: claims ledger with EXPLICIT qu
 `python -m studio.pronounce_check <ep> --whisper`, `python -m studio.make_video <ep> --short --es`, frames checked,
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest. Results -> ops-alerts.jsonl (one line).
+
+## affiliate-mail (MAIN CHAT ONLY, inside the 1:05 PM report; studio.status reminds it)
+Read-only, Gmail connector: search `(from:rakutenadvertising.com OR from:impact.com OR gamestop OR razer
+   OR from:amazon.com) newer_than:2d`; never click links, never reply, never copy IDs/codes/financial details into the
+   repos. GameStop decision (approve/decline) -> set site/affiliates.json merchants.gamestop status (no IDs/rates) and log
+   needs_owner true. Razer contract/terms notice -> append {date, what, resolved:false} to merchants.razer.contract.notices,
+   rebuild (python tools/site_guides.py) and publish (python -m studio.release site); the activation gate turns links off;
+   log needs_owner true. Rakuten "connect Impact account" mail -> log needs_owner true. Also `python -m studio.affiliate
+   status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth`.
+   In the main chat, owner-facing results go straight into the 1:05 PM report (no separate message unless urgent).

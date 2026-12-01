@@ -78,3 +78,17 @@ measured tokens per day and per job, never estimated as dollars.
   (corroborated with only region precision), caught by the deterministic ceiling rule in studio.locintel; helpers were
   stricter than the evidence in 3. Verdict so far: Sonnet is adequate for quote-backed research when a deterministic
   re-check follows; keep Opus for synthesis and rule design. Same-task A/B still to run in Week 2.
+
+## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
+- Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
+  main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram
+  carousel, daily footage intake (12:41 PM), tracker-promo results (4:41 PM, until Dec 10) and the Spanish director (10:23 AM).
+- Same gates, same tools, same environment; only the executing session changed. Jobs: docs/OPS-JOBS.md; notes:
+  content/learn/ops-alerts.jsonl (surfaced by studio.status in the 1:05 PM report). Affiliate mail stays in main (Gmail).
+- Trial measures (Week 1 review, Dec 7): correct outcome per run (yes/no), missed/duplicate posts (must be 0), gate holds
+  and their reasons, errors the main chat had to fix later, usage per run (studio.usage). Revert any job that regresses
+  (re-create its trigger on the main session with the same job text from docs/OPS-JOBS.md; the Spanish director's full
+  rules are in .claude/agents/vice-replay-es-director.md).
+- The Spanish director on Sonnet is earlier than the Week 3 plan: compare its first 3 runs (Dec 2-4) with Nov 29-Dec 1
+  (fact-check outcomes, gate pass/hold reasons, vice publish blockers) in the Dec 7 review; revert on any accuracy regression.
+
