@@ -61,3 +61,28 @@ Status: PRODUCED (rendered + gate) · READY (official/first-party evidence reada
    a week after the Dec 7 interactive-map Short (no back-to-back map-tool promos).
 3. When the hosts are allowed: re-read the held where/how Shorts' sources directly (22 booked items) and the HOLD rows
    above, best demand first (EN #1, #6, #2; ES #2, #11).
+
+## Update, Dec 1 (late morning): research hosts allowed, sources read directly
+
+The owner allowed the 19 research hosts; 13 load as text (6 answer with their own bot check). Every fact below was read
+on the original page and its quote machine-checked (`python -m studio.sourcecheck`); audit files in
+`content/research/2026-12-01/audit/opp-*.json`; queued in content/learn/map-candidates.json (keys `dec1-*`).
+
+| # | Opportunity | Decision now | Verified basis (2+ independent direct sources) | Left out |
+|---|---|---|---|---|
+| EN 1 | Thrax | READY | two ways: Randy's Mansion Thrax (Chapter 3) and Andrew Node's No Flusher tags (Game8, PowerPyx, PC Gamer, GTABase) | Boone Speedway trailer spot (single) |
+| EN 6 | Gyms | READY | 9 gyms in Vice City, Muscle Sands free, prices; strength = max health (PowerPyx, Game8) | per-gym neighborhoods (Game8 only) |
+| EN 2 | Randy's Wish List | HOLD | count disputed (15/16/longer); GTABase repeats PowerPyx | owner screenshot of Map > Robberies would settle it |
+| EN 4 | Secret radio stations | READY | 2 stations, 5 posters, The Vault + La Perle posters (5 outlets) | station audio (Content ID), club images |
+| EN 10 | Snap Gun | READY | Chapter 3 via Yasmani's first delivery (Game8, GTABase) | PC Gamer's different trigger mission |
+| EN 7 | Focus | READY | activities that raise it; meditation (4 sources) | the "5-second" loop (PowerPyx only): said as unconfirmed |
+| EN 11 | Scuba gear | READY | Kenton's boat in Key Lento after Island Dreams (follow-up of gta6-sunken-treasure via studio.opportunities) | |
+| ES 10 | Carro de Paul Walker | READY | green '97 Penumbra FF, house garage on Vespucci Island (VGC, Game8, Dexerto, GamesRadar, Shacknews) | registration cost (conflict) |
+| ES 2 | Lugares para meditar | READY | unlock, 18 meditations, last spot on Mount Kalaga | spot count (9/10/11 conflict: not said) |
+| ES 11 | Ponerse fuerte | READY | strength = health, free weights at Jason's house, 9 gyms, Muscle Sands free | Starlet Motel gym (single) |
+| ES 5 | Relación Jason y Lucía | READY | 4 levels, D-pad check, what raises/lowers it | level names, endings (spoilers) |
+| ES 4 | ¿Primera persona? | READY | no full first-person mode; first-person look while standing still / scoped aim | button names, phone glitch (changing) |
+| ES 1 | Dinero del loro | READY | Three Sheets in Key Lento, parrot points to the vent by the generator (GamesRadar, Game8) | the amount (conflict: said as disputed) |
+
+Spanish sources (es.ign.com, Vandal, 3DJuegos, HobbyConsolas, Xataka) are outside the network allowlist: Spanish topics are
+verified from English originals and written natively in Spanish.

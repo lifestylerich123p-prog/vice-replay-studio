@@ -1004,6 +1004,304 @@
    ],
    "credits": 0,
    "checked": "2026-11-30"
+  },
+  {
+   "key": "dec1-en-1",
+   "added": "2026-12-01",
+   "topic": "Where to find the Truffade Thrax ('the Bugatti') in GTA 6",
+   "status": "READY",
+   "why": "Two routes are verified by 2+ independent publishers read directly today: (1) Randy's 'Mansion Thrax' side mission at the Dalton Island Club, Chapter 3, after Randy's Wish List (Game8 + PowerPyx; GTABase agrees but its walkthrough mirrors PowerPyx's wording, so it is treated as supporting only); (2) Andrew Node's faster Thrax on Starfish Island after scanning 10 No Flusher tags with WAiNK, garage code 8554013 (Game8 + PC Gamer; GTABase agrees). The draft states only these. CUT from the earlier plan: the Boone Speedway trailer spawn (GamesRadar only; PC Gamer is the same publisher; the only other mention is a GTABase user comment; GTABase's own heatmap says Gloriana Key then Vice City), the Waxman Island ferry origin (Game8 only), whether Node's Thrax needs the Key Cloner (GTABase contradicts itself), and where you register it (Randy per PC Gamer vs Pay 'n' Spray per GTABase). Map: Dalton Island and Starfish Island are NOT printed labels on Rockstar's map; use a region zoom on the printed 'Vice Beach' label only, no exact pin.",
+   "verified_facts": [
+    "Randy's Thrax request ('Mansion Thrax') sends you to steal a Thrax at the Dalton Island Club (parking lot).",
+    "It is a Chapter 3 side mission that opens after you finish Randy's Wish List.",
+    "You reach Dalton Island by ferry (PowerPyx/GTABase also allow boat or helicopter).",
+    "Andrew Node's Thrax: scan the 10 No Flusher tags with the WAiNK app around Vice Beach to unlock its location.",
+    "The hideout garage keypad code is 8554013.",
+    "The car itself is at Andrew Node's mansion on Starfish Island.",
+    "Node's Thrax is faster than the standard Thrax.",
+    "Keeping (registering) Node's Thrax costs $70,000."
+   ],
+   "left_out": [
+    "The ferry leaves from Waxman Island. (single-source)",
+    "Where you register Node's Thrax (Randy vs Pay 'n' Spray). (conflicting)",
+    "Node's Thrax needs no Key Cloner. (conflicting)",
+    "A standard Thrax sits on a trailer at the Boone Speedway entrance in Hamlet. (single-source)"
+   ],
+   "spoiler_risk": "low: Mansion Thrax is an optional Randy side mission (chapter number only); the No Flusher hunt is a side quest. No story beats, endings or characters' fates.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639481",
+    "https://game8.co/games/GTA-6/archives/641949",
+    "https://game8.co/games/GTA-6/archives/641955",
+    "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+    "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+    "https://www.gtabase.com/vehicles/gta-6/thrax",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+    "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-1.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 Thrax location: the 2 real ways to get it",
+   "hook": "Thrax card on an official supercar screenshot + big text 'THE THRAX: 2 WAYS' and a code card '8554013'",
+   "lines_en": [
+    "Looking for the Thrax in GTA 6? There are two real ways to get one.",
+    "Way one: Randy. In Chapter 3, after his Wish List, he sends you to steal a Thrax at the Dalton Island Club. Take the ferry.",
+    "Way two gets you a faster car: Andrew Node's custom Thrax.",
+    "Scan all ten No Flusher toilet tags around Vice Beach with WAiNK. The hideout code is 8554013.",
+    "That leads you to Node's mansion on Starfish Island. Keeping it costs seventy thousand dollars.",
+    "Found it? Reply ✅ — or 😭"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-10",
+   "added": "2026-12-01",
+   "topic": "How to get the Snap Gun in GTA 6 (Chapter 3, not 2)",
+   "status": "READY",
+   "why": "Read directly today, 6 independent publisher groups agree it is a Chapter 3 story unlock from Yasmani through Yasmani's Jewelry Jobs (PowerPyx, Game8, GTABase, Shacknews, Future/GamesRadar+PC Gamer). The trigger 'turn in the first jewelry-job item to Yasmani' is stated by Game8 + GTABase; the jobs open after the Chapter 3 mission Boobie Time (GTABase + GamesRadar). Use = left stick to find the sweet spot + tap R2/RT (Future + Game8 + Shacknews); it opens locked doors quietly without the door alarm (Game8 + Dexerto + GTABase + Future). Cut: PC Gamer's 'after the Dubious Provenance jewelry heist' (contradicts the other five, and GamesRadar from the same group), 'alarm stays active' and 'explosive-only doors' (Future only), 'no need to equip it' (Shacknews; PC Gamer says equipped).",
+   "verified_facts": [
+    "The Snap Gun is a Chapter 3 story unlock, so it's 'missing' before then.",
+    "Yasmani's Jewelry Jobs open after the Chapter 3 mission Boobie Time.",
+    "Yasmani hands it over when you deliver the first jewelry-job item.",
+    "How to use it: at a locked door, left stick to find the sweet spot, then tap R2/RT until the meter fills.",
+    "It opens locked doors quietly, without tripping the door alarm (kicking doors can trigger alarms)."
+   ],
+   "left_out": [
+    "Exact trigger per PC Gamer: after the Dubious Provenance jewelry heist. (conflicting)",
+    "The store alarm itself stays active (cases, clerks, other doors can still set it off). (single-source)",
+    "Some doors need explosives instead. (single-source)",
+    "No need to equip it. (conflicting)"
+   ],
+   "spoiler_risk": "low: chapter number, a vendor (Yasmani) and a mission title (Boobie Time); no outcomes. Keep 'Boobie Time' off the title/thumbnail.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/640147",
+    "https://www.dexerto.com/wikis/gta-6/equipment/snap-gun/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/",
+    "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/",
+    "https://www.powerpyx.com/gta-6-all-equipment/",
+    "https://www.shacknews.com/article/151471/how-get-snap-gun-gta-6"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-10.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 Snap Gun: how to get it (Chapter 3, not 2)",
+   "hook": "Lettering card on an official Vice City storefront screenshot: 'NO SNAP GUN? IT'S CHAPTER 3' with a locked-door icon",
+   "lines_en": [
+    "Can't find the Snap Gun in GTA 6? It isn't in Chapter 2. It unlocks in Chapter 3.",
+    "After the mission Boobie Time, Yasmani calls you about his jewelry jobs.",
+    "Rob the first store, bring Yasmani the piece he wants, and he hands you the Snap Gun.",
+    "At a locked door: move the left stick to find the sweet spot, then tap R2 or RT until the meter fills.",
+    "It opens doors quietly, so you don't kick them in and trip the alarm.",
+    "Still missing it? Tell me your chapter 👇"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-11",
+   "added": "2026-12-01",
+   "topic": "Where to get scuba gear in GTA 6 after Chapter 1",
+   "status": "READY",
+   "why": "Read directly today: Kenton's Island Dreams dive shop is in Key Lento (PowerPyx + Game8); after the Chapter 1 mission Island Dreams you can go back and use his boat, which carries the scuba gear (Game8 + VGC; PowerPyx shows the yellow gear on the back of the boat); the gear unequips itself if you stay on land (Game8 + VGC). The 'separate set on the dock vs on the boat' disagreement from the summaries doesn't appear in the direct sources: all three put it on the boat. Cut: Jason's own boat behind his Key Lento safehouse (Game8 only), stealing any boat that carries gear in Watson Bay/Capri (GTABase only). Overlap: a follow-up to episodes/gta6-sunken-treasure.json (book via studio.opportunities, not as a duplicate). Map: pin on the printed 'Key Lento' label.",
+   "verified_facts": [
+    "Kenton's Island Dreams dive shop is in Key Lento.",
+    "After Island Dreams (Chapter 1) you can return any time and use Kenton's boat, which has the scuba gear.",
+    "The gear unequips itself when you're back on land."
+   ],
+   "left_out": [
+    "Jason's own boat behind his Key Lento safehouse also has scuba gear (Chapter 1). (single-source)",
+    "Any boat that carries scuba gear works (e.g. steal one in Watson Bay or Capri). (single-source)"
+   ],
+   "spoiler_risk": "low: Island Dreams is a Chapter 1 mission; say nothing about what happens on the dive.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639496",
+    "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+    "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-11.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 scuba gear location after Chapter 1 (Key Lento)",
+   "hook": "Map card zooming to the printed 'Key Lento' label with a diving-mask pin; text 'LOST YOUR SCUBA GEAR?'",
+   "lines_en": [
+    "Lost your scuba gear in GTA 6 after Chapter 1? It's not gone.",
+    "Go back to Kenton's Island Dreams dive shop in Key Lento.",
+    "After the Island Dreams mission, Kenton lets you use his boat whenever you like, and the gear is on board.",
+    "The game takes the gear off you when you're back on land, so suit up on the boat.",
+    "Found it? Reply ✅ — or 😭"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-2",
+   "added": "2026-12-01",
+   "topic": "Randy's Wish List: how many cars and where it's shown",
+   "status": "HOLD",
+   "why": "Direct reads today: PowerPyx numbers 16 cars with #1 (the Zorrusso) delivered automatically in the Chapter 3 key-cloner mission; GTABase says 'the list starts with 15 cars' (the same 15 names) and that some guides add the Coquette D10, Cypher, Carbonizzare and Neon (a separate Randy job). Game8 shows no count and a longer list (~27 entries: special variants like the Lipgloss Vitello and Princess Jubilee plus the later '64 Mamba GT and Thrax mission cars). So 16 (incl. the Zorrusso) = 15 to steal is the best-supported reading, BUT its two direct sources are not independent in practice: GTABase's 15 payouts match PowerPyx's to the dollar and eGamers just cites PowerPyx. The menu path (Map > Robberies > Randy's Wish List) has the same PowerPyx/GTABase lineage. Payouts conflict (PC Gamer: Jubilee $17,215 / Jugular $10,615 vs PowerPyx: $15,650 / $9,650). Per the Nov 29 rule we don't word around a conflicting count. What clears it: owner gameplay (one screenshot of Map > Robberies > Randy's Wish List showing the count) or a truly independent direct guide stating the count. Verified and usable now (e.g. inside a Thrax/Randy follow-up): unlock after the Chapter 3 key-cloner mission; the cars also spawn in random places; damage lowers the pay and a clean car earns a bonus; pins on printed labels for the Vitello (Waning Sands: PowerPyx + GamesRadar) and the Jugular (a garage in Belville: PowerPyx + PC Gamer). The draft below states only those.",
+   "verified_facts": [
+    "It opens in Chapter 3 after the key-cloner mission (Clonin' Keys, Makin' Gs). Chapter number: PowerPyx + GTABase info box (structural fact; already used by our key-cloner Short); PC Gamer confirms the key cloner is needed.",
+    "The cars also spawn in other places, not only where Randy points.",
+    "Damage lowers Randy's payout; a clean car earns a bonus.",
+    "Pegassi Vitello: Randy's pin is a mansion in Waning Sands.",
+    "Ocelot Jugular: in a garage at a house in Belville.",
+    "Finishing the list leads to Randy's Thrax job."
+   ],
+   "left_out": [
+    "Count: 16 cars incl. the auto-delivered Zorrusso (= 15 to steal). (conflicting)",
+    "Where it's shown: Map > Robberies > Randy's Wish List. (single-source)",
+    "Per-car payouts. (conflicting)"
+   ],
+   "spoiler_risk": "low: Chapter 3 side content, chapter number only. Do not mention Delivery Day's export/port beat or the later Randy questline beyond the Thrax.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639137",
+    "https://game8.co/games/GTA-6/archives/639481",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-vitello/",
+    "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+    "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+    "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-2.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 Randy car locations: 2 easy wish list spots",
+   "hook": "Official Leonida map card zoomed to two pins on printed labels: 'Waning Sands' and 'Belville', text 'RANDY WANTS THESE 2'",
+   "lines_en": [
+    "Two of Randy's Wish List cars in GTA 6 have spots you can drive to right now.",
+    "The list opens in Chapter 3, after the key cloner mission.",
+    "Pegassi Vitello: Randy's pin is a mansion in Waning Sands.",
+    "Ocelot Jugular: a garage at a house in Belville. Bring the key cloner.",
+    "Drive carefully: damage lowers Randy's pay, and a clean car earns a bonus.",
+    "Which car are you stuck on? Comment it 👇"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-4",
+   "added": "2026-12-01",
+   "topic": "GTA 6's 2 secret radio stations: where the posters are",
+   "status": "READY",
+   "why": "Five independent publishers read directly today (VGC, GTABase, PC Gamer, Kotaku, PowerPyx) agree: 2 secret playlists; The Vault = scan 1 poster inside The Vault nightclub (Downtown: PowerPyx + PC Gamer); The Sniper of La Perle (Kodak Black, 22 tracks) = 4 posters at Aunt Zola's Soul Food, TWA Ponya Tattoo, Drip Drops (La Perle) and the Jack of Hearts club (Crosstown), the last one reachable only from Chapter 3; scanned with WAiNK; both count for 100%. The earlier '4 vs 5 posters' disagreement is just 4 + 1. Map pins on printed labels only: La Perle, Crosstown, Downtown. Production rules: lettering cards + official screenshots only, NO station audio or any game music (Content ID), no club/strip-club imagery (the Jack of Hearts is described by VGC as a strip club: name it as 'the Jack of Hearts club' only, no visuals). Small disagreements on the exact spot of The Vault poster inside the club (stairs vs entrance corridor vs back wall) are left out.",
+   "verified_facts": [
+    "GTA 6 has two secret radio playlists: The Vault and The Sniper of La Perle.",
+    "You unlock them by scanning posters with the WAiNK app.",
+    "The Vault: one poster inside The Vault nightclub, Downtown Vice City.",
+    "The Sniper of La Perle: Kodak Black's 22-track playlist, 4 posters.",
+    "Three posters are in La Perle shops: Aunt Zola's Soul Food, TWA Ponya Tattoo, Drip Drops.",
+    "The 4th poster is upstairs in the Jack of Hearts club in Crosstown, reachable only from Chapter 3.",
+    "Where they appear: Radio > The Vault; On Demand > The Sniper of La Perle (car radio or headphones).",
+    "Both count for 100% completion."
+   ],
+   "left_out": [],
+   "spoiler_risk": "low: one chapter number (Chapter 3) for the Jack of Hearts poster; no mission names or story beats. Avoid naming the mission or the characters met there.",
+   "sources": [
+    "https://kotaku.com/gta-6-has-two-secret-music-playlists-heres-how-to-find-them-2000759608",
+    "https://www.gtabase.com/gta-6/articles/how-to-unlock-secret-radio-stations-in-gta-6",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+    "https://www.powerpyx.com/?p=373924",
+    "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-4.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 secret radio stations: all 5 poster locations",
+   "hook": "Map card on Rockstar's official map with 5 numbered pins over the printed labels La Perle (3), Crosstown (1), Downtown (1); big text '2 SECRET STATIONS · 5 POSTERS'",
+   "lines_en": [
+    "GTA 6 has two secret radio stations, and you unlock them by scanning posters with WAiNK.",
+    "The Vault is easy: one poster inside The Vault nightclub, Downtown.",
+    "The Sniper of La Perle is Kodak Black's 22-track playlist, and it needs four posters.",
+    "Three are in La Perle: Aunt Zola's Soul Food, TWA Ponya Tattoo and Drip Drops.",
+    "The fourth is upstairs in the Jack of Hearts club in Crosstown, and you can't reach it before Chapter 3.",
+    "Find them under Radio and On Demand. Got both? Reply ✅ — or 😭"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-6",
+   "added": "2026-12-01",
+   "topic": "GTA 6 gym locations (and what working out does)",
+   "status": "READY",
+   "why": "Read directly today: PowerPyx and Game8 (independent) list the same 9 membership gyms with the same prices (Muscle Sands free, Grand Majestic $250 cheapest paid, Ajax Gym $1,800 priciest); GTABase's map also counts 9. What working out does (Strength -> max Health, Cardio -> max Stamina; finish the workout or lose the gains) is confirmed by PowerPyx + GTABase + GamesRadar. Jason's free home weights in Key Lento: GTABase + Shacknews + GamesRadar + Game8. LIMIT: per-gym neighborhoods (Tequesta, Downtown, Bayside, Ocean Beach, Washington Beach) come from Game8 alone, and Ajax Gym's spot stays disputed, so NO per-gym pins: the draft says only 'all 9 are in Vice City' (PowerPyx; Game8's areas are all Vice City districts) and zooms the printed 'Vice City' and 'Key Lento' labels. Cut: Starlet Motel free gym (Game8 only), shared Jason/Lucia membership (Shacknews only; eGamers just repeats others), '3 exercises a day' (GTABase only), cardio gear at home (PowerPyx says none; GTABase/Shacknews/GamesRadar describe a punching bag).",
+   "verified_facts": [
+    "There are 9 gyms (fitness centers).",
+    "All 9 membership gyms are in Vice City.",
+    "Muscle Sands is free.",
+    "The cheapest paid gym is the Grand Majestic Gym at $250.",
+    "The most expensive is Ajax Gym at $1,800.",
+    "You buy a membership once, at the front desk.",
+    "Strength training raises max Health; cardio raises max Stamina.",
+    "Finish the whole workout or you lose the gains.",
+    "Jason's house in Key Lento has free workout gear from the start."
+   ],
+   "left_out": [
+    "Per-gym neighborhoods (e.g. Muscle Sands on the sand at Ocean Beach, Grand Majestic in Tequesta). (single-source)",
+    "A second free gym at the Starlet Motel pool (Chapter 2). (single-source)",
+    "Jason and Lucia share one membership. (single-source)",
+    "Three exercises complete the day's workout. (single-source)",
+    "Cardio equipment at Jason's house. (conflicting)"
+   ],
+   "spoiler_risk": "none: activities and prices only. Do NOT mention the gym story mission at Ajax Gym (a Chapter 4 mission per eGamers) or any character beats.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639273",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+    "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+    "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+    "https://www.gtabase.com/gta-6/map/?feature=gym",
+    "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+    "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+    "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+    "https://www.shacknews.com/article/151398/working-out-gta6"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-6.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 gym locations: 9 gyms, 1 free, cheapest $250",
+   "hook": "Tier/price card on an official Vice City screenshot: 'FREE · $250 · $1,800' with a dumbbell icon, then a zoom on the printed 'Vice City' label",
+   "lines_en": [
+    "GTA 6 has 9 gyms, and every one of them is in Vice City.",
+    "The best deal: Muscle Sands is free.",
+    "Cheapest paid gym: the Grand Majestic, $250. The priciest is Ajax Gym at $1,800.",
+    "You pay once at the front desk. Strength raises your max health, cardio raises your max stamina.",
+    "Finish the full workout, or you lose the gains. Broke? Jason's house in Key Lento has free weights.",
+    "Which gym do you use? Reply 💪"
+   ],
+   "family": "dec1-verified"
+  },
+  {
+   "key": "dec1-en-7",
+   "added": "2026-12-01",
+   "topic": "How to raise Focus in GTA 6 (myth vs reality)",
+   "status": "READY",
+   "why": "Read directly today: the Focus activities are confirmed by 4-5 independent publishers (PowerPyx, Game8, Shacknews, GTABase, Dexerto): shooting range challenges, golf putting, pool, fishing; basketball (Game8 + GTABase); actions that match your criminal profile (Game8 + GTABase, PowerPyx/Dexerto similar). MYTH CHECK FLIPPED: meditation is NOT disputed among direct sources: Shacknews, GTABase, Dexerto and GamesRadar all list it (PowerPyx/Game8's Focus pages just omit it). The real unconfirmed claim is the viral loop: PowerPyx alone says the $5 Market Range Beginner challenge at Rodgers Ranch takes 5 seconds and adds Focus every time, forever (Dexerto only calls Rodgers Ranch 'a great option early on'; Game8 Japan's version is proxy-refused here and is the same group as Game8 anyway). So the draft names that loop only as 'not confirmed by a second guide' (claim_status: single-source; patch risk after the Nov 30 update), never as a how-to. Also left out: 'Focus never decays' and 'max Level 4' (Dexerto only), the Iguana Shooting one-off boost (GamesRadar only), the alien-abduction boost (hidden Easter egg; spoils a secret).",
+   "verified_facts": [
+    "Focus = how long you can slow time in combat.",
+    "Raise it with shooting range challenges, golf, pool and fishing.",
+    "Meditation also raises Focus (not a myth).",
+    "Basketball (the hoop at Jason's house) raises Focus.",
+    "Actions that match your criminal profile (non-lethal takedowns if Professional; headshots if violent) raise Focus.",
+    "Food/drinks with the Focus icon (e.g. coffee, tea) give a temporary Focus buff."
+   ],
+   "left_out": [
+    "'Max Focus in 5 seconds': the $5 Market Range Beginner challenge at Rodgers Ranch adds Focus every run, repeatable forever. (single-source)",
+    "Focus gains don't decay (unlike gym stats). (single-source)"
+   ],
+   "spoiler_risk": "none: activities only. Leave out the alien-abduction and other hidden one-off boosts (they spoil secrets).",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/638326",
+    "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+    "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+    "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+    "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+    "https://www.shacknews.com/article/151422/train-focus-gta6"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-en-7.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_en": "GTA 6 Focus: how to raise it (and the 5-second myth)",
+   "hook": "Myth-vs-reality card on an official Leonida screenshot: 'MAX FOCUS IN 5 SECONDS?' stamped 'NOT CONFIRMED', purple eye icon",
+   "lines_en": [
+    "Focus in GTA 6 is how long you can slow time in a fight. Here's what actually raises it.",
+    "Shooting range challenges, golf putting, pool and fishing all train it.",
+    "Meditation works too, and so does the basketball hoop at Jason's house.",
+    "Play to your criminal profile: clean non-lethal takedowns if you're a Professional, lethal ones if your profile is violent.",
+    "Coffee, tea and anything with the Focus icon only give a short buff.",
+    "That 'max Focus in 5 seconds' loop? Only one guide backs it, so we're not calling it real. Tried it? Reply ✅ or ❌"
+   ],
+   "family": "dec1-verified"
   }
  ],
  "spanish_seeds_2026_11_26": [
@@ -1149,6 +1447,247 @@
    "sources": [],
    "why_now": "content/learn/search-demand-2026-11-30.md + YouTube search Nov 30",
    "needs": "nothing"
+  },
+  {
+   "key": "dec1-es-1",
+   "added": "2026-12-01",
+   "topic": "El dinero del loro en GTA 6 (Exotic Animals Front, licorería Three Sheets, Key Lento)",
+   "status": "READY",
+   "why": "GamesRadar+ and Game8 read directly (independent) agree: the operation is behind Three Sheets Liquor in Key Lento, it is guarded, the parrot reveals the cash, and the cash is in a vent by/behind the generator. Shacknews + both confirm the link to Shirley's rum errand. The AMOUNT conflicts (GamesRadar $1,263; Game8 gives only a $2,500-3,500 average for the whole operation; summaries said $1,300 / ~$1,500): never stated. Single-source and left out: 'from chapter 1' as a timing claim, the parrot's dialogue options, the exact corner of the generator.",
+   "verified_facts": [
+    "The operation (Exotic Animals Front) is behind the Three Sheets Liquor store in Key Lento.",
+    "It is linked to neighbour Shirley's rum errand (the rum is picked up at Three Sheets).",
+    "The place is guarded: you have to deal with hostile people first.",
+    "Talking to the parrot reveals the hidden cash: it is in a vent by/behind the generator."
+   ],
+   "left_out": [
+    "How much cash is in the vent (NOT stated). (conflicting)",
+    "Available from chapter 1 (NOT in the draft). (single-source)"
+   ],
+   "spoiler_risk": "none (early side activity). Calm opening: no fight in the first 7 s; it's an exotic-bird smuggling front, not drugs.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639814",
+    "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+    "https://www.shacknews.com/article/151404/how-to-get-the-rum-for-shirley-in-gta-6"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-1.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "Dónde está el dinero del loro en GTA 6",
+   "hook_es": "Official map pinned on Key Lento with the card 'EL DINERO DEL LORO: JUNTO AL GENERADOR' (pin only if Key Lento is printed on the map).",
+   "lines_es": [
+    "En GTA seis, el dinero del loro está junto al generador.",
+    "Ve a la licorería Three Sheets, en Key Lento: atrás hay un negocio ilegal de animales exóticos.",
+    "El lugar está vigilado, así que primero encárgate de los que lo cuidan.",
+    "Luego habla con el loro: te dice que el dinero está junto al generador, en una rejilla.",
+    "Las guías no coinciden en cuánto hay, así que no te prometemos cifra.",
+    "¿Lo encontraste? Responde ✅ o 😭."
+   ],
+   "category": "search-demand"
+  },
+  {
+   "key": "dec1-es-10",
+   "added": "2026-12-01",
+   "topic": "Carro de Paul Walker en GTA 6 (Maibatsu '97 Penumbra FF): dónde está y cómo sacarlo",
+   "status": "READY",
+   "why": "5 independent publishers read directly today (VGC, Game8, Dexerto, GamesRadar+, Shacknews) agree on the car (green '97 Penumbra FF = Paul Walker's Eclipse tribute), the spot (garage of a house/villa in the middle of Vespucci Island, Rialto Islands, between Vice City and Vice Beach), how to take it (garage door, alarm, break the car window) and registering it at a Pay 'n' Spray. Matches our existing pin paul-walkers-car. The registration COST conflicts (Dexerto $6,750 vs GamesRadar 'for free') and the Slim Jim chapter is single-source: both are left out of the draft.",
+   "verified_facts": [
+    "The car is the Maibatsu '97 Penumbra FF, a green tribute to Paul Walker's (Brian O'Conner's) Mitsubishi Eclipse from the first Fast and Furious movie.",
+    "It is locked in the garage of a house/villa in the middle of Vespucci Island (Rialto Islands, between Vice City and Vice Beach).",
+    "To take it: get into the garage through its door, disable the alarm, open the garage door and break into the car (smash the window or use a Slim Jim).",
+    "You can register it (keep it) at a Pay 'n' Spray (VGC: or Moses)."
+   ],
+   "left_out": [
+    "Registration cost (NOT in the draft). (conflicting)",
+    "The Slim Jim unlocks in Chapter 2 (NOT in the draft). (single-source)"
+   ],
+   "spoiler_risk": "none: an open-world easter egg; no story content.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/639184",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+    "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+    "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-10.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "Dónde está el carro de Paul Walker en GTA 6",
+   "hook_es": "Official Leonida map zoomed to the existing Vespucci Island pin (paul-walkers-car) with the card 'EL CARRO DE PAUL WALKER: AQUÍ'.",
+   "lines_es": [
+    "En GTA seis, el carro de Paul Walker está en Vespucci Island.",
+    "Búscalo en el garaje de una casa en el centro de la isla, entre Vice City y Vice Beach.",
+    "Es un Maibatsu Penumbra FF verde, el homenaje a su carro de la primera Rápido y furioso.",
+    "Entra al garaje por la puerta, apaga la alarma, abre el portón y rompe la ventana del carro.",
+    "Llévalo a un Pay 'n' Spray para registrarlo y quedártelo. ¿Ya lo tienes? Responde ✅ o 😭."
+   ],
+   "category": "search-demand"
+  },
+  {
+   "key": "dec1-es-11",
+   "added": "2026-12-01",
+   "topic": "Cómo ponerte fuerte en GTA 6: qué da la fuerza, dónde entrenar, gimnasios y peso",
+   "status": "READY",
+   "why": "Read directly: GTABase, Shacknews, GamesRadar+, PowerPyx (2 pages), Dexerto, Game8 (2 pages), Kotaku. Verified by 2+: Strength raises max health and Cardio max stamina; free equipment at Jason's house in Key Lento from chapter 1; finish the whole workout or lose the gains; protein afterwards speeds recovery; the same 9 named Vice City gyms in PowerPyx and Game8, Muscle Sands free in both; food/exercise change weight (Kotaku's Rockstar interview + GamesRadar). Single-source and left out: the free Starlet Motel gym in Gellhorn (Game8 only, so the 'gimnasio port gellhorn' phrase stays unanswered), the shared Jason/Lucía membership (Shacknews only), losing strength by missing windows (Game8 only). Cardio at home conflicts (PowerPyx says no cardio equipment; GTABase/Shacknews/Dexerto use the punching bag): not in the draft.",
+   "verified_facts": [
+    "Strength raises maximum health; Cardio raises maximum stamina.",
+    "You can train for free from chapter 1 with the equipment at Jason's house in Key Lento.",
+    "You must finish the whole workout or you lose the gains.",
+    "Protein (shake or bar) after a workout speeds up recovery.",
+    "Vice City has 9 gyms (PowerPyx states 9, all in Vice City; Game8 lists the same 9 names in Vice City areas, plus 2 free home/motel spots it also counts as gyms); Muscle Sands is free.",
+    "What you eat and how you exercise change the body's weight and muscle."
+   ],
+   "left_out": [
+    "Membership is a one-time payment (NOT in the draft: PowerPyx states it; Shacknews says 'buy it once' only in the shared-membership sentence). (single-source)",
+    "Jason and Lucía share one gym membership (NOT in the draft). (single-source)",
+    "Free gym at the Starlet Motel pool in Gellhorn, usable in chapter 2 (NOT in the draft). (single-source)",
+    "Jason's house has cardio equipment (punching bag) (NOT in the draft). (conflicting)"
+   ],
+   "spoiler_risk": "low: don't say what happens to Jason's house after chapter 1 (the draft only says 'desde el capítulo uno').",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/637047",
+    "https://game8.co/games/GTA-6/archives/639273",
+    "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+    "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+    "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+    "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+    "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+    "https://www.shacknews.com/article/151398/working-out-gta6"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-11.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "Cómo ponerte fuerte en GTA 6: gimnasios y peso",
+   "hook_es": "Card 'FUERZA = MÁS VIDA' over an official Key Lento screenshot (no revealing poses).",
+   "lines_es": [
+    "En GTA seis, la fuerza sube tu vida máxima, y el cardio, tu resistencia.",
+    "Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento.",
+    "Termina toda la rutina: si la dejas a medias, pierdes lo ganado.",
+    "Después tómate una proteína para recuperarte más rápido.",
+    "En Vice City hay nueve gimnasios, y Muscle Sands es gratis.",
+    "Y ojo: lo que comes y el ejercicio cambian tu peso. ¿Quién entrena más, Jason o Lucía? Comenta."
+   ],
+   "category": "search-demand"
+  },
+  {
+   "key": "dec1-es-2",
+   "added": "2026-12-01",
+   "topic": "Lugares para meditar en GTA 6: dónde están y para qué sirve",
+   "status": "READY",
+   "why": "GTABase, PowerPyx, VGC, Game8 and GamesRadar+ read directly. Verified by 2+ each: meditation raises max Focus; it unlocks with Lucía after 'Down to Earth' (ch. 1) or 'Coffee Break' (ch. 2); the game counts 18 meditations (each spot twice, once per character); spot areas (Buckskin Swamp, Manifest Canyon, Emerald River/Camp Moonflower, Waning Sands, Moreau, near Tallaloko, Mount Kalaga); the final 'Ascent' spot on top of Mount Kalaga appears last and is done with both; 15 of 18 for 100%. The NUMBER OF SPOTS conflicts (VGC 9 dedicated, GTABase/PowerPyx/Game8 10, GamesRadar 11: they disagree on whether the tutorial meditations count), so the draft never states a spot count and the title drops '10'. Smooth Sand's area is named Capri (GTABase, PowerPyx) vs Belpoint (VGC, Game8): left out.",
+   "verified_facts": [
+    "Meditating raises the character's maximum Focus (Focus = slowing down time).",
+    "Meditation unlocks with Lucía: in Chapter 1 after the 'Down to Earth' mission, or (if missed) in Chapter 2 after 'Coffee Break' by text.",
+    "The game counts 18 meditations; each spot counts twice when both Jason and Lucía meditate there.",
+    "Spots are in Buckskin Swamp, Manifest Canyon (Red Rocks), Waning Sands (Seaside) and Moreau (Water Wheel).",
+    "Spots by the Emerald River (Camp Moonflower, 'Worn Stone') and near a waterfall northwest of Tallaloko.",
+    "The final spot ('Ascent') is in a stone circle on top of Mount Kalaga; it appears only after the others and is done with Jason and Lucía together.",
+    "100% completion needs 15 of the 18 meditations."
+   ],
+   "left_out": [
+    "Number of meditation spots (NOT in the draft). (conflicting)",
+    "Where at Jason's house the chapter-1 meditation happens (balcony vs dock) (NOT in the draft). (conflicting)"
+   ],
+   "spoiler_risk": "low: names two early main missions (ch. 1 'Down to Earth', ch. 2 'Coffee Break') only as unlock timing; no story events.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/638819",
+    "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+    "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+    "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-2.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "Lugares para meditar en GTA 6 (y para qué sirve)",
+   "hook_es": "Official Leonida map with pins on the printed areas (Buckskin Swamp, Manifest Canyon, Waning Sands, Mount Kalaga...) and the card 'DÓNDE MEDITAR · MÁS FOCUS'.",
+   "lines_es": [
+    "Meditar en GTA seis sube tu Focus máximo, la barra que te deja ralentizar el tiempo.",
+    "Lo desbloqueas con Lucía: en el capítulo uno, después de Down to Earth, o en el capítulo dos, después de Coffee Break.",
+    "Hay puntos en el pantano Buckskin, Manifest Canyon, el río Emerald, Waning Sands, Moreau y cerca de Tallaloko.",
+    "Cada punto cuenta doble si meditas con Jason y con Lucía: el juego lleva dieciocho meditaciones.",
+    "El último aparece al final, en la cima del monte Kalaga, y ahí meditan los dos juntos.",
+    "Para el cien por ciento bastan quince. ¿Cuántas llevas? Comenta."
+   ],
+   "category": "search-demand"
+  },
+  {
+   "key": "dec1-es-4",
+   "added": "2026-12-01",
+   "topic": "¿Primera persona en GTA 6? Qué se puede y qué no",
+   "status": "READY",
+   "why": "VGC, GamesRadar+, Kotaku, PowerPyx, Game8 and PC Gamer read directly. Verified by 2+: no full/official first-person mode; you can look in first person only while standing still (moving ends it); aiming with sights is first person; GTA 5 had a full mode. NO official Rockstar statement was read directly: the only readable report (Dexerto, Oct 8, pre-launch) says Rockstar North's Rob Nelson told Davy Jones in an August preview there'd be no complete mode: single secondary source, not used. The exact buttons conflict (Game8 + PowerPyx 'hold L2 + R3' vs VGC 'L2, then L3 and R3'): no buttons in the draft. The phone glitch is volatile (GamesRadar Nov 30: patch 1.003.000 fixed it; Kotaku Dec 1: a new glitch found): not in the draft.",
+   "verified_facts": [
+    "GTA 6 has no full/official first-person mode (you can't play the whole game in first person like GTA 5's mode).",
+    "GTA 5 had a full first-person mode.",
+    "Standing still, you can look around in first person (to see details up close); moving ends it.",
+    "Aiming a weapon with sights/scope switches to first person."
+   ],
+   "left_out": [
+    "Exact button combination for the standing first-person view (NOT in the draft). (conflicting)",
+    "Official Rockstar statement on first person (NOT used: only reported second-hand, from a creator preview, by one readable outlet). (single-source)",
+    "The phone glitch was fixed by update 1.003.000 (NOT in the draft; Kotaku Dec 1 reports a new glitch). (single-source)"
+   ],
+   "spoiler_risk": "none.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/638527",
+    "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931",
+    "https://www.dexerto.com/gta/huge-gta-6-leak-shows-first-person-gameplay-despite-rockstar-ruling-it-out-at-launch-3416673/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-glitch-adds-the-first-person-mode-that-rockstar-skipped/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+    "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+    "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-4.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "GTA 6 en primera persona: lo que sí se puede",
+   "hook_es": "Myth-vs-reality card 'PRIMERA PERSONA: SIN MODO COMPLETO · SOLO QUIETO O AL APUNTAR' over an official street screenshot.",
+   "lines_es": [
+    "En GTA seis no hay un modo completo en primera persona.",
+    "No puedes jugar todo el juego así, como en GTA cinco.",
+    "Lo que sí: si te quedas quieto, puedes mirar en primera persona para ver detalles de cerca.",
+    "En cuanto te mueves, la cámara vuelve atrás.",
+    "Y al apuntar con un arma con mira, también ves en primera persona.",
+    "¿Quieres el modo completo? Comenta sí o no."
+   ],
+   "category": "search-demand"
+  },
+  {
+   "key": "dec1-es-5",
+   "added": "2026-12-01",
+   "topic": "Cómo subir la relación entre Jason y Lucía en GTA 6",
+   "status": "READY",
+   "why": "VGC, GTABase, PC Gamer (Future) and Game8 read directly. Verified by 2+: 4 relationship levels; check it by holding right on the D-pad; it rises with greetings, holding hands, answering calls/texts, sports and robberies together; it falls by ignoring calls/messages, time apart and leaving your partner behind; a low relationship can recover. LEVEL NAMES conflict for level 2 ('Partners in Crime' VGC/PC Gamer vs 'Not So Hot' GTABase; Game8 shows both) and the Spanish in-game names are unverified, so no names on screen. Endings / break-up effects conflict (GTABase: can break up; VGC: can't entirely) and are late-story: excluded.",
+   "verified_facts": [
+    "Jason and Lucía's relationship has 4 levels.",
+    "You can check the level by holding right on the D-pad.",
+    "Small gestures raise it: greeting each other, holding hands, answering calls and texts.",
+    "Sports/activities and robberies together also raise it.",
+    "It drops when you ignore calls/messages, spend a long time apart or leave your partner behind.",
+    "A low relationship can recover with small acts of affection."
+   ],
+   "left_out": [
+    "Level 2 name (NOT in the draft; Spanish names unverified). (conflicting)",
+    "Effect on endings / whether they can break up (EXCLUDED: conflicting and late-story spoiler). (conflicting)"
+   ],
+   "spoiler_risk": "low as drafted; HIGH if it mentions endings, break-ups (Game8 ties them to chapter 5) or the scripted level drop: all excluded. The sexual autocomplete angle is excluded too.",
+   "sources": [
+    "https://game8.co/games/GTA-6/archives/637163",
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ],
+   "audit_file": "content/research/2026-12-01/audit/opp-es-5.json",
+   "evidence_rule": "Dec 1: every fact the Short states is in verified_facts (2+ independent sources, quotes found on the fetched pages); copy the evidence with quotes into the episode claims and run python -m studio.sourcecheck episode <slug> --apply",
+   "title_es": "Cómo subir la relación con Lucía en GTA 6",
+   "hook_es": "Card with a 4-segment bar (no level names) 'PASEN TIEMPO JUNTOS' over an official place/car screenshot (no character close-ups).",
+   "lines_es": [
+    "En GTA seis, la relación de Jason y Lucía tiene cuatro niveles.",
+    "Para ver en cuál van, mantén derecha en la cruceta.",
+    "Súbela con detalles: salúdense, tómense de la mano y contesten llamadas y mensajes.",
+    "Hacer deportes y robos juntos también suma.",
+    "La baja ignorar llamadas, pasar mucho tiempo separados o dejar a tu pareja atrás.",
+    "Si está baja, se recupera con detalles chicos. ¿En qué nivel van? Comenta."
+   ],
+   "category": "search-demand"
   }
  ]
 }

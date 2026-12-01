@@ -820,6 +820,31 @@
    "measurement": "facts impact for a map pin still lists media/site/map-demo-shoe*.mp4 after any provenance rebuild",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-summary-research-errors",
+   "date": "2026-12-01",
+   "areas": [
+    "research",
+    "scripting",
+    "publishing"
+   ],
+   "title": "Booked Shorts built on search summaries carried wrong main claims",
+   "what_happened": "The Dec 1 direct-read audit of 19 booked episodes found 2 main claims contradicted (white fox 'woods north of the Emerald River' vs a field with ponds near Emerald Springs; the Belpoint Island 'black panther' is the purple Unique Panther) and about 15 secondary details that only one source supports (UFO start hour, buggy garage, jets 'north half', closest barber, helicopter directions, catch-and-release, photo-mode details)",
+   "expected": "Booked facts match what the original guides say, from 2+ independent sources",
+   "evidence": "content/research/2026-12-01/audit/*.json (quotes verified by studio.sourcecheck); episode facts_note Dec 1 audit lines",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Research relied on search-engine summaries of blocked guide sites; summaries merged pages, invented precision and hid single-source details"
+   },
+   "correction": "Lines rewritten to the verified wording; 3 Shorts held (black panther, fishing, photo mode); pins and vehicle record corrected; cut claims added",
+   "prevention": {
+    "kind": "gate",
+    "ref": "studio/sources.py _seen (direct reads need a machine-checked quote) + audit verdict can only tighten; tests/test_sourcecheck.py"
+   },
+   "measurement": "share of booked gameplay claims with 2+ independent quotes found on fetched pages (python -m studio.sourcecheck episode <slug>)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
