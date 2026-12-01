@@ -13,6 +13,12 @@
    "step": "report",
    "message": "topicscan + sitecheck state (Dec 1)",
    "files": 2
+  },
+  {
+   "at": "2026-12-01T10:26:34.428917+00:00",
+   "step": "render",
+   "message": "Renders: military-base-jets, interactive-map-howto, barber-shop-where re-rendered (QA 0 blockers); interactive-map demo footage still shows the cut claim '13-16' -> flagged",
+   "files": 3
   }
  ],
  "files": {
@@ -25,6 +31,9 @@
   "episodes/gta6-military-base-jets.json": "40e2ca87a3c31e01c9b71b0586da289edd72d608f917e543be248b421c00d034",
   "site/map-pins.json": "fabd1871756dc1621c123087f557ea1ff626b80d8f9e4b5303c78bb924f94540",
   "content/learn/sitecheck.json": "0fb242d9a60e682109d8fdc7c366e99f4541de8ca99c63703d19f57a69b68c50",
-  "content/learn/topic-backlog.json": "2c09f979bc97756337175bea91ef722fbbe581ba150ca91e3c34d16361a13488"
+  "content/learn/topic-backlog.json": "2c09f979bc97756337175bea91ef722fbbe581ba150ca91e3c34d16361a13488",
+  "content/INDEX.md": "90ecb7fb3272678bd53357108f55dd2205ffe8a9dac0aa2a08b2fe5eb51363ea",
+  "content/learn/quota.json": "8845d1d5555bb1e6249e37b8991f6767a5860a346ec3e359516f7c818e328288",
+  "database/vice.db": "fdbc63a0ffd4c567e9790aa3e1465bd450dc0583b558f82dd63ff290013bc178"
  }
 }
