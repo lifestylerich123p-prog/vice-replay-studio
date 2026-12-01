@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 5,
+ "version": 6,
  "updated": "2026-12-01",
- "sha": "18c8895b4c7c",
+ "sha": "c0eda7e2a3af",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -442,6 +442,19 @@
     "content/learn/ai-usage.json",
     "content/plans.md"
    ]
+  },
+  {
+   "id": "competitor-leads-only",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "Competitor sites (registry content/learn/competitor-sites.json, e.g. gta6map.io, GTABase, GameMapa) are research leads only: never an authoritative or sufficient source, never copied (map tiles, images, descriptions, code, icons, databases, counts); public availability is not permission; no scraping or bypassing access controls. Verify leads from independent readable sources, official pages or our own gameplay. Website feature freeze until Dec 7; after it, map improvements ship incrementally with regression tests and rollback (docs/COMPETITOR-GTA6MAP-2026-12-01.md).",
+   "source": "owner Dec 1, 'VICE REPLAY — COMPETITOR INTELLIGENCE AND MAP EXPANSION'",
+   "scope": "website, map pins, guides and videos (EN + ES)",
+   "enforced_by": [
+    "content/learn/competitor-sites.json",
+    "docs/COMPETITOR-GTA6MAP-2026-12-01.md",
+    "studio/sourcecheck.py"
+   ]
   }
  ],
  "changelog": [
@@ -469,6 +482,11 @@
    "version": 5,
    "date": "2026-12-01",
    "why": "owner: December on Max is temporary; Pro target January 2027"
+  },
+  {
+   "version": 6,
+   "date": "2026-12-01",
+   "why": "competitors are leads only (owner Dec 1)"
   }
  ]
 }
