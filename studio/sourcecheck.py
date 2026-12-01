@@ -12,6 +12,7 @@ tool fetches the page, checks the quote and only then writes checked "direct" + 
     python -m studio.sourcecheck grep <url> <regex> [--ctx 220]   # matching passages (to find the exact words)
     python -m studio.sourcecheck quote <url> "<exact words>" # is it on the page? (exit 1 if not)
     python -m studio.sourcecheck episode <slug> [--apply]    # verify every evidence `quote`; --apply records results
+    python -m studio.sourcecheck adopt <audit.json>... --apply   # merge a helper's audit file, then verify its quotes
 
 Page text is cached under output/source-cache/ (not committed: other publishers' text stays out of the public repos);
 content/learn/source-reads.jsonl keeps only metadata (url, status, title, publisher, dates, text hash).
@@ -204,6 +205,52 @@ def verify_episode(slug, apply=False, root=ROOT):
     return rows
 
 
+def _ckey(t):
+    return re.sub(r"[^a-z0-9 ]", "", normalize(t))[:60]
+
+
+def adopt(audit_path, apply=False, root=ROOT):
+    """Merge a research audit file (content/research/<date>/audit/<slug>.json, written by a helper) into the episode's
+    claims ledger: evidence is added with its quote; nothing counts as "direct" until verify_episode finds the quote on
+    the page. Sources the audit calls secondary/relayed are recorded as copies (they never add independence).
+    Returns (slug, added, created_claims)."""
+    a = json.loads(Path(audit_path).read_text())
+    slug = a["slug"]
+    path = root / "episodes" / f"{slug}.json"
+    ep = json.loads(path.read_text())
+    claims = ep.setdefault("claims", [])
+    added, created = 0, 0
+    for ac in a.get("claims", []):
+        k = _ckey(ac["claim"])
+        c = next((x for x in claims if _ckey(x.get("claim", "")) == k), None)
+        if c is None:
+            c = {"claim": ac["claim"], "material": True, "kind": "game", "evidence": []}
+            claims.append(c)
+            created += 1
+        c["audit"] = {"verdict": ac.get("verdict"), "checked": a.get("checked"), "file": str(Path(audit_path).relative_to(root))
+                      if str(audit_path).startswith(str(root)) else str(audit_path), "conflicts": ac.get("conflicts")}
+        have = {e.get("url"): e for e in c.setdefault("evidence", [])}
+        for ev in ac.get("evidence", []):
+            pub = (ev.get("publisher") or "")
+            secondary = bool(re.search(r"secondary|relay|same publisher|copies|follows ", pub, re.I))
+            if ev["url"] in have:
+                tgt = have[ev["url"]]
+                if not tgt.get("quote"):
+                    tgt["quote"] = ev.get("quote")
+            else:
+                tgt = {"url": ev["url"], "type": ev.get("type") or "guide", "published": ev.get("published"),
+                       "checked": "search-summary", "supports": (ev.get("quote") or "")[:200], "quote": ev.get("quote"),
+                       "publisher": pub[:120] or None, "copies": None}
+                c["evidence"].append(tgt)
+                have[ev["url"]] = tgt
+                added += 1
+            if secondary and not tgt.get("copies"):
+                tgt["copies"] = f"audit: {pub[:100]}"
+    if apply:
+        path.write_text(json.dumps(ep, ensure_ascii=False, indent=1) + "\n")
+    return slug, added, created
+
+
 def access(hosts):
     try:
         cur = json.loads(ACCESS.read_text())
@@ -223,7 +270,7 @@ def access(hosts):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.sourcecheck")
-    ap.add_argument("cmd", choices=["access", "fetch", "grep", "quote", "episode"])
+    ap.add_argument("cmd", choices=["access", "fetch", "grep", "quote", "episode", "adopt"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--ctx", type=int, default=220)
     ap.add_argument("--apply", action="store_true")
@@ -246,6 +293,11 @@ def main(argv=None):
         ok = bool(txt) and has_quote(txt, a.args[1])
         print(f"{'FOUND' if ok else 'NOT FOUND'} ({rec.get('status')}) {a.args[0]}")
         sys.exit(0 if ok else 1)
+    elif a.cmd == "adopt":
+        for f in a.args:
+            slug, added, created = adopt(Path(f), apply=a.apply)
+            rows = verify_episode(slug, apply=a.apply) if a.apply else []
+            print(f"{slug}: +{added} evidence, {created} new claim(s); quotes found {sum(r['found'] for r in rows)}/{len(rows)}")
     elif a.cmd == "episode":
         rows = verify_episode(a.args[0], apply=a.apply)
         for r in rows:

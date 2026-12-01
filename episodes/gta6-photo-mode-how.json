@@ -91,8 +91,44 @@
      "checked": "search-summary",
      "supports": "Photo Studio in the pause menu",
      "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "GTA 6 also features a separate Photo Studio mode that offers considerably more customization options.",
+     "quote": "GTA 6 also features a separate Photo Studio mode that offers considerably more customization options.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "70c2f0e89806e04d"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Open the pause menu and select Photo Studio.",
+     "quote": "Open the pause menu and select Photo Studio.",
+     "publisher": "eGamers.io (secondary)",
+     "copies": "audit: eGamers.io (secondary)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "08b023ee32ed4407"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-photo-mode-how.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "Photo Studio is available from the prologue with no unlock",
@@ -120,8 +156,29 @@
      "checked": "search-summary",
      "supports": "no unlock needed",
      "copies": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "It exists from the first moment of Lucia’s prologue, zero unlocks required.",
+     "quote": "It exists from the first moment of Lucia’s prologue, zero unlocks required.",
+     "publisher": "eGamers.io (secondary)",
+     "copies": "audit: eGamers.io (secondary)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "31eff06f203bb096"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-photo-mode-how.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "Photo Studio can't change the weather or time of day",
@@ -149,8 +206,87 @@
      "checked": "search-summary",
      "supports": "can't change time of day",
      "copies": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Weather, time of day, character poses and expressions reportedly stay locked.",
+     "quote": "Weather, time of day, character poses and expressions reportedly stay locked.",
+     "publisher": "eGamers.io (secondary)",
+     "copies": "audit: eGamers.io (secondary)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "08b023ee32ed4407"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Now the walls: time of day and weather refuse to move, Jason and Lucia stay where the game put them, and Snapmatic sits read-only.",
+     "quote": "Now the walls: time of day and weather refuse to move, Jason and Lucia stay where the game put them, and Snapmatic sits read-only.",
+     "publisher": "eGamers.io (same publisher)",
+     "copies": "audit: eGamers.io (same publisher)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "31eff06f203bb096"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-photo-mode-how.json",
+    "conflicts": null
+   }
+  },
+  {
+   "claim": "Sleeping in a bed changes the time of day (script line 4, 'Sleep in a bed first.')",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the easiest way to do this is to go and rest up in the bed of your safehouse.",
+     "quote": "the easiest way to do this is to go and rest up in the bed of your safehouse.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "06c622c083e509e6"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "To change the time of day in GTA 6, sleep at any safehouse.",
+     "quote": "To change the time of day in GTA 6, sleep at any safehouse.",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "afbdcc96db5c6760"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-photo-mode-how.json",
+    "conflicts": null
+   }
   }
  ],
  "short": [

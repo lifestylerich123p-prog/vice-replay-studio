@@ -1,10 +1,10 @@
 {
- "built": "2026-12-01T12:42:18Z",
+ "built": "2026-12-01T14:58:11Z",
  "note": "rebuilt from episode ledgers, map pins and cut claims (studio.facts); do not edit by hand",
  "counts": {
-  "claim": 130,
+  "claim": 145,
   "pin": 52,
-  "cut": 26
+  "cut": 34
  },
  "records": [
   {
@@ -188,23 +188,23 @@
   {
    "id": "claim:gta6-3-lugares-secretos-es#0",
    "kind": "claim",
-   "en": "GTA 6 recreates Dexter's apartment from the TV show, on Washington Island east of Vice City",
+   "en": "GTA 6 recreates Dexter's apartment from the TV show, on Washington Island in Vice City",
    "es": null,
    "keywords": [
     "apartamento de Dexter",
     "Dexter's apartment"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Dexerto: Dexter's apartment on Washington Island",
-     "date": null
+     "date": "2026-11-21"
     },
     {
      "url": "https://www.theclick.gg/gta-6-dexter-apartment-location/",
@@ -223,12 +223,19 @@
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "GamesRadar: Dexter's apartment on Washington Island",
-     "date": null
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "can find Dexter’s apartment in Vice City, on Washington Island (see image above). The Trinity Apartment complex is home to a pretty faithful recreation of the one Dexter lives in.",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-21",
    "game_version": null,
    "owner": "episodes/gta6-3-lugares-secretos-es.json",
    "corrections": [],
@@ -246,30 +253,30 @@
     "photo hidden"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Dexerto: Belville house shown in a 2021 game",
-     "date": null
+     "date": "2026-11-19"
     },
     {
      "url": "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Kotaku: Belville house shown in a 2021 game",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-at-the-game-was-likely-hidden-in-a-2021-remaster/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "VGC: Belville house shown in a 2021 game",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://games.gg/news/gta-6-belville-house-2021-image/",
@@ -279,7 +286,7 @@
      "date": null
     }
    ],
-   "verified": null,
+   "verified": "2026-11-19",
    "game_version": null,
    "owner": "episodes/gta6-3-lugares-secretos-es.json",
    "corrections": [],
@@ -297,16 +304,16 @@
     "Arthur Morgan's hat"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "GamesRadar: Arthur Morgan's hat, Port Gellhorn yard sale",
-     "date": null
+     "date": "2026-11-22"
     },
     {
      "url": "https://www.thegamer.com/gta-6-arthur-morgan-red-dead-redemption-2-easter-egg-hat-unlock/",
@@ -318,12 +325,19 @@
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Dexerto: Arthur Morgan's hat, Port Gellhorn yard sale",
-     "date": null
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The yard sale is available from Chapter 2 or later",
+     "date": "2026-11-22"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
    "game_version": null,
    "owner": "episodes/gta6-3-lugares-secretos-es.json",
    "corrections": [],
@@ -340,9 +354,9 @@
     "Grassrivers"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.rockstargames.com/VI",
@@ -354,9 +368,9 @@
     {
      "url": "https://www.gtabase.com/gta-6/animals/alligator",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "alligators in Grassrivers",
-     "date": null
+     "date": "2023-12-07"
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alligators-where-to-find-them-in-leonida/",
@@ -364,9 +378,23 @@
      "checked": "search-summary",
      "scope": "Grassrivers",
      "date": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Rockstar puts them in Grassrivers, a big wetland region in southern Leonida that sits just north of the Leonida Keys",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/locations/grassrivers/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The gators may be the most famous attraction, but there are far deadlier predators and weirder discoveries among the mangroves.",
+     "date": "2026-05-13"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
    "game_version": null,
    "owner": "episodes/gta6-alligators-where.json",
    "corrections": [],
@@ -377,7 +405,7 @@
   {
    "id": "claim:gta6-alligators-where#1",
    "kind": "claim",
-   "en": "Look in open water and on vegetated shores",
+   "en": "Guides list alligators as wetland animals",
    "es": null,
    "keywords": [
     "grassy shores",
@@ -386,16 +414,16 @@
     "aguas abiertas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gtabase.com/gta-6/animals/alligator",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "open water and shores",
-     "date": null
+     "date": "2023-12-07"
     },
     {
      "url": "https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
@@ -403,9 +431,23 @@
      "checked": "search-summary",
      "scope": "vegetated shores",
      "date": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Look around still water, mangroves and lake edges, and check the map once you reach Grassrivers.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/american-alligator/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Category Hunting Animals Habitat Wetland The American Alligator is a reptile in GTA 6.",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
    "game_version": null,
    "owner": "episodes/gta6-alligators-where.json",
    "corrections": [],
@@ -416,16 +458,16 @@
   {
    "id": "claim:gta6-alligators-where#2",
    "kind": "claim",
-   "en": "Airboats are Grassrivers' vehicle",
+   "en": "Rockstar's official Grassrivers screenshots show airboats",
    "es": null,
    "keywords": [
     "airboat",
     "lancha"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.rockstargames.com/VI",
@@ -440,9 +482,37 @@
      "checked": "search-summary",
      "scope": "airboats",
      "date": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Airgator airboats appear in official screenshots, both out on the water and tied up at docks.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://egamers.io/gta-6-grassrivers-guide-airboats-alligators-and-every-named-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Beebom reports that most cars can’t cross the ground here and that airboats are available from Airgator storefronts in the region.",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/locations/grassrivers/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You’ll need a boat to get around quickly, just watch out for alligators.",
+     "date": "2026-05-13"
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "checked": "visual",
+     "scope": "media/official/grassrivers-03.jpg (and -01) show an airboat; viewed by the main chat Dec 1",
+     "date": null
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-alligators-where.json",
    "corrections": [],
@@ -453,16 +523,16 @@
   {
    "id": "claim:gta6-alligators-where#3",
    "kind": "claim",
-   "en": "Rockstar's first trailer shows an alligator in a residential pool",
+   "en": "Rockstar's first trailer showed an alligator in a residential pool (trivia, not a spawn tip)",
    "es": null,
    "keywords": [
     "pools",
     "piscinas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://xboxplay.games/gta-6/gta-6-alligator-locations-where-to-find-hunt-gators-77394",
@@ -474,12 +544,26 @@
     {
      "url": "https://egamers.io/gta-6-alligators-grassrivers-locations-the-alligator-kills-challenge-and-swamp-dangers/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "pool gator, trailer 1",
-     "date": null
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://kotaku.com/gta-6-vi-setting-florida-leonida-miami-vice-city-1851074199",
+     "type": "news",
+     "checked": "direct",
+     "scope": "trying to fish a gator out of an in-ground pool",
+     "date": "2023-12-05"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-screenshots/",
+     "type": "news",
+     "checked": "direct",
+     "scope": "I wonder if this is where we see that gator in the first trailer?",
+     "date": "2025-05-07"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
    "game_version": null,
    "owner": "episodes/gta6-alligators-where.json",
    "corrections": [],
@@ -490,7 +574,7 @@
   {
    "id": "claim:gta6-barber-shop-where#0",
    "kind": "claim",
-   "en": "Barnacle Beauties in southern Key Lento is the salon closest to Jason's house",
+   "en": "Barnacle Beauties, a hair salon, is in Key Lento (Jason's first home town)",
    "es": null,
    "keywords": [
     "Barnacle",
@@ -498,9 +582,9 @@
     "junto a la casa"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.theclick.gg/gta-6-get-the-chop/",
@@ -522,9 +606,37 @@
      "checked": "search-summary",
      "scope": "salon list incl. Key Lento",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Starting Location: Mariana County > Key Lento",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/leonida-keys-safehouse",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Available from the start of the game: it is Jason's home in Chapter 1",
+     "date": "2025-10-16"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Early in GTA 6 players will find themselves staying at one of Brian’s houses free of charge.",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-barber-shop-where.json",
    "corrections": [],
@@ -535,16 +647,16 @@
   {
    "id": "claim:gta6-barber-shop-where#1",
    "kind": "claim",
-   "en": "Newer guides count 18 salons (an older Dexerto page said 7)",
+   "en": "Guides count 18 salons",
    "es": null,
    "keywords": [
     "eighteen",
     "dieciocho"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
@@ -556,56 +668,26 @@
     {
      "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "18 hair & beauty salons",
-     "date": null
-    }
-   ],
-   "verified": null,
-   "game_version": null,
-   "owner": "episodes/gta6-barber-shop-where.json",
-   "corrections": [],
-   "dependents": [
-    "episodes/gta6-barber-shop-where.json"
-   ]
-  },
-  {
-   "id": "claim:gta6-barber-shop-where#2",
-   "kind": "claim",
-   "en": "Salons include Kurt's Barber Shop (Hamlet), Salon Pérez (Little Cuba) and one in Capri",
-   "es": null,
-   "keywords": [
-    "Kurt",
-    "Pérez"
-   ],
-   "material": true,
-   "status": "reported",
-   "confidence": "medium",
-   "wording": "hedged",
-   "sources": [
-    {
-     "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
-     "type": "guide",
-     "checked": "search-summary",
-     "scope": "salon names and places",
-     "date": null
+     "date": "2026-11-18"
     },
     {
-     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
      "type": "guide",
-     "checked": "search-summary",
-     "scope": "salon names and places",
-     "date": null
+     "checked": "direct",
+     "scope": "All 18 barbers and salons found in GTA 6 so far are pinned on the map below.",
+     "date": "2026-11-24"
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
      "type": "guide",
-     "checked": "search-summary",
-     "scope": "haircut layer on GTABase's map",
-     "date": null
+     "checked": "direct",
+     "scope": "All GTA 6 Hair & Beauty Locations (18)",
+     "date": "2026-10-06"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-barber-shop-where.json",
    "corrections": [],
@@ -622,7 +704,7 @@
     "Belpoint"
    ],
    "material": true,
-   "status": "reported",
+   "status": "conflicting",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -646,9 +728,30 @@
      "checked": "search-summary",
      "scope": "Belpoint",
      "date": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
    "game_version": null,
    "owner": "episodes/gta6-black-panther-where.json",
    "corrections": [],
@@ -665,7 +768,7 @@
     "Bret"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -682,9 +785,30 @@
      "checked": "search-summary",
      "scope": "after Bret's clue",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "After that, you must have been given the clue from Bret before the animal spawns.",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Bret will occasionally get reports of unique, vicious animals around Leonida, and he’ll give you some fairly vague hints about where to find them.",
+     "date": "2026-11-27"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
    "game_version": null,
    "owner": "episodes/gta6-black-panther-where.json",
    "corrections": [],
@@ -704,7 +828,7 @@
     "8,600"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -721,9 +845,64 @@
      "checked": "search-summary",
      "scope": "$8,600-15,000",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
+   "game_version": null,
+   "owner": "episodes/gta6-black-panther-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-black-panther-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-black-panther-where#3",
+   "kind": "claim",
+   "en": "(hook, script line 1 + title) GTA 6 has a black panther, and guides say it hides on this island",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "conflicting",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-panther/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This uncanny, purple-furred panther resembles a saber-toothed ancestor, and is exceptionally dangerous.",
+     "date": "2026-11-26"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "A rare variant of the more common Leonida panther with a darker, spotted coat.",
+     "date": "2026-11-23"
+    }
+   ],
+   "verified": "2026-11-27",
    "game_version": null,
    "owner": "episodes/gta6-black-panther-where.json",
    "corrections": [],
@@ -734,33 +913,33 @@
   {
    "id": "claim:gta6-car-dealership#0",
    "kind": "claim",
-   "en": "GTA 6 has no car dealership: you steal a car and register it",
+   "en": "In GTA 6 you can't shop for cars at a dealership: you steal a car and register it",
    "es": null,
    "keywords": [
     "car dealership",
     "concesionario"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "no dealership; you acquire cars by stealing and registering them",
-     "date": null
+     "date": "2026-11-24"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639287",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "there is no car dealership in GTA 6",
-     "date": null
+     "date": "2026-11-21"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-car-dealership.json",
    "corrections": [],
@@ -781,9 +960,9 @@
     "chapter 3"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
@@ -805,9 +984,44 @@
      "checked": "search-summary",
      "scope": "respray at Moses' garage and choose Register; first registration free",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "date": "2026-11-21"
+    },
+    {
+     "url": "https://egamers.io/gta-6-garage-guide-how-to-register-store-and-call-your-own-car/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray.",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-car-dealership.json",
    "corrections": [],
@@ -825,9 +1039,9 @@
     "diecinueve"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.theclick.gg/gta-6-pay-n-spray-locations/",
@@ -842,9 +1056,30 @@
      "checked": "search-summary",
      "scope": "Pay 'n' Spray / mod shop locations across Leonida",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI).",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6).",
+     "date": "2026-11-21"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "date": "2026-10-06"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-21",
    "game_version": null,
    "owner": "episodes/gta6-car-dealership.json",
    "corrections": [],
@@ -864,16 +1099,16 @@
     "cocheras"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "no houses for sale; garages only (main chat Nov 29)",
-     "date": null
+     "date": "2026-11-24"
     },
     {
      "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
@@ -888,9 +1123,16 @@
      "checked": "search-summary",
      "scope": "houses can't be bought in story mode; only garages",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Garages are the only properties you can buy in GTA 6.",
+     "date": null
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-comprar-casas-es.json",
    "corrections": [],
@@ -907,9 +1149,9 @@
     "app"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
@@ -931,9 +1173,37 @@
      "checked": "search-summary",
      "scope": "'Buy (Real Estate app)' per garage",
      "date": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "There are eight purchasable garages available through the Vice City Real Estate app",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone.",
+     "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Buying garages in GTA 6 requires the Vice City Real Estate app. To get it, you need to complete the Chapter 2 mission Daily Driver",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You also unlock Vice City Real Estate App on your phone for buying all Garages",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-comprar-casas-es.json",
    "corrections": [],
@@ -951,9 +1221,9 @@
     "capítulo 2"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
@@ -965,17 +1235,134 @@
     {
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Chapter 2, after Daily Driver (main chat Nov 29)",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone.",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
+     "date": "2026-11-23"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-comprar-casas-es.json",
    "corrections": [],
    "dependents": [
     "episodes/gta6-comprar-casas-es.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-comprar-casas-es#3",
+   "kind": "claim",
+   "en": "Safehouses come with the story (line 2)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Instead, Jason and Lucia gain access to different safehouses as they progress through the campaign.",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Safehouses can't be bought: they unlock as the story moves on.",
+     "date": null
+    }
+   ],
+   "verified": "2026-11-24",
+   "game_version": null,
+   "owner": "episodes/gta6-comprar-casas-es.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-comprar-casas-es.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-con-amigos-es#0",
+   "kind": "claim",
+   "en": "GTA 6 has no multiplayer: PlayStation's official page calls it a single-player experience",
+   "es": null,
+   "keywords": [
+    "un solo jugador",
+    "No se puede",
+    "Multijugador"
+   ],
+   "material": true,
+   "status": "confirmed",
+   "confidence": "high",
+   "wording": "fact",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "checked": "direct",
+     "scope": "\"¿Grand Theft Auto VI tiene modos o características multijugador? Grand Theft Auto VI es una experiencia para un solo jugador.\"",
+     "date": null
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "checked": "direct",
+     "scope": "\"Does Grand Theft Auto VI have any multiplayer modes or features? Grand Theft Auto VI is a single-player experience.\"",
+     "date": null
+    }
+   ],
+   "verified": null,
+   "game_version": null,
+   "owner": "episodes/gta6-con-amigos-es.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-con-amigos-es.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-con-amigos-es#1",
+   "kind": "claim",
+   "en": "PlayStation's listing shows 1 player and offline play enabled",
+   "es": null,
+   "keywords": [
+    "un jugador",
+    "sin conexión",
+    "Juego offline"
+   ],
+   "material": true,
+   "status": "confirmed",
+   "confidence": "high",
+   "wording": "fact",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "checked": "direct",
+     "scope": "\"1 jugador\"; \"Juego offline activado\"",
+     "date": null
+    }
+   ],
+   "verified": null,
+   "game_version": null,
+   "owner": "episodes/gta6-con-amigos-es.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-con-amigos-es.json"
    ]
   },
   {
@@ -987,16 +1374,16 @@
     "Southwind"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "first helicopter in Southwind",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
@@ -1011,9 +1398,16 @@
      "checked": "search-summary",
      "scope": "easy early helicopter, Southwind",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638692",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-19",
    "game_version": null,
    "owner": "episodes/gta6-early-helicopter.json",
    "corrections": [],
@@ -1024,23 +1418,23 @@
   {
    "id": "claim:gta6-early-helicopter#1",
    "kind": "claim",
-   "en": "Turn at the Sherwin Boatworks and Chicki's Tiki Bar signs",
+   "en": "The helicopter is at a helipad on the Southwind coast",
    "es": null,
    "keywords": [
     "Sherwin",
     "Chicki"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Sherwin Boatworks / Chicki's Tiki Bar signs",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
@@ -1050,44 +1444,7 @@
      "date": null
     }
    ],
-   "verified": null,
-   "game_version": null,
-   "owner": "episodes/gta6-early-helicopter.json",
-   "corrections": [],
-   "dependents": [
-    "episodes/gta6-early-helicopter.json"
-   ]
-  },
-  {
-   "id": "claim:gta6-early-helicopter#2",
-   "kind": "claim",
-   "en": "The dock is east of the parking lot and the helicopter isn't always there",
-   "es": null,
-   "keywords": [
-    "parking lot",
-    "al este del"
-   ],
-   "material": true,
-   "status": "reported",
-   "confidence": "medium",
-   "wording": "hedged",
-   "sources": [
-    {
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
-     "type": "news",
-     "checked": "search-summary",
-     "scope": "dock east of the lot",
-     "date": null
-    },
-    {
-     "url": "https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/",
-     "type": "guide",
-     "checked": "search-summary",
-     "scope": "may not always spawn",
-     "date": null
-    }
-   ],
-   "verified": null,
+   "verified": "2026-11-18",
    "game_version": null,
    "owner": "episodes/gta6-early-helicopter.json",
    "corrections": [],
@@ -1110,7 +1467,7 @@
     "sueltas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -1134,9 +1491,37 @@
      "checked": "search-summary",
      "scope": "developer-interview reporting: catch and release, not an income source (preview era)",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Fish are catch and release: your character always throws them back.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/fishing",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Unlike in Red Dead Redemption 2, caught fish cannot be kept by the player . Instead, fishing follows a catch-and-release system, with fish being returned to the water after they are caught.",
+     "date": "2025-05-29"
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-guide-how-to-unlock-cals-challenge-all-35-fish-and-the-related-trophies/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "GTA Boss and Red Bull both say fishing is catch and release.",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-how-to-start-cast-reel/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Rockstar said keeping fish did not fit the game, so every fish goes back.",
+     "date": "2026-11-28"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-28",
    "game_version": null,
    "owner": "episodes/gta6-fishing-pays.json",
    "corrections": [],
@@ -1155,16 +1540,16 @@
     "rods are"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
     {
      "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "rods at Jason's house in Key Lento",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
@@ -1172,9 +1557,23 @@
      "checked": "search-summary",
      "scope": "pier at Jason's house holds the rods",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "West of Jason's home is a small pier with a boat and several fishing rods.",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
    "game_version": null,
    "owner": "episodes/gta6-fishing-pays.json",
    "corrections": [],
@@ -1331,6 +1730,170 @@
    ]
   },
   {
+   "id": "claim:gta6-hunting-where#0",
+   "kind": "claim",
+   "en": "Bret's first hunt (Veteran Hunted) starts in the far north of Lummox County near Mount Kalaga",
+   "es": null,
+   "keywords": [
+    "starts at Mount Kalaga",
+    "empieza en Mount Kalaga"
+   ],
+   "material": true,
+   "status": "confirmed",
+   "confidence": "medium",
+   "wording": "fact",
+   "sources": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "type": "guide",
+     "checked": "search-summary",
+     "scope": "mission in the far north of Lummox County near Mount Kalaga",
+     "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Veteran Hunted near Mount Kalaga",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+     "type": "guide",
+     "checked": "search-summary",
+     "scope": "Bret's hunting mission start, Lummox County",
+     "date": null
+    },
+    {
+     "url": "https://www.theclick.gg/?p=119780",
+     "type": "guide",
+     "checked": "search-summary",
+     "scope": "Veteran Hunted location",
+     "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": "2026-11-27",
+   "game_version": null,
+   "owner": "episodes/gta6-hunting-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-hunting-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-hunting-where#1",
+   "kind": "claim",
+   "en": "Bret texts Jason in Chapter 2 (after Coffee Break); Jason only, alone",
+   "es": null,
+   "keywords": [
+    "texts Jason",
+    "le escribe a Jason"
+   ],
+   "material": true,
+   "status": "confirmed",
+   "confidence": "medium",
+   "wording": "fact",
+   "sources": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+     "type": "guide",
+     "checked": "search-summary",
+     "scope": "Chapter 2, after Coffee Break, Jason only",
+     "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Bret's text after Coffee Break",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+     "type": "guide",
+     "checked": "search-summary",
+     "scope": "Jason alone, not with Lucia",
+     "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": "2026-11-27",
+   "game_version": null,
+   "owner": "episodes/gta6-hunting-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-hunting-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-hunting-where#2",
+   "kind": "claim",
+   "en": "Hunting pays: Bret buys the animals you hunt (script line 4, 'Hunting pays.')",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "spotted a large boar in the woods, grabbed my rifle from my truck, and shot it: Bret paid me $2,500",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641445",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Doing both helps preserve the animal carcass's quality, allowing you to sell it for the highest possible price at Bret's.",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Bret gives you requests to hunt specific animals and pays you for bringing back the carcasses.",
+     "date": "2026-11-20"
+    }
+   ],
+   "verified": "2026-12-01",
+   "game_version": null,
+   "owner": "episodes/gta6-hunting-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-hunting-where.json"
+   ]
+  },
+  {
    "id": "claim:gta6-interactive-map-howto#0",
    "kind": "claim",
    "en": "Vice Replay's interactive map has more than 50 GTA 6 spots, each from Rockstar's map labels or 2+ guides",
@@ -1433,9 +1996,9 @@
     "capítulo 2"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/",
@@ -1457,9 +2020,37 @@
      "checked": "search-summary",
      "scope": "how to keep stolen vehicles: register them",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Then you can register them at Moses’ garage in Port Gellhorn.",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-25",
    "game_version": null,
    "owner": "episodes/gta6-keep-stolen-car.json",
    "corrections": [],
@@ -1470,16 +2061,16 @@
   {
    "id": "claim:gta6-keep-stolen-car#1",
    "kind": "claim",
-   "en": "A yellow (standard) tracker is dealt with by registering the car (or a Pay 'n' Spray)",
+   "en": "Standard-tracker cars are registered at a Pay 'n' Spray from Chapter 3",
    "es": null,
    "keywords": [
     "registering deals",
     "registrarlo lo resuelve"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/",
@@ -1491,12 +2082,54 @@
     {
      "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "how to disable standard vehicle trackers",
-     "date": null
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The Standard Tracker, which is yellow in color, is the easier of the two to get rid of.",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Standard Tracker Cars = Automatically unlocked early in Chapter 3, after the first few main missions in the Chapter you can register Standard Tracker Cars at any Pay ‘n’ Spray",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "From this point on, you can use Pay'n'Spray to register stolen cars as your own, including vehicles equipped with Standard Trackers",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Register a vehicle with a Standard tracker to disable it and drive fast to disable the Advanced tracker.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "if a car has a standard tracker, it just means you can't modify it at a mod shop unless you've paid to register the car as your own",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers.",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
    "game_version": null,
    "owner": "episodes/gta6-keep-stolen-car.json",
    "corrections": [],
@@ -1507,15 +2140,15 @@
   {
    "id": "claim:gta6-keep-stolen-car#2",
    "kind": "claim",
-   "en": "Advanced (red) tracker cars can be registered at a Pay 'n' Spray only after delivering the '64 Declasse Mamba GT Randy asks for in Chapter 4 and his follow-up call",
+   "en": "Advanced-tracker cars can be registered only after delivering Randy's '64 Declasse Mamba GT",
    "es": null,
    "keywords": [
     "mamba gt"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/",
@@ -1527,9 +2160,9 @@
     {
      "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "advanced-tracker vehicles can be registered or sold at Pay 'n' Spray after Randy's unlock",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
@@ -1537,9 +2170,65 @@
      "checked": "search-summary",
      "scope": "Mamba GT from Leaf Links to Randy at Leonida Auto World; Randy calls about a day later; Pay 'n' Spray then registers advanced-tracker cars",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Completing this mission then lets you register Advanced Tracker Cars.",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Chapter: Chapter 3 Quest Giver: Randy Requirement: Deliver around 5 vehicles for Randy’s Wish List",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "you’ll have to be patient and reach Chapter 4 of the main story",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Randy is the car fence unlocked in Chapter 3 and will take vehicles even if they have advanced trackers.",
+     "date": "2026-11-25"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
    "game_version": null,
    "owner": "episodes/gta6-keep-stolen-car.json",
    "corrections": [],
@@ -1576,6 +2265,13 @@
      "checked": "direct",
      "scope": "Spanish page, same tracker: 'Encontrados: 0/40' (re-recorded Nov 29)",
      "date": "2026-11-29"
+    },
+    {
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "first-party",
+     "checked": "direct",
+     "scope": "Dec 1: the tracker now holds 52 spots (site/map-pins.json); the Short's 'cuarenta lugares y contando' is a lower bound",
+     "date": null
     }
    ],
    "verified": "2026-11-29",
@@ -1598,40 +2294,33 @@
     "Pie Grande"
    ],
    "material": false,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
    "wording": "fact",
    "sources": [
     {
-     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
-     "type": "guide",
-     "checked": "search-summary",
-     "scope": "giant crab easter egg location",
-     "date": null
-    },
-    {
-     "url": "https://www.thegamer.com/grand-theft-auto-6-giant-crab-location-crabshack-vf5-legendary-smg-research-code-safe-double-success-guide/",
-     "type": "guide",
-     "checked": "search-summary",
-     "scope": "giant crab research outpost location and codes",
+     "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
+     "type": "first-party",
+     "checked": "direct",
+     "scope": "pins giant-crab (Gullet Marsh) and skunk-ape (Cottonmouth Lake) are on our map",
      "date": null
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
      "type": "guide",
-     "checked": "search-summary",
-     "scope": "Bigfoot / Skunk Ape location",
-     "date": null
+     "checked": "direct",
+     "scope": "Skunk Ape = GTA 6's Bigfoot",
+     "date": "2026-11-20"
     },
     {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
-     "type": "news",
-     "checked": "search-summary",
-     "scope": "Skunk Ape easter egg",
-     "date": null
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "giant crab easter egg in an abandoned research facility",
+     "date": "2026-11-21"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-21",
    "game_version": null,
    "owner": "episodes/gta6-map-checklist.json",
    "corrections": [],
@@ -2134,6 +2823,20 @@
      "checked": "search-summary",
      "scope": "Rockstar announced a printable map of Leonida as a free digital download on its official site",
      "date": null
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "checked": "direct",
+     "scope": "Rockstar's GTA VI downloads page lists the map",
+     "date": null
+    },
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-physical-map-confirmed-as-rockstar-reveals-new-preload-date-and-launch-time-3424439/",
+     "type": "news",
+     "checked": "direct",
+     "scope": "free download confirmed by Rockstar",
+     "date": "2026-11-03"
     }
    ],
    "verified": "2026-11-19",
@@ -2154,7 +2857,7 @@
     "diecinueve de noviembre"
    ],
    "material": false,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
    "wording": "fact",
    "sources": [
@@ -2178,9 +2881,23 @@
      "checked": "search-summary",
      "scope": "the free files went live on GTA 6's website on Nov 19, 2026",
      "date": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/the-grand-theft-auto-bonus-that-used-to-be-free-with-every-physical-game-is-now-a-separate-usd1-purchase-for-gta-6/",
+     "type": "news",
+     "checked": "direct",
+     "scope": "quotes Rockstar's announcement word for word",
+     "date": "2026-11-03"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
+     "type": "news",
+     "checked": "direct",
+     "scope": "PC Gamer, Nov 19: Rockstar posted the full map",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-19",
    "game_version": null,
    "owner": "episodes/gta6-mapa-oficial-es.json",
    "corrections": [],
@@ -2199,19 +2916,19 @@
     "30 secretos"
    ],
    "material": false,
-   "status": "unsupported",
+   "status": "confirmed",
    "confidence": "high",
    "wording": "fact",
    "sources": [
     {
      "url": "https://vicereplay.com/es/guias/mapa-gta-6/",
-     "type": "guide",
+     "type": "first-party",
      "checked": "direct",
-     "scope": "our own page, built from site/map-pins.json in this repo: 52 pins on Nov 29 (11 easter eggs, 9 wildlife/mysteries, 12 key places, 20 shops/cars/mod shops), so '30 secretos' is a lower bound; description says 'más de 30'",
-     "date": "2026-11-29"
+     "scope": "Dec 1: site/map-pins.json and the live page list 52 numbered spots (11 easter eggs, 9 wildlife/mysteries, 12 places, 8 cars, 7 mod shops, 5 shops); 'más de 30 secretos' is a lower bound (understated, not false)",
+     "date": null
     }
    ],
-   "verified": "2026-11-29",
+   "verified": null,
    "game_version": null,
    "owner": "episodes/gta6-mapa-oficial-es.json",
    "corrections": [],
@@ -2229,7 +2946,7 @@
     "es chuck's tackle"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2273,7 +2990,7 @@
     "súbelo a la cara"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2310,7 +3027,7 @@
     "elígela en objetos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2346,7 +3063,7 @@
     "dicen que así te reconocen"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2499,9 +3216,9 @@
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Mile Zero Air Station is the military base",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://beebom.com/gta-6-military-base-location/",
@@ -2509,9 +3226,23 @@
      "checked": "search-summary",
      "scope": "Mile Zero Air Station, Mariana County",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This is located southwest of Mariana County in Goose Key and is heavily guarded by authorities.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "To find the Mile Zero military base, head to Goose Key, located in the southwest region of the Leonida Keys.",
+     "date": "2026-11-22"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
    "game_version": null,
    "owner": "episodes/gta6-military-base-jets.json",
    "corrections": [],
@@ -2522,16 +3253,16 @@
   {
    "id": "claim:gta6-military-base-jets#1",
    "kind": "claim",
-   "en": "The fighter jets are in the north half of the base",
+   "en": "Guides say the jets are by the hangars on the airfield",
    "es": null,
    "keywords": [
     "north half",
     "mitad norte"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
@@ -2546,9 +3277,30 @@
      "checked": "search-summary",
      "scope": "jets on the airfield (Nov 24 map research)",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The fighter jets stand around the airfield in the northern half of the base.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://egamers.io/how-to-steal-a-tank-and-a-fighter-jet-in-gta-6-at-mile-zero-air-station/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The jets are parked around the airfield in the base’s northern half.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Once on the runway inside the miliary base, drive straight ahead to where you'll see several GTA 6 jets parked up next to hangars.",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
    "game_version": null,
    "owner": "episodes/gta6-military-base-jets.json",
    "corrections": [],
@@ -2568,16 +3320,16 @@
     "nivel de búsqueda"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
      "type": "news",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "stunt jump entrance on the southeastern side",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.bgr.com/2321153/gta-6-how-to-get-into-military-base-mile-zero-guide/",
@@ -2592,9 +3344,71 @@
      "checked": "search-summary",
      "scope": "jet theft triggers a high wanted level",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
+   "game_version": null,
+   "owner": "episodes/gta6-military-base-jets.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-military-base-jets.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-military-base-jets#3",
+   "kind": "claim",
+   "en": "Guides send you to one base (Mile Zero) for fighter jets",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Mile Zero Air Station is the only military base in the game.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638764",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The earliest military fighter jet can be acquired in Mile Zero Air Station",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "you can find military fighter jets at Mile Zero Air Station",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": "2026-11-19",
    "game_version": null,
    "owner": "episodes/gta6-military-base-jets.json",
    "corrections": [],
@@ -2612,16 +3426,16 @@
     "catorce"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "14 mod shop locations",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/",
@@ -2629,9 +3443,16 @@
      "checked": "search-summary",
      "scope": "covers all 14 mod shop locations",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "All GTA 6 Mod Shop Locations (14)",
+     "date": "2026-10-06"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-18",
    "game_version": null,
    "owner": "episodes/gta6-mod-shops.json",
    "corrections": [],
@@ -2649,26 +3470,33 @@
     "Euroform"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Euroform Automotive, Little Cuba (Nov 24 map research)",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638824",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Euroform Automotive, Little Cuba (Nov 24 map research)",
-     "date": null
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://egamers.io/gta-6-grotti-itali-rsx-locations-where-to-find-all-three-versions/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "head to Euroform Automotive, which handles mods for Luxury cars. You’ll find locations in Little Cuba and Vice City.",
+     "date": "2026-11-29"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-29",
    "game_version": null,
    "owner": "episodes/gta6-mod-shops.json",
    "corrections": [],
@@ -2686,9 +3514,9 @@
     "Rideout"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
@@ -2717,9 +3545,30 @@
      "checked": "search-summary",
      "scope": "Ultimate Edition locks Rideout Customs",
      "date": null
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition",
+     "type": "official",
+     "checked": "direct",
+     "scope": "Ganado Retro Build Rideout Customs Mod Shop Sara’s Unisex Salon",
+     "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Rideout Customs is located in Crosstown, Vice City, and provides a range of vehicle modifications that you can apply to compatible cars.",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "take your favorite car over to Rideout Customs, located in the Crosstown district of Vice City.",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
    "game_version": null,
    "owner": "episodes/gta6-mod-shops.json",
    "corrections": [],
@@ -2739,9 +3588,9 @@
     "tiene dos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
@@ -2753,12 +3602,60 @@
     {
      "url": "https://game8.co/games/GTA-6/archives/638824",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "off-road shops in Port Gellhorn (Nov 24)",
-     "date": null
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "behind the Dirt Merchants mod shop in the south of Port Gellhorn.",
+     "date": "2026-11-21"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "In the North part of Port Gellhorn, in a garage behind a house, just Northwest of the Kolt & Associates Stash House, which itself is Northwest of the Wasteland Off-Road mod shop.",
+     "date": "2026-11-27"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-27",
+   "game_version": null,
+   "owner": "episodes/gta6-mod-shops.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-mod-shops.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-mod-shops#4",
+   "kind": "claim",
+   "en": "Description: Capri Classic is in Capri; Coastal Auto Care is in Mariana County",
+   "es": null,
+   "keywords": [],
+   "material": false,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Capri Classic Specialty: Muscle Location Details: Located in Capri, south of the Tortoise Lake.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Capri Classic Mod shop in Capri.",
+     "date": "2026-11-24"
+    }
+   ],
+   "verified": "2026-11-24",
    "game_version": null,
    "owner": "episodes/gta6-mod-shops.json",
    "corrections": [],
@@ -2835,7 +3732,7 @@
     "Photo Studio"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2859,9 +3756,23 @@
      "checked": "search-summary",
      "scope": "Photo Studio in the pause menu",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "GTA 6 also features a separate Photo Studio mode that offers considerably more customization options.",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Open the pause menu and select Photo Studio.",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-30",
    "game_version": null,
    "owner": "episodes/gta6-photo-mode-how.json",
    "corrections": [],
@@ -2879,7 +3790,7 @@
     "prólogo"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2896,9 +3807,16 @@
      "checked": "search-summary",
      "scope": "no unlock needed",
      "date": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It exists from the first moment of Lucia’s prologue, zero unlocks required.",
+     "date": "2026-11-26"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-26",
    "game_version": null,
    "owner": "episodes/gta6-photo-mode-how.json",
    "corrections": [],
@@ -2916,7 +3834,7 @@
     "la hora"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -2933,9 +3851,57 @@
      "checked": "search-summary",
      "scope": "can't change time of day",
      "date": null
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Weather, time of day, character poses and expressions reportedly stay locked.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Now the walls: time of day and weather refuse to move, Jason and Lucia stay where the game put them, and Snapmatic sits read-only.",
+     "date": "2026-11-26"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-26",
+   "game_version": null,
+   "owner": "episodes/gta6-photo-mode-how.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-photo-mode-how.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-photo-mode-how#3",
+   "kind": "claim",
+   "en": "Sleeping in a bed changes the time of day (script line 4, 'Sleep in a bed first.')",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "the easiest way to do this is to go and rest up in the bed of your safehouse.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "To change the time of day in GTA 6, sleep at any safehouse.",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": "2026-11-19",
    "game_version": null,
    "owner": "episodes/gta6-photo-mode-how.json",
    "corrections": [],
@@ -3426,7 +4392,9 @@
    "es": null,
    "keywords": [
     "no phone version",
-    "only on PS5 and Xbox Series X and S"
+    "only on PS5 and Xbox Series X and S",
+    "existe para celular",
+    "solo salió en PS5"
    ],
    "material": true,
    "status": "confirmed",
@@ -3790,9 +4758,9 @@
     "mejor tarifa por joyas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
@@ -3818,12 +4786,26 @@
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "sell jewelry to Yasmani for the best rate",
-     "date": null
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Yasmani Little Cuba, Vice City (Chapter 3) Boobie Time Best for jewelry and marked bills",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "He pays highly for jewelry and marked bills, so it’s best to split those off to him",
+     "date": "2026-11-25"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-25",
    "game_version": null,
    "owner": "episodes/gta6-sell-jewelry-where.json",
    "corrections": [],
@@ -3841,16 +4823,16 @@
     "se abre en el capítulo tres"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Yasmani from Chapter 3",
-     "date": null
+     "date": "2026-11-23"
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
@@ -3862,12 +4844,33 @@
     {
      "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Yasmani's jewelry jobs (Chapter 3 contact)",
-     "date": null
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Yasmani works in Little Cuba, Vice City, from Chapter 3, after Boobie Time , and he pays high for jewelry and marked bills.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Yasmani is also unlocked by following the Chapter 3 main story, and will pay highly for jewelry and marked bills.",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-25",
    "game_version": null,
    "owner": "episodes/gta6-sell-jewelry-where.json",
    "corrections": [],
@@ -3885,9 +4888,9 @@
     "las compra por menos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.sportskeeda.com/gta/best-gta-6-fence-locations-sell-narcotics-jewelry-marked-bills",
@@ -3909,9 +4912,37 @@
      "checked": "search-summary",
      "scope": "odd pieces early: Dunk, lower rate than Yasmani",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Dunk only offers a Low payout as he's more of an early game Drop Off",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Dunk works in Port Gellhorn in Chapter 2, after Slam Dunk , and he pays low prices across the board.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Dunk becomes an available fence after the aptly named Slam Dunk mission in Chapter 2.",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Dunk Port Gellhorn, Kelly County Chapter 2: Slam Dunk",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-25",
    "game_version": null,
    "owner": "episodes/gta6-sell-jewelry-where.json",
    "corrections": [],
@@ -3922,16 +4953,16 @@
   {
    "id": "claim:gta6-sell-jewelry-where#3",
    "kind": "claim",
-   "en": "Pawn shops don't take stolen jewelry",
+   "en": "Stolen jewelry goes to a fence; pawn shops are for legit collectibles",
    "es": null,
    "keywords": [
     "won't take stolen jewelry",
     "no aceptan joyas robadas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.sportskeeda.com/gta/best-gta-6-fence-locations-sell-narcotics-jewelry-marked-bills",
@@ -3943,12 +4974,19 @@
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "pawn shops don't buy stolen jewelry",
-     "date": null
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "you can't just take any hot items down to your local pawn shop to make some quick cash – you'll need to take narcotics, jewellery, and marked bills to specific fences and vendors",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-23",
    "game_version": null,
    "owner": "episodes/gta6-sell-jewelry-where.json",
    "corrections": [],
@@ -3966,7 +5004,7 @@
     "primera tienda de zapatos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4010,7 +5048,7 @@
     "junto a Sunbelt Highway"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4047,7 +5085,7 @@
     "elige Estilo"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4084,7 +5122,7 @@
     "RB"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4130,7 +5168,7 @@
     "capítulo dos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4224,7 +5262,7 @@
     "tiene once tiendas"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4261,7 +5299,7 @@
     "más cercana al empezar"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4319,7 +5357,7 @@
     "salen con un corazón naranja"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4356,7 +5394,7 @@
     "solo para la Ultimate Edition"
    ],
    "material": true,
-   "status": "reported",
+   "status": "unverified",
    "confidence": "medium",
    "wording": "hedged",
    "sources": [
@@ -4502,9 +5540,9 @@
     "Port Gellhorn"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location",
@@ -4526,9 +5564,65 @@
      "checked": "search-summary",
      "scope": "roadside NW of the motel",
      "date": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "A good place to start looking is the quiet roads to the East of Port Gellhorn and North Kelly County.",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "the woods of central Gellhorn and the roads east of Port Gellhorn",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "it can spawn in a number of locations. For me, it was a little ways east of Port Gellhorn in Kelly County.",
+     "date": "2026-11-26"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/starlet-motel-safehouse",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It's a Hotel located in Port Gellhorn, Kelly County",
+     "date": "2025-10-16"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-27",
    "game_version": null,
    "owner": "episodes/gta6-ufo-where.json",
    "corrections": [],
@@ -4539,7 +5633,7 @@
   {
    "id": "claim:gta6-ufo-where#1",
    "kind": "claim",
-   "en": "It happens at night after 2 AM, when you're alone, from Chapter 2",
+   "en": "It happens late at night, when you're alone, from Chapter 2",
    "es": null,
    "keywords": [
     "2 AM",
@@ -4548,9 +5642,9 @@
     "capítulo dos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://beebom.com/gta-6-ufo-location-trophy-guide/",
@@ -4572,9 +5666,51 @@
      "checked": "search-summary",
      "scope": "after 2 AM",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "go to the northwest of the Starlet Motel in Kelly County after 2AM",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It only spawns at night, after 10 PM , and it can turn up in several spots, all of them in Kelly County",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Head northwest of the Starlet Motel after 2 PM and follow the road, but make sure you are alone.",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "date": "2026-11-22"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-27",
    "game_version": null,
    "owner": "episodes/gta6-ufo-where.json",
    "corrections": [],
@@ -4592,9 +5728,9 @@
     "parpadeando"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/",
@@ -4609,9 +5745,44 @@
      "checked": "search-summary",
      "scope": "car with flashing/flickering lights",
      "date": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "look for an abandoned car with red flashing tail lights within the area. This indicates that the UFO is present in the area.",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "you will see an abandoned car at the side of the road with its lights flashing",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "finding a car on the side of the road with its doors open and lights flashing",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "From Chapter 2 onwards, drive alone late at night (from midnight) to the road west of the Starlet Motel in Kelly County and look for an abandoned car with its lights flashing",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "At the roadside you will sometimes find a blinking car. If the car is there you can trigger the UFO. If it’s not there, drive away and come back.",
+     "date": "2026-11-19"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-27",
    "game_version": null,
    "owner": "episodes/gta6-ufo-where.json",
    "corrections": [],
@@ -4629,9 +5800,9 @@
     "todas las noches"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://gamesfuze.com/guides/gta-6-ufo-event-location-the-truth-is-out-there-trophy/",
@@ -4646,9 +5817,71 @@
      "checked": "search-summary",
      "scope": "may need several nights",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You have to come solo. It’s slightly random and not a guaranteed spawn.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "There’s no guaranteed way to spawn the encounter",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "If the car isn't there, leave and come back another night.",
+     "date": "2026-11-27"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-27",
+   "game_version": null,
+   "owner": "episodes/gta6-ufo-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-ufo-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-ufo-where#4",
+   "kind": "claim",
+   "en": "GTA 6 has a UFO encounter (line 1)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The UFO can be found at the road north-west of Starlet Motel in Kelly County, specifically at night after 2:00 AM.",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "This will only happen at night, but can happen in a large variety of locations around Leonida. It will only be possible after starting Chapter 2.",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "A car with its doors open and its lights flickering on a dark road in Kelly County is the start of one of the strangest mysteries in Leonida.",
+     "date": "2026-11-25"
+    }
+   ],
+   "verified": "2026-11-25",
    "game_version": null,
    "owner": "episodes/gta6-ufo-where.json",
    "corrections": [],
@@ -4659,7 +5892,7 @@
   {
    "id": "claim:gta6-ultimate-cars-where#0",
    "kind": "claim",
-   "en": "The Ultimate Edition Dominator Buggy is at Paradise RV Park from Chapter 2",
+   "en": "The Ultimate Edition Dominator Buggy unlocks in Chapter 2",
    "es": null,
    "keywords": [
     "Paradise RV",
@@ -4667,9 +5900,9 @@
     "capítulo dos"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/",
@@ -4681,19 +5914,26 @@
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "claim location, Chapter 2",
-     "date": null
+     "date": "2026-11-22"
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "buggy location",
-     "date": null
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "’67 Vapid Dominator Buggy Found in Mariana County > Grassrivers, inside a garage. Gets marked on map with purple icon shortly after Chapter 2 – Main Mission: Thrillbillies",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
    "game_version": null,
    "owner": "episodes/gta6-ultimate-cars-where.json",
    "corrections": [],
@@ -4704,7 +5944,7 @@
   {
    "id": "claim:gta6-ultimate-cars-where#1",
    "kind": "claim",
-   "en": "The Squalo boat is in a canal south of Washington Beach, Chapter 4",
+   "en": "The Squalo boat is docked on a Washington Beach canal, Chapter 4",
    "es": null,
    "keywords": [
     "Washington Beach",
@@ -4712,16 +5952,16 @@
     "capítulo cuatro"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Squalo near Washington Beach",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -4736,9 +5976,23 @@
      "checked": "search-summary",
      "scope": "Squalo, Chapter 4",
      "date": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The Shitzu Squalo is an exclusive speedboat that becomes available during Chapter 4 and can be found at a dock along the Washington Beach Canal in Vice City.",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638292",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Shitzu Squalo Available from a Washington Beach canal dock in Chapter 4 .",
+     "date": "2026-11-18"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-22",
    "game_version": null,
    "owner": "episodes/gta6-ultimate-cars-where.json",
    "corrections": [],
@@ -4757,9 +6011,9 @@
     "capítulo cinco"
    ],
    "material": true,
-   "status": "reported",
+   "status": "confirmed",
    "confidence": "medium",
-   "wording": "hedged",
+   "wording": "fact",
    "sources": [
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
@@ -4771,9 +6025,9 @@
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "checked": "search-summary",
+     "checked": "direct",
      "scope": "Cheetah location",
-     "date": null
+     "date": "2026-11-18"
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -4781,9 +6035,57 @@
      "checked": "search-summary",
      "scope": "Cheetah, Chapter 5",
      "date": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "’95 Grotti Cheetah Found in Vice City > Tequesta Retreat > in the underground parking of Pegassi Residences.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Pegassi Residences Garage Tequesta Retreat, Vice City 3 Free (Operation Savage Glory, Chapter 5)",
+     "date": "2026-11-20"
     }
    ],
-   "verified": null,
+   "verified": "2026-11-20",
+   "game_version": null,
+   "owner": "episodes/gta6-ultimate-cars-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-ultimate-cars-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-ultimate-cars-where#3",
+   "kind": "claim",
+   "en": "(script line 1) You paid a hundred dollars (Ultimate Edition price)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-locks-in-game-stores-behind-100-ultimate-edition-3379059/",
+     "type": "news",
+     "checked": "direct",
+     "scope": "you have the choice between two editions : Standard for $79.99, or the Ultimate Edition for $99.99.",
+     "date": "2026-06-24"
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "type": "news",
+     "checked": "direct",
+     "scope": "The Ultimate Edition costs $99.99 compared to the $79.99 of the Standard Edition.",
+     "date": "2026-06-24"
+    }
+   ],
+   "verified": "2026-06-24",
    "game_version": null,
    "owner": "episodes/gta6-ultimate-cars-where.json",
    "corrections": [],
@@ -5121,6 +6423,246 @@
    "corrections": [],
    "dependents": [
     "episodes/gta6-vintage-pack-still.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-white-fox-where#0",
+   "kind": "claim",
+   "en": "GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The best spot is the area near Gellhorn International Raceway.",
+     "date": "2026-11-22"
+    }
+   ],
+   "verified": "2026-11-27",
+   "game_version": null,
+   "owner": "episodes/gta6-white-fox-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-white-fox-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-white-fox-where#1",
+   "kind": "claim",
+   "en": "Location: near Emerald Springs, in the field by the highway (line 2)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The best spot is the area near Gellhorn International Raceway.",
+     "date": "2026-11-22"
+    }
+   ],
+   "verified": "2026-11-30",
+   "game_version": null,
+   "owner": "episodes/gta6-white-fox-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-white-fox-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-white-fox-where#2",
+   "kind": "claim",
+   "en": "Check the small ponds in that field (line 3)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It is located in the field between the highway and the Emerald Springs amusement park.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "You are likely to find the fox near one of the small ponds in the area, potentially right beside the highway.",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-white-fox/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Details Class Mammal Habitat Forest, Wetland",
+     "date": "2026-11-26"
+    }
+   ],
+   "verified": "2026-11-30",
+   "game_version": null,
+   "owner": "episodes/gta6-white-fox-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-white-fox-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-white-fox-where#3",
+   "kind": "claim",
+   "en": "It's Bret's final hunting target (line 4)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "After that, you must have been given the clue from Bret before the animal spawns.",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "When you finish a deck, Bret texts you the next one",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "After you successfully hunt the Unique Coyote, Bret will call once again, this time asking you to find a rare Unique White Fox that’s in Emerald Springs.",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "The final animal Bret wants you to hunt is a fox that ate a famous parrot near Emerald Springs.",
+     "date": "2026-11-27"
+    }
+   ],
+   "verified": "2026-11-30",
+   "game_version": null,
+   "owner": "episodes/gta6-white-fox-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-white-fox-where.json"
+   ]
+  },
+  {
+   "id": "claim:gta6-white-fox-where#4",
+   "kind": "claim",
+   "en": "It can pay over ten thousand dollars (line 5; guides list $10,500-$18,250)",
+   "es": null,
+   "keywords": [],
+   "material": true,
+   "status": "confirmed",
+   "confidence": null,
+   "wording": null,
+   "sources": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Target Deck #15: Snapmatic White Fox Reward: $18,250~, Bret’s Rebel (offroad truck)",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs.",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "checked": "direct",
+     "scope": "he’ll reward you with a Karin Rebel truck that you can register as your own",
+     "date": "2026-11-27"
+    }
+   ],
+   "verified": "2026-11-30",
+   "game_version": null,
+   "owner": "episodes/gta6-white-fox-where.json",
+   "corrections": [],
+   "dependents": [
+    "episodes/gta6-white-fox-where.json"
    ]
   },
   {
@@ -5770,22 +7312,19 @@
   {
    "id": "pin:dominator-buggy-paradise-garage-ultimate-edition",
    "kind": "pin",
-   "en": "A bonus buggy and a one-car garage by Paradise RV Park, northeast of Watson Bay. Chapter 2, after a dirt-track race at Wyman's Thrillbilly Mud Club.",
-   "es": "Un buggy de regalo y un garaje para un coche junto a Paradise RV Park, al noreste de Watson Bay. Capítulo 2, tras una carrera en el Thrillbilly Mud Club de Wyman.",
+   "en": "Ultimate Edition bonus buggy, from Chapter 2. Guides disagree on the garage: GTABase puts the Paradise Garage in Watson Bay (pin: the nearest printed map label), PowerPyx a garage in Grassrivers. Follow the purple icon on your map.",
+   "es": "Buggy de regalo de la Ultimate Edition, desde el capítulo 2. Las guías no coinciden en el garaje: GTABase pone el Paradise Garage en Watson Bay (el pin va en la etiqueta impresa más cercana), PowerPyx un garaje en Grassrivers. Sigue el ícono morado de tu mapa.",
    "title": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
    "status": "reported",
    "sources": [
     {
-     "name": "GameSpot"
-    },
-    {
      "name": "GTABase"
     },
     {
-     "name": "Game8"
+     "name": "PowerPyx"
     },
     {
-     "name": "The Click"
+     "name": "GamesRadar"
     }
    ],
    "coords": {
@@ -5875,22 +7414,16 @@
   {
    "id": "pin:early-helicopter",
    "kind": "pin",
-   "en": "A helicopter on a private dock in Southwind: turn off at the Sherwin Boatworks and Chicki's Tiki Bar signs; the dock is east of the parking lot. Not a guaranteed spawn.",
-   "es": "Un helicóptero en un muelle privado de Southwind: gira en los carteles de Sherwin Boatworks y Chicki's Tiki Bar; el muelle está al este del aparcamiento. No siempre aparece.",
+   "en": "A helipad on the Southwind coast, Leonida's far southwest (Game8, PC Gamer). Not a guaranteed spawn: check back if it's empty.",
+   "es": "Un helipuerto en la costa de Southwind, en el extremo suroeste de Leonida (Game8, PC Gamer). No siempre aparece: vuelve más tarde.",
    "title": "Early helicopter",
    "status": "reported",
    "sources": [
     {
+     "name": "Game8"
+    },
+    {
      "name": "PC Gamer"
-    },
-    {
-     "name": "The Click"
-    },
-    {
-     "name": "TheGamer"
-    },
-    {
-     "name": "PowerPyx"
     }
    ],
    "coords": {
@@ -6408,16 +7941,19 @@
   {
    "id": "pin:white-fox-legendary-animal",
    "kind": "pin",
-   "en": "Woods around Howe Dairy, east of Port Gellhorn and north of the Emerald River. Only spawns after Bret texts you its clue (his questline starts in Chapter 2). Guides list $10,500 to $18,250.",
-   "es": "Bosque cerca de Howe Dairy, al este de Port Gellhorn y al norte del Emerald River. Solo aparece tras la pista de Bret (desde el capítulo 2). Las guías dicen de 10.500 a 18.250 $.",
+   "en": "Near Emerald Springs: guides put it in the field between the highway and the amusement park, often by the small ponds (Bret's clue mentions Howe Dairy). It's Bret's final hunting target. Guides list over $10,000.",
+   "es": "Cerca de Emerald Springs: según las guías, en el campo entre la carretera y el parque de diversiones, muchas veces junto a los estanques pequeños (la pista de Bret menciona Howe Dairy). Es el último encargo de caza de Bret. Las guías dicen más de 10.000 $.",
    "title": "White fox (legendary animal)",
    "status": "reported",
    "sources": [
     {
-     "name": "Insider Gaming"
+     "name": "GTABase"
     },
     {
-     "name": "Mobalytics"
+     "name": "PowerPyx"
+    },
+    {
+     "name": "VGC"
     }
    ],
    "coords": {
@@ -6440,22 +7976,19 @@
   {
    "id": "pin:black-panther-legendary-animal",
    "kind": "pin",
-   "en": "Belpoint Island, just west of Capri. Only spawns after Bret's clue text. Guides list $8,600 to $15,000.",
-   "es": "Belpoint Island, justo al oeste de Capri. Solo aparece tras la pista de Bret. Las guías dicen de 8.600 a 15.000 $.",
-   "title": "Black panther (legendary animal)",
+   "en": "Belpoint Island, just west of Capri: VGC and Dexerto describe this one as the purple Unique Panther, not the rarer black panther. One of Bret's hunting targets; guides list about $15,000.",
+   "es": "Belpoint Island, justo al oeste de Capri: VGC y Dexerto la describen como la pantera morada única, no la pantera negra (más rara). Es uno de los encargos de caza de Bret; las guías dicen unos 15.000 $.",
+   "title": "Purple panther (unique animal)",
    "status": "reported",
    "sources": [
     {
-     "name": "Insider Gaming"
+     "name": "VGC"
     },
     {
-     "name": "Mobalytics"
+     "name": "Dexerto"
     },
     {
-     "name": "Pro-Gamer"
-    },
-    {
-     "name": "Keylento wiki"
+     "name": "PowerPyx"
     }
    ],
    "coords": {
@@ -6851,8 +8384,8 @@
   {
    "id": "pin:hunting-brets-first-hunt",
    "kind": "pin",
-   "en": "Bret texts Jason in Chapter 2; the first hunt (Veteran Hunted) starts in the far north of Lummox County by Mount Kalaga and pays $500. Guides give the area, not an exact spot.",
-   "es": "Bret le escribe a Jason en el capítulo 2; la primera caza (Veteran Hunted) empieza en el extremo norte de Lummox County, junto a Mount Kalaga, y paga 500 dólares. Las guías dan la zona, no un punto exacto.",
+   "en": "Bret texts Jason in Chapter 2; the first hunt (Veteran Hunted) starts in the far north of Lummox County by Mount Kalaga. Guides give the area, not an exact spot.",
+   "es": "Bret le escribe a Jason en el capítulo 2; la primera caza (Veteran Hunted) empieza en el extremo norte de Lummox County, junto a Mount Kalaga. Las guías dan la zona, no un punto exacto.",
    "title": "Hunting: Bret's first hunt",
    "status": "reported",
    "sources": [
@@ -7156,6 +8689,17 @@
      "where": "description",
      "text": "📌 Correction (Dec 1): the video says Mile Zero Air Station is southeast of Key Lento. On Rockstar's official map it's on Goose Key, west of Key Lento. It also says guides count 14 to 17 shoe stores: the guides that count them list 17 (the 14 came from a community map).",
      "read_back": true
+    },
+    {
+     "fact": "cut:fourteen-to-seventeen",
+     "from": "guides count fourteen to seventeen shoe stores",
+     "to": "the guides that count them list 17",
+     "why": "the 14 comes only from GTABase (community tracker); PowerPyx + Gamertweak count 17",
+     "evidence": "content/learn/cut-claims.json '14 to 17' (Nov 30)",
+     "assets": [
+      "kSufP4pt08I gta6-trivia-night (PUBLIC_CLARIFY): same comment + description line; the video itself still says it"
+     ],
+     "at": "2026-12-01T12:42:57Z"
     }
    ]
   },
@@ -7170,7 +8714,19 @@
    "verified": "2026-11-30",
    "first_seen_in": "map pin flip-flop-house-shoe-store ('For the other 13-16')",
    "owner": "content/learn/cut-claims.json",
-   "corrections": []
+   "corrections": [
+    {
+     "fact": "media:map-demo-shoe",
+     "from": "demo clip showed '(44)' and the cut claim 'For the other 13-16'",
+     "to": "re-recorded from the current site: '(52)', 'guides count 17'",
+     "why": "on-screen footage isn't read by the gate; it must match the live site",
+     "evidence": "media/site/map-demo-shoe-en.mp4 + -es.mp4 (Dec 1 10:39 UTC), frames checked",
+     "assets": [
+      "episodes/gta6-interactive-map-howto.json (UNPUBLISHED, EN Dec 7 / ES Dec 8): re-rendered"
+     ],
+     "at": "2026-12-01T12:42:58Z"
+    }
+   ]
   },
   {
    "id": "cut:entre-14-y-17",
@@ -7319,6 +8875,19 @@
      "where": "description",
      "text": "📌 Correction (Dec 1): the video says Mile Zero Air Station is southeast of Key Lento. On Rockstar's official map it's on Goose Key, west of Key Lento. It also says guides count 14 to 17 shoe stores: the guides that count them list 17 (the 14 came from a community map).",
      "read_back": true
+    },
+    {
+     "fact": "cut:southeast-of-key-lento",
+     "from": "Mile Zero Air Station, southeast of Key Lento",
+     "to": "Mile Zero Air Station, on Goose Key, west of Key Lento",
+     "why": "Rockstar's official map (HD poster crop viewed twice, Dec 1): Mile Zero is at the west end of the Keys highway",
+     "evidence": "media/official-hd/leonida-map-print.jpg; studio.mappins label positions; Beebom (secondary)",
+     "assets": [
+      "site/map-pins.json#military-base-jets (EN+ES): fixed, site released ae75433",
+      "episodes/gta6-military-base-jets.json (UNPUBLISHED, Dec 7): fixed + re-rendered EN+ES, vice publish 0 blockers",
+      "kSufP4pt08I gta6-trivia-night (PUBLIC_CLARIFY): our comment edited (correction first) + dated description line; the video itself still says southeast"
+     ],
+     "at": "2026-12-01T12:42:57Z"
     }
    ]
   },
@@ -7345,6 +8914,122 @@
    "evidence": "content/learn/cut-claims.json '14 to 17' (Nov 30 re-check); found in the trivia narration Dec 1",
    "verified": "2026-12-01",
    "first_seen_in": "gta6-trivia-night (published long video kSufP4pt08I, narration)",
+   "owner": "content/learn/cut-claims.json",
+   "corrections": [
+    {
+     "fact": "cut:fourteen-to-seventeen",
+     "from": "guides count fourteen to seventeen shoe stores",
+     "to": "the guides that count them list 17",
+     "why": "the 14 comes only from GTABase (community tracker); PowerPyx + Gamertweak count 17",
+     "evidence": "content/learn/cut-claims.json '14 to 17' (Nov 30)",
+     "assets": [
+      "kSufP4pt08I gta6-trivia-night (PUBLIC_CLARIFY): same comment + description line; the video itself still says it"
+     ],
+     "at": "2026-12-01T12:42:57Z"
+    }
+   ]
+  },
+  {
+   "id": "cut:first-hunt-pays-500",
+   "kind": "cut",
+   "phrase": "first hunt pays $500",
+   "status": "unverified",
+   "claim": null,
+   "why": "Owner Dec 1: the first-hunt $500 payout rests only on search summaries; removed from the hunting Short and the site until 2 independent direct sources agree",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:north-of-the-emerald-river",
+   "kind": "cut",
+   "phrase": "north of the Emerald River",
+   "status": "rejected",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: white fox: three direct sources put it in the field by the highway near Emerald Springs (small ponds), not woods north of the Emerald River",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:paradise-rv-park",
+   "kind": "cut",
+   "phrase": "Paradise RV Park",
+   "status": "rejected",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: Ultimate Edition buggy: no readable source says Paradise RV Park (GTABase: Watson Bay garage; PowerPyx: Grassrivers garage; GamesRadar: Thrillbilly Mud Club)",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:north-half-of-the-base",
+   "kind": "cut",
+   "phrase": "north half of the base",
+   "status": "unverified",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: fighter jets: 'north half' is PowerPyx only (eGamers copies it); guides agree only on 'by the hangars'",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:closest-barber",
+   "kind": "cut",
+   "phrase": "closest barber",
+   "status": "unverified",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: barber: no readable source says Barnacle Beauties is the salon closest to Jason's house",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:black-panther-is-on-belpoint-island",
+   "kind": "cut",
+   "phrase": "black panther is on Belpoint Island",
+   "status": "rejected",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: VGC + Dexerto: the Belpoint Island animal is the purple Unique Panther, not the black panther",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:sherwin-boatworks-and-chicki-s-tiki-bar",
+   "kind": "cut",
+   "phrase": "Sherwin Boatworks and Chicki's Tiki Bar",
+   "status": "unverified",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: helicopter turn directions: PC Gamer only",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
+   "owner": "content/learn/cut-claims.json",
+   "corrections": []
+  },
+  {
+   "id": "cut:kurt-s-barber-shop-hamlet",
+   "kind": "cut",
+   "phrase": "Kurt's Barber Shop (Hamlet)",
+   "status": "unverified",
+   "claim": null,
+   "why": "Dec 1 direct-read audit: salon names by neighborhood: no readable source ties them to those places",
+   "evidence": null,
+   "verified": "2026-12-01",
+   "first_seen_in": null,
    "owner": "content/learn/cut-claims.json",
    "corrections": []
   }

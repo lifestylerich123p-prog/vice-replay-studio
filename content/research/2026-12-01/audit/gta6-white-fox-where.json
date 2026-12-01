@@ -1,0 +1,238 @@
+{
+ "slug": "gta6-white-fox-where",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-22",
+     "quote": "The best spot is the area near Gellhorn International Raceway."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Exists as the 'Unique White Fox' / 'Snapmatic White Fox' in PowerPyx, VGC, GTABase and Dexerto. Note: PowerPyx titles these 'Legendary Animals'; in-game naming is 'Unique'/'Snapmatic'."
+  },
+  {
+   "claim": "Location: around Howe Dairy, east of Port Gellhorn (line 2)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Kelly County Unique Animal #6: Snapmatic White Fox (part of Bret’s Target Decks )"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-22",
+     "quote": "The best spot is the area near Gellhorn International Raceway."
+    }
+   ],
+   "conflicts": "Only PowerPyx names Howe Dairy (as Bret's clue: 'near Howe Dairy in north Emerald Springs'). VGC, GTABase (deck page) and PowerPyx's deck page all say Emerald Springs (field between the highway and the Emerald Springs amusement park / small ponds on the west border of Emerald Springs). GTABase's own animal page heatmap says the best spot is 'near Gellhorn International Raceway' (could not place the raceway relative to Howe Dairy from text).",
+   "suggested_fix_en": "Guides put it around Emerald Springs, in Kelly County.",
+   "suggested_fix_es": "Las guías lo ubican por Emerald Springs, en Kelly County.",
+   "notes": "No readable source says 'east of Port Gellhorn' in words. Rockstar's official map prints 'Howe Dairy' to the east of the 'Port Gellhorn' label (studio/mappins.py PLACES, read off the HD poster Nov 24), so the geography is consistent, but that is our own map reading, not a quotable source. 'Kelly County' for the fox rests on PowerPyx's region heading only; drop it if a 2-source line is required ('Guides put it around Emerald Springs.'). Emerald Springs is not a printed label in our map table, so the Howe Dairy pin itself rests on PowerPyx's clue text. Insider Gaming / Mobalytics (facts_note sources) are unreachable here and were not counted."
+  },
+  {
+   "claim": "Search the woods north of the Emerald River (line 3)",
+   "verdict": "contradicted",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "It is located in the field between the highway and the Emerald Springs amusement park."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "You are likely to find the fox near one of the small ponds in the area, potentially right beside the highway."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River."
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-white-fox/",
+     "publisher": "Dexerto",
+     "type": "guide",
+     "published": "2026-11-26",
+     "quote": "Details Class Mammal Habitat Forest, Wetland"
+    }
+   ],
+   "conflicts": "'North of Emerald River' appears only in VGC. Three sources describe the spot as a FIELD with small ponds by the highway, not woods: GTABase deck page, PowerPyx deck page, PowerPyx animal page; VGC also says 'near two small ponds'. Dexerto/GTABase list the species habitat as Forest (and Wetland), which is a species profile, not the spawn spot.",
+   "suggested_fix_en": "Check the small ponds in the field by the highway.",
+   "suggested_fix_es": "Revisa los estanques pequeños del campo junto a la carretera.",
+   "notes": "Fix is supported by GTABase + PowerPyx (field between highway and Emerald Springs amusement park, small ponds, beside the highway) and VGC (two small ponds)."
+  },
+  {
+   "claim": "It only shows up after Bret texts you a clue (line 4)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "After that, you must have been given the clue from Bret before the animal spawns."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Bret periodically texts you standalone tips with the clues for the 9 Snapmatic Animals."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "When you finish a deck, Bret texts you the next one"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "After you successfully hunt the Unique Coyote, Bret will call once again, this time asking you to find a rare Unique White Fox that’s in Emerald Springs."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Deck 15: Snapmatic White Fox"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "The final animal Bret wants you to hunt is a fox that ate a famous parrot near Emerald Springs."
+    }
+   ],
+   "conflicts": "The 'no clue = no fox' rule is stated only by PowerPyx. GTABase says Bret TEXTS each new deck; VGC says Bret will CALL after the Unique Coyote. PowerPyx itself also says legendary hunting unlocks only after completing Bret's Target Decks, while listing the White Fox as Target Deck #15 (internal inconsistency).",
+   "suggested_fix_en": "It's Bret's last hunting job, so finish his other decks first.",
+   "suggested_fix_es": "Es el último encargo de caza de Bret: primero termina los anteriores.",
+   "notes": "Material omission in the current line: the White Fox is Deck 15, the FINAL Target Deck (GTABase 'Deck 15: Snapmatic White Fox', 'Bret's final target'; PowerPyx 'Target Deck #15', 'The final animal Bret wants you to hunt'; VGC: after the Unique Coyote). A viewer needs Bret's questline (Chapter 2 start) and 14 earlier decks. PowerPyx also says Snapmatic animals disappear in rainy weather (single-source). Not a story spoiler."
+  },
+  {
+   "claim": "It can pay over ten thousand dollars (line 5; guides list $10,500-$18,250)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "Target Deck #15: Snapmatic White Fox Reward: $18,250~, Bret’s Rebel (offroad truck)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "he’ll reward you with a Karin Rebel truck that you can register as your own"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Completing this last deck finishes Bret's questline, and he gives you his truck, Bret's Rebel"
+    }
+   ],
+   "conflicts": "No number conflict between direct sources: PowerPyx range $10,500-$18,250 and deck reward $18,250~; GTABase 'around $18,250'. VGC names only the reward truck (Karin Rebel), no cash figure.",
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Bret also gives his truck (Bret's Rebel / Karin Rebel) after the final deck (GTABase, PowerPyx, VGC). 'Over ten thousand' is safely below every figure quoted."
+  }
+ ],
+ "unreachable_tried": [
+  "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/: readable, but does not mention the fox (only the Chapter 2 Bret start); not used as fox evidence",
+  "https://game8.co/games/GTA-6/archives/641445: readable, no white fox content"
+ ],
+ "summary": "Fox exists and pays over $10k (verified), but 'woods north of the Emerald River' is contradicted (sources say a field with small ponds by the highway) and Howe Dairy / 'east of Port Gellhorn' rest on PowerPyx alone. The line about Bret's clue hides that the fox is his final (15th) hunting deck; fix lines 2-4 before upload."
+}

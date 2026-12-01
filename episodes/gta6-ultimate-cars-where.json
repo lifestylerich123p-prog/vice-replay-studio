@@ -21,10 +21,10 @@
   "GTA 6: where to find the Grotti Cheetah #GTA6 #Shorts",
   "GTA 6 Ultimate Edition: your bonus cars 🚗 #GTA6 #Shorts"
  ],
- "short_description": "Bought GTA 6's Ultimate Edition? Where the bonus rides unlock: the '67 Dominator Buggy and Paradise Garage by Paradise RV Park, northeast of Watson Bay (Chapter 2, after a dirt race at Wyman's Thrillbilly Mud Club); the Squalo speedboat in a canal just south of Washington Beach (Chapter 4, Map index → Personal); the '95 Grotti Cheetah in the Pegassi Residences garage on Tequesta Retreat (Chapter 5, Map index → Exploration). No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #14 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, GamesRadar, Red Bull, GameSpot.",
+ "short_description": "Bought GTA 6's Ultimate Edition? When the bonus rides unlock: the '67 Dominator Buggy from Chapter 2 (guides disagree on the exact garage, so we don't pin it); the Squalo speedboat on a Washington Beach canal from Chapter 4 (Map index → Personal); the '95 Grotti Cheetah in a garage on Tequesta Retreat, Chapter 5. No story spoilers.\n\n📍 Map Spot #14 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 1): PowerPyx, GamesRadar, GTABase.",
  "short_es": {
-  "title": "GTA 6 Ultimate: dónde están tus COCHES de regalo 🏎️ #GTA6 #Shorts",
-  "description": "Dónde se desbloquean los coches de la Ultimate Edition de GTA 6: el Dominator Buggy en Paradise RV Park (capítulo 2), la lancha Squalo al sur de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: GTABase, GamesRadar, Red Bull, GameSpot.",
+  "title": "GTA 6 Ultimate: dónde están tus CARROS de regalo 🏎️ #GTA6 #Shorts",
+  "description": "Cuándo se desbloquean los carros de la Ultimate Edition de GTA 6: el Dominator Buggy desde el capítulo 2 (las guías no coinciden en el garaje exacto), la lancha Squalo en un canal de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: PowerPyx, GamesRadar, GTABase.",
   "tags": [
    "GTA 6 Ultimate Edition",
    "GTA 6 Grotti Cheetah",
@@ -62,7 +62,7 @@
    "headline": "YOU PAID $100",
    "headline_es": "PAGASTE 100",
    "text": "You paid a hundred dollars. Here's where your cars are.",
-   "text_es": "Pagaste cien dólares. Aquí están tus coches.",
+   "text_es": "Pagaste cien dólares. Aquí están tus carros.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -90,51 +90,48 @@
   {
    "headline": "THE BUGGY",
    "headline_es": "EL BUGGY",
-   "text": "According to guides, the buggy is at Paradise RV Park, from Chapter 2.",
-   "text_es": "Según las fuentes, el buggy está en Paradise RV Park, desde el capítulo dos.",
+   "text": "According to guides, the buggy unlocks in Chapter 2.",
+   "text_es": "Según las fuentes, el buggy se desbloquea en el capítulo dos.",
    "keep_media": true,
    "chart": {
-    "type": "map",
-    "at": "Paradise RV Park",
-    "label": "Dominator Buggy",
-    "n": 1,
-    "dy": -0.009,
-    "src": "reportedly: GTABase · GamesRadar · GameSpot"
+    "type": "text",
+    "text": "Dominator Buggy: from Chapter 2",
+    "pink": [
+     "Chapter 2"
+    ],
+    "src": "PowerPyx · GamesRadar",
+    "seed": 321
    },
    "chart_es": {
-    "type": "map",
-    "at": "Paradise RV Park",
-    "label": "Dominator Buggy",
-    "n": 1,
-    "dy": -0.009,
-    "src": "según GTABase · GamesRadar · GameSpot"
+    "type": "text",
+    "text": "Dominator Buggy: desde el capítulo 2",
+    "pink": [
+     "capítulo 2"
+    ],
+    "src": "PowerPyx · GamesRadar",
+    "seed": 321,
+    "locale": "es"
    }
   },
   {
    "headline": "THE SQUALO",
    "headline_es": "LA SQUALO",
-   "text": "Reportedly the Squalo is in a canal south of Washington Beach, Chapter 4.",
-   "text_es": "Según las fuentes, la Squalo está en un canal al sur de Washington Beach, capítulo cuatro.",
+   "text": "Reportedly the Squalo is docked on a Washington Beach canal, Chapter 4.",
+   "text_es": "Según las fuentes, la Squalo está en un muelle de un canal de Washington Beach, capítulo cuatro.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Washington Beach",
     "label": "Squalo boat",
     "n": 2,
-    "dx": -0.006,
-    "dy": 0.014,
-    "side": "left",
-    "src": "reportedly: GTABase · GamesRadar · GameSpot"
+    "src": "reportedly: GamesRadar · PowerPyx"
    },
    "chart_es": {
     "type": "map",
     "at": "Washington Beach",
     "label": "Lancha Squalo",
     "n": 2,
-    "dx": -0.006,
-    "dy": 0.014,
-    "side": "left",
-    "src": "según GTABase · GamesRadar · GameSpot"
+    "src": "según GamesRadar · PowerPyx"
    }
   },
   {
@@ -192,7 +189,7 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger from the Nov 24 pins (3-4 guides each, search summaries); lines and map cards attributed; headlines no longer carry the chapter numbers.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger from the Nov 24 pins (3-4 guides each, search summaries); lines and map cards attributed; headlines no longer carry the chapter numbers. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-ultimate-cars-where.json; quotes machine-checked by studio.sourcecheck): buggy location disputed, so only 'from Chapter 2' is said (no map pin); 'south of' dropped from the Squalo; 'carros'.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 14,
  "cta": "SPOT #15 NEXT: FOLLOW",
@@ -200,7 +197,7 @@
  "series_id": "gps",
  "claims": [
   {
-   "claim": "The Ultimate Edition Dominator Buggy is at Paradise RV Park from Chapter 2",
+   "claim": "The Ultimate Edition Dominator Buggy unlocks in Chapter 2",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -208,7 +205,7 @@
     "Chapter 2",
     "capítulo dos"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -222,23 +219,58 @@
     {
      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-22",
+     "checked": "direct",
      "supports": "claim location, Chapter 2",
-     "copies": null
+     "copies": null,
+     "quote": "Collecting the buggy also gives you the Paradise Garage in Watson Bay, an Ultimate Edition garage with a weapon locker",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dc1c27afa27a941f"
+     }
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "buggy location",
-     "copies": null
+     "copies": null,
+     "quote": "GTA 6 Dominator Buggy and Garage (Image credit: Rockstar) Available from: Chapter 2 Location: Thrillbilly Mud Club / Exploration Task",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92a1df5a03f44013"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "’67 Vapid Dominator Buggy Found in Mariana County > Grassrivers, inside a garage. Gets marked on map with purple icon shortly after Chapter 2 – Main Mission: Thrillbillies",
+     "quote": "’67 Vapid Dominator Buggy Found in Mariana County > Grassrivers, inside a garage. Gets marked on map with purple icon shortly after Chapter 2 – Main Mission: Thrillbillies",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "96ad113a836efa10"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-ultimate-cars-where.json",
+    "conflicts": "Location names disagree and none says 'Paradise RV Park'. GTABase: the Paradise Garage is in Watson Bay (also its property page: \"It's a Personal Garage located in Watson Bay , and it has space to store 1 vehicle .\"; eGamers' Nov 28 UE page repeats Watson Bay). PowerPyx: a garage in Grassrivers (eGamers' Wyman guide repeats Grassrivers and credits PowerPyx: copy). GamesRadar and Game8 give no place, only the Mud Club / Exploration task.",
+    "audit_verdict": "conflicting",
+    "rejudged": "Chapter 2 verified (PowerPyx, GamesRadar); the location conflicts (Watson Bay garage / Grassrivers garage / Thrillbilly Mud Club), so no place or pin is shown"
+   }
   },
   {
-   "claim": "The Squalo boat is in a canal south of Washington Beach, Chapter 4",
+   "claim": "The Squalo boat is docked on a Washington Beach canal, Chapter 4",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -246,16 +278,22 @@
     "Chapter 4",
     "capítulo cuatro"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Squalo near Washington Beach",
-     "copies": null
+     "copies": null,
+     "quote": "The boat is docked in a canal, south of the Washington Beach area of the map – just to the left of the Y Hotel.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92a1df5a03f44013"
+     }
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -272,8 +310,46 @@
      "checked": "search-summary",
      "supports": "Squalo, Chapter 4",
      "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The Shitzu Squalo is an exclusive speedboat that becomes available during Chapter 4 and can be found at a dock along the Washington Beach Canal in Vice City.",
+     "quote": "The Shitzu Squalo is an exclusive speedboat that becomes available during Chapter 4 and can be found at a dock along the Washington Beach Canal in Vice City.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dc1c27afa27a941f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638292",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Shitzu Squalo Available from a Washington Beach canal dock in Chapter 4 .",
+     "quote": "Shitzu Squalo Available from a Washington Beach canal dock in Chapter 4 .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "66cdca5cda230f1c"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-ultimate-cars-where.json",
+    "conflicts": "Minor, on availability after Chapter 4: PowerPyx says \"Shizu Typhoon Squalo Only available during Chapter 4.\" while GamesRadar says \"You can locate this vehicle at all times by heading to the Personal section of the map index.\" Does not affect the 'Chapter 4' wording.",
+    "audit_verdict": "single-source",
+    "rejudged": "'south of' came from GamesRadar alone and is dropped; canal + Chapter 4 verified"
+   }
   },
   {
    "claim": "The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5",
@@ -284,7 +360,7 @@
     "Chapter 5",
     "capítulo cinco"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -298,10 +374,16 @@
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Cheetah location",
-     "copies": null
+     "copies": null,
+     "quote": "Available in: Chapter 5 Location: Pegassi Residences building garage / Exploration Task",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "92a1df5a03f44013"
+     }
     },
     {
      "url": "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
@@ -310,8 +392,87 @@
      "checked": "search-summary",
      "supports": "Cheetah, Chapter 5",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "’95 Grotti Cheetah Found in Vice City > Tequesta Retreat > in the underground parking of Pegassi Residences.",
+     "quote": "’95 Grotti Cheetah Found in Vice City > Tequesta Retreat > in the underground parking of Pegassi Residences.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "96ad113a836efa10"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Pegassi Residences Garage Tequesta Retreat, Vice City 3 Free (Operation Savage Glory, Chapter 5)",
+     "quote": "Pegassi Residences Garage Tequesta Retreat, Vice City 3 Free (Operation Savage Glory, Chapter 5)",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "137457d1fe86dbfb"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-ultimate-cars-where.json",
+    "conflicts": null
+   }
+  },
+  {
+   "claim": "(script line 1) You paid a hundred dollars (Ultimate Edition price)",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-locks-in-game-stores-behind-100-ultimate-edition-3379059/",
+     "type": "news",
+     "published": "2026-06-24",
+     "checked": "direct",
+     "supports": "you have the choice between two editions : Standard for $79.99, or the Ultimate Edition for $99.99.",
+     "quote": "you have the choice between two editions : Standard for $79.99, or the Ultimate Edition for $99.99.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "aa8da6beaac5e902"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops",
+     "type": "news",
+     "published": "2026-06-24",
+     "checked": "direct",
+     "supports": "The Ultimate Edition costs $99.99 compared to the $79.99 of the Standard Edition.",
+     "quote": "The Ultimate Edition costs $99.99 compared to the $79.99 of the Standard Edition.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4c4bb6d9edda186b"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-ultimate-cars-where.json",
+    "conflicts": null
+   }
   }
  ]
 }

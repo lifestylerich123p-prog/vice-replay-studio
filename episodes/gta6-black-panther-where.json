@@ -241,8 +241,59 @@
      "checked": "search-summary",
      "supports": "Belpoint",
      "copies": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "quote": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ca1f5bef8034f885"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "quote": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "080a1ecde5aab65e"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "contradicted",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-black-panther-where.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "It only spawns after Bret's clue text",
@@ -269,8 +320,59 @@
      "checked": "search-summary",
      "supports": "after Bret's clue",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "After that, you must have been given the clue from Bret before the animal spawns.",
+     "quote": "After that, you must have been given the clue from Bret before the animal spawns.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "080a1ecde5aab65e"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Bret will occasionally get reports of unique, vicious animals around Leonida, and he’ll give you some fairly vague hints about where to find them.",
+     "quote": "Bret will occasionally get reports of unique, vicious animals around Leonida, and he’ll give you some fairly vague hints about where to find them.",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ca1f5bef8034f885"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-black-panther-where.json",
+    "conflicts": "How it is triggered is described two ways: PowerPyx's legendary-animal page says \"To unlock legendary hunting, you need to complete Bret’s Target Decks\" and that it only spawns once you have Bret's clue, while GTABase and PowerPyx's own deck guide list the Unique Panther AS Target Deck 13 (\"Target Deck #13: Snapmatic Panther Reward: $15,000~ Required Animals: Unique Panther\"). VGC only says Bret sends hints."
+   }
   },
   {
    "claim": "It pays $8,600 to $15,000",
@@ -300,8 +402,102 @@
      "checked": "search-summary",
      "supports": "$8,600-15,000",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "quote": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "080a1ecde5aab65e"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "2fa690316d71eb13"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-black-panther-where.json",
+    "conflicts": null
+   }
+  },
+  {
+   "claim": "(hook, script line 1 + title) GTA 6 has a black panther, and guides say it hides on this island",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "quote": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ca1f5bef8034f885"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-panther/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "This uncanny, purple-furred panther resembles a saber-toothed ancestor, and is exceptionally dangerous.",
+     "quote": "This uncanny, purple-furred panther resembles a saber-toothed ancestor, and is exceptionally dangerous.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "622b76ffe9040d95"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "A rare variant of the more common Leonida panther with a darker, spotted coat.",
+     "quote": "A rare variant of the more common Leonida panther with a darker, spotted coat.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "7a0a20021a8296ae"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "contradicted",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-black-panther-where.json",
+    "conflicts": null
+   }
   }
  ]
 }

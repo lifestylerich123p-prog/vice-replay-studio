@@ -1,0 +1,155 @@
+{
+ "slug": "gta6-car-dealership",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "GTA 6 has no car dealership: you steal a car and register it",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "Unfortunately, you are currently unable to buy cars and other vehicles in GTA 6"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "This involves stealing a car or motorcycle, then going to Moses, Randy, or a Pay 'n' Spray to register them."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "The only known way to obtain and own a car is by stealing one and pay a fee to have it registered."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "Jason and Lucia will be able to purchase a high-end car from the Status Auto Imports as part of the Company Cars mission in Chapter 4"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "this will be the only time players can purchase a ride from the dealership"
+    }
+   ],
+   "conflicts": "'There's no car dealership' vs Game8: 'Jason and Lucia will be able to purchase a high-end car from the Status Auto Imports as part of the Company Cars mission in Chapter 4' and 'this will be the only time players can purchase a ride from the dealership'. Game8's own headline says 'You cannot buy cars from any car dealership or motorshops in GTA 6', so the clash is with the absolute wording, not with the steal-and-register method.",
+   "suggested_fix_en": "Guides agree: you can't shop for cars at a dealership in GTA 6. Here's how you get one.",
+   "suggested_fix_es": "Las guías coinciden: en GTA seis no puedes comprar carros en un concesionario. Así consigues uno.",
+   "notes": "Verified parts: you can't buy cars freely, and you keep one by stealing and registering it (GTABase + Game8). Not safe: 'there's no car dealership' as an absolute, because Game8 describes a one-time story purchase at Status Auto Imports, which it calls 'the dealership'. That is a Chapter 4 mission detail (mid/late story, SPOILER): don't mention it in the Short, just avoid the absolute. Also the current ES line 0 uses 'coche' ('Así consigues coche'); use 'carro'."
+  },
+  {
+   "claim": "Registration first happens at Moses' garage (Port Gellhorn, Chapter 2); Pay 'n' Spray registration unlocks early in Chapter 3",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster."
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "publisher": "GamesRadar+ (Future)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "In Chapter 3, you could use Randy or a generic Pay 'n' Spray."
+    },
+    {
+     "url": "https://egamers.io/gta-6-garage-guide-how-to-register-store-and-call-your-own-car/",
+     "publisher": "eGamers.io",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Moses in Chapter 2: GTABase, Shacknews, GamesRadar agree. Port Gellhorn: Game8 ('Gellhorn') + eGamers ('you can take a stolen car with no tracker to his garage in Port Gellhorn'). Pay 'n' Spray from Chapter 3: GTABase + eGamers (eGamers likely relays PowerPyx); Shacknews ('eventually you’ll be able to register a vehicle at any Pay ‘n’ Spray') and GamesRadar ('Later on, he puts in a good word with Pay 'n' Sprays who can perform similar functions') confirm 'later' without a chapter. Game8 lists only Moses and Randy for registration (an omission, not a contradiction). Detail for accuracy: Moses takes tracker-free cars; Pay 'n' Sprays in early Chapter 3 add cars with a Standard Tracker; Shacknews says the first registration with Moses is free."
+  },
+  {
+   "claim": "Guides count nineteen Pay 'n' Spray locations, from Key Lento to Port Gellhorn",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI)."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6)."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-10-06",
+     "quote": "All GTA 6 Pay 'n' Spray Locations (19)"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Mariana County #1 – Southwind #2 – Key Lento #3 – Watson Bay"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Kelly County #16 – Port Gellhorn #17 – Ambrosia"
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "19 confirmed by three independent publishers (PowerPyx, Game8, GTABase map title). eGamers' '19' is a copy ('below all come from a single guide dated 18 November 2026, one day before release'). 'Key Lento to Port Gellhorn' (not in the script) is PowerPyx's list only. The line 'nineteen Pay 'n' Sprays do it too' is consistent with Shacknews/eGamers saying 'any Pay 'n' Spray' registers. This resolves the facts_note's 'Re-check the 19 count directly'."
+  }
+ ],
+ "unreachable_tried": [
+  "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/: 'One moment, please...' JavaScript interstitial (73 chars)",
+  "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/: 'One moment, please...' JavaScript interstitial (73 chars)",
+  "theclick.gg, games.gg (ledger sources): not fetched - bot-protected",
+  "keengamer.com, gamerblurb.com, gamerant.com (ledger sources): not fetched - not on the readable list"
+ ],
+ "summary": "Steal-and-register, Moses in Chapter 2, Pay 'n' Spray from Chapter 3 and the count of 19 Pay 'n' Sprays are all verified by 2+ independent guides.\nOne problem: 'there's no car dealership' is too absolute (Game8 describes a one-time Chapter 4 purchase at Status Auto Imports, a story spoiler), so say you can't shop for cars at one; ES line 0 also uses 'coche'."
+}

@@ -187,6 +187,17 @@ def verdict(c):
         return "unverified", "low", probs + [
             "gameplay instruction backed only by search summaries: read an original source (checked: direct), use "
             "an official one, or record gameplay; until then HOLD the claim (no wording makes it publishable)"]
+    # Dec 1 (owner: "Verify source independence"): a direct-read audit (studio.sourcecheck adopt) can only make a claim
+    # STRICTER: its evidence list mixes supporting and contradicting quotes, so host counting alone can't tell.
+    av = (c.get("audit") or {}).get("verdict")
+    if av in ("contradicted", "conflicting"):
+        return "conflicting", "low", probs + [f"direct-read audit: {av} ({(c['audit'].get('conflicts') or '')[:140]}): "
+                                              "correct the line to what the sources say, or cut/hold it"]
+    if av in ("single-source", "not-found") and status == "confirmed":
+        if c.get("kind", "game") in ("instruction", "game"):
+            return "unverified", "low", probs + [f"direct-read audit: {av}: a gameplay claim needs 2 independent sources "
+                                                 "read directly (or official / our gameplay): hold it or cut the line"]
+        status, conf = ("reported", "medium") if av == "single-source" else ("unsupported", "low")
     order = ["low", "medium", "high"]
     if c.get("confidence") and order.index(c["confidence"]) > order.index(conf):
         probs.append(f"confidence '{c['confidence']}' is higher than the evidence allows ('{conf}')")

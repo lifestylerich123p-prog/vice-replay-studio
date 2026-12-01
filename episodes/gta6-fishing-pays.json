@@ -214,8 +214,74 @@
      "checked": "search-summary",
      "supports": "developer-interview reporting: catch and release, not an income source (preview era)",
      "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Fish are catch and release: your character always throws them back.",
+     "quote": "Fish are catch and release: your character always throws them back.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/fishing",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Unlike in Red Dead Redemption 2, caught fish cannot be kept by the player . Instead, fishing follows a catch-and-release system, with fish being returned to the water after they are caught.",
+     "quote": "Unlike in Red Dead Redemption 2, caught fish cannot be kept by the player . Instead, fishing follows a catch-and-release system, with fish being returned to the water after they are caught.",
+     "publisher": "GTABase (same publisher, activity page first published 2025-05-29, updated 2026-11-20)",
+     "copies": "audit: GTABase (same publisher, activity page first published 2025-05-29, updated 2026-11-20)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1c0ba9f457945df8"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-guide-how-to-unlock-cals-challenge-all-35-fish-and-the-related-trophies/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "GTA Boss and Red Bull both say fishing is catch and release.",
+     "quote": "GTA Boss and Red Bull both say fishing is catch and release.",
+     "publisher": "eGamers.io (secondary: relays GTA Boss / Red Bull)",
+     "copies": "audit: eGamers.io (secondary: relays GTA Boss / Red Bull)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43c16fe7001cd053"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-how-to-start-cast-reel/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Rockstar said keeping fish did not fit the game, so every fish goes back.",
+     "quote": "Rockstar said keeping fish did not fit the game, so every fish goes back.",
+     "publisher": "eGamers.io (secondary)",
+     "copies": "audit: eGamers.io (secondary)",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3d1ed150d3682525"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-fishing-pays.json",
+    "conflicts": "Story-mission exception: in Recalibration (Chapter 1) you keep and grill the fish. Game8: 'Keep the fish and wait for Cal to say you're done fishing.' PowerPyx: 'Then cook all 3 pieces of fish evenly.' 'Earns no money' is not stated by any readable source."
+   }
   },
   {
    "claim": "The first fishing rods are on the pier beside Jason's house in Key Lento",
@@ -232,10 +298,16 @@
     {
      "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "rods at Jason's house in Key Lento",
-     "copies": null
+     "copies": null,
+     "quote": "The Chuck’s Tackle & Shot near your Key Lento safehouse will sell lures, so grab one if you wish.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4a2308ccc4cc347e"
+     }
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
@@ -244,8 +316,44 @@
      "checked": "search-summary",
      "supports": "pier at Jason's house holds the rods",
      "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
+     "quote": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0b7ebc72ac4e4b99"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "West of Jason's home is a small pier with a boat and several fishing rods.",
+     "quote": "West of Jason's home is a small pier with a boat and several fishing rods.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "1185195b9f5f72e4"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-fishing-pays.json",
+    "conflicts": "Only for part of the game. GTABase: 'Jason already has fishing rods and a boat by his home in Chapter 1.' PowerPyx (Recalibration, end of Chapter 1): 'You permanently lose your home in Key Lento too and will never recover it for the rest of the game.'"
+   }
   }
  ],
  "factcheck_log": [

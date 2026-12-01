@@ -441,18 +441,17 @@
    "cat": "cars",
    "at": "Paradise RV Park",
    "src": [
-    "GameSpot",
     "GTABase",
-    "Game8",
-    "The Click"
+    "PowerPyx",
+    "GamesRadar"
    ],
    "en": {
     "t": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
-    "d": "A bonus buggy and a one-car garage by Paradise RV Park, northeast of Watson Bay. Chapter 2, after a dirt-track race at Wyman's Thrillbilly Mud Club."
+    "d": "Ultimate Edition bonus buggy, from Chapter 2. Guides disagree on the garage: GTABase puts the Paradise Garage in Watson Bay (pin: the nearest printed map label), PowerPyx a garage in Grassrivers. Follow the purple icon on your map."
    },
    "es": {
     "t": "Dominator Buggy + Paradise Garage (Ultimate Edition)",
-    "d": "Un buggy de regalo y un garaje para un coche junto a Paradise RV Park, al noreste de Watson Bay. Capítulo 2, tras una carrera en el Thrillbilly Mud Club de Wyman."
+    "d": "Buggy de regalo de la Ultimate Edition, desde el capítulo 2. Las guías no coinciden en el garaje: GTABase pone el Paradise Garage en Watson Bay (el pin va en la etiqueta impresa más cercana), PowerPyx un garaje en Grassrivers. Sigue el ícono morado de tu mapa."
    },
    "videos": [
     "gta6-ultimate-cars-where"
@@ -506,18 +505,16 @@
    "cat": "cars",
    "at": "Southwind",
    "src": [
-    "PC Gamer",
-    "The Click",
-    "TheGamer",
-    "PowerPyx"
+    "Game8",
+    "PC Gamer"
    ],
    "en": {
     "t": "Early helicopter",
-    "d": "A helicopter on a private dock in Southwind: turn off at the Sherwin Boatworks and Chicki's Tiki Bar signs; the dock is east of the parking lot. Not a guaranteed spawn."
+    "d": "A helipad on the Southwind coast, Leonida's far southwest (Game8, PC Gamer). Not a guaranteed spawn: check back if it's empty."
    },
    "es": {
     "t": "Helicóptero temprano",
-    "d": "Un helicóptero en un muelle privado de Southwind: gira en los carteles de Sherwin Boatworks y Chicki's Tiki Bar; el muelle está al este del aparcamiento. No siempre aparece."
+    "d": "Un helipuerto en la costa de Southwind, en el extremo suroeste de Leonida (Game8, PC Gamer). No siempre aparece: vuelve más tarde."
    },
    "aliases": [
     "heli",
@@ -931,16 +928,17 @@
    "cat": "wild",
    "at": "Howe Dairy",
    "src": [
-    "Insider Gaming",
-    "Mobalytics"
+    "GTABase",
+    "PowerPyx",
+    "VGC"
    ],
    "en": {
     "t": "White fox (legendary animal)",
-    "d": "Woods around Howe Dairy, east of Port Gellhorn and north of the Emerald River. Only spawns after Bret texts you its clue (his questline starts in Chapter 2). Guides list $10,500 to $18,250."
+    "d": "Near Emerald Springs: guides put it in the field between the highway and the amusement park, often by the small ponds (Bret's clue mentions Howe Dairy). It's Bret's final hunting target. Guides list over $10,000."
    },
    "es": {
     "t": "Zorro blanco (animal legendario)",
-    "d": "Bosque cerca de Howe Dairy, al este de Port Gellhorn y al norte del Emerald River. Solo aparece tras la pista de Bret (desde el capítulo 2). Las guías dicen de 10.500 a 18.250 $."
+    "d": "Cerca de Emerald Springs: según las guías, en el campo entre la carretera y el parque de diversiones, muchas veces junto a los estanques pequeños (la pista de Bret menciona Howe Dairy). Es el último encargo de caza de Bret. Las guías dicen más de 10.000 $."
    },
    "aliases": [
     "white fox",
@@ -959,18 +957,17 @@
    "dx": 0.02,
    "dy": 0.01,
    "src": [
-    "Insider Gaming",
-    "Mobalytics",
-    "Pro-Gamer",
-    "Keylento wiki"
+    "VGC",
+    "Dexerto",
+    "PowerPyx"
    ],
    "en": {
-    "t": "Black panther (legendary animal)",
-    "d": "Belpoint Island, just west of Capri. Only spawns after Bret's clue text. Guides list $8,600 to $15,000."
+    "t": "Purple panther (unique animal)",
+    "d": "Belpoint Island, just west of Capri: VGC and Dexerto describe this one as the purple Unique Panther, not the rarer black panther. One of Bret's hunting targets; guides list about $15,000."
    },
    "es": {
-    "t": "Pantera negra (animal legendario)",
-    "d": "Belpoint Island, justo al oeste de Capri. Solo aparece tras la pista de Bret. Las guías dicen de 8.600 a 15.000 $."
+    "t": "Pantera morada (animal único)",
+    "d": "Belpoint Island, justo al oeste de Capri: VGC y Dexerto la describen como la pantera morada única, no la pantera negra (más rara). Es uno de los encargos de caza de Bret; las guías dicen unos 15.000 $."
    },
    "aliases": [
     "panther",

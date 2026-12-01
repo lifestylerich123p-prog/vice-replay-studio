@@ -331,8 +331,12 @@ def direction_rows(root=ROOT, now=None):
 def audit(root=ROOT, site=SITE, now=None):
     rows = [r for r in direction_rows(root, now) if r["class"] in ("UNPUBLISHED", "SCHEDULED")]
     for c in cut_records(root):
+        # Dec 1: "unverified" cuts (single-source details) are kept out of future assets only; public videos are
+        # corrected for "rejected" (shown false) claims, not for details that may well be true
+        bad = ("UNPUBLISHED", "SCHEDULED") if c.get("status") == "unverified" else \
+            ("UNPUBLISHED", "SCHEDULED", "PUBLIC_CLARIFY", "PUBLIC_MISLEADING")
         for h in impact(c["phrase"], root, site, now):
-            if h["class"] in ("UNPUBLISHED", "SCHEDULED", "PUBLIC_CLARIFY", "PUBLIC_MISLEADING"):
+            if h["class"] in bad:
                 rows.append(dict(h, fact=c["id"], phrase=c["phrase"]))
     return rows
 

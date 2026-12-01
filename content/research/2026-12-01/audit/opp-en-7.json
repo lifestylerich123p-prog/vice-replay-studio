@@ -1,0 +1,189 @@
+{
+ "id": "en-7",
+ "topic": "How to raise Focus in GTA 6 (myth vs reality)",
+ "verdict": "READY",
+ "why": "Read directly today: the Focus activities are confirmed by 4-5 independent publishers (PowerPyx, Game8, Shacknews, GTABase, Dexerto): shooting range challenges, golf putting, pool, fishing; basketball (Game8 + GTABase); actions that match your criminal profile (Game8 + GTABase, PowerPyx/Dexerto similar). MYTH CHECK FLIPPED: meditation is NOT disputed among direct sources: Shacknews, GTABase, Dexerto and GamesRadar all list it (PowerPyx/Game8's Focus pages just omit it). The real unconfirmed claim is the viral loop: PowerPyx alone says the $5 Market Range Beginner challenge at Rodgers Ranch takes 5 seconds and adds Focus every time, forever (Dexerto only calls Rodgers Ranch 'a great option early on'; Game8 Japan's version is proxy-refused here and is the same group as Game8 anyway). So the draft names that loop only as 'not confirmed by a second guide' (claim_status: single-source; patch risk after the Nov 30 update), never as a how-to. Also left out: 'Focus never decays' and 'max Level 4' (Dexerto only), the Iguana Shooting one-off boost (GamesRadar only), the alien-abduction boost (hidden Easter egg; spoils a secret).",
+ "facts": [
+  {
+   "fact": "Focus = how long you can slow time in combat.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18",
+     "quote": "Focus affects the maximum time you can use the combat focus slow-motion effect"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "publisher": "GTABase (independent)",
+     "published": "2026-11-20 (updated 2026-11-27)",
+     "quote": "The final stat is your Focus bar, which lets you slow down time for longer in combat"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto (independent)",
+     "published": "2026-11-20",
+     "quote": "Focus (purple eye) determines how long you can slow down time in combat"
+    }
+   ]
+  },
+  {
+   "fact": "Raise it with shooting range challenges, golf, pool and fishing.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18",
+     "quote": "Play Shooting Range Challenges – this is the most reliable way to farm Focus fast"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18",
+     "quote": "Play Golf Play Pool Catch Fish"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-18 (updated 2026-11-23)",
+     "quote": "You can go to the shooting range and practice shooting guns, go fishing , or play sports that require focus like Golf or Pool"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "publisher": "Shacknews (independent)",
+     "published": "2026-11-18",
+     "quote": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditation"
+    }
+   ]
+  },
+  {
+   "fact": "Meditation also raises Focus (not a myth).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "publisher": "Shacknews (independent)",
+     "published": "2026-11-18",
+     "quote": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditation"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "publisher": "GTABase (independent)",
+     "published": "2026-11-27",
+     "quote": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Basketball Catching fish Meditating"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+     "publisher": "Dexerto (independent)",
+     "published": "2026-11-24",
+     "quote": "Meditation (Focus) Thoughtful actions and takedowns (Focus)"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+     "publisher": "GamesRadar+ (Future)",
+     "published": "2026-11-27",
+     "quote": "I've not included the meditation spots in GTA 6 that also boost your max Focus here"
+    }
+   ]
+  },
+  {
+   "fact": "Basketball (the hoop at Jason's house) raises Focus.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "you can play basketball at Jason's house . Shooting the ball through the hoop increases Focus"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "publisher": "GTABase (independent)",
+     "published": "2026-11-27",
+     "quote": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Basketball Catching fish Meditating"
+    }
+   ]
+  },
+  {
+   "fact": "Actions that match your criminal profile (non-lethal takedowns if Professional; headshots if violent) raise Focus.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "If Jason or Lucia have a Professional or Hardened Criminal Profile , then Focus can be increased by performing thoughtful actions and non-lethal incapacitations"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "publisher": "GTABase (independent)",
+     "published": "2026-11-27",
+     "quote": "incapacitating enemies or landing headshots can also increase your focus, as long as your actions keep matching your current profile"
+    }
+   ]
+  },
+  {
+   "fact": "Food/drinks with the Focus icon (e.g. coffee, tea) give a temporary Focus buff.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "You can recover Focus faster or extend its duration by consuming drinks like coffee or tea"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "publisher": "Shacknews (independent)",
+     "published": "2026-11-18",
+     "quote": "simply look for the Focus icon next to whatever you’re eating or drinking and you’ll get the buff"
+    }
+   ]
+  },
+  {
+   "fact": "'Max Focus in 5 seconds': the $5 Market Range Beginner challenge at Rodgers Ranch adds Focus every run, repeatable forever.",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18",
+     "quote": "It only takes 5 seconds and you gain a Focus increase every time you do it. Can keep doing it infinitely on repeat"
+    }
+   ]
+  },
+  {
+   "fact": "Focus gains don't decay (unlike gym stats).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto (independent)",
+     "published": "2026-11-20",
+     "quote": "Focus can build up over multiple sessions without a Workout Window to worry about"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+     "publisher": "Dexerto (independent) (same publisher)",
+     "published": "2026-11-24",
+     "quote": "You can also raise your stats by training, but only Focus is guaranteed to stick"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "none: activities only. Leave out the alien-abduction and other hidden one-off boosts (they spoil secrets).",
+ "draft": {
+  "title": "GTA 6 Focus: how to raise it (and the 5-second myth)",
+  "hook_first_frame": "Myth-vs-reality card on an official Leonida screenshot: 'MAX FOCUS IN 5 SECONDS?' stamped 'NOT CONFIRMED', purple eye icon",
+  "lines": [
+   "Focus in GTA 6 is how long you can slow time in a fight. Here's what actually raises it.",
+   "Shooting range challenges, golf putting, pool and fishing all train it.",
+   "Meditation works too, and so does the basketball hoop at Jason's house.",
+   "Play to your criminal profile: clean non-lethal takedowns if you're a Professional, lethal ones if your profile is violent.",
+   "Coffee, tea and anything with the Focus icon only give a short buff.",
+   "That 'max Focus in 5 seconds' loop? Only one guide backs it, so we're not calling it real. Tried it? Reply ✅ or ❌"
+  ]
+ }
+}

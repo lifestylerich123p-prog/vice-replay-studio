@@ -12,16 +12,16 @@
  ],
  "slug": "gta6-barber-shop-where",
  "title": "Where to Get a Haircut in GTA 6",
- "short_title": "GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts",
+ "short_title": "GTA 6 barber shop location: start in Key Lento 💈 #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts",
-  "GTA 6 haircut: the barber next to Jason's house 💈 #GTA6 #Shorts"
+  "GTA 6 barber shop location: start in Key Lento 💈 #GTA6 #Shorts",
+  "GTA 6 haircut: the Key Lento salon 💈 #GTA6 #Shorts"
  ],
  "title_rule": "Phase 3 follow-up of the shoe store Short (13.6x its matched baseline on YouTube, 51x on TikTok; studio.opportunities); search phrase first ('gta 6 barber shop', 'gta 6 haircut')",
- "short_description": "Where to get a haircut in GTA 6: the closest barber to Jason's house is Barnacle Beauties in southern Key Lento, next door to The Siren's Chest. Newer guides count 18 hair and beauty salons in total, including Kurt's Barber Shop in Hamlet, Salon Pérez in Little Cuba and Hair By Clair in Capri (an older guide lists 7). No story spoilers.\n\n📍 Map Spot #5 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Sportskeeda, PowerPyx, TheClick, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "Where to get a haircut in GTA 6: guides put Barnacle Beauties, a hair salon, in Key Lento, the town where Jason lives at the start (PowerPyx, Dexerto). Guides count 18 hair and beauty salons in total across Leonida (PowerPyx, Dexerto, GTABase). No story spoilers.\n\n📍 Map Spot #5 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources (read directly Dec 1): PowerPyx, Dexerto, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
-  "title": "GTA 6: la BARBERÍA más cercana está aquí 💈 #GTA6 #Shorts",
-  "description": "Dónde cortarte el pelo en GTA 6: la barbería más cercana a la casa de Jason es Barnacle Beauties, en el sur de Key Lento, junto a la joyería The Siren's Chest. Las guías más nuevas cuentan 18 peluquerías y barberías, como Kurt's Barber Shop en Hamlet, Salon Pérez en Little Cuba y Hair By Clair en Capri. Fuentes: Sportskeeda, PowerPyx, TheClick, GTABase.\n\n📍 Lugar #36 de nuestra serie del mapa de GTA 6.",
+  "title": "Dónde cortarte el pelo en GTA 6 💈 #GTA6",
+  "description": "Dónde cortarte el pelo en GTA 6: según las guías, Barnacle Beauties está en Key Lento, el pueblo donde vive Jason al principio. Las guías cuentan 18 peluquerías en todo Leonida. Fuentes: PowerPyx, Dexerto, GTABase.\n\n📍 Lugar #36 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 barbería",
    "GTA 6 cortar el pelo",
@@ -55,22 +55,22 @@
   "GTABase - GTA 6 interactive map, haircut layer: https://www.gtabase.com/gta-6/map/?feature=haircut"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out. | Dec 1 5 AM backlog pass: claims ledger added; lines and map cards attributed ('según las fuentes'); 'Las fuentes nuevas cuentan' -> 'Las fuentes cuentan' (natural hedge).",
+ "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out. | Dec 1 5 AM backlog pass: claims ledger added; lines and map cards attributed ('según las fuentes'); 'Las fuentes nuevas cuentan' -> 'Las fuentes cuentan' (natural hedge). Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-barber-shop-where.json; quotes machine-checked by studio.sourcecheck): 'closest to Jason's house' and the named salons in Hamlet/Little Cuba/Capri had no readable source: cut; the Short now says what is verified.",
  "short": [
   {
-   "headline": "CLOSEST BARBER",
-   "headline_es": "LA MÁS CERCANA",
-   "text": "Guides say the closest GTA 6 barber is next to Jason's house.",
-   "text_es": "Según las fuentes, la barbería más cercana en GTA seis está junto a la casa de Jason.",
+   "headline": "KEY LENTO SALON",
+   "headline_es": "EN KEY LENTO",
+   "text": "Guides put a GTA 6 hair salon in Jason's first town, Key Lento.",
+   "text_es": "Según las guías, hay una peluquería en Key Lento, el primer pueblo de Jason en GTA seis.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "GTA 6'S CLOSEST",
-     "BARBER IS HERE"
+     "A SALON IN",
+     "KEY LENTO"
     ],
     "pink": [
-     "BARBER IS HERE"
+     "KEY LENTO"
     ],
     "seed": 191,
     "sub": "where to get a haircut"
@@ -78,11 +78,11 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "LA BARBERÍA",
-     "MÁS CERCANA"
+     "UNA PELUQUERÍA",
+     "EN KEY LENTO"
     ],
     "pink": [
-     "MÁS CERCANA"
+     "EN KEY LENTO"
     ],
     "seed": 191,
     "sub": "dónde cortarte el pelo"
@@ -91,78 +91,55 @@
   {
    "headline": "KEY LENTO",
    "headline_es": "KEY LENTO",
-   "text": "According to guides, Barnacle Beauties, in southern Key Lento.",
-   "text_es": "Según las fuentes, Barnacle Beauties, en el sur de Key Lento.",
+   "text": "According to guides, Barnacle Beauties, in Key Lento.",
+   "text_es": "Según las guías, Barnacle Beauties, en Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "map",
     "at": "Key Lento",
-    "dy": 0.014,
     "label": "Barnacle Beauties",
     "n": 1,
-    "src": "reportedly: Sportskeeda · TheClick"
+    "src": "reportedly: PowerPyx · Dexerto"
    },
    "chart_es": {
     "type": "map",
     "at": "Key Lento",
-    "dy": 0.014,
     "label": "Barnacle Beauties",
     "n": 1,
-    "src": "según Sportskeeda · TheClick",
+    "src": "según PowerPyx · Dexerto",
     "locale": "es"
    }
   },
   {
-   "headline": "MORE SALONS",
-   "headline_es": "MÁS SALONES",
-   "text": "Newer guides say there are eighteen, from Hamlet to Little Cuba and Capri.",
-   "text_es": "Las fuentes cuentan dieciocho, de Hamlet a Little Cuba y Capri.",
+   "headline": "18 SALONS",
+   "headline_es": "18 PELUQUERÍAS",
+   "text": "Guides count eighteen salons across Leonida.",
+   "text_es": "Las guías cuentan dieciocho en todo Leonida.",
    "keep_media": true,
    "chart": {
-    "type": "map",
-    "style": "steps",
-    "steps": [
-     {
-      "at": "Hamlet",
-      "label": "Kurt's Barber Shop"
-     },
-     {
-      "at": "Little Cuba",
-      "label": "Salon Pérez"
-     },
-     {
-      "at": "Capri",
-      "label": "Hair By Clair"
-     }
+    "type": "text",
+    "text": "18 salons across Leonida",
+    "pink": [
+     "18"
     ],
-    "src": "reportedly: Sportskeeda · PowerPyx"
+    "seed": 192,
+    "src": "PowerPyx · Dexerto · GTABase"
    },
    "chart_es": {
-    "type": "map",
-    "style": "steps",
-    "steps": [
-     {
-      "at": "Hamlet",
-      "label": "Kurt's Barber Shop"
-     },
-     {
-      "at": "Little Cuba",
-      "label": "Salon Pérez"
-     },
-     {
-      "at": "Capri",
-      "label": "Hair By Clair"
-     }
+    "type": "text",
+    "text": "18 peluquerías en todo Leonida",
+    "pink": [
+     "18"
     ],
-    "src": "según Sportskeeda · PowerPyx",
-    "locale": "es"
+    "seed": 192,
+    "src": "PowerPyx · Dexerto · GTABase"
    }
   },
   {
    "headline": "ZERO DETOUR",
    "headline_es": "SIN DESVÍO",
-   "text": "Fresh cut, zero detour, because",
-   "text_es": "Corte nuevo sin desvío, porque",
+   "text": "Fresh cut before the next job, because",
+   "text_es": "Corte nuevo antes del próximo trabajo, porque",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -202,7 +179,7 @@
  ],
  "claims": [
   {
-   "claim": "Barnacle Beauties in southern Key Lento is the salon closest to Jason's house",
+   "claim": "Barnacle Beauties, a hair salon, is in Key Lento (Jason's first home town)",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -210,7 +187,7 @@
     "next to Jason",
     "junto a la casa"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -236,18 +213,86 @@
      "checked": "search-summary",
      "supports": "salon list incl. Key Lento",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Starting Location: Mariana County > Key Lento",
+     "quote": "Starting Location: Mariana County > Key Lento",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "4292801dc2258d29"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "quote": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a43c3ee33f943bde"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/properties/gta-6/leonida-keys-safehouse",
+     "type": "guide",
+     "published": "2025-10-16",
+     "checked": "direct",
+     "supports": "Available from the start of the game: it is Jason's home in Chapter 1",
+     "quote": "Available from the start of the game: it is Jason's home in Chapter 1",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "70aa37d4b973e545"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Early in GTA 6 players will find themselves staying at one of Brian’s houses free of charge.",
+     "quote": "Early in GTA 6 players will find themselves staying at one of Brian’s houses free of charge.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "300e7eec9328167c"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-barber-shop-where.json",
+    "conflicts": null,
+    "audit_verdict": "not-found",
+    "rejudged": "Key Lento verified (PowerPyx + Dexerto); Jason's Key Lento home (GTABase + Shacknews); 'closest to Jason's house' and 'southern' cut"
+   }
   },
   {
-   "claim": "Newer guides count 18 salons (an older Dexerto page said 7)",
+   "claim": "Guides count 18 salons",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "eighteen",
     "dieciocho"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -261,50 +306,55 @@
     {
      "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "18 hair & beauty salons",
-     "copies": null
-    }
-   ],
-   "note": "older Dexterto count (7) is pre-launch; the Short says 'newer guides'"
-  },
-  {
-   "claim": "Salons include Kurt's Barber Shop (Hamlet), Salon Pérez (Little Cuba) and one in Capri",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "Kurt",
-    "Pérez"
-   ],
-   "wording": "hedged",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.sportskeeda.com/gta/all-barber-shop-locations-gta-6",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "salon names and places",
-     "copies": null
+     "copies": null,
+     "quote": "There are 18 Hair & Beauty Salon Locations in GTA 6 (Grand Theft Auto VI).",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "41353fabd65d9a6d"
+     }
     },
     {
-     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "salon names and places",
-     "copies": null
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "All 18 barbers and salons found in GTA 6 so far are pinned on the map below.",
+     "quote": "All 18 barbers and salons found in GTA 6 so far are pinned on the map below.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a43c3ee33f943bde"
+     }
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "haircut layer on GTABase's map",
-     "copies": null
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "All GTA 6 Hair & Beauty Locations (18)",
+     "quote": "All GTA 6 Hair & Beauty Locations (18)",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3a431293de2a6ada"
+     }
     }
-   ]
+   ],
+   "note": "older Dexterto count (7) is pre-launch; the Short says 'newer guides'",
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-barber-shop-where.json",
+    "conflicts": null
+   }
   }
  ]
 }

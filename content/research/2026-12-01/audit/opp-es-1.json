@@ -1,0 +1,149 @@
+{
+ "id": "es-1",
+ "topic": "El dinero del loro en GTA 6 (Exotic Animals Front, licorería Three Sheets, Key Lento)",
+ "verdict": "READY",
+ "why": "GamesRadar+ and Game8 read directly (independent) agree: the operation is behind Three Sheets Liquor in Key Lento, it is guarded, the parrot reveals the cash, and the cash is in a vent by/behind the generator. Shacknews + both confirm the link to Shirley's rum errand. The AMOUNT conflicts (GamesRadar $1,263; Game8 gives only a $2,500-3,500 average for the whole operation; summaries said $1,300 / ~$1,500): never stated. Single-source and left out: 'from chapter 1' as a timing claim, the parrot's dialogue options, the exact corner of the generator.",
+ "facts": [
+  {
+   "fact": "The operation (Exotic Animals Front) is behind the Three Sheets Liquor store in Key Lento.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "You can find this illegal operation by visiting the Three Sheets Liquor Store in Key Lento, where you'll hear some strange noises coming from the back of the store.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "publisher": "Game8",
+     "published": "2026-11-24",
+     "quote": "The Exotic Animals Front illegal operation can be found at Three Sheets Liquor in Key Lento.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "It is linked to neighbour Shirley's rum errand (the rum is picked up at Three Sheets).",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "You are most likely to stumble upon the Exotic Animals Front illegal operation when completing a side mission for Jason's neighbor Shirley",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "publisher": "Game8",
+     "published": "2026-11-24",
+     "quote": "Three Sheets Liquor is also part of the Get Shirley's Rum mission",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151404/how-to-get-the-rum-for-shirley-in-gta-6",
+     "publisher": "Shacknews",
+     "published": "2026-11-18",
+     "quote": "visit the Three Sheets Liquor store south of Jason's house and ask the teller for it",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "The place is guarded: you have to deal with hostile people first.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "the walled-off area is patrolled by five or six armed criminals",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "publisher": "Game8",
+     "published": "2026-11-24",
+     "quote": "Approaching the back of the counter will make the employees hostile.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Talking to the parrot reveals the hidden cash: it is in a vent by/behind the generator.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "It tells you it's by the generator.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "Next to it is a white vent that you can open.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "publisher": "Game8",
+     "published": "2026-11-24",
+     "quote": "It will reveal an additional stash of cash, in a vent behind a nearby generator",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "How much cash is in the vent (NOT stated).",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "Open the vent and you'll find a cash stash of $1,263.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "publisher": "Game8",
+     "published": "2026-11-24",
+     "quote": "Avg. Cash Reward $2500 - 3500",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Available from chapter 1 (NOT in the draft).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "quote": "available to steal from GTA 6 Chapter 1",
+     "quote_check": "FOUND"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "none (early side activity). Calm opening: no fight in the first 7 s; it's an exotic-bird smuggling front, not drugs.",
+ "draft": {
+  "title_es": "Dónde está el dinero del loro en GTA 6",
+  "hook_first_frame": "Official map pinned on Key Lento with the card 'EL DINERO DEL LORO: JUNTO AL GENERADOR' (pin only if Key Lento is printed on the map).",
+  "lines_es": [
+   "En GTA seis, el dinero del loro está junto al generador.",
+   "Ve a la licorería Three Sheets, en Key Lento: atrás hay un negocio ilegal de animales exóticos.",
+   "El lugar está vigilado, así que primero encárgate de los que lo cuidan.",
+   "Luego habla con el loro: te dice que el dinero está junto al generador, en una rejilla.",
+   "Las guías no coinciden en cuánto hay, así que no te prometemos cifra.",
+   "¿Lo encontraste? Responde ✅ o 😭."
+  ]
+ },
+ "checked": "2026-12-01: every quote machine-checked with python -m studio.sourcecheck quote (FOUND)"
+}

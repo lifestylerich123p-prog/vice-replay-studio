@@ -60,7 +60,7 @@
   "Game Rant - Where to sell stolen goods: https://gamerant.com/gta-6-where-to-sell-stolen-goods-after-brian-retires/",
   "GAMES.GG - Fences, where to sell stolen jewelry: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/"
  ],
- "facts_note": "Nov 26 (owner DO IT: map Shorts replace versus/fact ones; search gap 'gta 6 where to sell jewelry'): Yasmani, Little Cuba, best for jewelry from Chapter 3 (Game8, Beebom, Sportskeeda, Libertycity, PC Gamer via the search agent); Dunk, Port Gellhorn, Chapter 2, low rate; pawn shops refuse stolen jewelry (Sportskeeda + Game8). Rates are fan-guide data: said as 'pays the most'. Narcotics deliberately not mentioned. Read from search summaries: re-check right before upload. Nov 29 verification (owner request, before the Dec 1 slot): location, Chapter 3, Dunk earlier/lower and pawn shops re-checked in search summaries (games.gg, PC Gamer, Sportskeeda, Game8, Libertycity, GTABase); guides give a rating ('High'), not amounts, so 'pays the most' became 'top jewelry rating' / title 'the best rate'; Tyrone + garage drop-off removed from the description (not 2 sources); narration attributed; ledger added.",
+ "facts_note": "Nov 26 (owner DO IT: map Shorts replace versus/fact ones; search gap 'gta 6 where to sell jewelry'): Yasmani, Little Cuba, best for jewelry from Chapter 3 (Game8, Beebom, Sportskeeda, Libertycity, PC Gamer via the search agent); Dunk, Port Gellhorn, Chapter 2, low rate; pawn shops refuse stolen jewelry (Sportskeeda + Game8). Rates are fan-guide data: said as 'pays the most'. Narcotics deliberately not mentioned. Read from search summaries: re-check right before upload. Nov 29 verification (owner request, before the Dec 1 slot): location, Chapter 3, Dunk earlier/lower and pawn shops re-checked in search summaries (games.gg, PC Gamer, Sportskeeda, Game8, Libertycity, GTABase); guides give a rating ('High'), not amounts, so 'pays the most' became 'top jewelry rating' / title 'the best rate'; Tyrone + garage drop-off removed from the description (not 2 sources); narration attributed; ledger added. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-sell-jewelry-where.json; quotes machine-checked by studio.sourcecheck): the absolute 'pawn shops won't take it' was single-source; reworded to what GamesRadar and Game8 both support.",
  "short": [
   {
    "headline": "SELL JEWELRY",
@@ -170,28 +170,28 @@
    }
   },
   {
-   "headline": "NOT PAWN SHOPS",
+   "headline": "FENCES, NOT PAWN SHOPS",
    "headline_es": "NO EN EMPEÑOS",
-   "text": "Pawn shops reportedly won't take stolen jewelry at all.",
-   "text_es": "Y según las fuentes, las casas de empeño no aceptan joyas robadas.",
+   "text": "Guides say pawn shops are for legit collectibles; stolen jewelry goes to a fence.",
+   "text_es": "Según las fuentes, las casas de empeño son para coleccionables legales; las joyas robadas van con estos compradores.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Pawn shops: NO stolen jewelry",
+    "text": "Stolen jewelry: a fence, not a pawn shop",
     "pink": [
-     "NO"
+     "a fence"
     ],
-    "src": "Sportskeeda · Game8",
+    "src": "GamesRadar · Game8",
     "seed": 244,
     "bg": "photo:media/official/vice-city-03.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Empeños: NO joyas robadas",
+    "text": "Joyas robadas: al comprador, no al empeño",
     "pink": [
-     "NO"
+     "al comprador"
     ],
-    "src": "Sportskeeda · Game8",
+    "src": "GamesRadar · Game8",
     "seed": 244,
     "bg": "photo:media/official/vice-city-03.jpg"
    }
@@ -245,7 +245,7 @@
     "mejor sitio para vender joyas",
     "mejor tarifa por joyas"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -275,12 +275,54 @@
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-23",
+     "checked": "direct",
      "supports": "sell jewelry to Yasmani for the best rate",
-     "copies": null
+     "copies": null,
+     "quote": "Yasmani is the best place to sell jewelry in GTA 6. He offers High payout for jewelry",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Yasmani Little Cuba, Vice City (Chapter 3) Boobie Time Best for jewelry and marked bills",
+     "quote": "Yasmani Little Cuba, Vice City (Chapter 3) Boobie Time Best for jewelry and marked bills",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5978be15405b6c10"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "He pays highly for jewelry and marked bills, so it’s best to split those off to him",
+     "quote": "He pays highly for jewelry and marked bills, so it’s best to split those off to him",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "aec09b243c56b6be"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-sell-jewelry-where.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "Yasmani becomes available in Chapter 3",
@@ -290,16 +332,22 @@
     "opens up in chapter 3",
     "se abre en el capítulo tres"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-23",
+     "checked": "direct",
      "supports": "Yasmani from Chapter 3",
-     "copies": null
+     "copies": null,
+     "quote": "You meet Yasmani in the Chapter 3 mission Boobie Time",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
     },
     {
      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
@@ -312,12 +360,69 @@
     {
      "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Yasmani's jewelry jobs (Chapter 3 contact)",
-     "copies": null
+     "copies": null,
+     "quote": "The mission is unlocked by completing the Chapter 3 story mission Boobie Time, after which Yasmani contacts you about the jobs.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "391fe3de246d4ff1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Yasmani works in Little Cuba, Vice City, from Chapter 3, after Boobie Time , and he pays high for jewelry and marked bills.",
+     "quote": "Yasmani works in Little Cuba, Vice City, from Chapter 3, after Boobie Time , and he pays high for jewelry and marked bills.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5978be15405b6c10"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Yasmani is also unlocked by following the Chapter 3 main story, and will pay highly for jewelry and marked bills.",
+     "quote": "Yasmani is also unlocked by following the Chapter 3 main story, and will pay highly for jewelry and marked bills.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "aec09b243c56b6be"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
+     "quote": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bbbc8f711ea92d68"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-sell-jewelry-where.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "Before Yasmani, Dunk in Port Gellhorn buys jewelry at a lower rate",
@@ -327,7 +432,7 @@
     "who pays less",
     "las compra por menos"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -353,18 +458,84 @@
      "checked": "search-summary",
      "supports": "odd pieces early: Dunk, lower rate than Yasmani",
      "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639589",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Dunk only offers a Low payout as he's more of an early game Drop Off",
+     "quote": "Dunk only offers a Low payout as he's more of an early game Drop Off",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Dunk works in Port Gellhorn in Chapter 2, after Slam Dunk , and he pays low prices across the board.",
+     "quote": "Dunk works in Port Gellhorn in Chapter 2, after Slam Dunk , and he pays low prices across the board.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "5978be15405b6c10"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Dunk becomes an available fence after the aptly named Slam Dunk mission in Chapter 2.",
+     "quote": "Dunk becomes an available fence after the aptly named Slam Dunk mission in Chapter 2.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "aec09b243c56b6be"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Dunk Port Gellhorn, Kelly County Chapter 2: Slam Dunk",
+     "quote": "Dunk Port Gellhorn, Kelly County Chapter 2: Slam Dunk",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bbbc8f711ea92d68"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-sell-jewelry-where.json",
+    "conflicts": "Minor, not in the Short: GamesRadar says Dunk's prices are slightly higher than Brian's (both low); Dunk's trailer placement differs (GamesRadar 'near the centre of Port Gellhorn' vs Game8 'trailer park near Freedom Tattoo')."
+   }
   },
   {
-   "claim": "Pawn shops don't take stolen jewelry",
+   "claim": "Stolen jewelry goes to a fence; pawn shops are for legit collectibles",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "won't take stolen jewelry",
     "no aceptan joyas robadas"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -378,12 +549,41 @@
     {
      "url": "https://game8.co/games/GTA-6/archives/639589",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-23",
+     "checked": "direct",
      "supports": "pawn shops don't buy stolen jewelry",
-     "copies": null
+     "copies": null,
+     "quote": "If you are trying to sell non-stolen collectibles, visit a legitimate Pawn Shop such as Hamlet Pawn instead.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "eac64735eaa94cff"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "you can't just take any hot items down to your local pawn shop to make some quick cash – you'll need to take narcotics, jewellery, and marked bills to specific fences and vendors",
+     "quote": "you can't just take any hot items down to your local pawn shop to make some quick cash – you'll need to take narcotics, jewellery, and marked bills to specific fences and vendors",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "54de88138f746b93"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-sell-jewelry-where.json",
+    "conflicts": null,
+    "audit_verdict": "single-source",
+    "rejudged": "GamesRadar ('can't just take any hot items down to your local pawn shop') + Game8 (drop-offs buy stolen loot; pawn shops for non-stolen collectibles)"
+   }
   }
  ],
  "hook_type_es": "immediate-answer",

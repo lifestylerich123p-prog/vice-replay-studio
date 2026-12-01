@@ -1,0 +1,285 @@
+{
+ "id": "es-11",
+ "topic": "Cómo ponerte fuerte en GTA 6: qué da la fuerza, dónde entrenar, gimnasios y peso",
+ "verdict": "READY",
+ "why": "Read directly: GTABase, Shacknews, GamesRadar+, PowerPyx (2 pages), Dexerto, Game8 (2 pages), Kotaku. Verified by 2+: Strength raises max health and Cardio max stamina; free equipment at Jason's house in Key Lento from chapter 1; finish the whole workout or lose the gains; protein afterwards speeds recovery; the same 9 named Vice City gyms in PowerPyx and Game8, Muscle Sands free in both; food/exercise change weight (Kotaku's Rockstar interview + GamesRadar). Single-source and left out: the free Starlet Motel gym in Gellhorn (Game8 only, so the 'gimnasio port gellhorn' phrase stays unanswered), the shared Jason/Lucía membership (Shacknews only), losing strength by missing windows (Game8 only). Cardio at home conflicts (PowerPyx says no cardio equipment; GTABase/Shacknews/Dexerto use the punching bag): not in the draft.",
+ "facts": [
+  {
+   "fact": "Strength raises maximum health; Cardio raises maximum stamina.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto",
+     "published": "2026-11-20",
+     "quote": "Strength (pink heart) increases your maximum health.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto",
+     "published": "2026-11-20",
+     "quote": "Cardio (green lightning bolt) increases your maximum stamina.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637047",
+     "publisher": "Game8",
+     "published": "2026-11-18",
+     "quote": "Working out and increasing Jason and Lucia's Strength can permanently increase their max health",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "Gyms are where you can work out to improve your strength (health) and cardio (stamina).",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20",
+     "quote": "increase your Strength and Cardio, which in turn will improve your health and increase your stamina",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "You can train for free from chapter 1 with the equipment at Jason's house in Key Lento.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "(the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "publisher": "Shacknews",
+     "published": "2026-11-18 (updated 2026-11-22)",
+     "quote": "Early on you can find a great gym setup at Jason's safehouse in Key Lento.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto",
+     "published": "2026-11-20",
+     "quote": "You can start training Strength in Chapter 1 with the weights on the terrace at Jason's house.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20",
+     "quote": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "You must finish the whole workout or you lose the gains.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "You will need to finish the entire workout to retain your gains, or you risk losing them.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "quote": "Make sure you finish the workout to lock in your gains or they will be lost.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Protein (shake or bar) after a workout speeds up recovery.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "quote": "Eat protein afterward (protein shake in your fridge or protein bar at fitness studios) to speed up your recovery.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20",
+     "quote": "consuming some protein after will halve the time you need to wait before you can go again",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "publisher": "GTABase",
+     "published": "2026-11-19",
+     "quote": "You can either eat a protein bar or drink a protein shake after exercising.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Vice City has 9 gyms (PowerPyx states 9, all in Vice City; Game8 lists the same 9 names in Vice City areas, plus 2 free home/motel spots it also counts as gyms); Muscle Sands is free.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "There are 9 Gyms (Fitness Center) Locations in GTA 6",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "They are all located inside Vice City.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "#6 – Muscle Sands ($0)",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "publisher": "Game8",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "quote": "Muscle Sands Area : Ocean Beach Membership : Free",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "publisher": "Game8",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "quote": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "#1 – Grand Majestic Gym ($250)",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "publisher": "Game8",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "quote": "Found inside the Grand Majestic hotel in Tequesta, Vice City.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Membership is a one-time payment (NOT in the draft: PowerPyx states it; Shacknews says 'buy it once' only in the shared-membership sentence).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "To join a gym you only need to pay a one-time membership fee.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Jason and Lucía share one gym membership (NOT in the draft).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "publisher": "Shacknews",
+     "published": "2026-11-18 (updated 2026-11-22)",
+     "quote": "Thankfully, Jason and Lucia share a membership, so you only have to buy it once.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Free gym at the Starlet Motel pool in Gellhorn, usable in chapter 2 (NOT in the draft).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "publisher": "Game8",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "quote": "Starlet Motel Area : Gellhorn Membership : Free Location : Found in the pool area of Starlet Motel.",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "What you eat and how you exercise change the body's weight and muscle.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "publisher": "Kotaku",
+     "published": "2026-08-26 (pre-launch; reports a Rockstar interview with Dazed)",
+     "quote": "players will be able to hit the gym to bulk up or eat some fast food to put on some weight",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "publisher": "Kotaku",
+     "published": "2026-08-26 (pre-launch; reports a Rockstar interview with Dazed)",
+     "quote": "If either character eats too much, they'll put on weight.",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "publisher": "GamesRadar+ (Future plc)",
+     "published": "2026-11-20",
+     "quote": "Working out will also manage your weight and build up muscle, affecting your appearance in GTA 6",
+     "quote_check": "FOUND"
+    }
+   ]
+  },
+  {
+   "fact": "Jason's house has cardio equipment (punching bag) (NOT in the draft).",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "publisher": "Dexerto",
+     "published": "2026-11-20",
+     "quote": "For Cardio , use the punching bag at Jason's house",
+     "quote_check": "FOUND"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "publisher": "PowerPyx",
+     "published": "2026-11-20",
+     "quote": "he doesn't have cardio equipment at home",
+     "quote_check": "FOUND"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "low: don't say what happens to Jason's house after chapter 1 (the draft only says 'desde el capítulo uno').",
+ "draft": {
+  "title_es": "Cómo ponerte fuerte en GTA 6: gimnasios y peso",
+  "hook_first_frame": "Card 'FUERZA = MÁS VIDA' over an official Key Lento screenshot (no revealing poses).",
+  "lines_es": [
+   "En GTA seis, la fuerza sube tu vida máxima, y el cardio, tu resistencia.",
+   "Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento.",
+   "Termina toda la rutina: si la dejas a medias, pierdes lo ganado.",
+   "Después tómate una proteína para recuperarte más rápido.",
+   "En Vice City hay nueve gimnasios, y Muscle Sands es gratis.",
+   "Y ojo: lo que comes y el ejercicio cambian tu peso. ¿Quién entrena más, Jason o Lucía? Comenta."
+  ]
+ },
+ "checked": "2026-12-01: every quote machine-checked with python -m studio.sourcecheck quote (FOUND)"
+}

@@ -264,10 +264,93 @@
     "pays <b>$500</b>",
     "primeros 500 dólares"
    ],
-   "status": "rejected",
+   "status": "unverified",
    "checked": "2026-12-01",
    "why": "Owner Dec 1: the first-hunt $500 payout rests only on search summaries; removed from the hunting Short and the site until 2 independent direct sources agree",
    "scope": "hunting (Bret, Veteran Hunted)"
+  },
+  {
+   "phrase": "north of the Emerald River",
+   "variants": [
+    "al norte del Emerald River",
+    "woods north of the Emerald River",
+    "bosque al norte del Emerald River"
+   ],
+   "status": "rejected",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: white fox: three direct sources put it in the field by the highway near Emerald Springs (small ponds), not woods north of the Emerald River",
+   "scope": "white fox"
+  },
+  {
+   "phrase": "buggy is at Paradise RV Park",
+   "variants": [
+    "buggy está en Paradise RV Park",
+    "Paradise Garage by Paradise RV Park",
+    "Buggy en Paradise RV Park",
+    "el Dominator Buggy en Paradise RV Park",
+    "garaje para un coche junto a Paradise RV Park"
+   ],
+   "status": "rejected",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: Ultimate Edition buggy: no readable source says Paradise RV Park (GTABase: Watson Bay garage; PowerPyx: Grassrivers garage; GamesRadar: Thrillbilly Mud Club)",
+   "scope": "ultimate edition buggy"
+  },
+  {
+   "phrase": "north half of the base",
+   "variants": [
+    "mitad norte de la base",
+    "the jets sit in the north half"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: fighter jets: 'north half' is PowerPyx only (eGamers copies it); guides agree only on 'by the hangars'",
+   "scope": "military base jets"
+  },
+  {
+   "phrase": "closest barber",
+   "variants": [
+    "barbería más cercana",
+    "closest GTA 6 barber",
+    "barber next to Jason's house",
+    "barbería junto a la casa de Jason"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: barber: no readable source says Barnacle Beauties is the salon closest to Jason's house",
+   "scope": "barber"
+  },
+  {
+   "phrase": "black panther is on Belpoint Island",
+   "variants": [
+    "black panther on Belpoint",
+    "pantera negra en Belpoint",
+    "Belpoint Island black panther"
+   ],
+   "status": "rejected",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: VGC + Dexerto: the Belpoint Island animal is the purple Unique Panther, not the black panther",
+   "scope": "panther"
+  },
+  {
+   "phrase": "Sherwin Boatworks and Chicki's Tiki Bar",
+   "variants": [
+    "gira en los carteles de Sherwin Boatworks"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: helicopter turn directions: PC Gamer only",
+   "scope": "early helicopter"
+  },
+  {
+   "phrase": "Kurt's Barber Shop (Hamlet)",
+   "variants": [
+    "Kurt's Barber Shop in Hamlet",
+    "Salon Pérez in Little Cuba"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-01",
+   "why": "Dec 1 direct-read audit: salon names by neighborhood: no readable source ties them to those places",
+   "scope": "barber"
   }
  ]
 }

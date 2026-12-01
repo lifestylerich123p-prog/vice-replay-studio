@@ -1,0 +1,106 @@
+{
+ "slug": "gta6-photo-mode-how",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "GTA 6's photo mode is called Photo Studio and opens from the pause menu",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "GTA 6 also features a separate Photo Studio mode that offers considerably more customization options."
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "publisher": "eGamers.io (secondary)",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Open the pause menu and select Photo Studio."
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "publisher": "eGamers.io (secondary, own disclaimer)",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Nearly everything here traces back to one source, published on 18 November 2026, a day before the game’s release."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "HOLD until confirmed: the owner opens the pause menu in their own gameplay and records Photo Studio (first-hand). The name alone is single-source too (GTABase).",
+   "suggested_fix_es": null,
+   "notes": "The name 'Photo Studio' has one independent direct source (GTABase, post-launch). 'Opens from the pause menu' has NO independent first-hand readable source: only eGamers, which says its details trace back to one 18 Nov source (probably Insider Gaming, not reachable). Ledger sources Beebom, Gfinity and Insider Gaming are unreachable, games.gg is bot-protected and TechRadar was proxy-refused. Search on the readable guide hosts (Game8, PowerPyx, Dexerto, PC Gamer, GamesRadar, VGC, Kotaku, Shacknews) found no GTA 6 photo-mode guide at all."
+  },
+  {
+   "claim": "Photo Studio is available from the prologue with no unlock",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "publisher": "eGamers.io (secondary)",
+     "type": "guide",
+     "published": "2026-11-26",
+     "quote": "It exists from the first moment of Lucia’s prologue, zero unlocks required."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "Cut the line: 'Photo Studio is open right from the start' has no second independent source.",
+   "suggested_fix_es": null,
+   "notes": "Only eGamers (secondary) states it. GTABase's 'Rockstar Games has included a fully fledged Photo Studio right from the beginning.' means the game launched with photo mode, not that it is unlocked from the prologue, so it is not counted. GTABase also says the PHONE camera unlocks only after Lucia's prologue section ('The phone camera becomes available after progressing through Lucia's section of the prologue'), so don't mix up the two tools."
+  },
+  {
+   "claim": "Photo Studio can't change the weather or time of day",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-explained-opening-photo-mode-the-snapmatic-limit-and-how-saves-work/",
+     "publisher": "eGamers.io (secondary)",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Weather, time of day, character poses and expressions reportedly stay locked."
+    },
+    {
+     "url": "https://egamers.io/gta-6-photo-studio-how-to-find-pictures/",
+     "publisher": "eGamers.io (same publisher)",
+     "type": "guide",
+     "published": "2026-11-26",
+     "quote": "Now the walls: time of day and weather refuse to move, Jason and Lucia stay where the game put them, and Snapmatic sits read-only."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "To change the time of day in GTA 6, sleep in a safehouse bed.",
+   "suggested_fix_es": "Para cambiar la hora en GTA seis, duerme en la cama de un refugio.",
+   "notes": "Only eGamers (one publisher, secondary, relaying a single pre-launch report) says this. The replacement line is verified (see the next claim)."
+  },
+  {
+   "claim": "Sleeping in a bed changes the time of day (script line 4, 'Sleep in a bed first.')",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-change-the-time-of-day-in-gta-6/",
+     "publisher": "GamesRadar+ (Future)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "the easiest way to do this is to go and rest up in the bed of your safehouse."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
+     "publisher": "VGC",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "To change the time of day in GTA 6, sleep at any safehouse."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Two independent direct sources. GamesRadar also: 'From there you can choose to sleep until whatever time of day that you want to.' The line 'Our take: sunset in the Keys is the best shot in the game' is opinion, not a fact claim."
+  }
+ ],
+ "unreachable_tried": [
+  "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world: proxy-refused"
+ ],
+ "summary": "All 3 photo-mode claims are single-source: GTABase gives only the name, and eGamers, the only source for pause menu, prologue and time/weather lock, is secondary. Only 'sleep in a bed to change the time' is verified (GamesRadar + VGC). Hold until the owner records Photo Studio in gameplay or a second first-hand guide is read."
+}

@@ -11,7 +11,7 @@
  ],
  "slug": "gta6-car-dealership",
  "title": "Is There a Car Dealership in GTA 6?",
- "short_title": "GTA 6 car dealership location: there isn't one 🚗 #GTA6 #Shorts",
+ "short_title": "GTA 6 car dealership: you can't buy cars there 🚗 #GTA6 #Shorts",
  "short_title_options": [
   "GTA 6 car dealership location: there isn't one 🚗 #GTA6 #Shorts",
   "GTA 6: how to own a car (no dealership) 🚗 #GTA6 #Shorts"
@@ -19,7 +19,7 @@
  "title_rule": "Phase 3 follow-up of the Paul Walker car map Short (4.2x baseline); answers 'gta 6 car dealership' / 'gta 6 buy cars'",
  "short_description": "Is there a car dealership in GTA 6? No: you can't buy cars like in GTA V. To own one, steal the car you want and register it; guides list 19 Pay 'n' Sprays that do it, from Key Lento to Port Gellhorn. Garages to keep them in are in the Vice City Real Estate app. No story spoilers.\n\nSources: GTABase, Game8, TheClick, GameRant.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
-  "title": "GTA 6: NO hay concesionario, haz esto 🚗 #GTA6 #Shorts",
+  "title": "GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6",
   "description": "¿Hay concesionario en GTA 6? No: no se compran coches como en GTA V. Para tener uno, roba el que quieras y regístralo; las guías cuentan 19 Pay 'n' Spray que lo hacen, de Key Lento a Port Gellhorn. Los garajes están en la app Vice City Real Estate. Fuentes: GTABase, Game8, TheClick, GameRant.",
   "tags": [
    "GTA 6 concesionario",
@@ -53,22 +53,22 @@
   "GameRant - GTA 6 garages and the Little Boxes trophy: https://gamerant.com/gta-6-store-cars-garage-little-boxes/"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research (GTABase, Game8, TheClick, GameRant; search summaries): no dealership, steal + register; 19 Pay 'n' Sprays (TheClick, PowerPyx, GTABase agree). Moses details, registration prices and the story car purchase left out (single-source or spoiler). Nov 29 re-check (main chat, competitor audit): the old line said any of 19 Pay 'n' Sprays registers cars, but guides put registration at Moses' garage first (Chapter 2) and Pay 'n' Spray registration from early Chapter 3; lines 0-2 rewritten with attribution, ledger added. Re-check the 19 count directly when the research hosts are allowed.",
+ "facts_note": "Nov 26 map intelligence research (GTABase, Game8, TheClick, GameRant; search summaries): no dealership, steal + register; 19 Pay 'n' Sprays (TheClick, PowerPyx, GTABase agree). Moses details, registration prices and the story car purchase left out (single-source or spoiler). Nov 29 re-check (main chat, competitor audit): the old line said any of 19 Pay 'n' Sprays registers cars, but guides put registration at Moses' garage first (Chapter 2) and Pay 'n' Spray registration from early Chapter 3; lines 0-2 rewritten with attribution, ledger added. Re-check the 19 count directly when the research hosts are allowed. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-car-dealership.json; quotes machine-checked by studio.sourcecheck): 'there's no dealership' conflicted with a one-time story purchase (Game8): reworded to 'you can't shop for cars at a dealership'; 'carro', not 'coche'.",
  "short": [
   {
-   "headline": "NO DEALERSHIP",
-   "headline_es": "NO HAY",
-   "text": "Guides agree: there's no car dealership in GTA 6. Here's how you get one.",
-   "text_es": "Las fuentes coinciden: en GTA seis no hay concesionario. Así consigues coche.",
+   "headline": "NO CAR SHOPPING",
+   "headline_es": "NO SE COMPRAN",
+   "text": "Guides agree: you can't shop for cars at a dealership in GTA 6. Here's how you get one.",
+   "text_es": "Las guías coinciden: en GTA seis no puedes comprar carros en un concesionario. Así consigues uno.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
      "NO CAR",
-     "DEALERSHIP"
+     "SHOPPING"
     ],
     "pink": [
-     "DEALERSHIP"
+     "SHOPPING"
     ],
     "seed": 193,
     "sub": "guides agree"
@@ -76,11 +76,11 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "NO HAY",
-     "CONCESIONARIO"
+     "NO SE COMPRAN",
+     "CARROS"
     ],
     "pink": [
-     "CONCESIONARIO"
+     "CARROS"
     ],
     "seed": 193,
     "sub": "las guías coinciden"
@@ -196,33 +196,53 @@
  "first_frame": "NO CAR DEALERSHIP kinetic card on an official Vice City picture: the answer to the searched question in frame one",
  "claims": [
   {
-   "claim": "GTA 6 has no car dealership: you steal a car and register it",
+   "claim": "In GTA 6 you can't shop for cars at a dealership: you steal a car and register it",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "car dealership",
     "concesionario"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
      "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-24",
+     "checked": "direct",
      "supports": "no dealership; you acquire cars by stealing and registering them",
-     "copies": null
+     "copies": null,
+     "quote": "Unfortunately, you are currently unable to buy cars and other vehicles in GTA 6",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "850a9de59cd74f3a"
+     }
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/639287",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-21",
+     "checked": "direct",
      "supports": "there is no car dealership in GTA 6",
-     "copies": null
+     "copies": null,
+     "quote": "The only known way to obtain and own a car is by stealing one and pay a fee to have it registered.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ba15a594ef192b47"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
+    "conflicts": "'There's no car dealership' vs Game8: 'Jason and Lucia will be able to purchase a high-end car from the Status Auto Imports as part of the Company Cars mission in Chapter 4' and 'this will be the only time players can purchase a ride from the dealership'. Game8's own headline says 'You cannot buy cars from any car dealership or motorshops in GTA 6', so the clash is with the absolute wording, not with the steal-and-register method.",
+    "audit_verdict": "conflicting",
+    "rejudged": "Game8 'You cannot buy cars at dealerships'; the one scripted purchase in a later story mission is a spoiler and not mentioned"
+   }
   },
   {
    "claim": "Registration first happens at Moses' garage (Port Gellhorn, Chapter 2); Pay 'n' Spray registration unlocks early in Chapter 3",
@@ -235,7 +255,7 @@
     "chapter 2",
     "chapter 3"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -261,8 +281,89 @@
      "checked": "search-summary",
      "supports": "respray at Moses' garage and choose Register; first registration free",
      "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "quote": "To register a vehicle , you must complete the early Chapter 2 mission titled Moses",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "850a9de59cd74f3a"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster.",
+     "quote": "This is a story mission that pops up in Chapter 2, so there is no way to move things along faster.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ee036e628a841de0"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "675180e7276c5cfc"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "quote": "bringing the vehicle to Moses's Garage in Gellhorn or Randy in Balsero for registration",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "ba15a594ef192b47"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-garage-guide-how-to-register-store-and-call-your-own-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray.",
+     "quote": "Early Chapter 3: register or sell Standard Tracker cars at any Pay ‘n’ Spray.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "25a6b86383e356f7"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
+    "conflicts": null
+   }
   },
   {
    "claim": "Guides count nineteen Pay 'n' Spray locations, from Key Lento to Port Gellhorn",
@@ -272,7 +373,7 @@
     "nineteen",
     "diecinueve"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -290,8 +391,59 @@
      "checked": "search-summary",
      "supports": "Pay 'n' Spray / mod shop locations across Leonida",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI).",
+     "quote": "There are 19 Pay ‘n’ Spray Locations in GTA 6 (Grand Theft Auto VI).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "44da36f635943152"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639272",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6).",
+     "quote": "There are 19 Pay 'N' Spray branches found all over Leonida in Grand Theft Auto VI (GTA 6).",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "18e252705411ce08"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "quote": "All GTA 6 Pay 'n' Spray Locations (19)",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "af08f74cf26413e1"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
+    "conflicts": null
+   }
   }
  ],
  "factcheck_log": [

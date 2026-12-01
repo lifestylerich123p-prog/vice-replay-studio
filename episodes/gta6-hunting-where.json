@@ -57,7 +57,7 @@
   "GTABase - Bret's Hunting Decks: https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
   "AllThings.How - fishing and hunting, catch and release explained: https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/"
  ],
- "facts_note": "Nov 27 re-check (web search): Bret texts Jason in Chapter 2, mission Veteran Hunted in the far north of Lummox County near Mount Kalaga, Jason only and alone (GTABase, PowerPyx, eGamers); $500 via BuckMe for the first hunt (GTABase, PowerPyx); more Bret jobs after (GTABase Bret's Hunting Decks); fishing is catch-and-release, hunting sells (AllThings.How + map-candidates fishing note, 3 sources). Exact pin not given: map card uses the 'area' style. The rifle is a gun: never shown. Per-animal prices single-source: left out. Dec 1 (main chat): direct pages blocked here (gtabase, egamers, powerpyx); search summaries agree on Chapter 2 after Coffee Break, far north of Lummox County near Mount Kalaga, Jason alone; the $500 now appears in only one summary (Nov 27: GTABase + PowerPyx), so it's hedged and low confidence; lines attributed ('Guides say' / 'Según las fuentes'); claims ledger added. Dec 1 owner (Autonomy 2.0): '$500' removed from production (one search summary left); location/chapter claims are gameplay instructions with search-summary evidence only -> HELD by the gate until an original source is read directly (guide hosts blocked here) or gameplay is recorded.",
+ "facts_note": "Nov 27 re-check (web search): Bret texts Jason in Chapter 2, mission Veteran Hunted in the far north of Lummox County near Mount Kalaga, Jason only and alone (GTABase, PowerPyx, eGamers); $500 via BuckMe for the first hunt (GTABase, PowerPyx); more Bret jobs after (GTABase Bret's Hunting Decks); fishing is catch-and-release, hunting sells (AllThings.How + map-candidates fishing note, 3 sources). Exact pin not given: map card uses the 'area' style. The rifle is a gun: never shown. Per-animal prices single-source: left out. Dec 1 (main chat): direct pages blocked here (gtabase, egamers, powerpyx); search summaries agree on Chapter 2 after Coffee Break, far north of Lummox County near Mount Kalaga, Jason alone; the $500 now appears in only one summary (Nov 27: GTABase + PowerPyx), so it's hedged and low confidence; lines attributed ('Guides say' / 'Según las fuentes'); claims ledger added. Dec 1 owner (Autonomy 2.0): '$500' removed from production (one search summary left); location/chapter claims are gameplay instructions with search-summary evidence only -> HELD by the gate until an original source is read directly (guide hosts blocked here) or gameplay is recorded. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-hunting-where.json; quotes machine-checked by studio.sourcecheck): fishing line cut (catch-and-release is single-source, with a story exception); $500 stays out (one origin: PowerPyx, GTABase copies it).",
  "short": [
   {
    "headline": "HUNT HERE",
@@ -146,28 +146,28 @@
    }
   },
   {
-   "headline": "FISHING? $0",
-   "headline_es": "¿PESCAR? $0",
-   "text": "Our take: guides say fishing is catch and release, so it pays nothing. Hunting pays.",
-   "text_es": "Nuestra opinión: según las fuentes, pescar es atrapa y suelta y no paga. Cazar sí paga.",
+   "headline": "HUNTING PAYS",
+   "headline_es": "CAZAR PAGA",
+   "text": "Our take: hunting pays. Bret buys what you hunt.",
+   "text_es": "Nuestra opinión: cazar sí paga. Bret te compra lo que cazas.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Our take: hunting pays, fishing doesn't.",
+    "text": "Our take: hunting pays",
     "pink": [
      "pays"
     ],
-    "src": "AllThings.How · GTABase",
+    "src": "PowerPyx · Game8 · PC Gamer",
     "seed": 273,
     "bg": "photo:media/official/mount-kalaga-05.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Pesca: se suelta. Caza: dinero.",
+    "text": "Nuestra opinión: cazar paga",
     "pink": [
-     "dinero"
+     "paga"
     ],
-    "src": "AllThings.How · GTABase",
+    "src": "PowerPyx · Game8 · PC Gamer",
     "seed": 273,
     "bg": "photo:media/official/mount-kalaga-05.jpg"
    }
@@ -215,7 +215,7 @@
     "starts at Mount Kalaga",
     "empieza en Mount Kalaga"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -229,10 +229,16 @@
     {
      "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Veteran Hunted near Mount Kalaga",
-     "copies": null
+     "copies": null,
+     "quote": "The mission then gets marked on the map in the very north, in Lummox County.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     }
     },
     {
      "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
@@ -249,8 +255,44 @@
      "checked": "search-summary",
      "supports": "Veteran Hunted location",
      "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "quote": "This optional mission becomes available after completing Coffee Break in Chapter 2 . Play as Jason and wait for Bret to contact you, then head to his location in Lummox County near Mount Kalaga.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "quote": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
+    "conflicts": "No conflict, but 'far north OF Lummox County' slightly misreads the sources: PowerPyx says the mission is 'in the very north, in Lummox County' (north of the map), GTABase 'his Killtelligence Provisions cabin in northern Lummox County', Game8 'Bret Vogel's house in Dawson Dam, Lummox County'."
+   }
   },
   {
    "claim": "Bret texts Jason in Chapter 2 (after Coffee Break); Jason only, alone",
@@ -260,7 +302,7 @@
     "texts Jason",
     "le escribe a Jason"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -274,10 +316,16 @@
     {
      "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Bret's text after Coffee Break",
-     "copies": null
+     "copies": null,
+     "quote": "At some point after Chapter 2 “ Coffee Break “, while accumulating $15,000 for “ Prepare for Vice City “, Jason will get a text message from Bret Vogel that marks this on the map.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "a236a1bcc213bc87"
+     }
     },
     {
      "url": "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
@@ -286,45 +334,102 @@
      "checked": "search-summary",
      "supports": "Jason alone, not with Lucia",
      "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641124",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "quote": "Make sure to visit Bret without Lucia, as the mission is only available to Jason .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "43e9bb5e16fa626e"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "quote": "as you start taking on hunting missions for your old military buddy Bret in Lummox County in Chapter 2 (these missions are for Jason only)",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
+    "conflicts": null
+   }
   },
   {
-   "claim": "GTA 6 fishing is catch and release: caught fish are released and fishing earns no money",
+   "claim": "Hunting pays: Bret buys the animals you hunt (script line 4, 'Hunting pays.')",
    "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "catch and release",
-    "atrapa y suelta"
-   ],
-   "wording": "hedged",
-   "confidence": "medium",
+   "kind": "game",
    "evidence": [
     {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "catch and release; THROW BACK on the result screen",
-     "copies": null
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "spotted a large boar in the woods, grabbed my rifle from my truck, and shot it: Bret paid me $2,500",
+     "quote": "spotted a large boar in the woods, grabbed my rifle from my truck, and shot it: Bret paid me $2,500",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "8d9131917bde03c7"
+     }
     },
     {
-     "url": "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/",
+     "url": "https://game8.co/games/GTA-6/archives/641445",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "fishing is catch and release; hunting is the earning activity",
-     "copies": null
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Doing both helps preserve the animal carcass's quality, allowing you to sell it for the highest possible price at Bret's.",
+     "quote": "Doing both helps preserve the animal carcass's quality, allowing you to sell it for the highest possible price at Bret's.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "bea78d00d78c6370"
+     }
     },
     {
-     "url": "https://www.notebookcheck.net/Fishing-in-GTA-6-will-be-as-extensive-as-in-RDR2-but-there-s-a-catch.1391730.0.html",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "developer-interview reporting: catch and release, not an income source (preview era)",
-     "copies": null
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Bret gives you requests to hunt specific animals and pays you for bringing back the carcasses.",
+     "quote": "Bret gives you requests to hunt specific animals and pays you for bringing back the carcasses.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "f910bbf8b897df8e"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-hunting-where.json",
+    "conflicts": null
+   }
   }
  ]
 }

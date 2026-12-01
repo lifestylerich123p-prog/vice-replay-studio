@@ -67,3 +67,23 @@ class Enforcement(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AuditOverride(unittest.TestCase):
+    """Dec 1: an audit's evidence mixes supporting and contradicting quotes; its verdict can only tighten the status."""
+
+    def base(self, verdict, kind="game"):
+        ev = [{"url": f"https://{h}/x", "type": "guide", "checked": "direct", "accessed": "2026-11-30", "supports": "s"}
+              for h in ("www.gtabase.com", "www.pcgamer.com", "game8.co")]
+        return {"claim": "c", "kind": kind, "evidence": ev, "audit": {"verdict": verdict}}
+
+    def test_contradicted_and_conflicting_hold(self):
+        for v in ("contradicted", "conflicting"):
+            self.assertEqual(sources.verdict(self.base(v))[0], "conflicting")
+
+    def test_single_source_gameplay_claim_is_held(self):
+        self.assertEqual(sources.verdict(self.base("single-source"))[0], "unverified")
+        self.assertEqual(sources.verdict(self.base("single-source", kind="reporting"))[0], "reported")
+
+    def test_verified_audit_changes_nothing(self):
+        self.assertEqual(sources.verdict(self.base("verified"))[0], "confirmed")

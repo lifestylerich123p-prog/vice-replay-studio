@@ -1,0 +1,138 @@
+{
+ "slug": "gta6-comprar-casas-es",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "No, you can’t purchase houses or residential properties in GTA 6’s story mode."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": null,
+     "quote": "Garages are the only properties you can buy in GTA 6."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "Garages are currently the main type of property players can purchase in GTA 6."
+    }
+   ],
+   "conflicts": "Wording nuance only: GTABase says garages are 'the only properties you can buy'; VGC says garages are 'currently the main type of property'. Neither lists any other purchasable property.",
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Line 1 and line 3 OK. Line 5 ('Our take: buy a garage before you steal another car') is opinion, but note VGC: parking a car in a garage does not register it; registration (Moses / Pay 'n' Spray) is what keeps it. Garage PRICES conflict between sources (GTABase garages article $4,000-$40,000 vs GTABase properties page $5,000 cheapest, $200,000 total) - keep prices out, as planned."
+  },
+  {
+   "claim": "Safehouses come with the story (line 2)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "Instead, Jason and Lucia gain access to different safehouses as they progress through the campaign."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": null,
+     "quote": "Safehouses can't be bought: they unlock as the story moves on."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "VGC lists the individual safehouses with chapter unlocks (story spoilers on that page); the Short names none, so no spoiler."
+  },
+  {
+   "claim": "Garages are bought in the Vice City Real Estate phone app",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "There are eight purchasable garages available through the Vice City Real Estate app"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": null,
+     "quote": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Buying garages in GTA 6 requires the Vice City Real Estate app. To get it, you need to complete the Chapter 2 mission Daily Driver"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "You also unlock Vice City Real Estate App on your phone for buying all Garages"
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "VGC, GTABase and PowerPyx all name the 'Vice City Real Estate' app."
+  },
+  {
+   "claim": "Garage buying opens in Chapter 2",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
+     "publisher": "VGC (1981 Media)",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "To unlock the ability to purchase garages, you’ll first need to complete the Daily Driver mission in Chapter 2."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": null,
+     "quote": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639430",
+     "publisher": "Game8 (Game8 Inc.)",
+     "type": "guide",
+     "published": "2026-11-23",
+     "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver"
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Unlocked by the Chapter 2 mission Daily Driver (VGC, GTABase, Game8; PowerPyx's Daily Driver walkthrough also says the app unlocks then)."
+  }
+ ],
+ "unreachable_tried": [
+  "https://bloxodes.com/articles/gta-6-can-you-buy-houses: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://beebom.com/gta-6-garage-locations/: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://cyber.sports.ru/games/blogs/3639437.html: not on the readable-host list; not fetched",
+  "https://www.powerpyx.com/gta-6-all-garage-locations/: fetched 'readable' but only 73 chars ('One moment, please...' JS interstitial): no content"
+ ],
+ "summary": "All four claims verified by 2-4 independent direct sources (VGC, GTABase, Game8, PowerPyx). Only caveats: the opinion line implies a garage keeps a stolen car (registration does), and prices conflict between sources, so keep them out."
+}

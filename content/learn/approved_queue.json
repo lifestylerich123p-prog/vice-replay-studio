@@ -295,13 +295,18 @@
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-07', '12:30 PM']",
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "en_held": {
+   "en": [
+    "2026-12-18",
+    "8:00 AM"
+   ],
+   "en_released": {
     "slot": [
      "2026-12-03",
      "8:00 AM"
     ],
     "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
    }
   },
   {
@@ -687,13 +692,18 @@
    ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
    "moved_by": "2026-11-26: studio.schedule gave 2026-12-03 12:30 PM to gta6-map-easter-eggs-filter (evergreen, map_tutorial); this one is secrets (over target) and wasn't uploaded yet",
-   "en_held": {
+   "en": [
+    "2026-12-05",
+    "6:00 PM"
+   ],
+   "en_released": {
     "slot": [
      "2026-12-02",
      "8:00 AM"
     ],
     "why": "Dec 1: location, Bret clue and payout not confirmed by 2 independent sources read directly (gate holds it); slot given to a qualified reserve",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
    }
   },
   {
@@ -733,31 +743,44 @@
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-01', '8:00 AM']",
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "es_held": {
+   "es": [
+    "2026-12-16",
+    "12:30 PM"
+   ],
+   "es_released": {
     "slot": [
      "2026-12-03",
      "7:00 PM"
     ],
     "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
    }
   },
   {
    "slug": "gta6-black-panther-where",
    "item": "short",
-   "en": [
-    "2026-12-05",
-    "6:00 PM"
-   ],
    "approved": "Nov 26 (owner \"DO IT\": map Shorts replace the parked versus/fact Shorts, \"as I confirm them\"): legendary animal #2 (panther, Belpoint), in the vs-GTA-5-Online slot; 4 guides; re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-06', '10:00 AM']",
-   "es": [
-    "2026-12-13",
-    "12:30 PM"
-   ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "moved_by": "2026-11-26: studio.schedule gave 2026-12-05 12:30 PM to gta6-sahara-arena-where (evergreen, location); this one is secrets (over target) and wasn't uploaded yet"
+   "moved_by": "2026-11-26: studio.schedule gave 2026-12-05 12:30 PM to gta6-sahara-arena-where (evergreen, location); this one is secrets (over target) and wasn't uploaded yet",
+   "en_held": {
+    "slot": [
+     "2026-12-05",
+     "6:00 PM"
+    ],
+    "why": "Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Unique Panther' (VGC, Dexerto), not the black panther; the Short's premise needs a remake; keeps its series number",
+    "at": "2026-12-01"
+   },
+   "es_held": {
+    "slot": [
+     "2026-12-13",
+     "12:30 PM"
+    ],
+    "why": "Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Unique Panther' (VGC, Dexerto), not the black panther; the Short's premise needs a remake; keeps its series number",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-black-bear-where",
@@ -934,17 +957,21 @@
     "2026-11-30",
     "6:00 PM"
    ],
-   "es": [
-    "2026-12-16",
-    "12:30 PM"
-   ],
    "moves": [
     {
      "at": "2026-11-29T03:26",
      "lang": "es",
      "why": "Same player question in Spanish (carros robados); the evergreen fishing Short takes the later slot."
     }
-   ]
+   ],
+   "es_held": {
+    "slot": [
+     "2026-12-16",
+     "12:30 PM"
+    ],
+    "why": "Dec 1 direct-read audit: catch-and-release rests on one independent source (GTABase) and 'pays nothing' on none; hold until a second direct source or our own gameplay; keeps its number",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-hialeah-balsero-es",
@@ -1117,14 +1144,22 @@
    "item": "short",
    "priority": "evergreen",
    "note": "helper run Nov 29 (tutorial share 3% vs 25% target); booked in FREE slots only, nothing displaced (owner Nov 29)",
-   "en": [
-    "2026-12-18",
-    "8:00 AM"
-   ],
-   "es": [
-    "2026-12-16",
-    "7:00 PM"
-   ]
+   "en_held": {
+    "slot": [
+     "2026-12-18",
+     "8:00 AM"
+    ],
+    "why": "Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather claims single-source (eGamers relays one report); hold until our own gameplay or a second direct source",
+    "at": "2026-12-01"
+   },
+   "es_held": {
+    "slot": [
+     "2026-12-16",
+     "7:00 PM"
+    ],
+    "why": "Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather claims single-source (eGamers relays one report); hold until our own gameplay or a second direct source",
+    "at": "2026-12-01"
+   }
   },
   {
    "slug": "gta6-switch-characters-how",
@@ -1143,13 +1178,18 @@
   {
    "slug": "gta6-comprar-casas-es",
    "item": "short",
-   "es_held": {
+   "es": [
+    "2026-12-13",
+    "12:30 PM"
+   ],
+   "es_released": {
     "slot": [
      "2026-12-03",
      "12:30 PM"
     ],
     "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
    }
   },
   {
@@ -1178,6 +1218,14 @@
    "es": [
     "2026-12-03",
     "12:30 PM"
+   ]
+  },
+  {
+   "slug": "gta6-con-amigos-es",
+   "item": "short",
+   "es": [
+    "2026-12-16",
+    "7:00 PM"
    ]
   }
  ],

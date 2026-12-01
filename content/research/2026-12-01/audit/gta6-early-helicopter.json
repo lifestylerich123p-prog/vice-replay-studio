@@ -1,0 +1,90 @@
+{
+ "slug": "gta6-early-helicopter",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638692",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area."
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "You'll drive about 2.5 miles southwest from Jason's house in Key Lento."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Two independent publishers (PC Gamer, Game8); the third quote is PC Gamer again, for the direction. 'Far southwest' is also what Rockstar's official map shows: the Southwind label sits in the lower left (studio/mappins.py PLACES, x 336 of 1023, y 1195 of 1400) beside 'Mile Zero Air Station'. Game8 lists Southwind as the only helipad in Mariana County (the starting county), which supports 'early'; PC Gamer: \"there's a reliable spot to snag your first few aircraft close to your starting safehouse\". 'Easiest' is our framing, attributed with 'guides say': fine. PowerPyx's helicopter list does not mention Southwind (no conflict, just absent)."
+  },
+  {
+   "claim": "Turn at the Sherwin Boatworks and Chicki's Tiki Bar signs",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "turn right into the parking lot , at the sign for SBW (Sherwin Boatworks) and Chicki's Tiki Bar."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "Reportedly it's on the Southwind coast, right by the Mile Zero Air Station.",
+   "suggested_fix_es": "Según las guías, está en la costa de Southwind, junto a la Mile Zero Air Station.",
+   "notes": "Only PC Gamer gives the sign directions; The Click (bot-protected) and TheGamer (not reachable) could not be read, and Game8's Clear Skies walkthrough mentions Sherwin Boatworks only as a mission start, not the turn. The fix is supported by Game8 (\"Located on the coast in the Southwind area.\") + PC Gamer (\"Southwind is a small district located next to the Mile Zero Air Station\", FOUND) + the adjacent labels on Rockstar's official map. Alternative if the owner wants to keep the signs: say 'One guide says: turn in at the Sherwin Boatworks and Chicki's Tiki Bar sign' (still one source, so the gate's 2-source rule would not be met). Same applies to the card 'Reportedly: turn at Sherwin Boatworks + Chicki's Tiki Bar', whose src lists The Click and TheGamer (unreadable)."
+  },
+  {
+   "claim": "The dock is east of the parking lot and the helicopter isn't always there",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638692",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "Helicopters can randomly spawn at Helipad spots."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-helicopter-plane-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Helipads are marked with the “ (H) ” icon on the map when zooming in. You almost always find a helicopter there."
+    }
+   ],
+   "conflicts": "Mild: PC Gamer presents it as \"a reliable spot\" with the Maverick simply \"sitting\" there, while Game8 says helicopters \"can randomly spawn\" at helipads and PowerPyx says you \"almost always\" find one. Not contradictory, but nobody says this particular dock is often empty.",
+   "suggested_fix_en": "Empty? Helicopters spawn there at random, so check back, because",
+   "suggested_fix_es": "¿Vacío? Los helicópteros aparecen ahí al azar, así que vuelve, porque",
+   "notes": "'East of the parking lot' is PC Gamer only. 'Not always there' rests on general helipad statements from Game8 and PowerPyx (independent), so the fix keeps only that part. Spanish: 'aparcamiento' is Spain usage; use 'estacionamiento' in text_es, headline_es ('JUNTO AL ESTACIONAMIENTO') and the Spanish description if the parking-lot detail stays."
+  }
+ ],
+ "unreachable_tried": [
+  "https://www.theclick.gg/gta-6-helicopter-locations/: not attempted (host listed bot-protected)",
+  "https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/: not attempted (host listed not reachable)"
+ ],
+ "summary": "Southwind (far southwest, early, on the coast) is verified by PC Gamer + Game8 + Rockstar's map; the Sherwin Boatworks / Chicki's turn and 'east of the lot' are PC Gamer-only (The Click and TheGamer unreadable). Use the Mile Zero / random-spawn fixes and change 'aparcamiento' to 'estacionamiento'."
+}

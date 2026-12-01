@@ -1,0 +1,222 @@
+{
+ "slug": "gta6-keep-stolen-car",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "Stolen cars are kept by registering them at Moses' garage in Port Gellhorn, unlocked in Chapter 2",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Then you can register them at Moses’ garage in Port Gellhorn."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "No Tracker Cars = Finish Chapter 2 – Main Mission: Moses (Take A Vehicle to Moses)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "publisher": "Game8 (Game8 Inc.)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to register them as your personal cars."
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+     "publisher": "GamesRadar+ (Future)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "This is all introduced and taught to you during Chapter 2 when you meet Moses, who will be the only place to sell and register cars at this point."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Make sure to register your vehicles to keep them permanently, a feature you also unlock in Chapter 2 through Moses"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "drive it to Moses’ garage at Watkins Auto Parts in Port Gellhorn"
+    }
+   ],
+   "conflicts": "Not a conflict but a limit: in Chapter 2 Moses registers only cars WITHOUT a tracker (PowerPyx, Game8); GTABase says Moses turns away cars with trackers (as a buyer).",
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Lines 1-2 OK as worded. VGC also says registration is done 'at a Pay 'N' Spray or at Moses' place'."
+  },
+  {
+   "claim": "A yellow (standard) tracker is dealt with by registering the car (or a Pay 'n' Spray)",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "The Standard Tracker, which is yellow in color, is the easier of the two to get rid of."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "simply take it to any of the Pay 'n' Spray shops in GTA 6 (available from Chapter 3) and get it registered"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Standard Tracker Cars = Automatically unlocked early in Chapter 3, after the first few main missions in the Chapter you can register Standard Tracker Cars at any Pay ‘n’ Spray"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "publisher": "Game8 (Game8 Inc.)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "From this point on, you can use Pay'n'Spray to register stolen cars as your own, including vehicles equipped with Standard Trackers"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "you must progress the story so that Pay ‘n’ Sprays will register vehicles with Standard trackers. This will not happen until you meet Randy in Chapter 3"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Register a vehicle with a Standard tracker to disable it and drive fast to disable the Advanced tracker."
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "if a car has a standard tracker, it just means you can't modify it at a mod shop unless you've paid to register the car as your own"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "Moses buys cars only, in Port Gellhorn from Chapter 2, and he turns away cars stolen too close to his garage and cars with trackers."
+    }
+   ],
+   "conflicts": "Registering does handle a standard tracker (Shacknews, GTABase, PowerPyx, Game8, PC Gamer agree), but NOT at Moses in Chapter 2: standard-tracker cars are registered at a Pay 'n' Spray from Chapter 3 (PowerPyx 'early in Chapter 3', Game8 'At the start of Chapter 3', GTABase 'available from Chapter 3', Shacknews 'until you meet Randy in Chapter 3'). The colour 'yellow' is stated only by GTABase.",
+   "suggested_fix_en": "Standard tracker? Guides say a Pay 'n' Spray registers it, from Chapter 3.",
+   "suggested_fix_es": "¿Rastreador normal? Según las fuentes, un Pay 'n' Spray lo registra desde el capítulo tres.",
+   "notes": "As the Short runs (line 1 Moses, line 3 'Yellow? registering deals with it'), viewers may try Moses with a tracked car in Chapter 2 and fail. Keep 'yellow' only if one more source for the colour is found."
+  },
+  {
+   "claim": "Advanced (red) tracker cars can be registered at a Pay 'n' Spray only after delivering the '64 Declasse Mamba GT Randy asks for in Chapter 4 and his follow-up call",
+   "verdict": "conflicting",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Completing this mission then lets you register Advanced Tracker Cars."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Chapter: Chapter 3 Quest Giver: Randy Requirement: Deliver around 5 vehicles for Randy’s Wish List"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Reward: $12,110 + vehicle condition bonus + Advanced Tracker cars can now be registered and sold"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "this job unlocks a big upgrade: from now on you can register and sell cars that have an Advanced Tracker"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "This should become available after you complete the Chapter 4 mission, Photo/Shoot , and have also done some deliveries for his Wishlist"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "you’ll have to be patient and reach Chapter 4 of the main story"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "publisher": "Game8 (Game8 Inc.)",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Pay ‘n’ Sprays will not buy vehicles with Advanced trackers until you steal the ’64 Declasse Mamba GT for Randy."
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "The first is that you take it to a Pay ‘n’ Spray and register it so that you’re now the rightful owner."
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "publisher": "GamesRadar+ (Future)",
+     "type": "guide",
+     "published": "2026-11-25",
+     "quote": "Randy is the car fence unlocked in Chapter 3 and will take vehicles even if they have advanced trackers."
+    }
+   ],
+   "conflicts": "CHAPTER: PowerPyx (Dale Mamba = Chapter 3, after ~5 Wish List cars) and GTABase's own Dale Mamba page (Chapter 3, ~5 cars) vs GTABase's sell-cars article (after the Chapter 4 mission Photo/Shoot), GTABase's tracker article (reach Chapter 4; 22 cars) and Game8 (Chapter 4, after 15 total Wish List cars, no Mamba GT mentioned). GamesRadar: Randy himself takes advanced-tracker cars from Chapter 3 (selling, not registering).",
+   "suggested_fix_en": "Advanced tracker? Only after Randy's Mamba GT job, guides say.",
+   "suggested_fix_es": "¿Rastreador avanzado? Según las fuentes, solo después del encargo del Mamba GT de Randy.",
+   "notes": "The Mamba GT gate itself is verified (PowerPyx, GTABase, Shacknews: delivering it unlocks registering/selling advanced-tracker cars; Shacknews and GTABase say Randy's call/notification follows a while later). 'Chapter 4' must go. The colour 'red' for the advanced tracker was NOT found in any readable source (GTABase's icons page lists 'Advanced tracker' without a colour). Suggested full line 3: 'Standard tracker? A Pay 'n' Spray registers it from Chapter 3. Advanced? Only after Randy's Mamba GT job.' / '¿Rastreador normal? Un Pay 'n' Spray lo registra desde el capítulo tres. ¿Avanzado? Solo después del encargo del Mamba GT de Randy.'"
+  }
+ ],
+ "unreachable_tried": [
+  "https://games.gg/grand-theft-auto-vi/guides/how-to-keep-stolen-cars-in-grand-theft-auto-6/: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/: not fetched: host listed as bot-protected/unreachable for this audit (no retry, no workaround)",
+  "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/: not on the readable-host list; not fetched",
+  "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/: not on the readable-host list; not fetched",
+  "https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles: not on the readable-host list; not fetched",
+  "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/: fetched 'readable' but only 73 chars ('One moment, please...' JS interstitial): no content",
+  "https://egamers.io/gta-6-moses-guide-selling-stolen-cars-registering-vehicles-and-tracker-types/ and /gta-6-stolen-cars-how-to-keep-modify-or-sell-them/: readable, aggregators citing PowerPyx/GTABase: not counted"
+ ],
+ "summary": "Moses registration (Port Gellhorn, Chapter 2) is verified, but only for cars with no tracker. Line 3 needs a rewrite: standard trackers are registered at a Pay 'n' Spray from Chapter 3 ('yellow' is single-source), 'red' isn't found anywhere, and 'Chapter 4' for the Mamba GT conflicts (PowerPyx and GTABase's mission page say Chapter 3)."
+}

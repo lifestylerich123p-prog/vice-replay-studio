@@ -1,0 +1,79 @@
+{
+ "slug": "gta6-fishing-pays",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "GTA 6 fishing is catch and release: caught fish are released and fishing earns no money",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Fish are catch and release: your character always throws them back."
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/fishing",
+     "publisher": "GTABase (same publisher, activity page first published 2025-05-29, updated 2026-11-20)",
+     "type": "guide",
+     "published": "2025-05-29",
+     "quote": "Unlike in Red Dead Redemption 2, caught fish cannot be kept by the player . Instead, fishing follows a catch-and-release system, with fish being returned to the water after they are caught."
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-guide-how-to-unlock-cals-challenge-all-35-fish-and-the-related-trophies/",
+     "publisher": "eGamers.io (secondary: relays GTA Boss / Red Bull)",
+     "type": "guide",
+     "published": "2026-11-23",
+     "quote": "GTA Boss and Red Bull both say fishing is catch and release."
+    },
+    {
+     "url": "https://egamers.io/gta-6-fishing-how-to-start-cast-reel/",
+     "publisher": "eGamers.io (secondary)",
+     "type": "guide",
+     "published": "2026-11-28",
+     "quote": "Rockstar said keeping fish did not fit the game, so every fish goes back."
+    }
+   ],
+   "conflicts": "Story-mission exception: in Recalibration (Chapter 1) you keep and grill the fish. Game8: 'Keep the fish and wait for Cal to say you're done fishing.' PowerPyx: 'Then cook all 3 pieces of fish evenly.' 'Earns no money' is not stated by any readable source.",
+   "suggested_fix_en": "HOLD this Short: its whole premise (title 'Does Fishing Pay in GTA 6?', lines 1, 2 and 4) rests on one first-hand source. If it must run, use only verified lines, e.g. 'In GTA 6 you can fish as soon as you take control of Jason.'",
+   "suggested_fix_es": "En GTA seis puedes pescar en cuanto tomas el control de Jason.",
+   "notes": "Only ONE independent first-hand source read directly (GTABase; its two pages are one publisher). eGamers is readable but explicitly secondary ('GTA Boss and Red Bull both say...'; its other page cites 'Rockstar said keeping fish did not fit the game' from pre-release interview reporting), so it does not count as a second independent direct source. games.gg, allthings.how and notebookcheck in the ledger were not fetched (blocked/unlisted hosts). No readable source says 'fishing pays nothing' outright; the closest: Cal's fishing challenge pays Focus + a trophy, not cash (Game8 'You will receive a 10% increase to your maximum Focus and unlock the Baited My Tackle achivement'; GTABase 'Rewards 1 unlock'). The line can return if the owner's gameplay shows the catch result screen (THROW BACK) or a second independent first-hand guide is read. Affects lines 1 ('doesn't pay a single dollar': no source says this outright), 2 ('every fish you catch goes back': GTABase only, plus a Chapter 1 mission exception where you keep and grill the fish) and 4 ('fish for fun, not for money'). The suggested replacement is verified: Shacknews 'As soon as you can move around freely as Jason, you can walk to the dock and start fishing.' + Game8 'You can easily access fishing rods early...' + GTABase 'Jason already has fishing rods and a boat by his home in Chapter 1.'"
+  },
+  {
+   "claim": "The first fishing rods are on the pier beside Jason's house in Key Lento",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-19",
+     "quote": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "publisher": "GTABase",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "West of Jason's home is a small pier with a boat and several fishing rods."
+    },
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "publisher": "Shacknews",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "The Chuck’s Tackle & Shot near your Key Lento safehouse will sell lures, so grab one if you wish."
+    }
+   ],
+   "conflicts": "Only for part of the game. GTABase: 'Jason already has fishing rods and a boat by his home in Chapter 1.' PowerPyx (Recalibration, end of Chapter 1): 'You permanently lose your home in Key Lento too and will never recover it for the rest of the game.'",
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Rods on the dock/pier at Jason's house: Game8 + GTABase, independent and direct ('behind' vs 'west of' are compatible). Key Lento house: Game8 + Shacknews. Shacknews supports 'walk to the dock and start fishing' and the Key Lento safehouse, but NOT rods on the pier (the ledger overstated it). Timing caveat: this works only in Chapter 1. Viewers past Chapter 1 can't use it, and saying why (Jason loses the Key Lento house) would be a Chapter 1 story spoiler, so don't. Recommended wording: 'Early on, the rods are on the dock behind Jason's house in Key Lento.' / 'Al principio, las cañas están en el muelle detrás de la casa de Jason, en Key Lento.' Optional add-on, also verified by Game8: 'Fishing Rods are often found at docks and small boats around Leonida.'"
+  }
+ ],
+ "unreachable_tried": [
+  "https://www.powerpyx.com/?p=375539: readable status but only a 73-character JS stub ('One moment, please...'), no article text"
+ ],
+ "summary": "The core claim (catch and release, 'doesn't pay a single dollar') is single-source: only GTABase states it first-hand, eGamers is secondary, and no source says 'pays nothing'. Hold the Short or rewrite it. The rods-at-Jason's-pier line is verified but only holds in Chapter 1: say 'early on'."
+}

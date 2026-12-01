@@ -1,0 +1,110 @@
+{
+ "id": "en-11",
+ "topic": "Where to get scuba gear in GTA 6 after Chapter 1",
+ "verdict": "READY",
+ "why": "Read directly today: Kenton's Island Dreams dive shop is in Key Lento (PowerPyx + Game8); after the Chapter 1 mission Island Dreams you can go back and use his boat, which carries the scuba gear (Game8 + VGC; PowerPyx shows the yellow gear on the back of the boat); the gear unequips itself if you stay on land (Game8 + VGC). The 'separate set on the dock vs on the boat' disagreement from the summaries doesn't appear in the direct sources: all three put it on the boat. Cut: Jason's own boat behind his Key Lento safehouse (Game8 only), stealing any boat that carries gear in Watson Bay/Capri (GTABase only). Overlap: a follow-up to episodes/gta6-sunken-treasure.json (book via studio.opportunities, not as a duplicate). Map: pin on the printed 'Key Lento' label.",
+ "facts": [
+  {
+   "fact": "Kenton's Island Dreams dive shop is in Key Lento.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "quote": "Starting Location: Mariana County > Key Lento Chapter: 1 Quest Giver: Kenton Rees"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "You can also visit Kenton's dive shop in the eastern part of Key Lento to get scuba gear from his boat"
+    }
+   ]
+  },
+  {
+   "fact": "After Island Dreams (Chapter 1) you can return any time and use Kenton's boat, which has the scuba gear.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "Kenton's dive shop and Treasure Hunting are unlocked after completing the mission Island Dreams early in Chapter 1"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
+     "publisher": "VGC (independent)",
+     "published": "2026-11-18",
+     "quote": "After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
+     "publisher": "VGC (independent)",
+     "published": "2026-11-18",
+     "quote": "Kenton tells Jason that he can use his boat, and scuba gear"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "publisher": "PowerPyx (independent)",
+     "published": "2026-11-18",
+     "quote": "interact with the yellow scuba gear on the back of the boat"
+    }
+   ]
+  },
+  {
+   "fact": "The gear unequips itself when you're back on land.",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
+     "publisher": "VGC (independent)",
+     "published": "2026-11-18",
+     "quote": "If you return to land for too long, it will automatically unequip itself, as will metal detector and bolt gun"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "You can unequip it using the inventory wheel or simply move away from the water , and your character will automatically change into swimwear"
+    }
+   ]
+  },
+  {
+   "fact": "Jason's own boat behind his Key Lento safehouse also has scuba gear (Chapter 1).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639496",
+     "publisher": "Game8 (Game8 Inc.)",
+     "published": "2026-11-23",
+     "quote": "Behind Jason's safehouse in Key Lento during Chapter 1 , you'll find a dock with his boat . The boat has scuba gear and fishing equipment"
+    }
+   ]
+  },
+  {
+   "fact": "Any boat that carries scuba gear works (e.g. steal one in Watson Bay or Capri).",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+     "publisher": "GTABase (independent)",
+     "published": "2026-11-24 (updated 2026-11-30)",
+     "quote": "Steal a boat in Watson Bay or Capri instead, just make sure it has scuba gear on board"
+    }
+   ]
+  }
+ ],
+ "spoiler_risk": "low: Island Dreams is a Chapter 1 mission; say nothing about what happens on the dive.",
+ "draft": {
+  "title": "GTA 6 scuba gear location after Chapter 1 (Key Lento)",
+  "hook_first_frame": "Map card zooming to the printed 'Key Lento' label with a diving-mask pin; text 'LOST YOUR SCUBA GEAR?'",
+  "lines": [
+   "Lost your scuba gear in GTA 6 after Chapter 1? It's not gone.",
+   "Go back to Kenton's Island Dreams dive shop in Key Lento.",
+   "After the Island Dreams mission, Kenton lets you use his boat whenever you like, and the gear is on board.",
+   "The game takes the gear off you when you're back on land, so suit up on the boat.",
+   "Found it? Reply ✅ — or 😭"
+  ]
+ }
+}

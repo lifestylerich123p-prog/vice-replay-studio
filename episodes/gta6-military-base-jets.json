@@ -22,10 +22,10 @@
   "GTA 6 military base location (jets) #GTA6 #Shorts",
   "GTA 6: where to find fighter jets ✈️ #GTA6 #Shorts"
  ],
- "short_description": "GTA 6's fighter jets are at Mile Zero Air Station, the military base on Goose Key, west of Key Lento. The jets park in the north half of the base; guides use a stunt jump at the southeast corner, on the southern access road, to get in. Expect a very high wanted level the moment you're inside. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #18 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, Game8, The Click.",
+ "short_description": "Want a GTA 6 fighter jet? Guides send you to Mile Zero Air Station, the military base on Goose Key, west of Key Lento (Rockstar's official map). Guides say the jets wait by the hangars on the airfield and use a stunt jump at the southeast corner to get in. Expect a very high wanted level the moment you're inside. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #18 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 1): PowerPyx, GamesRadar, Game8, PC Gamer.",
  "short_es": {
   "title": "Dónde están los CAZAS en GTA 6 ✈️ #GTA6 #Shorts",
-  "description": "Los cazas de GTA 6 están en Mile Zero Air Station, la base militar en Goose Key, al oeste de Key Lento, en la mitad norte. Las guías entran con un salto en la esquina sureste. Entrar da un nivel de búsqueda muy alto. Fuentes: PC Gamer, GTABase, Game8, The Click.",
+  "description": "Los cazas de GTA 6: las guías te mandan a Mile Zero Air Station, la base militar en Goose Key, al oeste de Key Lento. Según las guías, esperan junto a los hangares de la pista y se entra con un salto por la esquina sureste. Entrar da un nivel de búsqueda muy alto. Fuentes: PowerPyx, GamesRadar, Game8, PC Gamer.",
   "tags": [
    "GTA 6 base militar",
    "GTA 6 avión",
@@ -65,8 +65,8 @@
   {
    "headline": "FIGHTER JETS",
    "headline_es": "CAZAS",
-   "text": "GTA 6's fighter jets are parked in one place.",
-   "text_es": "Los cazas de GTA seis están en un solo lugar.",
+   "text": "For GTA 6 fighter jets, guides send you to one base.",
+   "text_es": "Para un caza en GTA seis, las guías te mandan a una sola base.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -115,28 +115,28 @@
    }
   },
   {
-   "headline": "WHERE THEY ARE",
-   "headline_es": "DÓNDE ESTÁN",
-   "text": "Reportedly the jets sit in the north half of the base.",
-   "text_es": "Según las fuentes, los cazas están en la mitad norte de la base.",
+   "headline": "BY THE HANGARS",
+   "headline_es": "JUNTO A LOS HANGARES",
+   "text": "Guides say the jets wait by the hangars on the airfield.",
+   "text_es": "Según las guías, los cazas esperan junto a los hangares de la pista.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Reportedly: the north half of the base",
+    "text": "Guides: by the hangars on the airfield",
     "pink": [
-     "north half"
+     "hangars"
     ],
     "seed": 82,
-    "src": "PC Gamer · GTABase · Game8"
+    "src": "PowerPyx · GamesRadar"
    },
    "chart_es": {
     "type": "text",
-    "text": "Según las fuentes: la mitad norte de la base",
+    "text": "Según las guías: junto a los hangares",
     "pink": [
-     "mitad norte"
+     "hangares"
     ],
     "seed": 82,
-    "src": "PC Gamer · GTABase · Game8"
+    "src": "PowerPyx · GamesRadar"
    }
   },
   {
@@ -165,7 +165,7 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 1 5 AM backlog pass: CORRECTION 'southeast of Key Lento' -> 'west of Key Lento' (checked on Rockstar's map: Mile Zero is on Goose Key beside Southwind, west of Key Lento; Beebom says west too). Claims ledger added; jets/entry/wanted level attributed.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 1 5 AM backlog pass: CORRECTION 'southeast of Key Lento' -> 'west of Key Lento' (checked on Rockstar's map: Mile Zero is on Goose Key beside Southwind, west of Key Lento; Beebom says west too). Claims ledger added; jets/entry/wanted level attributed. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-military-base-jets.json; quotes machine-checked by studio.sourcecheck): 'north half' single-source and 'parked in one place' overstated: reworded; star count not stated (4 vs 5).",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 18,
  "cta": "SPOT #19 NEXT: FOLLOW",
@@ -194,10 +194,16 @@
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
      "type": "news",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "Mile Zero Air Station is the military base",
-     "copies": null
+     "copies": null,
+     "quote": "Mile Zero Air Station is in Mariana County on Goose Key all the way in the southwest corner of the GTA 6 map.",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "d0e9c23b9b3b4b86"
+     }
     },
     {
      "url": "https://beebom.com/gta-6-military-base-location/",
@@ -206,18 +212,54 @@
      "checked": "search-summary",
      "supports": "Mile Zero Air Station, Mariana County",
      "copies": null
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is located southwest of Mariana County in Goose Key and is heavily guarded by authorities.",
+     "quote": "This is located southwest of Mariana County in Goose Key and is heavily guarded by authorities.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dcac3d3aef1023b9"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "To find the Mile Zero military base, head to Goose Key, located in the southwest region of the Leonida Keys.",
+     "quote": "To find the Mile Zero military base, head to Goose Key, located in the southwest region of the Leonida Keys.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3dd0af1c563e1faf"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-military-base-jets.json",
+    "conflicts": null
+   }
   },
   {
-   "claim": "The fighter jets are in the north half of the base",
+   "claim": "Guides say the jets are by the hangars on the airfield",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "north half",
     "mitad norte"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
@@ -235,8 +277,61 @@
      "checked": "search-summary",
      "supports": "jets on the airfield (Nov 24 map research)",
      "copies": null
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The fighter jets stand around the airfield in the northern half of the base.",
+     "quote": "The fighter jets stand around the airfield in the northern half of the base.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0eb109491ea6b125"
+     }
+    },
+    {
+     "url": "https://egamers.io/how-to-steal-a-tank-and-a-fighter-jet-in-gta-6-at-mile-zero-air-station/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The jets are parked around the airfield in the base’s northern half.",
+     "quote": "The jets are parked around the airfield in the base’s northern half.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "df5d176224c1bd93"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Once on the runway inside the miliary base, drive straight ahead to where you'll see several GTA 6 jets parked up next to hangars.",
+     "quote": "Once on the runway inside the miliary base, drive straight ahead to where you'll see several GTA 6 jets parked up next to hangars.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "b9d0b8f36283ebc3"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-military-base-jets.json",
+    "conflicts": null,
+    "audit_verdict": "single-source",
+    "rejudged": "PowerPyx + GamesRadar wording; 'north half' (PowerPyx only, eGamers copies it) cut"
+   }
   },
   {
    "claim": "A stunt jump at the southeast corner gets you in; stealing a jet brings a very high wanted level",
@@ -248,16 +343,22 @@
     "wanted level",
     "nivel de búsqueda"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
      "type": "news",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-18",
+     "checked": "direct",
      "supports": "stunt jump entrance on the southeastern side",
-     "copies": null
+     "copies": null,
+     "quote": "this jump is on the southeast corner of the base along the southern access road",
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "d0e9c23b9b3b4b86"
+     }
     },
     {
      "url": "https://www.bgr.com/2321153/gta-6-how-to-get-into-military-base-mile-zero-guide/",
@@ -274,8 +375,119 @@
      "checked": "search-summary",
      "supports": "jet theft triggers a high wanted level",
      "copies": null
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "3dd0af1c563e1faf"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0eb109491ea6b125"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
+     "quote": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dcac3d3aef1023b9"
+     }
     }
-   ]
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-military-base-jets.json",
+    "conflicts": "Star count differs: PowerPyx 'Taking a fighter jet will instantly give you a 4-star wanted level.' (eGamers copies: 'A stolen jet brings 4 stars') vs Game8 'Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.', GamesRadar 'at least a five-star GTA 6 Wanted Level with this theft' and GTABase 'being spotted within the base will give you an immediate 5-star Wanted Level'."
+   }
+  },
+  {
+   "claim": "Guides send you to one base (Mile Zero) for fighter jets",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638780",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Mile Zero Air Station is the only military base in the game.",
+     "quote": "Mile Zero Air Station is the only military base in the game.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "dcac3d3aef1023b9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638764",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The earliest military fighter jet can be acquired in Mile Zero Air Station",
+     "quote": "The earliest military fighter jet can be acquired in Mile Zero Air Station",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "04788061d475e6bb"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can find military fighter jets at Mile Zero Air Station",
+     "quote": "you can find military fighter jets at Mile Zero Air Station",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-01",
+     "quote_verified": {
+      "at": "2026-12-01",
+      "sha": "0eb109491ea6b125"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-military-base-jets.json",
+    "conflicts": null,
+    "audit_verdict": "single-source",
+    "rejudged": "every guide sends you to Mile Zero; 'parked in one place' overstated it"
+   }
   }
  ]
 }

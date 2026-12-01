@@ -1,0 +1,130 @@
+{
+ "slug": "gta6-black-panther-where",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "(hook, script line 1 + title) GTA 6 has a black panther, and guides say it hides on this island",
+   "verdict": "contradicted",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/unique-panther/",
+     "publisher": "Dexerto",
+     "type": "guide",
+     "published": "2026-11-26",
+     "quote": "This uncanny, purple-furred panther resembles a saber-toothed ancestor, and is exceptionally dangerous."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/leonida-black-panther",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-23",
+     "quote": "A rare variant of the more common Leonida panther with a darker, spotted coat."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "GTA 6 has a legendary purple panther, and guides say it hides on this island.",
+   "suggested_fix_es": "GTA 6 tiene una pantera legendaria morada, y según las guías se esconde en esta isla.",
+   "notes": "The Belpoint Island animal is the Unique ('Snapmatic') Panther, described as purple by two independent sources. The black panther is a different, ordinary rare animal (Leonida Black Panther: GTABase + Dexerto \"The Leonida Black Panther is a mammal in GTA 6. A rare variant of the more common Leonida panther with a darker, spotted coat.\"; it is in Bret's Target Deck 5 per PowerPyx \"Target Deck #5: Black Fur and Predator Glands Reward: $7,250~ Required Animals: Northern Black Coyote Black Fox Leonida Black Panther\"), and GTABase's heatmap gives its best spot as Grassrivers (\"The best spot is Grassrivers.\"), not Belpoint. The title 'GTA 6 black panther location', the kinetic card 'BLACK PANTHER' / 'PANTERA NEGRA', short_es title and the descriptions all need the rename, e.g. 'GTA 6 legendary panther location: Belpoint Island'. A real black-panther Short (Grassrivers) would need its own research: the Grassrivers spot is GTABase-only. The facts_note's 'saber-tooth' guide is now confirmed by Dexerto; still don't say it."
+  },
+  {
+   "claim": "The black panther is on Belpoint Island, west of Capri",
+   "verdict": "contradicted",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "Belpoint Island has a panther problem. The island can be found to the West of Capri. This Unique Panther is purple"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "According to guides, the legendary panther is on Belpoint Island, just west of Capri.",
+   "suggested_fix_es": "Según las guías, la pantera legendaria está en Belpoint Island, justo al oeste de Capri.",
+   "notes": "Location is verified (VGC, PowerPyx, GTABase agree on Belpoint Island, west of Capri; 'Belpoint' is printed on Rockstar's map west of the Capri label). Contradicted only because the animal there is the purple Unique Panther, not a black panther (see the hook entry). Map card label 'Panther'/'Pantera' is fine; change its src from 'Insider Gaming · Mobalytics' (both unreachable, not readable sources) to 'VGC · PowerPyx · GTABase'."
+  },
+  {
+   "claim": "It only spawns after Bret's clue text",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "After that, you must have been given the clue from Bret before the animal spawns."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "publisher": "VGC",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "Bret will occasionally get reports of unique, vicious animals around Leonida, and he’ll give you some fairly vague hints about where to find them."
+    }
+   ],
+   "conflicts": "How it is triggered is described two ways: PowerPyx's legendary-animal page says \"To unlock legendary hunting, you need to complete Bret’s Target Decks\" and that it only spawns once you have Bret's clue, while GTABase and PowerPyx's own deck guide list the Unique Panther AS Target Deck 13 (\"Target Deck #13: Snapmatic Panther Reward: $15,000~ Required Animals: Unique Panther\"). VGC only says Bret sends hints.",
+   "suggested_fix_en": "Reportedly it's the 13th of Bret's 15 hunting contracts, so work through his hunts first.",
+   "suggested_fix_es": "Según las guías, es el contrato 13 de los 15 de caza de Bret, así que primero completa sus cacerías.",
+   "notes": "'Only spawns after the clue' is stated by PowerPyx alone (two PowerPyx pages = one source). That Bret sends you after it as his 13th Target Deck is verified by GTABase + PowerPyx. Bret's hunts are Jason-only and start after 'Veteran Hunted' in Chapter 2 (GTABase: \"Bret Vogel 's hunting jobs are exclusive to Jason .\"); the description's 'after you meet him in Chapter 2' is consistent. Card src 'Insider Gaming · Mobalytics' are unreadable sources: use 'PowerPyx · GTABase'."
+  },
+  {
+   "claim": "It pays $8,600 to $15,000",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-30",
+     "quote": "Unique Animal #1: Snapmatic Panther (part of Bret’s Target Decks ) Clue: Bret mentioned it has been seen stalking on Belpoint Island. Reward: $8,600 – $15,000"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "The last three decks ask for unique animals , each worth a lot more. Bret first wants the Unique Panther (around $15,000), which lives on Belpoint Island , west of Capri."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "Guides say it pays around fifteen thousand dollars.",
+   "suggested_fix_es": "Según las guías, paga unos quince mil dólares.",
+   "notes": "The ~$15,000 top figure is verified (PowerPyx + GTABase; PowerPyx's deck page also says \"Reward: $15,000~\"). The $8,600 lower bound is PowerPyx-only (Mobalytics and Pro-Gamer, the ledger's sources, are unreachable / proxy-refused). Payout varies with carcass condition (PowerPyx: \"Reward: Dependent on Target Deck and animal condition\"). The spoken line 'up to fifteen thousand' is acceptable; the card 'Reportedly pays $8,600 to $15,000' should become 'Reportedly pays about $15,000' (ES 'Según las guías: unos $15,000') with src 'PowerPyx · GTABase'."
+  }
+ ],
+ "unreachable_tried": [
+  "https://pro-gamer.gg/all-snapmatic-animal-locations-gta-6-legendary-animals-bret-clues-rewards-guide/: proxy-refused (tried once)",
+  "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/: not attempted (host listed not reachable)",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations: not attempted (host listed not reachable)",
+  "https://keylento.app/en/wiki/all-snapmatic-animal-locations-legendary-animals: not attempted (wiki, not counted)"
+ ],
+ "summary": "Main problem: the Belpoint Island animal is the purple Unique Panther, not a black panther (VGC + Dexerto); the real Leonida Black Panther is a separate rare animal (best spot Grassrivers per GTABase). Belpoint/west of Capri and ~$15,000 are verified; 'only after the clue' and the $8,600 floor are PowerPyx-only; the title, hook and cards need a rename."
+}

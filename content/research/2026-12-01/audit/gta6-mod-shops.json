@@ -1,0 +1,160 @@
+{
+ "slug": "gta6-mod-shops",
+ "checked": "2026-12-01",
+ "claims": [
+  {
+   "claim": "GTA 6 has 14 mod shops",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "There are 14 Mod Shop Locations in GTA 6 (Grand Theft Auto VI)."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-10-06",
+     "quote": "All GTA 6 Mod Shop Locations (14)"
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Two independent direct reads, but GTABase's is thin: the map page is mostly JavaScript plus reader comments, and only its title states 14 (modified 2026-11-22). eGamers repeats 14 but attributes it to 'one guide' (\"How many mod shops are in GTA 6? 14, according to one guide.\"), so it is a copy and is not counted. Game8 lists 12 shops and calls its page 'still a work in progress'; the 12 are the standard-edition shops, so 12 + Rockstar's 2 Ultimate Edition shops = 14 (consistent). Dexerto's '35 mod shops and garages' mixes in garages (not comparable). A gtaboss.gg search result lists a 'Watkins Auto Parts' page under mod shops; the host is proxy-refused, so that possible 15th shop is unverified: re-check before upload. 2 of the 14 are Ultimate Edition only (Rideout Customs, One-Eyed Willie's); eGamers: \"Everyone else still has 12 shops to play with.\" Optional clearer line: 'Reportedly GTA 6 has fourteen mod shops, two of them Ultimate Edition only.'"
+  },
+  {
+   "claim": "Euroform Automotive is in Little Cuba",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Euroform Automotive Specialty: Luxury Location Details: Located in Little Cuba in Vice-Dale County."
+    },
+    {
+     "url": "https://egamers.io/gta-6-grotti-itali-rsx-locations-where-to-find-all-three-versions/",
+     "publisher": "eGamers.io",
+     "type": "guide",
+     "published": "2026-11-29",
+     "quote": "head to Euroform Automotive, which handles mods for Luxury cars. You’ll find locations in Little Cuba and Vice City."
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "Vice-Dale County #3 – Two Wheel Fury Motorsport (Sports Bikes) Offers a range of custom bike parts and track-racing cosmetics. #4 – Euroform Automotive (Luxury Cars)"
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Weakest of this episode's verified claims: Game8 states it plainly; eGamers mentions it in passing in a car guide (aggregator-style wording, no attribution, so counted but not strong). PowerPyx only gives the county (Vice-Dale), which is consistent. Game8's Bumper to Bumper walkthrough (same publisher, not counted) puts Euroform \"just right around the corner\" from Yago's Little Cuba restaurant; PowerPyx's walkthrough of the same mission confirms the restaurant is in Little Cuba and says \"Drive to the nearby mod shop.\" without naming it."
+  },
+  {
+   "claim": "Rideout Customs is in Crosstown and needs the Ultimate Edition",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition",
+     "publisher": "Rockstar Games",
+     "type": "official",
+     "published": null,
+     "quote": "Ganado Retro Build Rideout Customs Mod Shop Sara’s Unisex Salon"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "publisher": "GTA Base",
+     "type": "guide",
+     "published": "2026-11-22",
+     "quote": "Rideout Customs is located in Crosstown, Vice City, and provides a range of vehicle modifications that you can apply to compatible cars."
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "publisher": "GamesRadar+ (Future)",
+     "type": "guide",
+     "published": "2026-11-18",
+     "quote": "take your favorite car over to Rideout Customs, located in the Crosstown district of Vice City."
+    }
+   ],
+   "conflicts": "Outlier, not a real conflict: eGamers (Nov 23) says Rockstar \"named two shops in Lake Leonida: Rideout Customs, which handles donk-style builds with detailed interiors and rims, and One-Eyed Willie’s\". Dexerto's June report of Rockstar's text puts only One-Eyed Willie's in Lake Leonida (\"One-Eyed Willie’s (Mod Shop): This mod shop in Lake Leonida specializes in off-road modifications\"). Game8 says \"It will be in Vice City to the north of Key Lento (starting area).\" (vague, compatible).",
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Ultimate Edition lock is official (Rockstar's Ultimate Edition add-on page lists 'Rideout Customs Mod Shop'). Crosstown: GTABase + GamesRadar, plus Dexerto's wiki (\"Rideout Customs is located in the Crosstown area of Vice City . How to unlock The Rideout Customs Mod Shop is only available for Ultimate Edition owners.\", FOUND; page first published Oct 7, before launch). Available from Chapter 1 (GamesRadar, Game8)."
+  },
+  {
+   "claim": "Port Gellhorn has two off-road mod shops (Dirt Merchants, Wasteland Off-Road)",
+   "verdict": "verified",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Dirt Merchants Specialty: Dirt Bikes Location Details: Located south of Port Gellhorn in Kelly County. Wasteland Off-Road Specialty: Off-Road Location Details: Located north of Port Gellhorn at Kelly County."
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+     "publisher": "PC Gamer (Future)",
+     "type": "guide",
+     "published": "2026-11-21",
+     "quote": "behind the Dirt Merchants mod shop in the south of Port Gellhorn."
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
+     "publisher": "VGC",
+     "type": "guide",
+     "published": "2026-11-27",
+     "quote": "In the North part of Port Gellhorn, in a garage behind a house, just Northwest of the Kolt & Associates Stash House, which itself is Northwest of the Wasteland Off-Road mod shop."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": null,
+   "suggested_fix_es": null,
+   "notes": "Locations agree (Dirt Merchants south, Wasteland Off-Road north). GamesRadar also says the Dirt Merchants shop is to the south of Port Gellhorn, but it is the same group as PC Gamer (Future): one source. Nuance worth fixing if convenient: PowerPyx lists \"#11 – Dirt Merchants (Dirt Bikes) Offers a range of custom bike parts and all-terrain cosmetics. #12 – Wasteland Off-Road (Off-Road Cars)\" (FOUND), so only Wasteland takes off-road CARS; Dirt Merchants is a dirt-bike shop. Game8 words both as just south/north OF the town. Possible line: 'Off-road? Reportedly Port Gellhorn has two: one for dirt bikes, one for off-road cars, because'."
+  },
+  {
+   "claim": "(description only, not in ledger) Capri Classic in Capri, Coastal Auto Care in Key Lento, Ledford Motorcycle Workshop in Grayson",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Capri Classic Specialty: Muscle Location Details: Located in Capri, south of the Tortoise Lake."
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "publisher": "Dexerto",
+     "type": "guide",
+     "published": "2026-11-24",
+     "quote": "Capri Classic Mod shop in Capri."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "publisher": "Game8",
+     "type": "guide",
+     "published": "2026-11-20",
+     "quote": "Ledford Motorcycle Workshop Specialty: Chopper Location Details: Located near the shore at Grayson."
+    }
+   ],
+   "conflicts": null,
+   "suggested_fix_en": "Others: Capri Classic in Capri (Mariana County), Coastal Auto Care near Key Lento, Ledford Motorcycle Workshop in Lummox County.",
+   "suggested_fix_es": "Otros: Capri Classic en Capri, Coastal Auto Care cerca de Key Lento y Ledford Motorcycle Workshop en Lummox County.",
+   "notes": "Capri Classic in Capri is verified (Game8 + Dexerto). Coastal Auto Care: Game8 says \"Located southwest of Key Lento in Mariana County.\" (FOUND); Game8's UE page (same publisher) says 'Coastal Auto Care in Key Lento'; PowerPyx only gives Mariana County. Ledford in Grayson: Game8 only; PowerPyx gives Lummox County. So the exact towns for Coastal Auto Care and Ledford rest on Game8 alone; the counties are confirmed by PowerPyx."
+  }
+ ],
+ "unreachable_tried": [
+  "https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/: not attempted (host listed not reachable)",
+  "https://beebom.com/gta-6-locked-shops-ultimate-edition/: not attempted (host listed not reachable)",
+  "https://www.gtaboss.gg/gta-6/map/mod-shops-watkins-auto-parts: proxy-refused (tried once)"
+ ],
+ "summary": "All four ledger claims verified from direct reads (Rideout's Ultimate Edition lock is official); the 14 count rests on PowerPyx plus GTABase's page title only, with an unverified possible extra shop (Watkins Auto Parts) to re-check. Description towns for Coastal Auto Care and Ledford are Game8-only; Dirt Merchants is a dirt-bike shop."
+}
