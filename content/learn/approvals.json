@@ -2364,7 +2364,7 @@
   "slug": "gta6-shoe-store-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:49 ET",
@@ -2449,6 +2449,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-01 12:30 PM ET"
+   ],
+   [
+    "2026-12-01 12:41 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -2464,7 +2470,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "46060963746702e3100041a5d6fe93f2a635ab57e5ca7b42a96bebbfe85c0dbd",
-  "video_id": "WvWchuwOPws"
+  "video_id": "WvWchuwOPws",
+  "published_verified": "2026-12-01 12:41 ET"
  },
  "gta6-giant-crab:short:youtube-es": {
   "slug": "gta6-giant-crab",

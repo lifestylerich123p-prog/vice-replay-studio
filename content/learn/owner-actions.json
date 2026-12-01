@@ -140,6 +140,17 @@
    "why": "",
    "status": "pending",
    "added": "2026-12-01"
+  },
+  "pin:WvWchuwOPws": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on WvWchuwOPws",
+   "link": "https://studio.youtube.com/video/WvWchuwOPws/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Qué zapatos lleva tu Jason? 👟👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-01"
   }
  }
 }
