@@ -531,3 +531,6 @@ Keep every ID, link code and contract figure in the private Drive record, not in
 - https://uppromote.com/affiliate-directory/gamestop/, https://geniuslink.com/blog/gamestop-affiliate-program/,
   https://linkclicky.com/affiliate-program/gamestop/,
   https://www.flexoffers.com/affiliate-programs/gamestop-inc-affiliate-program/
+
+## Update, Nov 30 evening: GameStop is on Rakuten (owner's dashboard screenshot)
+Owner's Rakuten Find Advertisers card: "GameStop, Inc.", tagline "GameStop.com - Power to the Players", status Not partnered, **1 Return Days** (Rakuten's referral window: a sale counts only if it happens within 1 day of the click), Located in US, US network. This replaces the earlier inference (join-link host) with first-party evidence from the owner's own dashboard. Still unread: the offer's commission by category, exclusions, promotional rules and any state limits (View offer). Nothing applied for.
