@@ -13,8 +13,8 @@ Razer links live on the gear pages · Amazon payment info.
 just the date and the qualifying-sales count, no IDs. We searched the connected Gmail read-only on Nov 30: it has **no
 Amazon Associates email at all**, so the account was probably opened with another email address. The fastest route is the
 "Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
-Amazon reviews the account after 3 shipped sales within 180 days of sign-up (Nov 29 snapshot: 40 clicks, 1 ordered,
-0 shipped). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
+Amazon reviews the account after 3 shipped sales within 180 days of sign-up (owner-reported: Nov 29 snapshot 40 clicks, 1 ordered,
+0 shipped; Nov 30 night 41 clicks; payment info submitted. Verified platform records: none until an Associates export is imported). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
 docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
 
 ### 2. Impact payout settings (5 min, in Impact)

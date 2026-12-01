@@ -183,3 +183,6 @@ Contract effective Nov 29; the owner reviewed the CURRENT terms and policies (th
 
 ## Razer links LIVE (Dec 1, 2026)
 vicereplay.com verified in Impact (owner). Razer program policy (razer.com/affiliate) and Impact's stand-down policy read directly: no restriction on content websites or Florida; stand-down covers extensions/toolbars/in-cart tools only. Generic Impact store link as plain text on /gear/ and /es/equipo/ (3 categories each: PS5 charging stand, Wolverine V3 Pro, BlackShark V3 Pro); Spanish lines say US store only; no 'official' wording; disclosure first. Ineligible-SKU list not visible here: commission is never assumed. Tracking: Impact exports only.
+
+## Amazon Associates records (Nov 30 night)
+OWNER-REPORTED (not verified platform records): 41 clicks month to date (Nov 30 night; Nov 29: 40 clicks, 1 ordered, 0 shipped, $0.00); payment information submitted. VERIFIED platform records: none yet (no Associates export imported). Tax interview and sign-up date: not reported. Revenue stays "unavailable" until Amazon's own export is imported (docs/AMAZON-REPORT-IMPORT.md).
