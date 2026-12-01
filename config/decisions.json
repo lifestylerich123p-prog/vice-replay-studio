@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 9,
+ "version": 10,
  "updated": "2026-12-01",
- "sha": "0dc92b595162",
+ "sha": "db92c7c63f0e",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -475,7 +475,7 @@
   },
   {
    "id": "master-autonomy-efficiency",
-   "project": "all (each keeps its own budgets, credentials, permissions)",
+   "project": "vice-replay",
    "since": "2026-12-01",
    "rule": "Permanent: full operational autonomy with minimal Claude usage. Execution order: deterministic code > cached verified results > existing assets > local models (validated per task, never sole authority for accuracy/legal/final perceptual quality, licences checked) > smaller Claude models > strong models only for architecture, hard factual conflicts, security. Routine authorized work proceeds without asking (research, prep, fixes, tests, approved deploys, maintenance, scheduling, gate-qualified publishing, backups, factual corrections); owner only for new spending, contracts, tax/banking, account/identity, unresolved legal risk, physical gameplay, irreversible destructive actions, strategy or publishing-permission changes, all consolidated into ONE daily report (urgent alerts only for material security/financial/legal/production incidents). Usage thresholds (internal targets, owner-reported numbers only, never invented): <50% normal, 50-70% conservation, 70-85% essential + critical, 85-95% critical/recovery only, >95% emergencies. Agents only with a specific deliverable, no duplicate assignments, task-specific context, concise structured results. Systems must keep routine operations running when Claude is unavailable (qualified content stays eligible under existing rules; unverified stays held). Durable state + recovery from the last checkpoint. No purchase of usage; $0 additional spending. Do not activate dormant projects or widen permissions. Full autonomy is declared only after 7 consecutive days without routine owner intervention.",
    "source": "owner Dec 1, 'MASTER OWNER DIRECTIVE — FULL AUTONOMY AND RESOURCE EFFICIENCY'",
@@ -532,6 +532,11 @@
    "version": 9,
    "date": "2026-12-01",
    "why": "master-autonomy-efficiency (owner Dec 1)"
+  },
+  {
+   "version": 10,
+   "date": "2026-12-01",
+   "why": "master-autonomy-efficiency: project field"
   }
  ]
 }
