@@ -107,6 +107,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-11-30"
+  },
+  "pin:7Dl2SpNcn0E": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on 7Dl2SpNcn0E",
+   "link": "https://studio.youtube.com/video/7Dl2SpNcn0E/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Lo encontraste? Responde ✅ — o 😭 si sig'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-01"
   }
  }
 }
