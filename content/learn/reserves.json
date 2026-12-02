@@ -501,8 +501,8 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "en-ps5-ssd-wrong-buy",
-   "registered": "2026-12-02T14:34:58-05:00",
-   "episode_sha256": "13265564ae908fdefc365899b7d23993aa0b644d9390d729791b828f9094ef01",
+   "registered": "2026-12-02T14:42:23-05:00",
+   "episode_sha256": "1cdf90b2cbf14f29a0cab16f93b188993c527f48f8a43b084cb00649f1f3f641",
    "claims": {
     "n": 5,
     "blockers": [],
@@ -517,7 +517,7 @@
    },
    "review": {
     "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 ops worker holiday candidate: official pages read directly, quotes machine-checked",
+    "factcheck_note": "Dec 2 ops worker holiday: /gifts + /regalos verified live (200, gift finder), official quotes machine-checked",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -525,19 +525,19 @@
       "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "ops worker Dec 2: contact sheet read, brand background, no Rockstar assets"
+    "frames_checked": "ops worker Dec 2: contact sheet read, /gifts /regalos verified live"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "a71bbd0bb46dfde85ed36208c157f8d8d6cb77e2bf4c3e734673dbc97c3c5a38"
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
    },
    "artifact": {
     "path": "output/gta6-ps5-ssd-wrong-buy/gta6-ps5-ssd-wrong-buy-short.mp4",
-    "bytes": 6374820,
-    "sha256": "39fdc59d70569c9c2416f04d10280afc50dcde0c77fc1190d66374ed08a20101",
-    "duration_s": 26.14,
+    "bytes": 6368130,
+    "sha256": "b7c63e7567144163e2244c223ed2f8f43fff3eb5deb3aaf9f3bed45e3b3fdc20",
+    "duration_s": 26.34,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -546,23 +546,15 @@
     "python -m studio.reserve verify gta6-ps5-ssd-wrong-buy --lang en"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false,
-   "placed": {
-    "slot": [
-     "2026-12-06",
-     "8:00 AM"
-    ],
-    "replaced": null,
-    "at": "2026-12-02T14:36:17-05:00"
-   }
+   "counts_toward_reserve_target": false
   },
   "gta6-xbox-storage-know-first:en": {
    "slug": "gta6-xbox-storage-know-first",
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "en-xbox-storage-know-first",
-   "registered": "2026-12-02T14:34:58-05:00",
-   "episode_sha256": "9b347fbc1622bd702647afeabec1c78d63f6314547b6c5142d44de4e5dc11ba5",
+   "registered": "2026-12-02T14:42:24-05:00",
+   "episode_sha256": "57ca28af4128343e30b96f875ead51183a449a67c62835108d56ef541b07834a",
    "claims": {
     "n": 3,
     "blockers": [],
@@ -577,7 +569,7 @@
    },
    "review": {
     "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 ops worker holiday candidate: official pages read directly, quotes machine-checked",
+    "factcheck_note": "Dec 2 ops worker holiday: /gifts + /regalos verified live (200, gift finder), official quotes machine-checked",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -585,19 +577,19 @@
       "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "ops worker Dec 2: contact sheet read, brand background, no Rockstar assets"
+    "frames_checked": "ops worker Dec 2: contact sheet read, /gifts /regalos verified live"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "a71bbd0bb46dfde85ed36208c157f8d8d6cb77e2bf4c3e734673dbc97c3c5a38"
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
    },
    "artifact": {
     "path": "output/gta6-xbox-storage-know-first/gta6-xbox-storage-know-first-short.mp4",
-    "bytes": 5619387,
-    "sha256": "e2bdd840dd1f32e571e6f374eaa883c056cc4841ed5fe6a773453a5c9436dc38",
-    "duration_s": 23.28,
+    "bytes": 5720369,
+    "sha256": "7876cff1bbccee39dd23b5380786a3fc3d20823ea380e5b45de41ce611cdc654",
+    "duration_s": 23.78,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -606,23 +598,15 @@
     "python -m studio.reserve verify gta6-xbox-storage-know-first --lang en"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false,
-   "placed": {
-    "slot": [
-     "2026-12-12",
-     "8:00 AM"
-    ],
-    "replaced": null,
-    "at": "2026-12-02T14:36:27-05:00"
-   }
+   "counts_toward_reserve_target": false
   },
   "gta6-ps5-ssd-equivocado-es:es": {
    "slug": "gta6-ps5-ssd-equivocado-es",
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-ps5-ssd-equivocado",
-   "registered": "2026-12-02T14:34:58-05:00",
-   "episode_sha256": "cb0564fd9b9494ed169d8c158653953d1d1a5ac3db87a40bafdc66332ace745e",
+   "registered": "2026-12-02T14:42:24-05:00",
+   "episode_sha256": "8e1efa2760670aafa3c5255ceb6713cce2a96b421e8b4e8720bc85ec01ff210a",
    "claims": {
     "n": 5,
     "blockers": [],
@@ -637,7 +621,7 @@
    },
    "review": {
     "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 ops worker holiday candidate: official pages read directly, quotes machine-checked",
+    "factcheck_note": "Dec 2 ops worker holiday: /gifts + /regalos verified live (200, gift finder), official quotes machine-checked",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -645,19 +629,19 @@
       "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "ops worker Dec 2: contact sheet read, brand background, no Rockstar assets"
+    "frames_checked": "ops worker Dec 2: contact sheet read, /gifts /regalos verified live"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "a71bbd0bb46dfde85ed36208c157f8d8d6cb77e2bf4c3e734673dbc97c3c5a38"
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
    },
    "artifact": {
     "path": "output/gta6-ps5-ssd-equivocado-es/gta6-ps5-ssd-equivocado-es-short-es.mp4",
-    "bytes": 6499003,
-    "sha256": "22c59abd50955ef1af82d87fc53e27518ff2007652731d29b167b6928a559313",
-    "duration_s": 26.75,
+    "bytes": 6477797,
+    "sha256": "ec5daccfecf656381c10904807ad51f6db7a787177a22606513899c91a56f07c",
+    "duration_s": 26.85,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -666,15 +650,23 @@
     "python -m studio.reserve verify gta6-ps5-ssd-equivocado-es --lang es"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false
+   "counts_toward_reserve_target": false,
+   "placed": {
+    "slot": [
+     "2026-12-18",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-02T14:42:42-05:00"
+   }
   },
   "gta6-xbox-almacenamiento-es:es": {
    "slug": "gta6-xbox-almacenamiento-es",
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-xbox-almacenamiento",
-   "registered": "2026-12-02T14:34:58-05:00",
-   "episode_sha256": "bfb21f317a5731f55b5ed0285fcee0a6bc55c9215a5dd51dbc93979d6ac6fcc3",
+   "registered": "2026-12-02T14:42:24-05:00",
+   "episode_sha256": "197e37f572bf54e11d6de92b57fddc6c4587605e3735973b22d580976163fef1",
    "claims": {
     "n": 3,
     "blockers": [],
@@ -689,7 +681,7 @@
    },
    "review": {
     "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 ops worker holiday candidate: official pages read directly, quotes machine-checked",
+    "factcheck_note": "Dec 2 ops worker holiday: /gifts + /regalos verified live (200, gift finder), official quotes machine-checked",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -697,19 +689,19 @@
       "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "ops worker Dec 2: contact sheet read, brand background, no Rockstar assets"
+    "frames_checked": "ops worker Dec 2: contact sheet read, /gifts /regalos verified live"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "a71bbd0bb46dfde85ed36208c157f8d8d6cb77e2bf4c3e734673dbc97c3c5a38"
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
    },
    "artifact": {
     "path": "output/gta6-xbox-almacenamiento-es/gta6-xbox-almacenamiento-es-short-es.mp4",
-    "bytes": 6326162,
-    "sha256": "b33e15c345a98b43f5eb355f54cd327018375526715431b7c4672b5c80a9db8f",
-    "duration_s": 27.7,
+    "bytes": 6442705,
+    "sha256": "2901030ce701718d7649d2e1ef8033ff70d5ae6dba7bea520ee34e796ba2d539",
+    "duration_s": 28.22,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -718,7 +710,15 @@
     "python -m studio.reserve verify gta6-xbox-almacenamiento-es --lang es"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false
+   "counts_toward_reserve_target": false,
+   "placed": {
+    "slot": [
+     "2026-12-19",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-02T14:42:59-05:00"
+   }
   }
  }
 }
