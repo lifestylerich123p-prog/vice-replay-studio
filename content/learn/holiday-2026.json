@@ -1,0 +1,144 @@
+{
+ "_note": "Christmas 2026 campaign record (owner Dec 2, 'CHRISTMAS 2026 GROWTH AND MONETIZATION CAMPAIGN'). Auditable: every number has its source; missing data is 'unavailable', never 0; clicks are not revenue; estimated revenue is never confirmed revenue. Plan, compliance and rollback: docs/HOLIDAY-2026.md.",
+ "period": {
+  "campaign": "2026-12-02..2026-12-31",
+  "evaluation": "2027-01-01..2027-01-03"
+ },
+ "spending_usd": 0,
+ "baseline": {
+  "window": "2026-11-25..2026-12-01 ET (7 complete days)",
+  "site_visits": {
+   "value": 244,
+   "source": "python -m studio.funnel (Cloudflare, visits = arrivals, not people)"
+  },
+  "buying_guide_page_views": {
+   "value": 35,
+   "detail": {
+    "/gear/": 7,
+    "/guides/gta-6-ps5-pro-worth-it/": 6,
+    "/guides/gta-6-ultimate-edition/": 3,
+    "/guides/gta-6-gift-guide/": 2
+   },
+   "source": "python -m studio.funnel"
+  },
+  "es_equipo_page_views": {
+   "value": "unavailable in the funnel line (counted inside Spanish pages: 69 page views 7d)",
+   "source": "python -m studio.webstats"
+  },
+  "likely_automated_share": {
+   "value": "83 of 120 short-link/social page views look like platform link previews",
+   "source": "python -m studio.webquality"
+  },
+  "amazon_clicks": {
+   "value": 41,
+   "period": "November 2026 to date (snapshot Nov 30 23:59)",
+   "source": "owner-reported Associates dashboard, not a verified export"
+  },
+  "amazon_orders_shipped_earnings": {
+   "value": "unavailable (no Associates report imported)",
+   "source": "python -m studio.revenue report"
+  },
+  "razer_clicks_conversions": {
+   "value": "unavailable (no Impact report imported)",
+   "source": "python -m studio.revenue report"
+  },
+  "search_console_28d": {
+   "gift_guide": {
+    "impressions": 35,
+    "clicks": 1,
+    "top_query": "gta6 gifts (12 impressions, position ~10)"
+   },
+   "ps5_pro_guide": {
+    "impressions": 112,
+    "clicks": 0,
+    "top_query": "is ps5 pro worth it for gta 6 (31 impressions, position 8.5)"
+   },
+   "source": "Windsor searchconsole, 28 days to Dec 1, page x query"
+  },
+  "gift_finder_uses": {
+   "value": 0,
+   "note": "new feature: live from 2026-12-02 evening; counted page /e/gift/ (once per page view that used it; no answers sent)"
+  }
+ },
+ "assets": {
+  "website": [
+   {
+    "what": "Gift finder (EN) on the gift guide",
+    "url": "/guides/gta-6-gift-guide/#vr-gifts",
+    "live": "2026-12-02",
+    "site_commit": "a17ac6a2"
+   },
+   {
+    "what": "Gift finder (ES) on /es/equipo/",
+    "url": "/es/equipo/#vr-gifts",
+    "live": "2026-12-02",
+    "site_commit": "a17ac6a2"
+   },
+   {
+    "what": "Spanish gift page (informational, no affiliate links of its own)",
+    "url": "/es/guias/regalos-gta-6/",
+    "live": "2026-12-02",
+    "site_commit": "a17ac6a2"
+   },
+   {
+    "what": "Holiday sections on the gift guide (budget, already owns, new console, last-minute digital, after Christmas)",
+    "url": "/guides/gta-6-gift-guide/",
+    "live": "2026-12-02"
+   },
+   {
+    "what": "Seasonal menu entry (auto-removed after 2027-01-03)",
+    "url": "every guide page",
+    "live": "2026-12-02"
+   },
+   {
+    "what": "Counted links",
+    "paths": [
+     "/gifts/",
+     "/regalos/",
+     "/v/gifts-yt-en/",
+     "/v/gifts-yt-es/",
+     "/v/gifts-ig/",
+     "/v/gifts-ig-es/",
+     "/v/gifts-igs/",
+     "/v/gifts-tt/",
+     "/v/gifts-tt-es/",
+     "/v/gifts-fb/"
+    ],
+    "live": "2026-12-02"
+   },
+   {
+    "what": "PS5 Pro guide search title test",
+    "url": "/guides/gta-6-ps5-pro-worth-it/",
+    "experiment": "site-ps5pro-title",
+    "live": "2026-12-02"
+   }
+  ],
+  "instagram": [
+   {
+    "carousel": "content/carousels/holiday-gifts-by-console.json",
+    "queued_for": "2026-12-03 13:00 ET",
+    "status": "queued (not posted)"
+   },
+   {
+    "carousel": "content/carousels/holiday-regalos-por-consola.json",
+    "queued_for": "2026-12-04 12:45 ET",
+    "status": "queued (not posted)"
+   },
+   {
+    "carousel": "content/carousels/holiday-gift-mistakes.json",
+    "queued_for": "2026-12-05 13:00 ET",
+    "status": "queued (not posted)"
+   }
+  ],
+  "shorts": {
+   "owner": "ops worker",
+   "target_by_dec5": "4 candidates (2 EN + 2 ES), registered as reserves, not placed over numbered/approved items",
+   "status": "assigned Dec 2 2:15 PM ET"
+  },
+  "long_form": {
+   "briefs": "docs/HOLIDAY-2026.md section 6",
+   "status": "briefs ready; recording needs the live gift finder (done) + owner posting (manual)"
+  }
+ },
+ "readouts": []
+}

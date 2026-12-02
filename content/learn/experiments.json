@@ -445,9 +445,10 @@
    "applies_to": "/guides/gta-6-ps5-pro-worth-it/ only",
    "baseline": {
     "window": "28 days to 2026-12-01 (Search Console via Windsor)",
-    "impressions": 130,
+    "impressions": 112,
     "clicks": 0,
-    "avg_position": "about 8-11 for the main queries ('is ps5 pro worth it for gta 6' 31 impressions, position 8.5)"
+    "avg_position": "about 8-11 for the main queries ('is ps5 pro worth it for gta 6' 31 impressions, position 8.5)",
+    "note": "summed from the page x query rows (28 days to Dec 1); an earlier estimate of 130 was rounded wrongly"
    },
    "measure": "Search Console clicks and CTR for the same page at 7 and 28 days after the change, against the same query set; position must stay comparable (a position change invalidates the read)",
    "rules": "one page, one change; small numbers (n < 50 clicks) = preliminary; revert if impressions drop by half at a similar position"
