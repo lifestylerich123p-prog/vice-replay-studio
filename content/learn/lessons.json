@@ -943,6 +943,30 @@
    "measurement": "No rule change ships without quoting the owner's words it implements; policy tests cover acceptance AND rejection paths",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-autostash-conflict-markers",
+   "date": "2026-12-02",
+   "areas": [
+    "publishing",
+    "scheduling"
+   ],
+   "title": "Concurrent edits + git pull --autostash committed conflict markers",
+   "what_happened": "Twice on Dec 2 the main chat pulled with --autostash while the worker had changed the same JSON (research-access.json, approved_queue.json); the stash re-applied with conflict markers and 'git add -A' committed them",
+   "expected": "conflicts stop the commit; nothing broken reaches the repo",
+   "evidence": "release verify caught research-access.json (JSON parse); tests caught approved_queue.json (test_autonomy restore); nothing was pushed broken",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "autostash conflicts don't stop the shell; git add -A stages files with markers"
+   },
+   "correction": "merged both sides by hand (union of hosts; Spanish queue placements kept with the worker's from_reserve field; no double bookings)",
+   "prevention": {
+    "kind": "gate",
+    "ref": ".githooks/pre-commit (blocks staged files with conflict markers)"
+   },
+   "measurement": "0 commits with conflict markers; hook refusals logged",
+   "repeats": [],
+   "status": "open"
   }
  ]
 }
