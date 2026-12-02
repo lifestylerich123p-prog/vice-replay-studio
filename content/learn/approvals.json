@@ -5730,6 +5730,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 15:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 15:01 ET",
+    "RENDERED",
+    "BLOCKED",
+    "sources: 'The jets are parked around the airfield in the northern half of Mile Zero Air Station': short[2].headline states it without a hedge: 'ON THE AIRFIELD'; sources: 'The jets are parked around t"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -5738,17 +5768,17 @@
   ],
   "title": "GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Shorts",
   "video": "output/gta6-military-base-jets/gta6-military-base-jets-short.mp4",
-  "duration": 16.8,
-  "spec_hash": "7c18e3eb1657134cbed22c425398123b598350e6a9eea788110602e8d1913506",
-  "evaluated_at": "2026-12-01 10:35 ET",
+  "duration": 16.9,
+  "spec_hash": "baef15a97dc0e6050c76c5df5da31cf05d1b493475a9306b3177042b4c8561ee",
+  "evaluated_at": "2026-12-02 15:03 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 military base: where the fighter jets are ✈️' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "47f3665a668083a6c417db6eae33844637111845931902358ec0061374a77099"
+  "video_sha256": "dbd9484a58bd742a199b6ab3b0b088713a816229dd851f8975450d0e47027aea"
  },
  "gta6-car-dealership:short:youtube-en": {
   "slug": "gta6-car-dealership",
@@ -8907,17 +8937,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-18",
-   "12:30 PM"
+   "2026-12-06",
+   "7:00 PM"
   ],
   "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
   "video": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
   "duration": 25.2,
   "spec_hash": "c7c830c4e27f4546863985a30f4dd164521b8acb17425ca258c9b6e82137dedd",
-  "evaluated_at": "2026-12-02 11:40 ET",
+  "evaluated_at": "2026-12-02 15:03 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
@@ -9153,17 +9201,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 15:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "8:00 AM"
+   "2026-12-06",
+   "6:00 PM"
   ],
   "title": "GTA 6 Thrax location: 2 real ways #GTA6 #Shorts",
   "video": "output/gta6-thrax-location/gta6-thrax-location-short.mp4",
   "duration": 23.3,
   "spec_hash": "eecf96128dcf1c034b8a40f0ef07cab8808fd4b76863d09dfea86cdd344028ff",
-  "evaluated_at": "2026-12-02 14:02 ET",
+  "evaluated_at": "2026-12-02 15:03 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"

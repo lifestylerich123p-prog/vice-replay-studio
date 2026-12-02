@@ -115,28 +115,28 @@
    }
   },
   {
-   "headline": "BY THE HANGARS",
-   "headline_es": "JUNTO A LOS HANGARES",
-   "text": "Guides say the jets wait by the hangars on the airfield.",
-   "text_es": "Según las fuentes, los cazas esperan junto a los hangares de la pista.",
+   "headline": "ON THE AIRFIELD",
+   "headline_es": "EN LA PISTA",
+   "text": "Guides say the jets are parked out on the base's airfield.",
+   "text_es": "Según las fuentes, los cazas están estacionados en la pista de la base.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Guides: by the hangars on the airfield",
+    "text": "Guides: parked on the airfield",
     "pink": [
-     "hangars"
+     "airfield"
     ],
     "seed": 82,
-    "src": "PowerPyx · GamesRadar"
+    "src": "PowerPyx · GamesRadar+"
    },
    "chart_es": {
     "type": "text",
-    "text": "Según las guías: junto a los hangares",
+    "text": "Según las fuentes: estacionados en la pista",
     "pink": [
-     "hangares"
+     "pista"
     ],
     "seed": 82,
-    "src": "PowerPyx · GamesRadar"
+    "src": "PowerPyx · GamesRadar+"
    }
   },
   {
@@ -199,10 +199,10 @@
      "supports": "Mile Zero Air Station is the military base",
      "copies": null,
      "quote": "Mile Zero Air Station is in Mariana County on Goose Key all the way in the southwest corner of the GTA 6 map.",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "d0e9c23b9b3b4b86"
+      "at": "2026-12-02",
+      "sha": "2af3bf37c7a6f4e6"
      },
      "support": "partial",
      "support_why": "Goose Key southwest; 'west of Key Lento' absent.",
@@ -225,10 +225,10 @@
      "quote": "This is located southwest of Mariana County in Goose Key and is heavily guarded by authorities.",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "dcac3d3aef1023b9"
+      "at": "2026-12-02",
+      "sha": "d3375f8f46e444d8"
      },
      "support": "partial",
      "support_why": "Southwest Goose Key; not west of Key Lento.",
@@ -243,10 +243,10 @@
      "quote": "To find the Mile Zero military base, head to Goose Key, located in the southwest region of the Leonida Keys.",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "3dd0af1c563e1faf"
+      "at": "2026-12-02",
+      "sha": "271644f3777e0c93"
      },
      "support": "partial",
      "support_why": "Goose Key southwest Keys; Key Lento absent.",
@@ -261,85 +261,47 @@
    }
   },
   {
-   "claim": "Guides say the jets are by the hangars on the airfield",
+   "claim": "The jets are parked on the base's airfield (runway area) at Mile Zero Air Station",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "north half",
-    "mitad norte"
+    "airfield",
+    "pista"
    ],
    "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "jets in the northern half of the base",
-     "copies": null
-    },
-    {
-     "url": "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "jets on the airfield (Nov 24 map research)",
-     "copies": null
-    },
-    {
      "url": "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
      "type": "guide",
      "published": "2026-11-18",
      "checked": "direct",
-     "supports": "The fighter jets stand around the airfield in the northern half of the base.",
+     "supports": "jets stand around the airfield",
      "quote": "The fighter jets stand around the airfield in the northern half of the base.",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
+     "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "0eb109491ea6b125"
-     },
-     "support": "partial",
-     "support_why": "Jets around airfield; hangars not mentioned.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
-    },
-    {
-     "url": "https://egamers.io/how-to-steal-a-tank-and-a-fighter-jet-in-gta-6-at-mile-zero-air-station/",
-     "type": "guide",
-     "published": "2026-11-19",
-     "checked": "direct",
-     "supports": "The jets are parked around the airfield in the base’s northern half.",
-     "quote": "The jets are parked around the airfield in the base’s northern half.",
-     "publisher": "eGamers.io",
-     "copies": null,
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "df5d176224c1bd93"
-     },
-     "support": "partial",
-     "support_why": "Jets around airfield; hangars not mentioned.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     }
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/",
      "type": "guide",
      "published": "2026-11-20",
      "checked": "direct",
-     "supports": "Once on the runway inside the miliary base, drive straight ahead to where you'll see several GTA 6 jets parked up next to hangars.",
+     "supports": "jets parked on the runway area inside the base",
      "quote": "Once on the runway inside the miliary base, drive straight ahead to where you'll see several GTA 6 jets parked up next to hangars.",
-     "publisher": "GamesRadar+ (Future)",
+     "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "b9d0b8f36283ebc3"
-     },
+     "accessed": "2026-12-02",
      "support": "explicit",
-     "support_why": "Quote states the claim directly.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "8195768d2cae33c5"
+     }
     }
    ],
    "audit": {
@@ -372,10 +334,10 @@
      "supports": "stunt jump entrance on the southeastern side",
      "copies": null,
      "quote": "this jump is on the southeast corner of the base along the southern access road",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "d0e9c23b9b3b4b86"
+      "at": "2026-12-02",
+      "sha": "2af3bf37c7a6f4e6"
      },
      "support": "partial",
      "support_why": "Stunt jump southeast corner; jets and wanted level absent.",
@@ -406,10 +368,10 @@
      "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "3dd0af1c563e1faf"
+      "at": "2026-12-02",
+      "sha": "271644f3777e0c93"
      },
      "support": "partial",
      "support_why": "Stunt jump gives access; wanted level absent.",
@@ -424,9 +386,9 @@
      "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "0eb109491ea6b125"
      },
      "support": "partial",
@@ -442,10 +404,10 @@
      "quote": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "dcac3d3aef1023b9"
+      "at": "2026-12-02",
+      "sha": "d3375f8f46e444d8"
      },
      "support": "partial",
      "support_why": "Jet theft gives 5 stars; stunt jump absent.",
@@ -475,10 +437,10 @@
      "quote": "Mile Zero Air Station is the only military base in the game.",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "dcac3d3aef1023b9"
+      "at": "2026-12-02",
+      "sha": "d3375f8f46e444d8"
      },
      "support": "partial",
      "support_why": "Only base; fighter jets not mentioned.",
@@ -493,10 +455,10 @@
      "quote": "The earliest military fighter jet can be acquired in Mile Zero Air Station",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "04788061d475e6bb"
+      "at": "2026-12-02",
+      "sha": "721223e49cc3c2e7"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -511,9 +473,9 @@
      "quote": "you can find military fighter jets at Mile Zero Air Station",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "0eb109491ea6b125"
      },
      "support": "explicit",
@@ -545,10 +507,10 @@
      "supports": "stunt jump entrance on the southeastern side",
      "copies": null,
      "quote": "this jump is on the southeast corner of the base along the southern access road",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "d0e9c23b9b3b4b86"
+      "at": "2026-12-02",
+      "sha": "2af3bf37c7a6f4e6"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-episodes-atomic.json)",
@@ -563,10 +525,10 @@
      "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "3dd0af1c563e1faf"
+      "at": "2026-12-02",
+      "sha": "271644f3777e0c93"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-episodes-atomic.json)",
@@ -581,9 +543,9 @@
      "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "0eb109491ea6b125"
      },
      "support": "explicit",
@@ -610,10 +572,10 @@
      "quote": "Titled Mile Zero Air Station Southeast , as shown by the marker in the above image, this stunt jump should give you direct access to the military base",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "3dd0af1c563e1faf"
+      "at": "2026-12-02",
+      "sha": "271644f3777e0c93"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-episodes-atomic.json)",
@@ -628,9 +590,9 @@
      "quote": "do the stunt jump next to the south-east entrance to jump over the fence",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "0eb109491ea6b125"
      },
      "support": "explicit",
@@ -657,10 +619,10 @@
      "quote": "Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "dcac3d3aef1023b9"
+      "at": "2026-12-02",
+      "sha": "d3375f8f46e444d8"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-episodes-atomic.json)",

@@ -167,7 +167,15 @@
     "python -m studio.pronounce_check episodes/gta6-primera-persona-es.json",
     "python -m studio.make_video episodes/gta6-primera-persona-es.json --short --es",
     "python -m studio.reserve verify gta6-primera-persona-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-06",
+     "7:00 PM"
+    ],
+    "replaced": "gta6-alligators-where",
+    "at": "2026-12-02T15:03:55-05:00"
+   }
   },
   "gta6-dinero-del-loro-es:es": {
    "slug": "gta6-dinero-del-loro-es",
@@ -388,7 +396,15 @@
     "python -m studio.pronounce_check episodes/gta6-thrax-location.json",
     "python -m studio.make_video episodes/gta6-thrax-location.json --short",
     "python -m studio.reserve verify gta6-thrax-location --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-06",
+     "6:00 PM"
+    ],
+    "replaced": "gta6-vice-city-real-miami",
+    "at": "2026-12-02T15:03:38-05:00"
+   }
   },
   "gta6-scuba-gear-where:en": {
    "slug": "gta6-scuba-gear-where",

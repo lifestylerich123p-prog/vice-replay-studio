@@ -190,7 +190,8 @@
     "slot": "2026-12-06 6:00 PM",
     "fix_by": "2026-12-04",
     "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Little Cuba is modelled on Miami's Little Havana\" (needs 2 independent sources read directly that state it, an official source or our gameplay)",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+    "status": "REPLACED Dec 2: all 5 real-world Miami claims rest on search summaries; only Dexerto (downtown) is readable, Forbes/Axios/Miami New Times/allthings.how/gtaintel are proxy-refused. Slot Dec 6 6 PM given to general EN reserve gta6-thrax-location (studio.reserve place). Revisit when 2 readable reference pages exist."
    },
    {
     "slug": "gta6-alligators-where",
@@ -198,7 +199,8 @@
     "slot": "2026-12-06 7:00 PM",
     "fix_by": "2026-12-04",
     "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+    "status": "REPLACED Dec 2 (ES Dec 6 7 PM): Grassrivers/wetland claims are mostly eGamers; no second independent explicit source found; slot given to general ES reserve gta6-primera-persona-es. EN Dec 9 8 AM item still open (fix_by Dec 7)."
    },
    {
     "slug": "gta6-military-base-jets",
@@ -206,7 +208,8 @@
     "slot": "2026-12-07 6:00 PM",
     "fix_by": "2026-12-05",
     "blocker": "'Guides say the jets are by the hangars on the airfield': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+    "status": "FIXED Dec 2: hangars/north-half lines dropped (hangars = GamesRadar only; north half = PowerPyx only, eGamers copies it, cut-claims); the line now says the jets are parked on the base airfield (PowerPyx + GamesRadar+ explicit); re-rendered; NEEDS_REVIEW only for the 2-day window."
    },
    {
     "slug": "gta6-3-lugares-secretos-es",
