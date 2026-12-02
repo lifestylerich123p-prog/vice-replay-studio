@@ -7,10 +7,12 @@ executor per job (each trigger exists once); `studio.tasks`, `studio.postguard` 
 Routine failures: recover once (re-run, reserve, rollback); a second failure or anything outside this sheet: one line in
 ops-alerts.jsonl for the main chat. Never: additional spending, new contracts, account-level changes, unresolved legal risk.
 
-**Setup (every job, first):** the website checkout must sit next to the studio checkout (`../vicereplay-site`): Instagram
-hosting, site builds and the map release need it. If it's missing: `add_repo` owner lifestylerich123p-prog, repo
-vicereplay-site, access push, then `git clone https://github.com/lifestylerich123p-prog/vicereplay-site ../vicereplay-site`
-(Dec 1: the first ig-queue run failed without it).
+**Website repo (Dec 2):** the worker's request to attach vicereplay-site with push access was refused by its permission
+check, so jobs that PUSH the website or host Instagram media run in the main chat: wake-ups with `ig`, `ig-queue`,
+`map-v2-activate`, site publishes. Read-only jobs that only need a copy of the site (map-v2-precheck) may make a
+read-only clone of the PUBLIC repo: `test -d ../vicereplay-site || git clone --depth 1
+https://github.com/lifestylerich123p-prog/vicereplay-site ../vicereplay-site` (never commit or push from it; if the clone
+is refused too, log it and stop). Never retry add_repo or work around a refusal another way.
 
 
 The main chat is the supervisor; these jobs run in the dedicated ops worker session (small model, short context) so a

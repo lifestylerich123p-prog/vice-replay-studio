@@ -37,12 +37,18 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    A command refused by a tool-permission check: don't retry it another way; record the exact command and refusal in
    content/learn/lessons.md ("cycle: permission refusal") and report it as a failed step.
 3. `python -m studio.mapseries sync`.
-4. For each new upload, ONE wake-up 10 minutes after its slot, booked on the ops worker session: `create_trigger` with
-   persistent_session_id session_01CJRsWQGJvJCLhcnwhfBZM3, run_once_at = slot + 10 min (UTC), initiation human_schedule,
-   name "Ops · <weekday> <time> <slug> wake-up", prompt: `Run job "wakeup <video id> <slug>[ es][ ig]" from
-   docs/OPS-JOBS.md.` (es for Spanish; ig when the slug has a REELS QUEUED time within 10 minutes of the slot). For a REELS
-   QUEUED time with no wake-up near it, one create_trigger the same way with prompt `Run job "ig-queue" from
-   docs/OPS-JOBS.md.` Never book two wake-ups for the same video (list_triggers first).
+4. For each new upload, ONE wake-up 10 minutes after its slot (`create_trigger`, run_once_at = slot + 10 min in UTC,
+   initiation human_schedule; never two for one video, list_triggers first):
+   - no Instagram Reel near the slot: on the ops worker (persistent_session_id session_01CJRsWQGJvJCLhcnwhfBZM3), name
+     "Ops · <weekday> <time> <slug> wake-up", prompt `Run job "wakeup <video id> <slug>[ es]" from docs/OPS-JOBS.md.`
+   - with a REELS QUEUED time within 10 minutes of the slot: on the MAIN chat (persistent_session_id
+     session_01CJRsWP9GjYTirqgQXefGyG; Instagram hosting pushes the website repo, which the worker can't), prompt: `cd
+     /home/user/vice-replay-studio && git pull -q --rebase origin main && IG_USER_ID=17841454790873754 python -m
+     studio.wakeup <video id> --slug <slug> [--lang es] --ig; if it prints NOT PUBLIC: python -m studio.approvals verify
+     --fix, investigate from YouTube's fields (never re-upload); commit/push only if git status shows changes (git add
+     content/learn && python -m studio.release studio); one line to content/learn/ops-alerts.jsonl (by main).`
+   - a REELS QUEUED time with no wake-up near it: the same on the MAIN chat with `IG_USER_ID=17841454790873754 python -m
+     studio.instagram_upload --queue` (max 4 posts/day).
 5. Read back each new upload's status via youtube.googleapis.com (channel, privacy private, publishAt = slot, uploadStatus
    processed). Commit content/learn/*.json (approvals, factchecks, uploads, uploads-es, quota, queue, spend-run,
    publish-verify.jsonl, task-ledger) and episodes/*.json; push with `python -m studio.release studio`.
