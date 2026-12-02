@@ -1,0 +1,375 @@
+{
+ "format": "news",
+ "mood": "hype",
+ "use_gameplay": false,
+ "style": "vice (lettering cards + official map zoom, Nov 24)",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "slug": "gta6-tattoo-shops-count-es",
+ "title": "Cuántas tiendas de tatuajes hay en GTA 6 (y dónde)",
+ "short_title": "GTA 6 tattoo shops: how many #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 tattoo shops: the first one 🖋️ #GTA6 #Shorts",
+  "GTA 6 has 11 tattoo shops, but there's a catch #GTA6 #Shorts",
+  "Where are the tattoo shops in GTA 6? #GTA6 #Shorts"
+ ],
+ "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete: 'gta 6 tattoo shops', 'gta 6 tattoo shop locations')",
+ "short_description": "GTA 6 tattoo shop locations: there are 11 tattoo studios. The first one you can reach is The Inked Mermaid in Key Lento (the only one in Mariana County). Guides say they show on the map as an orange heart icon (or use the map's Style filter). Electric Fang Tattoo in Stockyard is for Ultimate Edition owners only. No story spoilers.\n\n📍 Map Spot #7 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Dexerto, TechWiser, TheClick, GAMES.GG, Libertycity.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_es": {
+  "title": "Cuántas tiendas de tatuajes hay en GTA 6 #GTA6",
+  "description": "GTA 6 tiene 11 tiendas de tatuajes, según las fuentes. Una está en Vice Beach (Black Spot Tattoo) y otra en Ambrosia (Blood Sugar Tattoo). La de Stockyard, Electric Fang, es solo para la Ultimate Edition. Sin spoilers.\n\nFuentes: Dexerto, GTABase.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 tatuajes",
+   "GTA 6 tienda de tatuajes",
+   "GTA 6 español",
+   "GTA 6 Key Lento",
+   "GTA 6 secretos"
+  ],
+  "title_options": [
+   "Cuántas tiendas de tatuajes hay en GTA 6 #GTA6",
+   "GTA 6: 11 tiendas de tatuajes, dónde están #GTA6"
+  ]
+ },
+ "pinned_comment": "Found it? Reply ✅ — or 😭 if you're still looking 👇",
+ "short_pinned_comment_es": "¿Lo encontraste? Responde ✅ — o 😭 si sigues buscando 👇",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
+ "tags": [
+  "GTA 6 tattoo shops",
+  "GTA 6 tattoo shop locations",
+  "GTA 6 tattoos",
+  "GTA 6 Inked Mermaid",
+  "GTA 6 Electric Fang",
+  "GTA 6 Key Lento",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#tattoo"
+ ],
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+  "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/"
+ ],
+ "facts_note": "Reworked Dec 2 from gta6-tattoo-shops-where (held: private upload y5GdfhrwDvM stays private, never deleted): only claims with Dexerto + GTABase direct quotes.",
+ "short": [
+  {
+   "headline": "11 TATTOO SHOPS",
+   "headline_es": "11 TATUAJES",
+   "text": "Guides say GTA 6 has 11 tattoo shops.",
+   "text_es": "Según las fuentes, GTA seis tiene once tiendas de tatuajes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GUIDES COUNT",
+     "11 TATTOO SHOPS"
+    ],
+    "pink": [
+     "11 TATTOO SHOPS"
+    ],
+    "sub": "according to guides",
+    "seed": 231
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SEGÚN LAS FUENTES",
+     "11 TATUAJES"
+    ],
+    "pink": [
+     "11 TATUAJES"
+    ],
+    "sub": "según las fuentes",
+    "seed": 231
+   }
+  },
+  {
+   "headline": "VICE BEACH",
+   "headline_es": "VICE BEACH",
+   "text": "One is in Vice Beach.",
+   "text_es": "Una está en Vice Beach.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Vice Beach",
+    "label": "Black Spot Tattoo",
+    "n": 1,
+    "src": "Dexerto · GTABase"
+   },
+   "chart_es": {
+    "type": "map",
+    "at": "Vice Beach",
+    "label": "Black Spot Tattoo",
+    "n": 1,
+    "src": "Dexerto · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AMBROSIA",
+   "headline_es": "AMBROSIA",
+   "text": "Another is in Ambrosia.",
+   "text_es": "Otra está en Ambrosia.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Blood Sugar Tattoo",
+    "n": 2,
+    "src": "Dexerto · GTABase"
+   },
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Blood Sugar Tattoo",
+    "n": 2,
+    "src": "Dexerto · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ULTIMATE ONLY",
+   "headline_es": "SOLO ULTIMATE",
+   "text": "And one is Ultimate Edition only.",
+   "text_es": "Y una es solo para quienes tienen la Ultimate Edition.",
+   "keep_media": true,
+   "chart": {
+    "type": "text",
+    "text": "Electric Fang: Ultimate Edition only",
+    "pink": [
+     "Ultimate Edition"
+    ],
+    "src": "Dexerto · GTABase",
+    "seed": 234,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "sub": "Electric Fang · Stockyard"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Electric Fang: solo Ultimate Edition",
+    "pink": [
+     "Ultimate Edition"
+    ],
+    "src": "Dexerto · GTABase",
+    "seed": 234,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "sub": "Electric Fang · Stockyard"
+   }
+  },
+  {
+   "headline": "FOUND IT?",
+   "headline_es": "¿LO ENCONTRASTE?",
+   "text": "Found it? Comment yes, because",
+   "text_es": "¿Lo encontraste? Comenta sí, porque",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 235
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO ENCONTRASTE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 235
+   }
+  }
+ ],
+ "voice_es": "em_alex",
+ "rate_es": "-8%",
+ "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: electric-fang-tattoo-01 -> vice-city-27 (guns / character close-ups / swimwear / drinking are not allowed).",
+ "hook_type_es": "immediate-answer",
+ "first_frame_es": "kinetic answer card 'GTA 6 TIENE 11 TATUAJES' on an official photo",
+ "claims": [
+  {
+   "claim": "GTA 6 has 11 tattoo shops",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "once tiendas de tatuajes"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "All 11 tattoo parlors found in GTA 6 so far are pinned on the map below.",
+     "quote": "All 11 tattoo parlors found in GTA 6 so far are pinned on the map below.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "All 11 Tattoo Locations in GTA 6",
+     "quote": "All 11 Tattoo Locations in GTA 6",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Black Spot Tattoo is in Vice Beach",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Vice Beach"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Black Spot Tattoo Tattoo Parlor in Vice Beach",
+     "quote": "Black Spot Tattoo Tattoo Parlor in Vice Beach",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "#9 Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework",
+     "quote": "#9 Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Blood Sugar Tattoo is in Ambrosia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ambrosia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Blood Sugar Tattoo Tattoo parlor in Ambrosia",
+     "quote": "Blood Sugar Tattoo Tattoo parlor in Ambrosia",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "#10 Blood Sugar Tattoo Ambrosia Tattoo parlor known for stylized text",
+     "quote": "#10 Blood Sugar Tattoo Ambrosia Tattoo parlor known for stylized text",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Electric Fang Tattoo in Stockyard is only available with the Ultimate Edition",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ultimate Edition"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
+     "type": "guide",
+     "published": "2026-10-07",
+     "checked": "direct",
+     "supports": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "quote": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "28e4d19a83ec6c6d"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Only open with the Ultimate Edition.",
+     "quote": "Only open with the Ultimate Edition.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
+    }
+   ]
+  }
+ ],
+ "site_target_es": "/es/guias/mapa-gta-6/#the-inked-mermaid-tattoo-shop",
+ "es_only": true,
+ "proposal_id": "es-tatuajes-cuantas"
+}

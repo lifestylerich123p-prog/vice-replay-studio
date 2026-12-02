@@ -22,7 +22,7 @@
  "short_description": "GTA 6 tattoo shop locations: there are 11 tattoo studios. The first one you can reach is The Inked Mermaid in Key Lento (the only one in Mariana County). Guides say they show on the map as an orange heart icon (or use the map's Style filter). Electric Fang Tattoo in Stockyard is for Ultimate Edition owners only. No story spoilers.\n\n📍 Map Spot #7 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Dexerto, TechWiser, TheClick, GAMES.GG, Libertycity.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde hacerse tatuajes en GTA 6 #GTA6",
-  "description": "GTA 6 tiene 11 tiendas de tatuajes. La primera es The Inked Mermaid, en Key Lento (la única de Mariana County). En el mapa salen con un corazón naranja, según las guías. Electric Fang, en Stockyard, es solo para la Ultimate Edition. Fuentes: Dexerto, TechWiser, TheClick, GAMES.GG.\n\n📍 Lugar #29 de nuestra serie del mapa de GTA 6.",
+  "description": "GTA 6 tiene 11 tiendas de tatuajes, según las fuentes. Una está en Vice Beach (Black Spot Tattoo) y otra en Ambrosia (Blood Sugar Tattoo). La de Stockyard, Electric Fang, es solo para la Ultimate Edition. Sin spoilers.\n\nFuentes: Dexerto, GTABase.\n\n📍 Lugar #29 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 tatuajes",
    "GTA 6 tienda de tatuajes",
@@ -51,19 +51,17 @@
   "#tattoo"
  ],
  "sources": [
-  "Dexerto - All tattoo parlor locations in GTA 6: https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
-  "TechWiser - All 11 GTA 6 tattoo parlor locations: https://techwiser.com/gta-6-tattoo-parlor-locations/",
-  "TheClick - GTA 6 tattoo shop locations: https://www.theclick.gg/gta-6-tattoo-shop-locations/",
-  "GAMES.GG - All tattoo shop locations: https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
-  "Libertycity - GTA 6 tattoo parlors: https://libertycity.net/guides/gta-6/10532-gta-6-tattoo-parlors-all-locations-and.html"
+  "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+  "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/"
  ],
- "facts_note": "Nov 26 (owner DO IT: map Shorts replace versus/fact ones; shoe-store family): 11 studios (1 Mariana, 8 Vice-Dale, 2 Kelly), The Inked Mermaid in Key Lento = first/closest, Electric Fang (Stockyard) Ultimate only, orange heart icon: Dexerto, TechWiser, TheClick, GAMES.GG, Libertycity (some guides count 10 because they leave Electric Fang out). Read from search summaries: re-check right before upload.",
+ "facts_note": "Dec 2 es-director rework: dropped unsupported 'first one here / closest at start / orange heart / Inked Mermaid'; kept 11 shops, Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Ultimate only), each with Dexerto + GTABase direct quotes (machine-checked).",
  "short": [
   {
    "headline": "11 TATTOO SHOPS",
    "headline_es": "11 TATUAJES",
-   "text": "Guides agree: GTA 6 has 11 tattoo shops. The first one is here.",
-   "text_es": "Según las fuentes, GTA seis tiene once tiendas de tatuajes. La primera está aquí.",
+   "text": "Guides say GTA 6 has 11 tattoo shops.",
+   "text_es": "Según las fuentes, GTA seis tiene once tiendas de tatuajes.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -74,7 +72,7 @@
     "pink": [
      "11 TATTOO SHOPS"
     ],
-    "sub": "start here",
+    "sub": "according to guides",
     "seed": 231
    },
    "chart_es": {
@@ -86,64 +84,59 @@
     "pink": [
      "11 TATUAJES"
     ],
-    "sub": "empieza aquí",
+    "sub": "según las fuentes",
     "seed": 231
    }
   },
   {
-   "headline": "KEY LENTO",
-   "headline_es": "KEY LENTO",
-   "text": "Guides say The Inked Mermaid, in Key Lento, is the closest at the start.",
-   "text_es": "Las fuentes dicen: The Inked Mermaid, en Key Lento, es la más cercana al empezar.",
+   "headline": "VICE BEACH",
+   "headline_es": "VICE BEACH",
+   "text": "One is in Vice Beach.",
+   "text_es": "Una está en Vice Beach.",
    "keep_media": true,
    "chart": {
     "type": "map",
-    "at": "Key Lento",
-    "label": "The Inked Mermaid",
+    "at": "Vice Beach",
+    "label": "Black Spot Tattoo",
     "n": 1,
-    "src": "Dexerto · TechWiser · TheClick"
+    "src": "Dexerto · GTABase"
    },
    "chart_es": {
     "type": "map",
-    "at": "Key Lento",
-    "label": "The Inked Mermaid",
+    "at": "Vice Beach",
+    "label": "Black Spot Tattoo",
     "n": 1,
-    "src": "Dexerto · TechWiser · TheClick",
+    "src": "Dexerto · GTABase",
     "locale": "es"
    }
   },
   {
-   "headline": "ORANGE HEART",
-   "headline_es": "CORAZÓN NARANJA",
-   "text": "Guides say they show on the map as an orange heart.",
-   "text_es": "Según las fuentes, en el mapa salen con un corazón naranja.",
+   "headline": "AMBROSIA",
+   "headline_es": "AMBROSIA",
+   "text": "Another is in Ambrosia.",
+   "text_es": "Otra está en Ambrosia.",
    "keep_media": true,
    "chart": {
-    "type": "text",
-    "text": "Orange heart icon = tattoo shop",
-    "pink": [
-     "Orange heart"
-    ],
-    "src": "GAMES.GG · Dexerto",
-    "seed": 232,
-    "bg": "photo:media/official/leonida-keys-01.jpg"
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Blood Sugar Tattoo",
+    "n": 2,
+    "src": "Dexerto · GTABase"
    },
    "chart_es": {
-    "type": "text",
-    "text": "Corazón naranja = tatuajes",
-    "pink": [
-     "Corazón naranja"
-    ],
-    "src": "GAMES.GG · Dexerto",
-    "seed": 232,
-    "bg": "photo:media/official/leonida-keys-01.jpg"
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Blood Sugar Tattoo",
+    "n": 2,
+    "src": "Dexerto · GTABase",
+    "locale": "es"
    }
   },
   {
    "headline": "ULTIMATE ONLY",
    "headline_es": "SOLO ULTIMATE",
-   "text": "And guides say Electric Fang, in Stockyard, is Ultimate Edition only.",
-   "text_es": "Y según las fuentes, Electric Fang, en Stockyard, es solo para la Ultimate Edition.",
+   "text": "And one is Ultimate Edition only.",
+   "text_es": "Y una es solo para quienes tienen la Ultimate Edition.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -151,9 +144,10 @@
     "pink": [
      "Ultimate Edition"
     ],
-    "src": "Dexerto · GAMES.GG",
+    "src": "Dexerto · GTABase",
     "seed": 234,
-    "bg": "photo:media/official/vice-city-27.jpg"
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "sub": "Electric Fang · Stockyard"
    },
    "chart_es": {
     "type": "text",
@@ -161,9 +155,10 @@
     "pink": [
      "Ultimate Edition"
     ],
-    "src": "Dexerto · GAMES.GG",
+    "src": "Dexerto · GTABase",
     "seed": 234,
-    "bg": "photo:media/official/vice-city-27.jpg"
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "sub": "Electric Fang · Stockyard"
    }
   },
   {
@@ -206,145 +201,173 @@
  "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: electric-fang-tattoo-01 -> vice-city-27 (guns / character close-ups / swimwear / drinking are not allowed).",
  "spot_es": 29,
  "hook_type_es": "immediate-answer",
- "first_frame_es": "kinetic answer card 'GTA 6 TIENE 11 TATUAJES · empieza aquí'; the first pin (Key Lento) follows in segment 2",
+ "first_frame_es": "kinetic answer card 'GTA 6 TIENE 11 TATUAJES' on an official photo",
  "claims": [
   {
    "claim": "GTA 6 has 11 tattoo shops",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
-    "has 11 tattoo shops",
-    "tiene once tiendas"
+    "once tiendas de tatuajes"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
-    {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "there are 11 tattoo shops",
-     "copies": null
-    },
-    {
-     "url": "https://www.powerpyx.com/?p=371147",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "11 tattoo studio locations",
-     "copies": null
-    }
-   ]
-  },
-  {
-   "claim": "The Inked Mermaid in Key Lento is the closest tattoo shop at the start (the one in Mariana County)",
-   "material": true,
-   "kind": "game",
-   "keywords": [
-    "closest at the start",
-    "más cercana al empezar"
-   ],
-   "wording": "hedged",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "the Mariana County shop is The Inked Mermaid",
-     "copies": null
-    },
-    {
-     "url": "https://www.powerpyx.com/?p=371147",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "The Inked Mermaid listed under Mariana County",
-     "copies": null
-    },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "The Inked Mermaid, Key Lento (recorded Nov 28)",
-     "copies": null
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "All 11 tattoo parlors found in GTA 6 so far are pinned on the map below.",
+     "quote": "All 11 tattoo parlors found in GTA 6 so far are pinned on the map below.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
     },
     {
-     "url": "https://techwiser.com/gta-6-tattoo-parlor-locations/",
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Inked Mermaid in Key Lento (recorded Nov 28)",
-     "copies": null
-    },
-    {
-     "url": "https://www.theclick.gg/gta-6-tattoo-shop-locations/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Inked Mermaid in Key Lento (recorded Nov 28)",
-     "copies": null
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "All 11 Tattoo Locations in GTA 6",
+     "quote": "All 11 Tattoo Locations in GTA 6",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
     }
    ]
   },
   {
-   "claim": "Tattoo shops show on the map with an orange heart icon",
+   "claim": "Black Spot Tattoo is in Vice Beach",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
-    "show on the map as an orange heart",
-    "salen con un corazón naranja"
+    "Vice Beach"
    ],
-   "wording": "hedged",
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "tattoo studios appear with an orange heart icon as the map is uncovered",
-     "copies": null
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Black Spot Tattoo Tattoo Parlor in Vice Beach",
+     "quote": "Black Spot Tattoo Tattoo Parlor in Vice Beach",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
     },
     {
-     "url": "https://www.powerpyx.com/?p=371147",
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "map icon for tattoo studios (search summary: the guides agree on the orange heart)",
-     "copies": null
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "#9 Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework",
+     "quote": "#9 Black Spot Tattoo Vice Beach Tattoo parlor known for simple, black linework",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
     }
    ]
   },
   {
-   "claim": "Electric Fang in Stockyard is only for Ultimate Edition owners",
+   "claim": "Blood Sugar Tattoo is in Ambrosia",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
    "keywords": [
-    "is Ultimate Edition only",
-    "solo para la Ultimate Edition"
+    "Ambrosia"
    ],
-   "wording": "hedged",
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Blood Sugar Tattoo Tattoo parlor in Ambrosia",
+     "quote": "Blood Sugar Tattoo Tattoo parlor in Ambrosia",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7ed39ad49d6a7eb0"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "#10 Blood Sugar Tattoo Ambrosia Tattoo parlor known for stylized text",
+     "quote": "#10 Blood Sugar Tattoo Ambrosia Tattoo parlor known for stylized text",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Electric Fang Tattoo in Stockyard is only available with the Ultimate Edition",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ultimate Edition"
+   ],
+   "wording": "fact",
    "confidence": "medium",
    "evidence": [
     {
      "url": "https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Electric Fang Tattoo is exclusive to the Ultimate Edition",
-     "copies": null
+     "published": "2026-10-07",
+     "checked": "direct",
+     "supports": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "quote": "Electric Fang Tattoo is only available for Ultimate Edition owners",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "28e4d19a83ec6c6d"
+     }
     },
     {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/",
+     "url": "https://www.gtabase.com/gta-6/map/?feature=tattoo",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Electric Fang: Ultimate Edition exclusive, Stockyard pop-up",
-     "copies": null
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Only open with the Ultimate Edition.",
+     "quote": "Only open with the Ultimate Edition.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "141fe236f279885c"
+     }
     }
    ]
   }

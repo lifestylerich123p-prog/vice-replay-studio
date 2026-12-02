@@ -8548,5 +8548,235 @@
   ],
   "advice": [],
   "video_sha256": "7bbd78b56c8f9efc598a1df6edff42037cbd2b34d23291eebe42f2d82d4efa38"
+ },
+ "gta6-fuerza-gimnasios-es:short:youtube-es": {
+  "slug": "gta6-fuerza-gimnasios-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 11:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "12:30 PM"
+  ],
+  "title": "Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6",
+  "video": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
+  "duration": 29.9,
+  "spec_hash": "8245183f92b5001c317f857f509d566a82b02e7ee4bd4925aface46d9687371e",
+  "evaluated_at": "2026-12-02 11:39 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "af68b4c4c105b2611208ce01cd6a25b18bf97df0bc666a54e373014a0de748bc"
+ },
+ "gta6-meditar-lugares-es:short:youtube-es": {
+  "slug": "gta6-meditar-lugares-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 11:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:32 ET",
+    "RENDERED",
+    "BLOCKED",
+    "English words on the Spanish Short's screen: segment 2 chart_es: 'cap. 1 (Down to Earth) · cap. 2 (Coffee '"
+   ],
+   [
+    "2026-12-02 11:35 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:35 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: views: Short 'short' is 80 words (~30 s). Cut it to one fact in 13-20 s (about 35-55 words): our real-moment clips held 86-92% at 13-17 s, our ~30 s explainers ~57%"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "12:30 PM"
+  ],
+  "title": "Lugares para meditar en GTA 6 (y para qué sirve) #GTA6",
+  "video": "output/gta6-meditar-lugares-es/gta6-meditar-lugares-es-short-es.mp4",
+  "duration": 25.4,
+  "spec_hash": "b25e694376dfa4cc12b5fe124dc20a370fcad3362d7cfc408c0f1b0e19c2b4db",
+  "evaluated_at": "2026-12-02 11:39 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "b80f522e273f816e5d683b1a1543b217df7f00fd8d649e378b8b7db1e67496bb"
+ },
+ "gta6-primera-persona-es:short:youtube-es": {
+  "slug": "gta6-primera-persona-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 11:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 11:40 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:40 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:40 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "12:30 PM"
+  ],
+  "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
+  "video": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
+  "duration": 25.2,
+  "spec_hash": "c7c830c4e27f4546863985a30f4dd164521b8acb17425ca258c9b6e82137dedd",
+  "evaluated_at": "2026-12-02 11:40 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "3203bc065e78322eb5c5c6ca618bee77c28c333a807f72a08e334850e0026d76"
+ },
+ "gta6-tattoo-shops-count-es:short:youtube-es": {
+  "slug": "gta6-tattoo-shops-count-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 11:44 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "7:00 PM"
+  ],
+  "title": "Cuántas tiendas de tatuajes hay en GTA 6 #GTA6",
+  "video": "output/gta6-tattoo-shops-count-es/gta6-tattoo-shops-count-es-short-es.mp4",
+  "duration": 13.3,
+  "spec_hash": "71db91f5cb837cae3758a178bbf562e2a812fddc79b7ee8d1b9d06c2368ac8ae",
+  "evaluated_at": "2026-12-02 11:44 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [],
+  "video_sha256": "63475b1aaacb09354b7181249cc9bfe6c62a54a12a7066d81dbc720cd6bc9bfd"
  }
 }

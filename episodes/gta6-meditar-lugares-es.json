@@ -1,0 +1,745 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "Lugares para meditar en GTA 6 (y para qué sirve)",
+ "slug": "gta6-meditar-lugares-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-meditar-lugares)",
+ "short_title": "GTA 6: where to meditate #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-meditar-lugares, Dec 2).",
+ "short_pinned_comment_es": "¿Cuántas meditaciones llevas en tu partida? 🧘 Comenta 👇",
+ "pinned_comment": "How many meditations do you have? 🧘 Comment 👇",
+ "tags": [
+  "GTA 6 meditar",
+  "GTA 6 meditación",
+  "GTA 6 focus",
+  "GTA 6 lugares para meditar",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-meditar-lugares",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'MEDITAR = MÁS FOCUS' over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638819",
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+  "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+  "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+  "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/"
+ ],
+ "facts_note": "Dec 1 es_backlog 2: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "MÁS FOCUS",
+   "headline_es": "MÁS FOCUS",
+   "text": "Meditating in GTA 6 raises your max Focus, the bar that slows time.",
+   "text_es": "Meditar en GTA seis sube tu Focus máximo, la barra que te deja ralentizar el tiempo.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MEDITAR",
+     "= MÁS FOCUS"
+    ],
+    "pink": [
+     "MÁS FOCUS"
+    ],
+    "sub": "GTA 6 · cómo y dónde",
+    "seed": 421,
+    "src": "GTABase · PowerPyx · VGC"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MEDITAR",
+     "= MÁS FOCUS"
+    ],
+    "pink": [
+     "MÁS FOCUS"
+    ],
+    "sub": "GTA 6 · cómo y dónde",
+    "seed": 421,
+    "src": "GTABase · PowerPyx · VGC"
+   }
+  },
+  {
+   "headline": "CON LUCÍA",
+   "headline_es": "CON LUCÍA",
+   "text": "You unlock it with Lucía: in chapter one, or chapter two if you missed it.",
+   "text_es": "Lo desbloqueas con Lucía: en el capítulo uno, o en el capítulo dos si te lo perdiste.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DESBLOQUEA",
+     "CON LUCÍA"
+    ],
+    "pink": [
+     "CON LUCÍA"
+    ],
+    "sub": "capítulo 1 · o capítulo 2 si te lo perdiste",
+    "seed": 422
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DESBLOQUEA",
+     "CON LUCÍA"
+    ],
+    "pink": [
+     "CON LUCÍA"
+    ],
+    "sub": "capítulo 1 · o capítulo 2 si te lo perdiste",
+    "seed": 422
+   }
+  },
+  {
+   "headline": "DÓNDE",
+   "headline_es": "DÓNDE",
+   "text": "Spots in swamps, canyons, rivers and mountains; the names are on screen.",
+   "text_es": "Hay puntos en pantanos, cañones, ríos y montañas; los nombres, en pantalla.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DÓNDE",
+     "MEDITAR"
+    ],
+    "pink": [
+     "MEDITAR"
+    ],
+    "sub": "Buckskin · Manifest Canyon · Emerald · Waning Sands · Moreau · Tallaloko",
+    "seed": 423
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DÓNDE",
+     "MEDITAR"
+    ],
+    "pink": [
+     "MEDITAR"
+    ],
+    "sub": "Buckskin · Manifest Canyon · Emerald · Waning Sands · Moreau · Tallaloko",
+    "seed": 423
+   }
+  },
+  {
+   "headline": "EL ÚLTIMO",
+   "headline_es": "EL ÚLTIMO",
+   "text": "The last one is on top of Mount Kalaga.",
+   "text_es": "El último está en la cima del monte Kalaga.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EL ÚLTIMO",
+     "MONTE KALAGA"
+    ],
+    "pink": [
+     "MONTE KALAGA"
+    ],
+    "sub": "aparece al final",
+    "seed": 425,
+    "bg": "photo:media/official/mount-kalaga-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL ÚLTIMO",
+     "MONTE KALAGA"
+    ],
+    "pink": [
+     "MONTE KALAGA"
+    ],
+    "sub": "aparece al final",
+    "seed": 425,
+    "bg": "photo:media/official/mount-kalaga-01.jpg"
+   }
+  },
+  {
+   "headline": "15 DE 18",
+   "headline_es": "15 DE 18",
+   "text": "Fifteen of eighteen is enough for 100%. How many do you have? Comment.",
+   "text_es": "Para el cien por ciento bastan quince de dieciocho. ¿Cuántas llevas? Comenta.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "15 DE 18",
+     "PARA EL 100%"
+    ],
+    "pink": [
+     "15 DE 18"
+    ],
+    "sub": "¿cuántas llevas?",
+    "seed": 426
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "15 DE 18",
+     "PARA EL 100%"
+    ],
+    "pink": [
+     "15 DE 18"
+    ],
+    "sub": "¿cuántas llevas?",
+    "seed": 426
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Meditating raises the character's maximum Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Meditar",
+    "Focus máximo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638819",
+     "type": "guide",
+     "published": "2026-11-19 (updated 2026-11-20)",
+     "checked": "direct",
+     "supports": "meditating increases your maximum Focus",
+     "quote": "meditating increases your maximum Focus",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "289be24f984a3835"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "you can find and use to gain a boost to your max Focus",
+     "quote": "you can find and use to gain a boost to your max Focus",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "c0f8cd4e71e73785"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "you improve your protagonists' Focus",
+     "quote": "you improve your protagonists' Focus",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "Meditation is a brand new feature in Grand Theft Auto 6 that will give you improved focus.",
+     "quote": "Meditation is a brand new feature in Grand Theft Auto 6 that will give you improved focus.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638819",
+     "type": "guide",
+     "published": "2026-11-19 (updated 2026-11-20)",
+     "checked": "direct",
+     "supports": "Focus is what allows you to slow down time",
+     "quote": "Focus is what allows you to slow down time",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "289be24f984a3835"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Focus (purple eye) determines how long you can slow down time in combat",
+     "quote": "Focus (purple eye) determines how long you can slow down time in combat",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Meditation unlocks with Lucía after Down to Earth (Ch1) or Coffee Break (Ch2)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Lo desbloqueas con Lucía",
+    "capítulo uno",
+    "capítulo dos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "In Chapter 1: After completing the Down to Earth mission, talk to Lucia in the kitchen and accept her invitation to meditate.",
+     "quote": "In Chapter 1: After completing the Down to Earth mission, talk to Lucia in the kitchen and accept her invitation to meditate.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "In Chapter 2: After completing the Coffee Break mission, accept Lucia's invitation via text.",
+     "quote": "In Chapter 2: After completing the Coffee Break mission, accept Lucia's invitation via text.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "If you miss out on meditation in Chapter 1, Lucia will text Jason to meditate in Chapter 2 after the Coffee Break mission.",
+     "quote": "If you miss out on meditation in Chapter 1, Lucia will text Jason to meditate in Chapter 2 after the Coffee Break mission.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "For me this happened in the morning after Chapter 1 – Main Mission: Down to Earth",
+     "quote": "For me this happened in the morning after Chapter 1 – Main Mission: Down to Earth",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Meditation spots are in Buckskin Swamp, Manifest Canyon, Waning Sands, Moreau, by the Emerald River and near Tallaloko",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pantanos",
+    "cañones",
+    "ríos",
+    "montañas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Swamp: In the Buckskin Swamp, on a wooden dock by a lookout tower",
+     "quote": "Swamp: In the Buckskin Swamp, on a wooden dock by a lookout tower",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Red Rocks: In the Manifest Canyon",
+     "quote": "Red Rocks: In the Manifest Canyon",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Seaside: On the beach east of Waning Sands",
+     "quote": "Seaside: On the beach east of Waning Sands",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "on a wooden dock by a lookout tower in the middle of Buckskin Swamp",
+     "quote": "on a wooden dock by a lookout tower in the middle of Buckskin Swamp",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "near where some train tracks cross the highway in Manifest Canyon",
+     "quote": "near where some train tracks cross the highway in Manifest Canyon",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "on a rocky outcrop on the beach to the east of Waning Sands",
+     "quote": "on a rocky outcrop on the beach to the east of Waning Sands",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "near a waterwheel at a ruined paper mill along a river in south Moreau",
+     "quote": "near a waterwheel at a ruined paper mill along a river in south Moreau",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "Water Wheel Meditation location Lummox County, Moreau",
+     "quote": "Water Wheel Meditation location Lummox County, Moreau",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "Seaside Meditation location Leonard County, Waning Sands",
+     "quote": "Seaside Meditation location Leonard County, Waning Sands",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Worn Stone: At the edge of the Emerald River at Camp Moonflower",
+     "quote": "Worn Stone: At the edge of the Emerald River at Camp Moonflower",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "by the bank of the Emerald River at Camp Moonflower",
+     "quote": "by the bank of the Emerald River at Camp Moonflower",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Waterfall: Near a waterfall northwest of Tallaloko",
+     "quote": "Waterfall: Near a waterfall northwest of Tallaloko",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "northwest of Tallaloko overlooking a waterfall",
+     "quote": "northwest of Tallaloko overlooking a waterfall",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The final spot is on top of Mount Kalaga, appears last, done by both together",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Kalaga",
+    "El último"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Ascent: In a stone circle on top of Mount Kalaga, but it requires having both Jason and Lucia.",
+     "quote": "Ascent: In a stone circle on top of Mount Kalaga, but it requires having both Jason and Lucia.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "the final meditation spot gets marked on the map after completing all other meditations",
+     "quote": "the final meditation spot gets marked on the map after completing all other meditations",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "at the peak of Mount Kalaga in the stone circle",
+     "quote": "at the peak of Mount Kalaga in the stone circle",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "For this final Meditation Spot, you will meditate with both Jason and Lucia at the same time.",
+     "quote": "For this final Meditation Spot, you will meditate with both Jason and Lucia at the same time.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "The final Meditation Spot will only appear after both Jason and Lucia have used all previous Meditation Spots",
+     "quote": "The final Meditation Spot will only appear after both Jason and Lucia have used all previous Meditation Spots",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9fbca4745d14c2da"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "100% completion needs 15 of the 18 meditations",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "quince de dieciocho",
+    "cien por ciento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "You only need to complete 15 out of the 18 Meditation Spots to get 100% Completion",
+     "quote": "You only need to complete 15 out of the 18 Meditation Spots to get 100% Completion",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "173b1b3accdc1d69"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-29)",
+     "checked": "direct",
+     "supports": "Completing any 15 of 18 Meditations is needed for the 100% Completion Checklist",
+     "quote": "Completing any 15 of 18 Meditations is needed for the 100% Completion Checklist",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "bf46982bc52e7a78"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Lugares para meditar en GTA 6 (y para qué sirve) #GTA6",
+  "title_options": [
+   "Lugares para meditar en GTA 6 (y para qué sirve) #GTA6",
+   "GTA 6: dónde meditar y subir tu Focus #GTA6",
+   "Cómo meditar en GTA 6: lugares y desbloqueo #GTA6"
+  ],
+  "description": "Dónde meditar en GTA 6 y para qué sirve: sube tu Focus máximo. Se desbloquea con Lucía y el juego cuenta dieciocho meditaciones; para el cien por ciento bastan quince. Según las fuentes, hay puntos en el pantano Buckskin, Manifest Canyon, el río Emerald, Waning Sands, Moreau y cerca de Tallaloko, y el último está en la cima del monte Kalaga. Sin spoilers.\n\nFuentes: GTABase, PowerPyx, VGC, Game8, GamesRadar+.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 meditar",
+   "GTA 6 meditación",
+   "GTA 6 focus",
+   "GTA 6 lugares para meditar",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

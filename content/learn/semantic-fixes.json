@@ -42,7 +42,8 @@
     "18 salons (PowerPyx, GTABase)"
    ],
    "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'",
-   "status": "fixed 2026-12-02 (es-director): dropped \"Jason first town\"; Barnacle Beauties in Key Lento kept with Dexerto direct quote + GTABase Buy-Lucia-a-Necklace and Get-The-Chop page quotes (machine-checked); ES re-rendered; gate NEEDS_REVIEW only for the 2-day fact re-check window (due Dec 5-6). If that re-check fails: replace with a qualified reserve via studio.schedule place by Dec 6."
+   "status": "fixed 2026-12-02 (es-director): dropped \"Jason first town\"; Barnacle Beauties in Key Lento kept with Dexerto direct quote + GTABase Buy-Lucia-a-Necklace and Get-The-Chop page quotes (machine-checked); ES re-rendered; gate NEEDS_REVIEW only for the 2-day fact re-check window (due Dec 5-6). If that re-check fails: replace with a qualified reserve via studio.schedule place by Dec 6.",
+   "replacement_if_unfixed": "gta6-meditar-lugares-es (gate-qualified ES reserve). Procedure (no owner): 2:04 AM nightly-prep re-checks the Dec 7 slot Dec 5-6; if it fails, on Dec 6 clear the barber item's 'es' slot in approved_queue.json and run `python -m studio.schedule place gta6-meditar-lugares-es --lang es --priority evergreen` (simulated Dec 2: lands on Dec 7 12:30 PM), re-run factcheck + approvals evaluate for that slot. The 2:37 PM inventory run does this."
   },
   {
    "slug": "gta6-tattoo-shops-where",
@@ -63,7 +64,8 @@
     "Electric Fang in Stockyard is Ultimate Edition only (Dexerto, GTABase, Shacknews relays Rockstar)",
     "Black Spot Tattoo, Vice Beach; Blood Sugar Tattoo, Ambrosia (corroborated)"
    ],
-   "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)"
+   "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)",
+   "status": "reworked 2026-12-02 as gta6-tattoo-shops-count-es (new slug: the old slug's record is SCHEDULED for the private upload y5GdfhrwDvM, which stays private, never deleted); only claims with Dexerto + GTABase direct quotes; gate-qualified ES reserve, not booked."
   },
   {
    "slug": "gta6-early-helicopter",

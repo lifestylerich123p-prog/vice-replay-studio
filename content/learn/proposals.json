@@ -252,6 +252,102 @@
     "gate_at_2026-12-19": "NEEDS_REVIEW (QA_PASSED; 0 blockers): only reason 'facts not re-checked before posting' (needs python -m studio.approvals factcheck within 2 days of the slot); evaluated 2026-11-30 for 2026-12-19 8:00 AM youtube-en, not booked",
     "checked": "2026-11-30"
    }
+  },
+  {
+   "id": "es-fuerza-gimnasios",
+   "slug": "gta6-fuerza-gimnasios-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2 reserves directive",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only into a free slot via studio.schedule place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Cómo ponerte fuerte y dónde entrenar en GTA 6?",
+   "search_phrase": "gta 6 gimnasio",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet (python -m studio.backlog opportunities)",
+   "facts": "Verified by 2+ independent sources read directly (Dexerto, Game8, PowerPyx, GamesRadar+, GTABase, Shacknews, Kotaku): strength/cardio effects, free home training from ch.1, finish the routine, protein, 9 Vice City gyms, weight. Conflicting/single-source points left out.",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (checked studio.oppscore COVERED list)",
+   "website": "/es/guias/ (no page yet; candidate guide)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts)",
+   "production": "free: Piper es_MX voice, official screenshots + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "es-meditar-lugares",
+   "slug": "gta6-meditar-lugares-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2 reserves directive",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only into a free slot via studio.schedule place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Dónde se medita en GTA 6 y para qué sirve?",
+   "search_phrase": "gta 6 meditar",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet (python -m studio.backlog opportunities)",
+   "facts": "Verified by 2+ sources read directly (GTABase, PowerPyx, VGC, Game8, GamesRadar+): Focus, unlock after Down to Earth/Coffee Break, spot areas, 18 meditations, final spot on Mount Kalaga, 15 of 18. Spot count conflict left out.",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (checked studio.oppscore COVERED list)",
+   "website": "/es/guias/ (candidate guide)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts)",
+   "production": "free: Piper es_MX voice, official screenshots + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "es-primera-persona",
+   "slug": "gta6-primera-persona-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2 reserves directive",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only into a free slot via studio.schedule place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Hay primera persona en GTA 6?",
+   "search_phrase": "gta 6 primera persona",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet (python -m studio.backlog opportunities)",
+   "facts": "Verified by 2+ sources read directly (VGC, GamesRadar+, Kotaku, PowerPyx, Game8, PC Gamer, Dexerto): no full mode; quiet look; aiming with sights. Buttons, glitch and Rockstar quote left out.",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (checked studio.oppscore COVERED list)",
+   "website": "/es/guias/ (candidate guide)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (insufficient data, n < 5 comparable Shorts)",
+   "production": "free: Piper es_MX voice, official screenshots + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "es-tatuajes-cuantas",
+   "slug": "gta6-tattoo-shops-count-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked); replaces the held gta6-tattoo-shops-where content",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Cuántas tiendas de tatuajes hay en GTA 6 y dónde?",
+   "search_phrase": "gta 6 tiendas de tatuajes",
+   "demand": {
+    "type": "observed: our search traffic",
+    "detail": "the earlier tattoo Short was booked from a Spanish search-demand gap (content/learn/search-terms.json)."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "11 shops, Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Ultimate Edition): Dexerto + GTABase direct quotes, machine-checked. Unsupported earlier claims dropped.",
+   "usefulness": "answers the count and gives real places",
+   "related": "tattoo guide candidates",
+   "website": "/es/guias/ (candidate)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
+   "production": "free: Piper, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
   }
  ]
 }

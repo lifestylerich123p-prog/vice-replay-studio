@@ -1,0 +1,700 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "Cómo ponerte fuerte en GTA 6: gimnasios y peso",
+ "slug": "gta6-fuerza-gimnasios-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-fuerza-gimnasios)",
+ "short_title": "GTA 6: how to get stronger #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-fuerza-gimnasios, Dec 2).",
+ "short_pinned_comment_es": "¿Quién entrena más en tu partida, Jason o Lucía? 💪 Comenta 👇",
+ "pinned_comment": "Who trains more in your game, Jason or Lucía? 💪 Comment 👇",
+ "tags": [
+  "GTA 6 fuerza",
+  "GTA 6 gimnasio",
+  "GTA 6 cómo entrenar",
+  "GTA 6 stats",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-fuerza-gimnasios",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'FUERZA = MÁS VIDA' (the answer) over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/637047",
+  "https://game8.co/games/GTA-6/archives/639273",
+  "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+  "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+  "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.shacknews.com/article/151398/working-out-gta6"
+ ],
+ "facts_note": "Dec 1 es_backlog 11: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "FUERZA = MÁS VIDA",
+   "headline_es": "FUERZA = MÁS VIDA",
+   "text": "In GTA 6, Strength raises your max health, and Cardio your stamina.",
+   "text_es": "En GTA seis, la fuerza sube tu vida máxima, y el cardio, tu resistencia.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FUERZA",
+     "= MÁS VIDA"
+    ],
+    "pink": [
+     "MÁS VIDA"
+    ],
+    "sub": "GTA 6 · gimnasio",
+    "seed": 411,
+    "src": "Dexerto · Game8 · GamesRadar+"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FUERZA",
+     "= MÁS VIDA"
+    ],
+    "pink": [
+     "MÁS VIDA"
+    ],
+    "sub": "GTA 6 · gimnasio",
+    "seed": 411,
+    "src": "Dexerto · Game8 · GamesRadar+"
+   }
+  },
+  {
+   "headline": "GRATIS EN CASA",
+   "headline_es": "GRATIS EN CASA",
+   "text": "From chapter one you train free at Jason's house in Key Lento.",
+   "text_es": "Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRENA",
+     "GRATIS"
+    ],
+    "pink": [
+     "GRATIS"
+    ],
+    "sub": "Casa de Jason · Key Lento",
+    "seed": 412
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRENA",
+     "GRATIS"
+    ],
+    "pink": [
+     "GRATIS"
+    ],
+    "sub": "Casa de Jason · Key Lento",
+    "seed": 412
+   }
+  },
+  {
+   "headline": "TERMINA LA RUTINA",
+   "headline_es": "TERMINA LA RUTINA",
+   "text": "Finish the whole routine or you lose what you gained.",
+   "text_es": "Termina toda la rutina: si la dejas a medias, pierdes lo ganado.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TERMINA",
+     "TODA LA RUTINA"
+    ],
+    "pink": [
+     "TODA LA RUTINA"
+    ],
+    "sub": "si no, pierdes lo ganado",
+    "seed": 413
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TERMINA",
+     "TODA LA RUTINA"
+    ],
+    "pink": [
+     "TODA LA RUTINA"
+    ],
+    "sub": "si no, pierdes lo ganado",
+    "seed": 413
+   }
+  },
+  {
+   "headline": "PROTEÍNA",
+   "headline_es": "PROTEÍNA",
+   "text": "Afterwards, have a protein to recover faster.",
+   "text_es": "Después tómate una proteína para recuperarte más rápido.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PROTEÍNA",
+     "DESPUÉS"
+    ],
+    "pink": [
+     "PROTEÍNA"
+    ],
+    "sub": "recuperas más rápido",
+    "seed": 414
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PROTEÍNA",
+     "DESPUÉS"
+    ],
+    "pink": [
+     "PROTEÍNA"
+    ],
+    "sub": "recuperas más rápido",
+    "seed": 414
+   }
+  },
+  {
+   "headline": "9 GIMNASIOS",
+   "headline_es": "9 GIMNASIOS",
+   "text": "Vice City has nine gyms, and Muscle Sands is free.",
+   "text_es": "En Vice City hay nueve gimnasios, y Muscle Sands es gratis.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "9 GIMNASIOS",
+     "EN VICE CITY"
+    ],
+    "pink": [
+     "9 GIMNASIOS"
+    ],
+    "sub": "Muscle Sands: gratis",
+    "seed": 415
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "9 GIMNASIOS",
+     "EN VICE CITY"
+    ],
+    "pink": [
+     "9 GIMNASIOS"
+    ],
+    "sub": "Muscle Sands: gratis",
+    "seed": 415
+   }
+  },
+  {
+   "headline": "TU PESO CAMBIA",
+   "headline_es": "TU PESO CAMBIA",
+   "text": "What you eat and how you train change your weight. Who trains more, Jason or Lucía? Comment.",
+   "text_es": "Y ojo: lo que comes y el ejercicio cambian tu peso. ¿Quién entrena más, Jason o Lucía? Comenta.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TU PESO",
+     "CAMBIA"
+    ],
+    "pink": [
+     "CAMBIA"
+    ],
+    "sub": "comida + ejercicio",
+    "seed": 416
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PESO",
+     "CAMBIA"
+    ],
+    "pink": [
+     "CAMBIA"
+    ],
+    "sub": "comida + ejercicio",
+    "seed": 416
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Strength raises maximum health; Cardio raises maximum stamina",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fuerza",
+    "vida máxima",
+    "cardio",
+    "resistencia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Strength (pink heart) increases your maximum health.",
+     "quote": "Strength (pink heart) increases your maximum health.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Cardio (green lightning bolt) increases your maximum stamina.",
+     "quote": "Cardio (green lightning bolt) increases your maximum stamina.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637047",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Working out and increasing Jason and Lucia's Strength can permanently increase their max health",
+     "quote": "Working out and increasing Jason and Lucia's Strength can permanently increase their max health",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "fe6e73a6e676037a"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Gyms are where you can work out to improve your strength (health) and cardio (stamina).",
+     "quote": "Gyms are where you can work out to improve your strength (health) and cardio (stamina).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "increase your Strength and Cardio, which in turn will improve your health and increase your stamina",
+     "quote": "increase your Strength and Cardio, which in turn will improve your health and increase your stamina",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "df34b225dea0908a"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can train for free from chapter 1 with the equipment at Jason's house in Key Lento",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "entrenas gratis",
+    "casa de Jason",
+    "Key Lento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "(the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag.",
+     "quote": "(the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d8daa922b3fa3694"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "Early on you can find a great gym setup at Jason's safehouse in Key Lento.",
+     "quote": "Early on you can find a great gym setup at Jason's safehouse in Key Lento.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "52976d4061400f37"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can start training Strength in Chapter 1 with the weights on the terrace at Jason's house.",
+     "quote": "You can start training Strength in Chapter 1 with the weights on the terrace at Jason's house.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "quote": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "df34b225dea0908a"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You must finish the whole workout or you lose the gains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Termina toda la rutina",
+    "pierdes lo ganado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You will need to finish the entire workout to retain your gains, or you risk losing them.",
+     "quote": "You will need to finish the entire workout to retain your gains, or you risk losing them.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d8daa922b3fa3694"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "Make sure you finish the workout to lock in your gains or they will be lost.",
+     "quote": "Make sure you finish the workout to lock in your gains or they will be lost.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "964023d1c38b2c20"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Protein (shake or bar) after a workout speeds up recovery",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "proteína",
+    "recuperarte más rápido"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "Eat protein afterward (protein shake in your fridge or protein bar at fitness studios) to speed up your recovery.",
+     "quote": "Eat protein afterward (protein shake in your fridge or protein bar at fitness studios) to speed up your recovery.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "consuming some protein after will halve the time you need to wait before you can go again",
+     "quote": "consuming some protein after will halve the time you need to wait before you can go again",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "df34b225dea0908a"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can either eat a protein bar or drink a protein shake after exercising.",
+     "quote": "You can either eat a protein bar or drink a protein shake after exercising.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d8daa922b3fa3694"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Vice City has 9 gyms; Muscle Sands is free",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "nueve gimnasios",
+    "Muscle Sands"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "There are 9 Gyms (Fitness Center) Locations in GTA 6",
+     "quote": "There are 9 Gyms (Fitness Center) Locations in GTA 6",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "They are all located inside Vice City.",
+     "quote": "They are all located inside Vice City.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "#6 – Muscle Sands ($0)",
+     "quote": "#6 – Muscle Sands ($0)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Muscle Sands Area : Ocean Beach Membership : Free",
+     "quote": "Muscle Sands Area : Ocean Beach Membership : Free",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "8dccbe4d0a786f35"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "quote": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "8dccbe4d0a786f35"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "#1 – Grand Majestic Gym ($250)",
+     "quote": "#1 – Grand Majestic Gym ($250)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Found inside the Grand Majestic hotel in Tequesta, Vice City.",
+     "quote": "Found inside the Grand Majestic hotel in Tequesta, Vice City.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "8dccbe4d0a786f35"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "What you eat and how you exercise change the body's weight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lo que comes",
+    "cambian tu peso"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "type": "guide",
+     "published": "2026-08-26 (pre-launch; reports a Rockstar interview with Dazed)",
+     "checked": "direct",
+     "supports": "players will be able to hit the gym to bulk up or eat some fast food to put on some weight",
+     "quote": "players will be able to hit the gym to bulk up or eat some fast food to put on some weight",
+     "publisher": "Kotaku",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "726b92dde8619d47"
+     }
+    },
+    {
+     "url": "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "type": "guide",
+     "published": "2026-08-26 (pre-launch; reports a Rockstar interview with Dazed)",
+     "checked": "direct",
+     "supports": "If either character eats too much, they'll put on weight.",
+     "quote": "If either character eats too much, they'll put on weight.",
+     "publisher": "Kotaku",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "726b92dde8619d47"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Working out will also manage your weight and build up muscle, affecting your appearance in GTA 6",
+     "quote": "Working out will also manage your weight and build up muscle, affecting your appearance in GTA 6",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "df34b225dea0908a"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6",
+  "title_options": [
+   "Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6",
+   "GTA 6: la fuerza sube tu vida máxima, así se entrena #GTA6",
+   "Dónde entrenar gratis en GTA 6 #GTA6"
+  ],
+  "description": "Cómo ponerte fuerte en GTA 6: la fuerza sube tu vida máxima y el cardio tu resistencia. Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento. Según las fuentes hay nueve gimnasios en Vice City y Muscle Sands es gratis. Sin spoilers.\n\nFuentes: Dexerto, Game8, PowerPyx, GamesRadar+, GTABase, Shacknews, Kotaku.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 fuerza",
+   "GTA 6 gimnasio",
+   "GTA 6 cómo entrenar",
+   "GTA 6 stats",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

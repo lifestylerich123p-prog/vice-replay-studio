@@ -1,0 +1,531 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 en primera persona: lo que sí se puede",
+ "slug": "gta6-primera-persona-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-primera-persona)",
+ "short_title": "GTA 6 in first person: what you can do #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-primera-persona, Dec 2).",
+ "short_pinned_comment_es": "¿Quieres el modo completo en primera persona? ✅ o ❌ 👇",
+ "pinned_comment": "Do you want a full first-person mode? ✅ or ❌ 👇",
+ "tags": [
+  "GTA 6 primera persona",
+  "GTA 6 first person",
+  "GTA 6 cámara",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-primera-persona",
+ "hook_type": "myth-reality",
+ "hook_type_es": "myth-reality",
+ "first_frame": "kinetic card 'PRIMERA PERSONA: SIN MODO COMPLETO' over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638527",
+  "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931",
+  "https://www.dexerto.com/gta/huge-gta-6-leak-shows-first-person-gameplay-despite-rockstar-ruling-it-out-at-launch-3416673/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-glitch-adds-the-first-person-mode-that-rockstar-skipped/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+  "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+  "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/"
+ ],
+ "facts_note": "Dec 1 es_backlog 4: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "SIN MODO COMPLETO",
+   "headline_es": "SIN MODO COMPLETO",
+   "text": "GTA 6 has no full first-person mode.",
+   "text_es": "En GTA seis no hay un modo completo en primera persona.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMERA PERSONA",
+     "SIN MODO COMPLETO"
+    ],
+    "pink": [
+     "SIN MODO COMPLETO"
+    ],
+    "sub": "GTA 6",
+    "seed": 431,
+    "src": "VGC · GamesRadar+ · PowerPyx"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMERA PERSONA",
+     "SIN MODO COMPLETO"
+    ],
+    "pink": [
+     "SIN MODO COMPLETO"
+    ],
+    "sub": "GTA 6",
+    "seed": 431,
+    "src": "VGC · GamesRadar+ · PowerPyx"
+   }
+  },
+  {
+   "headline": "COMO GTA 5",
+   "headline_es": "COMO GTA 5",
+   "text": "You can't play the whole game that way, like GTA 5.",
+   "text_es": "No puedes jugar todo el juego así, como en GTA cinco.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO TODO",
+     "EL JUEGO"
+    ],
+    "pink": [
+     "NO TODO"
+    ],
+    "sub": "como en GTA 5",
+    "seed": 432
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO TODO",
+     "EL JUEGO"
+    ],
+    "pink": [
+     "NO TODO"
+    ],
+    "sub": "como en GTA 5",
+    "seed": 432
+   }
+  },
+  {
+   "headline": "QUIETO",
+   "headline_es": "QUIETO",
+   "text": "Standing still, you can look in first person to see details up close.",
+   "text_es": "Lo que sí: si te quedas quieto, puedes mirar en primera persona para ver detalles de cerca.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "QUIETO",
+     "PUEDES MIRAR"
+    ],
+    "pink": [
+     "QUIETO"
+    ],
+    "sub": "detalles de cerca",
+    "seed": 433
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "QUIETO",
+     "PUEDES MIRAR"
+    ],
+    "pink": [
+     "QUIETO"
+    ],
+    "sub": "detalles de cerca",
+    "seed": 433
+   }
+  },
+  {
+   "headline": "TE MUEVES",
+   "headline_es": "TE MUEVES",
+   "text": "The moment you move, the camera goes back.",
+   "text_es": "En cuanto te mueves, la cámara vuelve atrás.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TE MUEVES",
+     "VUELVE LA CÁMARA"
+    ],
+    "pink": [
+     "TE MUEVES"
+    ],
+    "sub": "se acaba",
+    "seed": 434
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TE MUEVES",
+     "VUELVE LA CÁMARA"
+    ],
+    "pink": [
+     "TE MUEVES"
+    ],
+    "sub": "se acaba",
+    "seed": 434
+   }
+  },
+  {
+   "headline": "AL APUNTAR",
+   "headline_es": "AL APUNTAR",
+   "text": "And aiming a weapon with a sight is first person too.",
+   "text_es": "Y al apuntar con un arma con mira, también ves en primera persona.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AL APUNTAR",
+     "CON MIRA"
+    ],
+    "pink": [
+     "AL APUNTAR"
+    ],
+    "sub": "también primera persona",
+    "seed": 435
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AL APUNTAR",
+     "CON MIRA"
+    ],
+    "pink": [
+     "AL APUNTAR"
+    ],
+    "sub": "también primera persona",
+    "seed": 435
+   }
+  },
+  {
+   "headline": "¿MODO COMPLETO?",
+   "headline_es": "¿MODO COMPLETO?",
+   "text": "Want the full mode? Comment yes or no.",
+   "text_es": "¿Quieres el modo completo? Comenta sí o no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUIERES",
+     "EL MODO COMPLETO?"
+    ],
+    "pink": [
+     "MODO COMPLETO"
+    ],
+    "sub": "comenta sí o no",
+    "seed": 436
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUIERES",
+     "EL MODO COMPLETO?"
+    ],
+    "pink": [
+     "MODO COMPLETO"
+    ],
+    "sub": "comenta sí o no",
+    "seed": 436
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has no full/official first-person mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no hay un modo completo",
+    "primera persona"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "GTA 6 doesn't have a traditional first-person mode.",
+     "quote": "GTA 6 doesn't have a traditional first-person mode.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "While you can't play the entire game in first-person",
+     "quote": "While you can't play the entire game in first-person",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-glitch-adds-the-first-person-mode-that-rockstar-skipped/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "To put it bluntly, no, there's no GTA 6 first-person mode.",
+     "quote": "To put it bluntly, no, there's no GTA 6 first-person mode.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9baf8ee7c29043da"
+     }
+    },
+    {
+     "url": "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "There's no official first-person option yet",
+     "quote": "There's no official first-person option yet",
+     "publisher": "Kotaku",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d76d634c28968b14"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "you can't play fully in first person the entire time",
+     "quote": "you can't play fully in first person the entire time",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "feeaa2f95a6dcefa"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 5 had a full first-person mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "como en GTA cinco"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "First-person mode was added to GTA 5 as part of the PS4 / Xbox One release of the game in 2014.",
+     "quote": "First-person mode was added to GTA 5 as part of the PS4 / Xbox One release of the game in 2014.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you can't run around doing crimes and having fun like you could when GTA 5 got its first-person mode",
+     "quote": "you can't run around doing crimes and having fun like you could when GTA 5 got its first-person mode",
+     "publisher": "PC Gamer (Future plc: counts once with GamesRadar+)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2c83fc7746b52376"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Standing still, you can look around in first person; moving ends it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "te quedas quieto",
+    "te mueves"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can look at things from a first-person perspective when standing still",
+     "quote": "you can look at things from a first-person perspective when standing still",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "However, if you move, it will take you out of the first-person mode.",
+     "quote": "However, if you move, it will take you out of the first-person mode.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638527",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "This only works while standing still. You can't walk around while in this first person POV, as it's really more of a way to get a closer look at nearby objects.",
+     "quote": "This only works while standing still. You can't walk around while in this first person POV, as it's really more of a way to get a closer look at nearby objects.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "099593452c1179b3"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "You can't walk around in first person view.",
+     "quote": "You can't walk around in first person view.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "feeaa2f95a6dcefa"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Aiming a weapon with sights/scope switches to first person",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "apuntar",
+    "mira"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "it's possible to aim down sights with certain weapons",
+     "quote": "it's possible to aim down sights with certain weapons",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d9364740d2e83cfc"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "If you have a weapon with sights equipped, hold L2 + R3 / LT + Right Stick while aiming the gun.",
+     "quote": "If you have a weapon with sights equipped, hold L2 + R3 / LT + Right Stick while aiming the gun.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "feeaa2f95a6dcefa"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638527",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-19)",
+     "checked": "direct",
+     "supports": "Use a Gun with a Scope",
+     "quote": "Use a Gun with a Scope",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "099593452c1179b3"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/gta/huge-gta-6-leak-shows-first-person-gameplay-despite-rockstar-ruling-it-out-at-launch-3416673/",
+     "type": "guide",
+     "published": "2026-10-08 (pre-launch)",
+     "checked": "direct",
+     "supports": "Players would still be able to use a first-person perspective when aiming certain weapons",
+     "quote": "Players would still be able to use a first-person perspective when aiming certain weapons",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "782788075264ae64"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
+  "title_options": [
+   "GTA 6 en primera persona: lo que sí se puede #GTA6",
+   "¿Hay primera persona en GTA 6? Esto sí puedes hacer #GTA6",
+   "Primera persona en GTA 6: quieto o al apuntar #GTA6"
+  ],
+  "description": "¿Se puede jugar GTA 6 en primera persona? No hay un modo completo, según las fuentes. Lo que sí: quieto puedes mirar en primera persona y al apuntar con mira también. En cuanto te mueves, la cámara vuelve atrás. Sin spoilers.\n\nFuentes: VGC, GamesRadar+, Kotaku, PowerPyx, Game8, PC Gamer.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 primera persona",
+   "GTA 6 first person",
+   "GTA 6 cámara",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

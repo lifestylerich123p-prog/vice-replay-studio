@@ -894,6 +894,31 @@
    "measurement": "No posting/pushing job targets a helper session unless CLAUDE.md names it (owner-approved)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-source-access-assumed",
+   "date": "2026-12-02",
+   "areas": [
+    "research",
+    "operations",
+    "publishing"
+   ],
+   "title": "A few blocked hosts were generalised to 'the worker cannot read pages'",
+   "what_happened": "Dec 2 es-director run: I tested 4 hosts with raw curl (sportskeeda, gta.wiki, meowdb, gtaboom: HTTP 000 / proxy-refused), concluded the ops worker could not fetch page text, logged the barber-shop fix as blocked and moved on. The next pass used studio.sourcecheck and read GTABase, PowerPyx and Dexerto directly; the claim was verified with machine-checked quotes.",
+   "expected": "Check content/learn/research-access.json and use studio.sourcecheck (grep/quote/episode) on the readable hosts before declaring a source inaccessible or a claim blocked.",
+   "evidence": "content/learn/research-access.json (readable: gtabase, powerpyx, game8, dexerto, egamers, gamesradar, vgc, pcgamer, kotaku); content/learn/source-reads.jsonl; ops-alerts es-director Dec 2 (first entry wrong, second corrects it). Cost of the error: about 1 run (~15 tool calls, one held item delayed ~1 day); the fix took ~12 tool calls, 2 renders (~100 s each), 0 spend.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Generalised from 4 unreadable hosts and skipped the existing tool and the Nov 29 hosts lesson's later update (owner allowed research hosts Dec 1); raw curl is not the supported fetch path."
+   },
+   "correction": "Before calling a site inaccessible: python -m studio.sourcecheck access <host>; read with sourcecheck grep/quote; look up verified claims first with python -m studio.sources lookup <words>; hold a claim only if no readable host states it; never retry a proxy-refused host. Rule added to docs/OPS-JOBS.md and CLAUDE.md for EN and ES workers.",
+   "prevention": {
+    "kind": "code",
+    "ref": "tests/test_sources_lookup.py::LookupTest"
+   },
+   "measurement": "Items logged 'blocked by access' that a readable host later verified: target 0; verified-claim reuse via sources lookup; held-item age (days) in semantic-fixes.json.",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

@@ -995,5 +995,56 @@
    "Key Lento": true,
    "GTA": true
   }
+ },
+ "056c22788107b70d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Meditar en GTA seis sube tu Focus máximo, la barra que te deja ralentizar el tiempo.",
+  "heard": "Meditar en GTA 6 sube tu focus máximo, la vara que te deja tralentizar el tiempo.",
+  "match": 0.81,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "9159335cf4516ee9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo desbloqueas con Lucía: en el capítulo uno, después de Down to Earth, o en el capítulo dos, después de Coffee Break.",
+  "heard": "lo desbloqueas con Lucía, en el capítulo 1, después de Downtown Art, o en el capítulo 2, después de Cofé Hebreac.",
+  "match": 0.7,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "552c51c03bb45a69": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay puntos en el pantano Buckskin, Manifest Canyon, el río Emerald, Uéining Sands, Moreau y cerca de Tallaloko.",
+  "heard": "Hay puntos en el pantano Buxkin, Manifest Canyon, El Rilo de Meral, Wanging Sands, Moreau y cerca de Tallaloco.",
+  "match": 0.7,
+  "terms": {
+   "Waning Sands": true
+  }
+ },
+ "0109eb1ad28650ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cada punto cuenta doble si meditas con Yéison y con Lucía: el juego lleva dieciocho meditaciones.",
+  "heard": "Cada punto cuenta dobles y meditas, con Jason y con Lucia, el juego lleva 18 meditaciones.",
+  "match": 0.81,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "214ea488dde0d3a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El último aparece al final, en la cima del monte Kalaga, y ahí meditan los dos juntos.",
+  "heard": "El último aparece al final, en la cima del monte Calada, y ahí meditan los dos juntos.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "9feeb5994bc5bcd5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para el cien por ciento bastan quince. ¿Cuántas llevas? Comenta.",
+  "heard": "Para el 100 % bastan 15. ¿Cuántas llevas? Comenta.",
+  "match": 0.67,
+  "terms": {}
  }
 }
