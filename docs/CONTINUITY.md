@@ -157,6 +157,11 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   worker"); notes in content/learn/ops-alerts.jsonl, printed by studio.status in the 1:05 PM report (the one daily
   report). Stays here: 1:05 PM report + affiliate mail (Gmail only here), 8:20 PM report, 2:04/3:45 AM runs (3:45 AM now
   books wake-ups on the worker). Review the worker trial Dec 7 (docs/DECEMBER-PLAN.md). What If Arena untouched.
+* Dec 1 night (owner PERMANENT DECISION ops-worker-authorized, decisions v12): the ops worker posts/pushes routine jobs
+  (docs/OPS-JOBS.md; table in docs/AUTOMATION.md "Ops worker"); CLAUDE.md rule updated; union merge for content/learn/*.jsonl.
+  Main chat ran its last 2:04/3:45 AM runs Dec 2 (they disable themselves after); worker runs them from Dec 3
+  (docs/NIGHTLY-PREP.md, docs/PUBLISH-RUN.md). Promo checkpoints now exact-time one-shots (24 h one was 13.8 h late).
+  Owner priorities: 4 slots/day when qualified, resolve 9 held, 100 reliable locations, Dec 7 release, reserves 3->7/lang.
 * Dec 1 evening (8:20 PM report): published + verified 3/4 slots (EN 8 AM Sahara Arena ZLwBq7i72Hs, ES 12:30 shoe
   store WvWchuwOPws, EN 6 PM jewelry tvpqPOgIyJY + Reel); ES 7 PM tattoo y5GdfhrwDvM held on purpose (private, no
   publish time; semantic audit). Dec 2: 4 slots booked. Dec 3 EN 6 PM gta6-ps5-pro-worth-it-buy BLOCKED (stale render +

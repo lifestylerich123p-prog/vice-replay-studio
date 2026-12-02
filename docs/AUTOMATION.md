@@ -11,14 +11,24 @@ session** (`list_triggers` → `update_trigger`), then update this file. Times a
 - Gate conditions: `studio/approvals.py`. Mix targets: `config/channel.json` `content_mix` (`studio.mix`).
 - Money: `studio.credits` (verified balance) + `studio.everygen_claim` (claim before any paid call).
 
-## Ops worker (owner Dec 1 master directive: "Claude is the supervisor, not the entire workforce")
-**PAUSED Dec 1, 3:20 PM: all jobs back in the main chat until the owner allows the worker to post/push (CLAUDE.md
-"Several chats").** Planned: routine jobs in ONE dedicated small-model session, `session_01CJRsWQGJvJCLhcnwhfBZM3` ("Vice Replay · ops worker",
-Sonnet, same environment and permissions), with short prompts that name a job in `docs/OPS-JOBS.md`. Owner-facing notes go
-to `content/learn/ops-alerts.jsonl`; `python -m studio.status` (run by the 1:05 PM report) prints them, so the owner gets
-one daily report. Stays in the main chat: the 1:05 PM report (+ affiliate mail: Gmail is connected only here), the 8:20 PM
-evening report, the 2:04 AM / 3:45 AM publishing runs, December-plan reviews. Slot wake-ups booked by the 3:45 AM run
-should also target the ops worker (persistent_session_id) with "Run job wakeup <id> <slug> [es|ig] from docs/OPS-JOBS.md".
+## Ops worker (owner Dec 1 night: permanent decision `ops-worker-authorized`)
+Routine jobs run in the ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (cheaper model, same environment, same
+standards) with short prompts naming a job in `docs/OPS-JOBS.md`; shared state is the studio repo (pull before, release to
+push; `.gitattributes` union-merges the append-only logs). Notes go to `content/learn/ops-alerts.jsonl`, printed by
+`studio.status` in the 1:05 PM report (the one daily report). Main chat keeps: the 1:05 PM report + affiliate mail
+(Gmail is only here), December-plan reviews, complex failures and strategy. The 5:13 AM helper stays on its own branch.
+
+| Worker job | When (ET) | Trigger |
+|---|---|---|
+| es-director | daily 10:23 AM | trig_01PWrW7N5hSbyZFFaJZTce2Q |
+| map-v2-precheck | 11:17 AM, Dec 2-6 | trig_01ERzm86HQC58g8h1thMVQmC |
+| footage intake (part 1) | daily 12:41 PM | trig_018C3gcRw3ny2uouZwyB44wj |
+| inventory (held Shorts + reserves + locintel daily) | daily 2:37 PM | trig_01WQ1ad6guJBVceAyxZxB5JB |
+| nightly-prep (docs/NIGHTLY-PREP.md) | daily 2:04 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_01GQ4pqMSkMCZcU4dYicyuF1 |
+| publish-run (docs/PUBLISH-RUN.md) | daily 3:45 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_019EgXm4Lqc6kaafDFWDdcax |
+| map-v2-activate | Mon Dec 7 7:37 AM | trig_01CYP1s4VDW6J4ctKhDVAK3s |
+| wake-ups Dec 2 (12:40, 6:10, 7:10 PM) | one-shots | trig_011nqowqUyGnxojd3Rqk5LsT, trig_01PtYMeq4eayAFDbpkcss4Bj, trig_012otqCXxYtqum9jCqgPQaSV |
+| tracker-promo checkpoints | exact 72 h / 7 d times (Dec 2, 3, 6, 7) | one-shots (fix for the 13.8 h-late 24 h checkpoint) |
 
 ## Recurring
 | Job | When (ET) | Session | May do | Audit Nov 26 |
@@ -28,11 +38,6 @@ should also target the ops worker (persistent_session_id) with "Run job wakeup <
 | trig_019pesiorLpAZ6Nkd8bExXDY nightly prep | daily 2:04 AM | main | fact re-checks + claim ledgers for the next 2 days' slots (both channels), applies the Nov 28 growth experiment variant (content/learn/experiments.json, one variable), comment replies; **no uploads** | OK |
 | trig_01DpEa4hojQ9uFfxLbMLq7xF autonomous publishing | daily 3:45 AM | main | numbers the map series, re-renders stale videos, runs tests if code changed, uploads ONLY gate-approved Shorts (EN + ES) scheduled for their slot, title swap | OK (tonight's first real run; untouched) |
 | trig_01AQ4TgsmpD4BDUjmTeJxe1n helper daily run | daily 5:13 AM | helper | research + 2 Shorts on branch `claude/daily-<date>`; never pushes main, posts or spends | OK |
-| trig_01PT38qbCENQYjDUoYCX6uH2 Spanish director | daily 10:23 AM | main | job es-director in docs/OPS-JOBS.md: Spanish research/production 5 days ahead, books `es` slots, gate evaluation (gate unchanged) | moved Dec 1 (master directive, conservation); replaced trig_011QXer4L5s5BHgWLNJwjm7i |
-| trig_013k1htc14T1xoTaewLLCx5h footage intake + affiliate mail | daily 12:41 PM | main | job footage-mail part 1 (Drive pull + intake); affiliate mail moved into the 1:05 PM report (Gmail only in main) | moved Dec 1; replaced trig_015EQxccHqeFECjSXfjjnvQw |
-| trig_0174PS8exd7exxytDy7x8Kbo map v2 precheck | daily 11:17 AM, Dec 2-6 only | main | `python -m studio.mapv2_release precheck`: every Dec 7 release check on staging builds; publishes nothing | added Dec 1 (owner: release checks in the existing workers) |
-| trig_01JpPWECTtSuQ8b6dGp1HHoV map v2 switch-on | Mon Dec 7 7:37 AM, one shot | main | `python -m studio.mapv2_release activate`: checks -> backup -> switch -> release -> live EN+ES check; failure keeps/restores today's site | added Dec 1 (owner: activate automatically, no reminder needed) |
-| trig_01UpQ2tJah4BYikWnFM7jktK tracker promo results | daily 4:41 PM, until Dec 10 | main | job tracker-promo; checkpoints to ops-alerts.jsonl (no separate owner message) | moved Dec 1; replaced trig_01LzVbEJfufJ73SKYvMB7EvU |
 | trig_013tmcD9vz8dUNRShCpwjMdk owner report | daily 1:05 PM | main | verify published, calendar, learning, merge helper branch, TikTok files, comments, Instagram queue times, website (`studio.sitecheck --live` daily + after each publish, pins/guides/FAQ per verified Short, deal re-check), Mondays gear + monetization research (report-only), studio.growth + experiment results + GROWTH section, merges claude/scout-* branches, `studio.related` related-video checklist (NEW/CHANGED rows only), one owner message (Nov 29 website list: content pages vs /v/ redirects, indexed only if verified, pages with impressions, clicks, visitors/returning (Cloudflare), affiliate clicks/revenue, EN vs ES, best guides, improvements + results; Nov 28 owner list: published + upcoming, inventory per channel, growth/retention, website, affiliate, spending, verified balance, failures + recovery; lean runs) | OK |
 | trig_01BDJUjM9FysWFCqmPJsfA4s momentum | daily 2:47 PM | fresh | **report-only**: studio.opportunities → message to main chat | **fixed**: removed "owner replies approve" flow |
 | trig_01T8agB7rbk9ewL6C1w314Zr comment replies | daily 9:13 PM | fresh | English comment replies only, commits replied.json | **fixed**: dropped the 1:13 PM run (duplicated the 1 PM report's replies) |
