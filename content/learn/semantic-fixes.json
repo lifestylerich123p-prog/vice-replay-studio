@@ -41,7 +41,8 @@
    "supported": [
     "18 salons (PowerPyx, GTABase)"
    ],
-   "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'"
+   "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'",
+   "status": "fixed 2026-12-02 (es-director): dropped \"Jason first town\"; Barnacle Beauties in Key Lento kept with Dexerto direct quote + GTABase Buy-Lucia-a-Necklace and Get-The-Chop page quotes (machine-checked); ES re-rendered; gate NEEDS_REVIEW only for the 2-day fact re-check window (due Dec 5-6). If that re-check fails: replace with a qualified reserve via studio.schedule place by Dec 6."
   },
   {
    "slug": "gta6-tattoo-shops-where",

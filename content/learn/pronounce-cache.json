@@ -975,5 +975,25 @@
   "heard": "busca en los estanques pequeños.",
   "match": 1.0,
   "terms": {}
+ },
+ "ca776caf986cd1b7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las guías, hay una peluquería en Ki Lento, en GTA seis.",
+  "heard": "Según las vidas, hay una peluquerida en Key Lento, en GTA VI.",
+  "match": 0.75,
+  "terms": {
+   "Key Lento": true,
+   "GTA": true
+  }
+ },
+ "29106944d1880b8b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay una peluquería en Ki Lento, en GTA seis.",
+  "heard": "Según las fuentes, hay una peluquería en Key Lento, en GTA VI.",
+  "match": 0.92,
+  "terms": {
+   "Key Lento": true,
+   "GTA": true
+  }
  }
 }

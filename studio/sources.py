@@ -487,8 +487,44 @@ def topic_readiness(c):
     return "RESEARCH_REQUIRED", f"{n} independent non-fan source{'s' if n != 1 else ''} with a URL (need 2, or an official page)"
 
 
+def lookup(words, root=None):
+    """Shared evidence library (owner Dec 2): every episode's claims ledger is the library. Return the claims whose text
+    or keywords contain ALL words, with their machine-verified evidence (quote_verified), so another worker (EN or ES)
+    can reuse a verified claim instead of researching it again. Reuse still needs the claim's scope to match."""
+    root = Path(root) if root else Path(__file__).resolve().parent.parent / "episodes"
+    words = [w.lower() for w in words]
+    seen, out = set(), []
+    for f in sorted(root.glob("*.json")):
+        try:
+            ep = json.loads(f.read_text())
+        except Exception:
+            continue
+        for c in ep.get("claims") or []:
+            hay = (c.get("claim", "") + " " + " ".join(c.get("keywords") or [])).lower()
+            if not all(w in hay for w in words):
+                continue
+            ev = [e for e in c.get("evidence") or [] if e.get("quote_verified")]
+            key = (c.get("claim"), tuple(sorted(e["url"] for e in ev)))
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append({"episode": f.stem, "claim": c.get("claim"), "wording": c.get("wording"),
+                        "independent": len(independent(c.get("evidence") or [])),
+                        "verified": [{"url": e["url"], "quote": e.get("quote"), "verified": e["quote_verified"].get("at"),
+                                      "supports": e.get("supports"), "support": e.get("support")} for e in ev]})
+    return out
+
+
 def main(argv=None):
     argv = argv if argv is not None else sys.argv[1:]
+    if argv and argv[0] == "lookup":
+        res = lookup(argv[1:])
+        for r in res:
+            print(f"- [{r['episode']}] {r['claim']} (independent: {r['independent']}, wording {r['wording']})")
+            for v in r["verified"]:
+                print(f"    {v['verified']} {v['url']}\n      \u00ab{v['quote']}\u00bb ({v['support'] or 'scope: see supports'}: {v['supports']})")
+        print(f"{len(res)} claim(s) with machine-verified evidence" if res else "none: research it (sourcecheck grep/quote), then it joins the library")
+        sys.exit(0)
     ep = json.loads(Path(argv[0]).read_text())
     r = evaluate(ep)
     if not r["claims"]:

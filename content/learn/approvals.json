@@ -2628,6 +2628,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 11:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 11:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 11:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -2636,17 +2654,17 @@
   ],
   "title": "Dónde cortarte el pelo en GTA 6 💈 #GTA6",
   "video": "output/gta6-barber-shop-where/gta6-barber-shop-where-short-es.mp4",
-  "duration": 16.5,
-  "spec_hash": "730e6cc6a4a9a93addc2ef92f5408591be50d2faf14e1ba7663dc95872dd3694",
-  "evaluated_at": "2026-12-01 10:36 ET",
+  "duration": 15.0,
+  "spec_hash": "398f6d7773a6c85b0125ea135b72c370e011b0ccd83edc4699056be7be8b8c69",
+  "evaluated_at": "2026-12-02 11:00 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 barber shop location: start in Key Lento 💈' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "cb6f98c935b6e9fdf57be3ccb249e7d19def624c2e624524766cdf615a17e9d8"
+  "video_sha256": "6f49707e07d297d7e5c90c6816c118b19614bbc8028fb6f03e885da7b44968a6"
  },
  "gta6-ninja-turtles-where:short:youtube-en": {
   "slug": "gta6-ninja-turtles-where",

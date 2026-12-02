@@ -59,6 +59,22 @@ ahead only with verified topics through the gate: claims ledger with EXPLICIT qu
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest, and keep at least 3 (target 7)
 gate-qualified Spanish Shorts in reserve (not booked), produced only from verified topics. Results -> ops-alerts.jsonl (one line).
+**Calendar full (owner Dec 2 directive):** never produce a video just to look busy. When no slot needs filling, work in this
+order and stop when one useful thing is done: (1) verified Spanish reserves toward 3, then 7 (evergreen, strong evidence,
+cheap to make); (2) fact review of the next 3-5 booked ES Shorts (`studio.sourcecheck episode <slug> --apply`, `studio.sources`)
+and the due items in semantic-fixes.json; (3) Spanish competitors + search demand (`studio.competitors`, `studio.backlog --demand`,
+`studio.topicscan`); (4) analyze published Spanish Shorts at 24 h/72 h/7 d (`studio.growth --lang es`, `studio.xplat`) and improve
+hooks/titles/retention; (5) Spanish website guides for ES players + YouTube-to-site conversion (`studio.funnel`, `studio.sitelinks`);
+(6) original Spanish-first opportunities (`studio.oppscore`). Slots stay 12:30 PM and 7:00 PM ET; $0 extra spend.
+**Evidence library (reuse before researching):** the claims ledgers in episodes/*.json ARE the shared library (EN and ES). Before
+researching a fact run `python -m studio.sources lookup <word> [word...]`: it lists verified claims with URL, exact quote,
+verification date, scope (`supports`/`support`) and independent-source count. Reuse only when the claim's scope matches the new line;
+add new evidence only through `studio.sourcecheck` (quotes machine-checked; never typed as "direct"). Hosts the worker cannot read
+(`proxy-refused`, see content/learn/research-access.json) are not retried: use `studio.sourcecheck grep/quote` on readable hosts
+(gtabase, powerpyx, game8, dexerto, egamers, gamesradar, vgc, pcgamer, kotaku) or hold the claim. Standards never drop for access.
+A held item still unfixed by its `fix_by` date is replaced by a qualified reserve (`studio.schedule place`), not hedged past the gate.
+**Saturday report (Dec 5, ops-alerts line):** accomplished / blocked / learned / how to need fewer Claude resources (reuse evidence,
+smaller runs, reserves built once).
 
 ## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only)
 `python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,

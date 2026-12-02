@@ -18,10 +18,10 @@
   "GTA 6 haircut: the Key Lento salon 💈 #GTA6 #Shorts"
  ],
  "title_rule": "Phase 3 follow-up of the shoe store Short (13.6x its matched baseline on YouTube, 51x on TikTok; studio.opportunities); search phrase first ('gta 6 barber shop', 'gta 6 haircut')",
- "short_description": "Where to get a haircut in GTA 6: guides put Barnacle Beauties, a hair salon, in Key Lento, the town where Jason lives at the start (PowerPyx, Dexerto). Guides count 18 hair and beauty salons in total across Leonida (PowerPyx, Dexerto, GTABase). No story spoilers.\n\n📍 Map Spot #5 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources (read directly Dec 1): PowerPyx, Dexerto, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "Where to get a haircut in GTA 6: guides put Barnacle Beauties, a hair salon, in Key Lento (PowerPyx, Dexerto). Guides count 18 hair and beauty salons in total across Leonida (PowerPyx, Dexerto, GTABase). No story spoilers.\n\n📍 Map Spot #5 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources (read directly Dec 1): PowerPyx, Dexerto, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde cortarte el pelo en GTA 6 💈 #GTA6",
-  "description": "Dónde cortarte el pelo en GTA 6: según las guías, Barnacle Beauties está en Key Lento, el pueblo donde vive Jason al principio. Las guías cuentan 18 peluquerías en todo Leonida. Fuentes: PowerPyx, Dexerto, GTABase.\n\n📍 Lugar #35 de nuestra serie del mapa de GTA 6.",
+  "description": "Dónde cortarte el pelo en GTA 6: según las guías, Barnacle Beauties está en Key Lento. Las guías cuentan 18 peluquerías en todo Leonida. Fuentes: PowerPyx, Dexerto, GTABase.\n\n📍 Lugar #35 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 barbería",
    "GTA 6 cortar el pelo",
@@ -55,13 +55,13 @@
   "GTABase - GTA 6 interactive map, haircut layer: https://www.gtabase.com/gta-6/map/?feature=haircut"
  ],
  "claim_status": "community-found",
- "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out. | Dec 1 5 AM backlog pass: claims ledger added; lines and map cards attributed ('según las fuentes'); 'Las fuentes nuevas cuentan' -> 'Las fuentes cuentan' (natural hedge). Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-barber-shop-where.json; quotes machine-checked by studio.sourcecheck): 'closest to Jason's house' and the named salons in Hamlet/Little Cuba/Capri had no readable source: cut; the Short now says what is verified.",
+ "facts_note": "Nov 26 map intelligence research (Sportskeeda, PowerPyx, TheClick, GTABase; search summaries): 18 salons (older Dexerto page: 7); Barnacle Beauties closest to Jason's house in Key Lento (our map pin: 4 sources). Pay-per-cut and prices are single-source: left out. | Dec 1 5 AM backlog pass: claims ledger added; lines and map cards attributed ('según las fuentes'); 'Las fuentes nuevas cuentan' -> 'Las fuentes cuentan' (natural hedge). Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-barber-shop-where.json; quotes machine-checked by studio.sourcecheck): 'closest to Jason's house' and the named salons in Hamlet/Little Cuba/Capri had no readable source: cut; the Short now says what is verified. Dec 2 fix (es-director): dropped the 'Jason's first town / home' premise (no explicit source); kept Barnacle Beauties in Key Lento (Dexerto direct quote; GTABase Buy Lucia a Necklace + Get The Chop pages: salon next to The Siren's Chest in the south of Key Lento).",
  "short": [
   {
    "headline": "KEY LENTO SALON",
    "headline_es": "EN KEY LENTO",
-   "text": "Guides put a GTA 6 hair salon in Jason's first town, Key Lento.",
-   "text_es": "Según las fuentes, hay una peluquería en Key Lento, el primer pueblo de Jason en GTA seis.",
+   "text": "Guides put a GTA 6 hair salon in Key Lento.",
+   "text_es": "Según las fuentes, hay una peluquería en Key Lento, en GTA seis.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -179,13 +179,11 @@
  ],
  "claims": [
   {
-   "claim": "Barnacle Beauties, a hair salon, is in Key Lento (Jason's first home town)",
+   "claim": "Barnacle Beauties, a hair salon, is in Key Lento",
    "material": false,
    "kind": "instruction",
    "keywords": [
-    "Barnacle",
-    "next to Jason",
-    "junto a la casa"
+    "Barnacle"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -223,9 +221,9 @@
      "quote": "Starting Location: Mariana County > Key Lento",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "4292801dc2258d29"
      },
      "support": "partial",
@@ -241,10 +239,10 @@
      "quote": "Barnacle Beauties Hair and beauty salon in Key Lento.",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "a43c3ee33f943bde"
+      "at": "2026-12-02",
+      "sha": "ea392e705b096968"
      },
      "support": "partial",
      "support_why": "Salon in Key Lento; Jason's hometown not stated.",
@@ -259,9 +257,9 @@
      "quote": "Available from the start of the game: it is Jason's home in Chapter 1",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "70aa37d4b973e545"
      },
      "support": "context",
@@ -277,14 +275,44 @@
      "quote": "Early in GTA 6 players will find themselves staying at one of Brian’s houses free of charge.",
      "publisher": "Shacknews",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "300e7eec9328167c"
+      "at": "2026-12-02",
+      "sha": "90eae18e7e20ca47"
      },
      "support": "context",
      "support_why": "Safehouse remark; no salon or Key Lento.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "jewellery store in south Key Lento, next to the Get The Chop barbershop",
+     "quote": "The Siren's Chest is in the south of Key Lento, right next to the barbershop from Get The Chop",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "8a1760c0797f0e3f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/get-the-chop",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Get The Chop salon = Barnacle Beauties, next to that jewellery store",
+     "quote": "Go into the Barnacle Beauties salon, next to the jewellery store from Buy Lucia a Necklace",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "82771ad74075aebe"
+     }
     }
    ],
    "audit": {
@@ -325,9 +353,9 @@
      "supports": "18 hair & beauty salons",
      "copies": null,
      "quote": "There are 18 Hair & Beauty Salon Locations in GTA 6 (Grand Theft Auto VI).",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-02",
       "sha": "41353fabd65d9a6d"
      },
      "support": "explicit",
@@ -343,10 +371,10 @@
      "quote": "All 18 barbers and salons found in GTA 6 so far are pinned on the map below.",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "a43c3ee33f943bde"
+      "at": "2026-12-02",
+      "sha": "ea392e705b096968"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -361,10 +389,10 @@
      "quote": "All GTA 6 Hair & Beauty Locations (18)",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "3a431293de2a6ada"
+      "at": "2026-12-02",
+      "sha": "5c9e13ae8a1aaf41"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -395,65 +423,46 @@
      "quote": "Barnacle Beauties Hair and beauty salon in Key Lento.",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "a43c3ee33f943bde"
+      "at": "2026-12-02",
+      "sha": "ea392e705b096968"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-episodes-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
-    }
-   ],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "Jason has a home/safehouse in Key Lento",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "pier at Jason's house holds the rods",
-     "copies": null,
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-episodes-atomic.json)"
     },
     {
-     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "url": "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
      "type": "guide",
-     "published": "2026-11-19",
+     "published": "2026-11-18",
      "checked": "direct",
-     "supports": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
-     "quote": "You can easily access fishing rods early by going down the small dock behind Jason's Safehouse in Key Lento.",
-     "publisher": "Game8",
+     "supports": "jewellery store in south Key Lento, next to the Get The Chop barbershop",
+     "quote": "The Siren's Chest is in the south of Key Lento, right next to the barbershop from Get The Chop",
+     "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-02",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "0b7ebc72ac4e4b99"
-     },
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+      "at": "2026-12-02",
+      "sha": "8a1760c0797f0e3f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/get-the-chop",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Get The Chop salon = Barnacle Beauties, next to that jewellery store",
+     "quote": "Go into the Barnacle Beauties salon, next to the jewellery store from Buy Lucia a Necklace",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "82771ad74075aebe"
+     }
     }
    ],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "Key Lento is Jason's first home town (Chapter 1 home)",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [],
    "from_claim": 0,
    "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
   }
