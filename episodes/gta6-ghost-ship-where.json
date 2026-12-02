@@ -61,7 +61,7 @@
   "TheClick - GTA 6 Cursed Knife location: https://www.theclick.gg/gta-6-cursed-knife-location/",
   "gta6.house - Little Hardin Island: https://gta6.house/library/locations/little-hardin-island"
  ],
- "facts_note": "Nov 26 research: St. Lucia Lighthouse, Little Hardin Island (printed on the map), night, keeper's journal, boat east of the lighthouse ~1:30 AM, Cursed Knife at the wreck: Dexerto, VICE, TechWiser, TheClick, gta6.house, GTA6Zoom agree. Start time (after 10 PM vs 10 PM-4 AM) and the house's position differ: not said on screen. Read from search summaries: re-check right before upload.",
+ "facts_note": "Nov 26 research: St. Lucia Lighthouse, Little Hardin Island (printed on the map), night, keeper's journal, boat east of the lighthouse ~1:30 AM, Cursed Knife at the wreck: Dexerto, VICE, TechWiser, TheClick, gta6.house, GTA6Zoom agree. Start time (after 10 PM vs 10 PM-4 AM) and the house's position differ: not said on screen. Read from search summaries: re-check right before upload. | Dec 2 5 AM direct read (GTABase cursed-knife page, Dexerto ghost-ship page; studio.sourcecheck): CORRECTED 'climb it and find the keeper's journal' -> the logbook is in the house NW of the lighthouse (both sources); 'boat east of it' -> 'the island's eastern point' at 1:30 AM. VICE/TechWiser/TheClick not reachable (proxy-refused).",
  "short": [
   {
    "headline": "GHOST SHIP",
@@ -107,7 +107,7 @@
     "dy": -0.009,
     "label": "St. Lucia Lighthouse",
     "n": 1,
-    "src": "Dexerto · VICE · TechWiser"
+    "src": "GTABase · Dexerto"
    },
    "chart_es": {
     "type": "map",
@@ -116,33 +116,33 @@
     "dy": -0.009,
     "label": "Faro de St. Lucia",
     "n": 1,
-    "src": "Dexerto · VICE · TechWiser",
+    "src": "GTABase · Dexerto",
     "locale": "es"
    }
   },
   {
-   "headline": "AT NIGHT",
-   "headline_es": "DE NOCHE",
-   "text": "Climb it at night and find the keeper's journal.",
-   "text_es": "Sube de noche y busca el diario del farero.",
+   "headline": "THE BOOK",
+   "headline_es": "EL LIBRO",
+   "text": "Go at night, then read the logbook in the house northwest of it.",
+   "text_es": "Ve de noche y lee el libro en la casa al noroeste del faro.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Night → climb → keeper's journal",
+    "text": "Night → house NW of the lighthouse → logbook",
     "pink": [
-     "keeper's journal"
+     "logbook"
     ],
-    "src": "Dexerto · TechWiser",
+    "src": "GTABase · Dexerto",
     "seed": 282,
     "bg": "photo:media/official/vice-city-08.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Noche → sube → diario del farero",
+    "text": "Noche → casa al NO del faro → libro",
     "pink": [
-     "diario"
+     "libro"
     ],
-    "src": "Dexerto · TechWiser",
+    "src": "GTABase · Dexerto",
     "seed": 282,
     "bg": "photo:media/official/vice-city-08.jpg"
    }
@@ -150,26 +150,26 @@
   {
    "headline": "1:30 AM",
    "headline_es": "1:30 AM",
-   "text": "Then take a boat east of it, around 1:30 AM.",
-   "text_es": "Luego sal en barco al este del faro, sobre la 1:30.",
+   "text": "At 1:30 AM, take the dock's boat to the island's eastern point.",
+   "text_es": "A la 1:30, lleva el barco del muelle a la punta este de la isla.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Boat east · 1:30 AM",
+    "text": "1:30 AM · eastern point by boat",
     "pink": [
      "1:30 AM"
     ],
-    "src": "VICE · TheClick",
+    "src": "GTABase · Dexerto",
     "seed": 283,
     "bg": "photo:media/official/vice-city-15.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Barco al este · 1:30 AM",
+    "text": "1:30 · punta este en barco",
     "pink": [
      "1:30 AM"
     ],
-    "src": "VICE · TheClick",
+    "src": "GTABase · Dexerto",
     "seed": 283,
     "bg": "photo:media/official/vice-city-15.jpg"
    }
@@ -177,8 +177,8 @@
   {
    "headline": "THE WRECK",
    "headline_es": "EL NAUFRAGIO",
-   "text": "Dive to the wreck for the Cursed Knife.",
-   "text_es": "Bucea hasta el naufragio por el Cuchillo Maldito.",
+   "text": "Dive to the sunken boat for the Cursed Knife.",
+   "text_es": "Bucea hasta el barco hundido por el Cuchillo Maldito.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -186,7 +186,7 @@
     "pink": [
      "Cursed Knife"
     ],
-    "src": "VICE · TheClick · Dexerto",
+    "src": "GTABase · Dexerto",
     "seed": 284,
     "bg": "photo:media/official/leonida-keys-07.jpg"
    },
@@ -196,7 +196,7 @@
     "pink": [
      "Cuchillo Maldito"
     ],
-    "src": "VICE · TheClick · Dexerto",
+    "src": "GTABase · Dexerto",
     "seed": 284,
     "bg": "photo:media/official/leonida-keys-07.jpg"
    }
@@ -237,5 +237,207 @@
  "claim_status": "community-found",
  "series_id": "hidden",
  "safety_note": "Phase 9 (Nov 26): card backgrounds outside the vetted pool (studio/cardphotos.py POOL) replaced: leonida-keys-03 -> vice-city-15 (guns / character close-ups / swimwear / drinking are not allowed).",
- "spot_es": 36
+ "spot_es": 36,
+ "claims": [
+  {
+   "claim": "The Ghost Ship easter egg starts at the St. Lucia Lighthouse on Little Hardin Island, at night",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "St. Lucia",
+    "Little Hardin"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Go to the St. Lucia Lighthouse at night: you hear voices and see ghosts that leave clues about the knife.",
+     "quote": "Go to the St. Lucia Lighthouse at night: you hear voices and see ghosts that leave clues about the knife.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2c3b009ab4f0198f"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Ghost Ship Easter egg begins at the St. Lucia lighthouse on Little Hardin Island.",
+     "quote": "The Ghost Ship Easter egg begins at the St. Lucia lighthouse on Little Hardin Island.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "defab205ecb0ffbe"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Read the logbook in the house northwest of the lighthouse",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "logbook",
+    "northwest",
+    "noroeste"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Read the logbook in the house northwest of the lighthouse.",
+     "quote": "Read the logbook in the house northwest of the lighthouse.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2c3b009ab4f0198f"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Climb back down and head to the house northwest of the light house.",
+     "quote": "Climb back down and head to the house northwest of the light house.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "partial",
+     "support_why": "partly",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "defab205ecb0ffbe"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "At 1:30 AM take the boat from the dock to the island's eastern point",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "1:30",
+    "eastern point",
+    "punta este"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "sail to the eastern point of Little Hardin Island, so that you get there at 1:30 AM",
+     "quote": "sail to the eastern point of Little Hardin Island, so that you get there at 1:30 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2c3b009ab4f0198f"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "At 1.30am, take a boat with scuba gear to the eastern point of the island",
+     "quote": "At 1.30am, take a boat with scuba gear to the eastern point of the island",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "defab205ecb0ffbe"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Dive to the sunken boat to get the Cursed Knife",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cursed Knife",
+    "Cuchillo Maldito",
+    "sunken",
+    "hundido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "it's hidden in a small sunken boat on the seabed off the eastern point of Little Hardin Island",
+     "quote": "it's hidden in a small sunken boat on the seabed off the eastern point of Little Hardin Island",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2c3b009ab4f0198f"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Dive in the water to find the sunken boat on the ocean floor",
+     "quote": "Dive in the water to find the sunken boat on the ocean floor",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "defab205ecb0ffbe"
+     }
+    }
+   ]
+  }
+ ]
 }

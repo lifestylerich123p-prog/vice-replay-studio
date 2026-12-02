@@ -14,12 +14,11 @@
  "voice_es_note": "Spanish voice: Everygen Viral Adam, only if the English Short wins its first 24 h",
  "slug": "gta6-red-dead-easter-eggs",
  "title": "2 Red Dead Easter Eggs in GTA 6",
- "short_title": "GTA 6 Red Dead easter eggs: Arthur's hat + 1 more 🤠 #GTA6 #Shorts",
+ "short_title": "GTA 6 Arthur Morgan hat location 🤠 #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6 Red Dead easter eggs: Arthur's hat + 1 more 🤠 #GTA6 #Shorts",
-  "Arthur Morgan's hat is in GTA 6, with a catch #GTA6 #Shorts",
-  "Arthur Morgan's hat is in GTA 6 #GTA6 #Shorts",
-  "GTA 6 hides 2 Red Dead easter eggs 🤠 #GTA6 #Shorts"
+  "GTA 6 Arthur Morgan hat location 🤠 #GTA6 #Shorts",
+  "Red Dead's most famous hat is in GTA 6 #GTA6 #Shorts",
+  "Where is Arthur Morgan's hat in GTA 6? #GTA6 #Shorts"
  ],
  "short_description": "Two Red Dead Redemption easter eggs in GTA 6: Arthur Morgan's 'Genuine Cowboy Hat' at a yard sale in southern Port Gellhorn (from Chapter 2; guides list different prices), and a Western novel about a cowboy from New Austin inside Jacob's Tavern in Millport. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #19 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GamesRadar, TheGamer, Dexerto, Game8, Red Bull, GameSpot, The Click.",
  "short_es": {
@@ -60,39 +59,39 @@
  ],
  "short": [
   {
-   "headline": "RED DEAD IN GTA 6",
-   "headline_es": "RED DEAD EN GTA 6",
-   "text": "Red Dead is hiding inside GTA 6, twice.",
-   "text_es": "Red Dead se esconde dentro de GTA seis, dos veces.",
+   "headline": "ARTHUR'S HAT",
+   "headline_es": "EL SOMBRERO DE ARTHUR",
+   "text": "Arthur Morgan's hat from Red Dead is hiding in GTA 6.",
+   "text_es": "El sombrero de Arthur Morgan de Red Dead está escondido en GTA seis.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "RED DEAD IS",
-     "HIDING IN GTA 6"
+     "ARTHUR MORGAN'S",
+     "HAT IS HERE"
     ],
     "pink": [
-     "RED DEAD"
+     "HAT IS HERE"
     ],
     "seed": 91
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "RED DEAD SE",
-     "ESCONDE EN GTA 6"
+     "EL SOMBRERO",
+     "DE ARTHUR MORGAN"
     ],
     "pink": [
-     "RED DEAD"
+     "ARTHUR MORGAN"
     ],
     "seed": 91
    }
   },
   {
-   "headline": "1: ARTHUR'S HAT",
-   "headline_es": "1: EL SOMBRERO",
-   "text": "One: Arthur Morgan's hat, at a yard sale in Port Gellhorn.",
-   "text_es": "Uno: el sombrero de Arthur Morgan, en una venta de garaje en Port Gellhorn.",
+   "headline": "PORT GELLHORN",
+   "headline_es": "PORT GELLHORN",
+   "text": "It's at a yard sale in southern Port Gellhorn.",
+   "text_es": "Está en una venta de garaje en el sur de Port Gellhorn.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -114,58 +113,213 @@
   {
    "headline": "FROM CHAPTER 2",
    "headline_es": "DESDE EL CAPÍTULO 2",
-   "text": "It shows up from Chapter 2.",
-   "text_es": "Aparece desde el capítulo dos.",
+   "text": "Go after Chapter 2, and buy it off the couch, because",
+   "text_es": "Ve después del capítulo dos y cómpralo en el sofá, porque",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "The yard sale opens in Chapter 2",
+    "text": "After Chapter 2 · on the couch",
     "pink": [
      "Chapter 2"
     ],
     "seed": 92,
-    "src": "GamesRadar · TheGamer · Dexerto"
+    "src": "Dexerto · GamesRadar"
    },
    "chart_es": {
     "type": "text",
-    "text": "La venta abre en el capítulo 2",
+    "text": "Tras el capítulo 2 · en el sofá",
     "pink": [
      "capítulo 2"
     ],
     "seed": 92,
-    "src": "GamesRadar · TheGamer · Dexerto"
-   }
-  },
-  {
-   "headline": "2: A COWBOY BOOK",
-   "headline_es": "2: UN LIBRO",
-   "text": "Two: a cowboy novel from New Austin, in Millport, because",
-   "text_es": "Dos: una novela de un vaquero de New Austin, en Millport, porque",
-   "keep_media": true,
-   "chart": {
-    "type": "map",
-    "at": "Millport",
-    "label": "New Austin book",
-    "n": 2,
-    "dy": -0.009,
-    "side": "left"
-   },
-   "chart_es": {
-    "type": "map",
-    "at": "Millport",
-    "label": "Libro de New Austin",
-    "n": 2,
-    "dy": -0.009,
-    "side": "left"
+    "src": "Dexerto · GamesRadar"
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 2 5 AM direct read: hat claims verified on GamesRadar + Dexterto; the New Austin book segment CUT (no readable source); title now leads with the search phrase 'gta 6 arthur morgan hat'.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 19,
  "cta": "SPOT #20 NEXT: FOLLOW",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
  "series_id": "hidden",
- "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)"
+ "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)",
+ "cut_segments": [
+  {
+   "segment": {
+    "headline": "2: A COWBOY BOOK",
+    "headline_es": "2: UN LIBRO",
+    "text": "Two: a cowboy novel from New Austin, in Millport, because",
+    "text_es": "Dos: una novela de un vaquero de New Austin, en Millport, porque",
+    "keep_media": true,
+    "chart": {
+     "type": "map",
+     "at": "Millport",
+     "label": "New Austin book",
+     "n": 2,
+     "dy": -0.009,
+     "side": "left"
+    },
+    "chart_es": {
+     "type": "map",
+     "at": "Millport",
+     "label": "Libro de New Austin",
+     "n": 2,
+     "dy": -0.009,
+     "side": "left"
+    }
+   },
+   "why": "Dec 2 5 AM: 'a cowboy novel from New Austin, in Millport' not found in any readable source (GTABase easter-egg map, GamesRadar, Dexerto); Red Bull/GameSpot not reachable here (proxy/bot-protected). Unsupported material claim = cut, not re-worded (Nov 29 rule)."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Arthur Morgan's hat is at a yard sale in southern Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "yard sale",
+    "venta de garaje",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "you need to go to a yard sale in the South of Port Gellhorn",
+     "quote": "you need to go to a yard sale in the South of Port Gellhorn",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "4330da1514c497fd"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Find the yard sale at the southern end of Port Gellhorn after reaching Chapter 2",
+     "quote": "Find the yard sale at the southern end of Port Gellhorn after reaching Chapter 2",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b7b035aab72b65fe"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Go after reaching Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 2",
+    "capítulo dos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Find the yard sale at the southern end of Port Gellhorn after reaching Chapter 2",
+     "quote": "Find the yard sale at the southern end of Port Gellhorn after reaching Chapter 2",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b7b035aab72b65fe"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This region will be a lot easier to access once you reach chapter 2.",
+     "quote": "This region will be a lot easier to access once you reach chapter 2.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "partial",
+     "support_why": "partly",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "4330da1514c497fd"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The hat is on the couch at the back of the yard sale and you buy it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "couch",
+    "sofá"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Head to the couch at the back of the yard sale, where you'll see the hat on top of a guitar case.",
+     "quote": "Head to the couch at the back of the yard sale, where you'll see the hat on top of a guitar case.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b7b035aab72b65fe"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Once there, head to the couch at the end, where you'll see a guitar case and a hat resting on it.",
+     "quote": "Once there, head to the couch at the end, where you'll see a guitar case and a hat resting on it.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "partly",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "4330da1514c497fd"
+     }
+    }
+   ]
+  }
+ ]
 }

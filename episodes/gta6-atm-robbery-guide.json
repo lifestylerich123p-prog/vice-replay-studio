@@ -78,7 +78,7 @@
   "ppe.pl - GTA 6: ripping ATMs out of walls with a winch vehicle: https://www.ppe.pl/poradniki/432031/gta-6-wyrywanie-i-okradanie-bankomatow-ze-sciany-pojazd-z-wyciagarka-dzwig-gdzie-jest.html"
  ],
  "guide": "gta-6-atm-robbery",
- "facts_note": "Nov 25 research (2+ guides each): winch via mod shop Bodywork>Towing (GameSpot, GTA 6 Community Wiki, MMOExp); Wasteland Off-Road named by GameSpot (pin in site/map-pins.json from PowerPyx + Game8; GameSpot says 'Kelly County', our pin is north Port Gellhorn, which is in Kelly County); tow trucks near impound lots (Wiki, MMOExp); reverse/hook/drive + drag or sticky bomb (Happy Gamer, games.gg); cops respond fast (games.gg, Wiki); marked bills + Dye Pack Jammer, Chapter 3 (Happy Gamer, KeenGamer, games.gg). LEFT OUT on purpose: winch price ($1,700 from MMOExp only, gta6.house says unconfirmed), '$100K an hour' (one source), unlock chapter (Ch 2 vs Ch 3: stated as a disagreement), mission names (story).",
+ "facts_note": "Nov 25 research (2+ guides each): winch via mod shop Bodywork>Towing (GameSpot, GTA 6 Community Wiki, MMOExp); Wasteland Off-Road named by GameSpot (pin in site/map-pins.json from PowerPyx + Game8; GameSpot says 'Kelly County', our pin is north Port Gellhorn, which is in Kelly County); tow trucks near impound lots (Wiki, MMOExp); reverse/hook/drive + drag or sticky bomb (Happy Gamer, games.gg); cops respond fast (games.gg, Wiki); marked bills + Dye Pack Jammer, Chapter 3 (Happy Gamer, KeenGamer, games.gg). LEFT OUT on purpose: winch price ($1,700 from MMOExp only, gta6.house says unconfirmed), '$100K an hour' (one source), unlock chapter (Ch 2 vs Ch 3: stated as a disagreement), mission names (story). | Dec 2 5 AM direct read (PC Gamer, GamesRadar x2, GTABase via studio.sourcecheck): claims ledger with quotes; jammer line re-worded to the sources' exact sense ('no fence takes marked bills before the Chapter 3 jammer'). GameSpot/Happy Gamer/games.gg/KeenGamer not reachable here.",
  "es": {
   "title": "Cómo ROBAR cajeros en GTA 6: cabrestante, grúa y la trampa del tinte 💸",
   "description": "Vice Replay Explicado: cómo funcionan los robos de cajeros en GTA 6, según las guías que lo probaron (sin spoilers). Necesitas un vehículo con cabrestante (los talleres lo ponen en Carrocería > Remolque; GameSpot nombra Wasteland Off-Road en Port Gellhorn) o una grúa, un cajero exterior y una huida: la policía responde en cuanto la máquina sale de la pared. La trampa: el dinero puede venir marcado con tinte y los peristas no lo aceptan hasta que tengas el bloqueador de tinte (capítulo 3). Guía escrita: https://vicereplay.com/es/guias/robar-cajeros-gta-6/",
@@ -488,8 +488,8 @@
   {
    "headline": "THE CATCH: DYE",
    "headline_es": "LA TRAMPA",
-   "text": "The catch: the cash can be marked. No fence takes it before the Chapter 3 Dye Pack Jammer.",
-   "text_es": "La trampa: el dinero puede venir marcado. Los peristas no lo aceptan hasta que tengas el bloqueador de tinte, en el capítulo tres.",
+   "text": "The catch: before the Chapter 3 Dye Pack Jammer, no fence takes marked bills.",
+   "text_es": "La trampa: antes del bloqueador de tinte del capítulo tres, ningún perista acepta billetes marcados.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -1229,5 +1229,339 @@
   }
  ],
  "comment_replies": [],
- "series_id": "gps"
+ "series_id": "gps",
+ "claims": [
+  {
+   "claim": "In GTA 6 you can rip an ATM out of the wall with a winched vehicle and drive off with it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "whole ATM",
+    "cajero entero"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "a winched vehicle to haul it out of the wall and drive off",
+     "quote": "a winched vehicle to haul it out of the wall and drive off",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "f5a4e8f1c88cc7d3"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Eventually, the ATM will rip straight from the wall and you'll be able to drive away",
+     "quote": "Eventually, the ATM will rip straight from the wall and you'll be able to drive away",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "85c203d6192aedb1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A mod shop can add a winch to a truck (Bodywork)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "winch",
+    "cabrestante"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "you can also mod any truck at a mod shop to add a winch",
+     "quote": "you can also mod any truck at a mod shop to add a winch",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "f5a4e8f1c88cc7d3"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-break-open-atms-in-gta-6",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "If you have a suitable vehicle (ideally a pickup), then visit a car modification shop",
+     "quote": "If you have a suitable vehicle (ideally a pickup), then visit a car modification shop",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "285395e11372c532"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "to get a winch, you need to take a suitable GTA 6 car",
+     "quote": "to get a winch, you need to take a suitable GTA 6 car",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "85c203d6192aedb1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Wasteland Off-Road is an off-road mod shop in (north) Port Gellhorn",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Wasteland"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Wasteland Off-Road Specialty: Off-Road Location Details: Located north of Port Gellhorn at Kelly County.",
+     "quote": "Wasteland Off-Road Specialty: Off-Road Location Details: Located north of Port Gellhorn at Kelly County.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "963a2496b769c703"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "mod at Wasteland Off-Road in the north of the town",
+     "quote": "mod at Wasteland Off-Road in the north of the town",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "f5a4e8f1c88cc7d3"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reverse into the ATM until it hooks, then drive forward",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Reverse",
+    "hook",
+    "Marcha atrás"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "reverse your winched vehicle up to the target ATM",
+     "quote": "reverse your winched vehicle up to the target ATM",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "85c203d6192aedb1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-break-open-atms-in-gta-6",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Reverse your tow truck into the ATM",
+     "quote": "Reverse your tow truck into the ATM",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "285395e11372c532"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The police come after you",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cops",
+    "policía"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "as the police will be looking for you",
+     "quote": "as the police will be looking for you",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "85c203d6192aedb1"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "plus the dye pack jammer that stops marked bills from exploding",
+     "quote": "plus the dye pack jammer that stops marked bills from exploding",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "partial",
+     "support_why": "partly",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "f5a4e8f1c88cc7d3"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Before the Chapter 3 Dye-Pack Jammer (Credit Check), no fence accepts marked bills",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "marked",
+    "marcados",
+    "Dye Pack",
+    "tinte"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dye-pack-jammer-how-to-unlock/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "none of the GTA 6 fence locations will accept them",
+     "quote": "none of the GTA 6 fence locations will accept them",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "43a09205e62fc9a7"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dye-pack-jammer-how-to-unlock/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "You'll need to complete Credit Check, which is Chapter 3's 16th mission in GTA 6",
+     "quote": "You'll need to complete Credit Check, which is Chapter 3's 16th mission in GTA 6",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "43a09205e62fc9a7"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "You'll also need the dye pack jammer, which you get in the Chapter 3 main mission, Credit Check",
+     "quote": "You'll also need the dye pack jammer, which you get in the Chapter 3 main mission, Credit Check",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "f5a4e8f1c88cc7d3"
+     }
+    }
+   ]
+  }
+ ]
 }
