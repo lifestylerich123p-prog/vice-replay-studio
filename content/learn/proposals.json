@@ -420,6 +420,78 @@
    "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
    "production": "free: Piper, official photos + lettering cards; 0 credits",
    "primary": "search-demand"
+  },
+  {
+   "id": "en-thrax-location",
+   "slug": "gta6-thrax-location",
+   "lang": "en",
+   "by": "ops worker (EN reserves, main chat split Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place / studio.schedule place",
+   "audience": "EN: GTA 6 players looking for a specific how-to / location",
+   "question": "Where do you find the Thrax in GTA 6?",
+   "search_phrase": "gta 6 thrax location",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 en_backlog (content/learn/map-candidates.json dec1-en-*; topic scan + competitor questions). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "2+ non-competitor sources per stated fact (PowerPyx, Game8, GamesRadar+, VGC, Dexerto), quotes machine-checked; ferry origin and registration-place conflicts left out.",
+   "usefulness": "answers a direct where/how question; evergreen; matches the themes TikTok proved (hidden/rare vehicle location, practical how-to)",
+   "related": "no overlap with booked EN Shorts (oppscore COVERED list)",
+   "website": "/guides/ (candidate)",
+   "expected": "a labelled guess: around the English channel's matched-age median",
+   "production": "free: Kokoro voice, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "en-scuba-gear",
+   "slug": "gta6-scuba-gear-where",
+   "lang": "en",
+   "by": "ops worker (EN reserves, main chat split Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place / studio.schedule place",
+   "audience": "EN: GTA 6 players looking for a specific how-to / location",
+   "question": "Where do you get scuba gear in GTA 6 after Chapter 1?",
+   "search_phrase": "gta 6 scuba gear",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 en_backlog (content/learn/map-candidates.json dec1-en-*; topic scan + competitor questions). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "2+ sources per fact read directly; single-source boat claims left out.",
+   "usefulness": "answers a direct where/how question; evergreen; matches the themes TikTok proved (hidden/rare vehicle location, practical how-to)",
+   "related": "no overlap with booked EN Shorts (oppscore COVERED list)",
+   "website": "/guides/ (candidate)",
+   "expected": "a labelled guess: around the English channel's matched-age median",
+   "production": "free: Kokoro voice, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "en-focus-raise",
+   "slug": "gta6-focus-how-to-raise",
+   "lang": "en",
+   "by": "ops worker (EN reserves, main chat split Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place / studio.schedule place",
+   "audience": "EN: GTA 6 players looking for a specific how-to / location",
+   "question": "How do you raise Focus in GTA 6?",
+   "search_phrase": "gta 6 focus",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 en_backlog (content/learn/map-candidates.json dec1-en-*; topic scan + competitor questions). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "2+ sources per fact; the single-source '5-second' loop and decay claims left out.",
+   "usefulness": "answers a direct where/how question; evergreen; matches the themes TikTok proved (hidden/rare vehicle location, practical how-to)",
+   "related": "no overlap with booked EN Shorts (oppscore COVERED list)",
+   "website": "/guides/ (candidate)",
+   "expected": "a labelled guess: around the English channel's matched-age median",
+   "production": "free: Kokoro voice, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
   }
  ]
 }

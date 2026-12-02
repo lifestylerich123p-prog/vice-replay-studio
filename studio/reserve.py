@@ -125,6 +125,9 @@ def register(slug, lang="es", frames_checked=""):
         raise SystemExit(f"{slug}: claims have blockers, not a reserve: {rec['claims']['blockers'][:2]}")
     if (slug, "short") in uploaded(lang):
         raise SystemExit(f"{slug}: already uploaded (private/historical uploads are not reserves)")
+    last = rec["review"]["last_evaluate"]
+    if last.get("state") in (None, "BLOCKED") or last.get("blockers"):
+        raise SystemExit(f"{slug}: gate state {last.get('state')} {last.get('blockers')}: evaluate it (approvals evaluate) and fix blockers first")
     if not rec["artifact"]:
         raise SystemExit(f"{slug}: render it first ({rec['repro'][1]})")
     store = _load(STORE, {"_note": __doc__.split("\n\n")[0], "reserves": {}})

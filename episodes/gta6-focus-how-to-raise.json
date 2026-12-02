@@ -1,0 +1,491 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 Focus: how to raise it",
+ "slug": "gta6-focus-how-to-raise",
+ "style": "vice (lettering cards on official photos; evergreen how-to, proposal en-focus-raise)",
+ "short_title": "GTA 6 Focus: how to raise it #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Focus: how to raise it #GTA6 #Shorts",
+  "How to raise Focus in GTA 6 #GTA6 #Shorts",
+  "GTA 6 Focus: what actually raises it #GTA6 #Shorts"
+ ],
+ "short_description": "How to raise Focus in GTA 6, according to guides: shooting range challenges, golf, pool, fishing, meditation and the basketball hoop at Jason's house all train it, and acting in line with your criminal profile helps; coffee and tea only give a short buff. No story spoilers.\n\nSources: PowerPyx, Game8, GamesRadar+, VGC.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How much Focus have you got? Reply ✅ or ❌ 👇",
+ "tags": [
+  "GTA 6 Focus",
+  "GTA 6 how to raise focus",
+  "GTA 6 slow time",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "en-focus-raise",
+ "hook_type": "immediate-answer",
+ "first_frame": "Leonida card 'RAISE YOUR FOCUS'",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638326",
+  "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.shacknews.com/article/151422/train-focus-gta6"
+ ],
+ "facts_note": "Dec 1 en_backlog audit (opp-en-*): every stated fact has 2+ independent non-competitor sources read directly (quotes machine-checked by studio.sourcecheck); single-source/conflicting points left out. EN reserve (not booked).",
+ "short": [
+  {
+   "headline": "WHAT RAISES FOCUS",
+   "text": "Focus is how long you can slow time in a fight. Here's what raises it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RAISE YOUR",
+     "FOCUS"
+    ],
+    "pink": [
+     "FOCUS"
+    ],
+    "sub": "slow time in a fight",
+    "seed": 531
+   }
+  },
+  {
+   "headline": "TRAIN IT",
+   "text": "Shooting range challenges, golf, pool and fishing all train it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RANGE · GOLF",
+     "POOL · FISHING"
+    ],
+    "pink": [
+     "POOL · FISHING"
+    ],
+    "sub": "all train Focus",
+    "seed": 532
+   }
+  },
+  {
+   "headline": "MEDITATE",
+   "text": "Meditation works too, and so does the basketball hoop at Jason's house.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MEDITATION",
+     "+ BASKETBALL"
+    ],
+    "pink": [
+     "BASKETBALL"
+    ],
+    "sub": "the hoop at Jason's house",
+    "seed": 533
+   }
+  },
+  {
+   "headline": "YOUR PROFILE",
+   "text": "Actions that match your criminal profile raise it too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLAY YOUR",
+     "CRIMINAL PROFILE"
+    ],
+    "pink": [
+     "CRIMINAL PROFILE"
+    ],
+    "sub": "it raises Focus",
+    "seed": 534
+   }
+  },
+  {
+   "headline": "ONLY A BUFF",
+   "text": "Coffee and tea only give a short buff.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "COFFEE · TEA",
+     "SHORT BUFF"
+    ],
+    "pink": [
+     "SHORT BUFF"
+    ],
+    "sub": "not a permanent boost",
+    "seed": 535
+   }
+  },
+  {
+   "headline": "TRIED IT?",
+   "text": "Tried it? Comment below.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TRIED IT?",
+     "COMMENT BELOW"
+    ],
+    "pink": [
+     "COMMENT BELOW"
+    ],
+    "sub": "",
+    "seed": 536
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Focus = how long you can slow time in combat",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "slow time",
+    "Focus"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Focus affects the maximum time you can use the combat focus slow-motion effect",
+     "quote": "Focus affects the maximum time you can use the combat focus slow-motion effect",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-27)",
+     "checked": "direct",
+     "supports": "The final stat is your Focus bar, which lets you slow down time for longer in combat",
+     "quote": "The final stat is your Focus bar, which lets you slow down time for longer in combat",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "96bd37fce8a2a61c"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Focus (purple eye) determines how long you can slow down time in combat",
+     "quote": "Focus (purple eye) determines how long you can slow down time in combat",
+     "publisher": "Dexerto (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Shooting range challenges, golf, pool and fishing raise Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "range",
+    "golf",
+    "pool",
+    "fishing"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Play Shooting Range Challenges – this is the most reliable way to farm Focus fast",
+     "quote": "Play Shooting Range Challenges – this is the most reliable way to farm Focus fast",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Play Golf Play Pool Catch Fish",
+     "quote": "Play Golf Play Pool Catch Fish",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-23)",
+     "checked": "direct",
+     "supports": "You can go to the shooting range and practice shooting guns, go fishing , or play sports that require focus like Golf or Pool",
+     "quote": "You can go to the shooting range and practice shooting guns, go fishing , or play sports that require focus like Golf or Pool",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b64fd52bfe25ad37"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditati",
+     "quote": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditation",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc7251fb01aab066"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Meditation raises Focus; so does basketball (the hoop at Jason's house)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Meditation",
+    "basketball"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditati",
+     "quote": "There are four activities that Jason and Lucia can partake in that will train and increase their focus: Shooting Ranges Golf Putting Pool Catching Fish Meditation",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc7251fb01aab066"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Baske",
+     "quote": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Basketball Catching fish Meditating",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "96bd37fce8a2a61c"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Meditation (Focus) Thoughtful actions and takedowns (Focus)",
+     "quote": "Meditation (Focus) Thoughtful actions and takedowns (Focus)",
+     "publisher": "Dexerto (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "1a76ab987e75bf40"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "I've not included the meditation spots in GTA 6 that also boost your max Focus here",
+     "quote": "I've not included the meditation spots in GTA 6 that also boost your max Focus here",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "2f4ca4413b5ea175"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "you can play basketball at Jason's house . Shooting the ball through the hoop increases Focus",
+     "quote": "you can play basketball at Jason's house . Shooting the ball through the hoop increases Focus",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b64fd52bfe25ad37"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Baske",
+     "quote": "Instead of going to the gym, you need to do activities that require concentration across Leonida, including: Shooting range challenges Golf (putting) Pool Basketball Catching fish Meditating",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "96bd37fce8a2a61c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Actions that match your criminal profile raise Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "criminal profile"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "If Jason or Lucia have a Professional or Hardened Criminal Profile , then Focus can be increased by performing thoughtful actions and non-lethal incapacitations",
+     "quote": "If Jason or Lucia have a Professional or Hardened Criminal Profile , then Focus can be increased by performing thoughtful actions and non-lethal incapacitations",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b64fd52bfe25ad37"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "incapacitating enemies or landing headshots can also increase your focus, as long as your actions keep matching your current profile",
+     "quote": "incapacitating enemies or landing headshots can also increase your focus, as long as your actions keep matching your current profile",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "96bd37fce8a2a61c"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Food/drinks with the Focus icon (coffee, tea) give a temporary Focus buff",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Coffee",
+    "tea",
+    "buff"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638326",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "You can recover Focus faster or extend its duration by consuming drinks like coffee or tea",
+     "quote": "You can recover Focus faster or extend its duration by consuming drinks like coffee or tea",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b64fd52bfe25ad37"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151422/train-focus-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "simply look for the Focus icon next to whatever you’re eating or drinking and you’ll get the buff",
+     "quote": "simply look for the Focus icon next to whatever you’re eating or drinking and you’ll get the buff",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc7251fb01aab066"
+     }
+    }
+   ]
+  }
+ ]
+}

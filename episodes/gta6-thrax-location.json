@@ -1,0 +1,492 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 Thrax location: the 2 real ways to get it",
+ "slug": "gta6-thrax-location",
+ "style": "vice (lettering cards on official photos; evergreen how-to, proposal en-thrax-location)",
+ "short_title": "GTA 6 Thrax location: 2 real ways #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Thrax location: 2 real ways #GTA6 #Shorts",
+  "GTA 6 Thrax: where to find the Bugatti #GTA6 #Shorts",
+  "How to get the Thrax in GTA 6 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Thrax location: Randy's Chapter 3 request sends you to steal one at Dalton Island Club; Andrew Node's faster custom Thrax needs the ten No Flusher tags scanned with WAiNK around Vice Beach, and keeping it costs $70,000, according to guides. No story spoilers.\n\nSources: PowerPyx, Game8, GamesRadar+, VGC, Dexerto.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Found the Thrax yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 Thrax",
+  "GTA 6 Thrax location",
+  "GTA 6 Bugatti",
+  "GTA 6 supercar",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "en-thrax-location",
+ "hook_type": "immediate-answer",
+ "first_frame": "official supercar photo + card 'THE THRAX: 2 REAL WAYS'",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/639481",
+  "https://game8.co/games/GTA-6/archives/641949",
+  "https://game8.co/games/GTA-6/archives/641955",
+  "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+  "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+  "https://www.gtabase.com/vehicles/gta-6/thrax",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+  "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+ ],
+ "facts_note": "Dec 1 en_backlog audit (opp-en-*): every stated fact has 2+ independent non-competitor sources read directly (quotes machine-checked by studio.sourcecheck); single-source/conflicting points left out. EN reserve (not booked).",
+ "short": [
+  {
+   "headline": "THE THRAX",
+   "text": "There are two real ways to get the Thrax in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE THRAX",
+     "2 REAL WAYS"
+    ],
+    "pink": [
+     "2 REAL WAYS"
+    ],
+    "sub": "GTA 6 · supercar",
+    "seed": 511
+   }
+  },
+  {
+   "headline": "WAY ONE: RANDY",
+   "text": "One: Randy, in Chapter 3, sends you to steal one at Dalton Island Club.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WAY ONE",
+     "RANDY · CHAPTER 3"
+    ],
+    "pink": [
+     "RANDY"
+    ],
+    "sub": "steal it at Dalton Island Club",
+    "seed": 512
+   }
+  },
+  {
+   "headline": "WAY TWO: NODE",
+   "text": "Two: Andrew Node's faster custom Thrax.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WAY TWO",
+     "NODE'S FASTER THRAX"
+    ],
+    "pink": [
+     "FASTER"
+    ],
+    "sub": "Andrew Node's custom Thrax",
+    "seed": 513
+   }
+  },
+  {
+   "headline": "10 TAGS",
+   "text": "Scan the ten No Flusher toilet tags around Vice Beach with WAiNK to open his hideout.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCAN 10",
+     "NO FLUSHER TAGS"
+    ],
+    "pink": [
+     "10"
+    ],
+    "sub": "WAiNK app · around Vice Beach",
+    "seed": 514
+   }
+  },
+  {
+   "headline": "THE MANSION",
+   "text": "The car is at his Starfish Island mansion, and keeping it costs seventy thousand dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STARFISH ISLAND",
+     "KEEP IT: $70,000"
+    ],
+    "pink": [
+     "$70,000"
+    ],
+    "sub": "Node's mansion",
+    "seed": 515
+   }
+  },
+  {
+   "headline": "FOUND IT?",
+   "text": "Found it? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "sub": "",
+    "seed": 516
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Randy's Thrax request sends you to steal a Thrax at the Dalton Island Club (Chapter 3, after his Wish List)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy",
+    "Chapter 3",
+    "Dalton"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639481",
+     "type": "guide",
+     "published": "2026-11-23 (updated 2026-12-01)",
+     "checked": "direct",
+     "supports": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
+     "quote": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "e0c233d73f918101"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "he will contact you around a day later saying that he has found a Truffade Thrax on Dalton Island",
+     "quote": "he will contact you around a day later saying that he has found a Truffade Thrax on Dalton Island",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a0047c4abdaa8508"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy",
+     "quote": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy",
+     "publisher": "GTABase (independent) - wording closely mirrors PowerPyx, supporting only",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "fb0ee4855d487bfd"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Chapter: Chapter 3 Quest Giver: Randy Requirement: Complete",
+     "quote": "Chapter: Chapter 3 Quest Giver: Randy Requirement: Complete",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a0047c4abdaa8508"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy",
+     "quote": "Mission Type Strangers and Freaks Chapter Chapter 3 Mission Giver Randy",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "fb0ee4855d487bfd"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639481",
+     "type": "guide",
+     "published": "2026-11-23 (updated 2026-12-01)",
+     "checked": "direct",
+     "supports": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
+     "quote": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "e0c233d73f918101"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Andrew Node's Thrax is faster than the standard Thrax",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "faster",
+    "Node"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "if you want Andrew Node's supercharged version, the true fastest car around",
+     "quote": "if you want Andrew Node's supercharged version, the true fastest car around",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d498f87dead70182"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Speed 9.2 Acceleration 8.9",
+     "quote": "Speed 9.2 Acceleration 8.9",
+     "publisher": "GTABase (independent) (stat block: Node's)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "5c1f8b8f23cdfcbe"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/thrax",
+     "type": "guide",
+     "published": "2026-08-23 (updated 2026-11-26)",
+     "checked": "direct",
+     "supports": "Speed 8.7 Acceleration 8.6",
+     "quote": "Speed 8.7 Acceleration 8.6",
+     "publisher": "GTABase (independent) (stat block: standard)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "711858cd847e3fac"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Scan the 10 No Flusher tags with the WAiNK app around Vice Beach to unlock Node's hideout",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "No Flusher",
+    "WAiNK",
+    "ten"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641955",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Andrew Node's Thrax's location only unlocks after scanning all 10 WAiNK No Flusher Tags",
+     "quote": "Andrew Node's Thrax's location only unlocks after scanning all 10 WAiNK No Flusher Tags",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a8d3e37e9a13d402"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register t",
+     "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d498f87dead70182"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "type": "guide",
+     "published": "2026-11-22 (updated 2026-11-26)",
+     "checked": "direct",
+     "supports": "find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app",
+     "quote": "find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "5c1f8b8f23cdfcbe"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The car is at Andrew Node's mansion on Starfish Island",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Starfish",
+    "mansion"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641949",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Andrew Node's Thrax is found at Starfish Island",
+     "quote": "Andrew Node's Thrax is found at Starfish Island",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "cb36e5a1ef4a309f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island",
+     "quote": "A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "5c1f8b8f23cdfcbe"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register t",
+     "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d498f87dead70182"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Keeping (registering) Node's Thrax costs $70,000",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "seventy thousand",
+    "70,000"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register t",
+     "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d498f87dead70182"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "registering it at a Pay 'n' Spray costs $70,000",
+     "quote": "registering it at a Pay 'n' Spray costs $70,000",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "5c1f8b8f23cdfcbe"
+     }
+    }
+   ]
+  }
+ ]
+}

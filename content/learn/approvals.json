@@ -9117,5 +9117,161 @@
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
   ],
   "video_sha256": "f426f64f34142ead6a40ada6f9bc23a3353fcfcd3986f5a174447337acffc00f"
+ },
+ "gta6-thrax-location:short:youtube-en": {
+  "slug": "gta6-thrax-location",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 13:59 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:59 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: hook: Short 'short' opens with a question ('Looking for the Thrax in GTA 6?'). Questions first kept 35% of viewers vs 60% for a statement: open with the result, or mark it \"hook_type\": \"question\" "
+   ],
+   [
+    "2026-12-02 14:02 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-20",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Thrax location: 2 real ways #GTA6 #Shorts",
+  "video": "output/gta6-thrax-location/gta6-thrax-location-short.mp4",
+  "duration": 23.3,
+  "spec_hash": "eecf96128dcf1c034b8a40f0ef07cab8808fd4b76863d09dfea86cdd344028ff",
+  "evaluated_at": "2026-12-02 14:02 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "819a9f44371f1f841d66ebb84a621cf65c8a47e884aa9d96809933ccc23a27fb"
+ },
+ "gta6-scuba-gear-where:short:youtube-en": {
+  "slug": "gta6-scuba-gear-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:00 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:00 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: hook: Short 'short' opens with a question ('Lost your scuba gear in GTA 6 after Chapter 1?'). Questions first kept 35% of viewers vs 60% for a statement: open with the result, or mark it \"hook_typ"
+   ],
+   [
+    "2026-12-02 14:04 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-20",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
+  "video": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short.mp4",
+  "duration": 18.5,
+  "spec_hash": "5b444199736979f8c43b43d6861c8f5eb584c864c9138e29a1b20f4ac178b9a0",
+  "evaluated_at": "2026-12-02 14:04 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "5fd82356f5c12259b1654ceba710332fe501746727ded6c3713b39226c9cad01"
+ },
+ "gta6-focus-how-to-raise:short:youtube-en": {
+  "slug": "gta6-focus-how-to-raise",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:00 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-20",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Focus: how to raise it #GTA6 #Shorts",
+  "video": "output/gta6-focus-how-to-raise/gta6-focus-how-to-raise-short.mp4",
+  "duration": 19.7,
+  "spec_hash": "7cb38f5a644503756ab60506c3c2e19d08e402ee63c71933021924e37f9d8554",
+  "evaluated_at": "2026-12-02 14:00 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24"
  }
 }
