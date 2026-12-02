@@ -4197,7 +4197,7 @@
   "slug": "gta6-2021-house",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4300,6 +4300,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-02 6:00 PM ET"
+   ],
+   [
+    "2026-12-02 18:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -4318,7 +4324,8 @@
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "6e5524ea0fbaf19aec3d42d7cdbcf6201f50b84e5be8c720053c8719fb183293",
-  "video_id": "uIeNI5YNApI"
+  "video_id": "uIeNI5YNApI",
+  "published_verified": "2026-12-02 18:11 ET"
  },
  "gta6-ufo-where:short:youtube-en": {
   "slug": "gta6-ufo-where",
