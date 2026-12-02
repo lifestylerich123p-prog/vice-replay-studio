@@ -367,6 +367,24 @@
    "http": 0,
    "tested": "2026-12-02",
    "server": null
+  },
+  "news.xbox.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "support.xbox.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.playstation.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
   }
  },
  "owner_change": {
