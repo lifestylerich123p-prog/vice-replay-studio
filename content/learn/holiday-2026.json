@@ -132,8 +132,28 @@
   ],
   "shorts": {
    "owner": "ops worker",
-   "target_by_dec5": "4 candidates (2 EN + 2 ES), registered as reserves, not placed over numbered/approved items",
-   "status": "assigned Dec 2 2:15 PM ET"
+   "built": "2026-12-02 (commit 9515c766)",
+   "en": [
+    {
+     "slug": "gta6-ps5-ssd-wrong-buy",
+     "placed": "2026-12-06 8:00 AM ET (free slot)"
+    },
+    {
+     "slug": "gta6-xbox-storage-know-first",
+     "placed": "2026-12-12 8:00 AM ET (free slot)"
+    }
+   ],
+   "es": [
+    {
+     "slug": "gta6-ps5-ssd-equivocado-es",
+     "status": "holiday reserve; to first free ES slot from Dec 18"
+    },
+    {
+     "slug": "gta6-xbox-almacenamiento-es",
+     "status": "holiday reserve; to first free ES slot from Dec 18"
+    }
+   ],
+   "note": "on-screen path to switch from /gear + /es/equipo to /gifts + /regalos (live since Dec 2 19:38 UTC) and re-render through the gate"
   },
   "long_form": {
    "briefs": "docs/HOLIDAY-2026.md section 6",
