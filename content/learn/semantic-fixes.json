@@ -127,7 +127,8 @@
     "slot": "2026-12-04 6:00 PM",
     "fix_by": "2026-12-02",
     "blocker": "'Rideout Customs is in Crosstown and needs the Ultimate Edition': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+    "status": "FIXED Dec 2 (ops worker): atomic claims, Port Gellhorn line cut, title 2 shops, re-rendered, AUTO_APPROVED"
    },
    {
     "slug": "gta6-hialeah-balsero-es",
@@ -135,7 +136,8 @@
     "slot": "2026-12-04 7:00 PM",
     "fix_by": "2026-12-02",
     "blocker": "\"'Balseros' were the Cubans who came by raft in the 1994 rafter crisis\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+    "status": "FIXED Dec 2: 1994 balseros line + 'Rockstar hasn't said' line cut (no readable reference host); official-map claims kept; re-rendered, AUTO_APPROVED"
    },
    {
     "slug": "gta6-sahara-arena-where",
@@ -143,7 +145,8 @@
     "slot": "2026-12-05 12:30 PM",
     "fix_by": "2026-12-03",
     "blocker": "\"Miami's Kaseya Center sits downtown on Biscayne Bay and is the Miami Heat's home\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+    "status": "REPLACED Dec 2: 'Sahara Arena = Kaseya Center' has one readable explicit source (Dexerto) and Heat/NBA/ESPN/Wikipedia hosts are proxy-refused; slot given to reserve gta6-carro-paul-walker-es via studio.reserve place (journal in reserve-journal.jsonl). The Short stays unbooked; revisit if a 2nd readable source states it."
    },
    {
     "slug": "gta6-ufo-where",
@@ -167,7 +170,8 @@
     "slot": "2026-12-05 8:00 AM",
     "fix_by": "2026-12-03",
     "blocker": "\"The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+    "status": "FIXED Dec 2: Cheetah claim split (GamesRadar+PowerPyx explicit quotes); re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
    },
    {
     "slug": "gta6-ps5-pro-worth-it-buy",

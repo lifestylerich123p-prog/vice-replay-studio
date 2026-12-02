@@ -331,6 +331,42 @@
    "http": 0,
    "tested": "2026-12-02",
    "server": null
+  },
+  "www.espn.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.nba.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.cbssports.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.si.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.nbcsports.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.heat.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
   }
  },
  "owner_change": {

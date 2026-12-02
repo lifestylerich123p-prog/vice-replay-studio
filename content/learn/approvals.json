@@ -8968,21 +8968,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-02 13:30 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 13:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-19",
+   "2026-12-05",
    "12:30 PM"
   ],
   "title": "Dónde está el carro de Paul Walker en GTA 6 #GTA6",
   "video": "output/gta6-carro-paul-walker-es/gta6-carro-paul-walker-es-short-es.mp4",
   "duration": 25.0,
   "spec_hash": "7a30b07bfd8464b2cc9734564aff4b7698e74b6a87e29fad1564f2c356e3634a",
-  "evaluated_at": "2026-12-02 12:35 ET",
+  "evaluated_at": "2026-12-02 13:30 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",

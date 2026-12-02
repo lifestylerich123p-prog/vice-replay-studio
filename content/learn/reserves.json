@@ -272,7 +272,15 @@
     "python -m studio.pronounce_check episodes/gta6-carro-paul-walker-es.json",
     "python -m studio.make_video episodes/gta6-carro-paul-walker-es.json --short --es",
     "python -m studio.reserve verify gta6-carro-paul-walker-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-05",
+     "12:30 PM"
+    ],
+    "replaced": "gta6-sahara-arena-where",
+    "at": "2026-12-02T13:30:14-05:00"
+   }
   },
   "gta6-relacion-jason-lucia-es:es": {
    "slug": "gta6-relacion-jason-lucia-es",

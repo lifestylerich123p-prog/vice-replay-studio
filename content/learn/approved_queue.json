@@ -1005,10 +1005,7 @@
     "2026-12-01",
     "8:00 AM"
    ],
-   "es": [
-    "2026-12-05",
-    "12:30 PM"
-   ]
+   "replaced_by": "2026-12-02: gta6-carro-paul-walker-es (studio.reserve place)"
   },
   {
    "slug": "gta6-nombres-espanol-mapa-es",
@@ -1255,6 +1252,15 @@
     "2026-12-18",
     "8:00 AM"
    ]
+  },
+  {
+   "slug": "gta6-carro-paul-walker-es",
+   "item": "short",
+   "es": [
+    "2026-12-05",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-02"
   }
  ],
  "paused": [
