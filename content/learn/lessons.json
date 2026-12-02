@@ -962,7 +962,7 @@
    "correction": "merged both sides by hand (union of hosts; Spanish queue placements kept with the worker's from_reserve field; no double bookings)",
    "prevention": {
     "kind": "gate",
-    "ref": ".githooks/pre-commit (blocks staged files with conflict markers)"
+    "ref": ".githooks/pre-commit::L-autostash-conflict-markers"
    },
    "measurement": "0 commits with conflict markers; hook refusals logged",
    "repeats": [],

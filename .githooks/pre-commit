@@ -1,4 +1,10 @@
 #!/bin/sh
 # Vice Replay guard (public repos): block commits with credentials, personal emails, account IDs, private files.
+# Dec 2 (lesson L-autostash-conflict-markers): also block unresolved merge-conflict markers in staged text files.
+if git diff --cached --name-only --diff-filter=ACM | grep -vE '\.(db|jpg|png|webp|mp4|wav|mp3|ttf|woff2)$' \
+   | xargs -r grep -lE '^(<<<<<<< |>>>>>>> )' 2>/dev/null | grep .; then
+  echo "BLOCKED: unresolved merge-conflict markers in the files above (resolve them, then commit)" >&2
+  exit 1
+fi
 G="$(cd "$(dirname "$0")/.." && pwd)/studio/guard.py"
 exec python3 "$G" staged
