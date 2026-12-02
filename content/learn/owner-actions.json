@@ -178,6 +178,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-02"
+  },
+  "pin:BoTLwEKOI6Y": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on BoTLwEKOI6Y",
+   "link": "https://studio.youtube.com/video/BoTLwEKOI6Y/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Qué lugar del mapa quieres que marquemo'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-02"
   }
  }
 }

@@ -4003,7 +4003,7 @@
   "slug": "gta6-mapa-oficial-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4154,6 +4154,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-02 12:30 PM ET"
+   ],
+   [
+    "2026-12-02 12:41 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -4169,7 +4175,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
-  "video_id": "BoTLwEKOI6Y"
+  "video_id": "BoTLwEKOI6Y",
+  "published_verified": "2026-12-02 12:41 ET"
  },
  "gta6-2021-house:short:youtube-en": {
   "slug": "gta6-2021-house",
