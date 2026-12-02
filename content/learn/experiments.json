@@ -35,6 +35,34 @@
      "slot": "8:00 AM",
      "slug": "gta6-white-fox-where",
      "change": "n/a: Short HELD by the Dec 1 2 AM fact re-check (white fox location/Bret clue/payout not corroborated by 2+ independent outlets); no variant applied"
+    },
+    {
+     "date": "2026-12-02",
+     "slot": "08:00 AM",
+     "slug": "gta6-remote-play-phone",
+     "change": "n/a (not a location Short)",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-02",
+     "slot": "06:00 PM",
+     "slug": "gta6-2021-house",
+     "change": "skipped: already uploaded",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-03",
+     "slot": "08:00 AM",
+     "slug": "gta6-vintage-pack-still",
+     "change": "n/a (not a location Short)",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-03",
+     "slot": "06:00 PM",
+     "slug": "gta6-ps5-pro-worth-it-buy",
+     "change": "n/a (not a location Short; held: no directly readable source)",
+     "by": "main nightly-prep Dec 2"
     }
    ],
    "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
@@ -100,6 +128,34 @@
      "slot": "12:30 PM",
      "slug": "gta6-ps5-pro-worth-it-buy",
      "change": "booked title already natural: '¿Vale la pena la PS5 Pro para GTA 6? #GTA6' (no change)"
+    },
+    {
+     "date": "2026-12-02",
+     "slot": "12:30 PM",
+     "slug": "gta6-mapa-oficial-es",
+     "change": "skipped: already uploaded",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-02",
+     "slot": "07:00 PM",
+     "slug": "gta6-map-checklist",
+     "change": "skipped: already uploaded",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-03",
+     "slot": "12:30 PM",
+     "slug": "gta6-ps4-xbox-one-es",
+     "change": "already natural",
+     "by": "main nightly-prep Dec 2"
+    },
+    {
+     "date": "2026-12-03",
+     "slot": "07:00 PM",
+     "slug": "gta6-remote-play-phone",
+     "change": "already natural (no CAPS word, one hashtag, <60 chars)",
+     "by": "main nightly-prep Dec 2"
     }
    ],
    "readouts": []
