@@ -13,6 +13,12 @@
    "step": "report",
    "message": "cut-claims: 'New Austin' book marked unverified (still on the site pin + easter-eggs guide: main chat decides)",
    "files": 1
+  },
+  {
+   "at": "2026-12-02T10:44:09.434875+00:00",
+   "step": "render",
+   "message": "Renders: ghost-ship-where, red-dead-easter-eggs, atm-robbery-guide (QA 0 blockers)",
+   "files": 3
   }
  ],
  "files": {
@@ -23,6 +29,9 @@
   "episodes/gta6-atm-robbery-guide.json": "0a3335190d84ce58b12f8b344d6e64b1f60fa299cfa2f4af01fa79128671527f",
   "episodes/gta6-ghost-ship-where.json": "776b1d4a543f4fc60b4412b03472103757daa7531eccda1636346f23d6a0ae99",
   "episodes/gta6-red-dead-easter-eggs.json": "3512406ccdaf0b1d67539f6a866f913e8c416e4b0fa5c2eecdf8cafbdf64a864",
-  "content/learn/cut-claims.json": "7f3a87b4c8d21355fe406427c870cbe558012ebdaee5000f2171ebf97ab6d6d0"
+  "content/learn/cut-claims.json": "7f3a87b4c8d21355fe406427c870cbe558012ebdaee5000f2171ebf97ab6d6d0",
+  "content/INDEX.md": "86525906b437baf3bc860f123e0101be11c33a481452e7f2eef65e59ab3fca19",
+  "content/learn/quota.json": "ba8412246522bcde2e3a385af911364c6dd6bea1dce7c3afd66302555cbcd1f8",
+  "database/vice.db": "88f092231c2e7e54dceb6d96c0ead3e0c085c58e50200bf3042f0e60955481cc"
  }
 }
