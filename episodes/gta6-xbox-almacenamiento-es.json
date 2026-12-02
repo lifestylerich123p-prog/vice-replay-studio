@@ -1,0 +1,313 @@
+{
+ "title": "¿Vas a regalar almacenamiento para Xbox? Esto debes saber",
+ "slug": "gta6-xbox-almacenamiento-es",
+ "series": "Gear",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "style": "vice (lettering cards on assets/ai-backgrounds only; holiday buying how-to, proposal es-xbox-almacenamiento; NO Rockstar screenshots/trailer/map/product photos/prices)",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#xbox"
+ ],
+ "claim_status": "confirmed",
+ "proposal_id": "es-xbox-almacenamiento",
+ "hook_type": "immediate-answer",
+ "first_frame": "lettering card with the answer on an ai-background",
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "owner holiday mix: gift/gear Shorts are marked experiments (Dec 2 Christmas campaign)"
+ },
+ "pinned_comment": "Lista gratis de almacenamiento para PS5 y Xbox en nuestra web (enlace en el perfil).",
+ "short": [
+  {
+   "headline": "ANTES DE COMPRAR",
+   "headline_es": "ANTES DE COMPRAR",
+   "text": "Know this before you buy Xbox storage.",
+   "text_es": "Esto debes saber antes de comprar almacenamiento para Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANTES DE COMPRAR",
+     "ALMACENAMIENTO XBOX"
+    ],
+    "pink": [
+     "ALMACENAMIENTO XBOX"
+    ],
+    "sub": "Xbox Wire, guía de 2020",
+    "seed": 641,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ANTES DE COMPRAR",
+     "ALMACENAMIENTO XBOX"
+    ],
+    "pink": [
+     "ALMACENAMIENTO XBOX"
+    ],
+    "sub": "Xbox Wire, guía de 2020",
+    "seed": 641,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "DISCO USB 3.1",
+   "headline_es": "DISCO USB 3.1",
+   "text": "Xbox's 2020 guide says a USB 3.1 drive stores any Xbox game.",
+   "text_es": "Según Xbox, en 2020, un disco USB 3.1 guarda cualquier juego de Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DISCO USB 3.1",
+     "CUALQUIER JUEGO"
+    ],
+    "pink": [
+     "CUALQUIER JUEGO"
+    ],
+    "sub": "guarda · Xbox Wire 2020",
+    "seed": 642,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DISCO USB 3.1",
+     "CUALQUIER JUEGO"
+    ],
+    "pink": [
+     "CUALQUIER JUEGO"
+    ],
+    "sub": "guarda · Xbox Wire 2020",
+    "seed": 642,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "NO LOS CORRE",
+   "headline_es": "NO LOS CORRE",
+   "text": "But its table says it can't play games optimized for Xbox Series X and S.",
+   "text_es": "Pero su tabla dice que no corre los juegos optimizados para Xbox Series X y S.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO LOS CORRE",
+     "JUEGOS SERIES X|S"
+    ],
+    "pink": [
+     "JUEGOS SERIES X|S"
+    ],
+    "sub": "optimizados: No (USB 3.1)",
+    "seed": 643,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO LOS CORRE",
+     "JUEGOS SERIES X|S"
+    ],
+    "pink": [
+     "JUEGOS SERIES X|S"
+    ],
+    "sub": "optimizados: No (USB 3.1)",
+    "seed": 643,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "TARJETA DE EXPANSIÓN",
+   "headline_es": "TARJETA DE EXPANSIÓN",
+   "text": "The table says the Seagate card can, and Xbox's page says it keeps the console's SSD speed.",
+   "text_es": "La tabla dice que la tarjeta de Seagate sí, y Xbox dice en su página que mantiene la velocidad del SSD.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TARJETA DE EXPANSIÓN",
+     "SÍ LOS CORRE"
+    ],
+    "pink": [
+     "SÍ LOS CORRE"
+    ],
+    "sub": "optimizados: Sí (tabla de 2020)",
+    "seed": 644,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TARJETA DE EXPANSIÓN",
+     "SÍ LOS CORRE"
+    ],
+    "pink": [
+     "SÍ LOS CORRE"
+    ],
+    "sub": "optimizados: Sí (tabla de 2020)",
+    "seed": 644,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "REVISA",
+   "headline_es": "REVISA",
+   "text": "Check current options before you buy. Checklist on our site.",
+   "text_es": "Revisa las opciones actuales antes de comprar. La lista, en nuestro perfil.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "REVISA",
+     "vicereplay.com/es/equipo"
+    ],
+    "pink": [
+     "vicereplay.com/es/equipo"
+    ],
+    "sub": "gratis · sin registrarte",
+    "seed": 645,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REVISA",
+     "vicereplay.com/es/equipo"
+    ],
+    "pink": [
+     "vicereplay.com/es/equipo"
+    ],
+    "sub": "gratis · sin registrarte",
+    "seed": 645,
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Per Xbox Wire's 2020 storage guide, a USB 3.1 HDD/SSD stores any Xbox game",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB 3.1",
+    "cualquier juego",
+    "stores"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+     "type": "official",
+     "published": "2020-09-24",
+     "checked": "direct",
+     "supports": "table row: stores any Xbox game",
+     "quote": "USB 3.1 HDD/SSD Seagate Expansion Card Stores any Xbox game Yes Yes",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "67c240d37ec5460d"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Per Xbox Wire's 2020 table, a USB 3.1 HDD/SSD does not play games optimized for Xbox Series X|S, the Seagate Expansion Card does",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "tabla",
+    "optimizados",
+    "table",
+    "optimized"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+     "type": "official",
+     "published": "2020-09-24",
+     "checked": "direct",
+     "supports": "table row: plays optimized games (USB 3.1: No, Seagate card: Yes)",
+     "quote": "Plays games optimized for Xbox Series X|S No Yes",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "67c240d37ec5460d"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Xbox's product page says the Seagate Storage Expansion Card keeps the same peak speed and performance as the console's internal SSD",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "SSD",
+    "speed",
+    "velocidad"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card keeps internal SSD performance",
+     "quote": "maintaining the same peak speed and performance as the console's internal SSD",
+     "publisher": "Xbox",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "9934c57ab73b596a"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+  "https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card"
+ ],
+ "facts_note": "Dec 2 ops worker: official PlayStation support pages + Xbox Wire (2020) read directly, quotes machine-checked; no product names, prices or photos; current products verified separately (holiday-products.json, main chat).",
+ "es_only": true,
+ "short_title": "Gifting Xbox storage? Know this #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only holiday buying Short (proposal es-xbox-almacenamiento).",
+ "hook_type_es": "immediate-answer",
+ "short_pinned_comment_es": "Lista gratis de almacenamiento para PS5 y Xbox en nuestra web (enlace en el perfil).",
+ "short_es": {
+  "title": "¿Vas a regalar almacenamiento para Xbox? #GTA6",
+  "title_options": [
+   "¿Vas a regalar almacenamiento para Xbox? #GTA6",
+   "Almacenamiento para Xbox: USB o tarjeta de expansión #GTA6"
+  ],
+  "description": "Según la tabla de Xbox Wire de 2020: un disco USB 3.1 guarda cualquier juego de Xbox pero no corre los juegos optimizados para Xbox Series X|S; la tarjeta de expansión de Seagate sí. Esa tabla es de 2020, así que revisa qué tarjetas son actuales antes de comprar.\n\nLista gratis: vicereplay.com/es/equipo. Los enlaces de nuestra web pueden ser de afiliado.\n\nFuente: Xbox Wire (24 de septiembre de 2020). Vice Replay es un canal de fans, no afiliado a Microsoft, Rockstar Games ni Take-Two.",
+  "tags": [
+   "almacenamiento Xbox",
+   "Xbox Series X almacenamiento",
+   "tarjeta de expansión Xbox",
+   "GTA 6 regalo",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

@@ -9273,5 +9273,265 @@
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24"
+ },
+ "gta6-ps5-ssd-wrong-buy:short:youtube-en": {
+  "slug": "gta6-ps5-ssd-wrong-buy",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: picture: Short 'short' segment 1 (chart) uses 'tested-lab', which isn't in the vetted card-photo pool (studio/cardphotos.py POOL): pick a pool photo of the same place; QA: picture: Short 'short' s"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-06",
+   "8:00 AM"
+  ],
+  "title": "Don't buy the wrong SSD for PS5 #GTA6 #Shorts",
+  "video": "output/gta6-ps5-ssd-wrong-buy/gta6-ps5-ssd-wrong-buy-short.mp4",
+  "duration": 26.1,
+  "spec_hash": "f6d8075e0c462e7f71787227ce2e3da21d503ae4a945c3215912b9efe82442a2",
+  "evaluated_at": "2026-12-02 14:36 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "39fdc59d70569c9c2416f04d10280afc50dcde0c77fc1190d66374ed08a20101"
+ },
+ "gta6-xbox-storage-know-first:short:youtube-en": {
+  "slug": "gta6-xbox-storage-know-first",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "fewer than 2 sources in the episode"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:36 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-12",
+   "8:00 AM"
+  ],
+  "title": "Buying Xbox storage? Know this first #GTA6 #Shorts",
+  "video": "output/gta6-xbox-storage-know-first/gta6-xbox-storage-know-first-short.mp4",
+  "duration": 23.3,
+  "spec_hash": "9777d7a589d6755c41dc637d550a54dc6ce92c17503aeb28984a18f25eac7090",
+  "evaluated_at": "2026-12-02 14:36 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "e2bdd840dd1f32e571e6f374eaa883c056cc4841ed5fe6a773453a5c9436dc38"
+ },
+ "gta6-ps5-ssd-equivocado-es:short:youtube-es": {
+  "slug": "gta6-ps5-ssd-equivocado-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: picture: Short 'short' segment 1 (chart) uses 'tested-lab', which isn't in the vetted card-photo pool (studio/cardphotos.py POOL): pick a pool photo of the same place; QA: picture: Short 'short' s"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-21",
+   "12:30 PM"
+  ],
+  "title": "No compres el SSD equivocado para PS5 #GTA6",
+  "video": "output/gta6-ps5-ssd-equivocado-es/gta6-ps5-ssd-equivocado-es-short-es.mp4",
+  "duration": 26.8,
+  "spec_hash": "5014770a907bd92f9d2431d9bc1b75078ee60e92c1023de97c544eae874417e6",
+  "evaluated_at": "2026-12-02 14:34 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "22c59abd50955ef1af82d87fc53e27518ff2007652731d29b167b6928a559313"
+ },
+ "gta6-xbox-almacenamiento-es:short:youtube-es": {
+  "slug": "gta6-xbox-almacenamiento-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-02 14:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "fewer than 2 sources in the episode"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 14:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-21",
+   "7:00 PM"
+  ],
+  "title": "¿Vas a regalar almacenamiento para Xbox? #GTA6",
+  "video": "output/gta6-xbox-almacenamiento-es/gta6-xbox-almacenamiento-es-short-es.mp4",
+  "duration": 27.7,
+  "spec_hash": "64712ef38afce4de78bfa5f3dc825a04ab69e22d51f352410413da4d60d07311",
+  "evaluated_at": "2026-12-02 14:34 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "b33e15c345a98b43f5eb355f54cd327018375526715431b7c4672b5c80a9db8f"
  }
 }

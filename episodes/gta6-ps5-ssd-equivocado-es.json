@@ -1,0 +1,415 @@
+{
+ "title": "No compres el SSD equivocado para PS5",
+ "slug": "gta6-ps5-ssd-equivocado-es",
+ "series": "Gear",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "style": "vice (lettering cards on assets/ai-backgrounds only; holiday buying how-to, proposal es-ps5-ssd-equivocado; NO Rockstar screenshots/trailer/map/product photos/prices)",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#xbox"
+ ],
+ "claim_status": "confirmed",
+ "proposal_id": "es-ps5-ssd-equivocado",
+ "hook_type": "immediate-answer",
+ "first_frame": "lettering card with the answer on an ai-background",
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "owner holiday mix: gift/gear Shorts are marked experiments (Dec 2 Christmas campaign)"
+ },
+ "pinned_comment": "Lista gratis de almacenamiento para PS5 y Xbox en nuestra web (enlace en el perfil).",
+ "short": [
+  {
+   "headline": "PS5 SSD CHECK",
+   "headline_es": "REVISA TU SSD",
+   "text": "Check this before you buy a PS5 SSD.",
+   "text_es": "Mira esto antes de comprar un SSD para PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANTES DE COMPRAR",
+     "UN SSD PARA PS5"
+    ],
+    "pink": [
+     "UN SSD PARA PS5"
+    ],
+    "sub": "tiene que ser NVMe",
+    "seed": 631,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ANTES DE COMPRAR",
+     "UN SSD PARA PS5"
+    ],
+    "pink": [
+     "UN SSD PARA PS5"
+    ],
+    "sub": "tiene que ser NVMe",
+    "seed": 631,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "SIN M.2 SATA",
+   "headline_es": "SIN M.2 SATA",
+   "text": "It has to be PCIe Gen4 NVMe. M.2 SATA drives aren't supported.",
+   "text_es": "Tiene que ser NVMe PCIe Gen4. Los M.2 SATA no sirven.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SIN M.2 SATA",
+     "SOLO NVMe"
+    ],
+    "pink": [
+     "SOLO NVMe"
+    ],
+    "sub": "Sony: no compatible",
+    "seed": 632,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN M.2 SATA",
+     "SOLO NVMe"
+    ],
+    "pink": [
+     "SOLO NVMe"
+    ],
+    "sub": "Sony: no compatible",
+    "seed": 632,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "250 GB – 8 TB",
+   "headline_es": "250 GB – 8 TB",
+   "text": "Sony lists 250 gigabytes up to 8 terabytes, with a heatsink that fits.",
+   "text_es": "Sony pide de doscientos cincuenta gigas a ocho teras, con un disipador que quepa.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "250 GB – 8 TB",
+     "DISIPADOR"
+    ],
+    "pink": [
+     "DISIPADOR"
+    ],
+    "sub": "grosor máximo 11,25 mm con enfriador",
+    "seed": 633,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "250 GB – 8 TB",
+     "DISIPADOR"
+    ],
+    "pink": [
+     "DISIPADOR"
+    ],
+    "sub": "grosor máximo 11,25 mm con enfriador",
+    "seed": 633,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "5.500 MB/S",
+   "headline_es": "5.500 MB/S",
+   "text": "Sony only recommends 5,500 megabytes a second or faster.",
+   "text_es": "Sony solo recomienda cinco mil quinientos megas por segundo o más.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "5.500 MB/S",
+     "RECOMENDADO"
+    ],
+    "pink": [
+     "RECOMENDADO"
+    ],
+    "sub": "recomendación, no requisito",
+    "seed": 634,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "5.500 MB/S",
+     "RECOMENDADO"
+    ],
+    "pink": [
+     "RECOMENDADO"
+    ],
+    "sub": "recomendación, no requisito",
+    "seed": 634,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "USB = GUARDAR",
+   "headline_es": "USB = GUARDAR",
+   "text": "A USB drive stores PS5 games, but you copy them back to play.",
+   "text_es": "Un USB guarda juegos de PS5, pero hay que copiarlos para jugar.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "USB = GUARDAR",
+     "COPIAR"
+    ],
+    "pink": [
+     "COPIAR"
+    ],
+    "sub": "no se juega desde el USB",
+    "seed": 635,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "USB = GUARDAR",
+     "COPIAR"
+    ],
+    "pink": [
+     "COPIAR"
+    ],
+    "sub": "no se juega desde el USB",
+    "seed": 635,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "LISTA GRATIS",
+   "headline_es": "LISTA GRATIS",
+   "text": "Full checklist on our site, link on our profile.",
+   "text_es": "La lista completa, gratis, en el enlace de nuestro perfil.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LISTA GRATIS",
+     "vicereplay.com/es/equipo"
+    ],
+    "pink": [
+     "vicereplay.com/es/equipo"
+    ],
+    "sub": "sin registrarte",
+    "seed": 636,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LISTA GRATIS",
+     "vicereplay.com/es/equipo"
+    ],
+    "pink": [
+     "vicereplay.com/es/equipo"
+    ],
+    "sub": "sin registrarte",
+    "seed": 636,
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A PS5 M.2 SSD must be PCI-Express Gen4x4 NVMe (Key M)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "NVMe",
+    "Gen4"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 M.2 interface requirement",
+     "quote": "Interface PCI-Express Gen4x4 supported M.2 NVMe SSD (Key M)",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "0f44a944ca482ff7"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "M.2 SATA SSDs aren't supported on PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "M.2 SATA"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "M.2 SATA not supported",
+     "quote": "M.2 SATA SSDs aren’t supported.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "0f44a944ca482ff7"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 M.2 storage space: 250 GB to 8 TB; needs a heatsink or heat-transfer cooling that keeps the total thickness within 11.25 mm",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "doscientos cincuenta",
+    "disipador"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "capacity range",
+     "quote": "Storage space 250 GB - 8 TB",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "0f44a944ca482ff7"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "heat dissipation required",
+     "quote": "Using an M.2 SSD with your PS5 console requires effective heat dissipation with a cooling structure, such as a heatsink and a heat transfer sheet.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "0f44a944ca482ff7"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Sony recommends (does not require) 5,500 MB/s sequential read or faster",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cinco mil quinientos",
+    "recomienda"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "recommended read speed",
+     "quote": "Sequential read speed 5,500MB/s or faster is recommended",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "0f44a944ca482ff7"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 games on USB extended storage must be copied back to console storage to play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB",
+    "copiarlos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "USB: copy back to play",
+     "quote": "To play your PS5 games, you need to copy game data from your USB extended storage back to your PS5 console storage.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "96d6436c3dbfd644"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+ ],
+ "facts_note": "Dec 2 ops worker: official PlayStation support pages + Xbox Wire (2020) read directly, quotes machine-checked; no product names, prices or photos; current products verified separately (holiday-products.json, main chat).",
+ "es_only": true,
+ "short_title": "Don't buy the wrong PS5 SSD #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only holiday buying Short (proposal es-ps5-ssd-equivocado).",
+ "hook_type_es": "immediate-answer",
+ "short_pinned_comment_es": "Lista gratis de almacenamiento para PS5 y Xbox en nuestra web (enlace en el perfil).",
+ "short_es": {
+  "title": "No compres el SSD equivocado para PS5 #GTA6",
+  "title_options": [
+   "No compres el SSD equivocado para PS5 #GTA6",
+   "Qué SSD compra para tu PS5: lo que pide Sony #GTA6"
+  ],
+  "description": "Lista de Sony para el SSD de PS5, según sus páginas de soporte: tiene que ser NVMe PCIe Gen4, los M.2 SATA no son compatibles, de 250 GB a 8 TB con un disipador que quepa, y Sony solo recomienda 5.500 MB/s o más. Un USB guarda juegos de PS5, pero hay que copiarlos a la consola para jugar. Revisa los productos actuales antes de comprar.\n\nLista gratis: vicereplay.com/es/equipo. Los enlaces de nuestra web pueden ser de afiliado.\n\nFuente: PlayStation Support. Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "SSD PS5",
+   "SSD M.2 PS5",
+   "almacenamiento PS5",
+   "GTA 6 almacenamiento",
+   "GTA 6 regalo",
+   "GTA VI"
+  ]
+ }
+}

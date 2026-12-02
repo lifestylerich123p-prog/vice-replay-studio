@@ -492,6 +492,102 @@
    "expected": "a labelled guess: around the English channel's matched-age median",
    "production": "free: Kokoro voice, official photos + lettering cards; 0 credits",
    "primary": "search-demand"
+  },
+  {
+   "id": "en-ps5-ssd-wrong-buy",
+   "slug": "gta6-ps5-ssd-wrong-buy",
+   "lang": "en",
+   "by": "ops worker (Christmas campaign, owner Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve/holiday candidate (not booked): placed only in a free slot or a permitted swap, first from Dec 6",
+   "audience": "EN: GTA 6 players and gift buyers",
+   "question": "What does a PS5 SSD need to be?",
+   "search_phrase": "ps5 ssd compatible",
+   "demand": {
+    "type": "estimated",
+    "detail": "Christmas 2026 gift/gear season; owner Dec 2 holiday campaign. Not measured yet."
+   },
+   "competition": "partial overlap with the existing EN Short gta6-storage-full (free fixes + the right SSD); this one is the compatibility checklist (what Sony requires vs recommends / what Xbox's table says)",
+   "facts": "PlayStation Support M.2 + USB pages read directly (requirements vs recommendation separated)",
+   "usefulness": "prevents buying an incompatible drive; official sources only",
+   "related": "site /gear/ + /es/equipo/ storage advisor",
+   "website": "/gear/ (EN), /es/equipo/ (ES); /gifts and /regalos once live",
+   "expected": "a labelled guess: around the channel's matched-age median; marked experiment (holiday mix)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "en-xbox-storage-know-first",
+   "slug": "gta6-xbox-storage-know-first",
+   "lang": "en",
+   "by": "ops worker (Christmas campaign, owner Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve/holiday candidate (not booked): placed only in a free slot or a permitted swap, first from Dec 6",
+   "audience": "EN: GTA 6 players and gift buyers",
+   "question": "Which Xbox storage plays Series X|S games?",
+   "search_phrase": "xbox series x storage",
+   "demand": {
+    "type": "estimated",
+    "detail": "Christmas 2026 gift/gear season; owner Dec 2 holiday campaign. Not measured yet."
+   },
+   "competition": "partial overlap with the existing EN Short gta6-storage-full (free fixes + the right SSD); this one is the compatibility checklist (what Sony requires vs recommends / what Xbox's table says)",
+   "facts": "Xbox Wire 2020 table + xbox.com Seagate card page; qualified as 2020 table",
+   "usefulness": "prevents buying an incompatible drive; official sources only",
+   "related": "site /gear/ + /es/equipo/ storage advisor",
+   "website": "/gear/ (EN), /es/equipo/ (ES); /gifts and /regalos once live",
+   "expected": "a labelled guess: around the channel's matched-age median; marked experiment (holiday mix)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "es-ps5-ssd-equivocado",
+   "slug": "gta6-ps5-ssd-equivocado-es",
+   "lang": "es",
+   "by": "ops worker (Christmas campaign, owner Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve/holiday candidate (not booked): placed only in a free slot or a permitted swap, first from Dec 6",
+   "audience": "ES: GTA 6 players and gift buyers",
+   "question": "¿Qué SSD sirve para PS5?",
+   "search_phrase": "ssd ps5 compatible",
+   "demand": {
+    "type": "estimated",
+    "detail": "Christmas 2026 gift/gear season; owner Dec 2 holiday campaign. Not measured yet."
+   },
+   "competition": "partial overlap with the existing EN Short gta6-storage-full (free fixes + the right SSD); this one is the compatibility checklist (what Sony requires vs recommends / what Xbox's table says)",
+   "facts": "same official PlayStation pages",
+   "usefulness": "prevents buying an incompatible drive; official sources only",
+   "related": "site /gear/ + /es/equipo/ storage advisor",
+   "website": "/gear/ (EN), /es/equipo/ (ES); /gifts and /regalos once live",
+   "expected": "a labelled guess: around the channel's matched-age median; marked experiment (holiday mix)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "es-xbox-almacenamiento",
+   "slug": "gta6-xbox-almacenamiento-es",
+   "lang": "es",
+   "by": "ops worker (Christmas campaign, owner Dec 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve/holiday candidate (not booked): placed only in a free slot or a permitted swap, first from Dec 6",
+   "audience": "ES: GTA 6 players and gift buyers",
+   "question": "¿Qué almacenamiento sirve para Xbox Series X|S?",
+   "search_phrase": "almacenamiento xbox series x",
+   "demand": {
+    "type": "estimated",
+    "detail": "Christmas 2026 gift/gear season; owner Dec 2 holiday campaign. Not measured yet."
+   },
+   "competition": "partial overlap with the existing EN Short gta6-storage-full (free fixes + the right SSD); this one is the compatibility checklist (what Sony requires vs recommends / what Xbox's table says)",
+   "facts": "same Xbox sources, qualified",
+   "usefulness": "prevents buying an incompatible drive; official sources only",
+   "related": "site /gear/ + /es/equipo/ storage advisor",
+   "website": "/gear/ (EN), /es/equipo/ (ES); /gifts and /regalos once live",
+   "expected": "a labelled guess: around the channel's matched-age median; marked experiment (holiday mix)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment"
   }
  ]
 }

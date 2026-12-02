@@ -1,5 +1,5 @@
 {
- "_note": "Storage + accessory advisor on /gear/ and /es/equipo/ (owner Nov 29). Every compatibility line comes from the console maker's support page (PlayStation's two support pages read directly on Nov 30 and they match; support.xbox.com articles load from a host we can't reach, so the Xbox lines rest on Xbox Wire's storage primer, read directly on Nov 30). No prices, no ratings, no GTA 6 file size (the visitor types it from the store page), nothing marked as tested by us. Merchant links: amazon = a search on amazon.com (tagged by studio.affiliate); razer = the Impact tracking link from site/affiliates.json, only when that merchant is enabled.",
+ "_note": "Storage + accessory advisor on /gear/ and /es/equipo/ (owner Nov 29). Every compatibility line comes from the console maker's support page (PlayStation's two support pages read directly on Nov 30 and they match; support.xbox.com answers HTTP 200 but returns no readable article text (checked Dec 2, see source_access), so the Xbox lines rest on Xbox Wire's 2020 storage primer (read directly Nov 30 and Dec 2) and the xbox.com Seagate card page). No prices, no ratings, no GTA 6 file size (the visitor types it from the store page), nothing marked as tested by us. Merchant links: amazon = a search on amazon.com (tagged by studio.affiliate); razer = the Impact tracking link from site/affiliates.json, only when that merchant is enabled.",
  "checked": "2026-11-30",
  "sources": {
   "ps5_m2": [
@@ -342,5 +342,17 @@
    ]
   }
  ],
- "razer_note": "Razer links go to Razer's store front (no product deep links yet), so each label names the exact product and edition. Shown only when site/affiliates.json enables Razer. Nov 29 research: docs/MONETIZATION-REGISTER.md 'Razer products'."
+ "razer_note": "Razer links go to Razer's store front (no product deep links yet), so each label names the exact product and edition. Shown only when site/affiliates.json enables Razer. Nov 29 research: docs/MONETIZATION-REGISTER.md 'Razer products'.",
+ "source_access": {
+  "checked": "2026-12-02",
+  "by": "ops worker (python -m studio.sourcecheck access/fetch/grep)",
+  "rule": "HTTP 200 alone proves nothing: each source below lists whether the REQUIRED text was found in the returned page (lesson L-source-access-assumed).",
+  "hosts": {
+   "www.playstation.com": "readable; support pages read directly Dec 2: M.2 requirements (interface, capacity, size/thickness, heat dissipation, 5,500 MB/s RECOMMENDED not required, M.2 SATA not supported) and USB extended storage (PS5 games must be copied back to play) found in the page text",
+   "news.xbox.com": "readable; Xbox Wire storage primer (Sept 24, 2020) read directly Dec 2: comparison table found (USB 3.1 HDD/SSD vs Seagate Expansion Card: stores any Xbox game Yes/Yes; plays games optimized for Xbox Series X|S No/Yes). 2020 article: not proof of what is sold or supported today; its running text also says USB 3.1 can store next-generation games for 'quick transfer and play on Series X|S', so the Shorts attribute the table to Xbox Wire 2020 and tell viewers to check current support",
+   "www.xbox.com": "readable; Seagate Storage Expansion Card product page read directly Dec 2: 'maintaining the same peak speed and performance as the console's internal SSD'; compatible with Xbox Series X and Series S",
+   "support.xbox.com": "HTTP 200 but the returned page text is empty/JavaScript-only (12 characters): the support article could NOT be read, so no Xbox support-page line is verified from it; do not cite it as read",
+   "www.seagate.com": "proxy-refused (not readable from the worker); Seagate's KB article is unverified; no Seagate-document claim is made"
+  }
+ }
 }
