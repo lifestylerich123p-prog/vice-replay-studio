@@ -1,23 +1,23 @@
 {
- "day": "2026-12-01",
+ "day": "2026-12-02",
  "runs": [
   {
-   "started": "03:48 ET",
+   "started": "03:49 ET",
    "uploaded": [
-    "gta6-map-checklist:youtube-es",
-    "gta6-mapa-oficial-es:youtube-es",
-    "gta6-2021-house:youtube-en"
+    "gta6-remote-play-phone:youtube-en",
+    "gta6-remote-play-phone:youtube-es",
+    "gta6-vintage-pack-still:youtube-en",
+    "gta6-ps4-xbox-one-es:youtube-es"
    ],
-   "held": [
-    "gta6-white-fox-where:youtube-en"
-   ],
-   "later": 44,
+   "held": [],
+   "later": 42,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-map-checklist:youtube-es": "uploaded",
-  "gta6-mapa-oficial-es:youtube-es": "uploaded",
-  "gta6-2021-house:youtube-en": "uploaded"
+  "gta6-remote-play-phone:youtube-en": "uploaded",
+  "gta6-remote-play-phone:youtube-es": "uploaded",
+  "gta6-vintage-pack-still:youtube-en": "uploaded",
+  "gta6-ps4-xbox-one-es:youtube-es": "uploaded"
  }
 }
