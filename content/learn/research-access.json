@@ -259,6 +259,78 @@
    "http": 200,
    "tested": "2026-12-01",
    "server": null
+  },
+  "en.wikipedia.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.britannica.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.history.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.uscis.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "scholar.library.miami.edu": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.loc.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "history.state.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.pbs.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.npr.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.miamiherald.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.cbsnews.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.apnews.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
   }
  },
  "owner_change": {

@@ -12,7 +12,7 @@
  "short_description": "Spanish-channel-only Short (Phase 5 #5 Spanish-exclusive, Latino relevance: the Balsero label on Rockstar's official map and the community's Hialeah reading).",
  "short_es": {
   "title": "GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts",
-  "description": "¿Hialeah en GTA 6? Con ese nombre no aparece en el mapa oficial de Leonida. Lo que sí hay, junto al aeropuerto de Vice City, es un barrio llamado BALSERO, como se llamó a los cubanos que llegaron en balsa en la crisis de 1994. Rockstar no ha dicho qué barrio real lo inspiró, y las guías no se ponen de acuerdo, así que no lo afirmamos. Sin spoilers.\n\n📍 Lugar #31 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (mapa oficial de Leonida). Fuentes: mapa oficial de Rockstar, Wikipedia y la Universidad de Miami (crisis de los balseros de 1994), Wanted Level Guide, GTApedia.",
+  "description": "¿Hialeah en GTA 6? Con ese nombre no aparece en el mapa oficial de Leonida. Lo que sí hay, junto al aeropuerto de Vice City, es un barrio llamado BALSERO. Sin spoilers.\n\n📍 Lugar #31 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (mapa oficial de Leonida). Fuentes: mapa oficial de Rockstar.",
   "tags": [
    "GTA 6 Hialeah",
    "Hialeah GTA 6",
@@ -51,12 +51,10 @@
  ],
  "site_target_es": "/es/guias/mapa-gta-6/",
  "claim_status": "confirmed",
- "claim_note": "Nov 29 owner-directed correction: CUT 'many 1994 rafters settled in Hialeah' (no reliable source names the 1994 rafters' settlement; Wikipedia/UM only cover the crisis and Cuban exiles generally) and the 'Balsero = Hialeah' reading (fan wiki + fan map database only; GTApedia disagrees, Wanted Level Guide: no confirmed stand-in). What stays: no Hialeah label on the official map (visual), the official BALSERO label by the airport (visual), what 'balseros' means (real-world), and that the real-world model isn't confirmed (guides).",
+ "claim_note": "Nov 29 owner-directed correction: CUT 'many 1994 rafters settled in Hialeah' (no reliable source names the 1994 rafters' settlement; Wikipedia/UM only cover the crisis and Cuban exiles generally) and the 'Balsero = Hialeah' reading (fan wiki + fan map database only; GTApedia disagrees, Wanted Level Guide: no confirmed stand-in). What stays: no Hialeah label on the official map (visual), the official BALSERO label by the airport (visual), what 'balseros' means (real-world), and that the real-world model isn't confirmed (guides). Dec 2 ops worker (source policy): cut the 1994 balseros definition (no readable reference page: Wikipedia/Britannica/History/UM proxy-refused) and the 'Rockstar hasn't said' line (reported only); only the official-map claims remain.",
  "sources": [
   "Rockstar Games - official GTA VI downloads (Leonida map): https://www.rockstargames.com/VI/downloads",
   "AllThings.How - GTA 6 official map districts: https://allthings.how/gta-6-map-leonida-official/",
-  "Wikipedia - 1994 Cuban rafter crisis: https://en.wikipedia.org/wiki/1994_Cuban_rafter_crisis",
-  "University of Miami Libraries - the 1994 rafter crisis: https://scholar.library.miami.edu/digital/exhibits/show/guantanamo/crisis",
   "Wanted Level Guide - Is Hialeah in GTA 6?: https://wantedlevelguide.com/miami/is-hialeah-in-gta-6/",
   "GTApedia - GTA 6 locations: https://gtapedia.net/en/locations/"
  ],
@@ -109,62 +107,6 @@
     "label": "Balsero",
     "n": 1,
     "src": "Mapa oficial de Rockstar",
-    "locale": "es"
-   }
-  },
-  {
-   "headline": "1994",
-   "headline_es": "1994",
-   "text": "Balseros: the Cubans who came by raft in 1994.",
-   "text_es": "Balseros: así llamaban a los cubanos que llegaron en balsa en el noventa y cuatro.",
-   "keep_media": true,
-   "chart": {
-    "type": "text",
-    "text": "Balseros: Cubans on rafts, 1994",
-    "pink": [
-     "1994"
-    ],
-    "src": "Wikipedia · University of Miami",
-    "seed": 271,
-    "bg": "photo:media/official/vice-city-03.jpg"
-   },
-   "chart_es": {
-    "type": "text",
-    "text": "Balseros: cubanos en balsa, 1994",
-    "pink": [
-     "1994"
-    ],
-    "src": "Wikipedia · Universidad de Miami",
-    "seed": 271,
-    "bg": "photo:media/official/vice-city-03.jpg",
-    "locale": "es"
-   }
-  },
-  {
-   "headline": "NOT SAID",
-   "headline_es": "SIN DECIR",
-   "text": "Guides say Rockstar hasn't said which real area inspired Balsero.",
-   "text_es": "Según las fuentes, Rockstar no ha dicho qué barrio real inspiró Balsero.",
-   "keep_media": true,
-   "chart": {
-    "type": "text",
-    "text": "Which real area? Rockstar hasn't said",
-    "pink": [
-     "hasn't said"
-    ],
-    "src": "Wanted Level Guide · GTApedia",
-    "seed": 273,
-    "bg": "photo:media/official/vice-city-01.jpg"
-   },
-   "chart_es": {
-    "type": "text",
-    "text": "¿Qué barrio real? Rockstar no lo dice",
-    "pink": [
-     "no lo dice"
-    ],
-    "src": "Wanted Level Guide · GTApedia",
-    "seed": 273,
-    "bg": "photo:media/official/vice-city-01.jpg",
     "locale": "es"
    }
   },
@@ -253,65 +195,6 @@
      "published": null,
      "checked": "search-summary",
      "supports": "Lists Balsero among the Vice City districts on the official map",
-     "copies": null
-    }
-   ]
-  },
-  {
-   "claim": "'Balseros' were the Cubans who came by raft in the 1994 rafter crisis",
-   "material": true,
-   "kind": "real-world",
-   "keywords": [
-    "balsa",
-    "balseros",
-    "rafts"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://en.wikipedia.org/wiki/1994_Cuban_rafter_crisis",
-     "type": "real-world",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "1994 crisis: ~35,000 Cubans arrived by raft",
-     "copies": null
-    },
-    {
-     "url": "https://scholar.library.miami.edu/digital/exhibits/show/guantanamo/crisis",
-     "type": "real-world",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "University of Miami library exhibit on the 1994 rafter crisis",
-     "copies": null
-    }
-   ]
-  },
-  {
-   "claim": "Rockstar hasn't said which real area inspired Balsero (guides disagree)",
-   "material": true,
-   "kind": "reporting",
-   "keywords": [
-    "inspiró balsero",
-    "inspired balsero"
-   ],
-   "wording": "hedged",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://wantedlevelguide.com/miami/is-hialeah-in-gta-6/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "No confirmed real-world stand-in",
-     "copies": null
-    },
-    {
-     "url": "https://gtapedia.net/en/locations/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Reads Balsero as NW Miami along the Miami River (shows there's no agreed model)",
      "copies": null
     }
    ]
