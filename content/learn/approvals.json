@@ -7382,7 +7382,7 @@
   "slug": "gta6-ps5-pro-worth-it-buy",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "BLOCKED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7401,6 +7401,18 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-01 20:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-01 20:25 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-ps5-pro-worth-it-buy-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-ps5-pro-worth-it-buy.json --short)"
    ]
   ],
   "publish": [
@@ -7410,11 +7422,12 @@
   "title": "Is PS5 Pro worth it for GTA 6? Who should buy #GTA6",
   "video": "output/gta6-ps5-pro-worth-it-buy/gta6-ps5-pro-worth-it-buy-short.mp4",
   "duration": 16.7,
-  "spec_hash": "134831407fa2a5ab4c1321b14ef49932bee966a5763b5d2c76773809d6bda801",
-  "evaluated_at": "2026-11-29 03:57 ET",
-  "blockers": [],
+  "spec_hash": "2663c1c7924a03faffcfb38fbf842df38c669723e44c19f2a430a54988ca3d4a",
+  "evaluated_at": "2026-12-01 20:25 ET",
+  "blockers": [
+   "gta6-ps5-pro-worth-it-buy-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-ps5-pro-worth-it-buy.json --short)"
+  ],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [],
