@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 11,
- "updated": "2026-12-01",
- "sha": "475f18397119",
+ "version": 12,
+ "updated": "2026-12-02",
+ "sha": "88871731548a",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -499,6 +499,20 @@
     "tests/test_gamestop_gate.py",
     ".claude/agents/vice-replay-monetization.md"
    ]
+  },
+  {
+   "id": "ops-worker-authorized",
+   "project": "vice-replay",
+   "since": "2026-12-01",
+   "rule": "Permanent (supersedes 'only the main chat posts or pushes'): the ops worker session (session_01CJRsWQGJvJCLhcnwhfBZM3, cheaper model) may run routine Vice Replay production: EN/ES Short publishing + wake-ups, Instagram publishing + queue, footage intake, analytics + experiment tracking, Spanish director, routine website corrections/maintenance, fact-checking, qualified content replacement, affiliate monitoring + authorized compliance cleanup, routine commits/pushes through studio.release, and the Dec 7 map activation when every mandatory check passes. Same standards as the main chat (factual, visual, audio, legal, copyright, security, privacy, financial, affiliate). Both sessions share one decision registry, publishing records, task ledger, budget records and emergency-stop state (all in the studio repo; git pull before every job, studio.release to push); one executor per job; studio.tasks + studio.postguard + the upload registries prevent duplicates. The main chat keeps complex reasoning, significant failures, strategy and the daily report. Not authorized for either worker without the owner: additional spending, new contracts, unresolved material legal risk, account-level changes. Does not change What If Arena.",
+   "source": "owner Dec 1 night, 'VICE REPLAY — PERMANENT WORKER AUTHORIZATION'",
+   "scope": "Vice Replay EN/ES channels, Instagram, vicereplay.com, studio repo",
+   "enforced_by": [
+    "docs/OPS-JOBS.md",
+    "CLAUDE.md",
+    "tests/test_ops_alerts.py",
+    ".gitattributes"
+   ]
   }
  ],
  "changelog": [
@@ -556,6 +570,11 @@
    "version": 11,
    "date": "2026-12-01",
    "why": "rakuten-discontinued (owner Dec 1)"
+  },
+  {
+   "version": 12,
+   "date": "2026-12-02",
+   "why": "ops-worker-authorized (owner Dec 1 night)"
   }
  ]
 }

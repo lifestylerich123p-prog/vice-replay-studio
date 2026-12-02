@@ -1,10 +1,16 @@
 # Routine ops jobs (owner Dec 1 master directive)
 
-**PAUSED for the ops worker (Dec 1, 3:20 PM ET).** CLAUDE.md "Several chats": only the main control chat posts (YouTube,
-Instagram, comments, site); helper chats work on their own `claude/...` branch and never post. Letting the worker post or
-push main is a publishing-permission change, which the master directive reserves for the owner. Until the owner says
-yes, EVERY job below runs in the main chat (same text, same tools); the worker session stays idle. The first worker run
-(Instagram carousel, 3:10 PM) failed safely (no website checkout, nothing posted); the main chat posted it.
+**AUTHORIZED (owner Dec 1 night, permanent decision `ops-worker-authorized`).** The ops worker runs the jobs below with the
+same standards as the main chat. Shared state = the studio repo (decision registry, approvals/upload registries, task
+ledger, credits, emergency stop): `git pull --rebase` before every job, push only with `python -m studio.release`. One
+executor per job (each trigger exists once); `studio.tasks`, `studio.postguard` and the upload registries stop duplicates.
+Routine failures: recover once (re-run, reserve, rollback); a second failure or anything outside this sheet: one line in
+ops-alerts.jsonl for the main chat. Never: additional spending, new contracts, account-level changes, unresolved legal risk.
+
+**Setup (every job, first):** the website checkout must sit next to the studio checkout (`../vicereplay-site`): Instagram
+hosting, site builds and the map release need it. If it's missing: `add_repo` owner lifestylerich123p-prog, repo
+vicereplay-site, access push, then `git clone https://github.com/lifestylerich123p-prog/vicereplay-site ../vicereplay-site`
+(Dec 1: the first ig-queue run failed without it).
 
 
 The main chat is the supervisor; these jobs run in the dedicated ops worker session (small model, short context) so a
@@ -26,18 +32,21 @@ If a carousel spec is given: `python -m studio.ig_cards <spec>` (output/ isn't c
 `IG_USER_ID=17841454790873754 python -m studio.instagram_upload --queue` (max 4 posts/day; it posts one due item; run it
 again only if another item is due and the day's count allows). Log the posted link to ops-alerts.jsonl (needs_owner false).
 
-## footage-mail (daily 12:41 PM ET, ops worker: part 1 only)
+## footage-mail (daily 12:41 PM ET; the worker does part 1, the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
    stop this part silently. New recordings: follow rights/gameplay-test-session.md "Sending the recordings" (draft test
    records only from what frames/notes show; first-hand evidence only when studio.sources first_hand_problems is empty;
    never modify originals); log a summary line.
 2. Affiliate mail: NOT in the ops worker (no Gmail there). See job affiliate-mail below.
 
-## tracker-promo (daily 4:41 PM ET, until Dec 10)
+## tracker-promo (one-shots at each promo's 24 h / 72 h / 7 d age + 10 min, until Dec 7)
 `IG_USER_ID=17841454790873754 python -m studio.promo track episodes/gta6-tracker-promo.json`, `python -m
-studio.webcampaigns`, `python -m studio.webquality`. If a 24 h / 72 h / 7 d checkpoint was reached in this run, log the
-numbers (English and Spanish apart; missing data "unavailable", never 0; no winner on n=1) to ops-alerts.jsonl. After
-Dec 10 or when every promo has its 7 d checkpoint, log "tracker-promo finished" (the main chat disables the job).
+studio.webcampaigns`, `python -m studio.webquality`. For each checkpoint reached in this run, one line in ops-alerts.jsonl
+(English and Spanish apart; missing data "unavailable", never 0; no winner on n=1; one next experiment tied to a
+number). TikTok numbers need the Windsor connector: if this session doesn't have it, write "TikTok: recorded by the main
+chat's 1:05 PM report" (it pulls TikTok daily) instead of guessing. Dec 1 fix: the old daily 4:41 PM run reached the
+Spanish 24 h checkpoint 13.8 h late (posts go up at other times); exact-time one-shots keep each checkpoint within
+~10 minutes.
 
 ## es-director (daily 10:23 AM ET)
 Work as `.claude/agents/vice-replay-es-director.md` with its rules unchanged (performance from `python -m studio.growth
@@ -45,16 +54,17 @@ Work as `.claude/agents/vice-replay-es-director.md` with its rules unchanged (pe
 ahead only with verified topics through the gate: claims ledger with EXPLICIT quotes (studio.sources), Piper voice +
 `python -m studio.pronounce_check <ep> --whisper`, `python -m studio.make_video <ep> --short --es`, frames checked,
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
-Also read content/learn/semantic-fixes.json and do the Spanish items due soonest. Results -> ops-alerts.jsonl (one line).
+Also read content/learn/semantic-fixes.json and do the Spanish items due soonest, and keep at least 3 (target 7)
+gate-qualified Spanish Shorts in reserve (not booked), produced only from verified topics. Results -> ops-alerts.jsonl (one line).
 
-## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only; trig_0174PS8exd7exxytDy7x8Kbo, main chat)
+## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only)
 `python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,
 browser checks on an iPhone viewport incl. saved progress, axe-core accessibility, script hosts + secrets scan). It
 publishes nothing and logs a blocker itself. Commit content/learn (map-v2-release.json) with the job's normal release.
 A FAIL that a small, safe code fix clears (e.g. a test expectation, an a11y label) may be fixed in this session only
 through the normal release gates; anything bigger: leave it logged for the main chat.
 
-## map-v2-activate (Mon Dec 7, 7:37 AM ET, one shot; trig_01JpPWECTtSuQ8b6dGp1HHoV, main chat)
+## map-v2-activate (Mon Dec 7, 7:37 AM ET, one shot)
 `python -m studio.mapv2_release activate`. It refuses before Dec 7, re-runs every mandatory check, backs up the live
 site (commit + tar.gz read back), switches config/map-v2.json on, rebuilds, releases studio + site, waits up to 15 min
 for both map pages (EN + ES) to serve v2 and every category page to answer 200; any failure before the push keeps
@@ -69,3 +79,21 @@ Read-only, Gmail connector: search `(from:impact.com OR razer OR from:amazon.com
    log needs_owner true. Rakuten/GameStop: discontinued permanently (owner Dec 1), ignore their mail. Also `python -m studio.affiliate
    status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth`.
    In the main chat, owner-facing results go straight into the 1:05 PM report (no separate message unless urgent).
+
+## nightly-prep (daily 2:04 AM ET, from Dec 3)
+Follow docs/NIGHTLY-PREP.md exactly (patch watch, fact re-checks with explicit sources, experiments, comment replies on
+both channels, no uploads).
+
+## publish-run (daily 3:45 AM ET, from Dec 3)
+The full autonomous publishing run: follow docs/PUBLISH-RUN.md exactly (verify, fact re-checks with explicit direct
+sources, studio.spend upload, mapseries sync, wake-ups booked on THIS session with create_trigger, read-back, release).
+Its owner summary goes into ops-alerts.jsonl (the 1:05 PM report is the one daily message).
+
+## inventory (daily 2:37 PM ET): held Shorts + reserves
+1) content/learn/semantic-fixes.json + `python -m studio.approvals status`: take the held/blocked items with the nearest
+slot (both languages; the Spanish director also works on ES items, check the task ledger first): fix the claim with a
+source that EXPLICITLY states it (studio.sources), or cut the claim (cut-claims.json) and re-render, or drop the Short
+and fill its slot with a qualified reserve via `python -m studio.schedule place`. 2) Reserves: keep at least 3 (target 7)
+gate-qualified Shorts per language not yet booked (`python -m studio.oppscore` READY topics; claims ledger, voice,
+render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
+3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources).

@@ -1,0 +1,3 @@
+# Append-only logs: two sessions (main chat + ops worker) may add lines at the same time;
+# union merge keeps both sides' lines instead of a conflict (owner Dec 1 worker authorization).
+content/learn/*.jsonl merge=union

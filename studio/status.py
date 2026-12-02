@@ -105,7 +105,7 @@ def ops_lines(now, hours=26):
             f"{str(r.get('what', ''))[:160]}" for ok, t, r in sorted(rows, key=lambda x: (x[0], x[1]))]
     if not rows:
         out.append("- no notes (a job that ran silently had nothing to report)")
-    out.append("- Main chat only: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only here)")
+    out.append("- Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)")
     try:  # owner Dec 1: the Dec 7 map switch-on runs unattended; a missed or blocked run shows up here
         from . import mapv2_release
         out.append(mapv2_release.status_line())
