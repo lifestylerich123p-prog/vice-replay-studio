@@ -18,7 +18,8 @@ routine run doesn't re-read the main conversation. Same tools, same gates, same 
 changed. One job = one executor (task ledger + studio.postguard prevent duplicates). Every job starts with
 `cd <vice-replay-studio checkout> && git pull -q --rebase origin main` and ends, only if git status shows changes, with
 `git add content/learn && python -m studio.release studio`. Anything the owner must know: one JSON line in
-content/learn/ops-alerts.jsonl `{"at", "job", "what", "needs_owner"}` (the 1:05 PM daily report reads it). Never message
+content/learn/ops-alerts.jsonl `{"at", "job", "by", "what", "needs_owner"}` ("by": "worker" or "main", so the daily report
+shows who did each operation) (the 1:05 PM daily report reads it). Never message
 the owner directly except the urgent cases named below. A job that fails twice: log it to ops-alerts.jsonl and stop.
 
 ## wakeup <video_id> <slug> [es|ig]

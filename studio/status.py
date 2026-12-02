@@ -101,7 +101,8 @@ def ops_lines(now, hours=26):
             if now - t <= dt.timedelta(hours=hours):
                 rows.append((not r.get("needs_owner"), t, r))
     out = [f"## Ops worker (last {hours} h, content/learn/ops-alerts.jsonl)"]
-    out += [f"- {'⚠️ OWNER ' if not ok else ''}{t.astimezone(ET):%a %-I:%M %p} {r.get('job', '?')}: "
+    out += [f"- {'⚠️ OWNER ' if not ok else ''}{t.astimezone(ET):%a %-I:%M %p} {r.get('job', '?')}"
+            f"{' [' + str(r['by']) + ']' if r.get('by') else ''}: "
             f"{str(r.get('what', ''))[:160]}" for ok, t, r in sorted(rows, key=lambda x: (x[0], x[1]))]
     if not rows:
         out.append("- no notes (a job that ran silently had nothing to report)")
