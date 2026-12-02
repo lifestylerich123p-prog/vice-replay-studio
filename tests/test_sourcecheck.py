@@ -30,7 +30,7 @@ class Quotes(unittest.TestCase):
 
 class Enforcement(unittest.TestCase):
     def claim(self, **ev):
-        e = {"url": "https://www.gtabase.com/a", "type": "guide", "checked": "direct", "accessed": "2026-12-01"}
+        e = {"url": "https://www.powerpyx.com/a", "type": "guide", "checked": "direct", "accessed": "2026-12-01"}
         e.update(ev)
         f = dict(e, url="https://www.pcgamer.com/b")
         return {"claim": "x", "material": True, "kind": "game", "evidence": [e, f]}
@@ -74,7 +74,7 @@ class AuditOverride(unittest.TestCase):
 
     def base(self, verdict, kind="game"):
         ev = [{"url": f"https://{h}/x", "type": "guide", "checked": "direct", "accessed": "2026-11-30", "supports": "s"}
-              for h in ("www.gtabase.com", "www.pcgamer.com", "game8.co")]
+              for h in ("www.powerpyx.com", "www.pcgamer.com", "game8.co")]
         return {"claim": "c", "kind": kind, "evidence": ev, "audit": {"verdict": verdict}}
 
     def test_contradicted_and_conflicting_hold(self):
@@ -97,11 +97,11 @@ class SemanticSupportGate(unittest.TestCase):
 
     def test_partial_quote_is_not_inspected_evidence(self):
         from studio import sources
-        self.assertFalse(sources._seen(self.ev("https://www.gtabase.com/a", "partial")))
-        self.assertTrue(sources._seen(self.ev("https://www.gtabase.com/a", "explicit")))
+        self.assertFalse(sources._seen(self.ev("https://www.powerpyx.com/a", "partial")))
+        self.assertTrue(sources._seen(self.ev("https://www.powerpyx.com/a", "explicit")))
 
     def test_contradicting_quote_makes_claim_conflicting(self):
         from studio import sources
-        c = {"claim": "X is in Salton", "kind": "game", "evidence": [self.ev("https://www.gtabase.com/a", "explicit"),
+        c = {"claim": "X is in Salton", "kind": "game", "evidence": [self.ev("https://www.powerpyx.com/a", "explicit"),
                                                                      self.ev("https://www.powerpyx.com/b", "contradicts")]}
         self.assertEqual(sources.verdict(c)[0], "conflicting")

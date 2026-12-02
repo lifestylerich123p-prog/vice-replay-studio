@@ -19,8 +19,10 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
 1. **FACT RE-CHECKS** for the next 2 days' Shorts on BOTH channels (content/learn/approved_queue.json: English slots
    8:00 AM / 6:00 PM, Spanish slots "es" 12:30 PM / 7:00 PM ET; skip ones already uploaded): for each episode whose
    content/learn/factchecks.json date is older than today, re-check its key facts. Source order: official Rockstar /
-   PlayStation / Xbox pages first (read them directly), then independent outlets and guides; fan wikis, databases (GTABase,
-   meowdb, gtaboss) and social posts never count as confirmation. Record sources by tier in
+   PlayStation / Xbox pages first (read them directly), then independent outlets and guides; the ONE source policy is content/learn/source-policy.json
+   (code: studio.sources; owner Dec 2): competitor-registry sites such as GTABase are research LEADS and never count as a confirmation,
+   fan wikis/social posts count only as weak community evidence, other databases are judged on explicit support, originality,
+   independence, date and relevance. Do not restate or override it here. Record sources by tier in
    content/learn/research-sources.json when new; never present secondary reporting as first-hand testing. Write or refresh
    the episode's "claims" ledger (schema in studio/sources.py: url, type, published, checked = direct | visual |
    search-summary, supports, support explicit|partial|context|contradicts, copies, confidence, wording fact|hedged, kind

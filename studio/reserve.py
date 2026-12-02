@@ -1,0 +1,297 @@
+"""Durable reserve Shorts: register, verify, restore, place (owner Dec 2: reserves must survive session resets,
+container replacement and interrupted replacements; no large video files in GitHub).
+
+A reserve is a produced, gate-qualified Short that is NOT booked. What survives a container reset is a small record in
+content/learn/reserves.json (committed): the episode hash, the claims/evidence state (the evidence itself lives in the
+episode's claims ledger, quotes machine-checked), the review record, the exact required assets, the render command and
+the artifact hash. The render is deterministic (same code, voice, assets -> same sha256), so the artifact is
+reproduced, not stored; restore() re-renders and compares the hash.
+
+    python -m studio.reserve register <slug> [--lang es] [--frames-checked "who/what"]
+    python -m studio.reserve list                       # reserves with their health (private/historical uploads never count)
+    python -m studio.reserve verify <slug> [--lang es]
+    python -m studio.reserve restore <slug> [--lang es] # re-render from the record, compare the hash
+    python -m studio.reserve place <slug> --lang es [--replace <held-slug>] [--slot "YYYY-MM-DD H:MM AM"]
+
+place() is the replacement procedure (no owner involvement): verify -> restore the artifact if missing -> re-check the
+facts (quotes + source policy) -> take the slot (the held item's, or the given one) -> evaluate that exact artifact at
+that exact slot (must be AUTO_APPROVED or only wait for the 2-day fact window) -> one atomic queue write -> read-back.
+Nothing in the queue changes until every check passed; a journal (content/learn/reserve-journal.jsonl) records each
+phase, and re-running after an interruption is idempotent.
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+from . import approvals, sources
+
+ROOT = Path(__file__).resolve().parent.parent
+STORE = ROOT / "content" / "learn" / "reserves.json"
+QUEUE = ROOT / "content" / "learn" / "approved_queue.json"
+JOURNAL = ROOT / "content" / "learn" / "reserve-journal.jsonl"
+PLATFORM = {"en": "youtube-en", "es": "youtube-es"}
+SUFFIX = {"en": "short", "es": "short-es"}
+
+
+def _sha(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _load(path, default):
+    try:
+        return json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return default
+
+
+def _atomic_write(path, data):
+    tmp = Path(str(path) + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    os.replace(tmp, path)
+
+
+def episode_hash(slug):
+    ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+    return hashlib.sha256(json.dumps(ep, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def artifact_path(slug, lang):
+    return ROOT / "output" / slug / f"{slug}-{SUFFIX[lang]}.mp4"
+
+
+def uploaded(lang):
+    """(slug, item) pairs already on YouTube (any privacy): a private historical upload is NOT an available reserve."""
+    name = "uploads-es.json" if lang == "es" else "uploads.json"
+    reg = _load(ROOT / "content" / "learn" / name, {})
+    return {(r.get("slug"), r.get("item", "short")) for r in reg.values()}
+
+
+def _duration(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True)
+    try:
+        return round(float(r.stdout.strip()), 2)
+    except ValueError:
+        return None
+
+
+def build_record(slug, lang, frames_checked=""):
+    ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+    res = sources.evaluate(ep)
+    art = artifact_path(slug, lang)
+    verified = sorted({(e.get("quote_verified") or {}).get("at") for c in ep.get("claims") or []
+                       for e in c.get("evidence") or [] if e.get("quote_verified")} - {None})
+    bgs = sorted({(s.get(k) or {}).get("bg", "")[6:] for s in ep.get("short", []) for k in ("chart", "chart_es")
+                  if str((s.get(k) or {}).get("bg", "")).startswith("photo:")})
+    fc = (_load(ROOT / "content" / "learn" / "factchecks.json", {}).get(slug) or {})
+    rec = _load(ROOT / "content" / "learn" / "approvals.json", {}).get(f"{slug}:short:{PLATFORM[lang]}") or {}
+    return {
+        "slug": slug, "lang": lang, "platform": PLATFORM[lang], "proposal_id": ep.get("proposal_id"),
+        "registered": dt.datetime.now(approvals.ET).isoformat(timespec="seconds"),
+        "episode_sha256": episode_hash(slug),
+        "claims": {"n": len(res["claims"]), "blockers": res["blockers"],
+                   "source_policy": "content/learn/source-policy.json", "quotes_verified_on": verified,
+                   "evidence_urls": sorted({e["url"] for c in ep.get("claims") or [] for e in c.get("evidence") or []
+                                            if not sources.is_lead(e["url"])})},
+        "review": {"factcheck_date": fc.get("date"), "factcheck_note": fc.get("note"),
+                   "last_evaluate": {"state": rec.get("state"), "blockers": rec.get("blockers"), "reviews": rec.get("reviews")},
+                   "frames_checked": frames_checked or None},
+        "assets": {"official_photos_referenced": bgs, "media_official": "git-tracked (media/official)",
+                   "voice": (_load(ROOT / "config" / "channel.json", {}).get("voice_es" if lang == "es" else "voice")),
+                   "code_hash": approvals.code_hash()},
+        "artifact": ({"path": str(art.relative_to(ROOT)), "bytes": art.stat().st_size, "sha256": _sha(art),
+                      "duration_s": _duration(art), "stored": "not stored (deterministic render; hash proves it)"}
+                     if art.exists() else None),
+        "repro": [f"python -m studio.pronounce_check episodes/{slug}.json",
+                  f"python -m studio.make_video episodes/{slug}.json --short" + (" --es" if lang == "es" else ""),
+                  f"python -m studio.reserve verify {slug} --lang {lang}"],
+    }
+
+
+def register(slug, lang="es", frames_checked=""):
+    rec = build_record(slug, lang, frames_checked)
+    if rec["claims"]["blockers"]:
+        raise SystemExit(f"{slug}: claims have blockers, not a reserve: {rec['claims']['blockers'][:2]}")
+    if (slug, "short") in uploaded(lang):
+        raise SystemExit(f"{slug}: already uploaded (private/historical uploads are not reserves)")
+    if not rec["artifact"]:
+        raise SystemExit(f"{slug}: render it first ({rec['repro'][1]})")
+    store = _load(STORE, {"_note": __doc__.split("\n\n")[0], "reserves": {}})
+    store["reserves"][f"{slug}:{lang}"] = rec
+    _atomic_write(STORE, store)
+    return rec
+
+
+def verify(slug, lang="es", store=None):
+    """Problems list (empty = healthy). Missing artifact is a problem restore() can fix."""
+    store = store if store is not None else _load(STORE, {"reserves": {}})
+    rec = (store.get("reserves") or {}).get(f"{slug}:{lang}")
+    if not rec:
+        return [f"{slug}:{lang} is not a registered reserve"]
+    probs = []
+    if (slug, "short") in uploaded(lang):
+        probs.append("already uploaded (private/historical uploads never count as reserves)")
+    if episode_hash(slug) != rec["episode_sha256"]:
+        probs.append("episode changed since registration: re-evaluate, re-render, re-register")
+    ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+    probs += [f"claims: {b[:120]}" for b in sources.evaluate(ep)["blockers"]]
+    art = artifact_path(slug, lang)
+    if not art.exists():
+        probs.append("artifact missing: run restore")
+    elif rec.get("artifact") and _sha(art) != rec["artifact"]["sha256"]:
+        probs.append("artifact hash differs from the record: re-evaluate (the gate binds approval to the exact file)")
+    return probs
+
+
+def restore(slug, lang="es"):
+    """Re-render from the record in a clean environment; True when the hash matches the registered artifact."""
+    store = _load(STORE, {"reserves": {}})
+    rec = store["reserves"][f"{slug}:{lang}"]
+    ep_path = ROOT / "episodes" / f"{slug}.json"
+    subprocess.run([sys.executable, "-m", "studio.pronounce_check", str(ep_path)], cwd=ROOT, capture_output=True)
+    cmd = [sys.executable, "-m", "studio.make_video", str(ep_path), "--short"] + (["--es"] if lang == "es" else [])
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    art = artifact_path(slug, lang)
+    if r.returncode or not art.exists():
+        raise SystemExit(f"render failed: {(r.stdout + r.stderr)[-300:]}")
+    same = _sha(art) == (rec.get("artifact") or {}).get("sha256")
+    rec["artifact"] = dict(rec.get("artifact") or {}, path=str(art.relative_to(ROOT)), bytes=art.stat().st_size,
+                           sha256=_sha(art), duration_s=_duration(art),
+                           restored=dt.datetime.now(approvals.ET).isoformat(timespec="seconds"), restored_identical=same)
+    _atomic_write(STORE, store)
+    return same
+
+
+def _journal(op, phase, **kw):
+    JOURNAL.parent.mkdir(parents=True, exist_ok=True)
+    with open(JOURNAL, "a") as f:
+        f.write(json.dumps(dict(at=dt.datetime.now(approvals.ET).isoformat(timespec="seconds"), op=op, phase=phase, **kw),
+                           ensure_ascii=False) + "\n")
+
+
+def plan_queue(queue, slug, lang, slot, replace=None):
+    """The new queue with `slug` on `slot` (date, time): pure, raises on any unsafe state. `replace` frees its slot."""
+    q = json.loads(json.dumps(queue))
+    items = q["items"]
+    holder = next((i for i in items if i.get(lang) and tuple(i[lang]) == tuple(slot)), None)
+    if holder is not None and holder["slug"] == slug:
+        return q, "already placed"
+    mine = next((i for i in items if i["slug"] == slug and i.get("item", "short") == "short"), None)
+    if mine is not None and mine.get(lang):
+        raise ValueError(f"{slug} already holds {lang} slot {mine[lang]}: not a free reserve")
+    if replace:
+        old = next((i for i in items if i["slug"] == replace and i.get(lang) and tuple(i[lang]) == tuple(slot)), None)
+        if old is None:
+            raise ValueError(f"{replace} does not hold the {lang} slot {list(slot)}")
+        old.pop(lang)
+        old["replaced_by"] = f"{dt.date.today()}: {slug} (studio.reserve place)"
+    elif holder is not None:
+        raise ValueError(f"slot {list(slot)} is held by {holder['slug']}: give --replace {holder['slug']}")
+    if mine is None:
+        mine = {"slug": slug, "item": "short"}
+        items.append(mine)
+    mine[lang] = list(slot)
+    mine["from_reserve"] = str(dt.date.today())
+    return q, "placed"
+
+
+def place(slug, lang="es", replace=None, slot=None):
+    op = f"{slug}:{lang}"
+    store = _load(STORE, {"reserves": {}})
+    queue = json.loads(QUEUE.read_text())
+    if slot is None:
+        old = next((i for i in queue["items"] if i["slug"] == replace and i.get(lang)), None) if replace else None
+        if old is None:
+            raise SystemExit("give --replace <held-slug> (its slot is taken) or --slot 'YYYY-MM-DD H:MM AM'")
+        slot = tuple(old[lang])
+    else:
+        slot = tuple(slot.split(" ", 1)) if isinstance(slot, str) else tuple(slot)
+    new_q, state = plan_queue(queue, slug, lang, slot, replace)  # validates before anything else happens
+    if state == "already placed":
+        print(f"{op}: already on {list(slot)}; verifying read-back only")
+    _journal(op, "start", slot=list(slot), replace=replace)
+    probs = verify(slug, lang, store)
+    if any("artifact" in p for p in probs):
+        same = restore(slug, lang)
+        _journal(op, "restored", identical=same)
+        probs = verify(slug, lang, store)
+    probs = [p for p in probs if "artifact hash differs" not in p]  # a re-render is re-evaluated below, not blocked
+    if probs:
+        _journal(op, "abort", why=probs)
+        raise SystemExit(f"{op}: not placeable: {probs}")
+    ep_path = ROOT / "episodes" / f"{slug}.json"
+    chk = subprocess.run([sys.executable, "-m", "studio.sourcecheck", "episode", slug, "--apply"], cwd=ROOT,
+                         capture_output=True, text=True)
+    m = re.search(r"(\d+)/(\d+) quotes found", chk.stdout)
+    if chk.returncode or not m or m.group(1) != m.group(2):
+        _journal(op, "abort", why="quote re-check failed")
+        raise SystemExit(f"{op}: a source quote could not be re-found; fix or replace this reserve\n{chk.stdout[-400:]}")
+    approvals.stamp_factcheck(slug, f"reserve placement {dt.date.today()}: source quotes re-found, source policy passes")
+    res = approvals.evaluate(str(ep_path), "short", PLATFORM[lang], slot)
+    _journal(op, "evaluated", state=res["state"], blockers=res.get("blockers"), reviews=res.get("reviews"))
+    if res["state"] != "AUTO_APPROVED":
+        raise SystemExit(f"{op}: gate says {res['state']} for {list(slot)} (nothing changed): "
+                         f"{res.get('blockers') or res.get('reviews')}")
+    _atomic_write(QUEUE, new_q)
+    _journal(op, "queued")
+    back = json.loads(QUEUE.read_text())
+    holders = [i["slug"] for i in back["items"] if i.get(lang) and tuple(i[lang]) == slot]
+    if holders != [slug] or (slug, "short") in uploaded(lang):
+        _journal(op, "read-back-FAILED", holders=holders)
+        raise SystemExit(f"{op}: read-back failed: slot holders {holders}")
+    _journal(op, "done")
+    reg = store["reserves"].get(op)
+    if reg:
+        reg["placed"] = {"slot": list(slot), "replaced": replace, "at": dt.datetime.now(approvals.ET).isoformat(timespec="seconds")}
+        _atomic_write(STORE, store)
+    return {"slot": list(slot), "state": res["state"], "replaced": replace}
+
+
+def listing():
+    store = _load(STORE, {"reserves": {}})
+    out = []
+    for k, rec in store["reserves"].items():
+        slug, lang = k.rsplit(":", 1)
+        if rec.get("placed"):
+            continue
+        out.append((k, verify(slug, lang, store)))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["register", "list", "verify", "restore", "place"])
+    ap.add_argument("slug", nargs="?")
+    ap.add_argument("--lang", default="es")
+    ap.add_argument("--replace")
+    ap.add_argument("--slot")
+    ap.add_argument("--frames-checked", default="")
+    a = ap.parse_args()
+    if a.cmd == "list":
+        for k, probs in listing():
+            print(f"{'OK ' if not probs else 'FIX'} {k}" + ("" if not probs else "  " + "; ".join(probs)))
+    elif a.cmd == "register":
+        r = register(a.slug, a.lang, a.frames_checked)
+        print(f"registered {a.slug}:{a.lang} artifact {r['artifact']['sha256'][:12]} episode {r['episode_sha256'][:12]}")
+    elif a.cmd == "verify":
+        probs = verify(a.slug, a.lang)
+        print("healthy" if not probs else "\n".join(probs))
+        sys.exit(1 if probs else 0)
+    elif a.cmd == "restore":
+        print("restored: identical artifact" if restore(a.slug, a.lang) else "restored: hash differs (re-evaluate before placing)")
+    else:
+        print(json.dumps(place(a.slug, a.lang, a.replace, a.slot), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

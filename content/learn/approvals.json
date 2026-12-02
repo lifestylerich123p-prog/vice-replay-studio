@@ -8590,6 +8590,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 12:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 12:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 12:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -8598,17 +8616,18 @@
   ],
   "title": "Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6",
   "video": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
-  "duration": 29.9,
-  "spec_hash": "8245183f92b5001c317f857f509d566a82b02e7ee4bd4925aface46d9687371e",
-  "evaluated_at": "2026-12-02 11:39 ET",
+  "duration": 30.0,
+  "spec_hash": "511e9ea3cc67336c4817d91e2e52350cbc60467f573f9cc90d84cd9bbc9d6a91",
+  "evaluated_at": "2026-12-02 12:07 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
-   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "af68b4c4c105b2611208ce01cd6a25b18bf97df0bc666a54e373014a0de748bc"
+  "video_sha256": "8571c6942d75028d1760420b8ed3e40b80c0f4d0132b2a1e2909c599b522ef7e"
  },
  "gta6-meditar-lugares-es:short:youtube-es": {
   "slug": "gta6-meditar-lugares-es",
@@ -8657,6 +8676,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 12:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 12:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 12:08 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -8665,17 +8702,16 @@
   ],
   "title": "Lugares para meditar en GTA 6 (y para qué sirve) #GTA6",
   "video": "output/gta6-meditar-lugares-es/gta6-meditar-lugares-es-short-es.mp4",
-  "duration": 25.4,
-  "spec_hash": "b25e694376dfa4cc12b5fe124dc20a370fcad3362d7cfc408c0f1b0e19c2b4db",
-  "evaluated_at": "2026-12-02 11:39 ET",
+  "duration": 22.7,
+  "spec_hash": "5a272d907603f8bc0f97ab6fd73d8b67418fc8ef486d5e4b0edf4f891abaf322",
+  "evaluated_at": "2026-12-02 12:08 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
-  "advice": [
-   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
-  ],
-  "video_sha256": "b80f522e273f816e5d683b1a1543b217df7f00fd8d649e378b8b7db1e67496bb"
+  "advice": [],
+  "video_sha256": "2a2aba3ac36e7b53c6029287f6e0ae71763ca58399d90b8739a24628b189f151"
  },
  "gta6-primera-persona-es:short:youtube-es": {
   "slug": "gta6-primera-persona-es",

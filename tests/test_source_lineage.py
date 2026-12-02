@@ -15,6 +15,13 @@ def ev(url):
 
 
 class Lineage(unittest.TestCase):
+    def setUp(self):
+        # lineage mechanics are tested on their own; the lead-only policy (tests/test_source_policy.py) is separate
+        self._rule, sources.LEAD_RULE = sources.LEAD_RULE, False
+
+    def tearDown(self):
+        sources.LEAD_RULE = self._rule
+
     def test_derived_site_counts_as_origin(self):
         out = sources.independent([ev("https://www.gtabase.com/gta-6/map/"),
                                    ev("https://gamemapa.com/en/gta-6/guides/gta-6-interactive-map/")], PAIRS)

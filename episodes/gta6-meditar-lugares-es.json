@@ -62,7 +62,7 @@
     ],
     "sub": "GTA 6 · cómo y dónde",
     "seed": 421,
-    "src": "GTABase · PowerPyx · VGC"
+    "src": "PowerPyx · VGC · Game8"
    },
    "chart_es": {
     "type": "kinetic",
@@ -75,7 +75,7 @@
     ],
     "sub": "GTA 6 · cómo y dónde",
     "seed": 421,
-    "src": "GTABase · PowerPyx · VGC"
+    "src": "PowerPyx · VGC · Game8"
    }
   },
   {
@@ -176,31 +176,31 @@
   {
    "headline": "15 DE 18",
    "headline_es": "15 DE 18",
-   "text": "Fifteen of eighteen is enough for 100%. How many do you have? Comment.",
-   "text_es": "Para el cien por ciento bastan quince de dieciocho. ¿Cuántas llevas? Comenta.",
+   "text": "How many do you have? Comment.",
+   "text_es": "¿Cuántas llevas? Comenta.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "15 DE 18",
-     "PARA EL 100%"
+     "HOW MANY",
+     "DO YOU HAVE?"
     ],
     "pink": [
-     "15 DE 18"
+     "DO YOU HAVE?"
     ],
-    "sub": "¿cuántas llevas?",
+    "sub": "comenta tu número",
     "seed": 426
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "15 DE 18",
-     "PARA EL 100%"
+     "¿CUÁNTAS",
+     "LLEVAS?"
     ],
     "pink": [
-     "15 DE 18"
+     "LLEVAS?"
     ],
-    "sub": "¿cuántas llevas?",
+    "sub": "comenta tu número",
     "seed": 426
    }
   }
@@ -680,49 +680,6 @@
      }
     }
    ]
-  },
-  {
-   "claim": "100% completion needs 15 of the 18 meditations",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "quince de dieciocho",
-    "cien por ciento"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards",
-     "type": "guide",
-     "published": "2026-11-26",
-     "checked": "direct",
-     "supports": "You only need to complete 15 out of the 18 Meditation Spots to get 100% Completion",
-     "quote": "You only need to complete 15 out of the 18 Meditation Spots to get 100% Completion",
-     "publisher": "GTABase",
-     "copies": null,
-     "accessed": "2026-12-02",
-     "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "173b1b3accdc1d69"
-     }
-    },
-    {
-     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-     "type": "guide",
-     "published": "2026-11-18 (updated 2026-11-29)",
-     "checked": "direct",
-     "supports": "Completing any 15 of 18 Meditations is needed for the 100% Completion Checklist",
-     "quote": "Completing any 15 of 18 Meditations is needed for the 100% Completion Checklist",
-     "publisher": "PowerPyx",
-     "copies": null,
-     "accessed": "2026-12-02",
-     "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "bf46982bc52e7a78"
-     }
-    }
-   ]
   }
  ],
  "short_es": {
@@ -732,7 +689,7 @@
    "GTA 6: dónde meditar y subir tu Focus #GTA6",
    "Cómo meditar en GTA 6: lugares y desbloqueo #GTA6"
   ],
-  "description": "Dónde meditar en GTA 6 y para qué sirve: sube tu Focus máximo. Se desbloquea con Lucía y el juego cuenta dieciocho meditaciones; para el cien por ciento bastan quince. Según las fuentes, hay puntos en el pantano Buckskin, Manifest Canyon, el río Emerald, Waning Sands, Moreau y cerca de Tallaloko, y el último está en la cima del monte Kalaga. Sin spoilers.\n\nFuentes: GTABase, PowerPyx, VGC, Game8, GamesRadar+.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "description": "Dónde meditar en GTA 6 y para qué sirve: sube tu Focus máximo. Se desbloquea con Lucía. Según las fuentes, hay puntos en el pantano Buckskin, Manifest Canyon, el río Emerald, Waning Sands, Moreau y cerca de Tallaloko, y el último está en la cima del monte Kalaga. Sin spoilers.\n\nFuentes: PowerPyx, VGC, Game8, GamesRadar+.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
   "tags": [
    "GTA 6 meditar",
    "GTA 6 meditación",

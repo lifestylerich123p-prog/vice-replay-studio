@@ -115,8 +115,8 @@
   {
    "headline": "TERMINA LA RUTINA",
    "headline_es": "TERMINA LA RUTINA",
-   "text": "Finish the whole routine or you lose what you gained.",
-   "text_es": "Termina toda la rutina: si la dejas a medias, pierdes lo ganado.",
+   "text": "Finish the whole routine: leave it half done and you can lose what you gained.",
+   "text_es": "Termina toda la rutina: si la dejas a medias, puedes perder lo ganado.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -403,7 +403,7 @@
    ]
   },
   {
-   "claim": "You must finish the whole workout or you lose the gains",
+   "claim": "You should finish the whole workout or you can lose the gains from that session",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -441,6 +441,22 @@
      "quote_verified": {
       "at": "2026-12-02",
       "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "unfinished workout can lose the gains",
+     "quote": "If the window closes while a workout is unfinished, you can lose the gains from that session.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "65f2fb5b41a6b2a9"
      }
     }
    ]
@@ -687,7 +703,7 @@
    "GTA 6: la fuerza sube tu vida máxima, así se entrena #GTA6",
    "Dónde entrenar gratis en GTA 6 #GTA6"
   ],
-  "description": "Cómo ponerte fuerte en GTA 6: la fuerza sube tu vida máxima y el cardio tu resistencia. Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento. Según las fuentes hay nueve gimnasios en Vice City y Muscle Sands es gratis. Sin spoilers.\n\nFuentes: Dexerto, Game8, PowerPyx, GamesRadar+, GTABase, Shacknews, Kotaku.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "description": "Cómo ponerte fuerte en GTA 6: la fuerza sube tu vida máxima y el cardio tu resistencia. Desde el capítulo uno entrenas gratis en la casa de Jason, en Key Lento. Según las fuentes hay nueve gimnasios en Vice City y Muscle Sands es gratis. Sin spoilers.\n\nFuentes: Dexerto, Game8, PowerPyx, GamesRadar+, Shacknews, Kotaku.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
   "tags": [
    "GTA 6 fuerza",
    "GTA 6 gimnasio",

@@ -82,6 +82,44 @@ HEDGE = re.compile(r"\b(guides? (say|agree|show|list|put|report)|players (say|re
                    r"confirmado|no (lo )?confirma|parece|podría|teoría|supuestamente)(?!\w)", re.I)  # "FANS:" ends in a colon
 
 
+POLICY_FILE = Path(__file__).resolve().parent.parent / "content" / "learn" / "source-policy.json"
+COMPETITORS_FILE = Path(__file__).resolve().parent.parent / "content" / "learn" / "competitor-sites.json"
+LEAD_RULE = True  # tests / impact analysis may switch the lead-only rule off; production never does
+
+
+def source_policy():
+    """The ONE source-eligibility policy (content/learn/source-policy.json; owner Dec 2: research, claims verification,
+    nightly prep and the publishing gates share it). Missing file = the built-in default (competitor registry only)."""
+    try:
+        return json.loads(POLICY_FILE.read_text())
+    except Exception:
+        return {}
+
+
+def lead_hosts():
+    """Hosts (or host/path prefixes) whose pages are research LEADS only: the competitor registry (owner Dec 1,
+    decision competitor-leads-only: 'never an authoritative or sufficient source') plus the policy file's extra
+    hosts. A lead is recorded and may point at a fact; it never counts as a confirmation."""
+    hs = set(source_policy().get("lead_only_hosts") or [])
+    try:
+        hs |= {k.lower().removeprefix("www.") for k in json.loads(COMPETITORS_FILE.read_text()).get("sites", {})}
+    except Exception:
+        pass
+    return hs
+
+
+def is_lead(url):
+    if not LEAD_RULE:
+        return False
+    u = (url or "").lower()
+    h = host(u)
+    path = urlparse(u if "://" in u else "https://" + u).path
+    for k in lead_hosts():
+        if h == k or h.endswith("." + k) or (("/" in k) and (h + path).startswith(k)):
+            return True
+    return False
+
+
 def host(u):
     h = urlparse(u if "://" in u else "https://" + u).netloc.lower()
     return h[4:] if h.startswith("www.") else h
@@ -123,7 +161,7 @@ def origin_host(url, pairs=None):
     return h
 
 
-def independent(evidence, pairs=None):
+def independent(evidence, pairs=None, leads=True):
     """Evidence items that count as separate confirmations: one per site, copies of another listed URL removed,
     wiki/community sources count once together, and a site that imports another's data counts as that origin
     (content/learn/source-lineage.json)."""
@@ -133,6 +171,8 @@ def independent(evidence, pairs=None):
     for e in evidence:
         if e.get("copies") in urls:
             continue
+        if leads and is_lead(e.get("url", "")):
+            continue  # research lead (competitor registry): recorded, never a confirmation (owner Dec 1 + Dec 2 policy)
         if e.get("same_reporting"):  # e.g. two outlets writing up one interview: one piece of evidence
             if e["same_reporting"] in shared:
                 continue
@@ -202,7 +242,7 @@ def verdict(c):
                 probs.append(f"evidence without '{k}': {e.get('url', '?')}")
     official = [e for e in ev if OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official"]
     ind = independent(ev)
-    inspected = [e for e in ev if _seen(e)]
+    inspected = [e for e in ev if _seen(e) and not is_lead(e.get("url", ""))]
     strong = [e for e in ind if e.get("type") not in WEAK_TYPES]
     if any(e.get("contradicts") for e in ev) or c.get("conflicting"):
         # owner Nov 29: conflicting information is held (or the claim cut), never worded around

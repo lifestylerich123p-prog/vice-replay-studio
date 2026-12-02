@@ -1,0 +1,173 @@
+{
+ "_note": "Durable reserve Shorts: register, verify, restore, place (owner Dec 2: reserves must survive session resets,\ncontainer replacement and interrupted replacements; no large video files in GitHub).",
+ "reserves": {
+  "gta6-fuerza-gimnasios-es:es": {
+   "slug": "gta6-fuerza-gimnasios-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-fuerza-gimnasios",
+   "registered": "2026-12-02T12:15:25-05:00",
+   "episode_sha256": "429cdbf12dda0c711ac61a1b22cca2dc39bbca12b201c23ae7d6a51f1dd0885e",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637047",
+     "https://game8.co/games/GTA-6/archives/639273",
+     "https://kotaku.com/rockstar-confirms-gta-6-is-bringing-back-san-andreas-weight-system-2000728481",
+     "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "https://www.shacknews.com/article/151398/working-out-gta6"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director: re-sourced under the one source policy (no lead sites counted)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read, Spanish lettering, no black bars"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "98c1934d6124b5db4591a079d7f65c475466cce275cb5780879192b34abf494f"
+   },
+   "artifact": {
+    "path": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
+    "bytes": 10059627,
+    "sha256": "8571c6942d75028d1760420b8ed3e40b80c0f4d0132b2a1e2909c599b522ef7e",
+    "duration_s": 30.05,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-fuerza-gimnasios-es.json",
+    "python -m studio.make_video episodes/gta6-fuerza-gimnasios-es.json --short --es",
+    "python -m studio.reserve verify gta6-fuerza-gimnasios-es --lang es"
+   ]
+  },
+  "gta6-meditar-lugares-es:es": {
+   "slug": "gta6-meditar-lugares-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-meditar-lugares",
+   "registered": "2026-12-02T12:15:25-05:00",
+   "episode_sha256": "36b934c5244dd62b009c099e9a41e3be5fa6cda782b9e6589b27d8b067a3dbe9",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638819",
+     "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+     "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director: re-sourced under the one source policy (no lead sites counted)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read, Spanish lettering, no black bars"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/mount-kalaga-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "98c1934d6124b5db4591a079d7f65c475466cce275cb5780879192b34abf494f"
+   },
+   "artifact": {
+    "path": "output/gta6-meditar-lugares-es/gta6-meditar-lugares-es-short-es.mp4",
+    "bytes": 8506863,
+    "sha256": "2a2aba3ac36e7b53c6029287f6e0ae71763ca58399d90b8739a24628b189f151",
+    "duration_s": 22.72,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-meditar-lugares-es.json",
+    "python -m studio.make_video episodes/gta6-meditar-lugares-es.json --short --es",
+    "python -m studio.reserve verify gta6-meditar-lugares-es --lang es"
+   ]
+  },
+  "gta6-primera-persona-es:es": {
+   "slug": "gta6-primera-persona-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-primera-persona",
+   "registered": "2026-12-02T12:15:25-05:00",
+   "episode_sha256": "add4598f65d20cf2798bc4bd4bb643dde5adb4b5b90afc30fd67e2e7a66f3379",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638527",
+     "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931",
+     "https://www.dexerto.com/gta/huge-gta-6-leak-shows-first-person-gameplay-despite-rockstar-ruling-it-out-at-launch-3416673/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-glitch-adds-the-first-person-mode-that-rockstar-skipped/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+     "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+     "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director reserve: quotes machine-checked, re-rendered",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read, Spanish lettering, no black bars"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "98c1934d6124b5db4591a079d7f65c475466cce275cb5780879192b34abf494f"
+   },
+   "artifact": {
+    "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
+    "bytes": 9757576,
+    "sha256": "3203bc065e78322eb5c5c6ca618bee77c28c333a807f72a08e334850e0026d76",
+    "duration_s": 25.15,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-primera-persona-es.json",
+    "python -m studio.make_video episodes/gta6-primera-persona-es.json --short --es",
+    "python -m studio.reserve verify gta6-primera-persona-es --lang es"
+   ]
+  }
+ }
+}

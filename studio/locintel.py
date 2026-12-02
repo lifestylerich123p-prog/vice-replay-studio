@@ -166,8 +166,8 @@ def judge_fact(f, text_cache, pairs):
     # unrated or partial support caps the fact at "partial".
     explicit = [e for e in good if e.get("support") == "explicit"]
     official = any(sources.OFFICIAL_HOSTS.search(sources.host(e["url"])) for e in explicit)
-    ind = sources.independent(explicit, pairs)
-    loose = sources.independent([e for e in good if e.get("support") in (None, "explicit", "partial")], pairs)
+    ind = sources.independent(explicit, pairs, leads=False)
+    loose = sources.independent([e for e in good if e.get("support") in (None, "explicit", "partial")], pairs, leads=False)
     if f.get("verdict") == "conflicting" or any(e.get("support") == "contradicts" for e in good):
         v = "conflicting"
     elif official or len(ind) >= 2:
@@ -296,7 +296,7 @@ def pin_records(root=ROOT, pairs=None):
                 seen = [e for e in c.get("evidence") or [] if sources._seen(e)]
                 classes.append(cls)
                 if cls == "corroborated":
-                    n_ind = max(n_ind, len(sources.independent(seen, pairs)))
+                    n_ind = max(n_ind, len(sources.independent(seen, pairs, leads=False)))
         # Dec 1 phase 2: a pin re-verified from direct reads (content/research/<date>/pins/<id>.json) is judged on that
         # evidence (quotes re-checked, explicit support only, helper status as a ceiling); the newest file wins
         rv = sorted((root / "content" / "research").glob(f"*/pins/{pid}.json"))
