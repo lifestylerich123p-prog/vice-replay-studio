@@ -102,6 +102,13 @@ def problems(data):
                 out.append(f"{i}: missing {lang} name/why")
         if it.get("tested"):
             out.append(f"{i}: 'tested' must stay false (we don't claim hands-on testing)")
+        evs = it.get("evidence") or []
+        if not evs or not all(e.get("url") and e.get("read") and e.get("supports") for e in evs):
+            out.append(f"{i}: evidence needs at least one source with url, read date and what it supports")
+        if not it.get("assets"):
+            out.append(f"{i}: assets (image/asset permission note) missing")
+        if not it.get("claims_short"):
+            out.append(f"{i}: claims_short (what a Short may say) missing")
         ev = it.get("budget_evidence")
         if ev is not None and not (ev.get("url") and ev.get("read") and isinstance(ev.get("list_price_usd"), (int, float))):
             out.append(f"{i}: budget_evidence needs url, read date and list_price_usd")

@@ -1,5 +1,5 @@
 {
- "_note": "Christmas 2026 gift finder data (owner Dec 2 campaign #3-#5). Read by studio.giftfinder (rules + tests) and tools/site_guides.py (EN gift guide, /es/equipo/). Compatibility comes from the console makers' pages already used by site/gear-advisor.json (PlayStation support, Xbox Wire) and Rockstar's GTA VI page. budget_evidence = the MAKER's list price read directly on a dated page (a list-price class for the budget filter, never shown as a price and never a current offer); items without it appear under 'any budget' only. No Amazon prices, availability, ratings or images anywhere. 'tested' is always false: nothing here was tested by us. Amazon links go through studio.affiliate (tag); gift cards and merch get official, non-affiliate links (commission not verified).",
+ "_note": "Christmas 2026 gift finder data (owner Dec 2 campaign #3-#5). Read by studio.giftfinder (rules + tests) and tools/site_guides.py (EN gift guide, /es/equipo/). Compatibility comes from the console makers' pages already used by site/gear-advisor.json (PlayStation support, Xbox Wire) and Rockstar's GTA VI page. budget_evidence = the MAKER's list price read directly on a dated page (a list-price class for the budget filter, never shown as a price and never a current offer); items without it appear under 'any budget' only. No Amazon prices, availability, ratings or images anywhere. 'tested' is always false: nothing here was tested by us. Amazon links go through studio.affiliate (tag); gift cards and merch get official, non-affiliate links (commission not verified). Dec 2 (owner, Christmas phase 2 #5): THE single holiday product + evidence registry for the site, Shorts, carousels and guides: evidence (url, read date, what it supports), limitations, affiliate status, asset permissions, claims_short (safe for Shorts), claims_guide (only for detailed guides). content/research/2026-12-02/holiday-products.json is the raw read log. New verified claims from the worker arrive in ops-alerts and are merged here by the main chat.",
  "checked": "2026-12-02",
  "items": [
   {
@@ -32,7 +32,34 @@
      "label_en": "GTA VI PS5 (Code in Box) on Amazon",
      "label_es": "GTA VI PS5 (código en caja) en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "read": "2026-11-30",
+     "supports": "Standard Edition: Digital or Code in Box; Ultimate Edition: Digital; platforms PS5 and Xbox Series X|S"
+    },
+    {
+     "url": "https://www.amazon.com/dp/B0H6K928WL",
+     "read": "2026-11-30",
+     "supports": "listing says code only (no disc), US/Canada PlayStation account, non-returnable"
+    }
+   ],
+   "limitations": "Code in Box (no disc); US/Canada PlayStation accounts; non-returnable per the listing",
+   "claims_short": [
+    "GTA 6 is on PS5 and Xbox Series X|S only (Rockstar)",
+    "Code in Box = a code, no disc"
+   ],
+   "claims_guide": [
+    "Standard Edition comes digital or as Code in Box; Ultimate is digital only (Rockstar)"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "game-xbox",
@@ -64,7 +91,33 @@
      "label_en": "GTA VI Xbox (Code in Box) on Amazon",
      "label_es": "GTA VI Xbox (código en caja) en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "read": "2026-11-30",
+     "supports": "Standard Edition: Digital or Code in Box; platforms"
+    },
+    {
+     "url": "https://www.amazon.com/dp/B0H6K49W6Y",
+     "read": "2026-11-30",
+     "supports": "code in box (no disc)"
+    }
+   ],
+   "limitations": "Code in Box (no disc); account region per listing",
+   "claims_short": [
+    "A code, not a disc: works on the disc-free Series S"
+   ],
+   "claims_guide": [
+    "Code in Box works on Series X and S because it's a download code"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "psn-card",
@@ -98,7 +151,28 @@
      "label_en": "PlayStation: gift cards (official page)",
      "label_es": "PlayStation: tarjetas de regalo (página oficial)"
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+     "read": "2026-12-02",
+     "supports": "\"PlayStation Store gift cards are the go-to way of gifting digital games on PS5, PS5 Pro and PS4.\""
+    }
+   ],
+   "limitations": "digital products only; buy for the same country as the account (store rule shown at purchase; not stated on the page)",
+   "claims_short": [
+    "PlayStation: gift cards are the go-to way to gift digital games on PS5"
+   ],
+   "claims_guide": [
+    "Denominations aren't listed on the page we read; no Xbox equivalent claimed (support.xbox.com had no text)"
+   ],
+   "affiliate": [
+    {
+     "merchant": "official",
+     "status": "not an affiliate link"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "dualsense",
@@ -131,7 +205,28 @@
      "label_en": "DualSense (Midnight Black) on Amazon",
      "label_es": "DualSense (Midnight Black) en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/",
+     "read": "2026-12-02",
+     "supports": "Sony's PS5 controller page (price not in the page HTML)"
+    }
+   ],
+   "limitations": "PS5 / PS5 Pro (PS5 Pro inferred from 'PS5' on Sony's accessory page; Sony doesn't name the Pro there)",
+   "claims_short": [
+    "Sony's own controller for PS5"
+   ],
+   "claims_guide": [
+    "A second controller for two players or a spare while one charges"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "xbox-controller",
@@ -164,7 +259,28 @@
      "label_en": "Search Xbox Wireless Controller on Amazon",
      "label_es": "Buscar el control de Xbox en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller",
+     "read": "2026-12-02",
+     "supports": "\"Compatible With: XBOX Series X, XBOX Series S, XBOX One, Windows 10/11, Android, and iOS.\""
+    }
+   ],
+   "limitations": "price varies by retailer (Xbox page: 'Prices and availability may vary by retailer')",
+   "claims_short": [
+    "Works on Xbox Series X and S (Xbox)"
+   ],
+   "claims_guide": [
+    "Also works on Xbox One, Windows 10/11, Android and iOS (Xbox)"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "pulse-headset",
@@ -196,7 +312,31 @@
      "label_en": "PULSE wireless headset on Amazon",
      "label_es": "Audífonos PULSE en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/pulse-elite-wireless-headset/",
+     "read": "2026-12-02",
+     "supports": "Sony's current PULSE headset page"
+    },
+    {
+     "url": "https://www.amazon.com/dp/B0HNMCHPBB",
+     "read": "2026-11-30",
+     "supports": "listing title 'PlayStation PULSE wireless headset', sold by Amazon.com"
+    }
+   ],
+   "limitations": "made for PS5; check the exact model on the listing",
+   "claims_short": [
+    "Sony's own wireless headset for PS5"
+   ],
+   "claims_guide": [],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "xbox-headset",
@@ -228,7 +368,26 @@
      "label_en": "Xbox Wireless Headset on Amazon",
      "label_es": "Audífonos de Xbox en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/accessories/headsets/xbox-wireless-headset",
+     "read": "2026-12-02",
+     "supports": "Microsoft's headset page for Xbox"
+    }
+   ],
+   "limitations": "for Xbox Series X|S",
+   "claims_short": [
+    "Microsoft's own wireless headset for Xbox"
+   ],
+   "claims_guide": [],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "ps5-ssd",
@@ -266,7 +425,38 @@
     "url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-mz-v9p1t0cw/",
     "read": "2026-12-02",
     "quote": "Samsung's own page; header: '7,450MB/s Read | 6,900MB/s Write | PS5 Compatible'"
-   }
+   },
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "read": "2026-11-30",
+     "supports": "PCIe Gen4 x4 M.2 NVMe, 250 GB-8 TB, 5,500 MB/s recommended, heatsink or heat-transfer sheet, up to 11.25 mm"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "read": "2026-11-30",
+     "supports": "USB extended storage stores PS5 games but they must be moved back to play"
+    },
+    {
+     "url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-mz-v9p1t0cw/",
+     "read": "2026-12-02",
+     "supports": "'PS5 Compatible'; list price $339.99 (Samsung's page showed 1 TB out of stock at Samsung)"
+    }
+   ],
+   "limitations": "needs installing in the console's M.2 slot; update the console software first",
+   "claims_short": [
+    "On PS5, only internal or M.2 storage PLAYS PS5 games; USB just stores them (PlayStation)"
+   ],
+   "claims_guide": [
+    "PlayStation's M.2 requirements list (gear advisor)"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "xbox-card",
@@ -298,7 +488,33 @@
      "label_en": "SanDisk Optimus GX C50 2 TB on Amazon",
      "label_es": "SanDisk Optimus GX C50 2 TB en Amazon EE. UU."
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+     "read": "2026-11-30",
+     "supports": "(2020, launch-era) Series X|S games run from the internal SSD or the Storage Expansion Card; USB drives store them / play older games"
+    },
+    {
+     "url": "https://www.amazon.com/dp/B0H8YDQQKW",
+     "read": "2026-11-30",
+     "supports": "title 'Officially licensed for Xbox Series X|S'"
+    }
+   ],
+   "limitations": "the USB limitation rests on Xbox's 2020 primer: say 'Xbox said at launch'; current support.xbox.com text couldn't be read",
+   "claims_short": [
+    "Xbox said at launch: Series X|S games play from the internal SSD or an expansion card"
+   ],
+   "claims_guide": [
+    "The current xbox.com card page supports the card's own performance claims only, not every USB limitation"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "merch",
@@ -330,7 +546,26 @@
      "label_en": "Rockstar's GTA VI page (official, shop link there)",
      "label_es": "Página oficial de GTA VI de Rockstar (ahí está la tienda)"
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "read": "2026-11-30",
+     "supports": "Rockstar's GTA VI page links its official shop (store contents, stock and shipping not checked: store.rockstargames.com is blocked here)"
+    }
+   ],
+   "limitations": "not an affiliate link; shipping dates unchecked",
+   "claims_short": [
+    "Official merch works whatever console they have"
+   ],
+   "claims_guide": [],
+   "affiliate": [
+    {
+     "merchant": "official",
+     "status": "not an affiliate link"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "portal",
@@ -363,7 +598,28 @@
      "label_es": "Buscar PlayStation Portal en Amazon EE. UU."
     }
    ],
-   "source": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/ (read directly 2026-12-02 19:02 UTC)"
+   "source": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/ (read directly 2026-12-02 19:02 UTC)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "read": "2026-12-02",
+     "supports": "\"A PS5 console and account for PlayStation is required. The PS5 console must be connected to a broadband internet connection, powered on fully or in Rest Mode, and it must be paired with your PlayStation Portal Remote Player.\"; Wi-Fi of at least 5 Mbps"
+    }
+   ],
+   "limitations": "needs their PS5 at home, on broadband, on or in Rest Mode",
+   "claims_short": [
+    "PlayStation Portal plays their PS5 games over Wi-Fi; it needs a PS5"
+   ],
+   "claims_guide": [
+    "Requirements quoted from Sony's page, incl. Wi-Fi of at least 5 Mbps"
+   ],
+   "affiliate": [
+    {
+     "merchant": "amazon",
+     "status": "eligible: vicereplay.com is the listed property; links only on the 24 baseline pages; no prices/images/ratings"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   },
   {
    "id": "razer-stand",
@@ -401,7 +657,26 @@
     "url": "https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5",
     "read": "2026-12-02",
     "quote": "Razer's page shows US$49.99 as the list price (a temporary holiday price was also shown; we use the list price only, never a sale price)"
-   }
+   },
+   "evidence": [
+    {
+     "url": "https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5",
+     "read": "2026-12-02",
+     "supports": "Razer's product page, list price US$49.99 (a temporary holiday price was also shown: never used)"
+    }
+   ],
+   "limitations": "Razer US store ships to US addresses only; Razer links only on /gear/ + /es/equipo/",
+   "claims_short": [
+    "A charging stand for DualSense controllers (Razer)"
+   ],
+   "claims_guide": [],
+   "affiliate": [
+    {
+     "merchant": "razer",
+     "status": "eligible on /gear/ + /es/equipo/ only, through the activation gate"
+    }
+   ],
+   "assets": "text only: no product, retailer or Rockstar images (no permission recorded); our own lettering/illustrations only"
   }
  ]
 }

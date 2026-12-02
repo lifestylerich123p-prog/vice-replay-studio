@@ -2514,6 +2514,46 @@ def install_giftfinder():
     return done
 
 
+HOLIDAY_LINK_PAGES = {  # Christmas 2026 (owner Dec 2, phase 2 #1): internal links from the closest buying guides
+    "en": ("gear/index.html", "guides/gta-6-ps5-pro-worth-it/index.html", "guides/gta-6-storage/index.html",
+           "guides/gta-6-best-ssd/index.html", "guides/gta-6-xbox-storage-size/index.html", "index.html"),
+    "es": ("es/guias/ps5-pro-gta-6-vale-la-pena/index.html", "es/guias/espacio-gta-6/index.html",
+           "es/guias/mejor-ssd-gta-6/index.html", "es/guias/gta-6-xbox-almacenamiento/index.html", "es/index.html")}
+
+
+def install_holiday_links():
+    """One seasonal line under the opening paragraph that points to the gift finder (removed with the season:
+    SEASON_NAV empty after Jan 3 means no line). Internal links only; no new affiliate links."""
+    done = []
+    for lang, pages in HOLIDAY_LINK_PAGES.items():
+        if lang == "es":
+            line = ('<p class="box" style="margin:12px 0"><b>🎄 ¿Buscas un regalo para un fan de GTA 6?</b> '
+                    '<a href="/es/guias/regalos-gta-6/">Guía de regalos</a> y <a href="/es/equipo/#vr-gifts">buscador</a>: '
+                    'solo lo que sirve en su consola.</p>')
+        else:
+            line = ('<p class="box" style="margin:12px 0"><b>🎄 Shopping for a GTA 6 fan?</b> '
+                    '<a href="/guides/gta-6-gift-guide/#vr-gifts">Our gift finder</a> shows only what fits their console.</p>')
+        block = ("<!--XMAS-->" + line + "<!--/XMAS-->") if SEASON_NAV[lang] else ""
+        for rel in pages:
+            fp = os.path.join(SITE, rel)
+            if not os.path.exists(fp):
+                continue
+            doc = open(fp, encoding="utf-8").read()
+            if "<!--XMAS-->" in doc:
+                new = _re.sub(r"<!--XMAS-->.*?<!--/XMAS-->", lambda m: block, doc, count=1, flags=_re.S)
+            else:
+                anchor = next((a for a in ('<p class="lede">', 'id="disclosure-top">', "</h1>") if a in doc), None)
+                if not anchor or not block:
+                    continue
+                i = doc.find(anchor)
+                j = (doc.find("</p>", i) + 4) if anchor.startswith("<p") or "disclosure" in anchor else i + len(anchor)
+                new = doc[:j] + block + doc[j:]
+            if new != doc:
+                open(fp, "w", encoding="utf-8").write(new)
+                done.append(rel)
+    return done
+
+
 def plain_thumbs_on_shop_pages():
     """Nov 29 (owner: replace unclear commercial-use assets): on pages with affiliate links, a related-guide thumbnail
     built on a Rockstar screenshot is swapped for the same card on our own illustration (og/t/o-<slug>.webp). The
@@ -2547,6 +2587,7 @@ def plain_thumbs_on_shop_pages():
 print("original thumbnails on shop pages (swapped, cards made):", plain_thumbs_on_shop_pages())
 print("advisor on", install_advisor())
 print("gift finder on", install_giftfinder())
+print("holiday links on", install_holiday_links())
 print("fonts self-hosted on", self_host_fonts(), "pages")
 
 

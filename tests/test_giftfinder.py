@@ -9,7 +9,8 @@ EV = {"url": "https://maker.example/p", "read": "2026-12-02", "list_price_usd": 
 
 def item(i, plats, cat="controller", form="physical", price=None, **kw):
     it = {"id": i, "platforms": plats, "category": cat, "form": form, "tested": False,
-          "en": {"name": i, "why": "w"}, "es": {"name": i, "why": "w"}}
+          "en": {"name": i, "why": "w"}, "es": {"name": i, "why": "w"}, "assets": "text only", "claims_short": ["c"],
+          "evidence": [{"url": "https://maker.example/p", "read": "2026-12-02", "supports": "s"}]}
     if price is not None:
         it["budget_evidence"] = dict(EV, list_price_usd=price)
     it.update(kw)
@@ -71,8 +72,9 @@ class Rules(unittest.TestCase):
                          item("d", ["ps5"], links=[{"merchant": "rakuten", "url": "https://x"}]),
                          item("e", ["ps5"], links=[{"merchant": "amazon", "url": "https://www.amazon.com/dp/Y",
                                                     "label_en": "Only 2 left at this price"}])]}
+        bad["items"].append(dict(item("f", ["ps5"]), evidence=[]))
         text = " ".join(gf.problems(bad))
-        for frag in ("direct amazon.com", "commission is verified", "tested", "rakuten", "price/scarcity"):
+        for frag in ("direct amazon.com", "commission is verified", "tested", "rakuten", "price/scarcity", "evidence needs"):
             self.assertIn(frag, text)
 
     def test_real_data_has_no_problems(self):

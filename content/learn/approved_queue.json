@@ -1255,10 +1255,11 @@
    "slug": "gta6-carro-paul-walker-es",
    "item": "short",
    "es": [
-    "2026-12-05",
+    "2026-12-18",
     "12:30 PM"
    ],
-   "from_reserve": "2026-12-02"
+   "from_reserve": "2026-12-02",
+   "moved_by": "2026-12-02: studio.schedule gave 2026-12-05 12:30 PM to gta6-ps5-ssd-equivocado-es (timely, experimental); this one is experimental (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-ps5-ssd-wrong-buy",
@@ -1282,19 +1283,31 @@
    "slug": "gta6-ps5-ssd-equivocado-es",
    "item": "short",
    "es": [
+<<<<<<< Updated upstream
     "2026-12-18",
     "12:30 PM"
    ],
    "from_reserve": "2026-12-02"
+=======
+    "2026-12-05",
+    "12:30 PM"
+   ]
+>>>>>>> Stashed changes
   },
   {
    "slug": "gta6-xbox-almacenamiento-es",
    "item": "short",
    "es": [
+<<<<<<< Updated upstream
     "2026-12-19",
     "12:30 PM"
    ],
    "from_reserve": "2026-12-02"
+=======
+    "2026-12-18",
+    "7:00 PM"
+   ]
+>>>>>>> Stashed changes
   }
  ],
  "paused": [
