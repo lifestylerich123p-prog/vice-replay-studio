@@ -1,0 +1,407 @@
+{
+ "_note": "Christmas 2026 gift finder data (owner Dec 2 campaign #3-#5). Read by studio.giftfinder (rules + tests) and tools/site_guides.py (EN gift guide, /es/equipo/). Compatibility comes from the console makers' pages already used by site/gear-advisor.json (PlayStation support, Xbox Wire) and Rockstar's GTA VI page. budget_evidence = the MAKER's list price read directly on a dated page (a list-price class for the budget filter, never shown as a price and never a current offer); items without it appear under 'any budget' only. No Amazon prices, availability, ratings or images anywhere. 'tested' is always false: nothing here was tested by us. Amazon links go through studio.affiliate (tag); gift cards and merch get official, non-affiliate links (commission not verified).",
+ "checked": "2026-12-02",
+ "items": [
+  {
+   "id": "game-ps5",
+   "rank": 10,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "game",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "new"
+   ],
+   "en": {
+    "name": "GTA VI for PS5 (Code in Box)",
+    "why": "The game itself, for someone who doesn't have it yet.",
+    "note": "Code in the box, no disc: Rockstar lists the Standard Edition as Digital or Code in Box. US/Canada PlayStation accounts (check the listing)."
+   },
+   "es": {
+    "name": "GTA VI para PS5 (código en caja)",
+    "why": "El juego, para quien todavía no lo tiene.",
+    "note": "Trae un código, no un disco: Rockstar vende la edición estándar en digital o con código en caja. Para cuentas de PlayStation de EE. UU. y Canadá (revisa el anuncio)."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0H6K928WL",
+     "label_en": "GTA VI PS5 (Code in Box) on Amazon",
+     "label_es": "GTA VI PS5 (código en caja) en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "game-xbox",
+   "rank": 10,
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "category": "game",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "new"
+   ],
+   "en": {
+    "name": "GTA VI for Xbox Series X|S (Code in Box)",
+    "why": "The game itself; a code, so it also works on the disc-free Series S.",
+    "note": "Code in the box, no disc."
+   },
+   "es": {
+    "name": "GTA VI para Xbox Series X|S (código en caja)",
+    "why": "El juego; es un código, así que también sirve en la Series S, que no tiene lector de discos.",
+    "note": "Trae un código, no un disco."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0H6K49W6Y",
+     "label_en": "GTA VI Xbox (Code in Box) on Amazon",
+     "label_es": "GTA VI Xbox (código en caja) en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "psn-card",
+   "rank": 15,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "giftcard",
+   "form": "digital",
+   "tested": false,
+   "for": [
+    "new",
+    "owner",
+    "lastminute"
+   ],
+   "en": {
+    "name": "PlayStation Store gift card",
+    "why": "PlayStation's own answer for gifting a digital game: \"PlayStation Store gift cards are the go-to way of gifting digital games on PS5, PS5 Pro and PS4.\"",
+    "note": "Buy one for the same country as their PlayStation account."
+   },
+   "es": {
+    "name": "Tarjeta de regalo de PlayStation Store",
+    "why": "Lo que recomienda PlayStation para regalar un juego digital: las tarjetas de regalo de PlayStation Store son la forma de regalar juegos digitales en PS5, PS5 Pro y PS4.",
+    "note": "Cómprala para el mismo país de su cuenta de PlayStation."
+   },
+   "links": [
+    {
+     "merchant": "official",
+     "url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+     "label_en": "PlayStation: gift cards (official page)",
+     "label_es": "PlayStation: tarjetas de regalo (página oficial)"
+    }
+   ]
+  },
+  {
+   "id": "dualsense",
+   "rank": 20,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "controller",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner",
+    "new"
+   ],
+   "en": {
+    "name": "DualSense wireless controller",
+    "why": "A second controller, or a spare while one charges.",
+    "note": "Made by Sony for PS5."
+   },
+   "es": {
+    "name": "Mando inalámbrico DualSense",
+    "why": "Un segundo mando, o uno de repuesto mientras carga el otro.",
+    "note": "Hecho por Sony para PS5."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0FY6Y9WZT",
+     "label_en": "DualSense (Midnight Black) on Amazon",
+     "label_es": "DualSense (Midnight Black) en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "xbox-controller",
+   "rank": 20,
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "category": "controller",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner",
+    "new"
+   ],
+   "en": {
+    "name": "Xbox Wireless Controller",
+    "why": "A second controller for Series X or S.",
+    "note": "Made by Microsoft for Xbox."
+   },
+   "es": {
+    "name": "Control inalámbrico de Xbox",
+    "why": "Un segundo control para Series X o S.",
+    "note": "Hecho por Microsoft para Xbox."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/s?k=Xbox+Wireless+Controller",
+     "label_en": "Search Xbox Wireless Controller on Amazon",
+     "label_es": "Buscar el control de Xbox en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "pulse-headset",
+   "rank": 25,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "headset",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "PlayStation PULSE wireless headset",
+    "why": "Sony's own wireless headset for PS5.",
+    "note": ""
+   },
+   "es": {
+    "name": "Audífonos inalámbricos PlayStation PULSE",
+    "why": "Los audífonos inalámbricos de Sony para PS5.",
+    "note": ""
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0HNMCHPBB",
+     "label_en": "PULSE wireless headset on Amazon",
+     "label_es": "Audífonos PULSE en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "xbox-headset",
+   "rank": 25,
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "category": "headset",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "Xbox Wireless Headset",
+    "why": "Microsoft's own wireless headset for Series X|S.",
+    "note": ""
+   },
+   "es": {
+    "name": "Audífonos inalámbricos de Xbox",
+    "why": "Los audífonos inalámbricos de Microsoft para Series X|S.",
+    "note": ""
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0DH689JGY",
+     "label_en": "Xbox Wireless Headset on Amazon",
+     "label_es": "Audífonos de Xbox en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "ps5-ssd",
+   "rank": 30,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "storage",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "M.2 SSD with heatsink (Samsung 990 PRO with Heatsink, 1 TB)",
+    "why": "More room to PLAY PS5 games. PlayStation's rule: PCIe Gen4 x4 M.2 NVMe, 250 GB to 8 TB, with a heatsink.",
+    "note": "A USB drive can store PS5 games but can't play them."
+   },
+   "es": {
+    "name": "SSD M.2 con disipador (Samsung 990 PRO with Heatsink, 1 TB)",
+    "why": "Más espacio para JUGAR juegos de PS5. La regla de PlayStation: M.2 NVMe PCIe Gen4 x4, de 250 GB a 8 TB, con disipador.",
+    "note": "Un disco USB guarda juegos de PS5, pero no los ejecuta."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0BHJGV9WR",
+     "label_en": "Samsung 990 PRO with Heatsink 1 TB on Amazon",
+     "label_es": "Samsung 990 PRO con disipador 1 TB en Amazon EE. UU."
+    }
+   ],
+   "budget_evidence": {
+    "list_price_usd": 339.99,
+    "url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-mz-v9p1t0cw/",
+    "read": "2026-12-02",
+    "quote": "Samsung's own page; header: '7,450MB/s Read | 6,900MB/s Write | PS5 Compatible'"
+   }
+  },
+  {
+   "id": "xbox-card",
+   "rank": 30,
+   "platforms": [
+    "xsx",
+    "xss"
+   ],
+   "category": "storage",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "Storage Expansion Card for Xbox Series X|S (SanDisk Optimus GX C50, 2 TB)",
+    "why": "On Xbox, only the internal SSD or an expansion card PLAYS Series X|S games.",
+    "note": "Officially licensed for Xbox Series X|S."
+   },
+   "es": {
+    "name": "Tarjeta de expansión para Xbox Series X|S (SanDisk Optimus GX C50, 2 TB)",
+    "why": "En Xbox solo el SSD interno o una tarjeta de expansión EJECUTAN juegos de Series X|S.",
+    "note": "Con licencia oficial para Xbox Series X|S."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/dp/B0H8YDQQKW",
+     "label_en": "SanDisk Optimus GX C50 2 TB on Amazon",
+     "label_es": "SanDisk Optimus GX C50 2 TB en Amazon EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "merch",
+   "rank": 60,
+   "platforms": [
+    "any"
+   ],
+   "category": "merch",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner",
+    "unknown"
+   ],
+   "en": {
+    "name": "Official GTA VI merchandise (Rockstar)",
+    "why": "Works whatever console they have. Rockstar's GTA VI page links its official shop.",
+    "note": "Not an affiliate link. Check shipping dates on Rockstar's store yourself."
+   },
+   "es": {
+    "name": "Productos oficiales de GTA VI (Rockstar)",
+    "why": "Sirve tenga la consola que tenga. La página de GTA VI de Rockstar enlaza su tienda oficial.",
+    "note": "No es un enlace de afiliado. Revisa las fechas de envío en la tienda de Rockstar."
+   },
+   "links": [
+    {
+     "merchant": "official",
+     "url": "https://www.rockstargames.com/VI",
+     "label_en": "Rockstar's GTA VI page (official, shop link there)",
+     "label_es": "Página oficial de GTA VI de Rockstar (ahí está la tienda)"
+    }
+   ]
+  },
+  {
+   "id": "portal",
+   "rank": 35,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "remote",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "PlayStation Portal remote player",
+    "why": "Plays their PS5 games on a handheld screen over Wi-Fi (Remote Play), e.g. GTA 6 from another room.",
+    "note": "Sony: \"A PS5 console and account for PlayStation is required\"; the PS5 must be on broadband, powered on or in Rest Mode and paired; Wi-Fi of at least 5 Mbps."
+   },
+   "es": {
+    "name": "PlayStation Portal (reproductor remoto)",
+    "why": "Juega sus juegos de PS5 en una pantalla portátil por Wi-Fi (Remote Play), por ejemplo GTA 6 desde otro cuarto.",
+    "note": "Sony: se necesita una consola PS5 y una cuenta de PlayStation; la PS5 debe estar conectada a internet de banda ancha, encendida o en modo de reposo y vinculada; Wi-Fi de al menos 5 Mbps."
+   },
+   "links": [
+    {
+     "merchant": "amazon",
+     "url": "https://www.amazon.com/s?k=PlayStation+Portal+Remote+Player",
+     "label_en": "Search PlayStation Portal on Amazon",
+     "label_es": "Buscar PlayStation Portal en Amazon EE. UU."
+    }
+   ],
+   "source": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/ (read directly 2026-12-02 19:02 UTC)"
+  },
+  {
+   "id": "razer-stand",
+   "rank": 40,
+   "platforms": [
+    "ps5",
+    "ps5pro"
+   ],
+   "category": "charging",
+   "form": "physical",
+   "tested": false,
+   "for": [
+    "owner"
+   ],
+   "en": {
+    "name": "Razer Quick Charging Stand for PS5",
+    "why": "Charges DualSense controllers between sessions.",
+    "note": "Razer's US store ships to US addresses only."
+   },
+   "es": {
+    "name": "Base de carga rápida Razer para PS5",
+    "why": "Carga los mandos DualSense entre partidas.",
+    "note": "La tienda de Razer en EE. UU. solo envía a direcciones de EE. UU."
+   },
+   "links": [
+    {
+     "merchant": "razer",
+     "url": "",
+     "label_en": "Razer US store (home page): then search “Quick Charging Stand for PS5”",
+     "label_es": "Tienda Razer de EE. UU. (página principal): luego busca “Quick Charging Stand for PS5”"
+    }
+   ],
+   "budget_evidence": {
+    "list_price_usd": 49.99,
+    "url": "https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5",
+    "read": "2026-12-02",
+    "quote": "Razer's page shows US$49.99 as the list price (a temporary holiday price was also shown; we use the list price only, never a sale price)"
+   }
+  }
+ ]
+}

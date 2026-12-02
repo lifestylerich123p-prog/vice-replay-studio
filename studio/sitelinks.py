@@ -36,7 +36,7 @@ BEACON = ('<!-- Cloudflare Web Analytics (cookieless; off in browsers that chose
 OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' src='https://static\.cloudflareinsights\.com/beacon\.min\.js' data-cf-beacon='\{\"token\": \"[0-9a-f]+\"\}'></script>(?:<!-- End Cloudflare Web Analytics -->)?"
 # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
 # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
-EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route")
+EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift")  # gift: finder used (Dec 2)
 # Nov 30 privacy inventory (docs/PRIVACY-FEATURE-COUNTS.md): "first" (no saved progress before this action) and
 # "catdone" (a category just became complete) were derived from the progress saved in the browser, so they failed the
 # rule "no tracker progress leaves the device without consent". Their pages stay (an old cached script may still load
@@ -80,6 +80,7 @@ CAMPAIGN_TOPICS = {
     "tracker": {"en": "/progress/", "es": "/es/progreso/"},
     "vehicles": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
     "hardware": {"en": "/gear/", "es": "/es/equipo/"},
+    "gifts": {"en": "/guides/gta-6-gift-guide/", "es": "/es/guias/regalos-gta-6/"},   # Christmas 2026 (owner Dec 2)
 }
 CAMPAIGN_PLATFORMS = {   # id -> (label, utm_source, languages)
     "yt-en": ("English YouTube", "youtube", ("en",)),
@@ -91,6 +92,7 @@ CAMPAIGN_PLATFORMS = {   # id -> (label, utm_source, languages)
 }
 TYPED = {   # typed path -> (language, topic): what a narrator says / a card shows ("vicereplay.com/map")
     "/map/": ("en", "map"), "/mapa/": ("es", "map"), "/track/": ("en", "tracker"), "/progreso/": ("es", "tracker"),
+    "/gifts/": ("en", "gifts"), "/regalos/": ("es", "gifts"),
 }
 
 

@@ -1,7 +1,7 @@
 {
- "pages": 290,
- "indexable": 92,
- "sitemap": 92,
+ "pages": 306,
+ "indexable": 93,
+ "sitemap": 93,
  "weakly_linked": [],
  "problems": [],
  "warnings": [
@@ -9,6 +9,7 @@
   "no meta description on /e/export/",
   "no meta description on /e/filter/",
   "no meta description on /e/first/",
+  "no meta description on /e/gift/",
   "no meta description on /e/guide/",
   "no meta description on /e/import/",
   "no meta description on /e/mark/",
@@ -25,8 +26,9 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "site checkout has uncommitted changes (117 file(s)): publish or discard them"
  ],
  "site_commit": "9dd3e73c9d0f",
- "checked_at": "2026-12-02T18:58"
+ "checked_at": "2026-12-02T19:09"
 }

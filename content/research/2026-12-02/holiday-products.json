@@ -1,0 +1,240 @@
+[
+  {
+    "id": "dualsense",
+    "product": "Sony DualSense wireless controller (PS5)",
+    "maker_url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/",
+    "read_utc": "2026-12-02T19:02:08Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Keep your PS5 controllers fully charged and ready to go... | Connect using a USB Type-C cable or Bluetooth technology and easily play on more devices including Windows PC and Mac computers, and Android and iOS mobile phones and tablets.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page HTML contains no price (loads by JavaScript / sold via direct.playstation.com, blocked). Price unavailable. Page title: 'The innovative new controller for PS5'. PS5 Pro not named on this page; ps5pro inferred only from 'PS5' (verify)."
+  },
+  {
+    "id": "dualsense-edge",
+    "product": "Sony DualSense Edge wireless controller",
+    "maker_url": "https://www.playstation.com/en-us/accessories/dualsense-edge-wireless-controller/",
+    "read_utc": "2026-12-02T19:02:09Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Pro controller for PS5 (page title). 'Compatible with the DualSense charging station'. 'Connect the controller to your computer using the included USB cable or Bluetooth technology'.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page HTML contains no price (loads by JavaScript / sold via direct.playstation.com, blocked). Price unavailable."
+  },
+  {
+    "id": "pulse-elite",
+    "product": "Sony PULSE Elite wireless headset (current Sony headset; PULSE Explore earbuds also listed)",
+    "maker_url": "https://www.playstation.com/en-us/accessories/pulse-elite-wireless-headset/",
+    "read_utc": "2026-12-02T19:02:11Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Easily connect and switch between PlayStation Link compatible devices, including your PS5 console, PC, Mac and PlayStation Portal remote player. | The PULSE Elite wireless headset comes complete with a PlayStation Link USB adapter for use with PS5 consoles, PC and Mac.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page HTML contains no price (loads by JavaScript / sold via direct.playstation.com, blocked). Price unavailable."
+  },
+  {
+    "id": "portal",
+    "product": "Sony PlayStation Portal remote player",
+    "maker_url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+    "read_utc": "2026-12-02T19:02:11Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "PlayStation Portal Remote Player requires broadband internet Wi-Fi with at least 5Mbps for use. For a better play experience, a high-speed connection of at least 15Mbps is recommended. ... A PS5 console and account for PlayStation is required. The PS5 console must be connected to a broadband internet connection, powered on fully or in Rest Mode, and it must be paired with your PlayStation Portal Remote Player.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page HTML contains no price (loads by JavaScript / sold via direct.playstation.com, blocked). Price unavailable. Streams over Wi-Fi; PS Plus not required for Remote Play (page FAQ). Games needing VR/peripherals not compatible."
+  },
+  {
+    "id": "dualsense-charging-station",
+    "product": "Sony DualSense charging station",
+    "maker_url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/#charging-station",
+    "read_utc": "2026-12-02T19:02:08Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Dock up to two DualSense wireless controllers quickly and easily with the charging station's click-in design. Your controllers charge as quickly as when connected to your PS5 console. | Compatible with the DualSense charging station (DualSense Edge page)",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page HTML contains no price (loads by JavaScript / sold via direct.playstation.com, blocked). Price unavailable. Own page /accessories/dualsense-charging-station/ returned 404 (read 2026-12-02T19:02:12Z); only a section on the DualSense page. 'Buy now' goes to blocked direct.playstation.com."
+  },
+  {
+    "id": "ps5-slim",
+    "product": "PS5 console (slim, 1TB) and PS5 Digital Edition (825GB)",
+    "maker_url": "https://www.playstation.com/en-us/ps5/",
+    "read_utc": "2026-12-02T19:02:12Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Feel incredible gaming possibilities that go beyond the extraordinary with PlayStation5 and PS5 Digital Edition consoles.",
+    "platforms": [
+      "ps5"
+    ],
+    "notes": "No list price in HTML. In-box contents not stated on page. Page lists 'PS5 console - 1TB' and 'PS5 Digital Edition - 825GB'. Disc drive for Digital Edition sold separately. Trade-in offer text: up to $150 towards a new PS5 (not a price)."
+  },
+  {
+    "id": "ps5-pro",
+    "product": "PS5 Pro console",
+    "maker_url": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+    "read_utc": "2026-12-02T19:02:12Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": null,
+    "platforms": [
+      "ps5pro"
+    ],
+    "notes": "No list price in HTML. In-box contents not stated. Page states '2TB of SSD storage built-in' and 'PS5 Pro is fully compatible with audio devices in the same way that your PS5 console is.'"
+  },
+  {
+    "id": "xbox-controller",
+    "product": "Xbox Wireless Controller (standard)",
+    "maker_url": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller",
+    "read_utc": "2026-12-02T19:02:14Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": "**Prices and availability may vary by retailer.",
+    "compatibility_quote": "Compatible With: XBOX Series X, XBOX Series S, XBOX One, Windows 10/11, Android, and iOS.",
+    "platforms": [
+      "xsx",
+      "xss"
+    ],
+    "notes": "No price on the page. Page text renders brand as 'XBOX' in capitals."
+  },
+  {
+    "id": "xbox-battery-kit",
+    "product": "Xbox Rechargeable Battery + USB-C Cable",
+    "maker_url": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller",
+    "read_utc": "2026-12-02T19:02:14Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Only a mention on the controller page: 'XBOX Rechargeable Battery + USB-C' under a 'Learn more' item; '*Compatible with select devices and operating system versions; learn more at xbox.com/controller-compatibility.'",
+    "platforms": [
+      "xsx",
+      "xss"
+    ],
+    "notes": "Dedicated product page not found (guessed /accessories/controllers/rechargeable-battery-plus-usb-c-cable returned 404; not on accessories hub HTML). Price unavailable."
+  },
+  {
+    "id": "xbox-wireless-headset",
+    "product": "Xbox Wireless Headset",
+    "maker_url": "https://www.xbox.com/en-US/accessories/headsets/xbox-wireless-headset",
+    "read_utc": "2026-12-02T19:02:15Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": "**Prices and availability may vary by retailer.",
+    "compatibility_quote": "For use with XBOX Series X|S, XBOX One, and Windows 10/11 devices. On supported consoles, some voice chat features may require XBOX Game Pass Ultimate, Premium, or Essential (subscription sold separately). Windows 10/11 use requires Bluetooth 4.2+ or compatible USB-C cable. Sold separately.",
+    "platforms": [
+      "xsx",
+      "xss"
+    ],
+    "notes": "No price on page. Not for PlayStation per the stated list."
+  },
+  {
+    "id": "xbox-storage-card",
+    "product": "Xbox Series X|S storage expansion card (SanDisk Optimus GX C50 / Seagate)",
+    "maker_url": "https://www.xbox.com/en-US/accessories",
+    "read_utc": "2026-12-02T19:03:00Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "These storage solutions for your XBOX Series X and XBOX Series S provide even more space to save your games, highlight clips, and other media files.",
+    "platforms": [
+      "xsx",
+      "xss"
+    ],
+    "notes": "No maker product page reachable: guessed xbox.com storage URLs returned 404 and accessories hub lists products by JavaScript only. Price unavailable; SanDisk C50 / Seagate not named in the readable HTML."
+  },
+  {
+    "id": "samsung-990pro-1tb",
+    "product": "Samsung 990 PRO with Heatsink 1 TB",
+    "maker_url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-mz-v9p1t0cw/",
+    "read_utc": "2026-12-02T19:03:46Z",
+    "http_status": 200,
+    "list_price_usd": 339.99,
+    "price_quote": "1 TB $339.99 (JSON-LD \"price\":\"339.99\", priceCurrency USD)",
+    "compatibility_quote": "7,450MB/s Read | 6,900MB/s Write | PS5 Compatible",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Page showed 'Out of stock' next to the 1 TB option at read time (adjacent to the price; check). Samsung US store price, may be a sale price; page shows no separate MSRP."
+  },
+  {
+    "id": "samsung-990pro-2tb",
+    "product": "Samsung 990 PRO with Heatsink 2 TB",
+    "maker_url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-w-heatsink-pcie-4-0-nvme-ssd-2tb-mz-v9p2t0cw/",
+    "read_utc": "2026-12-02T19:03:46Z",
+    "http_status": 200,
+    "list_price_usd": 669.99,
+    "price_quote": "2 TB $669.99 (JSON-LD \"price\":\"669.99\", priceCurrency USD)",
+    "compatibility_quote": "7,450MB/s Read | 6,900MB/s Write | PS5 Compatible",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "4 TB shown at $1,139.99 on the same page. Samsung US store price."
+  },
+  {
+    "id": "razer-charging-stand-ps5",
+    "product": "Razer Quick Charging Stand for PS5",
+    "maker_url": "https://www.razer.com/console-accessories/razer-quick-charging-stand-for-playstation-5",
+    "read_utc": "2026-12-02T19:03:36Z",
+    "http_status": 200,
+    "list_price_usd": 49.99,
+    "price_quote": "Starting from US$29.99 US$49.99 (40% off)",
+    "compatibility_quote": "Razer Quick Charging Stand for PS5 ... built for PS5 DualSense wireless controller. | a design and stable build that perfectly seats the PS5 DualSense wireless controller.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "List US$49.99, Razer holiday sale price US$29.99 at read time (JSON-LD lowPrice 29.99). Original /gaming-controllers/... URL 404. Stand powered by USB (PS5 console, PC, or wall plugs sold separately)."
+  },
+  {
+    "id": "gift-playstation",
+    "product": "PlayStation Store gift cards",
+    "maker_url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+    "read_utc": "2026-12-02T19:02:13Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": "Yes - PlayStation Store gift cards are the go-to way of gifting digital games on PS5, PS5 Pro and PS4. | PlayStation Store gift cards can only be used on digital products at PlayStation Store. Physical products from the PlayStation Store and merch from PlayStation Gear can't be purchased with a gift card.",
+    "platforms": [
+      "ps5",
+      "ps5pro"
+    ],
+    "notes": "Redeem: 'at PlayStation Store on your PS5 or PS4 console, PlayStation App, or web browser... enter the 12-digit code'. Sold via retailers (Walmart, GameStop, Best Buy); online card via CashStar redirect. Denominations: page lists no denomination list (only a '$25' retailer image alt). No region limitation stated on the page."
+  },
+  {
+    "id": "gift-xbox",
+    "product": "Xbox gift cards / gifting a game on Xbox",
+    "maker_url": "https://support.xbox.com/en-US/help/subscriptions-billing/redeem-codes-gifting/gift-xbox-games",
+    "read_utc": "2026-12-02T19:03:17Z",
+    "http_status": 200,
+    "list_price_usd": null,
+    "price_quote": null,
+    "compatibility_quote": null,
+    "platforms": [
+      "xsx",
+      "xss"
+    ],
+    "notes": "support.xbox.com gifting articles return a JavaScript-only shell (no article text in HTML) and xbox.com gift-card URLs 404. Nothing quotable; denominations and region limits unavailable. Xbox hub links gift cards to microsoft.com/en-us/store/b/gift-cards (not read)."
+  }
+]

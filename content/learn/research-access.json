@@ -257,7 +257,7 @@
   "www.rockstargames.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-02",
    "server": null
   },
   "en.wikipedia.org": {
@@ -368,7 +368,47 @@
    "tested": "2026-12-02",
    "server": null
   },
+<<<<<<< Updated upstream
   "news.xbox.com": {
+=======
+  "affiliate-program.amazon.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.ftc.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "developers.google.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "support.google.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.playstation.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "direct.playstation.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.xbox.com": {
+>>>>>>> Stashed changes
    "status": "readable",
    "http": 200,
    "tested": "2026-12-02",
@@ -380,7 +420,23 @@
    "tested": "2026-12-02",
    "server": null
   },
+<<<<<<< Updated upstream
   "www.playstation.com": {
+=======
+  "www.razer.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "store.rockstargames.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.samsung.com": {
+>>>>>>> Stashed changes
    "status": "readable",
    "http": 200,
    "tested": "2026-12-02",

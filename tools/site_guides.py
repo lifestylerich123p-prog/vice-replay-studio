@@ -140,6 +140,13 @@ def _shop_pages():
         return set()
 
 
+import datetime as _dt
+# Christmas 2026 campaign (owner Dec 2): a seasonal menu entry that removes itself after Jan 3 (no manual cleanup).
+SEASON_NAV = ({"en": '<a href="/guides/gta-6-gift-guide/">🎁 Gifts</a>', "es": '<a href="/es/guias/regalos-gta-6/">🎁 Regalos</a>'}
+              if _dt.date.today() <= _dt.date(2027, 1, 3) else {"en": "", "es": ""})
+HOLIDAY_SLUGS = ("gta-6-gift-guide", "regalos-gta-6")  # Christmas 2026 campaign pages (owner Dec 2)
+
+
 def shop_bg(slug):
     """Nov 29 (owner: "original visuals for shopping pages"): pages with affiliate links use our own AI illustrations
     (rights: ai-backgrounds) instead of Rockstar screenshots, while licensing is pending."""
@@ -369,10 +376,10 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
             {"@type": "ListItem", "position": 3, "name": title, "item": url}]})
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     if lang == "es":
-        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a><a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
+        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a>{SEASON_NAV["es"]}<a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}">EN</a>'
         foot = 'Negocios y patrocinios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
     else:
-        menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a><a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
+        menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a>{SEASON_NAV["en"]}<a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
         foot = 'Business &amp; sponsors: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/contact/">Work with us</a> · <a href="/about/">About us</a> · <a href="/guides/gta-6-map-leonida-places/">GTA 6 map</a> · <a href="/links/">All our links</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br>Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive. As an Amazon Associate I earn from qualifying purchases: some links on this site are affiliate links, at no extra cost to you.'
     doc = f"""<!doctype html>
 <html lang="{lang}">
@@ -807,7 +814,8 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
     body = _re.sub(r'(<p class="meta">[^<]*?)· Vice Replay', lambda m: m.group(1) + "· " + team, body, count=1)
     path = f"guides/{slug}/" if lang == "en" else f"es/guias/{slug}/"
     l1, l2, shot = CARDS.get(slug, (title.split(":")[0][:28], "", None))
-    img = card(slug, l1, l2 or "On replay", shot, bg=shop_bg(slug) if "/" + path in _shop_pages() else None)
+    img = card(slug, l1, l2 or "On replay", shot,  # Dec 2: holiday pages use our own illustration (licensing hold)
+               bg=shop_bg(slug) if "/" + path in _shop_pages() or slug in HOLIDAY_SLUGS else None)
     if lead:  # map pages skip it (Nov 24 review: the map started 1,149 px down on a phone, under a picture of a map)
         body = with_lead(body, img, title)
     body = with_toc(body, lang)
@@ -2382,6 +2390,130 @@ def install_advisor():
     return done
 
 
+GIFT_T = {
+    "en": {"h": "Gift finder: what fits their console", "intro": "Answer a few questions; only gifts that work on that console show up.",
+           "platform": "Their console", "budget": "Budget (maker's list price)", "owns": "Do they already have GTA 6?",
+           "category": "Kind of gift", "form": "Physical or digital", "show": "Show gifts",
+           "dims": {"platform": {"ps5": "PS5", "ps5pro": "PS5 Pro", "xsx": "Xbox Series X", "xss": "Xbox Series S", "unknown": "Not sure"},
+                    "budget": {"any": "Any", "under50": "Under $50", "under100": "Under $100", "over100": "$100 and up"},
+                    "owns": {"no": "No / not sure", "yes": "Yes"},
+                    "category": {"any": "Anything", "game": "The game", "controller": "Controller", "headset": "Headset", "storage": "Storage",
+                                 "remote": "Play on another screen", "charging": "Charging", "giftcard": "Gift card", "merch": "Official merch"},
+                    "form": {"any": "Either", "physical": "Physical (to wrap)", "digital": "Digital"}},
+           "works": "Works with", "found": "{n} gift(s) fit these answers.", "none": "Nothing fits all of these answers: try Any for budget or kind.",
+           "unknown": "<b>Not sure which console?</b> PS5 and Xbox gifts don't work on each other. Check the console's name on its front, "
+                      "or ask someone in the house. Until then, only gifts that work anywhere are shown.",
+           "budget_note": "Budget uses the maker's own list price where we could read it on the maker's page (dated); gifts without one "
+                          "show only under Any. It's a size class, not an offer: store prices change, so check the current price on the store's page.",
+           "plat": {"ps5": "PS5", "ps5pro": "PS5 Pro", "xsx": "Series X", "xss": "Series S", "any": "any console"},
+           "disc": "Amazon and Razer links here are affiliate links: as an Amazon Associate I earn from qualifying purchases. Gift-card and merch links are official pages, not affiliate links. Nothing here was tested by us."},
+    "es": {"h": "Buscador de regalos: lo que sirve en su consola", "intro": "Responde unas preguntas y solo verás regalos que funcionan en esa consola.",
+           "platform": "Su consola", "budget": "Presupuesto (precio de lista del fabricante)", "owns": "¿Ya tiene GTA 6?",
+           "category": "Tipo de regalo", "form": "Físico o digital", "show": "Ver regalos",
+           "dims": {"platform": {"ps5": "PS5", "ps5pro": "PS5 Pro", "xsx": "Xbox Series X", "xss": "Xbox Series S", "unknown": "No sé"},
+                    "budget": {"any": "Cualquiera", "under50": "Menos de 50 dólares", "under100": "Menos de 100 dólares", "over100": "100 dólares o más"},
+                    "owns": {"no": "No / no sé", "yes": "Sí"},
+                    "category": {"any": "Lo que sea", "game": "El juego", "controller": "Control o mando", "headset": "Audífonos", "storage": "Almacenamiento",
+                                 "remote": "Jugar en otra pantalla", "charging": "Carga", "giftcard": "Tarjeta de regalo", "merch": "Productos oficiales"},
+                    "form": {"any": "Cualquiera", "physical": "Físico (para envolver)", "digital": "Digital"}},
+           "works": "Funciona con", "found": "{n} regalo(s) encajan con tus respuestas.", "none": "Nada encaja con todas tus respuestas: prueba «Cualquiera» en presupuesto o tipo.",
+           "unknown": "<b>¿No sabes qué consola tiene?</b> Los regalos de PS5 y de Xbox no sirven en la otra. Mira el nombre en el frente de la "
+                      "consola o pregúntale a alguien de la casa. Mientras tanto, solo verás regalos que sirven con cualquier consola.",
+           "budget_note": "El presupuesto usa el precio de lista del fabricante cuando pudimos leerlo en su propia página (con fecha); los regalos sin "
+                          "ese dato solo salen en «Cualquiera». Es una referencia, no una oferta: los precios de las tiendas cambian, revisa el precio actual en la tienda.",
+           "plat": {"ps5": "PS5", "ps5pro": "PS5 Pro", "xsx": "Series X", "xss": "Series S", "any": "cualquier consola"},
+           "disc": "Los enlaces de Amazon y Razer son de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos. Los enlaces de tarjetas de regalo y de productos oficiales son páginas oficiales, no de afiliado. No probamos estos productos nosotros."}}
+
+
+def giftfinder_html(lang="en", razer=False):
+    """Owner Dec 2 (Christmas campaign #3): bilingual gift finder. Every card is in the HTML (works without JavaScript);
+    /js/gift-finder.js shows only the precomputed matches (studio/giftfinder.py, tested). No prices, no images."""
+    import itertools
+    from studio import giftfinder as gf
+    T, es = GIFT_T[lang], lang == "es"
+    data = gf.load()
+    items = sorted(data["items"], key=lambda it: (it.get("rank", 50), it["id"]))
+    order = ["platform", "budget", "owns", "category", "form"]
+    dims = {"platform": list(gf.PLATFORMS), "budget": list(gf.BUDGETS), "owns": list(gf.OWNS),
+            "category": list(gf.CATEGORIES), "form": list(gf.FORMS)}
+    ids = [it["id"] for it in items]
+    pos = {i: n for n, i in enumerate(ids)}
+    table = [",".join(str(pos[i]) for i in [it["id"] for it in gf.recommend(items, *combo)])
+             for combo in itertools.product(*(dims[d] for d in order))]
+    fields = []
+    for d in ("platform", "budget", "owns", "form"):
+        opts = "".join(f'<label class="vrgopt"><input type="radio" name="{d}" value="{v}"{" checked" if n == 0 else ""}> '
+                       f'{html.escape(T["dims"][d][v])}</label>' for n, v in enumerate(dims[d]))
+        fields.append(f'<fieldset class="vrgf"><legend>{T[d]}</legend>{opts}</fieldset>')
+    cat_opts = "".join(f'<option value="{v}">{html.escape(T["dims"]["category"][v])}</option>' for v in dims["category"])
+    fields.insert(3, f'<p class="vrgf"><label for="vr-gift-cat"><b>{T["category"]}</b></label><br>'
+                     f'<select id="vr-gift-cat" name="category">{cat_opts}</select></p>')
+    cards = []
+    for it in items:
+        t = it[lang]
+        plats = ", ".join(T["plat"][p] for p in it["platforms"])
+        links = "".join((merchant_link({"merchant": l["merchant"], "query": l["url"], "label_en": l.get("label_en"), "label_es": l.get("label_es")}, lang, it["category"])
+                         if razer or l["merchant"] != "razer" else  # Razer links only on /gear/ + /es/equipo/ (owner Nov 30)
+                         f'<a class="item" href="{"/es/equipo/" if es else "/gear/"}#vr-advisor">{"Enlace de Razer en nuestra página de equipo" if es else "Razer link on our gear page"}<span aria-hidden="true">→</span></a>')
+                        if l["merchant"] != "official" else
+                        f'<a class="item" href="{html.escape(l["url"])}" target="_blank" rel="noopener">{html.escape(l["label_es" if es else "label_en"])}<span aria-hidden="true">→</span></a>'
+                        for l in it.get("links") or [])
+        note = f'<br><small>{html.escape(t["note"])}</small>' if t.get("note") else ""
+        cards.append(f'<li class="vrgcard" data-gift="{it["id"]}"><h3>{html.escape(t["name"])}</h3>'
+                     f'<p>{html.escape(t["why"])}{note}</p><p class="meta">{T["works"]}: {plats}</p>'
+                     f'<div class="btns">{links}</div></li>')
+    payload = json.dumps({"order": order, "dims": dims, "ids": ids, "table": table,
+                          "t": {"found": T["found"], "none": T["none"]}}, ensure_ascii=False, separators=(",", ":"))
+    style = ('<style>#vr-gifts .vrgf{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}'
+             '#vr-gifts legend{font-weight:700;padding:0 4px}#vr-gifts .vrgopt{display:inline-flex;align-items:center;gap:6px;'
+             'min-height:44px;margin:2px 12px 2px 0}#vr-gifts select{min-height:44px;font-size:16px;max-width:100%}'
+             '#vr-gifts .vrgcards{list-style:none;padding:0;margin:10px 0}#vr-gifts .vrgcard{border:1px solid var(--line);'
+             'border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--panel)}#vr-gifts .vrgcard h3{margin:0 0 4px}'
+             '#vr-gifts #vr-gift-form button{display:none}#vr-gifts:not(.js) #vr-gift-form{display:none}'
+             '#vr-gifts .vrgnote{border-left:3px solid #2e8b57;padding:6px 10px}</style>')
+    return ("<!--GIFTS-->" + style
+            + f'<section id="vr-gifts" aria-labelledby="vr-gifts-h"><h2 id="vr-gifts-h">🎄 {T["h"]}</h2>'
+            + f'<p class="fine">{T["disc"]}</p><p>{T["intro"]}</p>'
+            + f'<form id="vr-gift-form">{"".join(fields)}<button type="submit">{T["show"]}</button></form>'
+            + f'<p class="vrgnote" id="vr-gift-unknown" hidden>{T["unknown"]}</p>'
+            + f'<p id="vr-gift-count" role="status" aria-live="polite"></p>'
+            + f'<ul class="vrgcards" id="vr-gift-results">{"".join(cards)}</ul>'
+            + f'<p class="fine">{T["budget_note"]}</p></section>'
+            + f'<script type="application/json" id="vr-gifts-data">{payload}</script><script src="/js/gift-finder.js" defer></script>'
+            + "<!--/GIFTS-->")
+
+
+def install_giftfinder():
+    """Owner Dec 2 Christmas campaign: the gift finder goes on two pages that ALREADY carry affiliate links (licensing
+    baseline in rights/licensing-requests.json): the English gift guide and /es/equipo/. No new affiliate page."""
+    import shutil
+    from studio import giftfinder as gf
+    probs = gf.problems(gf.load())
+    if probs:
+        raise SystemExit("gift finder data problems: " + "; ".join(probs))
+    os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
+    shutil.copy(os.path.join(STUDIO, "site", "assets", "gift-finder.js"), os.path.join(SITE, "js", "gift-finder.js"))
+    done = []
+    for rel, lang, anchor in (("guides/gta-6-gift-guide/index.html", "en", '<p class="lede">'),
+                              ("es/equipo/index.html", "es", '<!--/ADVISOR-->')):
+        fp = os.path.join(SITE, rel)
+        if not os.path.exists(fp):
+            continue
+        doc = open(fp, encoding="utf-8").read()
+        block = giftfinder_html(lang, razer=rel.startswith(("gear/", "es/equipo/")))
+        if "<!--GIFTS-->" in doc:
+            doc = _re.sub(r"<!--GIFTS-->.*?<!--/GIFTS-->", lambda m: block, doc, count=1, flags=_re.S)
+        else:
+            i = doc.find(anchor)
+            if i < 0:
+                continue
+            j = (doc.find("</p>", i) + 4) if anchor.startswith("<p") else i + len(anchor)
+            doc = doc[:j] + block + doc[j:]
+        open(fp, "w", encoding="utf-8").write(doc)
+        done.append(rel)
+    return done
+
+
 def plain_thumbs_on_shop_pages():
     """Nov 29 (owner: replace unclear commercial-use assets): on pages with affiliate links, a related-guide thumbnail
     built on a Rockstar screenshot is swapped for the same card on our own illustration (og/t/o-<slug>.webp). The
@@ -2414,6 +2546,7 @@ def plain_thumbs_on_shop_pages():
 
 print("original thumbnails on shop pages (swapped, cards made):", plain_thumbs_on_shop_pages())
 print("advisor on", install_advisor())
+print("gift finder on", install_giftfinder())
 print("fonts self-hosted on", self_host_fonts(), "pages")
 
 
