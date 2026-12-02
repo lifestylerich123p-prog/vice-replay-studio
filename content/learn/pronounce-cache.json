@@ -1086,5 +1086,44 @@
   "heard": "Exístralo para quedártelo, ya lo tienes, comenta.",
   "match": 0.86,
   "terms": {}
+ },
+ "75b8d0c8cf62ee63": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un barco fantasma aparece de noche en la costa de GTA seis.",
+  "heard": "Un barco fantasma aparece de noche en la costa de GTA VI.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "beb473d8c26a88a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en el faro de St. Lucía, en Little Hardin Island.",
+  "heard": "Empieza en el faro de ST Lucida en Litle Ardindisland.",
+  "match": 0.67,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "301bd3fdb8824e02": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve de noche y lee el libro en la casa al noroeste del faro.",
+  "heard": "Ve de noche y lee el libro en la casa al noroeste del faro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "57500f554b80d891": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "A la 1:30, lleva el barco del muelle a la punta este de la isla.",
+  "heard": "Al A -130, lleva el barco del muelle a la punta este de la isla.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "b21b5f959e7e59c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Bucea hasta el barco hundido por el Cuchillo Maldito.",
+  "heard": "Busea hasta el barco, hundido por el cuchillo, maldito.",
+  "match": 0.89,
+  "terms": {}
  }
 }

@@ -1,0 +1,43 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-02",
+ "checkpoints": [
+  {
+   "at": "2026-12-02T10:18:33.040375+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 8 (direct reads via studio.sourcecheck): ghost-ship-where corrected (logbook in the house NW, eastern point at 1:30 AM) + ledger; red-dead-easter-eggs: New Austin book segment CUT (no readable source), hat-only Short, title 'GTA 6 Arthur Morgan hat location'; atm-robbery-guide ledger (14 quotes) + jammer line",
+   "files": 7
+  },
+  {
+   "at": "2026-12-02T10:18:55.984015+00:00",
+   "step": "report",
+   "message": "cut-claims: 'New Austin' book marked unverified (still on the site pin + easter-eggs guide: main chat decides)",
+   "files": 1
+  },
+  {
+   "at": "2026-12-02T10:44:09.434875+00:00",
+   "step": "render",
+   "message": "Renders: ghost-ship-where, red-dead-easter-eggs, atm-robbery-guide (QA 0 blockers)",
+   "files": 3
+  },
+  {
+   "at": "2026-12-02T10:44:12.661938+00:00",
+   "step": "report",
+   "message": "Daily run report",
+   "files": 0
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "1e9b9d7746f54e9bf4b85a097bb9a03512d9b9cf92858d66f77f8f98d42d6c64",
+  "content/learn/backlog-demand.json": "ce6f77047c7cba87ee123a5010464b3a77a5ac45a61b7aefbd997eac8d7812b6",
+  "content/learn/pronounce-cache.json": "69b79f7752ccef95c57141cdcfeae8a71972eaad9d1fe0a527a49f5579e61f7c",
+  "content/learn/source-reads.jsonl": "cf24f2aa11015e0be9fe73d0758103af2bf76ac89cd65aa277dfa02c5cc67739",
+  "episodes/gta6-atm-robbery-guide.json": "0a3335190d84ce58b12f8b344d6e64b1f60fa299cfa2f4af01fa79128671527f",
+  "episodes/gta6-ghost-ship-where.json": "776b1d4a543f4fc60b4412b03472103757daa7531eccda1636346f23d6a0ae99",
+  "episodes/gta6-red-dead-easter-eggs.json": "3512406ccdaf0b1d67539f6a866f913e8c416e4b0fa5c2eecdf8cafbdf64a864",
+  "content/learn/cut-claims.json": "7f3a87b4c8d21355fe406427c870cbe558012ebdaee5000f2171ebf97ab6d6d0",
+  "content/INDEX.md": "86525906b437baf3bc860f123e0101be11c33a481452e7f2eef65e59ab3fca19",
+  "content/learn/quota.json": "ba8412246522bcde2e3a385af911364c6dd6bea1dce7c3afd66302555cbcd1f8",
+  "database/vice.db": "88f092231c2e7e54dceb6d96c0ead3e0c085c58e50200bf3042f0e60955481cc"
+ }
+}
