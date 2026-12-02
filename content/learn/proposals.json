@@ -588,6 +588,102 @@
    "expected": "a labelled guess: around the channel's matched-age median; marked experiment (holiday mix)",
    "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
    "primary": "experiment"
+  },
+  {
+   "id": "en-gift-digital-playstation",
+   "slug": "gta6-gift-digital-playstation",
+   "lang": "en",
+   "by": "ops worker (Christmas phase 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "holiday reserve (pool=holiday), not booked",
+   "audience": "EN: gift buyers / GTA 6 players",
+   "question": "How do I gift GTA 6 digitally on PlayStation?",
+   "search_phrase": "how to buy gta 6 with gift card",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "2026-12-02 suggestqueries: 'gta 6 gift card', 'how to buy gta 6 using gift card' (content/research/2026-12-02/holiday-demand-autocomplete.json)"
+   },
+   "competition": "not measured",
+   "facts": "PlayStation gift-card page + PlayStation Store GTA VI listing, read directly",
+   "usefulness": "prevents a common gift mistake / answers a how-to",
+   "related": "/gifts + /regalos gift guides",
+   "website": "/gifts, /regalos",
+   "expected": "labelled guess: around channel median; marked experiment",
+   "production": "free: brand-background lettering cards; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "es-regalar-digital-playstation",
+   "slug": "gta6-regalar-digital-playstation-es",
+   "lang": "es",
+   "by": "ops worker (Christmas phase 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "holiday reserve (pool=holiday), not booked",
+   "audience": "ES: gift buyers / GTA 6 players",
+   "question": "¿Cómo regalo GTA 6 en digital en PlayStation?",
+   "search_phrase": "tarjeta regalo playstation",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "2026-12-02 suggestqueries es: 'tarjeta regalo playstation', 'canjear tarjeta de regalo playstation'"
+   },
+   "competition": "not measured",
+   "facts": "same official pages",
+   "usefulness": "prevents a common gift mistake / answers a how-to",
+   "related": "/gifts + /regalos gift guides",
+   "website": "/gifts, /regalos",
+   "expected": "labelled guess: around channel median; marked experiment",
+   "production": "free: brand-background lettering cards; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "en-portal-needs-ps5",
+   "slug": "gta6-portal-needs-ps5",
+   "lang": "en",
+   "by": "ops worker (Christmas phase 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "holiday reserve (pool=holiday), not booked",
+   "audience": "EN: gift buyers / GTA 6 players",
+   "question": "Does a PlayStation Portal work without a PS5?",
+   "search_phrase": "playstation portal without ps5 gta 6",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "2026-12-02 suggestqueries: 'playstation portal without ps5 gta 6'"
+   },
+   "competition": "not measured",
+   "facts": "PlayStation Portal product page + Remote Play support page, read directly",
+   "usefulness": "prevents a common gift mistake / answers a how-to",
+   "related": "/gifts + /regalos gift guides",
+   "website": "/gifts, /regalos",
+   "expected": "labelled guess: around channel median; marked experiment",
+   "production": "free: brand-background lettering cards; 0 credits",
+   "primary": "experiment"
+  },
+  {
+   "id": "es-portal-necesita-ps5",
+   "slug": "gta6-portal-necesita-ps5-es",
+   "lang": "es",
+   "by": "ops worker (Christmas phase 2)",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "holiday reserve (pool=holiday), not booked",
+   "audience": "ES: gift buyers / GTA 6 players",
+   "question": "¿El PlayStation Portal funciona sin PS5?",
+   "search_phrase": "playstation portal sin ps5",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "same official pages (Spanish demand not measured)"
+   },
+   "competition": "not measured",
+   "facts": "same official pages",
+   "usefulness": "prevents a common gift mistake / answers a how-to",
+   "related": "/gifts + /regalos gift guides",
+   "website": "/gifts, /regalos",
+   "expected": "labelled guess: around channel median; marked experiment",
+   "production": "free: brand-background lettering cards; 0 credits",
+   "primary": "experiment"
   }
  ]
 }

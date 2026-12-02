@@ -719,6 +719,214 @@
     "replaced": null,
     "at": "2026-12-02T14:42:59-05:00"
    }
+  },
+  "gta6-gift-digital-playstation:en": {
+   "slug": "gta6-gift-digital-playstation",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "en-gift-digital-playstation",
+   "registered": "2026-12-02T14:47:20-05:00",
+   "episode_sha256": "ee164cd84597b559957e4748742ac484e2aa6a3f90ca50bef3ff02696c680977",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/playstation-gift-cards/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 ops worker: PlayStation official pages read directly, quotes machine-checked",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "ops worker Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
+   },
+   "artifact": {
+    "path": "output/gta6-gift-digital-playstation/gta6-gift-digital-playstation-short.mp4",
+    "bytes": 4895192,
+    "sha256": "f2309178d1e563ff01ca8b4208dfc648c8a3d19f25fe11a4909b158df6b78d61",
+    "duration_s": 19.46,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-gift-digital-playstation.json",
+    "python -m studio.make_video episodes/gta6-gift-digital-playstation.json --short",
+    "python -m studio.reserve verify gta6-gift-digital-playstation --lang en"
+   ],
+   "pool": "holiday",
+   "counts_toward_reserve_target": false
+  },
+  "gta6-regalar-digital-playstation-es:es": {
+   "slug": "gta6-regalar-digital-playstation-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-regalar-digital-playstation",
+   "registered": "2026-12-02T14:48:14-05:00",
+   "episode_sha256": "6d0d61ae2165956063f7a7707a71bc7106d23b44ab29e21328b66925dcc7edc4",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/playstation-gift-cards/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 ops worker: PlayStation official pages read directly",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "ops worker Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
+   },
+   "artifact": {
+    "path": "output/gta6-regalar-digital-playstation-es/gta6-regalar-digital-playstation-es-short-es.mp4",
+    "bytes": 5417180,
+    "sha256": "8f94aafce14f994db1a1c3d2add7f9d477b92f1ac35fdd2e03344e87fba23f69",
+    "duration_s": 23.09,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-regalar-digital-playstation-es.json",
+    "python -m studio.make_video episodes/gta6-regalar-digital-playstation-es.json --short --es",
+    "python -m studio.reserve verify gta6-regalar-digital-playstation-es --lang es"
+   ],
+   "pool": "holiday",
+   "counts_toward_reserve_target": false
+  },
+  "gta6-portal-needs-ps5:en": {
+   "slug": "gta6-portal-needs-ps5",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "en-portal-needs-ps5",
+   "registered": "2026-12-02T14:52:41-05:00",
+   "episode_sha256": "abf57bc45a2ff11a320356c2162be90871aa43d735def193e822028d52ce57e9",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "https://www.playstation.com/en-us/support/hardware/playstation-remote-play-on-psportal/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 ops worker: PlayStation official pages read directly",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "ops worker Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
+   },
+   "artifact": {
+    "path": "output/gta6-portal-needs-ps5/gta6-portal-needs-ps5-short.mp4",
+    "bytes": 4791563,
+    "sha256": "894304729a682c8da04575551f2d4964acb1dd9b6ec31de2236a3e8804bd11a3",
+    "duration_s": 19.7,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-portal-needs-ps5.json",
+    "python -m studio.make_video episodes/gta6-portal-needs-ps5.json --short",
+    "python -m studio.reserve verify gta6-portal-needs-ps5 --lang en"
+   ],
+   "pool": "holiday",
+   "counts_toward_reserve_target": false
+  },
+  "gta6-portal-necesita-ps5-es:es": {
+   "slug": "gta6-portal-necesita-ps5-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-portal-necesita-ps5",
+   "registered": "2026-12-02T14:52:41-05:00",
+   "episode_sha256": "35c94b01aac90d5711746a99739fb324eca279544d53b60702325d0a82bc9923",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "https://www.playstation.com/en-us/support/hardware/playstation-remote-play-on-psportal/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 ops worker: PlayStation official pages read directly",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "ops worker Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "20f126bd1a0248724d52c81dc0da2b310f076714d6dcc6cb3e132ea6a24e7fb6"
+   },
+   "artifact": {
+    "path": "output/gta6-portal-necesita-ps5-es/gta6-portal-necesita-ps5-es-short-es.mp4",
+    "bytes": 5434283,
+    "sha256": "da4fd8df8829eb3351c2b0b42a01c39cfcb546ef2540d5450c0e309a96ecd76f",
+    "duration_s": 23.56,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-portal-necesita-ps5-es.json",
+    "python -m studio.make_video episodes/gta6-portal-necesita-ps5-es.json --short --es",
+    "python -m studio.reserve verify gta6-portal-necesita-ps5-es --lang es"
+   ],
+   "pool": "holiday",
+   "counts_toward_reserve_target": false
   }
  }
 }

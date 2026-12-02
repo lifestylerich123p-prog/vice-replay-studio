@@ -1,0 +1,308 @@
+{
+ "title": "Cómo regalar GTA 6 en digital en PlayStation",
+ "slug": "gta6-regalar-digital-playstation-es",
+ "series": "Gear",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "style": "vice (lettering cards on the brand background; holiday how-to es-regalar-digital-playstation; NO Rockstar assets/product photos/prices)",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#giftideas"
+ ],
+ "claim_status": "confirmed",
+ "proposal_id": "es-regalar-digital-playstation",
+ "hook_type": "immediate-answer",
+ "first_frame": "lettering card with the answer on the brand background",
+ "experiment": {
+  "name": "holiday-gift-howto",
+  "note": "owner holiday mix (Dec 2 Christmas campaign)"
+ },
+ "pinned_comment": "Free gift guide on our site (link in profile).",
+ "short": [
+  {
+   "headline": "GIFT IT DIGITALLY",
+   "text": "To gift GTA 6 digitally on PlayStation, use a gift card.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GIFT IT DIGITALLY",
+     "ON PLAYSTATION"
+    ],
+    "pink": [
+     "PLAYSTATION"
+    ],
+    "sub": "use a gift card",
+    "seed": 700,
+    "bg": "vice"
+   },
+   "headline_es": "REGÁLALO EN DIGITAL",
+   "text_es": "Para regalar GTA seis en digital en PlayStation, usa una tarjeta de regalo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REGÁLALO EN DIGITAL",
+     "EN PLAYSTATION"
+    ],
+    "pink": [
+     "PLAYSTATION"
+    ],
+    "sub": "con tarjeta de regalo",
+    "seed": 700,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "GIFT CARD",
+   "text": "Sony calls PlayStation Store gift cards the go-to way to gift digital games.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GIFT CARD",
+     "THE GO-TO WAY"
+    ],
+    "pink": [
+     "GO-TO WAY"
+    ],
+    "sub": "la tienda de PlayStation gift card",
+    "seed": 701,
+    "bg": "vice"
+   },
+   "headline_es": "TARJETA DE REGALO",
+   "text_es": "Sony dice que las tarjetas de PlayStation Store son la forma habitual de regalar juegos digitales.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TARJETA DE REGALO",
+     "LA FORMA HABITUAL"
+    ],
+    "pink": [
+     "HABITUAL"
+    ],
+    "sub": "la tienda de PlayStation",
+    "seed": 701,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "GTA 6 DIGITAL",
+   "text": "GTA 6 is sold digitally on PlayStation Store for PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 DIGITAL",
+     "ON PS5"
+    ],
+    "pink": [
+     "ON PS5"
+    ],
+    "sub": "sold on la tienda de PlayStation",
+    "seed": 702,
+    "bg": "vice"
+   },
+   "headline_es": "GTA 6 DIGITAL",
+   "text_es": "GTA seis se vende en digital en PlayStation Store para PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 DIGITAL",
+     "PARA PS5"
+    ],
+    "pink": [
+     "PARA PS5"
+    ],
+    "sub": "a la venta en la tienda de PlayStation",
+    "seed": 702,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "DIGITAL ONLY",
+   "text": "But the card can't buy physical products or merch.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DIGITAL ONLY",
+     "NO PHYSICAL · NO MERCH"
+    ],
+    "pink": [
+     "DIGITAL ONLY"
+    ],
+    "sub": "per PlayStation",
+    "seed": 703,
+    "bg": "vice"
+   },
+   "headline_es": "SOLO DIGITAL",
+   "text_es": "Pero la tarjeta no sirve para productos físicos ni mercancía.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO DIGITAL",
+     "SIN FÍSICOS NI MERCH"
+    ],
+    "pink": [
+     "SOLO DIGITAL"
+    ],
+    "sub": "según PlayStation",
+    "seed": 703,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "GIFT GUIDE",
+   "text": "The gift guide is on our site, link on our profile.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GIFT GUIDE",
+     "vicereplay.com/regalos"
+    ],
+    "pink": [
+     "vicereplay.com"
+    ],
+    "sub": "free · no sign-up",
+    "seed": 704,
+    "bg": "vice"
+   },
+   "headline_es": "GUÍA GRATIS",
+   "text_es": "La lista de regalos, en el enlace de nuestro perfil.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GUÍA GRATIS",
+     "vicereplay.com/regalos"
+    ],
+    "pink": [
+     "vicereplay.com"
+    ],
+    "sub": "sin registrarte",
+    "seed": 704,
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "PlayStation Store gift cards are PlayStation's go-to way of gifting digital games on PS5, PS5 Pro and PS4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "tarjeta",
+    "forma habitual"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation: gift cards = go-to way to gift digital games",
+     "quote": "Yes - PlayStation Store gift cards are the go-to way of gifting digital games on PS5, PS5 Pro and PS4.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "3e165945501b5d73"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 6 is sold digitally on PlayStation Store for PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "se vende",
+    "PlayStation Store"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation Store listing for GTA VI on PS5",
+     "quote": "Grand Theft Auto VI Rockstar Games Available on PS5 PS5 Pro Enhanced",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "23966a49b6e58993"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PlayStation Store gift cards can't buy physical products or PlayStation Gear merch",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "físicos",
+    "mercancía"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/playstation-gift-cards/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "gift cards: digital only",
+     "quote": "Physical products from the PlayStation Store and merch from PlayStation Gear can’t be purchased with a gift card.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "3e165945501b5d73"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.playstation.com/en-us/playstation-gift-cards/",
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+ ],
+ "facts_note": "Dec 2 ops worker: PlayStation gift-card page + PlayStation Store GTA VI listing read directly, quotes machine-checked. PlayStation only: no Xbox gifting how-to is claimed (support.xbox.com has no readable text). No prices typed.",
+ "es_only": true,
+ "short_title": "How to gift GTA 6 digitally #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only holiday Short (es-regalar-digital-playstation).",
+ "short_pinned_comment_es": "Lista gratis de regalos en nuestra web (enlace en el perfil).",
+ "hook_type_es": "immediate-answer",
+ "short_es": {
+  "title": "Cómo regalar GTA 6 en digital en PlayStation #GTA6",
+  "title_options": [
+   "Cómo regalar GTA 6 en digital en PlayStation #GTA6",
+   "Regalar GTA 6 en digital: lo que debes saber #GTA6"
+  ],
+  "description": "Cómo regalar GTA 6 en digital en PlayStation, según las páginas oficiales: las tarjetas de PlayStation Store son la forma habitual de regalar juegos digitales en PS5, PS5 Pro y PS4, GTA 6 se vende en digital en PlayStation Store para PS5, y la tarjeta no sirve para productos físicos ni mercancía de PlayStation Gear.\n\nGuía gratis: vicereplay.com/regalos. Los enlaces de nuestra web pueden ser de afiliado.\n\nFuente: PlayStation. Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "regalar GTA 6",
+   "tarjeta de regalo PlayStation",
+   "GTA 6 regalo",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

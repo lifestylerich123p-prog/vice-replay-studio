@@ -1,0 +1,262 @@
+{
+ "title": "Gifting a PlayStation Portal? It needs a PS5",
+ "slug": "gta6-portal-needs-ps5",
+ "series": "Gear",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "style": "vice (brand background lettering cards; holiday gift-mistake how-to en-portal-needs-ps5; NO Rockstar assets/product photos/prices)",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#giftideas"
+ ],
+ "claim_status": "confirmed",
+ "proposal_id": "en-portal-needs-ps5",
+ "hook_type": "immediate-answer",
+ "first_frame": "lettering card: a Portal needs a PS5",
+ "experiment": {
+  "name": "holiday-gift-mistake",
+  "note": "owner holiday mix (Dec 2 Christmas campaign); demand signal: YouTube autocomplete 'playstation portal without ps5 gta 6'"
+ },
+ "pinned_comment": "Free gift guide on our site (link in profile).",
+ "short": [
+  {
+   "headline": "BEFORE YOU GIFT",
+   "text": "Before you gift a PlayStation Portal: it needs a PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEFORE YOU GIFT",
+     "A PLAYSTATION PORTAL"
+    ],
+    "pink": [
+     "NEEDS A PS5"
+    ],
+    "sub": "it streams from your PS5",
+    "seed": 751,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "PS5 + ACCOUNT",
+   "text": "Sony says a PS5 console and a PlayStation account are required.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 + ACCOUNT",
+     "REQUIRED"
+    ],
+    "pink": [
+     "REQUIRED"
+    ],
+    "sub": "per Sony",
+    "seed": 752,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "PS5 ON OR REST MODE",
+   "text": "The PS5 must be on or in Rest Mode, and paired with the Portal.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 ON OR REST MODE",
+     "+ PAIRED"
+    ],
+    "pink": [
+     "PAIRED"
+    ],
+    "sub": "with the Portal",
+    "seed": 753,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "WI-FI",
+   "text": "Sony lists at least 5 megabits of Wi-Fi, and recommends 15 or more.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WI-FI",
+     "5 MBPS MIN · 15 RECOMMENDED"
+    ],
+    "pink": [
+     "15 RECOMMENDED"
+    ],
+    "sub": "Sony lists 5, recommends 15",
+    "seed": 754,
+    "bg": "vice"
+   }
+  },
+  {
+   "headline": "GIFT GUIDE",
+   "text": "The gift guide is on our site, link on our profile.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GIFT GUIDE",
+     "vicereplay.com/gifts"
+    ],
+    "pink": [
+     "vicereplay.com"
+    ],
+    "sub": "free · no sign-up",
+    "seed": 755,
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "PlayStation Portal Remote Player requires a PS5 console and a PlayStation account",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "needs a PS5",
+    "necesita una PS5",
+    "PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Portal requires a PS5 console and account",
+     "quote": "A PS5 console and account for PlayStation is required.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6d72180fadbc7c40"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PS5 must be powered on or in Rest Mode and paired with the Portal",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Rest Mode",
+    "modo reposo",
+    "paired",
+    "emparejada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 on/Rest Mode + paired",
+     "quote": "powered on fully or in Rest Mode, and it must be paired with your PlayStation Portal",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6d72180fadbc7c40"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/playstation-remote-play-on-psportal/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "turn on or rest mode before Remote Play",
+     "quote": "Before starting Remote Play, turn on your PS5",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "88a1c349f5155d55"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Sony lists at least 5 Mbps Wi-Fi and recommends at least 15 Mbps",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "5",
+    "15",
+    "megabits"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "5 Mbps minimum",
+     "quote": "broadband internet Wi-Fi with at least 5Mbps for use",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6d72180fadbc7c40"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "15 Mbps recommended",
+     "quote": "a high-speed connection of at least 15Mbps is recommended",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6d72180fadbc7c40"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+  "https://www.playstation.com/en-us/support/hardware/playstation-remote-play-on-psportal/"
+ ],
+ "facts_note": "Dec 2 ops worker: PlayStation Portal product page + Remote Play support page read directly, quotes machine-checked. Qualified: this is about Remote Play from your own PS5; Premium cloud streaming is a separate feature and not claimed. No prices.",
+ "short_title": "Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts",
+ "short_title_options": [
+  "Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts",
+  "PlayStation Portal gift mistake to avoid #GTA6 #Shorts"
+ ],
+ "short_description": "Before you gift a PlayStation Portal, per PlayStation's own pages: a PS5 console and a PlayStation account are required, the PS5 must be on or in Rest Mode and paired with the Portal, and Sony lists at least 5 Mbps Wi-Fi and recommends 15 Mbps or more. This is about Remote Play from your own PS5.\n\nFree gift guide: vicereplay.com/gifts. Links on our site may be affiliate links.\n\nSource: PlayStation. Vice Replay is a fan channel, not affiliated with Sony, Rockstar Games or Take-Two.",
+ "tags": [
+  "PlayStation Portal",
+  "PlayStation Portal gift",
+  "PS5 gift",
+  "GTA 6 gift",
+  "GTA VI"
+ ]
+}
