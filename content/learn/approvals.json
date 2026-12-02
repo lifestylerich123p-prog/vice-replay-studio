@@ -4892,6 +4892,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 13:27 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:27 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-ultimate-cars-where-short.mp4"
+   ],
+   [
+    "2026-12-02 13:29 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 13:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4901,16 +4931,16 @@
   "title": "GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6 #Shorts",
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short.mp4",
   "duration": 16.9,
-  "spec_hash": "dcaf7c5c56f446324a23f6b2b7abe1b2cd0d3fc7825c9e45d003824f227b47da",
-  "evaluated_at": "2026-12-01 10:35 ET",
+  "spec_hash": "0f229d5af362f3880d463ce761f5484c842180e00b91b60602b8d71f2f08e15c",
+  "evaluated_at": "2026-12-02 13:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "017247c7716fffa54970094c5633cb0503cbc8673937c56e39999d4dc4c178c4"
+  "video_sha256": "a6bcbe878e31f91cf71b11e348efcba10e46f1d51174c9d207d4dcf05721332d"
  },
  "gta6-black-panther-where:short:youtube-en": {
   "slug": "gta6-black-panther-where",
