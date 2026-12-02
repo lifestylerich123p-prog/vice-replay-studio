@@ -156,21 +156,21 @@ class SourcesTest(unittest.TestCase):
         ev = [G("https://a.com/x"), G("https://b.com/y", copies="https://a.com/x")]
         self.assertEqual(sources.verdict({"evidence": ev, "material": True})[0], "unsupported")
 
-    def test_summary_only_game_claim_must_be_hedged_everywhere(self):
+    def test_summary_only_claim_is_held_however_it_is_worded(self):
+        # owner Dec 2: a hedge never makes a claim publishable; the chart wording check still applies on top
         claim = {"claim": "X is Y", "kind": "reporting", "wording": "hedged", "keywords": ["kaseya"],
                  "evidence": [G("https://a.com/x"), G("https://b.com/y", "news")]}
         ep = {"claims": [claim], "short": [{"text": "Fans say it's the Kaseya Center.",
-                                            "chart": {"type": "text", "text": "Sahara Arena = Kaseya Center"}}]}
-        r = sources.evaluate(ep)
-        self.assertTrue(any("chart" in b for b in r["blockers"]))
-        ep["short"][0]["chart"]["text"] = "Fans say: Sahara Arena = Kaseya Center"
-        self.assertEqual(sources.evaluate(ep)["blockers"], [])
+                                            "chart": {"type": "text", "text": "Fans say: Sahara Arena = Kaseya Center"}}]}
+        self.assertTrue(any("even hedged" in b for b in sources.evaluate(ep)["blockers"]))
         claim["wording"] = "fact"
-        self.assertTrue(sources.evaluate(ep)["blockers"])  # reported claim can't be worded as fact
+        self.assertTrue(sources.evaluate(ep)["blockers"])
 
     def test_real_world_fact_in_two_outlets_is_confirmed(self):
-        c = {"kind": "real-world", "evidence": [G("https://nba.com/a", "news"), G("https://abc7.com/b", "news")]}
+        c = {"kind": "real-world", "evidence": [G("https://nba.com/a", "news", "direct"), G("https://abc7.com/b", "news", "direct")]}
         self.assertEqual(sources.verdict(c)[0], "confirmed")
+        summaries = {"kind": "real-world", "evidence": [G("https://nba.com/a", "news"), G("https://abc7.com/b", "news")]}
+        self.assertNotEqual(sources.verdict(summaries)[0], "confirmed")   # owner Dec 2: search summaries are leads
 
     def test_unsupported_material_claim_blocks(self):
         r = sources.evaluate({"claims": [{"claim": "secret island", "evidence": [G("https://a.com/x")]}], "short": []})

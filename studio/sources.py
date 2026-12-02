@@ -274,6 +274,9 @@ def verdict(c):
         return status, conf, probs + ["conflicting sources: hold or cut this claim (a hedge doesn't resolve a conflict)"]
     if official and any(_seen(e) for e in official):
         status, conf = "confirmed", "high"
+    elif any(e.get("type") == "gameplay" and e.get("checked") == "visual" and not lead_reason(e) for e in ev):
+        # gameplay footage we actually watched (policy class "gameplay"; owner Dec 2: direct gameplay evidence preferred)
+        status, conf = "confirmed", "medium"
     elif len(cnt) >= 2 and len(strong) >= 1:
         # 2+ independent sources, each read directly and explicitly stating the claim (any site type)
         status, conf = "confirmed", "high" if len(strong) >= 2 else "medium"

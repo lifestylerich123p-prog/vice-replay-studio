@@ -39,13 +39,15 @@ class EvidenceClasses(unittest.TestCase):
 
     def test_same_origin_repeats_count_once(self):
         c = {"claim": "x", "evidence": [ev("https://a.com/1", checked="direct"), ev("https://a.com/2", checked="direct")]}
-        self.assertEqual(cls(c)[0], "unverified")
-        c2 = {"claim": "x", "evidence": [ev("https://a.com/1", checked="direct"), ev("https://b.com/2", copies="https://a.com/1")]}
-        self.assertEqual(cls(c2)[0], "unverified")
+        self.assertNotIn(cls(c)[0], ("corroborated", "official"))   # one site = one source
+        c2 = {"claim": "x", "evidence": [ev("https://a.com/1", checked="direct"), ev("https://b.com/2", checked="direct", copies="https://a.com/1")]}
+        self.assertNotIn(cls(c2)[0], ("corroborated", "official"))   # a copy adds nothing
 
     def test_corroborated_reported_disputed(self):
-        corr = {"claim": "x", "evidence": [ev("https://ign.com/a", checked="direct"), ev("https://gamespot.com/b")]}
-        self.assertEqual(cls(corr)[0], "corroborated")
+        corr = {"claim": "x", "evidence": [ev("https://ign.com/a", checked="direct"), ev("https://gamespot.com/b", checked="direct")]}
+        self.assertEqual(cls(corr)[0], "corroborated")   # owner Dec 2: 2 qualifying sources, both read directly
+        half = {"claim": "x", "evidence": [ev("https://ign.com/a", checked="direct"), ev("https://gamespot.com/b")]}
+        self.assertNotEqual(cls(half)[0], "corroborated")   # a search summary is a lead, never the second source
         rep = {"claim": "x", "kind": "reporting", "evidence": [ev("https://ign.com/a"), ev("https://polygon.com/b")]}
         self.assertEqual(cls(rep)[0], "reported")
         game = dict(rep, kind="game")  # Dec 1: a gameplay claim on search summaries only is held as unverified

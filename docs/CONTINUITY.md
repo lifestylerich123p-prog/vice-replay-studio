@@ -159,6 +159,11 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   worker"); notes in content/learn/ops-alerts.jsonl, printed by studio.status in the 1:05 PM report (the one daily
   report). Stays here: 1:05 PM report + affiliate mail (Gmail only here), 8:20 PM report, 2:04/3:45 AM runs (3:45 AM now
   books wake-ups on the worker). Review the worker trial Dec 7 (docs/DECEMBER-PLAN.md). What If Arena untouched.
+* Dec 2 1 PM (owner SOURCE POLICY CLARIFICATION, decision source-policy-claim-level, decisions v14): evidence judged per
+  claim, never by site category (GTABase counts like any site when read directly + explicit + original); leads only:
+  search summaries, copies, unsupported entries, speculation, unclear provenance; a hedge never carries a material claim;
+  watched gameplay footage confirms. Reassessed 55 bookings: 3 cleared (car dealership EN+ES, garages), 22 genuinely
+  short -> content/learn/semantic-fixes.json policy_items (Dec 4-5 first). Lesson L-policy-scope.
 * Dec 1 night (owner PERMANENT DECISION ops-worker-authorized, decisions v12): the ops worker posts/pushes routine jobs
   (docs/OPS-JOBS.md; table in docs/AUTOMATION.md "Ops worker"); CLAUDE.md rule updated; union merge for content/learn/*.jsonl.
   Main chat ran its last 2:04/3:45 AM runs Dec 2 (they disable themselves after); worker runs them from Dec 3

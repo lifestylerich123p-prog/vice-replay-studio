@@ -67,6 +67,12 @@ class ClaimLevelPolicy(unittest.TestCase):
         c = claim(ev("https://www.rockstargames.com/VI", type="official"))
         self.assertEqual(S.verdict(c)[0], "confirmed")
 
+    def test_watched_gameplay_footage_confirms(self):
+        c = claim(ev("https://example.com/clip", type="gameplay", checked="visual"))
+        self.assertEqual(S.verdict(c)[0], "confirmed")
+        title_only = claim(ev("https://example.com/clip", type="gameplay", checked="search-summary"))
+        self.assertNotEqual(S.verdict(title_only)[0], "confirmed")   # a title/description is not footage review
+
     def test_policy_file_states_the_claim_level_rule(self):
         p = S.source_policy()
         text = str(p).lower()

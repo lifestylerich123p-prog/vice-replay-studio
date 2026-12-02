@@ -56,5 +56,7 @@ def test_gameplay_instruction_needs_a_directly_read_source():
     ev = sources.evaluate({"claims": [c], "short": [{"text": "Guides say it starts at Mount Kalaga."}]})
     assert ev["blockers"]                                  # 'Guides say' doesn't make it publishable
     direct = dict(ss[0], checked="direct")
-    assert sources.verdict(dict(c, evidence=[direct] + ss[1:]))[0] == "confirmed"
+    assert sources.verdict(dict(c, evidence=[direct] + ss[1:]))[0] != "confirmed"   # owner Dec 2: summaries never the 2nd source
+    two = [dict(ss[0], checked="direct"), dict(ss[1], checked="direct")]
+    assert sources.verdict(dict(c, evidence=two))[0] == "confirmed"
     assert sources.verdict(dict(c, kind="reporting"))[0] == "reported"   # reporting about players/outlets

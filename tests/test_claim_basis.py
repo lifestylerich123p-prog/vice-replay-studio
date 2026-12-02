@@ -33,24 +33,20 @@ class ClaimBasis(unittest.TestCase):
         self.assertEqual(sources.verdict(c)[0], "unsupported")
         self.assertTrue(sources.evaluate(ep(c, "Guides say the rods are at the pier."))["blockers"])
 
-    def test_two_outlets_with_natural_attribution_pass_for_reporting_only(self):
-        # Dec 1 (owner): a GAMEPLAY claim on search summaries is held whatever the wording; reporting claims (what
-        # outlets/players said) still pass with natural attribution (Nov 29 rule)
+    def test_hedged_reporting_on_search_summaries_is_held(self):
+        # owner Dec 2 clarification: search summaries are leads only and a hedge never makes a material claim
+        # publishable (was: Nov 29 "corroborated reporting passes with natural attribution")
         c = {"claim": "outlets report the rods are at the pier", "wording": "hedged", "keywords": ["rods"],
              "kind": "reporting",
              "evidence": [G("https://games.gg/a"), G("https://www.shacknews.com/b", "news")]}
         r = sources.evaluate(ep(c, "Guides say the rods are on the pier by Jason's house."))
-        self.assertEqual(r["blockers"], [])
-        self.assertEqual(r["claims"][0]["basis"], "corroborated reporting")
-        r = sources.evaluate(ep(c, "The rods are on the pier by Jason's house."))
-        self.assertTrue(r["blockers"])  # corroborated reporting stated as plain fact
+        self.assertTrue(any("even hedged" in b for b in r["blockers"]))
         game = dict(c, kind="game")
         self.assertTrue(sources.evaluate(ep(game, "Guides say the rods are on the pier."))["blockers"])
 
-    def test_spanish_natural_attribution(self):
-        c = {"claim": "x", "wording": "hedged", "keywords": ["cañas"], "kind": "reporting",
-             "evidence": [G("https://games.gg/a"), G("https://www.shacknews.com/b", "news")]}
-        self.assertEqual(sources.evaluate(ep(c, "Las guías coinciden: las cañas están en el muelle."))["blockers"], [])
+    def test_natural_attribution_is_still_recognised_as_a_hedge(self):
+        self.assertTrue(sources.HEDGE.search("Las guías coinciden: las cañas están en el muelle."))
+        self.assertTrue(sources.HEDGE.search("Guides say the rods are on the pier."))
 
     def test_official_and_direct_gameplay_bases(self):
         off = {"evidence": [G("https://www.rockstargames.com/VI", "official", "direct")]}
