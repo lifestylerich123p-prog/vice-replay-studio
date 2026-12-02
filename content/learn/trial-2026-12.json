@@ -1,0 +1,67 @@
+{
+ "trial": "owner Dec 2 'MASTER OWNER DIRECTIVE — AUTONOMOUS OPERATIONS TRIAL THROUGH SATURDAY'",
+ "start": "2026-12-01T23:25-05:00",
+ "end": "2026-12-05T20:00-05:00",
+ "final_report": "Sat Dec 5, 8:00 PM ET (main chat)",
+ "baseline": {
+  "claude_usage_weekly_pct": {
+   "value": 67,
+   "source": "owner-reported Dec 1, not current; no verified reading available"
+  },
+  "claude_container_dec1": {
+   "calls": 4880,
+   "output_tokens": 5769227,
+   "context_read_tokens": 1774840543,
+   "by_model": {
+    "main opus": 2528,
+    "subagent opus": 1547,
+    "subagent sonnet": 805
+   },
+   "source": "python -m studio.usage --days 1 (this container only; the ops worker runs in its own container)"
+  },
+  "everygen_credits": {
+   "value": 56,
+   "verified_at": "2026-12-01T13:02:47Z",
+   "vice_replay_spent_this_month": 0
+  },
+  "spending_usd": 0,
+  "reliable_map_locations": 51,
+  "tracked_locations": 117,
+  "gate_states": {
+   "PUBLISHED": 18,
+   "SCHEDULED": 4,
+   "AUTO_APPROVED": 4,
+   "NEEDS_REVIEW": 59
+  },
+  "held_shorts": 9,
+  "published_dec1": {
+   "en": [
+    "ZLwBq7i72Hs",
+    "tvpqPOgIyJY"
+   ],
+   "es": [
+    "WvWchuwOPws"
+   ],
+   "es_held_on_purpose": [
+    "y5GdfhrwDvM"
+   ]
+  }
+ },
+ "measures": [
+  "Shorts produced / qualified / published per language with links",
+  "missed slots + reasons",
+  "reserve inventory per language",
+  "views/engaged/subs/retention at 24h/72h/7d",
+  "website visits + affiliate clicks + verified revenue",
+  "jobs run vs failed vs recovered (list_triggers last_run + ops-alerts.jsonl)",
+  "manual interventions",
+  "Claude calls/context per published Short (studio.usage; worker container not measurable from here)",
+  "credits + spending"
+ ],
+ "rules": [
+  "owner decisions in config/decisions.json are the authority",
+  "$0 additional spending",
+  "main chat = complex work + daily report + site-push/Instagram jobs; ops worker = routine jobs",
+  "no unsupported conclusions from small samples"
+ ]
+}

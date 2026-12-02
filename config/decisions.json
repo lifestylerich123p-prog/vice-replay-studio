@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 12,
+ "version": 13,
  "updated": "2026-12-02",
- "sha": "88871731548a",
+ "sha": "39de87a9af1a",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -513,6 +513,18 @@
     "tests/test_ops_alerts.py",
     ".gitattributes"
    ]
+  },
+  {
+   "id": "autonomous-trial-dec5",
+   "project": "vice-replay",
+   "since": "2026-12-02",
+   "rule": "Autonomous operations trial until Sat Dec 5, 2026 8 PM ET, then normal authorized operations continue: run research, production, verification, publishing, analytics, maintenance, recovery, website and monetization work without waiting for the owner; one concise daily report; escalate only emergencies or decisions outside existing authorization (new spending, contracts, account security incidents, essential unresolved legal risk). Conserve Claude usage (deterministic code, cached research, the ops worker) without stopping production; $0 additional spending. Track Claude usage (when verifiable), credits, spending, production time and output per resource. Final report Sat 8 PM ET from existing records (content/learn/trial-2026-12.json baseline).",
+   "source": "owner Dec 2, 'MASTER OWNER DIRECTIVE — AUTONOMOUS OPERATIONS TRIAL THROUGH SATURDAY'",
+   "scope": "Vice Replay (What If Arena is run by its own chat)",
+   "enforced_by": [
+    "content/learn/trial-2026-12.json",
+    "docs/OPS-JOBS.md"
+   ]
   }
  ],
  "changelog": [
@@ -575,6 +587,11 @@
    "version": 12,
    "date": "2026-12-02",
    "why": "ops-worker-authorized (owner Dec 1 night)"
+  },
+  {
+   "version": 13,
+   "date": "2026-12-02",
+   "why": "autonomous-trial-dec5"
   }
  ]
 }
