@@ -4415,6 +4415,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4423,17 +4441,17 @@
   ],
   "title": "GTA 6 UFO location: here's where 👽 #GTA6 #Shorts",
   "video": "output/gta6-ufo-where/gta6-ufo-where-short.mp4",
-  "duration": 20.1,
-  "spec_hash": "23af65c635aefcbf270bba71142c54229e0c957bfc52f7cb605e69f2f457e1fc",
-  "evaluated_at": "2026-12-01 10:44 ET",
+  "duration": 21.2,
+  "spec_hash": "5325a1bc43c0da9f833fb145fc57d71be7c420e652325a3bb21bd8166f46e69d",
+  "evaluated_at": "2026-12-02 13:50 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
-   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "ea323a1253f9ea8c2998aa5459a96ffd5dfd0802aa0fc93c709b04c969725115"
+  "video_sha256": "a43dd4d31f4d77746edd5d0d3df56bdbd4fefef046849a95964ab7686b070b09"
  },
  "gta6-ufo-where:short:youtube-es": {
   "slug": "gta6-ufo-where",
@@ -4530,6 +4548,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 13:50 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -4538,17 +4574,17 @@
   ],
   "title": "Dónde encontrar el ovni en GTA 6 #GTA6",
   "video": "output/gta6-ufo-where/gta6-ufo-where-short-es.mp4",
-  "duration": 24.2,
-  "spec_hash": "7f5a71ee19c9ccf44955a30062faf8ecd97a01fd7dc5ffb6d6e988ae62fe365e",
-  "evaluated_at": "2026-12-01 10:34 ET",
+  "duration": 25.0,
+  "spec_hash": "1c0ba0b979fdb1f1dd2d324148b99695979c38e53f3fa2c77cd6516668bc5efc",
+  "evaluated_at": "2026-12-02 13:50 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
   ],
   "advice": [
-   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "9819bfccc42f28c5302d3e4fed9df715f69d0e02a53b8f57581a193f81da79c7"
+  "video_sha256": "ff01a90336cb204b503efbf15d23645b658329a1e9a8dd7c43cb9dcb69ccb13f"
  },
  "gta6-map-quiz-places:short:youtube-en": {
   "slug": "gta6-map-quiz-places",

@@ -154,7 +154,8 @@
     "slot": "2026-12-05 6:00 PM",
     "fix_by": "2026-12-03",
     "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
-    "action": "conflict: correct the line to what the explicit sources say, or cut it"
+    "action": "conflict: correct the line to what the explicit sources say, or cut it",
+    "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
    },
    {
     "slug": "gta6-ufo-where",
@@ -162,7 +163,8 @@
     "slot": "2026-12-05 7:00 PM",
     "fix_by": "2026-12-03",
     "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
-    "action": "conflict: correct the line to what the explicit sources say, or cut it"
+    "action": "conflict: correct the line to what the explicit sources say, or cut it",
+    "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
    },
    {
     "slug": "gta6-ultimate-cars-where",
