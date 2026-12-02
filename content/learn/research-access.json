@@ -368,9 +368,24 @@
    "tested": "2026-12-02",
    "server": null
   },
-<<<<<<< Updated upstream
   "news.xbox.com": {
-=======
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "support.xbox.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
+  "www.playstation.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-02",
+   "server": null
+  },
   "affiliate-program.amazon.com": {
    "status": "proxy-refused",
    "http": 0,
@@ -395,12 +410,6 @@
    "tested": "2026-12-02",
    "server": null
   },
-  "www.playstation.com": {
-   "status": "readable",
-   "http": 200,
-   "tested": "2026-12-02",
-   "server": null
-  },
   "direct.playstation.com": {
    "status": "proxy-refused",
    "http": 0,
@@ -408,21 +417,11 @@
    "server": null
   },
   "www.xbox.com": {
->>>>>>> Stashed changes
    "status": "readable",
    "http": 200,
    "tested": "2026-12-02",
    "server": null
   },
-  "support.xbox.com": {
-   "status": "readable",
-   "http": 200,
-   "tested": "2026-12-02",
-   "server": null
-  },
-<<<<<<< Updated upstream
-  "www.playstation.com": {
-=======
   "www.razer.com": {
    "status": "readable",
    "http": 200,
@@ -436,7 +435,6 @@
    "server": null
   },
   "www.samsung.com": {
->>>>>>> Stashed changes
    "status": "readable",
    "http": 200,
    "tested": "2026-12-02",
