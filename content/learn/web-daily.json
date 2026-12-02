@@ -3642,41 +3642,397 @@
   "2026-12-01": {
    "window_et": [
     "2026-12-01T00:00-05:00",
-    "2026-12-01T16:42-05:00"
+    "2026-12-02T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-01T16:42-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-02T13:18-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 11,
-   "visits": 8,
+   "page_views": 118,
+   "visits": 111,
    "bot_page_views": 0,
    "pages": {
-    "/": [
-     7,
-     7
-    ],
     "/guides/gta-6-map-leonida-places/": [
+     9,
+     6
+    ],
+    "/": [
+     9,
+     9
+    ],
+    "/es/guias/mapa-gta-6/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-jewelry/": [
+     3,
+     1
+    ],
+    "/links/": [
      2,
-     0
+     1
+    ],
+    "/progress/": [
+     2,
+     1
+    ],
+    "/guides/gta-6-best-ssd/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-vs-gta-5/": [
+     1,
+     1
+    ],
+    "/about/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-online-cuando-sale/": [
+     1,
+     1
+    ],
+    "/es/guias/espacio-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-tattoo-shops/": [
+     1,
+     1
+    ],
+    "/es/equipo/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-xbox-storage-size/": [
+     1,
+     1
+    ],
+    "/es/guias/trucos-gta-6/": [
+     1,
+     1
+    ],
+    "/es/guias/consejos-gta-6-principiantes/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-live/": [
+     1,
+     1
+    ],
+    "/es/progreso/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-streams/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
+    ],
+    "/es/guias/tiendas-de-ropa-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-physical-edition/": [
+     1,
+     1
+    ],
+    "/es/guias/cuanto-dura-gta-6/": [
+     1,
+     1
+    ],
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/": [
+     1,
+     1
+    ],
+    "/guides/": [
+     1,
+     1
+    ],
+    "/es/guias/mejor-ssd-gta-6/": [
+     1,
+     1
+    ],
+    "/es/acerca/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-xbox-almacenamiento/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-masks/": [
+     1,
+     1
+    ],
+    "/contact/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-radio-stations/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-cifras-semana-lanzamiento/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-week-numbers/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-hacker-sentence/": [
+     1,
+     1
+    ],
+    "/es/guias/guia-lanzamiento-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-stolen-cars-guide/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-game-awards/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-game-awards-nominations/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-darts/": [
+     1,
+     1
+    ],
+    "/es/guias/dardos-gta-6/": [
+     1,
+     1
+    ],
+    "/gear/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-checklist/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-day-survival-guide/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-ps5-pro-worth-it/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-cheats/": [
+     1,
+     1
+    ],
+    "/es/guias/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-atm-robbery/": [
+     1,
+     1
     ],
     "/v/ig/": [
      1,
      1
     ],
-    "/links/": [
+    "/es/guias/gta-6-pc/": [
      1,
-     0
+     1
+    ],
+    "/v/tracker-yt-en/": [
+     1,
+     1
+    ],
+    "/terms/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-black-friday/": [
+     1,
+     1
+    ],
+    "/es/guias/como-ganar-dinero-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-lanzamiento-en-vivo/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-new-zealand-trick/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-notas-del-parche/": [
+     1,
+     1
+    ],
+    "/es/guias/perfil-criminal-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-characters/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-size/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-how-to/": [
+     1,
+     1
+    ],
+    "/privacy/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-online/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-deals/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-patch-notes/": [
+     1,
+     1
+    ],
+    "/es/guias/robar-cajeros-gta-6/": [
+     1,
+     1
+    ],
+    "/es/guias/ofertas-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-ultimate-edition/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-streaming-records/": [
+     1,
+     1
+    ],
+    "/es/guias/precio-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-how-long-to-beat/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-beginner-tips/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-criminal-profile/": [
+     1,
+     1
+    ],
+    "/es/guias/secretos-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-make-money/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-records-streaming/": [
+     1,
+     1
+    ],
+    "/es/guias/comprar-casas-gta-6/": [
+     1,
+     1
+    ],
+    "/es/privacidad/": [
+     1,
+     1
+    ],
+    "/es/guias/hora-de-lanzamiento-gta-6/": [
+     1,
+     1
+    ],
+    "/es/guias/donde-se-puede-jugar-gta-6/": [
+     1,
+     1
+    ],
+    "/es/guias/como-hacer-gta-6/": [
+     1,
+     1
+    ],
+    "/v/gta6-sell-jewelry-where/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-easter-eggs/": [
+     1,
+     1
+    ],
+    "/es/guias/carros-robados-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-trophies/": [
+     1,
+     1
+    ],
+    "/es/": [
+     1,
+     1
+    ],
+    "/es/guias/tienda-de-zapatos-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-unlock-time/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-premios-game-awards/": [
+     1,
+     1
     ]
    },
    "pages_truncated": false,
    "refs": {
     "": [
-     5,
-     5
+     107,
+     107
     ],
     "vicereplay.com": [
-     3,
+     7,
      0
     ],
     "www.google.com": [
@@ -3686,20 +4042,28 @@
     "l.instagram.com": [
      1,
      1
+    ],
+    "www.youtube.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "desktop": 9,
-    "mobile": 2
+    "desktop": 113,
+    "mobile": 5
    },
    "countries": {
+    "US": [
+     107,
+     105
+    ],
     "PH": [
-     6,
+     7,
      4
     ],
-    "US": [
-     4,
-     3
+    "GB": [
+     3,
+     1
     ],
     "TR": [
      1,
@@ -3711,6 +4075,18 @@
      "2026-12-01T15:00:00Z",
      "/v/ig/",
      "l.instagram.com",
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/v/gta6-sell-jewelry-where/",
+     "",
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/v/tracker-yt-en/",
+     "www.youtube.com",
      1
     ]
    ],
@@ -3770,6 +4146,94 @@
      "",
      3,
      3
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/es/progreso/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/links/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/es/equipo/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     6,
+     6
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/progress/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T21:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     6,
+     6
+    ],
+    [
+     "2026-12-01T22:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/v/tracker-yt-en/",
+     1,
+     0
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/progress/",
+     1,
+     0
     ]
    ],
    "minutes": [
@@ -3797,6 +4261,259 @@
     ],
     [
      "2026-12-01T15:06:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/v/gta6-sell-jewelry-where/",
+     "",
+     "",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/guides/gta-6-jewelry/",
+     "vicereplay.com",
+     "/v/gta6-sell-jewelry-where/",
+     "Chromium",
+     "Windows",
+     "desktop",
+     "PH",
+     1
+    ],
+    [
+     "2026-12-01T23:00:00Z",
+     "/guides/gta-6-jewelry/",
+     "vicereplay.com",
+     "/v/gta6-sell-jewelry-where/",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-01T23:53:00Z",
+     "/v/tracker-yt-en/",
+     "www.youtube.com",
+     "",
+     "MobileSafari",
+     "iOS",
+     "mobile",
+     "GB",
+     1
+    ],
+    [
+     "2026-12-01T23:53:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/v/tracker-yt-en/",
+     "MobileSafari",
+     "iOS",
+     "mobile",
+     "GB",
+     1
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-02": {
+   "window_et": [
+    "2026-12-02T00:00-05:00",
+    "2026-12-02T13:22-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-02T13:22-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 12,
+   "visits": 7,
+   "bot_page_views": 0,
+   "pages": {
+    "/": [
+     5,
+     5
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     4,
+     0
+    ],
+    "/v/gta6-remote-play-phone/": [
+     1,
+     1
+    ],
+    "/v/ig/": [
+     1,
+     1
+    ],
+    "/links/": [
+     1,
+     0
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     5,
+     0
+    ],
+    "": [
+     3,
+     3
+    ],
+    "www.google.com": [
+     2,
+     2
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ],
+    "www.facebook.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 8,
+    "mobile": 4
+   },
+   "countries": {
+    "US": [
+     8,
+     5
+    ],
+    "PH": [
+     2,
+     0
+    ],
+    "GB": [
+     2,
+     2
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-02T13:00:00Z",
+     "/v/gta6-remote-play-phone/",
+     "www.facebook.com",
+     1
+    ],
+    [
+     "2026-12-02T16:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     1
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-02T05:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T08:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T11:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T12:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T16:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
+    ],
+    [
+     "2026-12-02T16:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-02T13:00:00Z",
+     "/guides/gta-6-pc-release-date/",
+     "vicereplay.com",
+     "/v/gta6-remote-play-phone/",
+     "ChromeDerivative",
+     "Windows",
+     "desktop",
+     "PH",
+     2
+    ],
+    [
+     "2026-12-02T13:16:00Z",
+     "/v/gta6-remote-play-phone/",
+     "www.facebook.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-02T13:16:00Z",
+     "/guides/gta-6-pc-release-date/",
+     "vicereplay.com",
+     "/v/gta6-remote-play-phone/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2026-12-02T16:55:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     "",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-02T16:55:00Z",
      "/links/",
      "vicereplay.com",
      "/v/ig/",
