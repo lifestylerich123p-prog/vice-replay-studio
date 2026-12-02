@@ -167,6 +167,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-01"
+  },
+  "pin:5FjdsEt3kjg": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 5FjdsEt3kjg",
+   "link": "https://studio.youtube.com/video/5FjdsEt3kjg/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Would you play GTA 6 on your phone? Repl'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-02"
   }
  }
 }
