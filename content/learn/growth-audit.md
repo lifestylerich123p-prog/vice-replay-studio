@@ -60,28 +60,28 @@
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-01T18:06+00:00)
-- Subscribers 0, total views 307, videos 33 (public 23, scheduled 3, private 7, unlisted 0)
+## Spanish channel (2026-12-02T15:23+00:00)
+- Subscribers 0, total views 367, videos 35 (public 23, scheduled 4, private 8, unlisted 0)
 - Views last 24 h / 48 h / 7 d (our snapshots): None / None / None
-- Public Shorts 48 h+: 17. Medians: views 2, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 35.5%; % viewed 85.1; subs per 1,000 engaged views 0.0
-- Shorts feed share of views (28 d): 5%
-- Likely problem per Short: A 16, OK 1
-- Traffic sources (28 d): YT_SEARCH 67, SHORTS 4, EXT_URL 2, YT_CHANNEL 1, YT_OTHER_PAGE 1, NO_LINK_OTHER 0
-- Search terms (28 d): otra noche en miami gta 6 4, silent hill gta 6 3, gta 6 backrooms 2, welcome to vice city bad bunny 2, discoteca de gta 6 1, musica dominicana en gta 6 1, windpress gta6 1
+- Public Shorts 48 h+: 19. Medians: views 4, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 35.5%; % viewed 56.0; subs per 1,000 engaged views 0.0
+- Shorts feed share of views (28 d): 3%
+- Likely problem per Short: A 17, OK 2
+- Traffic sources (28 d): YT_SEARCH 212, SHORTS 6, EXT_URL 2, YT_CHANNEL 1, YT_OTHER_PAGE 1, NO_LINK_OTHER 0
+- Search terms (28 d): gta 6 backrooms 12, los backrooms en gta 6 5, donde comprar ropa en gta 6 4, gta 6 mejores tiendas de ropa 4, otra noche en miami gta 6 4, donde comprar trajes en gta 6 3, silent hill gta 6 3, tiendas de ropa gta 6 3, gta 6 cuba 2, mejores tiendas ropa gta 6 2
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | stayed | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 | 13 | None | None | None | None | 0 |
-| GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts | 12 | None | 33 | 98.5 | None | 0 |
+| GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Sh | 60 | None | 55 | 61.5 | 96 | 0 |
+| GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 | 13 | None | 23 | 46.6 | None | 0 |
 | En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts | 20 | None | 35 | 24.0 | None | 0 |
+| GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts | 12 | None | 33 | 98.5 | None | 0 |
 | El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6  | 11 | None | 36 | 93.9 | None | 0 |
 | GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GT | 5 | None | None | None | None | 0 |
 | NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) | 4 | None | None | None | None | 0 |
-| GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6  | 1 | None | None | None | None | 0 |
 | GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | 0 |
+| GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6  | 1 | None | None | None | None | 0 |
 | Jugaba GTA 6 para CERO personas... hasta que llegó Ibai | 1 | None | None | None | None | 0 |
-| IShowSpeed se EMOCIONÓ con el apellido de su familia en | 1 | None | None | None | None | 0 |
 
 | Weakest | views | 72 h | stayed | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -92,26 +92,26 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts | 0 | None | None | None | None | A |
 | IShowSpeed se EMOCIONÓ con el apellido de su familia en | 1 | None | None | None | None | A |
 | Jugaba GTA 6 para CERO personas... hasta que llegó Ibai | 1 | None | None | None | None | A |
-| GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | A |
 | GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6  | 1 | None | None | None | None | A |
+| GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | A |
 | NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) | 4 | None | None | None | None | A |
 
 | By category | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| secrets (prelim.) | 3 | 13 | None | 50 | 76.3 | 0.0 | 76.9 |
-| location (prelim.) | 2 | 7.0 | None | None | None | None | None |
-| experimental | 10 | 2.5 | None | 35 | 93.9 | 0.0 | 200.0 |
+| location (prelim.) | 3 | 16 | None | 48 | 50.5 | 0.0 | 65.8 |
+| secrets (prelim.) | 3 | 13 | None | 39.0 | 54.0 | 0.0 | 83.3 |
+| experimental | 11 | 4 | None | 35 | 93.9 | 0.0 | 183.3 |
 | ranking (prelim.) | 2 | 1.0 | None | None | None | None | 500.0 |
 
 | By length | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| <=18 s (prelim.) | 1 | 51 | None | 50 | 76.3 | 0.0 | 58.8 |
-| 19-30 s (prelim.) | 3 | 12 | None | 35 | 93.9 | 0.0 | 83.3 |
-| unknown | 13 | 1 | None | None | None | None | 500.0 |
+| <=18 s (prelim.) | 1 | 60 | None | 55 | 61.5 | 0.0 | 83.3 |
+| 19-30 s | 5 | 13 | None | 35 | 50.5 | 0.0 | 76.9 |
+| unknown | 13 | 1 | None | None | None | None | 375.0 |
 
 | By cluster | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| clustered | 7 | 4 | None | 50 | 76.3 | 0.0 | 200.0 |
-| standalone | 10 | 1.5 | None | 35 | 93.9 | 0.0 | 295.4 |
+| clustered | 8 | 4.5 | None | 48 | 50.5 | 0.0 | 141.7 |
+| standalone | 11 | 2 | None | 35 | 93.9 | 0.0 | 145.8 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).

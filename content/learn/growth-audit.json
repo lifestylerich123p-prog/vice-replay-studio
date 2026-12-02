@@ -2466,26 +2466,19 @@
  "es": {
   "lang": "es",
   "channel": "UCWPnqYqYu9_CLsJ8Bk1MPgQ",
-  "at": "2026-12-01T18:06+00:00",
+  "at": "2026-12-02T15:23+00:00",
   "subscribers": 0,
-  "total_views": 307,
-  "videos": 33,
+  "total_views": 367,
+  "videos": 35,
   "public": 23,
-  "scheduled": 3,
-  "private": 7,
+  "scheduled": 4,
+  "private": 8,
   "unlisted": 0,
   "restricted": [],
   "views_24h": null,
   "views_48h": null,
   "views_7d": null,
   "daily": [
-   {
-    "day": "2026-11-17",
-    "views": 0,
-    "engagedViews": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-11-18",
     "views": 0,
@@ -2562,18 +2555,25 @@
     "engagedViews": 10,
     "subscribersGained": 0,
     "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-29",
+    "views": 147,
+    "engagedViews": 72,
+    "subscribersGained": 0,
+    "subscribersLost": 0
    }
   ],
-  "shorts_feed_share_pct": 5,
+  "shorts_feed_share_pct": 3,
   "sources": [
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 67,
-    "engagedViews": 23
+    "views": 212,
+    "engagedViews": 95
    },
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 4,
+    "views": 6,
     "engagedViews": 1
    },
    {
@@ -2599,15 +2599,43 @@
   ],
   "search_terms": [
    {
+    "insightTrafficSourceDetail": "gta 6 backrooms",
+    "views": 12
+   },
+   {
+    "insightTrafficSourceDetail": "los backrooms en gta 6",
+    "views": 5
+   },
+   {
+    "insightTrafficSourceDetail": "donde comprar ropa en gta 6",
+    "views": 4
+   },
+   {
+    "insightTrafficSourceDetail": "gta 6 mejores tiendas de ropa",
+    "views": 4
+   },
+   {
     "insightTrafficSourceDetail": "otra noche en miami gta 6",
     "views": 4
+   },
+   {
+    "insightTrafficSourceDetail": "donde comprar trajes en gta 6",
+    "views": 3
    },
    {
     "insightTrafficSourceDetail": "silent hill gta 6",
     "views": 3
    },
    {
-    "insightTrafficSourceDetail": "gta 6 backrooms",
+    "insightTrafficSourceDetail": "tiendas de ropa gta 6",
+    "views": 3
+   },
+   {
+    "insightTrafficSourceDetail": "gta 6 cuba",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceDetail": "mejores tiendas ropa gta 6",
     "views": 2
    },
    {
@@ -2615,11 +2643,23 @@
     "views": 2
    },
    {
+    "insightTrafficSourceDetail": "backrooms gta 6",
+    "views": 1
+   },
+   {
     "insightTrafficSourceDetail": "discoteca de gta 6",
     "views": 1
    },
    {
+    "insightTrafficSourceDetail": "las mejores tiendas de ropa en gta 6",
+    "views": 1
+   },
+   {
     "insightTrafficSourceDetail": "musica dominicana en gta 6",
+    "views": 1
+   },
+   {
+    "insightTrafficSourceDetail": "ropa gta 6",
     "views": 1
    },
    {
@@ -2628,57 +2668,59 @@
    }
   ],
   "medians": {
-   "views": 2,
+   "views": 4,
    "stayed_pct": 35.5,
-   "avg_pct": 85.1,
+   "avg_pct": 56.0,
    "subs_per_1k": 0.0,
    "at_24h": null,
    "at_72h": null,
    "at_7d": null
   },
-  "n_shorts": 17,
+  "n_shorts": 19,
   "problems": {
-   "A": 16,
-   "OK": 1
+   "A": 17,
+   "OK": 2
   },
   "top": [
+   {
+    "id": "3N6MvIZAN1Q",
+    "title": "GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts",
+    "published": "2026-11-29T00:00:29+00:00",
+    "age_h": 87,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 60,
+    "engaged": 26,
+    "stayed_pct": 55,
+    "avg_pct": 61.5,
+    "avg_sec": 10,
+    "subs": 0,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": 0.0,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "OK",
+    "why": "at or above the channel's own medians",
+    "hook_kept_pct": 96,
+    "end_kept_pct": 35
+   },
    {
     "id": "UICiUaDoCDg",
     "title": "GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Shorts",
     "published": "2026-11-28T17:30:15+00:00",
-    "age_h": 73,
+    "age_h": 94,
     "short": true,
     "visibility": "public",
     "restricted": null,
     "views": 13,
-    "engaged": null,
-    "stayed_pct": null,
-    "avg_pct": null,
-    "avg_sec": null,
-    "subs": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "subs_per_1k": null,
-    "at_24h": null,
-    "at_72h": null,
-    "at_7d": null,
-    "problem": "A",
-    "why": "13 views vs channel median 2: YouTube barely tested it"
-   },
-   {
-    "id": "z6DxRDo3eSA",
-    "title": "GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts",
-    "published": "2026-11-27T17:30:20+00:00",
-    "age_h": 97,
-    "short": true,
-    "visibility": "public",
-    "restricted": null,
-    "views": 12,
-    "engaged": 4,
-    "stayed_pct": 33,
-    "avg_pct": 98.5,
-    "avg_sec": 24,
+    "engaged": 3,
+    "stayed_pct": 23,
+    "avg_pct": 46.6,
+    "avg_sec": 10,
     "subs": 0,
     "likes": 0,
     "comments": 1,
@@ -2688,13 +2730,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "12 views vs channel median 2: YouTube barely tested it"
+    "why": "13 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "fLmdQepmNpw",
     "title": "En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts",
     "published": "2026-11-25T00:24:20+00:00",
-    "age_h": 162,
+    "age_h": 183,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2712,13 +2754,37 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "20 views vs channel median 2: YouTube barely tested it"
+    "why": "20 views vs channel median 4: YouTube barely tested it"
+   },
+   {
+    "id": "z6DxRDo3eSA",
+    "title": "GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts",
+    "published": "2026-11-27T17:30:20+00:00",
+    "age_h": 118,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 12,
+    "engaged": 4,
+    "stayed_pct": 33,
+    "avg_pct": 98.5,
+    "avg_sec": 24,
+    "subs": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": 0.0,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "A",
+    "why": "12 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "PrJzDlfLLKg",
     "title": "El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6 #Shorts",
     "published": "2026-11-22T03:00:17+00:00",
-    "age_h": 231,
+    "age_h": 252,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2736,13 +2802,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "11 views vs channel median 2: YouTube barely tested it"
+    "why": "11 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "C6Fkd2tqtwQ",
     "title": "GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GTA6 #Shorts",
     "published": "2026-11-23T16:00:14+00:00",
-    "age_h": 194,
+    "age_h": 215,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2760,13 +2826,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "5 views vs channel median 2: YouTube barely tested it"
+    "why": "5 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "awRrpVjLzvE",
     "title": "NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) 💸 #GTA6 #Shorts",
     "published": "2026-11-22T14:30:29+00:00",
-    "age_h": 220,
+    "age_h": 241,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2784,37 +2850,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "4 views vs channel median 2: YouTube barely tested it"
-   },
-   {
-    "id": "ErpD84UKr20",
-    "title": "GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shorts",
-    "published": "2026-11-28T00:00:26+00:00",
-    "age_h": 90,
-    "short": true,
-    "visibility": "public",
-    "restricted": null,
-    "views": 1,
-    "engaged": null,
-    "stayed_pct": null,
-    "avg_pct": null,
-    "avg_sec": null,
-    "subs": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "subs_per_1k": null,
-    "at_24h": null,
-    "at_72h": null,
-    "at_7d": null,
-    "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "4 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "dKw9tqx_TNg",
     "title": "GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA6 #Shorts",
     "published": "2026-11-23T17:30:33+00:00",
-    "age_h": 193,
+    "age_h": 214,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2832,13 +2874,37 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "2 views vs channel median 2: YouTube barely tested it"
+    "why": "2 views vs channel median 4: YouTube barely tested it"
+   },
+   {
+    "id": "ErpD84UKr20",
+    "title": "GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shorts",
+    "published": "2026-11-28T00:00:26+00:00",
+    "age_h": 111,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 1,
+    "engaged": null,
+    "stayed_pct": null,
+    "avg_pct": null,
+    "avg_sec": null,
+    "subs": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": null,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "A",
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "cr78tg_xvmw",
     "title": "Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #GTA6 #Shorts",
     "published": "2026-11-25T15:00:27+00:00",
-    "age_h": 147,
+    "age_h": 168,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2856,31 +2922,7 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
-   },
-   {
-    "id": "YuhPZw_YlIU",
-    "title": "IShowSpeed se EMOCIONÓ con el apellido de su familia en GTA 6 🥹 #GTA6 #Shorts",
-    "published": "2026-11-22T17:30:05+00:00",
-    "age_h": 217,
-    "short": true,
-    "visibility": "public",
-    "restricted": null,
-    "views": 1,
-    "engaged": null,
-    "stayed_pct": null,
-    "avg_pct": null,
-    "avg_sec": null,
-    "subs": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "subs_per_1k": null,
-    "at_24h": null,
-    "at_72h": null,
-    "at_7d": null,
-    "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    }
   ],
   "bottom": [
@@ -2888,7 +2930,7 @@
     "id": "ORvxjqV1PdQ",
     "title": "IShowSpeed terminó GTA 6 en 52 HORAS... y PERDIÓ su partida 😭 #GTA6 #Shorts",
     "published": "2026-11-22T01:04:45+00:00",
-    "age_h": 233,
+    "age_h": 254,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2906,13 +2948,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "7Q5M-VdostE",
     "title": "GTA 6 BLOQUEA 5 tiendas tras la edición de 100 dólares 💰 #GTA6 #Shorts",
     "published": "2026-11-22T20:30:30+00:00",
-    "age_h": 214,
+    "age_h": 235,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2930,13 +2972,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "fWdqvrt_07Y",
     "title": "IShowSpeed tiene los 3 directos MÁS vistos de GTA 6 😳 #GTA6 #Shorts",
     "published": "2026-11-23T00:30:30+00:00",
-    "age_h": 210,
+    "age_h": 231,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2954,13 +2996,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "lX6U4Z78EiY",
     "title": "GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con trampa 💰 #GTA6 #Shorts",
     "published": "2026-11-23T20:30:12+00:00",
-    "age_h": 190,
+    "age_h": 211,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -2978,13 +3020,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "eR7xVAfZyvs",
     "title": "IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts",
     "published": "2026-11-26T15:00:15+00:00",
-    "age_h": 123,
+    "age_h": 144,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3002,13 +3044,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "YuhPZw_YlIU",
     "title": "IShowSpeed se EMOCIONÓ con el apellido de su familia en GTA 6 🥹 #GTA6 #Shorts",
     "published": "2026-11-22T17:30:05+00:00",
-    "age_h": 217,
+    "age_h": 238,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3026,13 +3068,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "cr78tg_xvmw",
     "title": "Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #GTA6 #Shorts",
     "published": "2026-11-25T15:00:27+00:00",
-    "age_h": 147,
+    "age_h": 168,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3050,13 +3092,37 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
+   },
+   {
+    "id": "ErpD84UKr20",
+    "title": "GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shorts",
+    "published": "2026-11-28T00:00:26+00:00",
+    "age_h": 111,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 1,
+    "engaged": null,
+    "stayed_pct": null,
+    "avg_pct": null,
+    "avg_sec": null,
+    "subs": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": null,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "A",
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "dKw9tqx_TNg",
     "title": "GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA6 #Shorts",
     "published": "2026-11-23T17:30:33+00:00",
-    "age_h": 193,
+    "age_h": 214,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3074,37 +3140,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "2 views vs channel median 2: YouTube barely tested it"
-   },
-   {
-    "id": "ErpD84UKr20",
-    "title": "GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shorts",
-    "published": "2026-11-28T00:00:26+00:00",
-    "age_h": 90,
-    "short": true,
-    "visibility": "public",
-    "restricted": null,
-    "views": 1,
-    "engaged": null,
-    "stayed_pct": null,
-    "avg_pct": null,
-    "avg_sec": null,
-    "subs": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "subs_per_1k": null,
-    "at_24h": null,
-    "at_72h": null,
-    "at_7d": null,
-    "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "2 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "awRrpVjLzvE",
     "title": "NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) 💸 #GTA6 #Shorts",
     "published": "2026-11-22T14:30:29+00:00",
-    "age_h": 220,
+    "age_h": 241,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3122,49 +3164,49 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "4 views vs channel median 2: YouTube barely tested it"
+    "why": "4 views vs channel median 4: YouTube barely tested it"
    }
   ],
   "shorts": [
    {
-    "id": "zZqDI8Gou10",
-    "title": "GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Shorts",
-    "published": "2026-11-29T17:30:09+00:00",
-    "age_h": 49,
+    "id": "hW1sv8E97RU",
+    "title": "Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)",
+    "published": "2026-11-30T07:51:17+00:00",
+    "age_h": 56,
     "short": true,
     "visibility": "public",
     "restricted": null,
-    "views": 14,
+    "views": 6,
     "engaged": null,
     "stayed_pct": null,
     "avg_pct": null,
     "avg_sec": null,
-    "subs": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
+    "subs": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
     "subs_per_1k": null,
     "at_24h": null,
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "14 views vs channel median 2: YouTube barely tested it"
+    "why": "6 views vs channel median 4: YouTube barely tested it"
    },
    {
-    "id": "3N6MvIZAN1Q",
-    "title": "GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts",
-    "published": "2026-11-29T00:00:29+00:00",
-    "age_h": 66,
+    "id": "_JbXp_B8p1g",
+    "title": "GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts",
+    "published": "2026-11-30T00:00:10+00:00",
+    "age_h": 63,
     "short": true,
     "visibility": "public",
     "restricted": null,
-    "views": 51,
-    "engaged": 5,
-    "stayed_pct": 50,
-    "avg_pct": 76.3,
-    "avg_sec": 12,
+    "views": 155,
+    "engaged": 46,
+    "stayed_pct": 48,
+    "avg_pct": 50.5,
+    "avg_sec": 10,
     "subs": 0,
-    "likes": 2,
+    "likes": 0,
     "comments": 1,
     "shares": 0,
     "subs_per_1k": 0.0,
@@ -3175,20 +3217,20 @@
     "why": "at or above the channel's own medians"
    },
    {
-    "id": "UICiUaDoCDg",
-    "title": "GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Shorts",
-    "published": "2026-11-28T17:30:15+00:00",
-    "age_h": 73,
+    "id": "zZqDI8Gou10",
+    "title": "GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Shorts",
+    "published": "2026-11-29T17:30:09+00:00",
+    "age_h": 70,
     "short": true,
     "visibility": "public",
     "restricted": null,
-    "views": 13,
+    "views": 16,
     "engaged": null,
     "stayed_pct": null,
     "avg_pct": null,
     "avg_sec": null,
     "subs": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "subs_per_1k": null,
@@ -3196,13 +3238,63 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "13 views vs channel median 2: YouTube barely tested it"
+    "why": "16 views vs channel median 4: YouTube barely tested it"
+   },
+   {
+    "id": "3N6MvIZAN1Q",
+    "title": "GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts",
+    "published": "2026-11-29T00:00:29+00:00",
+    "age_h": 87,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 60,
+    "engaged": 26,
+    "stayed_pct": 55,
+    "avg_pct": 61.5,
+    "avg_sec": 10,
+    "subs": 0,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": 0.0,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "OK",
+    "why": "at or above the channel's own medians",
+    "hook_kept_pct": 96,
+    "end_kept_pct": 35
+   },
+   {
+    "id": "UICiUaDoCDg",
+    "title": "GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Shorts",
+    "published": "2026-11-28T17:30:15+00:00",
+    "age_h": 94,
+    "short": true,
+    "visibility": "public",
+    "restricted": null,
+    "views": 13,
+    "engaged": 3,
+    "stayed_pct": 23,
+    "avg_pct": 46.6,
+    "avg_sec": 10,
+    "subs": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "subs_per_1k": 0.0,
+    "at_24h": null,
+    "at_72h": null,
+    "at_7d": null,
+    "problem": "A",
+    "why": "13 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "ErpD84UKr20",
     "title": "GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shorts",
     "published": "2026-11-28T00:00:26+00:00",
-    "age_h": 90,
+    "age_h": 111,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3220,13 +3312,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "z6DxRDo3eSA",
     "title": "GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts",
     "published": "2026-11-27T17:30:20+00:00",
-    "age_h": 97,
+    "age_h": 118,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3244,13 +3336,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "12 views vs channel median 2: YouTube barely tested it"
+    "why": "12 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "eR7xVAfZyvs",
     "title": "IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts",
     "published": "2026-11-26T15:00:15+00:00",
-    "age_h": 123,
+    "age_h": 144,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3268,13 +3360,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "cr78tg_xvmw",
     "title": "Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #GTA6 #Shorts",
     "published": "2026-11-25T15:00:27+00:00",
-    "age_h": 147,
+    "age_h": 168,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3292,13 +3384,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "fLmdQepmNpw",
     "title": "En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts",
     "published": "2026-11-25T00:24:20+00:00",
-    "age_h": 162,
+    "age_h": 183,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3316,13 +3408,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "20 views vs channel median 2: YouTube barely tested it"
+    "why": "20 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "lX6U4Z78EiY",
     "title": "GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con trampa 💰 #GTA6 #Shorts",
     "published": "2026-11-23T20:30:12+00:00",
-    "age_h": 190,
+    "age_h": 211,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3340,13 +3432,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "dKw9tqx_TNg",
     "title": "GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA6 #Shorts",
     "published": "2026-11-23T17:30:33+00:00",
-    "age_h": 193,
+    "age_h": 214,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3364,13 +3456,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "2 views vs channel median 2: YouTube barely tested it"
+    "why": "2 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "C6Fkd2tqtwQ",
     "title": "GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GTA6 #Shorts",
     "published": "2026-11-23T16:00:14+00:00",
-    "age_h": 194,
+    "age_h": 215,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3388,13 +3480,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "5 views vs channel median 2: YouTube barely tested it"
+    "why": "5 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "fWdqvrt_07Y",
     "title": "IShowSpeed tiene los 3 directos MÁS vistos de GTA 6 😳 #GTA6 #Shorts",
     "published": "2026-11-23T00:30:30+00:00",
-    "age_h": 210,
+    "age_h": 231,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3412,13 +3504,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "7Q5M-VdostE",
     "title": "GTA 6 BLOQUEA 5 tiendas tras la edición de 100 dólares 💰 #GTA6 #Shorts",
     "published": "2026-11-22T20:30:30+00:00",
-    "age_h": 214,
+    "age_h": 235,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3436,13 +3528,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "YuhPZw_YlIU",
     "title": "IShowSpeed se EMOCIONÓ con el apellido de su familia en GTA 6 🥹 #GTA6 #Shorts",
     "published": "2026-11-22T17:30:05+00:00",
-    "age_h": 217,
+    "age_h": 238,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3460,13 +3552,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "1 views vs channel median 2: YouTube barely tested it"
+    "why": "1 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "awRrpVjLzvE",
     "title": "NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) 💸 #GTA6 #Shorts",
     "published": "2026-11-22T14:30:29+00:00",
-    "age_h": 220,
+    "age_h": 241,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3484,13 +3576,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "4 views vs channel median 2: YouTube barely tested it"
+    "why": "4 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "PrJzDlfLLKg",
     "title": "El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6 #Shorts",
     "published": "2026-11-22T03:00:17+00:00",
-    "age_h": 231,
+    "age_h": 252,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3508,13 +3600,13 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "11 views vs channel median 2: YouTube barely tested it"
+    "why": "11 views vs channel median 4: YouTube barely tested it"
    },
    {
     "id": "ORvxjqV1PdQ",
     "title": "IShowSpeed terminó GTA 6 en 52 HORAS... y PERDIÓ su partida 😭 #GTA6 #Shorts",
     "published": "2026-11-22T01:04:45+00:00",
-    "age_h": 233,
+    "age_h": 254,
     "short": true,
     "visibility": "public",
     "restricted": null,
@@ -3532,7 +3624,7 @@
     "at_72h": null,
     "at_7d": null,
     "problem": "A",
-    "why": "0 views vs channel median 2: YouTube barely tested it"
+    "why": "0 views vs channel median 4: YouTube barely tested it"
    }
   ],
   "unavailable": [
@@ -3543,32 +3635,32 @@
   ],
   "patterns": {
    "category": {
-    "location": {
-     "n": 2,
+    "experimental": {
+     "n": 11,
      "views_72h": null,
-     "views": 7.0,
-     "stayed_pct": null,
-     "avg_pct": null,
-     "subs_per_1k": null,
-     "eng_per_1k": null
+     "views": 4,
+     "stayed_pct": 35,
+     "avg_pct": 93.9,
+     "subs_per_1k": 0.0,
+     "eng_per_1k": 183.3
+    },
+    "location": {
+     "n": 3,
+     "views_72h": null,
+     "views": 16,
+     "stayed_pct": 48,
+     "avg_pct": 50.5,
+     "subs_per_1k": 0.0,
+     "eng_per_1k": 65.8
     },
     "secrets": {
      "n": 3,
      "views_72h": null,
      "views": 13,
-     "stayed_pct": 50,
-     "avg_pct": 76.3,
+     "stayed_pct": 39.0,
+     "avg_pct": 54.0,
      "subs_per_1k": 0.0,
-     "eng_per_1k": 76.9
-    },
-    "experimental": {
-     "n": 10,
-     "views_72h": null,
-     "views": 2.5,
-     "stayed_pct": 35,
-     "avg_pct": 93.9,
-     "subs_per_1k": 0.0,
-     "eng_per_1k": 200.0
+     "eng_per_1k": 83.3
     },
     "ranking": {
      "n": 2,
@@ -3588,45 +3680,45 @@
      "stayed_pct": null,
      "avg_pct": null,
      "subs_per_1k": null,
-     "eng_per_1k": 500.0
+     "eng_per_1k": 375.0
+    },
+    "19-30 s": {
+     "n": 5,
+     "views_72h": null,
+     "views": 13,
+     "stayed_pct": 35,
+     "avg_pct": 50.5,
+     "subs_per_1k": 0.0,
+     "eng_per_1k": 76.9
     },
     "<=18 s": {
      "n": 1,
      "views_72h": null,
-     "views": 51,
-     "stayed_pct": 50,
-     "avg_pct": 76.3,
-     "subs_per_1k": 0.0,
-     "eng_per_1k": 58.8
-    },
-    "19-30 s": {
-     "n": 3,
-     "views_72h": null,
-     "views": 12,
-     "stayed_pct": 35,
-     "avg_pct": 93.9,
+     "views": 60,
+     "stayed_pct": 55,
+     "avg_pct": 61.5,
      "subs_per_1k": 0.0,
      "eng_per_1k": 83.3
     }
    },
    "cluster": {
     "standalone": {
-     "n": 10,
+     "n": 11,
      "views_72h": null,
-     "views": 1.5,
+     "views": 2,
      "stayed_pct": 35,
      "avg_pct": 93.9,
      "subs_per_1k": 0.0,
-     "eng_per_1k": 295.4
+     "eng_per_1k": 145.8
     },
     "clustered": {
-     "n": 7,
+     "n": 8,
      "views_72h": null,
-     "views": 4,
-     "stayed_pct": 50,
-     "avg_pct": 76.3,
+     "views": 4.5,
+     "stayed_pct": 48,
+     "avg_pct": 50.5,
      "subs_per_1k": 0.0,
-     "eng_per_1k": 200.0
+     "eng_per_1k": 141.7
     }
    }
   }
