@@ -97,18 +97,14 @@ def source_policy():
 
 
 def lead_hosts():
-    """Hosts (or host/path prefixes) whose pages are research LEADS only: the competitor registry (owner Dec 1,
-    decision competitor-leads-only: 'never an authoritative or sufficient source') plus the policy file's extra
-    hosts. A lead is recorded and may point at a fact; it never counts as a confirmation."""
-    hs = set(source_policy().get("lead_only_hosts") or [])
-    try:
-        hs |= {k.lower().removeprefix("www.") for k in json.loads(COMPETITORS_FILE.read_text()).get("sites", {})}
-    except Exception:
-        pass
-    return hs
+    """Hosts the owner explicitly listed as lead-only (content/learn/source-policy.json "lead_only_hosts"; empty by
+    default). Owner Dec 2 clarification: no website category is automatically excluded (or trusted): GTABase and other
+    databases are judged claim by claim like every other site (see lead_reason)."""
+    return set(source_policy().get("lead_only_hosts") or [])
 
 
 def is_lead(url):
+    """True only for a host the owner explicitly listed as lead-only."""
     if not LEAD_RULE:
         return False
     u = (url or "").lower()
@@ -118,6 +114,32 @@ def is_lead(url):
         if h == k or h.endswith("." + k) or (("/" in k) and (h + path).startswith(k)):
             return True
     return False
+
+
+LEAD_PROVENANCE = {"copied", "unclear", "speculation", "unsupported-entry"}
+
+
+def lead_reason(e):
+    """Why this piece of evidence is only a LEAD for its claim (owner Dec 2 clarification: 'A source remains lead-only
+    when it provides copied information, unsupported database entries, search summaries, speculation or information
+    with unclear provenance'), or None when it can count. Judged per claim, never by website category."""
+    if is_lead(e.get("url", "")):
+        return "listed lead-only host"
+    if e.get("checked") not in INSPECTED:
+        return "search summary (not read directly)"
+    if e.get("provenance") in LEAD_PROVENANCE:
+        return f"provenance: {e['provenance']}"
+    if e.get("support") in ("partial", "context", "contradicts"):
+        return f"doesn't state the exact claim ({e['support']})"
+    if not _seen(e):
+        return "direct read without a machine-checked quote"
+    return None
+
+
+def counted(evidence, pairs=None):
+    """The independent confirmations for one claim: directly read, explicitly stating it, original (not copied, not an
+    unsupported entry, clear provenance), one per origin (lineage, syndication, shared reporting)."""
+    return independent([e for e in evidence if not lead_reason(e)], pairs)
 
 
 def host(u):
@@ -172,7 +194,7 @@ def independent(evidence, pairs=None, leads=True):
         if e.get("copies") in urls:
             continue
         if leads and is_lead(e.get("url", "")):
-            continue  # research lead (competitor registry): recorded, never a confirmation (owner Dec 1 + Dec 2 policy)
+            continue  # a host the owner listed as lead-only (none by default; owner Dec 2 clarification)
         if e.get("same_reporting"):  # e.g. two outlets writing up one interview: one piece of evidence
             if e["same_reporting"] in shared:
                 continue
@@ -242,22 +264,23 @@ def verdict(c):
                 probs.append(f"evidence without '{k}': {e.get('url', '?')}")
     official = [e for e in ev if OFFICIAL_HOSTS.search(host(e.get("url", ""))) or e.get("type") == "official"]
     ind = independent(ev)
-    inspected = [e for e in ev if _seen(e) and not is_lead(e.get("url", ""))]
-    strong = [e for e in ind if e.get("type") not in WEAK_TYPES]
+    cnt = counted(ev)  # owner Dec 2 clarification: claim-level evidence that qualifies (no category rule)
+    inspected = [e for e in ev if not lead_reason(e)]
+    strong = [e for e in cnt if e.get("type") not in WEAK_TYPES]
+    strong_any = [e for e in ind if e.get("type") not in WEAK_TYPES]
     if any(e.get("contradicts") for e in ev) or c.get("conflicting"):
         # owner Nov 29: conflicting information is held (or the claim cut), never worded around
         status, conf = "conflicting", "low"
         return status, conf, probs + ["conflicting sources: hold or cut this claim (a hedge doesn't resolve a conflict)"]
     if official and any(_seen(e) for e in official):
         status, conf = "confirmed", "high"
-    elif len(ind) >= 2 and all(e.get("type") in ("real-world", "news") for e in strong) and len(strong) >= 2 and \
-            c.get("kind") == "real-world":
-        status, conf = "confirmed", "medium"  # established real-world fact (history, sports) in 2+ independent outlets
-    elif len(ind) >= 2 and len(strong) >= 1 and inspected:
+    elif len(cnt) >= 2 and len(strong) >= 1:
+        # 2+ independent sources, each read directly and explicitly stating the claim (any site type)
         status, conf = "confirmed", "high" if len(strong) >= 2 else "medium"
-    elif len(strong) >= 2:
-        # Nov 29: corroborated reporting = 2+ independent non-fan outlets (was 1 + a wiki), read as search summaries:
-        # publishable only with natural attribution ("guides say", "según las fuentes")
+    elif cnt or len(strong_any) >= 2:
+        # reported = one qualifying source, or 2+ outlets known only from search summaries. Owner Dec 2: hedged wording
+        # ("guides say", "según las fuentes") does NOT make it publishable: a material claim still needs 2 qualifying
+        # sources, an official one or our own gameplay (evaluate() blocks it)
         status, conf = "reported", "medium"
     elif ev and all(e.get("type") in WEAK_TYPES for e in ev):
         status, conf = "theory", "low"
@@ -292,7 +315,7 @@ def verdict(c):
     return status, conf, probs
 
 
-BASIS = {"confirmed": "officially confirmed / directly verified", "reported": "corroborated reporting",
+BASIS = {"confirmed": "officially confirmed / directly verified", "reported": "reported but below the evidence standard",
          "unverified": "gameplay instruction without a directly read source (held)",
          "theory": "fan interpretation", "conflicting": "conflicting information", "unsupported": "unverified claim"}
 
@@ -380,9 +403,15 @@ def evaluate(ep):
         rows.append({"claim": c.get("claim"), "status": status, "class": evidence_class(c, status),
                      "basis": basis(c, status), "confidence": conf,
                      "inspected": sum(1 for e in c.get("evidence", []) if _seen(e)),
-                     "independent": len(independent(c.get("evidence") or [])), "problems": probs + wp})
+                     "independent": len(independent(c.get("evidence") or [])),
+                     "qualifying": len(counted(c.get("evidence") or [])), "problems": probs + wp})
         if c.get("material", True) and status == "unsupported":
             block.append(f"unsupported material claim: {c.get('claim')!r} (cut it or add 2 independent sources)")
+        elif c.get("material", True) and status in ("reported", "unverified") and c.get("wording") == "hedged":
+            # owner Dec 2: "Changing a claim to 'reports suggest' or 'according to guides' does not automatically make
+            # it publishable": hold it, cut it, or find 2 qualifying sources / official / our gameplay
+            block.append(f"{BASIS[status]} can't carry a material claim, even hedged: {c.get('claim')!r} "
+                         "(needs 2 independent sources read directly that state it, an official source or our gameplay)")
         elif c.get("material", True) and status in ("theory", "conflicting"):
             # owner Nov 29: "Do not use disclaimers to bypass the factual publishing gate": a fan interpretation or a
             # conflict can't carry a material claim, however it's worded

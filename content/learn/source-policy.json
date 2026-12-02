@@ -1,29 +1,31 @@
 {
- "_note": "THE ONE source-eligibility policy (owner Dec 2: research, claims verification, nightly prep and the publishing gates share it). Code: studio/sources.py (source_policy, lead_hosts, is_lead, independent, verdict); gates call studio.sources; nightly prep, research helpers and directors read this file instead of restating rules. Change a rule here AND in its test (tests/test_source_policy.py), never in a prompt.",
+ "_note": "THE ONE source-eligibility policy (owner Dec 2 + Dec 2 clarification). Code: studio/sources.py (lead_reason, counted, independent, verdict, evaluate); gates, nightly prep, research and both directors read this file instead of restating rules. Change a rule here AND in tests/test_source_policy.py, never in a prompt.",
  "decisions": [
-  "competitor-leads-only (owner Dec 1)",
+  "source-policy-claim-level (owner Dec 2 clarification)",
+  "competitor-leads-only (owner Dec 1: never copy competitor data; never sufficient alone)",
   "map-intelligence-2 (owner Dec 1: lineage, explicit-only counting)",
   "L-quote-found-not-claim-stated",
-  "L-source-access-assumed"
+  "L-source-access-assumed",
+  "L-policy-scope"
  ],
  "classes": {
-  "official": "Rockstar, platform holders (OFFICIAL_HOSTS in studio/sources.py), read directly: confirms alone.",
-  "gameplay": "our own complete first-hand test record or reviewed footage: confirms alone when the record is complete.",
-  "editorial": "independent outlets and guide sites we do not compete with (PowerPyx, Game8, Dexerto, VGC, GamesRadar+, PC Gamer, Kotaku, Shacknews, eGamers...): each counts once when its page explicitly states the claim and we read it (quote machine-checked).",
-  "lead": "competitor registry sites (content/learn/competitor-sites.json, e.g. GTABase, GameMapa, gta6map.io) plus lead_only_hosts below: recorded, may point us at a fact or add context, NEVER counted as a confirmation, never the second source, never copied. Classified by the owner's registry, not because it is a database.",
-  "community": "fan wikis, forums, social posts (FAN_HOSTS): count once together as weak evidence; never confirm a gameplay instruction."
+  "official": "Rockstar, platform holders (OFFICIAL_HOSTS in studio/sources.py), read directly: confirms alone. Preferred.",
+  "gameplay": "our own complete first-hand test record or reviewed footage: confirms alone when the record is complete. Preferred.",
+  "qualifying": "ANY other site (news, guide, database such as GTABase, wiki) whose page we read directly, that explicitly states the exact claim (machine-checked quote), with original evidence and clear provenance: counts once. No website category is automatically trusted or excluded.",
+  "lead": "evidence that only points at a fact: copied information, unsupported database entries, search summaries, speculation, unclear provenance, or a quote that doesn't state the exact claim. Recorded as context, never counted. Set per claim on the evidence (checked / provenance / support), not per site."
  },
  "lead_only_hosts": [],
  "counting_rules": [
-  "A claim needs official/gameplay evidence OR 2+ independent editorial sources whose pages EXPLICITLY state the exact claim, at least one read directly with a machine-checked quote.",
-  "Two pages of one site are one source. A site importing another's data counts as that origin (source-lineage.json). Sister outlets count separately unless reporting is shared (same_reporting).",
-  "Original research beats copied: syndicators count once together; a copy of a listed URL is removed.",
-  "A lead (competitor site) never counts, even with an explicit quote; it can be kept in the ledger as context. To promote its fact: confirm it from 2 editorial sources, an official page or our own gameplay.",
-  "Other databases/wikis are not rejected for being databases: they are judged on explicit support, originality (copied data?), independence, date and relevance; unregistered database sites default to 'community' unless an owner/main-chat note classifies them editorial with evidence.",
-  "Date and relevance: the page must be dated or read within the claim's validity (patch/version); older guides need a recheck (nightly prep, within 2 days of the slot).",
-  "Inaccessible hosts: use content/learn/research-access.json and studio.sourcecheck; never weaken the standard because a host is blocked (lesson L-source-access-assumed)."
+  "A material claim needs an official source read directly, our own complete gameplay record, OR 2+ independent qualifying sources (read directly, explicitly stating the exact claim).",
+  "Judge each piece of evidence for the claim it supports: a database is neither accepted because it contains the claim nor rejected because it is a database; a news or guide site gets no credit for its category either.",
+  "Lead-only evidence (never counted): search summaries, copied information (\"copies\" or provenance \"copied\"), unsupported database entries (provenance \"unsupported-entry\"), speculation (provenance \"speculation\"), unclear provenance (provenance \"unclear\"), quotes that don't state the claim (support partial/context).",
+  "Independence: two pages of one site are one source; a site importing another's data counts as that origin (source-lineage.json); syndicators count once together; sister outlets sharing reporting count once (same_reporting). Two websites repeating the same underlying information are not independent confirmation.",
+  "Hedged wording (\"reportedly\", \"guides say\", \"según las fuentes\") never makes a material claim publishable: it must reflect the evidence AND the claim must meet this standard; otherwise hold it, cut it, or replace the Short.",
+  "Date and relevance: the page must be dated or read within the claim's validity (patch/version); older guides need a recheck within 2 days of the slot.",
+  "Inaccessible hosts: use content/learn/research-access.json and studio.sourcecheck access; never weaken the standard because a host is blocked (lesson L-source-access-assumed).",
+  "Competitor sites are never copied (map tiles, images, descriptions, code, icons, databases, counts) and never sufficient alone (decision competitor-leads-only)."
  ],
- "effective": "2026-12-02",
- "transition": "Booked items are re-sourced in slot order with readable editorial hosts; any that cannot be are held and replaced by a qualified reserve (content/learn/semantic-fixes.json).",
- "locintel": "studio.locintel (map pin/location statuses) still counts lead sites via independent(..., leads=False): UNCHANGED, not weakened, and deliberately not aligned before the Dec 7 map activation (website feature freeze, decision competitor-leads-only). Align on Dec 8: run python -m studio.locintel with leads=True, review every status downgrade, then switch the default."
+ "effective": "2026-12-02 (clarified 2026-12-02 afternoon)",
+ "transition": "Booked items were re-assessed under the clarified rule (content/learn/semantic-fixes.json policy_items lists only the genuinely short ones); fix in slot order or hold and place a qualified reserve.",
+ "locintel": "studio.locintel (map statuses) counts sources with independent(..., leads=False), which matches the claim-level rule for host categories; its explicit-support rule is unchanged."
 }

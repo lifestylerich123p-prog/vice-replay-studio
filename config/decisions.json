@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 13,
+ "version": 14,
  "updated": "2026-12-02",
- "sha": "39de87a9af1a",
+ "sha": "f96a9c4419c2",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -447,7 +447,7 @@
    "id": "competitor-leads-only",
    "project": "vice-replay",
    "since": "2026-12-01",
-   "rule": "Competitor sites (registry content/learn/competitor-sites.json, e.g. gta6map.io, GTABase, GameMapa) are research leads only: never an authoritative or sufficient source, never copied (map tiles, images, descriptions, code, icons, databases, counts); public availability is not permission; no scraping or bypassing access controls. Verify leads from independent readable sources, official pages or our own gameplay. Website feature freeze until Dec 7; after it, map improvements ship incrementally with regression tests and rollback (docs/COMPETITOR-GTA6MAP-2026-12-01.md).",
+   "rule": "Competitor sites (registry content/learn/competitor-sites.json, e.g. gta6map.io, GTABase, GameMapa) are never copied (map tiles, images, descriptions, code, icons, databases, counts); public availability is not permission; no scraping or bypassing access controls; never sufficient ALONE. Clarified by the owner Dec 2 (decision source-policy-claim-level): their pages are judged claim by claim like any other site and may count as one confirming source when read directly, explicitly stating the exact claim, with original evidence. Website feature freeze until Dec 7; after it, map improvements ship incrementally with regression tests and rollback.",
    "source": "owner Dec 1, 'VICE REPLAY — COMPETITOR INTELLIGENCE AND MAP EXPANSION'",
    "scope": "website, map pins, guides and videos (EN + ES)",
    "enforced_by": [
@@ -525,6 +525,19 @@
     "content/learn/trial-2026-12.json",
     "docs/OPS-JOBS.md"
    ]
+  },
+  {
+   "id": "source-policy-claim-level",
+   "project": "vice-replay",
+   "since": "2026-12-02",
+   "rule": "Evidence is judged at the claim level, never by website category. A source qualifies when it provides direct, reliable, independently established evidence for the exact claim (read directly, explicit, original, clear provenance); it stays lead-only when it provides copied information, unsupported database entries, search summaries, speculation or unclear provenance. Two sites repeating the same underlying information are not independent. News and guide sites meet the same standard as databases. Official information and direct gameplay evidence remain preferred. Hedged wording never makes unsupported content publishable: hold or replace it. Owner instructions are implemented according to their actual scope (lesson L-policy-scope).",
+   "source": "owner Dec 2, 'SOURCE POLICY CLARIFICATION — DECEMBER 2'",
+   "scope": "studio.sources, publishing gates, nightly prep, research, both directors",
+   "enforced_by": [
+    "content/learn/source-policy.json",
+    "studio/sources.py",
+    "tests/test_source_policy.py"
+   ]
   }
  ],
  "changelog": [
@@ -592,6 +605,11 @@
    "version": 13,
    "date": "2026-12-02",
    "why": "autonomous-trial-dec5"
+  },
+  {
+   "version": 14,
+   "date": "2026-12-02",
+   "why": "source-policy-claim-level (owner Dec 2 clarification)"
   }
  ]
 }

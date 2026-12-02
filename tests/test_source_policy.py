@@ -1,34 +1,78 @@
-"""One source policy (owner Dec 2): competitor/lead sites never count as a confirmation; editorial sources do."""
+"""One source policy, owner Dec 2 clarification: evidence is judged per claim, never by website category. A source
+counts when it is read directly, states the exact claim, is original (not copied, not an unsupported database entry, not
+speculation, clear provenance) and independent of the other counted sources. A hedge never makes a claim publishable."""
 import unittest
 
 from studio import sources as S
 
 
-def ev(url, quote="q", checked="direct", support="explicit"):
-    return {"url": url, "type": "guide", "checked": checked, "supports": "x", "quote": quote, "accessed": "2026-12-02",
-            "quote_verified": {"at": "2026-12-02", "sha": "x"}, "support": support, "published": "2026-11-20"}
+def ev(url, checked="direct", support="explicit", **kw):
+    e = {"url": url, "type": "guide", "checked": checked, "supports": "x", "quote": "q", "accessed": "2026-12-02",
+         "quote_verified": {"at": "2026-12-02", "sha": "x"}, "support": support, "published": "2026-11-20"}
+    e.update(kw)
+    return e
 
 
-class SourcePolicyTest(unittest.TestCase):
-    def test_gtabase_is_a_lead(self):
-        self.assertTrue(S.is_lead("https://www.gtabase.com/gta-6/map/?feature=tattoo"))
-        self.assertFalse(S.is_lead("https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/"))
+def claim(*evidence, wording="fact", material=True, kind="instruction"):
+    return {"claim": "x", "material": material, "kind": kind, "wording": wording, "keywords": ["x"],
+            "evidence": list(evidence)}
 
-    def test_two_gtabase_pages_plus_one_editorial_is_not_two_sources(self):
-        c = {"claim": "x", "material": True, "kind": "instruction", "wording": "fact", "keywords": ["x"],
-             "evidence": [ev("https://www.dexerto.com/a"), ev("https://www.gtabase.com/a"), ev("https://www.gtabase.com/b")]}
-        self.assertEqual(len(S.independent(c["evidence"])), 1)
-        self.assertNotEqual(S.verdict(c)[0], "confirmed")
 
-    def test_two_editorial_sources_confirm(self):
-        c = {"claim": "x", "material": True, "kind": "instruction", "wording": "fact", "keywords": ["x"],
-             "evidence": [ev("https://www.dexerto.com/a"), ev("https://game8.co/b"), ev("https://www.gtabase.com/a")]}
+class ClaimLevelPolicy(unittest.TestCase):
+    def test_no_site_is_excluded_by_category(self):
+        self.assertFalse(S.is_lead("https://www.gtabase.com/gta-6/map/?feature=tattoo"))
+        self.assertIsNone(S.lead_reason(ev("https://www.gtabase.com/gta-6/articles/x")))
+
+    def test_gtabase_with_direct_explicit_evidence_plus_editorial_confirms(self):
+        c = claim(ev("https://www.dexerto.com/a"), ev("https://www.gtabase.com/a"))
         self.assertEqual(S.verdict(c)[0], "confirmed")
 
-    def test_policy_file_loads_and_names_lead_class(self):
+    def test_one_site_or_one_lineage_is_one_source(self):
+        c = claim(ev("https://www.gtabase.com/a"), ev("https://www.gtabase.com/b"))
+        self.assertEqual(len(S.counted(c["evidence"])), 1)
+        self.assertNotEqual(S.verdict(c)[0], "confirmed")
+        pairs = {"importer.example": "gtabase.com"}   # a site importing GTABase's data counts as GTABase
+        self.assertEqual(len(S.counted([ev("https://www.gtabase.com/a"), ev("https://importer.example/x")], pairs)), 1)
+
+    def test_lead_only_evidence_never_counts_whatever_the_site(self):
+        for bad in (ev("https://www.dexerto.com/a", checked="search-summary"),
+                    ev("https://www.dexerto.com/a", provenance="copied"),
+                    ev("https://www.gtabase.com/a", provenance="unsupported-entry"),
+                    ev("https://www.ign.com/a", provenance="speculation"),
+                    ev("https://game8.co/a", provenance="unclear"),
+                    ev("https://game8.co/a", support="partial")):
+            self.assertTrue(S.lead_reason(bad), bad)
+            c = claim(ev("https://www.pcgamer.com/a"), bad)
+            self.assertNotEqual(S.verdict(c)[0], "confirmed", bad)
+
+    def test_news_sites_meet_the_same_standard(self):
+        c = claim(ev("https://www.ign.com/a", checked="search-summary"), ev("https://www.gamesradar.com/b", checked="search-summary"))
+        self.assertNotEqual(S.verdict(c)[0], "confirmed")
+
+    def test_hedged_wording_never_makes_a_material_claim_publishable(self):
+        one = claim(ev("https://www.dexerto.com/a"), wording="hedged", kind="reporting")
+        st = S.verdict(one)[0]
+        self.assertEqual(st, "reported")
+        blockers = S.evaluate({"claims": [one]})["blockers"]
+        self.assertTrue(any("even hedged" in b for b in blockers), blockers)
+        summaries = claim(ev("https://www.ign.com/a", checked="search-summary"),
+                          ev("https://www.pcgamer.com/b", checked="search-summary"), wording="hedged", kind="reporting")
+        self.assertTrue(S.evaluate({"claims": [summaries]})["blockers"])
+
+    def test_non_material_hedged_line_is_advice_not_a_blocker(self):
+        one = claim(ev("https://www.dexerto.com/a"), wording="hedged", material=False, kind="reporting")
+        self.assertFalse(S.evaluate({"claims": [one]})["blockers"])
+
+    def test_official_alone_still_confirms(self):
+        c = claim(ev("https://www.rockstargames.com/VI", type="official"))
+        self.assertEqual(S.verdict(c)[0], "confirmed")
+
+    def test_policy_file_states_the_claim_level_rule(self):
         p = S.source_policy()
-        self.assertIn("lead", p["classes"])
-        self.assertTrue(any("competitor-leads-only" in d for d in p["decisions"]))
+        text = str(p).lower()
+        self.assertIn("claim", text)
+        self.assertNotIn("never counted as a confirmation", text)
+        self.assertEqual(p.get("lead_only_hosts"), [])
 
 
 if __name__ == "__main__":

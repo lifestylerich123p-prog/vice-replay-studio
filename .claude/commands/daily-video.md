@@ -13,7 +13,7 @@ make sensible choices, finish the whole run, and explain your choices in the fin
 governs how runs save):** the calendar is full until mid-December, so the daily run does NOT build inventory for its own sake.
 1. **Backlog first (most of the run).** `python -m studio.backlog --demand` (booked Shorts by kind + YouTube autocomplete
    demand, EN + ES -> content/learn/backlog-classes.md). For booked Shorts 3-6 days out (the 2:04 AM run owns 0-2 days):
-   write/refresh the claims ledger (`python -m studio.sources`; official or visual sources first; fan wikis never confirm, competitor sites like GTABase are leads only: content/learn/source-policy.json;
+   write/refresh the claims ledger (`python -m studio.sources`; official or visual sources first; evidence judged per claim, never by site type: content/learn/source-policy.json;
    corroborated reporting needs natural attribution; unsupported, fan-only or conflicting MATERIAL claims are cut, never
    re-worded); English map/how-to titles START with the phrase people search (autocomplete evidence in backlog-classes.md);
    Spanish experiment slots get natural titles, control slots keep the old style; every Spanish headline/card in Spanish

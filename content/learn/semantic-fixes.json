@@ -119,190 +119,183 @@
   }
  ],
  "policy_items": {
-  "_note": "Dec 2 one-source-policy transition (content/learn/source-policy.json): competitor-registry sites (GTABase) no longer count toward the 2 independent sources. Each item below fails studio.sources only for that reason (or already did). Fix = find a 2nd EXPLICIT editorial source (studio.sourcecheck grep on readable hosts, then episode --apply) or cut the line and re-render; if not fixed by fix_by, place a qualified reserve (studio.schedule place). Worked in slot order by nightly-prep (2:04 AM) and inventory (2:37 PM).",
+  "_note": "Dec 2 afternoon, reassessed under the owner's clarified claim-level rule (source-policy.json; decision source-policy-claim-level): GTABase and other databases count like any site when read directly and explicit; search summaries, copies, unsupported entries, speculation and unclear provenance never count; a hedge never carries a material claim. 3 bookings blocked only by the old category rule are cleared (car dealership EN+ES, garage locations). Work in fix_by order; Dec 4-5 first. Owner: coordinate through this list; don't duplicate research (python -m studio.sources lookup <words> first).",
   "items": [
    {
     "slug": "gta6-mod-shops",
     "lang": "en",
     "slot": "2026-12-04 6:00 PM",
     "fix_by": "2026-12-02",
-    "claims_short_of_policy": [
-     "'Rideout Customs is in Crosstown and needs the Ultimate Edition': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fac"
-    ]
+    "blocker": "'Rideout Customs is in Crosstown and needs the Ultimate Edition': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+   },
+   {
+    "slug": "gta6-hialeah-balsero-es",
+    "lang": "es",
+    "slot": "2026-12-04 7:00 PM",
+    "fix_by": "2026-12-02",
+    "blocker": "\"'Balseros' were the Cubans who came by raft in the 1994 rafter crisis\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
+   },
+   {
+    "slug": "gta6-sahara-arena-where",
+    "lang": "es",
+    "slot": "2026-12-05 12:30 PM",
+    "fix_by": "2026-12-03",
+    "blocker": "\"Miami's Kaseya Center sits downtown on Biscayne Bay and is the Miami Heat's home\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
    },
    {
     "slug": "gta6-ufo-where",
     "lang": "en",
     "slot": "2026-12-05 6:00 PM",
     "fix_by": "2026-12-03",
-    "claims_short_of_policy": [
-     "'The UFO happens only at night': one source disagrees (outlier vs 3 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-eg",
-     "unsupported material claim: 'Possible from Chapter 2' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+    "action": "conflict: correct the line to what the explicit sources say, or cut it"
    },
    {
     "slug": "gta6-ufo-where",
     "lang": "es",
     "slot": "2026-12-05 7:00 PM",
     "fix_by": "2026-12-03",
-    "claims_short_of_policy": [
-     "'The UFO happens only at night': one source disagrees (outlier vs 3 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-eg",
-     "unsupported material claim: 'Possible from Chapter 2' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+    "action": "conflict: correct the line to what the explicit sources say, or cut it"
    },
    {
     "slug": "gta6-ultimate-cars-where",
     "lang": "en",
     "slot": "2026-12-05 8:00 AM",
     "fix_by": "2026-12-03",
-    "claims_short_of_policy": [
-     "\"The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5\": gameplay instruction backed only by search summaries: read an original source (checked: "
-    ]
+    "blocker": "\"The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+   },
+   {
+    "slug": "gta6-ps5-pro-worth-it-buy",
+    "lang": "es",
+    "slot": "2026-12-06 12:30 PM",
+    "fix_by": "2026-12-04",
+    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: 'GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)' (needs 2 independent sources read directly that state it, an official source or our gameplay",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+   },
+   {
+    "slug": "gta6-vice-city-real-miami",
+    "lang": "en",
+    "slot": "2026-12-06 6:00 PM",
+    "fix_by": "2026-12-04",
+    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Little Cuba is modelled on Miami's Little Havana\" (needs 2 independent sources read directly that state it, an official source or our gameplay)",
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
    },
    {
     "slug": "gta6-alligators-where",
     "lang": "es",
     "slot": "2026-12-06 7:00 PM",
     "fix_by": "2026-12-04",
-    "claims_short_of_policy": [
-     "\"Rockstar's first trailer showed an alligator in a residential pool (trivia, not a spawn tip)\": reported: must be worded as hedged (reportedly / fans say / segú"
-    ]
+    "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-military-base-jets",
     "lang": "en",
     "slot": "2026-12-07 6:00 PM",
     "fix_by": "2026-12-05",
-    "claims_short_of_policy": [
-     "unsupported material claim: 'That stunt jump gets you into the base' (cut it or add 2 independent sources)"
-    ]
-   },
-   {
-    "slug": "gta6-car-dealership",
-    "lang": "es",
-    "slot": "2026-12-07 7:00 PM",
-    "fix_by": "2026-12-05",
-    "claims_short_of_policy": [
-     "unsupported material claim: \"In GTA 6 you can't shop for cars at a dealership: you steal a car and register it\" (cut it or add 2 independent sources)"
-    ]
+    "blocker": "'Guides say the jets are by the hangars on the airfield': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-3-lugares-secretos-es",
     "lang": "es",
     "slot": "2026-12-09 7:00 PM",
     "fix_by": "2026-12-07",
-    "claims_short_of_policy": [
-     "'A house in Belville appeared in a photo hidden in the 2021 San Andreas remaster': reported: must be worded as hedged (reportedly / fans say / según / no confir",
-     "\"Arthur Morgan's hat is sold there\": evidence without 'supports': https://game8.co/games/GTA-6/archives/639186",
-     "\"Arthur Morgan's hat is sold there\": evidence without 'supports': https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
-     "\"Arthur Morgan's hat is sold there\": evidence without 'supports': https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
-     "\"Arthur Morgan's hat is sold there\": gameplay instruction backed only by search summaries: read an original source (checked: direct), use an official one, or re"
-    ]
+    "blocker": "'A house in Belville appeared in a photo hidden in the 2021 San Andreas remaster': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-alligators-where",
     "lang": "en",
     "slot": "2026-12-09 8:00 AM",
     "fix_by": "2026-12-07",
-    "claims_short_of_policy": [
-     "\"Rockstar's first trailer showed an alligator in a residential pool (trivia, not a spawn tip)\": reported: must be worded as hedged (reportedly / fans say / segú"
-    ]
+    "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
-    "slug": "gta6-car-dealership",
-    "lang": "en",
-    "slot": "2026-12-10 6:00 PM",
+    "slug": "gta6-map-size-scale",
+    "lang": "es",
+    "slot": "2026-12-10 12:30 PM",
     "fix_by": "2026-12-08",
-    "claims_short_of_policy": [
-     "unsupported material claim: \"In GTA 6 you can't shop for cars at a dealership: you steal a car and register it\" (cut it or add 2 independent sources)"
-    ]
+    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-white-fox-where",
     "lang": "es",
     "slot": "2026-12-11 12:30 PM",
     "fix_by": "2026-12-09",
-    "claims_short_of_policy": [
-     "unsupported material claim: \"GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')\" (cut it or add 2 independent sources)",
-     "'Location: near Emerald Springs, in the field by the highway (line 2)': gameplay instruction backed only by search summaries: read an original source (checked: "
-    ]
+    "blocker": "\"GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-comprar-casas-es",
     "lang": "es",
     "slot": "2026-12-13 12:30 PM",
     "fix_by": "2026-12-11",
-    "claims_short_of_policy": [
-     "\"In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale\": gameplay instruction backed only by search summaries: read an ",
-     "unsupported material claim: 'Safehouses come with the story (line 2)' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "\"In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+   },
+   {
+    "slug": "gta6-map-size-scale",
+    "lang": "en",
+    "slot": "2026-12-13 6:00 PM",
+    "fix_by": "2026-12-11",
+    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-hunting-where",
     "lang": "es",
     "slot": "2026-12-13 7:00 PM",
     "fix_by": "2026-12-11",
-    "claims_short_of_policy": [
-     "unsupported material claim: 'The marker is in the very north' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'It is near Mount Kalaga' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'The first hunt is called Veteran Hunted' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'Bret contacts Jason by text' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'Go without Lucia' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+   },
+   {
+    "slug": "gta6-map-spanish-words",
+    "lang": "en",
+    "slot": "2026-12-14 8:00 AM",
+    "fix_by": "2026-12-12",
+    "blocker": "\"'balsero' means rafter, the word for the Cubans who crossed to Florida on rafts in 1994\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
    },
    {
     "slug": "gta6-hunting-where",
     "lang": "en",
     "slot": "2026-12-15 8:00 AM",
     "fix_by": "2026-12-13",
-    "claims_short_of_policy": [
-     "unsupported material claim: 'The marker is in the very north' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'It is near Mount Kalaga' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'The first hunt is called Veteran Hunted' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'Bret contacts Jason by text' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'Go without Lucia' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-sell-jewelry-where",
     "lang": "es",
     "slot": "2026-12-16 12:30 PM",
     "fix_by": "2026-12-14",
-    "claims_short_of_policy": [
-     "'Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)': gameplay instruction backed only by search summarie",
-     "'Before Yasmani, Dunk in Port Gellhorn buys jewelry at a lower rate': gameplay instruction backed only by search summaries: read an original source (checked: di"
-    ]
+    "blocker": "'Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-switch-characters-how",
     "lang": "es",
     "slot": "2026-12-17 7:00 PM",
     "fix_by": "2026-12-15",
-    "claims_short_of_policy": [
-     "'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)': gameplay instruction backed only by search summaries: read an original source (che",
-     "'Free switching unlocks in Chapter 2': gameplay instruction backed only by search summaries: read an original source (checked: direct), use an official one, or "
-    ]
+    "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    },
    {
     "slug": "gta6-switch-characters-how",
     "lang": "en",
     "slot": "2026-12-18 6:00 PM",
     "fix_by": "2026-12-16",
-    "claims_short_of_policy": [
-     "'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)': gameplay instruction backed only by search summaries: read an original source (che",
-     "'Free switching unlocks in Chapter 2': gameplay instruction backed only by search summaries: read an original source (checked: direct), use an official one, or "
-    ]
-   },
-   {
-    "slug": "gta6-garage-locations",
-    "lang": "en",
-    "slot": "2026-12-18 8:00 AM",
-    "fix_by": "2026-12-16",
-    "claims_short_of_policy": [
-     "unsupported material claim: 'Wyatt Motors is in Ambrosia' (cut it or add 2 independent sources)",
-     "unsupported material claim: 'A garage (auto center) is in Port Gellhorn (Mitchel/Mitchell Auto Center; spelling differs between guides, so not named)' (cut it o",
-     "unsupported material claim: 'According to guides, eight garages can be bought in the Vice City Real Estate app' (cut it or add 2 independent sources)"
-    ]
+    "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
+    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
    }
   ]
  }

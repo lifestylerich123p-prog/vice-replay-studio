@@ -919,6 +919,30 @@
    "measurement": "Items logged 'blocked by access' that a readable host later verified: target 0; verified-claim reuse via sources lookup; held-item age (days) in semantic-fixes.json. Evidence reuse: content/learn/evidence-reuse.jsonl (one line per `studio.sources lookup`: claims + verified URLs found); compare research calls per new Short over time. Dec 2 baseline (counted by hand): barber-shop re-source about 12 tool calls; 5 of 7 reserves came from the audited Dec 1 evidence with no new page reads (the other 2 needed a few greps after the lead-site rule).",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-policy-scope",
+   "date": "2026-12-02",
+   "areas": [
+    "research",
+    "publishing"
+   ],
+   "title": "Owner policy implemented broader than its scope (competitor sites banned as confirmations)",
+   "what_happened": "Dec 2 the ops worker implemented the owner's one-source-policy directive as 'competitor-registry sites (GTABase etc.) never count', blocking 18 booked slots",
+   "expected": "One consistent claim-level evidence policy: databases neither auto-accepted nor auto-rejected",
+   "evidence": "owner Dec 2 'SOURCE POLICY CLARIFICATION'; reassessment: 3 bookings were blocked only by the category rule",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "An earlier decision (competitor-leads-only: never copy, never sufficient alone) was read as a category ban without checking the directive's actual words"
+   },
+   "correction": "Claim-level rule in source-policy.json + studio.sources (lead_reason, counted); category exclusion removed; CLAUDE.md line and decision text aligned; 22 genuinely short bookings re-listed in semantic-fixes.json",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_source_policy.py::ClaimLevelPolicy::test_no_site_is_excluded_by_category"
+   },
+   "measurement": "No rule change ships without quoting the owner's words it implements; policy tests cover acceptance AND rejection paths",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
