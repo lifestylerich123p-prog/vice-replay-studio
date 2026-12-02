@@ -1,5 +1,7 @@
 # Routine ops jobs (owner Dec 1 master directive)
 
+> **Conservation mode (owner Dec 2, decision resource-conservation-dec2):** every job does its required step and stops; if there's nothing new, end with one ops-alerts line and no analysis. No broad audits, no extra reports, no long-form production, no re-renders without a failing check. Hard problems go to the Fable consultant only through docs/FABLE.md.
+
 **AUTHORIZED (owner Dec 1 night, permanent decision `ops-worker-authorized`).** The ops worker runs the jobs below with the
 same standards as the main chat. Shared state = the studio repo (decision registry, approvals/upload registries, task
 ledger, credits, emergency stop): `git pull --rebase` before every job, push only with `python -m studio.release`. One
