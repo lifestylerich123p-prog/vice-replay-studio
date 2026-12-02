@@ -42,8 +42,7 @@
     "18 salons (PowerPyx, GTABase)"
    ],
    "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'",
-   "status": "fixed 2026-12-02 (es-director): dropped \"Jason first town\"; Barnacle Beauties in Key Lento kept with Dexerto direct quote + GTABase Buy-Lucia-a-Necklace and Get-The-Chop page quotes (machine-checked); ES re-rendered; gate NEEDS_REVIEW only for the 2-day fact re-check window (due Dec 5-6). If that re-check fails: replace with a qualified reserve via studio.schedule place by Dec 6.",
-   "replacement_if_unfixed": "gta6-meditar-lugares-es (gate-qualified ES reserve). Procedure (no owner): 2:04 AM nightly-prep re-checks the Dec 7 slot Dec 5-6; if it fails, on Dec 6 clear the barber item's 'es' slot in approved_queue.json and run `python -m studio.schedule place gta6-meditar-lugares-es --lang es --priority evergreen` (simulated Dec 2: lands on Dec 7 12:30 PM), re-run factcheck + approvals evaluate for that slot. The 2:37 PM inventory run does this."
+   "status": "re-sourced 2026-12-02 under the one source policy: Barnacle Beauties in Key Lento = Dexerto + eGamers (editorial, explicit quotes machine-checked); GTABase no longer counts. Qualifies. 2:04 AM recheck Dec 5-6; if it fails: studio.reserve place gta6-meditar-lugares-es --lang es --replace gta6-barber-shop-where."
   },
   {
    "slug": "gta6-tattoo-shops-where",
@@ -65,7 +64,7 @@
     "Black Spot Tattoo, Vice Beach; Blood Sugar Tattoo, Ambrosia (corroborated)"
    ],
    "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)",
-   "status": "reworked 2026-12-02 as gta6-tattoo-shops-count-es (new slug: the old slug's record is SCHEDULED for the private upload y5GdfhrwDvM, which stays private, never deleted); only claims with Dexerto + GTABase direct quotes; gate-qualified ES reserve, not booked."
+   "status": "held. Rework gta6-tattoo-shops-count-es (new slug; old record SCHEDULED for the private upload y5GdfhrwDvM which stays private) does NOT qualify under the one source policy for its place claims (Black Spot = Vice Beach, Blood Sugar = Ambrosia: Dexerto only + GTABase lead). 11 shops (Dexerto + PowerPyx) and Electric Fang Ultimate-only (Dexerto + PowerPyx) qualify but make a thin Short: not registered as a reserve. Revisit when a 2nd editorial source states the places, else drop."
   },
   {
    "slug": "gta6-early-helicopter",

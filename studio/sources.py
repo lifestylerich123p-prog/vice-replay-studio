@@ -531,6 +531,7 @@ def lookup(words, root=None):
     """Shared evidence library (owner Dec 2): every episode's claims ledger is the library. Return the claims whose text
     or keywords contain ALL words, with their machine-verified evidence (quote_verified), so another worker (EN or ES)
     can reuse a verified claim instead of researching it again. Reuse still needs the claim's scope to match."""
+    default_root = root is None
     root = Path(root) if root else Path(__file__).resolve().parent.parent / "episodes"
     words = [w.lower() for w in words]
     seen, out = set(), []
@@ -552,6 +553,15 @@ def lookup(words, root=None):
                         "independent": len(independent(c.get("evidence") or [])),
                         "verified": [{"url": e["url"], "quote": e.get("quote"), "verified": e["quote_verified"].get("at"),
                                       "supports": e.get("supports"), "support": e.get("support")} for e in ev]})
+    if not default_root:
+        return out
+    try:  # reuse metric (owner Dec 2): how often a worker finds verified evidence instead of researching again
+        import datetime as _dt
+        with open(Path(__file__).resolve().parent.parent / "content" / "learn" / "evidence-reuse.jsonl", "a") as f:
+            f.write(json.dumps({"at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"), "query": " ".join(words),
+                                "claims": len(out), "verified_urls": sum(len(r["verified"]) for r in out)}) + "\n")
+    except OSError:
+        pass
     return out
 
 

@@ -348,6 +348,78 @@
    "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
    "production": "free: Piper, official photos + lettering cards; 0 credits",
    "primary": "search-demand"
+  },
+  {
+   "id": "es-dinero-del-loro",
+   "slug": "gta6-dinero-del-loro-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Dónde está el dinero del loro en GTA 6?",
+   "search_phrase": "gta 6 dinero del loro",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "2+ non-competitor editorial sources read directly per fact (GamesRadar+, Game8); amount conflict left out; competitor sites not counted (source-policy.json).",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (oppscore)",
+   "website": "/es/guias/ (candidate)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
+   "production": "free: Piper, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "es-carro-paul-walker",
+   "slug": "gta6-carro-paul-walker-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Dónde está el carro de Paul Walker en GTA 6?",
+   "search_phrase": "gta 6 carro de paul walker",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "3-5 non-competitor editorial sources per fact (VGC, Game8, Dexerto, GamesRadar+, Shacknews); registration cost and Slim Jim timing left out.",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (oppscore)",
+   "website": "/es/guias/ (candidate)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
+   "production": "free: Piper, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
+  },
+  {
+   "id": "es-relacion-jason-lucia",
+   "slug": "gta6-relacion-jason-lucia-es",
+   "lang": "es",
+   "by": "es-director (ops worker), owner Dec 2",
+   "proposed": "2026-12-02",
+   "produce_on": "2026-12-02",
+   "status": "reserve (not booked): produced, gate-qualified, placed only via studio.reserve place",
+   "audience": "ES: Spanish-speaking GTA 6 players",
+   "question": "¿Cómo se sube la relación de Jason y Lucía en GTA 6?",
+   "search_phrase": "gta 6 relación jason y lucía",
+   "demand": {
+    "type": "estimated",
+    "detail": "Dec 1 Spanish search-demand backlog (topic scan of Spanish YouTube suggestions + competitor questions; content/learn/map-candidates.json es_backlog). Autocomplete = interest, not volume."
+   },
+   "competition": "not measured on YouTube yet",
+   "facts": "2+ non-competitor sources per stated fact (VGC, PC Gamer, Game8); endings/break-up and level names excluded (conflicting, spoilers).",
+   "usefulness": "answers a direct how/where question players search; evergreen",
+   "related": "no overlap with booked Spanish Shorts (oppscore)",
+   "website": "/es/guias/ (candidate)",
+   "expected": "a labelled guess: around the Spanish channel's matched-age median (n < 5)",
+   "production": "free: Piper, official photos + lettering cards; 0 credits",
+   "primary": "search-demand"
   }
  ]
 }

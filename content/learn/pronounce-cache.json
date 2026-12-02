@@ -1046,5 +1046,45 @@
   "heard": "Para el 100 % bastan 15. ¿Cuántas llevas? Comenta.",
   "match": 0.67,
   "terms": {}
+ },
+ "7b9e07d719ab9bff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis, el carro de Paul Walker está escondido en una isla.",
+  "heard": "En GTA VI, el carro de Paul Walker está escondido en una isla.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "b7b1ad443ac74fc9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Búscalo en el garaje de una casa, en el centro de la isla, entre Váis Síti y Váis Bich.",
+  "heard": "Búscalo en el garaje de una casa en el centro de la isla, entre Vice City y Vice Beach.",
+  "match": 1.0,
+  "terms": {
+   "Vice Beach": true,
+   "Vice City": true
+  }
+ },
+ "8453c3c606dff416": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el homenaje a su carro de la primera Rápido y Furioso.",
+  "heard": "es el homenaje a su carro de la primera rápido y furioso.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6852938295da5d27": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra al garaje, apaga la alarma, abre el portón y rompe la ventana del carro.",
+  "heard": "Entra al garaje, apaga la alarma, abre el portón y trompe la ventana del carro.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "ee5d02b06178825a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Regístralo para quedártelo. ¿Ya lo tienes? Comenta.",
+  "heard": "Exístralo para quedártelo, ya lo tienes, comenta.",
+  "match": 0.86,
+  "terms": {}
  }
 }

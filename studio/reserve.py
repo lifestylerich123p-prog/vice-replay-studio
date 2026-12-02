@@ -27,6 +27,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from . import approvals, sources
@@ -230,16 +231,27 @@ def place(slug, lang="es", replace=None, slot=None):
         _journal(op, "abort", why=probs)
         raise SystemExit(f"{op}: not placeable: {probs}")
     ep_path = ROOT / "episodes" / f"{slug}.json"
-    chk = subprocess.run([sys.executable, "-m", "studio.sourcecheck", "episode", slug, "--apply"], cwd=ROOT,
-                         capture_output=True, text=True)
-    m = re.search(r"(\d+)/(\d+) quotes found", chk.stdout)
-    if chk.returncode or not m or m.group(1) != m.group(2):
-        _journal(op, "abort", why="quote re-check failed")
-        raise SystemExit(f"{op}: a source quote could not be re-found; fix or replace this reserve\n{chk.stdout[-400:]}")
-    approvals.stamp_factcheck(slug, f"reserve placement {dt.date.today()}: source quotes re-found, source policy passes")
+    def requote(apply):
+        r = subprocess.run([sys.executable, "-m", "studio.sourcecheck", "episode", slug] + (["--apply"] if apply else []),
+                           cwd=ROOT, capture_output=True, text=True)
+        m = re.search(r"(\d+)/(\d+) quotes found", r.stdout)
+        return (not r.returncode and bool(m) and m.group(1) == m.group(2)), r.stdout
+    ok, out = requote(False)  # read-only first: a flaky fetch must not rewrite the ledger
+    if not ok:
+        time.sleep(30)  # recover once, then stop (a second failure is a real change on the page)
+        ok, out = requote(False)
+    if not ok:
+        _journal(op, "abort", why="quote re-check failed twice")
+        raise SystemExit(f"{op}: a source quote could not be re-found twice; fix or replace this reserve\n{out[-400:]}")
+    requote(True)
+    approvals.stamp_factcheck(str(ep_path), f"reserve placement {dt.date.today()}: source quotes re-found, source policy passes")
     res = approvals.evaluate(str(ep_path), "short", PLATFORM[lang], slot)
     _journal(op, "evaluated", state=res["state"], blockers=res.get("blockers"), reviews=res.get("reviews"))
-    if res["state"] != "AUTO_APPROVED":
+    # a slot more than 2 days away can only wait for the 2:04 AM recheck (nightly prep stamps facts within 2 days of the
+    # slot, the 3:45 AM run evaluates again): that single review reason is allowed, anything else is not
+    waiting = (res["state"] == "NEEDS_REVIEW" and not res.get("blockers") and res.get("reviews")
+               and all("within 2 days of the slot" in r for r in res["reviews"]))
+    if res["state"] != "AUTO_APPROVED" and not waiting:
         raise SystemExit(f"{op}: gate says {res['state']} for {list(slot)} (nothing changed): "
                          f"{res.get('blockers') or res.get('reviews')}")
     _atomic_write(QUEUE, new_q)
@@ -254,7 +266,8 @@ def place(slug, lang="es", replace=None, slot=None):
     if reg:
         reg["placed"] = {"slot": list(slot), "replaced": replace, "at": dt.datetime.now(approvals.ET).isoformat(timespec="seconds")}
         _atomic_write(STORE, store)
-    return {"slot": list(slot), "state": res["state"], "replaced": replace}
+    return {"slot": list(slot), "state": res["state"], "replaced": replace,
+            "note": "waits for the 2:04 AM fact recheck within 2 days of the slot" if waiting else ""}
 
 
 def listing():

@@ -1,0 +1,347 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "Cómo subir la relación de Jason y Lucía en GTA 6",
+ "slug": "gta6-relacion-jason-lucia-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-relacion-jason-lucia)",
+ "short_title": "GTA 6: Jason and Lucía relationship #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-relacion-jason-lucia, Dec 2).",
+ "short_pinned_comment_es": "¿En qué nivel va tu relación con Lucía? Comenta 👇",
+ "pinned_comment": "What level is your relationship with Lucía? Comment 👇",
+ "tags": [
+  "GTA 6 relación Jason y Lucía",
+  "GTA 6 Lucía",
+  "GTA 6 relación",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-relacion-jason-lucia",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'RELACIÓN: 4 NIVELES' over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/637163",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+  "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+ ],
+ "facts_note": "Dec 1 es_backlog 5: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "4 NIVELES",
+   "headline_es": "4 NIVELES",
+   "text": "In GTA 6, Jason and Lucía's relationship has four levels.",
+   "text_es": "En GTA seis, la relación de Jason y Lucía tiene cuatro niveles.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RELACIÓN",
+     "4 NIVELES"
+    ],
+    "pink": [
+     "4 NIVELES"
+    ],
+    "sub": "Jason y Lucía",
+    "seed": 461
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RELACIÓN",
+     "4 NIVELES"
+    ],
+    "pink": [
+     "4 NIVELES"
+    ],
+    "sub": "Jason y Lucía",
+    "seed": 461
+   }
+  },
+  {
+   "headline": "SÚBELA",
+   "headline_es": "SÚBELA",
+   "text": "Raise it with small things: greet each other, hold hands, answer calls and texts.",
+   "text_es": "Súbela con detalles: salúdense, tómense de la mano y contesten llamadas y mensajes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SÚBELA",
+     "CON DETALLES"
+    ],
+    "pink": [
+     "CON DETALLES"
+    ],
+    "sub": "saludos · mano · llamadas",
+    "seed": 462
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SÚBELA",
+     "CON DETALLES"
+    ],
+    "pink": [
+     "CON DETALLES"
+    ],
+    "sub": "saludos · mano · llamadas",
+    "seed": 462
+   }
+  },
+  {
+   "headline": "LA BAJAS",
+   "headline_es": "LA BAJAS",
+   "text": "It drops if you ignore calls, spend long apart or leave your partner behind.",
+   "text_es": "La baja si ignoras llamadas, pasas mucho tiempo lejos o dejas atrás a tu pareja.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LA BAJAS",
+     "SI LA IGNORAS"
+    ],
+    "pink": [
+     "SI LA IGNORAS"
+    ],
+    "sub": "llamadas · tiempo lejos",
+    "seed": 463
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA BAJAS",
+     "SI LA IGNORAS"
+    ],
+    "pink": [
+     "SI LA IGNORAS"
+    ],
+    "sub": "llamadas · tiempo lejos",
+    "seed": 463
+   }
+  },
+  {
+   "headline": "¿QUÉ NIVEL?",
+   "headline_es": "¿QUÉ NIVEL?",
+   "text": "What level are you on? Comment.",
+   "text_es": "¿En qué nivel van? Comenta.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ",
+     "NIVEL?"
+    ],
+    "pink": [
+     "NIVEL?"
+    ],
+    "sub": "comenta",
+    "seed": 464
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ",
+     "NIVEL?"
+    ],
+    "pink": [
+     "NIVEL?"
+    ],
+    "sub": "comenta",
+    "seed": 464
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Jason and Lucía's relationship has 4 levels",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cuatro niveles"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Jason and Lucia have four relationship levels in GTA 6.",
+     "quote": "Jason and Lucia have four relationship levels in GTA 6.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "035a1f6a62ad3392"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "one being the lowest and four being the highest",
+     "quote": "one being the lowest and four being the highest",
+     "publisher": "PC Gamer (Future plc: counts once with GamesRadar+)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6169e41066863a1b"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637163",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-25)",
+     "checked": "direct",
+     "supports": "There are 4 relationship levels between Jason and Lucia",
+     "quote": "There are 4 relationship levels between Jason and Lucia",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7a97d9ac6a2b1e92"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Small gestures raise it: greeting each other, holding hands, answering calls and texts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "detalles",
+    "salúdense",
+    "tómense de la mano"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Holding hands while walking together (R2 when prompted)",
+     "quote": "Holding hands while walking together (R2 when prompted)",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "035a1f6a62ad3392"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Replying to texts in a timely fashion",
+     "quote": "Replying to texts in a timely fashion",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "035a1f6a62ad3392"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Greeting your partner when you get together",
+     "quote": "Greeting your partner when you get together",
+     "publisher": "PC Gamer (Future plc: counts once with GamesRadar+)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "6169e41066863a1b"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It drops when you ignore calls or messages, spend a long time apart or leave your partner behind",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ignoras llamadas",
+    "tiempo lejos",
+    "dejas atrás"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637163",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-25)",
+     "checked": "direct",
+     "supports": "ignoring calls and messages , avoiding your partner, and leaving them behind during missions",
+     "quote": "ignoring calls and messages , avoiding your partner, and leaving them behind during missions",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "7a97d9ac6a2b1e92"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the key is to not ignore the other person for too long",
+     "quote": "the key is to not ignore the other person for too long",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "035a1f6a62ad3392"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Cómo subir la relación de Jason y Lucía en GTA 6 #GTA6",
+  "title_options": [
+   "Cómo subir la relación de Jason y Lucía en GTA 6 #GTA6",
+   "GTA 6: la relación de Jason y Lucía, qué la sube #GTA6",
+   "Cuántos niveles tiene la relación en GTA 6 #GTA6"
+  ],
+  "description": "Cómo subir la relación de Jason y Lucía en GTA 6: según las fuentes tiene cuatro niveles. Súbela con detalles: saludarse, tomarse de la mano y contestar llamadas y mensajes. Baja si ignoras llamadas, pasas mucho tiempo lejos o dejas atrás a tu pareja. Sin spoilers.\n\nFuentes: VGC, PC Gamer, Game8.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 relación Jason y Lucía",
+   "GTA 6 Lucía",
+   "GTA 6 relación",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

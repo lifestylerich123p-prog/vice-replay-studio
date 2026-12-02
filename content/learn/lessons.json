@@ -916,7 +916,7 @@
     "kind": "code",
     "ref": "tests/test_sources_lookup.py::LookupTest"
    },
-   "measurement": "Items logged 'blocked by access' that a readable host later verified: target 0; verified-claim reuse via sources lookup; held-item age (days) in semantic-fixes.json.",
+   "measurement": "Items logged 'blocked by access' that a readable host later verified: target 0; verified-claim reuse via sources lookup; held-item age (days) in semantic-fixes.json. Evidence reuse: content/learn/evidence-reuse.jsonl (one line per `studio.sources lookup`: claims + verified URLs found); compare research calls per new Short over time. Dec 2 baseline (counted by hand): barber-shop re-source about 12 tool calls; 5 of 7 reserves came from the audited Dec 1 evidence with no new page reads (the other 2 needed a few greps after the lead-site rule).",
    "repeats": [],
    "status": "monitoring"
   }

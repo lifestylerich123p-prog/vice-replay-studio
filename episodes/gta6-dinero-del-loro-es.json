@@ -1,0 +1,365 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "Dónde está el dinero del loro en GTA 6",
+ "slug": "gta6-dinero-del-loro-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-dinero-del-loro)",
+ "short_title": "GTA 6: the parrot's money #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-dinero-del-loro, Dec 2).",
+ "short_pinned_comment_es": "¿Encontraste el dinero del loro? ✅ o 😭 👇",
+ "pinned_comment": "Did you find the parrot's money? ✅ or 😭 👇",
+ "tags": [
+  "GTA 6 dinero del loro",
+  "GTA 6 loro",
+  "GTA 6 Key Lento",
+  "GTA 6 secretos",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-dinero-del-loro",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'EL DINERO DEL LORO' over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/639814",
+  "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/"
+ ],
+ "facts_note": "Dec 1 es_backlog 1: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "EL DINERO DEL LORO",
+   "headline_es": "EL DINERO DEL LORO",
+   "text": "In GTA 6, the parrot's money is next to the generator.",
+   "text_es": "En GTA seis, el dinero del loro está junto al generador.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EL DINERO",
+     "DEL LORO"
+    ],
+    "pink": [
+     "DEL LORO"
+    ],
+    "sub": "GTA 6 · Key Lento",
+    "seed": 441
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL DINERO",
+     "DEL LORO"
+    ],
+    "pink": [
+     "DEL LORO"
+    ],
+    "sub": "GTA 6 · Key Lento",
+    "seed": 441
+   }
+  },
+  {
+   "headline": "KEY LENTO",
+   "headline_es": "KEY LENTO",
+   "text": "Go to the liquor store in Key Lento: behind it is an illegal exotic-animal business.",
+   "text_es": "Ve a la licorería, en Key Lento: atrás hay un negocio ilegal de animales exóticos.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LICORERÍA",
+     "EN KEY LENTO"
+    ],
+    "pink": [
+     "KEY LENTO"
+    ],
+    "sub": "Three Sheets · animales exóticos",
+    "seed": 442
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LICORERÍA",
+     "EN KEY LENTO"
+    ],
+    "pink": [
+     "KEY LENTO"
+    ],
+    "sub": "Three Sheets · animales exóticos",
+    "seed": 442
+   }
+  },
+  {
+   "headline": "VIGILADO",
+   "headline_es": "VIGILADO",
+   "text": "The place is guarded, so deal with the guards first.",
+   "text_es": "El lugar está vigilado, así que primero encárgate de los que lo cuidan.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ESTÁ",
+     "VIGILADO"
+    ],
+    "pink": [
+     "VIGILADO"
+    ],
+    "sub": "primero, los guardias",
+    "seed": 443
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESTÁ",
+     "VIGILADO"
+    ],
+    "pink": [
+     "VIGILADO"
+    ],
+    "sub": "primero, los guardias",
+    "seed": 443
+   }
+  },
+  {
+   "headline": "HABLA CON EL LORO",
+   "headline_es": "HABLA CON EL LORO",
+   "text": "Then talk to the parrot: it tells you where the money is.",
+   "text_es": "Luego habla con el loro: te dice dónde está el dinero.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HABLA",
+     "CON EL LORO"
+    ],
+    "pink": [
+     "CON EL LORO"
+    ],
+    "sub": "te dice dónde",
+    "seed": 444
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HABLA",
+     "CON EL LORO"
+    ],
+    "pink": [
+     "CON EL LORO"
+    ],
+    "sub": "te dice dónde",
+    "seed": 444
+   }
+  },
+  {
+   "headline": "¿LO ENCONTRASTE?",
+   "headline_es": "¿LO ENCONTRASTE?",
+   "text": "Did you find it? Comment.",
+   "text_es": "¿Lo encontraste? Comenta.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO",
+     "ENCONTRASTE?"
+    ],
+    "pink": [
+     "ENCONTRASTE?"
+    ],
+    "sub": "comenta",
+    "seed": 445
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO",
+     "ENCONTRASTE?"
+    ],
+    "pink": [
+     "ENCONTRASTE?"
+    ],
+    "sub": "comenta",
+    "seed": 445
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The operation (Exotic Animals Front) is behind the Three Sheets liquor store in Key Lento",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "licorería",
+    "Key Lento",
+    "animales exóticos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "You can find this illegal operation by visiting the Three Sheets Liquor Store in Key Lento, where you'll hear some strange noises coming from the back of the st",
+     "quote": "You can find this illegal operation by visiting the Three Sheets Liquor Store in Key Lento, where you'll hear some strange noises coming from the back of the store.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a36936ff974dec4a"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "The Exotic Animals Front illegal operation can be found at Three Sheets Liquor in Key Lento.",
+     "quote": "The Exotic Animals Front illegal operation can be found at Three Sheets Liquor in Key Lento.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "abf0cef6c38870f0"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The place is guarded: you have to deal with hostile people first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "vigilado",
+    "encárgate"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "the walled-off area is patrolled by five or six armed criminals",
+     "quote": "the walled-off area is patrolled by five or six armed criminals",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a36936ff974dec4a"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Approaching the back of the counter will make the employees hostile.",
+     "quote": "Approaching the back of the counter will make the employees hostile.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "abf0cef6c38870f0"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Talking to the parrot reveals the hidden cash, in a vent by the generator",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "loro",
+    "generador",
+    "dinero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "It tells you it's by the generator.",
+     "quote": "It tells you it's by the generator.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a36936ff974dec4a"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "Next to it is a white vent that you can open.",
+     "quote": "Next to it is a white vent that you can open.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a36936ff974dec4a"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639814",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "It will reveal an additional stash of cash, in a vent behind a nearby generator",
+     "quote": "It will reveal an additional stash of cash, in a vent behind a nearby generator",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "abf0cef6c38870f0"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Dónde está el dinero del loro en GTA 6 #GTA6",
+  "title_options": [
+   "Dónde está el dinero del loro en GTA 6 #GTA6",
+   "GTA 6: el dinero del loro, cómo conseguirlo #GTA6",
+   "El secreto del loro en GTA 6 #GTA6"
+  ],
+  "description": "Dónde está el dinero del loro en GTA 6: según las fuentes, está junto al generador, en una rejilla. Ve a la licorería Three Sheets, en Key Lento: atrás hay un negocio ilegal de animales exóticos. El lugar está vigilado, así que primero encárgate de los que lo cuidan, y luego habla con el loro. Las guías no coinciden en cuánto dinero hay. Sin spoilers.\n\nFuentes: GamesRadar+, Game8.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 dinero del loro",
+   "GTA 6 loro",
+   "GTA 6 Key Lento",
+   "GTA 6 secretos",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

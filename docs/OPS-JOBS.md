@@ -80,8 +80,17 @@ machine-checked, never typed "direct"); sources must be independent (source-line
 content/learn/research-access.json; read with `sourcecheck grep/quote` on readable hosts (gtabase, powerpyx, game8, dexerto,
 egamers, gamesradar, vgc, pcgamer, kotaku). Never retry a proxy-refused or bot-protected host or work around it; hold the claim
 only when no readable host states it. Standards never drop for access.
+**Reserves (durable, both languages):** `python -m studio.reserve register <slug> --lang es|en` records a produced, gate-qualified,
+unbooked Short in content/learn/reserves.json (episode hash, claims/evidence state, review record, assets, render command, artifact
+hash; no video files in git). `studio.reserve list` shows health (private/historical uploads never count). After a container reset:
+`studio.reserve restore <slug>` re-renders (about 2 min, free); the file is NOT byte-identical across fresh environments, so the exact new
+artifact is always re-evaluated by the gate. Replace a held/failed item with `python -m studio.reserve place <slug> --lang es --replace
+<held-slug>`: verify, restore if needed, re-check quotes (one retry), take that exact slot, evaluate that exact artifact at that
+slot (AUTO_APPROVED, or only waiting for the 2-day fact recheck), ONE atomic queue write, read-back, journal in
+content/learn/reserve-journal.jsonl; interrupted runs re-run safely. Targets: 3 then 7 qualified reserves per language; EN and ES keep
+separate records, slots, budgets and publishing authority.
 **Held items:** each carries a `fix_by`; the 2:37 PM inventory run replaces one still unfixed on that date with a qualified reserve
-(`studio.schedule place`), never a hedge past the gate. Owner involvement: none. A full calendar has no free slot: clear the failing item's
+(`studio.reserve place --replace`), never a hedge past the gate. Owner involvement: none. A full calendar has no free slot: clear the failing item's
 lang slot in approved_queue.json first, then `place` the reserve (it lands in the freed slot). Reserves are producible episodes with a
 proposal in proposals.json, claims with no blockers, a render and a passing `approvals evaluate` (only the 2-day fact-window review
 remains until placed); renders live in output/ (not committed): re-render before placing if the container was reset.

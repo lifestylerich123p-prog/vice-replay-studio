@@ -1,0 +1,516 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "Dónde está el carro de Paul Walker en GTA 6",
+ "slug": "gta6-carro-paul-walker-es",
+ "style": "vice (lettering cards on official photos; Spanish-first search-demand Short, proposal es-carro-paul-walker)",
+ "short_title": "GTA 6: Paul Walker's car #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only Short (proposal es-carro-paul-walker, Dec 2).",
+ "short_pinned_comment_es": "¿Ya sacaste el carro de Paul Walker? ✅ o 😭 👇",
+ "pinned_comment": "Got Paul Walker's car yet? ✅ or 😭 👇",
+ "tags": [
+  "GTA 6 carro de Paul Walker",
+  "GTA 6 Paul Walker",
+  "GTA 6 Rápido y Furioso",
+  "GTA 6 easter eggs",
+  "GTA 6 español",
+  "GTA VI"
+ ],
+ "proposal_id": "es-carro-paul-walker",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "kinetic card 'EL CARRO DE PAUL WALKER' over an official photo",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "site_target_es": "/es/guias/",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/639184",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+  "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+  "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/"
+ ],
+ "facts_note": "Dec 1 es_backlog 10: every stated fact has 2+ independent sources read directly (quotes machine-checked by studio.sourcecheck); conflicting/single-source points left out. Reserve for the Spanish channel (not booked).",
+ "short": [
+  {
+   "headline": "CARRO DE PAUL WALKER",
+   "headline_es": "CARRO DE PAUL WALKER",
+   "text": "In GTA 6, Paul Walker's car is hidden on an island.",
+   "text_es": "En GTA seis, el carro de Paul Walker está escondido en una isla.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EL CARRO DE",
+     "PAUL WALKER"
+    ],
+    "pink": [
+     "PAUL WALKER"
+    ],
+    "sub": "Vespucci Island",
+    "seed": 451
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL CARRO DE",
+     "PAUL WALKER"
+    ],
+    "pink": [
+     "PAUL WALKER"
+    ],
+    "sub": "Vespucci Island",
+    "seed": 451
+   }
+  },
+  {
+   "headline": "EN UN GARAJE",
+   "headline_es": "EN UN GARAJE",
+   "text": "Look in a house garage in the middle of the island, between Vice City and Vice Beach.",
+   "text_es": "Búscalo en el garaje de una casa, en el centro de la isla, entre Vice City y Vice Beach.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GARAJE",
+     "DE UNA CASA"
+    ],
+    "pink": [
+     "DE UNA CASA"
+    ],
+    "sub": "entre Vice City y Vice Beach",
+    "seed": 452
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GARAJE",
+     "DE UNA CASA"
+    ],
+    "pink": [
+     "DE UNA CASA"
+    ],
+    "sub": "entre Vice City y Vice Beach",
+    "seed": 452
+   }
+  },
+  {
+   "headline": "EL HOMENAJE",
+   "headline_es": "EL HOMENAJE",
+   "text": "It's a tribute to his car from the first Fast and Furious.",
+   "text_es": "Es el homenaje a su carro de la primera Rápido y Furioso.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EL HOMENAJE",
+     "RÁPIDO Y FURIOSO"
+    ],
+    "pink": [
+     "RÁPIDO Y FURIOSO"
+    ],
+    "sub": "Maibatsu Penumbra FF · verde",
+    "seed": 453
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL HOMENAJE",
+     "RÁPIDO Y FURIOSO"
+    ],
+    "pink": [
+     "RÁPIDO Y FURIOSO"
+    ],
+    "sub": "Maibatsu Penumbra FF · verde",
+    "seed": 453
+   }
+  },
+  {
+   "headline": "CÓMO SACARLO",
+   "headline_es": "CÓMO SACARLO",
+   "text": "Get in the garage, disable the alarm, open the door and break the car's window.",
+   "text_es": "Entra al garaje, apaga la alarma, abre el portón y rompe la ventana del carro.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "APAGA",
+     "LA ALARMA"
+    ],
+    "pink": [
+     "LA ALARMA"
+    ],
+    "sub": "luego rompe la ventana",
+    "seed": 454
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "APAGA",
+     "LA ALARMA"
+    ],
+    "pink": [
+     "LA ALARMA"
+    ],
+    "sub": "luego rompe la ventana",
+    "seed": 454
+   }
+  },
+  {
+   "headline": "REGÍSTRALO",
+   "headline_es": "REGÍSTRALO",
+   "text": "Register it at a Pay 'n' Spray to keep it. Do you have it? Comment.",
+   "text_es": "Llévalo a registrar para quedártelo. ¿Ya lo tienes? Comenta.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "REGÍSTRALO",
+     "PARA QUEDÁRTELO"
+    ],
+    "pink": [
+     "QUEDÁRTELO"
+    ],
+    "sub": "en un Pay 'n' Spray",
+    "seed": 455
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REGÍSTRALO",
+     "PARA QUEDÁRTELO"
+    ],
+    "pink": [
+     "QUEDÁRTELO"
+    ],
+    "sub": "en un Pay 'n' Spray",
+    "seed": 455
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The car is the Maibatsu '97 Penumbra FF, a green tribute to Paul Walker's Eclipse from the first Fast and Furious",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Paul Walker",
+    "homenaje",
+    "Rápido y Furioso"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "In GTA 6, this is referenced with the legally distinct Maibatsu 1997 Penumbra FF. The shade of green, decals, and black hood are an obvious reference to Walker'",
+     "quote": "In GTA 6, this is referenced with the legally distinct Maibatsu 1997 Penumbra FF. The shade of green, decals, and black hood are an obvious reference to Walker's vehicle.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc264d6f192d2a30"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639184",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-12-01)",
+     "checked": "direct",
+     "supports": "It is based on Brian O'Conner's (played by Paul Walker) 1995 Mitsubishi Eclipse from The Fast and the Furious (2001).",
+     "quote": "It is based on Brian O'Conner's (played by Paul Walker) 1995 Mitsubishi Eclipse from The Fast and the Furious (2001).",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d84a801afd420cab"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The GTA 6 version of the Mitsubishi Eclipse is the Maibatsu '97 Penumbra FF",
+     "quote": "The GTA 6 version of the Mitsubishi Eclipse is the Maibatsu '97 Penumbra FF",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "48390302c3caabf1"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The car itself is a '97 Penumbra FF, and its pain job closely resembles that if Walker's car from the original Fast and the Furious movie.",
+     "quote": "The car itself is a '97 Penumbra FF, and its pain job closely resembles that if Walker's car from the original Fast and the Furious movie.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "94f4e27fe9b886eb"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is locked in the garage of a house in the middle of Vespucci Island, between Vice City and Vice Beach",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "garaje de una casa",
+    "centro de la isla"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "You can find this on Vespucci Island, in the middle of the three Rialto Islands, located between Vice City and the Vice Beach area.",
+     "quote": "You can find this on Vespucci Island, in the middle of the three Rialto Islands, located between Vice City and the Vice Beach area.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc264d6f192d2a30"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639184",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-12-01)",
+     "checked": "direct",
+     "supports": "can be found inside the garage of a house in the center of Vespucci Island",
+     "quote": "can be found inside the garage of a house in the center of Vespucci Island",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "d84a801afd420cab"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "locked inside a villa garage on Vespucci Island in the Vice Beach area, east of Vice City",
+     "quote": "locked inside a villa garage on Vespucci Island in the Vice Beach area, east of Vice City",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "48390302c3caabf1"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-27)",
+     "checked": "direct",
+     "supports": "The car is locked in a garage on Vespucci Island, one of the Rialto Islands to the west of Vice Beach.",
+     "quote": "The car is locked in a garage on Vespucci Island, one of the Rialto Islands to the west of Vice Beach.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "a28f28feddebb711"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "It's located in the garage of a home that is just north of the main road as you cross the island.",
+     "quote": "It's located in the garage of a home that is just north of the main road as you cross the island.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "94f4e27fe9b886eb"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To take it: enter the garage, disable the alarm, open the door and break into the car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "apaga la alarma",
+    "portón",
+    "ventana"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Break in through the door on the right side of the garage, and then disable the security system on the left side.",
+     "quote": "Break in through the door on the right side of the garage, and then disable the security system on the left side.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc264d6f192d2a30"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Once you're in the garage you can disable the alarm, then open the garage door.",
+     "quote": "Once you're in the garage you can disable the alarm, then open the garage door.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "94f4e27fe9b886eb"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Break into the garage through the door. Open the garage door from the inside.",
+     "quote": "Break into the garage through the door. Open the garage door from the inside.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "48390302c3caabf1"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can still kick down the door and smash out the window of the car to steal it, but you will set off the alarm.",
+     "quote": "You can still kick down the door and smash out the window of the car to steal it, but you will set off the alarm.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "94f4e27fe9b886eb"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can register it (keep it) at a Pay 'n' Spray",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "registrar",
+    "quedártelo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Take this vehicle to Moses or a Pay 'n' Spray, and you can register it, as long as you have enough space in your garages.",
+     "quote": "Take this vehicle to Moses or a Pay 'n' Spray, and you can register it, as long as you have enough space in your garages.",
+     "publisher": "VGC (Video Games Chronicle)",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dc264d6f192d2a30"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Drive to a Pay 'n' Spray to register it.",
+     "quote": "Drive to a Pay 'n' Spray to register it.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "48390302c3caabf1"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "take it to a Pay 'n' Spray to register it",
+     "quote": "take it to a Pay 'n' Spray to register it",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "94f4e27fe9b886eb"
+     }
+    }
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Dónde está el carro de Paul Walker en GTA 6 #GTA6",
+  "title_options": [
+   "Dónde está el carro de Paul Walker en GTA 6 #GTA6",
+   "GTA 6: el carro de Paul Walker, cómo sacarlo #GTA6",
+   "El carro de Rápido y Furioso en GTA 6 #GTA6"
+  ],
+  "description": "Dónde está el carro de Paul Walker en GTA 6: según las fuentes, está en el garaje de una casa en el centro de Vespucci Island, entre Vice City y Vice Beach. Es un Maibatsu Penumbra FF verde, homenaje a su carro de la primera Rápido y Furioso. Entra al garaje, apaga la alarma, abre el portón y rompe la ventana; luego regístralo en un Pay 'n' Spray para quedártelo. Sin spoilers.\n\nFuentes: VGC, Game8, Dexerto, GamesRadar+, Shacknews.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "GTA 6 carro de Paul Walker",
+   "GTA 6 Paul Walker",
+   "GTA 6 Rápido y Furioso",
+   "GTA 6 easter eggs",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ }
+}

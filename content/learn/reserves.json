@@ -168,6 +168,163 @@
     "python -m studio.make_video episodes/gta6-primera-persona-es.json --short --es",
     "python -m studio.reserve verify gta6-primera-persona-es --lang es"
    ]
+  },
+  "gta6-dinero-del-loro-es:es": {
+   "slug": "gta6-dinero-del-loro-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-dinero-del-loro",
+   "registered": "2026-12-02T12:35:20-05:00",
+   "episode_sha256": "bec09635f83e1e5b057fb906498adb17d5082fafd2d14451d009e0da597f540f",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/639814",
+     "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director reserve: non-competitor editorial quotes machine-checked",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "75dcec19d150b1b2c87be703c2f19a56e2355879804ce8f84c7088483b6b3d59"
+   },
+   "artifact": {
+    "path": "output/gta6-dinero-del-loro-es/gta6-dinero-del-loro-es-short-es.mp4",
+    "bytes": 7149820,
+    "sha256": "a143dbd8ab4d01d60e26cd659f769cdad0398d7767d48f908ee1c74f7453b449",
+    "duration_s": 20.15,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-dinero-del-loro-es.json",
+    "python -m studio.make_video episodes/gta6-dinero-del-loro-es.json --short --es",
+    "python -m studio.reserve verify gta6-dinero-del-loro-es --lang es"
+   ]
+  },
+  "gta6-carro-paul-walker-es:es": {
+   "slug": "gta6-carro-paul-walker-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-carro-paul-walker",
+   "registered": "2026-12-02T12:35:36-05:00",
+   "episode_sha256": "b4aa368bdc4e011585c9fcb51edce03550a8cd9b18234621a7b0aea11b740e74",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/639184",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/paul-walkers-mitsubishi-eclipse/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/",
+     "https://www.shacknews.com/article/151454/paul-walker-fast-furious-car-gta6",
+     "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director reserve: non-competitor editorial quotes machine-checked",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "75dcec19d150b1b2c87be703c2f19a56e2355879804ce8f84c7088483b6b3d59"
+   },
+   "artifact": {
+    "path": "output/gta6-carro-paul-walker-es/gta6-carro-paul-walker-es-short-es.mp4",
+    "bytes": 8679020,
+    "sha256": "dd202f965863caf84cc3ef0a99529dc0680c2904bb89a7893f24ced3c6779e84",
+    "duration_s": 25.01,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-carro-paul-walker-es.json",
+    "python -m studio.make_video episodes/gta6-carro-paul-walker-es.json --short --es",
+    "python -m studio.reserve verify gta6-carro-paul-walker-es --lang es"
+   ]
+  },
+  "gta6-relacion-jason-lucia-es:es": {
+   "slug": "gta6-relacion-jason-lucia-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-relacion-jason-lucia",
+   "registered": "2026-12-02T12:35:49-05:00",
+   "episode_sha256": "9eb26529bc16b90b052e32d756bc295a7bb2c0cc769506658f0abbb8e7b29275",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637163",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 es-director reserve: non-competitor editorial quotes machine-checked",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "es-director Dec 2: contact sheet read"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "75dcec19d150b1b2c87be703c2f19a56e2355879804ce8f84c7088483b6b3d59"
+   },
+   "artifact": {
+    "path": "output/gta6-relacion-jason-lucia-es/gta6-relacion-jason-lucia-es-short-es.mp4",
+    "bytes": 6598697,
+    "sha256": "f426f64f34142ead6a40ada6f9bc23a3353fcfcd3986f5a174447337acffc00f",
+    "duration_s": 18.86,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-relacion-jason-lucia-es.json",
+    "python -m studio.make_video episodes/gta6-relacion-jason-lucia-es.json --short --es",
+    "python -m studio.reserve verify gta6-relacion-jason-lucia-es --lang es"
+   ]
   }
  }
 }
