@@ -113,3 +113,25 @@ or a bigger backlog: the calendar is full to mid-December, so new production goe
 it beats what's booked (search demand, a competitor outlier, a viewer question). Nov 29 backlog check (`python -m studio.backlog`):
 51 of 52 booked Shorts are evergreen, only 2 match phrases people searched to find us, 18 would improve with owner gameplay.
 
+
+## Dec 2 performance review (owner: "audience growth, monetization, original content, production efficiency")
+**Effort split until the Saturday Dec 5 report (owner Dec 2; replaces the Nov 29 split above):** 35% content production
++ reserves / 25% audience growth + content research / 20% website + map / 15% monetization + conversion / 5% routine
+maintenance. Critical security, factual accuracy and release problems override it. Production runs on the ops worker;
+the main chat does research, website, analytics and the reports (task split: docs/OPS-JOBS.md and ops-alerts.jsonl).
+
+**English: why viewers take one answer and leave (diagnosis from our data, not proven):** 65 public Shorts, ~0
+subscribers per 1,000 engaged views; 25% of views arrive from search for one question ("gta 6 shoe store" 2,324 search
+views) and the Short answers it completely, which is the point, but nothing in the video promises the NEXT useful
+answer, and the channel's top all-time Shorts (Lacy, news) aren't what the channel is now. Fixes, each measured:
+1. **Series + next answer**: numbered map spots already exist; the ending names the next spot only when it's booked
+   (clusters section above).
+2. **The map as the reason to return**: en-pinned-guide-link starts Dec 4 (first comment adds the free-map link via
+   /v/map-yt-en/; fair pair Dec 5), then en-cta-map-value (closing line on numbered map Shorts) after en-cta-save-share.
+3. **Topics people already proved they want**: TikTok winners' needs (buy/sell/customize/landmarks), see
+   content/learn/cross-platform-learnings.md; never a remake.
+4. **Channel positioning**: one sentence everywhere: "Vice Replay finds GTA 6 places for you: every spot is on our free
+   map." Channel page already set (en-channel-page); descriptions keep it.
+
+**Spanish:** docs/ES-RECOVERY.md "Dec 2 Spanish-first plan" (search-led Spanish-first topics, format experiments,
+TikTok-first distribution, Dec 11 decision rule).

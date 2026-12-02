@@ -45,7 +45,9 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
    -> "already map-first". es-title-natural: short_es.title = a natural Latin American Spanish search-phrase title with GTA 6,
    no CAPS word, max one hashtag, <= 60 characters, nothing the video doesn't show. One variable only, re-render that
    language, `python -m studio.vice publish` no blockers, append {"date","slot","slug","change"} to the experiment's
-   "applied". If the 3:45 AM gate fails the variant, revert (git checkout) and record "reverted: <why>".
+   "applied". en-pinned-guide-link (changes no video, no re-render): add one line to that episode's `pinned_comment` ("Every
+   spot is pinned on our free map: vicereplay.com/v/map-yt-en/", an existing counted path) after `python -m studio.webcampaigns place
+   /v/map-yt-en/ --at <slot> --where "YouTube EN first comment <slug>"`; the control slot keeps its comment unchanged. If the 3:45 AM gate fails the variant, revert (git checkout) and record "reverted: <why>".
 2. **Answer comments on BOTH channels** (standing auto-reply approval; rules in .claude/commands/auto-replies.md):
    `python -m studio.replies list` and `python -m studio.replies list --es`, reply to every real comment in the Vice Replay
    voice (natural Latin American Spanish on the Spanish channel; skip spam, trolls and hate; no affiliate links), then

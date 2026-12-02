@@ -64,3 +64,40 @@ feed testing; titles don't match what Spanish speakers search. Tests: (1) steady
 booked through Dec 9); (2) titles that start with real Spanish search phrases (competitors-2026-11-26.md); (3) track
 feed vs search share weekly in content/learn/distribution-<date>.json. Decision rule: if after 14 days of steady posting
 the feed share is still under 25%, test Spanish search-guide Shorts as the main format.
+
+## Dec 2 Spanish-first plan (owner Dec 2 performance review)
+
+**Where we are (measured, 28 days):** 367 views, 0 subscribers; 212 views from YouTube search, 6 from the Shorts feed
+(3% feed share; the Nov 26 decision rule says: under 25% after 14 days of steady posting, i.e. on Dec 11 → Spanish
+search-guide Shorts become the main format). The same Spanish files reach 300-2,262 views on TikTok (joyas 2,262,
+máscara 525, tatuajes 410, ropa 321), so the audience exists; YouTube ES just isn't feed-testing the channel yet.
+Details: content/learn/cross-platform-learnings.md.
+
+**Spanish search, read Dec 2 (YouTube suggestions, hl=es; leads, not facts):** "gta 6 tienda de zapatos", "gta 6 tienda
+de tacones", "gta 6 mejores tiendas de ropa", "gta 6 casa guardia (code)", "gta 6 comprar casas", "gta 6 lugares
+secretos", "gta 6 little cuba", "gta 6 mejores coches / autos / carros", "gta 6 carros miami / vida real", "gta 6 se puede
+jugar en ps4 / xbox one / con amigos", "gta 6 como conseguir dinero"; and Jason's haircuts/outfits. Our own ES search
+terms (28 d): backrooms, dónde comprar ropa / trajes, mejores tiendas de ropa, otra noche en miami, silent hill, cuba.
+Covered or booked: zapatos (public), ropa (public), backrooms (public), comprar casas (Dec 13), PS4/Xbox One (Dec 3),
+con amigos (#9), lugares secretos (Dec 9), barbería (Dec 7), concesionario (Dec 7).
+
+**Spanish-first topics to research next (es-director; one Spanish-first topic per day while reserves are under 7):**
+1. "Dónde comprar trajes en GTA 6" (suit/tailor shop): our own Spanish search term; only if 2+ direct reads name the store.
+2. "Tienda de tacones en GTA 6": a Spanish suggestion; verify the store exists before anything else.
+3. "Casa Guardia en GTA 6: dónde está (y el código)": suggestion in Spanish and Portuguese; a lead until read directly.
+4. "Little Cuba en GTA 6: lo que hay" (Yasmani, shops, landmarks pinned on the official map): Spanish/Cuban angle, no stereotypes.
+5. "Cómo cambiar de peinado / ropa en GTA 6" (barbería + tiendas, after the Dec 7 barbería Short posts).
+Regional words: titles use "carros" (Mexico, Central America, Caribbean, Colombia, Venezuela); descriptions add "autos"
+and "coches" once each. "Tienda", "dónde", "cómo" always with accents in titles (search treats both forms alike).
+
+**Format for Spanish answers (applied through experiments, one variable at a time, judged on the ES channel's own history):**
+es-title-natural (running to Dec 6) → es-opening-map-first (frame 1 = official-map pin + Spanish place noun) →
+es-length-short (≤ 18 s) → es-native-hook ("¿Buscas X en GTA 6? Está aquí:" naming the place in the first 2 s).
+Piper narration stays; the pronunciation check runs before every Spanish render.
+
+**Distribution:** Spanish files keep going to TikTok the same day (proven reach). A Spanish Short that beats the
+Spanish TikTok median at 72 h is a candidate to move earlier on YouTube ES through `studio.schedule swap --kind
+time-sensitive --evidence ...` (max 2 swaps per language per 7 days, never a numbered or approved item).
+
+**Measure (Saturday Dec 5 report + Dec 11 decision):** feed vs search share weekly; per-Short views at 24 h / 72 h / 7 d
+(`python -m studio.expreadout`, Spanish only); TikTok Spanish views + followers per 1,000; subscribers per 1,000 engaged.

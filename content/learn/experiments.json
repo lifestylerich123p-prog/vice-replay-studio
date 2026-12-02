@@ -348,15 +348,20 @@
    "id": "en-pinned-guide-link",
    "lang": "en",
    "variable": "our first comment",
-   "status": "planned (can run alongside the video experiments: it changes nothing in the video)",
-   "variant": "first comment links the matching vicereplay.com guide through a counted /v/<slug>-yt-en path (python -m studio.webcampaigns place ... for each)",
+   "status": "running from Dec 4 (owner Dec 2 review: value CTA, the free map as the reason to come back); nightly prep applies it to the slots below",
+   "variant": "first comment = the existing one-tap prompt + one line: every spot is pinned on our free map, via the existing counted path vicereplay.com/v/map-yt-en/ (-> /guides/gta-6-map-leonida-places/); placement logged with python -m studio.webcampaigns place first",
    "control": "first comment without a link",
    "applies_to": "location Shorts whose guide page exists; alternate by publish order, not by slot; never a website mention in every Short",
    "measure_extra": "clicks per placement (likely-human vs raw, studio.webquality) at 24 h / 72 h / 7 d; comment replies",
-   "experiment_slots": {},
+   "experiment_slots": {
+    "2026-12-04": "6:00 PM",
+    "2026-12-05": "8:00 AM",
+    "2026-12-07": "6:00 PM"
+   },
    "applied": [],
    "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
-   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent",
+   "note": "Fair pair: Dec 5 (ultimate cars 8 AM variant vs UFO 6 PM control, both location Shorts). Dec 4 and Dec 7 controls aren't location Shorts: readout marks them unfair."
   },
   {
    "id": "es-opening-map-first",
@@ -387,6 +392,65 @@
    "result": null,
    "conclusion": "pending (first readout Dec 8: 7 d after the Dec 1 edits; Short readouts from Dec 7)",
    "status": "running"
+  },
+  {
+   "id": "es-length-short",
+   "lang": "es",
+   "variable": "length",
+   "status": "planned (after es-opening-map-first; owner Dec 2 'shorter explanations where appropriate')",
+   "variant": "Spanish location answer cut to 18 s or less (answer + one tip), same topic quality",
+   "control": "current Spanish length (about 20-27 s)",
+   "applies_to": "Spanish location Shorts",
+   "experiment_slots": {},
+   "applied": [],
+   "basis": "TikTok Dec 2: Spanish winners held 50% (joyas 13.3 of 26.7 s) vs 56-64% for English 11-20 s cuts (content/learn/cross-platform-learnings.md)",
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "es-native-hook",
+   "lang": "es",
+   "variable": "first spoken line",
+   "status": "planned (after es-length-short)",
+   "variant": "first line is a natural Latin American Spanish question-answer hook ('¿Buscas X en GTA 6? Está aquí:') naming the place in the first 2 s",
+   "control": "current first line",
+   "applies_to": "Spanish location Shorts",
+   "experiment_slots": {},
+   "applied": [],
+   "basis": "owner Dec 2 'Spanish-native hooks'; pronunciation check stays mandatory",
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "en-cta-map-value",
+   "lang": "en",
+   "variable": "closing line",
+   "status": "planned (after en-cta-save-share)",
+   "variant": "last line offers the next useful thing: 'This is map spot #N: every spot is pinned on our free map (link in the comment)'",
+   "control": "one-tap comment prompt",
+   "applies_to": "numbered map-series Shorts only; never a website mention in every Short",
+   "experiment_slots": {},
+   "applied": [],
+   "basis": "owner Dec 2: test calls to action that offer genuine additional value; subs per 1,000 engaged views is ~0 (studio.growth)",
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent"
+  },
+  {
+   "id": "site-ps5pro-title",
+   "lang": "en",
+   "variable": "search title + meta description",
+   "status": "running from 2026-12-02 (owner Dec 2 review: improve search visibility of existing guides)",
+   "variant": "title 'Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy'; description says what the page adds beyond the 30 FPS answer",
+   "control": "before Dec 2: 'Is PS5 Pro Worth It for GTA 6? Still 30 FPS: Our Verdict' (answer given away in the result)",
+   "applies_to": "/guides/gta-6-ps5-pro-worth-it/ only",
+   "baseline": {
+    "window": "28 days to 2026-12-01 (Search Console via Windsor)",
+    "impressions": 130,
+    "clicks": 0,
+    "avg_position": "about 8-11 for the main queries ('is ps5 pro worth it for gta 6' 31 impressions, position 8.5)"
+   },
+   "measure": "Search Console clicks and CTR for the same page at 7 and 28 days after the change, against the same query set; position must stay comparable (a position change invalidates the read)",
+   "rules": "one page, one change; small numbers (n < 50 clicks) = preliminary; revert if impressions drop by half at a similar position"
   }
  ],
  "results": []

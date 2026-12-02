@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 14,
+ "version": 15,
  "updated": "2026-12-02",
- "sha": "f96a9c4419c2",
+ "sha": "4a87b68fe71f",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -538,6 +538,21 @@
     "studio/sources.py",
     "tests/test_source_policy.py"
    ]
+  },
+  {
+   "id": "dec2-performance-review",
+   "project": "vice-replay",
+   "since": "2026-12-02",
+   "rule": "Through the Saturday Dec 5 report, discretionary effort goes 35% content production + reserves, 25% audience growth + content research, 20% website + map, 15% monetization + conversion, 5% routine maintenance; security, factual accuracy and release problems override it. Priorities: fill the Thu Dec 3 EN 6 PM slot only with a qualified Short, the 22 claim-level policy items in fix_by order, EN reserves 3 then 7, the 7th ES reserve, four daily slots preserved. Learn from TikTok winners through one shared record (content/learn/cross-platform-learnings.md) and make original related content, never remakes. Spanish-first growth (docs/ES-RECOVERY.md 'Dec 2 Spanish-first plan'), English conversion through series + map-value calls to action (content/learn/growth-plan.md). Strengthen existing guides before new pages. Missing metrics are 'n/a', never 0. Security-sensitive account actions stay with the owner.",
+   "source": "owner Dec 2, 'VICE REPLAY — DECEMBER 2 PERFORMANCE REVIEW AND NEXT PRIORITIES'",
+   "scope": "both workers (main chat + ops worker), production, research, website, analytics, Saturday report",
+   "enforced_by": [
+    "content/learn/cross-platform-learnings.md",
+    "content/learn/experiments.json",
+    "docs/ES-RECOVERY.md",
+    "content/learn/growth-plan.md",
+    "tests/test_ig_stats_na.py"
+   ]
   }
  ],
  "changelog": [
@@ -610,6 +625,11 @@
    "version": 14,
    "date": "2026-12-02",
    "why": "source-policy-claim-level (owner Dec 2 clarification)"
+  },
+  {
+   "version": 15,
+   "date": "2026-12-02",
+   "why": "dec2-performance-review: Dec 2 owner review priorities, effort split, cross-platform learning record"
   }
  ]
 }

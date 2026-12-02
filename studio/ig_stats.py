@@ -57,7 +57,9 @@ def main():
     for kind in ("Reel", "Carousel", "Image"):
         g = [x for x in rows if x["kind"] == kind]
         if g:
-            med = lambda k: statistics.median([x.get(k) or 0 for x in g])
+            def med(k, g=g):  # missing metrics stay 'n/a', never 0 (owner rule: unavailable is not zero)
+                vals = [x[k] for x in g if isinstance(x.get(k), (int, float))]
+                return statistics.median(vals) if vals else "n/a"
             lines.append(f"| {kind} | {len(g)} | {med('views')} | {med('reach')} | {med('likes')} | {med('saved')} |")
     lines += ["", "## Best 5", ""] + [f"- {x.get('views') or '?'} views, {x['likes']} likes, {x['comments']} comments · {x['kind']} · {x['caption']} · {x['link']}"
                                       for x in sorted(rows, key=key, reverse=True)[:5]]
