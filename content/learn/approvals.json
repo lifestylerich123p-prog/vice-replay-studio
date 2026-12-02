@@ -9595,17 +9595,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-02 15:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-02 15:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-02 15:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-18",
+   "2026-12-05",
    "12:30 PM"
   ],
   "title": "No compres el SSD equivocado para PS5 #GTA6",
   "video": "output/gta6-ps5-ssd-equivocado-es/gta6-ps5-ssd-equivocado-es-short-es.mp4",
   "duration": 26.9,
   "spec_hash": "75a5247b6ef933d9b77577be66a997c95e949c453293c88ab750b323b49ab53e",
-  "evaluated_at": "2026-12-02 14:42 ET",
+  "evaluated_at": "2026-12-02 15:04 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
