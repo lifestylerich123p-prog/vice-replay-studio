@@ -1123,13 +1123,11 @@
      "why": "Time-sensitive commercial window: Spanish PS5 Pro buying guide moved before the holiday shopping peak (was Dec 15); evergreen 'sin doblaje' experiment takes its slot. Dec 6 12:30 PM is a natural-title"
     }
    ],
-   "en_held": {
-    "slot": [
-     "2026-12-03",
-     "6:00 PM"
-    ],
-    "why": "Dec 2 3:45 AM run: 3 performance claims rest on search summaries; no directly readable source (TweakTown bot-protected, TechRadar refused by the network, PlayStation features page doesn't state fps). Owner Dec 1: search summaries never carry a claim. Thu Dec 3 6 PM left FREE for a qualified reserve (worker inventory job)."
-   }
+   "en": [
+    "2026-12-03",
+    "6:00 PM"
+   ],
+   "en_restored": "2026-12-02 ops worker: re-sourced (3 editorial explicit quotes per claim), re-rendered, gate AUTO_APPROVED; put back in its original slot"
   },
   {
    "slug": "gta6-keep-stolen-car",

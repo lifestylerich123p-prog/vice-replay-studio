@@ -16,10 +16,10 @@
   "GTA 6 on PS5 Pro: sharper, not 60 FPS #GTA6",
   "PS5 or PS5 Pro for GTA 6? The honest answer #GTA6"
  ],
- "short_description": "Is PS5 Pro worth it for GTA 6? Sony lists GTA VI as PS5 Pro Enhanced (PSSR upscaling + ray-traced shadows), but it still runs at 30 FPS: Rockstar's target on every console. Digital Foundry's launch testing, as reported, puts the internal resolution around 1440p on both PS5 and PS5 Pro; on Pro, PSSR upscales the output close to 4K and the 30 FPS holds steadier. Buying a console anyway: the Pro is the best version. Already on a PS5: the game is fully playable. Full guide (EN + ES) on vicereplay.com. Sources: PlayStation (GTA VI features page, PlayStation Blog Nov 10), Kotaku via PC Gamer (Rockstar: 30 FPS, CPU limit), Digital Foundry via GTA Boom + TweakTown. Not affiliated with Rockstar Games or Sony.",
+ "short_description": "Is PS5 Pro worth it for GTA 6? Sony lists GTA VI as PS5 Pro Enhanced (PSSR upscaling + ray-traced shadows), but it still runs at 30 FPS: Rockstar's target on every console. The Pro adds ray-traced shadows and a sharper image through PSSR. Buying a console anyway: the Pro is the best version. Already on a PS5: the game is fully playable. Full guide (EN + ES) on vicereplay.com. Sources: PlayStation (GTA VI features page, PlayStation Blog Nov 10), Kotaku via PC Gamer (Rockstar: 30 FPS, CPU limit), Digital Foundry via GTA Boom + TweakTown. Not affiliated with Rockstar Games or Sony.",
  "short_es": {
   "title": "¿Vale la pena la PS5 Pro para GTA 6? #GTA6",
-  "description": "¿Vale la pena la PS5 Pro para GTA 6? Sony marca GTA VI como PS5 Pro Enhanced (escalado PSSR + sombras con trazado de rayos), pero sigue a 30 FPS, el objetivo de Rockstar en todas las consolas. Según las pruebas de Digital Foundry citadas por la prensa, la resolución interna ronda los 1440p en PS5 y en PS5 Pro; en la Pro, PSSR lleva la salida cerca de 4K y los 30 FPS son más estables. Si vas a comprar consola: la Pro es la mejor versión. Si ya tienes PS5: el juego se disfruta igual. Guía completa en vicereplay.com/es/. Fuentes: PlayStation (página de funciones de GTA VI, PlayStation Blog 10 de nov.), Kotaku vía PC Gamer, Digital Foundry vía GTA Boom y TweakTown. No afiliado con Rockstar Games ni con Sony.",
+  "description": "¿Vale la pena la PS5 Pro para GTA 6? Sony marca GTA VI como PS5 Pro Enhanced (escalado PSSR + sombras con trazado de rayos), pero sigue a 30 FPS, el objetivo de Rockstar en todas las consolas. La Pro suma sombras con trazado de rayos y una imagen más nítida con PSSR. Si vas a comprar consola: la Pro es la mejor versión. Si ya tienes PS5: el juego se disfruta igual. Guía completa en vicereplay.com/es/. Fuentes: PlayStation (página de funciones de GTA VI, PlayStation Blog 10 de nov.), Kotaku vía PC Gamer, Digital Foundry vía GTA Boom y TweakTown. No afiliado con Rockstar Games ni con Sony.",
   "tags": [
    "GTA 6 PS5 Pro",
    "vale la pena PS5 Pro GTA 6",
@@ -80,8 +80,8 @@
   {
    "headline": "PS5 vs PS5 PRO",
    "headline_es": "PS5 vs PS5 PRO",
-   "text": "Reportedly, both run thirty FPS at about 1440p, and the Pro upscales it close to 4K.",
-   "text_es": "Según las fuentes, las dos van a treinta FPS y unos 1440p, y la Pro lo escala casi a 4K.",
+   "text": "Reportedly, both run thirty FPS, and the Pro adds ray-traced shadows and a sharper image.",
+   "text_es": "Según las fuentes, las dos van a treinta FPS, y la Pro suma sombras con trazado de rayos y una imagen más nítida.",
    "chart": {
     "type": "list",
     "title": "PS5 vs PS5 PRO",
@@ -91,11 +91,7 @@
       "BOTH"
      ],
      [
-      "~1440p inside",
-      "BOTH"
-     ],
-     [
-      "Near-4K output",
+      "Sharper image (PSSR)",
       "PRO"
      ],
      [
@@ -103,7 +99,7 @@
       "PRO"
      ]
     ],
-    "src": "reportedly: Sony · Digital Foundry"
+    "src": "Shacknews · VGC · eGamers · PC Gamer"
    },
    "chart_es": {
     "type": "list",
@@ -114,11 +110,7 @@
       "LAS DOS"
      ],
      [
-      "~1440p interna",
-      "LAS DOS"
-     ],
-     [
-      "Salida casi 4K",
+      "Más nítida (PSSR)",
       "PRO"
      ],
      [
@@ -126,7 +118,7 @@
       "PRO"
      ]
     ],
-    "src": "según Sony · Digital Foundry",
+    "src": "Shacknews · VGC · eGamers · PC Gamer",
     "locale": "es"
    }
   },
@@ -190,110 +182,130 @@
   }
  ],
  "claim_status": "confirmed",
- "claim_note": "30 FPS target: Rockstar (Kotaku/TechRadar); PS5 Pro Enhanced + PSSR + ray-traced shadows: Sony's GTA VI page; ~1440p internal / near-4K output: Digital Foundry testing as reported (worded 'about'). | Nov 30 5 AM backlog pass: claims ledger added; official pages can't be opened from the helper container (proxy 403), so all three claims are worded 'reportedly'/'según las fuentes'; hook changed from 'NOT 60 FPS' to 'NOT FASTER' (same meaning, no unhedged number on the first frame).",
+ "claim_note": "30 FPS target: Rockstar (Kotaku/TechRadar); PS5 Pro Enhanced + PSSR + ray-traced shadows: Sony's GTA VI page; ~1440p internal / near-4K output: Digital Foundry testing as reported (worded 'about'). | Nov 30 5 AM backlog pass: claims ledger added; official pages can't be opened from the helper container (proxy 403), so all three claims are worded 'reportedly'/'según las fuentes'; hook changed from 'NOT 60 FPS' to 'NOT FASTER' (same meaning, no unhedged number on the first frame). | Dec 2 ops worker (source policy): dropped the ~1440p / near-4K / steadier-30 FPS statements (Digital Foundry via a single readable outlet, Dexerto); kept 30 FPS on both (Shacknews+eGamers+Dexerto) and Pro-only ray-traced shadows + PSSR clarity (VGC+PC Gamer+eGamers).",
  "claims": [
   {
-   "claim": "GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)",
    "material": true,
-   "kind": "game",
+   "kind": "instruction",
+   "wording": "fact",
+   "confidence": "medium",
+   "claim": "GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)",
    "keywords": [
-    "30 FPS",
     "thirty FPS",
     "treinta FPS",
-    "60 FPS"
+    "30 FPS"
    ],
-   "wording": "hedged",
-   "confidence": "medium",
    "evidence": [
     {
-     "url": "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Rockstar confirms 30fps limit",
-     "copies": null
+     "url": "https://www.shacknews.com/article/151314/gta-6-30-fps-consoles",
+     "type": "guide",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "supports": "30 FPS on all consoles",
+     "quote": "GTA 6 runs at 30 FPS on all consoles, Rockstar confirms",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "59c2ef24da04ef7d"
+     }
     },
     {
-     "url": "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Rockstar confirms 30 FPS target on PS5 Pro",
-     "copies": null
+     "url": "https://egamers.io/gta-6-performance-fps-modes-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Pro: 30 FPS, no frame rate gain",
+     "quote": "PS5 Pro: 30 FPS, plus PSSR sharper visuals and ray-traced shadows, zero frame rate gain",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "cf1059fd34da345a"
+     }
     },
     {
-     "url": "https://www.playstation.com/GTAVIfeatures/",
-     "type": "official",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "PS5 Pro Enhanced features page (not inspected directly: host blocked here)",
-     "copies": null
+     "url": "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "30 FPS on both",
+     "quote": "GTA 6 targets 30fps on both PS5 and PS5 Pro",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "3ba92b5f1fab7732"
+     }
     }
    ]
   },
   {
-   "claim": "Both render around 1440p internally; the Pro upscales to near 4K (PSSR)",
    "material": true,
-   "kind": "game",
-   "keywords": [
-    "1440p",
-    "4K"
-   ],
-   "wording": "hedged",
+   "kind": "instruction",
+   "wording": "fact",
    "confidence": "medium",
+   "claim": "PS5 Pro adds ray-traced shadows and sharper PSSR visuals; the base PS5 has neither",
+   "keywords": [
+    "ray-traced",
+    "trazado de rayos",
+    "sharper",
+    "nítida"
+   ],
    "evidence": [
     {
-     "url": "https://www.youtube.com/watch?v=lhx-NZmGAdQ",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Digital Foundry console comparison (as reported by coverage)",
-     "copies": null
+     "url": "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/",
+     "type": "guide",
+     "published": "2026-11-10",
+     "checked": "direct",
+     "supports": "PSSR clarity + RT shadows Pro only",
+     "quote": "improved clarity through PlayStation Spectral Super Resolution (PSSR) and ray-traced shadows only available on PlayStation 5 Pro",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "dbbf9489fdce9759"
+     }
     },
     {
-     "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "GTA Boom on Digital Foundry: best on PS5 Pro",
-     "copies": null
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Pro adds RT shadows",
+     "quote": "On the PS5 Pro, this is enhanced with the addition of ray-traced shadows",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "b69e2dfee6efcffb"
+     }
     },
     {
-     "url": "https://www.playstation.com/GTAVIfeatures/",
-     "type": "official",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "PSSR on PS5 Pro",
-     "copies": null
-    }
-   ]
-  },
-  {
-   "claim": "Ray-traced shadows are a PS5 Pro feature",
-   "material": true,
-   "kind": "game",
-   "keywords": [
-    "RT shadows",
-    "Sombras RT"
-   ],
-   "wording": "hedged",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "30 FPS on PS5 Pro with PSSR and ray-traced shadows",
-     "copies": null
-    },
-    {
-     "url": "https://www.playstation.com/GTAVIfeatures/",
-     "type": "official",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "ray-traced shadows listed for PS5 Pro",
-     "copies": null
+     "url": "https://egamers.io/gta-6-performance-fps-modes-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Pro: PSSR visuals + RT shadows",
+     "quote": "PS5 Pro: 30 FPS, plus PSSR sharper visuals and ray-traced shadows, zero frame rate gain",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-02",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-02",
+      "sha": "cf1059fd34da345a"
+     }
     }
    ]
   }
