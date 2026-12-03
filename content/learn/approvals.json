@@ -7694,7 +7694,7 @@
   "slug": "gta6-keep-stolen-car",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7767,6 +7767,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-03 02:05 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 02:05 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-keep-stolen-car-short.mp4"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7775,24 +7805,22 @@
   ],
   "title": "How to keep a stolen car in GTA 6 #GTA6",
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short.mp4",
-  "duration": 20.6,
-  "spec_hash": "859627b730683523ae3bd2dc393c287e0d22c8751d57d57fbc5f7a6a46aa3c56",
-  "evaluated_at": "2026-12-01 10:37 ET",
+  "duration": 21.2,
+  "spec_hash": "e4e2370eafa879905921d7532d267600b45e5bc085f24af4c84e7be293122e8c",
+  "evaluated_at": "2026-12-03 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "584e4abd66081c713a5fd6ca9adb7769dd59a17e21b6b89302fb4c856e8cc9c2"
+  "video_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6"
  },
  "gta6-keep-stolen-car:short:youtube-es": {
   "slug": "gta6-keep-stolen-car",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7847,6 +7875,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7855,18 +7901,16 @@
   ],
   "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short-es.mp4",
-  "duration": 24.7,
-  "spec_hash": "3b5e28849581896568d301a53eddd2da5ae5b687013dbbc87e779b7cd2377b5d",
-  "evaluated_at": "2026-12-01 10:38 ET",
+  "duration": 26.7,
+  "spec_hash": "ca0f733623b93e72f124f03991668c73647dad1330f8af35a1629b93f8906648",
+  "evaluated_at": "2026-12-03 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "fd59c5418d1a1e596e54b90cb8f6989bf3630c91b0d691640c235f2b140b9e69"
+  "video_sha256": "f36523661cbc5c84deb1934f3facc04be9791b4ad3573c57b40f37597d2c5660"
  },
  "gta6-skip-time-sleep:short:youtube-en": {
   "slug": "gta6-skip-time-sleep",

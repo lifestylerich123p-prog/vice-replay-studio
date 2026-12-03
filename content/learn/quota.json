@@ -202,15 +202,15 @@
   "registry_est": 150
  },
  "2026-12-02": {
-  "used": 666,
+  "used": 679,
   "calls": {
-   "GET channels": 120,
-   "GET videos": 40,
-   "GET playlistItems": 37,
+   "GET channels": 129,
+   "GET videos": 41,
+   "GET playlistItems": 38,
    "GET playlists": 5,
    "POST playlistItems": 4,
    "PUT videos": 1,
-   "GET commentThreads": 14,
+   "GET commentThreads": 16,
    "POST commentThreads": 4
   },
   "registry_est": 300
