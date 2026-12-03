@@ -222,6 +222,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-03"
+  },
+  "pin:v7CS0RzwxAc": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on v7CS0RzwxAc",
+   "link": "https://studio.youtube.com/video/v7CS0RzwxAc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Juegas GTA 6 en la nube? Responde ✅ o ❌'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-03"
   }
  }
 }
