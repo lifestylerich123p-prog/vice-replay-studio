@@ -620,15 +620,11 @@
   {
    "slug": "gta6-alligators-where",
    "item": "short",
-   "en": [
-    "2026-12-09",
-    "8:00 AM"
-   ],
    "approved": "Nov 26 (owner: \"approve\"): map Short answering the 'gta 6 alligator' search; gate clean; facts in 2+ sources (re-check right before upload)",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-10', '9:30 AM']",
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
-   "replaced_by": "2026-12-02: gta6-primera-persona-es (studio.reserve place)"
+   "replaced_by": "2026-12-03: gta6-scuba-gear-where (studio.reserve place)"
   },
   {
    "slug": "gta6-mask-where",
@@ -1340,6 +1336,15 @@
     "2026-12-19",
     "7:00 PM"
    ]
+  },
+  {
+   "slug": "gta6-scuba-gear-where",
+   "item": "short",
+   "en": [
+    "2026-12-09",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-03"
   }
  ],
  "paused": [

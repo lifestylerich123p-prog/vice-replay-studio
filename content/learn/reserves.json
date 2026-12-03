@@ -455,7 +455,15 @@
     "python -m studio.pronounce_check episodes/gta6-scuba-gear-where.json",
     "python -m studio.make_video episodes/gta6-scuba-gear-where.json --short",
     "python -m studio.reserve verify gta6-scuba-gear-where --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-09",
+     "8:00 AM"
+    ],
+    "replaced": "gta6-alligators-where",
+    "at": "2026-12-03T14:38:19-05:00"
+   }
   },
   "gta6-focus-how-to-raise:en": {
    "slug": "gta6-focus-how-to-raise",

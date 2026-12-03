@@ -9502,20 +9502,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-03 14:38 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 14:38 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-03 14:38 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-03: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-20",
+   "2026-12-09",
    "8:00 AM"
   ],
   "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
   "video": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short.mp4",
   "duration": 18.5,
-  "spec_hash": "5b444199736979f8c43b43d6861c8f5eb584c864c9138e29a1b20f4ac178b9a0",
-  "evaluated_at": "2026-12-02 14:04 ET",
+  "spec_hash": "d3349a6b346b3b9277f25bf52213fd1ac28effc964074e861edff7b3c2068ce9",
+  "evaluated_at": "2026-12-03 14:38 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-03: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
