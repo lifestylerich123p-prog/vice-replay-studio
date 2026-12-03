@@ -4331,29 +4331,53 @@
   "2026-12-02": {
    "window_et": [
     "2026-12-02T00:00-05:00",
-    "2026-12-02T14:58-05:00"
+    "2026-12-03T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-02T14:58-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-03T17:47-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 12,
-   "visits": 7,
-   "bot_page_views": 0,
+   "page_views": 31,
+   "visits": 15,
+   "bot_page_views": 1,
    "pages": {
+    "/guides/gta-6-gift-guide/": [
+     7,
+     1
+    ],
     "/": [
-     5,
-     5
+     6,
+     6
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     6,
+     1
     ],
     "/guides/gta-6-pc-release-date/": [
      4,
      0
+    ],
+    "/gifts/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-launch-checklist/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-atm-robbery/": [
+     1,
+     1
     ],
     "/v/gta6-remote-play-phone/": [
      1,
      1
     ],
     "/v/ig/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-size/": [
      1,
      1
     ],
@@ -4365,14 +4389,18 @@
    "pages_truncated": false,
    "refs": {
     "vicereplay.com": [
-     5,
+     16,
      0
     ],
     "": [
-     3,
-     3
+     7,
+     7
     ],
     "www.google.com": [
+     4,
+     4
+    ],
+    "www.facebook.com": [
      2,
      2
     ],
@@ -4380,27 +4408,35 @@
      1,
      1
     ],
-    "www.facebook.com": [
+    "m.facebook.com": [
      1,
      1
     ]
    },
    "devices": {
-    "desktop": 8,
-    "mobile": 4
+    "desktop": 21,
+    "mobile": 10
    },
    "countries": {
     "US": [
-     8,
-     5
+     20,
+     11
     ],
     "PH": [
-     2,
+     5,
      0
     ],
     "GB": [
+     3,
+     3
+    ],
+    "ES": [
      2,
-     2
+     1
+    ],
+    "PR": [
+     1,
+     0
     ]
    },
    "clicks": [
@@ -4414,6 +4450,18 @@
      "2026-12-02T16:00:00Z",
      "/v/ig/",
      "l.instagram.com",
+     1
+    ],
+    [
+     "2026-12-02T21:00:00Z",
+     "/gifts/",
+     "m.facebook.com",
+     1
+    ],
+    [
+     "2026-12-02T21:00:00Z",
+     "/gifts/",
+     "www.facebook.com",
      1
     ]
    ],
@@ -4462,6 +4510,46 @@
      "2026-12-02T16:00:00Z",
      "/",
      "www.google.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T21:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/",
+     1,
+     0
+    ],
+    [
+     "2026-12-02T21:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-02T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-2021-house/",
+     3,
+     0
+    ],
+    [
+     "2026-12-03T02:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/",
+     1,
+     0
+    ],
+    [
+     "2026-12-03T02:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
      "",
      1,
      1
@@ -4522,6 +4610,217 @@
      "mobile",
      "US",
      1
+    ],
+    [
+     "2026-12-02T21:55:00Z",
+     "/guides/gta-6-gift-guide/",
+     "vicereplay.com",
+     "/gifts/",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     2
+    ],
+    [
+     "2026-12-02T21:55:00Z",
+     "/gifts/",
+     "www.facebook.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-02T21:55:00Z",
+     "/gifts/",
+     "m.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-02T21:55:00Z",
+     "/guides/gta-6-gift-guide/",
+     "vicereplay.com",
+     "/gifts/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     4
+    ],
+    [
+     "2026-12-02T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-2021-house/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     3
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-03": {
+   "window_et": [
+    "2026-12-03T00:00-05:00",
+    "2026-12-03T17:47-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-03T17:47-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 11,
+   "visits": 3,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-character-customization/": [
+     6,
+     0
+    ],
+    "/v/gta6-vintage-pack-still/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-best-settings/": [
+     1,
+     1
+    ],
+    "/": [
+     1,
+     1
+    ],
+    "/links/": [
+     1,
+     0
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     8,
+     0
+    ],
+    "": [
+     2,
+     2
+    ],
+    "m.facebook.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 6,
+    "mobile": 5
+   },
+   "countries": {
+    "US": [
+     6,
+     2
+    ],
+    "SE": [
+     3,
+     1
+    ],
+    "PH": [
+     2,
+     0
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-03T18:00:00Z",
+     "/v/gta6-vintage-pack-still/",
+     "m.facebook.com",
+     1
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-03T06:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-03T16:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-03T13:00:00Z",
+     "/guides/gta-6-character-customization/",
+     "vicereplay.com",
+     "/v/gta6-vintage-pack-still/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     2
+    ],
+    [
+     "2026-12-03T16:35:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-03T18:13:00Z",
+     "/v/gta6-vintage-pack-still/",
+     "m.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "SE",
+     1
+    ],
+    [
+     "2026-12-03T18:13:00Z",
+     "/guides/gta-6-character-customization/",
+     "vicereplay.com",
+     "/v/gta6-vintage-pack-still/",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "SE",
+     2
+    ],
+    [
+     "2026-12-03T19:25:00Z",
+     "/guides/gta-6-character-customization/",
+     "vicereplay.com",
+     "/v/gta6-vintage-pack-still/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
     ]
    ],
    "events": []

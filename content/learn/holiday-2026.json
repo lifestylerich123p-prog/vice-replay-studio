@@ -9,7 +9,8 @@
   "window": "2026-11-25..2026-12-01 ET (7 complete days)",
   "site_visits": {
    "value": 244,
-   "source": "python -m studio.funnel (Cloudflare, visits = arrivals, not people)"
+   "source": "python -m studio.funnel (Cloudflare, visits = arrivals, not people)",
+   "caveat": "Dec 1 holds a likely automated burst: 107 of its 111 visits were direct (no referrer), US, one page each (web-daily.json 2026-12-01). Without it the Nov 25-Dec 1 week is about 137 visits (estimate). Compare campaign weeks against that, not 244."
   },
   "buying_guide_page_views": {
    "value": 35,
@@ -160,5 +161,28 @@
    "status": "briefs ready; recording needs the live gift finder (done) + owner posting (manual)"
   }
  },
- "readouts": []
+ "readouts": [
+  {
+   "at": "2026-12-03T18:00-05:00",
+   "source": "python -m studio.webstats (Cloudflare, exact, sample 1.0)",
+   "dec2": {
+    "page_views": 31,
+    "visits": 15,
+    "gift_guide_pv": 7,
+    "gifts_typed_visits": 2,
+    "gifts_from": "facebook (m. + www.)"
+   },
+   "dec3_partial_to_5_47pm": {
+    "page_views": 11,
+    "visits": 3,
+    "gift_guide_pv": 1
+   },
+   "gift_finder_uses": "0 recorded (/e/gift/ not seen yet)",
+   "google_visits": {
+    "dec2": 4,
+    "dec3_partial": 0
+   },
+   "action": "remote-play Short's link landed on the PC page that didn't mention Remote Play: added a sourced Remote Play FAQ there (Dec 3)"
+  }
+ ]
 }
