@@ -539,6 +539,36 @@
   "item": "short"
  },
  {
+  "at": "2026-12-03 13:00",
+  "carousel": "content/carousels/holiday-gifts-by-console.json",
+  "note": "Christmas 2026 (owner Dec 2): EN gift carousel, our own backdrop, no Rockstar images, links only to vicereplay.com/gifts"
+ },
+ {
+  "at": "2026-12-03 18:05",
+  "episode": "episodes/gta6-ps5-pro-worth-it-buy.json",
+  "item": "short"
+ },
+ {
+  "at": "2026-12-04 08:05",
+  "episode": "episodes/gta6-keep-stolen-car.json",
+  "item": "short"
+ },
+ {
+  "at": "2026-12-04 12:45",
+  "carousel": "content/carousels/holiday-regalos-por-consola.json",
+  "note": "Navidad 2026: carrusel en español, enlace vicereplay.com/regalos"
+ },
+ {
+  "at": "2026-12-04 18:05",
+  "episode": "episodes/gta6-mod-shops.json",
+  "item": "short"
+ },
+ {
+  "at": "2026-12-05 13:00",
+  "carousel": "content/carousels/holiday-gift-mistakes.json",
+  "note": "Christmas 2026: 5 gift mistakes (EN)"
+ },
+ {
   "at": "2026-12-06 16:00",
   "carousel": "content/carousels/gta6-game-awards-odds.json",
   "note": "Nov 23: odds carousel for the Game Awards long video (3:30 PM): post only once that video is public"
@@ -567,20 +597,5 @@
   "note": "YouTube: no claim (owner checked); low reach likely duplicate-moment; pair with next Lacy clip",
   "hold": "paused Nov 19 4:15 PM: Lacy clips stalled on YouTube (repetitive-content risk); waiting on owner",
   "posted": "skipped: campaign clips now post on ClipCircuit, not @vice.replaytv (owner, Nov 20)"
- },
- {
-  "at": "2026-12-03 13:00",
-  "carousel": "content/carousels/holiday-gifts-by-console.json",
-  "note": "Christmas 2026 (owner Dec 2): EN gift carousel, our own backdrop, no Rockstar images, links only to vicereplay.com/gifts"
- },
- {
-  "at": "2026-12-04 12:45",
-  "carousel": "content/carousels/holiday-regalos-por-consola.json",
-  "note": "Navidad 2026: carrusel en español, enlace vicereplay.com/regalos"
- },
- {
-  "at": "2026-12-05 13:00",
-  "carousel": "content/carousels/holiday-gift-mistakes.json",
-  "note": "Christmas 2026: 5 gift mistakes (EN)"
  }
 ]

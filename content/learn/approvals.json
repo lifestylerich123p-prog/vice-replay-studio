@@ -2248,7 +2248,7 @@
   "slug": "gta6-hialeah-balsero-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 15:51 ET",
@@ -2357,6 +2357,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-04 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -2367,13 +2397,14 @@
   "video": "output/gta6-hialeah-balsero-es/gta6-hialeah-balsero-es-short-es.mp4",
   "duration": 11.6,
   "spec_hash": "d4976db32949887993f69ff195178e1016ba143fe600cf8b1d6996c493b8379e",
-  "evaluated_at": "2026-12-02 13:26 ET",
+  "evaluated_at": "2026-12-03 03:50 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "hook: Short 'short' opens with a question as a TEST ('Hialeah in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
-  "video_sha256": "e63b2504793401bbaa31bee383061cbd6bc1ae5f6fe9383e2f699188d342a2d9"
+  "video_sha256": "e63b2504793401bbaa31bee383061cbd6bc1ae5f6fe9383e2f699188d342a2d9",
+  "video_id": "9vkJW_iUlxc"
  },
  "gta6-shoe-store-where:short:youtube-es": {
   "slug": "gta6-shoe-store-where",
@@ -4726,7 +4757,7 @@
   "slug": "gta6-mod-shops",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:03 ET",
@@ -4847,6 +4878,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-03 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-04 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -4857,13 +4918,14 @@
   "video": "output/gta6-mod-shops/gta6-mod-shops-short.mp4",
   "duration": 14.9,
   "spec_hash": "bdc67f676390df8e0611f40619016c52fe7e74839941b320e929afd8b92402c9",
-  "evaluated_at": "2026-12-02 13:24 ET",
+  "evaluated_at": "2026-12-03 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "c358572dc6deacb8d02a0487991e46e9b3e001f2099c151b01845c3c5bd9031c"
+  "video_sha256": "c358572dc6deacb8d02a0487991e46e9b3e001f2099c151b01845c3c5bd9031c",
+  "video_id": "EhUFepOB3EA"
  },
  "gta6-ultimate-cars-where:short:youtube-en": {
   "slug": "gta6-ultimate-cars-where",
@@ -7566,7 +7628,7 @@
   "slug": "gta6-ps5-pro-worth-it-buy",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7615,6 +7677,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-03 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-03 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -7625,11 +7717,12 @@
   "video": "output/gta6-ps5-pro-worth-it-buy/gta6-ps5-pro-worth-it-buy-short.mp4",
   "duration": 15.8,
   "spec_hash": "9d2948aae17f35d5028d51b2a52e5a83cc77f48bdeffefd6a014d3d3aecd18e7",
-  "evaluated_at": "2026-12-02 13:44 ET",
+  "evaluated_at": "2026-12-03 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "b7105c125ea4aa3d7e56ad605d30d7aec6dd31a233ae276f50d6fc120f7437d8"
+  "video_sha256": "b7105c125ea4aa3d7e56ad605d30d7aec6dd31a233ae276f50d6fc120f7437d8",
+  "video_id": "Q2nchRdrpBo"
  },
  "gta6-ps5-pro-worth-it-buy:short:youtube-es": {
   "slug": "gta6-ps5-pro-worth-it-buy",
@@ -7694,7 +7787,7 @@
   "slug": "gta6-keep-stolen-car",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7797,6 +7890,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-04 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -7807,20 +7930,21 @@
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short.mp4",
   "duration": 21.2,
   "spec_hash": "e4e2370eafa879905921d7532d267600b45e5bc085f24af4c84e7be293122e8c",
-  "evaluated_at": "2026-12-03 02:09 ET",
+  "evaluated_at": "2026-12-03 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6"
+  "video_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+  "video_id": "ICl4UfUd3eg"
  },
  "gta6-keep-stolen-car:short:youtube-es": {
   "slug": "gta6-keep-stolen-car",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7893,6 +8017,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-03 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-03 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-04 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -7903,14 +8057,15 @@
   "video": "output/gta6-keep-stolen-car/gta6-keep-stolen-car-short-es.mp4",
   "duration": 26.7,
   "spec_hash": "ca0f733623b93e72f124f03991668c73647dad1330f8af35a1629b93f8906648",
-  "evaluated_at": "2026-12-03 02:09 ET",
+  "evaluated_at": "2026-12-03 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "f36523661cbc5c84deb1934f3facc04be9791b4ad3573c57b40f37597d2c5660"
+  "video_sha256": "f36523661cbc5c84deb1934f3facc04be9791b4ad3573c57b40f37597d2c5660",
+  "video_id": "ebh3EME5HAo"
  },
  "gta6-skip-time-sleep:short:youtube-en": {
   "slug": "gta6-skip-time-sleep",
