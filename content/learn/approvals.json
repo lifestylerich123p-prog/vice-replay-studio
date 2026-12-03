@@ -8330,7 +8330,7 @@
   "slug": "gta6-vintage-pack-still",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-30 15:24 ET",
@@ -8415,6 +8415,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-03 8:00 AM ET"
+   ],
+   [
+    "2026-12-03 08:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8432,7 +8438,8 @@
    "title: 'GTA 6 Vintage Vice City Pack: still available 🌴' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "817041a7ab2164cca625876667e6955d7ee988818ee3f9303fe8c4f75deda2a9",
-  "video_id": "_t_fxQHTfE8"
+  "video_id": "_t_fxQHTfE8",
+  "published_verified": "2026-12-03 08:11 ET"
  },
  "gta6-remote-play-phone:short:youtube-en": {
   "slug": "gta6-remote-play-phone",

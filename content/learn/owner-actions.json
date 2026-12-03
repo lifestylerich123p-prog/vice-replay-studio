@@ -211,6 +211,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-03"
+  },
+  "pin:_t_fxQHTfE8": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on _t_fxQHTfE8",
+   "link": "https://studio.youtube.com/video/_t_fxQHTfE8/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got the Vintage Pack? Reply ✅ — or 😭 if '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-03"
   }
  }
 }
