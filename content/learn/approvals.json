@@ -7935,7 +7935,7 @@
   "slug": "gta6-keep-stolen-car",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -8068,6 +8068,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-04 8:00 AM ET"
+   ],
+   [
+    "2026-12-04 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8086,7 +8092,8 @@
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
-  "video_id": "ICl4UfUd3eg"
+  "video_id": "ICl4UfUd3eg",
+  "published_verified": "2026-12-04 08:10 ET"
  },
  "gta6-keep-stolen-car:short:youtube-es": {
   "slug": "gta6-keep-stolen-car",

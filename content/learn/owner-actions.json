@@ -255,6 +255,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-04"
+  },
+  "pin:ICl4UfUd3eg": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on ICl4UfUd3eg",
+   "link": "https://studio.youtube.com/video/ICl4UfUd3eg/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Keep it or sell it? Reply KEEP or SELL 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-04"
   }
  }
 }
