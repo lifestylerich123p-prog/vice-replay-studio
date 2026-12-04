@@ -4369,7 +4369,7 @@
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4478,6 +4478,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -4488,11 +4506,9 @@
   "video": "output/gta6-ufo-where/gta6-ufo-where-short.mp4",
   "duration": 21.2,
   "spec_hash": "5325a1bc43c0da9f833fb145fc57d71be7c420e652325a3bb21bd8166f46e69d",
-  "evaluated_at": "2026-12-02 13:50 ET",
+  "evaluated_at": "2026-12-04 02:12 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
@@ -4502,7 +4518,7 @@
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:00 ET",
@@ -4611,6 +4627,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -4619,17 +4653,15 @@
   ],
   "title": "Dónde encontrar el ovni en GTA 6 #GTA6",
   "video": "output/gta6-ufo-where/gta6-ufo-where-short-es.mp4",
-  "duration": 25.0,
-  "spec_hash": "1c0ba0b979fdb1f1dd2d324148b99695979c38e53f3fa2c77cd6516668bc5efc",
-  "evaluated_at": "2026-12-02 13:50 ET",
+  "duration": 25.1,
+  "spec_hash": "60c449c671cdc31a2461eb7a52eff5a872d7c4b7b89d94d96cd2898a3cfd5a84",
+  "evaluated_at": "2026-12-04 02:12 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "ff01a90336cb204b503efbf15d23645b658329a1e9a8dd7c43cb9dcb69ccb13f"
+  "video_sha256": "3ea5f5e97d6fbf70a11651b2e9abcec75d55743befaed55f2bb61493a1a70dab"
  },
  "gta6-map-quiz-places:short:youtube-en": {
   "slug": "gta6-map-quiz-places",
@@ -4931,7 +4963,7 @@
   "slug": "gta6-ultimate-cars-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:03 ET",
@@ -5034,6 +5066,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 02:12 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -5044,11 +5094,9 @@
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short.mp4",
   "duration": 16.9,
   "spec_hash": "0f229d5af362f3880d463ce761f5484c842180e00b91b60602b8d71f2f08e15c",
-  "evaluated_at": "2026-12-02 13:29 ET",
+  "evaluated_at": "2026-12-04 02:12 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
@@ -9787,7 +9835,7 @@
   "slug": "gta6-ps5-ssd-equivocado-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -9872,6 +9920,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-04 02:13 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 02:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 02:13 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -9880,18 +9946,16 @@
   ],
   "title": "No compres el SSD equivocado para PS5 #GTA6",
   "video": "output/gta6-ps5-ssd-equivocado-es/gta6-ps5-ssd-equivocado-es-short-es.mp4",
-  "duration": 26.9,
+  "duration": 27.1,
   "spec_hash": "75a5247b6ef933d9b77577be66a997c95e949c453293c88ab750b323b49ab53e",
-  "evaluated_at": "2026-12-02 15:04 ET",
+  "evaluated_at": "2026-12-04 02:13 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "ec5daccfecf656381c10904807ad51f6db7a787177a22606513899c91a56f07c"
+  "video_sha256": "4212f3af4f83830abc5198c06624bb76e1ee3debaebd4cee8a1e6473bca02ccd"
  },
  "gta6-xbox-almacenamiento-es:short:youtube-es": {
   "slug": "gta6-xbox-almacenamiento-es",
