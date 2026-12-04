@@ -229,5 +229,17 @@
    "POST commentThreads": 4
   },
   "registry_est": 450
+ },
+ "2026-12-04": {
+  "used": 467,
+  "calls": {
+   "GET channels": 23,
+   "GET videos": 4,
+   "GET playlistItems": 35,
+   "GET playlists": 5,
+   "POST playlistItems": 4,
+   "PUT playlistItems": 4
+  },
+  "registry_est": 300
  }
 }

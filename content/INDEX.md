@@ -56,8 +56,8 @@ Read this first instead of searching the repo.
 | 2026-12-01 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | - |
 | 2026-12-01 | gta6-ultimate-vs-standard | Short | GTA 6: The $100 Edition Beat the $80 One | - |
 | 2026-12-01 | gta6-ultimate-edition-shops | Short | GTA 6 Locks 5 Shops Behind the $100 Edition | - |
-| 2026-12-01 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | - |
-| 2026-12-01 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | - |
+| 2026-12-01 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
+| 2026-12-01 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo |
 | 2026-12-01 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | - |
 | 2026-12-01 | gta6-trivia-3-questions | Short | GTA 6 trivia only real fans get right | - |
 | 2026-12-01 | gta6-trailer-views | Short | GTA 6's First Trailer Is Still No. 1 (309M Views) | - |

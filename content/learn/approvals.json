@@ -4369,7 +4369,7 @@
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4496,6 +4496,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-04 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-05 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -4506,19 +4536,20 @@
   "video": "output/gta6-ufo-where/gta6-ufo-where-short.mp4",
   "duration": 21.2,
   "spec_hash": "5325a1bc43c0da9f833fb145fc57d71be7c420e652325a3bb21bd8166f46e69d",
-  "evaluated_at": "2026-12-04 02:12 ET",
+  "evaluated_at": "2026-12-04 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "a43dd4d31f4d77746edd5d0d3df56bdbd4fefef046849a95964ab7686b070b09"
+  "video_sha256": "a43dd4d31f4d77746edd5d0d3df56bdbd4fefef046849a95964ab7686b070b09",
+  "video_id": "0Dh7v9U0heo"
  },
  "gta6-ufo-where:short:youtube-es": {
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:00 ET",
@@ -4645,6 +4676,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-04 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-05 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -4655,13 +4716,14 @@
   "video": "output/gta6-ufo-where/gta6-ufo-where-short-es.mp4",
   "duration": 25.1,
   "spec_hash": "60c449c671cdc31a2461eb7a52eff5a872d7c4b7b89d94d96cd2898a3cfd5a84",
-  "evaluated_at": "2026-12-04 02:12 ET",
+  "evaluated_at": "2026-12-04 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "3ea5f5e97d6fbf70a11651b2e9abcec75d55743befaed55f2bb61493a1a70dab"
+  "video_sha256": "3ea5f5e97d6fbf70a11651b2e9abcec75d55743befaed55f2bb61493a1a70dab",
+  "video_id": "XoBFswmrvuQ"
  },
  "gta6-map-quiz-places:short:youtube-en": {
   "slug": "gta6-map-quiz-places",
@@ -4963,7 +5025,7 @@
   "slug": "gta6-ultimate-cars-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:03 ET",
@@ -5084,6 +5146,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:45 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 03:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 03:45 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-04 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-05 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -5094,13 +5186,14 @@
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short.mp4",
   "duration": 16.9,
   "spec_hash": "0f229d5af362f3880d463ce761f5484c842180e00b91b60602b8d71f2f08e15c",
-  "evaluated_at": "2026-12-04 02:12 ET",
+  "evaluated_at": "2026-12-04 03:45 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "a6bcbe878e31f91cf71b11e348efcba10e46f1d51174c9d207d4dcf05721332d"
+  "video_sha256": "a6bcbe878e31f91cf71b11e348efcba10e46f1d51174c9d207d4dcf05721332d",
+  "video_id": "3ZnShxwD4vQ"
  },
  "gta6-black-panther-where:short:youtube-en": {
   "slug": "gta6-black-panther-where",
@@ -9835,7 +9928,7 @@
   "slug": "gta6-ps5-ssd-equivocado-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -9938,6 +10031,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-04 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-05 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -9948,14 +10071,15 @@
   "video": "output/gta6-ps5-ssd-equivocado-es/gta6-ps5-ssd-equivocado-es-short-es.mp4",
   "duration": 27.1,
   "spec_hash": "75a5247b6ef933d9b77577be66a997c95e949c453293c88ab750b323b49ab53e",
-  "evaluated_at": "2026-12-04 02:13 ET",
+  "evaluated_at": "2026-12-04 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "4212f3af4f83830abc5198c06624bb76e1ee3debaebd4cee8a1e6473bca02ccd"
+  "video_sha256": "4212f3af4f83830abc5198c06624bb76e1ee3debaebd4cee8a1e6473bca02ccd",
+  "video_id": "6HlIW0v_ZnI"
  },
  "gta6-xbox-almacenamiento-es:short:youtube-es": {
   "slug": "gta6-xbox-almacenamiento-es",
