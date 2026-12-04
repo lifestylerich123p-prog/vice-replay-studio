@@ -266,6 +266,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-04"
+  },
+  "pin:ebh3EME5HAo": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on ebh3EME5HAo",
+   "link": "https://studio.youtube.com/video/ebh3EME5HAo/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Te lo quedas o lo vendes? Responde 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-04"
   }
  }
 }
