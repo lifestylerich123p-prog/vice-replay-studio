@@ -4851,7 +4851,7 @@
   "slug": "gta6-mod-shops",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:03 ET",
@@ -5002,6 +5002,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-04 6:00 PM ET"
+   ],
+   [
+    "2026-12-04 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -5019,7 +5025,8 @@
    "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "c358572dc6deacb8d02a0487991e46e9b3e001f2099c151b01845c3c5bd9031c",
-  "video_id": "EhUFepOB3EA"
+  "video_id": "EhUFepOB3EA",
+  "published_verified": "2026-12-04 18:10 ET"
  },
  "gta6-ultimate-cars-where:short:youtube-en": {
   "slug": "gta6-ultimate-cars-where",
