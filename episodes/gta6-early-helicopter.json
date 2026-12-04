@@ -11,24 +11,22 @@
   "Shorts"
  ],
  "guide": "gta-6-map-leonida-places",
- "voice_es_note": "Spanish voice: Everygen Viral Adam, only if the English Short wins its first 24 h",
  "slug": "gta6-early-helicopter",
- "title": "GTA 6's Easiest Early Helicopter",
- "short_title": "GTA 6 helicopter location: the easiest early one 🚁 #GTA6 #Shorts",
+ "title": "Where to Find a Helicopter Early in GTA 6",
+ "short_title": "Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6 helicopter location: the easiest early one 🚁 #GTA6 #Shorts",
-  "GTA 6's free helicopter has one catch #GTA6 #Shorts",
-  "Where to find a helicopter early in GTA 6 #GTA6 #Shorts",
-  "GTA 6: the easiest early helicopter 🚁 #GTA6 #Shorts"
+  "Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts",
+  "GTA 6 helicopter location: the Sherwin Boatworks dock 🚁 #GTA6 #Shorts",
+  "GTA 6 early helicopter: check the dock, not the lot #GTA6 #Shorts"
  ],
- "short_description": "The easiest early helicopter in GTA 6: guides point to a helipad on the Southwind coast, in Leonida's far southwest (Game8, PC Gamer). It isn't a guaranteed spawn, so check back if it's empty. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #16 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 1): Game8, PC Gamer.",
+ "short_description": "Where to find a helicopter early in GTA 6: head to Sherwin Boatworks in Southwind. From the parking lot, face the water and go through the open gate; the Buckingham Maverick is on the dock. The lot gets you there; the dock is where you look. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #16 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 4): PC Gamer, VICE.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "short_es": {
-  "title": "El HELICÓPTERO más fácil de GTA 6 🚁 #GTA6 #Shorts",
-  "description": "El helicóptero más fácil al principio de GTA 6: según las guías, en un helipuerto de la costa de Southwind, en el extremo suroeste de Leonida. No siempre aparece: vuelve más tarde. Fuentes: Game8, PC Gamer.",
+  "title": "Dónde encontrar un helicóptero al principio de GTA 6 #GTA6",
+  "description": "Dónde encontrar un helicóptero al principio de GTA 6: ve a Sherwin Boatworks, en Southwind. Desde el estacionamiento, mira hacia el agua y cruza la puerta abierta; el Buckingham Maverick está en el muelle. Fuentes: PC Gamer, VICE.",
   "tags": [
    "GTA 6 helicóptero",
    "GTA 6 Southwind",
-   "GTA 6 trucos",
+   "GTA 6 Maverick",
    "GTA 6 español",
    "GTA VI"
   ]
@@ -40,7 +38,8 @@
   "GTA 6 helicopter location",
   "GTA 6 early helicopter",
   "GTA 6 Southwind",
-  "GTA 6 tips",
+  "GTA 6 Sherwin Boatworks",
+  "GTA 6 Buckingham Maverick",
   "GTA 6 map",
   "GTA 6",
   "GTA VI"
@@ -52,114 +51,155 @@
   "#helicopter"
  ],
  "sources": [
-  "PC Gamer - GTA 6 first plane and helicopter: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
-  "The Click - GTA 6 helicopter locations: https://www.theclick.gg/gta-6-helicopter-locations/",
-  "TheGamer - easy early planes and helicopters: https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/",
-  "PowerPyx - helicopter and plane locations: https://www.powerpyx.com/gta-6-helicopter-plane-locations/"
+  "PC Gamer - GTA 6 first plane and helicopter (Nov 18, read directly Dec 4): https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+  "VICE - All GTA 6 helicopter locations (Dec 3, read directly Dec 4): https://www.vice.com/en/article/gta-6-helicopter-locations/"
  ],
  "short": [
   {
-   "headline": "FREE HELICOPTER",
-   "headline_es": "HELI GRATIS",
-   "text": "Guides say the easiest early helicopter in GTA 6 is in Southwind.",
-   "text_es": "Según las fuentes, el helicóptero más fácil de GTA seis está en Southwind.",
+   "headline": "EARLY HELICOPTER?",
+   "headline_es": "¿HELICÓPTERO?",
+   "text": "Looking for a helicopter early in GTA 6?",
+   "text_es": "¿Buscas un helicóptero al principio de GTA seis?",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Southwind",
+    "label": "Helicopter dock",
+    "n": 1,
+    "dy": -0.009,
+    "src": "PC Gamer · VICE"
+   },
+   "chart_es": {
+    "type": "map",
+    "at": "Southwind",
+    "label": "Muelle del helicóptero",
+    "n": 1,
+    "dy": -0.009,
+    "src": "PC Gamer · VICE"
+   }
+  },
+  {
+   "headline": "SHERWIN BOATWORKS",
+   "headline_es": "SHERWIN BOATWORKS",
+   "text": "Head to Sherwin Boatworks in Southwind.",
+   "text_es": "Ve a Sherwin Boatworks, en Southwind.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "THE EASIEST",
-     "EARLY HELICOPTER"
+     "SHERWIN BOATWORKS",
+     "IN SOUTHWIND"
     ],
     "pink": [
-     "EARLY HELICOPTER"
+     "IN SOUTHWIND"
     ],
+    "sub": "the parking lot is your landmark",
     "seed": 61
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "EL HELICÓPTERO",
-     "MÁS FÁCIL"
+     "SHERWIN BOATWORKS",
+     "EN SOUTHWIND"
     ],
     "pink": [
-     "MÁS FÁCIL"
+     "EN SOUTHWIND"
     ],
+    "sub": "el estacionamiento es tu referencia",
     "seed": 61
    }
   },
   {
-   "headline": "GO SOUTHWEST",
-   "headline_es": "VE AL SUROESTE",
-   "text": "According to guides, head to Southwind, in Leonida's far southwest.",
-   "text_es": "Según las fuentes, ve a Southwind, en el extremo suroeste de Leonida.",
+   "headline": "THROUGH THE GATE",
+   "headline_es": "LA PUERTA ABIERTA",
+   "text": "From the parking lot, face the water and go through the open gate.",
+   "text_es": "Desde el estacionamiento, mira hacia el agua y cruza la puerta abierta.",
    "keep_media": true,
    "chart": {
-    "type": "map",
-    "at": "Southwind",
-    "label": "Helicopter",
-    "n": 1,
-    "dy": -0.009,
-    "src": "reportedly: PC Gamer · The Click"
+    "type": "kinetic",
+    "lines": [
+     "FACE THE WATER",
+     "OPEN GATE"
+    ],
+    "pink": [
+     "OPEN GATE"
+    ],
+    "sub": "from the parking lot",
+    "seed": 62
    },
    "chart_es": {
-    "type": "map",
-    "at": "Southwind",
-    "label": "Helicóptero",
-    "n": 1,
-    "dy": -0.009,
-    "src": "según PC Gamer · The Click"
+    "type": "kinetic",
+    "lines": [
+     "MIRA AL AGUA",
+     "PUERTA ABIERTA"
+    ],
+    "pink": [
+     "PUERTA ABIERTA"
+    ],
+    "sub": "desde el estacionamiento",
+    "seed": 62
    }
   },
   {
-   "headline": "ON THE COAST",
-   "headline_es": "EN LA COSTA",
-   "text": "Reportedly it's at a helipad on the Southwind coast.",
-   "text_es": "Según las fuentes, está en un helipuerto en la costa de Southwind.",
+   "headline": "ON THE DOCK",
+   "headline_es": "EN EL MUELLE",
+   "text": "Look for the Buckingham Maverick on the dock.",
+   "text_es": "Busca el Buckingham Maverick en el muelle.",
    "keep_media": true,
    "chart": {
-    "type": "text",
-    "text": "Reportedly: a helipad on the Southwind coast",
-    "pink": [
-     "Southwind coast"
+    "type": "kinetic",
+    "lines": [
+     "BUCKINGHAM MAVERICK",
+     "ON THE DOCK"
     ],
-    "seed": 62,
-    "src": "Game8 · PC Gamer"
-   },
-   "chart_es": {
-    "type": "text",
-    "text": "Según las fuentes: helipuerto en la costa de Southwind",
     "pink": [
-     "costa de Southwind"
-    ],
-    "seed": 62,
-    "src": "Game8 · PC Gamer"
-   }
-  },
-  {
-   "headline": "CHECK BACK",
-   "headline_es": "VUELVE",
-   "text": "Empty? Check back later, because",
-   "text_es": "¿Vacío? Vuelve más tarde, porque",
-   "keep_media": true,
-   "chart": {
-    "type": "text",
-    "text": "Not there? Check back later",
-    "pink": [
-     "later"
+     "ON THE DOCK"
     ],
     "seed": 63
    },
    "chart_es": {
-    "type": "text",
-    "text": "¿No está? Vuelve más tarde",
+    "type": "kinetic",
+    "lines": [
+     "BUCKINGHAM MAVERICK",
+     "EN EL MUELLE"
+    ],
     "pink": [
-     "más tarde"
+     "EN EL MUELLE"
     ],
     "seed": 63
+   }
+  },
+  {
+   "headline": "LOT → DOCK",
+   "headline_es": "ESTACIONAMIENTO → MUELLE",
+   "text": "The lot gets you there; the dock is where you look.",
+   "text_es": "El estacionamiento te guía; el helicóptero está en el muelle.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE LOT GETS YOU THERE",
+     "LOOK ON THE DOCK"
+    ],
+    "pink": [
+     "LOOK ON THE DOCK"
+    ],
+    "seed": 64
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL ESTACIONAMIENTO TE GUÍA",
+     "MIRA EN EL MUELLE"
+    ],
+    "pink": [
+     "MIRA EN EL MUELLE"
+    ],
+    "seed": 64
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: claims ledger added from the Nov 24 sources (search summaries); lines/cards attributed. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-early-helicopter.json; quotes machine-checked by studio.sourcecheck): turn-by-turn directions and 'east of the lot' were single-source (PC Gamer): cut; 'aparcamiento' gone.",
+ "facts_note": "Dec 4 owner-approved release pass (scoped): atomic claim = Buckingham Maverick on the dock at Sherwin Boatworks, Southwind, through the open gate east of the parking lot (lot = landmark, dock = where it sits). Two independent direct reads, quotes machine-checked by studio.sourcecheck: PC Gamer (Nov 18) and VICE (Dec 3, own screenshot, no citation of PC Gamer). Replaces the Dec 1 ledger (Game8 'helipad on the Southwind coast' + PC Gamer pieces: content/research/2026-12-01/audit/gta6-early-helicopter.json); helipad/check-back lines removed.",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 16,
  "cta": "SPOT #17 NEXT: FOLLOW",
@@ -167,11 +207,13 @@
  "series_id": "gps",
  "claims": [
   {
-   "claim": "An easy early helicopter spawns at a dock in Southwind (far southwest)",
-   "material": false,
+   "claim": "An early helicopter, a Buckingham Maverick, sits on a dock in Southwind",
+   "material": true,
    "kind": "instruction",
    "keywords": [
-    "Southwind"
+    "Southwind",
+    "Buckingham Maverick",
+    "dock"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -181,69 +223,42 @@
      "type": "news",
      "published": "2026-11-18",
      "checked": "direct",
-     "supports": "first helicopter in Southwind",
+     "supports": "first helicopter: Buckingham Maverick on a dock, Southwind",
+     "quote": "Follow the same instructions to Southwind as above, but instead of looking to the south, look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting.",
+     "publisher": "PC Gamer (Future plc)",
      "copies": null,
-     "quote": "look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting.",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-04",
+     "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-04",
       "sha": "3dc585ada950eaf5"
-     },
-     "support": "partial",
-     "support_why": "Helicopter at dock; Southwind not named.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     }
     },
     {
-     "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Southwind helipad/dock",
-     "copies": null
-    },
-    {
-     "url": "https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "easy early helicopter, Southwind",
-     "copies": null
-    },
-    {
-     "url": "https://game8.co/games/GTA-6/archives/638692",
-     "type": "guide",
-     "published": "2026-11-19",
+     "url": "https://www.vice.com/en/article/gta-6-helicopter-locations/",
+     "type": "news",
+     "published": "2026-12-03",
      "checked": "direct",
-     "supports": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "publisher": "Game8",
+     "supports": "easiest early helicopter: Buckingham Maverick at the Southwind docks",
+     "quote": "The easiest early helicopter to get in GTA 6 is the Buckingham Maverick at the Southwind docks on Goose Key.",
+     "publisher": "VICE (VICE Media; author Brent Koepp, own screenshot)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-04",
+     "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "620c0369a551193c"
-     },
-     "support": "partial",
-     "support_why": "Southwind coast helipad; not a dock or early helicopter.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+      "at": "2026-12-04",
+      "sha": "5f4e6b0871d926eb"
+     }
     }
-   ],
-   "audit": {
-    "verdict": "verified",
-    "checked": "2026-12-01",
-    "file": "content/research/2026-12-01/audit/gta6-early-helicopter.json",
-    "conflicts": null
-   },
-   "split_into_atomic": true,
-   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=0"
+   ]
   },
   {
-   "claim": "The helicopter is at a helipad on the Southwind coast",
-   "material": false,
+   "claim": "The parking lot that leads to it is Sherwin Boatworks' lot in Southwind (the landmark, not the spawn)",
+   "material": true,
    "kind": "instruction",
    "keywords": [
-    "Sherwin",
-    "Chicki"
+    "Sherwin Boatworks",
+    "parking lot"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -253,42 +268,44 @@
      "type": "news",
      "published": "2026-11-18",
      "checked": "direct",
-     "supports": "Sherwin Boatworks / Chicki's Tiki Bar signs",
-     "copies": null,
+     "supports": "the parking lot at the SBW (Sherwin Boatworks) sign, Southwind",
      "quote": "turn right into the parking lot , at the sign for SBW (Sherwin Boatworks) and Chicki's Tiki Bar.",
-     "accessed": "2026-12-01",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-04",
+     "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-04",
       "sha": "3dc585ada950eaf5"
-     },
-     "support": "context",
-     "support_why": "Parking lot landmarks; Southwind not stated.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     }
     },
     {
-     "url": "https://www.theclick.gg/gta-6-helicopter-locations/",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "directions",
-     "copies": null
+     "url": "https://www.vice.com/en/article/gta-6-helicopter-locations/",
+     "type": "news",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "the Sherwin Boatworks parking lot",
+     "quote": "Go through the open gate east of the Sherwin Boatworks parking lot. It’s on the dock helipad.",
+     "publisher": "VICE (VICE Media; author Brent Koepp, own screenshot)",
+     "copies": null,
+     "accessed": "2026-12-04",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-04",
+      "sha": "5f4e6b0871d926eb"
+     }
     }
-   ],
-   "audit": {
-    "verdict": "verified",
-    "checked": "2026-12-01",
-    "file": "content/research/2026-12-01/audit/gta6-early-helicopter.json",
-    "conflicts": null,
-    "audit_verdict": "single-source",
-    "rejudged": "Game8 ('Located on the coast in the Southwind area') + PC Gamer; the sign directions were PC Gamer alone and are dropped"
-   },
-   "split_into_atomic": true,
-   "note": "Dec 1 phase 2: split into atomic claims (semantic audit): see claims with from_claim=1"
+   ]
   },
   {
-   "claim": "A Buckingham Maverick helicopter sits at a dock (PC Gamer's parking-lot route)",
+   "claim": "From the parking lot, go east (the water side) through the open gate; the helicopter is on the dock",
    "material": true,
    "kind": "instruction",
+   "keywords": [
+    "open gate",
+    "dock",
+    "water"
+   ],
    "wording": "fact",
    "confidence": "medium",
    "evidence": [
@@ -297,99 +314,38 @@
      "type": "news",
      "published": "2026-11-18",
      "checked": "direct",
-     "supports": "first helicopter in Southwind",
+     "supports": "look east from the lot entrance: open gate out to a dock with the Maverick (same page: 'If you're facing the water (east)')",
+     "quote": "Follow the same instructions to Southwind as above, but instead of looking to the south, look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting.",
+     "publisher": "PC Gamer (Future plc)",
      "copies": null,
-     "quote": "look straight east from the entrance to the parking lot . There's an open gate leading out to a dock where a Buckingham Maverick helicopter is sitting.",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-04",
+     "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-04",
       "sha": "3dc585ada950eaf5"
-     },
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
-    }
-   ],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "The location is in the Southwind area on the coast",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
+     }
+    },
     {
-     "url": "https://game8.co/games/GTA-6/archives/638692",
-     "type": "guide",
-     "published": "2026-11-19",
+     "url": "https://www.vice.com/en/article/gta-6-helicopter-locations/",
+     "type": "news",
+     "published": "2026-12-03",
      "checked": "direct",
-     "supports": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "publisher": "Game8",
+     "supports": "open gate east of the lot; on the dock helipad",
+     "quote": "Go through the open gate east of the Sherwin Boatworks parking lot. It’s on the dock helipad.",
+     "publisher": "VICE (VICE Media; author Brent Koepp, own screenshot)",
      "copies": null,
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "620c0369a551193c"
-     },
+     "accessed": "2026-12-04",
      "support": "explicit",
-     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
-    }
-   ],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "The dock helicopter and Southwind are the same spot",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "It is far southwest / early and easy",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [],
-   "from_claim": 0,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
-  },
-  {
-   "claim": "A helipad is on the Southwind coast",
-   "material": true,
-   "kind": "instruction",
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://game8.co/games/GTA-6/archives/638692",
-     "type": "guide",
-     "published": "2026-11-19",
-     "checked": "direct",
-     "supports": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "quote": "List of Mariana County Helipads Map Location Description Located on the coast in the Southwind area.",
-     "publisher": "Game8",
-     "copies": null,
-     "accessed": "2026-12-01",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "620c0369a551193c"
-     },
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-episodes-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+      "at": "2026-12-04",
+      "sha": "5f4e6b0871d926eb"
+     }
     }
-   ],
-   "from_claim": 1,
-   "note": "Dec 1 phase 2: atomic restatement of a bundled claim"
+   ]
   }
- ]
+ ],
+ "claim_status": "community-found",
+ "hook_type": "question",
+ "first_frame": "Official map card zoomed to Southwind with the pin 'Helicopter dock' (the answer) under the question 'EARLY HELICOPTER?'",
+ "not_claimed": "No chapter guarantee, no permanent/guaranteed spawn, no wanted-level claim (owner Dec 4 release pass; VICE's 'Chapter 1' and both pages' wanted-level notes deliberately left out)."
 }

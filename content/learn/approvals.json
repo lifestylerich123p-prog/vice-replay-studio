@@ -5432,25 +5432,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-04 15:34 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-04 15:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-04 15:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-06",
+   "2026-12-20",
    "8:00 AM"
   ],
-  "title": "GTA 6 helicopter location: the easiest early one 🚁 #GTA6 #Shorts",
+  "title": "Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts",
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short.mp4",
-  "duration": 13.9,
-  "spec_hash": "8fb1f676da28a8a7a01d8a0dacbd77ebe35b0aa823792528f578bbe27d51a46f",
-  "evaluated_at": "2026-12-01 10:35 ET",
+  "duration": 14.0,
+  "spec_hash": "a9f2708d10d37b54c05ca7f625ceafdac051a5b09b1c6725385c1d5b35a9f883",
+  "evaluated_at": "2026-12-04 15:34 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
   ],
   "advice": [
-   "title: 'GTA 6 helicopter location: the easiest early one 🚁' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
-  "video_sha256": "921d9d931bc49f4bdace54cf142f2c31365f99cd1ffed13c15e0cc88d2679080"
+  "video_sha256": "f02a8329d0cae6cd5d16bf83211a6d8797a9d0d0f930c2d4dd9cee5e9837aa40"
  },
  "gta6-sin-doblaje-es:short:youtube-es": {
   "slug": "gta6-sin-doblaje-es",

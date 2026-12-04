@@ -58,7 +58,7 @@
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-04",
    "server": null
   },
   "www.tweaktown.com": {
@@ -469,6 +469,12 @@
    "http": 0,
    "tested": "2026-12-02",
    "server": null
+  },
+  "www.vice.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-04",
+   "server": null
   }
  },
  "owner_change": {
@@ -486,5 +492,10 @@
   "bloxodes.com",
   "insider-gaming.com",
   "www.redbull.com"
- ]
+ ],
+ "owner_change_dec4": {
+  "date": "2026-12-04",
+  "what": "www.vice.com added to the vice-replay-studio environment's allowed hosts (owner approved the prompt) for the owner-requested VICE helicopter source.",
+  "verified": "2026-12-04: readable (HTTP 200)"
+ }
 }
