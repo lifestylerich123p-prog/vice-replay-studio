@@ -4376,7 +4376,7 @@
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:59 ET",
@@ -4533,6 +4533,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-05 6:00 PM ET"
+   ],
+   [
+    "2026-12-05 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -4550,7 +4556,8 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "a43dd4d31f4d77746edd5d0d3df56bdbd4fefef046849a95964ab7686b070b09",
-  "video_id": "0Dh7v9U0heo"
+  "video_id": "0Dh7v9U0heo",
+  "published_verified": "2026-12-05 18:10 ET"
  },
  "gta6-ufo-where:short:youtube-es": {
   "slug": "gta6-ufo-where",
