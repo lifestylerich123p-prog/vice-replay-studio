@@ -2248,7 +2248,7 @@
   "slug": "gta6-hialeah-balsero-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-26 15:51 ET",
@@ -2387,6 +2387,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-04 7:00 PM ET"
+   ],
+   [
+    "2026-12-04 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -2404,7 +2410,8 @@
    "hook: Short 'short' opens with a question as a TEST ('Hialeah in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
   "video_sha256": "e63b2504793401bbaa31bee383061cbd6bc1ae5f6fe9383e2f699188d342a2d9",
-  "video_id": "9vkJW_iUlxc"
+  "video_id": "9vkJW_iUlxc",
+  "published_verified": "2026-12-04 19:10 ET"
  },
  "gta6-shoe-store-where:short:youtube-es": {
   "slug": "gta6-shoe-store-where",
