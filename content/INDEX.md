@@ -27,12 +27,12 @@ Read this first instead of searching the repo.
 |---|---|---|---|---|
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
-| 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | - |
+| 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
 | 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | - |
 | 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | - |
 | 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | - |
-| 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | - |
+| 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
 | 2026-12-02 | gta6-ps5-ssd-equivocado-es | Short | No compres el SSD equivocado para PS5 | - |
 | 2026-12-02 | gta6-primera-persona-es | Short | GTA 6 en primera persona: lo que sí se puede | - |
 | 2026-12-02 | gta6-portal-needs-ps5 | Short | Gifting a PlayStation Portal? It needs a PS5 | - |
@@ -130,7 +130,7 @@ Read this first instead of searching the repo.
 | 2026-12-01 | gta6-first-to-finish | Short | The First Person to Finish GTA 6 Wasn't IShowSpeed | - |
 | 2026-12-01 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
 | 2026-12-01 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
-| 2026-12-01 | gta6-early-helicopter | Short | GTA 6's Easiest Early Helicopter | - |
+| 2026-12-01 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | - |
 | 2026-12-01 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | - |
 | 2026-12-01 | gta6-dexter-apartment | Short | Players Found Dexter's Apartment in GTA 6 | - |
 | 2026-12-01 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
