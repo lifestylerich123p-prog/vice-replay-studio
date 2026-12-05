@@ -357,15 +357,21 @@
     "1:30 PM"
    ],
    "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
-   "en_held": {
+   "en_held_history": {
     "slot": [
      "2026-12-06",
      "8:00 AM"
     ],
     "at": "2026-12-04",
     "why_dec1": "Dec 1 phase 2 semantic audit: the Southwind helipad premise rests on pieces from different single sources (Game8 dock, PC Gamer parking lot); no two sources state the same spot. Hold until two explicit sources or owner gameplay.",
-    "why": "Dec 4 (owner-approved scoped release pass): SOURCE HOLD CLEARED (PC Gamer + VICE read directly, 6/6 quotes machine-checked; episode rewritten to the atomic dock claim, re-rendered, studio.vice publish 0 blockers, gate NEEDS_REVIEW only for the 2-day fact re-check). Still held for SCHEDULING only: every EN slot Dec 5-19 is booked (first open slot Sun Dec 20 8:00 AM), and booking it there would move it from its held series place #16 to the end, so the upload run's automatic `mapseries number` would renumber and re-render the 15 later booked map Shorts (#17-#31). Owner decision needed: (a) post at Dec 20 as an unnumbered/renumbered spot and accept the later Shorts' renumber, or (b) keep #16 and post it out of order, or (c) wait for a free slot near its place."
-   }
+    "why": "Dec 4 (owner-approved scoped release pass): SOURCE HOLD CLEARED (PC Gamer + VICE read directly, 6/6 quotes machine-checked; episode rewritten to the atomic dock claim, re-rendered, studio.vice publish 0 blockers, gate NEEDS_REVIEW only for the 2-day fact re-check). Still held for SCHEDULING only: every EN slot Dec 5-19 is booked (first open slot Sun Dec 20 8:00 AM), and booking it there would move it from its held series place #16 to the end, so the upload run's automatic `mapseries number` would renumber and re-render the 15 later booked map Shorts (#17-#31). Owner decision needed: (a) post at Dec 20 as an unnumbered/renumbered spot and accept the later Shorts' renumber, or (b) keep #16 and post it out of order, or (c) wait for a free slot near its place.",
+    "released": "2026-12-05: owner (main chat, reply to OWNER-TODO #21): 'Do what you think best'. Booked the first free EN slot, Sun Dec 20 8:00 AM (verified free; nothing displaced). Its old #16 placeholder is released: no later map Short is uploaded yet, so the series numbers in airing order (studio.mapseries Dec 5 rule) and the helicopter takes the number where it airs."
+   },
+   "en": [
+    "2026-12-20",
+    "8:00 AM"
+   ],
+   "priority": "evergreen"
   },
   {
    "slug": "gta6-dexter-apartment-map",

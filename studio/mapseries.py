@@ -101,10 +101,14 @@ def members(queue_items, uploads, load, lang="en"):
         item = it.get("item", "short")
         slot = it.get(lang)
         held = it.get(f"{lang}_held")
+        placeholder = False
         if not slot and isinstance(held, dict) and held.get("slot"):
-            # Dec 1: a Short the gate HOLDS keeps its place (and number) in the series until it's formally dropped, so
-            # the numbers already rendered on later Shorts (some uploaded) stay right; a held number shows as a gap
+            # Dec 1: a Short the gate HOLDS keeps its place (and number) in the series, so the numbers already rendered
+            # on later Shorts (some uploaded) stay right; a held number shows as a gap. Dec 5 (owner: "do what you think
+            # best"): only while a LATER member is already uploaded (see below); otherwise the number goes to the Short
+            # that actually airs, so a promised "SPOT #N NEXT" is kept and no gap is created that nothing forces
             slot = held["slot"]
+            placeholder = True
         if item == "main" or not slot or (lang == "en" and it.get("es_only")):
             continue
         try:
@@ -116,8 +120,10 @@ def members(queue_items, uploads, load, lang="en"):
             continue
         out.append({"slug": it["slug"], "item": item, "when": _when(slot), "vid": up.get((it["slug"], item)),
                     "stored": spec.get("spot" if lang == "en" else "spot_es"), "legacy": spec.get("spot"),
-                    "lang": lang})
+                    "lang": lang, "placeholder": placeholder})
     out.sort(key=lambda m: m["when"])
+    last_up = max([i for i, m in enumerate(out) if m["vid"]] or [-1])
+    out = [m for i, m in enumerate(out) if not (m["placeholder"] and i > last_up)]
     if lang == "en":
         for i, m in enumerate(out, 1):
             m["n"] = i

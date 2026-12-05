@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-05 01:17 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-05 02:58 PM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -20,9 +20,9 @@ and quality gates live only in these files and code gates, never in conversation
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
 - next slots: 12-05 18:00 EN gta6-ufo-where [SCHEDULED]; 12-05 19:00 ES gta6-ufo-where [SCHEDULED]; 12-06 08:00 EN gta6-ps5-ssd-wrong-buy [SCHEDULED]; 12-06 12:30 ES gta6-ps5-pro-worth-it-buy [SCHEDULED]; 12-06 18:00 EN gta6-thrax-location [SCHEDULED]; 12-06 19:00 ES gta6-meditar-lugares-es [SCHEDULED]
-- held (8): 2026-12-06 8:00 AM EN gta6-early-helicopter: Dec 4 (owner-approved scoped release pass): SOURCE HOLD CLEARED (PC Ga | 2026-12-05 6:00 PM EN gta6-white-fox-where: Dec 1: corrected to the verified location (field with small ponds near | 2026-12-05 6:00 PM EN gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni | 2026-12-13 12:30 PM ES gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni ...
+- held (7): 2026-12-05 6:00 PM EN gta6-white-fox-where: Dec 1: corrected to the verified location (field with small ponds near | 2026-12-05 6:00 PM EN gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni | 2026-12-13 12:30 PM ES gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni | 2026-12-12 8:00 AM EN gta6-ninja-turtles-where: Dec 1 phase 2: location conflicting (Dexerto: water treatment facility ...
 - unfinished tasks: 0
-- recent corrections: pin:hunting-brets-first-hunt -> en el extremo norte de Lummox County; media:map-demo-shoe -> re-recorded from the current site: '(52)', 'guides; claim:gta6-tattoo-shops-where#1,#2 -> held (private, no publish time)
+- recent corrections: media:map-demo-shoe -> re-recorded from the current site: '(52)', 'guides; claim:gta6-tattoo-shops-where#1,#2 -> held (private, no publish time); pin:early-helicopter -> A Buckingham Maverick on the dock east of the Sher
 - Everygen: 56 credits (read 2026-12-02T18:22Z); additional spending $0
 - owner checklist: docs/OWNER-TODO.md (7 numbered items); continuity: docs/CONTINUITY.md section 8
 - latest research: content/research/2026-12-01/opportunities-en.md, content/research/2026-12-01/opportunities-es.md
@@ -30,6 +30,8 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-05T14:58 main · helicopter-and-series: Owner (#21): 'Do what you think best'. gta6-early-helicopter booked EN Sun Dec 20 8 AM (verified free, nothing displaced). studio.mapseries: a held Short keeps a placeholder number only while a later member is uploaded (
+- 2026-12-05T14:45 worker · inventory: Conservation (until Dec 6 5:59 AM): no policy item due Dec 5-6; next fix_by Dec 7: 3-lugares-secretos-es (ES Dec 9 7PM) and its siblings; held primera-persona-es awaits a readable post-patch source. No new reserve built.
 - 2026-12-05T13:17 main · daily-report: 1:05 PM (conservation): verify clean except held ES tattoo (by design); calcheck --live no problems; sitecheck live 0 problems (22 long-title warnings); IG posted 1 Reel (Dgk5EaaSwKq), 6 queued; affiliate mail none in 1d
 - 2026-12-05T12:42 worker · wakeup 6HlIW0v_ZnI gta6-ps5-ssd-equivocado-es es: ES 12:30 PM holiday Short (PS5 SSD) verified public on YouTube; comment posted (no --ig). First published holiday Short: measure at 24h/72h per the Christmas plan.
 - 2026-12-05T10:30 worker · es-director: Conservation check only (no new research): ES slots Dec 5-8 all filled (ps5-ssd-equivocado, ufo, ps5-pro, meditar-lugares, barber-shop, car-dealership, interactive-map-howto, ghost-ship); Dec 5-6 uploaded+scheduled. Barb
@@ -38,12 +40,10 @@ and quality gates live only in these files and code gates, never in conversation
 - 2026-12-05T02:40 worker · nightly-prep: Patchwatch: Nov 30 patch 930.087.001 (117 fixes) already in patches.json; its first-person fix (stuck in first person after using the phone) flagged gta6-primera-persona-es (ES Dec 6 7PM): its standing-still/aim claims r
 - 2026-12-04T19:51 main · compaction-protection: Verified on a real compaction: the hook ran (startup/compact) but printed 20.6 KB, so it was saved to a file with a 2 KB preview and the state brief never reached context. Fixed: state brief first, decisions --brief = on
 - 2026-12-04T19:50 main · compaction-protection: Owner Dec 5 (autocompact 400K): decision context-compaction-dec5 (decisions v18); parent-folder SessionStart hook (tools/install_session_hooks.py) so the main chat recovers decisions + brief after every compaction (it ne
-- 2026-12-04T19:12 worker · wakeup 9vkJW_iUlxc gta6-hialeah-balsero-es es: ES 7 PM Short verified public on YouTube; comment posted (no --ig).
-- 2026-12-04T18:12 worker · wakeup EhUFepOB3EA gta6-mod-shops: EN 6 PM Short verified public on YouTube; comment posted (no --ig).
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
-- HELD EN gta6-early-helicopter (place 2026-12-06 8:00 AM): Dec 4 (owner-approved scoped release pass): SOURCE HOLD CLEARED (PC Gamer + VICE read directly, 6/6 quotes machine-checked; episode rewritten to the atomic dock claim, re-rendered, studio.vice publish 0 blockers, gate NEEDS_REVIEW only for the 2-day fact re-check). Still held for SCHEDULING only: ev
+- BLOCKED EN gta6-early-helicopter (2026-12-20 8:00 AM): gta6-early-helicopter-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-early-helicopter.json --short)
 - HELD EN gta6-white-fox-where (place 2026-12-05 6:00 PM): Dec 1: corrected to the verified location (field with small ponds near Emerald Springs), but the English gate needs a map card and Emerald Springs isn't a printed label on Rockstar's map; held until a pin anchor is verified (gameplay, or 2 direct sources naming a printed label). Spanish version stay
 - HELD EN gta6-black-panther-where (place 2026-12-05 6:00 PM): Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Unique Panther' (VGC, Dexerto), not the black panther; the Short's premise needs a remake; keeps its series number
 - HELD ES gta6-black-panther-where (place 2026-12-13 12:30 PM): Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Unique Panther' (VGC, Dexerto), not the black panther; the Short's premise needs a remake; keeps its series number
@@ -55,7 +55,7 @@ and quality gates live only in these files and code gates, never in conversation
 ## Pending
 
 - unfinished tasks: 0
-- owner decisions waiting (docs/OWNER-TODO.md): #16 "retitle trivia"; #17 "actualiza el canal"; #18 Repository history cleanup; #19 Where the two tracker demo videos go + the map-directory sub; #20 Impact login alert (security); #21 Helicopter Short (gta6-early-helicopter, map spot #16)
+- owner decisions waiting (docs/OWNER-TODO.md): #16 "retitle trivia"; #17 "actualiza el canal"; #18 Repository history cleanup; #19 Where the two tracker demo videos go + the map-directory sub; #20 Impact login alert (security)
 
 ## Next actions
 

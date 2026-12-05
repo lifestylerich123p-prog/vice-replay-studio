@@ -89,7 +89,8 @@ https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → 
 | 18 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
 | 19 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 | 20 | Impact login alert (security) | Impact emailed an "unusual login" alert for Nov 30, 7:51 PM ET (Fort Lauderdale, Mac desktop). Reply "it was me", or, if it wasn't, change your Impact password and sign out other sessions yourself. Location alone proves nothing either way. Details are in your private Drive record (Security log); no link in the email was opened. |
-| 21 | Helicopter Short (gta6-early-helicopter, map spot #16) | Dec 4 scoped release pass: sources fixed (PC Gamer + VICE read directly), re-rendered, every gate check passes except the 2-day fact re-check. Not booked: every English slot to Dec 19 is taken; the first free one is Sun Dec 20 8:00 AM, and booking there moves it from series place #16 to the end, which renumbers + re-renders the 15 later map Shorts. Reply "heli 1" (book Dec 20, accept the renumber), "heli 2" (book Dec 20, keep #16 out of order) or "heli 3" (wait for a slot near its place) |
+
+Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun Dec 20 8:00 AM (first free English slot, nothing displaced) as map spot #28. The series now numbers in airing order: held Shorts no longer keep placeholder numbers unless a later spot is already uploaded, so tonight's "SPOT #14 NEXT" is the Dec 7 jets Short. The website pin now carries the verified dock wording (PC Gamer + VICE).
 
 ## Optional
 

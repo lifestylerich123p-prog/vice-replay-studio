@@ -561,16 +561,16 @@
    "cat": "cars",
    "at": "Southwind",
    "src": [
-    "Game8",
-    "PC Gamer"
+    "PC Gamer",
+    "VICE"
    ],
    "en": {
     "t": "Early helicopter",
-    "d": "A helipad on the Southwind coast, Leonida's far southwest (Game8, PC Gamer). Not a guaranteed spawn: check back if it's empty."
+    "d": "A Buckingham Maverick on the dock east of the Sherwin Boatworks parking lot in Southwind: from the lot, go through the open gate on the water side (PC Gamer, VICE)."
    },
    "es": {
     "t": "Helicóptero temprano",
-    "d": "Un helipuerto en la costa de Southwind, en el extremo suroeste de Leonida (Game8, PC Gamer). No siempre aparece: vuelve más tarde."
+    "d": "Un Buckingham Maverick en el muelle al este del estacionamiento de Sherwin Boatworks, en Southwind: desde el estacionamiento, cruza la puerta abierta del lado del agua (PC Gamer, VICE)."
    },
    "aliases": [
     "heli",
@@ -578,6 +578,14 @@
    ],
    "videos": [
     "gta6-early-helicopter"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-05",
+     "why": "Dec 4 direct reads (PC Gamer + VICE, quotes machine-checked, gta6-early-helicopter claims ledger): the spot is the dock east of the Sherwin Boatworks lot; the lot is the landmark, not the spawn. Removed the unsupported 'not a guaranteed spawn / check back' line and the coast/far-southwest wording; sources Game8+PC Gamer -> PC Gamer+VICE.",
+     "from_en": "A helipad on the Southwind coast, Leonida's far southwest (Game8, PC Gamer). Not a guaranteed spawn: check back if it's empty.",
+     "from_es": "Un helipuerto en la costa de Southwind, en el extremo suroeste de Leonida (Game8, PC Gamer). No siempre aparece: vuelve más tarde."
+    }
    ]
   },
   {
