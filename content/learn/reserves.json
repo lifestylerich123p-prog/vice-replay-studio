@@ -47,10 +47,12 @@
    },
    "artifact": {
     "path": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
-    "bytes": 10059627,
-    "sha256": "8571c6942d75028d1760420b8ed3e40b80c0f4d0132b2a1e2909c599b522ef7e",
-    "duration_s": 30.05,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 10012238,
+    "sha256": "a20c7fa2eee23df58e1d57491fb91dbc996d2b07dbd4e1ea63dbaaf0118b8473",
+    "duration_s": 30.09,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T15:59:24-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-fuerza-gimnasios-es.json",
@@ -225,10 +227,12 @@
    },
    "artifact": {
     "path": "output/gta6-dinero-del-loro-es/gta6-dinero-del-loro-es-short-es.mp4",
-    "bytes": 7149820,
-    "sha256": "a143dbd8ab4d01d60e26cd659f769cdad0398d7767d48f908ee1c74f7453b449",
-    "duration_s": 20.15,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 7431761,
+    "sha256": "b31ad7ca075b190325a3d6972a0d5175670a97101dd66b16e8b4e2dec320e2ed",
+    "duration_s": 20.21,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:00:35-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-dinero-del-loro-es.json",
@@ -339,10 +343,12 @@
    },
    "artifact": {
     "path": "output/gta6-relacion-jason-lucia-es/gta6-relacion-jason-lucia-es-short-es.mp4",
-    "bytes": 6598697,
-    "sha256": "f426f64f34142ead6a40ada6f9bc23a3353fcfcd3986f5a174447337acffc00f",
-    "duration_s": 18.86,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 6401794,
+    "sha256": "c459eeee7115a7cb5fbd04a1cb82b3c32cb0005acf05eb7d70617e065887a6e8",
+    "duration_s": 18.84,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:01:37-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-relacion-jason-lucia-es.json",
@@ -517,10 +523,12 @@
    },
    "artifact": {
     "path": "output/gta6-focus-how-to-raise/gta6-focus-how-to-raise-short.mp4",
-    "bytes": 7906966,
-    "sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24",
+    "bytes": 7907712,
+    "sha256": "b3b8910d7145acdd68d4138737c0b3f2091a126e11f777bbe89bc55276db1446",
     "duration_s": 19.71,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:03:07-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-focus-how-to-raise.json",
@@ -791,10 +799,12 @@
    },
    "artifact": {
     "path": "output/gta6-gift-digital-playstation/gta6-gift-digital-playstation-short.mp4",
-    "bytes": 4895192,
-    "sha256": "f2309178d1e563ff01ca8b4208dfc648c8a3d19f25fe11a4909b158df6b78d61",
+    "bytes": 4887050,
+    "sha256": "9cc26398599365378d099c66dc7a5203abc6eeba3f5c76efe1e3b4ec1cee58c1",
     "duration_s": 19.46,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:04:10-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-gift-digital-playstation.json",
@@ -843,10 +853,12 @@
    },
    "artifact": {
     "path": "output/gta6-regalar-digital-playstation-es/gta6-regalar-digital-playstation-es-short-es.mp4",
-    "bytes": 5417180,
-    "sha256": "8f94aafce14f994db1a1c3d2add7f9d477b92f1ac35fdd2e03344e87fba23f69",
-    "duration_s": 23.09,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 5467764,
+    "sha256": "3b79a0b89972143102380e2fb97962c746bcd70743e60d81d3154caec55ead56",
+    "duration_s": 22.99,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:05:02-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-regalar-digital-playstation-es.json",
@@ -895,10 +907,12 @@
    },
    "artifact": {
     "path": "output/gta6-portal-needs-ps5/gta6-portal-needs-ps5-short.mp4",
-    "bytes": 4791563,
-    "sha256": "894304729a682c8da04575551f2d4964acb1dd9b6ec31de2236a3e8804bd11a3",
+    "bytes": 4787703,
+    "sha256": "d3b383c9c0ffd8a6642128e392cf9c9ce3f6afc71b19928f66d444d39f869df7",
     "duration_s": 19.7,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:06:06-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-portal-needs-ps5.json",
@@ -947,10 +961,12 @@
    },
    "artifact": {
     "path": "output/gta6-portal-necesita-ps5-es/gta6-portal-necesita-ps5-es-short-es.mp4",
-    "bytes": 5434283,
-    "sha256": "da4fd8df8829eb3351c2b0b42a01c39cfcb546ef2540d5450c0e309a96ecd76f",
-    "duration_s": 23.56,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 5547638,
+    "sha256": "21e0cedec6cf07ffbbf36ea241d07e886d6ced85ee5aedbefff0d86aa58a79c0",
+    "duration_s": 23.69,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-05T16:06:58-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-portal-necesita-ps5-es.json",
