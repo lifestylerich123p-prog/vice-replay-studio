@@ -18,8 +18,9 @@ MARK = "studio.brief"
 
 
 def hook_command(repo=REPO):
-    return (f'cd "{repo}" && (sh tools/install_hooks.sh >/dev/null 2>&1; python3 -m studio.decisions --brief; '
-            f'python3 -m studio.brief)')
+    # state brief first: if a long output is ever cut to a preview, the current state is what survives
+    return (f'cd "{repo}" && (sh tools/install_hooks.sh >/dev/null 2>&1; python3 -m studio.brief; '
+            f'python3 -m studio.decisions --brief)')
 
 
 def install(parent=None, repo=REPO):

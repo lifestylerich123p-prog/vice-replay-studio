@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-04 07:43 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-04 07:51 PM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -30,6 +30,8 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-04T19:51 main · compaction-protection: Verified on a real compaction: the hook ran (startup/compact) but printed 20.6 KB, so it was saved to a file with a 2 KB preview and the state brief never reached context. Fixed: state brief first, decisions --brief = on
+- 2026-12-04T19:50 main · compaction-protection: Owner Dec 5 (autocompact 400K): decision context-compaction-dec5 (decisions v18); parent-folder SessionStart hook (tools/install_session_hooks.py) so the main chat recovers decisions + brief after every compaction (it ne
 - 2026-12-04T19:12 worker · wakeup 9vkJW_iUlxc gta6-hialeah-balsero-es es: ES 7 PM Short verified public on YouTube; comment posted (no --ig).
 - 2026-12-04T18:12 worker · wakeup EhUFepOB3EA gta6-mod-shops: EN 6 PM Short verified public on YouTube; comment posted (no --ig).
 - 2026-12-04T14:45 worker · inventory: Conservation: no policy item due before Dec 7 (next: 3-lugares-secretos-es + alligators handled); all registered reserves verify OK; no new reserve built (EN/ES general reserve builds deferred to Dec 6+ per conservation)
@@ -38,8 +40,6 @@ and quality gates live only in these files and code gates, never in conversation
 - 2026-12-04T10:30 worker · es-director: Conservation check only (no new research): ES slots Dec 4-7 all filled in approved_queue (keep-stolen-car, hialeah, ps5-ssd-equivocado, ufo, ps5-pro, primera-persona, barber-shop, car-dealership); Dec 4-5 uploaded+schedu
 - 2026-12-04T08:12 worker · wakeup ICl4UfUd3eg gta6-keep-stolen-car: EN 8 AM Short verified public on YouTube; comment posted (no --ig).
 - 2026-12-04T03:55 worker · publish-run: verify: nothing to fix (held tattoo y5GdfhrwDvM stays private by design). Uploaded+scheduled (scheduled, NOT published): EN ultimate-cars Dec 5 8AM (3ZnShxwD4vQ), ES ps5-ssd-equivocado Dec 5 12:30PM (6HlIW0v_ZnI), EN ufo
-- 2026-12-04T02:40 worker · nightly-prep: Patchwatch: 117-fixes/Digital Foundry headlines already covered or not Rockstar patches = quiet. Fact re-checks stamped + re-rendered + AUTO_APPROVED: ufo EN Dec 5 6PM, ufo ES Dec 5 7PM, ultimate-cars EN Dec 5 8AM, ps5-s
-- 2026-12-03T19:12 worker · wakeup rzqQdm2WVxE gta6-remote-play-phone es: ES 7 PM Short verified public on YouTube; comment posted (no --ig).
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 

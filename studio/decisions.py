@@ -125,6 +125,33 @@ def in_sync(doc=None):
     return START in t and t[t.index(START):t.index(END) + len(END)] == table()
 
 
+BRIEF_BUDGET = 6500  # characters; with studio.brief (~1.6K) the hook stays under ~8.5K
+BRIEF_RULE_CHARS = 105  # owner Dec 5: the session-start hook output must stay small enough to land in context inline
+
+
+def _short(s, n=BRIEF_RULE_CHARS):
+    s = " ".join(str(s).split())
+    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(",;:") + " ..."
+
+
+def brief_text(d=None, full=False):
+    """Session-start block. Default: one short line per rule (id + start of the rule) so the hook output stays under
+    the size a session start shows inline; the full rule is one command away and is what gates and work follow."""
+    d = d if d is not None else load()
+    head = (f"Owner decisions v{d['version']} ({d['updated']}, {len(d['decisions'])} rules), config/decisions.json; "
+            "answered questions are not asked again (docs/CONTINUITY.md)."
+            + ("" if full else " Lines are shortened: before acting in an area read the full rule with "
+               "`python -m studio.decisions --project <project>` (or `--brief --full`)."))
+    if full:
+        return "\n".join([head] + [f"- [{x['project']}] {x['rule']}" for x in d["decisions"]])
+    n = BRIEF_RULE_CHARS
+    while True:  # more rules later = shorter lines, never a bigger hook output
+        text = "\n".join([head] + [f"- {x['id']}: {_short(x['rule'], n)}" for x in d["decisions"]])
+        if len(text) <= BRIEF_BUDGET or n <= 40:
+            return text
+        n -= 5
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.decisions", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -133,6 +160,7 @@ def main(argv=None):
     ap.add_argument("--project")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--brief", action="store_true", help="one block for session start (never fails)")
+    ap.add_argument("--full", action="store_true", help="with --brief: every rule in full (default: one short line each)")
     a = ap.parse_args(argv)
     if a.cmd == "bump":
         if not a.why:
@@ -147,10 +175,7 @@ def main(argv=None):
     if a.brief:
         try:
             d = load()
-            print(f"Owner decisions v{d['version']} ({d['updated']}), config/decisions.json; answered questions are "
-                  "not asked again (docs/CONTINUITY.md):")
-            for x in d["decisions"]:
-                print(f"- [{x['project']}] {x['rule']}")
+            print(brief_text(d, full=a.full))
         except Exception as e:  # noqa: BLE001 - session start must never break
             print(f"(decisions not loaded: {e})")
         return 0
