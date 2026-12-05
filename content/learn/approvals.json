@@ -10168,7 +10168,7 @@
   "slug": "gta6-ps5-ssd-equivocado-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -10301,6 +10301,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-05 12:30 PM ET"
+   ],
+   [
+    "2026-12-05 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10319,7 +10325,8 @@
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "4212f3af4f83830abc5198c06624bb76e1ee3debaebd4cee8a1e6473bca02ccd",
-  "video_id": "6HlIW0v_ZnI"
+  "video_id": "6HlIW0v_ZnI",
+  "published_verified": "2026-12-05 12:40 ET"
  },
  "gta6-xbox-almacenamiento-es:short:youtube-es": {
   "slug": "gta6-xbox-almacenamiento-es",
