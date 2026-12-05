@@ -4672,19 +4672,27 @@
   "2026-12-03": {
    "window_et": [
     "2026-12-03T00:00-05:00",
-    "2026-12-03T17:47-05:00"
+    "2026-12-04T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-03T17:47-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-05T16:18-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 11,
-   "visits": 3,
+   "page_views": 14,
+   "visits": 4,
    "bot_page_views": 0,
    "pages": {
     "/guides/gta-6-character-customization/": [
      6,
      0
+    ],
+    "/guides/gta-6-ps5-pro-worth-it/": [
+     2,
+     0
+    ],
+    "/": [
+     2,
+     2
     ],
     "/v/gta6-vintage-pack-still/": [
      1,
@@ -4698,10 +4706,6 @@
      1,
      1
     ],
-    "/": [
-     1,
-     1
-    ],
     "/links/": [
      1,
      0
@@ -4710,7 +4714,7 @@
    "pages_truncated": false,
    "refs": {
     "vicereplay.com": [
-     8,
+     10,
      0
     ],
     "": [
@@ -4720,10 +4724,14 @@
     "m.facebook.com": [
      1,
      1
+    ],
+    "www.google.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "desktop": 6,
+    "desktop": 9,
     "mobile": 5
    },
    "countries": {
@@ -4731,13 +4739,17 @@
      6,
      2
     ],
+    "PH": [
+     4,
+     0
+    ],
     "SE": [
      3,
      1
     ],
-    "PH": [
-     2,
-     0
+    "RU": [
+     1,
+     1
     ]
    },
    "clicks": [
@@ -4764,6 +4776,14 @@
      "/v/ig/",
      1,
      0
+    ],
+    [
+     "2026-12-04T04:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [
@@ -4821,6 +4841,520 @@
      "desktop",
      "US",
      2
+    ],
+    [
+     "2026-12-03T23:00:00Z",
+     "/guides/gta-6-ps5-pro-worth-it/",
+     "vicereplay.com",
+     "/v/gta6-ps5-pro-worth-it-buy/",
+     "ChromeDerivative",
+     "Windows",
+     "desktop",
+     "PH",
+     1
+    ],
+    [
+     "2026-12-03T23:00:00Z",
+     "/guides/gta-6-ps5-pro-worth-it/",
+     "vicereplay.com",
+     "/v/gta6-ps5-pro-worth-it-buy/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     1
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-04": {
+   "window_et": [
+    "2026-12-04T00:00-05:00",
+    "2026-12-05T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-12-05T16:18-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 32,
+   "visits": 10,
+   "bot_page_views": 0,
+   "pages": {
+    "/es/guias/regalos-gta-6/": [
+     5,
+     0
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     0
+    ],
+    "/": [
+     4,
+     4
+    ],
+    "/es/progreso/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-stolen-cars-guide/": [
+     2,
+     0
+    ],
+    "/regalos/": [
+     2,
+     2
+    ],
+    "/links/": [
+     2,
+     1
+    ],
+    "/es/equipo/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-reviews/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     1,
+     0
+    ],
+    "/guides/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     1,
+     0
+    ],
+    "/gear/": [
+     1,
+     0
+    ],
+    "/v/ig/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     1,
+     0
+    ],
+    "/progress/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "vicereplay.com": [
+     22,
+     0
+    ],
+    "m.facebook.com": [
+     3,
+     3
+    ],
+    "": [
+     3,
+     3
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ],
+    "www.facebook.com": [
+     1,
+     1
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ],
+    "yandex.ru": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 22,
+    "desktop": 10
+   },
+   "countries": {
+    "US": [
+     16,
+     6
+    ],
+    "DE": [
+     6,
+     1
+    ],
+    "PH": [
+     5,
+     0
+    ],
+    "SE": [
+     3,
+     1
+    ],
+    "IE": [
+     2,
+     2
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-05T03:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     1
+    ],
+    [
+     "2026-12-04T18:00:00Z",
+     "/regalos/",
+     "www.facebook.com",
+     1
+    ],
+    [
+     "2026-12-04T18:00:00Z",
+     "/regalos/",
+     "m.facebook.com",
+     1
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-04T06:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-04T10:00:00Z",
+     "/",
+     "yandex.ru",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-04T10:00:00Z",
+     "/gear/",
+     "vicereplay.com",
+     "/",
+     1,
+     0
+    ],
+    [
+     "2026-12-04T18:00:00Z",
+     "/",
+     "m.facebook.com",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-04T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-mod-shops/",
+     3,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/es/progreso/",
+     "vicereplay.com",
+     "/progress/",
+     2,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/links/",
+     1,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/es/equipo/",
+     "vicereplay.com",
+     "/es/guias/regalos-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/links/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-05T03:00:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-04T13:00:00Z",
+     "/guides/gta-6-stolen-cars-guide/",
+     "vicereplay.com",
+     "/v/gta6-keep-stolen-car/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     2
+    ],
+    [
+     "2026-12-04T18:09:00Z",
+     "/",
+     "m.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "IE",
+     2
+    ],
+    [
+     "2026-12-04T18:13:00Z",
+     "/regalos/",
+     "m.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-04T18:13:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/regalos/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "SE",
+     2
+    ],
+    [
+     "2026-12-04T18:13:00Z",
+     "/regalos/",
+     "www.facebook.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "SE",
+     1
+    ],
+    [
+     "2026-12-04T18:13:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/regalos/",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     2
+    ],
+    [
+     "2026-12-04T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-mod-shops/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     2
+    ],
+    [
+     "2026-12-04T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-mod-shops/",
+     "Chromium",
+     "Windows",
+     "desktop",
+     "PH",
+     1
+    ],
+    [
+     "2026-12-05T03:14:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-05T03:14:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     "",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-05": {
+   "window_et": [
+    "2026-12-05T00:00-05:00",
+    "2026-12-05T16:18-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-05T16:18-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 9,
+   "visits": 5,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     2
+    ],
+    "/": [
+     3,
+     3
+    ],
+    "/es/guias/regalos-gta-6/": [
+     1,
+     0
+    ]
+   },
+   "pages_truncated": false,
+   "refs": {
+    "": [
+     5,
+     5
+    ],
+    "vicereplay.com": [
+     4,
+     0
+    ]
+   },
+   "devices": {
+    "desktop": 7,
+    "mobile": 2
+   },
+   "countries": {
+    "PH": [
+     3,
+     0
+    ],
+    "US": [
+     2,
+     1
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "CA": [
+     1,
+     1
+    ],
+    "BR": [
+     1,
+     1
+    ]
+   },
+   "clicks": [],
+   "funnel": [
+    [
+     "2026-12-05T07:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-05T12:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-05T12:00:00Z",
+     "/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-05T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-ultimate-cars-where/",
+     3,
+     0
+    ],
+    [
+     "2026-12-05T14:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-05T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-ultimate-cars-where/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "PH",
+     3
     ]
    ],
    "events": []
