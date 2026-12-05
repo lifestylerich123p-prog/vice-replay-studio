@@ -1300,11 +1300,8 @@
   {
    "slug": "gta6-primera-persona-es",
    "item": "short",
-   "es": [
-    "2026-12-06",
-    "7:00 PM"
-   ],
-   "from_reserve": "2026-12-02"
+   "from_reserve": "2026-12-02",
+   "replaced_by": "2026-12-05: gta6-meditar-lugares-es (studio.reserve place)"
   },
   {
    "slug": "gta6-portal-needs-ps5",
@@ -1346,6 +1343,15 @@
     "8:00 AM"
    ],
    "from_reserve": "2026-12-03"
+  },
+  {
+   "slug": "gta6-meditar-lugares-es",
+   "item": "short",
+   "es": [
+    "2026-12-06",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-05"
   }
  ],
  "paused": [

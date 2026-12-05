@@ -7908,7 +7908,7 @@
   "slug": "gta6-ps5-pro-worth-it-buy",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -7945,6 +7945,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7953,15 +7971,13 @@
   ],
   "title": "¿Vale la pena la PS5 Pro para GTA 6? #GTA6",
   "video": "output/gta6-ps5-pro-worth-it-buy/gta6-ps5-pro-worth-it-buy-short-es.mp4",
-  "duration": 20.5,
+  "duration": 20.2,
   "spec_hash": "c331535b135056a31866f82ce8e88c15e0d8194342cbe51b1aae6e30761b603a",
-  "evaluated_at": "2026-12-02 13:45 ET",
+  "evaluated_at": "2026-12-05 02:13 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "485199816a6899ceba042139f50d595c2f4f33f49ff72730d2a60225c1a69e77"
+  "video_sha256": "791dedb452a0e8a22dcee07acd5e187a05c414d50088e6cbb9ef1ab32fd22198"
  },
  "gta6-keep-stolen-car:short:youtube-en": {
   "slug": "gta6-keep-stolen-car",
@@ -9244,7 +9260,7 @@
   "slug": "gta6-meditar-lugares-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 11:32 ET",
@@ -9305,22 +9321,37 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-05 02:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-05 02:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-05 02:06 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
-   "2026-12-18",
-   "12:30 PM"
+   "2026-12-06",
+   "7:00 PM"
   ],
   "title": "Lugares para meditar en GTA 6 (y para qué sirve) #GTA6",
   "video": "output/gta6-meditar-lugares-es/gta6-meditar-lugares-es-short-es.mp4",
   "duration": 22.7,
-  "spec_hash": "5a272d907603f8bc0f97ab6fd73d8b67418fc8ef486d5e4b0edf4f891abaf322",
-  "evaluated_at": "2026-12-02 12:08 ET",
+  "spec_hash": "dc59bfcf6a1e084a963a8c527e62bafa330c0f4abf0415d81d20ee6d7e420b43",
+  "evaluated_at": "2026-12-05 02:06 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [],
   "video_sha256": "2a2aba3ac36e7b53c6029287f6e0ae71763ca58399d90b8739a24628b189f151"
  },
@@ -9598,7 +9629,7 @@
   "slug": "gta6-thrax-location",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 13:59 ET",
@@ -9647,6 +9678,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-05 02:13 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -9657,11 +9706,9 @@
   "video": "output/gta6-thrax-location/gta6-thrax-location-short.mp4",
   "duration": 23.3,
   "spec_hash": "eecf96128dcf1c034b8a40f0ef07cab8808fd4b76863d09dfea86cdd344028ff",
-  "evaluated_at": "2026-12-02 15:03 ET",
+  "evaluated_at": "2026-12-05 02:13 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
@@ -9790,7 +9837,7 @@
   "slug": "gta6-ps5-ssd-wrong-buy",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -9857,6 +9904,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-05 02:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-05 02:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-05 02:12 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -9867,11 +9932,9 @@
   "video": "output/gta6-ps5-ssd-wrong-buy/gta6-ps5-ssd-wrong-buy-short.mp4",
   "duration": 26.3,
   "spec_hash": "556d825e51df4282981aa6d322d01bb927b5f86096845e9f44aa897ac43f1b9b",
-  "evaluated_at": "2026-12-02 14:41 ET",
+  "evaluated_at": "2026-12-05 02:12 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"

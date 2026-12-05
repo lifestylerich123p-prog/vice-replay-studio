@@ -475,6 +475,54 @@
    "http": 200,
    "tested": "2026-12-04",
    "server": null
+  },
+  "mixed-news.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "fandomwire.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "gtaboom.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "rockstarreport.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "gta6.house": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "techwiser.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "kicksandgrips.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
+  },
+  "timesaver.gg": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-05",
+   "server": null
   }
  },
  "owner_change": {

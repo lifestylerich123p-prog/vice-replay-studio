@@ -112,7 +112,15 @@
     "python -m studio.pronounce_check episodes/gta6-meditar-lugares-es.json",
     "python -m studio.make_video episodes/gta6-meditar-lugares-es.json --short --es",
     "python -m studio.reserve verify gta6-meditar-lugares-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-06",
+     "7:00 PM"
+    ],
+    "replaced": "gta6-primera-persona-es",
+    "at": "2026-12-05T02:06:23-05:00"
+   }
   },
   "gta6-primera-persona-es:es": {
    "slug": "gta6-primera-persona-es",
