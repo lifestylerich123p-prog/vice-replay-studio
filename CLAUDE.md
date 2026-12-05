@@ -3,6 +3,9 @@
 Video machine for the YouTube channel **Vice Replay** (@ViceReplayTV-q8s), a GTA 6 fan channel, and builder of
 vicereplay.com. Tagline: "GTA's wildest moments. On replay." Brand: neon synthwave, hot pink #FF1F8E + cyan #00E5D2
 on deep purple/black, Anton headlines. Start every run with `content/INDEX.md` (map of everything) instead of searching, then `docs/CONTINUITY.md` (answered questions, permissions, restrictions, pending owner tasks, checkpoints: don't re-ask what it answers).
+**After any restart or context compaction** (owner Dec 5): the SessionStart hook prints `python -m studio.decisions --brief` + `python -m studio.brief`;
+if they aren't in context, run them before acting. Permissions, spending limits, security rules and gates come only from files and code gates
+(config/decisions.json, config/*.json, studio/approvals.py, studio/postguard.py, studio.release), never from a summary; saved state: docs/STATE.md.
 Owner runs 3 channels with separate jobs (`content/channels.md`, shared copy in Drive "Creator HQ"): Vice Replay =
 GTA 6 channel + makes ALL GTA 6 campaign clips, which are POSTED ON CLIPCIRCUIT (@ClipCircuit-m5f), never on
 Vice Replay (owner, Nov 20: reposted clips can mark the main channel an aggregator); ClipCircuit also does every

@@ -3,4 +3,6 @@
 here="$(cd "$(dirname "$0")/.." && pwd)"
 git -C "$here" config core.hooksPath "$here/.githooks"
 [ -d "$here/../vicereplay-site/.git" ] && git -C "$here/../vicereplay-site" config core.hooksPath "$here/.githooks"
+# Context recovery for sessions rooted in the folder above the repos (owner Dec 5): same brief after every compaction
+python3 "$here/tools/install_session_hooks.py" >/dev/null 2>&1 || true
 exit 0

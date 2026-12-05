@@ -54,7 +54,7 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
    `python -m studio.replies post output/replies.json` and `python -m studio.replies post output/replies-es.json --es`.
 3. Do NOT upload anything in this run (publishing happens at 3:45 AM through the gate). A command refused by a
    tool-permission check: don't retry it another way; log the exact command.
-4. Commit episodes/*.json, content/learn/factchecks.json, experiments.json, patches.json, cut-claims.json,
+4. `python -m studio.brief --save` (docs/STATE.md, owner Dec 5 compaction protection), then commit docs/STATE.md, episodes/*.json, content/learn/factchecks.json, experiments.json, patches.json, cut-claims.json,
    research-sources.json, our-comments.json, replied.json, quota.json and push with `python -m studio.release studio`.
    One line in content/learn/ops-alerts.jsonl (job "nightly-prep": patches, fact re-checks done/held/cut with reasons,
    experiment changes, replies posted). No separate owner message.
