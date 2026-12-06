@@ -38,7 +38,7 @@ procedures."
 ## Dec 6 checks (pre-release)
 - **Order test:** with buying-pages applied first and then this patch on a scratch clone, the build prints `ok 48`.
 - **Rendered pages:** each new wording is present and both expired Black Friday lines are gone.
-- **Tests:** the site, guide, verdict, home and stale tests pass (88 passed). Full-suite result: see the line below.
+- **Tests:** the site, guide, verdict, home and stale tests pass (88 passed). Full suite on the scratch clone with BOTH patches applied (Dec 6): 774 passed, 40 skipped (the skips need media/output files that a clone doesn't have; main itself: 803 passed, 3 skipped).
 - **Evidence (claim level, read directly Dec 6; quotes machine-checked with `studio.sourcecheck quote`, 23 of 23
   found):**
   - VICE (`https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/`):
