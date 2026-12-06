@@ -1,0 +1,522 @@
+diff --git a/docs/PRIVACY-FEATURE-COUNTS.md b/docs/PRIVACY-FEATURE-COUNTS.md
+index 47ef1a6..011f5ec 100644
+--- a/docs/PRIVACY-FEATURE-COUNTS.md
++++ b/docs/PRIVACY-FEATURE-COUNTS.md
+@@ -21,6 +21,11 @@ anonymous without verifying the underlying implementation").
+   combination with other data; we receive totals only. If the owner ever wants EU-proof certainty, Cloudflare's
+   dashboard can exclude EU visitor data; that is a setting change, not needed for this assessment.
+ 
++**Dec 6, 2026 (owner, "COMPANION APP EXPANSION" #1):** 2 counts added (`install`, `standalone`), same blank-page
++method, once per visit (sessionStorage flag, not sent), off with "don't count my visits". The installable app keeps page
++copies on the device (browser Cache Storage: at most 40 pages + 150 site files, own origin only, never `/e/` or `/v/`,
++never sent anywhere); /privacy/ and /es/privacidad/ say so. Rollback: `APP_ENABLED = False` in studio/siteapp.py.
++
+ ## Inventory (what each count sends)
+ Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
+ blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
+@@ -37,6 +42,8 @@ Cloudflare counter every page has. Nothing else is sent.
+ | export | a progress backup downloaded | backup use | kept |
+ | import | a progress backup restored | restore use | kept |
+ | route | the approximate route shown | route feature use | kept |
++| install | the browser reports the site was installed as an app (`appinstalled`); once per visit | is the app used? | added Dec 6 |
++| standalone | a visit opened from the home screen (installed app); once per visit | repeat use of the app | added Dec 6 |
+ | first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
+ | catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
+ | test | our own end-to-end checks only | monitoring | never reported as use |
+diff --git a/studio/siteapp.py b/studio/siteapp.py
+new file mode 100644
+index 0000000..b43cf3b
+--- /dev/null
++++ b/studio/siteapp.py
+@@ -0,0 +1,262 @@
++"""Installable app layer for vicereplay.com (owner Dec 6, "COMPANION APP EXPANSION", priority 1: installation, mobile
++navigation, safe offline caching, update management). Decision companion-app-dec6.
++
++Called once by tools/site_guides.py at the end of the build: `apply(site, studio)` writes
++
++- /site.webmanifest (English, start /) and /es/site.webmanifest (Spanish, start /es/): two installable apps
++- /icons/*.png from the channel's own profile picture (assets/brand/profile-picture-800.png)
++- /sw.js: the service worker (see SW_JS for the rules); /js/vr-app.js: registration, update prompt, install button,
++  offline notice and the bottom bar shown only inside the installed app
++- /offline/: the bilingual page shown when a page was never opened before and there is no connection (noindex)
++
++and adds the language's manifest + /js/vr-app.js to every built page except redirects (/v/), counter pages (/e/) and
++pages that forward with a meta refresh.
++
++Safety: same-origin GET only; /e/ and /v/ are never touched, so feature counts and campaign redirects reach the server
++exactly as before; pages, scripts and data are network-first (the service worker never serves an old copy while the
++network answers); nothing personal is stored by it. Rollback = APP_ENABLED = False and rebuild: /sw.js becomes a worker
++that deletes its caches and unregisters itself on every browser that has it, and the pages stop loading vr-app.js."""
++from __future__ import annotations
++
++import hashlib
++import json
++import os
++import re
++
++APP_ENABLED = True
++COLOR = "#0d0717"
++ICON_SRC = os.path.join("assets", "brand", "profile-picture-800.png")
++ICONS = (("icon-192.png", 192), ("icon-512.png", 512), ("apple-touch-icon.png", 180))
++SKIP = re.compile(r"^(?:e|v)/")  # counter pages + campaign redirects: never get the app script
++
++MANIFEST = {
++    "en": {"id": "/", "start_url": "/", "lang": "en",
++           "name": "Vice Replay: GTA 6 map, tracker and guides", "short_name": "Vice Replay",
++           "description": "Free GTA 6 companion: map spots, a progress tracker saved on your device and quick sourced "
++                          "guides. Fan-made, not affiliated with Rockstar Games.",
++           "shortcuts": [("GTA 6 map", "/guides/gta-6-map-leonida-places/"), ("My progress", "/progress/"),
++                         ("All guides", "/guides/")]},
++    "es": {"id": "/es/", "start_url": "/es/", "lang": "es",
++           "name": "Vice Replay: mapa, progreso y guías de GTA 6", "short_name": "Vice Replay",
++           "description": "Compañero gratis para GTA 6: lugares del mapa, tu progreso guardado en tu dispositivo y guías "
++                          "con fuentes. Hecho por fans, sin relación con Rockstar Games.",
++           "shortcuts": [("Mapa de GTA 6", "/es/guias/mapa-gta-6/"), ("Mi progreso", "/es/progreso/"),
++                         ("Todas las guías", "/es/")]},
++}
++
++OFFLINE_HTML = """<!doctype html><html lang="en"><head><meta charset="utf-8">
++<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
++<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0d0717">
++<link rel="canonical" href="https://vicereplay.com/offline/">
++<title>Offline · Sin conexión · Vice Replay</title>
++<meta name="description" content="You're offline. Sin conexión.">
++<link rel="icon" href="/favicon.png">
++<style>body{margin:0;background:#0d0717;color:#f4ecff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
++main{max-width:560px;margin:0 auto;padding:32px 16px}h1{font-size:28px;line-height:1.2;margin:0 0 8px;color:#ff1f8e}
++p{margin:0 0 14px}a,button{color:#00e5d2}section{border-top:1px solid #3a2a55;padding-top:18px;margin-top:22px}
++button{min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid #00e5d2;background:transparent;font:inherit;
++font-weight:700;cursor:pointer}ul{padding-left:20px}li{margin:6px 0}</style></head>
++<body><main>
++<section lang="en" style="border:0;margin:0;padding:0"><h1>You're offline</h1>
++<p>This page isn't saved on this device yet. Pages you opened before still work, and your progress is saved on this
++device, so nothing is lost.</p><p><button type="button" data-retry>Try again</button></p>
++<ul data-saved="en"></ul></section>
++<section lang="es"><h1>Sin conexión</h1>
++<p>Esta página todavía no está guardada en este dispositivo. Las páginas que ya abriste siguen funcionando y tu progreso
++está guardado en este dispositivo: no se pierde nada.</p><p><button type="button" data-retry>Reintentar</button></p>
++<ul data-saved="es"></ul></section>
++</main>
++<script>(function(){[].forEach.call(document.querySelectorAll("[data-retry]"),function(b){b.addEventListener("click",function(){location.reload()})});
++if(!window.caches)return;caches.open("vr-pages-v1").then(function(c){return c.keys()}).then(function(ks){var n={en:0,es:0};
++ks.forEach(function(r){var u=new URL(r.url),es=u.pathname.indexOf("/es/")===0,k=es?"es":"en";if(n[k]>=12)return;var ul=document.querySelector('[data-saved="'+k+'"]');
++if(!ul)return;var li=document.createElement("li"),a=document.createElement("a");a.href=u.pathname;a.textContent=decodeURIComponent(u.pathname);li.appendChild(a);ul.appendChild(li);n[k]++})})["catch"](function(){})})();</script>
++</body></html>
++"""
++
++# The service worker. Rules (each one is tested in tests/test_siteapp.py):
++# - only GET requests to our own origin; everything else (affiliate links, analytics, YouTube) is never touched
++# - /e/ (feature counters), /v/ (campaign redirects), /sw.js and range requests (video) pass straight to the network
++# - pages, scripts, styles and data are NETWORK-FIRST: online visitors always get the live page; a copy is kept only
++#   for when the network fails (offline), then /offline/ if the page was never opened
++# - fonts and icons are cache-first (they never change under the same name)
++# - bounded caches (pages 40, files 150), only complete same-origin 200 responses, never redirected ones
++# - a new version waits until the visitor taps "Update" (no surprise reloads), old shell caches are deleted
++SW_JS = """/* Vice Replay service worker __V__ (studio/siteapp.py) */
++var V="__V__",SHELL="vr-shell-"+V,PAGES="vr-pages-v1",FILES="vr-files-v1",MAXP=40,MAXF=150;
++var PRE=["/offline/","/icons/icon-192.png","/favicon.png"];
++self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(PRE)}))});
++self.addEventListener("message",function(e){if(e.data==="vr-update")self.skipWaiting()});
++self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){
++return k.indexOf("vr-shell-")===0&&k!==SHELL}).map(function(k){return caches["delete"](k)}))}).then(function(){return self.clients.claim()}))});
++function key(u){return u.origin+u.pathname}
++function trim(name,max){return caches.open(name).then(function(c){return c.keys().then(function(ks){var x=ks.length-max;
++return Promise.all(ks.slice(0,x>0?x:0).map(function(k){return c["delete"](k)}))})})}
++function keep(name,max,k,res){if(!res||!res.ok||res.type!=="basic"||res.redirected||res.status!==200)return;
++var cc=res.headers.get("Cache-Control")||"";if(/no-store/.test(cc))return;var copy=res.clone();
++caches.open(name).then(function(c){return c.put(k,copy)}).then(function(){return trim(name,max)})["catch"](function(){})}
++function page(req,u){return fetch(req).then(function(res){keep(PAGES,MAXP,key(u),res);return res})["catch"](function(){
++return caches.match(key(u),{cacheName:PAGES}).then(function(hit){return hit||caches.match("/offline/")}).then(function(hit){
++return hit||new Response("Offline",{status:503,headers:{"Content-Type":"text/plain"}})})})}
++function netFirst(req,u){return fetch(req).then(function(res){keep(FILES,MAXF,key(u),res);return res})["catch"](function(err){
++return caches.match(key(u),{cacheName:FILES}).then(function(hit){if(hit)return hit;throw err})})}
++function cacheFirst(req,u){return caches.match(key(u),{cacheName:FILES}).then(function(hit){return hit||fetch(req).then(function(res){
++keep(FILES,MAXF,key(u),res);return res})})}
++self.addEventListener("fetch",function(e){var r=e.request;if(r.method!=="GET")return;var u=new URL(r.url);
++if(u.origin!==self.location.origin)return;if(/^\\/(?:e|v)\\//.test(u.pathname)||u.pathname==="/sw.js")return;
++if(r.headers.get("range")||/\\.(?:mp4|webm|mov|m4v|mp3)$/i.test(u.pathname))return;
++if(r.mode==="navigate"){e.respondWith(page(r,u));return}
++if(/^\\/(?:fonts|icons)\\//.test(u.pathname)){e.respondWith(cacheFirst(r,u));return}
++if(/\\.(?:js|css|json|png|jpe?g|webp|avif|svg|ico|woff2?)$/i.test(u.pathname))e.respondWith(netFirst(r,u))});
++"""
++
++# Kill switch (APP_ENABLED = False): every browser that has the worker deletes our caches and unregisters it.
++SW_OFF = """/* Vice Replay service worker: switched off (studio/siteapp.py APP_ENABLED = False) */
++self.addEventListener("install",function(){self.skipWaiting()});
++self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){
++return k.indexOf("vr-")===0}).map(function(k){return caches["delete"](k)}))}).then(function(){return self.registration.unregister()}))});
++"""
++
++# Kill switch for pages still holding the old script in a browser cache: unregister instead of registering.
++APP_OFF = """/* Vice Replay app layer: switched off (studio/siteapp.py APP_ENABLED = False) */
++if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})})["catch"](function(){});
++"""
++
++APP_JS = """/* Vice Replay app layer (studio/siteapp.py): service worker, update prompt, install, offline notice, app bar. */
++(function(){var d=document,es=(d.documentElement.lang||"").indexOf("es")===0,N=navigator,W=window;
++var T=es?{upd:"Hay una versión nueva de Vice Replay.",go:"Actualizar",later:"Después",off:"Sin conexión: estás viendo una copia guardada.",
++inst:"Instalar la app",instd:"Abre Vice Replay como una app: el mapa y tu progreso a un toque.",ios:"En iPhone: toca Compartir y luego «Agregar a pantalla de inicio».",
++nav:"Navegación de la app",back:"Atrás",home:"Inicio",map:"Mapa",prog:"Progreso",H:"/es/",M:"/es/guias/mapa-gta-6/",P:"/es/progreso/"}
++:{upd:"A new version of Vice Replay is ready.",go:"Update",later:"Later",off:"You're offline: this is a saved copy.",
++inst:"Install the app",instd:"Open Vice Replay like an app: the map and your progress one tap away.",ios:"On iPhone: tap Share, then “Add to Home Screen”.",
++nav:"App navigation",back:"Back",home:"Home",map:"Map",prog:"Progress",H:"/",M:"/guides/gta-6-map-leonida-places/",P:"/progress/"};
++var css=".vr-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;flex-wrap:nowrap;gap:0;margin:0;justify-content:space-around;background:#0d0717;border-top:1px solid #3a2a55;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}"
+++".vr-bar a,.vr-bar button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;color:#f4ecff;background:none;border:0;font-family:inherit;font-weight:700;font-size:14px;line-height:1.2;text-decoration:none;cursor:pointer}"
+++".vr-bar [aria-current]{color:#00e5d2}body.vr-app{padding-bottom:calc(64px + env(safe-area-inset-bottom))}"
+++".vr-toast{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:520px;margin:0 auto;background:#1c1030;color:#f4ecff;border:2px solid #ff1f8e;border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.5)}"
+++"body.vr-app .vr-toast{bottom:calc(76px + env(safe-area-inset-bottom))}.vr-toast span{flex:1 1 200px}.vr-toast button,.vr-inst button{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #00e5d2;background:transparent;color:#00e5d2;font-family:inherit;font-weight:700;font-size:15px;line-height:1;cursor:pointer}"
+++".vr-toast button.go{background:#d6006f;border-color:#d6006f;color:#fff}.vr-inst{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 16px}.vr-inst small{color:#c9b8e6}";
++function style(){if(d.getElementById("vr-app-css"))return;var s=d.createElement("style");s.id="vr-app-css";s.textContent=css;d.head.appendChild(s)}
++function ev(n){try{if(localStorage.getItem("vr-no-count")||sessionStorage.getItem("vr-ev-"+n))return;sessionStorage.setItem("vr-ev-"+n,"1")}catch(e){return}
++var f=d.createElement("iframe");f.src="/e/"+n+"/";f.hidden=true;f.tabIndex=-1;f.title="";f.setAttribute("aria-hidden","true");d.body.appendChild(f);
++setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f)},8000)}
++function toast(msg,go,fn){style();var old=d.querySelector(".vr-toast");if(old)old.remove();var t=d.createElement("div");t.className="vr-toast";t.setAttribute("role","status");
++var s=d.createElement("span");s.textContent=msg;t.appendChild(s);if(go){var b=d.createElement("button");b.type="button";b.className="go";b.textContent=go;b.onclick=function(){t.remove();fn()};t.appendChild(b);
++var l=d.createElement("button");l.type="button";l.textContent=T.later;l.onclick=function(){t.remove()};t.appendChild(l)}d.body.appendChild(t)}
++var app=(W.matchMedia&&W.matchMedia("(display-mode: standalone)").matches)||N.standalone===true;
++function bar(){style();d.body.classList.add("vr-app");var n=d.createElement("nav");n.className="vr-bar";n.setAttribute("aria-label",T.nav);
++var b=d.createElement("button");b.type="button";b.textContent="← "+T.back;b.onclick=function(){if(history.length>1)history.back();else location.href=T.H};n.appendChild(b);
++[[T.home,T.H],[T.map,T.M],[T.prog,T.P]].forEach(function(x){var a=d.createElement("a");a.href=x[1];a.textContent=x[0];if(location.pathname===x[1])a.setAttribute("aria-current","page");n.appendChild(a)});d.body.appendChild(n)}
++var here=[T.H,T.P].indexOf(location.pathname)>-1,prompt=null;
++function spot(){var m=d.querySelector("main .lede")||d.querySelector(".hrow")||d.querySelector("main h1");return m}
++function offer(node){if(app||!here||d.querySelector(".vr-inst"))return;var at=spot();if(!at)return;style();var w=d.createElement("div");w.className="vr-inst";w.appendChild(node);
++var s=d.createElement("small");s.textContent=T.instd;w.appendChild(s);at.parentNode.insertBefore(w,at.nextSibling)}
++W.addEventListener("beforeinstallprompt",function(e){if(!here)return;e.preventDefault();prompt=e;var b=d.createElement("button");b.type="button";b.textContent="📲 "+T.inst;
++b.onclick=function(){if(!prompt)return;prompt.prompt();prompt.userChoice.then(function(){prompt=null;var w=d.querySelector(".vr-inst");if(w)w.remove()})};offer(b)});
++W.addEventListener("appinstalled",function(){ev("install");var w=d.querySelector(".vr-inst");if(w)w.remove()});
++function start(){if(app){bar();ev("standalone")}else if(here&&/iphone|ipad|ipod/i.test(N.userAgent)&&!W.MSStream&&!("onbeforeinstallprompt" in W)){var s=d.createElement("span");s.textContent="📲 "+T.ios;offer(s)}
++if(N.onLine===false)toast(T.off);W.addEventListener("offline",function(){toast(T.off)});
++if(!("serviceWorker" in N))return;var asked=false;
++N.serviceWorker.register("/sw.js").then(function(reg){function ask(w){toast(T.upd,T.go,function(){asked=true;w.postMessage("vr-update")})}
++if(reg.waiting&&N.serviceWorker.controller)ask(reg.waiting);reg.addEventListener("updatefound",function(){var w=reg.installing;if(w)w.addEventListener("statechange",function(){
++if(w.state==="installed"&&N.serviceWorker.controller)ask(w)})})})["catch"](function(){});
++N.serviceWorker.addEventListener("controllerchange",function(){if(asked){asked=false;location.reload()}})}
++if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();
++"""
++
++
++def manifest(lang):
++    m = MANIFEST[lang]
++    return {"id": m["id"], "name": m["name"], "short_name": m["short_name"], "description": m["description"],
++            "lang": m["lang"], "dir": "ltr", "start_url": m["start_url"], "scope": "/", "display": "standalone",
++            "background_color": COLOR, "theme_color": COLOR, "categories": ["games", "entertainment"],
++            "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
++                      {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
++                      {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
++            "shortcuts": [{"name": n, "url": u} for n, u in m["shortcuts"]]}
++
++
++def manifest_path(lang):
++    return "/es/site.webmanifest" if lang == "es" else "/site.webmanifest"
++
++
++def version():
++    """Changes only when the app shell changes (worker, app script, offline page), so visitors aren't asked to
++    update after every content build."""
++    return hashlib.sha256((SW_JS + APP_JS + OFFLINE_HTML).encode()).hexdigest()[:10]
++
++
++def sw_js(enabled=None):
++    return SW_JS.replace("__V__", version()) if (APP_ENABLED if enabled is None else enabled) else SW_OFF
++
++
++def inject(doc, lang, enabled=None):
++    """Adds/updates the app tags in one page's <head>; idempotent. Returns the page unchanged for redirects."""
++    if 'http-equiv="refresh"' in doc or "</head>" not in doc:
++        return doc
++    on = APP_ENABLED if enabled is None else enabled
++    mref = f'<link rel="manifest" href="{manifest_path(lang)}">'
++    doc = re.sub(r'<link rel="manifest" href="[^"]*">', mref, doc)
++    doc = re.sub(r'<link rel="apple-touch-icon" href="[^"]*">', '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">', doc)
++    doc = re.sub(r'<script src="/js/vr-app\.js" defer></script>\n?', "", doc)
++    add = ""
++    if mref not in doc:
++        add += mref
++    if 'rel="apple-touch-icon"' not in doc:
++        add += '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">'
++    if 'name="theme-color"' not in doc:
++        add += f'<meta name="theme-color" content="{COLOR}">'
++    if on:
++        add += '<script src="/js/vr-app.js" defer></script>'
++    return doc.replace("</head>", add + "\n</head>", 1) if add else doc
++
++
++def _write(path, data):
++    """Write only when the bytes differ (keeps the site checkout clean between identical builds)."""
++    os.makedirs(os.path.dirname(path), exist_ok=True)
++    raw = data.encode("utf-8") if isinstance(data, str) else data
++    try:
++        if open(path, "rb").read() == raw:
++            return False
++    except OSError:
++        pass
++    open(path, "wb").write(raw)
++    return True
++
++
++def icons(site, studio):
++    from io import BytesIO
++    from PIL import Image
++    src = Image.open(os.path.join(studio, ICON_SRC)).convert("RGB")
++    for name, size in ICONS:
++        buf = BytesIO()
++        src.resize((size, size), Image.LANCZOS).save(buf, "PNG", optimize=True)
++        _write(os.path.join(site, "icons", name), buf.getvalue())
++
++
++def apply(site, studio, enabled=None):
++    """The whole app layer for one build. Returns the number of pages whose head changed."""
++    on = APP_ENABLED if enabled is None else enabled
++    for lang in ("en", "es"):
++        _write(os.path.join(site, manifest_path(lang).lstrip("/")),
++               json.dumps(manifest(lang), ensure_ascii=False, separators=(",", ":")))
++    icons(site, studio)
++    _write(os.path.join(site, "sw.js"), sw_js(on))
++    _write(os.path.join(site, "js", "vr-app.js"), APP_JS if on else APP_OFF)
++    _write(os.path.join(site, "offline", "index.html"), OFFLINE_HTML)
++    n = 0
++    for root, dirs, files in os.walk(site):
++        dirs[:] = [x for x in dirs if x != ".git"]
++        for f in files:
++            if not f.endswith(".html"):
++                continue
++            fp = os.path.join(root, f)
++            rel = os.path.relpath(fp, site).replace(os.sep, "/")
++            if SKIP.match(rel) or rel.startswith("offline/"):
++                continue
++            doc = open(fp, encoding="utf-8").read()
++            lang = "es" if re.search(r'<html lang="es', doc) else "en"
++            new = inject(doc, lang, on)
++            if new != doc:
++                open(fp, "w", encoding="utf-8").write(new)
++                n += 1
++    return n
+diff --git a/studio/sitelinks.py b/studio/sitelinks.py
+index f2001aa..26d6bca 100644
+--- a/studio/sitelinks.py
++++ b/studio/sitelinks.py
+@@ -36,7 +36,8 @@ BEACON = ('<!-- Cloudflare Web Analytics (cookieless; off in browsers that chose
+ OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' src='https://static\.cloudflareinsights\.com/beacon\.min\.js' data-cf-beacon='\{\"token\": \"[0-9a-f]+\"\}'></script>(?:<!-- End Cloudflare Web Analytics -->)?"
+ # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
+ # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
+-EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift")  # gift: finder used (Dec 2)
++EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift",  # gift: finder used (Dec 2)
++          "install", "standalone")  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app (once a session)
+ # Nov 30 privacy inventory (docs/PRIVACY-FEATURE-COUNTS.md): "first" (no saved progress before this action) and
+ # "catdone" (a category just became complete) were derived from the progress saved in the browser, so they failed the
+ # rule "no tracker progress leaves the device without consent". Their pages stay (an old cached script may still load
+diff --git a/tests/test_siteapp.py b/tests/test_siteapp.py
+new file mode 100644
+index 0000000..ad829d5
+--- /dev/null
++++ b/tests/test_siteapp.py
+@@ -0,0 +1,148 @@
++"""Installable app layer (studio/siteapp.py, owner Dec 6 'COMPANION APP EXPANSION' #1). These pin the safety rules:
++feature counters and campaign redirects are never intercepted, pages are network-first, caches are bounded, updates
++wait for the visitor, and one flag rolls everything back."""
++import json
++import os
++import re
++import tempfile
++import unittest
++from pathlib import Path
++
++from studio import siteapp
++
++ROOT = Path(__file__).resolve().parents[1]
++HEAD = ('<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><link rel="apple-touch-icon" href="/favicon.png">'
++        '<link rel="manifest" href="/site.webmanifest">\n</head><body><main><h1>x</h1></main></body></html>')
++
++
++class ManifestTest(unittest.TestCase):
++    def test_two_apps_one_per_language(self):
++        en, es = siteapp.manifest("en"), siteapp.manifest("es")
++        self.assertEqual((en["lang"], en["start_url"], en["id"]), ("en", "/", "/"))
++        self.assertEqual((es["lang"], es["start_url"], es["id"]), ("es", "/es/", "/es/"))
++        for m in (en, es):
++            self.assertEqual(m["display"], "standalone")
++            self.assertEqual(m["scope"], "/")
++            sizes = {(i["sizes"], i["purpose"]) for i in m["icons"]}
++            self.assertTrue({("192x192", "any"), ("512x512", "any"), ("512x512", "maskable")} <= sizes)
++            self.assertIn("not affiliated" if m is en else "sin relación", m["description"])
++            for s in m["shortcuts"]:
++                self.assertTrue(s["url"].startswith("/es/") == (m is es) or s["url"] == "/guides/", s)
++
++    def test_shortcuts_point_to_existing_pages(self):
++        site = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
++        if not (site / "index.html").exists():
++            self.skipTest("no site checkout")
++        for lang in ("en", "es"):
++            for s in siteapp.manifest(lang)["shortcuts"]:
++                self.assertTrue((site / s["url"].strip("/") / "index.html").exists(), s["url"])
++
++
++class InjectTest(unittest.TestCase):
++    def test_language_manifest_icon_and_script_once(self):
++        es = siteapp.inject(HEAD.format(lang="es"), "es")
++        self.assertIn('<link rel="manifest" href="/es/site.webmanifest">', es)
++        self.assertIn('<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">', es)
++        self.assertEqual(es.count('<script src="/js/vr-app.js" defer></script>'), 1)
++        self.assertEqual(siteapp.inject(es, "es"), es)  # idempotent: a second build changes nothing
++        en = siteapp.inject(HEAD.format(lang="en"), "en")
++        self.assertIn('<link rel="manifest" href="/site.webmanifest">', en)
++
++    def test_pages_without_tags_get_them(self):  # hand-made pages (gear, gifts) had no manifest link
++        doc = siteapp.inject('<html lang="en"><head><title>t</title></head><body></body></html>', "en")
++        for tag in ('rel="manifest"', 'rel="apple-touch-icon"', 'name="theme-color"', "/js/vr-app.js"):
++            self.assertIn(tag, doc)
++
++    def test_redirect_pages_untouched(self):
++        doc = '<html><head><meta http-equiv="refresh" content="0;url=/"></head></html>'
++        self.assertEqual(siteapp.inject(doc, "en"), doc)
++
++    def test_switched_off_pages_lose_the_script(self):
++        on = siteapp.inject(HEAD.format(lang="en"), "en")
++        off = siteapp.inject(on, "en", enabled=False)
++        self.assertNotIn("vr-app.js", off)
++        self.assertIn('rel="manifest"', off)
++
++
++class WorkerRulesTest(unittest.TestCase):
++    sw = siteapp.sw_js(True)
++
++    def test_counters_redirects_and_other_sites_pass_through(self):
++        self.assertIn(r'if(/^\/(?:e|v)\//.test(u.pathname)||u.pathname==="/sw.js")return;', self.sw)
++        self.assertIn('if(u.origin!==self.location.origin)return;', self.sw)
++        self.assertIn('if(r.method!=="GET")return;', self.sw)
++        self.assertIn('r.headers.get("range")', self.sw)
++
++    def test_pages_and_scripts_are_network_first(self):
++        page = re.search(r"function page\(req,u\)\{return fetch\(req\)", self.sw)
++        self.assertTrue(page, "pages must try the network first")
++        self.assertIn("function netFirst(req,u){return fetch(req)", self.sw)
++        self.assertRegex(self.sw, r"\\.\(\?:js\|css\|json")
++
++    def test_only_complete_own_responses_are_kept_and_caches_are_bounded(self):
++        self.assertIn('res.type!=="basic"||res.redirected||res.status!==200', self.sw)
++        self.assertIn("MAXP=40,MAXF=150", self.sw)
++        self.assertIn("no-store", self.sw)
++
++    def test_update_waits_for_the_visitor(self):
++        self.assertNotRegex(self.sw.split('addEventListener("message"')[0], r"skipWaiting")
++        self.assertIn('if(e.data==="vr-update")self.skipWaiting()', self.sw)
++        self.assertIn("if(asked){asked=false;location.reload()}", siteapp.APP_JS)
++
++    def test_version_tracks_the_app_shell_only(self):
++        v = siteapp.version()
++        self.assertRegex(v, r"^[0-9a-f]{10}$")
++        self.assertEqual(v, siteapp.version())
++        self.assertIn(f'var V="{v}"', self.sw)
++
++    def test_kill_switch_unregisters_and_clears(self):
++        off = siteapp.sw_js(False)
++        self.assertIn("self.registration.unregister()", off)
++        self.assertIn('k.indexOf("vr-")===0', off)
++        self.assertNotIn("addEventListener(\"fetch\"", off)
++        self.assertIn("unregister()", siteapp.APP_OFF)
++
++
++class AppScriptTest(unittest.TestCase):
++    def test_privacy_switch_and_once_per_session(self):
++        js = siteapp.APP_JS
++        self.assertIn('localStorage.getItem("vr-no-count")', js)
++        self.assertIn('sessionStorage.getItem("vr-ev-"+n)', js)
++        self.assertEqual(set(re.findall(r'ev\("(\w+)"\)', js)), {"install", "standalone"})
++
++    def test_counted_events_exist(self):
++        from studio.sitelinks import EVENTS
++        for name in re.findall(r'ev\("(\w+)"\)', siteapp.APP_JS):
++            self.assertIn(name, EVENTS)
++
++    def test_both_languages(self):
++        js = siteapp.APP_JS
++        for s in ("Actualizar", "Sin conexión", "Agregar a pantalla de inicio", "Update", "You're offline", "Add to Home Screen"):
++            self.assertIn(s, js)
++
++
++class ApplyTest(unittest.TestCase):
++    def test_build_writes_files_and_skips_counters_and_redirects(self):
++        site = Path(tempfile.mkdtemp())
++        for rel, lang in (("index.html", "en"), ("es/index.html", "es"), ("e/mark/index.html", "en"),
++                          ("v/map-yt/index.html", "en")):
++            (site / rel).parent.mkdir(parents=True, exist_ok=True)
++            (site / rel).write_text(HEAD.format(lang=lang))
++        n = siteapp.apply(str(site), str(ROOT))
++        self.assertEqual(n, 2)
++        for f in ("site.webmanifest", "es/site.webmanifest", "sw.js", "js/vr-app.js", "offline/index.html",
++                  "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"):
++            self.assertTrue((site / f).exists(), f)
++        self.assertEqual(json.loads((site / "es/site.webmanifest").read_text())["lang"], "es")
++        self.assertNotIn("vr-app.js", (site / "e/mark/index.html").read_text())
++        self.assertNotIn("vr-app.js", (site / "v/map-yt/index.html").read_text())
++        off = (site / "offline/index.html").read_text()
++        self.assertIn('content="noindex,nofollow"', off)
++        self.assertEqual(off.count('rel="canonical"'), 1)
++        self.assertEqual(siteapp.apply(str(site), str(ROOT)), 0)  # second build: nothing to change
++        from PIL import Image
++        self.assertEqual(Image.open(site / "icons/icon-512.png").size, (512, 512))
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tools/site_guides.py b/tools/site_guides.py
+index 11290ae..3e029e1 100644
+--- a/tools/site_guides.py
++++ b/tools/site_guides.py
+@@ -1687,13 +1687,14 @@ page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and
+ # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
+ ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
+ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
+-<p class="lede">Last updated November 30, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
++<p class="lede">Last updated December 6, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+ <h2>This website</h2>
+ <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
+ <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
+ <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
+-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown. Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
++<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the site installed as an app or opened from the home screen (these two at most once per visit). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+ <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
++<li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
+ <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
+ <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
+ <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
+@@ -1716,13 +1717,14 @@ It is used only by the channel owner. When the owner signs in with Google, the t
+ <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
+ 
+ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
+-<p class="lede">Actualizado el 30 de noviembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
++<p class="lede">Actualizado el 6 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+ <h2>Este sitio</h2>
+ <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
+ <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
+ <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
+-<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta. Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
++<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos dos como máximo una vez por visita). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+ <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
++<li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
+ <li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
+ <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
+ <h2 id="no-contar">No contar mis visitas</h2>
+@@ -2186,10 +2188,7 @@ def write_feeds_404_manifest():
+     open(os.path.join(SITE, "404.html"), "w").write(doc)
+     import shutil
+     shutil.rmtree(d404, ignore_errors=True)
+-    json.dump({"name": "Vice Replay", "short_name": "Vice Replay", "start_url": "/", "display": "standalone",
+-               "background_color": "#0d0717", "theme_color": "#0d0717", "description": "GTA 6 news, guides and Shorts",
+-               "icons": [{"src": "/favicon.png", "sizes": "192x192", "type": "image/png"}]},
+-              open(os.path.join(SITE, "site.webmanifest"), "w"))
++    # the web app manifests (EN + ES) are written by studio/siteapp.py at the end of the build (Dec 6 companion app)
+ 
+ 
+ def write_search_index():
+@@ -2713,6 +2712,10 @@ def fix_lastmod():
+     return changed
+ 
+ 
++import sys as _sys  # Dec 6 (owner: "COMPANION APP EXPANSION" #1): installable app, offline copy, update prompt, app bar
++_sys.path.insert(0, STUDIO)
++from studio import siteapp as _siteapp
++print("app layer added to", _siteapp.apply(SITE, STUDIO), "pages")
+ print("sitemap lastmod from page revisions:", fix_lastmod(), "updated")
+ print("ok", len(GUIDES))
+ 
