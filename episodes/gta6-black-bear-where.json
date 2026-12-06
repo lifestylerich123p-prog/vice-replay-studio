@@ -19,10 +19,10 @@
   "Where is the black bear in GTA 6? #GTA6 #Shorts"
  ],
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete: 'gta 6 legendary animals locations')",
- "short_description": "Where to find the black bear, one of GTA 6's unique (\"Snapmatic\") animals: the southern edge of Hamlet, in the swamp country of southern Leonida. It only spawns after Bret Vogel texts you its clue (his hunting questline starts after you meet him in Chapter 2). Guides list its payout at $6,800 to $12,000. No story spoilers.\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "Where to find the black bear, one of GTA 6's unique (\"Snapmatic\") animals: just south of Hamlet (PC Gamer, VGC). Bret Vogel texts you about it as part of his hunting questline. No story spoilers.\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: PC Gamer, VGC, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: dónde está el OSO negro 🐻 #GTA6 #Shorts",
-  "description": "El oso negro de GTA 6 vive en el borde sur de Hamlet. Solo aparece después de la pista de Bret (desde el capítulo 2). Las guías dicen que paga entre 6.800 y 12.000 dólares. Fuentes: Insider Gaming, Mobalytics.",
+  "description": "El oso negro único de GTA 6 vive justo al sur de Hamlet. Bret Vogel te escribe sobre él en su línea de caza. Fuentes: PC Gamer, VGC.",
   "tags": [
    "GTA 6 oso negro",
    "GTA 6 animales legendarios",
@@ -51,18 +51,17 @@
   "#gta6animals"
  ],
  "sources": [
-  "Insider Gaming - Every Snapmatic animal location in GTA 6: https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
-  "Mobalytics - All unique animal map locations: https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-unique-animal-locations",
-  "Pro-Gamer - All 11 Snapmatic and legendary animal locations: https://pro-gamer.gg/all-snapmatic-animal-locations-gta-6-legendary-animals-bret-clues-rewards-guide/",
-  "Keylento wiki - All Snapmatic animal locations: https://keylento.app/en/wiki/all-snapmatic-animal-locations-legendary-animals"
+  "PC Gamer - Unique black bear: https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+  "VGC - All unique Snapmatic animal locations for Bret: https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+  "GTABase - Unique Black Bear: https://www.gtabase.com/gta-6/animals/unique-black-bear"
  ],
- "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload.",
+ "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source).",
  "short": [
   {
    "headline": "BLACK BEAR",
    "headline_es": "OSO NEGRO",
-   "text": "GTA 6's black bear lives just south of Hamlet.",
-   "text_es": "El oso negro de GTA seis vive justo al sur de Hamlet.",
+   "text": "GTA 6's unique black bear lives just south of Hamlet.",
+   "text_es": "El oso negro único de GTA seis vive justo al sur de Hamlet.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -92,8 +91,8 @@
   {
    "headline": "HAMLET",
    "headline_es": "HAMLET",
-   "text": "Look on the southern edge of Hamlet.",
-   "text_es": "Busca en el borde sur de Hamlet.",
+   "text": "Look on the roads just south of Hamlet.",
+   "text_es": "Búscalo en los caminos justo al sur de Hamlet.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -101,7 +100,7 @@
     "dy": 0.008,
     "label": "Black Bear",
     "n": 1,
-    "src": "Insider Gaming · Mobalytics"
+    "src": "PC Gamer · VGC"
    },
    "chart_es": {
     "type": "map",
@@ -109,62 +108,35 @@
     "dy": 0.008,
     "label": "Oso negro",
     "n": 1,
-    "src": "Insider Gaming · Mobalytics",
+    "src": "PC Gamer · VGC",
     "locale": "es"
    }
   },
   {
-   "headline": "BRET'S CLUE",
-   "headline_es": "LA PISTA DE BRET",
-   "text": "It only spawns after Bret texts you its clue.",
-   "text_es": "Solo aparece después de que Bret te mande su pista.",
+   "headline": "BRET'S TEXT",
+   "headline_es": "EL MENSAJE DE BRET",
+   "text": "Bret texts you about it when you hunt for him.",
+   "text_es": "Bret te escribe sobre él cuando cazas para él.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Only after Bret's clue text",
+    "text": "Bret texts you about it",
     "pink": [
-     "Bret's clue"
+     "Bret"
     ],
-    "src": "Insider Gaming · Mobalytics",
+    "src": "PC Gamer · VGC",
     "seed": 262,
     "bg": "photo:media/official/grassrivers-03.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Solo tras la pista de Bret",
+    "text": "Bret te escribe sobre él",
     "pink": [
-     "pista de Bret"
+     "Bret"
     ],
-    "src": "Insider Gaming · Mobalytics",
+    "src": "PC Gamer · VGC",
     "seed": 262,
     "bg": "photo:media/official/grassrivers-03.jpg"
-   }
-  },
-  {
-   "headline": "$12,000",
-   "headline_es": "12.000 $",
-   "text": "It pays up to twelve thousand dollars.",
-   "text_es": "Paga hasta doce mil dólares.",
-   "keep_media": true,
-   "chart": {
-    "type": "text",
-    "text": "Pays $6,800 to $12,000",
-    "pink": [
-     "$12,000"
-    ],
-    "src": "Mobalytics · Pro-Gamer",
-    "seed": 263,
-    "bg": "photo:media/official/grassrivers-05.jpg"
-   },
-   "chart_es": {
-    "type": "text",
-    "text": "Paga de 6.800 a 12.000 $",
-    "pink": [
-     "12.000 $"
-    ],
-    "src": "Mobalytics · Pro-Gamer",
-    "seed": 263,
-    "bg": "photo:media/official/grassrivers-05.jpg"
    }
   },
   {
@@ -199,5 +171,153 @@
  ],
  "spot": 17,
  "cta": "SPOT #18 NEXT: FOLLOW",
- "series_id": "hidden"
+ "series_id": "hidden",
+ "cut_segments": [
+  {
+   "segment": {
+    "headline": "$12,000",
+    "headline_es": "12.000 $",
+    "text": "It pays up to twelve thousand dollars.",
+    "text_es": "Paga hasta doce mil dólares.",
+    "keep_media": true,
+    "chart": {
+     "type": "text",
+     "text": "Pays $6,800 to $12,000",
+     "pink": [
+      "$12,000"
+     ],
+     "src": "Mobalytics · Pro-Gamer",
+     "seed": 263,
+     "bg": "photo:media/official/grassrivers-05.jpg"
+    },
+    "chart_es": {
+     "type": "text",
+     "text": "Paga de 6.800 a 12.000 $",
+     "pink": [
+      "12.000 $"
+     ],
+     "src": "Mobalytics · Pro-Gamer",
+     "seed": 263,
+     "bg": "photo:media/official/grassrivers-05.jpg"
+    }
+   },
+   "why": "Dec 6 5 AM direct read: the $6,800-$12,000 payout is in PC Gamer only (VGC and GTABase don't state it; Insider Gaming/Mobalytics/Pro-Gamer unreachable) -> cut"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6's unique black bear is found just south of Hamlet",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hamlet"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Found near the looping road just south of Hamlet",
+     "quote": "Found near the looping road just south of Hamlet",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-06",
+     "quote_verified": {
+      "at": "2026-12-06",
+      "sha": "c46811be5851b04e"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "lurking to the South of Hamlet",
+     "quote": "lurking to the South of Hamlet",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-06",
+     "quote_verified": {
+      "at": "2026-12-06",
+      "sha": "f8d7e47706654526"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-black-bear",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The best spot is Hamlet.",
+     "quote": "The best spot is Hamlet.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "partial",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-06",
+     "quote_verified": {
+      "at": "2026-12-06",
+      "sha": "0b17a81b0df8c114"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Bret texts you about the bear",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bret"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Killtelligence founder Bret Vogel will text you about this killer bear",
+     "quote": "Killtelligence founder Bret Vogel will text you about this killer bear",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-06",
+     "quote_verified": {
+      "at": "2026-12-06",
+      "sha": "c46811be5851b04e"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Bret will text you about unique animals around Leonida",
+     "quote": "Bret will text you about unique animals around Leonida",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-06",
+     "quote_verified": {
+      "at": "2026-12-06",
+      "sha": "f8d7e47706654526"
+     }
+    }
+   ]
+  }
+ ]
 }

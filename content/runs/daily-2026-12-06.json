@@ -13,6 +13,12 @@
    "step": "episode",
    "message": "Backlog Dec 9: gta6-vintage-stanier ledger (9 direct quotes: PC Gamer, GTABase, VGC, GamesRadar); 'free' dropped (pack sold separately since Nov 20); single-source 'Vice Beach' out of narration; Chapter 3 in the when-line",
    "files": 2
+  },
+  {
+   "at": "2026-12-06T10:19:50.724391+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 10: gta6-black-bear-where ledger (PC Gamer, VGC, GTABase direct); 'only spawns after the clue' corrected to 'Bret texts you about it'; payout segment CUT (single source); descriptions/sources updated",
+   "files": 2
   }
  ],
  "files": {
@@ -20,9 +26,10 @@
   "content/learn/backlog-demand.json": "b51a8f2265043f9d3c2101fe875f541bc57a0a546649775c84da29f6d979d23e",
   "content/learn/cut-claims.json": "27ae9dfdf4e5292940bb8afd702a6f499f77aecc16bb6e08f430158d855c01be",
   "content/learn/pronounce-cache.json": "94477ad781af8c8a9b89d13543a86ef95cc28bc5bae0b9d95221e10e3cfd79df",
-  "content/learn/source-reads.jsonl": "023e8657b87316e1a931e71b81dea4953f489d9ae465e54f5849ef77a3266c70",
+  "content/learn/source-reads.jsonl": "4e9bb953e2b64f651df07779bf33899c5423677bbf2a546e5420fd544d4f747e",
   "episodes/gta6-3-lugares-secretos-es.json": "1ed4801d4742dc406f368fe3b31f5c63f9906641b743f9eeafe8a13b57c9dcd0",
   "episodes/gta6-map-size-scale.json": "581d51d514897a516e271e8dd0b208b8a56feeb9c2e3bb890d725a4da8355fa4",
-  "episodes/gta6-vintage-stanier.json": "ca6a910c88544ccd73ffe0a75a19a692091a6aa5560d32e1bce9c578078fd82b"
+  "episodes/gta6-vintage-stanier.json": "ca6a910c88544ccd73ffe0a75a19a692091a6aa5560d32e1bce9c578078fd82b",
+  "episodes/gta6-black-bear-where.json": "49e05a6bf6247739c6472f11f9b6974b4d124ce3e9c3667521128aeddec9e286"
  }
 }
