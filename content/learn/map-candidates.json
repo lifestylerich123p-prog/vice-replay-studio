@@ -2033,6 +2033,18 @@
     "Si está baja, se recupera con detalles chicos. ¿En qué nivel van? Comenta."
    ],
    "category": "search-demand"
+  },
+  {
+   "added": "2026-12-06",
+   "topic": "¿Cuánto pesa GTA 6? Espacio en PS5 y Xbox Series S (search phrase)",
+   "title_es": "¿Cuánto pesa GTA 6 en PS5 y Xbox? #GTA6",
+   "hook_es": "first frame = the size answer card; first line answers the search phrase (immediate-answer)",
+   "category": "tutorial",
+   "status": "RESEARCH_REQUIRED: the install-size figures are NOT in the claim library (python -m studio.sources lookup install size = none); 2+ sources, one read directly (PlayStation/Xbox store pages preferred) before any script",
+   "experiment": "hardware-bridge-2026-12 arm ES-3 (content/learn/experiments.json; acceptance there)",
+   "site_target_es": "/es/guias/espacio-gta-6/",
+   "slot": "first FREE Spanish slot only; never displace a booked Short",
+   "evidence": "autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5'; topic-backlog 'cuanto-pesa' (2 sources)"
   }
  ]
 }

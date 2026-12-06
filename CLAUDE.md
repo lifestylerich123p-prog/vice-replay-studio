@@ -61,8 +61,8 @@ actually read; never present secondary reporting as first-hand testing. `python 
 flags new GTA 6 patch headlines and the booked Shorts/guides to re-check. `python -m studio.schedule swap <a> <b> --lang
 en|es --why "..."` repositions two unpublished, non-numbered, not-yet-approved items (time-sensitive or commercial
 windows), logged in `content/learn/schedule-log.jsonl`. `studio.growth` shows per-channel patterns by category and
-length at matched ages (each language on its own; n < 5 = preliminary). The 5 AM helper builds one item a day from
-`docs/WEBSITE-ROADMAP.md`. Gameplay clips: `rights/gameplay-clips.json` (source, owner, location, edition, date,
+length at matched ages (each language on its own; n < 5 = preliminary). The 5 AM helper's daily item from
+`docs/WEBSITE-ROADMAP.md` is suspended since Dec 6 (decision ops-focus-dec6). Gameplay clips: `rights/gameplay-clips.json` (source, owner, location, edition, date,
 version, resolution, rights, which unpublished Shorts each clip upgrades); shot list `rights/gameplay-shot-list.md`.
 Owner-only Search Console steps: `docs/SEARCH-CONSOLE-STEPS.md`. **Topic choice**: `python -m studio.oppscore` ranks unproduced topics per language (owner weights in config
 `opportunity_weights`; missing data = n/a, never zero; duplicates flagged COVERED; verification/rights are gates):

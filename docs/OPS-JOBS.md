@@ -56,6 +56,12 @@ Dec 3, which lost the 72 h TikTok checkpoints); a checkpoint reached after 1:05 
 Spanish 24 h checkpoint 13.8 h late (posts go up at other times); exact-time one-shots keep each checkpoint within
 ~10 minutes.
 
+> **Owner Dec 6, decision ops-focus-dec6:** operations only. Discretionary development, website roadmap items, new
+> tools/features, new experiments and new research assignments are suspended; publishing, the gates, held-Short
+> fixes, reserves and the existing experiments continue. Competitive strategy and commercially sensitive research stay
+> private (the main chat stores them in Drive "Creator HQ"; never commit them to the public repos). Escalate only
+> genuine blockers, release failures or owner decisions.
+
 ## es-director (daily 10:23 AM ET)
 Work as `.claude/agents/vice-replay-es-director.md` with its rules unchanged (performance from `python -m studio.growth
 --lang es`; one Spanish YouTube research search; backlog in map-candidates.json es_backlog; keep the Spanish line-up 5 days

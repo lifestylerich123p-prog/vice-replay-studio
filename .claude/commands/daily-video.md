@@ -28,7 +28,8 @@ governs how runs save):** the calendar is full until mid-December, so the daily 
    If proposals.json already has a proposal with `"produce_on"` = today from the main chat, THAT is today's one new
    Short: don't make another (Nov 30: gta6-comprar-casas-es). Facts cut by a re-check live in content/learn/cut-claims.json:
    the gate blocks them in narration, cards, titles and descriptions, so never reuse them.
-3. **Website:** one roadmap item only if it improves an existing page with search impressions or a cluster hub.
+3. **Website: SUSPENDED since Dec 6** (owner, decision ops-focus-dec6: no discretionary development). No roadmap item;
+   only a fix for a broken or factually wrong existing page, handed over as usual.
 3b. **Map intelligence (owner Dec 1, decision map-intelligence-2):** `python -m studio.locintel daily` (re-fetches up to
    15 unsettled source pages with sha compare + ONE YouTube search for new guide videos; deterministic, no model work).
    Sundays also `python -m studio.locintel weekly`. Changed pages in content/learn/locintel-changes.jsonl: re-verify
