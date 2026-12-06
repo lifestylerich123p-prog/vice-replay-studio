@@ -1,0 +1,198 @@
+diff --git a/site/guides/gta-6-ps5-pro-worth-it.json b/site/guides/gta-6-ps5-pro-worth-it.json
+index 6a87d74..fcf5879 100644
+--- a/site/guides/gta-6-ps5-pro-worth-it.json
++++ b/site/guides/gta-6-ps5-pro-worth-it.json
+@@ -12,6 +12,26 @@
+   "vice-city-21.jpg"
+  ],
+  "lede": "Short answer: <b>the PS5 Pro is the best place to play GTA 6, but it doesn't get you 60 FPS.</b> Every console runs the game at 30 FPS. Here's what the Pro changes, based on Digital Foundry's testing, plus a side-by-side with the regular PS5 from Sony's own pages. <i>Updated Nov 30: PS5 vs PS5 Pro table and what's worth buying if you keep your PS5. Sony's GTA VI page lists PS5 Pro Enhanced (PSSR, ray-traced shadows); Rockstar still targets 30 FPS, with no performance mode before a PC version.</i>",
++ "verdict": {
++  "title": "Quick verdict",
++  "items": [
++   [
++    "<b>Buying a console for GTA 6 anyway?</b> The PS5 Pro is the best version: a sharper picture (PSSR) and cleaner shadows, but still 30 FPS.",
++    4,
++    "Who should upgrade"
++   ],
++   [
++    "<b>Already have a PS5?</b> Keep it: GTA 6 targets the same 30 FPS on every console, and the game is fully playable.",
++    2,
++    "PS5 vs PS5 Pro"
++   ],
++   [
++    "<b>Console full?</b> That's a storage problem, not a PS5 Pro problem: free fixes first, then the SSD Sony's rules allow.",
++    5,
++    "What to buy instead"
++   ]
++  ]
++ },
+  "sections": [
+   [
+    "GTA 6 FPS on PS5 Pro: 30, like every console",
+@@ -191,4 +211,4 @@
+  ],
+  "pair": "ps5-pro-gta-6-vale-la-pena",
+  "modified": "2026-12-01"
+-}
+\ No newline at end of file
++}
+diff --git a/site/guides/ps5-pro-gta-6-vale-la-pena.json b/site/guides/ps5-pro-gta-6-vale-la-pena.json
+index 9ce16d2..0f8a09c 100644
+--- a/site/guides/ps5-pro-gta-6-vale-la-pena.json
++++ b/site/guides/ps5-pro-gta-6-vale-la-pena.json
+@@ -12,6 +12,26 @@
+   "vice-city-21.jpg"
+  ],
+  "lede": "Respuesta corta: <b>la PS5 Pro es el mejor lugar para jugar GTA 6, pero no da 60 FPS.</b> Todas las consolas lo corren a 30 FPS. Aquí está lo que cambia la Pro según las pruebas de Digital Foundry, y una comparación con la PS5 normal con datos de las páginas oficiales de Sony. <i>Actualizado el 30 de nov.: tabla PS5 vs PS5 Pro y qué vale la pena comprar si te quedas con tu PS5. La página oficial de Sony marca GTA VI como PS5 Pro Enhanced (PSSR y sombras con trazado de rayos); Rockstar sigue en 30 FPS, sin modo rendimiento antes de la versión de PC.</i>",
++ "verdict": {
++  "title": "Veredicto rápido",
++  "items": [
++   [
++    "<b>¿Vas a comprar consola para GTA 6 de todos modos?</b> La PS5 Pro es la mejor versión: imagen más nítida (PSSR) y sombras más limpias, pero sigue a 30 FPS.",
++    4,
++    "Quién debería cambiarse"
++   ],
++   [
++    "<b>¿Ya tienes PS5?</b> Quédatela: GTA 6 apunta a los mismos 30 FPS en todas las consolas y se juega completo.",
++    2,
++    "PS5 vs PS5 Pro"
++   ],
++   [
++    "<b>¿Sin espacio?</b> Eso se arregla con almacenamiento, no con una PS5 Pro: primero lo gratis, luego el SSD que permiten las reglas de Sony.",
++    5,
++    "Qué comprar en su lugar"
++   ]
++  ]
++ },
+  "sections": [
+   [
+    "30 FPS en todas las consolas",
+diff --git a/tests/test_verdict_box.py b/tests/test_verdict_box.py
+new file mode 100644
+index 0000000..2e5db98
+--- /dev/null
++++ b/tests/test_verdict_box.py
+@@ -0,0 +1,54 @@
++"""Impl 002 (Dec 6): the answer-first verdict box on buying-decision guides only adds in-page jump links (never an
++outbound or affiliate link) and every jump resolves to an id the jump list gives the page's own sections."""
++import json
++import re
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++GUIDES = sorted((ROOT / "site" / "guides").glob("*.json"))
++
++
++def _anchor(h):  # same rule as tools/site_guides.py _anchor
++    return re.sub(r"[^a-z0-9áéíóúñ]+", "-", re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
++
++
++class VerdictBox(unittest.TestCase):
++    def test_verdicts_only_link_inside_the_page(self):
++        for f in GUIDES:
++            v = json.loads(f.read_text()).get("verdict")
++            if not v:
++                continue
++            for text, idx, label in v["items"]:
++                self.assertNotIn("href", text, f"{f.name}: verdict text must not carry links (jumps are generated)")
++                self.assertTrue(label and isinstance(label, str), f.name)
++
++    def test_every_jump_points_at_an_existing_section(self):
++        import html
++        for f in GUIDES:
++            g = json.loads(f.read_text())
++            v = g.get("verdict")
++            if not v:
++                continue
++            secs = g.get("sections", [])
++            self.assertGreaterEqual(len(secs), 4, f"{f.name}: jumps need the jump list (4+ sections)")
++            for _, idx, _ in v["items"]:
++                if idx is None:
++                    continue
++                self.assertTrue(0 <= idx < len(secs), f"{f.name}: section {idx} missing")
++                self.assertTrue(_anchor(html.escape(secs[idx][0])), f.name)
++
++    def test_paired_pages_have_matching_verdicts(self):
++        pairs = {}
++        for f in GUIDES:
++            g = json.loads(f.read_text())
++            if g.get("verdict") and g.get("pair"):
++                pairs[g["slug"]] = (g["pair"], len(g["verdict"]["items"]))
++        for slug, (pair, n) in pairs.items():
++            other = pair.rstrip("/").split("/")[-1]
++            if other in pairs:
++                self.assertEqual(n, pairs[other][1], f"{slug} and {other} should give the same verdict")
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tools/site_guides.py b/tools/site_guides.py
+index 32029f5..de87ceb 100644
+--- a/tools/site_guides.py
++++ b/tools/site_guides.py
+@@ -745,14 +745,36 @@ def with_watch(slug, body, lang):
+     return body[:k] + "\n" + btn + body[k:]
+ 
+ 
++def _anchor(h):
++    """The id an h2 gets in the 'On this page' jump list (h = the heading as it appears in the page, escaped)."""
++    return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", _re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
++
++
++def verdict_box(g):
++    """Impl 002 (Dec 6): an answer-first box under the lede on buying-decision guides. Data in the guide JSON:
++    "verdict": {"title": ..., "items": [[html, section_index_or_null, link_label], ...]}. Each item may jump to one of
++    the page's own sections (an in-page link only: no new outbound or affiliate link). Jump links only when the page
++    gets the jump list (4+ sections), so the ids exist."""
++    v = g.get("verdict")
++    if not v or not v.get("items"):
++        return ""
++    secs = g.get("sections", [])
++    lis = []
++    for text, idx, label in v["items"]:
++        jump = ""
++        if isinstance(idx, int) and len(secs) >= 4 and 0 <= idx < len(secs):
++            jump = f' <a href="#{_anchor(html.escape(secs[idx][0]))}">{html.escape(label)} ↓</a>'
++        lis.append(f"<li>{text}{jump}</li>")
++    return f'<div class="box verdict"><h3>{html.escape(v["title"])}</h3><ul class="list" style="margin:0">{"".join(lis)}</ul></div>'
++
++
+ def with_toc(body, lang):
+     """Guides with 4+ sections get an 'On this page' jump list under the picture, and each h2 gets an id (Nov 24:
+     a phone reader with a specific question shouldn't scroll 7-9 screens)."""
+     heads = _re.findall(r"<h2>(.*?)</h2>", body)
+     if len(heads) < 4:
+         return body
+-    def anchor(h):
+-        return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", _re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
++    anchor = _anchor
+     for h in heads:
+         body = body.replace(f"<h2>{h}</h2>", f'<h2 id="{anchor(h)}">{h}</h2>', 1)
+     label = "En esta página" if lang == "es" else "On this page"
+@@ -1417,6 +1439,7 @@ for g in _JSON:
+                    .replace("{PLACES}", str(pins_n - spots_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
+     body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
+     body += shop_box(g["slug"], g.get("lang", "en")) if g["slug"] in SHOP_EN + SHOP_ES else ""
++    body += verdict_box(g)
+     body += video(g["video"], g["title"]) if g.get("video") else ""
+     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
+                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
+@@ -1613,13 +1636,15 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map
+ <h2>Latest</h2>
+ <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
+ <div class="btns" style="margin-top:12px"><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶️ Watch on YouTube<small>Daily GTA 6 Shorts and news</small><span aria-hidden="true">→</span></a></div>
++<div class="btns" style="margin-top:12px">
++<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>
++<a class="item" href="/guides/gta-6-ps5-pro-worth-it/">🎯 Is PS5 Pro worth it for GTA 6?<small>30 FPS everywhere: what the Pro actually changes</small><span aria-hidden="true">→</span></a>
++</div>
+ {deals_html()}
+ <div class="btns">
+ <a class="item" href="/guides/gta-6-deals/">🏷️ GTA 6 deals and discount codes<small>What's real this week, and the "free code" scams</small><span aria-hidden="true">→</span></a>
+-<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>
+ <a class="item" href="/guides/gta-6-storage/">💾 GTA 6 says "not enough space"?<small>Free fixes + the PS5 SSD that fits (212 GB)</small><span aria-hidden="true">→</span></a>
+ <a class="item" href="/guides/gta-6-best-ssd/">🛒 Best SSD for GTA 6 (PS5)<small>What to buy, what to skip, how to install</small><span aria-hidden="true">→</span></a>
+-<a class="item" href="/guides/gta-6-ps5-pro-worth-it/">🎯 Is PS5 Pro worth it for GTA 6?<small>30 FPS everywhere: what the Pro actually changes</small><span aria-hidden="true">→</span></a>
+ <a class="item" href="/gear/">🎮 GTA 6 gear picks<small>Controllers, headsets, storage (affiliate)</small><span aria-hidden="true">→</span></a>
+ <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
+ <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
