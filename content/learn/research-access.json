@@ -600,6 +600,34 @@
    "http": 0,
    "tested": "2026-12-06",
    "server": null
+  },
+  "leonidaplus.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null,
+   "note": "guessed host for an owner-named reference (Dec 6); not confirmed to be that reference"
+  },
+  "gtanswers.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null,
+   "note": "guessed host for an owner-named reference (Dec 6); not confirmed to be that reference"
+  },
+  "playnesta.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null,
+   "note": "guessed host for an owner-named reference (Dec 6); not confirmed to be that reference"
+  },
+  "gta6walk.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null,
+   "note": "guessed host for an owner-named reference (Dec 6); not confirmed to be that reference"
   }
  },
  "owner_change": {

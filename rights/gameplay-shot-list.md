@@ -48,3 +48,16 @@ right after each action, or start a recording and stop after it. Name files with
    black panther spot.
 Then drop everything into the Drive "Gameplay Drop Zone"; the studio pulls it, registers each clip in
 rights/gameplay-clips.json and re-renders the unpublished Shorts it upgrades before their gate.
+
+## Settings captures for the Spanish demonstration-first Shorts (owner Dec 6; ~5 minutes, one session)
+Leads dec6-es-5..9 in content/learn/map-candidates.json. Record each as: the effect OFF, open the menu, the option, the
+effect ON (that order lets us open the Short on the visible change). If possible set the console language to Español
+(Latinoamérica) first so the Spanish menu labels are exact; say which console and which game version (1.003.000 or later).
+
+| # | Setting | Action to record | Framing | Length | Reused by |
+|---|---|---|---|---|---|
+| 17 | Subtitles | Pause > Settings: subtitle size smallest > largest, then a phone call or free-roam dialogue (never a cutscene or story moment) | screen capture, HUD on | 15 s | dec6-es-5 (+ EN accessibility guide) |
+| 18 | Minimap / blips | Whatever the real option is (blip size or minimap size), shown on the minimap before and after | HUD on | 12 s | dec6-es-6 |
+| 19 | Auto Drive | Gameplay > Accessibility > Auto Drive (Restricted/Unrestricted), set a waypoint, show the car driving itself | chase cam, HUD on | 15 s | dec6-es-7 |
+| 20 | High contrast / color | The contrast or color option, same street before and after | screen capture | 12 s | dec6-es-8 |
+| 21 | GPS voice | Audio settings: GPS voice on/off, then a turn with the voice audible (radio off) | HUD on | 12 s | dec6-es-9 |
