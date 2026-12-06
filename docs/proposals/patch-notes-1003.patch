@@ -1,3 +1,49 @@
+diff --git a/site/guides/gta-6-black-friday.json b/site/guides/gta-6-black-friday.json
+index 16fb793..96778c2 100644
+--- a/site/guides/gta-6-black-friday.json
++++ b/site/guides/gta-6-black-friday.json
+@@ -11,7 +11,7 @@
+   "BLACK FRIDAY",
+   "car-electric-fang-01.jpg"
+  ],
+- "lede": "Amazon's Black Friday Week runs <b>November 19 to 30</b> (Black Friday is November 27, Cyber Monday November 30). Here's what deal reports listed for GTA 6 players when we checked on November 20 (Tom's Guide, GamesRadar and others). We can't confirm which prices are still live. Prices change fast, so check the price on the store page before you buy.",
++ "lede": "Amazon's Black Friday Week ran <b>November 19 to 30</b> (Black Friday was November 27, Cyber Monday November 30). Here's what deal reports listed for GTA 6 players when we checked on November 20 (Tom's Guide, GamesRadar and others). We can't confirm which prices are still live. Prices change fast, so check the price on the store page before you buy.",
+  "sections": [
+   [
+    "Reported on sale (checked Nov 20)",
+@@ -40,15 +40,15 @@
+  ],
+  "faq": [
+   [
+-   "When is Black Friday 2026?",
+-   "Friday, November 27, 2026. Amazon's Black Friday Week runs November 19 to 30, and Cyber Monday is November 30."
++   "When was Black Friday 2026?",
++   "Friday, November 27, 2026. Amazon's Black Friday Week ran November 19 to 30, and Cyber Monday was November 30."
+   ],
+   [
+-   "Is GTA 6 on sale for Black Friday?",
++   "Was GTA 6 on sale for Black Friday?",
+    "Not in the US as of November 19: deal trackers found it at full price. New games rarely get discounts in launch week."
+   ],
+   [
+-   "What's the best Black Friday deal for GTA 6 players?",
++   "What was the best Black Friday deal for GTA 6 players?",
+    "The standard PS5 DualSense (reported on sale on Nov 20; check today's price) and, if your console is full, a 2 TB PS5 SSD with a heatsink when it drops in price again."
+   ]
+  ],
+diff --git a/site/guides/gta-6-deals.json b/site/guides/gta-6-deals.json
+index 2d639c0..96d7db1 100644
+--- a/site/guides/gta-6-deals.json
++++ b/site/guides/gta-6-deals.json
+@@ -39,7 +39,7 @@
+    "No. Rockstar doesn't hand out GTA 6 codes on other websites, and 'free code' pages are scams."
+   ],
+   [
+-   "Is GTA 6 on sale for Black Friday?",
++   "Was GTA 6 on sale for Black Friday?",
+    "No. Take-Two said there were no plans to discount GTA 6 for the holidays, and offers on accessories change daily: check the retailer's live price, because we haven't re-checked when each one ends."
+   ]
+  ],
 diff --git a/site/guides/gta-6-notas-del-parche.json b/site/guides/gta-6-notas-del-parche.json
 index 3dc230b..5ab716a 100644
 --- a/site/guides/gta-6-notas-del-parche.json
@@ -208,8 +254,49 @@ index c7e8e71..a4ee0cd 100644
 + ],
 + "modified": "2026-12-06"
  }
+diff --git a/site/guides/gta-6-ultimate-edition.json b/site/guides/gta-6-ultimate-edition.json
+index d2b96d4..bdd2ebf 100644
+--- a/site/guides/gta-6-ultimate-edition.json
++++ b/site/guides/gta-6-ultimate-edition.json
+@@ -27,7 +27,7 @@
+   ],
+   [
+    "Prices",
+-   "<p>US prices: <b>Standard $79.99</b>, <b>Ultimate $99.99</b> (Tom's Guide, Shacknews). Physical Standard copies are a code in a box with no disc. Check your console store before buying: prices and deals change during Black Friday week.</p>"
++   "<p>US prices: <b>Standard $79.99</b>, <b>Ultimate $99.99</b> (Tom's Guide, Shacknews). Physical Standard copies are a code in a box with no disc. Check your console store before buying: prices and deals change often.</p>"
+   ]
+  ],
+  "note": "Every place and item above is quoted from Rockstar's official Ultimate Edition page (rockstargames.com/VI/ultimate-edition). Prices from Tom's Guide and Shacknews. Prices: PlayStation Store (US) list prices, read Nov 30, 2026; other stores and regions differ, and an Amazon listing shows its own current price.",
+diff --git a/site/guides/ofertas-gta-6.json b/site/guides/ofertas-gta-6.json
+index 12d1c66..88bc0ae 100644
+--- a/site/guides/ofertas-gta-6.json
++++ b/site/guides/ofertas-gta-6.json
+@@ -39,7 +39,7 @@
+    "No. Rockstar no regala códigos de GTA 6 en otras páginas; las páginas de 'códigos gratis' son estafas."
+   ],
+   [
+-   "¿GTA 6 tiene descuento de Black Friday?",
++   "¿GTA 6 tuvo descuento de Black Friday?",
+    "No. Take-Two dijo que no había planes de rebajar GTA 6 en estas fiestas, y las ofertas de accesorios cambian cada día: revisa el precio en la tienda, porque no hemos vuelto a revisar cuándo termina cada una."
+   ]
+  ],
+diff --git a/site/live.json b/site/live.json
+index e8a6800..4087f72 100644
+--- a/site/live.json
++++ b/site/live.json
+@@ -3,6 +3,10 @@
+   "time": "Nov 30, 3 PM ET",
+   "html": "Still listed: Rockstar's <a href=\"https://www.rockstargames.com/VI/ultimate-edition\" target=\"_blank\" rel=\"noopener\">Ultimate Edition page</a> (read today) still offers the <b>Vintage Vice City Pack</b> as a digital add-on. Rockstar's Nov 19 post called launch day the last day to get it included with purchase; since Nov 20 the Xbox and PlayStation stores sell it separately. Also new: our <a href=\"/guides/gta-6-shopping-guide/\">GTA 6 shopping guide</a> (clothes, shoes, masks, tattoos, jewelry)."
+  },
++ {
++  "time": "Nov 30",
++  "html": "Update <b>1.003</b> (Title Update 930.087.001) is out on PS5 and Xbox Series X|S: fixes for missions that got stuck in every chapter, crashes, the weather and the Xbox frame rate after resuming. <a href=\"/guides/gta-6-patch-notes/\">What it fixes</a>."
++ },
+  {
+   "time": "Nov 26, 1 PM ET",
+   "html": "Map update: <b>13 new spots</b> on our interactive map, from this week's finds that 2+ guides agree on: the <b>Backrooms</b> (Lake Tallaloko), the <b>Silent Hill hotel</b> in Crosstown (safe code 955214), the <b>Ninja Turtles</b> drain north of Millport, a <b>ghost ship</b> off Little Hardin Island, four legendary animals, and where to buy your first mask, get a tattoo or sell jewelry. <a href=\"/guides/gta-6-easter-eggs/\">Every easter egg on the map</a>"
 diff --git a/tools/site_guides.py b/tools/site_guides.py
-index 32029f5..6a69602 100644
+index 32029f5..ef67ee3 100644
 --- a/tools/site_guides.py
 +++ b/tools/site_guides.py
 @@ -517,13 +517,13 @@ def faq_html(faq, lang="en"):
@@ -229,21 +316,32 @@ index 32029f5..6a69602 100644
  }
  NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
  NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
-@@ -1070,7 +1070,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After
+@@ -1068,9 +1068,8 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After
+ <p class="meta">Last updated {UPDATES[0][0]} · Vice Replay · Updated every day</p>
+ <p class="lede">GTA 6 came out on <b>November 19, 2026</b> on PS5 and Xbox Series X|S. Every confirmed update since then is on this page, newest first.</p>
  <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
- <li><b>Now until Nov 30:</b> Black Friday sales. GTA 6 itself is still full price. <a href="/guides/gta-6-black-friday/">What's worth buying</a></li>
+-<li><b>Now until Nov 30:</b> Black Friday sales. GTA 6 itself is still full price. <a href="/guides/gta-6-black-friday/">What's worth buying</a></li>
  <li><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
 -<li><b>Next patch:</b> no date yet. The latest is 1.002.002 (Nov 23). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
 +<li><b>Next patch:</b> no date yet. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
  <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
  <h2>Latest updates</h2>
  {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
-@@ -1150,7 +1150,7 @@ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias
+@@ -1145,14 +1144,14 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
+ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias tras el lanzamiento",
+  "Noticias de GTA 6, de la más nueva a la más vieja: notas del parche, récords de ventas y de streaming, The Game Awards y PC. Todo revisado en 2+ fuentes.",
+  "2026-11-18", f"""<h1>Noticias de GTA 6: <span>en vivo</span></h1>
+-<p class="meta">Actualizado el 24 de noviembre de 2026 · Vice Replay</p>
++<p class="meta">Actualizado el 7 de diciembre de 2026 · Vice Replay</p>
+ <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
  <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
- <li><b>Hasta el 30 nov:</b> rebajas de Black Friday; GTA 6 sigue a precio completo</li>
+-<li><b>Hasta el 30 nov:</b> rebajas de Black Friday; GTA 6 sigue a precio completo</li>
  <li><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
 -<li><b>Próximo parche:</b> sin fecha. El último es el 1.002.002 (23 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
 +<li><b>Próximo parche:</b> sin fecha. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
  <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
  <h2>Últimas noticias</h2>
++<div class="note"><b>30 nov</b><br>Rockstar lanzó la actualización 1.003 (Title Update 930.087.001) para PS5 y Xbox Series X|S: arregla misiones trabadas en todos los capítulos, cierres, el clima y la tasa de cuadros al reanudar en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Qué arregla</a>.</div>
  <div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
+ <div class="note"><b>23 nov</b><br>Rockstar publicó por fin notas del parche: la actualización 1.002.002 trae 7 arreglos. <a href="/es/guias/gta-6-notas-del-parche/">Los 7 arreglos</a>.</div>
+ <div class="note"><b>20 nov</b><br>Take-Two: GTA 6 hizo 3.790 millones de dólares entre preventas y ventas del primer día. <a href="/es/guias/gta-6-cifras-semana-lanzamiento/">Todas las cifras</a>.</div>

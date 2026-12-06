@@ -1668,6 +1668,13 @@
    "topic": "Wyman's car requests: all cars + where",
    "status": "RESEARCH_REQUIRED",
    "why": "English guide at 17.3K views/day. Duplicate check: CHECK FIRST whether this is the same side activity as dec1-lead-5 (Moses' vehicle requests, READY) or dec1-en-2 (Randy's Wish List, HOLD); if so, merge instead of adding a topic. Needs: list of cars + where each spawns, 2+ sources. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-en-4",
+   "added": "2026-12-06",
+   "topic": "GTA 6 accessibility settings: subtitles, colorblind options, aim assist and controls",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Needs: which accessibility options exist on PS5 and Xbox Series X|S, where each is in the menu, what each does. Owner Dec 6 priority (accessibility tutorials). Settings tutorial, not a location: official sources first (PlayStation/Xbox store accessibility listings, Rockstar's own pages) read directly, plus the in-game menu only from the owner's gameplay; 2+ sources, one read directly; re-check against Title Update 1.003. Duplicate check Dec 6: no accessibility/settings guide or Short exists in either language. Visual rules unchanged (cards on official pictures, no menus from other creators)."
   }
  ],
  "spanish_seeds_2026_11_26": [
@@ -2087,6 +2094,13 @@
    "topic": "Tutoriales de TROFEOS en GTA 6 (empezar por los ligados a lugares del mapa)",
    "status": "RESEARCH_REQUIRED",
    "why": "Spanish trophy Shorts 0.6-2K views/day on a 1K-subscriber channel; English trophy search is owned by a 1.25M channel, so Spanish first. Duplicate check: only the generic trophies page and the WAiNK trophy Short exist; no per-trophy tutorial in either language. Needs: official trophy name + requirement from the PlayStation/Xbox list, plus 2+ guides for the how-to; start with trophies tied to existing pins or topics (hunting 'Caza Mayor', bowling, jewelry store without detection); one trophy per Short; no story-trophy spoilers. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-es-4",
+   "added": "2026-12-06",
+   "topic": "Opciones de accesibilidad en GTA 6: subtítulos, daltonismo, asistencia de apuntado y controles",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Spanish on its own evidence (subtítulos en español, tamaño de texto). Needs: las opciones en PS5 y Xbox Series X|S, dónde están en el menú, qué hace cada una. Owner Dec 6 priority (accessibility tutorials). Settings tutorial, not a location: official sources first (PlayStation/Xbox store accessibility listings, Rockstar's own pages) read directly, plus the in-game menu only from the owner's gameplay; 2+ sources, one read directly; re-check against Title Update 1.003. Duplicate check Dec 6: no accessibility/settings guide or Short exists in either language. Visual rules unchanged (cards on official pictures, no menus from other creators)."
   }
  ]
 }
