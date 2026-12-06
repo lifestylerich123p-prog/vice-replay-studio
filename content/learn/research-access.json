@@ -4,13 +4,13 @@
   "www.gtabase.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-06",
    "server": null
   },
   "www.powerpyx.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-06",
    "server": null
   },
   "egamers.io": {
@@ -221,7 +221,7 @@
   "vicecityhispano.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-01",
+   "tested": "2026-12-06",
    "server": null
   },
   "map.stateofleonida.net": {
@@ -533,6 +533,48 @@
   "www.ibtimes.co.uk": {
    "status": "proxy-refused",
    "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "gtavids.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "www.gtavids.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "leonidawanted.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "gta6pocket.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "www.gtaseriesvideos.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "gtaseriesvideos.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "github.com": {
+   "status": "error-400",
+   "http": 400,
    "tested": "2026-12-06",
    "server": null
   }
