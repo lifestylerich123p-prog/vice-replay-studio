@@ -424,7 +424,8 @@
    "correction": "Parser accepts the raw Windsor fields.",
    "prevention": {
     "kind": "code",
-    "ref": "studio/xplat.py::video_create_datetime"
+    "ref": "studio/opportunities.py::video_create_datetime",
+    "moved": "2026-12-06: the raw-row handling moved from xplat.tiktok_rows to the shared opportunities.tiktok_videos (xplat calls it)"
    },
    "measurement": "report crashes per week",
    "repeats": [],
@@ -1022,7 +1023,7 @@
    "date": "2026-12-06",
    "areas": [
     "analytics",
-    "measurement"
+    "promotion"
    ],
    "title": "TikTok readers silently saw 0 videos after the snapshot format changed",
    "what_happened": "From Nov 30 the 1:05 PM report saved TikTok pulls as a table ({columns, rows}); studio.opportunities.tiktok_winners and studio.xplat.tiktok_rows read only {videos: [...]}, so both returned 0 TikTok videos for a week with no error. Separately, conservation mode (Dec 3) dropped the report's daily TikTok pull while docs/OPS-JOBS.md still said it ran, so the tracker promo's 72 h TikTok checkpoints (EN + ES) were never read. Found Dec 6 during the Windsor post-switch regression check.",
