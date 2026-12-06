@@ -2608,7 +2608,7 @@
   "slug": "gta6-barber-shop-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:51 ET",
@@ -2717,6 +2717,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-07 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -2727,13 +2757,14 @@
   "video": "output/gta6-barber-shop-where/gta6-barber-shop-where-short-es.mp4",
   "duration": 15.2,
   "spec_hash": "cf0e4802bdbe3076642e370123a27cb1eb5198f65baa64adb34100289e25c126",
-  "evaluated_at": "2026-12-06 02:11 ET",
+  "evaluated_at": "2026-12-06 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 barber shop location: start in Key Lento 💈' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "0729a82689b3feb11688877a6e0c44f4cf1ce4071fdf0cc6cfb92f016fe98448"
+  "video_sha256": "0729a82689b3feb11688877a6e0c44f4cf1ce4071fdf0cc6cfb92f016fe98448",
+  "video_id": "AIm2QYbVff8"
  },
  "gta6-ninja-turtles-where:short:youtube-en": {
   "slug": "gta6-ninja-turtles-where",
@@ -5794,7 +5825,7 @@
   "slug": "gta6-interactive-map-howto",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -5867,6 +5898,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-06 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-06 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-07 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -5877,13 +5938,14 @@
   "video": "output/gta6-interactive-map-howto/gta6-interactive-map-howto-short.mp4",
   "duration": 12.3,
   "spec_hash": "769644f03d567a006be255609c4074c68d9a3c0545025f7d6f3d5757987dfe57",
-  "evaluated_at": "2026-12-06 02:12 ET",
+  "evaluated_at": "2026-12-06 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)"
   ],
-  "video_sha256": "220e543c594713fb49a913f58e0b81ec62bf4f444dc14c3c7e673ee288068f3c"
+  "video_sha256": "220e543c594713fb49a913f58e0b81ec62bf4f444dc14c3c7e673ee288068f3c",
+  "video_id": "9TN_YeuP1Xk"
  },
  "gta6-interactive-map-howto:short:youtube-es": {
   "slug": "gta6-interactive-map-howto",
@@ -5970,7 +6032,7 @@
   "slug": "gta6-military-base-jets",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -6091,6 +6153,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-06 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-06 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-07 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -6101,13 +6193,14 @@
   "video": "output/gta6-military-base-jets/gta6-military-base-jets-short.mp4",
   "duration": 16.9,
   "spec_hash": "961b85d297bfddf7c80554476a4279cff186caa1592daa8f05484d7ca4ca6486",
-  "evaluated_at": "2026-12-06 02:11 ET",
+  "evaluated_at": "2026-12-06 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 military base: where the fighter jets are ✈️' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "5f46f345e17da042b59e40d79e928bdcfcd07e20a4624b67d9253e18542bccbc"
+  "video_sha256": "5f46f345e17da042b59e40d79e928bdcfcd07e20a4624b67d9253e18542bccbc",
+  "video_id": "xvdv_rsJNEM"
  },
  "gta6-car-dealership:short:youtube-en": {
   "slug": "gta6-car-dealership",
@@ -6228,7 +6321,7 @@
   "slug": "gta6-car-dealership",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:12 ET",
@@ -6319,6 +6412,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-06 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-07 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -6329,13 +6452,14 @@
   "video": "output/gta6-car-dealership/gta6-car-dealership-short-es.mp4",
   "duration": 21.0,
   "spec_hash": "29091fac2736a54c5f4a9223527ec7190bcd416470cc86e358bda2de329bf07c",
-  "evaluated_at": "2026-12-06 02:11 ET",
+  "evaluated_at": "2026-12-06 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 car dealership: you can't buy cars there 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "4bd556f9cbfc51fe4df05dea6b9f161ee1cc148b4f2dcf5b517e64c6ede54296"
+  "video_sha256": "4bd556f9cbfc51fe4df05dea6b9f161ee1cc148b4f2dcf5b517e64c6ede54296",
+  "video_id": "b-qtu45Pnf0"
  },
  "gta6-red-dead-easter-eggs:short:youtube-en": {
   "slug": "gta6-red-dead-easter-eggs",
