@@ -5233,29 +5233,233 @@
   "2026-12-06": {
    "window_et": [
     "2026-12-06T00:00-05:00",
-    "2026-12-06T07:47-05:00"
+    "2026-12-06T14:49-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-06T07:47-05:00",
-   "sample_interval": 1.0,
-   "exact": true,
-   "page_views": 4,
-   "visits": 2,
+   "read_at_et": "2026-12-06T14:49-05:00",
+   "sample_interval": 1.5696202531645569,
+   "exact": false,
+   "page_views": 124,
+   "visits": 109,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     6,
+     3
+    ],
+    "/guides/": [
+     6,
+     5
+    ],
+    "/": [
+     6,
+     6
+    ],
+    "/es/guias/trucos-gta-6/": [
+     4,
+     4
+    ],
+    "/es/guias/gta-6-notas-del-parche/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-deals/": [
+     4,
+     1
+    ],
+    "/es/guias/como-ganar-dinero-gta-6/": [
+     4,
+     4
+    ],
+    "/es/guias/gta-6-online-cuando-sale/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-how-to/": [
+     3,
+     3
+    ],
+    "/es/guias/secretos-gta-6/": [
+     3,
+     3
+    ],
+    "/es/guias/hora-de-lanzamiento-gta-6/": [
+     3,
+     3
+    ],
+    "/es/equipo/": [
+     3,
+     1
+    ],
+    "/privacy/": [
+     3,
+     3
+    ],
+    "/gear/": [
+     3,
+     3
+    ],
+    "/es/guias/mapa-gta-6/": [
+     3,
+     2
+    ],
+    "/guides/gta-6-launch-live/": [
+     3,
+     3
+    ],
+    "/es/acerca/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-gift-guide/": [
+     3,
+     3
+    ],
+    "/es/guias/comprar-casas-gta-6/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-launch-week-numbers/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-how-long-to-beat/": [
+     2,
+     2
+    ],
+    "/es/guias/mejor-ssd-gta-6/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-vs-gta-5/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     2,
+     2
+    ],
+    "/es/guias/regalos-gta-6/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-atm-robbery/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-streaming-records/": [
+     2,
+     2
+    ],
+    "/es/guias/robar-cajeros-gta-6/": [
+     2,
+     2
+    ],
+    "/es/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-storage/": [
+     2,
+     2
+    ],
+    "/es/guias/tiendas-de-ropa-gta-6/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     2,
+     2
+    ],
+    "/e/filter/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     2,
+     2
+    ],
+    "/v/ig/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-black-friday/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-online/": [
+     1,
+     1
+    ],
+    "/terms/": [
+     1,
+     1
+    ],
     "/e/mark/": [
      1,
      0
     ],
-    "/": [
+    "/guides/gta-6-patch-notes/": [
      1,
      1
     ],
-    "/e/filter/": [
+    "/es/guias/ofertas-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-darts/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-hacker-sentence/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-cifras-semana-lanzamiento/": [
+     1,
+     1
+    ],
+    "/es/guias/gta-6-records-streaming/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-masks/": [
+     1,
+     1
+    ],
+    "/es/guias/donde-se-puede-jugar-gta-6/": [
+     1,
+     1
+    ],
+    "/es/progreso/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
+    ],
+    "/links/": [
      1,
      0
     ],
-    "/guides/gta-6-map-leonida-places/": [
+    "/guides/gta-6-xbox-storage-size/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-tattoo-shops/": [
+     1,
+     0
+    ],
+    "/about/": [
+     1,
+     1
+    ],
+    "/es/guias/tienda-de-zapatos-gta-6/": [
      1,
      1
     ]
@@ -5275,25 +5479,48 @@
    ],
    "refs": {
     "": [
-     2,
-     2
+     107,
+     107
     ],
     "vicereplay.com": [
-     2,
+     15,
      0
+    ],
+    "l.instagram.com": [
+     1,
+     1
+    ],
+    "www.google.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "mobile": 3,
-    "desktop": 1
+    "desktop": 115,
+    "mobile": 9
    },
    "countries": {
     "US": [
-     4,
-     2
+     121,
+     107
+    ],
+    "MA": [
+     2,
+     1
+    ],
+    "BR": [
+     1,
+     1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-06T14:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     1
+    ]
+   ],
    "funnel": [
     [
      "2026-12-06T07:00:00Z",
@@ -5310,9 +5537,160 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-06T14:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
+    ],
+    [
+     "2026-12-06T17:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/",
+     2,
+     0
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/es/equipo/",
+     "vicereplay.com",
+     "/es/guias/mapa-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/es/progreso/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/",
+     "",
+     "",
+     3,
+     3
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/gear/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/es/equipo/",
+     "vicereplay.com",
+     "/es/guias/mapa-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-06T19:00:00Z",
+     "/es/equipo/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
-   "minutes": [],
+   "minutes": [
+    [
+     "2026-12-06T14:50:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     "",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-06T14:50:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ]
+   ],
    "events": [
     [
      "2026-12-06T12:00:00Z",
@@ -5325,8 +5703,20 @@
      "/e/filter/",
      "/guides/gta-6-map-leonida-places/",
      1
+    ],
+    [
+     "2026-12-06T18:00:00Z",
+     "/e/filter/",
+     "/guides/gta-6-map-leonida-places/",
+     1
     ]
-   ]
+   ],
+   "confidence_95": {
+    "lower": 101.48172821170274,
+    "upper": 146.51827178829726,
+    "sampleSize": 79,
+    "isValid": false
+   }
   }
  }
 }
