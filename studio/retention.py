@@ -127,7 +127,7 @@ def main():
                      "hook_has_number": bool(re.search(r"\d", hook_text)),
                      "length_sec": length, "per_second": secs,
                      # engaged views / views: YouTube counts a Shorts view as "engaged" once it plays past the first
-                     # moments, so this is the closest API number to Studio's "stayed to watch" (Nov 22)
+                     # moments. Owner Dec 6: report it as the engagement ratio, never as an estimate of Studio's "stayed to watch"
                      "stayed_pct": round(100 * r["engagedViews"] / r["views"]) if r.get("engagedViews") is not None and r.get("views") else None,
                      "likes": r.get("likes", 0), "shares": r.get("shares", 0)})
     LEARN.mkdir(parents=True, exist_ok=True)
@@ -172,9 +172,9 @@ def main():
     if stayed:  # YouTube has no official pass mark: compare each Short to our own median (research, Nov 22)
         med = statistics.median(d["stayed_pct"] for d in stayed)
         likes = sum(d["likes"] for d in stayed) * 100 / max(1, sum(d["views"] for d in stayed))
-        lines += ["", "## Stayed to watch (engaged views / views; beat our own median, not a magic number)",
+        lines += ["", "## Engagement ratio (engaged views / views; not Studio's stayed-to-watch; beat our own median, not a magic number)",
                   f"Median {med:.0f}% over {len(stayed)} Shorts with 30+ views; {likes:.1f} likes per 100 views.",
-                  "", "| stayed | vs median | % viewed | views | hook |", "|---|---|---|---|---|"]
+                  "", "| eng. ratio | vs median | % viewed | views | hook |", "|---|---|---|---|---|"]
         for d in sorted(stayed, key=lambda d: d["stayed_pct"], reverse=True)[:6] + sorted(stayed, key=lambda d: d["stayed_pct"])[:3]:
             lines.append(f"| {d['stayed_pct']}% | {d['stayed_pct'] - med:+.0f} | {d['avg_pct']:.0f}% | {d['views']} | {d['hook'][:60]} |")
     longs = [d for d in data if d["kind"] == "long" and d["avg_pct"] is not None]

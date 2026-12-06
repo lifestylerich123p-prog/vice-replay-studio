@@ -133,7 +133,7 @@ def build(data):
         if v["type"] == "Short" and v["age_h"] >= 24 and v["views_24h"] is not None and m24 and v["views_24h"] < 0.25 * m24:
             why.append(f"{v['views_24h']} views in 24 h vs Short median {m24}")
         if v["type"] == "Short" and v["engaged_rate"] is not None and v["a_views"] >= 100 and m_er and v["engaged_rate"] < m_er - 15:
-            why.append(f"only {v['engaged_rate']}% of viewers stayed to watch (median {m_er}%)")
+            why.append(f"engagement ratio {v['engaged_rate']}% (engaged views / views; median {m_er}%)")
         if v["age_h"] >= 48 and v["views"] < 20:
             why.append(f"{v['views']} views after {int(v['age_h'])} h: shown to almost nobody")
         if v.get("a_views") and v["a_views"] >= 1000 and not v.get("subs_gained"):
@@ -157,7 +157,7 @@ def write(rep):
     if rep["analytics_note"]:
         L += [f"> {rep['analytics_note']}", ""]
     L += ["## By series (observations)", "",
-          "Engaged = share of views where the viewer stayed to watch (YouTube Analytics `engagedViews`; analytics lag 1-2 days, "
+          "Engaged % = engagement ratio, engaged views / views (YouTube Analytics `engagedViews`; not Studio's stayed-to-watch; analytics lag 1-2 days, "
           "so the newest uploads show '-'). "
           "24 h = views in the first 24 hours (fair across ages). Groups under 3 videos are not conclusive.", "",
           "| Type | Series | Videos | Total views | Median views | Median 24 h | Median engaged % | Median % viewed | Subs gained |",

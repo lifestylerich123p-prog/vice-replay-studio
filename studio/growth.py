@@ -5,7 +5,7 @@
 
 What it collects (YouTube Data + Analytics APIs, the channel's own token): subscribers, total views, views in the last
 24 h / 48 h / 7 d (our own view snapshots in history.jsonl; Analytics lags 2-3 days), engaged views, median views per
-Short, Shorts-feed share of views, stayed-to-watch proxy (engaged views / views), average view duration and % viewed,
+Short, Shorts-feed share of views, engagement ratio (engaged views / views; owner Dec 6: a separate metric, never an estimate of Studio's stayed-to-watch), average view duration and % viewed,
 retention curves for the 10 strongest and 10 weakest Shorts, search terms, traffic sources, subscriber conversion,
 visibility (public / scheduled / private, made-for-kids, region blocks, rejected uploads). Matched age: views at 24 h,
 72 h and 7 d after publishing from the snapshots (None when no snapshot brackets that age; never guessed).
@@ -77,7 +77,7 @@ def classify(v, med):
     if v["views"] is None or v["views"] < max(50, 0.25 * (med["views"] or 0)):
         return "A", f"{v['views']} views vs channel median {med['views']}: YouTube barely tested it"
     if v["stayed_pct"] is not None and med["stayed_pct"] is not None and v["stayed_pct"] < med["stayed_pct"] - 10:
-        return "B", f"stayed {v['stayed_pct']}% vs median {med['stayed_pct']}%: opening frame/hook loses people"
+        return "B", f"engagement ratio {v['stayed_pct']}% vs median {med['stayed_pct']}%: opening frame/hook loses people"
     if v["avg_pct"] is not None and v["avg_pct"] < 50:
         return "C", f"{v['avg_pct']}% viewed: they leave before the payoff"
     if v["subs_per_1k"] is not None and med["subs_per_1k"] and v["subs_per_1k"] < 0.5 * med["subs_per_1k"]:
@@ -258,7 +258,7 @@ def md(r):
              f"(public {r['public']}, scheduled {r['scheduled']}, private {r['private']}, unlisted {r['unlisted']})",
              f"- Views last 24 h / 48 h / 7 d (our snapshots): {r['views_24h']} / {r['views_48h']} / {r['views_7d']}",
              f"- Public Shorts 48 h+: {r['n_shorts']}{prelim}. Medians: views {m['views']}, at 24 h {m['at_24h']}, "
-             f"72 h {m['at_72h']}, 7 d {m['at_7d']}; stayed-to-watch proxy {m['stayed_pct']}%; % viewed {m['avg_pct']}; "
+             f"72 h {m['at_72h']}, 7 d {m['at_7d']}; engagement ratio (engaged/views) {m['stayed_pct']}%; % viewed {m['avg_pct']}; "
              f"subs per 1,000 engaged views {m['subs_per_1k']}",
              f"- Shorts feed share of views (28 d): {r['shorts_feed_share_pct']}%",
              "- Likely problem per Short: " + ", ".join(f"{k} {n}" for k, n in sorted(r["problems"].items())),
@@ -267,15 +267,15 @@ def md(r):
              "- Search terms (28 d): " + (", ".join(f"{t['insightTrafficSourceDetail']} {t['views']}" for t in r["search_terms"][:10])
                                           if isinstance(r["search_terms"], list) and r["search_terms"] else "none / unavailable"),
              f"- Restrictions: {r['restricted'] or 'none found'}",
-             "", "| Strongest (72 h views or rate) | views | 72 h | stayed | % viewed | hook kept | subs |", "|---|---|---|---|---|---|---|"]
+             "", "| Strongest (72 h views or rate) | views | 72 h | eng. ratio | % viewed | hook kept | subs |", "|---|---|---|---|---|---|---|"]
     row = lambda v: (f"| {v['title'][:55]} | {v['views']} | {v['at_72h']} | {v['stayed_pct']} | {v['avg_pct']} | "
                      f"{v.get('hook_kept_pct')} | {v['subs']} |")
     lines += [row(v) for v in r["top"]]
-    lines += ["", "| Weakest | views | 72 h | stayed | % viewed | hook kept | problem |", "|---|---|---|---|---|---|---|"]
+    lines += ["", "| Weakest | views | 72 h | eng. ratio | % viewed | hook kept | problem |", "|---|---|---|---|---|---|---|"]
     lines += [f"| {v['title'][:55]} | {v['views']} | {v['at_72h']} | {v['stayed_pct']} | {v['avg_pct']} | "
               f"{v.get('hook_kept_pct')} | {v.get('problem')} |" for v in r["bottom"]]
     for dim, rows in (r.get("patterns") or {}).items():
-        lines += ["", f"| By {dim} | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |", "|---|---|---|---|---|---|---|---|"]
+        lines += ["", f"| By {dim} | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |", "|---|---|---|---|---|---|---|---|"]
         for k, m in sorted(rows.items(), key=lambda kv: -(kv[1]["views"] or 0)):
             lines.append(f"| {k}{' (prelim.)' if m['n'] < 5 else ''} | {m['n']} | {m['views']} | {m['views_72h']} | "
                          f"{m['stayed_pct']} | {m['avg_pct']} | {m['subs_per_1k']} | {m.get('eng_per_1k')} |")

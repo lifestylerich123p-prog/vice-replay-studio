@@ -26,7 +26,7 @@ map onto the repo like this:
 
 | Command | What it does | Cost |
 |---|---|---|
-| `audit` | Public stats + YouTube Analytics (views, engaged views = "stayed to watch", % viewed, avg duration, subs, shares, traffic sources) by series; fair 24 h comparisons; flags videos to investigate | free (~5 quota units) |
+| `audit` | Public stats + YouTube Analytics (views, engaged views and the engagement ratio engaged/views (not Studio's "stayed to watch"), % viewed, avg duration, subs, shares, traffic sources) by series; fair 24 h comparisons; flags videos to investigate | free (~5 quota units) |
 | `discover` | Seed competitor videos, their channels, latest 50 uploads each, 3 discovery searches; breakouts; title structures (trend only with 3+ channels) | free (~350 units, cached 24 h) |
 | `scan` | Authorized stream replays + "moments in circulation" (signals only) + owner gameplay moments; dedupe; rights status; already-used check | free (~800 units, cached 6 h) |
 | `clip SRC ...` | Rights -> cut -> transcript -> render (layout, captions from the audio, punch-in, labelled replay, loudness) -> cover -> QC -> draft; resumable | free (local) |

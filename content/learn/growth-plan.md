@@ -12,7 +12,7 @@ public, none made-for-kids, region-blocked or rejected): low views are a content
 - Map/how-to Shorts since Nov 24: median **403** views (n 3: shoe store 1,204, underwater money 403, Paul Walker's
   car 303), % viewed 94. About **10x** the news cards in the same week. Preliminary (n 3), direction is clear.
 - Search is real demand: "gta 6 shoe store" + variants brought ~3,900 search views in 28 days. "Where is X" answers win.
-- Stayed-to-watch proxy (engaged/views) is **~27-45%** on almost everything: the opening frame loses most of the feed
+- Engagement ratio (engaged views / views) is **~27-45%** on almost everything: the opening frame loses most of the feed
   audience (**B**). Lettering card on a darkened screenshot is the common factor.
 - Subscriber conversion **~0** (0 subs from 14 Shorts since Nov 24): **D**. Nothing yet makes people want the next one.
 
@@ -68,9 +68,9 @@ same structure, new verified place; never re-post the same video.
 map guides (location 30 + map_tutorial 5 + map_scale 5) / 25% gameplay tutorials ("how to") / 15% secrets / 10%
 comparisons + rankings (maps tier list: 337 views in 3 h) / 10% experiments. Booked Shorts stay where they are.
 
-**Internal retention targets** (not platform benchmarks): stayed-to-watch PROXY (engaged views / views, from the API)
-above 45% (now ~38%); average % viewed above 75% (now ~65%); subs per 1,000 engaged views above 0. The proxy is NOT
-Studio's "stayed to watch" number; that one needs a Studio screenshot (/stats). Levers in order: answer first, map pin
+**Internal retention targets** (not platform benchmarks): engagement ratio (engaged views / views, from the API)
+above 45% (now ~38%); average % viewed above 75% (now ~65%); subs per 1,000 engaged views above 0. The ratio is reported on
+its own (owner Dec 6) and is NOT Studio's "stayed to watch"; that one only comes from a Studio screenshot (/stats). Levers in order: answer first, map pin
 in the first 2 s, 10-18 s length, faster beats, satisfying loop ending. One variable per test (experiments.json).
 
 **Spanish website (no /es/ impressions in 28 days)**: technical checks pass (30 Spanish URLs in the sitemap, robots

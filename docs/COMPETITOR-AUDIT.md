@@ -101,7 +101,7 @@ Nov 29). Not in reach of YPP thresholds yet (support.google.com/youtube/answer/1
 | Metric | Source we can read | Status |
 |---|---|---|
 | Views, likes, comments per video | YouTube Data API | measured |
-| Engaged views, viewed vs swiped away, stayed-to-watch | YouTube Studio only | owner screenshot (/stats); otherwise "unavailable" (the API "stayed proxy" is labelled as a proxy) |
+| Engaged views, viewed vs swiped away, stayed-to-watch | YouTube Studio only | owner screenshot (/stats); otherwise "unavailable" (engaged views / views is reported separately as the engagement ratio, never as stayed-to-watch) |
 | Avg view duration, % viewed, subs gained | YouTube Analytics API (studio.growth) | measured where the token allows |
 | Subs per 1,000 engaged views | Analytics + Studio | partial (proxy labelled) |
 | Returning viewers | Studio only | unavailable |

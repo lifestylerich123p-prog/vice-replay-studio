@@ -28,6 +28,13 @@ class OppScore(unittest.TestCase):
         self.assertEqual(o.gate(C, ["gta6-shoe-store-where"]), "READY")
         self.assertTrue(o.gate(dict(C, status="idea", sources=[]), []).startswith("RESEARCH_REQUIRED"))
 
+    def test_capture_leads_are_never_research_targets_or_ready(self):
+        # owner Dec 6: the Spanish settings Shorts wait for the owner's capture and never hold up regular production
+        g = o.gate(dict(C, needs_capture=True, status="pending_capture"), [])
+        self.assertTrue(g.startswith("WAITS_FOR_CAPTURE"))
+        self.assertFalse(g.startswith("RESEARCH_REQUIRED"))   # scouts research RESEARCH_REQUIRED topics: not these
+        self.assertEqual(o.gate(C, []), "READY")             # the same topic without the flag is unaffected
+
 
 class Predictions(unittest.TestCase):
     def test_evaluate_needs_enough_data_and_keeps_languages_apart(self):

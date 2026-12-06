@@ -497,7 +497,7 @@
    "lang": "es",
    "added": "2026-12-06",
    "variable": "demonstration-first opening: the setting's visible effect (before/after) in frame 1, the explanation after it",
-   "status": "pre-registered 2026-12-06; waits for the owner's settings-menu capture (rights/gameplay-shot-list.md #17-21) and the leads dec6-es-5..9 reaching READY; produced only into free ES slots through the youtube-es gate",
+   "status": "pre-registered 2026-12-06; waits for the owner's settings capture (rights/gameplay-shot-list.md #17-21); not a dependency for regular production",
    "owner": "Dec 6: \"Test visual payoff before explanations. Measure against matched-age Shorts using stayed-to-watch, engaged views and subscriber conversion.\"",
    "arms": {
     "treatment": "ES settings Shorts with the effect first (dec6-es-5..9)",
@@ -505,10 +505,11 @@
    },
    "measure": {
     "ages": "24 h / 72 h / 7 d (python -m studio.expreadout --save), Spanish only",
-    "stayed_to_watch": "YouTube Studio 'viewed vs swiped away' only from an owner screenshot (/stats); otherwise the API proxy engagedViews / views, always labelled 'proxy'",
     "engaged_views": "engagedViews (YouTube Analytics API)",
     "subscriber_conversion": "subscribersGained per 1,000 engaged views",
-    "rules": "missing data = unavailable, never 0; n < 5 per arm = preliminary; no causal claim; one video never proves a format"
+    "rules": "missing data = unavailable, never 0; n < 5 per arm = preliminary; no causal claim; one video never proves a format",
+    "stayed_to_watch": "Studio 'stayed to watch' only from an owner screenshot (/stats); otherwise unavailable (never estimated)",
+    "engagement_ratio": "engaged views / views, reported as its own metric (owner Dec 6), not as stayed-to-watch"
    }
   }
  ],

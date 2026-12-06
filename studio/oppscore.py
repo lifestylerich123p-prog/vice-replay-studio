@@ -140,6 +140,8 @@ def covered_by(c, slugs):
 def gate(c, slugs=()):
     if c.get("status") == "produced":
         return "PRODUCED"
+    if c.get("needs_capture"):  # owner Dec 6: waits for the owner's own capture, never a research target or a dependency
+        return "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)"
     dup = covered_by(c, slugs)
     if dup:
         return f"COVERED by {dup} (only a genuinely new angle)"
