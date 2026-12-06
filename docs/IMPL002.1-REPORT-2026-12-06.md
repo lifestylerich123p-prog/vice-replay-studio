@@ -59,7 +59,7 @@ into the video. That gap can't be closed without re-uploads, which are not allow
 ## 2. Current test results
 | Where | Result |
 |---|---|
-| Main checkout, this change (map-series guard) | map-series tests 11/11; full suite: see the release receipt below |
+| Main checkout, this change (map-series guard) | full suite **749 passed, 3 skipped** (744 + 5 new guard tests; the 3 skips = map v2 baseline comparison, already merged); released by `studio.release studio`: security clean, verify PASS, origin/main = `e47ada68` |
 | Isolated worktree, current main + buying-pages patch v2 | **734 passed, 16 skipped, 0 failed** (750 = 747 existing + 3 new). The 12 tests that skipped only because a worktree has no site checkout beside it were re-run against the patched site build: **all pass** (55 passed, 1 skipped: no local render). |
 
 **744 vs 742 explained:** both numbers are from the same suite. The 742 run used an isolated git worktree, which has no
