@@ -8,6 +8,11 @@ New version numbers (e.g. 1.003.000) are stored in content/learn/patches.json. F
 Shorts (next 21 days) and site guides that share topic words with it are listed: the 2:04 AM run re-checks those
 facts against the patch notes before the gate (a changed mechanic = cut or hedge the claim; cut claims also go into
 content/learn/cut-claims.json). Exit 0 always; "QUIET" when nothing new.
+
+Impl 002.4 (Dec 6): the same feed also watches for a GTA VI Online announcement. A headline that names GTA 6/VI +
+online/multiplayer + an announcement word prints an "ONLINE LEAD" line: a lead, never a fact. The launch response
+(docs/GTA6-ONLINE-READINESS.md) starts only after Rockstar Newswire or Take-Two is read directly; until then every area in
+content/learn/gta6-online-readiness.json stays "unconfirmed".
 """
 import datetime as dt
 import json
@@ -18,10 +23,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "content" / "learn" / "patches.json"
-QUERIES = ['"GTA 6" patch notes', '"GTA 6" title update', '"GTA 6" hotfix', '"GTA VI" update patch']
+QUERIES = ['"GTA 6" patch notes', '"GTA 6" title update', '"GTA 6" hotfix', '"GTA VI" update patch',
+           '"GTA 6 Online" OR "GTA VI Online"']
 VERSION = re.compile(r"\b0?1\.\d{2,3}(?:\.\d{2,3})?\b|\btitle update \d+\b", re.I)
 GAME = re.compile(r"gta ?(6|vi)\b|grand theft auto (6|vi)\b", re.I)
 PATCHY = re.compile(r"patch|title update|hotfix|update \d|\bfix(es|ed)?\b|nerf|buff", re.I)
+ONLINE = re.compile(r"\bonline\b|multiplayer|multijugador", re.I)
+ANNOUNCE = re.compile(r"announc|reveal|confirm|release date|trailer|launch|newswire|out now|available", re.I)
+READINESS = "docs/GTA6-ONLINE-READINESS.md"
+
+
+def online_lead(title):
+    """A possible GTA VI Online announcement: a lead for the main chat to verify at the official source, never a fact."""
+    return bool(GAME.search(title) and ONLINE.search(title) and ANNOUNCE.search(title))
 STOP = {"gta", "the", "and", "for", "with", "new", "patch", "update", "updates", "notes", "title", "hotfix", "fixes",
         "fixed", "rockstar", "games", "game", "after", "from", "this", "that", "your", "what", "how", "now", "out", "vi",
         "first", "live", "address", "fans", "complaints", "players", "issues", "issue", "bugs", "changes", "latest",
@@ -84,7 +98,7 @@ def main(argv=None):
     store = json.loads(STORE.read_text()) if STORE.exists() else {"versions": [], "headlines": []}
     seen_v, seen_h = set(store["versions"]), set(store["headlines"])
     items, guides = booked(), sorted((ROOT / "site" / "guides").glob("*.json"))
-    new = []
+    new, leads = [], []
     for q in QUERIES:
         try:
             rows = fetch(q)
@@ -93,7 +107,13 @@ def main(argv=None):
             continue
         for r in rows:
             t = r["title"]
-            if not GAME.search(t) or not PATCHY.search(t) or t in seen_h:
+            if t in seen_h or not GAME.search(t):
+                continue
+            if online_lead(t):
+                seen_h.add(t)
+                leads.append((t, r.get("source"), r.get("when")))
+                continue
+            if not PATCHY.search(t):
                 continue
             seen_h.add(t)
             vs = {v.lower().lstrip("0") for v in VERSION.findall(t)}
@@ -106,6 +126,11 @@ def main(argv=None):
               f"{when.date() if when else 'date ?'})")
         for h in hits[:12]:
             print(f"  re-check: {h}")
+    for t, src, when in leads[:5]:
+        print(f"ONLINE LEAD (headline only, not a fact): {t} ({src}, {when.date() if when else 'date ?'}) -> report only; "
+              f"the main chat reads Rockstar Newswire / Take-Two directly before anything changes ({READINESS})")
+    if len(leads) > 5:
+        print(f"  ... {len(leads) - 5} more online headlines")
     if not new:
         print("QUIET: no new GTA 6 patch headlines in the last 7 days")
     store["versions"], store["headlines"] = sorted(seen_v), sorted(seen_h)[-300:]

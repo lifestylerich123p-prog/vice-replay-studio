@@ -407,3 +407,25 @@ short, specific and backed by a number. Remove lessons that later data proves wr
 - 2026-11-30 cycle: worker evidence (6:30 AM check). 3:45 worker: (a) PASS: only Dec 1 slots (within 48 h) rendered/evaluated/uploaded: ES shoe 12:30 PM, ES tattoo 7 PM, EN Sahara 8 AM, EN jewelry 6 PM; 45 later Shorts skipped. (b) PASS: one recorded run, started 03:46, uploads 03:49-03:53 ET, ~10 min of the 20-min budget, no TIME BUDGET stop. (c) PASS with a recovered failure: the first attempt crashed at its first line (UnboundLocalError, lesson L-upload-untested-path) before any upload; the re-run uploaded each item once (no slug/item uploaded twice today in uploads*.json). (d) PASS: no regen in the upload window (renders were the two due Spanish Shorts, resumed from cache). Helper 5:13 AM (claude/daily-2026-11-30, base 5ac2eef): PASS with notes: 1 new episode (gta6-comprar-casas-es) with proposal es-comprar-casas, `studio.backlog proposals` shows no "!"; 8 backlog Shorts (Dec 3-6) improved (ledgers, hedged wording, ES re-renders); extra: a studio/sources.py change (first-party evidence) on its branch, citing an owner approval given in its own session (unverifiable here; the owner approved the concept in the main chat at ~6:15 AM, subject to review + tests), so the 1 PM merge reviews it with the full suite on the integrated result.
 - ES (Nov 30 10:23 AM): first Spanish Short past 100 views: "GTA 6: dónde comprar ROPA" (location / "dónde comprar" how-to, Piper, 20 s, Sun 7 PM, CAPS + emoji control-style title) 109 views at 15 h, 5x the channel's old lifetime best (Bad Bunny 20 at 135 h). Line-up Nov 27-29 (n=6, 15-70 h): 109, 47 (Backrooms "así se entra"), 13, 12, 9, 1 -> median 12.5; the two that took off answer a "how / where" a player types. Preliminary: n=1 per topic, unequal ages, traffic source and retention not in Analytics yet, same title style as the control so it says nothing about titles. Keep "dónde comprar / cómo" Shorts in the line-up; read its 72 h + search share Dec 2 before any follow-up; no format change on one video.
 - 2026-12-01 ES: our own Spanish search terms (28 d, YouTube Analytics) are music-led: "otra noche en miami gta 6" (4), "welcome to vice city bad bunny" (2), "musica dominicana en gta 6" (1), alongside "silent hill" / "backrooms" mysteries. This independently supports the Cocoteo FM / Latino artists topic from the Dec 1 research (content/research/2026-12-01/opportunities-es.md #6): still HOLD until the track list is read on 2 independent pages (cards only, never station audio: Content ID). Spanish views remain search-led (67 of 76 sourced views, Shorts feed 4); n is tiny, preliminary.
+
+- 2026-12-06 (Impl 002.4 §8, learning record; report-only: changes no owner policy, gate, weight or financial control).
+  OBSERVED FACTS: (1) Search Console 28 d (Windsor, query x page, content/learn/searchconsole-2026-12-06-queries.json):
+  242 impressions / 6 clicks on 112 query rows; 69% of impressions are purchase questions (PS5 Pro guide 123 / 0 clicks,
+  positions ~7-15; gift guide 42 / 2); no /es/ page has a query row; 20 home rows are 'viceride' look-alikes. (2) EN:
+  YouTube search = 26% of views (shoe-store terms lead); 24 subscribers per 45,935 views (0.52 per 1k). ES: 94% search,
+  0 subscribers; 'dónde comprar ROPA' (281) leads. (3) Website 14 d: 313 visits; Google 60, Instagram 28, Facebook 20,
+  YouTube 2; Instagram bio is the only link with likely-human clicks (14 at 7 d). (4) PlayStation and Xbox list GTA VI as
+  "a single-player experience" (read directly Dec 6); no GTA VI Online is announced; PlayStation: "only playable on
+  PlayStation 5 consoles". (5) Uncovered RECURRING questions (topic-backlog, 3 days): EN bank/vault/jewelry-store
+  robbery; ES 'jugar online / amigos / playstation 4'.
+  HYPOTHESES (untested): EN location-info openings beat immediate-answer (1.95 vs 0.9 relative, n=6 vs 30: small);
+  the PS5 Pro snippet answers the question (30 FPS on every console), so searchers don't click (title is frozen by the
+  site-ps5pro-title experiment); shopping-location topics win in both languages independently (EN shoe store, ES ropa).
+  TESTED: TikTok table-shape snapshots are now read everywhere (tests/test_tiktok_snapshots.py); video index rebuild in
+  a fresh clone kept 147/147 IDs; promo checkpoints read too late are MISSED, never back-filled.
+  REJECTED: transferring EN hook winners to ES (no ES hook difference); new generic news/fact Shorts (0.4 relative,
+  n=15); website mentions in every Short (YouTube links ≈ 0 likely-human); a separate GTA VI Online page or Short
+  before Rockstar announces one; a new overlapping experiment (hardware-bridge-2026-12 already covers the commercial test).
+  UNRESOLVED: growth-audit 'tutorial' (n=2, median 654) vs xplat 'tutorial/how-to' 0.05 (n=2) use different
+  classifications, so neither is evidence; Spanish purchase intent is unknown (no ES query rows); TikTok follower data
+  is n/a in the connector; the 'Take-Two keeps supporting GTA Online' line is secondary-only (take2games.com refused).

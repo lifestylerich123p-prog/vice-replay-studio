@@ -1,0 +1,75 @@
+{
+ "_about": "Impl 002.4 section 5 (Dec 6): GTA VI Online readiness. INTERNAL planning record: no site page, Short or post is built from it. The repo is public, so this file is readable on GitHub; it holds only public facts and topic areas. Nothing here is a GTA VI Online feature. An area changes from 'unconfirmed' only after Rockstar or Take-Two is read directly (source-policy class 'official'); tests/test_online_readiness.py enforces it. Procedure: docs/GTA6-ONLINE-READINESS.md.",
+ "checked": "2026-12-06",
+ "confirmed": [
+  {"claim": "PlayStation's official GTA VI page answers 'Does Grand Theft Auto VI have any multiplayer modes or features?' with 'Grand Theft Auto VI is a single-player experience.'",
+   "class": "official", "read_directly": true, "read_on": "2026-12-06", "how": "python -m studio.sourcecheck grep",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"},
+  {"claim": "The Xbox Store listing's description opens with 'Grand Theft Auto VI is a single-player experience.'",
+   "class": "official", "read_directly": true, "read_on": "2026-12-06", "how": "python -m studio.sourcecheck grep",
+   "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9NL3WWNZLZZN"},
+  {"claim": "PlayStation Mexico's page says the same in Spanish ('una experiencia para un solo jugador', '1 jugador', 'Juego offline activado').",
+   "class": "official", "read_directly": true, "read_on": "2026-12-01", "how": "claims ledger of episodes/gta6-con-amigos-es.json",
+   "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/"}
+ ],
+ "not_confirmed": [
+  {"claim": "Take-Two said Rockstar will keep supporting the existing GTA Online (the GTA V one) after GTA VI.",
+   "claim_status": "reported", "why": "secondary reporting only (GameRant, IBTimes UK; our guide cites GTABase, HuffPost); take2games.com was refused by the network proxy on Dec 6, so not read directly"},
+  {"claim": "A GTA VI online mode arrives in 2027.",
+   "claim_status": "theory", "why": "from Twitch CEO Dan Clancy to Bloomberg (Sept 2026), not Rockstar or Take-Two"},
+  {"claim": "Strauss Zelnick's plural 'cash flows' after launch hints at an online service.",
+   "claim_status": "theory", "why": "outlets' reading of earnings-call wording; no announcement"},
+  {"claim": "The Xbox listing says 'Offers in-app purchases'.",
+   "claim_status": "confirmed", "why": "read directly Dec 6, but it says nothing about an online mode: never present it as evidence of one"}
+ ],
+ "gta5_online_reference_only": {
+  "_rule": "GTA V Online features, listed only to plan which guides a GTA VI Online MIGHT need. Never present any of them as a GTA VI feature, and never write 'like GTA Online' as a prediction.",
+  "gtav_only": true,
+  "features": ["properties and businesses that pay over time", "heists and contact missions", "weekly updates and bonus events",
+               "paid currency packs", "vehicle customization and garages", "crews and progression by rank"]
+ },
+ "areas": [
+  {"key": "beginner-progression", "en": "Beginner progression", "es": "Cómo empezar", "status": "unconfirmed",
+   "needs": "Rockstar's own description of how online progression works",
+   "reuse": ["site/guides/*.json via tools/site_guides.py", "My Vice progress dashboard (/progress/, /es/progreso/)", "criminal-profile guide pattern"]},
+  {"key": "money", "en": "Making money", "es": "Ganar dinero", "status": "unconfirmed",
+   "needs": "official mechanics, or our own gameplay test record (class 'gameplay')",
+   "reuse": ["studio.facts registry + claims ledgers", "existing money guides (jewelry, ATM) as layout"]},
+  {"key": "vehicles", "en": "Vehicles", "es": "Vehículos", "status": "unconfirmed",
+   "needs": "official vehicle list or our own gameplay record",
+   "reuse": ["site/vehicles.json schema (id, name, category en/es, acquisition, location, sources) + a 'mode' field"]},
+  {"key": "properties-businesses", "en": "Properties and businesses", "es": "Propiedades y negocios", "status": "unconfirmed",
+   "needs": "official property/business list",
+   "reuse": ["property + garages guide section", "site/map-pins.json + studio.mappins (an 'online' layer)"]},
+  {"key": "missions", "en": "Missions", "es": "Misiones", "status": "unconfirmed",
+   "needs": "official mission descriptions; no story spoilers",
+   "reuse": ["guides JSON + claims ledger (studio.sources)", "spoiler/leak filters in studio.topicscan"]},
+  {"key": "weekly-updates", "en": "Weekly updates", "es": "Actualizaciones semanales", "status": "unconfirmed",
+   "needs": "Rockstar Newswire posts",
+   "reuse": ["site/live.json daily line", "studio.patchwatch (ONLINE LEAD lines)", "studio.radar"]},
+  {"key": "maps", "en": "Online map", "es": "Mapa online", "status": "unconfirmed",
+   "needs": "official map or our own gameplay; only labels Rockstar prints",
+   "reuse": ["interactive map + site/map-pins.json", "studio.locintel registry", "tools/map_tiles.py"]},
+  {"key": "troubleshooting", "en": "Troubleshooting (connection, servers, storage)", "es": "Problemas (conexión, servidores, espacio)", "status": "unconfirmed",
+   "needs": "Rockstar Support pages (support.rockstargames.com) read directly",
+   "reuse": ["storage guide", "PC release-date guide", "studio.patchwatch"]},
+  {"key": "accessories", "en": "Accessories (headsets, controllers, storage)", "es": "Accesorios", "status": "unconfirmed",
+   "needs": "a real viewer problem the product solves; existing authorized placements only",
+   "reuse": ["/gear/ + /es/equipo/ + site/gear-advisor.json", "studio.affiliate gates (no new merchants or placements)"]}
+ ],
+ "item_template": {
+  "_rule": "One record per future online fact. public stays false until claim_status is 'confirmed' with at least one source of class 'official' read directly.",
+  "id": "", "area": "", "mode": "online", "title": {"en": "", "es": ""}, "claim_status": "unconfirmed",
+  "sources": [{"name": "", "url": "", "class": "", "read_directly": false, "read_on": ""}],
+  "gtav_precedent": false, "checked": "", "public": false
+ },
+ "existing_pages": {
+  "en": "site/guides/gta-6-online.json (checked Nov 24; says no GTA 6 Online is announced)",
+  "es": "site/guides/gta-6-online-cuando-sale.json (checked Nov 24)",
+  "next_refresh": "after Monday's Map v2 and buying-pages releases: add the PlayStation and Xbox direct reads as sources and update the checked date (no claim changes)"
+ },
+ "audience_demand": {
+  "en": "Search Console 28 d: 1 impression for 'when is gta 6 online coming out for pc' (landed on the PC release-date guide); the online guide itself had no query rows",
+  "es": "topic-backlog RECURRING (3 days each, YouTube suggestions): 'jugar online', 'jugar amigos', 'jugar playstation 4', 'podra jugar'; answered by the booked ES Short gta6-con-amigos-es (Dec 16, 7 PM) and the ES online guide"
+ }
+}

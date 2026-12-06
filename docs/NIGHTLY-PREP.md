@@ -9,7 +9,8 @@ bases, no hedge-as-bypass); Nov 30 ("do not produce repetitive content about pre
 unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `cd /home/user/vice-replay-studio && git pull
 --rebase origin main`.
 
-0. **PATCH WATCH**: `python -m studio.patchwatch`. For every NEW PATCH HEADLINE (a lead, not a fact): first check whether it
+0. **PATCH WATCH**: `python -m studio.patchwatch`. An `ONLINE LEAD` line (Impl 002.4) is only copied into the report for the
+   main chat (docs/GTA6-ONLINE-READINESS.md); this run changes nothing for it. For every NEW PATCH HEADLINE (a lead, not a fact): first check whether it
    is a NEW Rockstar patch or another write-up of one we already covered (episodes/gta6-patch-notes-*.json,
    content/learn/patches.json) or not a Rockstar patch at all (mods, jailbreaks, glitch articles): those are QUIET, never
    new content. For a genuinely new patch: read what it changed (Rockstar's notes or 2+ independent outlets) and, for each

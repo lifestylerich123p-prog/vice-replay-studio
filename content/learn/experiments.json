@@ -484,7 +484,13 @@
    },
    "rules": "no new pages, merchants, tracking IDs or affiliate links; no Short displaced; EN and ES judged on their own numbers; clicks are not earnings; unavailable data stays n/a; one owner action, asked once",
    "experiment_slots": {},
-   "applied": []
+   "applied": [],
+   "acceptance": {
+    "_set": "2026-12-06 (Impl 002.4 §7-8); report-only; each arm judged alone, EN and ES separately",
+    "EN-1 search": "28 days after the buying-pages release: >= 3 Search Console clicks on the PS5 Pro query cluster (baseline Nov 6-Dec 4: 0 clicks / ~150 impressions, 28-day pull Dec 6: 0 / 123) with impressions not below half the baseline. 0 clicks again at >= 100 impressions = record the snippet hypothesis for the owner (the title stays frozen). Amazon clicks reported as clicks; earnings only from an Associates report.",
+    "EN-2 clickable route": "within 7 days of the owner's action: >= 5 likely-human page views on /guides/gta-6-storage/ (baseline 0 in 19 days). No owner action = not run, never 'failed'.",
+    "ES-3 search-phrase Short": "at 72 h and 7 d: views >= the Spanish median at matched age and YouTube-search share >= 90%; n=1 = preliminary, never a format verdict."
+   }
   }
  ],
  "results": []

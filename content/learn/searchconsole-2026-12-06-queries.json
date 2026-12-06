@@ -1,0 +1,210 @@
+{
+ "source": "Windsor searchconsole (read-only, main connector), pulled 2026-12-06 ~9:15 AM ET, last_28d, query x page rows (Search Console lags ~2 days; query rows omit anonymized queries, so totals are below the page-level totals)",
+ "last_28d": {
+  "clicks": 6,
+  "impressions": 242,
+  "queries": 112
+ },
+ "pages_by_query_rows_28d": {
+  "/guides/gta-6-ps5-pro-worth-it/": {
+   "queries": 36,
+   "clicks": 0,
+   "impressions": 123
+  },
+  "/guides/gta-6-gift-guide/": {
+   "queries": 17,
+   "clicks": 2,
+   "impressions": 42
+  },
+  "/": {
+   "queries": 20,
+   "clicks": 3,
+   "impressions": 33
+  },
+  "/guides/gta-6-pc-release-date/": {
+   "queries": 17,
+   "clicks": 1,
+   "impressions": 20
+  },
+  "/guides/gta-6-criminal-profile/": {
+   "queries": 7,
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/guides/gta-6-how-long-to-beat/": {
+   "queries": 7,
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/guides/gta-6-cheats/": {
+   "queries": 2,
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/guides/gta-6-game-awards/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/guides/gta-6-game-awards-nominations/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/guides/gta-6-clothing-stores/": {
+   "queries": 2,
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/guides/gta-6-storage/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/contact/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 1
+  }
+ },
+ "purchase_intent_28d": {
+  "impressions": 166,
+  "clicks": 2,
+  "share_of_query_impressions": 0.69,
+  "rows": [
+   [
+    "is ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    32,
+    8.7
+   ],
+   [
+    "gta 6 ps5 pro",
+    "ps5-pro-worth-it",
+    0,
+    12,
+    25.7
+   ],
+   [
+    "is the ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    11,
+    12.5
+   ],
+   [
+    "ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    10,
+    8.3
+   ],
+   [
+    "gta 6 fps on ps5 pro",
+    "ps5-pro-worth-it",
+    0,
+    9,
+    14.6
+   ],
+   [
+    "ps5 pro fps gta 6",
+    "ps5-pro-worth-it",
+    0,
+    4,
+    10.3
+   ],
+   [
+    "is the ps5 pro good for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    3,
+    7.0
+   ],
+   [
+    "do you need ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    2,
+    10.5
+   ],
+   [
+    "gta6 gifts",
+    "gift-guide",
+    0,
+    12,
+    10.2
+   ],
+   [
+    "gta vi gifts",
+    "gift-guide",
+    1,
+    4,
+    19.3
+   ],
+   [
+    "gta 6 gifts",
+    "gift-guide",
+    0,
+    4,
+    34.8
+   ],
+   [
+    "gta 6 related gifts",
+    "gift-guide",
+    0,
+    3,
+    12.0
+   ],
+   [
+    "gta vi gift",
+    "gift-guide",
+    0,
+    3,
+    8.0
+   ],
+   [
+    "gta 6 gift ideas",
+    "gift-guide",
+    1,
+    2,
+    50.5
+   ],
+   [
+    "buy gta 6 gift",
+    "gift-guide",
+    0,
+    1,
+    55.0
+   ],
+   [
+    "how to gift gta 6 to someone",
+    "gift-guide",
+    0,
+    1,
+    83.0
+   ],
+   [
+    "gta 6 cloud drive expansion",
+    "storage",
+    0,
+    1,
+    63.0
+   ]
+  ],
+  "note": "PS5 Pro page 123 impressions / 0 clicks at positions ~7-15 on its main queries; gift guide 42 / 2. Small sample: 28 days, one site, n<300 impressions.",
+  "rows_note": "largest rows only; page totals are in pages_by_query_rows_28d (PS5 Pro 123 + gift guide 42 + storage 1)"
+ },
+ "spanish_pages_with_query_rows_28d": 0,
+ "gta_online_queries_28d": [
+  [
+   "when is gta 6 online coming out for pc",
+   "pc-release-date",
+   0,
+   1,
+   30.0
+  ]
+ ],
+ "brand_confusion": "20 home-page rows are 'viceride'/'viceroute'/'vice play' look-alikes (33 impressions, 3 clicks): not our brand demand",
+ "note": "Impl 002.4 section 2 growth intelligence (purchase-intent queries). Spanish: no /es/ page appears in query rows; that is 'none yet', not proof of non-indexing."
+}
