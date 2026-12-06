@@ -4563,7 +4563,7 @@
   "slug": "gta6-ufo-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:00 ET",
@@ -4720,6 +4720,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-05 7:00 PM ET"
+   ],
+   [
+    "2026-12-05 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -4737,7 +4743,8 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "3ea5f5e97d6fbf70a11651b2e9abcec75d55743befaed55f2bb61493a1a70dab",
-  "video_id": "XoBFswmrvuQ"
+  "video_id": "XoBFswmrvuQ",
+  "published_verified": "2026-12-05 19:10 ET"
  },
  "gta6-map-quiz-places:short:youtube-en": {
   "slug": "gta6-map-quiz-places",
