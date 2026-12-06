@@ -1,27 +1,27 @@
 # Growth audit (studio.growth; heuristic problem codes, the channel's own medians)
 
-## English channel (2026-12-02T18:18+00:00)
-- Subscribers 15, total views 45926, videos 106 (public 80, scheduled 2, private 24, unlisted 0)
-- Views last 24 h / 48 h / 7 d (our snapshots): 724 / 1259 / 8278
-- Public Shorts 48 h+: 65. Medians: views 294, at 24 h 192, 72 h 267, 7 d 376.5; stayed-to-watch proxy 37%; % viewed 67.2; subs per 1,000 engaged views 0.0
-- Shorts feed share of views (28 d): 73%
-- Likely problem per Short: A 11, B 9, C 4, OK 41
-- Traffic sources (28 d): SHORTS 33204, YT_SEARCH 11337, YT_OTHER_PAGE 492, SUBSCRIBER 113, EXT_URL 84, YT_CHANNEL 47
-- Search terms (28 d): gta 6 shoe store 2324, shoe store gta 6 787, gta shoe store 193, gta 6 shoe shop 184, shoe shop gta 6 162, lacy gta 6 109, gta6 shoe store 107, gta 6 shoe store private room 90, shoe store gta 5 87, gta 6 shoe 86
+## English channel (2026-12-06T01:03+00:00)
+- Subscribers 15, total views 48294, videos 117 (public 89, scheduled 2, private 26, unlisted 0)
+- Views last 24 h / 48 h / 7 d (our snapshots): 2554 / 2789 / 5895
+- Public Shorts 48 h+: 73. Medians: views 295, at 24 h 186, 72 h 267, 7 d 379; stayed-to-watch proxy 37.0%; % viewed 68.8; subs per 1,000 engaged views 0.0
+- Shorts feed share of views (28 d): 72%
+- Likely problem per Short: A 12, B 11, C 6, OK 44
+- Traffic sources (28 d): SHORTS 34838, YT_SEARCH 12440, YT_OTHER_PAGE 508, EXT_URL 138, SUBSCRIBER 115, YT_CHANNEL 47
+- Search terms (28 d): gta 6 shoe store 2324, shoe store gta 6 787, gta shoe store 193, gta 6 shoe shop 184, shoe shop gta 6 162, lacy gta 6 109, gta6 shoe store 107, gta 6 shoe store private room 90, gta 6 shoe store girl 89, shoe store gta 5 87
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | stayed | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 9729 | 9438 | 42 | 85.5 | 129 | 2 |
-| Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy | 5332 | 5107 | 50 | 91.5 | 135 | 1 |
-| LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Sho | 1861 | 1865 | 49 | 88.7 | 122 | 0 |
+| LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 9782 | 9438 | 42 | 85.4 | 129 | 2 |
+| Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy | 5332 | 5107 | 50 | 91.4 | 135 | 1 |
+| LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Sho | 1862 | 1865 | 49 | 88.6 | 122 | 0 |
 | GTA 6 NZ trick: 18 hours early? #GTA6 #Shorts | 1345 | 1346 | 46 | 81.5 | 130 | 0 |
-| GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1265 | 1229 | 45 | 104.8 | 154 | 0 |
+| GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1310 | 1229 | 45 | 105.3 | 155 | 0 |
+| Lucia's actress is CONFIRMED before launch #GTA6 #Short | 1223 | 1216 | 44 | 57.2 | 107 | 0 |
 | IShowSpeed teared up over his family's name in GTA 6 #G | 1192 | 1192 | 45 | 133.8 | 177 | 0 |
-| GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | 1070 | 1054 | 42 | 89.4 | 131 | 1 |
+| GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | 1104 | 1054 | 43 | 88.5 | 130 | 1 |
 | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #G | 1009 | 1011 | 40 | 192.9 | 237 | 1 |
 | IShowSpeed heads to New Zealand for GTA 6? #GTA6 #Short | 1001 | 1000 | 29 | 47.9 | 107 | 1 |
-| GTA 6 at 9 PM the night before? #GTA6 #Shorts | 798 | 799 | 46 | 58.0 | 112 | 2 |
 
 | Weakest | views | 72 h | stayed | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -31,57 +31,57 @@
 | GTA 6 isn't in PlayStation's Black Friday sale #GTA6 #S | 12 | 12 | 42 | 55.1 | None | A |
 | GTA 6 fans paid $100, not $80. Here's why #GTA6 #Shorts | 12 | 12 | 17 | 99 | None | A |
 | Rockstar sent GTA 6 packages to streamers #GTA6 #Shorts | 98 | None | 30 | 53.7 | 117 | OK |
-| GTA 6 update 1.002.002: every fix #GTA6 #Shorts | 29 | 24 | 21 | 58.5 | None | A |
+| GTA 6 update 1.002.002: every fix #GTA6 #Shorts | 30 | 24 | 20 | 58.5 | None | A |
 | GTA 6 cops remember your outfit #GTA6 #Shorts | 26 | 26 | 23 | 68.5 | None | A |
+| GTA 6 fishing location + why it pays $0 🎣 #GTA6 #Shorts | 47 | None | 38 | 85.0 | 111 | A |
 | GTA 6: 39 million PS5 players in 4 days #GTA6 #Shorts | 31 | 31 | 26 | 50.3 | None | A |
-| GTA 6 beat every Rockstar game's review score #GTA6 #Sh | 41 | 41 | 24 | 45.7 | 110 | A |
 
 | By category | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
 | tutorial (prelim.) | 1 | 1189 | None | 54 | 58.7 | 1.6 | 16.0 |
-| secrets (prelim.) | 2 | 684.0 | 675.0 | 45.0 | 83.4 | 1.1 | 12.1 |
-| location | 10 | 340.5 | 363.0 | 32.5 | 78.2 | 0.0 | 7.6 |
-| experimental | 30 | 321.5 | 171 | 37.5 | 64.1 | 0.0 | 23.1 |
-| map_tutorial (prelim.) | 2 | 310.5 | None | 39 | 73.0 | 0.0 | 19.5 |
-| ranking | 8 | 256.0 | 255.0 | 22.0 | 75.2 | 0.0 | 19.1 |
-| unknown | 12 | 238.0 | 238.0 | 42 | 65.9 | 0.0 | 26.2 |
+| location | 13 | 341 | 325 | 33 | 71.8 | 0.0 | 8.7 |
+| experimental | 32 | 323.5 | 175.5 | 37.5 | 62.7 | 0.0 | 22.9 |
+| map_tutorial (prelim.) | 2 | 316.5 | 154 | 34.0 | 80.0 | 0.0 | 16.0 |
+| secrets (prelim.) | 3 | 299 | 675.0 | 43 | 77.4 | 0.0 | 13.6 |
+| unknown | 13 | 277 | 277 | 41.0 | 62.0 | 0.2 | 20.1 |
+| ranking | 9 | 233 | 255.0 | 23 | 81.8 | 0.0 | 16.9 |
 
 | By length | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| 31 s+ | 10 | 537.5 | 277 | 42.0 | 59.4 | 0.0 | 22.0 |
-| 19-30 s | 32 | 339.0 | 189 | 37.5 | 68.2 | 0.0 | 22.9 |
-| <=18 s | 19 | 294 | 310.5 | 33 | 71.8 | 0.0 | 9.5 |
-| unknown (prelim.) | 4 | 7.5 | 7 | None | None | None | 142.9 |
+| 31 s+ | 11 | 353 | 315.0 | 40 | 58.7 | 0.0 | 20.4 |
+| 19-30 s | 35 | 341 | 194.0 | 38 | 69.2 | 0.0 | 22.0 |
+| <=18 s | 24 | 288.5 | 294.0 | 33.0 | 72.9 | 0.0 | 9.7 |
+| unknown (prelim.) | 3 | 7 | 7 | None | None | None | 142.9 |
 
 | By cluster | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| clustered | 19 | 303 | 314.0 | 38.5 | 77.7 | 0.0 | 13.4 |
-| standalone | 46 | 272.5 | 189 | 35 | 65.1 | 0.0 | 23.1 |
+| clustered | 23 | 299 | 299.5 | 38 | 77.9 | 0.0 | 13.6 |
+| standalone | 50 | 286.0 | 199 | 37 | 64.9 | 0.0 | 21.6 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-02T18:18+00:00)
-- Subscribers 0, total views 367, videos 35 (public 24, scheduled 3, private 8, unlisted 0)
+## Spanish channel (2026-12-06T01:04+00:00)
+- Subscribers 0, total views 611, videos 41 (public 31, scheduled 2, private 8, unlisted 0)
 - Views last 24 h / 48 h / 7 d (our snapshots): None / None / None
-- Public Shorts 48 h+: 20. Medians: views 4.5, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 35.5%; % viewed 56.0; subs per 1,000 engaged views 0.0
-- Shorts feed share of views (28 d): 3%
-- Likely problem per Short: A 18, OK 2
-- Traffic sources (28 d): YT_SEARCH 212, SHORTS 6, EXT_URL 2, YT_CHANNEL 1, YT_OTHER_PAGE 1, NO_LINK_OTHER 0
-- Search terms (28 d): gta 6 backrooms 12, los backrooms en gta 6 5, donde comprar ropa en gta 6 4, gta 6 mejores tiendas de ropa 4, otra noche en miami gta 6 4, donde comprar trajes en gta 6 3, silent hill gta 6 3, tiendas de ropa gta 6 3, gta 6 cuba 2, mejores tiendas ropa gta 6 2
+- Public Shorts 48 h+: 26. Medians: views 7.5, at 24 h None, 72 h None, 7 d None; stayed-to-watch proxy 37.0%; % viewed 56.4; subs per 1,000 engaged views 0.0
+- Shorts feed share of views (28 d): 5%
+- Likely problem per Short: A 23, OK 3
+- Traffic sources (28 d): YT_SEARCH 503, SHORTS 26, EXT_URL 5, NO_LINK_OTHER 1, YT_CHANNEL 1, YT_OTHER_PAGE 1
+- Search terms (28 d): gta 6 backrooms 13, tiendas de ropa gta 6 8, gta 6 mejores tiendas de ropa 4, otra noche en miami gta 6 4, ps4 gta 6 4, backrooms en gta 6 3, donde comprar ropa en gta 6 3, donde comprar trajes en gta 6 3, los backrooms en gta 6 3, mascaras gta 6 3
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | stayed | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Sh | 60 | None | 55 | 61.5 | 96 | 0 |
-| GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Sho | 16 | None | None | None | None | 0 |
-| GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 | 13 | None | 23 | 46.6 | None | 0 |
+| GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 260 | None | 43 | 51.5 | 98 | 0 |
+| GTA 6 tienda de ZAPATOS: dónde está 👟 #GTA6 #Shorts | 62 | None | 45 | 66.5 | 122 | 0 |
+| GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Sh | 73 | None | 52 | 57.7 | 97 | 0 |
+| GTA 6: dónde comprar tu PRIMERA máscara 🎭 #GTA6 #Shorts | 34 | None | 44 | 55.1 | 93 | 0 |
+| Lugares reales de Miami en GTA 6 #GTA6 | 30 | None | 47 | 94.3 | 136 | 0 |
+| GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Sho | 23 | None | 32 | 89.9 | None | 0 |
+| Mapa oficial de GTA 6: descárgalo gratis #GTA6 | 9 | None | None | None | None | 0 |
 | En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts | 20 | None | 35 | 24.0 | None | 0 |
+| GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 | 13 | None | 23 | 46.6 | None | 0 |
 | GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts | 12 | None | 33 | 98.5 | None | 0 |
-| El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6  | 11 | None | 36 | 93.9 | None | 0 |
-| GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GT | 5 | None | None | None | None | 0 |
-| NO farmees dinero en el Capítulo 1 de GTA 6 (la trampa) | 4 | None | None | None | None | 0 |
-| GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA | 2 | None | None | None | None | 0 |
-| GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6  | 1 | None | None | None | None | 0 |
 
 | Weakest | views | 72 h | stayed | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -98,20 +98,21 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 
 | By category | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| location (prelim.) | 3 | 16 | None | 48 | 50.5 | 0.0 | 65.6 |
-| secrets (prelim.) | 3 | 13 | None | 39.0 | 54.0 | 0.0 | 83.3 |
-| experimental | 11 | 4 | None | 35 | 93.9 | 0.0 | 183.3 |
-| ranking (prelim.) | 3 | 2 | None | None | None | None | 500.0 |
+| location | 6 | 28.5 | None | 43.5 | 60.8 | 0.0 | 29.4 |
+| secrets (prelim.) | 3 | 13 | None | 37.5 | 52.2 | 0.0 | 76.9 |
+| experimental | 13 | 5 | None | 35 | 49.8 | 0.0 | 128.8 |
+| ranking (prelim.) | 3 | 2 | None | 47 | 94.3 | 0.0 | 266.6 |
+| map_tutorial (prelim.) | 1 | 1 | None | None | None | None | 1000.0 |
 
 | By length | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| <=18 s (prelim.) | 1 | 60 | None | 55 | 61.5 | 0.0 | 83.3 |
-| 19-30 s | 5 | 13 | None | 35 | 50.5 | 0.0 | 76.9 |
-| unknown | 14 | 1.0 | None | None | None | None | 375.0 |
+| <=18 s (prelim.) | 3 | 62 | None | 45 | 66.5 | 0.0 | 68.5 |
+| 19-30 s | 9 | 20 | None | 36 | 51.5 | 0.0 | 50.0 |
+| unknown | 14 | 1.0 | None | None | None | None | 500.0 |
 
 | By cluster | n | median views | at 72 h | stayed | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| clustered | 8 | 4.5 | None | 48 | 50.5 | 0.0 | 141.7 |
-| standalone | 12 | 4.0 | None | 35 | 93.9 | 0.0 | 145.8 |
+| standalone | 14 | 8.5 | None | 35 | 89.9 | 0.0 | 87.0 |
+| clustered | 12 | 7.0 | None | 44 | 55.1 | 0.0 | 94.0 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).

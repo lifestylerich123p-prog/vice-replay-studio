@@ -5241,52 +5241,64 @@
   "2026-12-05": {
    "window_et": [
     "2026-12-05T00:00-05:00",
-    "2026-12-05T16:18-05:00"
+    "2026-12-05T20:05-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-05T16:18-05:00",
+   "read_at_et": "2026-12-05T20:05-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 9,
-   "visits": 5,
+   "page_views": 15,
+   "visits": 8,
    "bot_page_views": 0,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     5,
+     8,
      2
     ],
     "/": [
      3,
      3
     ],
+    "/v/gta6-ufo-where/": [
+     2,
+     2
+    ],
     "/es/guias/regalos-gta-6/": [
      1,
      0
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
     ]
    },
    "pages_truncated": false,
    "refs": {
+    "vicereplay.com": [
+     7,
+     0
+    ],
     "": [
      5,
      5
     ],
-    "vicereplay.com": [
-     4,
-     0
+    "duckduckgo.com": [
+     3,
+     3
     ]
    },
    "devices": {
-    "desktop": 7,
-    "mobile": 2
+    "desktop": 12,
+    "mobile": 3
    },
    "countries": {
+    "US": [
+     8,
+     4
+    ],
     "PH": [
      3,
      0
-    ],
-    "US": [
-     2,
-     1
     ],
     "CN": [
      2,
@@ -5301,7 +5313,14 @@
      1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-05T23:00:00Z",
+     "/v/gta6-ufo-where/",
+     "duckduckgo.com",
+     2
+    ]
+   ],
    "funnel": [
     [
      "2026-12-05T07:00:00Z",
@@ -5342,6 +5361,14 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-05T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-ufo-where/",
+     3,
+     0
     ]
    ],
    "minutes": [
@@ -5354,6 +5381,28 @@
      "Windows",
      "desktop",
      "PH",
+     3
+    ],
+    [
+     "2026-12-05T23:00:00Z",
+     "/v/gta6-ufo-where/",
+     "duckduckgo.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2026-12-05T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-ufo-where/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
      3
     ]
    ],
