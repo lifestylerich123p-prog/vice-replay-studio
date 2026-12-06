@@ -1066,6 +1066,30 @@
    "measurement": "python -m studio.sitecheck: no 'up to 212' problem; python -m studio.facts impact 'up to 212': only corrected or private rows",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-affscan-registry-only",
+   "date": "2026-12-06",
+   "areas": [
+    "publishing",
+    "promotion"
+   ],
+   "title": "The live Amazon-link scan only read our upload records, so two hand-uploaded public videos kept Amazon links",
+   "what_happened": "Dec 6 audit of every upload on both channels: GjhaJdjHR4Q (5 Amazon links) and YqnShunG7WY (6) were public with tag links on YouTube, an unlisted Associates property; python -m studio.affscan --live reported 0 because it read ids from uploads.json/uploads-es.json, which lack 16 channel videos (14 EN, 2 ES)",
+   "expected": "the live scan covers every video on our channels, whoever uploaded it",
+   "evidence": "Dec 6 playlist scan: EN 120 uploads vs 106 registered, ES 43 vs 41; affscan --live before: ~115 units, 0 found; after the fix: ~132 units, 0 found (links removed, read back)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "scan_live built its id list from the upload registry only; owner-uploaded long videos never enter that registry"
+   },
+   "correction": "links removed from both descriptions (affscan.fix_description, read back), orphan 'affiliate links above' blocks replaced by an accurate disclosure on 5 videos, a disclosure added on EJOdYW3sx44; scan_live now adds each channel's uploads list",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_affscan.py::ChannelUploadsAreScanned"
+   },
+   "measurement": "python -m studio.affscan --live: 0 descriptions, 0 comments; units cover the full uploads lists",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

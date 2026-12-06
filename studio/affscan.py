@@ -114,6 +114,24 @@ def _channel(lang):
     return req, token()
 
 
+def _with_channel_uploads(req, tok, api, channel_id, ids, found):
+    """Registry ids + every video in the channel's uploads list (Dec 6: two hand-uploaded long videos were missing from
+    the registry, so their Amazon links were never scanned). Order kept, no duplicates."""
+    out, seen, page = list(ids), set(ids), ""
+    while True:
+        r, _ = req("GET", api + "playlistItems?part=contentDetails&maxResults=50&playlistId=UU" + channel_id[2:]
+                   + (f"&pageToken={page}" if page else ""), tok)
+        found["units"] += 1
+        for it in r.get("items", []):
+            vid = it["contentDetails"]["videoId"]
+            if vid not in seen:
+                seen.add(vid)
+                out.append(vid)
+        page = r.get("nextPageToken")
+        if not page:
+            return out
+
+
 def scan_live(fix=False, langs=("en", "es")):
     """Our YouTube descriptions (every privacy status) and our top comments on public videos."""
     from . import comments
@@ -125,6 +143,7 @@ def scan_live(fix=False, langs=("en", "es")):
         req, tok = _channel(lang)
         me = req("GET", api + "channels?part=id&mine=true", tok)[0]["items"][0]["id"]
         found["units"] += 1
+        ids = _with_channel_uploads(req, tok, api, me, ids, found)
         live = {}
         for i in range(0, len(ids), 50):
             r, _ = req("GET", api + "videos?part=snippet,status&id=" + ",".join(ids[i:i + 50]), tok)

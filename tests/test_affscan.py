@@ -58,3 +58,19 @@ class Scan(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ChannelUploadsAreScanned(unittest.TestCase):
+    """Dec 6: videos uploaded by hand aren't in uploads.json; the live scan must still read them."""
+    def test_uploads_list_adds_unregistered_videos(self):
+        pages = {"": ({"items": [{"contentDetails": {"videoId": "REG1"}}, {"contentDetails": {"videoId": "HAND1"}}],
+                       "nextPageToken": "p2"}, {}),
+                 "p2": ({"items": [{"contentDetails": {"videoId": "HAND2"}}]}, {})}
+
+        def req(method, url, tok, body=None):
+            return pages["p2" if "pageToken=p2" in url else ""]
+        found = {"units": 0}
+        ids = affscan._with_channel_uploads(req, "t", "https://x/", "UCabc", ["REG1"], found)
+        self.assertEqual(ids, ["REG1", "HAND1", "HAND2"])
+        self.assertEqual(found["units"], 2)
+

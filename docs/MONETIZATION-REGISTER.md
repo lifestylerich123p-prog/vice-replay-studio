@@ -27,7 +27,9 @@ no GA4. TikTok: 0 of 24 recent videos are 60 s or longer. Campaign and Amazon ea
    (kSufP4pt08I, S_H61BzbFKA, rHaMTePDRUQ, EJOdYW3sx44) with `python -m studio.comments clean` (read back; originals in
    content/learn/our-comments.json `affiliate_cleanup`). YouTube isn't a listed Associates property. Still in the
    descriptions of 4 PRIVATE videos (RmONg7-uN4w, MIvka1jBpJ0, 3T1de9Fnygg, PJgR2lmq_Nc): not visible; remove the link
-   before any of them is made public. Lesson L-legacy-affiliate-links.
+   before any of them is made public. Lesson L-legacy-affiliate-links. **Dec 6:** done. All 4 private descriptions and 2
+   hand-uploaded public ones (GjhaJdjHR4Q, YqnShunG7WY) have no Amazon links (read back); they carry the affiliate
+   disclosure line instead (FTC, owner Dec 6). The live scan now reads every channel upload (lesson L-affscan-registry-only).
 2. After Nov 30, take down the Black Friday "on sale" and "best deal this week" lines (tools/site_guides.py DEALS).
 3. Owner decision: 6 Lacy campaign clips (12,422 views) are still public on Vice Replay. The owner's Nov 20 rule says
    campaign clips go on ClipCircuit, and the YPP review judges the whole channel for reused content. Set them private
