@@ -1015,10 +1015,7 @@
   {
    "slug": "gta6-3-lugares-secretos-es",
    "item": "short",
-   "es": [
-    "2026-12-09",
-    "7:00 PM"
-   ]
+   "replaced_by": "2026-12-06: gta6-fuerza-gimnasios-es (studio.reserve place)"
   },
   {
    "slug": "gta6-map-size-scale",
@@ -1358,6 +1355,15 @@
     "7:00 PM"
    ],
    "from_reserve": "2026-12-05"
+  },
+  {
+   "slug": "gta6-fuerza-gimnasios-es",
+   "item": "short",
+   "es": [
+    "2026-12-09",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-06"
   }
  ],
  "paused": [

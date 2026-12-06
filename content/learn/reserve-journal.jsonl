@@ -34,3 +34,8 @@
 {"at": "2026-12-05T02:06:23-05:00", "op": "gta6-meditar-lugares-es:es", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
 {"at": "2026-12-05T02:06:23-05:00", "op": "gta6-meditar-lugares-es:es", "phase": "queued"}
 {"at": "2026-12-05T02:06:23-05:00", "op": "gta6-meditar-lugares-es:es", "phase": "done"}
+{"at": "2026-12-06T14:38:06-05:00", "op": "gta6-fuerza-gimnasios-es:es", "phase": "start", "slot": ["2026-12-09", "7:00 PM"], "replace": "gta6-3-lugares-secretos-es"}
+{"at": "2026-12-06T14:40:01-05:00", "op": "gta6-fuerza-gimnasios-es:es", "phase": "restored", "identical": false}
+{"at": "2026-12-06T14:40:34-05:00", "op": "gta6-fuerza-gimnasios-es:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-06: re-check within 2 days of the slot"]}
+{"at": "2026-12-06T14:40:34-05:00", "op": "gta6-fuerza-gimnasios-es:es", "phase": "queued"}
+{"at": "2026-12-06T14:40:34-05:00", "op": "gta6-fuerza-gimnasios-es:es", "phase": "done"}

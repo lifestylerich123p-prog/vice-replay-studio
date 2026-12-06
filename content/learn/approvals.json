@@ -9493,26 +9493,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-06 14:40 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-06 14:40 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-06 14:40 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-06: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-18",
-   "12:30 PM"
+   "2026-12-09",
+   "7:00 PM"
   ],
   "title": "Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6",
   "video": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
-  "duration": 30.0,
-  "spec_hash": "511e9ea3cc67336c4817d91e2e52350cbc60467f573f9cc90d84cd9bbc9d6a91",
-  "evaluated_at": "2026-12-02 12:07 ET",
+  "duration": 30.2,
+  "spec_hash": "ea4869375a1a858cfc54612bafadf5173f97af8a4337d401554c48e38f26179e",
+  "evaluated_at": "2026-12-06 14:40 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-06: re-check within 2 days of the slot"
   ],
   "advice": [
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "8571c6942d75028d1760420b8ed3e40b80c0f4d0132b2a1e2909c599b522ef7e"
+  "video_sha256": "eb52638a0fcb132dcac475d3481889d12af1ea7dad4b49c5b298087a48dd9e8d"
  },
  "gta6-meditar-lugares-es:short:youtube-es": {
   "slug": "gta6-meditar-lugares-es",

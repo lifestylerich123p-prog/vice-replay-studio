@@ -58,7 +58,15 @@
     "python -m studio.pronounce_check episodes/gta6-fuerza-gimnasios-es.json",
     "python -m studio.make_video episodes/gta6-fuerza-gimnasios-es.json --short --es",
     "python -m studio.reserve verify gta6-fuerza-gimnasios-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-09",
+     "7:00 PM"
+    ],
+    "replaced": "gta6-3-lugares-secretos-es",
+    "at": "2026-12-06T14:40:34-05:00"
+   }
   },
   "gta6-meditar-lugares-es:es": {
    "slug": "gta6-meditar-lugares-es",
