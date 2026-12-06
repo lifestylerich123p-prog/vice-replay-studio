@@ -1112,14 +1112,19 @@
     "status": "confirmed",
     "text": "studio.sitecheck checked structure (links, canonicals, hreflang, affiliate rules) but not page text over time or across pages; dates and shared labels were hand-maintained"
    },
-   "correction": "Dec 6: hubs/deals/gear/storage/home rewritten with explicit dates and the PlayStation 'clear at least 212 GB on a PS5' / Xbox Store 'about 210 GB' wording; Fuentes + /es/ logo on every Spanish page; sitemap lastmod compared with the published checkout",
+   "correction": "Dec 6: hubs/deals/gear/storage/home rewritten with explicit dates and the PlayStation 'clear at least 212 GB on a PS5' / Xbox Store 'about 210 GB' wording; Fuentes + /es/ logo on every Spanish page; sitemap lastmod compared with the published checkout. Dec 6 (repeat #1): the check now reads titles, meta/og/twitter descriptions and JSON-LD text too, not only the body.",
    "prevention": {
     "kind": "code",
-    "ref": "tests/test_sitecheck.py::test_contradictory_storage_spec"
+    "ref": "tests/test_sitecheck.py::test_preview_text_and_faq_data_are_checked"
    },
    "measurement": "studio.sitecheck problems from content_problems/date_problems = 0 before every site release (release gate) and in studio.monitor's daily run (site-check issue)",
-   "repeats": [],
-   "status": "fixed"
+   "repeats": [
+    {
+     "date": "2026-12-06",
+     "evidence": "Dec 6 live read-back after the audit release: /gear/ og:description still said 'Storage for the 212 GB download' and the homepage og:description said 'updated daily'; sitecheck only read the page body. Fixed both; sitecheck now also reads the title, meta/og/twitter descriptions and JSON-LD text (tests/test_sitecheck.py::test_preview_text_and_faq_data_are_checked)."
+    }
+   ],
+   "status": "monitoring"
   }
  ]
 }

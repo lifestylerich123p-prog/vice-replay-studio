@@ -251,6 +251,21 @@ class AuditRecurrenceTest(unittest.TestCase):
               "210 GB on Xbox Series X|S.</p>")
         self.assertEqual(self.probs(ok), [])
 
+    def test_preview_text_and_faq_data_are_checked(self):
+        # Dec 6: the body was fixed but /gear/'s og:description still said "the 212 GB download",
+        # and the homepage's social description still said "updated daily".
+        for head in ('<meta property="og:description" content="Storage for the 212 GB download.">',
+                     '<meta name="description" content="Fan-made, no spoilers, updated daily.">',
+                     '<title>GTA 6: a 212 GB download</title>',
+                     '<script type="application/ld+json">{"acceptedAnswer": {"text": "It is a 212 GB '
+                     'download on every console."}}</script>'):
+            self.assertTrue(self.probs(head), head)
+        ok = ('<meta property="og:description" content="Console storage (PlayStation says to clear at least '
+              '212 GB on a PS5), the game and gear.">')
+        self.assertEqual(self.probs(ok), [])
+        same = '<meta name="description" content="A 212 GB download."><p>Intro.</p><p>A 212 GB download.</p>'
+        self.assertEqual(len(self.probs(same)), 1)  # one problem per wording, not one per copy
+
     def test_spanish_chrome_regressions(self):
         p = self.probs('<div class="sources"><h2>Sources</h2></div>', url="/es/guias/a/", brand="/")
         self.assertTrue(any("logo leaves /es/" in x for x in p))

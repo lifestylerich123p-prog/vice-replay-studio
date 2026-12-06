@@ -275,6 +275,21 @@ def _text(doc):
     return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", doc)))
 
 
+def _hidden_text(doc):
+    """Text people see outside the page body: the title, search/social descriptions and the FAQ answers in the
+    structured data (Dec 6: /gear/'s og:description still said 'the 212 GB download' after the body was fixed)."""
+    parts = re.findall(r"(?s)<title>(.*?)</title>", doc)
+    parts += re.findall(r'<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|'
+                        r'twitter:description)" content="([^"]*)"', doc)
+    for block in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', doc):
+        for t in re.findall(r'"(?:text|description)"\s*:\s*"((?:[^"\\]|\\.)*)"', block):
+            try:
+                parts.append(json.loads(f'"{t}"'))
+            except ValueError:
+                parts.append(t)
+    return html.unescape(" ".join(p.strip().rstrip(".") + "." for p in parts if p.strip()))
+
+
 def content_problems(url, doc, today=None):
     """Problems in one page's HTML: expired dated items, stale relative dates or update claims, contradictory
     specs, language chrome. Used on the built site (check_site) and on live pages (live)."""
@@ -285,7 +300,7 @@ def content_problems(url, doc, today=None):
     for d in re.findall(r'data-ends="(\d{4}-\d{2}-\d{2})"', doc):
         if d < today.isoformat():
             out.append(f"expired dated item still on {url} (ended {d}): rebuild the site, tools/site_guides.py drops it")
-    text = _text(doc)
+    text = _text(doc).rstrip().rstrip(".") + ". " + _hidden_text(doc)
     for s in re.split(r"(?<=[.!?])\s+|\s[→·]\s", text):
         m = UPDATE_CLAIM.search(s)
         if m:
@@ -323,7 +338,7 @@ def content_problems(url, doc, today=None):
     meta = re.search(r'<p class="meta">(.*?)</p>', doc, re.S)
     if meta and es and re.search(r"\b(?:Updated|Last reviewed|By the Vice Replay team|Newest update)\b", meta[1]):
         out.append(f"English date line on Spanish page {url}")
-    return out
+    return list(dict.fromkeys(out))
 
 
 def date_problems(pages, site, today=None):
