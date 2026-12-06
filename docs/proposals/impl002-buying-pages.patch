@@ -1,5 +1,5 @@
 diff --git a/site/guides/gta-6-ps5-pro-worth-it.json b/site/guides/gta-6-ps5-pro-worth-it.json
-index 6a87d74..fcf5879 100644
+index 6a87d74..f6c86a8 100644
 --- a/site/guides/gta-6-ps5-pro-worth-it.json
 +++ b/site/guides/gta-6-ps5-pro-worth-it.json
 @@ -12,6 +12,26 @@
@@ -10,7 +10,7 @@ index 6a87d74..fcf5879 100644
 +  "title": "Quick verdict",
 +  "items": [
 +   [
-+    "<b>Buying a console for GTA 6 anyway?</b> The PS5 Pro is the best version: a sharper picture (PSSR) and cleaner shadows, but still 30 FPS.",
++    "<b>Buying a console for GTA 6 anyway?</b> The PS5 Pro is the best version: PSSR upscaling and ray-traced shadows (Sony), but still 30 FPS.",
 +    4,
 +    "Who should upgrade"
 +   ],
@@ -37,7 +37,7 @@ index 6a87d74..fcf5879 100644
 \ No newline at end of file
 +}
 diff --git a/site/guides/ps5-pro-gta-6-vale-la-pena.json b/site/guides/ps5-pro-gta-6-vale-la-pena.json
-index 9ce16d2..0f8a09c 100644
+index 9ce16d2..1c600de 100644
 --- a/site/guides/ps5-pro-gta-6-vale-la-pena.json
 +++ b/site/guides/ps5-pro-gta-6-vale-la-pena.json
 @@ -12,6 +12,26 @@
@@ -48,7 +48,7 @@ index 9ce16d2..0f8a09c 100644
 +  "title": "Veredicto rápido",
 +  "items": [
 +   [
-+    "<b>¿Vas a comprar consola para GTA 6 de todos modos?</b> La PS5 Pro es la mejor versión: imagen más nítida (PSSR) y sombras más limpias, pero sigue a 30 FPS.",
++    "<b>¿Vas a comprar consola para GTA 6 de todos modos?</b> La PS5 Pro es la mejor versión: escalado PSSR y sombras con trazado de rayos (Sony), pero sigue a 30 FPS.",
 +    4,
 +    "Quién debería cambiarse"
 +   ],
@@ -128,10 +128,10 @@ index 0000000..2e5db98
 +if __name__ == "__main__":
 +    unittest.main()
 diff --git a/tools/site_guides.py b/tools/site_guides.py
-index 32029f5..de87ceb 100644
+index 32029f5..33cbcd8 100644
 --- a/tools/site_guides.py
 +++ b/tools/site_guides.py
-@@ -745,14 +745,36 @@ def with_watch(slug, body, lang):
+@@ -745,14 +745,38 @@ def with_watch(slug, body, lang):
      return body[:k] + "\n" + btn + body[k:]
  
  
@@ -153,7 +153,9 @@ index 32029f5..de87ceb 100644
 +    for text, idx, label in v["items"]:
 +        jump = ""
 +        if isinstance(idx, int) and len(secs) >= 4 and 0 <= idx < len(secs):
-+            jump = f' <a href="#{_anchor(html.escape(secs[idx][0]))}">{html.escape(label)} ↓</a>'
++            # Dec 6 (Impl 002.1 mobile check): inline-block + padding gives each jump a >= 24 px tap target
++            jump = (f' <a href="#{_anchor(html.escape(secs[idx][0]))}" style="display:inline-block;padding:4px 0;'
++                    f'min-height:24px">{html.escape(label)} ↓</a>')
 +        lis.append(f"<li>{text}{jump}</li>")
 +    return f'<div class="box verdict"><h3>{html.escape(v["title"])}</h3><ul class="list" style="margin:0">{"".join(lis)}</ul></div>'
 +
@@ -170,7 +172,7 @@ index 32029f5..de87ceb 100644
      for h in heads:
          body = body.replace(f"<h2>{h}</h2>", f'<h2 id="{anchor(h)}">{h}</h2>', 1)
      label = "En esta página" if lang == "es" else "On this page"
-@@ -1417,6 +1439,7 @@ for g in _JSON:
+@@ -1417,6 +1441,7 @@ for g in _JSON:
                     .replace("{PLACES}", str(pins_n - spots_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
      body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
      body += shop_box(g["slug"], g.get("lang", "en")) if g["slug"] in SHOP_EN + SHOP_ES else ""
@@ -178,7 +180,7 @@ index 32029f5..de87ceb 100644
      body += video(g["video"], g["title"]) if g.get("video") else ""
      body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                  f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
-@@ -1613,13 +1636,15 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map
+@@ -1613,13 +1638,15 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map
  <h2>Latest</h2>
  <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
  <div class="btns" style="margin-top:12px"><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶️ Watch on YouTube<small>Daily GTA 6 Shorts and news</small><span aria-hidden="true">→</span></a></div>

@@ -122,7 +122,10 @@ def members(queue_items, uploads, load, lang="en"):
                     "stored": spec.get("spot" if lang == "en" else "spot_es"), "legacy": spec.get("spot"),
                     "lang": lang, "placeholder": placeholder})
     out.sort(key=lambda m: m["when"])
-    last_up = max([i for i, m in enumerate(out) if m["vid"]] or [-1])
+    # Impl 002.1 (Dec 6): only a Short that AIRS anchors numbers. A held Short that was already uploaded (early upload,
+    # then held: private, no publish time, e.g. ES tattoo y5GdfhrwDvM) is still a placeholder; its own private video
+    # must not keep its number (or a gap) alive when nothing later has aired with a number after it.
+    last_up = max([i for i, m in enumerate(out) if m["vid"] and not m["placeholder"]] or [-1])
     out = [m for i, m in enumerate(out) if not (m["placeholder"] and i > last_up)]
     if lang == "en":
         # Dec 6 fix: a held placeholder keeps a number only when the next uploaded Short was numbered WITH it (its
@@ -132,7 +135,7 @@ def members(queue_items, uploads, load, lang="en"):
         keep = []
         for i, m in enumerate(out):
             if m["placeholder"]:
-                nxt = next((u for u in out[i + 1:] if u["vid"]), None)
+                nxt = next((u for u in out[i + 1:] if u["vid"] and not u["placeholder"]), None)
                 if nxt is not None and nxt["stored"] is not None and nxt["stored"] < len(keep) + 2:
                     continue  # the uploaded Short after it was numbered without it: no number, no gap
             keep.append(m)

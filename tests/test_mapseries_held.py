@@ -49,6 +49,57 @@ class HeldKeepsNumber(unittest.TestCase):
         ms = mapseries.members(self.q, {"vA": {"slug": "a"}, "vB": {"slug": "b"}}, lambda s: eps[s], "en")
         self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 1), ("held", 2), ("b", 3)])
 
+    # Impl 002.1 #1 (Dec 6): held, rejected, cancelled and early-uploaded candidates must not advance the numbering
+    def test_parked_replaced_and_paused_items_get_no_number(self):
+        # parked (es_parked) / replaced (slot removed) / cancelled items have no slot for that channel; `paused` items
+        # live outside "items" and are never passed in
+        q = [{"slug": "a", "en": ["2026-12-01", "8:00 AM"]},
+             {"slug": "parked", "es_parked": "versus Short parked", "es_parked_note": "x"},
+             {"slug": "replaced", "replaced_by": "2026-12-02: b (studio.reserve place)"},
+             {"slug": "b", "en": ["2026-12-02", "8:00 AM"]}]
+        eps = {s: {"series": mapseries.SERIES} for s in ("a", "parked", "replaced", "b")}
+        ms = mapseries.members(q, {"vA": {"slug": "a"}}, lambda s: eps[s], "en")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 1), ("b", 2)])
+
+    def test_early_uploaded_then_held_short_releases_its_number(self):
+        # uploaded early at 3:45 AM, then held before its slot (private, no publish time): its own private video must
+        # not keep the number alive; the next Short that airs takes it
+        q = [{"slug": "a", "en": ["2026-12-01", "8:00 AM"]},
+             {"slug": "early", "en_held": {"slot": ["2026-12-02", "8:00 AM"], "why": "held after early upload"}},
+             {"slug": "b", "en": ["2026-12-03", "8:00 AM"]}]
+        eps = {s: {"series": mapseries.SERIES} for s in ("a", "early", "b")}
+        ms = mapseries.members(q, {"vA": {"slug": "a"}, "vE": {"slug": "early"}}, lambda s: eps[s], "en")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 1), ("b", 2)])
+
+    def test_early_uploaded_scheduled_short_keeps_its_place(self):
+        # uploaded early and still booked (scheduled, not yet public): it airs at its slot, so it keeps its number
+        q = [{"slug": "a", "en": ["2026-12-01", "8:00 AM"]}, {"slug": "early", "en": ["2026-12-09", "8:00 AM"]},
+             {"slug": "b", "en": ["2026-12-10", "8:00 AM"]}]
+        eps = {s: {"series": mapseries.SERIES} for s in ("a", "early", "b")}
+        ms = mapseries.members(q, {"vA": {"slug": "a"}, "vE": {"slug": "early"}}, lambda s: eps[s], "en")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 1), ("early", 2), ("b", 3)])
+
+    def test_spanish_held_private_upload_does_not_raise_the_next_number(self):
+        # ES: a held private upload after the last aired Short must not make the next booked Short skip its number
+        q = [{"slug": "a", "es": ["2026-12-01", "12:30 PM"]},
+             {"slug": "held", "es_held": {"slot": ["2026-12-01", "7:00 PM"], "why": "semantic audit"}},
+             {"slug": "b", "es": ["2026-12-03", "7:00 PM"]}]
+        eps = {"a": {"series": mapseries.SERIES, "spot_es": 28}, "held": {"series": mapseries.SERIES, "spot_es": 29},
+               "b": {"series": mapseries.SERIES}}
+        ms = mapseries.members(q, {"vA": {"slug": "a"}, "vH": {"slug": "held"}}, lambda s: eps[s], "es")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 28), ("b", 29)])
+
+    def test_spanish_held_upload_before_a_later_aired_short_keeps_the_baked_number(self):
+        # ES tattoo case: #29 held private, #30.. already aired with their numbers baked in: nothing renumbers
+        q = [{"slug": "a", "es": ["2026-12-01", "12:30 PM"]},
+             {"slug": "held", "es_held": {"slot": ["2026-12-01", "7:00 PM"], "why": "semantic audit"}},
+             {"slug": "c", "es": ["2026-12-02", "12:30 PM"]}, {"slug": "d", "es": ["2026-12-04", "7:00 PM"]}]
+        eps = {"a": {"series": mapseries.SERIES, "spot_es": 28}, "held": {"series": mapseries.SERIES, "spot_es": 29},
+               "c": {"series": mapseries.SERIES, "spot_es": 30}, "d": {"series": mapseries.SERIES}}
+        up = {"vA": {"slug": "a"}, "vH": {"slug": "held"}, "vC": {"slug": "c"}}
+        ms = mapseries.members(q, up, lambda s: eps[s], "es")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 28), ("held", 29), ("c", 30), ("d", 31)])
+
     def test_spanish_placeholder_after_the_last_upload_is_released_too(self):
         q = [{"slug": "a", "es": ["2026-12-01", "7:00 PM"]},
              {"slug": "held", "es_held": {"slot": ["2026-12-02", "7:00 PM"], "why": "gate hold"}},

@@ -92,6 +92,24 @@
      "checked": "search-summary",
      "supports": "Leonida map size",
      "copies": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6s-map-is-three-times-bigger-than-red-dead-redemption-2/",
+     "type": "news",
+     "published": "2026-08-28",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "Rob Nelson told TGG the world is twice the size of GTA 5 and three times RDR2 (Rockstar preview, Aug 2026)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
+     "type": "news",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "\"The map is twice the size of GTA 5's map\" (Rockstar answer relayed by a YouTuber at the Aug 2026 preview)"
     }
    ]
   },
@@ -109,10 +127,11 @@
     {
      "url": "https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
      "type": "guide",
-     "published": null,
-     "checked": "search-summary",
+     "published": "2026-11-12",
+     "checked": "direct",
      "supports": "Vice City proper double Los Santos",
-     "copies": null
+     "copies": null,
+     "read": "2026-12-06"
     },
     {
      "url": "https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
@@ -121,6 +140,24 @@
      "checked": "search-summary",
      "supports": "Vice City vs Los Santos",
      "copies": null
+    },
+    {
+     "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6s-map-is-three-times-bigger-than-red-dead-redemption-2/",
+     "type": "news",
+     "published": "2026-08-28",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "Vice City is twice the size of Los Santos; with suburbs eleven times Los Santos and surroundings (Rob Nelson via TGG)"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
+     "type": "news",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "\"Vice City itself is twice the size of Los Santos\" (Rockstar answer relayed by a YouTuber)"
     }
    ]
   },
@@ -150,6 +187,15 @@
      "checked": "search-summary",
      "supports": "three previous worlds combined",
      "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
+     "type": "guide",
+     "published": "2026-11-12",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "\"Nearly as large as GTA 4, GTA 5, and Red Dead Redemption 2's maps combined\""
     }
    ]
   },
@@ -363,6 +409,11 @@
   {
    "date": "2026-11-30",
    "change": "Spanish attribution 'guías' -> 'fuentes' (Piper says 'guías' unclearly; lesson L-piper-guias). Wording only, same claims."
+  },
+  {
+   "date": "2026-12-06",
+   "by": "main chat (Impl 002.1 item 2)",
+   "result": "claims #0 and #1 re-read directly: VGC 2026-08-28 and PC Gamer 2026-08-27 both report Rockstar/Rob Nelson: map ~2x GTA 5, 3x RDR2, Vice City 2x Los Santos; Dexerto wiki states the same. Wording stays hedged (relayed from a preview interview)."
   }
  ]
 }
