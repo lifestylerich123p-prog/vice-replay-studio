@@ -12,12 +12,15 @@ import re as _re
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
-DEALS_CHECKED = "Nov 30"  # Nov 30: expired Black Friday/Cyber Monday offers removed; no typed deal prices left
+DEALS_CHECKED = "Dec 6"  # Nov 30: expired Black Friday/Cyber Monday offers removed; no typed deal prices left
+# Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
+# amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
+# listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
+LIVE_REVIEWED = "2026-12-06"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
 # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
 # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
 DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),
          ("🎧 PlayStation PULSE wireless headset (PS5)", "see today's price on Amazon", "https://www.amazon.com/dp/B0HNMCHPBB"),
-         ("💾 PS5 SSD with heatsink: Samsung 990 PRO 1 TB", "Samsung lists it as PS5-compatible; PlayStation says to clear at least 212 GB", "https://www.amazon.com/dp/B0BHJGV9WR"),
          ("🌴 GTA 6 for PS5", "see today's price on Amazon", "https://www.amazon.com/dp/B0H6K928WL"),
          ("📦 Free 30-day Amazon Prime trial", "fast delivery on eligible items", "https://www.amazon.com/tryprimefree")]
 
@@ -289,6 +292,12 @@ ES_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "ag
              "noviembre", "diciembre"]
 
 
+def today_et():
+    """Today's date in Eastern time (the site's day), ISO."""
+    from zoneinfo import ZoneInfo
+    return _dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+
+
 def nice_date(iso, lang="en"):
     """"November 24, 2026" / "24 de noviembre de 2026" (Nov 24 audit: Spanish pages said "Actualizado el November 24")."""
     d = __import__("datetime").date.fromisoformat(iso)
@@ -358,6 +367,12 @@ def disclose_first(body, lang="en"):
 
 def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=None):
     body = disclose_first(light_maps(body), lang)
+    if lang == "es":  # Dec 6 audit #5: shared helpers write English labels; Spanish pages get Spanish ones
+        body = body.replace(SOURCES_EN, SOURCES_ES)
+    # Dec 6 audit #1: a dated item (<li data-ends="YYYY-MM-DD">, e.g. an upcoming event) leaves the page after that day
+    # (ET); studio.sitecheck flags one that's still published
+    body = _re.sub(r'<li data-ends="(\d{4}-\d{2}-\d{2})"[^>]*>.*?</li>\n?',
+                   lambda m: "" if m.group(1) < today_et() else m.group(0), body, flags=_re.S)
     body = __import__("re").sub(r"<h1>(.*?)</h1>", lambda m: "<h1>" + m.group(1).replace("GTA 6", "GTA&nbsp;6") + "</h1>", body, flags=16)  # never split "GTA 6" (16 = re.S)
     url = f"{DOMAIN}/{path}" if path else DOMAIN + "/"
     image = image or f"{DOMAIN}/og/default{'-es' if lang == 'es' else ''}.jpg"
@@ -400,7 +415,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="/">VICE <b>REPLAY</b></a><div class="menu">{menu}</div></nav>
+<nav><a class="brand" href="{'/es/' if lang == 'es' else '/'}">VICE <b>REPLAY</b></a><div class="menu">{menu}</div></nav>
 <main>
 {body}
 </main>
@@ -444,7 +459,7 @@ def video(vid, title):
         return ""
     return f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
 
-def gearbox(items, intro="If you're short on space for the 212 GB install, these searches show current options and prices:"):
+def gearbox(items, intro="Short on space for GTA 6? PlayStation says to clear at least 212 GB on a PS5; on Xbox, check the size on the game's store page. These links show current options and prices:"):
     items = list(items) + [("Free 30-day Amazon Prime trial: fast delivery", "https://www.amazon.com/tryprimefree")]
     lis = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in items)
     # Nov 29 affiliate audit: the disclosure sits ABOVE the links (it used to follow them)
@@ -465,8 +480,11 @@ GEAR = [("PS5 controller: DualSense wireless (Midnight Black)", "https://www.ama
 # Dec 1 (buying-guides-improvements.md C3): the two controller SEARCHES became the verified listings (Amazon.com seller,
 # read Dec 1 01:30 UTC in merchant-comparison.md); a search shows mixed sellers and no compatibility note
 
-def sources(lst):  # Amazon listings cited as a source are affiliate links: rel="sponsored" (Nov 24 review)
-    return '<div class="sources"><h2>Sources</h2><ul class="list">' + "".join(
+SOURCES_EN, SOURCES_ES = '<div class="sources"><h2>Sources</h2>', '<div class="sources"><h2>Fuentes</h2>'
+
+
+def sources(lst, lang="en"):  # Amazon listings cited as a source are affiliate links: rel="sponsored" (Nov 24 review)
+    return (SOURCES_ES if lang == "es" else SOURCES_EN) + '<ul class="list">' + "".join(
         f'<li><a href="{u}" target="_blank" rel="{"sponsored noopener" if "amazon." in u else "noopener"}">{html.escape(n)}</a></li>'
         for n, u in lst) + "</ul></div>"
 
@@ -636,8 +654,8 @@ ES_GEAR = [  # Nov 24 review: Spanish pages showed the English affiliate box, di
      "las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. "
      "No hemos probado estos productos; revisa opiniones y compatibilidad antes de comprar."),
     ('<a href="/gear/">All gear picks</a>', '<a href="/es/equipo/">Todo nuestro equipo</a>'),
-    ("If you're short on space for the 212 GB install, these searches show current options and prices:",
-     "Si te falta espacio para los 212 GB, estas búsquedas muestran opciones y precios actuales:"),
+    ("Short on space for GTA 6? PlayStation says to clear at least 212 GB on a PS5; on Xbox, check the size on the game's store page. These links show current options and prices:",
+     "¿Te falta espacio para GTA 6? PlayStation pide liberar al menos 212 GB en una PS5; en Xbox, revisa el tamaño en la página del juego en la tienda. Estos enlaces muestran opciones y precios actuales:"),
     ("Short on space or need a controller?", "¿Te falta espacio o necesitas un mando?"),
 ]
 
@@ -799,8 +817,28 @@ def with_advisor_link(slug, body, lang):
     return body[:i] + box + body[i:] if i >= 0 else body + box
 
 
+def visible_date(body):
+    """ISO date of the page's visible "Updated November 30, 2026" / "Actualizado el 30 de noviembre de 2026" line."""
+    m = _re.search(r'<p class="meta">(?:Updated|Actualizado el) ([^·<]+?)\s*·', body)
+    if not m:
+        return None
+    t = m.group(1).strip()
+    es = _re.match(r"(\d{1,2}) de (\w+) de (\d{4})$", t)
+    try:
+        if es:
+            return f"{es.group(3)}-{ES_MONTHS.index(es.group(2)) + 1:02d}-{int(es.group(1)):02d}"
+        return __import__("datetime").datetime.strptime(t, "%B %d, %Y").date().isoformat()
+    except ValueError:
+        return None
+
+
 def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lead=True):
     faq = faq or FAQS.get(slug)
+    if lang == "es":
+        body = body.replace(SOURCES_EN, SOURCES_ES)
+    shown = visible_date(body)  # Dec 6 audit #6: the sitemap, dateModified and the visible date tell the same story
+    if shown and shown > (modified or date):
+        modified = shown
     body = with_notice(slug, body, lang)
     if slug in NOTICES:  # Nov 24 review: pages with an "Update, Nov 24" note still said "Updated November 17"
         modified = max(modified or date, NOTICE_ISO)
@@ -863,7 +901,7 @@ CARDS.update({
  "gta-6-game-awards-nominations": ("GAME OF THE YEAR", "8 NOMINATIONS", "lucia-caminos-10.jpg"),
  "gta-6-launch-live": ("GTA 6 NEWS", "LIVE UPDATES", "vice-city-21.jpg"),
  "trucos-gta-6": ("TRUCOS DE GTA 6", "250.000 $ + 6 MÁS", "car-grotti-cheetah-01.jpg"),
- "espacio-gta-6": ("¿SIN ESPACIO?", "GTA 6 PESA 212 GB", "car-vapid-stanier-01.jpg"),
+ "espacio-gta-6": ("¿SIN ESPACIO?", "PS5: LIBERA 212 GB", "car-vapid-stanier-01.jpg"),
  "hora-de-lanzamiento-gta-6": ("GTA 6: ¿A QUÉ HORA", "SE DESBLOQUEA?", "vice-city-05.jpg"),
  "gta-6-pc": ("GTA 6 EN PC", "¿CUÁNDO?", "port-gellhorn-02.jpg"),
  "gta-6-lanzamiento-en-vivo": ("LANZAMIENTO GTA 6", "EN VIVO", "vice-city-21.jpg"),
@@ -953,10 +991,10 @@ guide("gta-6-launch-checklist", "GTA 6 Launch Checklist: Download Size, Price an
 # mapa-gta-6.json (ES); its old 6-places text is the 'Places to know' pins in site/map-pins.json.
 
 # 5. Storage evergreen
-guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS5 and Xbox",
+guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox",
  "PlayStation says to clear at least 212 GB for GTA 6 on PS5. Free ways to clear space on PS5 and Xbox Series X|S first, then what to look for if you need a storage upgrade.",
  "2026-11-18", f"""<h1>GTA 6 storage full? <span>Free fixes first</span></h1>
-<p class="meta">Updated November 30, 2026 · Vice Replay</p>
+<p class="meta">Updated December 6, 2026 · Vice Replay</p>
 <p class="lede">PlayStation says to clear <b>at least 212 GB</b> on a PS5 for GTA 6 (Xbox: about 210 GB, per the Xbox Store's listing data). On a base console that's a big part of the drive. Try the free fixes first; buy storage only if you still need it.</p>
 <h2>Free fix 1: check what's using space</h2>
 <p><b>PS5:</b> Settings → Storage → Console Storage → Games and Apps, sorted by size. <b>Xbox:</b> My games &amp; apps → Manage → Storage. Big games you finished are the first to go.</p>
@@ -972,7 +1010,7 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB, and How to Make Room on PS
 <p><b>Xbox Series X|S:</b> current-gen games have to run from internal storage or an official storage expansion card, which plugs into the back. A regular USB drive can store them, but can't play them. Look for "officially licensed" or the Designed for Xbox badge; <a href="/guides/gta-6-xbox-storage-size/">GTA 6 on Xbox</a> has the Series S math.</p>
 {gearbox(STORAGE, "Links go to the exact listings we checked on Nov 30. Check compatibility with your exact console before you buy:")}
 <div class="note">More GTA 6 prep: <a href="/guides/gta-6-launch-checklist/">launch checklist</a> · <a href="/guides/gta-6-unlock-time/">unlock times</a></div>
-{sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5) (official, read Nov 30)","https://www.playstation.com/en-us/games/grand-theft-auto-vi/"),("PlayStation: how to add M.2 SSD storage to PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("PlayStation: USB extended storage on PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"),("Xbox: Xbox Series X specs (Storage Expansion Cards, USB 3.1) (official, read Nov 30)","https://www.xbox.com/en-US/consoles/xbox-series-x"),("Xbox Wire: Xbox Series X and Series S storage primer (Xbox One games play from USB)","https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""", modified="2026-11-30")
+{sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5) (official, read Nov 30)","https://www.playstation.com/en-us/games/grand-theft-auto-vi/"),("PlayStation: how to add M.2 SSD storage to PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("PlayStation: USB extended storage on PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"),("Xbox: Xbox Series X specs (Storage Expansion Cards, USB 3.1) (official, read Nov 30)","https://www.xbox.com/en-US/consoles/xbox-series-x"),("Xbox Wire: Xbox Series X and Series S storage primer (Xbox One games play from USB)","https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""", modified="2026-12-06")
 
 # 6. Cheats tracker
 guide("gta-6-cheats", "GTA 6 Cheats: What's Confirmed and What We're Re-Checking",
@@ -991,7 +1029,7 @@ guide("gta-6-cheats", "GTA 6 Cheats: What's Confirmed and What We're Re-Checking
 <ul class="list"><li>Make a manual save before trying cheats.</li><li>Play with cheats, then quit and reload your clean save to keep earning trophies.</li><li>Cheats are a story-mode feature: GTA 5's never worked online, and GTA Online for GTA 6 isn't expected until 2027.</li></ul>
 <h2>Scam alert</h2>
 <p>Any site or video asking for your PlayStation or Xbox login, or offering a "money generator" download, is a scam. Never type your password anywhere except the official store or console.</p>
-{gearbox(GAME + STORAGE, "Getting GTA 6 or making room for the 212 GB install? These searches show current options and prices:")}
+{gearbox(GAME + STORAGE, "Getting GTA 6 or making room for it? PlayStation says to clear at least 212 GB on a PS5. These links show current options and prices:")}
 {sources([("GameSpot: all GTA 6 cheats and how to unlock them","https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"),("Vice: all GTA 6 cheat codes","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("GamesRadar: all GTA 6 cheats and how to unlock them","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PC Gamer: all GTA 6 cheats and how to unlock them","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("Insider Gaming: all GTA 6 cheats","https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/"),("VGTimes on Eurogamer's testing: cheats locked behind the story","https://vgtimes.com/gaming-news/175043-gta-6-locks-cheats-behind-the-main-story-and-disables-saving.html"),("Screen Rant: GTA 6 cheats for PS5 and Xbox","https://screenrant.com/gta-6-cheats-ps5-xbox/")])}""")
 
 # 7-10. News articles (Nov 17)
@@ -1009,7 +1047,7 @@ guide("gta-6-pc-release-date", "Is GTA 6 on PC? No Date Yet (Early 2027 Only Rep
 <h2>History says: wait</h2>
 <p>Rockstar's last big games followed the same pattern. GTA 5 reached PC about a year and a half after its console launch, and Red Dead Redemption 2 about a year after. A wait of a few months would actually be faster than usual; PC Gamer, going by that history, doesn't expect the PC version before November 2027.</p>
 <h2>What PC players can do now</h2>
-<ul class="list"><li>Don't buy "GTA 6 PC" keys or downloads: there's no PC version, so they're scams.</li><li>Watch Rockstar's official channels for the real announcement.</li><li>Playing on console? <a href="/guides/gta-6-storage/">Make room for the 212 GB install.</a></li></ul>
+<ul class="list"><li>Don't buy "GTA 6 PC" keys or downloads: there's no PC version, so they're scams.</li><li>Watch Rockstar's official channels for the real announcement.</li><li>Playing on console? <a href="/guides/gta-6-storage/">Make room for it first (PlayStation says to clear at least 212 GB on a PS5).</a></li></ul>
 {gearbox(GAME + STORAGE, "Playing on console at launch? These searches show current options and prices:")}
 {sources([("GodisaGeek: PC reportedly targets Q1 2027","https://godisageek.com/2026/10/gta-6-pc-release-date-q1-2027"),("Outlook Respawn: PC reportedly early 2027","https://respawn.outlookindia.com/gaming/gaming-news/gta-6-pc-release-reportedly-targets-early-2027"),("tbreak: Take-Two CEO on console-first","https://tbreak.com/gta-6-pc-release-delayed-console-first/"),("Gfinity: GTA 6 platforms explained","https://www.gfinityesports.com/article/will-gta-6-come-to-pc-at-launch-platforms-explained"),("PC Gamer: when is GTA 6 coming to PC?","https://www.pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/"),("TweakTown: Take-Two strengthens defences against GTA 6 PC clones","https://www.tweaktown.com/news/114606/take-two-strengthens-legal-defenses-against-ai-built-gta-6-pc-clones/index.html"),("GadgetReview: Take-Two warns of AI-assisted GTA 6 piracy","https://www.gadgetreview.com/?p=428394")])}""", modified="2026-11-26")
 
@@ -1063,14 +1101,13 @@ guide("gta-6-game-awards-nominations", "GTA 6 at The Game Awards 2026: 8 Nominat
 # 11. Launch live hub (update the UPDATES list every day of launch week; newest first)
 UPDATES = [(u["time"], u["html"]) for u in json.load(open(os.path.join(STUDIO, "site/live.json")))]  # newest first
 guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After Launch",
- "GTA 6 news, newest first: patch notes, sales and streaming records, The Game Awards and PC news, all checked in 2+ sources. Updated every day.",
+ "GTA 6 news, newest first: patch notes, sales and streaming records, The Game Awards and PC news, all checked in 2+ sources, with the date we last reviewed the page.",
  "2026-11-17", f"""<h1>GTA 6 news: <span>live updates</span></h1>
-<p class="meta">Last updated {UPDATES[0][0]} · Vice Replay · Updated every day</p>
+<p class="meta">Last reviewed {nice_date(LIVE_REVIEWED)} · Newest update: {UPDATES[0][0]} · Vice Replay</p>
 <p class="lede">GTA 6 came out on <b>November 19, 2026</b> on PS5 and Xbox Series X|S. Every confirmed update since then is on this page, newest first.</p>
 <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
-<li><b>Now until Nov 30:</b> Black Friday sales. GTA 6 itself is still full price. <a href="/guides/gta-6-black-friday/">What's worth buying</a></li>
-<li><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
-<li><b>Next patch:</b> no date yet. The latest is 1.002.002 (Nov 23). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
+<li data-ends="2026-12-10"><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
+<li><b>Next patch:</b> no date announced. <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
 <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
 <h2>Latest updates</h2>
 {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
@@ -1081,11 +1118,11 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 <li><a href="/guides/gta-6-cheats/">Cheat codes: what's real</a></li>
 <li><a href="/guides/gta-6-streaming-records/">Streaming records: who won launch week</a></li>
 <li><a href="/guides/gta-6-launch-week-numbers/">Launch week in numbers</a></li></ul>
-{gearbox(GAME + STORAGE, "Getting the game or making room for the 212 GB install? Links go to the exact listings:")}
+{gearbox(GAME + STORAGE, "Getting the game or making room for it? Links go to the exact listings (PlayStation says to clear at least 212 GB on a PS5):")}
 {watchmore("pcoMWOraJA4")}""",
  faq=[("When did GTA 6 come out?", "November 19, 2026, on PS5 and Xbox Series X|S."),
       ("Is GTA 6 on PC?", "Not yet. There's no official PC date; a report says early 2027, but Rockstar hasn't confirmed it.")],
- modified="2026-11-24")
+ modified=LIVE_REVIEWED)
 
 # Spanish guides (es/guias/)
 # trucos-gta-6: since Nov 30 a data guide (site/guides/trucos-gta-6.json: step by step, what you lose, PS4/Xbox One)
@@ -1145,12 +1182,11 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
 guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias tras el lanzamiento",
  "Noticias de GTA 6, de la más nueva a la más vieja: notas del parche, récords de ventas y de streaming, The Game Awards y PC. Todo revisado en 2+ fuentes.",
  "2026-11-18", f"""<h1>Noticias de GTA 6: <span>en vivo</span></h1>
-<p class="meta">Actualizado el 24 de noviembre de 2026 · Vice Replay</p>
+<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 24 nov · Vice Replay</p>
 <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
 <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
-<li><b>Hasta el 30 nov:</b> rebajas de Black Friday; GTA 6 sigue a precio completo</li>
-<li><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
-<li><b>Próximo parche:</b> sin fecha. El último es el 1.002.002 (23 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
+<li data-ends="2026-12-10"><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
+<li><b>Próximo parche:</b> sin fecha anunciada. <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
 <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
 <h2>Últimas noticias</h2>
 <div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
@@ -1162,7 +1198,7 @@ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias 
 <ul class="list"><li><a href="/es/guias/espacio-gta-6/">¿Sin espacio? Primero lo gratis</a></li><li><a href="/es/guias/cuanto-dura-gta-6/">Cuánto dura GTA 6</a></li><li><a href="/es/guias/trucos-gta-6/">Trucos de GTA 6</a></li><li><a href="/es/guias/gta-6-pc/">GTA 6 en PC</a></li></ul>
 {gearbox(GAME + STORAGE, "Enlaces directos (Amazon EE. UU.):")}""",
  faq=[("¿Cuándo salió GTA 6?", "El 19 de noviembre de 2026 en PS5 y Xbox Series X|S."),
-      ("¿GTA 6 está en PC?", "Todavía no. No hay fecha oficial; un reporte habla de principios de 2027, sin confirmar.")], lang="es")
+      ("¿GTA 6 está en PC?", "Todavía no. No hay fecha oficial; un reporte habla de principios de 2027, sin confirmar.")], lang="es", modified=LIVE_REVIEWED)
 
 # Guides written as data by the daily run: site/guides/<slug>.json
 # {"slug","lang":"en|es","title","desc","date","video":"YouTube id or null","card":[line1,line2,"screenshot.jpg"],
@@ -1524,7 +1560,7 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
 ALT.update({"es/equipo/": "gear/"})
 # Dec 1 (gear-content-draft.md, monetization research): what's worth buying / not needed + compatibility FAQ, facts only,
 # each from the console/product maker; no prices; Razer stays in the gated advisor only (never hand-pasted here)
-_ES_FAQ = [("¿Qué necesito para jugar GTA 6 y cuánto espacio?", "Una PS5 (cualquier modelo, también la PS5 Pro) o una Xbox Series X|S. No se puede jugar en PS4 (PlayStation); en Xbox One solo se puede jugar en la nube con Xbox Cloud Gaming si compraste el juego (Xbox Wire). Todavía no hay versión para PC. PlayStation pide liberar al menos 212 GB en una PS5; en Xbox, revisa el tamaño en la página del juego en la tienda de Xbox antes de comprar espacio."),
+_ES_FAQ = [("¿Qué necesito para jugar GTA 6 y cuánto espacio?", "Una PS5 (cualquier modelo, también la PS5 Pro) o una Xbox Series X|S. No se puede jugar en PS4 (PlayStation); en Xbox One solo se puede jugar en la nube con Xbox Cloud Gaming si compraste el juego (Xbox Wire). Todavía no hay versión para PC. PlayStation pide liberar al menos 212 GB en una PS5; en Xbox Series X|S, los datos de la tienda de Xbox indican unos 210 GB (ambos revisados el 6 de diciembre de 2026). Revisa el tamaño que muestra la tienda de tu consola antes de comprar espacio."),
            ("¿Puedo jugar GTA 6 desde un disco USB externo?", "No. En PS5, el almacenamiento USB puede guardar juegos de PS5, pero hay que copiarlos de vuelta para jugar; en Xbox Series X|S, los juegos de Series X|S solo se juegan desde el SSD interno o una tarjeta de expansión (PlayStation, Xbox Wire)."),
            ("¿Qué SSD M.2 sirve para PS5 o PS5 Pro?", "Las reglas de Sony: M.2 NVMe PCIe Gen4 x4, de 250 GB a 8 TB, tamaños 2230 a 22110, 5,500 MB/s o más recomendado, y disipador o lámina térmica de máximo 25 mm de ancho y 11.25 mm de grosor. La PS5 Pro (CFI-7000) sigue los mismos pasos que la PS5 Slim. Sony dice que no puede garantizar que funcione cada unidad que cumpla las especificaciones."),
            ("¿Hay un control oficial de GTA 6? ¿Lo necesito, o un DualSense Edge?", "Sony vende el DualSense Grand Theft Auto VI Limited Edition (negro o blanco) en playstation.com. No hace falta, ni el Edge, para las funciones del control en GTA 6: la página de GTA VI de Sony indica vibración y efectos de gatillo con el DualSense normal."),
@@ -1920,7 +1956,9 @@ progress_page("en")
 progress_page("es")
 MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR_MAP_V2=1)
 
-urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-11-18"), ("links/", _newest), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-11-30"), ("about/", "2026-11-24"), ("es/acerca/", "2026-11-24"), ("progress/", "2026-11-29"), ("es/progreso/", "2026-11-29")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+# Dec 6 audit #6: fallback dates = each page's last real content change in the site history (git log of its text); a
+# build in the site checkout replaces them with the date its words change again (fix_lastmod at the end of the build)
+urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-12-02"), ("links/", "2026-12-02"), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-12-02"), ("about/", "2026-11-30"), ("es/acerca/", "2026-11-30"), ("progress/", "2026-11-30"), ("es/progreso/", "2026-11-30")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=1 build
     urls += [(p, _REG.get("built") or _newest) for p in MAP_CAT_PAGES]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -2311,12 +2349,16 @@ def advisor_html(lang="en"):
     assume = ("Cómo calcula: juego + (otros juegos × su tamaño medio) + espacio extra, menos tu espacio libre. Para ir a lo seguro "
               "contamos 1 TB como 931 GB (los fabricantes cuentan 1 TB = 1.000 GB y algunos sistemas muestran menos). Solo "
               "sugerimos un tamaño de disco donde el fabricante de la consola publica un máximo (PS5: 8 TB). Los juegos crecen con "
-              "las actualizaciones, así que deja margen. No sabemos el tamaño de GTA 6 hasta que la tienda lo muestre: escríbelo "
-              "tú. Nada de lo que escribes sale de tu navegador." if es else
+              "las actualizaciones, así que deja margen. El tamaño de GTA 6 depende de la consola: PlayStation pide liberar al menos "
+              "212 GB en una PS5 (también PS5 Pro) y los datos de la tienda de Xbox indican unos 210 GB en Xbox Series X|S "
+              "(revisado el 6 de diciembre de 2026). Escribe el que muestre la tienda de tu consola. Nada de lo que escribes sale "
+              "de tu navegador." if es else
               "How it works: game + (other games × their average size) + extra space, minus your free space. To be safe we count "
               "1 TB as 931 GB (drive makers count 1 TB = 1,000 GB and some systems show less). We only suggest a drive size where "
-              "the console maker publishes a maximum (PS5: 8 TB). Games grow with updates, so leave headroom. We don't know GTA 6's "
-              "size until the store shows it: type it in yourself. Nothing you type leaves your browser.")
+              "the console maker publishes a maximum (PS5: 8 TB). Games grow with updates, so leave headroom. GTA 6's size depends "
+              "on the console: PlayStation says to clear at least 212 GB on a PS5 (PS5 Pro too), and the Xbox Store's listing "
+              "data shows about 210 GB on Xbox Series X|S (read December 6, 2026). Type the size your console's store shows. "
+              "Nothing you type leaves your browser.")
     cards = ""
     for c in d["categories"]:
         t = c[L]
@@ -2608,6 +2650,61 @@ def counter_loader_everywhere():
 
 
 print("counter loader added to", counter_loader_everywhere(), "hand-made pages")
+
+
+def page_words(doc):
+    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup."""
+    m = _re.search(r"(?s)<main>(.*)</main>", doc) or _re.search(r"(?s)<body[^>]*>(.*)</body>", doc)
+    t = _re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", m.group(1) if m else doc)
+    return " ".join(html.unescape(_re.sub(r"<[^>]+>", " ", t)).split())
+
+
+def fix_lastmod():
+    """Dec 6 audit #6 (owner: "sitemap lastmod values using actual substantive page revisions"). Guides keep their
+    editorial date (= the visible "Updated" date = JSON-LD dateModified). Every other page (home, hubs, gear, links,
+    about, privacy, progress, map category pages) gets the ET date its words last changed: the built page is compared
+    with the last published one (the site checkout's HEAD); unchanged pages keep their published lastmod. Runs last, after
+    every step that edits pages. A build outside the site checkout (tests) keeps the fallback dates."""
+    import subprocess
+    from zoneinfo import ZoneInfo
+    def git(*a):
+        try:
+            r = subprocess.run(["git", "-C", SITE, *a], capture_output=True, text=True, timeout=60)
+            return r.stdout if r.returncode == 0 else None
+        except (OSError, subprocess.SubprocessError):
+            return None
+    if git("rev-parse", "--is-inside-work-tree") is None:
+        return 0
+    today = _dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    guides = {f"guides/{s}/" for s, *_ in GUIDES} | {f"es/guias/{s}/" for s, *_ in GUIDES_ES}
+    published = dict(_re.findall(r"<loc>" + _re.escape(DOMAIN) + r"/(.*?)</loc><lastmod>(.*?)</lastmod>", git("show", "HEAD:sitemap.xml") or ""))
+    changed = 0
+    for name in ("sitemap.xml", "sitemap-es.xml"):
+        f = os.path.join(SITE, name)
+        doc = open(f).read()
+        def one(m):
+            nonlocal changed
+            u, d = m.group(2), m.group(4)
+            if u in guides:
+                return m.group(0)
+            rel = u + "index.html"
+            try:
+                now = page_words(open(os.path.join(SITE, rel)).read())
+            except OSError:
+                return m.group(0)
+            before = git("show", f"HEAD:{rel}")
+            if before is None or page_words(before) != now:
+                new = today
+            else:
+                new = max(d, published.get(u, d))
+            changed += new != d
+            return f"{m.group(1)}{u}{m.group(3)}{new}{m.group(5)}"
+        doc = _re.sub(r"(<loc>" + _re.escape(DOMAIN) + r"/)(.*?)(</loc><lastmod>)(.*?)(</lastmod>)", one, doc)
+        open(f, "w").write(doc)
+    return changed
+
+
+print("sitemap lastmod from page revisions:", fix_lastmod(), "updated")
 print("ok", len(GUIDES))
 
 

@@ -114,3 +114,20 @@ def test_mixed_content_detected():
     assert M.MIXED.search('<link rel="stylesheet" href="http://x.com/a.css">')
     assert not M.MIXED.search('<a href="http://example.com/">link</a>')   # a plain link is not mixed content
 
+
+
+def test_daily_reports_expired_item_and_spanish_label_from_sitecheck():
+    """Dec 6 audit: the daily monitor runs studio.sitecheck's page checks on every public sitemap page."""
+    stale_en = PAGE_A.replace(b"<body>", b'<body><ul><li data-ends="2020-01-01">old event</li></ul>')
+    es = PAGE_ES.replace(b"<html>", b'<html lang="es">').replace(b"<body>", b'<body><h2>Sources</h2>')
+    base = site(down={"/img/x.webp"})
+
+    def fetch(url, method="GET", timeout=20):
+        path = url.replace("https://vicereplay.com", "")
+        if path in ("/a/", "/es/a/"):
+            return 200, 80, stale_en if path == "/a/" else es, url
+        return base(url, method, timeout)
+    r = M.run("daily", fetch, ssl_fn=lambda: 60, domain_fn=lambda: 300, hop=GOOD_HOP)
+    whats = " | ".join(p["what"] for p in r["problems"])
+    assert "expired dated item" in whats and "'Sources'" in whats
+    assert r["daily"]["content_problems"] >= 2 and r["ok"]   # warnings: the site-check issue, not site-down

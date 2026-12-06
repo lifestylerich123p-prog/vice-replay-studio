@@ -201,5 +201,78 @@ class SecretPatternTest(unittest.TestCase):
             self.assertIsNotNone(SECRET.search(text), text)
 
 
+class AuditRecurrenceTest(unittest.TestCase):
+    """Dec 6 independent website audit: expired offers/events, stale relative dates, contradictory specs and
+    Spanish localization regressions must be caught by the existing check (built site and --live pages)."""
+    import datetime as _dt
+    TODAY = _dt.date(2026, 12, 6)
+
+    def probs(self, body, url="/guides/a/", lang=None, brand=None):
+        from studio.sitecheck import content_problems
+        lang = lang or ("es" if url.startswith("/es/") else "en")
+        brand = brand if brand is not None else ("/es/" if lang == "es" else "/")
+        doc = (f'<html lang="{lang}"><body><a class="brand" href="{brand}">VICE REPLAY</a><main>{body}</main>'
+               f'</body></html>')
+        return content_problems(url, doc, self.TODAY)
+
+    def test_expired_dated_item_and_future_item(self):
+        self.assertTrue(any("expired dated item" in p for p in
+                            self.probs('<ul><li data-ends="2026-11-28">Black Friday</li></ul>')))
+        self.assertEqual(self.probs('<ul><li data-ends="2026-12-10">The Game Awards, Dec 10</li></ul>'), [])
+
+    def test_update_frequency_claims_but_not_channel_tagline(self):
+        for body in ("<p>Live GTA 6 news, updated every day.</p>", "<p>Deal prices change daily.</p>",
+                     "<p>Some may still be live today.</p>"):
+            self.assertTrue(any("update-frequency" in p for p in self.probs(body)), body)
+        self.assertTrue(any("update-frequency" in p for p in
+                            self.probs("<p>Las ofertas cambian cada día.</p>", url="/es/guias/a/")))
+        self.assertEqual(self.probs("<h3>GTA 6 every day, in under a minute</h3>"), [])
+        self.assertEqual(self.probs("<h3>GTA 6 en español, cada día</h3>", url="/es/guias/a/"), [])
+
+    def test_passed_offer_dates_present_tense_only(self):
+        self.assertTrue(any("already passed" in p for p in
+                            self.probs("<p>The DualSense is on sale until Nov 30.</p>")))
+        self.assertTrue(any("already passed" in p for p in
+                            self.probs("<p>PS Plus tiene descuento hasta el 30 de noviembre.</p>", url="/es/guias/a/")))
+        self.assertEqual(self.probs("<p>The DualSense was on sale through Nov 30.</p>"), [])
+        self.assertEqual(self.probs("<p>Venía incluido con las compras hechas hasta el 19 de noviembre.</p>",
+                                    url="/es/guias/a/"), [])
+        self.assertEqual(self.probs("<p>Voting is open until Dec 10.</p>"), [])
+
+    def test_sale_event_present_tense_after_the_event(self):
+        self.assertTrue(any("sale-event" in p for p in self.probs("<p>Today (Cyber Monday) the headset is off.</p>")))
+        self.assertEqual(self.probs("<p>Black Friday deals were reported on sale (check today's prices).</p>"), [])
+
+    def test_contradictory_storage_spec(self):
+        for body in ("<p>GTA 6 is a 212 GB download.</p>", "<p>On Xbox Series X, GTA 6 needs 212 GB.</p>",
+                     "<p>The install size is about 212 GB.</p>", "<p>GTA 6 pesa unos 212 GB.</p>"):
+            self.assertTrue(any("contradictory spec" in p for p in self.probs(body)), body)
+        ok = ("<p>PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data shows about "
+              "210 GB on Xbox Series X|S.</p>")
+        self.assertEqual(self.probs(ok), [])
+
+    def test_spanish_chrome_regressions(self):
+        p = self.probs('<div class="sources"><h2>Sources</h2></div>', url="/es/guias/a/", brand="/")
+        self.assertTrue(any("logo leaves /es/" in x for x in p))
+        self.assertTrue(any("'Sources'" in x for x in p))
+        self.assertEqual(self.probs('<div class="sources"><h2>Fuentes</h2></div>', url="/es/guias/a/"), [])
+        self.assertTrue(any("'Fuentes'" in x for x in self.probs("<h2>Fuentes</h2>")))
+
+    def test_sitemap_and_visible_dates(self):
+        from studio.sitecheck import date_problems
+        tmp = Path(tempfile.mkdtemp())
+        doc = ('<p class="meta">Updated December 6, 2026 · By the Vice Replay team</p>'
+               '<script type="application/ld+json">{"dateModified": "2026-12-01"}</script>')
+        (tmp / "sitemap.xml").write_text(f"<url><loc>{D}/guides/a/</loc><lastmod>2026-11-30</lastmod></url>"
+                                         f"<url><loc>{D}/guides/b/</loc><lastmod>2026-12-09</lastmod></url>")
+        out = date_problems({"/guides/a/": doc}, tmp, self.TODAY)
+        self.assertTrue(any("shows 2026-12-06" in p for p in out))
+        self.assertTrue(any("older than the page's dateModified" in p for p in out))
+        self.assertTrue(any("in the future" in p for p in out))
+        (tmp / "sitemap.xml").write_text(f"<url><loc>{D}/guides/a/</loc><lastmod>2026-12-06</lastmod></url>")
+        good = doc.replace("2026-12-01", "2026-12-06")
+        self.assertEqual(date_problems({"/guides/a/": good}, tmp, self.TODAY), [])
+
+
 if __name__ == "__main__":
     unittest.main()

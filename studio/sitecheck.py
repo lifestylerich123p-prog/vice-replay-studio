@@ -9,8 +9,13 @@ point back; sitemap URLs exist and every indexable page is listed; title, meta d
 duplicate titles; JSON-LD parses; Amazon links are direct amazon.com links with tag vicereplay-20 on a page carrying
 the disclosure; target=_blank links have rel=noopener; scripts only from our site or Cloudflare's beacon; no
 secret-looking strings in published files; no claim a video fact-check cut (content/learn/cut-claims.json); site checkout clean (rollback = its git history); map pins use a known
-category and 2+ sources unless the place is printed on Rockstar's official map. Freshness (pre-launch wording, deal
-prices, expired deal pages) stays in studio.site_stale. Result: content/learn/sitecheck.json (the daily report reads it).
+category and 2+ sources unless the place is printed on Rockstar's official map. Dec 6 independent audit (owner, "prevent
+recurrence"): expired dated items (data-ends), update-frequency claims ("updated every day"), offer/event dates already
+passed in present tense, sale-event wording after the event, contradictory specs (SPEC_RULES: one figure, one platform,
+one wording), Spanish chrome (logo stays in /es/, no English labels) and sitemap/visible/structured dates; the same page
+checks run on the live time-sensitive pages (--live) and on every public sitemap page in studio.monitor's daily run.
+Freshness of data files (pre-launch wording, deal re-check age, expired deal pages) stays in studio.site_stale.
+Result: content/learn/sitecheck.json (the daily report reads it).
 """
 import html
 import json
@@ -182,7 +187,172 @@ def verification_problems(home_doc, cfg_file=None):
     return [f"site verification tag missing from the homepage <head>: {t}" for t in tags if t not in head]
 
 
-def check_site(site=SITE):
+# --- Dec 6 independent audit (owner, "prevent recurrence"): expired dated items, stale relative dates and
+# update-frequency claims, contradictory specs, Spanish chrome regressions, sitemap dates. Runs on the built site and,
+# with --live, on the time-sensitive public pages (LIVE_ALWAYS).
+_MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+        "december"]
+_MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre",
+        "diciembre"]
+UPDATE_CLAIM = re.compile(  # how often a PAGE changes; a channel tagline ("GTA 6 every day") is not a page claim
+    r"\b(?:updated|refreshed|checked|reviewed)\s+(?:every\s+day|each\s+day|daily)\b"
+    r"|\b(?:prices?|deals?|offers?)\s+(?:change|update)s?\s+(?:every\s+day|daily)\b"
+    r"|\bsome\s+(?:may|might)\s+still\s+be\s+live\b"
+    r"|\b(?:actualizad[oa]s?|revisad[oa]s?)\s+(?:cada\s+d[ií]a|todos\s+los\s+d[ií]as|a\s+diario|diariamente)\b"
+    r"|\b(?:precios|ofertas)\s+(?:cambian|se\s+actualizan)\s+(?:cada\s+d[ií]a|a\s+diario|todos\s+los\s+d[ií]as)\b"
+    r"|\balgunas?\s+(?:podr[ií]an|pueden)\s+seguir\s+(?:activas?|vigentes?)\b", re.I)
+UNTIL_EN = re.compile(r"\b(?:until|through|ends?|ending)\s+(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day,?\s+)?"
+                      r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b(?:,?\s+(\d{4}))?", re.I)
+UNTIL_ES = re.compile(r"\b(?:hasta\s+el|termina\s+el|vence\s+el)\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|"
+                      r"s[aá]bado|domingo)\s+)?(\d{1,2})\s+de\s+(" + "|".join(_MES) + r")(?:\s+de\s+(\d{4}))?", re.I)
+PAST_TENSE = re.compile(r"\b(?:ran|ended|lasted|was|were|had|expired|terminó|duró|fue|fueron|estuvo|estaba|ven[ií]a|"
+                        r"inclu[ií]a|included with (?:purchases|pre-?orders)|compras hechas)\b", re.I)
+SALE_EVENT = re.compile(r"\b(?:black\s+friday|cyber\s+monday)\b", re.I)
+NOW_WORDS = re.compile(r"\b(?:today|tonight|right\s+now|this\s+week(?:end)?|on\s+now|live\s+now|hoy|ahora\s+mismo|"
+                       r"esta\s+semana|este\s+fin\s+de\s+semana)\b(?!['’])", re.I)
+# one figure, one platform, one wording (Dec 6: "212 GB" is PlayStation's "clear at least" figure for PS5; the Xbox
+# Store's listing data says about 210 GB): add a rule here when another spec gets quoted across pages
+SPEC_RULES = [
+    {"figure": "212", "platform": re.compile(r"ps5|playstation", re.I),
+     "other": re.compile(r"\bxbox\b|series\s+[xs]\b|\bpc\b", re.I),
+     "bad": re.compile(r"\b212\s*gb\s+(?:install|download|file|game)\b(?!\s+(?:space|room))"
+                       r"|\b(?:install|download|file|game)\s+size\s+(?:is|of)\s+(?:about\s+|around\s+|roughly\s+)?212"
+                       r"|\bup\s+to\s+212|\bhasta\s+212|\b(?:pesa|ocupa)\s+(?:unos\s+|alrededor\s+de\s+|aproximadamente\s+)?212"
+                       r"|\bdescarga\s+de\s+212|\b212\s*gb\s+(?:on|en)\s+(?:all|every|todas|cualquier)", re.I),
+     "rule": "212 GB is PlayStation's 'clear at least' figure for PS5 (Xbox Store data: about 210 GB)"},
+]
+EN_CHROME = {"Work with us", "Terms", "Privacy", "News", "Guides", "GTA 6 map", "Gear", "🎁 Gifts", "All our links",
+             "Tracker", "About us", "Related guides", "By the Vice Replay team", "Sources", "Quick answers",
+             "On this page", "GTA 6 every day, in under a minute", "All gear picks", "Gear for GTA 6 (affiliate links)",
+             "Related", "Watch more", "Watch this on YouTube →"}
+ES_CHROME = {"Fuentes", "Respuestas rápidas", "En esta página", "Guías relacionadas", "Por el equipo de Vice Replay"}
+LIVE_ALWAYS = ["/guides/gta-6-launch-live/", "/es/guias/gta-6-lanzamiento-en-vivo/", "/guides/gta-6-deals/",
+               "/es/guias/ofertas-gta-6/", "/gear/", "/es/equipo/"]
+
+
+def today_et():
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo("America/New_York")).date()
+
+
+def _date(year, month, day, today):
+    import datetime as dt
+    try:
+        d = dt.date(int(year) if year else today.year, month, int(day))
+        if not year and (d - today).days > 180:  # "until Nov 30" read in January means last year's
+            d = d.replace(year=d.year - 1)
+        elif not year and (today - d).days > 180:  # "until Jan 5" read in December means next year's
+            d = d.replace(year=d.year + 1)
+    except ValueError:
+        return None
+    return d
+
+
+def _sale_week_over(today):
+    import datetime as dt
+    nov1 = dt.date(today.year, 11, 1)
+    thanksgiving = nov1 + dt.timedelta(days=(3 - nov1.weekday()) % 7 + 21)
+    return today > thanksgiving + dt.timedelta(days=4) or today.month < 11  # after Cyber Monday
+
+
+def _visible(doc):
+    import datetime as dt
+    m = re.search(r'<p class="meta">(.*?)</p>', doc, re.S)
+    line = html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))) if m else ""
+    for rx, months, order in ((r"(?:Updated|Last reviewed)\s+([A-Za-z]+)\s+(\d{1,2}),\s+(\d{4})", _MON, "mdy"),
+                              (r"(?:Actualizado el|Revisado el)\s+(\d{1,2})\s+de\s+([a-zé]+)\s+de\s+(\d{4})", _MES, "dmy")):
+        g = re.search(rx, line, re.I)
+        if g:
+            mon, day = (g[1], g[2]) if order == "mdy" else (g[2], g[1])
+            if mon.lower() in months:
+                return dt.date(int(g[3]), months.index(mon.lower()) + 1, int(day)).isoformat()
+    return None
+
+
+def _text(doc):
+    doc = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", doc)
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", doc)))
+
+
+def content_problems(url, doc, today=None):
+    """Problems in one page's HTML: expired dated items, stale relative dates or update claims, contradictory
+    specs, language chrome. Used on the built site (check_site) and on live pages (live)."""
+    today = today or today_et()
+    out = []
+    if url.startswith("/v/") or 'http-equiv="refresh"' in doc:
+        return out
+    for d in re.findall(r'data-ends="(\d{4}-\d{2}-\d{2})"', doc):
+        if d < today.isoformat():
+            out.append(f"expired dated item still on {url} (ended {d}): rebuild the site, tools/site_guides.py drops it")
+    text = _text(doc)
+    for s in re.split(r"(?<=[.!?])\s+|\s[→·]\s", text):
+        m = UPDATE_CLAIM.search(s)
+        if m:
+            out.append(f"update-frequency claim on {url}: {m.group(0)!r} (say the date it was last reviewed instead)")
+        if not PAST_TENSE.search(s):
+            for rx, es in ((UNTIL_EN, False), (UNTIL_ES, True)):
+                for g in rx.finditer(s):
+                    if es:
+                        d = _date(g[3], _MES.index(g[2].lower()) + 1, g[1], today)
+                    else:
+                        d = _date(g[3], [m[:3] for m in _MON].index(g[1].lower()[:3]) + 1, g[2], today)
+                    if d and d < today:
+                        out.append(f"offer/event date already passed on {url}: {g.group(0)!r} ({d.isoformat()})")
+        if SALE_EVENT.search(s) and NOW_WORDS.search(s) and _sale_week_over(today):
+            out.append(f"present-tense sale-event wording after the event on {url}: {s.strip()[:90]!r}")
+        for r in SPEC_RULES:
+            if r["figure"] not in s:
+                continue
+            if r["bad"].search(s) or (r["other"].search(s) and not r["platform"].search(s)):
+                out.append(f"contradictory spec on {url}: {s.strip()[:110]!r} ({r['rule']})")
+    lang = (re.search(r'<html lang="([^"]+)"', doc) or [None, ""])[1]
+    es = lang.startswith("es")
+    brand = re.search(r'<a class="brand" href="([^"]*)"', doc)
+    if brand and es and not brand[1].startswith("/es/"):
+        out.append(f"Spanish page logo leaves /es/ on {url}: href={brand[1]!r}")
+    if brand and not es and brand[1].startswith("/es/"):
+        out.append(f"English page logo points to /es/ on {url}")
+    wrong = EN_CHROME if es else ES_CHROME
+    seen = set()
+    for m in re.finditer(r"(?s)<(a|h2|h3|summary|button|label)\b[^>]*>(.*?)</\1>", doc):
+        t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m[2]))).strip()
+        if t in wrong and t not in seen:
+            seen.add(t)
+            out.append(f"{'English' if es else 'Spanish'} label {t!r} on {'Spanish' if es else 'English'} page {url}")
+    meta = re.search(r'<p class="meta">(.*?)</p>', doc, re.S)
+    if meta and es and re.search(r"\b(?:Updated|Last reviewed|By the Vice Replay team|Newest update)\b", meta[1]):
+        out.append(f"English date line on Spanish page {url}")
+    return out
+
+
+def date_problems(pages, site, today=None):
+    """Sitemap dates: never in the future, never older than the page's own dateModified; the page's visible
+    'Updated'/'Last reviewed' date never newer than its structured data."""
+    today = (today or today_et()).isoformat()
+    out = []
+    mods = {}
+    for url, doc in pages.items():
+        m = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', doc)
+        if m:
+            mods[url] = m[1]
+            shown = _visible(doc)
+            if shown and shown > m[1]:
+                out.append(f"{url} shows {shown} but its structured data says dateModified {m[1]}")
+    for name in ("sitemap.xml", "sitemap-es.xml"):
+        f = Path(site) / name
+        if not f.exists():
+            continue
+        for loc, lm in re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})", f.read_text()):
+            path = loc.strip()[len(DOMAIN):] or "/"
+            if lm > today:
+                out.append(f"{name} lastmod in the future for {path}: {lm}")
+            elif path in mods and lm < mods[path]:
+                out.append(f"{name} lastmod {lm} for {path} is older than the page's dateModified {mods[path]}")
+    return out
+
+
+def check_site(site=SITE, today=None):
     problems, warnings = [], []
     pages = {}
     for f in sorted(site.rglob("*.html")):
@@ -351,6 +521,9 @@ def check_site(site=SITE):
             continue
         if ep.get("claims_removed"):
             problems.extend(f"{ep_file.stem}: {p}" for p in _src.site_claim_problems(ep, site=site))
+    for url, doc in pages.items():  # Dec 6 audit: dated items, relative dates, specs, language chrome
+        problems += content_problems(url, doc, today)
+    problems += date_problems(pages, site, today)
     for f in site.rglob("*"):
         if f.is_file() and ".git" not in f.parts and f.suffix in (".html", ".js", ".json", ".xml", ".txt", ".css"):
             if SECRET.search(f.read_text(errors="ignore")):
@@ -388,9 +561,9 @@ def checkout_state(site=SITE):
                   if dirty else None)
 
 
-def live(n=5):
+def live(n=5, today=None):
     import urllib.request
-    paths = ["/", "/es/", "/sitemap.xml"]
+    paths = ["/", "/es/", "/sitemap.xml"] + LIVE_ALWAYS
     try:
         with urllib.request.urlopen(DOMAIN + "/sitemap.xml", timeout=30) as r:
             locs = re.findall(r"<loc>(.*?)</loc>", r.read().decode(errors="ignore"))
@@ -405,6 +578,8 @@ def live(n=5):
                                         timeout=30) as r:
                 if r.status != 200:
                     bad.append(f"{p} answered {r.status}")
+                elif p.endswith("/"):  # Dec 6 audit: the public page itself, not only our build
+                    bad += content_problems(p, r.read().decode(errors="ignore"), today)
         except OSError as e:
             bad.append(f"{p} failed: {str(e)[:80]}")
     return len(paths), bad

@@ -3,7 +3,8 @@ continuous AI sessions ... Website uptime: every 5-15 minutes ... Broken links a
 
     python -m studio.monitor                      # quick: key pages + map scripts + sitemaps + robots (status, time)
     python -m studio.monitor --mode daily         # + SSL days left, domain expiry (RDAP), sitemap/robots validity,
-                                                  #   broken internal links/images on every sitemap page, EN/ES pairs
+                                                  #   broken internal links/images on every sitemap page, EN/ES pairs,
+                                                  #   expired dated items / stale dates / specs / ES labels (sitecheck)
     python -m studio.monitor --issue site-down --result monitor.json   # GitHub Actions: open/close ONE issue
 
 Standard library only (runs in GitHub Actions every 15 minutes, see .github/workflows/), no secrets, no cookies, a
@@ -197,11 +198,21 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
     pages = sorted(set(pages))
     rows["sitemap_pages"] = len(pages)
     targets, alts, broken_pages, mixed = {}, {}, [], []
+    try:  # Dec 6 audit: the same page checks as studio.sitecheck (expired items, stale dates, specs, ES labels)
+        from .sitecheck import content_problems
+    except Exception:  # noqa: BLE001 - the monitor keeps running even if the shared checker can't load
+        content_problems = None
+    stale = []
     for u in pages:
         status, _, body, final = fetcher(u)
         if status != 200:
             broken_pages.append(f"{urlparse(u).path} ({status or final})")
             continue
+        if content_problems:
+            try:
+                stale += content_problems(urlparse(u).path or "/", body.decode(errors="ignore"))
+            except Exception:  # noqa: BLE001
+                pass
         p = Links()
         try:
             p.feed(body.decode(errors="ignore"))
@@ -216,6 +227,9 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
                 targets.setdefault(full.split("#")[0], urlparse(u).path)
     for u in broken_pages:
         problems.append({"level": "critical", "what": f"sitemap page down: {u}"})
+    rows["content_problems"] = len(stale)
+    for x in stale[:30]:
+        problems.append({"level": "warn", "what": x})
     rows["mixed_content_pages"] = len(mixed)
     for u in mixed[:10]:
         problems.append({"level": "critical", "what": f"mixed content (an http:// resource on an https page): {u}"})
