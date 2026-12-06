@@ -354,6 +354,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-06"
+  },
+  "pin:KHXBfzGIfb8": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on KHXBfzGIfb8",
+   "link": "https://studio.youtube.com/video/KHXBfzGIfb8/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿PS5 o PS5 Pro para GTA 6? Responde PRO '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-06"
   }
  }
 }

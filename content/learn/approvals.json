@@ -8128,7 +8128,7 @@
   "slug": "gta6-ps5-pro-worth-it-buy",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-29 03:57 ET",
@@ -8213,6 +8213,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-06 12:30 PM ET"
+   ],
+   [
+    "2026-12-06 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8228,7 +8234,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "791dedb452a0e8a22dcee07acd5e187a05c414d50088e6cbb9ef1ab32fd22198",
-  "video_id": "KHXBfzGIfb8"
+  "video_id": "KHXBfzGIfb8",
+  "published_verified": "2026-12-06 12:40 ET"
  },
  "gta6-keep-stolen-car:short:youtube-en": {
   "slug": "gta6-keep-stolen-car",
