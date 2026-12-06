@@ -545,6 +545,15 @@ NOTICES = {
 }
 NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
 NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
+NOTICE_ON = {}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
+
+
+def notice_label(slug, lang):
+    iso = NOTICE_ON.get(slug)
+    if not iso:
+        return NOTICE_DATE[lang]
+    d = _dt.date.fromisoformat(iso)
+    return f"Update, {d.strftime('%b')} {d.day}" if lang == "en" else f"Actualización, {d.day} {ES_MONTHS[d.month - 1][:3]}"
 
 # Nov 24 review: launch-week pages that are history now. Still online (people link to them), but not recommended
 # as "related", listed last on the guides index, and never on the homepage's latest list.
@@ -789,7 +798,7 @@ def with_notice(slug, body, lang):
     """Put the dated update note right under the page's meta line (or its h1)."""
     if slug not in NOTICES:
         return body
-    box = f'<div class="note update"><b>{NOTICE_DATE[lang]}:</b> {NOTICES[slug]}</div>'
+    box = f'<div class="note update"><b>{notice_label(slug, lang)}:</b> {NOTICES[slug]}</div>'
     for anchor in ('<p class="meta">', '</h1>'):
         k = body.find(anchor)
         if k >= 0:
@@ -841,7 +850,7 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
         modified = shown
     body = with_notice(slug, body, lang)
     if slug in NOTICES:  # Nov 24 review: pages with an "Update, Nov 24" note still said "Updated November 17"
-        modified = max(modified or date, NOTICE_ISO)
+        modified = max(modified or date, NOTICE_ON.get(slug, NOTICE_ISO))
         body = _re.sub(r'(<p class="meta">)(Updated|Actualizado el) [^·<]+·',
                        lambda m: f"{m.group(1)}{m.group(2)} {nice_date(modified, lang)} ·", body, count=1)
     if modified:
