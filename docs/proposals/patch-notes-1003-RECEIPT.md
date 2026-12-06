@@ -3,9 +3,17 @@
 **Status:** authorized by the owner on Dec 6. It runs only after Monday's Map v2 and buying-pages releases have each
 been independently validated (see the gate below).
 
-**Patch:** `docs/proposals/patch-notes-1003.patch` (v2, Dec 6). It applies cleanly to main and also on top of
-`docs/proposals/impl002-buying-pages.patch`. This is a third release with its own receipt and rollback. It is not part
-of the Map v2 release or the buying-pages release.
+**Patch:** `docs/proposals/patch-notes-1003.patch` (v3, Dec 6 evening). It is regenerated on top of the Dec 6
+website-audit corrections (main commits `1bf30d4` + `7506201`). It applies cleanly AFTER
+`docs/proposals/impl002-buying-pages.patch` (unchanged; it still applies cleanly to the new main). Applying both files in
+that order gives exactly the tree that was tested. This is a third release with its own receipt and rollback. It is not
+part of the Map v2 release or the buying-pages release.
+
+**v3 vs v2:** the Dec 6 audit release already removed the expired Black Friday lines from both live hubs and rewrote the
+deals/ofertas FAQ with explicit December 6 prices, so those hunks are gone from this patch. v3 keeps the 1.003 rewrite,
+the "latest patch" lines, the Black Friday guide and Ultimate Edition wording, and the Nov 30 news lines. It also dates
+what it changes: live-hub "Last reviewed" (`LIVE_REVIEWED`), the three rewritten update notes (`NOTICE_ON`) and both
+patch-notes `modified` are set to 2026-12-07.
 
 Owner, Dec 6: "Authorize the prepared patch-notes editorial release after Monday's Map v2 and buying-pages releases are
 independently validated. Include the expired Black Friday wording correction in that editorial release. Recheck current
@@ -19,16 +27,13 @@ procedures."
   - Keeps 1.002.002 as "the update before it" and keeps the no-60-FPS section.
   - Sets `modified` (dateModified) on both pages.
 - **"Latest patch" lines (`tools/site_guides.py`):**
-  - Five lines change from 1.002.002 to 1.003 (Nov 30): the launch checklist, the launch-day survival guide, the ES
-    launch guide, and the EN and ES live hubs.
-  - New Nov 30 news line about 1.003 on the EN live hub (`site/live.json`) and the ES live hub.
-  - ES live hub "Actualizado" date set to the release day.
-- **Expired Black Friday wording:**
-  - EN live hub: "Now until Nov 30: Black Friday sales" removed.
-  - ES live hub: "Hasta el 30 nov: rebajas de Black Friday" removed.
+  - The launch checklist, the launch-day survival guide and the ES launch guide notes change from 1.002.002 to 1.003
+    (Nov 30). Each note is labelled "Update, Dec 7" / "Actualización, 7 dic" (`NOTICE_ON`); the other notes keep Nov 24.
+  - EN and ES live hubs: "Next patch: no date announced. The latest is 1.003 (Nov 30)."
+  - New Nov 30 news line about 1.003 on the EN live hub (`site/live.json`) and the ES live hub ("Última noticia: 30 nov").
+  - Both live hubs: "Last reviewed" / "Revisado el" = 2026-12-07 (`LIVE_REVIEWED`).
+- **Expired Black Friday wording (the rest was fixed in the Dec 6 audit release):**
   - `/guides/gta-6-black-friday/` put in the past tense: "When was…", "ran", "Was GTA 6 on sale…", "What was the best…".
-  - `/guides/gta-6-deals/`: "Was GTA 6 on sale for Black Friday?"
-  - `/es/guias/ofertas-gta-6/`: "¿GTA 6 tuvo descuento de Black Friday?"
   - `/guides/gta-6-ultimate-edition/`: "prices and deals change during Black Friday week" → "prices and deals change
     often".
   - Not changed: no prices, affiliate links, merchants or tracking IDs are touched.
@@ -36,7 +41,14 @@ procedures."
   order shifts on a few pages because modified dates change.
 
 ## Dec 6 checks (pre-release)
-- **Order test:** with buying-pages applied first and then this patch on a scratch clone, the build prints `ok 48`.
+- **v3 order test (Dec 6 evening):** on a clone at `7506201`, `git apply` buying-pages and then this patch: both clean,
+  and the tree is identical to the tested one. The build prints `ok 48`. `studio.sitecheck` with the date set to Dec 7
+  reports 0 problems. Dated Dec 6 it reports the 2026-12-07 dates as "in the future", so an early release is blocked.
+  The site, guide, verdict, home, stale, sitecheck and monitor tests pass (74 passed).
+- Rendered (v3, dated Dec 7): EN title "GTA 6 Update 1.003 Patch Notes (Nov 30): The Fixes That Matter"; ES "GTA 6
+  actualización 1.003: notas del parche (30 nov) y qué arregla". dateModified on both pages is 2026-12-07. Both hubs show
+  "Last reviewed December 7, 2026" / "Revisado el 7 de diciembre de 2026".
+- **v2 order test:** with buying-pages applied first and then this patch on a scratch clone, the build prints `ok 48`.
 - **Rendered pages:** each new wording is present and both expired Black Friday lines are gone.
 - **Tests:** the site, guide, verdict, home and stale tests pass (88 passed). Full suite on the scratch clone with BOTH patches applied (Dec 6): 774 passed, 40 skipped (the skips need media/output files that a clone doesn't have; main itself: 803 passed, 3 skipped).
 - **Evidence (claim level, read directly Dec 6; quotes machine-checked with `studio.sourcecheck quote`, 23 of 23
@@ -88,16 +100,19 @@ procedures."
    never hand-merge under time pressure.
 
 ## Release steps
-1. `git apply docs/proposals/patch-notes-1003.patch`. Set the dates to the release day in four places: `modified` in
-   both patch-notes JSONs, the "Last checked" / "Revisado" note in both, and the ES live-hub "Actualizado" line.
+1. `git apply docs/proposals/patch-notes-1003.patch`. After gates 3 and 4 pass, set the "Last checked December 6" /
+   "Revisado el 6 de diciembre" note in both patch-notes JSONs to the release day. The other dates are already
+   2026-12-07: `modified` in both patch-notes JSONs, `LIVE_REVIEWED` and the three `NOTICE_ON` entries in
+   `tools/site_guides.py`. If the release happens on another day, change those six dates to the release day too.
 2. `python tools/site_guides.py` (expect `ok 48`).
 3. Run the full tests. Check the 390 px mobile view of the two patch-notes pages and the two live hubs.
 4. Commit with the trailer. Run `python -m studio.release studio`, then `python -m studio.release site`.
 5. Read back live:
    - Both patch-notes titles.
    - The "latest update" FAQ answers.
-   - The two live hubs: no "Black Friday" in "Coming up".
-   - The four Black Friday FAQ wordings.
+   - The two live hubs: no "Black Friday" in "Coming up"; "Last reviewed" shows the release day; "1.003 (Nov 30)".
+   - The Black Friday guide's past-tense wording.
+   - `python -m studio.sitecheck --live` runs the Dec 6 audit checks on both hubs and both deals pages.
 6. `python -m studio.sitecheck --live`. Record the correction with `studio.facts` (fact-corrections-traced).
 7. Write this release's receipt (time, commits in both repos, read-back results) as a dated line in
    `content/learn/guide-launches.json` under `editorial-patch-notes-2026-12`. Report it in the next scheduled report.

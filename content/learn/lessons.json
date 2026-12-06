@@ -717,14 +717,19 @@
     "status": "confirmed",
     "text": "assumed the sale week ended with the date the page expired, instead of checking each offer's own end date"
    },
-   "correction": "neutral wording on both pages (some may still be live, check the retailer); no deal listed until re-verified",
+   "correction": "neutral wording on both pages (some may still be live, check the retailer); no deal listed until re-verified; Dec 6 (repeat): explicit dates only (store prices 'checked December 6, 2026'), Black Friday/Cyber Monday lists removed, dated items carry data-ends and drop from the build, hubs show 'Last reviewed <date>'",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_site_stale.py::test_offers_ended_needs_verified_end_dates"
+    "ref": "tests/test_sitecheck.py::test_passed_offer_dates_present_tense_only"
    },
-   "measurement": "studio.site_stale freshness warnings on deal pages (must be 0)",
-   "repeats": [],
-   "status": "fixed"
+   "measurement": "studio.sitecheck 0 problems (built site, --live time-sensitive pages) and studio.monitor daily content_problems = 0 on every public sitemap page; studio.site_stale freshness warnings on deal pages (must be 0)",
+   "repeats": [
+    {
+     "date": "2026-12-06",
+     "evidence": "Dec 6 independent website audit (owner 'INDEPENDENT WEBSITE AUDIT CORRECTIONS' #1-#2): the Nov 30 neutral wording itself went stale ('some may still be live today', 'cambian cada día'), the live hubs still listed 'Now until Nov 30: Black Friday sales' and a Nov 24 entry said 'on sale ... until Nov 30' in present tense on Dec 6"
+    }
+   ],
+   "status": "monitoring"
   },
   {
    "id": "L-ci-red-unnoticed",
@@ -1088,6 +1093,31 @@
     "ref": "tests/test_affscan.py::ChannelUploadsAreScanned"
    },
    "measurement": "python -m studio.affscan --live: 0 descriptions, 0 comments; units cover the full uploads lists",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-site-text-drift",
+   "date": "2026-12-06",
+   "areas": [
+    "website",
+    "research",
+    "spanish"
+   ],
+   "title": "Page text drifted out of date or out of step across pages and languages",
+   "what_happened": "Dec 6 independent audit of vicereplay.com: the live hubs claimed 'updated every day' and listed events that had ended; /gear/ said 212 GB in ways that contradicted its own calculator (PS5 'clear at least' figure used as the install size and for Xbox); Spanish pages showed the English 'Sources' heading and a logo pointing to the English home; sitemap lastmod changed on every build instead of on real revisions",
+   "expected": "every page states facts the way the source does, with explicit dates; each language's chrome stays in its language; lastmod moves only when a page really changes",
+   "evidence": "owner Dec 6 'VICE REPLAY - INDEPENDENT WEBSITE AUDIT CORRECTIONS' #1-#6; studio.sitecheck on the published checkout (HEAD before the fix) reports 97 problems from the new checks, 0 after",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.sitecheck checked structure (links, canonicals, hreflang, affiliate rules) but not page text over time or across pages; dates and shared labels were hand-maintained"
+   },
+   "correction": "Dec 6: hubs/deals/gear/storage/home rewritten with explicit dates and the PlayStation 'clear at least 212 GB on a PS5' / Xbox Store 'about 210 GB' wording; Fuentes + /es/ logo on every Spanish page; sitemap lastmod compared with the published checkout",
+   "prevention": {
+    "kind": "code",
+    "ref": "tests/test_sitecheck.py::test_contradictory_storage_spec"
+   },
+   "measurement": "studio.sitecheck problems from content_problems/date_problems = 0 before every site release (release gate) and in studio.monitor's daily run (site-check issue)",
    "repeats": [],
    "status": "fixed"
   }

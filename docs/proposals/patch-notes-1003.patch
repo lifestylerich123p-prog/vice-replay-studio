@@ -1,5 +1,5 @@
 diff --git a/site/guides/gta-6-black-friday.json b/site/guides/gta-6-black-friday.json
-index 16fb793..96778c2 100644
+index 17cc981..091d8e3 100644
 --- a/site/guides/gta-6-black-friday.json
 +++ b/site/guides/gta-6-black-friday.json
 @@ -11,7 +11,7 @@
@@ -31,21 +31,8 @@ index 16fb793..96778c2 100644
     "The standard PS5 DualSense (reported on sale on Nov 20; check today's price) and, if your console is full, a 2 TB PS5 SSD with a heatsink when it drops in price again."
    ]
   ],
-diff --git a/site/guides/gta-6-deals.json b/site/guides/gta-6-deals.json
-index 2d639c0..96d7db1 100644
---- a/site/guides/gta-6-deals.json
-+++ b/site/guides/gta-6-deals.json
-@@ -39,7 +39,7 @@
-    "No. Rockstar doesn't hand out GTA 6 codes on other websites, and 'free code' pages are scams."
-   ],
-   [
--   "Is GTA 6 on sale for Black Friday?",
-+   "Was GTA 6 on sale for Black Friday?",
-    "No. Take-Two said there were no plans to discount GTA 6 for the holidays, and offers on accessories change daily: check the retailer's live price, because we haven't re-checked when each one ends."
-   ]
-  ],
 diff --git a/site/guides/gta-6-notas-del-parche.json b/site/guides/gta-6-notas-del-parche.json
-index 3dc230b..5ab716a 100644
+index 3dc230b..3432184 100644
 --- a/site/guides/gta-6-notas-del-parche.json
 +++ b/site/guides/gta-6-notas-del-parche.json
 @@ -2,51 +2,75 @@
@@ -147,10 +134,10 @@ index 3dc230b..5ab716a 100644
    ]
 - ]
 + ],
-+ "modified": "2026-12-06"
++ "modified": "2026-12-07"
  }
 diff --git a/site/guides/gta-6-patch-notes.json b/site/guides/gta-6-patch-notes.json
-index c7e8e71..a4ee0cd 100644
+index c7e8e71..a4eec8f 100644
 --- a/site/guides/gta-6-patch-notes.json
 +++ b/site/guides/gta-6-patch-notes.json
 @@ -2,51 +2,75 @@
@@ -252,7 +239,7 @@ index c7e8e71..a4ee0cd 100644
    ]
 - ]
 + ],
-+ "modified": "2026-12-06"
++ "modified": "2026-12-07"
  }
 diff --git a/site/guides/gta-6-ultimate-edition.json b/site/guides/gta-6-ultimate-edition.json
 index d2b96d4..bdd2ebf 100644
@@ -267,21 +254,8 @@ index d2b96d4..bdd2ebf 100644
    ]
   ],
   "note": "Every place and item above is quoted from Rockstar's official Ultimate Edition page (rockstargames.com/VI/ultimate-edition). Prices from Tom's Guide and Shacknews. Prices: PlayStation Store (US) list prices, read Nov 30, 2026; other stores and regions differ, and an Amazon listing shows its own current price.",
-diff --git a/site/guides/ofertas-gta-6.json b/site/guides/ofertas-gta-6.json
-index 12d1c66..88bc0ae 100644
---- a/site/guides/ofertas-gta-6.json
-+++ b/site/guides/ofertas-gta-6.json
-@@ -39,7 +39,7 @@
-    "No. Rockstar no regala códigos de GTA 6 en otras páginas; las páginas de 'códigos gratis' son estafas."
-   ],
-   [
--   "¿GTA 6 tiene descuento de Black Friday?",
-+   "¿GTA 6 tuvo descuento de Black Friday?",
-    "No. Take-Two dijo que no había planes de rebajar GTA 6 en estas fiestas, y las ofertas de accesorios cambian cada día: revisa el precio en la tienda, porque no hemos vuelto a revisar cuándo termina cada una."
-   ]
-  ],
 diff --git a/site/live.json b/site/live.json
-index e8a6800..4087f72 100644
+index f496970..26bdca0 100644
 --- a/site/live.json
 +++ b/site/live.json
 @@ -3,6 +3,10 @@
@@ -296,10 +270,19 @@ index e8a6800..4087f72 100644
    "time": "Nov 26, 1 PM ET",
    "html": "Map update: <b>13 new spots</b> on our interactive map, from this week's finds that 2+ guides agree on: the <b>Backrooms</b> (Lake Tallaloko), the <b>Silent Hill hotel</b> in Crosstown (safe code 955214), the <b>Ninja Turtles</b> drain north of Millport, a <b>ghost ship</b> off Little Hardin Island, four legendary animals, and where to buy your first mask, get a tattoo or sell jewelry. <a href=\"/guides/gta-6-easter-eggs/\">Every easter egg on the map</a>"
 diff --git a/tools/site_guides.py b/tools/site_guides.py
-index 32029f5..ef67ee3 100644
+index b3ce700..852a6ab 100644
 --- a/tools/site_guides.py
 +++ b/tools/site_guides.py
-@@ -517,13 +517,13 @@ def faq_html(faq, lang="en"):
+@@ -16,7 +16,7 @@ DEALS_CHECKED = "Dec 6"  # Nov 30: expired Black Friday/Cyber Monday offers remo
+ # Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
+ # amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
+ # listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
+-LIVE_REVIEWED = "2026-12-06"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
++LIVE_REVIEWED = "2026-12-07"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
+ # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
+ # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
+ DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),
+@@ -535,17 +535,18 @@ def faq_html(faq, lang="en"):
  NOTICES = {
   "gta-6-unlock-time": 'GTA 6 is out: it unlocked on November 19, 2026. This page explains how the staggered launch worked. What\'s new now: <a href="/guides/gta-6-launch-live/">live updates</a>.',
   "gta-6-new-zealand-trick": 'GTA 6 has been out everywhere since November 19, so there\'s no reason to change your region now. What\'s new: <a href="/guides/gta-6-launch-live/">live updates</a>.',
@@ -316,29 +299,32 @@ index 32029f5..ef67ee3 100644
  }
  NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
  NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
-@@ -1068,9 +1068,8 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After
- <p class="meta">Last updated {UPDATES[0][0]} · Vice Replay · Updated every day</p>
+-NOTICE_ON = {}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
++NOTICE_ON = {"gta-6-launch-checklist": "2026-12-07", "gta-6-launch-day-survival-guide": "2026-12-07",
++             "guia-lanzamiento-gta-6": "2026-12-07"}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
+ 
+ 
+ def notice_label(slug, lang):
+@@ -1140,7 +1141,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After
  <p class="lede">GTA 6 came out on <b>November 19, 2026</b> on PS5 and Xbox Series X|S. Every confirmed update since then is on this page, newest first.</p>
  <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
--<li><b>Now until Nov 30:</b> Black Friday sales. GTA 6 itself is still full price. <a href="/guides/gta-6-black-friday/">What's worth buying</a></li>
- <li><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
--<li><b>Next patch:</b> no date yet. The latest is 1.002.002 (Nov 23). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
-+<li><b>Next patch:</b> no date yet. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
+ <li data-ends="2026-12-10"><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
+-<li><b>Next patch:</b> no date announced. <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
++<li><b>Next patch:</b> no date announced. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
  <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
  <h2>Latest updates</h2>
  {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
-@@ -1145,14 +1144,14 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
+@@ -1215,13 +1216,14 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
  guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias tras el lanzamiento",
   "Noticias de GTA 6, de la más nueva a la más vieja: notas del parche, récords de ventas y de streaming, The Game Awards y PC. Todo revisado en 2+ fuentes.",
   "2026-11-18", f"""<h1>Noticias de GTA 6: <span>en vivo</span></h1>
--<p class="meta">Actualizado el 24 de noviembre de 2026 · Vice Replay</p>
-+<p class="meta">Actualizado el 7 de diciembre de 2026 · Vice Replay</p>
+-<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 24 nov · Vice Replay</p>
++<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 30 nov · Vice Replay</p>
  <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
  <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
--<li><b>Hasta el 30 nov:</b> rebajas de Black Friday; GTA 6 sigue a precio completo</li>
- <li><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
--<li><b>Próximo parche:</b> sin fecha. El último es el 1.002.002 (23 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
-+<li><b>Próximo parche:</b> sin fecha. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
+ <li data-ends="2026-12-10"><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
+-<li><b>Próximo parche:</b> sin fecha anunciada. <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
++<li><b>Próximo parche:</b> sin fecha anunciada. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
  <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
  <h2>Últimas noticias</h2>
 +<div class="note"><b>30 nov</b><br>Rockstar lanzó la actualización 1.003 (Title Update 930.087.001) para PS5 y Xbox Series X|S: arregla misiones trabadas en todos los capítulos, cierres, el clima y la tasa de cuadros al reanudar en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Qué arregla</a>.</div>
