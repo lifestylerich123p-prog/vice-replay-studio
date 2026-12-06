@@ -1125,5 +1125,38 @@
   "heard": "Busea hasta el barco, hundido por el cuchillo, maldito.",
   "match": 0.89,
   "terms": {}
+ },
+ "84f9e7c693e5fd23": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, el mapa de GTA seis es más o menos el doble que el de GTA cinco.",
+  "heard": "Según Rockstar, el mapa de GTA 6 es más o menos el doble que el de GTA 5.",
+  "match": 0.89,
+  "terms": {
+   "Rockstar": true,
+   "GTA": true
+  }
+ },
+ "d088c05c47c81f44": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Rocstar dice que es el mapa más grande que ha hecho.",
+  "heard": "Pogstar dice que es el mapa más grande que ha hecho.",
+  "match": 0.91,
+  "terms": {
+   "Rockstar": false
+  }
+ },
+ "0d4e1fb16176d29e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las cifras de los fans no cuadran porque algunas cuentan el mar de los cayos.",
+  "heard": "Las cifras de los fans no cuadran porque algunas cuentan el mar de los callos.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "6e65b0d6a51f2f25": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Explóralo todo en nuestro mapa interactivo gratis.",
+  "heard": "Explóralo todo de nuestro mapa interactivo gratis.",
+  "match": 0.86,
+  "terms": {}
  }
 }
