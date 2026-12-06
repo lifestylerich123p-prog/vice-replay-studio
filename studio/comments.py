@@ -168,8 +168,26 @@ def keep_old_text(old, lang="en", c=None):
     from . import affiliate
     if affiliate.active(c, prop=f"youtube-{lang}"):
         return old
-    lines = [ln for ln in old.splitlines() if not affiliate.LINK.search(ln)]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    return affiliate.drop_affiliate_lines(old)[0]     # Dec 6: tagged affiliate lines only; ambiguous ones stay
+
+
+def audit_open(rec):
+    """Owner Dec 6: "Preserve the original text in an existing audit record before automatic corrections." The record
+    (with "before") is saved in our-comments.json affiliate_cleanup BEFORE the edit is sent; audit_close finishes it."""
+    rec = dict(rec, status="pending")
+    rec["id"] = f"{rec['video']}:{rec.get('comment_id', 'description')}:{rec['at']}"
+    led = ledger()
+    led.setdefault("affiliate_cleanup", []).append(rec)
+    save(led)
+    return rec["id"]
+
+
+def audit_close(rid, **fields):
+    led = ledger()
+    for r in led.get("affiliate_cleanup", []):
+        if r.get("id") == rid:
+            r.update(fields)
+    save(led)
 
 
 def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
@@ -229,6 +247,11 @@ def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
         if not got.startswith(correction.strip()[:40]):
             raise Fail("confirm", f"edited comment {c['id']} doesn't read back with the correction: {got[:80]!r}")
         rec = {"video": vid, "comment_id": c["id"], "action": "edited (correction first, old text kept)", "text": got}
+        from . import affiliate
+        amb = affiliate.drop_affiliate_lines(old)[2]
+        if amb:                                   # Dec 6: an ambiguous link is kept and reported, never deleted here
+            rec["ambiguous_kept"] = amb
+            print(f"AMBIGUOUS link kept in our comment on {vid} (report to the owner): {' | '.join(amb)[:200]}")
     rec.update(url=f"https://www.youtube.com/watch?v={vid}&lc={rec['comment_id']}", lang=lang,
                at=dt.datetime.now(dt.timezone.utc).isoformat()[:19],
                pinned="not verified (YouTube's API can't pin; pin it in YouTube Studio)")
@@ -265,9 +288,16 @@ def clean(vid, lang="en", req=None, tok=None, dry=False):
         if dry:
             done.append({"video": vid, "would_edit": c["id"], "new_text": new})
             continue
+        from . import affiliate
+        _, removed, ambiguous = affiliate.drop_affiliate_lines(old)
+        rec = {"video": vid, "comment_id": c["id"], "action": "affiliate line removed (property not listed)",
+               "before": old, "removed": removed, "ambiguous_kept": ambiguous, "lang": lang,
+               "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19]}
+        rid = audit_open(rec)                      # original saved before the edit is sent
         try:
             req("PUT", f"{API}/comments?part=snippet", tok, {"id": c["id"], "snippet": {"textOriginal": new}})
         except SystemExit as e:
+            audit_close(rid, status="failed", error=str(e)[:200])
             raise Fail("post", str(e))
         got = ""
         for wait in (0, 4, 8, 16):
@@ -276,14 +306,10 @@ def clean(vid, lang="en", req=None, tok=None, dry=False):
             got = ((back.get("items") or [{}])[0].get("snippet") or {}).get("textOriginal", "")
             if got == new:
                 break
+        audit_close(rid, after=got, read_back_ok=got == new, status="done" if got == new else "read-back failed")
         if got != new:
             raise Fail("confirm", f"edited comment {c['id']} doesn't read back without the link: {got[:80]!r}")
-        rec = {"video": vid, "comment_id": c["id"], "action": "affiliate line removed (property not listed)",
-               "before": old, "after": got, "lang": lang, "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19]}
-        led = ledger()
-        led.setdefault("affiliate_cleanup", []).append(rec)
-        save(led)
-        done.append(rec)
+        done.append(dict(rec, id=rid, after=got, read_back_ok=True, status="done"))
     return done
 
 

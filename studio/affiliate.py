@@ -26,6 +26,35 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CFG = ROOT / "content" / "affiliate.json"
 LINK = re.compile(r"https?://(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to)/\S*", re.I)
+AFF_MARK = re.compile(r"[?&](?:tag|ascsubtag|linkCode|linkId)=", re.I)
+OTHER_LINK = re.compile(r"https?://|www\.|\b(?!amazon\.|amzn\.)[\w-]+\.(?:com|net|org|io|tv|gg|me|co)\b", re.I)
+
+
+def link_kind(line):
+    """Owner Dec 6: "Remove only prohibited affiliate content and preserve legitimate disclosures. If a link is
+    ambiguous, report it rather than automatically deleting it." 'affiliate' = every link on the line is an Amazon URL
+    carrying an affiliate marker (tag=, ascsubtag=, linkCode=, linkId=) and nothing else on it is a link or domain;
+    'ambiguous' = an Amazon link without a visible marker (amzn.to short links: the target is unknown) or a line that
+    also carries another link; '' = no Amazon link (disclosures and every other line)."""
+    urls = LINK.findall(line or "")
+    if not urls:
+        return ""
+    if all(AFF_MARK.search(u) for u in urls) and not OTHER_LINK.search(LINK.sub(" ", line)):
+        return "affiliate"
+    return "ambiguous"
+
+
+def drop_affiliate_lines(text):
+    """(new text, removed lines, ambiguous lines kept): only 'affiliate' lines go; nothing else changes."""
+    keep, removed, ambiguous = [], [], []
+    for ln in (text or "").splitlines():
+        kind = link_kind(ln)
+        (removed if kind == "affiliate" else keep).append(ln)
+        if kind == "ambiguous":
+            ambiguous.append(ln.strip())
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip(), removed, ambiguous
+
+
 PRICE = re.compile(r"[$€£]\s?\d|\d+(?:[.,]\d+)?\s?(?:USD|dollars|dólares)\b", re.I)
 AMAZON_SENTENCE = "as an amazon associate"
 # a set is relevant only when the video itself talks about it (title, tags, script)

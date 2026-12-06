@@ -56,9 +56,6 @@ class Scan(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class ChannelUploadsAreScanned(unittest.TestCase):
     """Dec 6: videos uploaded by hand aren't in uploads.json; the live scan must still read them."""
@@ -74,3 +71,75 @@ class ChannelUploadsAreScanned(unittest.TestCase):
         self.assertEqual(ids, ["REG1", "HAND1", "HAND2"])
         self.assertEqual(found["units"], 2)
 
+
+class OnlyProhibitedContentIsRemoved(unittest.TestCase):
+    """Owner Dec 6: "Preserve the original text in an existing audit record before automatic corrections. Remove only
+    prohibited affiliate content and preserve legitimate disclosures. If a link is ambiguous, report it rather than
+    automatically deleting it." Synthetic links only."""
+    DISC = "Affiliate disclosure: vicereplay.com guides contain affiliate links; we may earn a commission."
+
+    def test_kinds(self):
+        self.assertEqual(affiliate.link_kind(f"GTA 6 for PS5: {LINK} (affiliate link)"), "affiliate")
+        self.assertEqual(affiliate.link_kind("https://www.amazon.com/dp/B000TEST00?linkCode=ll1&x=1"), "affiliate")
+        self.assertEqual(affiliate.link_kind("https://www.amazon.com/dp/B000TEST00"), "ambiguous")     # no marker
+        self.assertEqual(affiliate.link_kind("https://amzn.to/3xTEST"), "ambiguous")                  # target unknown
+        self.assertEqual(affiliate.link_kind(f"{LINK} or https://vicereplay.com/gear/"), "ambiguous")  # mixed line
+        self.assertEqual(affiliate.link_kind(f"{LINK} see vicereplay.com/gear"), "ambiguous")
+        self.assertEqual(affiliate.link_kind(self.DISC), "")
+        self.assertEqual(affiliate.link_kind("As an Amazon Associate we earn from qualifying purchases."), "")
+
+    def test_strip_keeps_disclosure_and_ambiguous_lines(self):
+        text = f"Intro\n\nBuy: {LINK}\nShort: https://amzn.to/3xTEST\n\n{self.DISC}"
+        new, removed, amb = affiliate.drop_affiliate_lines(text)
+        self.assertEqual(new, f"Intro\n\nShort: https://amzn.to/3xTEST\n\n{self.DISC}")
+        self.assertEqual(removed, [f"Buy: {LINK}"])
+        self.assertEqual(amb, ["Short: https://amzn.to/3xTEST"])
+        self.assertEqual(affscan.strip_links(text), new)
+
+    def test_ambiguous_only_comment_is_not_edited(self):
+        from studio import comments
+        old = "Nice spot!\nhttps://amzn.to/3xTEST"
+        self.assertEqual(comments.keep_old_text(old, "en", c=OFF), old)
+
+    def _ledger(self, tmp):
+        from studio import comments
+        return mock.patch.object(comments, "LEDGER", Path(tmp) / "our-comments.json")
+
+    def test_original_is_saved_before_the_edit_and_kept_when_it_fails(self):
+        from studio import comments
+        sn = {"title": "T", "categoryId": "20", "description": f"Intro\n{LINK}\n{self.DISC}"}
+        with tempfile.TemporaryDirectory() as tmp, self._ledger(tmp):
+            seen = {}
+
+            def req(method, url, tok, body=None):
+                if method == "PUT":
+                    seen["at_put"] = json.loads(comments.LEDGER.read_text())["affiliate_cleanup"][-1]
+                    raise SystemExit("HTTP 403: forbidden")
+                raise AssertionError("no read-back after a failed edit")
+            res = affscan.fix_description(req, "t", "VID1", sn, "https://x/")
+            self.assertEqual(seen["at_put"]["before"], sn["description"])     # saved BEFORE the edit was sent
+            self.assertEqual(seen["at_put"]["status"], "pending")
+            rec = json.loads(comments.LEDGER.read_text())["affiliate_cleanup"][-1]
+            self.assertEqual((rec["status"], rec["before"]), ("failed", sn["description"]))
+            self.assertFalse(res["read_back_ok"])
+
+    def test_successful_edit_removes_only_the_tagged_line(self):
+        from studio import comments
+        sn = {"title": "T", "categoryId": "20", "description": f"Intro\n{LINK}\nhttps://amzn.to/3xTEST\n{self.DISC}"}
+        sent = {}
+        with tempfile.TemporaryDirectory() as tmp, self._ledger(tmp), mock.patch.object(affscan.time, "sleep"):
+            def req(method, url, tok, body=None):
+                if method == "PUT":
+                    sent["desc"] = body["snippet"]["description"]
+                    return {}, {}
+                return {"items": [{"snippet": {"title": "T", "description": sent["desc"]}}]}, {}
+            res = affscan.fix_description(req, "t", "VID2", sn, "https://x/")
+            rec = json.loads(comments.LEDGER.read_text())["affiliate_cleanup"][-1]
+        self.assertEqual(sent["desc"], f"Intro\nhttps://amzn.to/3xTEST\n{self.DISC}")
+        self.assertTrue(res["read_back_ok"])
+        self.assertEqual((rec["status"], rec["removed"], rec["ambiguous_kept"]),
+                         ("done", [LINK], ["https://amzn.to/3xTEST"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

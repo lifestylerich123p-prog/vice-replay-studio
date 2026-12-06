@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 23,
+ "version": 24,
  "updated": "2026-12-06",
- "sha": "75591d364eb0",
+ "sha": "ce9b9f2ef8b1",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -341,13 +341,15 @@
    "id": "affiliate-scan-gate",
    "project": "vice-replay",
    "since": "2026-12-01",
-   "rule": "No Amazon link on a property that isn't listed in Associates Central (today only vicereplay.com); the affiliate scanner is a mandatory publishing condition (descriptions, comments, Instagram, templates, correction tools) Owner Dec 6 (commercial update): removing Amazon links doesn't remove FTC disclosure duties: a YouTube description that links a vicereplay.com page with affiliate links carries the disclosure line ('Affiliate disclosure: vicereplay.com guides and its gear page contain affiliate links...') next to the link; the site keeps its own disclosures. The live scan reads every video in each channel's uploads list, not only our upload records (hand-uploaded videos included). Runs daily in the 1:05 PM report (step 2b), across both complete channel inventories including hand-uploaded videos (owner Dec 6).",
-   "source": "owner Nov 26 (property listing) + owner Dec 1 'Project Autopilot' #3/#9 + 'Autonomy 2.0' #10 | Owner Dec 6, 'VICE REPLAY — COMMERCIAL RESEARCH UPDATE': 'Maintain operations-only mode ... Removing direct Amazon links does not automatically eliminate applicable FTC disclosure obligations. Preserve appropriate disclosures in the video, description and affiliate website ... Use Pedro for original thumbnails and visual assets when genuinely needed. No new sessions, development projects, paid tools or additional spending. Incorporate these findings into existing operations only.' | Owner Dec 6: 'Maintain the expanded scanner across both complete channel inventories, including manually uploaded content ... Escalate only genuine operational failures or compliance risks.'",
+   "rule": "No Amazon link on a property that isn't listed in Associates Central (today only vicereplay.com); the affiliate scanner is a mandatory publishing condition (descriptions, comments, Instagram, templates, correction tools) Owner Dec 6 (commercial update): removing Amazon links doesn't remove FTC disclosure duties: a YouTube description that links a vicereplay.com page with affiliate links carries the disclosure line ('Affiliate disclosure: vicereplay.com guides and its gear page contain affiliate links...') next to the link; the site keeps its own disclosures. The live scan reads every video in each channel's uploads list, not only our upload records (hand-uploaded videos included). Runs daily in the 1:05 PM report (step 2b), across both complete channel inventories including hand-uploaded videos (owner Dec 6). Automatic corrections (owner Dec 6): the original text is saved in the existing audit record (content/learn/our-comments.json affiliate_cleanup, status pending) BEFORE the edit is sent; only clearly tagged Amazon affiliate lines are removed (affiliate.link_kind: every link on the line an Amazon URL with tag=/ascsubtag=/linkCode=/linkId=); disclosures and every other line stay; an ambiguous link (no visible tag, amzn.to short link, or a line mixing other links) is reported in the 1:05 PM owner line, never deleted automatically. The scanner stays inside the 1:05 PM report.",
+   "source": "owner Nov 26 (property listing) + owner Dec 1 'Project Autopilot' #3/#9 + 'Autonomy 2.0' #10 | Owner Dec 6, 'VICE REPLAY — COMMERCIAL RESEARCH UPDATE': 'Maintain operations-only mode ... Removing direct Amazon links does not automatically eliminate applicable FTC disclosure obligations. Preserve appropriate disclosures in the video, description and affiliate website ... Use Pedro for original thumbnails and visual assets when genuinely needed. No new sessions, development projects, paid tools or additional spending. Incorporate these findings into existing operations only.' | Owner Dec 6: 'Maintain the expanded scanner across both complete channel inventories, including manually uploaded content ... Escalate only genuine operational failures or compliance risks.' | Owner Dec 6: 'Daily compliance monitoring accepted. Preserve the original text in an existing audit record before automatic corrections. Remove only prohibited affiliate content and preserve legitimate disclosures. If a link is ambiguous, report it rather than automatically deleting it. Keep the scanner inside the existing 1:05 PM report.'",
    "scope": "YouTube EN/ES, Instagram, TikTok captions; the website follows studio/affiliate.py",
    "enforced_by": [
     "studio/affscan.py",
     "studio/approvals.py",
-    "tests/test_affscan.py"
+    "studio/comments.py",
+    "tests/test_affscan.py",
+    "tests/test_comment_corrections.py"
    ]
   },
   {
@@ -733,6 +735,11 @@
    "version": 23,
    "date": "2026-12-06",
    "why": "affiliate scan runs daily in the 1:05 PM report across both full channel inventories"
+  },
+  {
+   "version": 24,
+   "date": "2026-12-06",
+   "why": "owner Dec 6: compliance scanner safeguards (audit before edit, tagged lines only, ambiguous reported)"
   }
  ],
  "events": []

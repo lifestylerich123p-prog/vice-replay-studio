@@ -102,8 +102,13 @@ def gate_problem(desc, lang="en", c=None):
 
 
 def strip_links(text):
-    lines = [ln for ln in (text or "").splitlines() if not LINK.search(ln)]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    """Owner Dec 6: only clearly tagged affiliate lines go (affiliate.link_kind); ambiguous links and disclosures stay."""
+    return affiliate.drop_affiliate_lines(text)[0]
+
+
+def _kinds(text):
+    _, removed, ambiguous = affiliate.drop_affiliate_lines(text)
+    return removed, ambiguous
 
 
 def _channel(lang):
@@ -136,7 +141,7 @@ def scan_live(fix=False, langs=("en", "es")):
     """Our YouTube descriptions (every privacy status) and our top comments on public videos."""
     from . import comments
     api = "https://youtube.googleapis.com/youtube/v3/"
-    found = {"descriptions": [], "comments": [], "fixed": [], "units": 0}
+    found = {"descriptions": [], "comments": [], "ambiguous": [], "fixed": [], "units": 0}
     for lang in langs:
         reg = ROOT / "content" / "learn" / ("uploads-es.json" if lang == "es" else "uploads.json")
         ids = list(json.loads(reg.read_text()).keys())
@@ -153,7 +158,11 @@ def scan_live(fix=False, langs=("en", "es")):
             continue
         for vid, v in live.items():
             sn, priv = v["snippet"], v["status"]["privacyStatus"]
-            if LINK.search(sn.get("description", "")):
+            removed, ambiguous = _kinds(sn.get("description", ""))
+            if ambiguous:                        # Dec 6: reported for the owner, never deleted automatically
+                found["ambiguous"].append({"lang": lang, "video": vid, "where": "description", "privacy": priv,
+                                           "lines": [a[:120] for a in ambiguous]})
+            if removed:
                 found["descriptions"].append({"lang": lang, "video": vid, "privacy": priv, "title": sn["title"][:60]})
                 if fix:
                     found["fixed"].append(fix_description(req, tok, vid, sn, api))
@@ -167,8 +176,13 @@ def scan_live(fix=False, langs=("en", "es")):
             found["units"] += 1
             for th in t.get("items", []):
                 c = th["snippet"]["topLevelComment"]
-                if (c["snippet"].get("authorChannelId") or {}).get("value") == me and LINK.search(
-                        c["snippet"].get("textOriginal", "")):
+                if (c["snippet"].get("authorChannelId") or {}).get("value") != me:
+                    continue
+                removed, ambiguous = _kinds(c["snippet"].get("textOriginal", ""))
+                if ambiguous:
+                    found["ambiguous"].append({"lang": lang, "video": vid, "where": f"comment {c['id']}",
+                                               "privacy": priv, "lines": [a[:120] for a in ambiguous]})
+                if removed:
                     found["comments"].append({"lang": lang, "video": vid, "comment": c["id"]})
                     if fix:
                         found["fixed"] += [{"video": vid, "comment": r["comment_id"], "action": r["action"]}
@@ -177,26 +191,31 @@ def scan_live(fix=False, langs=("en", "es")):
 
 
 def fix_description(req, tok, vid, sn, api):
-    """Drop the Amazon-link lines from one description; same title/tags/category; read back; ledger record."""
+    """Drop only the tagged affiliate lines from one description (ambiguous links and disclosures stay); same
+    title/tags/category. Owner Dec 6: the original is saved in the audit record BEFORE the edit is sent; read back."""
     from . import comments
-    new = strip_links(sn["description"])
+    new, removed, ambiguous = affiliate.drop_affiliate_lines(sn["description"])
+    rid = comments.audit_open({"video": vid, "where": "description",
+                               "action": "affiliate lines removed (property not listed)", "before": sn["description"],
+                               "removed": removed, "ambiguous_kept": ambiguous,
+                               "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19]})
     body = {"id": vid, "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage",
                                                       "defaultAudioLanguage") if k in sn}}
     body["snippet"]["description"] = new
-    req("PUT", api + "videos?part=snippet", tok, body)
-    got = ""
+    try:
+        req("PUT", api + "videos?part=snippet", tok, body)
+    except (SystemExit, Exception) as e:
+        comments.audit_close(rid, status="failed", error=str(e)[:200])
+        return {"video": vid, "where": "description", "read_back_ok": False, "error": str(e)[:200]}
+    got, back = "", {"items": [{"snippet": {}}]}
     for wait in (2, 4, 8):
         time.sleep(wait)
         back, _ = req("GET", api + f"videos?part=snippet&id={vid}", tok)
         got = back["items"][0]["snippet"]["description"]
-        if not LINK.search(got):
+        if not _kinds(got)[0]:
             break
-    ok = not LINK.search(got) and back["items"][0]["snippet"]["title"] == sn["title"]
-    rec = {"video": vid, "where": "description", "action": "affiliate lines removed (property not listed)",
-           "before": sn["description"], "read_back_ok": ok, "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19]}
-    led = comments.ledger()
-    led.setdefault("affiliate_cleanup", []).append(rec)
-    comments.save(led)
+    ok = not _kinds(got)[0] and back["items"][0]["snippet"].get("title") == sn["title"]
+    comments.audit_close(rid, after=got, read_back_ok=ok, status="done" if ok else "read-back failed")
     return {"video": vid, "where": "description", "read_back_ok": ok}
 
 
@@ -212,11 +231,14 @@ def main(argv=None):
     if a.live:
         res = scan_live(fix=a.fix)
         print(f"LIVE (~{res['units']} API units): {len(res['descriptions'])} description(s), "
-              f"{len(res['comments'])} comment(s) with an Amazon link")
+              f"{len(res['comments'])} comment(s) with a tagged Amazon affiliate link")
         for d in res["descriptions"]:
             print(f"  description {d['lang']} {d['video']} ({d['privacy']}): {d['title']}")
         for d in res["comments"]:
             print(f"  comment {d['lang']} {d['video']} {d['comment']}")
+        print(f"AMBIGUOUS (reported, never deleted automatically): {len(res['ambiguous'])}")
+        for d in res["ambiguous"]:
+            print(f"  {d['lang']} {d['video']} {d['where']} ({d['privacy']}): {' | '.join(d['lines'])}")
         for d in res["fixed"]:
             print(f"  FIXED {json.dumps(d, ensure_ascii=False)}")
     out = ROOT / "content" / "learn" / "affscan.json"
