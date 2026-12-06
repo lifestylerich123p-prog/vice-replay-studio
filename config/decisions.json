@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 18,
- "updated": "2026-12-05",
- "sha": "95b022d9fa53",
+ "version": 19,
+ "updated": "2026-12-06",
+ "sha": "ae63c6b92f38",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -212,10 +212,17 @@
    "id": "what-if-arena-separate",
    "project": "all-projects",
    "since": "2026-11-28",
-   "rule": "Vice Replay never modifies What If Arena; shared records (credit ledger) may attribute its spending",
+   "rule": "Vice Replay never modifies What If Arena; shared records (credit ledger) may attribute its spending. Project isolation (owner Dec 6): an instruction meant for another project that reaches a Vice Replay chat is not executed; the chat says it has no record of it, changes nothing (publishing, slots, releases stay as they are) and asks where it belongs. Owner, Dec 6, after a misrouted What If Arena deploy instruction (deploy-scope-907c753): \"Your decision not to execute an unrelated instruction is correct. Record this as a successful project-isolation safeguard.\"",
    "source": "owner",
    "enforced_by": [
     "process"
+   ],
+   "events": [
+    {
+     "date": "2026-12-06",
+     "kind": "safeguard-success",
+     "what": "Misrouted What If Arena deploy instruction not executed in the Vice Replay main chat; nothing sent, paused or deployed; owner confirmed correct"
+    }
    ]
   },
   {
@@ -688,6 +695,11 @@
    "version": 18,
    "date": "2026-12-05",
    "why": "context-compaction-dec5"
+  },
+  {
+   "version": 19,
+   "date": "2026-12-06",
+   "why": "what-if-arena-separate: owner-confirmed project-isolation safeguard (misrouted instruction not executed, Dec 6)"
   }
  ]
 }
