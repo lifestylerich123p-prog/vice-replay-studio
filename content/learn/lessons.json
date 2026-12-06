@@ -967,6 +967,30 @@
    "measurement": "0 commits with conflict markers; hook refusals logged",
    "repeats": [],
    "status": "open"
+  },
+  {
+   "id": "L-mapseries-placeholder-retroactive",
+   "date": "2026-12-06",
+   "areas": [
+    "scheduling",
+    "publishing"
+   ],
+   "title": "Held map-series placeholders shifted numbers once a later Short was uploaded",
+   "what_happened": "Dec 6 3:45 AM: military-base-jets (Dec 7 6 PM, rendered as Map Spot #14) was uploaded early; the Dec 5 placeholder rule then counted the two held Dec 5 6 PM items (white fox, black panther) because a later member was now uploaded, showing it as #16 and every booked Short after it as +2 (doctor: out of order). Running mapseries number would have re-rendered 14 booked Shorts with wrong numbers and left a #14/#15 gap.",
+   "expected": "Held items whose slot passed without an upload take no number unless the next uploaded Short was numbered with them.",
+   "evidence": "python -m studio.mapseries show (Dec 6 6:50 AM ET): #16 military-base-jets uploaded xvdv_rsJNEM, red-dead #17 'episode says 15' ... early-helicopter #30 'episode says 28'; YouTube descriptions read back: #9 tvpqPOgIyJY, #10 uIeNI5YNApI, #11 EhUFepOB3EA, #12 3ZnShxwD4vQ",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "members() decided a placeholder's number only by whether ANY later member was uploaded, not by whether that upload was numbered with the placeholder; uploading ahead (up to 2 days) flips the condition after rendering."
+   },
+   "correction": "A placeholder keeps a number only when the next uploaded Short's stored spot leaves room for it; numbering stays positional so uploaded descriptions don't change. Caught before the nightly runs; nothing re-rendered or published wrong.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_mapseries_held.py::HeldKeepsNumber::test_uploaded_short_numbered_without_the_placeholder_keeps_its_number"
+   },
+   "measurement": "studio.doctor 'Map series numbers match the schedule' after every 3:45 AM upload run; 0 stale members",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

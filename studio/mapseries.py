@@ -125,9 +125,20 @@ def members(queue_items, uploads, load, lang="en"):
     last_up = max([i for i, m in enumerate(out) if m["vid"]] or [-1])
     out = [m for i, m in enumerate(out) if not (m["placeholder"] and i > last_up)]
     if lang == "en":
-        for i, m in enumerate(out, 1):
+        # Dec 6 fix: a held placeholder keeps a number only when the next uploaded Short was numbered WITH it (its
+        # stored `spot` leaves room for the placeholder). Otherwise a placeholder whose slot passed before a later Short
+        # was uploaded shifted every number after it (Dec 6: white-fox + black-panther pushed the uploaded #14 to #16
+        # and every booked Short after it up by two). Numbering stays positional: uploaded descriptions follow it.
+        keep = []
+        for i, m in enumerate(out):
+            if m["placeholder"]:
+                nxt = next((u for u in out[i + 1:] if u["vid"]), None)
+                if nxt is not None and nxt["stored"] is not None and nxt["stored"] < len(keep) + 2:
+                    continue  # the uploaded Short after it was numbered without it: no number, no gap
+            keep.append(m)
+        for i, m in enumerate(keep, 1):
             m["n"] = i
-        return out
+        return keep
     for m in out:
         if m["vid"]:
             m["n"] = m["stored"] if m["stored"] is not None else m["legacy"]
