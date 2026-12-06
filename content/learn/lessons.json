@@ -1041,6 +1041,31 @@
    "measurement": "tests/test_tiktok_snapshots.py and tests/test_promo.py LateCheckpoints pass; the next tiktok-<date>.json is read with n > 0 by opportunities and xplat.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-site-fix-not-traced-to-videos",
+   "date": "2026-12-06",
+   "areas": [
+    "research",
+    "publishing",
+    "website"
+   ],
+   "title": "A wording fix made on the website never reached the videos with the same claim",
+   "what_happened": "Nov 30 official verification changed the site's install size to 'at least 212 GB on PS5' (not 'up to', not Rockstar) but registered no cut claim; 6 public EN videos kept 'up to 212 GB' (2 of them 'Rockstar says') until Dec 6, and the private storage video MIvka1jBpJ0 still says it",
+   "expected": "every asset with the old wording found and corrected the same day (decision fact-corrections-traced)",
+   "evidence": "content/research/2026-11-30/official-verification.md id 42; Dec 6 python -m studio.facts impact 'up to 212' listed 5 public videos; the 3-days Short wPPhLBHS7-M was found by hand",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "the Nov 30 fix predates the Dec 1 tracing rule and was never added to cut-claims.json, so neither studio.sitecheck nor studio.facts impact looked for it; the impact index also missed wPPhLBHS7-M (suspected: one row per episode)"
+   },
+   "correction": "Dec 6: correction comment + dated description line on 6 public videos, site live line fixed, 'up to 212' added to cut-claims.json, OWNER-TODO #22 asks for the correction line before MIvka1jBpJ0 goes public",
+   "prevention": {
+    "kind": "gate",
+    "ref": "content/learn/cut-claims.json::up to 212"
+   },
+   "measurement": "python -m studio.sitecheck: no 'up to 212' problem; python -m studio.facts impact 'up to 212': only corrected or private rows",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

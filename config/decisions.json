@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 20,
+ "version": 21,
  "updated": "2026-12-06",
- "sha": "9ddbd41ea262",
+ "sha": "2b483a6b2645",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -608,8 +608,8 @@
    "id": "ops-focus-dec6",
    "project": "vice-replay",
    "since": "2026-12-06",
-   "rule": "Operations focus (until the owner lifts it): discretionary development and additional research assignments are SUSPENDED; normal English and Spanish publishing continues through the existing gates and slots. Allowed: the scheduled jobs as they are, fixes for failures that block publishing, releases, accuracy or security, Monday's Map v2 activation and then the separate buying-pages release only if all gates pass, the existing hardware-bridge-2026-12 experiment and the Windsor regression checks through scheduled operations, and the English bank-vault topic researched only inside the normal Sunday scout (no other session). Held: website roadmap items, new tools/features, new experiments, December cost-trial steps that add sessions or change trigger models, new research assignments. Future competitive strategy and commercially sensitive research (competitor learning, commercial opportunity and buying-intent analyses, monetization strategy) stays PRIVATE: the main chat stores it in Drive 'Creator HQ'; scheduled sessions without Drive put it only in their message to the main chat; operational measurements the tools read (guide-launches, web/search stores, experiment readouts) stay where they are; no repository migration now. No spending, paid analytics, Everygen consumption or new infrastructure. Report through the existing scheduled reports; message the owner only for genuine blockers, release failures or decisions that need them. Focus: audience growth and verified revenue.",
-   "source": "owner Dec 6, after accepting Implementation 002.4: 'Suspend discretionary development and additional research assignments ... Keep future competitive strategy and commercially sensitive research private. No repository migration is needed now ... Focus on audience growth and verified revenue, not additional software development.'",
+   "rule": "Operations focus (until the owner lifts it): discretionary development and additional research assignments are SUSPENDED; normal English and Spanish publishing continues through the existing gates and slots. Allowed: the scheduled jobs as they are, fixes for failures that block publishing, releases, accuracy or security, Monday's Map v2 activation and then the separate buying-pages release only if all gates pass, the existing hardware-bridge-2026-12 experiment and the Windsor regression checks through scheduled operations, and the English bank-vault topic researched only inside the normal Sunday scout (no other session). Held: website roadmap items, new tools/features, new experiments, December cost-trial steps that add sessions or change trigger models, new research assignments. Future competitive strategy and commercially sensitive research (competitor learning, commercial opportunity and buying-intent analyses, monetization strategy) stays PRIVATE: the main chat stores it in Drive 'Creator HQ'; scheduled sessions without Drive put it only in their message to the main chat; operational measurements the tools read (guide-launches, web/search stores, experiment readouts) stay where they are; no repository migration now. No spending, paid analytics, Everygen consumption or new infrastructure. Report through the existing scheduled reports; message the owner only for genuine blockers, release failures or decisions that need them. Focus: audience growth and verified revenue. December cost-trial weeks 2-4 stay suspended by the owner's decision (Dec 6); the Dec 7/14/20 check-ins measure and report only.",
+   "source": "owner Dec 6, after accepting Implementation 002.4: 'Suspend discretionary development and additional research assignments ... Keep future competitive strategy and commercially sensitive research private. No repository migration is needed now ... Focus on audience growth and verified revenue, not additional software development.' | Owner Dec 6 (later message): \"Operations-only directive accepted. Keep weeks 2–4 of the December cost trials suspended. Measurement-only check-ins may continue. Maintain normal publishing and Monday's authorized releases. Keep competitive research private. I will handle OWNER-TODO #22 through YouTube Studio after confirming the storage video is cleared for publication. No new development, research sessions or spending. Report through existing scheduled operations. Escalate only genuine failures or owner decisions.\"",
    "scope": "main chat, ops worker, 5:13 AM helper, Sunday scout, scheduled reports",
    "enforced_by": [
     "docs/OPS-JOBS.md",
@@ -718,6 +718,11 @@
    "version": 20,
    "date": "2026-12-06",
    "why": "ops-focus-dec6: owner suspends discretionary development and extra research; competitive/commercial research private; operations focus (Dec 6)"
+  },
+  {
+   "version": 21,
+   "date": "2026-12-06",
+   "why": "owner confirmed ops focus; December trial weeks 2-4 suspended"
   }
  ],
  "events": []

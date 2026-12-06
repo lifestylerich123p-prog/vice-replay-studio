@@ -411,6 +411,21 @@
    "why": "Dec 2 5 AM direct-read pass: a Red Dead 'New Austin' cowboy book in Millport isn't in any readable source (GTABase easter-egg map, GamesRadar, Dexerto); Red Bull/GameSpot couldn't be read from the helper container. Cut from gta6-red-dead-easter-eggs until 2 independent direct sources agree",
    "scope": "Red Dead easter eggs (Millport)",
    "from": "gta6-red-dead-easter-eggs (video, before upload)"
+  },
+  {
+   "phrase": "up to 212",
+   "variants": [
+    "up to two hundred twelve",
+    "hasta 212",
+    "hasta doscientos doce",
+    "Rockstar says the install",
+    "Rockstar dice que la instalación"
+   ],
+   "status": "corrected",
+   "checked": "2026-12-06",
+   "why": "PlayStation's official GTA VI page (read directly Nov 30 and Dec 6): 'clearing a minimum of 212GB of storage space on your PlayStation 5'. It's a minimum on PS5, not a maximum, and Rockstar's pre-load post gives no install size. Say 'PlayStation says to clear at least 212 GB on a PS5'.",
+   "scope": "GTA 6 install size",
+   "from": "Nov 30 site fix (official-verification id 42) never reached the videos; 6 public EN videos corrected Dec 6 (comment + dated description line)"
   }
  ]
 }
