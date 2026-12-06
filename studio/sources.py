@@ -407,6 +407,109 @@ def removed_claim_problems(ep):
     return out
 
 
+# Impl 002.3 #4 (owner Dec 6: "apply the same principle to all relevant content formats ... A corrected script must not
+# authorize an outdated rendered video"). The episode check above reads the SCRIPT; these read what was actually made:
+# the rendered .txt (title + description as uploaded), the .timings.json (narration/captions as rendered), the render
+# manifest's on-screen text (renderdeps "shown", renders from Dec 6 on) and the website page the video sends people to.
+SITE_WINDOW = 200
+
+
+def _claim_hit(c, text, strict=False):
+    """The removed claim's keyword(s) found in text, or None. strict (long website pages): one keyword of 3+ words is
+    enough, otherwise 2 different keywords within SITE_WINDOW characters (a lone common word such as 'ocean' in
+    'Ocean View Hotel' is not the claim)."""
+    low = (text or "").lower()
+    kws = [k.lower() for k in c.get("keywords") or [] if k]
+    if not strict:
+        return next((k for k in kws if k in low), None)
+    long_kw = next((k for k in kws if len(k.split()) >= 3 and k in low), None)
+    if long_kw:
+        return long_kw
+    spots = sorted((m.start(), k) for k in kws for m in re.finditer(re.escape(k), low))
+    for i, (pos, k) in enumerate(spots):
+        for pos2, k2 in spots[i + 1:]:
+            if pos2 - pos > SITE_WINDOW:
+                break
+            if k2 != k and k2 not in k and k not in k2:
+                return f"{k} + {k2}"
+    return None
+
+
+def rendered_text(video):
+    """(where, text) for everything a rendered video carries as text: its .txt, its timings and its manifest snapshot."""
+    video = Path(video)
+    txt = video.with_suffix(".txt")
+    if txt.exists():
+        yield txt.name, txt.read_text(errors="ignore")
+    tim = video.with_suffix(".timings.json")
+    if tim.exists():
+        try:
+            rows = json.loads(tim.read_text())
+        except ValueError:
+            rows = []
+        for i, r in enumerate(rows if isinstance(rows, list) else []):
+            for f in ("text", "text_es"):
+                if isinstance(r, dict) and r.get(f):
+                    yield f"{tim.name}[{i}].{f}", r[f]
+    man = video.with_suffix(".inputs.json")
+    if man.exists():
+        try:
+            shown = json.loads(man.read_text()).get("shown") or []
+        except ValueError:
+            shown = []
+        for i, t in enumerate(shown):
+            yield f"{man.name} shown[{i}]", t
+
+
+def rendered_claim_problems(ep, video):
+    """Removed claims (claims_removed) and fact-check cuts (cut-claims.json) still inside a RENDERED video's files: an
+    outdated render is never approved because its script was corrected."""
+    out = []
+    phrases = cut_phrases()
+    for where, t in rendered_text(video):
+        for c in ep.get("claims_removed") or []:
+            hit = _claim_hit(c, t)
+            if hit:
+                out.append(f"removed claim still in the render ({where}): {t[:70]!r} (keyword {hit!r}; removed: "
+                           f"{c.get('claim')!r}): re-render")
+        low = t.lower()
+        for ph in phrases:
+            if ph in low:
+                out.append(f"cut claim {ph!r} still in the render ({where}) (content/learn/cut-claims.json): re-render")
+    return out
+
+
+def linked_pages(ep, site=None):
+    """{lang: (path, file)} of the website page each language's video links to (its counted /v/ target)."""
+    from . import sitelinks
+    site = Path(site) if site else sitelinks.SITE
+    if not sitelinks.wants_link(ep):
+        return {}
+    out = {}
+    for lang in ("en", "es"):
+        path = sitelinks.target(ep, lang).split("#")[0].split("?")[0]
+        out[lang] = (path, site / path.strip("/") / "index.html")
+    return out
+
+
+def site_claim_problems(ep, langs=("en", "es"), site=None):
+    """Removed claims still on the website page the video sends viewers to (strict matching: long pages)."""
+    if not ep.get("claims_removed"):
+        return []
+    out = []
+    for lang, (path, f) in linked_pages(ep, site).items():
+        if lang not in langs or not f.exists():
+            continue
+        import html as _html
+        text = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", f.read_text(errors="ignore"))))
+        for c in ep["claims_removed"]:
+            hit = _claim_hit(c, text, strict=True)
+            if hit:
+                out.append(f"removed claim {c.get('claim')!r} still on the linked page {path} (keywords {hit!r}): fix "
+                           "the page or the claim's keywords")
+    return out
+
+
 def wording_problems(ep, c):
     """Lines that state a non-confirmed claim without a hedge (checked per line, EN and ES)."""
     if c.get("wording") != "hedged":

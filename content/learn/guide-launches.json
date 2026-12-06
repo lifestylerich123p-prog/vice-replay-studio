@@ -236,7 +236,8 @@
        "days": "2026-11-18..2026-12-05",
        "complete_days": 18,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
       }
      },
      "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
@@ -271,7 +272,8 @@
        "days": "2026-11-18..2026-12-05",
        "complete_days": 18,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
       }
      },
      "/links/": {
@@ -306,7 +308,8 @@
        "days": "2026-11-18..2026-12-05",
        "complete_days": 18,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
       }
      },
      "/": {
@@ -341,7 +344,8 @@
        "days": "2026-11-18..2026-12-05",
        "complete_days": 18,
        "from_home": 0,
-       "from_links": 1
+       "from_links": 1,
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
       }
      }
     }
@@ -361,17 +365,20 @@
       "7 d": {
        "clicks": 0,
        "impressions": 14,
-       "days": "2026-11-29..2026-12-05"
+       "days": "2026-11-29..2026-12-05",
+       "position": 17.9
       },
       "14 d": {
        "clicks": 1,
        "impressions": 173,
-       "days": "2026-11-22..2026-12-05"
+       "days": "2026-11-22..2026-12-05",
+       "position": 11.8
       },
       "30 d": {
        "clicks": 1,
        "impressions": 208,
-       "days": "2026-11-06..2026-12-05"
+       "days": "2026-11-06..2026-12-05",
+       "position": 11.9
       }
      },
      "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
@@ -379,36 +386,42 @@
        "clicks": 0,
        "impressions": 0,
        "days": "2026-11-29..2026-12-05",
-       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)",
+       "position": "no impressions"
       },
       "14 d": {
        "clicks": 0,
        "impressions": 0,
        "days": "2026-11-22..2026-12-05",
-       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)",
+       "position": "no impressions"
       },
       "30 d": {
        "clicks": 0,
        "impressions": 0,
        "days": "2026-11-06..2026-12-05",
-       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)",
+       "position": "no impressions"
       }
      },
      "/links/": {
       "7 d": {
        "clicks": 0,
        "impressions": 1,
-       "days": "2026-11-29..2026-12-05"
+       "days": "2026-11-29..2026-12-05",
+       "position": 8.0
       },
       "14 d": {
        "clicks": 0,
        "impressions": 1,
-       "days": "2026-11-22..2026-12-05"
+       "days": "2026-11-22..2026-12-05",
+       "position": 8.0
       },
       "30 d": {
        "clicks": 0,
        "impressions": 1,
-       "days": "2026-11-06..2026-12-05"
+       "days": "2026-11-06..2026-12-05",
+       "position": 8.0
       }
      }
     },
@@ -466,8 +479,23 @@
       5
      ]
     },
-    "observation": "PS5 Pro EN impressions fell from 8-41/day (Nov 20-27) to 1-5/day (Nov 30-Dec 4) before any change in this batch; a later rise can't be credited to the release without comparing the matched windows and ranking position."
-   }
+    "observation": "PS5 Pro EN impressions fell from 8-41/day (Nov 20-27) to 1-5/day (Nov 30-Dec 4) before any change in this batch; a later rise can't be credited to the release without comparing the matched windows and ranking position.",
+    "position_note": "Impl 002.3 (owner Dec 6: add search position): impression-weighted average position (lower = better) over the same rows as the stored clicks/impressions; Search Console had published rows through Dec 4 when pulled (Dec 5 not yet out), so these windows effectively end Dec 4. The exact same-window search baseline is added to baseline_windows (search) by the 1:05 PM report once Dec 5 rows exist; stored numbers are never replaced.",
+    "ps5_pro_en_split": {
+     "2026-11-20..2026-11-26": {
+      "impressions": 184,
+      "clicks": 1,
+      "position": 11.1
+     },
+     "2026-11-27..2026-12-04": {
+      "impressions": 24,
+      "clicks": 0,
+      "position": 18.2
+     },
+     "reading": "both layers moved before any change: avg position fell 11.1 -> 18.2 (page 1 bottom to page 2), and on Dec 4 at position 8.8 the page drew 5 impressions vs 19-39/day at position 8.8-10.9 on Nov 23-26 (a demand drop after launch week). Query rows: 'is ps5 pro worth it for gta 6' at 8-9 on Nov 21-26, 11-30 from Dec 1. Preliminary: 24 impressions after Nov 27."
+    }
+   },
+   "readout_note": "No attribution: PS5 Pro EN search impressions and position fell before the release (Nov 27-Dec 4), so a recovery is not evidence the patch worked without matched windows, position at a similar level and a reason beyond timing; 30 d windows before Dec 5 hold 18 days; clicks are not earnings."
   }
  ]
 }

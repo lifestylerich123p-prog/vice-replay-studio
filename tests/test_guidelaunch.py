@@ -82,10 +82,11 @@ class BuyingPagesMeasurement(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "l.json"
             f.write_text(json.dumps(launches))
-            old_l, old_load, old_date = gl.LAUNCHES, gl.load, gl.dt.date
+            old_l, old_load, old_date, old_sd = gl.LAUNCHES, gl.load, gl.dt.date, gl.load_search
             try:
                 gl.LAUNCHES = f
                 gl.load = lambda: (json.loads(f.read_text()), WEB2, None)
+                gl.load_search = lambda: None
 
                 class D(dt.date):
                     @classmethod
@@ -99,11 +100,123 @@ class BuyingPagesMeasurement(unittest.TestCase):
                         gl.main(["--due", "--save"])
                     outs.append(buf.getvalue())
             finally:
-                gl.LAUNCHES, gl.load, gl.dt.date = old_l, old_load, old_date
+                gl.LAUNCHES, gl.load, gl.dt.date, gl.load_search = old_l, old_load, old_date, old_sd
             self.assertIn("buy 7 d [en] /guides/x/", outs[0])
             self.assertIn("no baseline stored", outs[0])
             self.assertEqual(outs[1].strip(), "no launch checkpoint due")
             self.assertEqual(json.loads(f.read_text())["batches"][0]["read_out"], ["7 d"])
+
+
+def _rows(page, days):
+    return [{"date": d, "page": "https://vicereplay.com" + page, "clicks": c, "impressions": i, "position": p}
+            for d, (c, i, p) in days.items()]
+
+
+class SearchLayers(unittest.TestCase):
+    """Impl 002.3 (owner Dec 6): search position in the commercial readout; demand, ranking, arrivals, affiliate clicks
+    and earnings kept apart; the Dec 5 baseline preserved; a partial window is never read as the full period."""
+
+    def _store(self):
+        sd = {}
+        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-01": (1, 30, 10.0), "2026-12-02": (0, 10, 20.0)}),
+                             "2026-12-03")
+        return sd
+
+    def test_position_is_impression_weighted_and_missing_days_inside_the_range_are_zero(self):
+        w = gl.search_window(self._store(), "/guides/x/", "2026-12-01", "2026-12-03")
+        self.assertEqual((w["clicks"], w["impressions"], w["position"], w["days_with_impressions"]), (1, 40, 12.5, 2))
+
+    def test_window_past_the_stored_range_is_not_yet_never_zero(self):
+        w = gl.search_window(self._store(), "/guides/x/", "2026-12-01", "2026-12-04")
+        self.assertIsInstance(w, str)
+        self.assertIn("not yet", w)
+        self.assertIn("not yet", gl.search_window(None, "/guides/x/", "2026-12-01", "2026-12-01"))
+
+    def test_merge_updates_a_day_keeps_the_rest_and_never_moves_coverage_back(self):
+        sd = self._store()
+        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-02": (2, 12, 18.0)}), "2026-12-02")
+        days = sd["pages"]["/guides/x/"]
+        self.assertEqual(days["2026-12-02"]["impressions"], 12)
+        self.assertIn("2026-12-01", days)
+        self.assertEqual(sd["covered_to"], "2026-12-03")
+
+    def test_reading_separates_ranking_from_demand(self):
+        fell = gl.search_reading({"clicks": 1, "impressions": 184, "position": 11.1},
+                                 {"clicks": 0, "impressions": 24, "position": 18.2})
+        self.assertIn("ranking fell", fell)
+        self.assertIn("can't be separated", fell)
+        self.assertIn("preliminary", fell)
+        demand = gl.search_reading({"clicks": 2, "impressions": 200, "position": 9.0},
+                                   {"clicks": 4, "impressions": 400, "position": 9.5})
+        self.assertIn("ranking about the same", demand)
+        self.assertIn("a demand change", demand)
+        self.assertNotIn("preliminary", demand)
+        self.assertIn("not comparable", gl.search_reading("not yet", {"clicks": 0, "impressions": 1, "position": 3}))
+
+    def test_short_history_is_labelled_partial(self):
+        w = gl.page_window(WEB2, "/guides/x/", "2026-11-15", "2026-12-14")   # 30-day window, 14 days stored
+        self.assertIn("14 of 30 days stored", w["partial"])
+        self.assertNotIn("partial", gl.page_window(WEB2, "/guides/x/", "2026-12-08", "2026-12-14"))
+
+    def test_stored_baseline_is_preserved_and_only_gets_missing_search(self):
+        import contextlib, io, json, tempfile
+        from pathlib import Path
+        stored = {"end": "2026-12-03", "computed": "2026-12-04",
+                  "pages": {"/guides/x/": {"7 d": {"page_views": 99, "arrivals": 7}}}}
+        launches = {"batches": [dict(B2, checkpoints=[["7 d", 7]], baseline_windows=stored)]}
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "l.json"
+            f.write_text(json.dumps(launches))
+            old = gl.LAUNCHES, gl.load, gl.load_search
+            try:
+                gl.LAUNCHES = f
+                gl.load = lambda: (json.loads(f.read_text()), WEB2, None)
+                gl.load_search = self._store
+                with contextlib.redirect_stdout(io.StringIO()):
+                    gl.main(["--baseline", "buy", "--end", "2026-12-14"])   # a later end must not replace it
+                    gl.main(["--baseline", "buy", "--end", "2026-12-14"])
+            finally:
+                gl.LAUNCHES, gl.load, gl.load_search = old
+            bw = json.loads(f.read_text())["batches"][0]["baseline_windows"]
+            self.assertEqual(bw["end"], "2026-12-03")
+            w = bw["pages"]["/guides/x/"]["7 d"]
+            self.assertEqual((w["page_views"], w["arrivals"]), (99, 7))
+            self.assertEqual(w["search"]["impressions"], 40)
+
+    def test_due_line_prints_each_layer_and_the_no_attribution_note(self):
+        import contextlib, io, json, tempfile
+        from pathlib import Path
+        sd = {}
+        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-09": (0, 5, 9.0)}), "2026-12-14")
+        base = {"end": "2026-12-07", "pages": {"/guides/x/": {"7 d": {"arrivals": 3, "from_home": 0, "search": {
+            "clicks": 0, "impressions": 14, "position": 17.9}}}}}
+        b = dict(B2, published_at="2026-12-07T09:00:00-05:00", checkpoints=[["7 d", 7]], baseline_windows=base,
+                 readout_note="no attribution")
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "l.json"
+            f.write_text(json.dumps({"batches": [b]}))
+            old = gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date
+            try:
+                gl.LAUNCHES = f
+                gl.load = lambda: (json.loads(f.read_text()), WEB2, None)
+                gl.load_search = lambda: sd
+
+                class D(dt.date):
+                    @classmethod
+                    def today(cls):
+                        return dt.date(2026, 12, 15)
+                gl.dt.date = D
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    gl.main(["--due"])
+            finally:
+                gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date = old
+            out = buf.getvalue()
+            self.assertIn("ranking improved (avg position 17.9 -> 9.0", out)
+            self.assertIn("arrivals 3 ->", out)
+            self.assertIn("affiliate clicks: not measurable per page", out)
+            self.assertIn("earnings: only from imported reports", out)
+            self.assertIn("note: no attribution", out)
 
 
 if __name__ == "__main__":

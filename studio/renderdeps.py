@@ -93,10 +93,26 @@ def manifest_path(video):
     return Path(video).with_suffix(".inputs.json")
 
 
+def shown_text(ep, item="short", lang="en"):
+    """Impl 002.3 #4 (Dec 6): the words this render puts on screen or in narration (cards, headlines, chart lines,
+    captions), saved in the manifest so a removed claim can be found in the RENDER itself, not only in the script."""
+    out = []
+    for s in segments(ep, item):
+        v = seg_view(s, lang)
+        for f in ("text", "say", "headline"):
+            if isinstance(v.get(f), str) and v[f].strip():
+                out.append(v[f])
+        c = v.get("chart") if isinstance(v.get("chart"), dict) else {}
+        t = " ".join(str(x) for x in [c.get("text"), c.get("title"), c.get("sub"), *(c.get("lines") or [])] if x)
+        if t:
+            out.append(t)
+    return out
+
+
 def write(video, ep, item="short", lang="en", used_footage=None):
     m = {"video": h(video_inputs(ep, item, lang)), "package": h(package(ep, item, lang)), "lang": lang,
          "item": item, "video_sha256": _sha(video),
-         "voice": spoken_by(ep, item, lang)}
+         "voice": spoken_by(ep, item, lang), "shown": shown_text(ep, item, lang)}
     if used_footage is not None:
         m["used_footage"] = bool(used_footage)
     manifest_path(video).write_text(json.dumps(m, indent=1) + "\n")

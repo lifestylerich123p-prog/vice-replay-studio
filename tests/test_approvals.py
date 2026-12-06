@@ -248,3 +248,60 @@ def test_upload_needs_the_exact_file_that_passed_qa(world):
     video.write_bytes(b"a different file")
     with pytest.raises(ap.Blocked, match="SHA-256"):
         ap.require("gta6-x", "short", "youtube-en", video=video, publish=SLOT, now=NOW)
+
+
+# Impl 002.3 #4 (owner Dec 6): "A corrected script must not authorize an outdated rendered video."
+REMOVED = {"claim": "Leonida is GTA 4 + GTA 5 + RDR2 combined", "keywords": ["combined", "GTA 4"]}
+
+
+def _with_removed_claim(world, monkeypatch):
+    from studio import renderdeps
+    monkeypatch.setattr(renderdeps, "ROOT", ap.ROOT)
+    ep = json.loads(world["ep"].read_text())
+    ep["short"][0]["headline"] = "Bigger than GTA 4 and 5 combined"      # the card as it was rendered
+    video = world["out"] / "gta6-x-short.mp4"
+    renderdeps.write(video, ep, "short", "en")                           # manifest + on-screen snapshot of that render
+    ep["short"][0]["headline"] = "Bigger than GTA 5"                      # the script is corrected afterwards
+    ep["claims_removed"] = [REMOVED]
+    world["ep"].write_text(json.dumps(ep))
+    return ep, video
+
+
+def test_corrected_script_never_approves_the_outdated_render(world, monkeypatch):
+    ep, video = _with_removed_claim(world, monkeypatch)
+    r = evaluate(world)
+    assert r["state"] != "AUTO_APPROVED"
+    text = " ".join(r["blockers"])
+    assert "what it's made of changed since it was rendered" in text           # fingerprint: inputs differ
+    assert "removed claim still in the render" in text and "shown" in text    # and the render itself still says it
+
+
+def test_render_files_are_checked_even_when_the_fingerprint_matches(world, monkeypatch):
+    """A manifest written for the corrected script (e.g. adopted) can't hide narration/captions the video still has."""
+    from studio import renderdeps
+    ep, video = _with_removed_claim(world, monkeypatch)
+    renderdeps.write(video, ep, "short", "en")                           # fingerprint now matches the corrected script
+    video.with_suffix(".timings.json").write_text(json.dumps(
+        [{"start": 0.2, "end": 3.0, "text": "It's GTA 4 and 5 combined.", "text_es": ""}]))
+    r = evaluate(world)
+    assert r["state"] != "AUTO_APPROVED"
+    assert any("removed claim still in the render (gta6-x-short.timings.json[0].text)" in b for b in r["blockers"])
+    video.with_suffix(".timings.json").write_text(json.dumps([{"start": 0.2, "end": 3.0, "text": "Bigger than GTA 5."}]))
+    assert evaluate(world)["state"] == "AUTO_APPROVED"
+
+
+def test_removed_claim_on_the_linked_page_holds_the_video(world, monkeypatch, tmp_path):
+    from studio import sitelinks
+    site = tmp_path / "site"
+    page = site / "guides" / "gta-6-map-size" / "index.html"
+    page.parent.mkdir(parents=True)
+    monkeypatch.setattr(sitelinks, "SITE", site)
+    ep = json.loads(world["ep"].read_text())
+    ep.update(site_target="/guides/gta-6-map-size/", claims_removed=[REMOVED])
+    world["ep"].write_text(json.dumps(ep))
+    page.write_text("<p>Leonida is about as big as <b>GTA 4</b>, GTA 5 and RDR2 combined.</p>")
+    r = evaluate(world)
+    assert any("still on the linked page /guides/gta-6-map-size/" in b for b in r["blockers"]), r["blockers"]
+    page.write_text("<p>Leonida is bigger than GTA 5. GTA 4 is a different game.</p><p>" + "x " * 150 + "combined</p>")
+    r = evaluate(world)
+    assert not any("linked page" in b for b in r["blockers"]), r["blockers"]

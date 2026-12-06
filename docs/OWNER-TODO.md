@@ -8,7 +8,7 @@ Razer links live on the gear pages · Amazon payment info.
 
 ## Today at a glance (owner Dec 1: AUTO / HOLD / OWNER / URGENT)
 - **URGENT** (security / financial / account risk): none.
-- **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#19. (#8 research sites: done Dec 1, verified.)
+- **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#20 + #22 (storage video, Dec 6). (#8 research sites: done Dec 1, verified.)
 - **HOLD** (waiting on evidence, not on you): booked Shorts whose sources are being re-read directly now that the hosts are open (Dec 1 audit); anything that still can't be verified stays held with its series number. Candidate list: content/research/2026-12-01/candidates.md.
 - **AUTO** (done without you): publishing through the gate, wake-ups (studio.wakeup), Instagram queue, fact audits,
   affiliate scans, site fixes, research, backups check (1:35 PM).
@@ -89,6 +89,7 @@ https://studio.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ/editing/details → 
 | 18 | Repository history cleanup | The Nov 29 confidentiality incident: approve the tested history rewrite + force-push, or leave it (details only in your private Drive record) |
 | 19 | Where the two tracker demo videos go + the map-directory submission | From the Nov 29 acquisition plan (docs/ACQUISITION-PLAN-2026-11-29.md section 3): decide whether the EN/ES tracker demo clips go on Instagram/TikTok, and whether to file the map-directory listing (draft in your private Drive record). Nothing is posted or submitted for you |
 | 20 | Impact login alert (security) | Impact emailed an "unusual login" alert for Nov 30, 7:51 PM ET (Fort Lauderdale, Mac desktop). Reply "it was me", or, if it wasn't, change your Impact password and sign out other sessions yourself. Location alone proves nothing either way. Details are in your private Drive record (Security log); no link in the email was opened. |
+| 22 | "storage video public" (Impl 002.3 #3, Dec 6) | The only clickable route from our hardware Shorts to the storage guide. The storage guide had 0 visits in 19 days; the long video "GTA 6 Not Enough Space? Free Fixes + the Right SSD Upgrade" (MIvka1jBpJ0, private since Nov 22 under the low-views rule) links to it in its description. On your yes the main chat first removes the old Amazon line from that description (YouTube isn't a listed Associates property) and reads it back; then you: Studio → MIvka1jBpJ0 → Visibility: Public, and set it as **Related video** on https://studio.youtube.com/video/Wl6K3f5FtVU/edit ("NOT ENOUGH SPACE", 984 views) and https://studio.youtube.com/video/Z8jQK8nZ1cQ/edit ("PS5 vs PS5 Pro", 1,189 views). Tell the main chat the time: storage-guide arrivals are read at 24 h / 72 h / 7 d (experiment hardware-bridge-2026-12). "no" keeps it private |
 
 Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun Dec 20 8:00 AM (first free English slot, nothing displaced) as map spot #28. The series now numbers in airing order: held Shorts no longer keep placeholder numbers unless a later spot is already uploaded, so tonight's "SPOT #14 NEXT" is the Dec 7 jets Short. The website pin now carries the verified dock wording (PC Gamer + VICE).
 

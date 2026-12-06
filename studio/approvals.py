@@ -426,6 +426,11 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         elif st == "stale-package":
             block.append(f"{video.name}: title/description changed: python -m studio.make_video "
                          f"episodes/{slug}.json --short{' --es' if lang == 'es' else ''} --meta-only")
+        # Impl 002.3 #4 (Dec 6): a corrected script never approves an outdated render: removed / cut claims are looked
+        # for in the render's own files (.txt, timings, on-screen snapshot) and on the page the video links to
+        from . import sources as _src
+        block.extend("sources: " + p for p in _src.rendered_claim_problems(ep, video))
+        block.extend("sources: " + p for p in _src.site_claim_problems(ep, (lang,)))
         p = _probe(video) or {}
         if (p.get("w"), p.get("h")) != (1080, 1920) and item != "main":
             block.append(f"video is {p.get('w')}x{p.get('h')}, not 1080x1920")

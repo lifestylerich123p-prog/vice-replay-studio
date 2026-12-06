@@ -11,6 +11,16 @@ SEO pages prematurely).
 A batch may set its own "checkpoints" ([["7 d", 7], ["14 d", 14], ["30 d", 30]]; Impl 002.2, owner Dec 6: comparable 7-,
 14- and 30-day periods) and "published_at": null until it is deployed ("not deployed yet", never zero).
 
+Impl 002.3 (owner Dec 6, "add search position ... distinguish search demand, ranking changes, page arrivals, affiliate
+clicks and actual earnings"):
+    python -m studio.guidelaunch --search-rows <windsor.json> --covered-to YYYY-MM-DD
+stores page-level Search Console rows (date, page, clicks, impressions, position) per day in
+content/learn/search-daily.json (a day is updated, never deleted). Each checkpoint then reads search per window
+(clicks, impressions, impression-weighted position) and the --due line prints the layers separately: demand/ranking
+(search), arrivals (Cloudflare), affiliate clicks (not measurable per page), earnings (imported reports only). A window
+with fewer stored days than its length says so ("partial"); it is never read as the full period. A stored baseline is
+never overwritten: --baseline on a batch that has one only adds missing search windows.
+
 Reads only what is already stored: content/learn/guide-launches.json (the batch: page, language, new/improved,
 published time, baseline), content/learn/web-daily.json (Cloudflare, complete ET days only), the newest
 content/learn/searchconsole-*.json (per-page clicks/impressions, 28-day window, ~2-day lag). Nothing unavailable is
@@ -28,6 +38,9 @@ LEARN = ROOT / "content" / "learn"
 LAUNCHES = LEARN / "guide-launches.json"
 CHECKPOINTS = (("24 h", 1), ("72 h", 3), ("7 d", 7), ("28 d", 28))
 SC_LAG_DAYS = 2
+SEARCH_DAILY = LEARN / "search-daily.json"
+SITE = "https://vicereplay.com"
+SMALL_SAMPLE = 30   # impressions: below this in either window a search reading is preliminary
 
 
 def _days(web, first, last):
@@ -57,6 +70,9 @@ def page_window(web, path, first, last):
                 to_map += row[4]
     out = {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
            "days": f"{days[0]}..{days[-1]}", "complete_days": len(days)}
+    span = (dt.date.fromisoformat(last) - dt.date.fromisoformat(first)).days + 1
+    if len(days) < span:   # e.g. the 30-day window before Dec 5 has 18 days (website data starts Nov 18)
+        out["partial"] = f"{len(days)} of {span} days stored: not a full {span}-day measurement"
     # referring-page rows exist only for pages in studio.webstats FUNNEL_PATHS, on days read after the page joined it
     # (stored per day as funnel_paths); a day without them makes the count unavailable, never 0
     missing = [k for k in days if path not in (web[k].get("funnel_paths") or [])]
@@ -82,7 +98,61 @@ def baseline(batch, web, end):
     return out
 
 
-def evaluate(batch, web, sc, today):
+def _path(page):
+    return page[len(SITE):] if page.startswith(SITE) else page
+
+
+def merge_search_rows(store, rows, covered_to):
+    """Adds Windsor searchconsole rows (date, page, clicks, impressions, position) to the per-day store. A day in the
+    new rows replaces that day (Search Console finalizes recent days); a day missing from them is kept."""
+    pages = store.setdefault("pages", {})
+    n = 0
+    for r in rows:
+        if not all(k in r for k in ("date", "page", "impressions", "position")):
+            continue
+        pages.setdefault(_path(r["page"]), {})[r["date"]] = {
+            "clicks": int(r.get("clicks") or 0), "impressions": int(r["impressions"]), "position": float(r["position"])}
+        n += 1
+    if covered_to and covered_to > (store.get("covered_to") or ""):
+        store["covered_to"] = covered_to
+    return n
+
+
+def search_window(store, path, first, last):
+    """Clicks, impressions and impression-weighted average position (lower = better) over first..last. Search Console
+    has no row for a page on a day without impressions, so a missing day inside the covered range is 0 impressions;
+    a window past the stored range is "not yet" (never 0)."""
+    if not store or (store.get("covered_to") or "") < last:
+        return f"not yet (search rows stored through {(store or {}).get('covered_to') or 'nothing'}; ~2-day lag)"
+    rows = [v for d, v in ((store.get("pages") or {}).get(path) or {}).items() if first <= d <= last]
+    imp = sum(r["impressions"] for r in rows)
+    out = {"clicks": sum(r["clicks"] for r in rows), "impressions": imp,
+           "position": round(sum(r["position"] * r["impressions"] for r in rows) / imp, 1) if imp else "no impressions",
+           "days_with_impressions": len(rows), "days": f"{first}..{last}"}
+    return out
+
+
+def search_reading(before, after):
+    """Demand vs ranking, from two search windows. Words only; never a cause."""
+    if not isinstance(before, dict) or not isinstance(after, dict):
+        return "search: not comparable yet"
+    bp, ap, bi, ai = before.get("position"), after.get("position"), before["impressions"], after["impressions"]
+    prelim = " (preliminary: fewer than %d impressions in a window)" % SMALL_SAMPLE if min(bi, ai) < SMALL_SAMPLE else ""
+    if not isinstance(bp, (int, float)) or not isinstance(ap, (int, float)):
+        return f"search: impressions {bi} -> {ai}; position not comparable (a window has no impressions){prelim}"
+    d = round(ap - bp, 1)
+    rank = "ranking improved" if d <= -2 else "ranking fell" if d >= 2 else "ranking about the same"
+    demand = ("impressions changed at a similar position: a demand change" if rank == "ranking about the same" and bi != ai
+              else "impressions moved with the ranking: demand and ranking can't be separated here")
+    return f"search: {rank} (avg position {bp} -> {ap}, lower is better); impressions {bi} -> {ai}, clicks " \
+           f"{before['clicks']} -> {after['clicks']}; {demand}{prelim}"
+
+
+LAYERS_NOTE = ("affiliate clicks: not measurable per page (direct merchant links; site-wide only from imported reports); "
+               "earnings: only from imported reports (python -m studio.revenue report), never from traffic or clicks")
+
+
+def evaluate(batch, web, sc, today, sd=None):
     if not batch.get("published_at"):
         return [{"path": p["path"], "lang": p["lang"], "kind": p["kind"], "baseline": p.get("baseline"),
                  "checkpoints": {name: "not deployed yet" for name, _ in checkpoints(batch)}} for p in batch["pages"]]
@@ -97,6 +167,8 @@ def evaluate(batch, web, sc, today):
                 continue
             w = page_window(web, p["path"], (pub + dt.timedelta(days=1)).isoformat(), end.isoformat())
             c = {"site": w if w is not None else "unavailable (no complete day stored)"}
+            if sd is not None:
+                c["search"] = search_window(sd, p["path"], (pub + dt.timedelta(days=1)).isoformat(), end.isoformat())
             if sc and sc.get("_day") and dt.date.fromisoformat(sc["_day"]) - dt.timedelta(days=SC_LAG_DAYS) >= end:
                 c["search_28d"] = sc.get("pages_28d", {}).get(p["path"], "no impressions yet (not proof of non-indexing)")
             else:
@@ -117,6 +189,17 @@ def load():
     return launches, web, sc
 
 
+def load_search():
+    return json.loads(SEARCH_DAILY.read_text()) if SEARCH_DAILY.exists() else None
+
+
+def baseline_search(batch, store, end):
+    """Search windows ending on `end`, per page (same lengths as the checkpoints)."""
+    last = dt.date.fromisoformat(end)
+    return {p["path"]: {name: search_window(store, p["path"], (last - dt.timedelta(days=n - 1)).isoformat(), end)
+                        for name, n in checkpoints(batch)} for p in batch["pages"]}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--json", action="store_true")
@@ -124,15 +207,47 @@ def main(argv=None):
     ap.add_argument("--save", action="store_true", help="with --due: record them as read out")
     ap.add_argument("--baseline", metavar="BATCH", help="store the pre-release windows of this batch")
     ap.add_argument("--end", metavar="YYYY-MM-DD", help="with --baseline: last complete day before the release")
+    ap.add_argument("--search-rows", metavar="FILE", help="store Windsor searchconsole rows (list, or {'data': [...]})")
+    ap.add_argument("--covered-to", metavar="YYYY-MM-DD", help="with --search-rows: last day the pull covered")
     a = ap.parse_args(argv)
+    if a.search_rows:
+        if not a.covered_to:
+            print("usage: --search-rows FILE --covered-to YYYY-MM-DD")
+            return 2
+        raw = json.loads(Path(a.search_rows).read_text())
+        store = load_search() or {"note": "page-level Search Console rows per day (studio.guidelaunch --search-rows)"}
+        n = merge_search_rows(store, raw.get("data", raw) if isinstance(raw, dict) else raw, a.covered_to)
+        SEARCH_DAILY.write_text(json.dumps(store, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        print(f"stored {n} search rows; covered through {store['covered_to']}")
+        return 0
     launches, web, sc = load()
+    sd = load_search()
     today = dt.date.today()
     if a.baseline:
         b = next((x for x in launches["batches"] if x["id"] == a.baseline), None)
         if not b or not a.end:
             print("usage: --baseline <batch id> --end YYYY-MM-DD (batch must exist)")
             return 2
+        bw = b.get("baseline_windows")
+        if bw:   # owner Dec 6 (Impl 002.3): "Preserve the December 5 baseline": stored numbers are never replaced
+            added = 0
+            for path, wins in (baseline_search(b, sd, bw["end"]) if sd else {}).items():
+                for name, w in wins.items():
+                    page = bw["pages"].setdefault(path, {}).setdefault(name, {})
+                    if isinstance(page, dict) and "search" not in page and isinstance(w, dict):
+                        page["search"] = w
+                        added += 1
+            if added:
+                bw.setdefault("search_added", today.isoformat())
+                LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
+            print(f"baseline (end {bw['end']}) preserved; {added} missing search window(s) added")
+            return 0
         base = baseline(b, web, a.end)
+        if sd:
+            for path, wins in baseline_search(b, sd, a.end).items():
+                for name, w in wins.items():
+                    if isinstance(base[path].get(name), dict) and isinstance(w, dict):
+                        base[path][name]["search"] = w
         b["baseline_windows"] = {"end": a.end, "computed": today.isoformat(), "pages": base}
         LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
         print(json.dumps(b["baseline_windows"], indent=1, ensure_ascii=False))
@@ -144,13 +259,21 @@ def main(argv=None):
             for name, n in checkpoints(b):
                 if name in done or not b.get("published_at"):
                     continue
-                rows = evaluate(b, web, sc, today)
+                rows = evaluate(b, web, sc, today, sd)
                 if all(r["checkpoints"].get(name) == "not yet" for r in rows):
                     continue
                 for r in rows:
                     c, base = r["checkpoints"][name], ((b.get("baseline_windows") or {}).get("pages") or {}).get(r["path"], {}).get(name)
                     lines.append(f"{b['id']} {name} [{r['lang']}] {r['path']}: {json.dumps(c, ensure_ascii=False)} | before: "
                                  f"{json.dumps(base, ensure_ascii=False) if base else 'no baseline stored'}")
+                    if isinstance(c, dict) and "search" in c:   # Impl 002.3: the layers, each on its own
+                        site, bsite = c.get("site"), (base or {}) if isinstance(base, dict) else {}
+                        arr = (f"arrivals {bsite.get('arrivals', 'n/a')} -> {site.get('arrivals')}, from homepage "
+                               f"{bsite.get('from_home', 'n/a')} -> {site.get('from_home')}" if isinstance(site, dict)
+                               else f"arrivals: {site}")
+                        lines.append(f"    {search_reading(bsite.get('search'), c['search'])} | {arr} | {LAYERS_NOTE}")
+                if b.get("readout_note"):
+                    lines.append(f"    note: {b['readout_note']}")
                 if a.save:
                     b.setdefault("read_out", []).append(name)
         if a.save and lines:

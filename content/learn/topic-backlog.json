@@ -5376,6 +5376,32 @@
    "last_seen": "2026-12-01",
    "recurring": false,
    "covered": false
+  },
+  "cuanto-pesa": {
+   "examples": [
+    "cuanto pesa gta 6 en ps5",
+    "cuanto pesa gta 6 en xbox series s",
+    "gta 6 espacio ps5",
+    "gta 6 espacio xbox"
+   ],
+   "langs": [
+    "es"
+   ],
+   "sources": [
+    "youtube-suggest",
+    "google-suggest"
+   ],
+   "days": [
+    "2026-12-06"
+   ],
+   "first_seen": "2026-12-06",
+   "hits": {
+    "2026-12-06": 4
+   },
+   "last_seen": "2026-12-06",
+   "recurring": true,
+   "covered": false,
+   "note": "Impl 002.3 #3 arm ES-3 (content/learn/experiments.json hardware-bridge-2026-12); guide /es/guias/espacio-gta-6/"
   }
  },
  "updated": "2026-12-01"

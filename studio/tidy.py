@@ -19,6 +19,12 @@ What it does:
   specific character (anything referenced in tools/ or site/, plus the first shot of each place/character).
 - Writes content/INDEX.md: every episode (date, title, YouTube ids), every website guide, the latest learning
   files and where each kind of thing lives, so runs don't spend time searching.
+- Video identities (Impl 002.3, owner Dec 6): the YouTube ids come from the COMMITTED publishing receipts written at
+  upload time (content/learn/uploads.json = English channel, uploads-es.json = Spanish channel), not from
+  output/<slug>/uploaded.json, which exists only in the container that did the upload. A local receipt may add an id
+  (flagged "local receipt only"), never remove or replace a registry record; an id the previous index showed is never
+  dropped by a rebuild (kept and flagged when no receipt is found); conflicts and wrong-channel records are listed
+  under "Receipt problems" instead of being shown as verified. Nothing here writes to a registry.
 """
 import argparse
 import json
@@ -200,8 +206,7 @@ def episode_rows():
             first[Path(line).stem] = day  # git log runs newest first, so the last one seen is the first add
     for slug, d in first.items():
         dates.setdefault(slug, d)
-    reg_f = ROOT / "content" / "learn" / "uploads.json"
-    reg = json.loads(reg_f.read_text()) if reg_f.exists() else {}
+    ids, _ = receipts()
     rows = []
     for f in sorted((ROOT / "episodes").glob("*.json")):
         try:
@@ -209,15 +214,135 @@ def episode_rows():
         except ValueError:
             continue
         slug = ep.get("slug", f.stem)
-        up = ROOT / "output" / slug / "uploaded.json"
-        ids = ""
-        if up.exists():
-            done = json.loads(up.read_text())
-            ids = ", ".join(f"{k}: {v['id']}" + (" (private)" if reg.get(v["id"], {}).get("hidden") else "")
-                            for k, v in done.items() if isinstance(v, dict) and v.get("id"))
         kind = "video" if ep.get("segments") else "Short"
-        rows.append((dates.get(slug, "?"), slug, kind, ep.get("title", ""), ids or "-"))
+        rows.append((dates.get(slug, "?"), slug, kind, ep.get("title", ""), ids_text(ids.pop(slug, []))))
+    for slug, entries in ids.items():  # receipts whose episode file is gone: still listed, never hidden
+        day = next((e["day"] for e in entries if e.get("day")), "?")
+        rows.append((day, slug, "receipt only", next((e["title"] for e in entries if e.get("title")), ""), ids_text(entries)))
     return sorted(rows, reverse=True)
+
+
+VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
+REGISTRIES = (("en", "uploads.json", ""), ("es", "uploads-es.json", "es "))  # channel, committed file, label prefix
+
+
+def _load(f):
+    try:
+        return json.loads(f.read_text()) if f.exists() else {}, None
+    except (ValueError, OSError) as e:
+        return {}, f"{f.name} unreadable ({str(e)[:60]}): its ids are missing from this rebuild, fix the file"
+
+
+def receipts(root=None):
+    """({slug: [entry]}, [problem]) from the committed publishing receipts, plus flagged local receipts.
+    entry = {"label", "id", "note", "day", "title", "source"}. Authoritative: content/learn/uploads.json (English channel)
+    and uploads-es.json (Spanish channel). Local output/<slug>/uploaded.json (English uploader, this container only)
+    never replaces or removes a registry record: an id it has that no registry has is shown as "local receipt only";
+    an id it files under another slug, or that the Spanish registry owns, is a problem, not a verified id."""
+    root = Path(root or ROOT)
+    learn = root / "content" / "learn"
+    by_slug, problems, owner = {}, [], {}
+    for ch, name, prefix in REGISTRIES:
+        reg, err = _load(learn / name)
+        if err:
+            problems.append(err)
+        for vid, r in (reg or {}).items():
+            if not isinstance(r, dict) or not r.get("slug") or not VIDEO_ID.fullmatch(vid):
+                problems.append(f"{name}: record {vid!r} has no slug or is not a YouTube id: not shown")
+                continue
+            if vid in owner:
+                problems.append(f"{vid} is in both channel registries ({owner[vid][0]}: {owner[vid][1]}, {ch}: {r['slug']}): "
+                                f"wrong-channel record, check which channel owns it on YouTube")
+                for e in by_slug.get(owner[vid][1], []):
+                    if e["id"] == vid:
+                        e["note"] = "CONFLICT: in both channel registries"
+                note = "CONFLICT: in both channel registries"
+            else:
+                note = "retired" if r.get("retired") else "private" if r.get("hidden") else ""
+                owner[vid] = (ch, r["slug"])
+            by_slug.setdefault(r["slug"], []).append({"label": prefix + (r.get("item") or "video"), "id": vid, "note": note,
+                                                      "day": str(r.get("uploaded") or "")[:10], "title": r.get("title", ""),
+                                                      "source": name})
+    for up in sorted((root / "output").glob("*/uploaded.json")):
+        slug = up.parent.name
+        done, err = _load(up)
+        if err:
+            problems.append(f"output/{slug}/{err}")
+            continue
+        for k, v in (done or {}).items():
+            vid = v.get("id") if isinstance(v, dict) else None
+            if not vid:
+                continue
+            if not VIDEO_ID.fullmatch(str(vid)):
+                problems.append(f"output/{slug}/uploaded.json {k}: {vid!r} is not a YouTube id: not shown")
+            elif vid not in owner:
+                by_slug.setdefault(slug, []).append({"label": k, "id": vid, "note": "local receipt only, not in uploads.json",
+                                                     "day": "", "title": v.get("title", ""), "source": "local"})
+                problems.append(f"{vid} ({slug} {k}) has a local receipt but no registry record: add it to uploads.json "
+                                f"after checking it on YouTube")
+                owner[vid] = ("local", slug)
+            elif owner[vid][0] == "es":
+                problems.append(f"{vid}: English uploader receipt (output/{slug}) for a video the Spanish registry owns "
+                                f"({owner[vid][1]}): wrong-channel record, registry kept")
+            elif owner[vid][1] != slug:
+                problems.append(f"{vid}: local receipt says {slug}, uploads.json says {owner[vid][1]}: registry kept, "
+                                f"check on YouTube")
+    return by_slug, problems
+
+
+def ids_text(entries):
+    seen, out = set(), []
+    for e in entries:
+        if e["id"] in seen:
+            continue
+        seen.add(e["id"])
+        out.append(f"{e['label']}: {e['id']}" + (f" ({e['note']})" if e.get("note") else ""))
+    return ", ".join(out) or "-"
+
+
+def previous_index_ids(text):
+    """{id: (slug, shown text)} from the episode table of the index this rebuild replaces."""
+    out = {}
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) != 5 or not re.match(r"(\d{4}-\d{2}-\d{2}|\?)$", cells[0]):
+            continue
+        for m in re.finditer(r"([\w -]+?): ([A-Za-z0-9_-]{11})\b", cells[4]):
+            out.setdefault(m.group(2), (cells[1], m.group(1).strip()))
+    return out
+
+
+def previous_index_dates(text):
+    """{slug: date} from the episode table of the index this rebuild replaces."""
+    out = {}
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) == 5 and re.match(r"\d{4}-\d{2}-\d{2}$", cells[0]):
+            out.setdefault(cells[1], cells[0])
+    return out
+
+
+def keep_previous_ids(rows, previous, problems, previous_dates=None):
+    """An id the previous index showed is never erased by a rebuild: if no receipt in this checkout has it, it stays
+    on its row (or a row of its own), flagged, and the rebuild reports it. Dates keep the earlier value: a shallow
+    clone (fresh container, clone depth 50) sees an episode's first commit later than it was, never earlier."""
+    shown = {m.group(1) for r in rows for m in re.finditer(r": ([A-Za-z0-9_-]{11})\b", r[4])}
+    rows = [list(r) for r in rows]
+    for r in rows:
+        before = (previous_dates or {}).get(r[1])
+        if before and (r[0] == "?" or before < r[0]):
+            r[0] = before
+    for vid, (slug, label) in previous.items():
+        if vid in shown:
+            continue
+        add = f"{label}: {vid} (kept from the previous index; no receipt in this checkout)"
+        row = next((r for r in rows if r[1] == slug), None)
+        if row is None:
+            rows.append(["?", slug, "receipt only", "", add])
+        else:
+            row[4] = add if row[4] == "-" else row[4] + ", " + add
+        problems.append(f"{vid} ({slug}) was in the previous index but no receipt here has it: kept; check the registry")
+    return sorted((tuple(r) for r in rows), reverse=True)
 
 
 def guide_rows():
@@ -267,7 +392,13 @@ def write_index():
              "- Reference pack (playbooks, hooks, topic bank): `resources/README.md` (channel rules win over it)",
              "- Finished one-off files: `content/archive/`", "",
              "## Episodes (newest first)", "| Date | Slug | Kind | Title | YouTube ids |", "|---|---|---|---|---|"]
-    lines += [f"| {d} | {s} | {k} | {t} | {i} |" for d, s, k, t, i in episode_rows()]
+    idx = ROOT / "content" / "INDEX.md"
+    _, problems = receipts()
+    before = idx.read_text() if idx.exists() else ""
+    rows = keep_previous_ids(episode_rows(), previous_index_ids(before), problems, previous_index_dates(before))
+    lines += [f"| {d} | {s} | {k} | {t} | {i} |" for d, s, k, t, i in rows]
+    if problems:
+        lines += ["", "## Receipt problems (ids not shown as verified until fixed)"] + [f"- {p}" for p in problems]
     ch = learn / "channel.json"
     if ch.exists():
         d = json.loads(ch.read_text())
@@ -279,7 +410,8 @@ def write_index():
     lines += [f"| {d} | {p} | {t} |" for d, p, t in guide_rows()]
     shots = sorted({re.sub(r"-\d+$", "", p.stem) for p in (ROOT / "media" / "official").glob("*.jpg")})
     lines += ["", "## Screenshot groups in media/official/", ", ".join(shots), ""]
-    (ROOT / "content" / "INDEX.md").write_text("\n".join(lines))
+    idx.write_text("\n".join(lines))
+    return problems
 
 
 def main():
@@ -287,8 +419,9 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     gone, freed = clean(a.dry_run)
-    if not a.dry_run:
-        write_index()
+    problems = [] if a.dry_run else write_index()
+    for p in problems:
+        print("RECEIPT PROBLEM:", p)
     verb = "Would remove" if a.dry_run else "Removed"
     print(f"{verb} {len(gone)} item(s), {freed / 1e6:.1f} MB" + ("" if a.dry_run else "; content/INDEX.md updated"))
     for g in gone[:30]:

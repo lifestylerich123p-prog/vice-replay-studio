@@ -342,6 +342,15 @@ def check_site(site=SITE):
         # complete record: platform, version, date, prerequisites, action, result, our footage, limitations)
         if SAYS_TESTED.search(text) and not re.search(r"(tested by vice replay on|probado por vice replay en) \S", text):
             problems.append(f"says we tested something but shows no first-hand test record: {url}")
+    # Impl 002.3 #4 (Dec 6): a claim a video removed (episode claims_removed) can't stay on the page that video links to
+    from . import sources as _src
+    for ep_file in sorted((ROOT / "episodes").glob("*.json")):
+        try:
+            ep = json.loads(ep_file.read_text())
+        except ValueError:
+            continue
+        if ep.get("claims_removed"):
+            problems.extend(f"{ep_file.stem}: {p}" for p in _src.site_claim_problems(ep, site=site))
     for f in site.rglob("*"):
         if f.is_file() and ".git" not in f.parts and f.suffix in (".html", ".js", ".json", ".xml", ".txt", ".css"):
             if SECRET.search(f.read_text(errors="ignore")):

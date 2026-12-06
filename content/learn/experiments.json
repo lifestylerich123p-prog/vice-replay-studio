@@ -452,6 +452,39 @@
    },
    "measure": "Search Console clicks and CTR for the same page at 7 and 28 days after the change, against the same query set; position must stay comparable (a position change invalidates the read)",
    "rules": "one page, one change; small numbers (n < 50 clicks) = preliminary; revert if impressions drop by half at a similar position"
+  },
+  {
+   "id": "hardware-bridge-2026-12",
+   "lang": "en+es (evaluated separately)",
+   "variable": "a working route from a hardware video to the matching EXISTING guide (Impl 002.3 #3, Dec 6)",
+   "status": "prepared 2026-12-06; arm EN-2 waits for the owner (docs/OWNER-TODO.md #22), arm ES-3 for the first free Spanish slot (none free through the booked window on Dec 6); arm EN-1 is the Dec 7 buying-pages release already authorized",
+   "why": "commercial pages get almost no arrivals: Nov 18-Dec 6 (19 stored days, Cloudflare) the storage guide had 0 page views, /v/hardware-yt-en/ 0, the channel profile links 1 each, while /links/ had 71 (Instagram bio route works: /v/ig/ 17). Shorts links/comments aren't clickable, no Related video is set yet (content/learn/related-videos.md: all NEW), and the only clickable hardware long video (MIvka1jBpJ0, description links to /guides/gta-6-storage/) is private since Nov 22",
+   "arms": {
+    "EN-1 search": {
+     "intent": "is PS5 Pro worth it / PS5 Pro FPS for GTA 6",
+     "guide": "/guides/gta-6-ps5-pro-worth-it/ (title unchanged)",
+     "evidence": "Search Console Nov 6-Dec 4 (Windsor, page x query): ~150 impressions on ~40 queries, 0 clicks; 'is ps5 pro worth it for gta 6' 32 impr. pos 8.7, 'is the ps5 pro worth it for gta 6' 11 pos 12.5, 'gta 6 ps5 pro' 12 pos 25.7, FPS cluster 'gta 6 fps on ps5 pro' 9 pos 14.6 + 'ps5 pro fps gta 6' 4 pos 10.3; YouTube: 'PS5 vs PS5 Pro verdict' Short 1,189 views (Z8jQK8nZ1cQ); autocomplete 'gta 6 ps5 pro vs ps5 / fps / settings'",
+     "action": "none new: the separately authorized buying-pages release (after Map v2 passes) is the treatment",
+     "measure": "python -m studio.guidelaunch --due (Dec 5 baseline kept): impressions (demand), weighted position (ranking), clicks, page arrivals; earnings only from studio.revenue report"
+    },
+    "EN-2 clickable route": {
+     "intent": "GTA 6 not enough space / storage size PS5 / SSD requirements",
+     "guide": "/guides/gta-6-storage/",
+     "evidence": "Short 'NOT ENOUGH SPACE? Do this first' 984 views (Wl6K3f5FtVU) = our 2nd-best hardware Short; YouTube autocomplete Dec 6: 'gta 6 not enough space ps5', 'gta 6 says not enough space', 'gta 6 storage size ps5', 'gta 6 ssd requirements ps5'; Google: the storage guide had 1 impression in 28 days (search doesn't surface it, so YouTube is its only realistic source now)",
+     "action": "owner (docs/OWNER-TODO.md #22): make the existing long video MIvka1jBpJ0 public again and set it as the Related video of Wl6K3f5FtVU and Z8jQK8nZ1cQ; no new video, no new link, no merchant change",
+     "measure": "after the owner's time: python -m studio.webcampaigns place /guides/gta-6-storage/ --at <time> --where 'Related video MIvka1jBpJ0 on 2 hardware Shorts'; storage-guide page views at 24 h / 72 h / 7 d against its 0 in 19 days (likely-human vs raw, studio.webquality); Related-video taps only from Studio screenshots; attribution stays 'probable' because the guide also gets direct visits"
+    },
+    "ES-3 search-phrase Short": {
+     "intent": "¿Cuánto pesa GTA 6? (PS5, Xbox Series S)",
+     "guide": "/es/guias/espacio-gta-6/",
+     "evidence": "Spanish channel: 93% of its views come from YouTube search (505 of ~540 in the Dec 6 growth audit window); top Spanish Shorts answer a search question (ropa 281, zapatos 62, 'GTA 6 para celular' 49 in 61 h); channel search term 'ps4 gta 6'; autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5', 'gta 6 espacio xbox'; added to content/learn/topic-backlog.json (cuanto-pesa)",
+     "action": "Spanish director: one Short in the first free Spanish slot, title = the search phrase (natural Latin American Spanish, mentions GTA 6), free Piper voice, site_target_es /es/guias/espacio-gta-6/; only if the size claims pass the gate (the 212 GB figure is in our episodes but NOT in the claim library: python -m studio.sources lookup install size = none, so research it first); no Spanish Short is moved for it",
+     "measure": "studio.growth at matched ages vs the Spanish median (n=1: preliminary, never a format verdict); share of views from YT_SEARCH + 'cuanto pesa' search terms; /es/guias/espacio-gta-6/ page views (its /v/<slug>-es/ is typed-only, expected ~0)"
+    }
+   },
+   "rules": "no new pages, merchants, tracking IDs or affiliate links; no Short displaced; EN and ES judged on their own numbers; clicks are not earnings; unavailable data stays n/a; one owner action, asked once",
+   "experiment_slots": {},
+   "applied": []
   }
  ],
  "results": []
