@@ -40,7 +40,7 @@
   "www.ign.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-06",
    "server": null
   },
   "www.dexerto.com": {
@@ -116,16 +116,15 @@
    "server": null
   },
   "support.rockstargames.com": {
-   "status": "unreachable",
+   "status": "error-92",
    "http": 0,
-   "tested": "2026-12-01",
-   "server": null,
-   "note": "allowed by the network policy since Nov 30, but the connection fails (HTTP/2 stream error; HTTP/1.1 timed out). Tested once each on Dec 1; not retried."
+   "tested": "2026-12-06",
+   "server": null
   },
   "beebom.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-01",
+   "tested": "2026-12-06",
    "server": null
   },
   "www.sportskeeda.com": {
@@ -575,6 +574,30 @@
   "github.com": {
    "status": "error-400",
    "http": 400,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "mashable.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "opencritic.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "mp1st.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-06",
+   "server": null
+  },
+  "rockstarintel.com": {
+   "status": "proxy-refused",
+   "http": 0,
    "tested": "2026-12-06",
    "server": null
   }

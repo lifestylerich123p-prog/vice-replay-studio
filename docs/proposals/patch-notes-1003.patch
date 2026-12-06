@@ -1,0 +1,249 @@
+diff --git a/site/guides/gta-6-notas-del-parche.json b/site/guides/gta-6-notas-del-parche.json
+index 3dc230b..5ab716a 100644
+--- a/site/guides/gta-6-notas-del-parche.json
++++ b/site/guides/gta-6-notas-del-parche.json
+@@ -2,51 +2,75 @@
+  "slug": "gta-6-notas-del-parche",
+  "pair": "gta-6-patch-notes",
+  "lang": "es",
+- "title": "GTA 6 actualización 1.002.002: notas del parche y los 7 arreglos",
+- "h1": "GTA 6 1.002.002: <span>notas del parche</span>",
+- "desc": "Las notas de Rockstar para la actualización 1.002.002 de GTA 6 (23 de noviembre de 2026): 7 arreglos, de cierres y autoguardado a llamadas y nivel de búsqueda. Tamaño y fuentes.",
++ "title": "GTA 6 actualización 1.003: notas del parche (30 nov) y qué arregla",
++ "h1": "GTA 6 1.003: <span>notas del parche</span>",
++ "desc": "Las notas de Rockstar para la actualización 1.003.000 de GTA 6 (Title Update 930.087.001, 30 de noviembre de 2026): misiones trabadas, cierres, clima, FPS en Xbox e intereses de BuckMe. Tamaño y el parche anterior.",
+  "date": "2026-11-23",
+  "video": "",
+  "card": [
+   "NOTAS DEL PARCHE",
+-  "7 ARREGLOS",
++  "ACTUALIZACIÓN 1.003",
+   "vice-city-12.jpg"
+  ],
+- "lede": "La actualización <b>1.002.002</b> empezó a salir el <b>23 de noviembre de 2026</b> y es la primera de GTA 6 con notas del parche. Según las notas publicadas por VICE, Dot Esports y Comicbook, trae <b>7 arreglos</b>. Pesa unos 604 MB en PS5 y hasta 1,6 GB en Xbox Series X|S, y sale por oleadas. Sin spoilers.",
++ "lede": "La actualización <b>1.003.000</b> (Rockstar la llama Title Update <b>930.087.001</b>) salió el <b>30 de noviembre de 2026</b> para PS5 y Xbox Series X|S. Como la 1.002.002, arregla errores; no agrega contenido. Pesa unos 1,18 GB en PS5 y 2,34 GB en Xbox Series X|S (VICE; GamesRadar dice unos 1,2 GB y 2,3 GB). Abajo están los arreglos que más se notan, resumidos de las notas de Rockstar publicadas por VICE, GamesRadar y Dexerto. Sin spoilers.",
+  "sections": [
+   [
+-   "Los 7 arreglos",
+-   "<ul class=\"list\"><li><b>Cierres:</b> varios problemas que hacían que el juego se cerrara.</li><li><b>Clima:</b> el clima se quedaba igual demasiado tiempo.</li><li><b>Autoguardado:</b> el autoguardado no funcionaba bien.</li><li><b>Llamadas:</b> llamadas que no llegaban, incluidas las necesarias para avanzar en la historia o desbloquear misiones.</li><li><b>Nivel de búsqueda:</b> no se podía perder el nivel de búsqueda.</li><li><b>Gimnasio:</b> no se podía usar la barra de peso muerto.</li><li><b>Peristas:</b> los compañeros no entregaban las bolsas para vender.</li></ul>"
++   "Los arreglos que más se notan",
++   "<ul class=\"list\"><li><b>Misiones trabadas:</b> arreglos para bloqueos en todos los capítulos, incluidas las misiones «Missing Tourists», «It's a Date» y «Catering Truck» (nombres en inglés).</li><li><b>«Catering Truck» aparece dos veces:</b> después de actualizar, cierra GTA 6 por completo y vuelve a abrirlo. Rockstar dice que reiniciar lo soluciona.</li><li><b>Clima y hora:</b> el clima se trababa o cambiaba muy rápido, y un error del capítulo 2 detenía el reloj.</li><li><b>Cierres:</b> cierres, pantallas negras y audio que faltaba o iba desfasado.</li><li><b>FPS en Xbox:</b> la tasa de cuadros incorrecta al reanudar el juego en Xbox Series X|S.</li><li><b>Teléfono:</b> quedarse en primera persona después de usar el teléfono.</li><li><b>Autoguardado:</b> el aviso de que no se podía autoguardar salía por error.</li><li><b>GPS:</b> varios problemas del GPS del juego.</li><li><b>Nivel de búsqueda:</b> te buscaban aunque no hubiera testigos.</li><li><b>Dinero y tiendas:</b> los intereses de BuckMe no se pagaban, la ropa comprada desaparecía del armario y algo del contenido de la Ultimate Edition no aparecía.</li><li><b>Actividades:</b> saltos acrobáticos que no contaban (y no daban la recompensa), apuntar en billar y minigolf, y caerte del bote al pescar.</li></ul><p>La lista completa de Rockstar tiene más de 100 arreglos (GamesRadar). Estos son los que cambian cómo se juega.</p>"
+   ],
+   [
+-   "Las dos actualizaciones anteriores",
+-   "<p>La <b>1.002.000</b> (13 de nov., unos 1,07 GB en PS5) y la <b>1.002.001</b> (16 de nov., unos 602 MB) salieron antes del lanzamiento sin notas (GGRecon, Forbes). La 1.002.002 es la primera que Rockstar explicó.</p>"
++   "¿Atascado en una misión? Haz esto primero",
++   "<ol class=\"list\"><li>Si GTA 6 está abierto, ciérralo para que se instale la 1.003 (en PS5 aparece como versión 1.003.000).</li><li>Vuelve a abrir el juego después de actualizar. Para «Catering Truck», cerrarlo por completo y reiniciarlo es el arreglo que describe Rockstar.</li><li>¿No se descarga la actualización? <a href=\"/es/guias/espacio-gta-6/\">Primero libera espacio</a>.</li></ol>"
++  ],
++  [
++   "El parche anterior: 1.002.002 (23 nov)",
++   "<p>La primera actualización con notas trajo <b>7 arreglos</b>: cierres, clima que se quedaba igual demasiado tiempo, autoguardado, llamadas que no llegaban (incluidas las necesarias para la historia), no poder perder el nivel de búsqueda, la barra de peso muerto del gimnasio y compañeros que no entregaban las bolsas para vender (VICE, Dot Esports, Comicbook). Pesaba unos 604 MB en PS5 y hasta 1,6 GB en Xbox Series X|S. Antes, la <b>1.002.000</b> (13 nov.) y la <b>1.002.001</b> (16 nov.) salieron antes del lanzamiento sin notas (GGRecon, Forbes).</p>"
+   ],
+   [
+    "Lo que no cambió",
+-   "<p>Sigue sin haber modo de 60 FPS en consolas: Rockstar le dijo a Kotaku que ni la PS5 Pro pasa de 30 FPS.</p>"
++   "<p>Sigue sin haber modo de 60 FPS en consolas: el arreglo de Xbox es sobre la tasa de cuadros al reanudar el juego, no un modo nuevo. Rockstar le dijo a Kotaku que ni la PS5 Pro pasa de 30 FPS. PC sigue sin fecha oficial: <a href=\"/es/guias/gta-6-pc/\">lo que se sabe</a>.</p>"
+   ]
+  ],
+- "note": "Actualizaremos esta página cuando salgan la próxima actualización o sus notas.",
++ "note": "Actualizaremos esta página cuando salgan la próxima actualización o sus notas. Revisado el 6 de diciembre de 2026.",
+  "faq": [
+   [
+    "¿Cuál es la última actualización de GTA 6?",
+-   "La 1.002.002, del 23 de noviembre de 2026 (a la fecha de esta página)."
++   "La 1.003.000 (Title Update 930.087.001), del 30 de noviembre de 2026 (a la fecha de esta página)."
+   ],
+   [
+-   "¿Qué arregló la actualización 1.002.002?",
+-   "Siete cosas: cierres, clima trabado, autoguardado, llamadas que no llegaban, no poder perder el nivel de búsqueda, la barra de peso muerto y las bolsas para vender."
++   "¿Qué arregló la actualización 1.003?",
++   "Sobre todo misiones que se trababan en todos los capítulos (incluidas «Missing Tourists», «It's a Date» y «Catering Truck»), además de cierres, pantallas negras, audio, clima, el reloj del capítulo 2, el GPS, la tasa de cuadros al reanudar en Xbox, los intereses de BuckMe y las recompensas de los saltos acrobáticos."
++  ],
++  [
++   "¿Cómo arreglo «Catering Truck» si aparece dos veces?",
++   "Instala la 1.003, cierra GTA 6 por completo y vuelve a abrirlo. Rockstar dice que reiniciar lo soluciona."
+   ],
+   [
+-   "¿Cuánto pesa?",
+-   "Unos 604 MB en PS5 y hasta 1,6 GB en Xbox Series X|S, según los reportes."
++   "¿Cuánto pesa la 1.003?",
++   "Unos 1,18 GB en PS5 y 2,34 GB en Xbox Series X|S, según VICE (GamesRadar: unos 1,2 GB y 2,3 GB)."
+   ],
+   [
+    "¿Agregó 60 FPS?",
+-   "No. Rockstar dice que no hay modo de 60 FPS, ni en PS5 Pro."
++   "No. Arregla la tasa de cuadros al reanudar el juego en Xbox Series X|S. Sigue sin haber modo de 60 FPS, ni en PS5 Pro."
++  ],
++  [
++   "¿Qué arregló la 1.002.002?",
++   "Siete cosas: cierres, clima trabado, autoguardado, llamadas que no llegaban, no poder perder el nivel de búsqueda, la barra de peso muerto y las bolsas para vender."
+   ]
+  ],
+  "sources": [
++  [
++   "VICE: GTA 6 update 1.003.000 patch notes (Nov 30)",
++   "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
++  ],
++  [
++   "GamesRadar+: GTA 6 update patch notes for November 30 (Title Update 930.087.001)",
++   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
++  ],
++  [
++   "Dexerto: GTA 6 November 30 update patch notes (Rockstar's notes)",
++   "https://www.dexerto.com/wikis/gta-6/update-patch-notes/"
++  ],
+   [
+    "VICE: GTA 6 update 01.002.002 patch notes",
+    "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/"
+@@ -75,5 +99,6 @@
+    "Forbes: GTA 6's second update came with no notes (Nov 17)",
+    "https://www.forbes.com/sites/brianmazique/2026/11/17/gta-6-just-got-a-second-update-before-anyone-can-play-it-and-rockstar-still-isnt-saying-what-it-changes/"
+   ]
+- ]
++ ],
++ "modified": "2026-12-06"
+ }
+diff --git a/site/guides/gta-6-patch-notes.json b/site/guides/gta-6-patch-notes.json
+index c7e8e71..a4ee0cd 100644
+--- a/site/guides/gta-6-patch-notes.json
++++ b/site/guides/gta-6-patch-notes.json
+@@ -2,51 +2,75 @@
+  "slug": "gta-6-patch-notes",
+  "pair": "gta-6-notas-del-parche",
+  "lang": "en",
+- "title": "GTA 6 Update 1.002.002 Patch Notes: All 7 Fixes (Nov 23, 2026)",
+- "h1": "GTA 6 update 1.002.002: <span>patch notes</span>",
+- "desc": "Rockstar's notes for GTA 6 update 1.002.002 (Nov 23, 2026): 7 fixes, from crashes and autosaves to phone calls and wanted levels. Download size, earlier updates and sources.",
++ "title": "GTA 6 Update 1.003 Patch Notes (Nov 30): The Fixes That Matter",
++ "h1": "GTA 6 update 1.003: <span>patch notes</span>",
++ "desc": "Rockstar's notes for GTA 6 update 1.003.000 (Title Update 930.087.001, Nov 30, 2026): stuck missions, crashes, weather, Xbox frame rate, BuckMe interest. Download size and the earlier 1.002.002 fixes.",
+  "date": "2026-11-23",
+  "video": "",
+  "card": [
+   "PATCH NOTES",
+-  "7 FIXES",
++  "UPDATE 1.003",
+   "vice-city-12.jpg"
+  ],
+- "lede": "Update <b>1.002.002</b> started rolling out on <b>November 23, 2026</b>, and it's the first GTA 6 update with patch notes. According to the notes as reported by VICE, Dot Esports and Comicbook, it has <b>7 fixes</b>. It's about 604 MB on PS5 and up to 1.6 GB on Xbox Series X|S, rolling out in waves. No story spoilers.",
++ "lede": "Update <b>1.003.000</b> (Rockstar calls it Title Update <b>930.087.001</b>) came out on <b>November 30, 2026</b> for PS5 and Xbox Series X|S. Like 1.002.002, it fixes problems rather than adding content. It's about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S (VICE; GamesRadar says about 1.2 GB and 2.3 GB). Below are the fixes most players will notice, summarized from Rockstar's notes as published by VICE, GamesRadar and Dexerto. No story spoilers.",
+  "sections": [
+   [
+-   "All 7 fixes",
+-   "<ul class=\"list\"><li><b>Crashes:</b> several problems that made the game crash.</li><li><b>Weather:</b> weather staying the same for unusually long.</li><li><b>Autosave:</b> autosaves not working correctly.</li><li><b>Phone calls:</b> calls not triggering, including ones you need to advance the story or unlock missions.</li><li><b>Wanted level:</b> being unable to lose a wanted level.</li><li><b>Gym:</b> the deadlift bar couldn't be used.</li><li><b>Fences:</b> partners not handing over bags you could sell to fences.</li></ul>"
++   "The fixes most players will notice",
++   "<ul class=\"list\"><li><b>Stuck missions:</b> fixes for progress blockers in every chapter, including the missions Missing Tourists, It's a Date and Catering Truck.</li><li><b>Catering Truck showing up twice:</b> after the update, close GTA 6 completely and start it again. Rockstar says the restart fixes it.</li><li><b>Weather and time:</b> weather getting stuck or changing very fast, and a Chapter 2 bug that stopped the clock.</li><li><b>Crashes:</b> crashes, black screens, and missing or out-of-sync audio.</li><li><b>Xbox frame rate:</b> the wrong frame rate after resuming the game on Xbox Series X|S.</li><li><b>Phone:</b> getting stuck in first person after using the phone.</li><li><b>Autosave warning:</b> the \"unable to autosave\" warning showing by mistake.</li><li><b>GPS:</b> several in-game GPS problems.</li><li><b>Wanted level:</b> getting a wanted level with no witnesses around.</li><li><b>Money and shops:</b> BuckMe interest payments being blocked, owned clothes disappearing from the wardrobe, and some Ultimate Edition content not appearing.</li><li><b>Activities:</b> Stunt Jumps not registering (so the reward wouldn't unlock), aiming in pool and mini golf, and falling off the boat while fishing.</li></ul><p>Rockstar's full list has more than 100 fixes (GamesRadar). This is the part that changes how the game plays.</p>"
+   ],
+   [
+-   "The two updates before it",
+-   "<p>Update <b>1.002.000</b> (Nov 13, about 1.07 GB on PS5) and <b>1.002.001</b> (Nov 16, about 602 MB) came out before launch with no patch notes (GGRecon, Forbes). 1.002.002 is the first one Rockstar explained.</p>"
++   "Stuck on a mission? Do this first",
++   "<ol class=\"list\"><li>If GTA 6 is open, close it so update 1.003 can install (on PS5 it shows as version 1.003.000).</li><li>Start the game again after the update. For Catering Truck, closing the game completely and restarting it is the fix Rockstar describes.</li><li>The update won't download? <a href=\"/guides/gta-6-storage/\">Free up space first</a>.</li></ol>"
++  ],
++  [
++   "The update before it: 1.002.002 (Nov 23)",
++   "<p>The first update with patch notes had <b>7 fixes</b>: crashes, weather staying the same for too long, autosaves, phone calls that didn't arrive (including ones needed for the story), not being able to lose a wanted level, the gym's deadlift bar, and partners not handing over bags to sell to fences (VICE, Dot Esports, Comicbook). It was about 604 MB on PS5 and up to 1.6 GB on Xbox Series X|S. Before it, <b>1.002.000</b> (Nov 13) and <b>1.002.001</b> (Nov 16) came out before launch with no notes (GGRecon, Forbes).</p>"
+   ],
+   [
+    "What it didn't change",
+-   "<p>There's still no 60 FPS mode on consoles: Rockstar told Kotaku that even the PS5 Pro stays at 30 FPS. If you're waiting for one, this isn't the update.</p>"
++   "<p>There's still no 60 FPS mode on consoles: the Xbox fix is about the frame rate after resuming the game, not a new performance mode. Rockstar told Kotaku that even the PS5 Pro stays at 30 FPS. PC still has no official date: <a href=\"/guides/gta-6-pc-release-date/\">what's known</a>.</p>"
+   ]
+  ],
+- "note": "We'll update this page when the next update or patch notes arrive.",
++ "note": "We'll update this page when the next update or its notes arrive. Last checked December 6, 2026.",
+  "faq": [
+   [
+    "What's the latest GTA 6 update?",
+-   "1.002.002, released Nov 23, 2026 (as of this page's date)."
++   "1.003.000 (Title Update 930.087.001), released Nov 30, 2026 (as of this page's date)."
+   ],
+   [
+-   "What did GTA 6 update 1.002.002 fix?",
+-   "Seven things: crashes, stuck weather, autosaves, phone calls not triggering, not being able to lose a wanted level, the gym deadlift bar and fences not getting bags."
++   "What did GTA 6 update 1.003 fix?",
++   "Mostly missions that got stuck in every chapter (including Missing Tourists, It's a Date and Catering Truck), plus crashes, black screens, audio, weather, the Chapter 2 clock, GPS, the Xbox frame rate after resuming, BuckMe interest and Stunt Jump rewards."
++  ],
++  [
++   "How do I fix Catering Truck appearing twice?",
++   "Install update 1.003, then close GTA 6 completely and start it again. Rockstar says the restart fixes it."
+   ],
+   [
+-   "How big is the update?",
+-   "About 604 MB on PS5 and up to 1.6 GB on Xbox Series X|S, according to reports."
++   "How big is update 1.003?",
++   "About 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S, according to VICE (GamesRadar: about 1.2 GB and 2.3 GB)."
+   ],
+   [
+    "Did it add 60 FPS?",
+-   "No. Rockstar says there's no 60 FPS mode, even on PS5 Pro."
++   "No. It fixes the frame rate after resuming the game on Xbox Series X|S. There's still no 60 FPS mode, even on PS5 Pro."
++  ],
++  [
++   "What did update 1.002.002 fix?",
++   "Seven things: crashes, stuck weather, autosaves, phone calls not triggering, not being able to lose a wanted level, the gym deadlift bar and fences not getting bags."
+   ]
+  ],
+  "sources": [
++  [
++   "VICE: GTA 6 update 1.003.000 patch notes (Nov 30)",
++   "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
++  ],
++  [
++   "GamesRadar+: GTA 6 update patch notes for November 30 (Title Update 930.087.001)",
++   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
++  ],
++  [
++   "Dexerto: GTA 6 November 30 update patch notes (Rockstar's notes)",
++   "https://www.dexerto.com/wikis/gta-6/update-patch-notes/"
++  ],
+   [
+    "VICE: GTA 6 update 01.002.002 patch notes",
+    "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/"
+@@ -75,5 +99,6 @@
+    "Forbes: GTA 6's second update came with no notes (Nov 17)",
+    "https://www.forbes.com/sites/brianmazique/2026/11/17/gta-6-just-got-a-second-update-before-anyone-can-play-it-and-rockstar-still-isnt-saying-what-it-changes/"
+   ]
+- ]
++ ],
++ "modified": "2026-12-06"
+ }
+diff --git a/tools/site_guides.py b/tools/site_guides.py
+index 32029f5..6a69602 100644
+--- a/tools/site_guides.py
++++ b/tools/site_guides.py
+@@ -517,13 +517,13 @@ def faq_html(faq, lang="en"):
+ NOTICES = {
+  "gta-6-unlock-time": 'GTA 6 is out: it unlocked on November 19, 2026. This page explains how the staggered launch worked. What\'s new now: <a href="/guides/gta-6-launch-live/">live updates</a>.',
+  "gta-6-new-zealand-trick": 'GTA 6 has been out everywhere since November 19, so there\'s no reason to change your region now. What\'s new: <a href="/guides/gta-6-launch-live/">live updates</a>.',
+- "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest patch is 1.002.002: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+- "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest patch, 1.002.002, fixed crashes, autosaves and missing phone calls: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
++ "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003 (Nov 30): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
++ "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003 (Nov 30), fixed missions that got stuck, crashes and the weather: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+  "gta-6-launch-streams": 'Launch night is over. Who won it: <a href="/guides/gta-6-streaming-records/">GTA 6 streaming records</a>.',
+  "gta-6-game-awards-nominations": 'The show is Thursday, December 10, at 7:30 PM Eastern. Our full preview: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026</a>.',
+  "gta-6-reviews": 'Metacritic still shows 99 for the PS5 version, now from 158 critic reviews.',
+  "hora-de-lanzamiento-gta-6": 'GTA 6 ya salió: se desbloqueó el 19 de noviembre de 2026. Esta página explica cómo funcionó el lanzamiento. Lo nuevo: <a href="/es/guias/gta-6-lanzamiento-en-vivo/">noticias en vivo</a>.',
+- "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? El parche 1.002.002 arregló cierres, autoguardado y llamadas que no llegaban: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
++ "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003 (30 nov) arregló misiones trabadas, cierres y el clima: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
+ }
+ NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
+ NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
+@@ -1070,7 +1070,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After
+ <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
+ <li><b>Now until Nov 30:</b> Black Friday sales. GTA 6 itself is still full price. <a href="/guides/gta-6-black-friday/">What's worth buying</a></li>
+ <li><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
+-<li><b>Next patch:</b> no date yet. The latest is 1.002.002 (Nov 23). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
++<li><b>Next patch:</b> no date yet. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
+ <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
+ <h2>Latest updates</h2>
+ {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
+@@ -1150,7 +1150,7 @@ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias
+ <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
+ <li><b>Hasta el 30 nov:</b> rebajas de Black Friday; GTA 6 sigue a precio completo</li>
+ <li><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
+-<li><b>Próximo parche:</b> sin fecha. El último es el 1.002.002 (23 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
++<li><b>Próximo parche:</b> sin fecha. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
+ <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
+ <h2>Últimas noticias</h2>
+ <div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
