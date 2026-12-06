@@ -129,7 +129,345 @@
       "window": "2026-11-23..2026-11-29 (complete ET days); Search Console snapshot 2026-11-30 (28 d to Nov 28)"
      }
     }
-   ]
+   ],
+   "read_out": [
+    "24 h",
+    "72 h"
+   ],
+   "read_out_note": "24 h + 72 h were read out by hand (Dec 1-3 runs, commit 0bf37aa 'Dec 3 readout') before studio.guidelaunch --due existed; 7 d and 28 d come through the 1:05 PM report (6b)"
+  },
+  {
+   "id": "buying-pages-2026-12",
+   "owner_words": "Impl 002.2 (owner Dec 6): \"Begin measuring the commercial improvements using existing analytics ... Use comparable 7-, 14- and 30-day observation periods through existing reporting mechanisms ... Do not claim commercial success from deployment or increased traffic alone.\"",
+   "published_at": null,
+   "published_note": "set when the separate buying-pages site release is live (planned Mon Dec 7, after the Map v2 release is verified); until then every checkpoint reads 'not deployed yet'",
+   "release": {
+    "studio": null,
+    "site": null,
+    "patch": "docs/proposals/impl002-buying-pages.patch (v3)"
+   },
+   "checkpoints": [
+    [
+     "7 d",
+     7
+    ],
+    [
+     "14 d",
+     14
+    ],
+    [
+     "30 d",
+     30
+    ]
+   ],
+   "changes": [
+    "verdict box (answer first, in-page jump links only) on the PS5 Pro guide EN + ES",
+    "one internal homepage text link to /guides/gta-6-ps5-pro-worth-it/ (guide list, after storage)",
+    "/links/ (bio page): gift guide + PS5 Pro buttons moved up under Latest",
+    "no new merchant, tracking ID or affiliate link; Amazon/Razer destinations unchanged"
+   ],
+   "pages": [
+    {
+     "path": "/guides/gta-6-ps5-pro-worth-it/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": "see baseline_windows (from_home = homepage referrals)"
+    },
+    {
+     "path": "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": "see baseline_windows"
+    },
+    {
+     "path": "/links/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": "see baseline_windows"
+    },
+    {
+     "path": "/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": "see baseline_windows"
+    }
+   ],
+   "measures": {
+    "page_views_arrivals": "studio.webstats (Cloudflare, complete ET days; arrivals are not people; owner/test visits included)",
+    "homepage_referrals": "from_home on the PS5 Pro rows (Cloudflare refererPath; the PS5 Pro pages joined FUNNEL_PATHS Dec 6 and their rows were re-read for Nov 18-Dec 5)",
+    "affiliate_clicks": "Amazon clicks exist only in the Associates report (import via python -m studio.revenue); per-page clicks are not measurable here (links go straight to amazon.com). Razer/Impact: Impact report only.",
+    "search": "Search Console per page via the Windsor searchconsole connector (read-only; ~2-day lag), same-length windows",
+    "earnings": "only from imported Associates / Impact reports (python -m studio.revenue report); ordered items and clicks are never earnings",
+    "readout": "python -m studio.guidelaunch --due --save in the daily 1:05 PM report (prints nothing until a checkpoint is reached)"
+   },
+   "baseline_windows": {
+    "end": "2026-12-05",
+    "computed": "2026-12-06",
+    "pages": {
+     "/guides/gta-6-ps5-pro-worth-it/": {
+      "7 d": {
+       "page_views": 3,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 2,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-05",
+       "complete_days": 7,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "14 d": {
+       "page_views": 8,
+       "arrivals": 4,
+       "internal_arrivals": 0,
+       "from_video_links": 2,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-22..2026-12-05",
+       "complete_days": 14,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "30 d": {
+       "page_views": 8,
+       "arrivals": 4,
+       "internal_arrivals": 0,
+       "from_video_links": 2,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-05",
+       "complete_days": 18,
+       "from_home": 0,
+       "from_links": 0
+      }
+     },
+     "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-05",
+       "complete_days": 7,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "14 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-22..2026-12-05",
+       "complete_days": 14,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "30 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-05",
+       "complete_days": 18,
+       "from_home": 0,
+       "from_links": 0
+      }
+     },
+     "/links/": {
+      "7 d": {
+       "page_views": 35,
+       "arrivals": 8,
+       "internal_arrivals": 0,
+       "from_video_links": 27,
+       "to_map_or_tracker": 12,
+       "days": "2026-11-29..2026-12-05",
+       "complete_days": 7,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "14 d": {
+       "page_views": 50,
+       "arrivals": 23,
+       "internal_arrivals": 0,
+       "from_video_links": 27,
+       "to_map_or_tracker": 14,
+       "days": "2026-11-22..2026-12-05",
+       "complete_days": 14,
+       "from_home": 0,
+       "from_links": 0
+      },
+      "30 d": {
+       "page_views": 71,
+       "arrivals": 44,
+       "internal_arrivals": 0,
+       "from_video_links": 27,
+       "to_map_or_tracker": 14,
+       "days": "2026-11-18..2026-12-05",
+       "complete_days": 18,
+       "from_home": 0,
+       "from_links": 0
+      }
+     },
+     "/": {
+      "7 d": {
+       "page_views": 40,
+       "arrivals": 39,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 5,
+       "days": "2026-11-29..2026-12-05",
+       "complete_days": 7,
+       "from_home": 0,
+       "from_links": 1
+      },
+      "14 d": {
+       "page_views": 84,
+       "arrivals": 83,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 5,
+       "days": "2026-11-22..2026-12-05",
+       "complete_days": 14,
+       "from_home": 0,
+       "from_links": 1
+      },
+      "30 d": {
+       "page_views": 123,
+       "arrivals": 122,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 5,
+       "days": "2026-11-18..2026-12-05",
+       "complete_days": 18,
+       "from_home": 0,
+       "from_links": 1
+      }
+     }
+    }
+   },
+   "affiliate_baseline": {
+    "as_of": "2026-12-06 (python -m studio.revenue report + python -m studio.affiliate status)",
+    "amazon_clicks": "41 (November 2026 to date, owner-reported dashboard snapshot Nov 30; not a verified export; site-wide, not per page)",
+    "amazon_ordered_shipped_earnings": "not available (no Associates Central report imported)",
+    "razer_impact": "clicks / conversions / earnings not available (no Impact report imported); Razer gate PASS, links only on /gear/ + /es/equipo/ (not on the pages in this batch)",
+    "per_page_affiliate_clicks": "not measurable on the site (links go straight to amazon.com; no click tracking by design)",
+    "rule": "clicks and ordered items are never earnings; no commercial success is claimed from deployment or traffic alone"
+   },
+   "baseline_search": {
+    "source": "Windsor searchconsole (read-only), pulled 2026-12-06 ~8:40 AM ET, page-level clicks + impressions per day, Nov 6-Dec 6 (rows exist from Nov 20; ~2-day lag, so the window ends Dec 5)",
+    "pages": {
+     "/guides/gta-6-ps5-pro-worth-it/": {
+      "7 d": {
+       "clicks": 0,
+       "impressions": 14,
+       "days": "2026-11-29..2026-12-05"
+      },
+      "14 d": {
+       "clicks": 1,
+       "impressions": 173,
+       "days": "2026-11-22..2026-12-05"
+      },
+      "30 d": {
+       "clicks": 1,
+       "impressions": 208,
+       "days": "2026-11-06..2026-12-05"
+      }
+     },
+     "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+      "7 d": {
+       "clicks": 0,
+       "impressions": 0,
+       "days": "2026-11-29..2026-12-05",
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+      },
+      "14 d": {
+       "clicks": 0,
+       "impressions": 0,
+       "days": "2026-11-22..2026-12-05",
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+      },
+      "30 d": {
+       "clicks": 0,
+       "impressions": 0,
+       "days": "2026-11-06..2026-12-05",
+       "note": "no Search Console rows in the window (no impressions recorded; not proof of non-indexing)"
+      }
+     },
+     "/links/": {
+      "7 d": {
+       "clicks": 0,
+       "impressions": 1,
+       "days": "2026-11-29..2026-12-05"
+      },
+      "14 d": {
+       "clicks": 0,
+       "impressions": 1,
+       "days": "2026-11-22..2026-12-05"
+      },
+      "30 d": {
+       "clicks": 0,
+       "impressions": 1,
+       "days": "2026-11-06..2026-12-05"
+      }
+     }
+    },
+    "daily_ps5_pro_en": {
+     "2026-11-20": [
+      0,
+      8
+     ],
+     "2026-11-21": [
+      0,
+      27
+     ],
+     "2026-11-22": [
+      0,
+      41
+     ],
+     "2026-11-23": [
+      0,
+      27
+     ],
+     "2026-11-24": [
+      0,
+      23
+     ],
+     "2026-11-25": [
+      1,
+      39
+     ],
+     "2026-11-26": [
+      0,
+      19
+     ],
+     "2026-11-27": [
+      0,
+      10
+     ],
+     "2026-11-30": [
+      0,
+      1
+     ],
+     "2026-12-01": [
+      0,
+      3
+     ],
+     "2026-12-02": [
+      0,
+      3
+     ],
+     "2026-12-03": [
+      0,
+      2
+     ],
+     "2026-12-04": [
+      0,
+      5
+     ]
+    },
+    "observation": "PS5 Pro EN impressions fell from 8-41/day (Nov 20-27) to 1-5/day (Nov 30-Dec 4) before any change in this batch; a later rise can't be credited to the release without comparing the matched windows and ranking position."
+   }
   }
  ]
 }

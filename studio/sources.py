@@ -385,6 +385,28 @@ def script_lines(ep):
                     yield f"{key}[{i}].{f}", t
 
 
+def published_lines(ep):
+    """script_lines plus the descriptions (EN + ES): everything a viewer reads or hears about the video."""
+    yield from script_lines(ep)
+    for where, t in (("short_description", ep.get("short_description")), ("description", ep.get("description")),
+                     ("short_es.description", (ep.get("short_es") or {}).get("description"))):
+        if t:
+            yield where, t
+
+
+def removed_claim_problems(ep):
+    """Impl 002.2 (Dec 6, lesson L-removed-claim-on-es-card): a claim moved to claims_removed must not survive anywhere a
+    viewer reads or hears it, in either language (the Spanish card kept the cut 'GTA 4 + GTA 5 + Red Dead 2' line)."""
+    out = []
+    for c in ep.get("claims_removed") or []:
+        kws = [k.lower() for k in c.get("keywords") or []]
+        for where, t in published_lines(ep):
+            hit = next((k for k in kws if k in t.lower()), None)
+            if hit:
+                out.append(f"removed claim still in {where}: {t[:70]!r} (keyword {hit!r}; removed: {c.get('claim')!r})")
+    return out
+
+
 def wording_problems(ep, c):
     """Lines that state a non-confirmed claim without a hedge (checked per line, EN and ES)."""
     if c.get("wording") != "hedged":
@@ -437,6 +459,7 @@ def evaluate(ep):
     if said and not tested_claims(ep):
         block.append(f"{said[0][0]} says we tested it ({said[0][1][:60]!r}) but no claim has a complete first-hand test "
                      "record (studio.sources.first_hand_problems): cut the wording or record the test")
+    block += removed_claim_problems(ep)
     return {"claims": rows, "blockers": block, "advice": advice}
 
 

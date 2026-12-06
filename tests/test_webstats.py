@@ -83,6 +83,27 @@ class Store(unittest.TestCase):
         webstats.update(14, now=self.NOW, call=call, store=st, save=False)
         self.assertEqual(len([c for c in calls if c[1] == "graphql"]), 1)   # only today again
 
+    def test_funnel_reread_changes_only_funnel_rows_of_complete_days(self):
+        # Impl 002.2: a page that joins FUNNEL_PATHS gets a before-period of referring-page rows; nothing else changes
+        st, _, _ = self.store()
+        st["days"]["2026-11-28"]["page_views"] = 999            # stored value must survive the re-read
+        self.assertIn("/guides/gta-6-ps5-pro-worth-it/", st["days"]["2026-11-28"]["funnel_paths"])
+
+        def resp(v):
+            r = day_resp()
+            r["data"]["viewer"]["accounts"][0]["funnel"] = [{"count": 2, "sum": {"visits": 0}, "dimensions": {
+                "datetimeHour": "2026-11-28T15:00:00Z", "requestPath": "/guides/gta-6-ps5-pro-worth-it/",
+                "refererHost": "vicereplay.com", "refererPath": "/"}}]
+            return r
+        call, calls = fake_call(resp)
+        st, done = webstats.refetch_funnel(3, now=self.NOW, call=call, store=st, save=False)
+        self.assertEqual(done, ["2026-11-26", "2026-11-27", "2026-11-28"])   # complete days only, today (partial) skipped
+        d = st["days"]["2026-11-28"]
+        self.assertEqual(d["page_views"], 999)
+        self.assertEqual(d["funnel"][0][1:4], ["/guides/gta-6-ps5-pro-worth-it/", "vicereplay.com", "/"])
+        self.assertIn("funnel_reread", d)
+        self.assertNotIn("funnel_reread", st["days"]["2026-11-25"])
+
     def test_sampling_comes_from_cloudflare_metadata(self):
         st, _, _ = self.store(lambda v: day_resp(pv=40, visits=40, sample=10))
         d = st["days"]["2026-11-25"]

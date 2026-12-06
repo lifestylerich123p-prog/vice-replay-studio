@@ -4,6 +4,12 @@ SEO pages prematurely).
 
     python -m studio.guidelaunch            # every launch batch, per page and per language, at each checkpoint reached
     python -m studio.guidelaunch --json
+    python -m studio.guidelaunch --due      # only checkpoints reached and not yet read out (the 1:05 PM report line)
+    python -m studio.guidelaunch --due --save   # ... and record them as read out (each checkpoint reported once)
+    python -m studio.guidelaunch --baseline <batch> --end YYYY-MM-DD   # store the same-length windows BEFORE a release
+
+A batch may set its own "checkpoints" ([["7 d", 7], ["14 d", 14], ["30 d", 30]]; Impl 002.2, owner Dec 6: comparable 7-,
+14- and 30-day periods) and "published_at": null until it is deployed ("not deployed yet", never zero).
 
 Reads only what is already stored: content/learn/guide-launches.json (the batch: page, language, new/improved,
 published time, baseline), content/learn/web-daily.json (Cloudflare, complete ET days only), the newest
@@ -35,7 +41,7 @@ def page_window(web, path, first, last):
     days = _days(web, first, last)
     if not days:
         return None
-    pv = arr = internal = from_videos = to_map = 0
+    pv = arr = internal = from_videos = to_map = from_home = from_links = 0
     for k in days:
         v = (web[k].get("pages") or {}).get(path) or [0, 0]
         pv, arr = pv + v[0], arr + v[1]
@@ -45,18 +51,46 @@ def page_window(web, path, first, last):
                 from_videos += row[4]   # our counted video/social links (/v/<topic>/); likely-human split: studio.webquality
             elif dest == path and host == "vicereplay.com" and refpath and refpath != path:
                 internal += row[4]
+                from_home += row[4] if refpath in ("/", "/es/") else 0     # Impl 002.2: homepage -> this page
+                from_links += row[4] if refpath == "/links/" else 0        # bio link page -> this page
             if refpath == path and ("map" in dest or "mapa" in dest or "progress" in dest or "progreso" in dest):
                 to_map += row[4]
-    return {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
-            "days": f"{days[0]}..{days[-1]}"}
+    out = {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
+           "days": f"{days[0]}..{days[-1]}", "complete_days": len(days)}
+    # referring-page rows exist only for pages in studio.webstats FUNNEL_PATHS, on days read after the page joined it
+    # (stored per day as funnel_paths); a day without them makes the count unavailable, never 0
+    missing = [k for k in days if path not in (web[k].get("funnel_paths") or [])]
+    if not missing:
+        out.update({"from_home": from_home, "from_links": from_links})
+    else:
+        why = f"unavailable (referring-page rows not collected on {len(missing)} of {len(days)} days)"
+        out.update({"from_home": why, "from_links": why})
+    return out
+
+
+def checkpoints(batch):
+    return [tuple(c) for c in batch.get("checkpoints") or CHECKPOINTS]
+
+
+def baseline(batch, web, end):
+    """The same-length windows that END on `end` (the last complete day before the release), per page."""
+    last = dt.date.fromisoformat(end)
+    out = {}
+    for p in batch["pages"]:
+        out[p["path"]] = {name: (page_window(web, p["path"], (last - dt.timedelta(days=n - 1)).isoformat(), end)
+                                 or "unavailable (no complete day stored)") for name, n in checkpoints(batch)}
+    return out
 
 
 def evaluate(batch, web, sc, today):
+    if not batch.get("published_at"):
+        return [{"path": p["path"], "lang": p["lang"], "kind": p["kind"], "baseline": p.get("baseline"),
+                 "checkpoints": {name: "not deployed yet" for name, _ in checkpoints(batch)}} for p in batch["pages"]]
     pub = dt.date.fromisoformat(batch["published_at"][:10])
     rows = []
     for p in batch["pages"]:
         r = {"path": p["path"], "lang": p["lang"], "kind": p["kind"], "baseline": p.get("baseline"), "checkpoints": {}}
-        for name, n in CHECKPOINTS:
+        for name, n in checkpoints(batch):
             end = pub + dt.timedelta(days=n)
             if today <= end:   # the window's last full day isn't over yet
                 r["checkpoints"][name] = "not yet"
@@ -86,9 +120,43 @@ def load():
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--due", action="store_true", help="only checkpoints reached and not yet read out")
+    ap.add_argument("--save", action="store_true", help="with --due: record them as read out")
+    ap.add_argument("--baseline", metavar="BATCH", help="store the pre-release windows of this batch")
+    ap.add_argument("--end", metavar="YYYY-MM-DD", help="with --baseline: last complete day before the release")
     a = ap.parse_args(argv)
     launches, web, sc = load()
     today = dt.date.today()
+    if a.baseline:
+        b = next((x for x in launches["batches"] if x["id"] == a.baseline), None)
+        if not b or not a.end:
+            print("usage: --baseline <batch id> --end YYYY-MM-DD (batch must exist)")
+            return 2
+        base = baseline(b, web, a.end)
+        b["baseline_windows"] = {"end": a.end, "computed": today.isoformat(), "pages": base}
+        LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
+        print(json.dumps(b["baseline_windows"], indent=1, ensure_ascii=False))
+        return 0
+    if a.due:
+        lines = []
+        for b in launches["batches"]:
+            done = set(b.get("read_out") or [])
+            for name, n in checkpoints(b):
+                if name in done or not b.get("published_at"):
+                    continue
+                rows = evaluate(b, web, sc, today)
+                if all(r["checkpoints"].get(name) == "not yet" for r in rows):
+                    continue
+                for r in rows:
+                    c, base = r["checkpoints"][name], ((b.get("baseline_windows") or {}).get("pages") or {}).get(r["path"], {}).get(name)
+                    lines.append(f"{b['id']} {name} [{r['lang']}] {r['path']}: {json.dumps(c, ensure_ascii=False)} | before: "
+                                 f"{json.dumps(base, ensure_ascii=False) if base else 'no baseline stored'}")
+                if a.save:
+                    b.setdefault("read_out", []).append(name)
+        if a.save and lines:
+            LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
+        print("\n".join(lines) if lines else "no launch checkpoint due")
+        return 0
     out = {b["id"]: evaluate(b, web, sc, today) for b in launches["batches"]}
     if a.json:
         print(json.dumps(out, indent=1, ensure_ascii=False))

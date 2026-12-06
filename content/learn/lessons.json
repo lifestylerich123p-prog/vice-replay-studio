@@ -991,6 +991,31 @@
    "measurement": "studio.doctor 'Map series numbers match the schedule' after every 3:45 AM upload run; 0 stale members",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-removed-claim-on-es-card",
+   "date": "2026-12-06",
+   "areas": [
+    "scripting",
+    "spanish",
+    "publishing"
+   ],
+   "title": "A claim cut from the narration stayed on the Spanish card",
+   "what_happened": "Impl 002.2 (Dec 6): the map-size Short's 'GTA 4 + GTA 5 + RDR2 combined' claim was replaced in text, text_es, headlines and descriptions, but short[2].chart_es still showed 'GTA 4 + GTA 5 + Red Dead 2, según Rockstar' (sources TweakTown · FandomWire). studio.sources and studio.vice publish reported no blockers; a frame pulled from the Spanish render showed it.",
+   "expected": "Removing a claim removes it from every line a viewer reads or hears, in both languages; the gate blocks if any remains.",
+   "evidence": "scratchpad frame check of gta6-map-size-scale-short-es.mp4 at 13.2 s; vice publish output 'blockers: []' before the fix",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "claims_removed was only a record: no gate compared its keywords with card lettering (chart/chart_es) or descriptions, and its keywords ('combined', 'juntos') did not match the card text. check.jpg samples only 4 of 5 segments and shows the English render."
+   },
+   "correction": "chart_es fixed to '3 veces el mapa de Red Dead 2, según reportes' (VGC · PC Gamer); keywords strengthened (GTA 4 / GTA cuatro / ocean / océano); re-rendered EN + ES.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_sources_removed_claims.py::RemovedClaims::test_spanish_card_with_the_cut_claim_blocks::test_description_with_the_cut_claim_blocks"
+   },
+   "measurement": "Any episode with claims_removed whose keywords appear in narration, cards, headlines or descriptions (EN/ES) shows a 'removed claim still in ...' blocker; count of such blockers caught before upload.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

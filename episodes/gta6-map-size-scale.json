@@ -14,10 +14,10 @@
   "How big is the GTA 6 map? 🗺️ #GTA6 #Shorts"
  ],
  "title_rule": "search phrase first ('gta 6 map size')",
- "short_description": "GTA 6 map size: according to Rockstar North, Leonida is about twice the size of GTA 5's map, and Vice City alone is reportedly about double Los Santos. Rockstar has also reportedly said Leonida's landmass is close to GTA 4, GTA 5 and Red Dead Redemption 2 combined. Fan square-mile estimates differ because some include the ocean around the Keys, so there's no exact official figure yet. No story spoilers.\n\n📍 Map Spot #22 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games (official Leonida map). Sources: TweakTown, IBTimes, Dexerto, Insider Gaming, esports.gg.",
+ "short_description": "GTA 6 map size: according to Rockstar North, Leonida is about twice the size of GTA 5's map, and Vice City alone is reportedly about double Los Santos. Rockstar has also reportedly said it's about three times the size of Red Dead Redemption 2's map, and Leonida runs all the way down to the Leonida Keys. There's no exact official square-mile figure yet. No story spoilers.\n\n📍 Map Spot #22 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games (official Leonida map). Sources: TweakTown, IBTimes, Dexerto, VGC, PC Gamer, Insider Gaming, esports.gg.",
  "short_es": {
   "title": "GTA 6: qué tan GRANDE es el mapa 🗺️ #GTA6 #Shorts",
-  "description": "Tamaño del mapa de GTA 6: según Rockstar North, Leonida mide más o menos el doble que el mapa de GTA 5, y Vice City sola sería el doble que Los Santos. Rockstar también habría dicho que la tierra de Leonida se acerca a GTA 4, GTA 5 y Red Dead Redemption 2 juntos. Las cifras de los fans cambian porque algunas cuentan el mar de los cayos: no hay un número oficial exacto. Sin spoilers.\n\n📍 Lugar #37 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (mapa oficial de Leonida). Fuentes: TweakTown, IBTimes, Dexerto, Insider Gaming, esports.gg.",
+  "description": "Tamaño del mapa de GTA 6: según Rockstar North, Leonida mide más o menos el doble que el mapa de GTA 5, y Vice City sola sería el doble que Los Santos. Rockstar también habría dicho que es unas tres veces el mapa de Red Dead Redemption 2, y Leonida llega hasta los cayos de Leonida. No hay un número oficial exacto en millas cuadradas. Sin spoilers.\n\n📍 Lugar #37 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (mapa oficial de Leonida). Fuentes: TweakTown, IBTimes, Dexerto, VGC, PC Gamer, Insider Gaming, esports.gg.",
   "tags": [
    "GTA 6 mapa",
    "GTA 6 tamaño del mapa",
@@ -162,31 +162,33 @@
    ]
   },
   {
-   "claim": "Leonida's landmass is close to GTA 4, GTA 5 and RDR2 combined",
+   "claim": "Rockstar reportedly says Leonida is about three times the size of Red Dead Redemption 2's map",
    "material": true,
    "kind": "reporting",
    "keywords": [
-    "combined",
-    "juntos"
+    "three times the size of red dead",
+    "tres veces el mapa de red dead"
    ],
    "wording": "hedged",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": [
     {
-     "url": "https://www.tweaktown.com/news/114382/gta-6s-map-is-roughly-twice-gta-5s-and-almost-as-big-as-gta-4-gta-5-and-rdr2-combined/index.html",
+     "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6s-map-is-three-times-bigger-than-red-dead-redemption-2/",
      "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "almost as big as GTA 4, GTA 5 and RDR2 combined",
-     "copies": null
+     "published": "2026-08-28",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "Rob Nelson told TGG the world is three times the size of Red Dead Redemption 2"
     },
     {
-     "url": "https://fandomwire.com/rockstar-gta-6-map-three-previous-worlds-combined/",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
      "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "three previous worlds combined",
-     "copies": null
+     "published": "2026-08-27",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "\"Three times the size of Red Dead Redemption 2's map\" (Rockstar answer relayed at the Aug 2026 preview)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
@@ -195,36 +197,38 @@
      "checked": "direct",
      "read": "2026-12-06",
      "copies": null,
-     "supports": "\"Nearly as large as GTA 4, GTA 5, and Red Dead Redemption 2's maps combined\""
+     "supports": "\"Three times the size of Red Dead Redemption 2's map\""
     }
    ]
   },
   {
-   "claim": "Fan size estimates differ because some include the ocean around the Keys",
+   "claim": "Leonida's map runs down to the Leonida Keys",
    "material": false,
-   "kind": "reporting",
+   "kind": "official",
    "keywords": [
-    "count the ocean",
-    "cuentan el mar"
+    "leonida keys",
+    "cayos de leonida"
    ],
-   "wording": "hedged",
-   "confidence": "medium",
+   "wording": "plain",
+   "confidence": "high",
    "evidence": [
     {
-     "url": "https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
-     "type": "guide",
+     "url": "https://www.rockstargames.com/VI",
+     "type": "official",
      "published": null,
-     "checked": "search-summary",
-     "supports": "estimates vary",
-     "copies": null
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "Rockstar's official Leonida map (media/official/leonida-map-poster.jpg) labels the Leonida Keys"
     },
     {
-     "url": "https://www.latestly.com/gaming/gta-6-map-size-7592878.html",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "fan estimates",
-     "copies": null
+     "url": "https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
+     "type": "guide",
+     "published": "2026-11-12",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "GTA 6 map locations: Leonida Keys"
     }
    ]
   }
@@ -233,7 +237,8 @@
   "TweakTown - GTA 6's map is roughly twice GTA 5's: https://www.tweaktown.com/news/114382/gta-6s-map-is-roughly-twice-gta-5s-and-almost-as-big-as-gta-4-gta-5-and-rdr2-combined/index.html",
   "IBTimes - Rockstar confirms map twice the size of GTA 5: https://www.ibtimes.co.uk/gta-6-update-rockstar-confirms-map-twice-size-gta-5-1829061",
   "Dexerto - Leonida map size: https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
-  "esports.gg - how big is Leonida: https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/"
+  "esports.gg - how big is Leonida: https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
+  "PC Gamer - GTA 6 map size vs Red Dead Redemption 2: https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/"
  ],
  "facts_note": "Phase 9: every size statement is attributed (Rockstar North / reportedly); no fan square-mile figure is shown as fact.",
  "short": [
@@ -316,38 +321,38 @@
    }
   },
   {
-   "headline": "3 MAPS IN ONE",
-   "headline_es": "3 MAPAS EN UNO",
-   "text": "Rockstar reportedly says its land is close to GTA 4, GTA 5 and Red Dead 2 combined.",
-   "text_es": "Según Rockstar, su tierra se acerca a GTA cuatro, GTA cinco y Red Dead dos juntos.",
+   "headline": "3x RED DEAD 2",
+   "headline_es": "3x RED DEAD 2",
+   "text": "Rockstar reportedly says it's also three times the size of Red Dead 2's map.",
+   "text_es": "Y según Rockstar, sería tres veces el mapa de Red Dead dos.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "GTA 4 + GTA 5 + Red Dead 2, reportedly",
+    "text": "3x Red Dead 2's map, reportedly",
     "pink": [
      "reportedly"
     ],
-    "src": "TweakTown · FandomWire",
+    "src": "VGC · PC Gamer",
     "seed": 311,
     "bg": "photo:media/official/vice-city-11.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "GTA 4 + GTA 5 + Red Dead 2, según Rockstar",
+    "text": "3 veces el mapa de Red Dead 2, según reportes",
     "pink": [
-     "según Rockstar"
+     "según reportes"
     ],
-    "src": "TweakTown · FandomWire",
+    "src": "VGC · PC Gamer",
     "seed": 311,
     "bg": "photo:media/official/vice-city-11.jpg",
     "locale": "es"
    }
   },
   {
-   "headline": "WHY ESTIMATES DIFFER",
-   "headline_es": "¿POR QUÉ NO CUADRA?",
-   "text": "Fan estimates differ because some count the ocean around the Keys.",
-   "text_es": "Las cifras de los fans no cuadran porque algunas cuentan el mar de los cayos.",
+   "headline": "DOWN TO THE KEYS",
+   "headline_es": "HASTA LOS CAYOS",
+   "text": "And it runs all the way down to the Leonida Keys.",
+   "text_es": "Y llega hasta los cayos de Leonida.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -414,6 +419,87 @@
    "date": "2026-12-06",
    "by": "main chat (Impl 002.1 item 2)",
    "result": "claims #0 and #1 re-read directly: VGC 2026-08-28 and PC Gamer 2026-08-27 both report Rockstar/Rob Nelson: map ~2x GTA 5, 3x RDR2, Vice City 2x Los Santos; Dexerto wiki states the same. Wording stays hedged (relayed from a preview interview)."
+  },
+  {
+   "date": "2026-12-06",
+   "by": "main chat (Impl 002.2)",
+   "result": "claims #2 (GTA 4+5+RDR2 combined, 1 direct source) and #3 (fan estimates/ocean, 0 direct, unhedged) removed before the 2-day re-check; replaced by 3x RDR2 (VGC, PC Gamer, Dexerto read directly) and the official-map Leonida Keys line. Descriptions EN/ES updated to match. Headlines matched to the narrowed lines (3x RED DEAD 2; DOWN TO THE KEYS / HASTA LOS CAYOS). Spanish card for the 3x line corrected (it still showed the cut GTA 4 + GTA 5 + RDR2 text; caught on the frame check, now a gate blocker); VGC + PC Gamer added to the source lists."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Leonida's landmass is close to GTA 4, GTA 5 and RDR2 combined",
+   "material": true,
+   "kind": "reporting",
+   "keywords": [
+    "combined",
+    "juntos",
+    "GTA 4",
+    "GTA cuatro",
+    "GTA IV"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.tweaktown.com/news/114382/gta-6s-map-is-roughly-twice-gta-5s-and-almost-as-big-as-gta-4-gta-5-and-rdr2-combined/index.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "almost as big as GTA 4, GTA 5 and RDR2 combined",
+     "copies": null
+    },
+    {
+     "url": "https://fandomwire.com/rockstar-gta-6-map-three-previous-worlds-combined/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "three previous worlds combined",
+     "copies": null
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/leonida-map-size/",
+     "type": "guide",
+     "published": "2026-11-12",
+     "checked": "direct",
+     "read": "2026-12-06",
+     "copies": null,
+     "supports": "\"Nearly as large as GTA 4, GTA 5, and Red Dead Redemption 2's maps combined\""
+    }
+   ],
+   "removed": "2026-12-06: Impl 002.2, only 1 source read directly; narrowed to the 3x RDR2 statement (3 direct)"
+  },
+  {
+   "claim": "Fan size estimates differ because some include the ocean around the Keys",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "count the ocean",
+    "cuentan el mar",
+    "ocean",
+    "océano"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "estimates vary",
+     "copies": null
+    },
+    {
+     "url": "https://www.latestly.com/gaming/gta-6-map-size-7592878.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "fan estimates",
+     "copies": null
+    }
+   ],
+   "removed": "2026-12-06: Impl 002.2, no source read directly and said without a hedge; replaced by an official-map fact"
   }
  ]
 }

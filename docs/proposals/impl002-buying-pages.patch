@@ -67,6 +67,82 @@ index 9ce16d2..1c600de 100644
   "sections": [
    [
     "30 FPS en todas las consolas",
+diff --git a/tests/test_home_guide_links.py b/tests/test_home_guide_links.py
+new file mode 100644
+index 0000000..a36a028
+--- /dev/null
++++ b/tests/test_home_guide_links.py
+@@ -0,0 +1,70 @@
++"""Impl 002.2 (owner Dec 6: "Add the relevant homepage link to the PS5 Pro guide"): the homepage's guide list gets one
++internal text link to the PS5 Pro guide, right after the storage guide, exactly once on every build, and never an
++outbound or affiliate link."""
++import ast
++import html
++import re
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++SRC = (ROOT / "tools" / "site_guides.py").read_text()
++
++
++def _load():
++    """HOME_GUIDE_LINKS + home_guide_links from tools/site_guides.py WITHOUT running it (importing it builds the site)."""
++    want = {"HOME_GUIDE_LINKS", "home_guide_links"}
++    body = [n for n in ast.parse(SRC).body
++            if (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) in want)
++            or (isinstance(n, ast.FunctionDef) and n.name in want)]
++    ns = {"_re": re, "html": html}
++    exec(compile(ast.Module(body=body, type_ignores=[]), "site_guides.py", "exec"), ns)
++    return ns
++
++
++HOME = """<main><h1>x</h1><section class="group"><h2>GTA 6 guides</h2><p>Quick, sourced guides.</p><ul class="links">
++    <li><a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes: what's real?<span aria-hidden="true">→</span></a></li>
++    <li><a class="item" href="/guides/gta-6-storage/">GTA 6 storage full? Free fixes first<span aria-hidden="true">→</span></a></li>
++    <li><a class="item" href="/guides/gta-6-patch-notes/">GTA 6 patch notes<span aria-hidden="true">→</span></a></li>
++    <li><a class="item" href="/guides/">All guides<span aria-hidden="true">→</span></a></li>
++  </ul></section><section class="group" id="deals"><h2>🎮 GTA 6 gear on Amazon</h2></section></main>"""
++
++
++class HomeGuideLinks(unittest.TestCase):
++    ns = _load()
++
++    def test_links_are_internal_only(self):
++        for href, label, after in self.ns["HOME_GUIDE_LINKS"]:
++            self.assertTrue(href.startswith("/guides/") and after.startswith("/guides/"), href)
++            self.assertNotIn("amazon", href + label)
++        self.assertIn("/guides/gta-6-ps5-pro-worth-it/", [h for h, *_ in self.ns["HOME_GUIDE_LINKS"]])
++
++    def test_pro_link_goes_right_after_storage_once(self):
++        out = self.ns["home_guide_links"](HOME)
++        self.assertEqual(out.count('href="/guides/gta-6-ps5-pro-worth-it/"'), 1)
++        hrefs = re.findall(r'<li><a class="item" href="([^"]+)"', out)
++        self.assertEqual(hrefs[hrefs.index("/guides/gta-6-storage/") + 1], "/guides/gta-6-ps5-pro-worth-it/")
++        self.assertEqual(self.ns["home_guide_links"](out), out)  # idempotent across daily builds
++        # nothing outside the guide list changes, and no outbound / sponsored link is added
++        self.assertEqual(out.replace('\n    <li><a class="item" href="/guides/gta-6-ps5-pro-worth-it/">Is the PS5 Pro worth it '
++                                     'for GTA 6?<span aria-hidden="true">→</span></a></li>', ""), HOME)
++        self.assertEqual(out.count("http"), HOME.count("http"))
++        self.assertEqual(out.count("sponsored"), HOME.count("sponsored"))
++
++    def test_without_storage_it_goes_before_all_guides(self):
++        home = HOME.replace('    <li><a class="item" href="/guides/gta-6-storage/">GTA 6 storage full? Free fixes first'
++                            '<span aria-hidden="true">→</span></a></li>\n', "")
++        hrefs = re.findall(r'<li><a class="item" href="([^"]+)"', self.ns["home_guide_links"](home))
++        self.assertEqual(hrefs[-2:], ["/guides/gta-6-ps5-pro-worth-it/", "/guides/"])
++
++    def test_no_guide_section_no_change(self):
++        doc = "<main><h1>x</h1></main>"
++        self.assertEqual(self.ns["home_guide_links"](doc), doc)
++
++    def test_refresh_home_calls_it(self):
++        fn = next(n for n in ast.parse(SRC).body if isinstance(n, ast.FunctionDef) and n.name == "refresh_home")
++        self.assertIn("home_guide_links(doc2)", ast.get_source_segment(SRC, fn))
++
++
++if __name__ == "__main__":
++    unittest.main()
 diff --git a/tests/test_verdict_box.py b/tests/test_verdict_box.py
 new file mode 100644
 index 0000000..2e5db98
@@ -128,7 +204,7 @@ index 0000000..2e5db98
 +if __name__ == "__main__":
 +    unittest.main()
 diff --git a/tools/site_guides.py b/tools/site_guides.py
-index 32029f5..33cbcd8 100644
+index 32029f5..ba49110 100644
 --- a/tools/site_guides.py
 +++ b/tools/site_guides.py
 @@ -745,14 +745,38 @@ def with_watch(slug, body, lang):
@@ -198,3 +274,45 @@ index 32029f5..33cbcd8 100644
  <a class="item" href="/gear/">🎮 GTA 6 gear picks<small>Controllers, headsets, storage (affiliate)</small><span aria-hidden="true">→</span></a>
  <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
  <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
+@@ -1951,6 +1978,33 @@ def verification_tags():
+     return len(missing)
+ 
+ 
++HOME_GUIDE_LINKS = (  # Impl 002.2 (owner Dec 6: "Add the relevant homepage link to the PS5 Pro guide"): internal text
++    # links in the homepage's guide list, each placed right after the guide it belongs next to. Internal only, never an
++    # affiliate link (the guide carries its own disclosure).
++    ("/guides/gta-6-ps5-pro-worth-it/", "Is the PS5 Pro worth it for GTA 6?", "/guides/gta-6-storage/"),)
++
++
++def home_guide_links(doc):
++    """Adds each HOME_GUIDE_LINKS entry to the homepage's 'GTA 6 guides' list once (after its anchor guide, else before
++    'All guides'). Idempotent: a link already in that list is left alone."""
++    for href, label, after in HOME_GUIDE_LINKS:
++        gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc, flags=_re.S)
++        if not gm or f'href="{href}"' in gm.group(0):
++            continue
++        sec = gm.group(0)
++        li = f'<li><a class="item" href="{href}">{html.escape(label)}<span aria-hidden="true">→</span></a></li>'
++        i = sec.find(f'<li><a class="item" href="{after}">')
++        if i >= 0:
++            j = sec.find("</li>", i) + 5
++        else:
++            j = sec.find('<li><a class="item" href="/guides/">')
++            if j < 0:
++                continue
++        new = sec[:j] + ("\n    " + li if i >= 0 else li + "\n    ") + sec[j:]
++        doc = doc[:gm.start()] + new + doc[gm.end():]
++    return doc
++
++
+ def refresh_home():
+     """Homepage (hand-written index.html): rebuild its deals list and 'Latest GTA 6 news' on every build (Nov 24), so it
+     can't keep showing launch-night links or old prices. Latest news = picture cards right under the intro, so a phone
+@@ -2019,6 +2073,7 @@ def refresh_home():
+         doc2 = doc2[:dm.start()] + doc2[dm.end():]
+         gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc2, flags=_re.S)
+         doc2 = doc2[:gm.end()] + sec + doc2[gm.end():]
++    doc2 = home_guide_links(doc2)
+     style = ('<style id="vr-cards">.cards{display:grid;gap:10px}.card{display:block;background:var(--panel-2);border:1px solid var(--line);'
+              'border-radius:14px;color:var(--fg);text-decoration:none}.card:hover{border-color:#ff1f8e}.card.pic{display:grid;'
+              'grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px}.card.pic img{display:block;width:100%;height:auto;'

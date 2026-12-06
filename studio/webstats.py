@@ -46,7 +46,9 @@ RETURNING = "unavailable (cookieless analytics can't recognise returning visitor
 UNIQUE = "unavailable (Cloudflare Web Analytics offers no unique-visitor measure; visits are not people)"
 # pages whose hourly arrivals and internal moves we keep (owner Nov 29 #2: the promo funnel per 24 h / 72 h / 7 d window)
 FUNNEL_PATHS = ["/progress/", "/es/progreso/", "/links/", "/guides/gta-6-map-leonida-places/", "/es/guias/mapa-gta-6/",
-                "/gear/", "/es/equipo/", "/"]
+                "/gear/", "/es/equipo/", "/",
+                # Impl 002.2 (owner Dec 6): the buying pages' arrivals by referring page (homepage -> PS5 Pro guide)
+                "/guides/gta-6-ps5-pro-worth-it/", "/es/guias/ps5-pro-gta-6-vale-la-pena/"]
 SOCIAL_HOSTS = ["www.facebook.com", "m.facebook.com", "l.facebook.com", "lm.facebook.com", "web.facebook.com",
                 "l.instagram.com", "www.instagram.com", "instagram.com", "www.youtube.com", "m.youtube.com", "youtube.com",
                 "www.tiktok.com", "tiktok.com", "t.co"]
@@ -170,7 +172,7 @@ def window_record(a, start, end, complete, now):
         "sample_interval": sample, "exact": sample <= 1.0,
         "page_views": tot["count"], "visits": tot["sum"]["visits"],
         "bot_page_views": sum(r["count"] for r in a.get("bots") or []),
-        "pages": pages, "pages_truncated": len(pages) >= PAGE_LIMIT,
+        "pages": pages, "pages_truncated": len(pages) >= PAGE_LIMIT, "funnel_paths": list(FUNNEL_PATHS),
         "refs": {(r.get("dimensions") or {}).get("refererHost") or "": [r["count"], r["sum"]["visits"]] for r in a.get("refs") or []},
         "devices": {(r.get("dimensions") or {}).get("deviceType") or "?": r["count"] for r in a.get("devices") or []},
         "countries": {(r.get("dimensions") or {}).get("countryName") or "?": [r["count"], r["sum"]["visits"]] for r in a.get("countries") or []},
@@ -229,6 +231,28 @@ def update(days_back=14, now=None, call=_call, store=None, save=True):
     if save:
         DAILY.write_text(json.dumps(store, indent=1, ensure_ascii=False) + "\n")
     return store, fetched
+
+
+def refetch_funnel(days_back, now=None, call=_call, store=None, save=True):
+    """Re-read ONLY the funnel rows of stored complete days (after FUNNEL_PATHS gains a page), so a new page's arrivals
+    by referring page have a before-period too. Page views, visits, referrers and clicks stay as first stored; a day
+    whose re-read fails keeps its old rows. Each re-read day is marked funnel_reread=<time>."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    store = store if store is not None else load()
+    today = now.astimezone(ET).date()
+    acct = account_id(call)
+    done = []
+    for k, rec in sorted(store["days"].items()):
+        day = dt.date.fromisoformat(k)
+        if not rec.get("complete") or day < max(FIRST_DAY, today - dt.timedelta(days=days_back)):
+            continue
+        new = fetch_day(day, now, call, acct)
+        rec["funnel"], rec["funnel_paths"] = new["funnel"], new["funnel_paths"]
+        rec["funnel_reread"] = now.replace(microsecond=0).isoformat()
+        done.append(k)
+    if save:
+        DAILY.write_text(json.dumps(store, indent=1, ensure_ascii=False) + "\n")
+    return store, done
 
 
 def period(store, first, last):
@@ -408,8 +432,13 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--backfill", type=int, default=14, metavar="DAYS")
     ap.add_argument("--rolling", type=int, metavar="DAYS", help="print one rolling window instead (not stored)")
+    ap.add_argument("--refetch-funnel", type=int, metavar="DAYS", help="re-read only the funnel rows of stored complete days")
     a = ap.parse_args(argv)
     try:
+        if a.refetch_funnel:
+            _, done = refetch_funnel(a.refetch_funnel)
+            print(f"funnel rows re-read for {len(done)} complete days: {', '.join(done) or 'none'}")
+            return 0
         if a.rolling:
             print("\n".join(lines({"status": "ok", **fetch(a.rolling)})))
             return 0

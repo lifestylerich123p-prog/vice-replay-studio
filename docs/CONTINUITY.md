@@ -144,6 +144,9 @@ Full list with steps: `docs/OWNER-TODO.md`. DONE Dec 1 (owner, verified): the 19
 | Dec 4 | long-form decision (ATM + map-secrets guides' search traction) | |
 | Dec 5 | 8 AM slot test review | |
 | Dec 6 | en-opening-map-first and es-title-natural slots end; readouts continue at 72 h / 7 d | `content/learn/experiments.json` |
+| Dec 7 7:37 AM | Map v2 activation (trigger, this chat), verify 9 checks + live EN/ES, checkpoint; THEN (Impl 002.2, separate release) reconcile + apply docs/proposals/impl002-buying-pages.patch, tests, 390 px mobile, EN/ES, disclosures, affiliate destinations identical, own receipt + rollback; set `published_at` in guide-launches.json `buying-pages-2026-12`. Map v2 fails = patch held | `studio.mapv2_release`, `studio.release site` |
+| after the owner removes Windsor Social Media | Impl 002.2 regression checks (main connector kept): one `tiktok_organic` read; long-form decision run (Dec 8); Sunday scout (Dec 13, Search Console); the 1:05 PM report's Windsor line (step 6b only). No replacement analytics sessions | Windsor main connector |
+| deploy + 7 / 14 / 30 days (Dec 14 / Dec 21 / Jan 6 if live Dec 7) | buying-pages readouts (only when due; `python -m studio.guidelaunch --due`) in the 1:05 PM report (step 6b); earnings only from imported reports, never success from traffic alone | `content/learn/guide-launches.json` |
 | Dec 8 | posting-frequency review (3rd daily Short? owner decides) | |
 | Dec 11 | Newegg reply check (read-only) | |
 | Dec 12 | Everygen plan credits reset (+500); still $0 authorized | |

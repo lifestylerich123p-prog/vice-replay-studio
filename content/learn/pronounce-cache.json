@@ -1125,5 +1125,47 @@
   "heard": "Busea hasta el barco, hundido por el cuchillo, maldito.",
   "match": 0.89,
   "terms": {}
+ },
+ "fab9ce1b2532f5de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar North, el mapa de GTA seis es más o menos el doble que el mapa de GTA cinco.",
+  "heard": "Según Rockstar North, el mapa de GTA VI es más o menos el doble que el mapa de GTA V.",
+  "match": 0.9,
+  "terms": {
+   "Rockstar": true,
+   "GTA": true
+  }
+ },
+ "13b71a16d927c5a2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y Váis Síti sola sería el doble que Los Santos, según las fuentes.",
+  "heard": "y Vice City sola sería el doble que los santos, según las fuentes.",
+  "match": 1.0,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "dc6ce873293392bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y según Rocstar, sería tres veces el mapa de Red Dead dos.",
+  "heard": "Y según Rockstar, sería tres veces el mapa de red de A2.",
+  "match": 0.83,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "f3ebf15650916452": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y llega hasta los cayos de Leonida.",
+  "heard": "y llega hasta los callos de Leonida.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "6e65b0d6a51f2f25": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Explóralo todo en nuestro mapa interactivo gratis.",
+  "heard": "Explóralo todo de nuestro mapa interactivo gratis.",
+  "match": 0.86,
+  "terms": {}
  }
 }
