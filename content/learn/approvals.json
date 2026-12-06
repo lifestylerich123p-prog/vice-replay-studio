@@ -9936,7 +9936,7 @@
   "slug": "gta6-thrax-location",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 13:59 ET",
@@ -10033,6 +10033,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-06 6:00 PM ET"
+   ],
+   [
+    "2026-12-06 18:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10051,7 +10057,8 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "819a9f44371f1f841d66ebb84a621cf65c8a47e884aa9d96809933ccc23a27fb",
-  "video_id": "7XLSoKyp8vE"
+  "video_id": "7XLSoKyp8vE",
+  "published_verified": "2026-12-06 18:11 ET"
  },
  "gta6-scuba-gear-where:short:youtube-en": {
   "slug": "gta6-scuba-gear-where",

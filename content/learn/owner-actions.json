@@ -365,6 +365,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-06"
+  },
+  "pin:7XLSoKyp8vE": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 7XLSoKyp8vE",
+   "link": "https://studio.youtube.com/video/7XLSoKyp8vE/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Found the Thrax yet? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-06"
   }
  }
 }
