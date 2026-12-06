@@ -136,6 +136,17 @@
    "summary": "Not reachable from this environment; one search found nothing about operator, data origin or licence. Lead-only if ever needed.",
    "audit": "content/research/2026-12-01/competitors/maps-audit.json",
    "last_researched": "2026-12-01"
+  },
+  "gta6pocket.com": {
+   "added": "2026-12-06",
+   "access": "proxy-refused",
+   "basis": "owner-verified URLs (Dec 6); pages not read from this environment",
+   "urls": [
+    "https://gta6pocket.com/es/mapa-interactivo/",
+    "https://gta6pocket.com/en/interactive-map/"
+   ],
+   "summary": "Bilingual (EN/ES) interactive GTA 6 map. Owner verified the two URLs on Dec 6. Lead only: not read here, so no claim about its data, origin or licence.",
+   "last_researched": "2026-12-06"
   }
  }
 }

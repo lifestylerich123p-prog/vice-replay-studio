@@ -1647,6 +1647,27 @@
    "added_on": "2026-12-01",
    "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
    "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
+  },
+  {
+   "key": "dec6-en-1",
+   "added": "2026-12-06",
+   "topic": "GTA 6 Tree Effigies locations",
+   "status": "RESEARCH_REQUIRED",
+   "why": "English collectible guide at 12.7K views/day; we have no coverage. Duplicate check: none in episodes, site or candidates. Needs: how many, where (map-first; pins only where 2+ guides agree), reward; fits the numbered map series. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-en-2",
+   "added": "2026-12-06",
+   "topic": "GTA 6 free car + garage (Chapter 3 laptop password)",
+   "status": "RESEARCH_REQUIRED",
+   "why": "English outlier 6.2x (6.8K/day); same facts as dec6-es-1, verify once for both languages. Duplicate check: see dec6-es-1. Needs: see dec6-es-1. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-en-3",
+   "added": "2026-12-06",
+   "topic": "Wyman's car requests: all cars + where",
+   "status": "RESEARCH_REQUIRED",
+   "why": "English guide at 17.3K views/day. Duplicate check: CHECK FIRST whether this is the same side activity as dec1-lead-5 (Moses' vehicle requests, READY) or dec1-en-2 (Randy's Wish List, HOLD); if so, merge instead of adding a topic. Needs: list of cars + where each spawns, 2+ sources. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
   }
  ],
  "spanish_seeds_2026_11_26": [
@@ -2045,6 +2066,27 @@
    "site_target_es": "/es/guias/espacio-gta-6/",
    "slot": "first FREE Spanish slot only; never displace a booked Short",
    "evidence": "autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5'; topic-backlog 'cuanto-pesa' (2 sources)"
+  },
+  {
+   "key": "dec6-es-1",
+   "added": "2026-12-06",
+   "topic": "Contraseña del portátil: coche y garaje gratis en GTA 6",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Spanish outlier 14x its channel (4,090 views/day, 1K-subscriber channel); the same reward topic is an English outlier (6.8K/day). Duplicate check: not covered: garages (gta6-comprar-casas-es), Ultimate Edition cars and keeping a stolen car are different topics. Needs: which laptop/where, which password source, which car and which garage, chapter gate (number only), whether 1.003 changed it. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-es-2",
+   "added": "2026-12-06",
+   "topic": "Mejora PERMANENTE de salud o resistencia en GTA 6 (fuente / misión secreta)",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Spanish outliers 11-13x (3.3-3.8K views/day): a fountain that raises health and a secret mission that raises stamina, both 'for good'. Duplicate check: PARTIAL overlap: gym/strength topics already verified (dec1-en-6 READY, gta6-fuerza-gimnasios-es produced: Strength -> max Health, Cardio -> max Stamina). Produce ONLY if the fountain or mission is a distinct, verified mechanic; otherwise reuse the gym facts. The drug-based variant is excluded (drug topics filtered).. Needs: the exact fountain/mission, where, what it raises and whether it is permanent, 2+ sources. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+  },
+  {
+   "key": "dec6-es-3",
+   "added": "2026-12-06",
+   "topic": "Tutoriales de TROFEOS en GTA 6 (empezar por los ligados a lugares del mapa)",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Spanish trophy Shorts 0.6-2K views/day on a 1K-subscriber channel; English trophy search is owned by a 1.25M channel, so Spanish first. Duplicate check: only the generic trophies page and the WAiNK trophy Short exist; no per-trophy tutorial in either language. Needs: official trophy name + requirement from the PlayStation/Xbox list, plus 2+ guides for the how-to; start with trophies tied to existing pins or topics (hunting 'Caza Mayor', bowling, jewelry store without detection); one trophy per Short; no story-trophy spoilers. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
   }
  ]
 }
