@@ -26,8 +26,8 @@
      "support": "explicit",
      "quality": "guide-text",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "41353fabd65d9a6d"
+      "at": "2026-12-06",
+      "sha": "64d445c8e52c52a7"
      },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
@@ -40,10 +40,6 @@
      "support": "partial",
      "quality": "guide-text",
      "note": "German-language page",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     },
      "support_helper": "explicit",
      "support_why": "Translated German name differs from claim name",
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
@@ -63,10 +59,6 @@
      "quote": "#17 Captain Starlings Friseursalon Ambrosia Klassischer Barbershop, beliebt bei Bikern und Rebellen. Stil: Unisex",
      "support": "explicit",
      "quality": "guide-text",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
     {
@@ -78,8 +70,8 @@
      "support": "explicit",
      "quality": "guide-text",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "a43c3ee33f943bde"
+      "at": "2026-12-06",
+      "sha": "2a847510e595bba0"
      },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
@@ -93,8 +85,8 @@
      "quality": "guide-text",
      "note": "county level only (Kelly County); not a district",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "41353fabd65d9a6d"
+      "at": "2026-12-06",
+      "sha": "64d445c8e52c52a7"
      },
      "support_helper": "explicit",
      "support_why": "No area stated for this salon",
@@ -121,10 +113,6 @@
      "quote": "Captain Starlings Friseursalon Ambrosia Klassischer Barbershop, beliebt bei Bikern und Rebellen",
      "support": "explicit",
      "quality": "guide-text",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
    ]

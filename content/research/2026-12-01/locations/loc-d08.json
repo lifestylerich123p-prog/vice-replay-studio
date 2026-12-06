@@ -26,8 +26,8 @@
      "support": "explicit",
      "quality": "guide-text",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "41353fabd65d9a6d"
+      "at": "2026-12-06",
+      "sha": "64d445c8e52c52a7"
      },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     },
@@ -39,11 +39,7 @@
      "quote": "#6 Haare von Clair Capri Luxuriöser Schönheitssalon für zeitlose Schnitte und anspruchsvolles Styling. Stil: Schönheitssalon",
      "support": "partial",
      "quality": "guide-text",
-     "note": "German-language page; name is translated, matched by list slot/type",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     }
+     "note": "German-language page; name is translated, matched by list slot/type"
     }
    ]
   },
@@ -59,11 +55,7 @@
      "published": "2026-11-29 (page: last updated)",
      "quote": "#6 Haare von Clair Capri Luxuriöser Schönheitssalon für zeitlose Schnitte und anspruchsvolles Styling. Stil: Schönheitssalon",
      "support": "partial",
-     "quality": "guide-text",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     }
+     "quality": "guide-text"
     },
     {
      "url": "https://www.powerpyx.com/?p=371146",
@@ -75,8 +67,8 @@
      "quality": "guide-text",
      "note": "county level only (Mariana County); not a district",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "41353fabd65d9a6d"
+      "at": "2026-12-06",
+      "sha": "64d445c8e52c52a7"
      },
      "support_by": "independent semantic audit 2026-12-01 (semantic-audit-2.jsonl)"
     }
@@ -100,11 +92,7 @@
      "published": "2026-11-29 (page: last updated)",
      "quote": "Haare von Clair Capri Luxuriöser Schönheitssalon für zeitlose Schnitte und anspruchsvolles Styling",
      "support": "partial",
-     "quality": "guide-text",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5ba74e1390a9e708"
-     }
+     "quality": "guide-text"
     }
    ]
   }
