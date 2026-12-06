@@ -10150,7 +10150,7 @@
   "slug": "gta6-ps5-ssd-wrong-buy",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -10265,6 +10265,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-06 8:00 AM ET"
+   ],
+   [
+    "2026-12-06 08:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10283,7 +10289,8 @@
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "b7c63e7567144163e2244c223ed2f8f43fff3eb5deb3aaf9f3bed45e3b3fdc20",
-  "video_id": "yqlYG-kIQgI"
+  "video_id": "yqlYG-kIQgI",
+  "published_verified": "2026-12-06 08:11 ET"
  },
  "gta6-xbox-storage-know-first:short:youtube-en": {
   "slug": "gta6-xbox-storage-know-first",
