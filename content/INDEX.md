@@ -27,12 +27,12 @@ Read this first instead of searching the repo.
 |---|---|---|---|---|
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
-| 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
+| 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | - |
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
 | 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | - |
 | 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | - |
 | 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | - |
-| 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
+| 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | - |
 | 2026-12-02 | gta6-ps5-ssd-equivocado-es | Short | No compres el SSD equivocado para PS5 | - |
 | 2026-12-02 | gta6-primera-persona-es | Short | GTA 6 en primera persona: lo que sí se puede | - |
 | 2026-12-02 | gta6-portal-needs-ps5 | Short | Gifting a PlayStation Portal? It needs a PS5 | - |
@@ -43,123 +43,123 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-focus-how-to-raise | Short | GTA 6 Focus: how to raise it | - |
 | 2026-12-02 | gta6-dinero-del-loro-es | Short | Dónde está el dinero del loro en GTA 6 | - |
 | 2026-12-02 | gta6-carro-paul-walker-es | Short | Dónde está el carro de Paul Walker en GTA 6 | - |
-| 2026-12-01 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | - |
-| 2026-12-01 | gta6-waink-app | Short | GTA 6's WAiNK App: Scan 100 Spots for a Trophy | - |
-| 2026-12-01 | gta6-vs-red-dead-2 | Short | GTA 6 vs Red Dead 2: 3 Rounds, Real Numbers | - |
-| 2026-12-01 | gta6-vs-gta5-online | Short | GTA 6 vs GTA 5 Online: Two Weeks Then, No Date Now | - |
-| 2026-12-01 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
-| 2026-12-01 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
-| 2026-12-01 | gta6-vs-gta5-fps | Short | GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 | - |
-| 2026-12-01 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | - |
-| 2026-12-01 | gta6-vintage-pack-still | Short | GTA 6 Vintage Vice City Pack: Can You Still Get It? | - |
-| 2026-12-01 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | - |
-| 2026-12-01 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | - |
-| 2026-12-01 | gta6-ultimate-vs-standard | Short | GTA 6: The $100 Edition Beat the $80 One | - |
-| 2026-12-01 | gta6-ultimate-edition-shops | Short | GTA 6 Locks 5 Shops Behind the $100 Edition | - |
-| 2026-12-01 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
-| 2026-12-01 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo |
-| 2026-12-01 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | - |
-| 2026-12-01 | gta6-trivia-3-questions | Short | GTA 6 trivia only real fans get right | - |
-| 2026-12-01 | gta6-trailer-views | Short | GTA 6's First Trailer Is Still No. 1 (309M Views) | - |
-| 2026-12-01 | gta6-trading-cards | Short | GTA 6 Has 480 Trading Cards: How to Cash Them | - |
-| 2026-12-01 | gta6-tracker-promo | Short |  | - |
-| 2026-12-01 | gta6-top-3-rides | Short | GTA 6: The Top 3 Rides in Rockstar's Gameplay | - |
-| 2026-12-01 | gta6-tattoo-shops-where | Short | GTA 6 Tattoo Shop Locations: All 11 and Where to Start | - |
-| 2026-12-01 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | - |
-| 2026-12-01 | gta6-sunken-treasure | Short | GTA 6 Sunken Treasure: Easy Early Money | - |
-| 2026-12-01 | gta6-stunt-jumps | Short | GTA 6 Stunt Jumps: 130 of Them, and How to Find Them | - |
-| 2026-12-01 | gta6-special-cars-tier-list | Short | GTA 6's Special Cars, Ranked | - |
-| 2026-12-01 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | - |
-| 2026-12-01 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
-| 2026-12-01 | gta6-sin-doblaje-es | Short | GTA 6 no tiene doblaje al español | - |
-| 2026-12-01 | gta6-silent-hill-hotel | Short | GTA 6 Silent Hill Easter Egg: Marbelle Hotel Location and Safe Code | - |
-| 2026-12-01 | gta6-shoe-store-where | Short | GTA 6 Shoe Store: Where to Buy Shoes | - |
-| 2026-12-01 | gta6-sell-jewelry-where | Short | GTA 6: Where to Sell Jewelry (Best Fence) | - |
-| 2026-12-01 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Stolen Cars (Moses, Port Gellhorn) | - |
-| 2026-12-01 | gta6-sahara-arena-where | Short | GTA 6 Sahara Arena: where it is and the real Miami arena behind it | - |
-| 2026-12-01 | gta6-remote-play-phone | Short | GTA 6 on Phone: How to Play It With Remote Play | - |
-| 2026-12-01 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
-| 2026-12-01 | gta6-ranking-rides | Short | Ranking the 6 Rides in Rockstar's GTA 6 Gameplay | - |
-| 2026-12-01 | gta6-race-hud-details | Short | GTA 6 Races: Look at the Corner of the Screen | - |
-| 2026-12-01 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | short: Q2nchRdrpBo |
-| 2026-12-01 | gta6-ps4-xbox-one-es | Short | ¿Se puede jugar GTA 6 en PS4 o Xbox One? | - |
-| 2026-12-01 | gta6-progress-tutorial | Short |  | - |
-| 2026-12-01 | gta6-precio-por-pais-es | Short | GTA 6: cuánto cuesta en cada país | - |
-| 2026-12-01 | gta6-photo-mode-how | Short | GTA 6: How to Open Photo Mode (Photo Studio) | - |
-| 2026-12-01 | gta6-patch-notes-7-fixes | Short | Rockstar Finally Posted GTA 6 Patch Notes: 7 Fixes | - |
-| 2026-12-01 | gta6-nombres-espanol-mapa-es | Short | GTA 6: los lugares con nombre en español del mapa | - |
-| 2026-12-01 | gta6-no-mission-replay | Short | GTA 6 Has No Mission Replay: How to Save Instead | - |
-| 2026-12-01 | gta6-no-60fps-ps5-pro | Short | GTA 6 Has No 60 FPS Mode, Not Even on PS5 Pro | - |
-| 2026-12-01 | gta6-ninja-turtles-where | Short | GTA 6 Ninja Turtles Easter Egg: Where to Find It | - |
-| 2026-12-01 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | - |
-| 2026-12-01 | gta6-money-chart-es | Short | GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con trampa | - |
-| 2026-12-01 | gta6-mod-shops | Short | Where to Mod Your Car in GTA 6 | short: EhUFepOB3EA |
-| 2026-12-01 | gta6-military-base-jets | Short | Where to Find Fighter Jets in GTA 6 | short: xvdv_rsJNEM |
-| 2026-12-01 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | - |
-| 2026-12-01 | gta6-mask-where | Short | Where to Buy a Mask in GTA 6 | - |
-| 2026-12-01 | gta6-mapa-oficial-es | Short | El mapa oficial de GTA 6 en HD | - |
-| 2026-12-01 | gta6-map-walkthrough | Short |  | - |
-| 2026-12-01 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
-| 2026-12-01 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | - |
-| 2026-12-01 | gta6-map-secrets-guide | video | GTA 6 Map: Every Secret and Exactly Where to Find It | - |
-| 2026-12-01 | gta6-map-quiz-places | Short | GTA 6 Map Quiz: Name These 3 Places | - |
-| 2026-12-01 | gta6-map-is-florida | Short | GTA 6's Official Map Is Florida: 4 Matches and 1 Fake | - |
-| 2026-12-01 | gta6-map-easter-eggs-filter | Short | GTA 6 Easter Eggs Map: Show Only the Secrets | - |
-| 2026-12-01 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | - |
-| 2026-12-01 | gta6-little-cuba-es | Short | GTA 6 está lleno de Cuba | - |
-| 2026-12-01 | gta6-launch-quiz | Short | GTA 6 Launch Quiz: Only Real Fans Get 3/3 | - |
-| 2026-12-01 | gta6-key-cloner-3-steps | Short | GTA 6's Key Cloner in 3 Steps | - |
-| 2026-12-01 | gta6-keep-stolen-car | Short | How to Keep a Stolen Car in GTA 6 | short: ICl4UfUd3eg |
-| 2026-12-01 | gta6-jason-quiet | Short | GTA 6's Jason Was Inspired by Steve McQueen | - |
-| 2026-12-01 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk |
-| 2026-12-01 | gta6-impound-app | Short | GTA 6 Impound: Get Your Car Back Without the Cops | - |
-| 2026-12-01 | gta6-illojuan-vs-rubius-es | Short | IlloJuan vs Rubius: el duelo de espectadores de GTA 6 | - |
-| 2026-12-01 | gta6-ibai-cero-espectadores-es | Short | Ibai y el streamer de GTA 6 con cero espectadores | - |
-| 2026-12-01 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
-| 2026-12-01 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | - |
-| 2026-12-01 | gta6-has-anyone-finished | Short | Has Anyone Finished GTA 6 Yet? (The 7-Hour Catch) | - |
-| 2026-12-01 | gta6-hacker-hotel-tv | Short | The GTA 6 leak came from a hotel TV | - |
-| 2026-12-01 | gta6-guess-the-ride | Short | Guess the GTA 6 Ride From One Detail | - |
-| 2026-12-01 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | - |
-| 2026-12-01 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | - |
 | 2026-12-01 | gta6-garage-locations | Short | GTA 6 Garage Locations You Can Buy | - |
-| 2026-12-01 | gta6-game-awards-record | Short | GTA 6 Can't Break the Game Awards Record | - |
-| 2026-12-01 | gta6-game-awards-explained | video | GTA 6 at The Game Awards 2026: All 8 Nominations Explained | - |
-| 2026-12-01 | gta6-game-awards-8-noms | Short | GTA 6 Has the Most Game Awards Nominations: 8 | - |
-| 2026-12-01 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | - |
-| 2026-12-01 | gta6-first-to-finish | Short | The First Person to Finish GTA 6 Wasn't IShowSpeed | - |
-| 2026-12-01 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
-| 2026-12-01 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
-| 2026-12-01 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | - |
-| 2026-12-01 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | - |
-| 2026-12-01 | gta6-dexter-apartment | Short | Players Found Dexter's Apartment in GTA 6 | - |
-| 2026-12-01 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
-| 2026-12-01 | gta6-cops-remember | Short | GTA 6 Cops Remember Your Outfit: How to Lose Them | - |
 | 2026-12-01 | gta6-con-amigos-es | Short | GTA 6: ¿se puede jugar con amigos? | - |
-| 2026-12-01 | gta6-comprar-casas-es | Short | GTA 6: ¿se pueden comprar casas? (garajes y refugios) | - |
-| 2026-12-01 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | - |
-| 2026-12-01 | gta6-cheapest-gta-inflation | Short | GTA 6 Is the CHEAPEST GTA Ever (After Inflation) | - |
-| 2026-12-01 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | - |
-| 2026-12-01 | gta6-black-panther-where | Short | GTA 6 Legendary Animals: Where to Find the Black Panther | - |
-| 2026-12-01 | gta6-black-friday-no-discount | Short | GTA 6 Black Friday: Take-Two Says No Discount | - |
-| 2026-12-01 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | - |
-| 2026-12-01 | gta6-barber-shop-where | Short | Where to Get a Haircut in GTA 6 | - |
-| 2026-12-01 | gta6-bad-bunny-radio-es | Short | Bad Bunny tiene su propia radio en GTA 6 | - |
-| 2026-12-01 | gta6-backrooms-where | Short | Where to Find the Backrooms in GTA 6 | - |
-| 2026-12-01 | gta6-alligators-where | Short | Where to Find Alligators in GTA 6 | - |
-| 2026-12-01 | gta6-99-club | Short | GTA 6's 99 on Metacritic: Only ONE Other Game Has It | - |
-| 2026-12-01 | gta6-80-hours | Short | GTA 6 Is Rockstar's Longest Story Ever: About 80 Hours | - |
-| 2026-12-01 | gta6-5-things | Short | GTA 6: 5 Things You Didn't Know (All Checked) | - |
-| 2026-12-01 | gta6-4-secrets | Short | 4 Secrets Players Just Found in GTA 6 | - |
-| 2026-12-01 | gta6-3-records | Short | GTA 6 Broke 3 Records in One Week | - |
-| 2026-12-01 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
-| 2026-12-01 | gta6-2021-house | Short | GTA 6's House That Was Hidden in a 2021 Game | - |
-| 2026-12-01 | gta6-13-years | Short | GTA 6 Took 13 Years. No Other GTA Took Even 6 | - |
-| 2026-12-01 | gta-tier-list-sales | Short | Every GTA Ranked by Sales: GTA 5 Gets Its Own Tier | - |
-| 2026-12-01 | gta-tier-list-protagonists | Short | Every GTA Protagonist Ranked: CJ Isn't S Tier | - |
-| 2026-12-01 | gta-tier-list-maps | Short | Every GTA Map Ranked: Los Santos Is Only B Tier | - |
-| 2026-12-01 | gta-history-quiz | Short | GTA History Quiz: Only Real Fans Get 3/3 | - |
-| 2026-12-01 | gta-cities-quiz | Short | GTA Cities Quiz: Only Real Fans Get 3/3 | - |
+| 2026-11-30 | gta6-vintage-pack-still | Short | GTA 6 Vintage Vice City Pack: Can You Still Get It? | - |
+| 2026-11-30 | gta6-remote-play-phone | Short | GTA 6 on Phone: How to Play It With Remote Play | - |
+| 2026-11-30 | gta6-ps4-xbox-one-es | Short | ¿Se puede jugar GTA 6 en PS4 o Xbox One? | - |
+| 2026-11-30 | gta6-comprar-casas-es | Short | GTA 6: ¿se pueden comprar casas? (garajes y refugios) | - |
+| 2026-11-29 | gta6-tracker-promo | Short |  | - |
+| 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | - |
+| 2026-11-29 | gta6-progress-tutorial | Short |  | - |
+| 2026-11-29 | gta6-photo-mode-how | Short | GTA 6: How to Open Photo Mode (Photo Studio) | - |
+| 2026-11-29 | gta6-map-walkthrough | Short |  | - |
+| 2026-11-29 | gta6-keep-stolen-car | Short | How to Keep a Stolen Car in GTA 6 | - |
+| 2026-11-28 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
+| 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Stolen Cars (Moses, Port Gellhorn) | - |
+| 2026-11-28 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | - |
+| 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | - |
+| 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
+| 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | - |
+| 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
+| 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
+| 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
+| 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | - |
+| 2026-11-26 | gta6-waink-app | Short | GTA 6's WAiNK App: Scan 100 Spots for a Trophy | - |
+| 2026-11-26 | gta6-vs-red-dead-2 | Short | GTA 6 vs Red Dead 2: 3 Rounds, Real Numbers | - |
+| 2026-11-26 | gta6-vs-gta5-online | Short | GTA 6 vs GTA 5 Online: Two Weeks Then, No Date Now | - |
+| 2026-11-26 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
+| 2026-11-26 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
+| 2026-11-26 | gta6-vs-gta5-fps | Short | GTA 6 vs GTA 5 on PS5: 30 FPS vs 60 | - |
+| 2026-11-26 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | - |
+| 2026-11-26 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | - |
+| 2026-11-26 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | - |
+| 2026-11-26 | gta6-ultimate-vs-standard | Short | GTA 6: The $100 Edition Beat the $80 One | - |
+| 2026-11-26 | gta6-ultimate-edition-shops | Short | GTA 6 Locks 5 Shops Behind the $100 Edition | - |
+| 2026-11-26 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | - |
+| 2026-11-26 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | - |
+| 2026-11-26 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | - |
+| 2026-11-26 | gta6-trivia-3-questions | Short | GTA 6 trivia only real fans get right | - |
+| 2026-11-26 | gta6-trailer-views | Short | GTA 6's First Trailer Is Still No. 1 (309M Views) | - |
+| 2026-11-26 | gta6-trading-cards | Short | GTA 6 Has 480 Trading Cards: How to Cash Them | - |
+| 2026-11-26 | gta6-top-3-rides | Short | GTA 6: The Top 3 Rides in Rockstar's Gameplay | - |
+| 2026-11-26 | gta6-tattoo-shops-where | Short | GTA 6 Tattoo Shop Locations: All 11 and Where to Start | - |
+| 2026-11-26 | gta6-sunken-treasure | Short | GTA 6 Sunken Treasure: Easy Early Money | - |
+| 2026-11-26 | gta6-stunt-jumps | Short | GTA 6 Stunt Jumps: 130 of Them, and How to Find Them | - |
+| 2026-11-26 | gta6-special-cars-tier-list | Short | GTA 6's Special Cars, Ranked | - |
+| 2026-11-26 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | - |
+| 2026-11-26 | gta6-sin-doblaje-es | Short | GTA 6 no tiene doblaje al español | - |
+| 2026-11-26 | gta6-silent-hill-hotel | Short | GTA 6 Silent Hill Easter Egg: Marbelle Hotel Location and Safe Code | - |
+| 2026-11-26 | gta6-shoe-store-where | Short | GTA 6 Shoe Store: Where to Buy Shoes | - |
+| 2026-11-26 | gta6-sell-jewelry-where | Short | GTA 6: Where to Sell Jewelry (Best Fence) | - |
+| 2026-11-26 | gta6-sahara-arena-where | Short | GTA 6 Sahara Arena: where it is and the real Miami arena behind it | - |
+| 2026-11-26 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
+| 2026-11-26 | gta6-ranking-rides | Short | Ranking the 6 Rides in Rockstar's GTA 6 Gameplay | - |
+| 2026-11-26 | gta6-race-hud-details | Short | GTA 6 Races: Look at the Corner of the Screen | - |
+| 2026-11-26 | gta6-precio-por-pais-es | Short | GTA 6: cuánto cuesta en cada país | - |
+| 2026-11-26 | gta6-patch-notes-7-fixes | Short | Rockstar Finally Posted GTA 6 Patch Notes: 7 Fixes | - |
+| 2026-11-26 | gta6-nombres-espanol-mapa-es | Short | GTA 6: los lugares con nombre en español del mapa | - |
+| 2026-11-26 | gta6-no-mission-replay | Short | GTA 6 Has No Mission Replay: How to Save Instead | - |
+| 2026-11-26 | gta6-no-60fps-ps5-pro | Short | GTA 6 Has No 60 FPS Mode, Not Even on PS5 Pro | - |
+| 2026-11-26 | gta6-ninja-turtles-where | Short | GTA 6 Ninja Turtles Easter Egg: Where to Find It | - |
+| 2026-11-26 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | - |
+| 2026-11-26 | gta6-money-chart-es | Short | GTA 6 hizo 5 VECES el lanzamiento de GTA 5... con trampa | - |
+| 2026-11-26 | gta6-mod-shops | Short | Where to Mod Your Car in GTA 6 | - |
+| 2026-11-26 | gta6-military-base-jets | Short | Where to Find Fighter Jets in GTA 6 | - |
+| 2026-11-26 | gta6-mask-where | Short | Where to Buy a Mask in GTA 6 | - |
+| 2026-11-26 | gta6-mapa-oficial-es | Short | El mapa oficial de GTA 6 en HD | - |
+| 2026-11-26 | gta6-map-secrets-guide | video | GTA 6 Map: Every Secret and Exactly Where to Find It | - |
+| 2026-11-26 | gta6-map-quiz-places | Short | GTA 6 Map Quiz: Name These 3 Places | - |
+| 2026-11-26 | gta6-map-is-florida | Short | GTA 6's Official Map Is Florida: 4 Matches and 1 Fake | - |
+| 2026-11-26 | gta6-map-easter-eggs-filter | Short | GTA 6 Easter Eggs Map: Show Only the Secrets | - |
+| 2026-11-26 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | - |
+| 2026-11-26 | gta6-little-cuba-es | Short | GTA 6 está lleno de Cuba | - |
+| 2026-11-26 | gta6-launch-quiz | Short | GTA 6 Launch Quiz: Only Real Fans Get 3/3 | - |
+| 2026-11-26 | gta6-key-cloner-3-steps | Short | GTA 6's Key Cloner in 3 Steps | - |
+| 2026-11-26 | gta6-jason-quiet | Short | GTA 6's Jason Was Inspired by Steve McQueen | - |
+| 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | - |
+| 2026-11-26 | gta6-impound-app | Short | GTA 6 Impound: Get Your Car Back Without the Cops | - |
+| 2026-11-26 | gta6-illojuan-vs-rubius-es | Short | IlloJuan vs Rubius: el duelo de espectadores de GTA 6 | - |
+| 2026-11-26 | gta6-ibai-cero-espectadores-es | Short | Ibai y el streamer de GTA 6 con cero espectadores | - |
+| 2026-11-26 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | - |
+| 2026-11-26 | gta6-has-anyone-finished | Short | Has Anyone Finished GTA 6 Yet? (The 7-Hour Catch) | - |
+| 2026-11-26 | gta6-hacker-hotel-tv | Short | The GTA 6 leak came from a hotel TV | - |
+| 2026-11-26 | gta6-guess-the-ride | Short | Guess the GTA 6 Ride From One Detail | - |
+| 2026-11-26 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | - |
+| 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | - |
+| 2026-11-26 | gta6-game-awards-record | Short | GTA 6 Can't Break the Game Awards Record | - |
+| 2026-11-26 | gta6-game-awards-explained | video | GTA 6 at The Game Awards 2026: All 8 Nominations Explained | - |
+| 2026-11-26 | gta6-game-awards-8-noms | Short | GTA 6 Has the Most Game Awards Nominations: 8 | - |
+| 2026-11-26 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | - |
+| 2026-11-26 | gta6-first-to-finish | Short | The First Person to Finish GTA 6 Wasn't IShowSpeed | - |
+| 2026-11-26 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
+| 2026-11-26 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | - |
+| 2026-11-26 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | - |
+| 2026-11-26 | gta6-dexter-apartment | Short | Players Found Dexter's Apartment in GTA 6 | - |
+| 2026-11-26 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
+| 2026-11-26 | gta6-cops-remember | Short | GTA 6 Cops Remember Your Outfit: How to Lose Them | - |
+| 2026-11-26 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | - |
+| 2026-11-26 | gta6-cheapest-gta-inflation | Short | GTA 6 Is the CHEAPEST GTA Ever (After Inflation) | - |
+| 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | - |
+| 2026-11-26 | gta6-black-panther-where | Short | GTA 6 Legendary Animals: Where to Find the Black Panther | - |
+| 2026-11-26 | gta6-black-friday-no-discount | Short | GTA 6 Black Friday: Take-Two Says No Discount | - |
+| 2026-11-26 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | - |
+| 2026-11-26 | gta6-barber-shop-where | Short | Where to Get a Haircut in GTA 6 | - |
+| 2026-11-26 | gta6-bad-bunny-radio-es | Short | Bad Bunny tiene su propia radio en GTA 6 | - |
+| 2026-11-26 | gta6-backrooms-where | Short | Where to Find the Backrooms in GTA 6 | - |
+| 2026-11-26 | gta6-alligators-where | Short | Where to Find Alligators in GTA 6 | - |
+| 2026-11-26 | gta6-99-club | Short | GTA 6's 99 on Metacritic: Only ONE Other Game Has It | - |
+| 2026-11-26 | gta6-80-hours | Short | GTA 6 Is Rockstar's Longest Story Ever: About 80 Hours | - |
+| 2026-11-26 | gta6-5-things | Short | GTA 6: 5 Things You Didn't Know (All Checked) | - |
+| 2026-11-26 | gta6-4-secrets | Short | 4 Secrets Players Just Found in GTA 6 | - |
+| 2026-11-26 | gta6-3-records | Short | GTA 6 Broke 3 Records in One Week | - |
+| 2026-11-26 | gta6-2021-house | Short | GTA 6's House That Was Hidden in a 2021 Game | - |
+| 2026-11-26 | gta6-13-years | Short | GTA 6 Took 13 Years. No Other GTA Took Even 6 | - |
+| 2026-11-26 | gta-tier-list-sales | Short | Every GTA Ranked by Sales: GTA 5 Gets Its Own Tier | - |
+| 2026-11-26 | gta-tier-list-protagonists | Short | Every GTA Protagonist Ranked: CJ Isn't S Tier | - |
+| 2026-11-26 | gta-tier-list-maps | Short | Every GTA Map Ranked: Los Santos Is Only B Tier | - |
+| 2026-11-26 | gta-history-quiz | Short | GTA History Quiz: Only Real Fans Get 3/3 | - |
+| 2026-11-26 | gta-cities-quiz | Short | GTA Cities Quiz: Only Real Fans Get 3/3 | - |
 | 2026-11-25 | gta6-atm-robbery-guide | video | GTA 6 ATM Robbery Guide: Winch, Tow Truck and the Dye Pack Catch | - |
 | 2026-11-24 | gta6-stream-wars | video | GTA 6 Stream Wars: IShowSpeed vs Everyone (Real Numbers) | - |
 | 2026-11-23 | gta6-update-no-patch-notes | Short | GTA 6 Got 3 Updates and Zero Patch Notes | - |

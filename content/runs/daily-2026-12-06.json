@@ -31,6 +31,12 @@
    "step": "report",
    "message": "locintel daily + weekly (Sunday); verify --apply over all research quotes: 511/647 found, misses mostly GTABase map-list pages (likely truncated lists); reliable stays 34",
    "files": 71
+  },
+  {
+   "at": "2026-12-06T10:29:17.116321+00:00",
+   "step": "render",
+   "message": "Renders: map-size-scale (EN+ES), vintage-stanier, black-bear-where re-rendered (QA 0 blockers)",
+   "files": 3
   }
  ],
  "files": {
@@ -112,6 +118,9 @@
   "content/research/2026-12-01/locations/loc-d19.json": "a1365d28ed0b0820b546f5cdf1e667ea52a6e2a441805d126e6f97d1e1fcd65b",
   "content/research/2026-12-01/locations/loc-d20.json": "be90bce86dc3dd974bfe0daf0cbebd363adaa15f75dc2f8d98dd34b431758a1e",
   "content/research/2026-12-01/locations/loc-d21.json": "6c56542071bfa376781d608c662c574fea2c4cdec0b6372fc28e2aa737184799",
-  "content/research/videos-registry.json": "726fb29477b7b8f6ef0eb7b397fb6a95ae7433a5656db662118984044cdedc24"
+  "content/research/videos-registry.json": "726fb29477b7b8f6ef0eb7b397fb6a95ae7433a5656db662118984044cdedc24",
+  "content/INDEX.md": "61b926ef848bea4e732e505d10227ccb211b312c368cc269a477d2d9a582cbc1",
+  "content/learn/quota.json": "3416aa8701d484d0ea68af466278a96412726f8244039d56f2938432013f9779",
+  "database/vice.db": "8eb1a48f522107b757a99211380088fcf0aa2ab371f94e2f1ead5da2a31d8699"
  }
 }
