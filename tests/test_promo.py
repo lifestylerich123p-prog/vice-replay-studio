@@ -186,3 +186,37 @@ class Guards(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LateCheckpoints(unittest.TestCase):
+    """Impl 002.3 (Dec 6): TikTok is read through the main chat only; a first reading at 7 d must not fill the 72 h
+    checkpoint with 7-day numbers."""
+
+    def _track(self, posted_hours_ago, metrics, existing=None):
+        import datetime as dt
+        import tempfile
+        from unittest import mock
+        from studio import webstats
+        posted = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=posted_hours_ago)).isoformat()
+        with tempfile.TemporaryDirectory() as d:
+            track = Path(d) / "promo-tracking.json"
+            track.write_text(json.dumps({"slug": "x", "posts": existing or {}}))
+            with mock.patch.object(promo, "TRACK", track), mock.patch.object(promo, "_youtube_posts", return_value={}), \
+                    mock.patch.object(promo, "_instagram_posts", return_value={}), \
+                    mock.patch.object(promo, "site_visits", return_value={"status": "test"}), \
+                    mock.patch.object(webstats, "update", side_effect=webstats.Unavailable("test")), \
+                    mock.patch("builtins.print"):
+                promo.track(EP, record=("tiktok-en", {"posted_at": posted, **metrics}))
+            return json.loads(track.read_text())["posts"]["tiktok-en"]["checkpoints"]
+
+    def test_a_week_late_reading_marks_72h_missed(self):
+        cps = self._track(169.6, {"views": 400}, {"tiktok-en": {"checkpoints": {"24h": {"metrics": {"views": 130}}}}})
+        self.assertEqual(cps["24h"]["metrics"]["views"], 130)
+        self.assertNotIn("metrics", cps["72h"])
+        self.assertIn("unavailable", cps["72h"]["missed"])
+        self.assertEqual(cps["7d"]["metrics"]["views"], 400)
+
+    def test_a_slightly_late_reading_still_counts(self):
+        cps = self._track(26.3, {"views": 130})
+        self.assertEqual(cps["24h"]["metrics"]["views"], 130)
+        self.assertEqual(cps["24h"]["late_h"], 2.3)

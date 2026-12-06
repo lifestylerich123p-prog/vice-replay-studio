@@ -48,8 +48,11 @@ again only if another item is due and the day's count allows). Log the posted li
 `IG_USER_ID=17841454790873754 python -m studio.promo track episodes/gta6-tracker-promo.json`, `python -m
 studio.webcampaigns`, `python -m studio.webquality`. For each checkpoint reached in this run, one line in ops-alerts.jsonl
 (English and Spanish apart; missing data "unavailable", never 0; no winner on n=1; one next experiment tied to a
-number). TikTok numbers need the Windsor connector: if this session doesn't have it, write "TikTok: recorded by the main
-chat's 1:05 PM report" (it pulls TikTok daily) instead of guessing. Dec 1 fix: the old daily 4:41 PM run reached the
+number). TikTok numbers need the Windsor MAIN connector, which only the main chat has (the Social Media connector was
+disabled account-wide Dec 6; never re-add it): write "TikTok: recorded by the main chat" instead of guessing. The
+main chat's 1:05 PM report pulls TikTok once a day (step 6c, restored Dec 6 after conservation mode had dropped it
+Dec 3, which lost the 72 h TikTok checkpoints); a checkpoint reached after 1:05 PM is read by a main-chat send_later.
+`promo track` marks a checkpoint MISSED when the first reading is more than half its age late (never back-filled). Dec 1 fix: the old daily 4:41 PM run reached the
 Spanish 24 h checkpoint 13.8 h late (posts go up at other times); exact-time one-shots keep each checkpoint within
 ~10 minutes.
 

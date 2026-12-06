@@ -95,10 +95,11 @@ def tiktok_growth():
     snaps = sorted(LEARN.glob("tiktok-*.json"))
     if not snaps:
         return _row("TikTok", NA, "Windsor tiktok_organic", "no snapshot saved yet")
+    from . import opportunities  # Impl 002.3 (Dec 6): every snapshot shape; views the connector didn't report stay n/a
     d = json.loads(snaps[-1].read_text())
-    rows = d.get("rows") or []
-    views = [r[2] for r in rows if isinstance(r, list) and len(r) > 2]
-    fol = d.get("total_new_followers_30d_listed")
+    rows = opportunities.tiktok_videos(snaps[-1])
+    views = [v["views"] for v in rows if v.get("views") is not None]
+    fol = d.get("total_new_followers_30d_listed") if isinstance(d, dict) else None
     return _row("TikTok", f"{len(rows)} videos in the snapshot; top views {max(views) if views else NA}; "
                 f"new followers (listed videos, 30 d) {fol if fol is not None else NA}",
                 snaps[-1].name, "comments/shares/saves/profile visits: unavailable through the connector")

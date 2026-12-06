@@ -154,19 +154,9 @@ def youtube_es_rows():
 
 
 def tiktok_rows(path=None):
-    files = sorted(LEARN.glob("tiktok-*.json")) if path is None else [Path(path)]
-    if not files:
-        return []
+    from . import opportunities  # Impl 002.3 (Dec 6): one reader for every snapshot shape (the Nov 30+ table included)
     out = []
-    data = json.loads(files[-1].read_text())
-    # Nov 29: the daily report saves the Windsor rows as they come (video_* fields); older files were normalized
-    rows = data.get("videos", []) if isinstance(data, dict) else data
-    for v in rows:
-        if "video_create_datetime" in v and "posted_at_utc" not in v:
-            v = {"posted_at_utc": str(v.get("video_create_datetime") or "").replace(" ", "T")[:19] or None,
-                 "caption": v.get("video_caption") or "", "views": v.get("video_views_count"),
-                 "full_watch_rate": v.get("video_full_watched_rate"), "avg_watch_s": v.get("video_average_time_watched"),
-                 "new_followers": v.get("video_new_followers"), "lang": "es" if re.search(r"[ñáéíóú¿¡]", v.get("video_caption") or "") else "en"}
+    for v in opportunities.tiktok_videos(path):
         if not v.get("posted_at_utc"):
             continue  # no timestamp: can't place it in time (never invented)
         out.append({"platform": "tiktok", "lang": v.get("lang"), "id": v.get("posted_at_utc"), "title": v.get("caption", "")[:90],
@@ -288,7 +278,7 @@ def build():
            "formats": across(rows), "hooks": hook_table(rows), "hooks_es": hook_table_es(rows), "ages": age_table(rows), "posts": rows,
            "website": website_rows(),
            "missing": ["YouTube engaged views (not in our pull)", "TikTok likes/comments/shares (not requested from Windsor yet)",
-                       "Instagram views/reach/saves (needs the owner's one-click Windsor Instagram connect)"]}
+                       "Instagram views/reach/saves (not through Windsor: the Social Media connector was disabled account-wide Dec 6 and is not re-added; only the Meta insights permission could add them)"]}
     (LEARN / "xplat.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str) + "\n")
     L = [f"# Cross-platform performance ({res['at'][:16]} UTC, `python -m studio.xplat`)", "",
          "Each platform is compared only with itself (rel = views / that platform's median; YouTube at 24 h, after "

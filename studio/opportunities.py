@@ -281,13 +281,52 @@ def _tiktok_norm(v):
     return v
 
 
-def tiktok_winners(path=None, now=None):
-    now = now or _now()
+_ES_HINTS = ("dónde", "español", "cómo", " tu ", "máscara", "#gta6mapa")
+
+
+def _first(v, *keys):
+    return next((v[k] for k in keys if v.get(k) is not None), None)
+
+
+def tiktok_videos(path=None):
+    """Impl 002.3 (Dec 6): the newest TikTok snapshot as one list of videos, whatever shape it was saved in: our export
+    ({"videos": [posted_at_utc/views/caption]}), Windsor rows as they come ({"videos": [video_*]}) or the table the
+    daily report has saved since Nov 30 ({"columns": [...], "rows": [[...]]}). Before this, opportunities and xplat read
+    only "videos", so from Nov 30 they silently saw 0 TikTok videos.
+    A views count of 0 next to a positive average watch time is the connector not reporting views yet: unavailable
+    (None), never 0."""
     files = sorted(LEARN.glob("tiktok-*.json")) if path is None else [Path(path)]
     if not files:
         return []
-    vids = [_tiktok_norm(v) for v in json.loads(files[-1].read_text()).get("videos", [])]
-    vids = [v for v in vids if v.get("posted_at_utc") and v.get("views") is not None]
+    data = json.loads(files[-1].read_text())
+    if isinstance(data, list):
+        raw = data
+    elif data.get("videos") is not None:
+        raw = data["videos"]
+    else:
+        cols = data.get("columns") or []
+        raw = [dict(zip(cols, r)) for r in data.get("rows") or [] if isinstance(r, list)]
+    out = []
+    for v in raw:
+        posted = _first(v, "posted_at_utc", "created_utc", "video_create_datetime")
+        cap = _first(v, "caption", "video_caption") or ""
+        views = _first(v, "views", "video_views_count")
+        avg = _first(v, "avg_watch_s", "video_average_time_watched")
+        if views == 0 and avg:
+            views = None
+        low = cap.lower()
+        out.append({"posted_at_utc": str(posted).replace(" ", "T")[:19] if posted else None, "caption": cap,
+                    "views": views, "avg_watch_s": avg, "duration_s": _first(v, "duration_s", "video_duration"),
+                    "new_followers": _first(v, "new_followers", "video_new_followers"),
+                    "full_watch_rate": _first(v, "full_watch_rate", "video_full_watched_rate"),
+                    "lang": v.get("lang") or ("es" if re.search(r"[ñáéíóú¿¡]", low) or any(w in low for w in _ES_HINTS)
+                                              else "en")})
+    return out
+
+
+def tiktok_winners(path=None, now=None):
+    now = now or _now()
+    vids = [v for v in tiktok_videos(path) if v.get("posted_at_utc") and v.get("views") is not None]
     out = []
     for v in vids:
         t = dt.datetime.fromisoformat(v["posted_at_utc"]).replace(tzinfo=dt.timezone.utc)

@@ -1016,6 +1016,30 @@
    "measurement": "Any episode with claims_removed whose keywords appear in narration, cards, headlines or descriptions (EN/ES) shows a 'removed claim still in ...' blocker; count of such blockers caught before upload.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-tiktok-snapshot-shape",
+   "date": "2026-12-06",
+   "areas": [
+    "analytics",
+    "measurement"
+   ],
+   "title": "TikTok readers silently saw 0 videos after the snapshot format changed",
+   "what_happened": "From Nov 30 the 1:05 PM report saved TikTok pulls as a table ({columns, rows}); studio.opportunities.tiktok_winners and studio.xplat.tiktok_rows read only {videos: [...]}, so both returned 0 TikTok videos for a week with no error. Separately, conservation mode (Dec 3) dropped the report's daily TikTok pull while docs/OPS-JOBS.md still said it ran, so the tracker promo's 72 h TikTok checkpoints (EN + ES) were never read. Found Dec 6 during the Windsor post-switch regression check.",
+   "expected": "Every reader of a saved snapshot reads every shape that has been saved, or fails loudly; a job that hands a number to another job only does so when that job still collects it.",
+   "evidence": "content/learn/tiktok-2026-11-30/12-01/12-02.json use columns/rows; python -c 'from studio import opportunities as o; print(len(o.tiktok_winners()))' printed 0 before the fix and 14 rows read after; content/learn/promo-tracking.json tiktok-en/tiktok-es have only 24h checkpoints.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Format changed in the writer (the report prompt) without updating the two readers; no test covered the table shape. The conservation edit removed the pull without updating the hand-off note in OPS-JOBS."
+   },
+   "correction": "One reader, studio.opportunities.tiktok_videos, for every shape (xplat and outcomes use it); 0 views next to a positive watch time = unavailable. 1:05 PM report step 6c restored (one main-connector pull a day). promo track marks a checkpoint MISSED instead of back-filling it from a much later reading. 72 h TikTok numbers stay unavailable.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_tiktok_snapshots.py"
+   },
+   "measurement": "tests/test_tiktok_snapshots.py and tests/test_promo.py LateCheckpoints pass; the next tiktok-<date>.json is read with n > 0 by opportunities and xplat.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

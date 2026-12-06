@@ -579,6 +579,9 @@ def qa(ep_path, lang, plan=None, live=True, platform="youtube"):
 # ---------------------------------------------------------------------------------------------- tracking
 TRACK = ROOT / "content" / "learn" / "promo-tracking.json"
 CHECKPOINTS = (("24h", 24), ("72h", 72), ("7d", 168))
+# Impl 002.3 (Dec 6): a reading more than half the checkpoint's age late (min 3 h) doesn't fill it: TikTok read at 7 d
+# would otherwise also fill the never-read 72 h checkpoint with 7-day numbers.
+MAX_LATE = 0.5
 
 
 def _match(title, wants):
@@ -715,6 +718,12 @@ def track(ep_path, record=None):
         age = (now - posted).total_seconds() / 3600
         for name, hours in CHECKPOINTS:
             if age >= hours and name not in rec["checkpoints"]:
+                if age - hours > max(3, hours * MAX_LATE):  # Impl 002.3: a much later reading is not that checkpoint
+                    rec["checkpoints"][name] = {"age_h": round(age, 1), "late_h": round(age - hours, 1),
+                                                "missed": f"first reading at {age:.0f} h: the {name} number is unavailable "
+                                                          "(never back-filled from a later reading)"}
+                    lines.append(f"{key} {name}: MISSED (first reading at {age:.0f} h)")
+                    continue
                 site_cp = site_window(key, posted, posted + dt.timedelta(hours=hours), store) if store else web
                 rec["checkpoints"][name] = {"age_h": round(age, 1), "late_h": round(age - hours, 1), "metrics": post.get("metrics", {}),
                                             "website": site_cp}
