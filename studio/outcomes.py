@@ -36,7 +36,7 @@ def _safe(name, source, fn):
 
 
 def organic_search():
-    snaps = sorted(LEARN.glob("searchconsole-*.json"))
+    snaps = sorted(LEARN.glob("searchconsole-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))
     if not snaps:
         return _row("Organic search", NA, "Search Console (Windsor)", "no snapshot saved yet")
     d = json.loads(snaps[-1].read_text())

@@ -183,7 +183,7 @@ def instagram_rows():
 
 
 def website_rows():
-    files = sorted(LEARN.glob("searchconsole-*.json"))
+    files = sorted(LEARN.glob("searchconsole-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))
     if not files:
         return []
     d = json.loads(files[-1].read_text())

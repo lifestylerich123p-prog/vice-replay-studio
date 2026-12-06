@@ -181,7 +181,7 @@ def evaluate(batch, web, sc, today, sd=None):
 def load():
     launches = json.loads(LAUNCHES.read_text()) if LAUNCHES.exists() else {"batches": []}
     web = json.loads((LEARN / "web-daily.json").read_text())["days"]
-    snaps = sorted(LEARN.glob("searchconsole-*.json"))
+    snaps = sorted(LEARN.glob("searchconsole-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))
     sc = None
     if snaps:
         sc = json.loads(snaps[-1].read_text())

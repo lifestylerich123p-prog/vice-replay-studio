@@ -189,7 +189,7 @@ def load_inputs():
                 if m.group(3).strip().upper().startswith("GAP"):
                     gaps.append(m.group(1))
     sc = []
-    scf = sorted(LEARN.glob("searchconsole-*.json"))
+    scf = sorted(LEARN.glob("searchconsole-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))
     if scf:
         try:
             sc = json.loads(scf[-1].read_text()).get("pages", [])

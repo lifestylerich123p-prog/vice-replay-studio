@@ -221,3 +221,24 @@ class SearchLayers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SnapshotSelection(unittest.TestCase):
+    """Dec 6: a query-level file (searchconsole-<day>-queries.json) sorted last and crashed --due; every reader of the
+    per-page snapshot must pick only the day-named files."""
+    def test_query_files_are_not_page_snapshots(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "web-daily.json").write_text(json.dumps({"days": {}}))
+            (d / "searchconsole-2026-12-02.json").write_text(json.dumps({"pages": []}))
+            (d / "searchconsole-2026-12-06-queries.json").write_text(json.dumps({"last_28d": {}}))
+            with mock.patch.object(gl, "LEARN", d), mock.patch.object(gl, "LAUNCHES", d / "none.json"):
+                _, _, sc = gl.load()
+        self.assertEqual(sc["_day"], "2026-12-02")
+        for mod in ("guidelaunch", "oppscore", "outcomes", "xplat"):
+            src = (Path(gl.__file__).parent / f"{mod}.py").read_text()
+            self.assertNotIn('glob("searchconsole-*.json")', src, mod)
