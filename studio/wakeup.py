@@ -9,6 +9,8 @@ Each step is a durable task (studio.tasks) and is skipped, with no API call, whe
                       PUBLISHED. This is the one independent verification after publication; it isn't repeated.
   2. comment:<video>  our one-tap comment (studio.comments post), unless the comment ledger already has it.
   3. ig:<slug>        only when an Instagram queue item is due now and not posted (checked locally first).
+  4. snapshot         views of every public EN + ES upload into history.jsonl (studio.growth.snapshot; Dec 7, lesson
+                      L-snapshot-gap: matched-age readouts need snapshots < 36 h apart). Read-only, never fails the run.
 Prints one line. Exit 0 = nothing failed. The emergency stop (studio.safety) stops it before anything posts.
 """
 import argparse
@@ -71,7 +73,7 @@ def ig_due(now=None, learn=LEARN):
 
 
 def run(vid, slug, lang="en", ig=False, now=None, do_verify=None, do_comment=None, do_ig=None, path=None,
-        learn=LEARN):
+        learn=LEARN, snapshot=False, do_snapshot=None):
     """Returns (summary, failed). The do_* callables are injected in tests."""
     safety.check("wake-up")
     done, failed = [], False
@@ -121,7 +123,18 @@ def run(vid, slug, lang="en", ig=False, now=None, do_verify=None, do_comment=Non
             ok, msg = (do_ig or _ig)()
             done.append(("IG: " + msg) if ok else f"IG FAILED: {msg[:80]}")
             failed = failed or not ok
+    # 4 view snapshot for matched-age readouts (both channels); a failure here never fails the wake-up
+    if snapshot:
+        try:
+            done.append(f"snapshot {(do_snapshot or _snapshot)()} videos")
+        except Exception as e:  # noqa: BLE001
+            done.append(f"snapshot skipped: {str(e)[:60]}")
     return "; ".join(done), failed
+
+
+def _snapshot():
+    from . import growth
+    return growth.snapshot()
 
 
 def _verify(vid):
@@ -154,7 +167,7 @@ def main(argv=None):
     ap.add_argument("--ig", action="store_true")
     a = ap.parse_args(argv)
     try:
-        line, failed = run(a.video, a.slug, a.lang, a.ig)
+        line, failed = run(a.video, a.slug, a.lang, a.ig, snapshot=True)
     except safety.Stopped as e:
         print(str(e))
         return 2

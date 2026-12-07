@@ -1149,6 +1149,30 @@
    "measurement": "No approvals.json record loses its publish slot from a check run (git diff before commit; the test)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-snapshot-gap",
+   "date": "2026-12-07",
+   "areas": [
+    "analytics",
+    "operations"
+   ],
+   "title": "Experiment readouts empty: view snapshots too sparse and English-only",
+   "what_happened": "The Dec 6 scout found every 24 h/72 h view cell empty in en-opening-map-first, es-title-natural and en-pinned-guide-link; 24 experiments registered, 0 with a result",
+   "expected": "Matched-age views (24 h, 72 h, 7 d) for every arm of every experiment, both languages",
+   "evidence": "content/learn/history.jsonl had 1 snapshot on Dec 2, 0 on Dec 3-4, 1 on Dec 5, 0 on Dec 6; views_at() returns None when the bracketing snapshots are >36 h apart; status.py snapshotted only the last 30 English registry ids, never Spanish",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Snapshots were a side effect of studio.status/studio.learn, which only ran inside reports; when the ops worker took the routine jobs the report cadence dropped and nothing else wrote snapshots"
+   },
+   "correction": "growth.snapshot() records every public EN + ES upload; studio.wakeup (runs after each of the 4 daily slots) takes one; first two-channel snapshot Dec 7 06:39 ET (112 videos)",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_snapshots.py::test_slot_wakeups_bracket_every_matched_age"
+   },
+   "measurement": "expreadout shows 24 h/72 h view numbers for arms published from Dec 7; history.jsonl has >=3 lines per day",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

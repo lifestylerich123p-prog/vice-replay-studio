@@ -49,6 +49,34 @@ def snapshots():
     return sorted(out, key=lambda x: x[0])
 
 
+def snapshot(fetch=None, learn=LEARN, now=None):
+    """Append one view snapshot of every public English AND Spanish upload to history.jsonl; returns how many.
+
+    Dec 7 (lesson L-snapshot-gap): snapshots were only written when a report ran (about once a day, English only), so
+    views_at() found gaps over 36 h and every 24 h/72 h experiment cell was empty. studio.wakeup now calls this after
+    each slot (4 a day, both channels). videos.list costs 1 unit per 50 ids."""
+    ids = []
+    for name in ("uploads.json", "uploads-es.json"):
+        f = learn / name
+        if f.exists():
+            try:
+                ids += list(json.loads(f.read_text()))
+            except ValueError:
+                continue
+    if not ids:
+        return 0
+    if fetch is None:
+        from .status import yt_videos as fetch
+    views = {vid: int(x.get("statistics", {}).get("viewCount", 0)) for vid, x in fetch(ids).items()
+             if x.get("status", {}).get("privacyStatus") == "public"}
+    if not views:
+        return 0
+    t = (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="minutes")
+    with (learn / "history.jsonl").open("a") as fh:
+        fh.write(json.dumps({"t": t, "views": views}, separators=(",", ":")) + "\n")
+    return len(views)
+
+
 def views_at(snaps, vid, published, hours):
     """Views `hours` after publishing, interpolated between the two snapshots around that moment; None if not bracketed."""
     target = published + dt.timedelta(hours=hours)
