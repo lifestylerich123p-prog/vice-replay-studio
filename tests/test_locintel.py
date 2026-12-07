@@ -200,3 +200,37 @@ class Incremental(unittest.TestCase):
     def test_recheck_skips_blocked_hosts_and_settled_locations(self):
         reg = {"locations": [{"kind": "candidate", "status": "INDEPENDENTLY_CORROBORATED", "file": "x", "id": "a"}]}
         self.assertEqual(locintel.recheck_sources(reg), [])
+
+
+class KeepWhenUnreadable(unittest.TestCase):
+    """Maintenance Dec 7: 26 statuses flipped between containers because the page cache isn't shared; a status is
+    never downgraded only because a source can't be read in this environment."""
+    def setUp(self):
+        import tempfile
+        from pathlib import Path
+        self.d = tempfile.TemporaryDirectory()
+        self.root = Path(self.d.name)
+        (self.root / "r.json").write_text(json.dumps({"facts": [fact("x is in Vice Beach", "https://a.example/x")]}))
+
+    def tearDown(self):
+        self.d.cleanup()
+
+    def run_guard(self, new, old, readable):
+        locs = [{"id": "x", "file": "r.json", "status": new, "facts": ["new"]}]
+        prev = {"x": {"id": "x", "status": old, "facts": ["old"]}}
+        kept = locintel.keep_when_unreadable(locs, prev, self.root, readable=lambda e: readable)
+        return locs[0], kept
+
+    def test_unreadable_source_keeps_previous_status(self):
+        x, kept = self.run_guard("COMMUNITY_REPORTED", "INDEPENDENTLY_CORROBORATED", readable=False)
+        self.assertEqual((x["status"], x["facts"]), ("INDEPENDENTLY_CORROBORATED", ["old"]))
+        self.assertEqual(len(kept), 1)
+
+    def test_readable_sources_downgrade_on_evidence(self):
+        x, kept = self.run_guard("COMMUNITY_REPORTED", "INDEPENDENTLY_CORROBORATED", readable=True)
+        self.assertEqual((x["status"], kept), ("COMMUNITY_REPORTED", []))
+
+    def test_conflict_and_upgrades_always_apply(self):
+        self.assertEqual(self.run_guard("CONFLICTING", "INDEPENDENTLY_CORROBORATED", False)[0]["status"], "CONFLICTING")
+        self.assertEqual(self.run_guard("INDEPENDENTLY_CORROBORATED", "COMMUNITY_REPORTED", False)[0]["status"],
+                         "INDEPENDENTLY_CORROBORATED")

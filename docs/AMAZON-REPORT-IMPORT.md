@@ -11,6 +11,9 @@ Revenue numbers come only from Amazon's own exports. Clicks are never revenue; o
    date) and per Monday-Sunday week, the same weeks as the website report (first: Nov 30-Dec 6). Dates are Amazon's
    own report dates, not converted. Clicks, ordered, shipped, returned and commissions stay separate; clicks are never
    revenue.
+   Operating expenses live apart from revenue in `content/monetization/operating-costs.json` (owner Dec 7): direct
+   project costs vs shared subscriptions (Claude, Everygen plan), amounts only from a bill, otherwise UNVERIFIED (never 0);
+   `python -m studio.revenue report` shows both, and no net profit until every amount in the period is verified.
 3. Put the CSV files in the private Drive folder "Creator HQ" (or attach them in the main chat). **Never** put them in
    either GitHub repository: they are financial records and both repos are public.
 4. Note the account's sign-up date (the 180-day review counts 3 qualifying shipped sales from it).

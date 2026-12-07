@@ -1,0 +1,59 @@
+{
+ "_note": "Operating expenses register (owner Dec 7, decision usability-growth-dec7 item 5): revenue, returns and operating expenses are tracked SEPARATELY; directly attributable project costs are kept apart from shared subscriptions (e.g. Claude). Amounts come only from a bill, invoice or statement the owner supplies (amount_usd + basis + period); otherwise amount_usd stays null = UNVERIFIED, never an estimate and never 0. Shared subscriptions are never allocated to Vice Replay without a basis the owner agrees to, and are never added to direct costs. No net-profit figure is reported unless revenue AND every expense in the period are verified. Periods: same as the Amazon report (calendar month + Monday-Sunday weeks, docs/AMAZON-REPORT-IMPORT.md). Credits (Everygen) are recorded as credits, never converted to dollars without the plan's bill. Revenue: python -m studio.revenue report (imported network exports only). Private amounts (bills) belong in Drive 'Creator HQ', not in this public repo: put only the period total here, never an account number or invoice id.",
+ "updated": "2026-12-07",
+ "periods": "calendar month + Monday-Sunday week (first week Nov 30-Dec 6)",
+ "direct": [
+  {
+   "item": "vicereplay.com domain registration",
+   "project": "vice-replay",
+   "billing": "yearly (registrar bill not in our records)",
+   "amount_usd": null,
+   "status": "UNVERIFIED: owner to supply the registrar's yearly amount",
+   "basis": null
+  },
+  {
+   "item": "Website hosting (GitHub Pages, public repo)",
+   "project": "vice-replay",
+   "billing": "no bill on record",
+   "amount_usd": null,
+   "status": "UNVERIFIED: no bill on record; confirm 'no charge' before recording 0",
+   "basis": null
+  },
+  {
+   "item": "Cloudflare (DNS, analytics read key)",
+   "project": "vice-replay",
+   "billing": "no bill on record",
+   "amount_usd": null,
+   "status": "UNVERIFIED: no bill on record; confirm the plan before recording 0",
+   "basis": null
+  },
+  {
+   "item": "Everygen credits used for Vice Replay",
+   "project": "vice-replay",
+   "billing": "credits from the shared Everygen plan/top-ups (see shared)",
+   "credits": {"through_2026-11-30": 473, "production": 207, "experiment": 266, "source": "content/learn/everygen-attribution.json"},
+   "credits_since": "0 since Nov 30 (decision vice-replay-zero-spend; claim ledger python -m studio.everygen_claim list)",
+   "amount_usd": null,
+   "status": "credits verified from the provider history; dollar value UNVERIFIED (needs the plan/top-up bill)",
+   "basis": null
+  }
+ ],
+ "shared": [
+  {
+   "item": "Claude subscription (Max for December 2026 only, decision december-max-temporary; target Pro from January)",
+   "shared_by": ["vice-replay", "what-if-arena", "clipcircuit"],
+   "amount_usd": null,
+   "status": "UNVERIFIED: owner's bill not in our records",
+   "allocation": "none: no agreed basis. Usage by project is measured in tokens (python -m studio.usage) for the end-of-month comparison; tokens are never converted to dollars without the bill.",
+   "basis": null
+  },
+  {
+   "item": "Everygen plan (500 plan credits a month, resets the 12th) + top-up credits (expire Feb 17)",
+   "shared_by": ["vice-replay", "what-if-arena", "clipcircuit"],
+   "amount_usd": null,
+   "status": "UNVERIFIED: plan price/top-up bill not in our records",
+   "allocation": "credit split only (What If Arena ~690 / ClipCircuit ~150 / Vice Replay ~150, CLAUDE.md); not a dollar allocation",
+   "basis": null
+  }
+ ]
+}

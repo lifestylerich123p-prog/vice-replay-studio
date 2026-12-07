@@ -689,7 +689,7 @@
    "lang": "en",
    "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
    "proposed": "2026-12-07",
-   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "status": "developed (not produced, not booked): official facts read Dec 7; production needs Pedro's audience read, a free slot, the claims re-checked within 2 days of publishing, the gate. Xbox storage Shorts keep their dates (EN Dec 12, ES Dec 18).",
    "demand": {
     "type": "unmeasured",
     "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
@@ -703,14 +703,74 @@
    "question": "How do you install an M.2 SSD in a PS5?",
    "search_phrase": "how to install ssd in ps5",
    "competition": "distinct from the buying checklist (what to buy) and the storage-full Short (free space first): this is the install procedure",
-   "facts": "to verify: PlayStation Support install guide (power off/unplug, cover, slot, screw, format prompt) + 1 independent source per claim",
-   "usefulness": "the next step after buying; step-tutorial recipe"
+   "facts": "official (PlayStation Support), read directly Dec 7: see official_facts",
+   "usefulness": "the next step after buying; step-tutorial recipe",
+   "developed": "2026-12-07 (owner 'Usability release and business growth' #3, decision usability-growth-dec7)",
+   "spanish": "not assumed: the Spanish SSD Short had 14 views after ~2 days; a Spanish version needs its own evidence",
+   "rules": "no Rockstar assets, product photos, prices or affiliate links in the Short; lettering cards only; 0 credits",
+   "official_facts": [
+    {
+     "claim": "Tools: a #1 Phillips or cross-head screwdriver (a small flashlight optional)",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "A #1 Phillips or cross-head screwdriver. A small flashlight (optional)."
+    },
+    {
+     "claim": "Touch a metal-grounded object first to remove static",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "touch a metal-grounded object to remove any static electricity from your body"
+    },
+    {
+     "claim": "Never power on or play with the cover off",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "don't power on or play on your console while the cover is off"
+    },
+    {
+     "claim": "The steps differ by model group: CFI-1000 vs CFI-2000/7000",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "CFI-1000 model group CFI-2000/7000 model group"
+    },
+    {
+     "claim": "CFI-1000: turn off, remove all cables and devices, let it cool, remove the base and cover",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "Turn off your PS5 console. Then, remove all cables and devices from your PS5 console. Wait a while for your PS5 console to cool down."
+    },
+    {
+     "claim": "CFI-2000/7000: remove the triangle cover, then the expansion slot cover screw; adjust the spacer to the SSD's size",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "Remove the screw and spacer, and then adjust the spacer to the size of the M.2 SSD."
+    },
+    {
+     "claim": "Insert at an angle all the way, tilt down, screw it in",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "Tilt the M.2 SSD diagonally upward, and firmly insert it all the way into the expansion connector."
+    },
+    {
+     "claim": "A cooling structure (heatsink / heat transfer sheet) is required",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "requires effective heat dissipation with a cooling structure, such as a heatsink and a heat transfer sheet"
+    },
+    {
+     "claim": "On power-on the formatting guide appears; formatting erases the drive",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "When your PS5 console turns on, the formatting guide appears."
+    },
+    {
+     "claim": "Formatting isn't needed when moving an M.2 SSD between two PS5 consoles",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "Formatting isn’t required when moving an M.2 SSD between two PS5 consoles."
+    }
+   ],
+   "duplicate_check": "distinct: gta6-ps5-ssd-wrong-buy = what to buy (specs); gta6-storage-full = free space first; no Short shows the install steps. The site's best-SSD guide has a one-paragraph install summary, which this Short would point to.",
+   "educational_value": "order of steps by model group + the 3 warnings viewers get wrong (static, cover off, format erases) + the heatsink requirement",
+   "guide_relevance": "/guides/gta-6-best-ssd/ 'Installing it' section (ES /es/guias/mejor-ssd-gta-6/); Related Video target: the long storage video (OWNER-TODO #22)",
+   "verdict": "strongest of the 3: clear next step after the SSD Short, fully covered by one official page",
+   "site_fix": "Dec 7: the best-SSD guide headings claimed an install time ('about 10 minutes' / 'unos 10 minutos') that PlayStation's install page doesn't give; changed to 'Installing it' / 'Instalarlo' in site/guides/gta-6-best-ssd.json + mejor-ssd-gta-6.json (anchor ids change; no inbound links found). Ships with the next authorized site build, no separate deploy."
   },
   {
    "lang": "en",
    "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
    "proposed": "2026-12-07",
-   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "status": "developed (not produced, not booked): official facts read Dec 7; production needs Pedro's audience read, a free slot, the claims re-checked within 2 days of publishing, the gate. Xbox storage Shorts keep their dates (EN Dec 12, ES Dec 18).",
    "demand": {
     "type": "unmeasured",
     "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
@@ -724,14 +784,58 @@
    "question": "How do you move GTA 6 to a USB drive and back on PS5?",
    "search_phrase": "move ps5 game to external drive",
    "competition": "the SSD Short says it in one line and storage-full says delete a finished game; this is the step-by-step move/copy-back",
-   "facts": "to verify: PlayStation Support extended-storage page (menu path, copy back to play); no copy-time claims",
-   "usefulness": "a free option before buying anything"
+   "facts": "official (PlayStation Support), read directly Dec 7: see official_facts",
+   "usefulness": "a free option before buying anything",
+   "developed": "2026-12-07 (owner 'Usability release and business growth' #3, decision usability-growth-dec7)",
+   "spanish": "not assumed: the Spanish SSD Short had 14 views after ~2 days; a Spanish version needs its own evidence",
+   "rules": "no Rockstar assets, product photos, prices or affiliate links in the Short; lettering cards only; 0 credits",
+   "official_facts": [
+    {
+     "claim": "USB extended storage needs SuperSpeed USB 5 Gbps or later, 250 GB to 8 TB",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "SuperSpeed USB 5 Gbps or later. 250 GB minimum, 8 TB maximum capacity."
+    },
+    {
+     "claim": "No USB hub",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "You can't connect the drive through a USB hub."
+    },
+    {
+     "claim": "Format path: Settings > Storage > USB Extended Storage > Format as USB Extended Storage",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "Go to Settings > Storage . Select USB Extended Storage > Format as USB Extended Storage ."
+    },
+    {
+     "claim": "Move path: Game Library > highlight > options button > Move Games and Apps",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "Go to your Game Library , highlight the data you want to move, press the options button, and then select Move Games and Apps ."
+    },
+    {
+     "claim": "With both M.2 and USB storage, use the 'Movable to USB Extended Storage' tab",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "If you're using both M.2 SSD storage and USB extended storage, go to the Movable to USB Extended Storage tab."
+    },
+    {
+     "claim": "PS5 games can't be played from USB; copy them back to play",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "PlayStation®5 games can't be played directly from USB extended storage"
+    },
+    {
+     "claim": "PS4 games can be played directly from USB extended storage",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "quote": "You can play PS4 games directly from your USB extended storage."
+    }
+   ],
+   "duplicate_check": "closest to gta6-storage-full, which says it in one line ('Move games you're not playing to an external USB drive... can store them, but it can't play them'). To be distinct the Short must lead with the menu path and the copy-back step, not repeat the advice.",
+   "educational_value": "exact menu path + the PS4 exception (playable from USB) that the existing Shorts don't mention",
+   "guide_relevance": "/guides/gta-6-storage/ and the USB part of /guides/gta-6-best-ssd/",
+   "verdict": "useful and cheap; produce only with the menu-path-first script so it doesn't repeat storage-full"
   },
   {
    "lang": "en",
    "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
    "proposed": "2026-12-07",
-   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "status": "developed (not produced, not booked): official facts read Dec 7; production needs Pedro's audience read, a free slot, the claims re-checked within 2 days of publishing, the gate. Xbox storage Shorts keep their dates (EN Dec 12, ES Dec 18).",
    "demand": {
     "type": "unmeasured",
     "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
@@ -745,8 +849,33 @@
    "question": "Which PS5 models have the M.2 SSD slot (original, Slim, Pro)?",
    "search_phrase": "ps5 slim ssd slot",
    "competition": "distinct: model compatibility, not drive specs; the PS5 Pro Short covers graphics, not storage",
-   "facts": "to verify per model on PlayStation's own pages; drop any model a source doesn't state",
-   "usefulness": "answers 'will it fit my console' before buying"
+   "facts": "official (PlayStation Support), read directly Dec 7: see official_facts",
+   "usefulness": "answers 'will it fit my console' before buying",
+   "developed": "2026-12-07 (owner 'Usability release and business growth' #3, decision usability-growth-dec7)",
+   "spanish": "not assumed: the Spanish SSD Short had 14 views after ~2 days; a Spanish version needs its own evidence",
+   "rules": "no Rockstar assets, product photos, prices or affiliate links in the Short; lettering cards only; 0 credits",
+   "official_facts": [
+    {
+     "claim": "An M.2 SSD can expand both the PS5 and the PS5 Digital Edition",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "increase the storage capacity of your PS5® console or PS5 Digital Edition console"
+    },
+    {
+     "claim": "Sony gives install steps for two model groups: CFI-1000 and CFI-2000/7000",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "quote": "M.2 SSD installation for PS5 consoles (CFI-2000/7000 model group)"
+    },
+    {
+     "claim": "How to find your model number",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-find-serial-model-numbers/",
+     "quote": "How to find PS5 console serial and model numbers"
+    }
+   ],
+   "not_verified": "the marketing names ('Slim' = CFI-2000, 'Pro' = CFI-7000) are not on the readable official pages today (the PS5 Pro page is proxy-refused from the cloud; read Nov 30 for the site). Production must either phrase it by model number or re-read a readable official page naming the models.",
+   "duplicate_check": "the site already says which model groups have the slot (/guides/gta-6-best-ssd/, /guides/gta-6-ps5-pro-worth-it/); no Short covers it",
+   "educational_value": "answers 'does my PS5 have a slot?' in one card, but thin on its own",
+   "guide_relevance": "/guides/gta-6-best-ssd/ + /guides/gta-6-ps5-pro-worth-it/",
+   "verdict": "weakest alone: fold into the install Short as its first card ('check your model number: steps differ') unless Pedro's search data shows real demand for 'ps5 slim ssd slot'"
   }
  ]
 }

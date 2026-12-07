@@ -1,0 +1,465 @@
+{
+ "release": "usability release (owner GO, decision usability-growth-dec7)",
+ "site_commit": "ffd28f1",
+ "previous_live_commit": "d8639ec",
+ "studio_commit": "3528df0 (patch applied as prepared; 902 tests passed in the studio gate)",
+ "authorized": [
+  "44 px touch targets",
+  "Layers count",
+  "progress-page layout stability",
+  "2 held /v/ landing-page titles if they pass factual + metadata checks"
+ ],
+ "titles_checked": {
+  "/v/gta6-interactive-map-howto-es/": "'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6' = the Short's current short_es.title; count from site data (52 pins); noindex + canonical to /es/guias/mapa-gta-6/; one hashtag",
+  "/v/gta6-sell-cars-where/": "'GTA 6 where to sell cars (Chapter 2) 🚗 #GTA6 #Shorts' = the episode's short_title; 'Moses, Chapter 2' read directly Dec 7 in GamesRadar + GTABase (quotes verified); noindex + canonical to the map guide",
+  "note": "/v/ pages are not requested live (they count as campaign clicks); verified from the deployed commit"
+ },
+ "changed_files": [
+  "guides/gta-6-map-leonida-places/",
+  "es/guias/mapa-gta-6/",
+  "es/guias/secretos-gta-6/",
+  "progress/",
+  "es/progreso/",
+  "js/vr-map-v2.js",
+  "v/gta6-interactive-map-howto-es/",
+  "v/gta6-sell-cars-where/"
+ ],
+ "held_out": "the Dec 7 location-registry label update from the ops worker (c1ee515: Skunk Ape + Giant crab -> 'Not verified yet', Bret's hunting -> 'Reported by guides', search index hunting entry Mount Kalaga -> Lummox County). The usability build used the registry as live (pre-c1ee515); the label update ships as its own release.",
+ "gate": "python -m studio.release site: decisions v36, committed, site-committed, sync, tests (reused passing run on this code), security clean, verify 0 problems, push origin/main = ffd28f18; GitHub Pages deploy success",
+ "live_check": {
+  "at": "2026-12-07T20:28:37+0000",
+  "commit": "ffd28f1",
+  "pages": [
+   {
+    "page": "/guides/gta-6-map-leonida-places/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/mapa-gta-6/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/secretos-gta-6/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/progress/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/progreso/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/js/vr-map-v2.js",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/guides/gta-6-how-to/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/como-hacer-gta-6/",
+    "status": 200,
+    "moses_found": [],
+    "new_code_present": true,
+    "identical_to_commit": true,
+    "ok": true
+   }
+  ],
+  "all_pass": true
+ },
+ "phone_checks": {
+  "devices": [
+   "iPhone 13",
+   "iPhone SE",
+   "Pixel 7"
+  ],
+  "rules": "vr-no-count set, cloudflareinsights and /e/ blocked, no /v/ requests (0 made)",
+  "map": [
+   {
+    "device": "iPhone 13",
+    "page": "/guides/gta-6-map-leonida-places/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Layers & search (52)",
+    "layersButton": [
+     161,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Layers & search (0/52)",
+    "layersAfterClear": "☰ Layers & search (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   },
+   {
+    "device": "iPhone 13",
+    "page": "/es/guias/mapa-gta-6/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Capas y búsqueda (52)",
+    "layersButton": [
+     181,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Capas y búsqueda (0/52)",
+    "layersAfterClear": "☰ Capas y búsqueda (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/guides/gta-6-map-leonida-places/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Layers & search (52)",
+    "layersButton": [
+     161,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Layers & search (0/52)",
+    "layersAfterClear": "☰ Layers & search (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/es/guias/mapa-gta-6/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Capas y búsqueda (52)",
+    "layersButton": [
+     181,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Capas y búsqueda (0/52)",
+    "layersAfterClear": "☰ Capas y búsqueda (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/guides/gta-6-map-leonida-places/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Layers & search (52)",
+    "layersButton": [
+     161,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Layers & search (0/52)",
+    "layersAfterClear": "☰ Layers & search (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/es/guias/mapa-gta-6/",
+    "zoomButtons": [
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      44
+     ]
+    ],
+    "layersBefore": "☰ Capas y búsqueda (52)",
+    "layersButton": [
+     181,
+     44
+    ],
+    "layersAfterNoMatch": "☰ Capas y búsqueda (0/52)",
+    "layersAfterClear": "☰ Capas y búsqueda (52)",
+    "popupClose": [],
+    "popupActions": [],
+    "minTarget": 44
+   }
+  ],
+  "popups": [
+   {
+    "device": "iPhone 13",
+    "page": "/guides/gta-6-map-leonida-places/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Mark as found",
+      128,
+      44
+     ],
+     [
+      "🔗 Copy link",
+      90,
+      44
+     ],
+     [
+      "☆ Save",
+      65,
+      44
+     ]
+    ],
+    "minHeight": 44
+   },
+   {
+    "device": "iPhone 13",
+    "page": "/es/guias/mapa-gta-6/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Marcar como enco",
+      203,
+      44
+     ],
+     [
+      "🔗 Copiar enlace",
+      117,
+      44
+     ],
+     [
+      "☆ Guardar",
+      88,
+      44
+     ]
+    ],
+    "minHeight": 44
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/guides/gta-6-map-leonida-places/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Mark as found",
+      128,
+      44
+     ],
+     [
+      "🔗 Copy link",
+      90,
+      44
+     ],
+     [
+      "☆ Save",
+      65,
+      44
+     ]
+    ],
+    "minHeight": 44
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/es/guias/mapa-gta-6/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Marcar como enco",
+      203,
+      44
+     ],
+     [
+      "🔗 Copiar enlace",
+      117,
+      44
+     ],
+     [
+      "☆ Guardar",
+      88,
+      44
+     ]
+    ],
+    "minHeight": 44
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/guides/gta-6-map-leonida-places/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Mark as found",
+      128,
+      44
+     ],
+     [
+      "🔗 Copy link",
+      90,
+      44
+     ],
+     [
+      "☆ Save",
+      65,
+      44
+     ]
+    ],
+    "minHeight": 44
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/es/guias/mapa-gta-6/#skunk-ape",
+    "popupOpen": true,
+    "close": [
+     [
+      44,
+      44
+     ]
+    ],
+    "actions": [
+     [
+      "✓ Marcar como enco",
+      203,
+      44
+     ],
+     [
+      "🔗 Copiar enlace",
+      117,
+      44
+     ],
+     [
+      "☆ Guardar",
+      88,
+      44
+     ]
+    ],
+    "minHeight": 44
+   }
+  ],
+  "progress_cls": [
+   {
+    "device": "iPhone 13",
+    "page": "/progress/",
+    "cls": 0
+   },
+   {
+    "device": "iPhone 13",
+    "page": "/es/progreso/",
+    "cls": 0
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/progress/",
+    "cls": 0
+   },
+   {
+    "device": "iPhone SE",
+    "page": "/es/progreso/",
+    "cls": 0
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/progress/",
+    "cls": 0
+   },
+   {
+    "device": "Pixel 7",
+    "page": "/es/progreso/",
+    "cls": 0
+   }
+  ],
+  "overlap": "no map control overlaps the Layers button; every control's centre hits itself (EN + ES, 3 devices)"
+ },
+ "moses_claim": "not returned: 0 recorded wordings in the built site (site-wide search) and 0 on the 5 corrected pages live",
+ "rollback": "cd vicereplay-site && git revert ffd28f1 && python -m studio.release site; to keep studio in step, git revert 3528df0 and release studio (no history rewrite)"
+}

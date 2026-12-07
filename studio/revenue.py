@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "content" / "revenue" / "ledger.json"
 OUR_TAGS = {"vicereplay-20"}
+COSTS = ROOT / "content" / "monetization" / "operating-costs.json"
 
 
 def _num(x):
@@ -299,6 +300,23 @@ def latest_snapshot(merchant, path=None):
     return sorted(rows, key=lambda r: r["as_of"])[-1] if rows else None
 
 
+def expenses(path=None):
+    """Operating expenses kept apart from revenue (owner Dec 7): direct project costs vs shared subscriptions.
+    A total is given only when every item in that group has a verified amount; otherwise None (never 0)."""
+    try:
+        d = json.loads(Path(path or COSTS).read_text())
+    except (OSError, ValueError):
+        return None
+    out = {}
+    for group in ("direct", "shared"):
+        items = d.get(group) or []
+        amounts = [it.get("amount_usd") for it in items]
+        out[group] = {"items": len(items),
+                      "verified": sum(1 for a in amounts if a is not None),
+                      "total_usd": round(sum(amounts), 2) if items and all(a is not None for a in amounts) else None}
+    return out
+
+
 def report():
     """One line per merchant; "Not available" whenever no official export was imported (never 0 by default)."""
     na = "Not available"
@@ -337,6 +355,16 @@ def report():
                      f"{show(a['returned'])} · verified earnings {show(a['verified_earnings_usd'], True)}")
     lines.append(f"Clicks counted on vicereplay.com itself: {na} (the site has no click tracking; the networks' "
                  "own reports are the source)")
+    e = expenses()
+    lines.append("Operating expenses (kept apart from revenue; content/monetization/operating-costs.json)")
+    if not e:
+        lines.append(f"  {na} (no expenses register)")
+    else:
+        for group, label in (("direct", "direct project costs"), ("shared", "shared subscriptions (not allocated)")):
+            g = e[group]
+            lines.append(f"  {label}: {g['verified']}/{g['items']} amounts verified · total "
+                         f"{show(g['total_usd'], True) if g['total_usd'] is not None else na}")
+        lines.append("  net profit: not reported (needs verified revenue and every expense for the same period)")
     return "\n".join(lines)
 
 

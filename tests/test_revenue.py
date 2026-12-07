@@ -53,6 +53,24 @@ class RevenueTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             revenue.parse("hello,world\n1,2\n")
 
+    def test_expenses_unverified_is_never_zero_and_groups_stay_apart(self):
+        import json
+        p = Path(self.d.name) / "costs.json"
+        p.write_text(json.dumps({"direct": [{"item": "domain", "amount_usd": 12.0}, {"item": "host", "amount_usd": None}],
+                                 "shared": [{"item": "AI plan", "amount_usd": 50.0}]}))
+        e = revenue.expenses(p)
+        self.assertIsNone(e["direct"]["total_usd"])          # one unverified amount: no total, never 0
+        self.assertEqual(e["direct"]["verified"], 1)
+        self.assertEqual(e["shared"]["total_usd"], 50.0)      # shared never added into direct
+        self.assertIsNone(revenue.expenses(Path(self.d.name) / "missing.json"))
+
+    def test_real_register_has_no_invented_amounts(self):
+        import json
+        d = json.loads(revenue.COSTS.read_text())
+        for it in d["direct"] + d["shared"]:
+            if it.get("amount_usd") is not None:
+                self.assertTrue(it.get("basis"), f"{it['item']}: an amount needs a basis (bill/statement)")
+
 
 if __name__ == "__main__":
     unittest.main()
