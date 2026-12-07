@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 29,
- "updated": "2026-12-06",
- "sha": "14b2cb111f1f",
+ "version": 30,
+ "updated": "2026-12-07",
+ "sha": "6db8c01b4412",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -641,6 +641,20 @@
     "studio/release.py",
     "tests/test_sitecheck.py"
    ]
+  },
+  {
+   "id": "eod-directive-dec6",
+   "project": "vice-replay",
+   "since": "2026-12-06",
+   "rule": "Priority from Mon Dec 7: measurable channel growth, website traffic and monetization over system development. Content: EN + ES publishing stays automated through the existing gates and slots; trending GTA VI topics, discoveries, hidden details, rewards and guides first; better hooks, visuals, pacing and retention; Spanish made for Spanish speakers, not translated; no duplicates; nothing unverified or below quality is published. Website: the planned Monday release sequence (Map v2, buying pages, editorial v3, companion 1, companion 2, each after the previous read-back), the live interactive map checked on desktop and mobile, search-driven guides, honest buying intent, internal links Shorts <-> guides <-> map, accurate affiliate disclosures, real traffic/conversion/revenue numbers only; no redesigns or new infrastructure. Competitors: research sites, maps and creators for gaps (competitor-leads-only: never copy maps, footage, databases or assets); useful findings go privately to Drive 'Creator HQ' for Pedro and the Ultimate System research chat. Visual quality: free techniques and assets before any purchase, experiments kept apart from regular production, no repeated animation-development cycles. Resources: protect the Mac, minimal Claude use, no redundant research or extra reports, reuse GitHub/cloud storage, installs/upgrades/heavy work coordinated with Maintenance, budgets and security unchanged, promotional credits only for meaningful authorized experiments. Autonomy within existing authorization: one blocked video or feature never stops the rest, no repeated minor approval requests, every copyright/security/privacy/financial/accuracy safeguard stays. Next report (one consolidated report): published + scheduled videos with links, EN and ES performance, website deployment results, traffic and monetization progress, meaningful competitor discoveries, actual expenses and verified remaining resources, genuine blockers for the owner. No new sessions.",
+   "source": "owner Dec 6, 'VICE REPLAY — END-OF-DAY DIRECTIVE | DECEMBER 6'",
+   "scope": "both channels (EN + ES), vicereplay.com, daily report, research",
+   "enforced_by": [
+    "studio/approvals.py",
+    "studio/release.py",
+    "studio/sitecheck.py",
+    "content/learn/competitor-sites.json"
+   ]
   }
  ],
  "changelog": [
@@ -788,6 +802,11 @@
    "version": 29,
    "date": "2026-12-06",
    "why": "companion-app-dec6: owner's companion app expansion (lifts the development hold for that scope)"
+  },
+  {
+   "version": 30,
+   "date": "2026-12-07",
+   "why": "eod-directive-dec6: owner end-of-day directive Dec 6 (growth/traffic/monetization priority, report contents, competitor + visual-quality rules)"
   }
  ],
  "events": []

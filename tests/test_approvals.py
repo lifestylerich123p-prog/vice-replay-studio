@@ -305,3 +305,11 @@ def test_removed_claim_on_the_linked_page_holds_the_video(world, monkeypatch, tm
     page.write_text("<p>Leonida is bigger than GTA 5. GTA 4 is a different game.</p><p>" + "x " * 150 + "combined</p>")
     r = evaluate(world)
     assert not any("linked page" in b for b in r["blockers"]), r["blockers"]
+
+
+def test_cli_evaluate_without_at_keeps_the_booked_slot(world, monkeypatch):
+    """Dec 6: running `approvals evaluate` without --at as a check set the record's publish slot to null."""
+    evaluate(world)
+    monkeypatch.setattr("sys.argv", ["approvals", "evaluate", str(world["ep"])])
+    ap.main()
+    assert json.loads(ap.STORE.read_text())["gta6-x:short:youtube-en"]["publish"] == list(SLOT)

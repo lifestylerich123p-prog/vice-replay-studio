@@ -715,6 +715,12 @@ def main():
     a = ap.parse_args()
     if a.cmd == "evaluate":
         at = "now" if a.at == "now" else (tuple(a.at.split(" ", 1)) if a.at else None)
+        if at is None:  # Dec 6: a diagnostic evaluate without --at erased the booked slot (lesson L-evaluate-keeps-slot)
+            slug = json.loads(Path(a.target).read_text())["slug"]
+            booked = (_load().get(key_of(slug, a.item, a.platform)) or {}).get("publish")
+            if isinstance(booked, list) and len(booked) == 2:
+                at = tuple(booked)
+                print(f"no --at: evaluating at the booked slot {booked[0]} {booked[1]}")
         try:
             r = evaluate(a.target, a.item, a.platform, at)
         except Blocked as e:

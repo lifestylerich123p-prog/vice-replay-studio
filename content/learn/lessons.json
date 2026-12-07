@@ -1125,6 +1125,30 @@
     }
    ],
    "status": "monitoring"
+  },
+  {
+   "id": "L-evaluate-keeps-slot",
+   "date": "2026-12-07",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "A diagnostic gate evaluation erased a booked publishing slot",
+   "what_happened": "Dec 6 evening: running python -m studio.approvals evaluate without --at to see blockers set the Dec 8 12:30 PM ES interactive-map-howto record's publish slot to null in content/learn/approvals.json (caught in git diff and reverted before any commit)",
+   "expected": "Evaluating a booked item only reports its blockers and keeps its slot",
+   "evidence": "git diff content/learn/approvals.json: \"publish\": [\"2026-12-08\", \"12:30 PM\"] -> null after the check run",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "evaluate() stores whatever slot it is given and the CLI passed None when --at was missing"
+   },
+   "correction": "The CLI now evaluates at the record's booked slot when --at is missing and says so",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_approvals.py::test_cli_evaluate_without_at_keeps_the_booked_slot"
+   },
+   "measurement": "No approvals.json record loses its publish slot from a check run (git diff before commit; the test)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
