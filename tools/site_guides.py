@@ -772,14 +772,38 @@ def with_watch(slug, body, lang):
     return body[:k] + "\n" + btn + body[k:]
 
 
+def _anchor(h):
+    """The id an h2 gets in the 'On this page' jump list (h = the heading as it appears in the page, escaped)."""
+    return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", _re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
+
+
+def verdict_box(g):
+    """Impl 002 (Dec 6): an answer-first box under the lede on buying-decision guides. Data in the guide JSON:
+    "verdict": {"title": ..., "items": [[html, section_index_or_null, link_label], ...]}. Each item may jump to one of
+    the page's own sections (an in-page link only: no new outbound or affiliate link). Jump links only when the page
+    gets the jump list (4+ sections), so the ids exist."""
+    v = g.get("verdict")
+    if not v or not v.get("items"):
+        return ""
+    secs = g.get("sections", [])
+    lis = []
+    for text, idx, label in v["items"]:
+        jump = ""
+        if isinstance(idx, int) and len(secs) >= 4 and 0 <= idx < len(secs):
+            # Dec 6 (Impl 002.1 mobile check): inline-block + padding gives each jump a >= 24 px tap target
+            jump = (f' <a href="#{_anchor(html.escape(secs[idx][0]))}" style="display:inline-block;padding:4px 0;'
+                    f'min-height:24px">{html.escape(label)} ↓</a>')
+        lis.append(f"<li>{text}{jump}</li>")
+    return f'<div class="box verdict"><h3>{html.escape(v["title"])}</h3><ul class="list" style="margin:0">{"".join(lis)}</ul></div>'
+
+
 def with_toc(body, lang):
     """Guides with 4+ sections get an 'On this page' jump list under the picture, and each h2 gets an id (Nov 24:
     a phone reader with a specific question shouldn't scroll 7-9 screens)."""
     heads = _re.findall(r"<h2>(.*?)</h2>", body)
     if len(heads) < 4:
         return body
-    def anchor(h):
-        return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", _re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
+    anchor = _anchor
     for h in heads:
         body = body.replace(f"<h2>{h}</h2>", f'<h2 id="{anchor(h)}">{h}</h2>', 1)
     label = "En esta página" if lang == "es" else "On this page"
@@ -1462,6 +1486,7 @@ for g in _JSON:
                    .replace("{PLACES}", str(pins_n - spots_n)))  # counts from the pin data (Nov 24: page said 30, map had 31)
     body = f'<h1>{h1}</h1><p class="meta">{"Actualizado el" if es else "Updated"} {nice_date(g.get("modified") or g["date"], "es" if es else "en")} · Vice Replay</p><p class="lede">{g.get("lede", "")}</p>'
     body += shop_box(g["slug"], g.get("lang", "en")) if g["slug"] in SHOP_EN + SHOP_ES else ""
+    body += verdict_box(g)
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
@@ -1658,13 +1683,15 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <h2>Latest</h2>
 <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
 <div class="btns" style="margin-top:12px"><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶️ Watch on YouTube<small>Daily GTA 6 Shorts and news</small><span aria-hidden="true">→</span></a></div>
+<div class="btns" style="margin-top:12px">
+<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-ps5-pro-worth-it/">🎯 Is PS5 Pro worth it for GTA 6?<small>30 FPS everywhere: what the Pro actually changes</small><span aria-hidden="true">→</span></a>
+</div>
 {deals_html()}
 <div class="btns">
 <a class="item" href="/guides/gta-6-deals/">🏷️ GTA 6 deals and discount codes<small>What's real this week, and the "free code" scams</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/gta-6-storage/">💾 GTA 6 says "not enough space"?<small>Free fixes + the PS5 SSD that fits (212 GB)</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/gta-6-best-ssd/">🛒 Best SSD for GTA 6 (PS5)<small>What to buy, what to skip, how to install</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-ps5-pro-worth-it/">🎯 Is PS5 Pro worth it for GTA 6?<small>30 FPS everywhere: what the Pro actually changes</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/gear/">🎮 GTA 6 gear picks<small>Controllers, headsets, storage (affiliate)</small><span aria-hidden="true">→</span></a>
 <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
@@ -1998,6 +2025,33 @@ def verification_tags():
     return len(missing)
 
 
+HOME_GUIDE_LINKS = (  # Impl 002.2 (owner Dec 6: "Add the relevant homepage link to the PS5 Pro guide"): internal text
+    # links in the homepage's guide list, each placed right after the guide it belongs next to. Internal only, never an
+    # affiliate link (the guide carries its own disclosure).
+    ("/guides/gta-6-ps5-pro-worth-it/", "Is the PS5 Pro worth it for GTA 6?", "/guides/gta-6-storage/"),)
+
+
+def home_guide_links(doc):
+    """Adds each HOME_GUIDE_LINKS entry to the homepage's 'GTA 6 guides' list once (after its anchor guide, else before
+    'All guides'). Idempotent: a link already in that list is left alone."""
+    for href, label, after in HOME_GUIDE_LINKS:
+        gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc, flags=_re.S)
+        if not gm or f'href="{href}"' in gm.group(0):
+            continue
+        sec = gm.group(0)
+        li = f'<li><a class="item" href="{href}">{html.escape(label)}<span aria-hidden="true">→</span></a></li>'
+        i = sec.find(f'<li><a class="item" href="{after}">')
+        if i >= 0:
+            j = sec.find("</li>", i) + 5
+        else:
+            j = sec.find('<li><a class="item" href="/guides/">')
+            if j < 0:
+                continue
+        new = sec[:j] + ("\n    " + li if i >= 0 else li + "\n    ") + sec[j:]
+        doc = doc[:gm.start()] + new + doc[gm.end():]
+    return doc
+
+
 def refresh_home():
     """Homepage (hand-written index.html): rebuild its deals list and 'Latest GTA 6 news' on every build (Nov 24), so it
     can't keep showing launch-night links or old prices. Latest news = picture cards right under the intro, so a phone
@@ -2066,6 +2120,7 @@ def refresh_home():
         doc2 = doc2[:dm.start()] + doc2[dm.end():]
         gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc2, flags=_re.S)
         doc2 = doc2[:gm.end()] + sec + doc2[gm.end():]
+    doc2 = home_guide_links(doc2)
     style = ('<style id="vr-cards">.cards{display:grid;gap:10px}.card{display:block;background:var(--panel-2);border:1px solid var(--line);'
              'border-radius:14px;color:var(--fg);text-decoration:none}.card:hover{border-color:#ff1f8e}.card.pic{display:grid;'
              'grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px}.card.pic img{display:block;width:100%;height:auto;'

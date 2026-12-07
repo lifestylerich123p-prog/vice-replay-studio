@@ -139,8 +139,8 @@
   {
    "id": "buying-pages-2026-12",
    "owner_words": "Impl 002.2 (owner Dec 6): \"Begin measuring the commercial improvements using existing analytics ... Use comparable 7-, 14- and 30-day observation periods through existing reporting mechanisms ... Do not claim commercial success from deployment or increased traffic alone.\"",
-   "published_at": null,
-   "published_note": "set when the separate buying-pages site release is live (planned Mon Dec 7, after the Map v2 release is verified); until then every checkpoint reads 'not deployed yet'",
+   "published_at": "2026-12-07",
+   "published_note": "Released Mon Dec 7 after the Map v2 live read-back passed (07:40 AM ET); receipt docs/proposals/impl002-buying-pages-RECEIPT.md. Readouts: 7 d Dec 14, 14 d Dec 21, 30 d Jan 6.",
    "release": {
     "studio": null,
     "site": null,
