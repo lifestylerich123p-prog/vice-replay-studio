@@ -4,6 +4,8 @@ Session: "Fable — Advanced Research, Engineering and Problem Solving", session
 claude-fable-5-2, created idle (no prompt) by the main chat on Dec 2. Fable usage counts against the SAME weekly
 allowance as every other model: it is used only when it saves repeated attempts elsewhere.
 
+**Status Dec 7: ARCHIVED (owner sidebar cleanup).** Dec 2-7 it received 0 tasks (content/learn/fable-tasks.jsonl has none, no claude/fable-* branch); its only turn was a Dec 5 log-only message that loaded ~119K tokens of context for nothing. To assign a real FABLE task: `unarchive_session session_01CJRsWRuw8o7NKExFkqbLTQ` first, then the steps below. Never send it log-only or FYI messages.
+
 **When:** only a genuine blocker after ordinary debugging (logs, a failing test, a minimal repro): complex engineering
 failures, root causes cheaper models couldn't find, architecture/security/reliability decisions, hard optimization,
 animation choreography (What If Arena, assigned only by its own chat). Never: monitoring, research, captions,

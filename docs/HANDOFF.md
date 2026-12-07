@@ -5,7 +5,7 @@ config/decisions.json) -> this file. Never load past conversations.
 
 **Authority:** one production controller = the main chat (session_01CJRsWP9GjYTirqgQXefGyG). Ops worker
 session_01CJRsWQGJvJCLhcnwhfBZM3 runs routine jobs (docs/OPS-JOBS.md). Fable consultant session_01CJRsWRuw8o7NKExFkqbLTQ
-only via docs/FABLE.md. TikTok files chat session_01CJRsWQ4prmRGdfaEyZXz7q. Two controllers must never publish at once:
+(archived Dec 7, unused; unarchive first) only via docs/FABLE.md. TikTok files chat session_01CJRsWQ4prmRGdfaEyZXz7q. Two controllers must never publish at once:
 a new controller takes over only after every main-chat scheduled task is re-created for it and the old one is idle.
 
 **Current state lives in files:** calendar content/learn/approved_queue.json (+ `python -m studio.calcheck --live`);
