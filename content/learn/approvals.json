@@ -6091,7 +6091,7 @@
   "slug": "gta6-military-base-jets",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -6242,6 +6242,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-07 6:00 PM ET"
+   ],
+   [
+    "2026-12-07 18:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6259,7 +6265,8 @@
    "title: 'GTA 6 military base: where the fighter jets are ✈️' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "5f46f345e17da042b59e40d79e928bdcfcd07e20a4624b67d9253e18542bccbc",
-  "video_id": "xvdv_rsJNEM"
+  "video_id": "xvdv_rsJNEM",
+  "published_verified": "2026-12-07 18:11 ET"
  },
  "gta6-car-dealership:short:youtube-en": {
   "slug": "gta6-car-dealership",
