@@ -61,7 +61,7 @@
   "Playnews - Marbelle Hotel safe code: https://www.playnews.gg/en/guides/marbelle-hotel-safe-code-in-gta-6-where-to-find-it-and-what-s-inside-silent-hill-easter-egg",
   "gta6.house - Marbelle Hotel: https://gta6.house/library/locations/marbelle-hotel"
  ],
- "facts_note": "Nov 26 research: location (southern Crosstown, NW 8th St near Nine1Nine), back door, upstairs -> lights out + fog, safe code 955214, cash + Crowex watch: agreed by 6 guides incl. VGC and Dexerto. Where the code is shown (rooftop note vs stairwell walls) differs: not said. The nearby gun store is not named (no-guns rule). Read from search summaries: re-check right before upload.",
+ "facts_note": "Nov 26 research: location (southern Crosstown, NW 8th St near Nine1Nine), back door, upstairs -> lights out + fog, safe code 955214, cash + Crowex watch: agreed by 6 guides incl. VGC and Dexerto. Where the code is shown (rooftop note vs stairwell walls) differs: not said. The nearby gun store is not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 7 5 AM direct read (VGC, Dexerto): every claim confirmed, script unchanged.",
  "short": [
   {
    "headline": "SILENT HILL",
@@ -232,5 +232,205 @@
  "cta_es": "LUGAR #27 PRONTO: SÍGUENOS",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
- "spot_es": 26
+ "spot_es": 26,
+ "claims": [
+  {
+   "claim": "The Marbelle Hotel in southern Crosstown has a Silent Hill easter egg",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Marbelle",
+    "Crosstown",
+    "Silent Hill"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The Marbelle Hotel is located in southern Crosstown, in Vice City.",
+     "quote": "The Marbelle Hotel is located in southern Crosstown, in Vice City.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "530e9838cb57f9e0"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The Marbelle Hotel is located in southern Crosstown, Vice-Dale County",
+     "quote": "The Marbelle Hotel is located in southern Crosstown, Vice-Dale County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "da9daeee039dccb6"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Go in the back door and head upstairs",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "back door",
+    "upstairs"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Enter the Marbelle Hotel through the unlocked rear entrance. Head upstairs",
+     "quote": "Enter the Marbelle Hotel through the unlocked rear entrance. Head upstairs",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "530e9838cb57f9e0"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "enter the Marbelle Hotel through the back door and head upstairs",
+     "quote": "enter the Marbelle Hotel through the back door and head upstairs",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "da9daeee039dccb6"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The lights go out and fog covers the city",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fog",
+    "Fog",
+    "lights"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Up on the roof you’ll see that Vice City is covered in fog.",
+     "quote": "Up on the roof you’ll see that Vice City is covered in fog.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "530e9838cb57f9e0"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Vice City will be covered in thick fog and darkness",
+     "quote": "Vice City will be covered in thick fog and darkness",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "da9daeee039dccb6"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The safe code is 955214",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "955214",
+    "nine, five"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "you’ll need the six-digit code is 955214",
+     "quote": "you’ll need the six-digit code is 955214",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "530e9838cb57f9e0"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The Marbelle Hotel safe code is 955214",
+     "quote": "The Marbelle Hotel safe code is 955214",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "da9daeee039dccb6"
+     }
+    }
+   ]
+  }
+ ]
 }

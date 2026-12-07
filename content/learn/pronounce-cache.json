@@ -1193,5 +1193,85 @@
   "heard": "Las cifras de los fans no cuadran porque algunas cuentan el mar de los callos.",
   "match": 0.93,
   "terms": {}
+ },
+ "b9e709c0b1323ef4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, está cerca de Emerald Springs.",
+  "heard": "Según las fuentes, está cerca de Meralsprings.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "9dd7f3ffaff035a6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Pie Grande existe en GTA seis. Te digo dónde buscar.",
+  "heard": "El pie grande existe en GTA 6, te digo donde buscar.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a67c2079d2c0286b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma la carretera junto a Cótonmauz Leik, al sur de Jámlet.",
+  "heard": "Toma la cadetera junto a Cotonous Lake, al sur de Hamlet.",
+  "match": 0.82,
+  "terms": {
+   "Cottonmouth Lake": true,
+   "Hamlet": true
+  }
+ },
+ "9dd11d1e3b44163a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Búscalo comiéndose un ciervo junto a la carretera.",
+  "heard": "Búscalo comiéndose un siervo junto a la carretera.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "8c38937f6707f662": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Funciona desde el capítulo uno, así que ve hoy, porque",
+  "heard": "funciona desde el capítulo 1, así que ve hoy, ¿por qué?",
+  "match": 0.76,
+  "terms": {}
+ },
+ "e2d39dda13eb15f6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis esconde un portal al Váis Síti de dos mil dos.",
+  "heard": "que te hace y se esconde un portal al Vice City de 2002.",
+  "match": 0.56,
+  "terms": {
+   "Vice City": true,
+   "GTA": false
+  }
+ },
+ "ea6ed2cc94ea7604": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en la torre de radio Badger, en Ki Lento.",
+  "heard": "Empieza en la torre de radio Badger, en Key Lento.",
+  "match": 1.0,
+  "terms": {
+   "Key Lento": true
+  }
+ },
+ "ef3f330a55ae0590": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa doce interruptores en orden. Sin viaje rápido.",
+  "heard": "Activa 12. Interruptores en orden. Sin viajes rápido.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "d5d9a8a1ecb9c96e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Termina en la central T.H. Power Station, de noche.",
+  "heard": "Termina en la central TH Power Station, de noche.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "52473b013afe90f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El premio es la camisa y la moto de Tommy, porque",
+  "heard": "El premio es la camisa y la moto de Tommy, porque...",
+  "match": 1.0,
+  "terms": {}
  }
 }
