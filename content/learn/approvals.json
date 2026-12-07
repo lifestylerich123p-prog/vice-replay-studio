@@ -5951,7 +5951,7 @@
   "slug": "gta6-interactive-map-howto",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -6024,6 +6024,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-08 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -6034,13 +6064,14 @@
   "video": "output/gta6-interactive-map-howto/gta6-interactive-map-howto-short-es.mp4",
   "duration": 15.5,
   "spec_hash": "414c457f04f59004e836b544d80b1e6d99f8235600894f8c2a4ef317660e9c18",
-  "evaluated_at": "2026-12-07 02:11 ET",
+  "evaluated_at": "2026-12-07 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)"
   ],
-  "video_sha256": "a98aa3fcea9ac40f94b5a61581d5a48b960fee614a7ee7573485df3d7f893641"
+  "video_sha256": "a98aa3fcea9ac40f94b5a61581d5a48b960fee614a7ee7573485df3d7f893641",
+  "video_id": "KYdaOJ_yEQA"
  },
  "gta6-military-base-jets:short:youtube-en": {
   "slug": "gta6-military-base-jets",
@@ -6559,7 +6590,7 @@
   "slug": "gta6-atm-robbery-guide",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:18 ET",
@@ -6614,6 +6645,66 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-07 03:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:52 ET",
+    "RENDERED",
+    "BLOCKED",
+    "sources: 'The police come after you': confidence 'high' is higher than the evidence allows ('medium'); sources: 'The police come after you': reported: must be worded as hedged (reportedly / fans say /"
+   ],
+   [
+    "2026-12-07 03:55 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-07 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:56 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-07 03:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 04:07 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-07 04:07 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-08 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -6622,22 +6713,19 @@
   ],
   "title": "GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts",
   "video": "output/gta6-atm-robbery-guide/gta6-atm-robbery-guide-short.mp4",
-  "duration": 19.6,
-  "spec_hash": "5a2223033341f63657023620def841556c0c90a141e50b07fa2a5255933ad0a3",
-  "evaluated_at": "2026-11-29 04:00 ET",
+  "duration": 17.6,
+  "spec_hash": "3518cfde3b59fe2bde95a35749bbfbcbda748fdefd26f67cf4e589ee4706e2da",
+  "evaluated_at": "2026-12-07 03:56 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "main: facts: sources: PowerPyx / Game8 (via site/map-pins.json) - Wasteland Off-Road mod shop, Port Gellhorn (each source needs its URL)",
-   "short: views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "tips: views: Short 'tips' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "news: title: 'Rockstar's games ranked: Red Dead 2 isn't S tier 😤' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "news: views: Short 'news' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "0e7419c1436361d879447d5fd4e77585fefaa5315b882926c7099568019d3069"
+  "video_sha256": "636ea56985c886e99a08d61a2becf5982991c4a714635212878b5d0a16486d9c",
+  "video_id": "WIjcIcp3jn4"
  },
  "gta6-ghost-ship-where:short:youtube-en": {
   "slug": "gta6-ghost-ship-where",
@@ -9807,7 +9895,7 @@
   "slug": "gta6-dinero-del-loro-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 12:35 ET",
@@ -9844,6 +9932,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:53 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-07 03:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:53 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-07 03:53 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-08 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -9854,13 +9972,14 @@
   "video": "output/gta6-dinero-del-loro-es/gta6-dinero-del-loro-es-short-es.mp4",
   "duration": 20.3,
   "spec_hash": "4dea90af010f418077462d0286cd8665771ea01b7acbf5c3cdd3679b1fb18cbc",
-  "evaluated_at": "2026-12-07 02:10 ET",
+  "evaluated_at": "2026-12-07 03:53 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
   ],
-  "video_sha256": "80d0b7c6a351a5b7b5606fba6060191d9e9adc771978229cfa797d3096bfbf0a"
+  "video_sha256": "80d0b7c6a351a5b7b5606fba6060191d9e9adc771978229cfa797d3096bfbf0a",
+  "video_id": "CIfW98SSsJI"
  },
  "gta6-carro-paul-walker-es:short:youtube-es": {
   "slug": "gta6-carro-paul-walker-es",
@@ -10174,7 +10293,7 @@
   "slug": "gta6-focus-how-to-raise",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:00 ET",
@@ -10211,6 +10330,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-07 03:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-08 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -10221,7 +10370,7 @@
   "video": "output/gta6-focus-how-to-raise/gta6-focus-how-to-raise-short.mp4",
   "duration": 19.7,
   "spec_hash": "9315f4883e534c9f6befe48ae103b1e48bd902808935ac0b9dfa2ad38db2d684",
-  "evaluated_at": "2026-12-07 02:08 ET",
+  "evaluated_at": "2026-12-07 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -10229,7 +10378,8 @@
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24"
+  "video_sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24",
+  "video_id": "LO_CoEgjwQU"
  },
  "gta6-ps5-ssd-wrong-buy:short:youtube-en": {
   "slug": "gta6-ps5-ssd-wrong-buy",

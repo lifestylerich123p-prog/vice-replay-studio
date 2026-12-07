@@ -441,8 +441,8 @@
   {
    "headline": "HOOK. PULL. GO.",
    "headline_es": "ENGANCHA Y TIRA",
-   "text": "Reverse into an outdoor ATM, hook it, and drive. Cops come fast.",
-   "text_es": "Marcha atrás a un cajero exterior, engánchalo y arranca. La policía llega rápido.",
+   "text": "Reverse into an outdoor ATM, hook it, and drive.",
+   "text_es": "Marcha atrás a un cajero exterior, engánchalo y arranca.",
    "keep_media": true,
    "chart": {
     "type": "list",
@@ -1441,55 +1441,6 @@
      "quote_verified": {
       "at": "2026-12-02",
       "sha": "285395e11372c532"
-     }
-    }
-   ]
-  },
-  {
-   "claim": "The police come after you",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "Cops",
-    "policía"
-   ],
-   "wording": "fact",
-   "confidence": "high",
-   "evidence": [
-    {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
-     "type": "guide",
-     "published": "2026-11",
-     "checked": "direct",
-     "supports": "as the police will be looking for you",
-     "quote": "as the police will be looking for you",
-     "publisher": "GamesRadar+",
-     "copies": null,
-     "support": "explicit",
-     "support_why": "quote states the claim",
-     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-02",
-     "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "85c203d6192aedb1"
-     }
-    },
-    {
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
-     "type": "guide",
-     "published": "2026-11-25",
-     "checked": "direct",
-     "supports": "plus the dye pack jammer that stops marked bills from exploding",
-     "quote": "plus the dye pack jammer that stops marked bills from exploding",
-     "publisher": "PC Gamer",
-     "copies": null,
-     "support": "partial",
-     "support_why": "partly",
-     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-02",
-     "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "f5a4e8f1c88cc7d3"
      }
     }
    ]

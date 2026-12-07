@@ -40,8 +40,8 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-meditar-lugares-es | Short | Lugares para meditar en GTA 6 (y para qué sirve) | es short: g62Ny_RGMD4 |
 | 2026-12-02 | gta6-gift-digital-playstation | Short | How to gift GTA 6 digitally on PlayStation | - |
 | 2026-12-02 | gta6-fuerza-gimnasios-es | Short | Cómo ponerte fuerte en GTA 6: gimnasios y peso | - |
-| 2026-12-02 | gta6-focus-how-to-raise | Short | GTA 6 Focus: how to raise it | - |
-| 2026-12-02 | gta6-dinero-del-loro-es | Short | Dónde está el dinero del loro en GTA 6 | - |
+| 2026-12-02 | gta6-focus-how-to-raise | Short | GTA 6 Focus: how to raise it | short: LO_CoEgjwQU |
+| 2026-12-02 | gta6-dinero-del-loro-es | Short | Dónde está el dinero del loro en GTA 6 | es short: CIfW98SSsJI |
 | 2026-12-02 | gta6-carro-paul-walker-es | Short | Dónde está el carro de Paul Walker en GTA 6 | - |
 | 2026-12-01 | gta6-garage-locations | Short | GTA 6 Garage Locations You Can Buy | - |
 | 2026-12-01 | gta6-con-amigos-es | Short | GTA 6: ¿se puede jugar con amigos? | - |
@@ -78,7 +78,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-map-quiz-places | Short | GTA 6 Map Quiz: Name These 3 Places | - |
 | 2026-11-26 | gta6-map-easter-eggs-filter | Short | GTA 6 Easter Eggs Map: Show Only the Secrets | short: QiHKVdGaVGs |
 | 2026-11-26 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | short: cz0qm5w73AE, es short: 3cEEhbofoUs |
-| 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk |
+| 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk, es short: KYdaOJ_yEQA |
 | 2026-11-26 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | es short: 9vkJW_iUlxc |
 | 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | - |
 | 2026-11-26 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | short: L40wbOLcOYU |
@@ -92,7 +92,7 @@ Read this first instead of searching the repo.
 | 2026-11-25 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | main: kSufP4pt08I |
 | 2026-11-25 | gta6-trivia-3-questions | Short | GTA 6 trivia only real fans get right | - |
 | 2026-11-25 | gta6-hacker-hotel-tv | Short | The GTA 6 leak came from a hotel TV | - |
-| 2026-11-25 | gta6-atm-robbery-guide | video | GTA 6 ATM Robbery Guide: Winch, Tow Truck and the Dye Pack Catch | tips: ChmiOLulOvo, main: n78uk6y2gKE, news: Isga_2KMNTc |
+| 2026-11-25 | gta6-atm-robbery-guide | video | GTA 6 ATM Robbery Guide: Winch, Tow Truck and the Dye Pack Catch | tips: ChmiOLulOvo, main: n78uk6y2gKE, news: Isga_2KMNTc, short: WIjcIcp3jn4 |
 | 2026-11-24 | gta6-waink-app | Short | GTA 6's WAiNK App: Scan 100 Spots for a Trophy | - |
 | 2026-11-24 | gta6-vs-gta5-online | Short | GTA 6 vs GTA 5 Online: Two Weeks Then, No Date Now | - |
 | 2026-11-24 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
@@ -361,7 +361,7 @@ Read this first instead of searching the repo.
 | built-in | /guides/gta-6-unlock-time/ | GTA 6 Unlock Time: When You Can Play in Every Time Zone |
 | built-in | /guides/gta-6-new-zealand-trick/ | GTA 6 New Zealand Trick: Can You Play Early, and Is It Safe? |
 | built-in | /guides/gta-6-launch-checklist/ | GTA 6 Launch Checklist: Download Size, Price and What's Missing on Day One |
-| built-in | /guides/gta-6-storage/ | How Many GB Is GTA 6? 212 GB, and How to Make Room on PS5 and Xbox |
+| built-in | /guides/gta-6-storage/ | How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox |
 | built-in | /guides/gta-6-cheats/ | GTA 6 Cheats: What's Confirmed and What We're Re-Checking |
 | built-in | /guides/gta-6-pc-release-date/ | Is GTA 6 on PC? No Date Yet (Early 2027 Only Reported) |
 | built-in | /guides/gta-6-launch-streams/ | GTA 6 Launch Streams: YouTube's 24-Hour Livestream and Kai Cenat's 100% Marathon |

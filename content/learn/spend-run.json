@@ -1,23 +1,33 @@
 {
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "runs": [
   {
-   "started": "03:45 ET",
+   "started": "03:46 ET",
    "uploaded": [
-    "gta6-barber-shop-where:youtube-es",
-    "gta6-interactive-map-howto:youtube-en",
-    "gta6-military-base-jets:youtube-en",
-    "gta6-car-dealership:youtube-es"
+    "gta6-interactive-map-howto:youtube-es",
+    "gta6-focus-how-to-raise:youtube-en",
+    "gta6-dinero-del-loro-es:youtube-es"
+   ],
+   "held": [
+    "gta6-atm-robbery-guide:youtube-en"
+   ],
+   "later": 37,
+   "stopped_before": null
+  },
+  {
+   "started": "03:55 ET",
+   "uploaded": [
+    "gta6-atm-robbery-guide:youtube-en"
    ],
    "held": [],
-   "later": 38,
+   "later": 37,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-barber-shop-where:youtube-es": "uploaded",
-  "gta6-interactive-map-howto:youtube-en": "uploaded",
-  "gta6-military-base-jets:youtube-en": "uploaded",
-  "gta6-car-dealership:youtube-es": "uploaded"
+  "gta6-interactive-map-howto:youtube-es": "uploaded",
+  "gta6-focus-how-to-raise:youtube-en": "uploaded",
+  "gta6-dinero-del-loro-es:youtube-es": "uploaded",
+  "gta6-atm-robbery-guide:youtube-en": "uploaded"
  }
 }
