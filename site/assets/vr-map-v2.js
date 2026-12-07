@@ -197,9 +197,11 @@
       (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
       (p.st && ST[p.st] ? "<br>" + ST[p.st] : "") + (p.pr && PR[p.pr] ? '<br><small class="vrprec">' + PR[p.pr] + "</small>" : "") +
       (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
-      "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
+      // Dec 7 growth phase (G1): the actions are one row; when a long popup scrolls on a phone, that row stays in view
+      // at its bottom (map CSS: .leaflet-popup-scrolled .vract), so Mark as found / Copy link / Save never need a scroll.
+      '<div class="vract">' + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
       '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
-      '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button>";
+      '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button></div>";
   }
   D.pins.forEach(function (p) {
     var c = D.cats.filter(function (x) { return x.id === p.cat; })[0];
@@ -233,20 +235,27 @@
     return true;
   }
 
-  var counter;
+  var counter, toggle;
+  // Dec 7 audit follow-up: the "Layers" button counts the pins on the map now (search, layers, "hide found", favourites
+  // and chapter filters included): "(52)" when every pin shows, "(3/52)" while a filter hides some.
+  function layersLabel(shown) {
+    return "☰ " + T.layers + " (" + (shown === D.pins.length ? shown : shown + "/" + D.pins.length) + ")";
+  }
   function refresh() {
-    var n = 0;
+    var n = 0, shown = 0;
     D.pins.forEach(function (p) {
       var m = markers[p.n], f = !!found[p.id];
       if (f && !NOTRACK[p.cat]) n++;
       var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && !(myChap && p.ch && p.ch > myChap) &&
         (!query || F.match(p._h, query));
+      if (show) shown++;
       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
       if (!show && layers[p.cat].hasLayer(m)) layers[p.cat].removeLayer(m);
       var ic = m.getElement && m.getElement();
       if (ic) ic.classList.toggle("vrdone", f);
     });
     if (counter) counter.textContent = T.count + ": " + n + "/" + tracked.length;
+    if (toggle) toggle.textContent = layersLabel(shown);
     var nf = Object.keys(fav).length, fc = document.querySelector(".vrlegend [data-favcnt]");
     if (fc) fc.textContent = " " + nf;
     var tb = document.querySelector(".vrlegend [data-today]");
@@ -370,7 +379,7 @@
   var ctl = L.control({position: "topright"});
   ctl.onAdd = function () {
     var box = L.DomUtil.create("div", "vrlegend" + (compact ? "" : " open"));
-    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !compact + '">☰ ' + T.layers + " (" + D.pins.length + ")</button>" +
+    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !compact + '">' + layersLabel(D.pins.length) + "</button>" +
       '<button type="button" class="vrlink vrfullbtn" data-full>⛶ ' + T.full + "</button>" +
       '<div class="vrbody">' + (tracked.length ? '<button type="button" class="vrtoday" data-today="0"></button>' : "") +
       '<input type="search" class="vrsearch" placeholder="' + T.search + '" aria-label="' + T.search + '">' +
@@ -394,6 +403,7 @@
     });
     box.querySelector("[data-full]").addEventListener("click", toggleFull);
     counter = box.querySelector(".vrcount");
+    toggle = box.querySelector(".vrtoggle");
     box.querySelector("[data-hide]").checked = !!hideFound;
     box.addEventListener("change", function (e) {
       if (e.target.hasAttribute("data-hide")) { hideFound = e.target.checked; save(HIDE, hideFound); }

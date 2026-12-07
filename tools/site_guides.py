@@ -1285,7 +1285,23 @@ MAP_V2_CSS = (  # Dec 7 (VR_MAP_V2 only): status labels, dashed ring for approxi
     'border-radius:0;margin:0}#vrmap.vrfull .leaflet-top{top:env(safe-area-inset-top,0px)}'
     '#vrmap.vrfull .leaflet-bottom{bottom:env(safe-area-inset-bottom,0px)}#vrmap.vrfull .leaflet-left{left:env(safe-area-inset-left,0px)}'
     '#vrmap.vrfull .leaflet-right{right:env(safe-area-inset-right,0px)}.vrcats a{font-weight:700}'
-    '.vrtoggle,.vrlegend .vrlink{min-height:28px}')
+    '.vrtoggle,.vrlegend .vrlink{min-height:28px}'
+    # Dec 7 growth phase (G1, docs/proposals/map-touch-targets-RECEIPT.md): phones and tablets only (primary pointer is a
+    # finger), the controls people tap again and again get 44 px targets. The popup x keeps its place and look: only
+    # its tap area grows, partly past the popup's corner, where a tap on the map closes the popup anyway.
+    '@media (pointer:coarse){#vrmap.leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px}'
+    '#vrmap a.leaflet-popup-close-button{width:44px;height:44px;top:-6px;right:-10px;font:18px/44px Tahoma,Verdana,sans-serif}'
+    '#vrmap .vrtoggle{min-height:44px}#vrmap.vrcompact .vrlegend:not(.open){padding-top:0;padding-bottom:0}'
+    '.leaflet-popup-content .vrbtn,.leaflet-popup-content .vrlink,.leaflet-popup-content .vrfav,'
+    '.vrlegend .vrtoday,.vrlegend .vrsearch,.vrprog .vrbtn{min-height:44px}'
+    # the layer and filter rows (Places, Easter eggs ... Hide found, Favourites) were 20 px tall with 13 px boxes. Each
+    # row is its label, so 44 px rows make whole-row targets; the six layer rows sit two to a line so the panel grows
+    # ~12 px, not ~150, and "Next unfound" stays where it was (one column of 44 px rows pushed it out of view)
+    '#vrmap .vrlegend label{min-height:44px}#vrmap .vrlegend input[type=checkbox]{flex:none;width:20px;height:20px;margin:0}'
+    '#vrmap .vrbody>label{display:inline-flex;width:50%;box-sizing:border-box;vertical-align:top;padding-right:4px;line-height:1.25}}'
+    # the popup's action row stays in view at the bottom of a popup that scrolls (before: 28 of 52 popups on an iPhone 13
+    # hid Mark as found / Copy link / Save below the fold); a soft edge shows there is more text above it
+    '.leaflet-popup-scrolled .vract{position:sticky;bottom:0;background:#fff;box-shadow:0 -10px 8px -8px rgba(13,7,23,.28)}')
 
 
 _MAP_V2_QUAL = None
@@ -1871,6 +1887,15 @@ def tracker_html(lang, n_spots, n_veh):
             f'<p class="fine">{nt}</p>')
 
 
+# Dec 7 growth phase (G1, docs/proposals/progress-cls-RECEIPT.md): the dashboard is hidden until vr-progress.js has
+# drawn it, so on a desktop screen the text under it (and the footer) showed first and then jumped down (CLS 0.194 EN,
+# 0.178 ES). With JavaScript on, this inline line reserves one screen for the dashboard (CSS: #vr-me.vrme-pre), so what
+# follows starts below the screen and nothing visible moves. If the dashboard script never runs (blocked, offline
+# without a cache), the space is given back when the page has loaded. Nothing is stored or sent.
+PROGRESS_HOLD = ('<script>(function(r){r.classList.add("vrme-pre");addEventListener("load",function(){'
+                 'if(!r.classList.contains("vrme-on"))r.classList.remove("vrme-pre")})})(document.getElementById("vr-me"))</script>')
+
+
 def progress_page(lang="en"):
     import shutil
     es = lang == "es"
@@ -1959,7 +1984,8 @@ def progress_page(lang="en"):
              '.vrme-table{width:100%;border-collapse:collapse;margin:8px 0}.vrme-table th,.vrme-table td{text-align:left;'
              'padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.vrme-table b{font-size:18px}'
              '.vrme-item .vrme-own{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
-             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}</style>')
+             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}'
+             '#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}</style>')
     # Nov 29 (owner: tracker adoption): a visitor from a promo lands on 0 found. Say in three steps how to start and
     # how to come back, before anything else. No new data is collected: it's the same browser-only storage.
     how = (('Cómo funciona', ('Abre el mapa y toca un lugar, o elige uno de la lista de abajo.',
@@ -1981,7 +2007,7 @@ def progress_page(lang="en"):
     body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>' + howto
             + '<p class="vrme-js"><button type="button" id="vrme-awake" hidden></button> <span id="vrme-awake-msg" class="fine"></span></p>'
             + f'<noscript><p class="note">{L[17]}</p></noscript>'
-            + f'<section id="vr-me"><div class="vrme-js">'
+            + f'<section id="vr-me">{PROGRESS_HOLD}<div class="vrme-js">'
             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
             + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
             + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'

@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 35,
+ "version": 36,
  "updated": "2026-12-07",
- "sha": "49e604b2e198",
+ "sha": "95d026bf5c7c",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -720,6 +720,19 @@
     "studio/sitecheck.py",
     "studio/revenue.py"
    ]
+  },
+  {
+   "id": "usability-growth-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Owner Dec 7 'Usability release and business growth', GO. 1 Website usability release AUTHORIZED: 44 px touch targets, Layers count, progress-page layout stability, plus the 2 held /v/ landing-page titles only if they pass factual and metadata checks; full release gate; verify the affected pages live; keep rollback; confirm the removed Moses claim has not returned. 2 Batching routine maintenance log lines into the next job's release is APPROVED; urgent failures are still reported at once; everything the 1 PM report reads is synced by 12:45 PM ET; no unnecessary renders, repeated research or redundant full test runs; mandatory release checks are never bypassed. 3 Hardware: existing Xbox storage dates stay; keep developing the 3 PS5 concepts (install an SSD; move games to external storage; which models take internal SSD expansion), checking duplicates, factual accuracy, original educational value and existing guide relevance before production, from official manufacturer documentation; audience research with Pedro; the English SSD Short's result is never assumed for Spanish. 4 Spanish: keep the Dec 13 scout; if no reliable scout result arrives before production, use 'carros' in title, narration and description, documented as an editorial fallback, not a research-supported conclusion. 5 Money: consistent Amazon reporting periods; revenue, returns and operating expenses tracked separately; directly attributable project costs separate from shared subscriptions (e.g. Claude); unavailable revenue is never zero and clicks are never sales; prioritize the existing OWNER-TODO #22 hardware Related Video item without creating duplicate tasks. 6 Autonomous operations within existing permissions; schedules, fact checks, copyright, security, privacy, financial safeguards and rollback unchanged; additional spending $0; keep Pedro, Maintenance and My AI Projects informed.",
+   "source": "owner Dec 7, 'VICE REPLAY — USABILITY RELEASE AND BUSINESS GROWTH' (GO)",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com, operations",
+   "enforced_by": [
+    "studio/release.py",
+    "studio/sitecheck.py",
+    "studio/revenue.py"
+   ]
   }
  ],
  "changelog": [
@@ -897,6 +910,11 @@
    "version": 35,
    "date": "2026-12-07",
    "why": "Dec 7 site release + growth directive (decision A: correction-only deployment)"
+  },
+  {
+   "version": 36,
+   "date": "2026-12-07",
+   "why": "owner Dec 7 usability release GO + business growth (usability-growth-dec7)"
   }
  ],
  "events": []
