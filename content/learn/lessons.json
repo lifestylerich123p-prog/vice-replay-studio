@@ -1173,6 +1173,30 @@
    "measurement": "expreadout shows 24 h/72 h view numbers for arms published from Dec 7; history.jsonl has >=3 lines per day",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-release-state-test",
+   "date": "2026-12-07",
+   "areas": [
+    "website",
+    "operations"
+   ],
+   "title": "Map v2 release rolled back by a test that asserted the pre-release switch state",
+   "what_happened": "Dec 7 7:07 AM studio.mapv2_release activate passed all 9 mandatory checks, switched config/map-v2.json on and ran studio.release studio; the full suite failed at tests/test_map_v2_unit.py::FlagAndFork::test_flag_is_off_unless_set and the release rolled back (7:09-7:14); today's map stayed live",
+   "expected": "The release-run suite passes once the switch is on, so Map v2 goes live",
+   "evidence": "Re-run with config/map-v2.json enabled=true: 1 failed (assertFalse(mapv2.enabled({}))), 818 passed; with VR_MAP_V2=1 in the environment instead: 819 passed (the env override hid it from every precheck)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The unit test hard-coded the pre-release state (switch off) instead of testing the flag logic; prechecks ran the suite with the switch file off and the staging builds used the VR_MAP_V2 env override, so no check ever ran the suite with the file switched on"
+   },
+   "correction": "mapv2.enabled(env, config=None) takes a config path; the test checks both switch positions with temp files and only requires the real switch to agree with enabled({}); full suite re-run with the switch file on: 0 failures besides this test before the fix",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_map_v2_unit.py::FlagAndFork::test_flag_is_off_unless_set"
+   },
+   "measurement": "Next activation: the release-run suite passes with the switch on (map-v2-release.json result ACTIVATED)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -256,7 +256,18 @@ class Categories(unittest.TestCase):
 
 class FlagAndFork(unittest.TestCase):
     def test_flag_is_off_unless_set(self):
-        self.assertFalse(mapv2.enabled({}))
+        # Dec 7 (lesson L-release-state-test): this test asserted the PRE-release state (switch off) and failed the
+        # release run the moment studio.mapv2_release switched the map on, rolling the release back. The flag logic is
+        # now tested against both switch positions; the real switch only has to agree with enabled({}).
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            for on in (False, True):
+                cfg_path = Path(tmp) / f"map-v2-{on}.json"
+                cfg_path.write_text(json.dumps({"enabled": on}))
+                self.assertIs(mapv2.enabled({}, config=cfg_path), on)
+                self.assertFalse(mapv2.enabled({"VR_MAP_V2": "0"}, config=cfg_path))
+                self.assertTrue(mapv2.enabled({"VR_MAP_V2": "1"}, config=cfg_path))
+            self.assertFalse(mapv2.enabled({}, config=Path(tmp) / "missing.json"))
         for v in ("", "0", "false", "no", "off", "2"):
             self.assertFalse(mapv2.enabled({"VR_MAP_V2": v}), v)
         for v in ("1", "true", "YES", " on "):
@@ -267,8 +278,8 @@ class FlagAndFork(unittest.TestCase):
         self.assertEqual(src.count("from studio import mapv2"), 1)
         self.assertRegex(src, r"if MAP_V2:\n    from studio import mapv2 as _mapv2")   # not even imported with the flag off
         import datetime as dt
-        import json
         cfg = json.loads((ROOT / "config/map-v2.json").read_text())
+        self.assertEqual(mapv2.enabled({}), bool(cfg.get("enabled")), "unset VR_MAP_V2 = the config switch")
         if dt.date.today() < dt.date(2026, 12, 7):   # website feature freeze: the switch stays OFF until the release
             self.assertFalse(cfg.get("enabled"), "config/map-v2.json may be switched on only from Dec 7 (studio.mapv2_release)")
             self.assertFalse(mapv2.enabled({}), "no VR_MAP_V2 in the environment = the config switch (off before Dec 7)")

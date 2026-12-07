@@ -35,14 +35,18 @@ MAP_URL = {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-
 ABOUT = {"en": "/about/#how-we-check", "es": "/es/acerca/#como-revisamos"}
 
 
-def enabled(env=None):
+CONFIG = Path(__file__).resolve().parent.parent / "config" / "map-v2.json"
+
+
+def enabled(env=None, config=None):
     """The build flag: VR_MAP_V2=1 (also true/yes/on) when set in the environment; unset = config/map-v2.json "enabled"
-    (switched on Dec 7 by studio.mapv2_release after every mandatory check). Anything else = today's site."""
+    (switched on Dec 7 by studio.mapv2_release after every mandatory check). Anything else = today's site.
+    `config` (a path) is for tests: the answer must never depend on which way the real switch is set today."""
     env = os.environ if env is None else env
     v = env.get("VR_MAP_V2")
     if v is None:
         try:
-            v = "1" if json.loads((Path(__file__).resolve().parent.parent / "config" / "map-v2.json").read_text()).get("enabled") else ""
+            v = "1" if json.loads(Path(config or CONFIG).read_text()).get("enabled") else ""
         except (OSError, ValueError):
             v = ""
     return str(v).strip().lower() in ("1", "true", "yes", "on")

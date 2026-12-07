@@ -1,4 +1,4 @@
-# Vice Replay status (Sun Dec 6, 8:00 PM ET, `python -m studio.status`)
+# Vice Replay status (Mon Dec 7, 7:30 AM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
@@ -8,12 +8,8 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - 🟡 Website: live updates page: newest line is from Nov 30, 3 PM ET (6 days ago): add today's news to site/live.json
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
-- ⚠️ OWNER Sat 8:09 PM trial-final-report [main]: docs/TRIAL-REPORT-2026-12-05.md: 16/16 slots filled and public, 0 upload failures; reserves EN 3 / ES 5; Ultimate Edition cars 1,165 views in 12 h (follow-up ne
 - ⚠️ OWNER Sun 8:35 AM impl002-package1 [main]: Map-series placeholder regression fixed + released 3499e0da (military-base-jets #14, booked #15-#28, doctor green; lesson L-mapseries-placeholder-retroactive). 
-- Sat 6:12 PM wakeup 0Dh7v9U0heo gta6-ufo-where [worker]: EN 6 PM Short verified public on YouTube; comment posted (no --ig).
-- Sat 7:12 PM wakeup XoBFswmrvuQ gta6-ufo-where es [worker]: ES 7 PM Short verified public on YouTube; comment posted (no --ig).
-- Sun 2:50 AM nightly-prep [worker]: Patchwatch: only Nov 30 patch write-ups (already in patches.json) = quiet. Dec 7 slots re-checked, re-rendered (new mapseries numbering, jets = spot #14 confirm
-- Sun 3:55 AM publish-run [worker]: verify: nothing to fix (held tattoo y5GdfhrwDvM stays private by design). Uploaded+scheduled (scheduled, NOT published): EN interactive-map-howto Dec 7 8AM (9TN
+- ⚠️ OWNER Mon 7:14 AM map-v2: Dec 7 map release ROLLED_BACK: /usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live
 - Sun 5:34 AM helper-handoff-dec6 [main]: Helper branch claude/daily-2026-12-06 ready (backlog Dec 9-10: 3-lugares-secretos ES, map-size-scale EN+ES re-rendered with 2 claims cut, vintage-stanier, black
 - Sun 8:12 AM wakeup yqlYG-kIQgI gta6-ps5-ssd-wrong-buy [worker]: EN 8 AM holiday Short (PS5 SSD) verified public on YouTube; comment posted (no --ig).
 - Sun 8:53 AM project-isolation [main]: SAFEGUARD SUCCESS: a What If Arena deploy instruction (deploy-scope-907c753: exclude 19 test files, send package hash to maintenance, keep publisher paused) arr
@@ -29,21 +25,26 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - Sun 4:04 PM tracker-promo 7d TikTok [main]: TikTok tracker-promo 7 d (read at 170 h, Windsor main connector, read-only): EN 134 views, avg watch 2.18 s, fully watched 0.66%, 0 new followers; ES 23 views, 
 - Sun 6:12 PM wakeup 7XLSoKyp8vE gta6-thrax-location [worker]: EN 6 PM Short verified public on YouTube; comment posted (no --ig).
 - Sun 7:12 PM wakeup g62Ny_RGMD4 gta6-meditar-lugares-es es [worker]: ES 7 PM Short verified public on YouTube; comment posted (no --ig).
+- Sun 8:04 PM eod-directive-dec6 [main]: Owner end-of-day directive recorded (decision eod-directive-dec6, decisions v30). Scheduled tasks updated, none added: 1:05 PM report now carries the 7 directiv
+- Mon 2:50 AM nightly-prep [worker]: Patchwatch: Nov 30 patch write-ups only (already covered) = quiet. Dec 8 slots: red-dead-easter-eggs EN 8AM HELD by gate (Chapter 2 claim reported, one hat quot
+- Mon 3:05 AM tracker-promo 7d ES (final) [worker]: ES 7d final: YouTube Short gta6-tracker-promo-es 6 views (engagedViews 3, avg view 14 s = 71.6% viewed, 0 likes, 1 comment, 0 subs); website link tracker-yt-es 
+- Mon 4:10 AM publish-run [worker]: verify: nothing to fix (held tattoo y5GdfhrwDvM stays private by design). Uploaded+scheduled (scheduled, NOT published): EN focus-how-to-raise Dec 8 8AM (LO_CoE
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
-- Map v2 (switches on automatically Mon Dec 7): last precheck 2026-12-06T14:41-05:00: READY
+- ⚠️ Map v2: release due since 2026-12-07 and not live (ROLLED_BACK: /usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live); last precheck 2026-12-06T14:41-05:00: READY. Run python -m studio.mapv2_release activate
 
 ## YouTube
 - ⏰ Mon 8:00 AM: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts
 - ⏰ Mon 6:00 PM: GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Sh
-- 866 views: Don't buy the wrong SSD for PS5 #GTA6 #Shorts
-- 0 views: GTA 6 Thrax location: 2 real ways #GTA6 #Shorts
-- 🔥 TAKING OFF: Don't buy the wrong SSD for PS5 #GTA6 #Shorts (866 views, 72/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6  (1,168 views, 32/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~17,062 units usable today (~113 uploads), resets 3 AM ET
+- ⏰ Tue 8:00 AM: GTA 6 Focus: how to raise it #GTA6 #Shorts
+- ⏰ Tue 6:00 PM: GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts
+- 889 views: Don't buy the wrong SSD for PS5 #GTA6 #Shorts
+- 62 views: GTA 6 Thrax location: 2 real ways #GTA6 #Shorts
+- 🔥 TAKING OFF: Don't buy the wrong SSD for PS5 #GTA6 #Shorts (889 views, 38/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6  (1,360 views, 29/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
+- Quota: ~19,159 units usable today (~127 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 0 subscribers, 731 views, 33 videos
-- 5 views: GTA 6 NO tiene dardos... Rockstar explica por qué 🎯 #GTA6 #S
 - 2 views: GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA6 #Sh
 - 20 views: En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts
 - 1 views: Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #G
@@ -51,30 +52,31 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - 12 views: GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts
 - 1 views: GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6 #Shor
 - 14 views: GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Sho
-- 76 views: GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts
+- 97 views: GTA 6: los BACKROOMS existen y así se entra 😨 #GTA6 #Shorts
 - 23 views: GTA 6, ¿qué BOLÁ asere? Esto es pura Cuba 🇨🇺 #GTA6 #Shorts
-- 297 views: GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts
+- 310 views: GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts
 - 6 views: Cómo llevar tu progreso de GTA 6 gratis (sin registrarte)
 - 2 views: Cómo llevar el control de tu progreso en GTA 6 | Mapa intera
-- 30 views: Lugares reales de Miami en GTA 6 #GTA6
-- 36 views: GTA 6: dónde comprar tu PRIMERA máscara 🎭 #GTA6 #Shorts
-- 65 views: GTA 6 tienda de ZAPATOS: dónde está 👟 #GTA6 #Shorts
+- 33 views: Lugares reales de Miami en GTA 6 #GTA6
+- 38 views: GTA 6: dónde comprar tu PRIMERA máscara 🎭 #GTA6 #Shorts
+- 67 views: GTA 6 tienda de ZAPATOS: dónde está 👟 #GTA6 #Shorts
 - 9 views: Mapa oficial de GTA 6: descárgalo gratis #GTA6
 - 1 views: GTA 6: tu LISTA de lugares encontrados ✅ #GTA6 #Shorts
-- 12 views: ¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6
-- 51 views: GTA 6 para celular: la única forma real 📱 #GTA6
+- 13 views: ¿Se puede jugar GTA 6 en PS4 o Xbox One? #GTA6
+- 52 views: GTA 6 para celular: la única forma real 📱 #GTA6
 - 0 views: Cómo quedarte un carro robado en GTA 6 #GTA6
-- 47 views: GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts
-- 12 views: No compres el SSD equivocado para PS5 #GTA6
-- 50 views: Dónde encontrar el ovni en GTA 6 #GTA6
-- 18 views: ¿Vale la pena la PS5 Pro para GTA 6? #GTA6
-- 2 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
+- 56 views: GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts
+- 13 views: No compres el SSD equivocado para PS5 #GTA6
+- 52 views: Dónde encontrar el ovni en GTA 6 #GTA6
+- 24 views: ¿Vale la pena la PS5 Pro para GTA 6? #GTA6
+- 38 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
 - ⏰ Mon 12:30 PM: Dónde cortarte el pelo en GTA 6 💈 #GTA6
 - ⏰ Mon 7:00 PM: GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6
+- ⏰ Tue 12:30 PM: GTA 6: el MAPA interactivo con todos los lugares 🗺️ #GTA6 #S
+- ⏰ Tue 7:00 PM: Dónde está el dinero del loro en GTA 6 #GTA6
 
 ## Instagram
-- Posted today: 1
-  - gta6-ultimate-cars-where: https://www.instagram.com/reel/DgneFQUgcgN/
+- Posted today: 0
 - Next 12-05 13:00: holiday-gift-mistakes
 - Next 12-05 18:05: gta6-ufo-where
 - Next 12-06 08:05: gta6-ps5-ssd-wrong-buy
@@ -82,25 +84,25 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - Next 12-07 08:05: gta6-interactive-map-howto
 
 ## Website
-- Website, last 7 complete days ET (Nov 29-Dec 5): 379 page views, 205 visits (arrivals from outside, not people)
-- Previous 7 days (Nov 22-Nov 28): 135 page views, 108 visits; change +181% page views, +90% visits
-- Counter health: OK, 173 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 8:00 PM ET): 134 page views, 112 visits
-- Visits by source: Direct / none 149, Facebook 17, Instagram 16, Google 16, DuckDuckGo 4, Other 2, YouTube 1 (sum 205)
-- Top landing pages (visits): / 39, /v/ig/ 17, /guides/gta-6-map-leonida-places/ 12, /links/ 8, /es/guias/mapa-gta-6/ 7, /contact/ 5
-- Spanish pages: 76 page views; redirect clicks (/v/ + typed short paths): 32
+- Website, last 7 complete days ET (Nov 30-Dec 6) ESTIMATE (Cloudflare sampled): 422 page views, 278 visits (arrivals from outside, not people)
+- Previous 7 days (Nov 23-Nov 29): 220 page views, 141 visits; change +92% page views, +97% visits
+- Counter health: OK, 146 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 7:30 AM ET): 6 page views, 6 visits
+- Visits by source: Direct / none 237, Google 14, Instagram 11, Facebook 8, DuckDuckGo 5, Other 2, YouTube 1 (sum 278)
+- Top landing pages (visits): / 31, /guides/gta-6-gift-guide/ 22, /guides/gta-6-vs-gta-5/ 21, /es/guias/robar-cajeros-gta-6/ 21, /v/ig/ 20, /guides/gta-6-jewelry/ 13
+- Spanish pages: 82 page views; redirect clicks (/v/ + typed short paths): 21
 - Tracker/map feature counts (page views where it was used, not people; live since Nov 29 evening): filter 2, mark 1, reset 1
 - Not measurable: unique visitors unavailable; returning visitors unavailable; affiliate clicks unavailable here (Associates report only)
-- Automated link checks: 118 of the 153 short-link and social page views look like platforms opening links the minute they appear (studio.webquality; likely, not certain), so they are not viewers
+- Automated link checks: 68 of the 97 short-link and social page views look like platforms opening links the minute they appear (studio.webquality; likely, not certain), so they are not viewers
 - Includes the owner's own visits and our browser checks (Cloudflare can't separate them)
 
 ## Learning
-- Lessons: 46 (12 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
-- First-pass publishing: 23/43 (53%) approved items never hit a quality hold (quality holds: QA 6, English words on the Spanish Short's scr 3, title doesn't start with GTA 6 2)
+- Lessons: 49 (13 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
+- First-pass publishing: 26/47 (55%) approved items never hit a quality hold (quality holds: QA 6, English words on the Spanish Short's scr 3, title doesn't start with GTA 6 2)
 - Corrections after production: 40 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (102.6 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
+- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (114.1 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18
@@ -120,7 +122,7 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - $12,500 LACY GTA VI Marathon Pool Campaign (Reach): joined (owner screenshot in chat, Nov 19 7:09 AM)
 - Tomo GTA VI Clipping (Clipping Nation): paused (Nov 19: owner agreed to skip; $235 of $1,000 left with 36 clip
   - 1,862 views: LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Sho
-  - 9,829 views: LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts
+  - 9,839 views: LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts
   - 1,009 views: LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #G
   - 8 views: LACY vs a GTA 6 shark 🦈😳 #LACY #GTA6 #shortsyoutube
   - 2 views: LACY got tackled mid-robbery in GTA 6 😳😭 #LACY #GTA6 #S
