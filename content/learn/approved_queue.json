@@ -1182,10 +1182,6 @@
   {
    "slug": "gta6-comprar-casas-es",
    "item": "short",
-   "es": [
-    "2026-12-13",
-    "12:30 PM"
-   ],
    "es_released": {
     "slot": [
      "2026-12-03",
@@ -1194,7 +1190,8 @@
     "why": "Dec 1 evidence standard: gameplay claims rest on search summaries only (original guide sites blocked here); held until read directly; keeps its series number",
     "at": "2026-12-01",
     "released": "2026-12-01: claims verified from direct reads; re-placed by studio.schedule"
-   }
+   },
+   "replaced_by": "2026-12-07: gta6-relacion-jason-lucia-es (studio.reserve place)"
   },
   {
    "slug": "gta6-remote-play-phone",
@@ -1392,6 +1389,15 @@
    ],
    "approved": "Dec 7 main chat (owner Dec 7 'Project continuation': better formats): first step-tutorial recipe pilot, EN + ES. 7-claim ledger read directly (GTABase, PC Gamer, GamesRadar+); script cut to 75 words; emoji card fixed; studio.vice publish 0 blockers; ES pronunciation all ok (Whisper 0.77-1.0). Demand: 'rob bank / open bank vault' (EN) and 'gta 6 como robar bancos' (first ES suggestion for 'gta 6 como'). Placed with studio.schedule place (evergreen tutorial; moved unrendered over-target items). Publishes only if the gate passes.",
    "priority": "evergreen"
+  },
+  {
+   "slug": "gta6-relacion-jason-lucia-es",
+   "item": "short",
+   "es": [
+    "2026-12-13",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-07"
   }
  ],
  "paused": [

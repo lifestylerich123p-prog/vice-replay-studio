@@ -49,3 +49,8 @@
 {"at": "2026-12-07T02:10:16-05:00", "op": "gta6-dinero-del-loro-es:es", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
 {"at": "2026-12-07T02:10:16-05:00", "op": "gta6-dinero-del-loro-es:es", "phase": "queued"}
 {"at": "2026-12-07T02:10:16-05:00", "op": "gta6-dinero-del-loro-es:es", "phase": "done"}
+{"at": "2026-12-07T14:37:55-05:00", "op": "gta6-relacion-jason-lucia-es:es", "phase": "start", "slot": ["2026-12-13", "12:30 PM"], "replace": "gta6-comprar-casas-es"}
+{"at": "2026-12-07T14:39:07-05:00", "op": "gta6-relacion-jason-lucia-es:es", "phase": "restored", "identical": false}
+{"at": "2026-12-07T14:39:32-05:00", "op": "gta6-relacion-jason-lucia-es:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-07: re-check within 2 days of the slot"]}
+{"at": "2026-12-07T14:39:32-05:00", "op": "gta6-relacion-jason-lucia-es:es", "phase": "queued"}
+{"at": "2026-12-07T14:39:32-05:00", "op": "gta6-relacion-jason-lucia-es:es", "phase": "done"}

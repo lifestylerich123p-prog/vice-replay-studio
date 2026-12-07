@@ -10080,26 +10080,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-07 14:39 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 14:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 14:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-19",
+   "2026-12-13",
    "12:30 PM"
   ],
   "title": "Cómo subir la relación de Jason y Lucía en GTA 6 #GTA6",
   "video": "output/gta6-relacion-jason-lucia-es/gta6-relacion-jason-lucia-es-short-es.mp4",
-  "duration": 18.9,
-  "spec_hash": "6e4c57f1e3331ff64e26a8ca583e030dbba7302ebf47868343c500ef7e31e03f",
-  "evaluated_at": "2026-12-02 12:35 ET",
+  "duration": 18.7,
+  "spec_hash": "3879a49ed6574d935bad5c4803af3e3f8b075f5694422eb310912d5712458bdd",
+  "evaluated_at": "2026-12-07 14:39 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
   ],
-  "video_sha256": "f426f64f34142ead6a40ada6f9bc23a3353fcfcd3986f5a174447337acffc00f"
+  "video_sha256": "f0c570bfa5aa533fdb44900e51d3762c10ec9d19bfd7e7b789672df8cc6e842d"
  },
  "gta6-thrax-location:short:youtube-en": {
   "slug": "gta6-thrax-location",

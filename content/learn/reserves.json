@@ -370,7 +370,15 @@
     "python -m studio.pronounce_check episodes/gta6-relacion-jason-lucia-es.json",
     "python -m studio.make_video episodes/gta6-relacion-jason-lucia-es.json --short --es",
     "python -m studio.reserve verify gta6-relacion-jason-lucia-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-13",
+     "12:30 PM"
+    ],
+    "replaced": "gta6-comprar-casas-es",
+    "at": "2026-12-07T14:39:32-05:00"
+   }
   },
   "gta6-thrax-location:en": {
    "slug": "gta6-thrax-location",
