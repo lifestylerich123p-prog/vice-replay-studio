@@ -21,10 +21,10 @@
   "Where to find Dexter's apartment in GTA 6 #GTA6 #Shorts",
   "GTA 6 has Dexter's apartment: here's where 👀 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 has a nod to the TV series Dexter: a light-blue waterfront building with a spiral staircase on Washington Island, east of Vice City. The door stays locked, and a look-alike of Dexter's boat sits at a dock to the west. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, The Click, TheGamer, GamesRadar.",
+ "short_description": "GTA 6 has a nod to the TV series Dexter: his apartment in the Trinity Apartments complex on Washington Island, Vice City. You can't get inside, but his tools are on the roof (Dexerto, Shacknews, GamesRadar). No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #17 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, The Click, TheGamer, GamesRadar.",
  "short_es": {
   "title": "GTA 6 tiene el APARTAMENTO de Dexter 😳 #GTA6 #Shorts",
-  "description": "Un guiño a la serie Dexter en GTA 6: un edificio azul claro junto al agua, con escalera de caracol, en Washington Island. La puerta no se abre y al oeste hay un barco igual al de Dexter. Fuentes: Dexerto, The Click, TheGamer, GamesRadar.",
+  "description": "Un guiño a la serie Dexter en GTA 6: su apartamento en el complejo Trinity Apartments, en Washington Island, Vice City. No puedes entrar, pero sus herramientas están en el tejado. Fuentes: Dexerto, Shacknews, GamesRadar.",
   "tags": [
    "GTA 6 Dexter",
    "GTA 6 easter eggs",
@@ -53,9 +53,8 @@
  ],
  "sources": [
   "Dexerto - Dexter easter eggs: https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
-  "The Click - Dexter's apartment location: https://www.theclick.gg/gta-6-dexter-apartment-location/",
-  "TheGamer - Dexter show reference: https://www.thegamer.com/gta-6-grand-theft-auto-dexter-show-reference-discovery/",
-  "GamesRadar - movie and TV easter eggs: https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/"
+  "Shacknews - Where is Dexter's apartment: https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+  "GamesRadar - movie and TV references incl. Dexter's apartment: https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/"
  ],
  "short": [
   {
@@ -92,8 +91,8 @@
   {
    "headline": "WASHINGTON ISLAND",
    "headline_es": "WASHINGTON ISLAND",
-   "text": "It's on Washington Island, just east of Vice City.",
-   "text_es": "Está en Washington Island, al este de Vice City.",
+   "text": "It's on Washington Island, in Vice City.",
+   "text_es": "Está en Washington Island, en Vice City.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -113,60 +112,318 @@
    }
   },
   {
-   "headline": "LOOK FOR THIS",
-   "headline_es": "BUSCA ESTO",
-   "text": "Look for a light-blue building with a spiral staircase.",
-   "text_es": "Busca un edificio azul claro con escalera de caracol.",
+   "headline": "TRINITY APARTMENTS",
+   "headline_es": "TRINITY APARTMENTS",
+   "text": "Look for the Trinity Apartments complex.",
+   "text_es": "Busca el complejo Trinity Apartments.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Light-blue building, spiral staircase",
+    "text": "Trinity Apartments",
     "pink": [
-     "spiral staircase"
+     "Trinity"
     ],
     "seed": 72,
-    "src": "Dexerto · The Click · TheGamer"
+    "src": "Dexerto · Shacknews · GamesRadar"
    },
    "chart_es": {
     "type": "text",
-    "text": "Edificio azul claro, escalera de caracol",
+    "text": "Trinity Apartments",
     "pink": [
-     "escalera de caracol"
+     "Trinity"
     ],
     "seed": 72,
-    "src": "Dexerto · The Click · TheGamer"
+    "src": "Dexerto · Shacknews · GamesRadar"
    }
   },
   {
-   "headline": "CHECK THE DOCK",
-   "headline_es": "MIRA EL MUELLE",
-   "text": "The door's locked, but his boat is at the dock, because",
-   "text_es": "La puerta no abre, pero su barco está en el muelle, porque",
+   "headline": "ON THE ROOF",
+   "headline_es": "EN EL TEJADO",
+   "text": "You can't get inside, but his tools are on the roof, because",
+   "text_es": "No puedes entrar, pero sus herramientas están en el tejado, porque",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Door locked. His boat? At the dock to the west.",
+    "text": "Locked. His tools? On the roof.",
     "pink": [
-     "boat"
+     "roof"
     ],
-    "seed": 73
+    "seed": 73,
+    "src": "Dexerto · Shacknews · GamesRadar"
    },
    "chart_es": {
     "type": "text",
-    "text": "Puerta cerrada. ¿Su barco? En el muelle, al oeste.",
+    "text": "Cerrado. ¿Sus herramientas? En el tejado.",
     "pink": [
-     "barco"
+     "tejado"
     ],
-    "seed": 73
+    "seed": 73,
+    "src": "Dexerto · Shacknews · GamesRadar"
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 7 5 AM direct read: 'just east of Vice City' corrected to 'in Vice City' (Washington Island, Vice City: Dexerto, Shacknews); 'light-blue building, spiral staircase' and 'boat at the dock to the west' were Dexerto-only -> replaced by Trinity Apartments, can't enter, tools on the roof (2-3 sources each).",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 17,
  "cta": "SPOT #18 NEXT: FOLLOW",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
  "series_id": "hidden",
- "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)"
+ "es_covered_by": "gta6-3-lugares-secretos-es (Phase 9: don't book a Spanish single of this one)",
+ "claims": [
+  {
+   "claim": "GTA 6 recreates Dexter's apartment from the TV show, on Washington Island in Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Dexter's apartment",
+    "apartamento de Dexter",
+    "Washington Island"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Dexerto: Dexter's apartment on Washington Island",
+     "copies": null,
+     "quote": "Dexter's apartment is located at Trinity Apartments on Washington Island , Vice City , between the Pay 'N' Spray and Vice Beach Top Fun Drones markers",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d75e5db12c339050"
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-dexter-apartment-location/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "The Click: Dexter's apartment on Washington Island",
+     "copies": null
+    },
+    {
+     "url": "https://www.thegamer.com/gta-6-grand-theft-auto-dexter-show-reference-discovery/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "TheGamer: Dexter's apartment on Washington Island",
+     "copies": null
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "GamesRadar: Dexter's apartment on Washington Island",
+     "copies": null,
+     "quote": "Dexter's apartment is found in a complex on Washington Island.",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a8681e7124669899"
+     },
+     "support": "partial",
+     "support_why": "Says Washington Island; no Vice City or TV-show link.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "can find Dexter’s apartment in Vice City, on Washington Island (see image above). The Trinity Apartment complex is home to a pretty faithful recreation of the one Dexter lives in.",
+     "quote": "can find Dexter’s apartment in Vice City, on Washington Island (see image above). The Trinity Apartment complex is home to a pretty faithful recreation of the one Dexter lives in.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7bfc269e2f07a3bc"
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-3-lugares-secretos-es.json",
+    "conflicts": "Only the ledger wording 'east of Vice City' is contested: Dexerto, Shacknews and GTABase put Washington Island IN Vice City ('head over to Vice City, specifically Washington Island .'), while Game8 says 'the northern part of Washington Island , northeast of Vice City'. The script line itself says only 'on Washington Island', which all five sources agree on."
+   }
+  },
+  {
+   "claim": "The apartment is in the Trinity Apartments complex",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Trinity"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Dexter's apartment is located at Trinity Apartments on Washington Island",
+     "quote": "Dexter's apartment is located at Trinity Apartments on Washington Island",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d75e5db12c339050"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The Trinity Apartment complex is home to a pretty faithful recreation of the one Dexter lives in.",
+     "quote": "The Trinity Apartment complex is home to a pretty faithful recreation of the one Dexter lives in.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7bfc269e2f07a3bc"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can't enter the apartment",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "inside",
+    "Locked",
+    "entrar",
+    "Cerrado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "While the apartment is locked",
+     "quote": "While the apartment is locked",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d75e5db12c339050"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Unfortunately, players can not enter Dexter’s apartment.",
+     "quote": "Unfortunately, players can not enter Dexter’s apartment.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7bfc269e2f07a3bc"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Dexter's tools are on the roof of the building",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "roof",
+    "tejado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Dexter's hidden kill kit is located on the rooftop of Trinity Apartments",
+     "quote": "Dexter's hidden kill kit is located on the rooftop of Trinity Apartments",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d75e5db12c339050"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "There are even syringes located on the roof of the building.",
+     "quote": "There are even syringes located on the roof of the building.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7bfc269e2f07a3bc"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you can even find Dexter's weapons of choice on the roof of the building",
+     "quote": "you can even find Dexter's weapons of choice on the roof of the building",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a8681e7124669899"
+     }
+    }
+   ]
+  }
+ ]
 }

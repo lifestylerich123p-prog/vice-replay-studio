@@ -7,6 +7,12 @@
    "step": "episode",
    "message": "Backlog Dec 11: white-fox-where blockers fixed (GTABase animal page + VGC explicit quotes; location narrowed to 'near Emerald Springs', the 'field by the highway' detail rests on 2 near-identical texts)",
    "files": 5
+  },
+  {
+   "at": "2026-12-07T10:16:40.790997+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 11: dexter-apartment-map ledger (10 direct quotes); 'east of Vice City' -> 'in Vice City'; Dexerto-only details (light-blue building, boat at the west dock) replaced by Trinity Apartments / can't enter / tools on the roof",
+   "files": 2
   }
  ],
  "files": {
@@ -14,6 +20,8 @@
   "content/learn/backlog-demand.json": "83b3701bdc2b8e8d200e303258e950121a00e6c346307f5c1f43947387576c0d",
   "content/learn/pronounce-cache.json": "70284d275f63ab31732c3fcb304e3959bd5763028802da9516f9467768ef98bd",
   "content/learn/source-reads.jsonl": "419579dc2b25d31ba4c1e1d215659a18b2848a9736fa6e0724897b1d43d7e2b2",
-  "episodes/gta6-white-fox-where.json": "a2a849df370639ebb73017998d664e3bcda0db12de0028df4efe29c2359148c5"
+  "episodes/gta6-white-fox-where.json": "a2a849df370639ebb73017998d664e3bcda0db12de0028df4efe29c2359148c5",
+  "content/learn/evidence-reuse.jsonl": "dcebd4d904498152466687b03a60b28d925a048f1047dbe6849360002f7cbcf2",
+  "episodes/gta6-dexter-apartment-map.json": "85174c94bc78a71504fdb45c22a2febe11140bfc43731539fe3f4421537fa510"
  }
 }
