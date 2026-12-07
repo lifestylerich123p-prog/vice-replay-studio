@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-12-06T19:49+00:00",
- "data_through": "2026-12-06T14:49-05:00",
+ "evaluated_at": "2026-12-07T08:01+00:00",
+ "data_through": "2026-12-07T03:01-05:00",
  "placements": [
   {
    "id": "ig",
@@ -300,8 +300,7 @@
      "by_source": {
       "Direct / none": 1
      },
-     "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "final": true
     }
    }
   },
@@ -338,8 +337,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "final": true
     }
    }
   },
@@ -376,8 +374,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "final": true
     }
    }
   },
@@ -414,8 +411,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "final": true
     }
    }
   },
@@ -458,7 +454,7 @@
       "YouTube": 1
      },
      "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "so_far_through": "2026-12-07T03:01-05:00"
     }
    }
   },
@@ -497,7 +493,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "so_far_through": "2026-12-07T03:01-05:00"
     }
    }
   },
@@ -536,7 +532,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "so_far_through": "2026-12-07T03:01-05:00"
     }
    }
   },
@@ -575,7 +571,7 @@
      "redirect_page_views": 0,
      "by_source": {},
      "final": false,
-     "so_far_through": "2026-12-06T14:49-05:00"
+     "so_far_through": "2026-12-07T03:01-05:00"
     }
    }
   }
