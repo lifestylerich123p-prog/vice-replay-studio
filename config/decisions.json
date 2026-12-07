@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 32,
+ "version": 33,
  "updated": "2026-12-07",
- "sha": "d3a526b655c4",
+ "sha": "093b05b6b82c",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -681,6 +681,19 @@
     "content/learn/map-candidates.json",
     "docs/OPS-JOBS.md"
    ]
+  },
+  {
+   "id": "growth-phase-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Owner Dec 7 'Successful release and growth phase' (after site 5d74563, live audit 125/127). Phase 1, website: prepare SMALL, INDEPENDENTLY TESTED releases (each its own patch + receipt, off main) for: frequently used mobile map touch targets toward 44 px without obstructing the map; /progress/ layout shift below 0.1; Layers count correct during an active search; overlapping pins handled better without moving any pin off its true position; better accessibility testing with existing or free lightweight tools. Preserve saved progress, offline use and direct location links; no redesigns. Public deployment stays subject to the release authorization and every safety gate (python -m studio.release). Phase 2, growth: primary focus = measurable audience growth: EN + ES search-driven Shorts, native Spanish titles/descriptions, accurate compelling hooks, Short-to-map conversion, shareable location links, Search Console performance, tracker engagement, relevant affiliate conversion. Every future Short: review title, description, keywords, hashtags, thumbnail frame and website destination; no repetitive titles, keyword stuffing or unsupported claims. Use only supported CLICKABLE pathways between Shorts and the website; never rely on non-clickable Shorts description URLs. Phase 3, learning: record available metrics at 24 h, 72 h and 7 d; organic traffic tracked separately from suspected automated traffic; missing analytics are never zero; no attribution of an increase to a change without supporting evidence; coordinate audience research and content opportunities with Pedro. Phase 4, protection unchanged: build isolation, one release at a time, automated tests, recoverable backups, security scanning, copyright/licensing safeguards, EN/ES publishing independence, duplicate prevention, financial protection; the working video renderer is not modified unnecessarily; additional spending $0. Keep My AI Projects, Pedro and Maintenance informed.",
+   "source": "owner Dec 7, 'VICE REPLAY — SUCCESSFUL RELEASE AND GROWTH PHASE'",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com",
+   "enforced_by": [
+    "studio/release.py",
+    "studio/approvals.py",
+    "docs/proposals/audit-fixes-RECEIPT.md"
+   ]
   }
  ],
  "changelog": [
@@ -843,6 +856,11 @@
    "version": 32,
    "date": "2026-12-07",
    "why": "Dec 7 project continuation: growth/content/website/revenue priority; lifts the ops-focus hold for research, format experiments, Spanish improvement and website work"
+  },
+  {
+   "version": 33,
+   "date": "2026-12-07",
+   "why": "growth-phase-dec7: owner Dec 7 growth phase (small tested site releases, search-driven Shorts, clickable pathways, 24h/72h/7d learning, protection unchanged)"
   }
  ],
  "events": []
