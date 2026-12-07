@@ -1290,6 +1290,29 @@
    "measurement": "tools/map_v2_check.js popup-clear-of-controls-{phone,small-phone,desktop}, saved-data-of-the-wrong-shape and failed-save-warns pass; tools/live_audit.js map/*/marker-tap PASS on the live site after the next release. Desktop: tools/map_v2_check.js desktop-panel-leaves-the-pins-clickable (at most 2 pins under a control at 1366x900; staging 0).",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-test-imported-site-builder",
+   "date": "2026-12-07",
+   "areas": [
+    "website"
+   ],
+   "title": "A new test imported the site builder and rebuilt the real site checkout during a test run",
+   "what_happened": "Dec 7 live audit: tests/test_gear_advisor.py did 'from tools import site_guides' to check the advisor block. Importing tools/site_guides.py builds the whole website into the sibling site checkout, so a test run rewrote 141 built files there (15:09 UTC) with not-yet-released map/menu/link changes. The studio release was stopped before its push; nothing reached GitHub or vicereplay.com; the site checkout was restored to the live commit 8d5a76d.",
+   "expected": "Tests never write into the site checkout; unreleased builder changes reach it only through a deliberate build + gated site release.",
+   "evidence": "git status in the site checkout: 141 modified files, all mtimes 15:09:53-15:09:58 UTC, matching the test run; release log stopped at the tests step; origin/main unchanged (7e078b4).",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The test imported the builder instead of reading its source; other tests already warn 'importing it builds the whole site' and use ast, but nothing enforced it."
+   },
+   "correction": "The test reads advisor_html's source with ast; the site checkout was restored with git checkout (only that build's files were changed).",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_no_site_build_in_tests.py::NoSiteBuildOnImport::test_no_test_imports_the_site_builder"
+   },
+   "measurement": "The guard test passes and the site checkout shows 0 changes after a full test run.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

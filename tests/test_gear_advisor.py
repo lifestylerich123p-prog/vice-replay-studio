@@ -50,12 +50,14 @@ class GearMenuTapTargets(unittest.TestCase):
     injects carries the rule that lifts them to 32 px (measured in a phone-size browser on the staging build)."""
 
     def test_advisor_block_lifts_the_menu_links(self):
-        import sys
-        sys.path.insert(0, str(ROOT))
-        from tools import site_guides
-        for lang in ("en", "es"):
-            self.assertIn("nav[aria-label=Menu]>a{display:inline-flex;align-items:center;min-height:32px}",
-                          site_guides.advisor_html(lang))
+        # Read the builder's source, never import it: importing tools/site_guides.py builds the whole site into the
+        # sibling site checkout (Dec 7: an import here rebuilt 141 files there during a test run).
+        import ast
+        src = (ROOT / "tools" / "site_guides.py").read_text()
+        fn = next(n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name == "advisor_html")
+        body = ast.get_source_segment(src, fn)
+        self.assertIn("nav[aria-label=Menu]>a{display:inline-flex;align-items:center;min-height:32px}", body)
+        self.assertIn("<!--ADVISOR-->\" + style", body)
 
 
 if __name__ == "__main__":
