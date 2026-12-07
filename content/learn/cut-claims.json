@@ -426,6 +426,43 @@
    "why": "PlayStation's official GTA VI page (read directly Nov 30 and Dec 6): 'clearing a minimum of 212GB of storage space on your PlayStation 5'. It's a minimum on PS5, not a maximum, and Rockstar's pre-load post gives no install size. Say 'PlayStation says to clear at least 212 GB on a PS5'.",
    "scope": "GTA 6 install size",
    "from": "Nov 30 site fix (official-verification id 42) never reached the videos; 6 public EN videos corrected Dec 6 (comment + dated description line)"
+  },
+  {
+   "phrase": "double Los Santos",
+   "variants": [
+    "twice the size of Los Santos",
+    "doble que Los Santos",
+    "el doble que Los Santos"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-06",
+   "claim": "Vice City alone is about double Los Santos",
+   "why": "Dec 6 5 AM direct-read pass: one origin only: YouTuber TGG's Rockstar North visit (PC Gamer and VGC relay the same interview = same reporting); cut from gta6-map-size-scale until 2 independent direct sources agree",
+   "from": "gta6-map-size-scale (video, before upload)"
+  },
+  {
+   "phrase": "GTA 4, GTA 5 and Red Dead",
+   "variants": [
+    "GTA 4, GTA 5 y Red Dead",
+    "GTA cuatro, GTA cinco y Red Dead"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-06",
+   "claim": "Leonida's landmass is close to GTA 4, GTA 5 and RDR2 combined",
+   "why": "Dec 6 5 AM direct-read pass: no readable source states it (TweakTown/FandomWire unreachable; readable outlets say 'three times RDR2', itself TGG-only); cut from gta6-map-size-scale until 2 independent direct sources agree",
+   "from": "gta6-map-size-scale (video, before upload)"
+  },
+  {
+   "phrase": "$6,800 to $12,000",
+   "variants": [
+    "$6,800-12,000",
+    "6.800 a 12.000"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-06",
+   "claim": "The unique black bear pays $6,800-$12,000",
+   "why": "Dec 6 5 AM direct read: only PC Gamer states it (VGC and GTABase don't; Insider Gaming, Mobalytics, Pro-Gamer unreachable); cut from gta6-black-bear-where until a 2nd independent direct source",
+   "from": "gta6-black-bear-where (video, before upload); site pin text 'Guides list $6,800 to $12,000'"
   }
  ]
 }
