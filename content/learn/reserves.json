@@ -246,7 +246,15 @@
     "python -m studio.pronounce_check episodes/gta6-dinero-del-loro-es.json",
     "python -m studio.make_video episodes/gta6-dinero-del-loro-es.json --short --es",
     "python -m studio.reserve verify gta6-dinero-del-loro-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-08",
+     "7:00 PM"
+    ],
+    "replaced": "gta6-ghost-ship-where",
+    "at": "2026-12-07T02:10:16-05:00"
+   }
   },
   "gta6-carro-paul-walker-es:es": {
    "slug": "gta6-carro-paul-walker-es",
@@ -542,7 +550,15 @@
     "python -m studio.pronounce_check episodes/gta6-focus-how-to-raise.json",
     "python -m studio.make_video episodes/gta6-focus-how-to-raise.json --short",
     "python -m studio.reserve verify gta6-focus-how-to-raise --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-08",
+     "8:00 AM"
+    ],
+    "replaced": "gta6-red-dead-easter-eggs",
+    "at": "2026-12-07T02:08:14-05:00"
+   }
   },
   "gta6-ps5-ssd-wrong-buy:en": {
    "slug": "gta6-ps5-ssd-wrong-buy",

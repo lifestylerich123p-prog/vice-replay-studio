@@ -412,10 +412,6 @@
   {
    "slug": "gta6-red-dead-easter-eggs",
    "item": "short",
-   "en": [
-    "2026-12-08",
-    "8:00 AM"
-   ],
    "approved": "Nov 24 ~12:15 PM (owner: \"Do what you think will help the channel, all is approved\"); map series, 2+ guides per spot; RE-CHECK facts before upload (owner rule)",
    "moved": "Nov 26: to Dec 9 so that day has a map Short (owner Nov 25: one map video a day); Dec 3 keeps the jets map Short",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
@@ -424,7 +420,8 @@
     "2026-12-04",
     "1:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "replaced_by": "2026-12-07: gta6-focus-how-to-raise (studio.reserve place)"
   },
   {
    "slug": "gta6-skunk-ape-where",
@@ -834,14 +831,11 @@
    "approved": "Nov 26 (owner \"CONTINUE TO DO IT\": map finds replace the parked Shorts; viral ones go earlier): ghost ship / St. Lucia Lighthouse, Little Hardin Island (6 guides); re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
    "moved_plan": "was ['2026-12-02', '12:30 PM']",
-   "es": [
-    "2026-12-08",
-    "7:00 PM"
-   ],
    "es_plan": "Nov 26 owner: Vice Replay en Español autonomous (its own GTA 6 line-up, 12:30 PM + 7:00 PM ET test slots); publishes only through the gate (youtube-es)",
    "moved_phase4": "Phase 4 flexible slot (Nov 26): moved for the verified clothing-store follow-up of the shoe store winner; secrets were 43% of the 14-day mix vs a 25% target; this item wasn't uploaded yet",
    "moved_by": "2026-11-26: studio.schedule gave 2026-12-01 8:00 AM to gta6-sahara-arena-where (evergreen, location); this one is secrets (over target) and wasn't uploaded yet",
-   "moved": "Nov 26 9 PM ET (Phase 10 #8): Dec 21 8 AM -> Dec 14 6 PM, the first free English slot; sea/underwater follow-up of the sunken-treasure winner (7.4x baseline); no other video moved, series number unchanged (#30)"
+   "moved": "Nov 26 9 PM ET (Phase 10 #8): Dec 21 8 AM -> Dec 14 6 PM, the first free English slot; sea/underwater follow-up of the sunken-treasure winner (7.4x baseline); no other video moved, series number unchanged (#30)",
+   "replaced_by": "2026-12-07: gta6-dinero-del-loro-es (studio.reserve place)"
   },
   {
    "slug": "gta6-little-cuba-es",
@@ -1364,6 +1358,24 @@
     "7:00 PM"
    ],
    "from_reserve": "2026-12-06"
+  },
+  {
+   "slug": "gta6-focus-how-to-raise",
+   "item": "short",
+   "en": [
+    "2026-12-08",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-07"
+  },
+  {
+   "slug": "gta6-dinero-del-loro-es",
+   "item": "short",
+   "es": [
+    "2026-12-08",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-07"
   }
  ],
  "paused": [
