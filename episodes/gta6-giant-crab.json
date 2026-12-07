@@ -21,10 +21,10 @@
   "GTA 6 giant crab location (password CLEAVES) #GTA6 #Shorts",
   "GTA 6 has a giant crab: here's where 🦀 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6's giant crab easter egg: an abandoned crab research outpost in the Gullet Marsh channels of Pelican Valley, reached by boat. Restore power at the breaker box outside, then use the password CLEAVES to see what's inside. Guides disagree on whether you can fight the crab off. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, TheGamer, The Click, Red Bull.",
+ "short_description": "GTA 6's giant crab easter egg: an abandoned crab research outpost in Gullet Marsh, Pelican Valley. Restore power at the breaker box outside, then use the password CLEAVES to see what's inside. Guides disagree on whether you can fight the crab off. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, VGC, Game8.",
  "short_es": {
   "title": "GTA 6 tiene un CANGREJO gigante: está aquí 🦀 #GTA6 #Shorts",
-  "description": "El easter egg del cangrejo gigante de GTA 6: un puesto de investigación abandonado en los canales de Gullet Marsh, Pelican Valley; se llega en barco. Devuelve la luz y usa la contraseña CLEAVES. Fuentes: Dexerto, TheGamer, The Click, Red Bull.\n\n📍 Lugar #38 de nuestra serie del mapa de GTA 6.",
+  "description": "El easter egg del cangrejo gigante de GTA 6: un puesto de investigación abandonado en los canales de Gullet Marsh, Pelican Valley. Devuelve la luz y usa la contraseña CLEAVES. Fuentes: Dexerto, VGC, Game8.\n\n📍 Lugar #38 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 cangrejo gigante",
    "GTA 6 easter eggs",
@@ -53,9 +53,9 @@
  ],
  "sources": [
   "Dexerto - Giant crab easter egg: https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
-  "TheGamer - Giant crab location and codes: https://www.thegamer.com/grand-theft-auto-6-giant-crab-location-crabshack-vf5-legendary-smg-research-code-safe-double-success-guide/",
-  "The Click - Pelican Valley outpost codes: https://www.theclick.gg/gta-6-pelican-valley-outpost-codes/",
-  "Red Bull - GTA 6 easter eggs: https://www.redbull.com/ca-en/gta-6-easter-eggs"
+  "VGC - Giant crab walkthrough: https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+  "Game8 - Giant crab guide: https://game8.co/games/GTA-6/archives/639378",
+  "Game8 - Pelican Valley research outpost codes: https://game8.co/games/GTA-6/archives/638886"
  ],
  "short": [
   {
@@ -91,8 +91,8 @@
   {
    "headline": "GULLET MARSH",
    "headline_es": "GULLET MARSH",
-   "text": "Take a boat into Gullet Marsh, in Pelican Valley.",
-   "text_es": "Entra en barco a Gullet Marsh, en Pelican Valley.",
+   "text": "Head into Gullet Marsh, in Pelican Valley.",
+   "text_es": "Ve a Gullet Marsh, en Pelican Valley.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -123,7 +123,7 @@
      "breaker box"
     ],
     "seed": 112,
-    "src": "Dexerto · TheGamer · The Click"
+    "src": "VGC · Game8"
    },
    "chart_es": {
     "type": "text",
@@ -132,7 +132,7 @@
      "cuadro eléctrico"
     ],
     "seed": 112,
-    "src": "Dexerto · TheGamer · The Click"
+    "src": "VGC · Game8"
    },
    "audio_es": "media/voice/gta6-giant-crab/es/seg3.wav"
   },
@@ -167,10 +167,209 @@
    "audio_es": "media/voice/gta6-giant-crab/es/seg4.wav"
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 7 5 AM direct read (Dexerto, VGC, Game8): location, power and password CLEAVES confirmed; 'take a boat' dropped (Dexerto only).",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "claim_status": "community-found",
  "series_id": "hidden",
  "spot_es": 38,
- "cta_es": "LUGAR #39 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #39 PRONTO: SÍGUENOS",
+ "claims": [
+  {
+   "claim": "GTA 6 has a giant crab easter egg at an abandoned research outpost in Gullet Marsh, Pelican Valley",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Gullet Marsh",
+    "giant crab",
+    "cangrejo gigante"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The Giant Crab Easter egg is located at an abandoned Pelican Valley research outpost in Gullet Marsh",
+     "quote": "The Giant Crab Easter egg is located at an abandoned Pelican Valley research outpost in Gullet Marsh",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "9b6a0ace650c7a5e"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639378",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Giant Crab Easter Egg can be found at an abandoned research station in Pelican Valley, within the Gullet Marsh region.",
+     "quote": "The Giant Crab Easter Egg can be found at an abandoned research station in Pelican Valley, within the Gullet Marsh region.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2d671f41148927f9"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "This mission takes place in the center of Gullet Marsh in Pelican Valley.",
+     "quote": "This mission takes place in the center of Gullet Marsh in Pelican Valley.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "35b421f9b607e227"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "First turn the power back on",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "power",
+    "luz"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Once you get there, your first job is to turn on the power.",
+     "quote": "Once you get there, your first job is to turn on the power.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "35b421f9b607e227"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638886",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Flip the power switch to restore electricity to the building",
+     "quote": "Flip the power switch to restore electricity to the building",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a71326119f94e6f"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PC password is CLEAVES",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "CLEAVES"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Use the only non-scratched word, “CLEAVES,” as the PC password.",
+     "quote": "Use the only non-scratched word, “CLEAVES,” as the PC password.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "35b421f9b607e227"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638886",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Password: CLEAVES",
+     "quote": "Password: CLEAVES",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a71326119f94e6f"
+     }
+    }
+   ],
+   "note": "Game8's two pages are one publisher; VGC is the independent second"
+  },
+  {
+   "claim": "After the computer, the giant crab attacks",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "run",
+    "corre"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Exiting the computer triggers a cutscene where a giant mutated crab attacks Jason or Lucia.",
+     "quote": "Exiting the computer triggers a cutscene where a giant mutated crab attacks Jason or Lucia.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "91e27a1e4ce0f00f"
+     }
+    }
+   ]
+  }
+ ]
 }

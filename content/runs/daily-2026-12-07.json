@@ -19,16 +19,23 @@
    "step": "episode",
    "message": "Backlog Dec 11-12: skunk-ape-where ledger (GTABase, PowerPyx, Game8, GamesRadar direct); 'night works best' CUT",
    "files": 3
+  },
+  {
+   "at": "2026-12-07T10:18:43.680074+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 11: giant-crab ledger (Dexerto, VGC, Game8 direct; password CLEAVES confirmed); 'take a boat' dropped (single source)",
+   "files": 3
   }
  ],
  "files": {
   "content/learn/backlog-classes.md": "260613984f5f9578d3df627685c415628ee49443fe95484f47294438f7e56639",
   "content/learn/backlog-demand.json": "83b3701bdc2b8e8d200e303258e950121a00e6c346307f5c1f43947387576c0d",
   "content/learn/pronounce-cache.json": "6017ac5a6ae123a8740b1b4083dde7e598d0c871206bd6896e49767aef60051d",
-  "content/learn/source-reads.jsonl": "10f25162b57ee86f94a9130afc2df2406da4a602620b6641fac0f2979be2de4b",
+  "content/learn/source-reads.jsonl": "5a99d5de73cf3bd3feb88a9647e410e4232f3c3ef4cf4b73ecd5ca0a28728554",
   "episodes/gta6-white-fox-where.json": "a2a849df370639ebb73017998d664e3bcda0db12de0028df4efe29c2359148c5",
-  "content/learn/evidence-reuse.jsonl": "dcebd4d904498152466687b03a60b28d925a048f1047dbe6849360002f7cbcf2",
+  "content/learn/evidence-reuse.jsonl": "bf8b4f823931a5b8d42e7b73467e3ccf8b41b0d1a737db1133e343c8aebb9fc4",
   "episodes/gta6-dexter-apartment-map.json": "85174c94bc78a71504fdb45c22a2febe11140bfc43731539fe3f4421537fa510",
-  "episodes/gta6-skunk-ape-where.json": "504c23e0c36158e0a5651c79516894a4ad61828647b3c6410b97bfb294deb214"
+  "episodes/gta6-skunk-ape-where.json": "504c23e0c36158e0a5651c79516894a4ad61828647b3c6410b97bfb294deb214",
+  "episodes/gta6-giant-crab.json": "a6e69cd0195a2e812284934e72d4826fb3234b756a4652cc791cad705d9ca3b1"
  }
 }
