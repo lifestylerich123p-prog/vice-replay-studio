@@ -21,6 +21,11 @@ anonymous without verifying the underlying implementation").
   combination with other data; we receive totals only. If the owner ever wants EU-proof certainty, Cloudflare's
   dashboard can exclude EU visitor data; that is a setting change, not needed for this assessment.
 
+**Dec 6, 2026 (owner, "COMPANION APP EXPANSION" #1):** 2 counts added (`install`, `standalone`), same blank-page
+method, once per visit (sessionStorage flag, not sent), off with "don't count my visits". The installable app keeps page
+copies on the device (browser Cache Storage: at most 40 pages + 150 site files, own origin only, never `/e/` or `/v/`,
+never sent anywhere); /privacy/ and /es/privacidad/ say so. Rollback: `APP_ENABLED = False` in studio/siteapp.py.
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
@@ -37,6 +42,8 @@ Cloudflare counter every page has. Nothing else is sent.
 | export | a progress backup downloaded | backup use | kept |
 | import | a progress backup restored | restore use | kept |
 | route | the approximate route shown | route feature use | kept |
+| install | the browser reports the site was installed as an app (`appinstalled`); once per visit | is the app used? | added Dec 6 |
+| standalone | a visit opened from the home screen (installed app); once per visit | repeat use of the app | added Dec 6 |
 | first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
 | catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
 | test | our own end-to-end checks only | monitoring | never reported as use |

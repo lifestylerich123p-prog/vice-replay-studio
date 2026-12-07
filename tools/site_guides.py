@@ -1716,13 +1716,14 @@ page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and 
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated November 30, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+<p class="lede">Last updated December 6, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown. Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the site installed as an app or opened from the home screen (these two at most once per visit). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
+<li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
@@ -1745,13 +1746,14 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
 
 page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
-<p class="lede">Actualizado el 30 de noviembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<p class="lede">Actualizado el 6 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
 <h2>Este sitio</h2>
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta. Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos dos como máximo una vez por visita). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
+<li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
 <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
 <h2 id="no-contar">No contar mis visitas</h2>
@@ -2243,10 +2245,7 @@ def write_feeds_404_manifest():
     open(os.path.join(SITE, "404.html"), "w").write(doc)
     import shutil
     shutil.rmtree(d404, ignore_errors=True)
-    json.dump({"name": "Vice Replay", "short_name": "Vice Replay", "start_url": "/", "display": "standalone",
-               "background_color": "#0d0717", "theme_color": "#0d0717", "description": "GTA 6 news, guides and Shorts",
-               "icons": [{"src": "/favicon.png", "sizes": "192x192", "type": "image/png"}]},
-              open(os.path.join(SITE, "site.webmanifest"), "w"))
+    # the web app manifests (EN + ES) are written by studio/siteapp.py at the end of the build (Dec 6 companion app)
 
 
 def write_search_index():
@@ -2770,6 +2769,10 @@ def fix_lastmod():
     return changed
 
 
+import sys as _sys  # Dec 6 (owner: "COMPANION APP EXPANSION" #1): installable app, offline copy, update prompt, app bar
+_sys.path.insert(0, STUDIO)
+from studio import siteapp as _siteapp
+print("app layer added to", _siteapp.apply(SITE, STUDIO), "pages")
 print("sitemap lastmod from page revisions:", fix_lastmod(), "updated")
 print("ok", len(GUIDES))
 
