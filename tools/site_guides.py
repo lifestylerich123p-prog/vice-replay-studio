@@ -16,7 +16,7 @@ DEALS_CHECKED = "Dec 6"  # Nov 30: expired Black Friday/Cyber Monday offers remo
 # Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
 # amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
 # listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
-LIVE_REVIEWED = "2026-12-06"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
+LIVE_REVIEWED = "2026-12-07"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
 # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
 # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
 DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),
@@ -535,17 +535,18 @@ def faq_html(faq, lang="en"):
 NOTICES = {
  "gta-6-unlock-time": 'GTA 6 is out: it unlocked on November 19, 2026. This page explains how the staggered launch worked. What\'s new now: <a href="/guides/gta-6-launch-live/">live updates</a>.',
  "gta-6-new-zealand-trick": 'GTA 6 has been out everywhere since November 19, so there\'s no reason to change your region now. What\'s new: <a href="/guides/gta-6-launch-live/">live updates</a>.',
- "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest patch is 1.002.002: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
- "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest patch, 1.002.002, fixed crashes, autosaves and missing phone calls: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+ "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003 (Nov 30): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+ "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003 (Nov 30), fixed missions that got stuck, crashes and the weather: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
  "gta-6-launch-streams": 'Launch night is over. Who won it: <a href="/guides/gta-6-streaming-records/">GTA 6 streaming records</a>.',
  "gta-6-game-awards-nominations": 'The show is Thursday, December 10, at 7:30 PM Eastern. Our full preview: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026</a>.',
  "gta-6-reviews": 'Metacritic still shows 99 for the PS5 version, now from 158 critic reviews.',
  "hora-de-lanzamiento-gta-6": 'GTA 6 ya salió: se desbloqueó el 19 de noviembre de 2026. Esta página explica cómo funcionó el lanzamiento. Lo nuevo: <a href="/es/guias/gta-6-lanzamiento-en-vivo/">noticias en vivo</a>.',
- "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? El parche 1.002.002 arregló cierres, autoguardado y llamadas que no llegaban: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
+ "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003 (30 nov) arregló misiones trabadas, cierres y el clima: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
 }
 NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
 NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
-NOTICE_ON = {}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
+NOTICE_ON = {"gta-6-launch-checklist": "2026-12-07", "gta-6-launch-day-survival-guide": "2026-12-07",
+             "guia-lanzamiento-gta-6": "2026-12-07"}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
 
 
 def notice_label(slug, lang):
@@ -1140,7 +1141,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 <p class="lede">GTA 6 came out on <b>November 19, 2026</b> on PS5 and Xbox Series X|S. Every confirmed update since then is on this page, newest first.</p>
 <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
 <li data-ends="2026-12-10"><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
-<li><b>Next patch:</b> no date announced. <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
+<li><b>Next patch:</b> no date announced. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
 <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
 <h2>Latest updates</h2>
 {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
@@ -1215,13 +1216,14 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
 guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias tras el lanzamiento",
  "Noticias de GTA 6, de la más nueva a la más vieja: notas del parche, récords de ventas y de streaming, The Game Awards y PC. Todo revisado en 2+ fuentes.",
  "2026-11-18", f"""<h1>Noticias de GTA 6: <span>en vivo</span></h1>
-<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 24 nov · Vice Replay</p>
+<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 30 nov · Vice Replay</p>
 <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
 <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
 <li data-ends="2026-12-10"><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
-<li><b>Próximo parche:</b> sin fecha anunciada. <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
+<li><b>Próximo parche:</b> sin fecha anunciada. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
 <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
 <h2>Últimas noticias</h2>
+<div class="note"><b>30 nov</b><br>Rockstar lanzó la actualización 1.003 (Title Update 930.087.001) para PS5 y Xbox Series X|S: arregla misiones trabadas en todos los capítulos, cierres, el clima y la tasa de cuadros al reanudar en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Qué arregla</a>.</div>
 <div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
 <div class="note"><b>23 nov</b><br>Rockstar publicó por fin notas del parche: la actualización 1.002.002 trae 7 arreglos. <a href="/es/guias/gta-6-notas-del-parche/">Los 7 arreglos</a>.</div>
 <div class="note"><b>20 nov</b><br>Take-Two: GTA 6 hizo 3.790 millones de dólares entre preventas y ventas del primer día. <a href="/es/guias/gta-6-cifras-semana-lanzamiento/">Todas las cifras</a>.</div>
