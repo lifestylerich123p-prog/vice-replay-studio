@@ -81,7 +81,8 @@ and installed-app navigation in EN and ES. No native app is needed.
 ## Still open
 1. A real iPhone Safari and Android Chrome check after the next release: open the map, tap pin 28, mark it found,
    reload, add to home screen.
-2. The fixes reach vicereplay.com only with the next gated site release (none started here).
+2. ~~The fixes reach vicereplay.com only with the next gated site release.~~ Released Dec 7 (owner-authorized):
+   site `5d74563`, live audit 125/127, map check 19/19, Short links 90/90. Receipt: `docs/proposals/audit-fixes-RECEIPT.md`.
 3. The /progress/ layout shift.
 
 ## Recommended next site release

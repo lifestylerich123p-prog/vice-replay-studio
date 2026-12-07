@@ -101,6 +101,9 @@ Per-segment keys (all optional) in `short` / `segments`:
   "Skunk Ape · night", "n": 2}` zooms Rockstar's official map from the whole state to that spot and pulses a pin
   (`at` = a place printed on the map, see studio/mappins.PLACES, or a grid cell; `dx`/`dy` nudge it). For "where is X"
   Shorts; the spot must be in site/map-pins.json (2+ guides). Example: episodes/gta6-ufo-where.json.
+  **Timing (Dec 7 audit, guidance, renderer unchanged)**: the pin appears at about 55% of the segment, so write a
+  map-zoom line of at least 2.5 s where the pin must be read (a 2.0 s line showed it for only 0.63 s);
+  docs/TIMING-AUDIT-2026-12-07.md. The caption, narration and picture sync checks stay as they are.
   **Map styles (Phase 3, Nov 26: don't make every map Short look the same)**: add `"style"` to the map chart.
   `"zoom"` (default, above) · `"route"`: `{"style": "route", "from": "Vice City", "at": "Key Lento", "via": [...],
   "label": "Shoe store", "n": 3}` traces a line from a place viewers know, then pushes in (a direction, not a road
