@@ -376,6 +376,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-06"
+  },
+  "pin:g62Ny_RGMD4": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on g62Ny_RGMD4",
+   "link": "https://studio.youtube.com/video/g62Ny_RGMD4/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Cuántas meditaciones llevas en tu parti'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-07"
   }
  }
 }

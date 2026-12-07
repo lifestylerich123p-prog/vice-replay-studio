@@ -9536,7 +9536,7 @@
   "slug": "gta6-meditar-lugares-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 11:32 ET",
@@ -9645,6 +9645,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-06 7:00 PM ET"
+   ],
+   [
+    "2026-12-06 19:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -9660,7 +9666,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "2a2aba3ac36e7b53c6029287f6e0ae71763ca58399d90b8739a24628b189f151",
-  "video_id": "g62Ny_RGMD4"
+  "video_id": "g62Ny_RGMD4",
+  "published_verified": "2026-12-06 19:11 ET"
  },
  "gta6-primera-persona-es:short:youtube-es": {
   "slug": "gta6-primera-persona-es",
