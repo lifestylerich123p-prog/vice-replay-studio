@@ -119,6 +119,212 @@
    "fix_by": "next main-chat run",
    "action": "PUBLIC_CLARIFY: dated description line: sources say a construction site on the southeast shore of Lake Tallaloko and call it the Mushroom Easter egg. Video unchanged.",
    "done": "2026-12-01: correction comment posted with studio.comments correct (read back); video unchanged; pin in Studio (manual)"
+  },
+  {
+   "slug": "gta6-interactive-map-howto",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 8 12:30 PM ES (scheduled KYdaOJ_yEQA)"
+   ],
+   "fix_by": "2026-12-08 12:00 ET",
+   "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
+   "action": "METADATA_ONLY, unsupported claim in the title of a scheduled video: 'con todos los lugares', but the map has 52 verified places (site/map-pins.json; counts-from-data) and the description already says 'más de 50 lugares'. Change only the title of the scheduled video to a supported wording in natural Spanish (one hashtag, no CAPS word), e.g. 'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6'; update the episode short_es.title and uploads-es.json; log it as a factual correction (not a performance title test, so title-change-evidence does not apply). Video, description and slot unchanged. If it can't be done safely before the slot, leave it and report it."
+  },
+  {
+   "slug": "gta6-nombres-espanol-mapa-es",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 9 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-08",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6 tiene lugares en ESPAÑOL en el mapa 🗺️ #GTA6 #Shorts",
+   "suggested_title": "Lugares con nombre en español en el mapa de GTA 6 🗺️ #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-map-size-scale",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 10 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-09",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: qué tan GRANDE es el mapa 🗺️ #GTA6 #Shorts",
+   "suggested_title": "Qué tan grande es el mapa de GTA 6 🗺️ #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-mercado-pulgas-es",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 10 7:00 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-09",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: dónde está el MERCADO de pulgas 🛍️ #GTA6 #Shorts",
+   "suggested_title": "Dónde está el mercado de pulgas en GTA 6 🛍️ #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-white-fox-where",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 11 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-10",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: dónde está el ZORRO blanco 🦊 #GTA6 #Shorts",
+   "suggested_title": "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-skunk-ape-where",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 12 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-11",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
+   "suggested_title": "Dónde buscar al Pie Grande en GTA 6 🦍 #GTA6 (also drops 'existe', a claim the title doesn't need)",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-vercetti-portal",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 12 7:00 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-11",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6 esconde un PORTAL al Vice City de 2002 🌴 #GTA6 #Shorts",
+   "suggested_title": "Dónde está el portal al Vice City de 2002 en GTA 6 #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-skip-time-sleep",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 14 7:00 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-13",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
+   "suggested_title": "Cómo pasar el tiempo en GTA 6: dormir 🛏️ #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-sell-cars-where",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 15 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-14",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts",
+   "suggested_title": "Dónde vender carros robados en GTA 6 🚗 #GTA6 (the owner's own Nov 28 example)",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-sin-doblaje-es",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 15 7:00 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-14",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6 NO tiene doblaje al español... y es a propósito 🎙️ #GTA6 #Shorts",
+   "suggested_title": "one hashtag; keep 'y es a propósito' only if the claims ledger has it from a direct read, otherwise drop it",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-map-easter-eggs-filter",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 17 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-16",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: el MAPA de los easter eggs, gratis 🥚 #GTA6 #Shorts",
+   "suggested_title": "Mapa de easter eggs de GTA 6, gratis 🥚 #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-switch-characters-how",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 17 7:00 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-16",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: cómo CAMBIAR de personaje 🔄 #GTA6 #Shorts",
+   "suggested_title": "Cómo cambiar de personaje en GTA 6 🔄 #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "gta6-fast-travel-skip",
+   "langs": [
+    "es"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "Dec 22 12:30 PM ES (not uploaded yet)"
+   ],
+   "fix_by": "2026-12-21",
+   "added": "2026-12-07 (main chat, Shorts metadata review)",
+   "current_title": "GTA 6: viaje RÁPIDO por 100 dólares 🚕 #GTA6 #Shorts",
+   "suggested_title": "Viaje rápido en GTA 6 por 100 dólares 🚕 #GTA6",
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+  },
+  {
+   "slug": "(EN batch) gta6-vintage-stanier, gta6-black-bear-where, gta6-dexter-apartment-map, gta6-skunk-ape-where, gta6-silent-hill-hotel, gta6-vercetti-portal, gta6-ghost-ship-where, gta6-hunting-where, gta6-fast-travel-skip, gta6-map-quiz-places, gta6-4-secrets",
+   "langs": [
+    "en"
+   ],
+   "kind": "METADATA_ONLY",
+   "slots": [
+    "EN Dec 9-17 (not uploaded yet)"
+   ],
+   "fix_by": "before each Short's upload (first: gta6-vintage-stanier, Dec 9 3:45 AM run)",
+   "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
+   "action": "METADATA_ONLY: hook_type and/or first_frame are not recorded (CLAUDE.md Phase 6-7: every Short records them; they feed the hook/first-frame learning readouts). Fill them from the rendered Short's real first frame (check.jpg), never from the script. Titles, video and slots unchanged."
   }
  ],
  "policy_items": {

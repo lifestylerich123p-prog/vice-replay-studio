@@ -1,0 +1,105 @@
+diff --git a/tests/test_progress_cls.py b/tests/test_progress_cls.py
+new file mode 100644
+index 0000000..c92ad30
+--- /dev/null
++++ b/tests/test_progress_cls.py
+@@ -0,0 +1,60 @@
++"""Dec 7 growth phase, G1 (docs/proposals/progress-cls-RECEIPT.md): /progress/ and /es/progreso/ must not jump while the
++dashboard script draws (lab CLS before: 0.194 EN, 0.178 ES on a desktop screen; after: 0.008).
++
++Fast checks on the source (no site build, and tools/site_guides.py is parsed, never imported). The browser checks
++(CLS at 0 / 400 / 1500 ms script delay on desktop + phones, script blocked, JavaScript off, progress preservation
++9/9 with the pre-v2 save format) are in the receipt."""
++import ast
++import re
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++SRC = (ROOT / "tools/site_guides.py").read_text()
++PROGRESS_JS = (ROOT / "site/assets/vr-progress.js").read_text()
++
++
++def constant(name):
++    for node in ast.parse(SRC).body:
++        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == name for t in node.targets):
++            return ast.literal_eval(node.value)
++    raise AssertionError(f"{name} not found in tools/site_guides.py")
++
++
++def progress_page_source():
++    for node in ast.parse(SRC).body:
++        if isinstance(node, ast.FunctionDef) and node.name == "progress_page":
++            return ast.get_source_segment(SRC, node)
++    raise AssertionError("progress_page not found")
++
++
++HOLD = constant("PROGRESS_HOLD")
++PAGE = progress_page_source()
++
++
++class ProgressLayoutShift(unittest.TestCase):
++    def test_hold_runs_first_inside_the_dashboard_section(self):
++        # inline, before the dashboard markup, so the space exists before the first paint
++        self.assertIn("f'<section id=\"vr-me\">{PROGRESS_HOLD}<div class=\"vrme-js\">'", PAGE)
++        self.assertTrue(HOLD.startswith("<script>") and HOLD.endswith("</script>"))
++        self.assertIn('document.getElementById("vr-me")', HOLD)
++        self.assertIn('r.classList.add("vrme-pre")', HOLD)
++
++    def test_space_is_reserved_only_until_the_dashboard_is_drawn(self):
++        self.assertIn('#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}', PAGE)
++        # vr-progress.js marks the dashboard as drawn with vrme-on; that releases the reserved space
++        self.assertIn('root.classList.add("vrme-on")', PROGRESS_JS)
++
++    def test_space_is_given_back_if_the_script_never_runs(self):
++        self.assertIn('addEventListener("load"', HOLD)
++        self.assertIn('if(!r.classList.contains("vrme-on"))r.classList.remove("vrme-pre")', HOLD)
++
++    def test_no_storage_no_network_in_the_hold(self):
++        for word in ("localStorage", "sessionStorage", "fetch", "XMLHttpRequest", "sendBeacon", "cookie", "src="):
++            self.assertNotIn(word, HOLD)
++        self.assertLess(len(HOLD), 260)
++        self.assertIsNone(re.search(r"<script[^>]+src", HOLD))
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tools/site_guides.py b/tools/site_guides.py
+index c4ee1d0..dc68fed 100644
+--- a/tools/site_guides.py
++++ b/tools/site_guides.py
+@@ -1871,6 +1871,15 @@ def tracker_html(lang, n_spots, n_veh):
+             f'<p class="fine">{nt}</p>')
+ 
+ 
++# Dec 7 growth phase (G1, docs/proposals/progress-cls-RECEIPT.md): the dashboard is hidden until vr-progress.js has
++# drawn it, so on a desktop screen the text under it (and the footer) showed first and then jumped down (CLS 0.194 EN,
++# 0.178 ES). With JavaScript on, this inline line reserves one screen for the dashboard (CSS: #vr-me.vrme-pre), so what
++# follows starts below the screen and nothing visible moves. If the dashboard script never runs (blocked, offline
++# without a cache), the space is given back when the page has loaded. Nothing is stored or sent.
++PROGRESS_HOLD = ('<script>(function(r){r.classList.add("vrme-pre");addEventListener("load",function(){'
++                 'if(!r.classList.contains("vrme-on"))r.classList.remove("vrme-pre")})})(document.getElementById("vr-me"))</script>')
++
++
+ def progress_page(lang="en"):
+     import shutil
+     es = lang == "es"
+@@ -1959,7 +1968,8 @@ def progress_page(lang="en"):
+              '.vrme-table{width:100%;border-collapse:collapse;margin:8px 0}.vrme-table th,.vrme-table td{text-align:left;'
+              'padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.vrme-table b{font-size:18px}'
+              '.vrme-item .vrme-own{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
+-             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}</style>')
++             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}'
++             '#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}</style>')
+     # Nov 29 (owner: tracker adoption): a visitor from a promo lands on 0 found. Say in three steps how to start and
+     # how to come back, before anything else. No new data is collected: it's the same browser-only storage.
+     how = (('Cómo funciona', ('Abre el mapa y toca un lugar, o elige uno de la lista de abajo.',
+@@ -1981,7 +1991,7 @@ def progress_page(lang="en"):
+     body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>' + howto
+             + '<p class="vrme-js"><button type="button" id="vrme-awake" hidden></button> <span id="vrme-awake-msg" class="fine"></span></p>'
+             + f'<noscript><p class="note">{L[17]}</p></noscript>'
+-            + f'<section id="vr-me"><div class="vrme-js">'
++            + f'<section id="vr-me">{PROGRESS_HOLD}<div class="vrme-js">'
+             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
+             + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
+             + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'

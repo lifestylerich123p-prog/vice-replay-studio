@@ -1,0 +1,382 @@
+{
+ "ran": true,
+ "ok": false,
+ "base": "local copy of live site 5d74563",
+ "axe": "4.14.1",
+ "tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa"
+ ],
+ "baseline": null,
+ "count": 32,
+ "rules": {
+  "target-size": {
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "scans": 10,
+   "nodes": 163,
+   "where": [
+    "phone/map-en/loaded",
+    "phone/map-en/layers-open",
+    "phone/map-es/loaded",
+    "phone/map-es/layers-open",
+    "desktop/map-en/loaded",
+    "desktop/map-en/layers-open"
+   ]
+  }
+ },
+ "failing": [
+  "phone/map-en/loaded: target-size (serious, 33 nodes)",
+  "phone/map-en/layers-open: target-size (serious, 7 nodes)",
+  "phone/map-es/loaded: target-size (serious, 33 nodes)",
+  "phone/map-es/layers-open: target-size (serious, 6 nodes)",
+  "desktop/map-en/loaded: target-size (serious, 22 nodes)",
+  "desktop/map-en/layers-open: target-size (serious, 19 nodes)",
+  "desktop/map-en/popup-open: target-size (serious, 1 nodes)",
+  "desktop/map-es/loaded: target-size (serious, 22 nodes)",
+  "desktop/map-es/layers-open: target-size (serious, 19 nodes)",
+  "desktop/map-es/popup-open: target-size (serious, 1 nodes)"
+ ],
+ "problems": [],
+ "scans": [
+  {
+   "page": "home-en",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "home-es",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "map-en",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 33,
+     "targets": [
+      "div[title=\"Vice City\"]",
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Grassrivers\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-en",
+   "profile": "phone",
+   "state": "layers-open",
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 7,
+     "targets": [
+      "input[data-cat=\"places\"]",
+      "input[data-cat=\"eggs\"]",
+      "input[data-cat=\"wild\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-en",
+   "profile": "phone",
+   "state": "popup-open",
+   "popup": true,
+   "violations": []
+  },
+  {
+   "page": "map-es",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 33,
+     "targets": [
+      "div[title=\"Vice City\"]",
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Grassrivers\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-es",
+   "profile": "phone",
+   "state": "layers-open",
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 6,
+     "targets": [
+      "input[data-cat=\"places\"]",
+      "input[data-cat=\"eggs\"]",
+      "input[data-cat=\"wild\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-es",
+   "profile": "phone",
+   "state": "popup-open",
+   "popup": true,
+   "violations": []
+  },
+  {
+   "page": "progress-en",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "progress-es",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "gear",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "equipo",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "gift",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "links",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "guide-atm",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "offline",
+   "profile": "phone",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "home-en",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "home-es",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "map-en",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 22,
+     "targets": [
+      "div[title=\"Vice City\"]",
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Grassrivers\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-en",
+   "profile": "desktop",
+   "state": "layers-open",
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 19,
+     "targets": [
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Port Gellhorn\"]",
+      "div[title=\"Cool Dog on a jet ski\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-en",
+   "profile": "desktop",
+   "state": "popup-open",
+   "popup": true,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 1,
+     "targets": [
+      "div[title=\"Coyote (legendary animal)\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-es",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 22,
+     "targets": [
+      "div[title=\"Vice City\"]",
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Grassrivers\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-es",
+   "profile": "desktop",
+   "state": "layers-open",
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 19,
+     "targets": [
+      "div[title=\"Leonida Keys\"]",
+      "div[title=\"Port Gellhorn\"]",
+      "div[title=\"Cool Dog en moto de agua\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "map-es",
+   "profile": "desktop",
+   "state": "popup-open",
+   "popup": true,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 1,
+     "targets": [
+      "div[title=\"Coyote (animal legendario)\"]"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "progress-en",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "progress-es",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "gear",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "equipo",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "gift",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "links",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "guide-atm",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  },
+  {
+   "page": "offline",
+   "profile": "desktop",
+   "state": "loaded",
+   "status": 200,
+   "violations": []
+  }
+ ]
+}
