@@ -1174,5 +1174,38 @@
   "heard": "Según las fuentes, está cerca de Meralsprings.",
   "match": 0.8,
   "terms": {}
+ },
+ "9dd7f3ffaff035a6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Pie Grande existe en GTA seis. Te digo dónde buscar.",
+  "heard": "El pie grande existe en GTA 6, te digo donde buscar.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a67c2079d2c0286b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma la carretera junto a Cótonmauz Leik, al sur de Jámlet.",
+  "heard": "Toma la cadetera junto a Cotonous Lake, al sur de Hamlet.",
+  "match": 0.82,
+  "terms": {
+   "Cottonmouth Lake": true,
+   "Hamlet": true
+  }
+ },
+ "9dd11d1e3b44163a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Búscalo comiéndose un ciervo junto a la carretera.",
+  "heard": "Búscalo comiéndose un siervo junto a la carretera.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "8c38937f6707f662": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Funciona desde el capítulo uno, así que ve hoy, porque",
+  "heard": "funciona desde el capítulo 1, así que ve hoy, ¿por qué?",
+  "match": 0.76,
+  "terms": {}
  }
 }

@@ -13,15 +13,22 @@
    "step": "episode",
    "message": "Backlog Dec 11: dexter-apartment-map ledger (10 direct quotes); 'east of Vice City' -> 'in Vice City'; Dexerto-only details (light-blue building, boat at the west dock) replaced by Trinity Apartments / can't enter / tools on the roof",
    "files": 2
+  },
+  {
+   "at": "2026-12-07T10:17:49.545044+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 11-12: skunk-ape-where ledger (GTABase, PowerPyx, Game8, GamesRadar direct); 'night works best' CUT",
+   "files": 3
   }
  ],
  "files": {
   "content/learn/backlog-classes.md": "260613984f5f9578d3df627685c415628ee49443fe95484f47294438f7e56639",
   "content/learn/backlog-demand.json": "83b3701bdc2b8e8d200e303258e950121a00e6c346307f5c1f43947387576c0d",
-  "content/learn/pronounce-cache.json": "70284d275f63ab31732c3fcb304e3959bd5763028802da9516f9467768ef98bd",
-  "content/learn/source-reads.jsonl": "419579dc2b25d31ba4c1e1d215659a18b2848a9736fa6e0724897b1d43d7e2b2",
+  "content/learn/pronounce-cache.json": "6017ac5a6ae123a8740b1b4083dde7e598d0c871206bd6896e49767aef60051d",
+  "content/learn/source-reads.jsonl": "10f25162b57ee86f94a9130afc2df2406da4a602620b6641fac0f2979be2de4b",
   "episodes/gta6-white-fox-where.json": "a2a849df370639ebb73017998d664e3bcda0db12de0028df4efe29c2359148c5",
   "content/learn/evidence-reuse.jsonl": "dcebd4d904498152466687b03a60b28d925a048f1047dbe6849360002f7cbcf2",
-  "episodes/gta6-dexter-apartment-map.json": "85174c94bc78a71504fdb45c22a2febe11140bfc43731539fe3f4421537fa510"
+  "episodes/gta6-dexter-apartment-map.json": "85174c94bc78a71504fdb45c22a2febe11140bfc43731539fe3f4421537fa510",
+  "episodes/gta6-skunk-ape-where.json": "504c23e0c36158e0a5651c79516894a4ad61828647b3c6410b97bfb294deb214"
  }
 }
