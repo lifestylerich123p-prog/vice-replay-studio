@@ -162,3 +162,38 @@ class ClosedCount(unittest.TestCase):
                "results": [{"id": "a", "closed": "2026-12-07", "verdict": "inconclusive"}]}
         self.assertEqual(lessons.experiments(reg), "3 experiments registered, 1 closed with a recorded verdict (0 winner), "
                                                    "1 on hold, 1 open (n >= 5 per arm before any winner)")
+
+
+class PilotBaseline(unittest.TestCase):
+    """Owner Dec 7 (pedro-handoff-dec7 #3): a pilot is compared with the channel's own 5 similar-length location Shorts
+    at the same ages, never with other kinds of Shorts or ones too young for the 7-day checkpoint."""
+    NOW = dt.datetime(2026, 12, 7, 15, tzinfo=ET)
+
+    def pick(self, **kw):
+        reg = {f"v{i}": {"slug": f"s{i}", "item": "short"} for i in range(9)}
+        reg["pilot"] = {"slug": "pilot", "item": "short"}
+        pub = ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26",
+               "2026-12-03", "2026-11-27"]
+        audit = {"shorts": [{"id": f"v{i}", "published": f"{d}T13:00:00+00:00", "visibility": "public"} for i, d in enumerate(pub)]}
+        audit["shorts"][6]["visibility"] = "private"
+        lengths = {"pilot": 17.0, "s0": 18, "s1": 16, "s2": 17, "s3": 30, "s4": 17.5, "s5": 19, "s6": 17, "s7": 17, "s8": 22}
+        return ex.comparables("pilot", "en", self.NOW, reg=reg, audit=audit, lengths=lambda s, l: lengths.get(s),
+                              loc=lambda s, l: s != "s5", **kw)
+
+    def test_similar_length_public_location_shorts_old_enough(self):
+        rows, length = self.pick()
+        self.assertEqual(length, 17.0)
+        # s3 too long, s5 not a location Short, s6 private, s8 22 s > +25%; s7 (Dec 3) is old enough for 24 h
+        self.assertEqual([r["slug"] for r in rows], ["s7", "s4", "s2", "s1", "s0"])
+
+    def test_length_from_youtube_numbers_when_the_render_is_gone(self):
+        reg = {"v1": {"slug": "s1", "item": "short"}}
+        audit = {"shorts": [{"id": "v1", "published": "2026-11-30T13:00:00+00:00", "visibility": "public",
+                             "avg_sec": 15, "avg_pct": 88.2}]}
+        rows, _ = ex.comparables("pilot", "en", self.NOW, reg=reg, audit=audit, length=17.0,
+                                 lengths=lambda s, l: None, loc=lambda s, l: True)
+        self.assertEqual(rows[0]["length_s"], 17.0)
+
+    def test_at_most_n_most_recent(self):
+        rows, _ = self.pick(n=2)
+        self.assertEqual([r["slug"] for r in rows], ["s7", "s4"])

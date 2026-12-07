@@ -511,6 +511,22 @@
    "claim": "Bret's first hunt starts in the far north of Lummox County by Mount Kalaga",
    "why": "Dec 1 semantic audit: 'far north' and 'Mount Kalaga' each rest on one direct source; only 'Lummox County' has 2+",
    "from": "episodes/gta6-hunting-where.json"
+  },
+  {
+   "phrase": "stolen too close to his garage",
+   "variants": [
+    "stolen right by his garage",
+    "right next to his garage",
+    "Stolen next door",
+    "robados junto a su taller",
+    "No lo robes junto a su taller",
+    "Robado al lado"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-07",
+   "claim": "Moses refuses cars stolen too close to his garage",
+   "why": "Dec 7 claim check (owner 'Pedro growth handoff' #2): one independent origin (GTABase); eGamers repeats it but compiles other guides; GamesRadar, PC Gamer, Game8, PowerPyx don't say it. Removed from the Short; the map pin + EN/ES how-to guides change in site data now and go live with the next authorized site release.",
+   "from": "episodes/gta6-sell-cars-where.json"
   }
  ]
 }

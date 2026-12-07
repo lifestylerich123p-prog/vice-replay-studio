@@ -628,6 +628,12 @@
    "tested": "2026-12-06",
    "server": null,
    "note": "owner Dec 6: confirmed reference site (readable to ChatGPT); refused by this environment's proxy; no further access tests"
+  },
+  "trends.google.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-07",
+   "server": null
   }
  },
  "owner_change": {

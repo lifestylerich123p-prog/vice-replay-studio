@@ -309,14 +309,123 @@ def save_readouts(exp, out, now=None):
             stored[(r["date"], r["arm"], h)] = rec
 
 
+def render_length(slug, lang):
+    """Seconds of our local Short render (0 YouTube quota); None when there's no render."""
+    import subprocess
+    f = ROOT / "output" / slug / f"{slug}-short{'-es' if lang == 'es' else ''}.mp4"
+    if not f.exists():
+        return None
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                              "default=nw=1:nk=1", str(f)], capture_output=True, text=True, timeout=30).stdout
+        return round(float(out.strip()), 1)
+    except (ValueError, OSError, subprocess.SubprocessError):
+        return None
+
+
+def is_location(slug, lang):
+    """A numbered map-series Short (`spot` / `spot_es` in the episode) = a location Short."""
+    p = ROOT / "episodes" / f"{slug}.json"
+    if not p.exists():
+        return False
+    return json.loads(p.read_text()).get("spot_es" if lang == "es" else "spot") is not None
+
+
+def comparables(slug, lang, now, n=5, tol=0.25, length=None, reg=None, audit=None, lengths=render_length, loc=is_location,
+                min_age_d=1):
+    """Owner Dec 7 (pedro-handoff-dec7 #3): the channel's own N most recent public location Shorts (numbered map series)
+    of similar length (within +-tol of the pilot's), old enough for the 24 h checkpoint in Analytics. Each language alone;
+    the medians report n per age, because the youngest comparables haven't reached 7 d yet (recompute at each checkpoint)."""
+    reg = _load("uploads.json" if lang == "en" else "uploads-es.json") if reg is None else reg
+    audit = (_load("growth-audit.json").get(lang) or {}) if audit is None else audit
+    length = length or lengths(slug, lang)
+    pub = {s.get("id"): s for s in audit.get("shorts") or []}
+
+    def length_of(s, a):
+        """Local render first; uploads' renders are tidied away, so else YouTube's own numbers: average view duration
+        / average % viewed (growth-audit.json, lifetime; +-1 s from the whole-second duration)."""
+        ln = lengths(s, lang)
+        if ln is None and a.get("avg_sec") and a.get("avg_pct"):
+            ln = round(a["avg_sec"] / (a["avg_pct"] / 100), 1)
+        return ln
+    out = []
+    for vid, u in reg.items():
+        s, a = u.get("slug"), pub.get(vid)
+        if not s or s == slug or u.get("item") != "short" or not a or a.get("visibility") != "public" or not a.get("published"):
+            continue
+        published = dt.datetime.fromisoformat(a["published"])
+        if now - published < dt.timedelta(days=min_age_d + ANALYTICS_LAG_D) or not loc(s, lang):
+            continue
+        ln = length_of(s, a)
+        if length and (ln is None or abs(ln - length) > tol * length):
+            continue
+        out.append({"slug": s, "video": vid, "title": u.get("title"), "published": published, "length_s": ln})
+    out.sort(key=lambda r: r["published"], reverse=True)
+    return out[:n], length
+
+
+def baseline(slug, lang, now=None, analytics=None, snaps=None, n=5, length=None, **kw):
+    """Matched-age baseline for a pilot Short: medians of the comparables at 24 h / 72 h / 7 d. Website arrivals are
+    not attributable to one Short (Shorts links aren't clickable; /map and /mapa are shared), so they stay a separate
+    line (python -m studio.webstats), never a per-Short number."""
+    now = now or dt.datetime.now(ET)
+    comp, ln = comparables(slug, lang, now, n=n, length=length, **kw)
+    rows = []
+    for c in comp:
+        rows.append(dict(c, published=c["published"].isoformat(),
+                         ages=measure(c["video"], c["published"], now, snaps=snaps, analytics=analytics)))
+    med = {}
+    for h in AGES[:3]:
+        for k in ("views", "engaged", "pct_viewed", "subs"):
+            xs = [r["ages"][h].get(k) for r in rows if isinstance(r["ages"][h].get(k), (int, float))]
+            med[f"{k}_{h}h"] = {"median": round(statistics.median(xs), 1) if xs else None, "n": len(xs)}
+    pilot = {"status": "not uploaded yet"}
+    reg = _load("uploads.json" if lang == "en" else "uploads-es.json")
+    vid = next((v for v, u in reg.items() if u.get("slug") == slug and u.get("item") == "short"), None)
+    item = next((q for q in _load("approved_queue.json").get("items", []) if q.get("slug") == slug and q.get("item") == "short"), {})
+    if vid and item.get(lang):
+        published = _published(*item[lang])
+        pilot = {"video": vid, "published": published.isoformat(),
+                 "ages": measure(vid, published, now, snaps=snaps, analytics=analytics)}
+    return {"slug": slug, "lang": lang, "length_s": ln, "n": len(rows), "computed": now.isoformat(timespec="minutes"),
+            "pilot": pilot, "rows": rows, "medians": med, "stayed_to_watch": "Studio only (owner /stats screenshot)",
+            "map_arrivals": "not attributable per Short: website arrivals reported separately (studio.webstats)",
+            "verdict_rule": f"fewer than {PRELIM_N} comparables = no baseline; one pilot vs a median is a reading, not a result"}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.expreadout", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--baseline", metavar="SLUG", help="matched-age baseline of 5 similar-length location Shorts")
+    ap.add_argument("--lang", default="en", choices=["en", "es"])
+    ap.add_argument("--length", type=float, help="pilot length in seconds (default: its local render)")
     ap.add_argument("--exp")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--save", action="store_true")
     ap.add_argument("--offline", action="store_true", help="skip YouTube Analytics (views from snapshots only)")
     a = ap.parse_args(argv)
+    if a.baseline:
+        b = baseline(a.baseline, a.lang, analytics=None if a.offline else _analytics_fn(a.lang), length=a.length)
+        print(f"== baseline for {a.baseline} ({a.lang}, {b['length_s']} s): {b['n']} comparable location Shorts")
+        for r in b["rows"]:
+            print(f"  {r['published'][:10]} {r['slug']} ({r['length_s']} s): " + " | ".join(
+                f"{h}h " + ("-" if r["ages"][h].get("status") else f"{r['ages'][h].get('views')}v, "
+                            f"{r['ages'][h].get('engaged')} engaged, {r['ages'][h].get('pct_viewed')}%")
+                for h in AGES[:3]))
+        pl = b["pilot"]
+        print("  PILOT: " + (pl.get("status") or " | ".join(
+            f"{h}h " + ("-" if pl["ages"][h].get("status") else f"{pl['ages'][h].get('views')}v, "
+                        f"{pl['ages'][h].get('engaged')} engaged, {pl['ages'][h].get('pct_viewed')}%") for h in AGES[:3])))
+        for h in AGES[:3]:
+            print(f"  median at {h}h: " + ", ".join(f"{k} {b['medians'][f'{k}_{h}h']['median']} (n={b['medians'][f'{k}_{h}h']['n']})"
+                                                 for k in ("views", "engaged", "pct_viewed", "subs")))
+        if a.save:
+            p = LEARN / "pilot-baselines.json"
+            data = json.loads(p.read_text()) if p.exists() else {}
+            data.setdefault(a.baseline, {})[a.lang] = b
+            p.write_text(json.dumps(data, indent=1, ensure_ascii=False, default=str) + "\n")
+            print(f"  saved: {p.relative_to(ROOT)}")
+        return 0
     path = LEARN / "experiments.json"
     reg = json.loads(path.read_text())
     exps = [e for e in reg["experiments"] if e.get("experiment_slots") and (not a.exp or e["id"] == a.exp)]

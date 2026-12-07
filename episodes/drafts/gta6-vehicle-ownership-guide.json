@@ -52,7 +52,7 @@
   },
   {
    "chapter": "Your first registered car",
-   "text": "From Moses' Chapter 2 mission, his garage in Port Gellhorn registers tracker-free cars: drive in, respray, choose Register. Guides say the first one is free, you need a free vehicle slot, and he refuses cars stolen right next to his garage.",
+   "text": "From Moses' Chapter 2 mission, his garage in Port Gellhorn registers tracker-free cars: drive in, respray, choose Register. Guides say the first one is free and you need a free vehicle slot.",
    "visual_plan": "map zoom Port Gellhorn (studio.mappins) -> GAMEPLAY D1 (Moses' garage) + G1 (Register menu); fallback: steps card"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "chapter": "Common mistakes",
-   "text": "Three mistakes guides see most: stealing a car right next to Moses' garage, wrecking a car before you sell it, and filling every slot before Chapter 3, when Pay 'n' Sprays open up.",
+   "text": "Two mistakes guides see most: wrecking a car before you sell it, and filling every slot before Chapter 3, when Pay 'n' Sprays open up.",
    "visual_plan": "numbered list card 1-2-3 (each from the sections above, no new facts)"
   },
   {
@@ -121,7 +121,7 @@
    ]
   },
   {
-   "claim": "Moses' garage registers tracker-free cars from Chapter 2; first registration free; free slot needed; refuses cars stolen near it",
+   "claim": "Moses' garage registers tracker-free cars from Chapter 2; first registration free; free slot needed",
    "material": true,
    "kind": "game",
    "keywords": [

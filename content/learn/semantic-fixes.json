@@ -244,7 +244,7 @@
    "langs": [
     "es"
    ],
-   "kind": "METADATA_ONLY",
+   "kind": "RE_RENDER + METADATA",
    "slots": [
     "Dec 15 12:30 PM ES (not uploaded yet)"
    ],
@@ -252,7 +252,8 @@
    "added": "2026-12-07 (main chat, Shorts metadata review)",
    "current_title": "GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts",
    "suggested_title": "Dónde vender carros robados en GTA 6 🚗 #GTA6 (the owner's own Nov 28 example)",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+   "action": "RE_RENDER + METADATA (Dec 7). (1) The script changed: segment 4 ('No lo robes junto a su taller') and the list row 'Robado al lado' were CUT (claim rests on one independent source, GTABase; claims_removed + cut-claims.json), the map line is longer (2.5 s+ rule) and the tracker line no longer names Randy's chapter. The main chat set factual text_es for the changed lines; review the Spanish wording natively, run python -m studio.pronounce_check gta6-sell-cars-where --whisper, then re-render the Spanish Short (Piper). The Dec 1 Spanish render is blocked by the gate until then. (2) Title: owner asked to consider Pedro's 'Dónde vender carros en GTA 6 | Capítulo 2'; pick carros / autos / coches from the Dec 13 Google Trends YouTube Search scout (MX, US, ES separately) and use the SAME word in title, narration and description (today: title 'carros', narration 'coches'); owner Nov 28 title rule (natural search phrase, GTA 6, no CAPS word, max one hashtag). (3) Then python -m studio.approvals evaluate again. Slot and date unchanged; not an experiment arm.",
+   "updated": "2026-12-07 (main chat, owner 'Pedro growth handoff' #2: claim check)"
   },
   {
    "slug": "gta6-sin-doblaje-es",
