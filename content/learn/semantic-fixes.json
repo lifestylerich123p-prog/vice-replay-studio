@@ -131,7 +131,8 @@
    ],
    "fix_by": "2026-12-08 12:00 ET",
    "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
-   "action": "METADATA_ONLY, unsupported claim in the title of a scheduled video: 'con todos los lugares', but the map has 52 verified places (site/map-pins.json; counts-from-data) and the description already says 'más de 50 lugares'. Change only the title of the scheduled video to a supported wording in natural Spanish (one hashtag, no CAPS word), e.g. 'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6'; update the episode short_es.title and uploads-es.json; log it as a factual correction (not a performance title test, so title-change-evidence does not apply). Video, description and slot unchanged. If it can't be done safely before the slot, leave it and report it."
+   "action": "METADATA_ONLY, unsupported claim in the title of a scheduled video: 'con todos los lugares', but the map has 52 verified places (site/map-pins.json; counts-from-data) and the description already says 'más de 50 lugares'. Change only the title of the scheduled video to a supported wording in natural Spanish (one hashtag, no CAPS word), e.g. 'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6'; update the episode short_es.title and uploads-es.json; log it as a factual correction (not a performance title test, so title-change-evidence does not apply). Video, description and slot unchanged. If it can't be done safely before the slot, leave it and report it.",
+   "status": "FIXED Dec 7 (ops worker): ES title of scheduled KYdaOJ_yEQA changed to \"Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6\" via videos.update (title only; still private, publishAt unchanged, read back); episode short_es.title, uploads-es.json and corrections-log updated."
   },
   {
    "slug": "gta6-nombres-espanol-mapa-es",
