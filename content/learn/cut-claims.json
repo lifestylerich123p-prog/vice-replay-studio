@@ -475,6 +475,42 @@
    "claim": "T.H. Power Station stands for Turtle Head Power Station",
    "why": "Dec 7 5 AM direct read: only Shacknews expands T.H. as Turtle Head; Rockstar's map label is 'T.H. Power Station' (Game8/VGC say T.H.). Use the printed label",
    "from": "gta6-vercetti-portal (video, before upload) + site pin text"
+  },
+  {
+   "phrase": "Veteran Hunted",
+   "variants": [
+    "veteran hunted"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-07",
+   "claim": "The first hunt is called Veteran Hunted",
+   "why": "Dec 1 semantic audit: no source read directly states it; removed from the hunting Short, the hunting pin and both money guides (Dec 7)",
+   "from": "episodes/gta6-hunting-where.json"
+  },
+  {
+   "phrase": "Bret texts Jason",
+   "variants": [
+    "le escribe a Jason",
+    "Bret le escribe"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-07",
+   "claim": "Bret contacts Jason by text",
+   "why": "Dec 1 semantic audit: one direct source (PowerPyx); removed Dec 7 from the Short, pin and money guides",
+   "from": "episodes/gta6-hunting-where.json"
+  },
+  {
+   "phrase": "first hunt starts in the far north",
+   "variants": [
+    "far north of Lummox County",
+    "extremo norte de Lummox County",
+    "primera caza empieza al norte"
+   ],
+   "status": "unverified",
+   "checked": "2026-12-07",
+   "claim": "Bret's first hunt starts in the far north of Lummox County by Mount Kalaga",
+   "why": "Dec 1 semantic audit: 'far north' and 'Mount Kalaga' each rest on one direct source; only 'Lummox County' has 2+",
+   "from": "episodes/gta6-hunting-where.json"
   }
  ]
 }

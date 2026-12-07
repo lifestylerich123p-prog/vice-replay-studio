@@ -1273,5 +1273,40 @@
   "heard": "El premio es la camisa y la moto de Tommy, porque...",
   "match": 1.0,
   "terms": {}
+ },
+ "baf7da99cad42b29": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la caza en GTA seis empieza en Lámox Caunti.",
+  "heard": "Según las fuentes, la casa en GTA 6 empieza en la Mox County.",
+  "match": 0.72,
+  "terms": {
+   "Lummox County": true,
+   "GTA": true
+  }
+ },
+ "5fac2993b1f5bd8d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Aquí está en el mapa oficial de Rocstar.",
+  "heard": "Aquí está, en el mapa oficial de Rockstar.",
+  "match": 1.0,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "5e37bb97a24e667f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, se abre en el capítulo dos, y solo Yéison puede hacerlo.",
+  "heard": "Según las fuentes, se abre en el capítulo 2 y solo Jason puede hacerlo.",
+  "match": 0.93,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "b539fc772c2b2349": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Escribe sí en los comentarios, porque",
+  "heard": "Lo encontraste, escribe si den los comentarios, por qué.",
+  "match": 0.71,
+  "terms": {}
  }
 }
