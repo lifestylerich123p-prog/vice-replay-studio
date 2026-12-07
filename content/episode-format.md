@@ -111,8 +111,8 @@ Per-segment keys (all optional) in `short` / `segments`:
   short (the place on screen in the first 2 s, 25-45 words).
 - **Recipes (Dec 7, owner "move beyond repetitive map animations")**: `python -m studio.formats new <recipe> <slug>
   --title ...` scaffolds the card order, `python -m studio.formats check episodes/<slug>.json` checks it (the gate
-  stays the only blocker). `step-tutorial` (45-60 s: kinetic answer on card 2's finished picture, a `countdown` card
-  per step, one-tap close; pilot episodes/gta6-bank-vault-how.json), `location-intro` (20-35 s: the place's own
+  stays the only blocker). `step-tutorial` (22-29 s, at most 75 words like every Short: kinetic answer on card 2's finished picture, a `countdown` card
+  per step, one-tap close; pilot episodes/gta6-bank-vault-how.json), `location-intro` (17-29 s: the place's own
   official screenshot full-bleed under one line of lettering, `"payoff": false` on card 1, then a `route` map and one
   detail card), `map-challenge` (15-25 s: a 3-option `quiz` "Where is X?", then the `area` reveal, then the prompt).
 - `chart` (Nov 22): our own animated graphic as the segment's picture (studio/charts.py), e.g.

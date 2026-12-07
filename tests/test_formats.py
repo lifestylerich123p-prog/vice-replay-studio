@@ -72,3 +72,11 @@ class RecipeCheck(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_recipes_fit_the_publish_word_limit():
+    """Dec 7: the step-tutorial recipe asked for 110-160 words while studio.vice publish blocks any Short over 75 words,
+    so a recipe-perfect pilot could never pass the gate. Every recipe's range must sit inside the gate's limit."""
+    from studio import formats
+    for name, r in formats.RECIPES.items():
+        assert r["words"][1] <= 75, name

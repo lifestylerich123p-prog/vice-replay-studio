@@ -1197,6 +1197,53 @@
    "measurement": "Next activation: the release-run suite passes with the switch on (map-v2-release.json result ACTIVATED)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-emoji-on-card",
+   "date": "2026-12-07",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "Emoji on a card rendered as empty boxes",
+   "what_happened": "Dec 7 check sheet of the bank-vault pilot: the closing card '🏦 OR 😭' (EN) / '🏦 O 😭' (ES) rendered as two empty boxes; the same defect is on screen in the public PS5 Pro Short (EN Dec 3, ES Dec 6: 'Comment ▯' in the card's sub line)",
+   "expected": "Every on-screen card line renders as written",
+   "evidence": "output/gta6-bank-vault-how/check.jpg (first render); a re-rendered text_frame of the PS5 Pro card shows 'Comment ▯'; the gate passed both",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The card fonts (Anton / Montserrat) have no emoji glyphs and the card renderer has no emoji fallback; no check looked for emoji in card text"
+   },
+   "correction": "Bank-vault card now 'DID IT WORK? / YES OR NO?' (ES '¿TE SALIÓ? / ¿SÍ O NO?'), narration 'Comment yes or no' / 'Escribe sí o no en los comentarios', re-rendered EN + ES; emoji stay in titles, descriptions and the pinned comment. PS5 Pro public video left as is (cosmetic, no re-upload rule); new cards checked across all 93 booked items: no other case Gate: studio/approvals.py emoji_on_card blocks any unpublished Short with an emoji on a card (EN + ES).",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_spanish_screen.py::test_emoji_on_a_card_is_flagged_in_both_languages"
+   },
+   "measurement": "Gate blocks any unpublished Short with an emoji on a card (EN and ES); count of such blocks in the 1 PM report = 0 after fixes",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-rebase-flattens-merge",
+   "date": "2026-12-07",
+   "areas": [
+    "operations"
+   ],
+   "title": "git pull --rebase tried to flatten a local merge commit",
+   "what_happened": "Dec 7 (twice): with an unpushed local merge commit (helper branch merged into main), 'git pull --rebase --autostash origin main' started replaying the merged branch's commits one by one and stopped on a data-file conflict, although origin/main had not moved",
+   "expected": "A no-op pull when origin/main is already an ancestor of HEAD",
+   "evidence": "rebase todo: pick f38b607, pick a98dcf2 (conflict in content/learn/topic-backlog.json), pick 88486c0; 'onto 4dd46ed' = our own last push; the pre-commit guard blocked the conflict markers; git rebase --abort restored HEAD cddbf96 and the autostash",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Plain --rebase linearizes every local commit not in upstream, merge commits included; it does not keep merges"
+   },
+   "correction": "Aborted; nothing lost or pushed wrong. Pull with --rebase=merges while a local merge commit is unpushed (keeps the merge); check 'git merge-base --is-ancestor origin/main HEAD' first",
+   "prevention": {
+    "kind": "code",
+    "ref": "docs/OPS-JOBS.md::--rebase=merges"
+   },
+   "measurement": "No rebase stopped on a merged branch's commits in later runs (session logs)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

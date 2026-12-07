@@ -1359,5 +1359,56 @@
   "heard": "Paso 2. Side el carro hasta que se estacione en un banco grande.",
   "match": 0.85,
   "terms": {}
+ },
+ "9368be9cb611aa92": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. ¿Te salió? Escribe sí o no en los comentarios.",
+  "heard": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. Esalió. Escribe sí o no en los comentarios.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "1cb911742e1ce9c7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 la bóveda no la abres tú: te la abre el guardia del carro blindado.",
+  "heard": "En GTA 6 la bóveda no ladabres tú, te ladabre el guardia del caro bindado.",
+  "match": 0.69,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "7f494e113ba373c4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo los ocho bancos grandes tienen bóveda.",
+  "heard": "Sólo los ocho bancos grandes tienen bóveda.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "85ee98f2c0e40a40": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: busca un carro de Gruppe 6. Más adelante en la historia, Yasmani te vende su ubicación por diez mil dólares.",
+  "heard": "Paso 1, busca un carro de Grupe 6, más adelante, en la historia, Yassmani te vende su ubicación por 10 .000 dólares.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "76a3694efacf402c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: sigue el carro hasta un banco grande.",
+  "heard": "Paso 2. Side el carro hasta un banco grande.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "73a686209d4303e9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: cuando se abra la bóveda, entra.",
+  "heard": "Paso 3. Cuando se abra la bóveda, entra.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "6ecff705275c870a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vas a tener muchas estrellas: deja el carro de escape cerca. ¿Te salió? Escribe sí o no en los comentarios.",
+  "heard": "Vas a tener muchas estrellas. Deja el carro de escape cerca. Esalió. Escribe sí o no en los comentarios.",
+  "match": 0.92,
+  "terms": {}
  }
 }

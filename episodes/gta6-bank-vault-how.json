@@ -32,7 +32,7 @@
   ]
  },
  "short_playlist": "GTA 6 Shorts",
- "pinned_comment": "Which bank are you hitting first? Reply 🏦 — or 😭 if the guard spotted you",
+ "pinned_comment": "Did it work? Reply yes 🏦 — or no 😭 if the guard spotted you",
  "short_pinned_comment_es": "¿Qué banco vas a robar primero? Responde 🏦 — o 😭 si te vio el guardia",
  "tiktok_hashtags": [
   "#gta6",
@@ -49,8 +49,8 @@
   {
    "headline": "THE GUARD OPENS IT",
    "headline_es": "TE LA ABRE EL GUARDIA",
-   "text": "In GTA 6 you can't open a bank vault yourself. The armored van's guard opens it for you.",
-   "text_es": "En GTA 6 la bóveda del banco no la abres tú. Te la abre el guardia del carro blindado.",
+   "text": "You can't open a GTA 6 bank vault yourself. The armored van's guard opens it.",
+   "text_es": "En GTA 6 la bóveda no la abres tú: te la abre el guardia del carro blindado.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -76,8 +76,8 @@
   {
    "headline": "8 BIG BANKS",
    "headline_es": "8 BANCOS GRANDES",
-   "text": "Only the eight big banks have vaults: four in Ocean Beach, two downtown, one in Tequesta and one at the airport.",
-   "text_es": "Solo los ocho bancos grandes tienen bóveda: cuatro en Ocean Beach, dos en el centro, uno en Tequesta y uno en el aeropuerto.",
+   "text": "Only the eight big banks have vaults.",
+   "text_es": "Solo los ocho bancos grandes tienen bóveda.",
    "chart": {
     "type": "list",
     "title": "8 BIG BANKS",
@@ -129,8 +129,8 @@
   {
    "headline": "STEP 1",
    "headline_es": "PASO 1",
-   "text": "Step one: find a Gruppe 6 armored van. Later in the story, Yasmani sells a ten thousand dollar tip on where they are.",
-   "text_es": "Paso uno: busca un carro blindado de Gruppe 6. Más adelante en la historia, Yasmani te vende por diez mil dólares el dato de dónde están.",
+   "text": "Step one: find a Gruppe 6 van. Later in the story, Yasmani sells their locations for ten thousand dollars.",
+   "text_es": "Paso uno: busca un carro de Gruppe 6. Más adelante en la historia, Yasmani te vende su ubicación por diez mil dólares.",
    "chart": {
     "type": "countdown",
     "n": 1,
@@ -150,8 +150,8 @@
   {
    "headline": "STEP 2",
    "headline_es": "PASO 2",
-   "text": "Step two: follow it until it parks at a big bank.",
-   "text_es": "Paso dos: sigue el carro hasta que se estacione en un banco grande.",
+   "text": "Step two: follow it to a big bank.",
+   "text_es": "Paso dos: sigue el carro hasta un banco grande.",
    "chart": {
     "type": "countdown",
     "n": 2,
@@ -171,8 +171,8 @@
   {
    "headline": "STEP 3",
    "headline_es": "PASO 3",
-   "text": "Step three: once the guard opens the vault, get in. That's where most of the money is.",
-   "text_es": "Paso tres: cuando el guardia abra la bóveda, entra. Ahí está casi todo el dinero.",
+   "text": "Step three: once the vault opens, get in.",
+   "text_es": "Paso tres: cuando se abra la bóveda, entra.",
    "chart": {
     "type": "countdown",
     "n": 3,
@@ -192,26 +192,26 @@
   {
    "headline": "PLAN THE GETAWAY",
    "headline_es": "PLANEA LA HUIDA",
-   "text": "Expect a high wanted level, so park your getaway car close. Did it work? Reply with a bank or a crying face.",
-   "text_es": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. ¿Te salió? Responde con un banco o una carita llorando.",
+   "text": "Expect a high wanted level, so park a getaway car close. Did it work? Comment yes or no.",
+   "text_es": "Vas a tener muchas estrellas: deja el carro de escape cerca. ¿Te salió? Escribe sí o no en los comentarios.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "DID IT WORK?",
-     "🏦 OR 😭"
+     "YES OR NO?"
     ],
     "pink": [
-     "🏦"
+     "YES"
     ]
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿TE SALIÓ?",
-     "🏦 O 😭"
+     "¿SÍ O NO?"
     ],
     "pink": [
-     "🏦"
+     "SÍ"
     ],
     "locale": "es"
    }

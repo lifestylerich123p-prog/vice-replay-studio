@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | - |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
@@ -327,10 +328,10 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-map-leonida-places/ | GTA 6 Map: Official HD Leonida Map, Interactive, With Secret Spots |
 | 2026-11-18 | /guides/gta-6-map-size/ | How Big Is the GTA 6 Map? Leonida vs GTA 5 and Red Dead 2 |
 | 2026-11-30 | /guides/gta-6-masks/ | GTA 6 Masks: Where to Buy Every Type and How They Work |
-| 2026-11-23 | /es/guias/gta-6-notas-del-parche/ | GTA 6 actualización 1.002.002: notas del parche y los 7 arreglos |
+| 2026-11-23 | /es/guias/gta-6-notas-del-parche/ | GTA 6 actualización 1.003: notas del parche (30 nov) y qué arregla |
 | 2026-11-24 | /es/guias/gta-6-online-cuando-sale/ | GTA 6 Online: ¿cuándo sale? Lo que está confirmado |
 | 2026-11-24 | /guides/gta-6-online/ | Does GTA 6 Have Online? GTA 6 Online Release Date: What's Confirmed |
-| 2026-11-23 | /guides/gta-6-patch-notes/ | GTA 6 Update 1.002.002 Patch Notes: All 7 Fixes (Nov 23, 2026) |
+| 2026-11-23 | /guides/gta-6-patch-notes/ | GTA 6 Update 1.003 Patch Notes (Nov 30): The Fixes That Matter |
 | 2026-11-18 | /guides/gta-6-physical-edition/ | GTA 6 Physical Edition: No Disc in the Box? What You're Actually Buying |
 | 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 en The Game Awards 2026: sus 8 nominaciones |
 | 2026-11-19 | /guides/gta-6-ps5-pro-worth-it/ | Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy |

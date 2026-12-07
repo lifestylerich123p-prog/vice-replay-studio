@@ -313,6 +313,27 @@ def english_on_spanish(segs):
     return out
 
 
+# Dec 7 (bank-vault pilot check sheet): the card fonts have no emoji glyphs, so an emoji on a card renders as an empty
+# box. Emoji stay fine in titles, descriptions and comments; on screen we write the words instead.
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️]")
+
+
+def emoji_on_card(segs):
+    """On-screen card text (headline, the card's lines/text/title/sub/label/items, both languages) holding an emoji."""
+    out = []
+    for i, s in enumerate(segs or []):
+        shown = [("headline", s.get("headline") or ""), ("headline_es", s.get("headline_es") or "")]
+        for key in ("chart", "chart_es"):
+            card = s.get(key) or {}
+            shown += [(key, str(card.get(k) or "")) for k in ("text", "title", "sub", "label", "question", "answer")]
+            for k in ("lines", "items", "rows", "labels"):
+                shown += [(key, json.dumps(x, ensure_ascii=False) if not isinstance(x, str) else x) for x in card.get(k) or []]
+        for where, t in shown:
+            if t and _EMOJI.search(t):
+                out.append(f"segment {i + 1} {where}: {t[:40]!r}")
+    return out
+
+
 # Words the free Piper es_MX voice says unclearly (Nov 30: "según las guías" heard as "según las vidas/guidas" in
 # 0 of 22 Whisper takes; "según las fuentes" 2/2). Lines a pre-recorded voice file says (audio_es) aren't affected.
 PIPER_UNCLEAR = {r"\bgu[ií]as?\b": "Piper says 'guía(s)' unclearly (heard 'vidas'): write 'según las fuentes' / 'las fuentes dicen'"}
@@ -411,6 +432,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         unclear = piper_unclear(segs, ep.get("voice_es") or cfg_voice)   # lesson L-piper-guias (Nov 30)
         if unclear:
             block.append("Spanish narration the free voice can't say clearly: " + "; ".join(unclear[:2]))
+    emo = emoji_on_card(segments(ep, item))  # lesson L-emoji-on-card (Dec 7): empty boxes on screen
+    if emo:
+        block.append("emoji on a card (the card fonts have no emoji glyphs; write the words): " + "; ".join(emo[:3]))
     if not video.exists():
         block.append(f"no rendered video {video.name}")
     else:

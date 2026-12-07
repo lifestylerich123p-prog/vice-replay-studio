@@ -41,7 +41,8 @@
      the command to the main chat) and they don't edit the same file the main chat is changing that day.
   2. Helper chats commit to their own `claude/...` branch, never straight to main. The main chat merges a branch
      when the owner says so ("merge it"), after the tests pass. The daily run pushes to main.
-  3. Everyone runs `git pull --rebase origin main` before committing, so nobody overwrites anyone.
+  3. Everyone runs `git pull --rebase origin main` before committing, so nobody overwrites anyone (after a local merge
+     commit that isn't pushed yet: `git pull --rebase=merges origin main`, which keeps the merge).
   4. Safety net (studio/postguard.py): before any YouTube upload the uploader checks the registry on EVERY GitHub
      branch and the channel's real video list (scheduled ones too); the Instagram queue checks the account's latest
      posts and counts today's real posts for the 4-a-day limit. A second chat therefore skips what another posted.

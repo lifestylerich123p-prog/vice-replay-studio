@@ -1060,10 +1060,11 @@
     "6:00 PM"
    ],
    "es": [
-    "2026-12-14",
+    "2026-12-22",
     "12:30 PM"
    ],
-   "approved": "Phase 3/10 autonomous: helper run Nov 27 (claude/daily-2026-11-27, manifest SHA-256 verified, merged by the main chat 8:35 AM ET; vice publish 0 blockers). Booked in free slots only (no approved video displaced). Publishes only if the gate passes. How-to; RydeMe unlock chapter disputed between guides -> says 'later'."
+   "approved": "Phase 3/10 autonomous: helper run Nov 27 (claude/daily-2026-11-27, manifest SHA-256 verified, merged by the main chat 8:35 AM ET; vice publish 0 blockers). Booked in free slots only (no approved video displaced). Publishes only if the gate passes. How-to; RydeMe unlock chapter disputed between guides -> says 'later'.",
+   "moved_by": "2026-12-07: studio.schedule gave 2026-12-14 12:30 PM to gta6-bank-vault-how (evergreen, tutorial); this one is experimental (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-sell-cars-where",
@@ -1336,10 +1337,11 @@
    "slug": "gta6-scuba-gear-where",
    "item": "short",
    "en": [
-    "2026-12-09",
+    "2026-12-22",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-03"
+   "from_reserve": "2026-12-03",
+   "moved_by": "2026-12-07: studio.schedule gave 2026-12-09 8:00 AM to gta6-bank-vault-how (evergreen, tutorial); this one is location (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-meditar-lugares-es",
@@ -1376,6 +1378,20 @@
     "7:00 PM"
    ],
    "from_reserve": "2026-12-07"
+  },
+  {
+   "slug": "gta6-bank-vault-how",
+   "item": "short",
+   "en": [
+    "2026-12-09",
+    "8:00 AM"
+   ],
+   "es": [
+    "2026-12-14",
+    "12:30 PM"
+   ],
+   "approved": "Dec 7 main chat (owner Dec 7 'Project continuation': better formats): first step-tutorial recipe pilot, EN + ES. 7-claim ledger read directly (GTABase, PC Gamer, GamesRadar+); script cut to 75 words; emoji card fixed; studio.vice publish 0 blockers; ES pronunciation all ok (Whisper 0.77-1.0). Demand: 'rob bank / open bank vault' (EN) and 'gta 6 como robar bancos' (first ES suggestion for 'gta 6 como'). Placed with studio.schedule place (evergreen tutorial; moved unrendered over-target items). Publishes only if the gate passes.",
+   "priority": "evergreen"
   }
  ],
  "paused": [

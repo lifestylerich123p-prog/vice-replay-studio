@@ -11062,5 +11062,131 @@
    "readability: Short 'short' segment 4 line '5 MBPS MIN · 15 RECOMMENDED' renders at ~75 px (under 80 px on a 1920-tall Short); shorten it to ~14 characters or split the line"
   ],
   "video_sha256": "da4fd8df8829eb3351c2b0b42a01c39cfcb546ef2540d5450c0e309a96ecd76f"
+ },
+ "gta6-bank-vault-how:short:youtube-en": {
+  "slug": "gta6-bank-vault-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-07 08:36 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot; facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2026-12-09",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to open a bank vault 🏦 #GTA6",
+  "video": "output/gta6-bank-vault-how/gta6-bank-vault-how-short.mp4",
+  "duration": 24.2,
+  "spec_hash": "b078841334ac254b423f9141c1a791df254d87827578802c9b263b34a0fa23f9",
+  "evaluated_at": "2026-12-07 08:36 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "f04d4e23b0f97c42032d1cf64c20f67909ed5d33ccc149a9db6acb08be5cf86e"
+ },
+ "gta6-bank-vault-how:short:youtube-es": {
+  "slug": "gta6-bank-vault-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-07 08:36 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 08:36 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "no publishing slot; facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-07 08:37 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 08:37 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 08:37 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2026-12-14",
+   "12:30 PM"
+  ],
+  "title": "Cómo robar bancos en GTA 6: así se abre la bóveda #GTA6",
+  "video": "output/gta6-bank-vault-how/gta6-bank-vault-how-short-es.mp4",
+  "duration": 31.1,
+  "spec_hash": "394f9d8f654c7657e0fb5857334a1fac476b695cf8a57b47ea8282098c9b18eb",
+  "evaluated_at": "2026-12-07 08:37 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "fc9c1c7a9b398aafbd8d74edb6d45d18e8e53d40adc9c369857644bb53f21e61"
  }
 }

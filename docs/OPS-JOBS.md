@@ -4,7 +4,7 @@
 
 **AUTHORIZED (owner Dec 1 night, permanent decision `ops-worker-authorized`).** The ops worker runs the jobs below with the
 same standards as the main chat. Shared state = the studio repo (decision registry, approvals/upload registries, task
-ledger, credits, emergency stop): `git pull --rebase` before every job, push only with `python -m studio.release`. One
+ledger, credits, emergency stop): `git pull --rebase` before every job (`git pull --rebase=merges origin main` while an unpushed local merge commit exists: plain `--rebase` flattens it and replays the merged branch's commits, lesson L-rebase-flattens-merge), push only with `python -m studio.release`. One
 executor per job (each trigger exists once); `studio.tasks`, `studio.postguard` and the upload registries stop duplicates.
 Routine failures: recover once (re-run, reserve, rollback); a second failure or anything outside this sheet: one line in
 ops-alerts.jsonl for the main chat. Never: additional spending, new contracts, account-level changes, unresolved legal risk.

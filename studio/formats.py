@@ -17,10 +17,10 @@ ledger, sources and final words are still written by hand, and studio.vice publi
 
 Recipes (the why: content/learn/competitor-channels.json + the Dec 6 scout; EN how-tos of 46-75 s ran 1.61x the
 channel median on the competitors we track, and our own Nov 22-Dec 6 data put search-answer Shorts first):
-- step-tutorial (45-60 s): the payoff as a kinetic card ON the finished picture of card 2 (the renderer's payoff-first
+- step-tutorial (22-29 s, 60-75 words: studio.vice publish blocks a Short over 75 words): the payoff as a kinetic card ON the finished picture of card 2 (the renderer's payoff-first
   frame): the map `steps` when the stops are labels printed on Rockstar's map, else a `list` (e.g. guide district
   names, which the map rule keeps off the map); then one numbered `countdown` card per step, then a one-tap prompt.
-- location-intro (20-35 s, "cinematic"): frame 1 = the place's own official screenshot full-bleed under ONE line of
+- location-intro (17-29 s, "cinematic"): frame 1 = the place's own official screenshot full-bleed under ONE line of
   lettering (its name), slow push-in; then a `route` from a place viewers know to the pin; then one detail card.
 - map-challenge (15-25 s): frame 1 = a 3-option `quiz` card ("Where is X?") with the countdown; then the `area`/zoom
   reveal on the official map; then the comment prompt ("Got it? ✅ or 😭"). Answers come from site/map-pins.json.
@@ -38,16 +38,16 @@ TODO = "TODO"
 
 RECIPES = {
     "step-tutorial": {
-        "label": "Step tutorial (45-60 s)",
+        "label": "Step tutorial (22-29 s)",
         "format": "tutorial", "category": "tutorial", "hook_type": "immediate-answer",
         "first_frame": "payoff kinetic card on the finished numbered steps map",
-        "seconds": (45, 60), "words": (110, 160),
+        "seconds": (22, 29), "words": (55, 75),  # Dec 7: viewcheck blocks > 75 words
     },
     "location-intro": {
-        "label": "Cinematic location intro (20-35 s)",
+        "label": "Cinematic location intro (17-29 s)",
         "format": "search-answer", "category": "location", "hook_type": "place-reveal",
         "first_frame": "the place's own official screenshot, full-bleed, one line of lettering (its name)",
-        "seconds": (20, 35), "words": (45, 85),
+        "seconds": (17, 29), "words": (45, 75),
     },
     "map-challenge": {
         "label": "Map challenge (15-25 s)",
