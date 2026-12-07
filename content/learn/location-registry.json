@@ -6,10 +6,10 @@
   "by_status": {
    "OFFICIAL_CONFIRMED": 14,
    "GAMEPLAY_CONFIRMED": 0,
-   "INDEPENDENTLY_CORROBORATED": 22,
-   "APPROXIMATE": 16,
+   "INDEPENDENTLY_CORROBORATED": 24,
+   "APPROXIMATE": 22,
    "CONFLICTING": 4,
-   "COMMUNITY_REPORTED": 53,
+   "COMMUNITY_REPORTED": 45,
    "OUTDATED": 0,
    "UNVERIFIED": 8
   },
@@ -17,22 +17,21 @@
    "pin": 52,
    "candidate": 65
   },
-  "reliable": 36,
-  "approximate": 16,
+  "reliable": 38,
+  "approximate": 22,
   "next_target": 100,
   "by_priority": {
    "A": {
-    "INDEPENDENTLY_CORROBORATED": 13,
-    "COMMUNITY_REPORTED": 39,
-    "UNVERIFIED": 1,
-    "APPROXIMATE": 15,
+    "COMMUNITY_REPORTED": 28,
+    "INDEPENDENTLY_CORROBORATED": 15,
+    "APPROXIMATE": 22,
+    "UNVERIFIED": 3,
     "CONFLICTING": 3
    },
    "B": {
-    "UNVERIFIED": 7,
+    "COMMUNITY_REPORTED": 17,
     "INDEPENDENTLY_CORROBORATED": 9,
-    "COMMUNITY_REPORTED": 14,
-    "APPROXIMATE": 1,
+    "UNVERIFIED": 5,
     "OFFICIAL_CONFIRMED": 2,
     "CONFLICTING": 1
    },
@@ -308,7 +307,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Bluegrass'"
    },
-   "status": "UNVERIFIED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "CONFLICTING",
     "what": null
@@ -323,7 +322,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/egg-tower.json",
-    "status": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "CONFLICTING",
     "precision": "district",
     "public_text_check": {
@@ -380,8 +379,7 @@
     "Dexerto",
     "The Click",
     "TheGamer",
-    "GamesRadar",
-    "Shacknews"
+    "GamesRadar"
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/dexters-apartment.json",
@@ -666,7 +664,7 @@
    },
    "status": "COMMUNITY_REPORTED",
    "mechanic": {
-    "status": "COMMUNITY_REPORTED",
+    "status": "INDEPENDENTLY_CORROBORATED",
     "what": null
    },
    "evidence_classes": [],
@@ -681,7 +679,7 @@
    "reverified": {
     "file": "content/research/2026-12-01/pins/tommy-vercettis-portal.json",
     "status": "COMMUNITY_REPORTED",
-    "mechanic": "COMMUNITY_REPORTED",
+    "mechanic": "INDEPENDENTLY_CORROBORATED",
     "precision": "landmark/street",
     "public_text_check": {
      "en": "accurate",
@@ -772,7 +770,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Cottonmouth Lake'"
    },
-   "status": "UNVERIFIED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "NOT_RECORDED",
     "what": null
@@ -790,7 +788,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/skunk-ape.json",
-    "status": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "NOT_RECORDED",
     "precision": "landmark/street",
     "public_text_check": {
@@ -832,9 +830,9 @@
     "precision": "district",
     "detail": "placed at the printed label 'Gullet Marsh'"
    },
-   "status": "UNVERIFIED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
-    "status": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
     "what": null
    },
    "evidence_classes": [
@@ -849,8 +847,8 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/giant-crab.json",
-    "status": "UNVERIFIED",
-    "mechanic": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
+    "mechanic": "COMMUNITY_REPORTED",
     "precision": "district",
     "public_text_check": {
      "en": "unsupported-detail: \"crab research outpost\" and \"channels\" have no explicit source (sources say abandoned research outpost/station in Gullet Marsh); \"reached by boat\" is single-source (Dexerto).",
@@ -891,9 +889,9 @@
     "precision": "district",
     "detail": "placed at the printed label 'Vespucci Island'"
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "UNVERIFIED",
    "mechanic": {
-    "status": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
     "what": null
    },
    "evidence_classes": [],
@@ -906,8 +904,8 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/paul-walkers-car.json",
-    "status": "COMMUNITY_REPORTED",
-    "mechanic": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
+    "mechanic": "UNVERIFIED",
     "precision": "landmark/street",
     "public_text_check": {
      "en": "unsupported-detail: \"villa\" (VGC says mansion); \"side door next to the garage\" and \"Guides say\" rest on one guide (VGC: door on the right side of the garage, entrance on the west side).",
@@ -947,7 +945,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Tequesta Retreat'"
    },
-   "status": "APPROXIMATE",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "NOT_RECORDED",
     "what": null
@@ -964,7 +962,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/95-grotti-cheetah-ultimate-edition.json",
-    "status": "APPROXIMATE",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "NOT_RECORDED",
     "precision": "landmark/street",
     "public_text_check": {
@@ -1005,9 +1003,9 @@
     "precision": "district",
     "detail": "placed at the printed label 'Watson Bay'"
    },
-   "status": "INDEPENDENTLY_CORROBORATED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
-    "status": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
     "what": null
    },
    "evidence_classes": [
@@ -1021,8 +1019,8 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/dominator-buggy-paradise-garage-ultimate-edition.json",
-    "status": "INDEPENDENTLY_CORROBORATED",
-    "mechanic": "COMMUNITY_REPORTED",
+    "status": "COMMUNITY_REPORTED",
+    "mechanic": "UNVERIFIED",
     "precision": "district",
     "public_text_check": {
      "en": "needs-correction: \"Guides disagree on the garage\" is not supported. Rockstar's own description (PlayStation Store/Kotaku), Game8 and GTABase all say Paradise Garage is in Watson Bay; PowerPyx's \"Grassrivers\" is the wider region that lists Watson Bay and Paradise Garage (egamers relaying Rockstar). Pin label \"Paradise RV Park\" has no explicit source.",
@@ -1062,7 +1060,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Washington Beach' and nudged"
    },
-   "status": "INDEPENDENTLY_CORROBORATED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "NOT_RECORDED",
     "what": null
@@ -1076,7 +1074,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/squalo-boat-ultimate-edition.json",
-    "status": "INDEPENDENTLY_CORROBORATED",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "NOT_RECORDED",
     "precision": "landmark/street",
     "public_text_check": {
@@ -1117,22 +1115,20 @@
     "precision": "district",
     "detail": "placed at the printed label 'Vice Beach'"
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
     "status": "NOT_RECORDED",
     "what": null
    },
-   "evidence_classes": [
-    "corroborated"
-   ],
-   "independent_n": 3,
+   "evidence_classes": [],
+   "independent_n": 0,
    "sources_named": [
     "PC Gamer",
     "GTABase"
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/55-vapid-stanier-vintage-pack.json",
-    "status": "COMMUNITY_REPORTED",
+    "status": "INDEPENDENTLY_CORROBORATED",
     "mechanic": "NOT_RECORDED",
     "precision": "landmark/street",
     "public_text_check": {
@@ -1589,7 +1585,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "mechanic": {
     "status": "COMMUNITY_REPORTED",
     "what": null
@@ -1605,7 +1601,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/flip-flop-house-shoe-store.json",
-    "status": "COMMUNITY_REPORTED",
+    "status": "APPROXIMATE",
     "mechanic": "COMMUNITY_REPORTED",
     "precision": "district",
     "public_text_check": {
@@ -1710,7 +1706,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Crosstown'"
    },
-   "status": "UNVERIFIED",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "CONFLICTING",
     "what": null
@@ -1728,7 +1724,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/silent-hill-hotel-marbelle-hotel.json",
-    "status": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "CONFLICTING",
     "precision": "landmark/street",
     "public_text_check": {
@@ -2050,10 +2046,8 @@
     "status": "NOT_RECORDED",
     "what": null
    },
-   "evidence_classes": [
-    "corroborated"
-   ],
-   "independent_n": 2,
+   "evidence_classes": [],
+   "independent_n": 0,
    "sources_named": [
     "Insider Gaming",
     "Mobalytics",
@@ -2213,7 +2207,7 @@
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
    },
-   "status": "APPROXIMATE",
+   "status": "COMMUNITY_REPORTED",
    "mechanic": {
     "status": "COMMUNITY_REPORTED",
     "what": null
@@ -2230,7 +2224,7 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/the-inked-mermaid-tattoo-shop.json",
-    "status": "APPROXIMATE",
+    "status": "COMMUNITY_REPORTED",
     "mechanic": "COMMUNITY_REPORTED",
     "precision": "district",
     "public_text_check": {
@@ -2320,9 +2314,9 @@
     "precision": "district",
     "detail": "placed at the printed label 'Little Cuba' and nudged"
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "UNVERIFIED",
    "mechanic": {
-    "status": "INDEPENDENTLY_CORROBORATED",
+    "status": "COMMUNITY_REPORTED",
     "what": null
    },
    "evidence_classes": [],
@@ -2336,8 +2330,8 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/yasmani-best-fence-for-jewelry.json",
-    "status": "COMMUNITY_REPORTED",
-    "mechanic": "INDEPENDENTLY_CORROBORATED",
+    "status": "UNVERIFIED",
+    "mechanic": "COMMUNITY_REPORTED",
     "precision": "district",
     "public_text_check": {
      "en": "unsupported-detail: \"Pawn shops don't take stolen jewelry\" has no explicit source (GTABase only says pawn shops buy duplicate cards). Little Cuba, Chapter 3, top jewelry rate and Dunk in Port Gellhorn at low rates are explicit (GamesRadar, PC Gamer, GTABase).",
@@ -2575,35 +2569,37 @@
   {
    "id": "hunting-brets-first-hunt",
    "kind": "pin",
-   "name_en": "Hunting: Bret's hunting missions",
-   "name_es": "Caza: las misiones de caza de Bret",
+   "name_en": "Hunting: Bret's first hunt",
+   "name_es": "Caza: la primera caza de Bret",
    "in_game_name": null,
    "category": "wild",
    "priority": "B",
-   "district": "Lummox County",
+   "district": "Mount Kalaga",
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.4983,
-    "y": 0.2021,
+    "x": 0.5032,
+    "y": 0.2151,
     "precision": "district",
-    "detail": "placed at the printed label 'Lummox County'"
+    "detail": "placed at the printed label 'Mount Kalaga' and nudged"
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "UNVERIFIED",
    "mechanic": {
     "status": "NOT_RECORDED",
     "what": null
    },
-   "evidence_classes": [],
+   "evidence_classes": [
+    "reported"
+   ],
    "independent_n": 0,
    "sources_named": [
+    "GTABase",
     "PowerPyx",
-    "Game8",
-    "PC Gamer"
+    "eGamers"
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/hunting-brets-first-hunt.json",
-    "status": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
     "mechanic": "NOT_RECORDED",
     "precision": "region",
     "public_text_check": {
@@ -2651,15 +2647,13 @@
     "precision": "district",
     "detail": "placed at the printed label 'Port Gellhorn' and nudged"
    },
-   "status": "APPROXIMATE",
+   "status": "UNVERIFIED",
    "mechanic": {
-    "status": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
     "what": null
    },
-   "evidence_classes": [
-    "corroborated"
-   ],
-   "independent_n": 3,
+   "evidence_classes": [],
+   "independent_n": 0,
    "sources_named": [
     "GTABase",
     "KeenGamer",
@@ -2667,8 +2661,8 @@
    ],
    "reverified": {
     "file": "content/research/2026-12-01/pins/moses-sell-stolen-cars.json",
-    "status": "APPROXIMATE",
-    "mechanic": "COMMUNITY_REPORTED",
+    "status": "UNVERIFIED",
+    "mechanic": "UNVERIFIED",
     "precision": "district",
     "public_text_check": {
      "en": "accurate",
@@ -2752,7 +2746,7 @@
     "precision": "district",
     "detail": null
    },
-   "status": "APPROXIMATE",
+   "status": "INDEPENDENTLY_CORROBORATED",
    "claimed_status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
     "status": "INDEPENDENTLY_CORROBORATED",
@@ -2784,15 +2778,16 @@
     {
      "fact": "Location: Stockyard, in Vice City.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
-      "dexerto.com"
+      "dexerto.com",
+      "gtabase.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -2853,12 +2848,13 @@
      "official": true,
      "independent": [
       "dexerto.com",
+      "gtabase.com",
       "powerpyx.com",
       "rockstargames.com"
      ],
-     "quotes_found": 3,
+     "quotes_found": 4,
      "quotes_recorded": 5,
-     "explicit": 3,
+     "explicit": 4,
      "support": [
       "explicit"
      ],
@@ -2877,11 +2873,12 @@
      "claimed": "verified",
      "official": true,
      "independent": [
+      "gtabase.com",
       "rockstargames.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -2915,6 +2912,7 @@
    ],
    "independent": [
     "dexerto.com",
+    "gtabase.com",
     "powerpyx.com",
     "rockstargames.com"
    ],
@@ -2969,17 +2967,18 @@
     {
      "fact": "A tattoo parlour named Layin’ Ink exists (Black & Gray style).",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -2989,14 +2988,18 @@
     {
      "fact": "Layin’ Ink is in Hamlet.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=tattoo"
      ]
@@ -3022,6 +3025,7 @@
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -3075,17 +3079,18 @@
     {
      "fact": "A tattoo parlour named Freedom Tattoo exists (Stick & Poke style).",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -3095,14 +3100,18 @@
     {
      "fact": "Freedom Tattoo is in Port Gellhorn.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=tattoo"
      ]
@@ -3128,6 +3137,7 @@
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -3164,10 +3174,10 @@
    "region": "Kelly County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "INDEPENDENTLY_CORROBORATED",
    "claimed_status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
     "status": "NOT_RECORDED",
@@ -3181,17 +3191,18 @@
     {
      "fact": "A tattoo parlour named Blood Sugar Tattoo exists (Lettering style).",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=tattoo",
@@ -3201,15 +3212,16 @@
     {
      "fact": "Blood Sugar Tattoo is in Ambrosia.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
-      "dexerto.com"
+      "dexerto.com",
+      "gtabase.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -3240,6 +3252,7 @@
    ],
    "independent": [
     "dexerto.com",
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -3293,14 +3306,17 @@
     {
      "fact": "Callus – Capri exists as a footwear store in GTA 6 with this in-game name and branch.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3311,14 +3327,17 @@
     {
      "fact": "Branch area as listed.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3348,7 +3367,9 @@
      ]
     }
    ],
-   "independent": [],
+   "independent": [
+    "gtabase.com"
+   ],
    "conflicts": [],
    "spoiler_risk": "none",
    "game_mode": "story",
@@ -3400,14 +3421,17 @@
     {
      "fact": "WHS – Port Gellhorn exists as a footwear store in GTA 6 with this in-game name and branch.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3418,14 +3442,17 @@
     {
      "fact": "Branch area as listed.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3455,7 +3482,9 @@
      ]
     }
    ],
-   "independent": [],
+   "independent": [
+    "gtabase.com"
+   ],
    "conflicts": [],
    "spoiler_risk": "none",
    "game_mode": "story",
@@ -3507,14 +3536,17 @@
     {
      "fact": "Podium Sports – Ocean Beach (two branches: Ocean Beach 1 and Ocean Beach 2) exists as a footwear store in GTA 6 with this in-game name and branch.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3525,15 +3557,18 @@
     {
      "fact": "Branch area as listed.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
-      "context"
+      "context",
+      "explicit"
      ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=footwear",
@@ -3564,14 +3599,17 @@
     {
      "fact": "A second Podium Sports branch, Ocean Beach 2, also exists in Vice Beach.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3580,7 +3618,9 @@
      ]
     }
    ],
-   "independent": [],
+   "independent": [
+    "gtabase.com"
+   ],
    "conflicts": [],
    "spoiler_risk": "none",
    "game_mode": "story",
@@ -3632,14 +3672,17 @@
     {
      "fact": "WHS – Little Cuba exists as a footwear store in GTA 6 with this in-game name and branch.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
+      "explicit",
       "partial"
      ],
      "urls": [
@@ -3650,15 +3693,18 @@
     {
      "fact": "Branch area as listed.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
-     "independent": [],
-     "quotes_found": 1,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 0,
+     "explicit": 1,
      "support": [
-      "context"
+      "context",
+      "explicit"
      ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=footwear",
@@ -3687,7 +3733,9 @@
      ]
     }
    ],
-   "independent": [],
+   "independent": [
+    "gtabase.com"
+   ],
    "conflicts": [],
    "spoiler_risk": "none",
    "game_mode": "story",
@@ -3722,10 +3770,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "region",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "COMMUNITY_REPORTED",
@@ -3739,15 +3787,16 @@
     {
      "fact": "A barber named Crosstown Cutz exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -3759,15 +3808,16 @@
     {
      "fact": "Crosstown Cutz is in Vice City / Vice-Dale County.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
      "independent": [],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 0,
      "support": [
-      "context"
+      "context",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
@@ -3795,14 +3845,18 @@
     {
      "fact": "Crosstown Cutz is in Vice City",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/karte/?feature=haircut"
      ]
@@ -3875,6 +3929,7 @@
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com",
     "videogameschronicle.com"
    ],
@@ -3929,17 +3984,18 @@
     {
      "fact": "A barber named Kurt’s Barber Shop exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/karte/?feature=haircut",
@@ -3966,14 +4022,18 @@
     {
      "fact": "Kurt’s Barber Shop is in Hamlet, on Route 61.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/karte/?feature=haircut"
      ]
@@ -4052,20 +4112,25 @@
     {
      "fact": "Kurt's Barber Shop is in Hamlet on Route 61",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/karte/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com",
     "videogameschronicle.com"
    ],
@@ -7148,14 +7213,16 @@
     {
      "fact": "GTABase's hunting category lists 27 hunting-spot pins, mixing magazine hunting spots, unique animals and Bret targets.",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
      "independent": [],
-     "quotes_found": 0,
+     "quotes_found": 1,
      "quotes_recorded": 1,
      "explicit": 0,
-     "support": [],
+     "support": [
+      "partial"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=hunting"
      ]
@@ -7182,14 +7249,18 @@
     {
      "fact": "GTABase lists 27 places in the Hunting Spot category",
      "axis": "exists",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=hunting"
      ]
@@ -7539,14 +7610,18 @@
     {
      "fact": "A 'Legendary Deer' pin exists on GTABase's hunting map in Ambrosia.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=hunting"
      ]
@@ -7554,11 +7629,11 @@
     {
      "fact": "GTA 6 has a Legendary animal tier, and Rockstar has not named the Legendary animals.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [],
-     "quotes_found": 3,
+     "quotes_found": 4,
      "quotes_recorded": 4,
      "explicit": 0,
      "support": [
@@ -7626,14 +7701,18 @@
     {
      "fact": "GTABase lists a 'Legendary Deer' at Ambrosia",
      "axis": "exists",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=hunting"
      ]
@@ -7673,7 +7752,8 @@
    ],
    "independent": [
     "dexerto.com",
-    "egamers.io"
+    "egamers.io",
+    "gtabase.com"
    ],
    "conflicts": [],
    "spoiler_risk": "low",
@@ -7732,7 +7812,7 @@
      "independent": [
       "dexerto.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 3,
      "quotes_recorded": 3,
      "explicit": 1,
      "support": [
@@ -7804,14 +7884,16 @@
     {
      "fact": "The swamp region Grassrivers is where Kotaku's playthrough was set.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
      "independent": [],
-     "quotes_found": 0,
+     "quotes_found": 1,
      "quotes_recorded": 1,
      "explicit": 0,
-     "support": [],
+     "support": [
+      "partial"
+     ],
      "urls": [
       "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895"
      ]
@@ -7903,14 +7985,18 @@
     {
      "fact": "A Kotaku writer accidentally shot a rare albino alligator",
      "axis": "exists",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "kotaku.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895"
      ]
@@ -7931,7 +8017,8 @@
    ],
    "independent": [
     "dexerto.com",
-    "gtabase.com"
+    "gtabase.com",
+    "kotaku.com"
    ],
    "conflicts": [
     "GTABase lists multiple separate albino-alligator pins in different areas (Hamlet, Emerald Springs x2, Watson Bay): may be several spawn points or an imprecise community list. Not the same as the 'Unique Swamp Alligator' (VGC: Buckskin Swamp), and not the Albino Spectacled Caiman."
@@ -8665,14 +8752,16 @@
     {
      "fact": "A second jump named 'Kalaga Outcrop Base Jump' exists near it.",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
      "independent": [],
-     "quotes_found": 0,
+     "quotes_found": 1,
      "quotes_recorded": 1,
      "explicit": 0,
-     "support": [],
+     "support": [
+      "partial"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=base-jump"
      ]
@@ -8760,14 +8849,18 @@
     {
      "fact": "Kalaga Outcrop Base Jump exists in Ambrosia",
      "axis": "location",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/gta-6/map/?feature=base-jump"
      ]
@@ -10946,14 +11039,11 @@
      "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [
-      "gtabase.com"
-     ],
-     "quotes_found": 3,
+     "independent": [],
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 0,
      "support": [
-      "explicit",
       "partial"
      ],
      "urls": [
@@ -10970,12 +11060,11 @@
      "official": false,
      "independent": [
       "game8.co",
-      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 3,
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 3,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -10988,17 +11077,14 @@
     {
      "fact": "Category and specialty: vehicle mod shop (vinyl wraps and liveries).",
      "axis": "exists",
-     "verdict": "partial",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
-     "independent": [
-      "gtabase.com"
-     ],
-     "quotes_found": 2,
+     "independent": [],
+     "quotes_found": 1,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 0,
      "support": [
-      "explicit",
       "partial"
      ],
      "urls": [
@@ -11009,16 +11095,15 @@
     {
      "fact": "Broad area: Vice City / Vice-Dale County.",
      "axis": "location",
-     "verdict": "verified",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
      "independent": [
-      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 1,
      "quotes_recorded": 2,
-     "explicit": 2,
+     "explicit": 1,
      "support": [
       "explicit"
      ],
@@ -11062,7 +11147,6 @@
    ],
    "independent": [
     "game8.co",
-    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -11118,14 +11202,11 @@
      "verdict": "partial",
      "claimed": "verified",
      "official": false,
-     "independent": [
-      "gtabase.com"
-     ],
-     "quotes_found": 3,
+     "independent": [],
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 0,
      "support": [
-      "explicit",
       "partial"
      ],
      "urls": [
@@ -11142,12 +11223,11 @@
      "official": false,
      "independent": [
       "game8.co",
-      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 3,
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 3,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -11160,11 +11240,11 @@
     {
      "fact": "Category and specialty: vehicle mod shop (hot rods).",
      "axis": "exists",
-     "verdict": "partial",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
      "independent": [],
-     "quotes_found": 2,
+     "quotes_found": 1,
      "quotes_recorded": 2,
      "explicit": 0,
      "support": [
@@ -11178,16 +11258,15 @@
     {
      "fact": "Broad area: Vice City / Vice-Dale County.",
      "axis": "location",
-     "verdict": "verified",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
      "independent": [
-      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 1,
      "quotes_recorded": 2,
-     "explicit": 2,
+     "explicit": 1,
      "support": [
       "explicit"
      ],
@@ -11235,7 +11314,6 @@
    ],
    "independent": [
     "game8.co",
-    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -12029,10 +12107,10 @@
    "region": "Mariana County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -12046,15 +12124,16 @@
     {
      "fact": "A hair/beauty salon 'Lori Scott Hair & Beauty' (Unisex) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12066,15 +12145,16 @@
     {
      "fact": "Area: Watson Bay per GTABase; county Mariana County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12099,20 +12179,25 @@
     {
      "fact": "What it offers: a beauty salon for simple everyday hairstyles (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -12161,17 +12246,18 @@
     {
      "fact": "A hair/beauty salon 'Hair By Clair' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "single-source",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -12181,17 +12267,18 @@
     {
      "fact": "Area: Capri per GTABase; county Mariana County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "single-source",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
@@ -12214,14 +12301,16 @@
     {
      "fact": "What it offers: a luxury beauty salon for timeless cuts and sophisticated styling (GTABase, German text; name shown as 'Haare von Clair').",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
      "independent": [],
-     "quotes_found": 0,
+     "quotes_found": 1,
      "quotes_recorded": 1,
      "explicit": 0,
-     "support": [],
+     "support": [
+      "partial"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
@@ -12278,17 +12367,18 @@
     {
      "fact": "A hair/beauty salon 'Sara's Unisex Salon' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -12298,15 +12388,16 @@
     {
      "fact": "Ultimate Edition only.",
      "axis": "unlock",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12318,17 +12409,18 @@
     {
      "fact": "Area: Hamlet per GTABase; county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "single-source",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
@@ -12419,15 +12511,16 @@
     {
      "fact": "A hair/beauty salon 'AU Courant' (Unisex) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12443,11 +12536,12 @@
      "claimed": "conflicting",
      "official": false,
      "independent": [
-      "dexerto.com"
+      "dexerto.com",
+      "gtabase.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 3,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "context",
       "explicit"
@@ -12474,14 +12568,18 @@
     {
      "fact": "What it offers: a trendy beauty salon with the latest styles (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
@@ -12489,6 +12587,7 @@
    ],
    "independent": [
     "dexerto.com",
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [
@@ -12522,10 +12621,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "region",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -12539,15 +12638,16 @@
     {
      "fact": "A hair/beauty salon 'Salon Pérez' (Barber) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12559,15 +12659,16 @@
     {
      "fact": "Area: Vice City per GTABase (a city-level label); county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12592,20 +12693,25 @@
     {
      "fact": "What it offers: a relaxed barbershop popular with locals offering classic cuts (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -12654,17 +12760,18 @@
     {
      "fact": "A hair/beauty salon 'Bellissima Hair Salon' (Unisex) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -12678,11 +12785,12 @@
      "claimed": "conflicting",
      "official": false,
      "independent": [
-      "dexerto.com"
+      "dexerto.com",
+      "gtabase.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 3,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "context",
       "explicit"
@@ -12709,14 +12817,18 @@
     {
      "fact": "What it offers: a small hair salon offering quick trims and simple haircuts (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
@@ -12724,6 +12836,7 @@
    ],
    "independent": [
     "dexerto.com",
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [
@@ -12758,10 +12871,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "region",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -12775,15 +12888,16 @@
     {
      "fact": "A hair/beauty salon 'Salon Belle' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12795,15 +12909,16 @@
     {
      "fact": "Area: Vice City per GTABase (a city-level label); county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12828,20 +12943,25 @@
     {
      "fact": "What it offers: a small beauty salon specialising in braids and wavy styles (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -12873,10 +12993,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "region",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -12890,17 +13010,18 @@
     {
      "fact": "A hair/beauty salon 'Fabiola's Unisex Salon' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -12910,15 +13031,16 @@
     {
      "fact": "Area: Vice City per GTABase (a city-level label); county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -12943,20 +13065,25 @@
     {
      "fact": "What it offers: a beauty salon known for trendy braids and curls (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [
@@ -12990,10 +13117,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "region",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -13007,15 +13134,16 @@
     {
      "fact": "A hair/beauty salon 'Clip & Fade' (Barber) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13027,15 +13155,16 @@
     {
      "fact": "Area: Vice City per GTABase (a city-level label); county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13060,20 +13189,25 @@
     {
      "fact": "What it offers: Stockyard's take on a beauty salon, with stylish hairstyles and cocktails (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [
@@ -13212,10 +13346,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -13229,15 +13363,16 @@
     {
      "fact": "A hair/beauty salon 'Oomph!' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13249,15 +13384,16 @@
     {
      "fact": "Area: Vice Beach per GTABase; county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13282,20 +13418,25 @@
     {
      "fact": "What it offers: an exclusive beauty salon with exclusive stylings for discerning clients (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -13327,10 +13468,10 @@
    "region": "Vice-Dale County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -13344,15 +13485,16 @@
     {
      "fact": "A hair/beauty salon 'Gabriel Wexler' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13364,15 +13506,16 @@
     {
      "fact": "Area: Vice Beach per GTABase; county Vice-Dale County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13397,20 +13540,25 @@
     {
      "fact": "What it offers: a popular beauty salon offering first-class styling for day and night (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -13459,17 +13607,18 @@
     {
      "fact": "A hair/beauty salon 'A Better You' (Beauty Salon) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "single-source",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -13486,11 +13635,12 @@
       "dexerto.com",
       "powerpyx.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 3,
      "quotes_recorded": 3,
      "explicit": 2,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut",
@@ -13514,14 +13664,16 @@
     {
      "fact": "What it offers: a boutique salon specialising in unique, conforming stylings (GTABase, German text; name shown as 'Ein besseres Ich').",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
      "independent": [],
-     "quotes_found": 0,
+     "quotes_found": 1,
      "quotes_recorded": 1,
      "explicit": 0,
-     "support": [],
+     "support": [
+      "partial"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
@@ -13562,10 +13714,10 @@
    "region": "Kelly County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "APPROXIMATE",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -13579,17 +13731,18 @@
     {
      "fact": "A hair/beauty salon 'Pearl House Hair Salon' (Unisex) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -13599,15 +13752,16 @@
     {
      "fact": "Area: Port Gellhorn per GTABase; county Kelly County per PowerPyx. Single source for the district.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "single-source",
      "official": false,
      "independent": [
+      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "explicit"
      ],
@@ -13632,20 +13786,25 @@
     {
      "fact": "What it offers: a salon for simple, choppy haircuts, billed as the best Port Gellhorn has to offer (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
     }
    ],
    "independent": [
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [],
@@ -13677,10 +13836,10 @@
    "region": "Kelly County (PowerPyx)",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "unknown",
+    "precision": "district",
     "detail": null
    },
-   "status": "COMMUNITY_REPORTED",
+   "status": "INDEPENDENTLY_CORROBORATED",
    "claimed_status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -13694,17 +13853,18 @@
     {
      "fact": "A hair/beauty salon 'Captain Starlings Barber Shop' (Unisex) exists in GTA 6.",
      "axis": "exists",
-     "verdict": "single-source",
+     "verdict": "partial",
      "claimed": "verified",
      "official": false,
      "independent": [
       "powerpyx.com"
      ],
-     "quotes_found": 1,
+     "quotes_found": 2,
      "quotes_recorded": 2,
      "explicit": 1,
      "support": [
-      "explicit"
+      "explicit",
+      "partial"
      ],
      "urls": [
       "https://www.powerpyx.com/?p=371146",
@@ -13714,15 +13874,16 @@
     {
      "fact": "District: Ambrosia.",
      "axis": "location",
-     "verdict": "single-source",
+     "verdict": "verified",
      "claimed": "verified",
      "official": false,
      "independent": [
-      "dexerto.com"
+      "dexerto.com",
+      "gtabase.com"
      ],
-     "quotes_found": 2,
+     "quotes_found": 3,
      "quotes_recorded": 3,
-     "explicit": 1,
+     "explicit": 2,
      "support": [
       "context",
       "explicit"
@@ -13749,14 +13910,18 @@
     {
      "fact": "What it offers: a classic barbershop popular with bikers and rebels (GTABase, German text).",
      "axis": "mechanic",
-     "verdict": "not-found",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [],
-     "quotes_found": 0,
+     "independent": [
+      "gtabase.com"
+     ],
+     "quotes_found": 1,
      "quotes_recorded": 1,
-     "explicit": 0,
-     "support": [],
+     "explicit": 1,
+     "support": [
+      "explicit"
+     ],
      "urls": [
       "https://www.gtabase.com/de/gta-6/map/?feature=haircut"
      ]
@@ -13764,6 +13929,7 @@
    ],
    "independent": [
     "dexerto.com",
+    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [
