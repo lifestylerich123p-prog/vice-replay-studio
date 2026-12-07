@@ -21,10 +21,10 @@
   "Where to find the Skunk Ape in GTA 6 #GTA6 #Shorts",
   "GTA 6's Bigfoot is real: where to look 👣 #GTA6 #Shorts"
  ],
- "short_description": "Where to find the Skunk Ape, GTA 6's Bigfoot: the lakeside road at Cottonmouth Lake, south of Hamlet in Grassrivers. Look for a deer carcass; it's available early in Chapter 1, and night is best. Kirk's 'Mr. Mangrove' side quests (flyer at Skeeter's bar in Hamlet) take it further. Guides also name Gullet Marsh. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #18 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, GamesRadar, Dexerto, Game8, VICE.",
+ "short_description": "Where to find the Skunk Ape, GTA 6's Bigfoot: the lakeside road at Cottonmouth Lake, south of Hamlet in Grassrivers. Look for a deer carcass; it's available early in Chapter 1. Kirk's 'Mr. Mangrove' side quests (flyer at Skeeter's bar in Hamlet) take it further. Guides also name Gullet Marsh. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #18 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, GamesRadar, Dexerto, Game8, VICE.",
  "short_es": {
-  "title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
-  "description": "Dónde encontrar al Skunk Ape, el Pie Grande de GTA 6: la carretera junto a Cottonmouth Lake, al sur de Hamlet. Busca un ciervo muerto; desde el capítulo 1 y mejor de noche. Fuentes: GTABase, GamesRadar, Dexerto, Game8, VICE.\n\n📍 Lugar #39 de nuestra serie del mapa de GTA 6.",
+  "title": "Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6",
+  "description": "Dónde encontrar al Skunk Ape, el Pie Grande de GTA 6: la carretera junto a Cottonmouth Lake, al sur de Hamlet. Busca un ciervo muerto; desde el capítulo 1. Fuentes: GTABase, PowerPyx, Game8, GamesRadar.\n\n📍 Lugar #39 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 Pie Grande",
    "GTA 6 Skunk Ape",
@@ -35,7 +35,8 @@
   "title_options": [
    "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
    "El PIE GRANDE de GTA 6 existe: dónde buscarlo 🦍 #GTA6 #Shorts"
-  ]
+  ],
+  "title_rule": "Dec 7 (owner Nov 28 title rule + Dec 7 continuation): natural Latin American search phrase that mentions GTA 6, no CAPS word, one hashtag, 'carros' not 'coches'. Evidence on the Spanish channel's own data: search is ~71% of its views and only 'dónde/cómo' answers drew views (docs/ES-RECOVERY.md); unpublished, so no published title changes. Was: 'GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts'."
  },
  "pinned_comment": "Found it? Reply ✅ — or 😭 if you're still looking 👇",
  "short_pinned_comment_es": "¿Lo encontraste? Responde ✅ — o 😭 si sigues buscando 👇",
@@ -57,9 +58,9 @@
  ],
  "sources": [
   "GTABase - Bigfoot location: https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
-  "GamesRadar - Skunk Ape and Mr. Mangrove: https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
-  "Dexerto - Skunk Ape easter egg: https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
-  "VICE - GTA 6 Bigfoot explained: https://www.vice.com/en/article/gta-6-bigfoot-explained-what-is-skunkape/"
+  "PowerPyx - Bigfoot easter egg location: https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+  "Game8 - Bigfoot location: https://game8.co/games/GTA-6/archives/638054",
+  "GamesRadar - Skunk Ape / Mr Mangrove: https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/"
  ],
  "short": [
   {
@@ -115,26 +116,26 @@
   {
    "headline": "LOOK FOR THIS",
    "headline_es": "BUSCA ESTO",
-   "text": "Look for a deer carcass. Night works best.",
-   "text_es": "Busca un ciervo muerto. De noche, mejor.",
+   "text": "Look for it eating a deer by the road.",
+   "text_es": "Búscalo comiéndose un ciervo junto a la carretera.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Find the deer carcass. Go at night.",
+    "text": "Find the deer carcass on the road.",
     "pink": [
      "deer carcass"
     ],
     "seed": 102,
-    "src": "GTABase · GamesRadar · Dexerto"
+    "src": "GTABase · PowerPyx · Game8"
    },
    "chart_es": {
     "type": "text",
-    "text": "Busca el ciervo muerto. Ve de noche.",
+    "text": "Busca el ciervo muerto en la carretera.",
     "pink": [
      "ciervo muerto"
     ],
     "seed": 102,
-    "src": "GTABase · GamesRadar · Dexerto"
+    "src": "GTABase · PowerPyx · Game8"
    }
   },
   {
@@ -163,7 +164,7 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload.",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Dec 7 5 AM direct read (GTABase, PowerPyx, Game8, GamesRadar): location, deer carcass and Chapter 1 confirmed; 'night works best' CUT (no readable source states it; GTABase's 'night' is about meeting Kirk).",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 18,
  "cta": "SPOT #19 NEXT: FOLLOW",
@@ -171,5 +172,220 @@
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "claim_status": "community-found",
  "series_id": "hidden",
- "spot_es": 39
+ "spot_es": 39,
+ "claims": [
+  {
+   "claim": "GTA 6 has a Bigfoot / Skunk Ape encounter",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Bigfoot",
+    "Pie Grande"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can find Bigfoot feeding on the carcass of a deer on the road",
+     "quote": "you can find Bigfoot feeding on the carcass of a deer on the road",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "91f3c2bfa27bf608"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638054",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Bigfoot can be seen as a zombie eating a deer in GTA 6",
+     "quote": "Bigfoot can be seen as a zombie eating a deer in GTA 6",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "99cdf36f8556fa48"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It's at Cottonmouth Lake, by the road just south of Hamlet",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cottonmouth"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The easiest place to check is Cottonmouth Lake , just south of Hamlet.",
+     "quote": "The easiest place to check is Cottonmouth Lake , just south of Hamlet.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6531482ace28de41"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Drive along the road south of Hamlet and you can find Bigfoot",
+     "quote": "Drive along the road south of Hamlet and you can find Bigfoot",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "91f3c2bfa27bf608"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638054",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "along the border of Gambit Bay and Cottonmouth Lake",
+     "quote": "along the border of Gambit Bay and Cottonmouth Lake",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "99cdf36f8556fa48"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You find it eating a deer carcass by the road",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "deer",
+    "ciervo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "keep an eye out for an animal carcass, usually a dead deer",
+     "quote": "keep an eye out for an animal carcass, usually a dead deer",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6531482ace28de41"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "feeding on the carcass of a deer on the road",
+     "quote": "feeding on the carcass of a deer on the road",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "91f3c2bfa27bf608"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It works from Chapter 1",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 1",
+    "capítulo uno"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "it’s available early in Chapter 1",
+     "quote": "it’s available early in Chapter 1",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6531482ace28de41"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can start and finish the Skunk Ape questline very early on, all the way in Chapter 1 of GTA 6",
+     "quote": "You can start and finish the Skunk Ape questline very early on, all the way in Chapter 1 of GTA 6",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a49e2cb49234073c"
+     }
+    }
+   ]
+  }
+ ]
 }

@@ -180,15 +180,16 @@
     "Dexerto",
     "The Click",
     "TheGamer",
-    "GamesRadar"
+    "GamesRadar",
+    "Shacknews"
    ],
    "en": {
     "t": "Dexter's apartment",
-    "d": "A nod to the TV series Dexter: a light-blue waterfront building with a spiral staircase on Washington Island. The door stays locked."
+    "d": "A nod to the TV series Dexter: his apartment in the Trinity Apartments complex on Washington Island, Vice City. You can't get inside, but his tools are on the roof."
    },
    "es": {
     "t": "El apartamento de Dexter",
-    "d": "Un guiño a la serie Dexter: un edificio azul claro junto al agua, con escalera de caracol, en Washington Island. La puerta no se abre."
+    "d": "Un guiño a la serie Dexter: su apartamento en el complejo Trinity Apartments, en Washington Island, Vice City. No puedes entrar, pero sus herramientas están en el tejado."
    },
    "videos": [
     "gta6-dexter-apartment",
@@ -318,11 +319,11 @@
    ],
    "en": {
     "t": "Tommy Vercetti's portal",
-    "d": "A 12-switch puzzle that starts at the Badger radio tower in Key Lento and ends here, at the Turtle Head power station, between 7 PM and 6 AM. The reward: Tommy Vercetti's shirt and bike. Fast travel resets it."
+    "d": "A 12-switch puzzle that starts at the Badger radio tower in Key Lento and ends here, at the T.H. Power Station, between 7 PM and 6 AM. The reward: Tommy Vercetti's shirt and bike. Fast travel resets it."
    },
    "es": {
     "t": "El portal de Tommy Vercetti",
-    "d": "Un puzzle de 12 interruptores que empieza en la torre de radio Badger de Key Lento y termina aquí, en la central de Turtle Head, entre las 7 PM y las 6 AM. Premio: la camisa y la moto de Tommy Vercetti. El viaje rápido lo reinicia."
+    "d": "Un puzzle de 12 interruptores que empieza en la torre de radio Badger de Key Lento y termina aquí, en la central T.H. Power Station, entre las 7 PM y las 6 AM. Premio: la camisa y la moto de Tommy Vercetti. El viaje rápido lo reinicia."
    },
    "videos": [
     "gta6-map-secrets-guide"
@@ -1412,20 +1413,19 @@
   {
    "id": "hunting-brets-first-hunt",
    "cat": "wild",
-   "at": "Mount Kalaga",
-   "dy": -0.012,
+   "at": "Lummox County",
    "src": [
-    "GTABase",
     "PowerPyx",
-    "eGamers"
+    "Game8",
+    "PC Gamer"
    ],
    "en": {
-    "t": "Hunting: Bret's first hunt",
-    "d": "Bret texts Jason in Chapter 2; the first hunt (Veteran Hunted) starts in the far north of Lummox County by Mount Kalaga. Guides give the area, not an exact spot."
+    "t": "Hunting: Bret's hunting missions",
+    "d": "Guides agree Bret's hunting missions are in Lummox County, open in Chapter 2 and are Jason only. They give the area, not an exact spot."
    },
    "es": {
-    "t": "Caza: la primera caza de Bret",
-    "d": "Bret le escribe a Jason en el capítulo 2; la primera caza (Veteran Hunted) empieza en el extremo norte de Lummox County, junto a Mount Kalaga. Las guías dan la zona, no un punto exacto."
+    "t": "Caza: las misiones de caza de Bret",
+    "d": "Las guías coinciden: las misiones de caza de Bret están en Lummox County, se abren en el capítulo 2 y son solo para Jason. Dan la zona, no un punto exacto."
    },
    "aliases": [
     "hunting",

@@ -1,8 +1,12 @@
 {
- "pages": 312,
- "indexable": 97,
- "sitemap": 97,
+ "pages": 314,
+ "indexable": 99,
+ "sitemap": 99,
  "weakly_linked": [
+  [
+   2,
+   "/es/mapa/fauna/"
+  ],
   [
    2,
    "/es/mapa/lugares/"
@@ -18,6 +22,10 @@
   [
    2,
    "/map/places/"
+  ],
+  [
+   2,
+   "/map/wildlife/"
   ]
  ],
  "problems": [],
@@ -44,13 +52,14 @@
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
   "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "weakly linked page (2 internal links in): /es/mapa/fauna/",
   "weakly linked page (2 internal links in): /es/mapa/lugares/",
   "weakly linked page (2 internal links in): /es/mapa/talleres-de-tuneo/",
   "weakly linked page (2 internal links in): /map/mod-shops/",
-  "weakly linked page (2 internal links in): /map/places/"
+  "weakly linked page (2 internal links in): /map/places/",
+  "weakly linked page (2 internal links in): /map/wildlife/",
+  "site checkout has uncommitted changes (29 file(s)): publish or discard them"
  ],
  "site_commit": "5f9dc6a4c0b7",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-07T12:56"
+ "checked_at": "2026-12-07T12:57"
 }

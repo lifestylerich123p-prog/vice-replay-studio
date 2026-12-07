@@ -28,10 +28,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Legendary Deer Ambrosia",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "c5d56a47778d5cdd"
-     },
      "support": "explicit",
      "support_why": "Legendary Deer, Ambrosia pin",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -49,7 +45,7 @@
      "published": "2026-09-29",
      "quote": "some animals fall into special Rare, Discoverable, and Legendary categories",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-06",
       "sha": "245245971faf8861"
      },
      "support": "partial",
@@ -63,7 +59,7 @@
      "published": "2026-09-29",
      "quote": "Rockstar is keeping these creatures under wraps for now",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-06",
       "sha": "245245971faf8861"
      },
      "support": "partial",
@@ -76,10 +72,6 @@
      "origin": "Game Informer preview of Rockstar's statements",
      "published": "2026-09-29",
      "quote": "We don’t know what those animals will be",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ec2c61eebbe6b44f"
-     },
      "support": "partial",
      "support_why": "animals unknown; tier not named",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -91,8 +83,8 @@
      "published": "2026-10-30",
      "quote": "they want players to make surprising discoveries for themselves",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "4787204e0e29c121"
+      "at": "2026-12-06",
+      "sha": "f48be73fff95a50d"
      },
      "support": "context",
      "support_why": "Rockstar wants discoveries; no tier or names",
@@ -111,8 +103,8 @@
      "published": "2026-11-23",
      "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "8d547ee76c732253"
+      "at": "2026-12-06",
+      "sha": "a528da1e0e5749a1"
      },
      "support": "context",
      "support_why": "tiers stated; no Legendary Deer named",
@@ -132,7 +124,7 @@
      "published": "2026-09-29",
      "quote": "some animals fall into special Rare, Discoverable, and Legendary categories",
      "quote_verified": {
-      "at": "2026-12-01",
+      "at": "2026-12-06",
       "sha": "245245971faf8861"
      },
      "support": "explicit",
@@ -146,8 +138,8 @@
      "published": "2026-11-23",
      "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "8d547ee76c732253"
+      "at": "2026-12-06",
+      "sha": "a528da1e0e5749a1"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -174,10 +166,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Legendary Deer Ambrosia",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "c5d56a47778d5cdd"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -197,8 +185,8 @@
      "published": "2026-11-23",
      "quote": "Rockstar splits trackable animals into three tiers: Rare, Discoverable and Legendary.",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "8d547ee76c732253"
+      "at": "2026-12-06",
+      "sha": "a528da1e0e5749a1"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
