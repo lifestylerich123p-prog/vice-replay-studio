@@ -1,4 +1,4 @@
-# Vice Replay status (Mon Dec 7, 7:30 AM ET, `python -m studio.status`)
+# Vice Replay status (Mon Dec 7, 8:44 AM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
@@ -10,7 +10,6 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
 - ⚠️ OWNER Sun 8:35 AM impl002-package1 [main]: Map-series placeholder regression fixed + released 3499e0da (military-base-jets #14, booked #15-#28, doctor green; lesson L-mapseries-placeholder-retroactive). 
 - ⚠️ OWNER Mon 7:14 AM map-v2: Dec 7 map release ROLLED_BACK: /usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live
-- Sun 5:34 AM helper-handoff-dec6 [main]: Helper branch claude/daily-2026-12-06 ready (backlog Dec 9-10: 3-lugares-secretos ES, map-size-scale EN+ES re-rendered with 2 claims cut, vintage-stanier, black
 - Sun 8:12 AM wakeup yqlYG-kIQgI gta6-ps5-ssd-wrong-buy [worker]: EN 8 AM holiday Short (PS5 SSD) verified public on YouTube; comment posted (no --ig).
 - Sun 8:53 AM project-isolation [main]: SAFEGUARD SUCCESS: a What If Arena deploy instruction (deploy-scope-907c753: exclude 19 test files, send package hash to maintenance, keep publisher paused) arr
 - Sun 10:30 AM es-director [worker]: Check only (conservation default): no free ES slot in the next 14 days (Dec 13 12:30 PM already refilled); ES Dec 6-8 slots filled and uploaded/gated. Reserve h
@@ -29,22 +28,27 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - Mon 2:50 AM nightly-prep [worker]: Patchwatch: Nov 30 patch write-ups only (already covered) = quiet. Dec 8 slots: red-dead-easter-eggs EN 8AM HELD by gate (Chapter 2 claim reported, one hat quot
 - Mon 3:05 AM tracker-promo 7d ES (final) [worker]: ES 7d final: YouTube Short gta6-tracker-promo-es 6 views (engagedViews 3, avg view 14 s = 71.6% viewed, 0 likes, 1 comment, 0 subs); website link tracker-yt-es 
 - Mon 4:10 AM publish-run [worker]: verify: nothing to fix (held tattoo y5GdfhrwDvM stays private by design). Uploaded+scheduled (scheduled, NOT published): EN focus-how-to-raise Dec 8 8AM (LO_CoE
+- Mon 7:38 AM map-v2: Dec 7 map release ACTIVATED: live on EN + ES (4 category pages)
+- Mon 7:40 AM map-v2-live: Map v2 live read-back PASS (separate from the release): studio.sitecheck --live 0 problems / 26 warnings (title lengths, /e/ meta, 4 new category pages weakly l
+- Mon 7:50 AM buying-pages-live: PASS: buying-pages release live (studio dae1076, site 66a84d9). Live read-back: EN + ES PS5 Pro guides 200 with the verdict box; homepage PS5 Pro link present; 
+- Mon 7:56 AM editorial-live: PASS: editorial release live (studio a7c0065, site 5f9dc6a). Gates: Map v2 + buying-pages read-backs PASS; patchwatch nothing newer than 1.003; VICE 1.178/2.34 
+- Mon 8:02 AM corrections-live: PASS: corrections release live (studio 5f01d86, site 37d6d39), separate from buying-pages and editorial. Live: money guides EN/ES without 'Veteran Hunted' / 'Br
+- Mon 8:09 AM companion-1-live: PASS: Companion 1 live (studio bed5eca, site fa5c403). Live read-back: /site.webmanifest 200 lang en, /es/site.webmanifest 200 lang es; /sw.js 200 with V=c9d0e0
+- Mon 8:16 AM companion-2-live: PASS: Companion 2 live (studio 4dd46ed, site 9bd383b; full suite 844 passed), separate release after companion-1-live. Live: /js/search-en.json 153 answers from
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
-- ⚠️ Map v2: release due since 2026-12-07 and not live (ROLLED_BACK: /usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live); last precheck 2026-12-06T14:41-05:00: READY. Run python -m studio.mapv2_release activate
+- Map v2: live since 2026-12-07T07:38-05:00
 
 ## YouTube
-- ⏰ Mon 8:00 AM: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts
 - ⏰ Mon 6:00 PM: GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Sh
 - ⏰ Tue 8:00 AM: GTA 6 Focus: how to raise it #GTA6 #Shorts
 - ⏰ Tue 6:00 PM: GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts
-- 889 views: Don't buy the wrong SSD for PS5 #GTA6 #Shorts
-- 62 views: GTA 6 Thrax location: 2 real ways #GTA6 #Shorts
-- 🔥 TAKING OFF: Don't buy the wrong SSD for PS5 #GTA6 #Shorts (889 views, 38/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6  (1,360 views, 29/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~19,159 units usable today (~127 uploads), resets 3 AM ET
+- 65 views: GTA 6 Thrax location: 2 real ways #GTA6 #Shorts
+- 30 views: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts
+- 🔥 TAKING OFF: Don't buy the wrong SSD for PS5 #GTA6 #Shorts (889 views, 36/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
+- Quota: ~19,133 units usable today (~127 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
-- 0 subscribers, 731 views, 33 videos
+- 0 subscribers, 813 views, 33 videos
 - 2 views: GTA 6: Vice City es solo TIER B según la crítica 😳 #GTA6 #Sh
 - 20 views: En el MIAMI de GTA 6 el DJ es Bad Bunny 🐰 #GTA6 #Shorts
 - 1 views: Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #G
@@ -86,8 +90,8 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 ## Website
 - Website, last 7 complete days ET (Nov 30-Dec 6) ESTIMATE (Cloudflare sampled): 422 page views, 278 visits (arrivals from outside, not people)
 - Previous 7 days (Nov 23-Nov 29): 220 page views, 141 visits; change +92% page views, +97% visits
-- Counter health: OK, 146 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 7:30 AM ET): 6 page views, 6 visits
+- Counter health: OK, 152 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 8:44 AM ET): 18 page views, 12 visits
 - Visits by source: Direct / none 237, Google 14, Instagram 11, Facebook 8, DuckDuckGo 5, Other 2, YouTube 1 (sum 278)
 - Top landing pages (visits): / 31, /guides/gta-6-gift-guide/ 22, /guides/gta-6-vs-gta-5/ 21, /es/guias/robar-cajeros-gta-6/ 21, /v/ig/ 20, /guides/gta-6-jewelry/ 13
 - Spanish pages: 82 page views; redirect clicks (/v/ + typed short paths): 21
@@ -97,12 +101,12 @@ Last check (2026-12-06 11:55 UTC, `python -m studio.doctor`)
 - Includes the owner's own visits and our browser checks (Cloudflare can't separate them)
 
 ## Learning
-- Lessons: 49 (13 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
+- Lessons: 51 (13 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
 - First-pass publishing: 26/47 (55%) approved items never hit a quality hold (quality holds: QA 6, English words on the Spanish Short's scr 3, title doesn't start with GTA 6 2)
-- Corrections after production: 40 claims cut after production (content/learn/cut-claims.json)
+- Corrections after production: 47 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (114.1 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
+- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (115.4 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18

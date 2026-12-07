@@ -2152,7 +2152,7 @@
    "title_es": "¿Cuánto pesa GTA 6 en PS5 y Xbox? #GTA6",
    "hook_es": "first frame = the size answer card; first line answers the search phrase (immediate-answer)",
    "category": "tutorial",
-   "status": "RESEARCH_REQUIRED: the install-size figures are NOT in the claim library (python -m studio.sources lookup install size = none); 2+ sources, one read directly (PlayStation/Xbox store pages preferred) before any script",
+   "status": "RESEARCH_REQUIRED (Xbox only): PS5 is verified: PlayStation's page says to clear at least 212 GB (read directly Dec 6; fact claim:gta6-install-size, content/learn/corrections-log.jsonl; Rockstar has published no install size). Xbox Series X|S / Series S figures are still unverified, and the PS5 quote is not yet in the claim library (studio.sources lookup = none): add it with its explicit quote before any script (main chat, Dec 7)",
    "experiment": "hardware-bridge-2026-12 arm ES-3 (content/learn/experiments.json; acceptance there)",
    "site_target_es": "/es/guias/espacio-gta-6/",
    "slot": "first FREE Spanish slot only; never displace a booked Short",

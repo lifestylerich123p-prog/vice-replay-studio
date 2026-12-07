@@ -5825,7 +5825,7 @@
   "slug": "gta6-interactive-map-howto",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -5928,6 +5928,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-07 8:00 AM ET"
+   ],
+   [
+    "2026-12-07 08:44 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -5945,7 +5951,8 @@
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)"
   ],
   "video_sha256": "220e543c594713fb49a913f58e0b81ec62bf4f444dc14c3c7e673ee288068f3c",
-  "video_id": "9TN_YeuP1Xk"
+  "video_id": "9TN_YeuP1Xk",
+  "published_verified": "2026-12-07 08:44 ET"
  },
  "gta6-interactive-map-howto:short:youtube-es": {
   "slug": "gta6-interactive-map-howto",
