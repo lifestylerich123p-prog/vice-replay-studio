@@ -1,4 +1,4 @@
-# Companion increment 2: search answers questions (applied Dec 7, own release)
+# Companion increment 2: search answers questions (released Dec 7, live read-back PASS)
 
 **Status:** owner, Dec 6, "COMPANION APP EXPANSION" #6: a bilingual assistant grounded only in verified Vice Replay
 content, "free search-based functionality before introducing paid AI calls". This is a separate release after
@@ -72,6 +72,10 @@ problems (same warnings as live); affiliate destinations identical on all 83 cha
 PASS ("how much space" -> 212 GB answer -> `/guides/gta-6-storage/#faq`; ES "cuánto pesa" -> 212 GB; `/e/answer/` once;
 0 JS errors). The 212 GB answers use the corrected wording (PlayStation says to clear at least 212 GB; Rockstar hasn't
 published a size).
+
+**Live, Mon Dec 7:** studio `4dd46ed`, site `9bd383b` (844 passed). Every step-5 read-back passed: 153 EN / 118 ES
+answers live, `/e/answer/` 200, the phone search check (212 GB -> storage `#faq`, counted once, 0 JS errors), `sitecheck --live`
+0 problems; the companion 1 app check still passes. Record: ops-alerts `companion-2-live`.
 
 ## Rollback
 `git revert` the companion-2 commit, then build and release studio + site. The worker is unchanged in kind (the app
