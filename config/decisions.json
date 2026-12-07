@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 31,
+ "version": 32,
  "updated": "2026-12-07",
- "sha": "72c6406d8b60",
+ "sha": "d3a526b655c4",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -668,6 +668,19 @@
     "docs/HANDOFF.md",
     "docs/OPS-JOBS.md"
    ]
+  },
+  {
+   "id": "continuation-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Owner Dec 7 'Project continuation': infrastructure is sufficient; priority = audience growth, professional content, website traffic and revenue. Lifts the ops-focus-dec6 hold for: content research (trending GTA VI discussions on YouTube/TikTok/Instagram/Reddit, fast-growing small creators, search queries, underserved tutorials, official Rockstar information, competitor hooks/pacing/presentation; free methods before any TubeAlfred credits; leaks/rumors never as confirmed), presentation-format experiments (cinematic location intros, interactive map challenges, location comparisons, real Miami vs Vice City, hidden details in official footage, tutorials; payoff visual in the first second, no long intros, less text, no generic narration; our visual identity kept), Spanish-channel improvement (its own research, natural Latin American Spanish, own hooks/titles/descriptions, Hispanic-relevant topics, retention/engagement/subscriber analysis on its own data, measurable fixes), and website work (interactive map, SEO, location guides, mobile, traffic from Shorts, relevant affiliate products, Amazon conversion, legitimate new affiliate opportunities without accepting any new financial agreement). Unchanged: publishing schedules and every gate (hold any video with factual, narration, visual or technical defects; no duplicate topics or uploads), no rebuild of working infrastructure, $0 unauthorized spending (Claude Playground promotional credits only where the owner authorizes; none recorded yet), separate budgets/files/permissions from What If Arena, Elite Vibes Only and CardHunter AI, security/privacy/copyright/legal/financial safeguards, session-efficiency-dec7. Pedro = creative research, competitor intelligence, content opportunities, asset selection; use ChatGPT/Pedro handoffs instead of repeating investigations; significant technical changes coordinated with Maintenance (ops worker). Execute, don't plan: immediate deliverables = queue audit EN/ES, video quality + narrator fixes, 5 opportunities per channel, 3 improved presentation formats, Spanish evaluation + improvements, website traffic + affiliate review, next eligible videos prepared; one concise report (completed work, published/scheduled with links, upcoming, channel performance, website + affiliate performance, expenses, quality failures + blockers, improvements). Escalate only financial authorization, security, legal or unresolved major decisions.",
+   "source": "owner Dec 7, 'VICE REPLAY — PROJECT CONTINUATION | DECEMBER 7, 2026'",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com",
+   "enforced_by": [
+    "studio/approvals.py",
+    "content/learn/map-candidates.json",
+    "docs/OPS-JOBS.md"
+   ]
   }
  ],
  "changelog": [
@@ -825,6 +838,11 @@
    "version": 31,
    "date": "2026-12-07",
    "why": "session-efficiency-dec7: owner session/model efficiency rules after the Dec 7 cleanup"
+  },
+  {
+   "version": 32,
+   "date": "2026-12-07",
+   "why": "Dec 7 project continuation: growth/content/website/revenue priority; lifts the ops-focus hold for research, format experiments, Spanish improvement and website work"
   }
  ],
  "events": []
