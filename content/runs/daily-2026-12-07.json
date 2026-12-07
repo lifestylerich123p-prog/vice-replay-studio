@@ -31,19 +31,26 @@
    "step": "episode",
    "message": "Backlog Dec 12-13: vercetti-portal ledger (Game8, VGC, Shacknews: 11 quotes); 'Turtle Head' (single source) -> printed map label 'T.H. Power Station'; cut-claims",
    "files": 5
+  },
+  {
+   "at": "2026-12-07T10:21:05.707161+00:00",
+   "step": "episode",
+   "message": "Backlog Dec 12: silent-hill-hotel ledger (VGC + Dexerto, 8 quotes; script unchanged)",
+   "files": 2
   }
  ],
  "files": {
   "content/learn/backlog-classes.md": "260613984f5f9578d3df627685c415628ee49443fe95484f47294438f7e56639",
   "content/learn/backlog-demand.json": "83b3701bdc2b8e8d200e303258e950121a00e6c346307f5c1f43947387576c0d",
   "content/learn/pronounce-cache.json": "35f773561e1e080a777f592dbb37c1949cc6f30e3f76004309533ccc960348be",
-  "content/learn/source-reads.jsonl": "febea6c8eed0201389b01eed88e4d5705aa06a93d3f32455fa3cab4b021979e6",
+  "content/learn/source-reads.jsonl": "e8142a5f9c8e671b025236a10fef33ec68f3f312800f9161e0f469932c05e803",
   "episodes/gta6-white-fox-where.json": "a2a849df370639ebb73017998d664e3bcda0db12de0028df4efe29c2359148c5",
   "content/learn/evidence-reuse.jsonl": "de01aafd8b7c4035a78997988485a27550dd5ca7dc15d01a8af0361d21a5d4f2",
   "episodes/gta6-dexter-apartment-map.json": "85174c94bc78a71504fdb45c22a2febe11140bfc43731539fe3f4421537fa510",
   "episodes/gta6-skunk-ape-where.json": "504c23e0c36158e0a5651c79516894a4ad61828647b3c6410b97bfb294deb214",
   "episodes/gta6-giant-crab.json": "a6e69cd0195a2e812284934e72d4826fb3234b756a4652cc791cad705d9ca3b1",
   "content/learn/cut-claims.json": "d1a462a5fec2af6100508f17955ad38b79d4d8456bfd3a67d83c7b9d4c7813fd",
-  "episodes/gta6-vercetti-portal.json": "61a7ac003db1ffb330f1452c363a592cdd615b99d0bc0bebb8a8fe489bdfca5c"
+  "episodes/gta6-vercetti-portal.json": "61a7ac003db1ffb330f1452c363a592cdd615b99d0bc0bebb8a8fe489bdfca5c",
+  "episodes/gta6-silent-hill-hotel.json": "2d84fd2b0e879195d871f161b253554802d64340628905af061e7b0bcbd5ba17"
  }
 }
