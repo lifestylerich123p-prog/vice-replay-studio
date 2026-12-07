@@ -497,6 +497,28 @@
     }
    },
    "readout_note": "No attribution: PS5 Pro EN search impressions and position fell before the release (Nov 27-Dec 4), so a recovery is not evidence the patch worked without matched windows, position at a similar level and a reason beyond timing; 30 d windows before Dec 5 hold 18 days; clicks are not earnings."
+  },
+  {
+   "id": "editorial-patch-notes-2026-12",
+   "published_at": "2026-12-07",
+   "release": {
+    "studio": "a7c0065",
+    "site": "5f9dc6a",
+    "patch": "docs/proposals/patch-notes-1003.patch (v3)",
+    "receipt": "2026-12-07T12:56:40Z PASS: editorial release live (studio a7c0065, site 5f9dc6a). Gates: Map v2 + buying-pages read-backs PASS; patchwatch nothing newer than 1.003; VICE 1.178/2.34 GB + GamesRadar ~1.2/2.3 GB quotes re-read unchanged; Rockstar Support unreachable here (error-92), TU ID owner-verified Dec 6; patch applied clean. Live read-back: EN/ES patch-notes titles (1.003, 930.087.001, sizes), both live hubs 'Last reviewed/Revisado el' Dec 7 + 1.003, 390 px no overflow, 0 JS errors; Black Friday guide past tense; Ultimate Edition 'change often'; sitecheck --live 0 problems; no open site issue. Corrections logged (studio.facts: site:latest-patch, site:black-friday-wording)."
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-patch-notes/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/guias/gta-6-notas-del-parche/",
+     "lang": "es",
+     "kind": "improved"
+    }
+   ]
   }
  ]
 }
