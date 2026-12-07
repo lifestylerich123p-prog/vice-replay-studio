@@ -1,0 +1,66 @@
+{
+ "short": "gta6-ps5-ssd-wrong-buy",
+ "video": "yqlYG-kIQgI",
+ "title": "Don't buy the wrong SSD for PS5 #GTA6 #Shorts",
+ "requested_by": "owner Dec 7 'Site release and growth directive' #2 (decision site-release-growth-dec7)",
+ "read_at": "2026-12-07T18:59Z",
+ "published": "2026-12-06T13:00Z (8:00 AM ET slot), 27 s, experiment holiday-gear-howto (Christmas gear mix)",
+ "public_counts": {
+  "views": 900,
+  "likes": 11,
+  "comments": 3,
+  "note": "Data API count; unchanged between ~13:55 ET and 13:59 ET reads, so the earlier 30 views/h may have slowed. Analytics will show the real daily split."
+ },
+ "analytics": {
+  "status": "PENDING, not zero: YouTube Analytics returned no rows yet for Dec 6-7 (a Pacific day completes about 2 days later)",
+  "pending_metrics": [
+   "engaged views",
+   "average % viewed + retention curve (hook hold)",
+   "traffic sources (Shorts feed vs search vs browse)",
+   "YouTube search terms",
+   "subscribers gained/lost",
+   "stayed-to-watch (Studio-only, needs the owner's /stats screenshot)"
+  ],
+  "expected": "Dec 6 complete in Analytics around Dec 8-9; read in the next 1 PM report that has it (72 h = Dec 9 8 AM; 7 d = Dec 13 8 AM)"
+ },
+ "hook": {
+  "first_frame": "kinetic lettering 'BEFORE YOU BUY / A PS5 SSD' + 'PCIe Gen4 x4 · M.2 · Key M' on the brand background",
+  "first_line": "Check this before you buy a PS5 SSD.",
+  "hook_type": "immediate-answer",
+  "title_type": "warning + purchase intent ('Don't buy the wrong SSD for PS5')",
+  "assessment": "hypothesis only until retention arrives: the title and first frame name a purchase decision people are making right now (Christmas + GTA 6's 212 GB), not a GTA story beat"
+ },
+ "search_intent": "likely purchase/compatibility intent ('ps5 ssd', 'best ssd for ps5 gta 6'); UNVERIFIED until Analytics search terms arrive",
+ "comments": [
+  "'5.500 megaBITS' (viewer unit question; our reply restated Sony's 5,500 MB/s = megabytes per second, a recommendation; the Short's wording matches Sony's page)"
+ ],
+ "comparison": {
+  "same_topic_en": {
+   "gta6-storage-full Short Wl6K3f5FtVU (Nov 19)": "984 views after 18 days",
+   "gta6-ps5-pro-worth-it-buy Q2nchRdrpBo (Dec 3)": "214 views after ~4 days"
+  },
+  "spanish_version": {
+   "gta6-ps5-ssd-equivocado-es 6HlIW0v_ZnI (Dec 5)": "14 views after ~2 days: the topic did not carry over to Spanish; each channel is read on its own evidence"
+  },
+  "note": "900 at ~30 h is the channel's best gear-Short start; one Short is a reading, not a format result"
+ },
+ "website": {
+  "pointer_in_short": "spoken/on-screen vicereplay.com/gifts (gift guide), not the storage advisor",
+  "dec6": "112 visits, but 118 desktop vs 16 mobile page views, 108 with no referrer, sampled estimate (interval 1.5): not the profile of Shorts viewers, so NOT credited to the Short",
+  "gift_guide_dec6": "20 page views (estimate)",
+  "rule": "shared website traffic is never credited to a single Short"
+ },
+ "related_video": "the only tap from a Short. Best target: the existing long storage video MIvka1jBpJ0 (private; OWNER-TODO #22, already cleared with a correction line). Not duplicated.",
+ "buying_guide_relevance": "high: the site's storage advisor (/gear/, /es/equipo/) answers exactly this question; Amazon links live only on vicereplay.com (YouTube/Instagram aren't listed properties), never near the map",
+ "affiliate_conversion": "unmeasurable per Short: Amazon clicks/orders come only from the Associates report (next import pending); no estimate made",
+ "follow_ups": {
+  "already_booked_keep": "gta6-xbox-storage-know-first (EN Dec 12 8 AM) and gta6-xbox-almacenamiento-es (ES Dec 18 7 PM)",
+  "new_concepts": [
+   "en-ps5-ssd-install-steps",
+   "en-ps5-move-games-usb",
+   "en-ps5-models-ssd-slot"
+  ],
+  "rules": "concepts only: not produced, not booked; each needs a claims ledger from direct reads (2+ sources per claim), a duplicate check and a free slot; no schedule changes; no Rockstar assets, product photos or prices"
+ },
+ "pedro": "brief + 3 questions in Creator HQ (Pedro handoff doc, section 8)"
+}

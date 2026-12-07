@@ -684,6 +684,69 @@
    "expected": "labelled guess: around channel median; marked experiment",
    "production": "free: brand-background lettering cards; 0 credits",
    "primary": "experiment"
+  },
+  {
+   "lang": "en",
+   "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
+   "proposed": "2026-12-07",
+   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "demand": {
+    "type": "unmeasured",
+    "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
+   },
+   "related": "site /gear/ storage advisor",
+   "website": "/gear/ (EN)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment",
+   "parent": "gta6-ps5-ssd-wrong-buy",
+   "id": "en-ps5-ssd-install-steps",
+   "question": "How do you install an M.2 SSD in a PS5?",
+   "search_phrase": "how to install ssd in ps5",
+   "competition": "distinct from the buying checklist (what to buy) and the storage-full Short (free space first): this is the install procedure",
+   "facts": "to verify: PlayStation Support install guide (power off/unplug, cover, slot, screw, format prompt) + 1 independent source per claim",
+   "usefulness": "the next step after buying; step-tutorial recipe"
+  },
+  {
+   "lang": "en",
+   "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
+   "proposed": "2026-12-07",
+   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "demand": {
+    "type": "unmeasured",
+    "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
+   },
+   "related": "site /gear/ storage advisor",
+   "website": "/gear/ (EN)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment",
+   "parent": "gta6-ps5-ssd-wrong-buy",
+   "id": "en-ps5-move-games-usb",
+   "question": "How do you move GTA 6 to a USB drive and back on PS5?",
+   "search_phrase": "move ps5 game to external drive",
+   "competition": "the SSD Short says it in one line and storage-full says delete a finished game; this is the step-by-step move/copy-back",
+   "facts": "to verify: PlayStation Support extended-storage page (menu path, copy back to play); no copy-time claims",
+   "usefulness": "a free option before buying anything"
+  },
+  {
+   "lang": "en",
+   "by": "main chat (owner Dec 7 growth directive #2: SSD Short follow-ups)",
+   "proposed": "2026-12-07",
+   "status": "concept (not produced, not booked): needs a claims ledger from direct reads, a duplicate check and a free slot; existing booked Shorts are never displaced",
+   "demand": {
+    "type": "unmeasured",
+    "detail": "pending the SSD Short's YouTube search terms (Analytics ~Dec 8-9); Christmas gear season"
+   },
+   "related": "site /gear/ storage advisor",
+   "website": "/gear/ (EN)",
+   "production": "free: lettering cards on the brand background, no Rockstar assets, no product photos or prices; 0 credits",
+   "primary": "experiment",
+   "parent": "gta6-ps5-ssd-wrong-buy",
+   "id": "en-ps5-models-ssd-slot",
+   "question": "Which PS5 models have the M.2 SSD slot (original, Slim, Pro)?",
+   "search_phrase": "ps5 slim ssd slot",
+   "competition": "distinct: model compatibility, not drive specs; the PS5 Pro Short covers graphics, not storage",
+   "facts": "to verify per model on PlayStation's own pages; drop any model a source doesn't state",
+   "usefulness": "answers 'will it fit my console' before buying"
   }
  ]
 }

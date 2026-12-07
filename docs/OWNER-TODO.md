@@ -22,7 +22,7 @@ Amazon Associates email at all**, so the account was probably opened with anothe
 "Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
 Amazon reviews the account after 3 shipped sales within 180 days of sign-up (owner-reported: Nov 29 snapshot 40 clicks, 1 ordered,
 0 shipped; Nov 30 night 41 clicks; payment info submitted. Verified platform records: none until an Associates export is imported). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
-docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos).
+docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos). **Dec 7 (owner: "prioritize obtaining the next Amazon Associates report")**: export Earnings + Orders reports for Nov 1, 2026 to the last complete day; we then report Nov, Dec-to-date and the Mon-Sun weeks next to the website weeks.
 
 ### 2. Impact payout settings (5 min, in Impact)
 Razer commissions can only be paid once these are set: Settings → Finance → **Tax Documents** status, **bank account**

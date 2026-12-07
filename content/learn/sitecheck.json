@@ -28,17 +28,7 @@
    "/map/wildlife/"
   ]
  ],
- "problems": [
-  "cut claim still on the site: 'No lo robes junto a su taller' on /es/guias/como-hacer-gta-6/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'stolen right by his garage' on /es/guias/mapa-gta-6/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'robados junto a su taller' on /es/guias/mapa-gta-6/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'stolen right by his garage' on /es/guias/secretos-gta-6/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'robados junto a su taller' on /es/guias/secretos-gta-6/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'right next to his garage' on /guides/gta-6-how-to/ (content/learn/cut-claims.json)",
-  "cut claim still on the site: 'stolen right by his garage' on /guides/gta-6-map-leonida-places/ (content/learn/cut-claims.json)",
-  "gta6-sell-cars-where: removed claim 'Moses refuses cars stolen too close to his garage' still on the linked page /guides/gta-6-map-leonida-places/ (keywords 'right by his garage'): fix the page or the claim's keywords",
-  "gta6-sell-cars-where: removed claim 'Moses refuses cars stolen too close to his garage' still on the linked page /es/guias/mapa-gta-6/ (keywords 'junto a su taller'): fix the page or the claim's keywords"
- ],
+ "problems": [],
  "warnings": [
   "no meta description on /e/answer/",
   "no meta description on /e/catdone/",
@@ -72,8 +62,6 @@
   "weakly linked page (2 internal links in): /map/places/",
   "weakly linked page (2 internal links in): /map/wildlife/"
  ],
- "site_commit": "96e3a12f120b",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-07T18:43"
+ "site_commit": "d8639ec8e9c6",
+ "checked_at": "2026-12-07T18:55"
 }

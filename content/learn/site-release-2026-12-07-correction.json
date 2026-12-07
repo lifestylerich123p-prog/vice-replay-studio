@@ -1,0 +1,64 @@
+{
+ "release": "site correction only (owner decision A, Dec 7: 'Site release and growth directive')",
+ "site_commit": "d8639ec",
+ "previous_live_commit": "96e3a12 (content identical to 5d74563 + a removed temporary Reel file)",
+ "changed_pages": [
+  "/guides/gta-6-how-to/",
+  "/guides/gta-6-map-leonida-places/",
+  "/es/guias/como-hacer-gta-6/",
+  "/es/guias/mapa-gta-6/",
+  "/es/guias/secretos-gta-6/"
+ ],
+ "change": "Removed the single-source Moses claim (cars stolen near his garage refused) and its EN/ES rewordings; nothing else changes.",
+ "held_out": "2 /v/ landing-page titles (gta6-interactive-map-howto-es, gta6-sell-cars-where) rebuilt with new Short titles: unrelated, kept in the site checkout stash 'held for the next release' and go out with the usability release",
+ "gate": "studio.release site: committed, sync, tests (passing run on this exact code), security clean, sitecheck 0 problems, push origin/main = d8639ec8",
+ "live_check": {
+  "at": "2026-12-07T18:55:13+0000",
+  "commit": "d8639ec",
+  "pages": [
+   {
+    "page": "/guides/gta-6-how-to/",
+    "status": 200,
+    "cut_claim_found": [],
+    "new_text": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/guides/gta-6-map-leonida-places/",
+    "status": 200,
+    "cut_claim_found": [],
+    "new_text": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/como-hacer-gta-6/",
+    "status": 200,
+    "cut_claim_found": [],
+    "new_text": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/mapa-gta-6/",
+    "status": 200,
+    "cut_claim_found": [],
+    "new_text": true,
+    "identical_to_commit": true,
+    "ok": true
+   },
+   {
+    "page": "/es/guias/secretos-gta-6/",
+    "status": 200,
+    "cut_claim_found": [],
+    "new_text": true,
+    "identical_to_commit": true,
+    "ok": true
+   }
+  ],
+  "all_pass": true
+ },
+ "site_wide_search": "0 files on the built site carry any recorded wording of the claim",
+ "rollback": "cd vicereplay-site && git revert d8639ec && python -m studio.release site (restores the 5 pages exactly as they were on 5d74563; no history rewrite)"
+}

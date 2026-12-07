@@ -1,0 +1,338 @@
+diff --git a/site/assets/vr-map-v2.js b/site/assets/vr-map-v2.js
+index cafd750..3788a23 100644
+--- a/site/assets/vr-map-v2.js
++++ b/site/assets/vr-map-v2.js
+@@ -197,9 +197,11 @@
+       (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
+       (p.st && ST[p.st] ? "<br>" + ST[p.st] : "") + (p.pr && PR[p.pr] ? '<br><small class="vrprec">' + PR[p.pr] + "</small>" : "") +
+       (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
+-      "<br>" + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
++      // Dec 7 growth phase (G1): the actions are one row; when a long popup scrolls on a phone, that row stays in view
++      // at its bottom (map CSS: .leaflet-popup-scrolled .vract), so Mark as found / Copy link / Save never need a scroll.
++      '<div class="vract">' + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
+       '<button type="button" class="vrlink" data-copy="' + p.id + '">🔗 ' + T.copy + "</button>" +
+-      '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button>";
++      '<button type="button" class="vrfav" data-fav="' + p.id + '">' + (fav[p.id] ? "★ " + T.faved : "☆ " + T.fav) + "</button></div>";
+   }
+   D.pins.forEach(function (p) {
+     var c = D.cats.filter(function (x) { return x.id === p.cat; })[0];
+@@ -233,20 +235,27 @@
+     return true;
+   }
+ 
+-  var counter;
++  var counter, toggle;
++  // Dec 7 audit follow-up: the "Layers" button counts the pins on the map now (search, layers, "hide found", favourites
++  // and chapter filters included): "(52)" when every pin shows, "(3/52)" while a filter hides some.
++  function layersLabel(shown) {
++    return "☰ " + T.layers + " (" + (shown === D.pins.length ? shown : shown + "/" + D.pins.length) + ")";
++  }
+   function refresh() {
+-    var n = 0;
++    var n = 0, shown = 0;
+     D.pins.forEach(function (p) {
+       var m = markers[p.n], f = !!found[p.id];
+       if (f && !NOTRACK[p.cat]) n++;
+       var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && !(myChap && p.ch && p.ch > myChap) &&
+         (!query || F.match(p._h, query));
++      if (show) shown++;
+       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
+       if (!show && layers[p.cat].hasLayer(m)) layers[p.cat].removeLayer(m);
+       var ic = m.getElement && m.getElement();
+       if (ic) ic.classList.toggle("vrdone", f);
+     });
+     if (counter) counter.textContent = T.count + ": " + n + "/" + tracked.length;
++    if (toggle) toggle.textContent = layersLabel(shown);
+     var nf = Object.keys(fav).length, fc = document.querySelector(".vrlegend [data-favcnt]");
+     if (fc) fc.textContent = " " + nf;
+     var tb = document.querySelector(".vrlegend [data-today]");
+@@ -370,7 +379,7 @@
+   var ctl = L.control({position: "topright"});
+   ctl.onAdd = function () {
+     var box = L.DomUtil.create("div", "vrlegend" + (compact ? "" : " open"));
+-    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !compact + '">☰ ' + T.layers + " (" + D.pins.length + ")</button>" +
++    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !compact + '">' + layersLabel(D.pins.length) + "</button>" +
+       '<button type="button" class="vrlink vrfullbtn" data-full>⛶ ' + T.full + "</button>" +
+       '<div class="vrbody">' + (tracked.length ? '<button type="button" class="vrtoday" data-today="0"></button>' : "") +
+       '<input type="search" class="vrsearch" placeholder="' + T.search + '" aria-label="' + T.search + '">' +
+@@ -394,6 +403,7 @@
+     });
+     box.querySelector("[data-full]").addEventListener("click", toggleFull);
+     counter = box.querySelector(".vrcount");
++    toggle = box.querySelector(".vrtoggle");
+     box.querySelector("[data-hide]").checked = !!hideFound;
+     box.addEventListener("change", function (e) {
+       if (e.target.hasAttribute("data-hide")) { hideFound = e.target.checked; save(HIDE, hideFound); }
+diff --git a/tests/test_map_layers_count.py b/tests/test_map_layers_count.py
+new file mode 100644
+index 0000000..d28f524
+--- /dev/null
++++ b/tests/test_map_layers_count.py
+@@ -0,0 +1,51 @@
++"""Dec 7 growth phase, G1 (docs/proposals/map-layers-count-RECEIPT.md): the map's "Layers" button counts the pins that
++are on the map, not every pin. Before, it said "(52)" while a search hid 51 of them; on phones a one-result search also
++closes the panel, so the closed button was the only hint that a filter was on.
++
++Fast checks only (no site build): the label rule runs in Node when it is installed; the wiring is checked in the source.
++The browser check (search, no match, layers off/on, EN + ES, iPhone + laptop) is in the receipt."""
++import json
++import re
++import shutil
++import subprocess
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++V2 = (ROOT / "site/assets/vr-map-v2.js").read_text()
++
++
++def function_source(name):
++    m = re.search(r"\n  function " + name + r"\(.*?\n  }\n", V2, re.S)
++    assert m, name + " not found in vr-map-v2.js"
++    return m.group(0)
++
++
++class LayersCount(unittest.TestCase):
++    def test_button_starts_with_every_pin(self):
++        self.assertIn("'\">' + layersLabel(D.pins.length) + \"</button>\"", V2)
++        self.assertNotIn('T.layers + " (" + D.pins.length + ")', V2)   # the old fixed count is gone
++
++    def test_refresh_counts_the_pins_it_shows(self):
++        body = function_source("refresh")
++        self.assertIn("if (show) shown++;", body)
++        self.assertIn("if (toggle) toggle.textContent = layersLabel(shown);", body)
++        # counted from the same "show" that adds/removes the marker, so label and map can't disagree
++        self.assertLess(body.index("var show ="), body.index("if (show) shown++;"))
++        self.assertLess(body.index("if (show) shown++;"), body.index("if (show && !layers[p.cat].hasLayer(m))"))
++
++    def test_toggle_is_found_once_with_the_legend(self):
++        self.assertIn('toggle = box.querySelector(".vrtoggle");', V2)
++
++    @unittest.skipUnless(shutil.which("node"), "node not installed")
++    def test_label_rule_in_node(self):
++        src = function_source("layersLabel")
++        js = ("var T={layers:'Layers & search'}, D={pins:new Array(52)};" + src +
++              "console.log(JSON.stringify([layersLabel(52), layersLabel(1), layersLabel(0), layersLabel(40)]));")
++        out = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
++        self.assertEqual(out, ["☰ Layers & search (52)", "☰ Layers & search (1/52)", "☰ Layers & search (0/52)",
++                               "☰ Layers & search (40/52)"])
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tests/test_map_touch_targets.py b/tests/test_map_touch_targets.py
+new file mode 100644
+index 0000000..92e3de7
+--- /dev/null
++++ b/tests/test_map_touch_targets.py
+@@ -0,0 +1,80 @@
++"""Dec 7 growth phase, G1 (docs/proposals/map-touch-targets-RECEIPT.md): 44 px targets for the map controls people
++tap again and again on a phone (zoom, popup x, Layers, popup buttons, the Layers panel rows), and the popup's action row stays in view when a long popup scrolls.
++
++Fast checks on the source (no site build, and tools/site_guides.py is parsed, never imported). The browser checks
++(sizes on iPhone 13 / Pixel 7 / iPhone SE / laptop, all 52 popups, map area under the controls) are in the receipt."""
++import ast
++import re
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++V2 = (ROOT / "site/assets/vr-map-v2.js").read_text()
++
++
++def map_v2_css():
++    tree = ast.parse((ROOT / "tools/site_guides.py").read_text())
++    for node in tree.body:
++        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == "MAP_V2_CSS" for t in node.targets):
++            return ast.literal_eval(node.value)
++    raise AssertionError("MAP_V2_CSS not found")
++
++
++CSS = map_v2_css()
++
++
++def coarse_block():
++    m = re.search(r"@media \(pointer:coarse\)\{(.*?\})\}", CSS)
++    assert m, "no @media (pointer:coarse) block in MAP_V2_CSS"
++    return m.group(1)
++
++
++class TouchTargets(unittest.TestCase):
++    def test_phone_controls_are_44px(self):
++        block = coarse_block()
++        self.assertIn("#vrmap.leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px}", block)   # zoom
++        self.assertIn("#vrmap a.leaflet-popup-close-button{width:44px;height:44px;", block)                   # popup x
++        self.assertIn("#vrmap .vrtoggle{min-height:44px}", block)                                             # Layers
++        for sel in (".leaflet-popup-content .vrbtn", ".leaflet-popup-content .vrlink", ".leaflet-popup-content .vrfav",
++                    ".vrlegend .vrtoday", ".vrlegend .vrsearch", ".vrprog .vrbtn"):
++            self.assertIn(sel, block)
++        self.assertRegex(block, r"\.vrprog \.vrbtn\{min-height:44px\}")
++
++    def test_layer_rows_are_whole_row_44px_targets(self):
++        # axe (WCAG 2.2 SC 2.5.8) flagged the layer checkboxes on phones: 13 px boxes in 20 px rows. Each row is a
++        # <label>, so a 44 px row is the target; the box itself is 20 px and never squeezed (flex:none)
++        block = coarse_block()
++        self.assertIn("#vrmap .vrlegend label{min-height:44px}", block)
++        self.assertIn("#vrmap .vrlegend input[type=checkbox]{flex:none;width:20px;height:20px;margin:0}", block)
++        # two layer rows to a line, so the open panel barely grows and "Next unfound" stays where it was
++        self.assertIn("#vrmap .vrbody>label{display:inline-flex;width:50%;box-sizing:border-box;", block)
++        outside = CSS.replace("@media (pointer:coarse){" + block + "}", "")
++        self.assertNotIn("label{min-height:44px}", outside)                    # laptop panel unchanged
++        self.assertNotIn(".vrbody>label{display:inline-flex", outside)
++
++    def test_closed_layers_button_keeps_its_height(self):
++        # the 44 px button replaces the closed panel's padding, so the closed panel is no taller than before (44 px)
++        self.assertIn("#vrmap.vrcompact .vrlegend:not(.open){padding-top:0;padding-bottom:0}", coarse_block())
++
++    def test_mouse_sizes_unchanged(self):
++        outside = CSS.replace("@media (pointer:coarse){" + coarse_block() + "}", "")
++        self.assertNotIn("44px;height:44px;line-height:44px", outside)        # zoom stays Leaflet's 30 px with a mouse
++        self.assertIn(".leaflet-popup-content .vrbtn,.leaflet-popup-content .vrlink,.leaflet-popup-content .vrfav"
++                      "{min-height:32px;padding:4px 8px}", outside)
++        self.assertNotIn("leaflet-popup-close-button", outside)
++
++    def test_popup_actions_are_one_row_that_stays_in_view(self):
++        self.assertIn("'<div class=\"vract\">' + (NOTRACK[p.cat] ? \"\" : '<button type=\"button\" class=\"vrbtn\" data-found=", V2)
++        row = V2[V2.index("'<div class=\"vract\">'"):]
++        row = row[:row.index("</div>\";") + 8]
++        for attr in ("data-found", "data-copy", "data-fav"):
++            self.assertIn(attr, row)
++        self.assertIn(".leaflet-popup-scrolled .vract{position:sticky;bottom:0;background:#fff;", CSS)
++
++    def test_copy_fallback_box_lands_in_the_row(self):
++        # copyLink's manual box goes into the button's parent, which is now the action row (visible when it sticks)
++        self.assertIn("btn.parentNode.appendChild(box);", V2)
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tests/test_progress_cls.py b/tests/test_progress_cls.py
+new file mode 100644
+index 0000000..c92ad30
+--- /dev/null
++++ b/tests/test_progress_cls.py
+@@ -0,0 +1,60 @@
++"""Dec 7 growth phase, G1 (docs/proposals/progress-cls-RECEIPT.md): /progress/ and /es/progreso/ must not jump while the
++dashboard script draws (lab CLS before: 0.194 EN, 0.178 ES on a desktop screen; after: 0.008).
++
++Fast checks on the source (no site build, and tools/site_guides.py is parsed, never imported). The browser checks
++(CLS at 0 / 400 / 1500 ms script delay on desktop + phones, script blocked, JavaScript off, progress preservation
++9/9 with the pre-v2 save format) are in the receipt."""
++import ast
++import re
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++SRC = (ROOT / "tools/site_guides.py").read_text()
++PROGRESS_JS = (ROOT / "site/assets/vr-progress.js").read_text()
++
++
++def constant(name):
++    for node in ast.parse(SRC).body:
++        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == name for t in node.targets):
++            return ast.literal_eval(node.value)
++    raise AssertionError(f"{name} not found in tools/site_guides.py")
++
++
++def progress_page_source():
++    for node in ast.parse(SRC).body:
++        if isinstance(node, ast.FunctionDef) and node.name == "progress_page":
++            return ast.get_source_segment(SRC, node)
++    raise AssertionError("progress_page not found")
++
++
++HOLD = constant("PROGRESS_HOLD")
++PAGE = progress_page_source()
++
++
++class ProgressLayoutShift(unittest.TestCase):
++    def test_hold_runs_first_inside_the_dashboard_section(self):
++        # inline, before the dashboard markup, so the space exists before the first paint
++        self.assertIn("f'<section id=\"vr-me\">{PROGRESS_HOLD}<div class=\"vrme-js\">'", PAGE)
++        self.assertTrue(HOLD.startswith("<script>") and HOLD.endswith("</script>"))
++        self.assertIn('document.getElementById("vr-me")', HOLD)
++        self.assertIn('r.classList.add("vrme-pre")', HOLD)
++
++    def test_space_is_reserved_only_until_the_dashboard_is_drawn(self):
++        self.assertIn('#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}', PAGE)
++        # vr-progress.js marks the dashboard as drawn with vrme-on; that releases the reserved space
++        self.assertIn('root.classList.add("vrme-on")', PROGRESS_JS)
++
++    def test_space_is_given_back_if_the_script_never_runs(self):
++        self.assertIn('addEventListener("load"', HOLD)
++        self.assertIn('if(!r.classList.contains("vrme-on"))r.classList.remove("vrme-pre")', HOLD)
++
++    def test_no_storage_no_network_in_the_hold(self):
++        for word in ("localStorage", "sessionStorage", "fetch", "XMLHttpRequest", "sendBeacon", "cookie", "src="):
++            self.assertNotIn(word, HOLD)
++        self.assertLess(len(HOLD), 260)
++        self.assertIsNone(re.search(r"<script[^>]+src", HOLD))
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/tools/site_guides.py b/tools/site_guides.py
+index c4ee1d0..f1a0ebd 100644
+--- a/tools/site_guides.py
++++ b/tools/site_guides.py
+@@ -1285,7 +1285,23 @@ MAP_V2_CSS = (  # Dec 7 (VR_MAP_V2 only): status labels, dashed ring for approxi
+     'border-radius:0;margin:0}#vrmap.vrfull .leaflet-top{top:env(safe-area-inset-top,0px)}'
+     '#vrmap.vrfull .leaflet-bottom{bottom:env(safe-area-inset-bottom,0px)}#vrmap.vrfull .leaflet-left{left:env(safe-area-inset-left,0px)}'
+     '#vrmap.vrfull .leaflet-right{right:env(safe-area-inset-right,0px)}.vrcats a{font-weight:700}'
+-    '.vrtoggle,.vrlegend .vrlink{min-height:28px}')
++    '.vrtoggle,.vrlegend .vrlink{min-height:28px}'
++    # Dec 7 growth phase (G1, docs/proposals/map-touch-targets-RECEIPT.md): phones and tablets only (primary pointer is a
++    # finger), the controls people tap again and again get 44 px targets. The popup x keeps its place and look: only
++    # its tap area grows, partly past the popup's corner, where a tap on the map closes the popup anyway.
++    '@media (pointer:coarse){#vrmap.leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px}'
++    '#vrmap a.leaflet-popup-close-button{width:44px;height:44px;top:-6px;right:-10px;font:18px/44px Tahoma,Verdana,sans-serif}'
++    '#vrmap .vrtoggle{min-height:44px}#vrmap.vrcompact .vrlegend:not(.open){padding-top:0;padding-bottom:0}'
++    '.leaflet-popup-content .vrbtn,.leaflet-popup-content .vrlink,.leaflet-popup-content .vrfav,'
++    '.vrlegend .vrtoday,.vrlegend .vrsearch,.vrprog .vrbtn{min-height:44px}'
++    # the layer and filter rows (Places, Easter eggs ... Hide found, Favourites) were 20 px tall with 13 px boxes. Each
++    # row is its label, so 44 px rows make whole-row targets; the six layer rows sit two to a line so the panel grows
++    # ~12 px, not ~150, and "Next unfound" stays where it was (one column of 44 px rows pushed it out of view)
++    '#vrmap .vrlegend label{min-height:44px}#vrmap .vrlegend input[type=checkbox]{flex:none;width:20px;height:20px;margin:0}'
++    '#vrmap .vrbody>label{display:inline-flex;width:50%;box-sizing:border-box;vertical-align:top;padding-right:4px;line-height:1.25}}'
++    # the popup's action row stays in view at the bottom of a popup that scrolls (before: 28 of 52 popups on an iPhone 13
++    # hid Mark as found / Copy link / Save below the fold); a soft edge shows there is more text above it
++    '.leaflet-popup-scrolled .vract{position:sticky;bottom:0;background:#fff;box-shadow:0 -10px 8px -8px rgba(13,7,23,.28)}')
+ 
+ 
+ _MAP_V2_QUAL = None
+@@ -1871,6 +1887,15 @@ def tracker_html(lang, n_spots, n_veh):
+             f'<p class="fine">{nt}</p>')
+ 
+ 
++# Dec 7 growth phase (G1, docs/proposals/progress-cls-RECEIPT.md): the dashboard is hidden until vr-progress.js has
++# drawn it, so on a desktop screen the text under it (and the footer) showed first and then jumped down (CLS 0.194 EN,
++# 0.178 ES). With JavaScript on, this inline line reserves one screen for the dashboard (CSS: #vr-me.vrme-pre), so what
++# follows starts below the screen and nothing visible moves. If the dashboard script never runs (blocked, offline
++# without a cache), the space is given back when the page has loaded. Nothing is stored or sent.
++PROGRESS_HOLD = ('<script>(function(r){r.classList.add("vrme-pre");addEventListener("load",function(){'
++                 'if(!r.classList.contains("vrme-on"))r.classList.remove("vrme-pre")})})(document.getElementById("vr-me"))</script>')
++
++
+ def progress_page(lang="en"):
+     import shutil
+     es = lang == "es"
+@@ -1959,7 +1984,8 @@ def progress_page(lang="en"):
+              '.vrme-table{width:100%;border-collapse:collapse;margin:8px 0}.vrme-table th,.vrme-table td{text-align:left;'
+              'padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.vrme-table b{font-size:18px}'
+              '.vrme-item .vrme-own{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
+-             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}</style>')
++             '.vrme-own[aria-pressed=true]{background:#0a7a45;border-color:#0a7a45;color:#fff}'
++             '#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}</style>')
+     # Nov 29 (owner: tracker adoption): a visitor from a promo lands on 0 found. Say in three steps how to start and
+     # how to come back, before anything else. No new data is collected: it's the same browser-only storage.
+     how = (('Cómo funciona', ('Abre el mapa y toca un lugar, o elige uno de la lista de abajo.',
+@@ -1981,7 +2007,7 @@ def progress_page(lang="en"):
+     body = (style + f'<h1>{L[0]}</h1><p class="lede">{L[1]}</p>' + howto
+             + '<p class="vrme-js"><button type="button" id="vrme-awake" hidden></button> <span id="vrme-awake-msg" class="fine"></span></p>'
+             + f'<noscript><p class="note">{L[17]}</p></noscript>'
+-            + f'<section id="vr-me"><div class="vrme-js">'
++            + f'<section id="vr-me">{PROGRESS_HOLD}<div class="vrme-js">'
+             + f'<label for="vrme-chap"><b>{L[2]}</b></label><br><select id="vrme-chap">{opts}</select><p class="fine">{L[4]}</p>'
+             + f'<div class="vrme-score"><p style="margin:0 0 8px"><span id="vrme-count">–</span> <span id="vrme-of"></span></p>'
+             + f'<progress id="vrme-bar" max="100" value="0" aria-label="{L[18]}"></progress><p id="vrme-locked" class="fine"></p></div>'

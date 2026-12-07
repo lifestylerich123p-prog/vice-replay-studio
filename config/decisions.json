@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 34,
+ "version": 35,
  "updated": "2026-12-07",
- "sha": "1c1535f3eec9",
+ "sha": "49e604b2e198",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -707,6 +707,19 @@
     "studio/approvals.py",
     "studio/expreadout.py"
    ]
+  },
+  {
+   "id": "site-release-growth-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Owner Dec 7 'Site release and growth directive', decision A. 1 Correction-only site deployment AUTHORIZED: remove the insufficiently supported Moses claim (cars stolen near his garage) and its EN/ES rewordings from the 5 affected live pages; full release gate; verify every affected page live; keep rollback possible; never combine it with unrelated changes. After it verifies, PREPARE the 3 usability improvements (44 px touch targets, Layers count, progress-page layout stability) as a SEPARATE release (prepared, not deployed by this decision). 2 Investigate the 'wrong SSD' Short (hook, search intent, retention, subscriber conversion, related-video, buying-guide relevance, affiliate potential) with Pedro; a few genuinely distinct follow-up concepts, never a repeat; existing scheduled content stays. 3 Interactive map: strengthen the YouTube -> website connection; priority = useful map features, accurate locations, mobile usability, returning visitors; shared website traffic is never credited to a single Short without evidence. 4 Spanish: keep the Dec 13 terminology research and the Dec 15 car-selling date (subject to final QA); use the best-supported word; never invent Trends results or read insufficient data as zero. 5 Money: get the next Amazon Associates report first; track clicks, ordered, shipped, returned, actual commissions, buying-guide traffic and revenue vs operating costs over consistent periods; clicks are never revenue. 6 Schedules and registered experiments unchanged; car-selling and bank-vault experiments separate; remaining gameplay claims re-verified against reliable current evidence. 7 Coordinate with Maintenance on Mac health/workload; Vice Replay stays lightweight (no unnecessary local renders, repeated tests or duplicated research); all safeguards stay; additional spending $0. Report the correction's live status to My AI Projects.",
+   "source": "owner Dec 7, 'VICE REPLAY — SITE RELEASE AND GROWTH DIRECTIVE' (Decision: A)",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com",
+   "enforced_by": [
+    "studio/release.py",
+    "studio/sitecheck.py",
+    "studio/revenue.py"
+   ]
   }
  ],
  "changelog": [
@@ -879,6 +892,11 @@
    "version": 34,
    "date": "2026-12-07",
    "why": "pedro-handoff-dec7: owner Dec 7 Pedro growth handoff (measurement first, car-selling pilot, conversion measurement, Dec 13 scout, funnel; no new infra/spend/schedule/deploy)"
+  },
+  {
+   "version": 35,
+   "date": "2026-12-07",
+   "why": "Dec 7 site release + growth directive (decision A: correction-only deployment)"
   }
  ],
  "events": []
