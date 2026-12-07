@@ -140,11 +140,27 @@ def wants_link(ep):
     return bool(ep.get("site_target") or ep.get("site_target_es")) or mix.category(ep) in ("location", "map_tutorial", "secrets")
 
 
-def target(ep, lang):
+def pin_for(slug, lang, pins=None):
+    """Dec 7 live audit (growth): the one map pin whose "videos" list names this Short (site/map-pins.json, the same
+    record the map's "Watch the Short" links use), or None. A Short listed on several pins (mod shops, Ultimate cars,
+    the secrets guide) has no single spot and keeps the plain map page."""
+    if pins is None:
+        try:
+            pins = json.loads((ROOT / "site" / "map-pins.json").read_text()).get("pins", [])
+        except (OSError, ValueError):
+            return None
+    ids = [p["id"] for p in pins if slug in (p.get("videos") or []) and p.get(lang)]
+    return ids[0] if len(ids) == 1 else None
+
+
+def target(ep, lang, pins=None):
     t = ep.get("site_target_es" if lang == "es" else "site_target")
-    if isinstance(t, str) and t:
+    if isinstance(t, str) and t and t != DEFAULT[lang]:
         return t
-    return DEFAULT[lang]
+    # a single-spot Short opens the map ON its pin (only 6 of 194 counted links did on Dec 7: viewers who came from
+    # "where is X" landed on a 52-pin map and had to search again)
+    pin = pin_for(ep.get("slug", ""), lang, pins)
+    return DEFAULT[lang] + (f"#{pin}" if pin else "")
 
 
 def short_path(slug, lang):

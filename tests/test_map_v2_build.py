@@ -233,8 +233,16 @@ class ProgressPreserved(unittest.TestCase):
         v2 = (ROOT / "site/assets/vr-map-v2.js").read_text()
         self.assertEqual(self.KEYS.findall(v1), ['var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";'])
         self.assertEqual(self.KEYS.findall(v2), self.KEYS.findall(v1))
-        for fn in ("function load(k, d) {", "function save(k, v) {", "var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {})"):
-            self.assertEqual([ln for ln in v1.splitlines() if fn in ln], [ln for ln in v2.splitlines() if fn in ln], fn)
+        fn = "var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {})"
+        self.assertEqual([ln for ln in v1.splitlines() if fn in ln], [ln for ln in v2.splitlines() if fn in ln], fn)
+        # Dec 7 live audit: v2's load() also survives saved values of the wrong shape ("null", broken text) that stopped
+        # the whole map, and save() reports a refused write (tests/test_map_v2_browser.py checks both in a browser).
+        # What is written, and how a well-formed value is read, stay exactly v1's.
+        for js in (v1, v2):
+            self.assertIn("localStorage.setItem(k, JSON.stringify(v))", js)
+            self.assertIn("localStorage.getItem(k)", js)
+        self.assertIn("try { v = JSON.parse(raw); }", v2)
+        self.assertIn("if (v && typeof v === \"object\") return v;", v2)
         built = self.b["on"] / "js"
         self.assertEqual((built / "vr-map.js").read_bytes(), (ROOT / "site/assets/vr-map.js").read_bytes())
         self.assertEqual(self.KEYS.findall((built / "vr-map-v2.js").read_text()), self.KEYS.findall(v1))

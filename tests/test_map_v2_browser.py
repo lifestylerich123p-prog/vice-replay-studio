@@ -142,6 +142,30 @@ class MapV2InTheBrowser(unittest.TestCase):
         self.assertEqual(d["backup"]["app"], "vicereplay-progress")
         self.assertEqual(sorted(d["backup"]["found"]), d["after"]["stored"])
 
+    def test_saved_data_of_the_wrong_shape_never_stops_the_map(self):
+        """Dec 7 live audit: "null" / broken text in storage left the map with no pins at all."""
+        d = self.check("saved-data-of-the-wrong-shape")
+        self.assertGreater(d["markers"], 10)
+        self.assertRegex(d["counter"], r"\b1/")
+
+    def test_a_save_the_browser_refuses_is_reported_on_the_map(self):
+        """Dec 7 live audit: in a private window / full storage "Mark as found" looked saved but wasn't."""
+        d = self.check("failed-save-warns")
+        self.assertEqual((d["n"], d["href"]), (1, "/progress/"))
+
+    def test_popups_stay_clear_of_the_map_controls(self):
+        """Dec 7 live audit: popups near the top slid under the zoom / full-screen / Layers buttons (phones) and the open
+        Layers panel (desktop): place name cut, × and Copy link unreachable."""
+        for label in ("phone", "small-phone", "desktop"):
+            d = self.check(f"popup-clear-of-controls-{label}")
+            self.assertTrue(all(p["closeOk"] and p["titleOk"] and p["inMap"] for p in d["popups"]), label)
+
+    def test_desktop_panel_leaves_the_pins_clickable(self):
+        """Dec 7 live audit: on a 1366x900 laptop the always-open Layers panel blocked 27 of 52 pins (42 at 1280x720)."""
+        d = self.check("desktop-panel-leaves-the-pins-clickable")
+        self.assertLessEqual(d["under"], 2)
+        self.assertIn("rab", d["searchOpened"])
+
     def test_no_console_errors(self):
         self.check("console-errors")
 

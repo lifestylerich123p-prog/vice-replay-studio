@@ -14,6 +14,11 @@
     match: function (h, q) { return h.indexOf(String(q || "").toLowerCase().trim()) >= 0; }};
   var D = JSON.parse(data.textContent), es = D.lang === "es", W = D.w, H = D.h, Z = 5;
   var phone = window.matchMedia && window.matchMedia("(max-width: 640px)").matches;
+  // Dec 7 live audit (desktop): the always-open Layers panel covered 36-46% of the 688 px page-column map on laptops and
+  // blocked 26-42 of the 52 pins at first view. A map narrower than 760 px starts with the panel closed behind the same
+  // "Layers & search" button as phones (CSS #vrmap.vrcompact); a wide map (full screen on a big screen) keeps it open.
+  var compact = phone || el.clientWidth < 760;
+  if (compact) el.classList.add("vrcompact");
   var T = es ? {found: "Encontrado", mark: "Marcar como encontrado", unmark: "Desmarcar", count: "Encontrados",
                 hide: "Ocultar encontrados", reset: "Borrar progreso", sure: "¿Borrar tu progreso?",
                 search: "Buscar en el mapa…", next: "Siguiente sin encontrar →", none: "¡Todo encontrado!",
@@ -24,7 +29,9 @@
                 chap: "Mi capítulo", chapAll: "Todos", needs: "Desde el capítulo", src: "Fuentes (guías)",
                 nearest: "📍 El más cercano sin encontrar", route: "🧭 Ruta: 5 cercanos", readGuide: "📖 Leer la guía",
                 routeNote: "Orden en línea recta entre pines, no por carreteras del juego.",
-                fullExit: "Salir de pantalla completa", copyManual: "Copia este enlace:", approx: "zona aproximada"}
+                fullExit: "Salir de pantalla completa", copyManual: "Copia este enlace:", approx: "zona aproximada",
+                noSave: "Este navegador no está guardando tu progreso (ventana privada o almacenamiento lleno). Guarda una copia en",
+                progress: "Progreso", progressUrl: "/es/progreso/"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
@@ -34,11 +41,42 @@
                 chap: "My chapter", chapAll: "All", needs: "From Chapter", src: "Sources (guides)",
                 nearest: "📍 Nearest unfound", route: "🧭 Route: 5 nearby", readGuide: "📖 Read the guide",
                 routeNote: "Straight-line order between pins, not in-game roads.",
-                fullExit: "Exit full screen", copyManual: "Copy this link:", approx: "approximate area"};
+                fullExit: "Exit full screen", copyManual: "Copy this link:", approx: "approximate area",
+                noSave: "This browser isn't saving your progress (private window or full storage). Back it up on",
+                progress: "Progress", progressUrl: "/progress/"};
   var ST = D.st || {}, PR = D.pr || {};  // status label HTML + precision notes, built from the location registry
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
-  function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
-  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } }
+  // Dec 7 live audit: a saved value of the wrong shape ("null", broken text) stopped the whole map (no pins). The
+  // wrong shape is ignored, a list of ids is read as ids, and unreadable text is kept once under <key>-unreadable
+  // instead of being overwritten by the next save.
+  function load(k, d) {
+    var raw, v;
+    try { raw = localStorage.getItem(k); } catch (e) { return d; }
+    if (!raw) return d;
+    try { v = JSON.parse(raw); } catch (e) { v = undefined; }
+    if (typeof d === "object") {
+      if (Array.isArray(v)) { var o = {}; v.forEach(function (x) { if (typeof x === "string") o[x] = 1; }); v = o; }
+      if (v && typeof v === "object") return v;
+    } else if (typeof v === typeof d) return v;
+    if (v !== null && k.indexOf("-unreadable") < 0 && !load(k + "-unreadable", "")) save(k + "-unreadable", raw);
+    return d;
+  }
+  // Dec 7 live audit: in a private window or with full storage, "Mark as found" looked saved but wasn't. Progress
+  // still works for this visit (kept in memory); the first failed save says so once, with the way to a backup.
+  var warned = false;
+  function save(k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { if (!warned) { warned = true; noSave(); } return false; }
+  }
+  function noSave() {
+    var w = L.DomUtil.create("div", "vrwarn", el), a = document.createElement("a");
+    w.setAttribute("role", "alert");
+    w.style.cssText = "position:absolute;left:8px;right:8px;bottom:26px;z-index:850;background:#2a0a1c;color:#fff;" +
+      "border:2px solid #ff1f8e;border-radius:10px;padding:8px 10px;font:600 13px/1.4 var(--body,sans-serif)";
+    w.textContent = T.noSave + " ";
+    a.href = T.progressUrl; a.textContent = T.progress; a.style.color = "#00e5d2";
+    w.appendChild(a);
+    L.DomEvent.disableClickPropagation(w);
+  }
   var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false, myChap = load(CHAP, 0);
   // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
   // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
@@ -69,6 +107,52 @@
   map.on("zoomend", small);
   small();
   map.setMaxBounds(bounds.pad(0.15));
+  // Dec 7 live audit (phones): a popup near the top of the map sat under the zoom / full-screen / "Layers" buttons
+  // (place name cut, × unreachable) because the edge limit pulled the map back after Leaflet panned to fit it. While a
+  // popup is open the limit is relaxed, the popup keeps clear of those buttons and is never taller than the map.
+  var popOpen = null;
+  function topBand(only) {   // how far down the map's top buttons reach (only: just those matching that selector)
+    var top = el.getBoundingClientRect().top, b = 0;
+    [].forEach.call(el.querySelectorAll(".leaflet-top .leaflet-control"), function (c) {
+      var r = c.getBoundingClientRect();
+      if (r.height && r.height < el.clientHeight / 2 && (!only || c.matches(only))) b = Math.max(b, r.bottom - top);
+    });
+    return b;
+  }
+  var KEEP = ".vrlegend:not(.open)";   // phones: the closed "Layers & search" button never steps aside (search again)
+  // Any button or panel a popup still overlaps (desktop: the open "Layers" panel covered the × and "Copy link") steps
+  // aside while that popup is open; the attribution line stays.
+  function uncover() {
+    var pop = popOpen && popOpen.getElement(), r = pop && pop.getBoundingClientRect();
+    [].forEach.call(el.querySelectorAll(".leaflet-control:not(.leaflet-control-attribution), .vrhint"), function (c) {
+      c.style.visibility = "";
+      if (compact && c.matches(KEEP)) return;
+      var q = c.getBoundingClientRect();
+      c.style.visibility = r && q.width && q.left < r.right && q.right > r.left && q.top < r.bottom && q.bottom > r.top ? "hidden" : "";
+    });
+  }
+  map.on("popupopen", function (e) {
+    popOpen = e.popup;
+    if (compact) {
+      // Always below the "Layers" button (scrolling inside only when very tall); below every button when it fits there,
+      // otherwise the zoom / full-screen buttons it overlaps step aside until it closes (uncover). Leaflet keeps 20 px
+      // under a popup for its tip and 5 px from the map's edge.
+      var o = e.popup.options, all = topBand() + 8, keep = topBand(KEEP) + 8;
+      o.maxWidth = Math.max(160, Math.min(260, el.clientWidth - 64));
+      o.maxHeight = Math.max(120, el.clientHeight - keep - 70);
+      map.setMaxBounds(bounds.pad(1));
+      e.popup.update();
+      o.autoPanPaddingTopLeft = L.point(10, e.popup.getElement().offsetHeight + 28 + all <= el.clientHeight ? all : keep);
+      e.popup.update();
+    }
+    uncover();
+  });
+  map.on("moveend zoomend", function () { if (popOpen) uncover(); });
+  map.on("popupclose", function (e) {
+    if (popOpen === e.popup) popOpen = null;
+    uncover();
+    if (compact) setTimeout(function () { if (!popOpen) map.setMaxBounds(bounds.pad(0.15)); }, 0);
+  });
   if (L.Browser.touch && phone) {  // Nov 24 review: a swipe over the map moved the map, not the page
     map.dragging.disable();
     var hint = L.DomUtil.create("div", "vrhint", el);
@@ -123,7 +207,7 @@
     var icon = L.divIcon({className: "vrpin" + (p.ap ? " vrapprox" : ""), html: '<b style="background:' + c.color + '">' + p.n + "</b>", iconSize: [30, 30], iconAnchor: [15, 15]});
     var label = p.ap ? p.t + " (" + T.approx + ")" : p.t;  // an approximate pin never reads as an exact spot
     var m = L.marker(map.unproject([p.x * W, p.y * H], Z), {icon: icon, title: label, alt: label})
-      .bindPopup(function () { return popupHtml(p); }, {maxWidth: 260, autoPanPaddingTopLeft: L.point(10, phone ? 60 : 20)});
+      .bindPopup(function () { return popupHtml(p); }, {maxWidth: 260, autoPanPaddingTopLeft: L.point(10, compact ? 60 : 20)});
     m._vr = p;
     markers[p.n] = m;
     // v2: zoomed out, a tap on pins that sit on top of each other zooms in on them first, so each becomes its own
@@ -285,8 +369,8 @@
 
   var ctl = L.control({position: "topright"});
   ctl.onAdd = function () {
-    var box = L.DomUtil.create("div", "vrlegend" + (phone ? "" : " open"));
-    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !phone + '">☰ ' + T.layers + " (" + D.pins.length + ")</button>" +
+    var box = L.DomUtil.create("div", "vrlegend" + (compact ? "" : " open"));
+    box.innerHTML = '<button type="button" class="vrtoggle" aria-expanded="' + !compact + '">☰ ' + T.layers + " (" + D.pins.length + ")</button>" +
       '<button type="button" class="vrlink vrfullbtn" data-full>⛶ ' + T.full + "</button>" +
       '<div class="vrbody">' + (tracked.length ? '<button type="button" class="vrtoday" data-today="0"></button>' : "") +
       '<input type="search" class="vrsearch" placeholder="' + T.search + '" aria-label="' + T.search + '">' +
@@ -383,10 +467,10 @@
     if (!layers[m._vr.cat].hasLayer(m)) m.addTo(layers[m._vr.cat]);  // a hidden/found pin still opens from a link
     el.scrollIntoView({behavior: smooth ? "smooth" : "auto", block: "center"});
     var lg = el.querySelector(".vrlegend");
-    if (phone && lg) lg.classList.remove("open");
+    if (compact && lg) lg.classList.remove("open");
     // Nov 24 review: a centred pin opened its popup under the legend; land it in the lower third so the popup fits
     var pt = map.project(m.getLatLng(), 4).subtract([0, map.getSize().y * 0.2]);
-    if (!phone && lg && lg.classList.contains("open")) pt = pt.add([lg.offsetWidth / 2 + 10, 0]);  // clear of the legend
+    if (!compact && lg && lg.classList.contains("open")) pt = pt.add([lg.offsetWidth / 2 + 10, 0]);  // clear of the legend
     map.flyTo(map.unproject(pt, 4), 4, {duration: smooth ? 0.8 : 0.01});
     if (!map.dragging.enabled()) map.dragging.enable();
     var hn = el.querySelector(".vrhint");

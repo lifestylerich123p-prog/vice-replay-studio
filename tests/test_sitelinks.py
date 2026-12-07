@@ -81,3 +81,40 @@ def test_spanish_only_short_with_spanish_target_gets_a_link():
     """Nov 30: gta6-comprar-casas-es / gta6-ps4-xbox-one-es had only site_target_es and got no counted /v/ link."""
     from studio import sitelinks
     assert sitelinks.wants_link({"es_only": True, "site_target_es": "/es/guias/donde-se-puede-jugar-gta-6/"})
+
+
+class PinDeepLinkTest(unittest.TestCase):
+    """Dec 7 live audit: a "where is X" Short's counted link opens the map ON its pin (only 6 of 194 links did)."""
+    PINS = [{"id": "giant-crab", "en": {"t": "Giant crab"}, "es": {"t": "Cangrejo"}, "videos": ["crab", "guide"]},
+            {"id": "skunk-ape", "en": {"t": "Skunk ape"}, "es": {"t": "Skunk ape"}, "videos": ["guide"]},
+            {"id": "shop-a", "en": {"t": "A"}, "es": {"t": "A"}, "videos": ["shops"]},
+            {"id": "shop-b", "en": {"t": "B"}, "es": {"t": "B"}, "videos": ["shops"]},
+            {"id": "en-only", "en": {"t": "E"}, "videos": ["enonly"]}]
+
+    def test_single_spot_short_opens_its_pin_in_both_languages(self):
+        ep = {"slug": "crab"}
+        self.assertEqual(sitelinks.target(ep, "en", self.PINS), "/guides/gta-6-map-leonida-places/#giant-crab")
+        self.assertEqual(sitelinks.target(ep, "es", self.PINS), "/es/guias/mapa-gta-6/#giant-crab")
+        ep["site_target_es"] = "/es/guias/mapa-gta-6/"   # an explicit plain map target still gets the pin
+        self.assertEqual(sitelinks.target(ep, "es", self.PINS), "/es/guias/mapa-gta-6/#giant-crab")
+
+    def test_multi_spot_short_explicit_guide_and_missing_language_keep_their_page(self):
+        self.assertEqual(sitelinks.target({"slug": "shops"}, "en", self.PINS), "/guides/gta-6-map-leonida-places/")
+        self.assertEqual(sitelinks.target({"slug": "guide"}, "en", self.PINS), "/guides/gta-6-map-leonida-places/")
+        self.assertEqual(sitelinks.target({"slug": "crab", "site_target": "/guides/gta-6-masks/"}, "en", self.PINS),
+                         "/guides/gta-6-masks/")
+        self.assertEqual(sitelinks.target({"slug": "enonly"}, "es", self.PINS), "/es/guias/mapa-gta-6/")
+
+    def test_every_pin_link_in_the_real_data_names_an_existing_pin(self):
+        import json
+        pins = json.loads((sitelinks.ROOT / "site" / "map-pins.json").read_text())["pins"]
+        ids = {p["id"] for p in pins}
+        for p in sorted((sitelinks.ROOT / "episodes").glob("*.json")):
+            try:
+                ep = json.loads(p.read_text())
+            except ValueError:
+                continue
+            for lang in ("en", "es"):
+                frag = sitelinks.target(ep, lang, pins).partition("#")[2]
+                if frag and sitelinks.target(ep, lang, pins).startswith(sitelinks.DEFAULT[lang]):
+                    self.assertIn(frag, ids, f"{p.name} {lang}")

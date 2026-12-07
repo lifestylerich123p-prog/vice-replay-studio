@@ -45,5 +45,18 @@ class GearAdvisorData(unittest.TestCase):
         self.assertNotRegex(text.lower(), r"gta 6 (is|needs|requires) \d+ ?gb")
 
 
+class GearMenuTapTargets(unittest.TestCase):
+    """Dec 7 live audit: the hand-made /gear/ menu links were 23 px tall on phones. The advisor block the builder
+    injects carries the rule that lifts them to 32 px (measured in a phone-size browser on the staging build)."""
+
+    def test_advisor_block_lifts_the_menu_links(self):
+        import sys
+        sys.path.insert(0, str(ROOT))
+        from tools import site_guides
+        for lang in ("en", "es"):
+            self.assertIn("nav[aria-label=Menu]>a{display:inline-flex;align-items:center;min-height:32px}",
+                          site_guides.advisor_html(lang))
+
+
 if __name__ == "__main__":
     unittest.main()

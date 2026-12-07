@@ -1267,6 +1267,29 @@
    "measurement": "No studio release stops on a built-site test while the live site passes it",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-map-live-phone-checks",
+   "date": "2026-12-07",
+   "areas": [
+    "website"
+   ],
+   "title": "Map v2 passed its release checks but phone popups hid under the map buttons and bad saved data stopped the map",
+   "what_happened": "Dec 7 live audit after the Map v2 release: on iPhone/Android sizes a pin's popup opened under the top map buttons (its name and close button could not be tapped), the desktop legend covered popups, small phones cut popups off; a saved value of the wrong shape ('null', broken text) stopped the whole map with no pins; with storage blocked or full, 'Mark as found' looked saved but was lost. On laptops the always-open Layers panel covered 37-46% of the 688 px map and hid 26-42 of the 52 pins; a clicked pin's popup opened with its close button under the panel.",
+   "expected": "Every reachable pin opens a popup whose name and close button are visible and tappable on phones and desktop; any saved data or storage failure leaves a working map and tells the visitor when progress can't be saved.",
+   "evidence": "tools/live_audit.js against https://vicereplay.com (map/*/marker-tap FAIL, storage checks), screenshots close-covered-iPhone13.jpg / close-covered-Pixel7.jpg in the audit scratch folder; staging copy with the fix: 0 issues on iPhone 13, Pixel 7, iPhone SE, desktop.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The release checks opened popups at the map's default view and seeded only valid saved data; nothing measured popup geometry against the controls or fed the loader wrong shapes or a refusing localStorage."
+   },
+   "correction": "site/assets/vr-map-v2.js: popups placed below the top buttons (phones), controls under an open popup step aside, popup width capped to the screen; load() ignores wrong shapes, keeps unreadable text once under <key>-unreadable, save() reports a refused save with an on-map warning linking to the progress page. Ships with the next gated site release. A map narrower than 760 px (every laptop page column) starts with the panel closed behind the 'Layers & search' button, like phones; full screen on a big screen keeps it open.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_map_v2_browser.py::test_popups_stay_clear_of_the_map_controls"
+   },
+   "measurement": "tools/map_v2_check.js popup-clear-of-controls-{phone,small-phone,desktop}, saved-data-of-the-wrong-shape and failed-save-warns pass; tools/live_audit.js map/*/marker-tap PASS on the live site after the next release. Desktop: tools/map_v2_check.js desktop-panel-leaves-the-pins-clickable (at most 2 pins under a control at 1366x900; staging 0).",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

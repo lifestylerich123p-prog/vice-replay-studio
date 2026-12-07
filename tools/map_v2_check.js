@@ -187,6 +187,8 @@ async function boxes(page, sel) {
     // hit test (lesson L-walkthrough-blind-qa): what a finger at the centre of each control hits must be that control
     const covered = await page.evaluate(() => [].slice.call(document.querySelectorAll(
       '#vrmap .vrfs, #vrmap .leaflet-control-zoom a, #vrmap .vrtoggle, .leaflet-popup-content button')).filter(e => {
+        // a map button a popup overlaps steps aside while it is open (popup-clear-of-controls checks it comes back)
+        if (getComputedStyle(e).visibility === 'hidden') return false;
         const r = e.getBoundingClientRect(), h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
         return !(h && (h === e || e.contains(h)));
       }).map(e => e.className || e.tagName));
@@ -338,6 +340,107 @@ async function boxes(page, sel) {
       if (!/\b3\//.test(after.counter || '')) throw new Error('v2 counter says ' + after.counter);
       if (after.done !== 3) throw new Error('v2 shows ' + after.done + ' found markers, want 3');
       return { backup: { app: backup.app, v: backup.v, found: backup.found }, msg, after };
+    });
+  }
+
+  // Dec 7 live audit (tools/live_audit.js): saved progress of the wrong shape stopped the whole map; a save the browser
+  // refused looked saved; popups near the top slid under the map's controls (phones) or the open Layers panel (desktop).
+  await run('saved-data-of-the-wrong-shape', browser, {}, async (page, ctx) => {
+    await ctx.addInitScript(() => { try { if (!sessionStorage.getItem('vr-seeded')) { sessionStorage.setItem('vr-seeded', '1');
+      localStorage.setItem('vr-map-found', 'null'); localStorage.setItem('vr-map-saved', '{broken'); localStorage.setItem('vr-map-chapter', '"x"'); } } catch (e) {} });
+    await page.goto(BASE + MAP.en + '#giant-crab', { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 8000 });
+    await page.waitForSelector('.leaflet-popup-content [data-found]', { timeout: 8000 });
+    const markers = await page.locator('#vrmap .leaflet-marker-icon').count();
+    await page.click('.leaflet-popup-content [data-found]');
+    await page.waitForTimeout(300);
+    const st = await page.evaluate(() => ({ found: localStorage.getItem('vr-map-found'), keptAside: localStorage.getItem('vr-map-saved-unreadable'),
+      counter: (document.querySelector('.vrlegend .vrcount') || {}).textContent }));
+    if (st.found !== '{"giant-crab":1}') throw new Error('found progress after marking: ' + st.found);
+    if (JSON.parse(st.keptAside || 'null') !== '{broken') throw new Error('unreadable favourites were not kept aside: ' + st.keptAside);
+    return Object.assign({ markers }, st);
+  });
+  await run('failed-save-warns', browser, {}, async (page, ctx) => {
+    await ctx.addInitScript(() => { const set = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (k, v) { if (/^vr-map/.test(k)) throw new DOMException('full', 'QuotaExceededError'); return set.call(this, k, v); }; });
+    await page.goto(BASE + MAP.en + '#giant-crab', { waitUntil: 'load' });
+    await page.waitForSelector('.leaflet-popup-content [data-found]', { timeout: 8000 });
+    const before = await page.locator('.vrwarn').count();
+    await page.click('.leaflet-popup-content [data-found]');
+    await page.waitForSelector('.vrwarn', { timeout: 3000 });
+    const w = await page.evaluate(() => ({ n: document.querySelectorAll('.vrwarn').length, href: document.querySelector('.vrwarn a').getAttribute('href'),
+      text: document.querySelector('.vrwarn').textContent, counter: (document.querySelector('.vrlegend .vrcount') || {}).textContent }));
+    if (before || w.n !== 1 || w.href !== PROGRESS.en) throw new Error('warning: ' + JSON.stringify(w));
+    if (!/\b1\//.test(w.counter || '')) throw new Error('this visit lost the spot it marked: ' + w.counter);
+    return w;
+  });
+  const DESKTOP = { viewport: { width: 1366, height: 900 }, deviceScaleFactor: 1, isMobile: false, hasTouch: false,
+    userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' };
+  const SMALL = (() => { const d = Object.assign({}, devices['iPhone SE']); delete d.defaultBrowserType; return d; })();
+  // Dec 7 live audit (desktop): the always-open Layers panel hid 26-42 of the 52 pins on laptop screens at first view
+  await run('desktop-panel-leaves-the-pins-clickable', browser, { ctx: DESKTOP }, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.locator('#vrmap').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(400);
+    const r = await page.evaluate(() => {
+      let under = 0, total = 0;
+      document.querySelectorAll('#vrmap .leaflet-marker-icon').forEach(e => {
+        const q = e.getBoundingClientRect(), h = document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2);
+        total++;
+        if (h && h.closest('.leaflet-control')) under++;
+      });
+      const t = document.querySelector('.vrlegend .vrtoggle'), tr = t.getBoundingClientRect();
+      return { under, total, toggle: tr.width > 0 && tr.height >= 24, expanded: t.getAttribute('aria-expanded') };
+    });
+    if (r.under > 2 || !r.toggle || r.expanded !== 'false') throw new Error('panel: ' + JSON.stringify(r));
+    await page.click('.vrlegend .vrtoggle');          // one click opens search + layers
+    await page.fill('.vrlegend .vrsearch', 'giant crab');
+    await page.waitForSelector('.leaflet-popup-content', { timeout: 4000 });
+    r.searchOpened = await page.evaluate(() => document.querySelector('.leaflet-popup-content b').textContent);
+    return r;
+  });
+  for (const [label, extra] of [['phone', {}], ['small-phone', { ctx: SMALL }], ['desktop', { ctx: DESKTOP }]]) {
+    await run(`popup-clear-of-controls-${label}`, browser, extra, async page => {
+      await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+      await page.waitForSelector('#vrmap .leaflet-marker-icon');
+      await page.locator('#vrmap').scrollIntoViewIfNeeded();
+      await page.waitForTimeout(400);
+      const at = t => page.evaluate(tt => {   // a pin's centre, only where a tap really lands on it
+        const e = [...document.querySelectorAll('#vrmap .leaflet-marker-icon')].filter(x => x.getAttribute('title') === tt)[0];
+        if (!e) return null;
+        const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, h = document.elementFromPoint(x, y);
+        return h && (h === e || e.contains(h)) ? { x, y } : null;
+      }, t);
+      const titles = await page.evaluate(() => [...document.querySelectorAll('#vrmap .leaflet-marker-icon')]
+        .map(e => ({ t: e.getAttribute('title'), y: e.getBoundingClientRect().top })).sort((a, b) => a.y - b.y).map(p => p.t));
+      const seen = [];
+      for (const t of titles) {    // the pins nearest the top first: their popups have the least room
+        if (seen.length >= 3) break;
+        const p = await at(t);
+        if (!p) continue;
+        if (label === 'desktop') await page.mouse.click(p.x, p.y); else await page.touchscreen.tap(p.x, p.y);
+        await page.waitForTimeout(900);
+        const c = await page.evaluate(() => {
+          const pop = document.querySelector('.leaflet-popup');
+          if (!pop) return null;
+          const m = document.getElementById('vrmap').getBoundingClientRect(), r = pop.getBoundingClientRect();
+          const x = pop.querySelector('.leaflet-popup-close-button'), xr = x.getBoundingClientRect(), xh = document.elementFromPoint(xr.x + xr.width / 2, xr.y + xr.height / 2);
+          const b = pop.querySelector('.leaflet-popup-content b'), br = b.getBoundingClientRect(), bh = document.elementFromPoint(br.x + 4, br.y + br.height / 2);
+          return { title: b.textContent, closeOk: !!xh && (xh === x || x.contains(xh)), titleOk: !!bh && pop.contains(bh),
+                   inMap: r.top >= m.top - 1 && r.bottom <= m.bottom + 1 && r.left >= m.left - 1 && r.right <= m.right + 1 };
+        });
+        if (!c) continue;   // a tap on crowded pins zooms in instead (crowded-pin-tap)
+        seen.push(c);
+        if (!(c.closeOk && c.titleOk && c.inMap)) throw new Error('popup covered or cut: ' + JSON.stringify(c));
+        await page.click('.leaflet-popup-close-button');
+        await page.waitForTimeout(500);
+        if (await page.evaluate(() => [...document.querySelectorAll('#vrmap .leaflet-control')].some(e => e.style.visibility === 'hidden'))) {
+          throw new Error('map controls stayed hidden after the popup closed');
+        }
+      }
+      if (!seen.length) throw new Error('no popup opened');
+      return { popups: seen };
     });
   }
 
