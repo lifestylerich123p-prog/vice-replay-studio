@@ -61,3 +61,22 @@ effect ON (that order lets us open the Short on the visible change). If possible
 | 19 | Auto Drive | Gameplay > Accessibility > Auto Drive (Restricted/Unrestricted), set a waypoint, show the car driving itself | chase cam, HUD on | 15 s | dec6-es-7 |
 | 20 | High contrast / color | The contrast or color option, same street before and after | screen capture | 12 s | dec6-es-8 |
 | 21 | GPS voice | Audio settings: GPS voice on/off, then a turn with the voice audible (radio off) | HUD on | 12 s | dec6-es-9 |
+
+## Hardware photos for "proof demo" Shorts (owner Dec 7, "Post-deployment growth priorities" #3; OWNER-TODO #23)
+
+Authentic hardware imagery = the owner's own phone photos of their own console (rights record `owner-hardware-photos`,
+folder media/hardware/, never committed: the repo is public). Only with an M.2 SSD already at hand: nothing is bought
+for a video ($0). Console off and unplugged; no serial-number sticker, receipt, face or room details in frame; vertical,
+well lit. Steps are PlayStation's own (episodes/gta6-ps5-ssd-install.json, 12 quotes machine-verified Dec 7).
+
+| # | File | What it shows | Card |
+|---|---|---|---|
+| 22a | ps5-spacer.jpg | Open expansion slot, spacer + screw visible | frame 1: WRONG/RIGHT "move this spacer first" |
+| 22b | ps5-unplugged.jpg | Console off, cables out | step 1 |
+| 22c | ps5-cover-off.jpg | Cover off, expansion slot cover + its screw | step 2 |
+| 22d | ps5-spacer-moved.jpg | Spacer in the hole for the SSD's length | step 3 |
+| 22e | ps5-ssd-in.jpg | SSD with heatsink tilted in / screwed down | step 4 |
+| 22f | ps5-format-screen.jpg | TV with the formatting guide at first power-on (else Settings > Storage; that step is then re-sourced) | the result |
+
+Tell the main chat the model group on the back sticker (CFI-1xxx or CFI-2xxx/7xxx): the cover steps differ, the spacer
+step is in both.

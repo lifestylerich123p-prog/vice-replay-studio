@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 36,
+ "version": 37,
  "updated": "2026-12-07",
- "sha": "95d026bf5c7c",
+ "sha": "d4b7e8bcb0d1",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -733,6 +733,21 @@
     "studio/sitecheck.py",
     "studio/revenue.py"
    ]
+  },
+  {
+   "id": "post-deploy-growth-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "source": "owner Dec 7, 'VICE REPLAY — POST-DEPLOYMENT GROWTH PRIORITIES' (site ffd28f1, studio 9d40033, 907 tests acknowledged)",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com, operations",
+   "rule": "Owner Dec 7 'Post-deployment growth priorities' (usability deployment acknowledged: site ffd28f1, studio 9d40033, 907 tests). 1 Website: keep the current stable release; keep monitoring accuracy, availability, mobile usability and security; no unnecessary features or redesigns; keep the source-access reliability safeguard (studio.locintel keep_when_unreadable); the removal of the unsupported SSD install time ships in the next appropriate gated site release (no separate deploy for it alone). 2 Creative quality: coordinate with Pedro's new Creative Director and Audience Intelligence responsibilities; a stronger creative standard for Vice Replay with six priorities: immediate attention, a useful answer, visual proof, an original demonstration, sustained interest, a satisfying conclusion; Shorts must not all follow one identical visual template: develop several distinctive formats that keep the recognizable identity. 3 Hardware: the PS5 SSD installation concept is the priority; its opening immediately shows a practical installation question or a common compatibility mistake; authentic hardware imagery and verified manufacturer instructions only; the Xbox storage schedule stays; no redundant follow-ups just because one SSD Short performed well. 4 Revenue: OWNER-TODO #22 stays the existing Related Video task; once done, track what is available at 24 h, 72 h and 7 d; verified commissions, orders, returns, affiliate clicks, direct expenses and shared subscription costs stay separate; unavailable financial data is never reported as zero. 5 Operations: autonomous EN + ES publishing continues; factual, creative, audiovisual, licensing and security gates stay; all current experiments and the Dec 13 Spanish scout stay; cloud resources used efficiently, nonessential maintenance batched; additional spending $0; keep Pedro, Maintenance and My AI Projects informed. Priority: measurable audience growth and verified revenue, not infrastructure expansion.",
+   "enforced_by": [
+    "studio/locintel.py",
+    "studio/formats.py",
+    "studio/revenue.py",
+    "content/monetization/operating-costs.json",
+    "studio/release.py"
+   ]
   }
  ],
  "changelog": [
@@ -915,6 +930,11 @@
    "version": 36,
    "date": "2026-12-07",
    "why": "owner Dec 7 usability release GO + business growth (usability-growth-dec7)"
+  },
+  {
+   "version": 37,
+   "date": "2026-12-07",
+   "why": "owner Dec 7 post-deployment growth priorities (post-deploy-growth-dec7)"
   }
  ],
  "events": []

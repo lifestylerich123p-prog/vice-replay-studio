@@ -118,6 +118,19 @@ Per-segment keys (all optional) in `short` / `segments`:
   per step, one-tap close; pilot episodes/gta6-bank-vault-how.json), `location-intro` (17-29 s: the place's own
   official screenshot full-bleed under one line of lettering, `"payoff": false` on card 1, then a `route` map and one
   detail card), `map-challenge` (15-25 s: a 3-option `quiz` "Where is X?", then the `area` reveal, then the prompt).
+  `proof-demo` (20-29 s, owner Dec 7 'Post-deployment growth priorities'): a real demonstration on OUR OWN pictures
+  (media/hardware/ or media/gameplay/): a WRONG/RIGHT `versus` on the photo (the mistake or practical question), one
+  numbered step per photo, the finished result on screen (`"result": true`), then the prompt; pilot
+  episodes/gta6-ps5-ssd-install.json (waits for the owner's photos, OWNER-TODO #23). Card photo backgrounds now go
+  through the rights gate like footage.
+- **Creative standard (owner Dec 7, decision post-deploy-growth-dec7 #2)**: before booking a Short run
+  `python -m studio.formats review episodes/<slug>.json`: immediate attention (first line <= 12 words on a real picture,
+  a payoff picture, a quiz or a versus), a useful answer (an answer card within ~8 s), visual proof (>= 60% of cards on a
+  real picture, map or gameplay), an original demonstration (our own capture or our own map work), sustained interest
+  (no card over ~6 s, never 4+ identical cards in a row), a satisfying conclusion (a result or recap before the prompt,
+  not a plug). Report-only proxies, never a view prediction; the gate stays the only blocker. `python -m studio.formats
+  variety --lang en|es` lists the next booked Shorts' visual template (first card + background) and flags 3+ in a row:
+  give the next free slot a different recipe so the channel keeps one identity across several formats.
 - `chart` (Nov 22): our own animated graphic as the segment's picture (studio/charts.py), e.g.
   `{"type": "bars", "items": [["IShowSpeed, launch", 68.7], ["CarryMinati", 18.1]], "unit": "M", "highlight": 0,
   "note": "YouTube view counts, Nov 22"}` (a leaderboard that grows, max 6 rows) or `{"type": "counter", "value": 3.79,

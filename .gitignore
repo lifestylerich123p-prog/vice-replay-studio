@@ -12,6 +12,8 @@ assets/voice/
 
 # gameplay pulled from Google Drive each run (too big for git)
 media/gameplay/
+# owner hardware photos (private surroundings; pulled from Drive, never committed)
+media/hardware/
 
 # vice system: rendered project media and regenerable exports stay local
 projects/*/*.mp4

@@ -13,7 +13,12 @@ ledger, sources and final words are still written by hand, and studio.vice publi
         --from "Vice City" --photo media/official/<exact-place>.jpg
     python -m studio.formats new map-challenge gta6-x-quiz --title "Find X on the GTA 6 map" --place "Key Lento" \
         --options "Key Lento;Port Gellhorn;Ambrosia"
+    python -m studio.formats new proof-demo gta6-ps5-ssd-install --title "How to install an SSD in PS5 for GTA 6" \
+        --question "Move this spacer first?" --wrong "SPACER LEFT|✗" --right "SPACER AT YOUR SSD'S SIZE|✓" \
+        --steps "power-off.jpg|Off, unplugged, cooled;slot.jpg|Slot cover off" --result format-screen.jpg
     python -m studio.formats check episodes/<slug>.json     # recipe rules: first frame, words, card order, TODOs
+    python -m studio.formats review episodes/<slug>.json    # creative standard: the 6 priorities (report-only)
+    python -m studio.formats variety [--lang en|es]         # are the next booked Shorts all one visual template?
 
 Recipes (the why: content/learn/competitor-channels.json + the Dec 6 scout; EN how-tos of 46-75 s ran 1.61x the
 channel median on the competitors we track, and our own Nov 22-Dec 6 data put search-answer Shorts first):
@@ -24,6 +29,17 @@ channel median on the competitors we track, and our own Nov 22-Dec 6 data put se
   lettering (its name), slow push-in; then a `route` from a place viewers know to the pin; then one detail card.
 - map-challenge (15-25 s): frame 1 = a 3-option `quiz` card ("Where is X?") with the countdown; then the `area`/zoom
   reveal on the official map; then the comment prompt ("Got it? ✅ or 😭"). Answers come from site/map-pins.json.
+- proof-demo (20-29 s, owner Dec 7 'Post-deployment growth priorities' #2-#3): a real demonstration on OUR OWN
+  pictures (media/hardware/ or media/gameplay/, rights record owner-hardware-photos / owner-gameplay): frame 1 = the
+  practical question or the common mistake as a WRONG/RIGHT `versus` on the real photo; then one numbered step per
+  photo (the photo IS the proof), then the finished result on screen (the satisfying conclusion), then a prompt.
+  Steps only from the manufacturer's own instructions (claims ledger).
+
+Creative standard (owner Dec 7 #2; `review`, report-only, the gate stays the only blocker): immediate attention,
+a useful answer, visual proof, an original demonstration, sustained interest, a satisfying conclusion, measured by
+observable proxies on the episode JSON (never a prediction of views). `variety` flags a run of booked Shorts that
+share one visual template (first card + background), because the owner asked for several distinct formats that
+keep the recognizable identity.
 """
 from __future__ import annotations
 
@@ -55,7 +71,14 @@ RECIPES = {
         "first_frame": "3-option quiz card 'Where is X?' with the countdown running",
         "seconds": (15, 25), "words": (35, 65),
     },
+    "proof-demo": {
+        "label": "Proof demo on our own pictures (20-29 s)",
+        "format": "tutorial", "category": "tutorial", "hook_type": "mistake",
+        "first_frame": "the common mistake or practical question as WRONG/RIGHT on our own real photo",
+        "seconds": (20, 29), "words": (50, 75),
+    },
 }
+OWN_MEDIA = ("media/hardware/", "media/gameplay/")  # our own captures: the 'original demonstration' pictures
 
 WPS = 2.6  # Kokoro af_heart at our speed: ~2.6 words a second (Nov 22-Dec 6 renders)
 
@@ -97,7 +120,15 @@ def _base(recipe, slug, title):
     }
 
 
-def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, options=None):
+def _photo(name):
+    name = (name or "").strip()
+    if not name:
+        return f"photo:media/hardware/{TODO}-photo.jpg"
+    return "photo:" + (name if "/" in name else f"media/hardware/{name}")
+
+
+def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, options=None,
+        question=None, wrong=None, right=None, result=None):
     if recipe not in RECIPES:
         raise ValueError(f"unknown recipe {recipe!r}: {', '.join(RECIPES)}")
     ep = _base(recipe, slug, title)
@@ -127,6 +158,24 @@ def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, optio
             _seg("WHAT'S THERE", f"{TODO}: the one detail worth the trip.",
                  {"type": "list", "title": f"{TODO}: AT {place.upper()}", "items": [[f"{TODO}", "YES"]]}),
         ]
+    elif recipe == "proof-demo":
+        def side(spec, mark):
+            label, _, value = (spec or f"{TODO}: label|{mark}").partition("|")
+            return [label.strip(), (value or mark).strip()]
+        st = _steps(steps) or [{"at": "", "label": f"{TODO}: step 1"}]
+        first = {"type": "versus", "a": side(wrong, "✗"), "b": side(right, "✓"), "winner": "b",
+                 "bg": _photo(photo or st[0]["at"])}
+        short = [_seg((question or f"{TODO}: the question").upper(),
+                      f"{TODO}: the question or the mistake in under 12 words.", first, payoff=False)]
+        for n, s in enumerate(st, 1):
+            short.append(_seg(f"STEP {n}", f"{TODO}: step {n} in one sentence, the manufacturer's words.",
+                              {"type": "countdown", "n": n, "of": len(st), "label": s["label"], "sub": "",
+                               "bg": _photo(s["at"])}, payoff=False))
+        short.append(_seg("THE RESULT", f"{TODO}: what you see when it worked.",
+                          {"type": "kinetic", "lines": [f"{TODO}: IT WORKED"], "pink": [], "bg": _photo(result)},
+                          payoff=False, result=True))
+        short.append(_seg("YOUR TURN", f"{TODO}: one-tap prompt.",
+                          {"type": "kinetic", "lines": ["WORKED?", "✅ OR 😭"], "pink": ["✅"]}))
     else:  # map-challenge
         opts = [o.strip() for o in (options or "").split(";") if o.strip()] or [f"{TODO}: A", f"{TODO}: B", f"{TODO}: C"]
         place = place or opts[0]
@@ -186,12 +235,148 @@ def check(ep):
             out.append("map-challenge: card 1 must be the quiz")
         if second != "map":
             out.append("map-challenge: card 2 must be the map reveal")
+    elif recipe == "proof-demo":
+        if first != "versus":
+            out.append("proof-demo: card 1 must be the WRONG/RIGHT versus (the mistake or question, on the photo)")
+        for i, s in enumerate(segs[:-1]):
+            bg = str((s.get("chart") or {}).get("bg", ""))
+            if not bg.startswith("photo:") or not bg[6:].startswith(OWN_MEDIA):
+                out.append(f"proof-demo: segment {i + 1} needs our own photo (bg photo:media/hardware/... or "
+                           f"media/gameplay/...)")
+            elif not (ROOT / bg[6:]).exists():
+                out.append(f"proof-demo: photo not here yet: {bg[6:]}")
+        if not any(s.get("result") for s in segs):
+            out.append("proof-demo: no 'result' segment (the finished state on screen)")
     for i, s in enumerate(segs):
         if s.get("chart") and not s.get("chart_es"):
             out.append(f"segment {i + 1}: chart without chart_es")
     if not ep.get("claims"):
         out.append("no claims ledger (studio.sources): the gate will block it")
     return out
+
+
+def _secs(seg):
+    return _words(seg.get("text")) / WPS
+
+
+def _picture(seg, auto_photos=True):
+    """What is behind a card as the renderer draws it (studio/make_video.py): 'photo' (a real picture: explicit bg, or
+    the automatic official card photo when a card has no bg), 'map', 'gameplay', or None (lettering on the brand
+    background: bg 'vice'/'gradient')."""
+    ch = seg.get("chart") or {}
+    bg = str(ch.get("bg", ""))
+    if bg.startswith(("photo:", "still:")):
+        return "photo"
+    if ch.get("type") in ("map", "quiz") or ch.get("style") in ("route", "steps", "area"):
+        return "map"
+    if ch and not bg and auto_photos and seg.get("_card_photos", True):
+        return "photo"
+    if not ch and seg.get("media"):
+        return "gameplay" if str(seg["media"]).startswith("media/gameplay/") else "photo"
+    return None
+
+
+def _auto(ep):
+    from . import cardphotos
+    return cardphotos.enabled(ep)
+
+
+PLUG = re.compile(r"\b(link|our site|website|profile|gift guide|subscribe|follow)\b", re.I)
+
+
+def review(ep):
+    """The owner's Dec 7 creative standard as six observable checks. Returns [(priority, ok, note)]; report-only."""
+    segs = ep.get("short") or []
+    if not segs:
+        return [("attention", False, "no short segments")]
+    from . import charts
+    out, auto = [], _auto(ep)
+    first = segs[0]
+    fw, kind = _words(first.get("text")), (first.get("chart") or {}).get("type")
+    nxt = (segs[1].get("chart") or {}).get("type") if len(segs) > 1 else None
+    payoff_first = kind == "kinetic" and nxt in charts.PAYOFF_TYPES and first.get("payoff") is not False
+    pic = "the next card's finished picture" if payoff_first else (
+        "a real picture" if _picture(first, auto) else "the plain brand background")
+    ok = bool(ep.get("hook_type") and ep.get("first_frame")) and fw <= 12 and (
+        payoff_first or _picture(first, auto) is not None or kind in ("versus", "quiz"))
+    out.append(("attention", ok, f"first line {fw} words, first card {kind or 'none'} on {pic}"))
+    k = next((i for i, s in enumerate(segs) if s.get("answer") or s.get("result")
+              or (s.get("chart") or {}).get("type") in charts.PAYOFF_TYPES + ("countdown", "versus")), None)
+    at = sum(_secs(s) for s in segs[:k]) if k is not None else None
+    out.append(("answer", at is not None and at <= 8,
+                "no answer card (a map/list/steps/versus card, or mark the card \"answer\": true)" if at is None
+                else f"the answer starts at ~{at:.0f} s"))
+    pics = sum(1 for s in segs if _picture(s, auto))
+    out.append(("proof", pics >= max(1, round(len(segs) * 0.6)),
+                f"{pics}/{len(segs)} cards show a real picture, map or gameplay"))
+    own = [s for s in segs if any(str(v).startswith(OWN_MEDIA) or str(v)[6:].startswith(OWN_MEDIA)
+                                  for v in (s.get("media"), (s.get("chart") or {}).get("bg")) if v)]
+    mapped = any((s.get("chart") or {}).get("type") == "map" for s in segs)
+    out.append(("demonstration", bool(own or mapped), f"{len(own)} card(s) on our own captures" if own else
+                ("shown on our own map pins/route" if mapped else "stated, not shown: no own capture or map work")))
+    longest = max(_secs(s) for s in segs)
+    runs, run, prev = 1, 1, None
+    for s in segs:
+        ch = s.get("chart") or {}  # a different picture behind the same card type is a visual change
+        sig = (ch.get("type"), _picture(s, auto), ch.get("bg") if str(ch.get("bg", "")).startswith("photo:") else None)
+        run = run + 1 if sig == prev else 1
+        runs, prev = max(runs, run), sig
+    out.append(("interest", longest <= 6 and runs <= 3,
+                f"longest card ~{longest:.0f} s; {runs} identical cards in a row"))
+    last = segs[-2] if len(segs) > 1 and _words(segs[-1].get("text")) <= 6 else segs[-1]
+    plug = bool(PLUG.search(last.get("text") or ""))
+    concl = (last.get("result") or (last.get("chart") or {}).get("type") in charts.PAYOFF_TYPES) and not plug
+    out.append(("conclusion", bool(concl), "ends on a plug, not a result" if plug else
+                ("ends on the result" if concl else "no result or recap card before the prompt")))
+    return out
+
+
+def _signature(ep, lang="en"):
+    segs = ep.get("short") or []
+    if not segs:
+        return None
+    ch = segs[0].get("chart_es" if lang == "es" else "chart") or segs[0].get("chart") or {}
+    return f"{ch.get('type') or 'footage'}/{_picture(dict(segs[0], chart=ch), _auto(ep)) or 'brand-bg'}"
+
+
+def _when(day, clock):
+    import datetime as dt
+    try:
+        return f"{day} {dt.datetime.strptime(clock.strip().upper(), '%I:%M %p').strftime('%H:%M')}"
+    except ValueError:
+        return f"{day} {clock}"
+
+
+def _load_ep(slug):
+    try:
+        return json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def variety(lang="en", n=8, today=None, items=None, load=_load_ep):
+    """The next n booked Shorts in one language and their visual template; warns on 3+ in a row."""
+    import datetime as dt
+    today = today or dt.date.today().isoformat()
+    if items is None:
+        items = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text()).get("items") or []
+    rows = []
+    for it in items:
+        when = it.get(lang)
+        if not when or str(when[0]) < today or it.get("item", "short") != "short":
+            continue
+        ep = load(it["slug"])
+        if not ep:
+            continue
+        rows.append((_when(when[0], when[1]), it["slug"], ep.get("recipe") or ep.get("format") or "-",
+                     _signature(ep, lang)))
+    rows = sorted(rows)[:n]
+    warn, run = [], 1
+    for i in range(1, len(rows)):
+        run = run + 1 if rows[i][3] == rows[i - 1][3] else 1
+        if run == 3:
+            warn.append(f"3+ in a row share '{rows[i][3]}' from {rows[i - 2][0]}")
+    return rows, warn
 
 
 def main(argv=None):
@@ -207,10 +392,33 @@ def main(argv=None):
     n.add_argument("--from", dest="frm")
     n.add_argument("--photo")
     n.add_argument("--options")
+    n.add_argument("--question")
+    n.add_argument("--wrong")
+    n.add_argument("--right")
+    n.add_argument("--result")
     n.add_argument("--force", action="store_true")
     c = sub.add_parser("check")
     c.add_argument("episode")
+    r = sub.add_parser("review")
+    r.add_argument("episode")
+    v = sub.add_parser("variety")
+    v.add_argument("--lang", choices=("en", "es"), default="en")
+    v.add_argument("--n", type=int, default=8)
     a = ap.parse_args(argv)
+    if a.cmd == "review":
+        res = review(json.loads(Path(a.episode).read_text()))
+        for name, ok, note in res:
+            print(f"{'✓' if ok else '!'} {name:13} {note}")
+        print(f"{sum(ok for _, ok, _ in res)}/{len(res)} of the creative standard (report-only; the gate decides)")
+        return 0
+    if a.cmd == "variety":
+        rows, warn = variety(a.lang, a.n)
+        for when, slug, recipe, sig in rows:
+            print(f"{when:20} {sig:22} {recipe:14} {slug}")
+        for w in warn:
+            print(f"! {w}")
+        print("OK: no long run of one template" if not warn else "report-only: vary the next free slot's format")
+        return 0
     if a.cmd == "list":
         for k, r in RECIPES.items():
             print(f"{k:15} {r['label']}: first frame = {r['first_frame']}")
@@ -223,7 +431,8 @@ def main(argv=None):
         if path.exists() and not a.force:
             print(f"{path.relative_to(ROOT)} exists (use --force to overwrite)", file=sys.stderr)
             return 1
-        ep = new(a.recipe, a.slug, a.title, a.steps, a.place, a.frm, a.photo, a.options)
+        ep = new(a.recipe, a.slug, a.title, a.steps, a.place, a.frm, a.photo, a.options,
+                 a.question, a.wrong, a.right, a.result)
         path.write_text(json.dumps(ep, ensure_ascii=False, indent=2) + "\n")
         print(f"wrote {path.relative_to(ROOT)}; fill every TODO, the claims ledger and sources, then "
               f"python -m studio.formats check {path.relative_to(ROOT)}")

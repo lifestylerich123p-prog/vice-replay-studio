@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
 | 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | - |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
@@ -57,7 +58,7 @@ Read this first instead of searching the repo.
 | 2026-11-29 | gta6-map-walkthrough | Short |  | - |
 | 2026-11-29 | gta6-keep-stolen-car | Short | How to Keep a Stolen Car in GTA 6 | short: ICl4UfUd3eg, es short: ebh3EME5HAo |
 | 2026-11-28 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
-| 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Stolen Cars (Moses, Port Gellhorn) | - |
+| 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Cars in Chapter 2 (Moses, Port Gellhorn) | - |
 | 2026-11-28 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | short: Q2nchRdrpBo, es short: KHXBfzGIfb8 |
 | 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | - |
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |

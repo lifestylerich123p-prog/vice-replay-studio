@@ -519,6 +519,36 @@
      "kind": "improved"
     }
    ]
+  },
+  {
+   "id": "hardware-bridge-en2-2026-12",
+   "published_at": null,
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ]
+   ],
+   "release": {
+    "what": "OWNER-TODO #22 (owner Dec 7 'Post-deployment growth priorities' #4: the existing Related Video task): long video MIvka1jBpJ0 public + set as Related video on Wl6K3f5FtVU and Z8jQK8nZ1cQ (+ optional yqlYG-kIQgI)",
+    "experiment": "hardware-bridge-2026-12 arm EN-2",
+    "on_done": "set published_at to the owner's finish time (ET); store the baseline with --baseline hardware-bridge-en2-2026-12 --end <the day before>; storage-guide arrivals then read out at 24 h / 72 h / 7 d by the 1:05 PM report (--due --save); Related-video taps only from Studio screenshots; attribution 'probable' (the guide also gets direct visits); nothing unavailable shown as 0"
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-storage/",
+     "lang": "en",
+     "kind": "route"
+    }
+   ]
   }
  ]
 }

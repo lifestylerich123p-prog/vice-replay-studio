@@ -89,6 +89,35 @@
   "es_note": "vice-replay-es added Nov 22, 2026 (main chat): Spanish-voice versions of Vice Replay Shorts on the owner's Spanish channel; owner approval in content/owner.md (2026-11-22); same conditions apply"
  },
  {
+  "id": "owner-hardware-photos",
+  "asset_class": "owner's own photos/video of their own console hardware and settings screens",
+  "match": [
+   "media/hardware/*"
+  ],
+  "owner": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+  "permission": "owner's own capture of hardware they own",
+  "license_url": null,
+  "commercial_use": "yes (own photos; product shown factually in a how-to)",
+  "creator_restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+  "music_rights": "n/a (photos; any video captured with sound off)",
+  "campaign": null,
+  "attribution": "none required",
+  "expires": null,
+  "content_id_risk": "none",
+  "platforms_allowed": [
+   "YouTube",
+   "Instagram",
+   "TikTok",
+   "vicereplay.com"
+  ],
+  "destinations_allowed": [
+   "vice-replay",
+   "vice-replay-es"
+  ],
+  "status": "cleared",
+  "notes": "Owner Dec 7 'Post-deployment growth priorities' #3: authentic hardware imagery for the PS5 SSD install Short. Not committed (public repo, private surroundings): pulled from the owner's Drive drop like media/gameplay. Shot list: rights/gameplay-shot-list.md #22."
+ },
+ {
   "id": "vice-replay-theme",
   "asset_class": "music",
   "match": [
