@@ -5403,23 +5403,31 @@
   "2026-12-07": {
    "window_et": [
     "2026-12-07T00:00-05:00",
-    "2026-12-07T08:50-05:00"
+    "2026-12-07T13:41-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-07T08:50-05:00",
+   "read_at_et": "2026-12-07T13:41-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 18,
-   "visits": 12,
+   "page_views": 30,
+   "visits": 22,
    "bot_page_views": 1,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     6,
+     10,
+     5
+    ],
+    "/es/guias/mapa-gta-6/": [
+     2,
      2
     ],
     "/": [
      2,
      2
+    ],
+    "/links/": [
+     2,
+     0
     ],
     "/guides/gta-6-deals/": [
      1,
@@ -5429,11 +5437,27 @@
      1,
      1
     ],
+    "/es/mapa/talleres-de-tuneo/": [
+     1,
+     1
+    ],
     "/guides/gta-6-reviews/": [
      1,
      1
     ],
+    "/map/mod-shops/": [
+     1,
+     1
+    ],
     "/guides/gta-6-launch-checklist/": [
+     1,
+     1
+    ],
+    "/v/ig/": [
+     1,
+     1
+    ],
+    "/es/mapa/lugares/": [
      1,
      1
     ],
@@ -5457,9 +5481,9 @@
      1,
      1
     ],
-    "/links/": [
+    "/map/places/": [
      1,
-     0
+     1
     ]
    },
    "pages_truncated": false,
@@ -5477,12 +5501,16 @@
    ],
    "refs": {
     "": [
-     11,
-     11
+     20,
+     20
     ],
     "vicereplay.com": [
-     6,
+     8,
      0
+    ],
+    "l.instagram.com": [
+     1,
+     1
     ],
     "www.google.com": [
      1,
@@ -5490,13 +5518,13 @@
     ]
    },
    "devices": {
-    "desktop": 14,
-    "mobile": 4
+    "desktop": 23,
+    "mobile": 7
    },
    "countries": {
     "US": [
-     13,
-     10
+     25,
+     20
     ],
     "MY": [
      5,
@@ -5508,6 +5536,12 @@
      "2026-12-07T13:00:00Z",
      "/v/gta6-interactive-map-howto/",
      "",
+     1
+    ],
+    [
+     "2026-12-07T18:00:00Z",
+     "/v/ig/",
+     "l.instagram.com",
      1
     ]
    ],
@@ -5575,6 +5609,38 @@
      "/links/",
      1,
      0
+    ],
+    [
+     "2026-12-07T14:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     3,
+     3
+    ],
+    [
+     "2026-12-07T14:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-07T18:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T18:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/links/",
+     1,
+     0
     ]
    ],
    "minutes": [
@@ -5613,6 +5679,28 @@
     ],
     [
      "2026-12-07T13:24:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-07T18:34:00Z",
+     "/v/ig/",
+     "l.instagram.com",
+     "",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-07T18:34:00Z",
      "/links/",
      "vicereplay.com",
      "/v/ig/",

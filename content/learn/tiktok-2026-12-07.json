@@ -1,0 +1,12 @@
+{"source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-07 ~1:36 PM ET, last_7dT (videos created Dec 1 - Dec 7); the Windsor Social Media connector was not used (disabled account-wide Dec 6)",
+ "columns": ["created_utc", "caption", "views", "avg_watch_s", "duration_s", "new_followers"],
+ "rows": [
+  ["2026-12-01T18:24:36", "Free GTA 6 map, progress tracker and guides. No account needed. Search vicereplay.com 👆 Which page do you want first? #gta6 #gtavi #gta6map #gta6tips #vicecity", 1, 10.03, 0, 0],
+  ["2026-12-01T18:19:27", "", 1, 6.93, 20.682, 0],
+  ["2026-12-01T18:19:26", "Mapa oficial de GTA 6: descárgalo gratis 🗺️ #gta6 #gtavi #gta6español #gta6mapa", 37, 9.35, 24.21, 0],
+  ["2026-12-02T21:54:21", "GTA 6 gift guide 🎁 PS5 or Xbox? Here's what actually works. Free gift finder: vicereplay.com/gifts (our site has affiliate links) #gta6 #gamergifts #christmasgifts #ps5 #xbox", 0, 14.51, 0, 0],
+  ["2026-12-02T21:47:44", "GTA 6: esta casa ya salió en un juego de 2021 🏠 #gta6 #gtavi #gta6español", 0, 1.02, 25.434, 0],
+  ["2026-12-02T21:46:56", "GTA 6 easter egg: players found this house in a 2021 game 🏠 #gta6 #gtavi #gta6secrets", 0, 1.63, 20.421, 0],
+  ["2026-12-04T18:48:51", "GTA 6: can you keep a stolen car? Here's how 🚗 Save this for when you play 📌 #gta6 #gtavi #gta6tips", 0, 26.82, 21.238, 0]
+ ],
+ "note": "Raw connector values. 4 videos posted Dec 2-4 show views 0 with a positive average watch time: the connector has not reported their views yet, so readers treat them as unavailable, never as 0. duration 0 = photo/carousel post. Newest post in the window: Dec 4 6:48 PM UTC (no TikTok post reported Dec 5-7). 7 rows, 39 views reported (Dec 1 posts only)."}
