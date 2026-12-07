@@ -35,8 +35,39 @@ class SearchIndex(unittest.TestCase):
             self.assertFalse(missing, f"{lang}: guides missing from search: {missing[:5]}")
 
     def test_small_enough_to_load_on_demand(self):
+        """Loaded only when the search box is used. Dec 6: quick answers made the file bigger; the Nov 30 bound still
+        holds for everything else, and the whole file must stay small as sent (GitHub Pages sends it gzipped)."""
+        import gzip
         for lang in ("en", "es"):
-            self.assertLess((SITE / f"js/search-{lang}.json").stat().st_size, 60 * 1024)
+            raw = (SITE / f"js/search-{lang}.json").read_bytes()
+            rest = [i for i in json.loads(raw)["items"] if i[0] != "answer"]
+            self.assertLess(len(json.dumps(rest, ensure_ascii=False, separators=(",", ":")).encode()), 60 * 1024)
+            self.assertLess(len(gzip.compress(raw)), 30 * 1024)
+
+    def test_answers_are_our_published_quick_answers(self):
+        """Dec 6 (owner, companion #6: answers grounded only in verified Vice Replay content): every answer is a
+        question + answer already published in that page's FAQ data, links to its Quick answers section, carries the
+        page's date, never repeats a claim a fact-check cut, and never comes from a pre-launch page with an update note."""
+        cut = [c["phrase"].lower() for c in json.loads((ROOT / "content/learn/cut-claims.json").read_text())["claims"]
+               if c.get("phrase")]
+        for lang in ("en", "es"):
+            answers = [i for i in self.load(lang)["items"] if i[0] == "answer"]
+            self.assertGreater(len(answers), 20, lang)
+            pages = {}
+            for kind, title, q, url, a, upd in answers:
+                self.assertTrue(url.endswith("#faq"), url)
+                self.assertTrue(upd, url)
+                self.assertFalse([c for c in cut if c in (q + " " + a).lower()], url)
+                path = url.split("#")[0].strip("/")
+                doc = pages.get(path) or pages.setdefault(path, (SITE / path / "index.html").read_text())
+                self.assertIn('<h2 id="faq">', doc, url)
+                self.assertNotIn('class="note update"', doc, url)
+                faq = {}
+                for block in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', doc):
+                    for d in json.loads(block) if block.strip().startswith("[") else [json.loads(block)]:
+                        if d.get("@type") == "FAQPage":
+                            faq.update({e["name"]: e["acceptedAnswer"]["text"] for e in d["mainEntity"]})
+                self.assertEqual(faq.get(q), a, f"{url}: {q}")
 
 
 if __name__ == "__main__":

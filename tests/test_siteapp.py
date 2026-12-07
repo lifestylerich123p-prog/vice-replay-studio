@@ -108,7 +108,7 @@ class AppScriptTest(unittest.TestCase):
         js = siteapp.APP_JS
         self.assertIn('localStorage.getItem("vr-no-count")', js)
         self.assertIn('sessionStorage.getItem("vr-ev-"+n)', js)
-        self.assertEqual(set(re.findall(r'ev\("(\w+)"\)', js)), {"install", "standalone"})
+        self.assertEqual(set(re.findall(r'ev\("(\w+)"\)', js)), {"install", "standalone", "answer"})
 
     def test_counted_events_exist(self):
         from studio.sitelinks import EVENTS

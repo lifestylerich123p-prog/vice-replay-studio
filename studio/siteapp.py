@@ -153,7 +153,8 @@ var s=d.createElement("small");s.textContent=T.instd;w.appendChild(s);at.parentN
 W.addEventListener("beforeinstallprompt",function(e){if(!here)return;e.preventDefault();prompt=e;var b=d.createElement("button");b.type="button";b.textContent="📲 "+T.inst;
 b.onclick=function(){if(!prompt)return;prompt.prompt();prompt.userChoice.then(function(){prompt=null;var w=d.querySelector(".vr-inst");if(w)w.remove()})};offer(b)});
 W.addEventListener("appinstalled",function(){ev("install");var w=d.querySelector(".vr-inst");if(w)w.remove()});
-function start(){if(app){bar();ev("standalone")}else if(here&&/iphone|ipad|ipod/i.test(N.userAgent)&&!W.MSStream&&!("onbeforeinstallprompt" in W)){var s=d.createElement("span");s.textContent="📲 "+T.ios;offer(s)}
+function start(){try{if(sessionStorage.getItem("vr-ans")){sessionStorage.removeItem("vr-ans");ev("answer")}}catch(e){}
+if(app){bar();ev("standalone")}else if(here&&/iphone|ipad|ipod/i.test(N.userAgent)&&!W.MSStream&&!("onbeforeinstallprompt" in W)){var s=d.createElement("span");s.textContent="📲 "+T.ios;offer(s)}
 if(N.onLine===false)toast(T.off);W.addEventListener("offline",function(){toast(T.off)});
 if(!("serviceWorker" in N))return;var asked=false;
 N.serviceWorker.register("/sw.js").then(function(reg){function ask(w){toast(T.upd,T.go,function(){asked=true;w.postMessage("vr-update")})}

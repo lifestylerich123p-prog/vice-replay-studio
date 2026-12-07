@@ -37,7 +37,7 @@ OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' sr
 # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
 # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
 EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift",  # gift: finder used (Dec 2)
-          "install", "standalone")  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app (once a session)
+          "install", "standalone", "answer")  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session)
 # Nov 30 privacy inventory (docs/PRIVACY-FEATURE-COUNTS.md): "first" (no saved progress before this action) and
 # "catdone" (a category just became complete) were derived from the progress saved in the browser, so they failed the
 # rule "no tracker progress leaves the device without consent". Their pages stay (an old cached script may still load

@@ -44,6 +44,7 @@ Cloudflare counter every page has. Nothing else is sent.
 | route | the approximate route shown | route feature use | kept |
 | install | the browser reports the site was installed as an app (`appinstalled`); once per visit | is the app used? | added Dec 6 |
 | standalone | a visit opened from the home screen (installed app); once per visit | repeat use of the app | added Dec 6 |
+| answer | an answer opened from the site search; the click leaves a one-time sessionStorage note, the next page counts it (never the query); once per visit | are search answers used? | added Dec 6 |
 | first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
 | catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
 | test | our own end-to-end checks only | monitoring | never reported as use |

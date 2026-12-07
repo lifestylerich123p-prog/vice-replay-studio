@@ -525,10 +525,11 @@ def cheat_table(lang="en"):
         f'<p style="margin:0;color:var(--muted)"><b>{unlock}:</b> {html.escape(r[3] if en else r[4])}</p></div>' for r in CHEATS) + "</div>"
 
 GUIDES = []
+ANSWERS = {"en": [], "es": []}  # Dec 6 companion #6: (slug, path, title, updated, faq) of every guide with quick answers
 CARDS = {}  # slug -> (line1, line2, screenshot in media/official)
 def faq_html(faq, lang="en"):
     if not faq: return ""
-    return f'<h2>{"Quick answers" if lang == "en" else "Respuestas rápidas"}</h2>' + "".join(f'<div class="box"><h3>{html.escape(q)}</h3><p style="margin:0">{html.escape(a)}</p></div>' for q, a in faq)
+    return f'<h2 id="faq">{"Quick answers" if lang == "en" else "Respuestas rápidas"}</h2>' + "".join(f'<div class="box"><h3>{html.escape(q)}</h3><p style="margin:0">{html.escape(a)}</p></div>' for q, a in faq)
 
 # Dated update notes on guides written before launch (Nov 24, 2026). The old text stays as a record; the note says what
 # changed. studio/site_stale.py skips pages that carry one.
@@ -915,6 +916,7 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
     if vld:
         ld.append(vld)
     if faq:
+        ANSWERS[lang].append((slug, path, title, modified or date, faq))
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     marker = '<div class="sources">'
@@ -1516,13 +1518,13 @@ VS_CSS = ('<style id="vs-css">.vs{margin:0 0 16px}.vs input{width:100%;box-sizin
           'font:600 13px var(--body,sans-serif);cursor:pointer}.vs-k button[aria-pressed="true"]{background:#d6006f;border-color:#d6006f;color:#fff}'
           '.vs-out{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}.vs-out a{display:block;padding:9px 12px;border-radius:10px;'
           'background:var(--panel-2,#1d1230);border:1px solid var(--line,#3a2a55);color:#f4eefc;text-decoration:none}.vs-out a:focus,.vs-out a:hover{border-color:#00e5d2}'
-          '.vs-out b{display:block;font-weight:700}.vs-out small{color:#b7a9cf}.vs-none{color:#b7a9cf;padding:6px 2px}'
+          '.vs-out b{display:block;font-weight:700}.vs-a{display:block;margin:3px 0;color:#e9def7;font-size:14px;line-height:1.45}.vs-out small{color:#b7a9cf}.vs-none{color:#b7a9cf;padding:6px 2px}'
           '.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>')
-VS_T = {"en": {"ph": "Search guides, map spots and vehicles: crab, garage, cheats...", "lbl": "Search Vice Replay",
-               "all": "All", "guide": "Guides", "map": "Map", "vehicle": "Vehicles",
+VS_T = {"en": {"ph": "Ask or search: how much space, crab, garage, cheats...", "lbl": "Search Vice Replay",
+               "all": "All", "guide": "Guides", "map": "Map", "vehicle": "Vehicles", "answer": "Answers", "upd": "updated",
                "none": "Nothing found. Try fewer words, or open the map search.", "err": "Search is unavailable right now."},
-        "es": {"ph": "Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos...", "lbl": "Buscar en Vice Replay",
-               "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos",
+        "es": {"ph": "Pregunta o busca: cuánto pesa, cangrejo, cochera, trucos...", "lbl": "Buscar en Vice Replay",
+               "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos", "answer": "Respuestas", "upd": "actualizado",
                "none": "Sin resultados. Prueba con menos palabras o usa la búsqueda del mapa.", "err": "La búsqueda no está disponible ahora."}}
 VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)return;var L=b.getAttribute("data-vs"),K=(b.getAttribute("data-kinds")||"guide,spot,place,vehicle").split(","),
 T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
@@ -1532,18 +1534,21 @@ var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,t
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9$]+/g," ")}
 function W(s){return n(s).split(" ").filter(Boolean).map(function(w){return SYN[w]||w})}
 function IW(s){var o=[];n(s).split(" ").filter(Boolean).forEach(function(w){o.push(w);if(SYN[w])o.push(SYN[w])});return o}
-var KW={guide:"guide guides guia guias",spot:"map mapa spot spots lugar lugares",place:"map mapa place places zona zonas",vehicle:"vehicle vehiculo"};
+var KW={answer:"answer answers respuesta respuestas faq",guide:"guide guides guia guias",spot:"map mapa spot spots lugar lugares",place:"map mapa place places zona zonas",vehicle:"vehicle vehiculo"};
 function e1(a,c){if(Math.abs(a.length-c.length)>1)return false;var i=0,j=0,d=0;while(i<a.length&&j<c.length){if(a[i]===c[j]){i++;j++;continue}if(++d>1)return false;
 if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.length>c.length)i++;else if(c.length>a.length)j++;else{i++;j++}}return d+(a.length-i)+(c.length-j)<=1}
-function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
+function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
 function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
 if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
 function ok(k){return kind==="all"||(kind==="map"?(k==="spot"||k==="place"):k===kind)}
 function run(){var q=W(b.value).filter(function(w){return !STOP[w]});if(!q.length){o.innerHTML="";o.hidden=true;return}
-load().then(function(d){var r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s-x.s}).slice(0,12);o.hidden=false;
+load().then(function(d){var na=0,r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s-x.s})
+.filter(function(x){return x.it.k!=="answer"||kind==="answer"||++na<=4}).slice(0,12);o.hidden=false;
 var qe=document.getElementById("qe");if(qe&&r.length)qe.hidden=true;if(qe&&!r.length){o.hidden=true;return}
 o.textContent="";if(!r.length){none(T.none);return}r.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("b"),m=document.createElement("small");
-a.setAttribute("href",x.it.u);t.textContent=x.it.t;m.textContent=T[x.it.k==="place"||x.it.k==="spot"?"map":x.it.k]+(x.it.c?" · "+x.it.c:"");a.appendChild(t);a.appendChild(m);li.appendChild(a);o.appendChild(li)})})
+a.setAttribute("href",x.it.u);t.textContent=x.it.t;m.textContent=T[x.it.k==="place"||x.it.k==="spot"?"map":x.it.k]+(x.it.c?" · "+x.it.c:"")+(x.it.d?" · "+T.upd+" "+x.it.d:"");a.appendChild(t);
+if(x.it.a){var s=document.createElement("span"),c=x.it.a.lastIndexOf(" ",170);s.className="vs-a";s.textContent=x.it.a.length>180?x.it.a.slice(0,c>0?c:170)+"…":x.it.a;a.appendChild(s);
+a.addEventListener("click",function(){try{sessionStorage.setItem("vr-ans","1")}catch(e){}})}a.appendChild(m);li.appendChild(a);o.appendChild(li)})})
 ["catch"](function(){o.hidden=false;o.textContent="";none(T.err)})}
 function none(msg){var li=document.createElement("li");li.className="vs-none";li.textContent=msg;o.appendChild(li)}
 b.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(run,120)});b.addEventListener("focus",function(){load()["catch"](function(){})},{once:true});
@@ -1554,18 +1559,18 @@ if MAP_V2:  # Dec 7: one shared matcher (site/assets/vr-fold.js): accents folded
 
 def vs_t(lang):
     t = VS_T[lang]
-    return html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "none", "err")}, ensure_ascii=False), quote=True)
+    return html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "answer", "upd", "none", "err")}, ensure_ascii=False), quote=True)
 
-def vs_box(lang, kinds="guide,spot,place,vehicle", input_id="vs", chips=True):
+def vs_box(lang, kinds="guide,spot,place,vehicle,answer", input_id="vs", chips=True):
     """The search box + results list. On the guide hubs it reuses the existing card filter's input (id q) and adds
     map spots/places + vehicles below it (the cards already filter the guides)."""
     t = VS_T[lang]
-    tj = html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "none", "err")}, ensure_ascii=False), quote=True)
+    tj = html.escape(json.dumps({k: t[k] for k in ("guide", "map", "vehicle", "answer", "upd", "none", "err")}, ensure_ascii=False), quote=True)
     ch = ""
     if chips:
         ch = '<div class="vs-k" role="group" aria-label="' + t["lbl"] + '">' + "".join(
             f'<button type="button" data-vsk="{k}" aria-pressed="{"true" if k == "all" else "false"}">{t[k]}</button>'
-            for k in ("all", "guide", "map", "vehicle")) + "</div>"
+            for k in ("all", "guide", "map", "answer", "vehicle")) + "</div>"
     return (f'<div class="vs" role="search"><label class="sr-only" for="{input_id}">{t["lbl"]}</label>'
             f'<input type="search" id="{input_id}" data-vs="{lang}" data-kinds="{kinds}" data-t="{tj}" placeholder="{t["ph"]}" '
             f'autocomplete="off" enterkeyhint="search">{ch}<ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul></div>')
@@ -1575,7 +1580,7 @@ GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 # Spanish hub (all guides by topic, pairs with /guides/); /es/ is the Spanish home: search, map, tracker and the guides
 # Spanish searchers ask for most (es-demand-and-guides.md), linking to the hub. No duplicate full listing on both.
 page("es/guias/", "Todas las guías de GTA 6 en español · Vice Replay", "Todas las guías de GTA 6 en español por tema: mapa y lugares, consejos, trucos, dinero, carros, ropa, consolas y noticias. Con fuentes y sin spoilers.",
-     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
+     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
 ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta-6", "como-ganar-dinero-gta-6", "carros-robados-gta-6",
               "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6"]   # order = Spanish demand ranking, Nov 30
@@ -1646,7 +1651,7 @@ card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
 
 # links page
 latest = GUIDES[0]
@@ -1721,7 +1726,7 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the site installed as an app or opened from the home screen (these two at most once per visit). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
@@ -1751,7 +1756,7 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos dos como máximo una vez por visita). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
@@ -2257,6 +2262,8 @@ def write_search_index():
     cats = {c["id"]: c for c in src["cats"]}
     vdata = json.load(open(os.path.join(STUDIO, "site", "vehicles.json")))
     strip = lambda x: _re.sub(r"^[^\w¿¡]+", "", x).strip()  # "🗺️ Map & locations" -> "Map & locations"
+    cut = [c["phrase"].lower() for c in json.load(open(os.path.join(STUDIO, "content", "learn", "cut-claims.json")))["claims"]
+           if c.get("phrase")]
     for lang in ("en", "es"):
         items = []
         for slug, title, desc, _d in (GUIDES if lang == "en" else GUIDES_ES):
@@ -2264,6 +2271,12 @@ def write_search_index():
                 continue
             items.append(["guide", strip(TOPIC_NAMES[lang][topic(slug)]), title,
                           f"/guides/{slug}/" if lang == "en" else f"/es/guias/{slug}/", desc])
+        for slug, path, title, upd, faq in ANSWERS[lang]:  # Dec 6 (owner, companion #6: answers grounded only in
+            if slug in CANONICAL or slug in NOTICES:       # verified Vice Replay content, free search-based first);
+                continue                                   # pre-launch pages with an update note keep their answers off
+            for q, a in faq:
+                if not any(c in (q + " " + a).lower() for c in cut):
+                    items.append(["answer", title, q, f"/{path}#faq", a, nice_date(upd, lang)])
         map_url = "/guides/gta-6-map-leonida-places/" if lang == "en" else "/es/guias/mapa-gta-6/"
         for p in src["pins"]:
             al = p.get("aliases") or []
@@ -2282,7 +2295,8 @@ def write_search_index():
         out = {"v": 1, "lang": lang, "kinds": {"guide": ("Guides" if lang == "en" else "Guías"),
                                                 "spot": ("Map spots" if lang == "en" else "Lugares del mapa"),
                                                 "place": ("Map places" if lang == "en" else "Zonas del mapa"),
-                                                "vehicle": ("Vehicles" if lang == "en" else "Vehículos")},
+                                                "vehicle": ("Vehicles" if lang == "en" else "Vehículos"),
+                                                "answer": ("Answers" if lang == "en" else "Respuestas")},
                "items": items}
         os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
         with open(os.path.join(SITE, "js", f"search-{lang}.json"), "w") as f:
