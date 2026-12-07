@@ -1167,5 +1167,56 @@
   "heard": "Explóralo todo de nuestro mapa interactivo gratis.",
   "match": 0.86,
   "terms": {}
+ },
+ "3fa3848d6237234e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 la bóveda del banco no la abres tú. Te la abre el guardia del carro blindado.",
+  "heard": "En GTA VI la poveda del banco no la abres tú, te la abre el guardia del carro vindado.",
+  "match": 0.84,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "54c3b5352cdc5e06": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo los ocho bancos grandes tienen bóveda: cuatro en Ocean Beach, dos en el centro, uno en Tequesta y uno en el aeropuerto.",
+  "heard": "Sólo los ocho bancos grandes tienen bóveda, cuatro en Ocean Beach, dos en el centro, uno en tequesta y uno en el aeropuerto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1d82a784de4fc822": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: busca un carro blindado de Gruppe 6. Más adelante en la historia, Yasmani te vende por diez mil dólares el dato de dónde están.",
+  "heard": "Paso 1, busca un carro blindado de Grupe 6, más adelante, en la historia, Yassmani te vende por 10 .000 dólares el dato de dónde están.",
+  "match": 0.81,
+  "terms": {}
+ },
+ "539ddff112d509f2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: síguelo hasta que se estacione en un banco grande.",
+  "heard": "Paso 2. Sí de lo gasta que se estacione en un banco grande.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "042e673acfb676e2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: cuando el guardia abra la bóveda, entra. Ahí está casi todo el dinero.",
+  "heard": "Paso 3. Cuando el guardia abra la bóveda, entra. Ahí desta casi todo el dinero.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "90ac9249b32b114c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. ¿Te salió? Responde con un banco o una carita llorando.",
+  "heard": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. Esalió, responde con un banco o una carita llorando.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "6f7f3578db3cad1e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: sigue el carro hasta que se estacione en un banco grande.",
+  "heard": "Paso 2. Side el carro hasta que se estacione en un banco grande.",
+  "match": 0.85,
+  "terms": {}
  }
 }
