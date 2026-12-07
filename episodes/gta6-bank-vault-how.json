@@ -1,0 +1,532 @@
+{
+ "title": "GTA 6 How to Open a Bank Vault",
+ "slug": "gta6-bank-vault-how",
+ "recipe": "step-tutorial",
+ "series": "Money Guide",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "robbery",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "claim_note": "Free-roam bank robbery mechanics from post-launch guides read directly on Dec 7 (GTABase; PC Gamer + GamesRadar+ share a publisher = one independent source). Excluded: per-bank payouts (figures differ by guide), the Dye Pack Jammer (GTABase only), 'keep your distance' (Future titles only), the story heists and mission names (spoilers).",
+ "hook_type": "immediate-answer",
+ "first_frame": "payoff kinetic card 'THE GUARD OPENS IT' on the finished list of the 8 big banks",
+ "short_title": "GTA 6 how to open a bank vault 🏦 #GTA6",
+ "short_title_options": [
+  "GTA 6 how to open a bank vault 🏦 #GTA6",
+  "How to rob big banks in GTA 6 (vault trick) #GTA6",
+  "GTA 6 bank vault: you can't open it yourself #GTA6"
+ ],
+ "short_description": "How to open a bank vault in GTA 6: you can't open a big bank's vault yourself. Find an armored security van, follow it to one of the 8 big banks (4 in Ocean Beach, 2 downtown, 1 in Tequesta, 1 at the airport) and get in once its guard opens the vault. Later in the story Yasmani sells a $10,000 tip on where the vans are. Expect a high wanted level, so plan your getaway. Sources: GTABase, PC Gamer, GamesRadar+ (guides, read Dec 7). Fan channel, not affiliated with Rockstar Games.",
+ "short_es": {
+  "title": "Cómo robar bancos en GTA 6: así se abre la bóveda #GTA6",
+  "description": "Cómo robar bancos en GTA 6: la bóveda de un banco grande no la abres tú. Busca un carro blindado de seguridad, síguelo hasta uno de los 8 bancos grandes (4 en Ocean Beach, 2 en el centro, 1 en Tequesta y 1 en el aeropuerto) y entra cuando su guardia abra la bóveda. Más adelante en la historia, Yasmani te vende por 10.000 dólares el dato de dónde están los carros blindados. Vas a tener muchas estrellas de búsqueda: deja el carro de escape cerca. Fuentes: GTABase, PC Gamer, GamesRadar+ (guías, leídas el 7 de diciembre). Canal de fans, sin relación con Rockstar Games.",
+  "tags": [
+   "GTA 6 robar bancos",
+   "como robar un banco GTA 6",
+   "bóveda GTA 6",
+   "GTA 6 dinero",
+   "GTA 6 en español"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "pinned_comment": "Which bank are you hitting first? Reply 🏦 — or 😭 if the guard spotted you",
+ "short_pinned_comment_es": "¿Qué banco vas a robar primero? Responde 🏦 — o 😭 si te vio el guardia",
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#gta6money"
+ ],
+ "sources": [
+  "GTABase: How to open bank vaults in GTA 6: https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+  "PC Gamer: GTA 6 vault, how to open: https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+  "GamesRadar+: GTA 6 vaults: https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/"
+ ],
+ "short": [
+  {
+   "headline": "THE GUARD OPENS IT",
+   "headline_es": "TE LA ABRE EL GUARDIA",
+   "text": "In GTA 6 you can't open a bank vault yourself. The armored van's guard opens it for you.",
+   "text_es": "En GTA 6 la bóveda del banco no la abres tú. Te la abre el guardia del carro blindado.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE GUARD",
+     "OPENS IT"
+    ],
+    "pink": [
+     "OPENS IT"
+    ]
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TE LA ABRE",
+     "EL GUARDIA"
+    ],
+    "pink": [
+     "EL GUARDIA"
+    ],
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "8 BIG BANKS",
+   "headline_es": "8 BANCOS GRANDES",
+   "text": "Only the eight big banks have vaults: four in Ocean Beach, two downtown, one in Tequesta and one at the airport.",
+   "text_es": "Solo los ocho bancos grandes tienen bóveda: cuatro en Ocean Beach, dos en el centro, uno en Tequesta y uno en el aeropuerto.",
+   "chart": {
+    "type": "list",
+    "title": "8 BIG BANKS",
+    "items": [
+     [
+      "Ocean Beach",
+      "4"
+     ],
+     [
+      "Downtown",
+      "2"
+     ],
+     [
+      "Tequesta",
+      "1"
+     ],
+     [
+      "Airport",
+      "1"
+     ]
+    ],
+    "src": "PC Gamer · GTABase"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "8 BANCOS GRANDES",
+    "items": [
+     [
+      "Ocean Beach",
+      "4"
+     ],
+     [
+      "Centro",
+      "2"
+     ],
+     [
+      "Tequesta",
+      "1"
+     ],
+     [
+      "Aeropuerto",
+      "1"
+     ]
+    ],
+    "src": "PC Gamer · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "headline_es": "PASO 1",
+   "text": "Step one: find a Gruppe 6 armored van. Later in the story, Yasmani sells a ten thousand dollar tip on where they are.",
+   "text_es": "Paso uno: busca un carro blindado de Gruppe 6. Más adelante en la historia, Yasmani te vende por diez mil dólares el dato de dónde están.",
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Find the armored van",
+    "sub": "Yasmani's tip: $10,000"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Busca el carro blindado",
+    "sub": "El dato de Yasmani: 10.000 $",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "headline_es": "PASO 2",
+   "text": "Step two: follow it until it parks at a big bank.",
+   "text_es": "Paso dos: sigue el carro hasta que se estacione en un banco grande.",
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Follow it to the bank",
+    "sub": "Big banks only"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Síguelo al banco",
+    "sub": "Solo bancos grandes",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "headline_es": "PASO 3",
+   "text": "Step three: once the guard opens the vault, get in. That's where most of the money is.",
+   "text_es": "Paso tres: cuando el guardia abra la bóveda, entra. Ahí está casi todo el dinero.",
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Get in the open vault",
+    "sub": "Most of the money"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Entra a la bóveda",
+    "sub": "Casi todo el dinero",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PLAN THE GETAWAY",
+   "headline_es": "PLANEA LA HUIDA",
+   "text": "Expect a high wanted level, so park your getaway car close. Did it work? Reply with a bank or a crying face.",
+   "text_es": "Vas a tener muchas estrellas, así que deja el carro de escape cerca. ¿Te salió? Responde con un banco o una carita llorando.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "🏦 OR 😭"
+    ],
+    "pink": [
+     "🏦"
+    ]
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE SALIÓ?",
+     "🏦 O 😭"
+    ],
+    "pink": [
+     "🏦"
+    ],
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "You can't open a big bank's vault yourself; the armored van's driver/guard opens it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "can't open a bank vault yourself",
+    "guard opens",
+    "no la abres tú",
+    "te la abre el guardia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "an NPC from the Gruppe 6 security vans opens the vault door; you cannot open it yourself",
+     "quote": "You cannot open the vault doors yourself.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "only the armored car driver can open the vault",
+     "quote": "You can't open that vault yourself! Only the armored car driver can.",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The armored vans are Gruppe 6 vans",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Gruppe 6"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Gruppe 6 security vans",
+     "quote": "requires having an NPC from the Gruppe 6 security vans open the vault door",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "find the Gruppe armored trucks and follow them to banks",
+     "quote": "you need to find the Gruppe armored trucks and follow them to banks",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "1dde35da0a2fb62e"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Eight big banks have vaults: four in Ocean Beach, two downtown, one in Tequesta, one at the airport",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "eight big banks",
+    "ocho bancos grandes",
+    "Ocean Beach",
+    "Tequesta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "4 Ocean Beach, 2 downtown, 1 Tequesta, 1 Vice City International Airport",
+     "quote": "There are four big banks in Ocean Beach, two downtown, one in Tequesta, and one at Vice City International Airport.",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "list of all big banks with vaults: 8 entries (Tequesta, 4 Ocean Beach entries, VCIA, 2 Downtown); it names Lombank Ocean Beach twice",
+     "quote": "Here is a list of all big banks' locations and their take value",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    }
+   ],
+   "limitations": "GTABase's list names 'Lombank Ocean Beach' twice: the region counts agree with PC Gamer, the bank names are not used."
+  },
+  {
+   "claim": "Later in the story, Yasmani sells a $10,000 tip on where the armored vans are",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Yasmani",
+    "ten thousand dollar tip",
+    "diez mil dólares"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "call Yasmani and pay him $10K to find a Gruppe 6 security van (once unlocked)",
+     "quote": "call Yasmani and pay him $10K to find a Gruppe 6 security van",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Yasmani offers a $10,000 tip with the locations of two security vans (Chapter 4)",
+     "quote": "he'll also offer you a tip for $10,000 in Chapter 4",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    }
+   ],
+   "limitations": "Unlock timing said only as 'later in the story' (no chapter or mission names in the Short: spoiler rule)."
+  },
+  {
+   "claim": "Follow the armored van until it parks at a big bank",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "follow it until it parks",
+    "síguelo hasta que se estacione"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "follow the armored car until it parks outside a bank",
+     "quote": "Follow the armored car until it parks outside a bank",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "find a security van and act when it approaches the back of the bank",
+     "quote": "see that vehicle approaching the back of the bank",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The vault holds most of the money in a big bank",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "most of the money",
+    "casi todo el dinero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "the vault has most of the money worth stealing at a big bank",
+     "quote": "The vault has most of the money worth stealing at a big bank.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "opening a vault is one of the best ways to make off with a big score",
+     "quote": "Opening a GTA 6 bank vault is one of the best ways to make off with a big score during a robbery",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Robbing a big bank brings a high wanted level, so plan a getaway vehicle",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "high wanted level",
+    "getaway car",
+    "muchas estrellas",
+    "carro de escape"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "a getaway vehicle planned beforehand; you always get several Wanted Levels for robbing banks",
+     "quote": "you will always get several Wanted Levels for robbing banks",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "718cc183b9863d85"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "an alarm during a vault robbery means an instant four-star wanted level; park your car in a good spot",
+     "quote": "Park your car in a good spot outside so you can jump into it easily",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b97e93bd030d7639"
+     }
+    }
+   ],
+   "limitations": "The exact star count (four) is PC Gamer's only: the Short says 'a high wanted level'."
+  }
+ ]
+}

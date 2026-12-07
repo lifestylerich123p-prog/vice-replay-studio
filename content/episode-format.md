@@ -109,6 +109,12 @@ Per-segment keys (all optional) in `short` / `segments`:
   "at": "Cottonmouth Lake", "r": 0.025, "label": "Search here"}` a pulsing search circle: use it whenever guides give
   only an area or disagree (honest, instead of a precise-looking pin). Rotate styles across the week; keep intros
   short (the place on screen in the first 2 s, 25-45 words).
+- **Recipes (Dec 7, owner "move beyond repetitive map animations")**: `python -m studio.formats new <recipe> <slug>
+  --title ...` scaffolds the card order, `python -m studio.formats check episodes/<slug>.json` checks it (the gate
+  stays the only blocker). `step-tutorial` (45-60 s: kinetic answer on card 2's finished picture, a `countdown` card
+  per step, one-tap close; pilot episodes/gta6-bank-vault-how.json), `location-intro` (20-35 s: the place's own
+  official screenshot full-bleed under one line of lettering, `"payoff": false` on card 1, then a `route` map and one
+  detail card), `map-challenge` (15-25 s: a 3-option `quiz` "Where is X?", then the `area` reveal, then the prompt).
 - `chart` (Nov 22): our own animated graphic as the segment's picture (studio/charts.py), e.g.
   `{"type": "bars", "items": [["IShowSpeed, launch", 68.7], ["CarryMinati", 18.1]], "unit": "M", "highlight": 0,
   "note": "YouTube view counts, Nov 22"}` (a leaderboard that grows, max 6 rows) or `{"type": "counter", "value": 3.79,

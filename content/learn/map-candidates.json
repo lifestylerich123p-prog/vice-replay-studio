@@ -1682,6 +1682,82 @@
    "topic": "GTA 6 accessibility settings: subtitles, colorblind options, aim assist and controls",
    "status": "RESEARCH_REQUIRED",
    "why": "Needs: which accessibility options exist on PS5 and Xbox Series X|S, where each is in the menu, what each does. Owner Dec 6 priority (accessibility tutorials). Settings tutorial, not a location: official sources first (PlayStation/Xbox store accessibility listings, Rockstar's own pages) read directly, plus the in-game menu only from the owner's gameplay; 2+ sources, one read directly; re-check against Title Update 1.003. Duplicate check Dec 6: no accessibility/settings guide or Short exists in either language. Visual rules unchanged (cards on official pictures, no menus from other creators)."
+  },
+  {
+   "key": "jewelry-store-rob-how",
+   "family": "howto",
+   "lang": "en+es",
+   "title_en": "GTA 6 how to rob a jewelry store",
+   "title_es": "Cómo robar una joyería en GTA 6",
+   "search": [
+    "gta 6 how to rob jewelry store",
+    "gta 6 como robar una joyeria"
+   ],
+   "keywords": [
+    "jewelry store",
+    "joyería"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://beebom.com/gta-6-jewelry-stores-robberies-guide/",
+    "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/",
+    "https://www.gamebrief.net/gta-6/gta-6-jewelry-store-robbery-guide",
+    "https://techwiser.com/gta-6-jewelry-store-robbery-guide-locations/"
+   ],
+   "status": "RESEARCH_REQUIRED",
+   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'rob jewelry store' d3 h6, one of the six top EN questions. Duplicate check 2026-12-07: gta6-sell-jewelry-where (EN tvpqPOgIyJY, ES) covers SELLING to Yasmani, not robbing; no robbery Short or guide. Search summaries only so far (not evidence): back entrance + alarm + mask; a Snap Gun from Yasmani (GameBrief only); payouts differ ($10k-25k ranges) = no figures; the 10-second alarm window is disputed between guides = cut. Unlock reportedly tied to a Chapter 3 Yasmani job: say 'later in the story' at most, no mission names. Next: read 2 independent guides directly (studio.sourcecheck quote), build the ledger, step-tutorial recipe (studio.formats); ES version links the ES jewelry-selling Short.",
+   "updated": "2026-12-07"
+  },
+  {
+   "key": "drift-how",
+   "family": "howto",
+   "lang": "en",
+   "title_en": "How to drift in GTA 6",
+   "title_es": "Cómo derrapar en GTA 6",
+   "search": [
+    "gta 6 how to drift",
+    "gta 6 drift car"
+   ],
+   "keywords": [
+    "drift",
+    "derrapar"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+    "https://thedroidguy.com/gta-6-drifting-car-how-to-drift-1303054",
+    "https://techwiser.com/gta-6-drift/"
+   ],
+   "status": "RESEARCH_REQUIRED",
+   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'drift' d3 h6. Duplicate check 2026-12-07: no drift Short, guide or pin. Search summaries (not evidence yet): handbrake (X on PS5 / A on Xbox) while turning at speed, countersteer, ease on the throttle; best-car picks differ by guide (Elegy named by one) = no 'best car' claim unless 2 agree; no drift score confirmed = say nothing about scoring. Button labels must match the default control scheme (the ES 'Classic scheme' lead shows schemes differ). Next: 2 direct reads; step-tutorial recipe, no map.",
+   "updated": "2026-12-07"
+  },
+  {
+   "key": "go-to-jail",
+   "family": "howto",
+   "lang": "en",
+   "title_en": "Can you go to jail in GTA 6?",
+   "title_es": "¿Puedes ir a la cárcel en GTA 6?",
+   "search": [
+    "gta 6 can you go to jail",
+    "gta 6 what happens when you get busted"
+   ],
+   "keywords": [
+    "jail",
+    "busted",
+    "cárcel"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [],
+   "status": "RESEARCH_REQUIRED",
+   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'go jail' d3 h3. Duplicate check 2026-12-07: nothing on arrests. No claim in the library (studio.sources lookup jail/busted = none). Research what 'busted' does (money/items lost: one jewelry guide says stash bags are lost when busted = single source) with 2 direct reads before any script.",
+   "updated": "2026-12-07"
   }
  ],
  "spanish_seeds_2026_11_26": [
@@ -1706,7 +1782,8 @@
     "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-playstation-5-controls"
    ],
    "why_now": "Spanish autocomplete 'gta 6 controles', 'controles gta 6 ps5' (Nov 29); Spanish outliers Nov 26-29: Érika García 'Los 5 controles secretos de GTA VI' 26.7K in 29 h (3.4x her channel's average per video), gamer_secreto16 '5 trucos de GTA 6 que el juego NO te explica' 28.8K (2.6x); Spanish mix: tutorials 3% vs 25% target",
-   "needs": "free: Piper voice + lettering cards (PS / Xbox button names both); no gameplay"
+   "needs": "free: Piper voice + lettering cards (PS / Xbox button names both); no gameplay",
+   "dec7": "Dec 7: top Spanish search 'gta 6 como se juega' (topic-backlog d3 h8, the highest ES recurring question) = produce this as the 'cómo se juega' answer (controls first); re-check the menu wording first."
   },
   {
    "added": "2026-11-29",
@@ -2079,7 +2156,9 @@
    "experiment": "hardware-bridge-2026-12 arm ES-3 (content/learn/experiments.json; acceptance there)",
    "site_target_es": "/es/guias/espacio-gta-6/",
    "slot": "first FREE Spanish slot only; never displace a booked Short",
-   "evidence": "autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5'; topic-backlog 'cuanto-pesa' (2 sources)"
+   "evidence": "autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5'; topic-backlog 'cuanto-pesa' (2 sources)",
+   "dec7": "Dec 7: PlayStation's own GTA VI page was read directly on Dec 6 ('clearing a minimum of 212GB', studio.sourcecheck grep; correction claim:gta6-install-size): wording 'PlayStation pide liberar al menos 212 GB' (never 'pesa 212 GB', Rockstar published no install size). Still needed: the Xbox figure from Xbox's own store page or support, read directly. Demand: 'cuanto pesa gta 6 en ps5' (topic-backlog Dec 6). Covered in EN (vJDnv7_7Hcs) and the ES 'sin espacio' Short wording, not as a Spanish search answer.",
+   "updated": "2026-12-07"
   },
   {
    "key": "dec6-es-1",
@@ -2155,6 +2234,20 @@
    "needs_capture": true,
    "why": "Only search-summary evidence: an Audio-tab option reportedly called 'GPS Voice'. Not read directly; PlayStation's listing has no GPS item. Needs the capture (and a second readable source) before production. Format: demonstration-first (owner Dec 6): frame 1 shows the setting's visible effect (before/after), the menu path second. Footage: only the owner's own capture of the settings menu + effect (rights/gameplay-shot-list.md #17-21; radio/music off); official screenshots show no menus; never other creators' screenshots (Kotaku's included). Exact menu labels come ONLY from that capture (Spanish UI if possible); PlayStation's tags are PlayStation's names, not Rockstar's menu labels. Record platform (PS5 / Xbox Series X|S) and game version (after 1.003.000) shown in the capture. Rockstar's official article (https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features) is unreadable here (error-92; owner/Pedro may supply a copy). Duplicate check Dec 6: no settings/accessibility Short or guide in EN or ES (beginner tips only mention the minimap in passing). 2+ sources, one read directly.",
    "capture_note": "Owner Dec 6: pending the owner's own gameplay capture; not a research target and never a dependency for regular production (studio.oppscore gate WAITS_FOR_CAPTURE)."
+  },
+  {
+   "key": "dec7-es-bancos",
+   "added": "2026-12-07",
+   "topic": "Cómo robar bancos en GTA 6 (la bóveda)",
+   "status": "READY",
+   "why": "Spanish demand on its own evidence: 'gta 6 como robar bancos' is the first YouTube suggestion for 'gta 6 como' (topic-backlog 'robar bancos' d2 h4) and the ES channel has no robbery Short (duplicate check Dec 7: uploads-es.json). Facts = the bank-vault-how ledger (GTABase + PC Gamer, read directly; community-found): a Gruppe 6 armored-truck guard opens the big-bank vault, follow at a distance, 8 big banks; payout only as 'decenas de miles en billetes marcados'. Spanish hook/title/description written for Spanish speakers (Latin American wording: 'carro blindado', 'bóveda'), not a translation; title search phrase 'Cómo robar bancos en GTA 6', one hashtag. Rendered with the EN pilot episode gta6-bank-vault-how (text_es/chart_es); the Spanish director books its own slot."
+  },
+  {
+   "key": "dec7-es-joyeria",
+   "added": "2026-12-07",
+   "topic": "Cómo robar una joyería en GTA 6",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Shares research with jewelry-store-rob-how (candidates). ES angle: links the ES jewelry-selling Short (vender joyas a Yasmani). Spanish suggestion data: none yet for 'joyeria' (topic-backlog) = demand unverified in Spanish; produce after the EN ledger exists and a Spanish suggestion confirms demand."
   }
  ]
 }

@@ -77,7 +77,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-bank-vault-how (Dec 7, in production)"
   },
   "register car": {
    "examples": [
@@ -125,7 +126,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-bank-vault-how (Dec 7, in production)"
   },
   "rob big banks": {
    "examples": [
@@ -152,7 +154,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-bank-vault-how (Dec 7, in production)"
   },
   "rob jewelry store": {
    "examples": [
@@ -206,7 +209,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-keep-stolen-car (EN ICl4UfUd3eg, ES ebh3EME5HAo)"
   },
   "drift": {
    "examples": [
@@ -1705,7 +1709,8 @@
    },
    "last_seen": "2026-12-01",
    "recurring": true,
-   "covered": true
+   "covered": true,
+   "covered_by": "gta6-thrax-location"
   },
   "hurricanes": {
    "examples": [
@@ -2831,7 +2836,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-bank-vault-how (Dec 7, in production)"
   },
   "rob bank without alarm": {
    "examples": [
@@ -3790,7 +3796,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-bank-vault-how ES (Dec 7, in production)"
   },
   "juega": {
    "examples": [
@@ -3914,7 +3921,8 @@
    },
    "last_seen": "2026-12-07",
    "recurring": true,
-   "covered": false
+   "covered": true,
+   "covered_by": "gta6-ps4-xbox-one-es"
   },
   "jugar amigos": {
    "examples": [
@@ -3939,7 +3947,8 @@
    },
    "last_seen": "2026-12-01",
    "recurring": true,
-   "covered": true
+   "covered": true,
+   "covered_by": "gta6-con-amigos-es"
   },
   "jugar online": {
    "examples": [
