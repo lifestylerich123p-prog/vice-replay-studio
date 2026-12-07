@@ -4,6 +4,13 @@ import os
 import sys, html, json
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # studio.* (affiliate policy, mappins)
 SITE = os.environ.get("VICEREPLAY_SITE") or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "vicereplay-site")
+# Dec 7 (lesson L-test-imported-site-builder): this file BUILDS the site as it runs, so a production build only ever
+# happens when it is run on purpose (python tools/site_guides.py). Imported inside a test process it would rewrite a
+# git checkout (a test import rebuilt 141 files of the live site's checkout): refused. Tests read its source (ast) or
+# build a temporary copy without .git (tests/_mapv2_site.py).
+if __name__ != "__main__" and "_pytest" in sys.modules and os.path.exists(os.path.join(SITE, ".git")):
+    raise ImportError("tools/site_guides.py builds the site when imported: run it as a script, or point "
+                      "VICEREPLAY_SITE at a temporary copy (never a git checkout) inside tests")
 DOMAIN = "https://vicereplay.com"
 TAG = "vicereplay-20"
 YT = "https://www.youtube.com/@vicereplaytv-q8s"

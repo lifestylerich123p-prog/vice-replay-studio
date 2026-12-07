@@ -13,10 +13,18 @@ Order, and any failure stops everything after it (exit code 1, nothing pushed):
                IDs, private files, the private denylist)
   4. verify    artifacts: studio = every tracked JSON parses + Python compiles; site = studio.sitecheck 0 problems
   5. push      git push origin HEAD:main, then confirm the remote points at the pushed commit
+One release at a time on this machine (Dec 7): a second one, studio or site, from any checkout, stops at once
+(the lock is the kernel's, so a crashed release never leaves it stuck). Another machine's release cannot overwrite
+ours either: pushes are never forced, so the later one is refused and stops.
 """
+import contextlib
+import datetime as dt
+import fcntl
 import json
+import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -181,8 +189,44 @@ def decisions_ok():
     return (not probs, f"v{d.get('version')} sha {d.get('sha')}" if not probs else "; ".join(probs)[:300])
 
 
+class Busy(RuntimeError):
+    pass
+
+
+@contextlib.contextmanager
+def one_at_a_time(path=None):
+    """Machine-wide release lock (all checkouts here share one site checkout and one tests_status.json)."""
+    path = Path(path or os.environ.get("VR_RELEASE_LOCK") or Path(tempfile.gettempdir()) / "vice-replay-release.lock")
+    f = open(path, "a+")
+    try:
+        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        f.seek(0)
+        who = f.read().strip() or "another process"
+        f.close()
+        raise Busy(f"another release is running ({who}): wait for it to finish, then run this one again")
+    f.seek(0)
+    f.truncate()
+    f.write(f"pid {os.getpid()}, started {dt.datetime.now().astimezone().isoformat(timespec='seconds')}, {' '.join(sys.argv[1:])}")
+    f.flush()
+    try:
+        yield
+    finally:
+        fcntl.flock(f, fcntl.LOCK_UN)
+        f.close()
+
+
 def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
+    try:
+        with one_at_a_time():
+            return _main(a)
+    except Busy as e:
+        print(f"[FAIL] lock: {e}\nSTOPPED: nothing was pushed.")
+        return 1
+
+
+def _main(a):
     target = a[0] if a else "studio"
     if target == "studio":
         steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)),

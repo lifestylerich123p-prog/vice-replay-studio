@@ -264,14 +264,57 @@ def tests_ok(now=None):
     return True, ""
 
 
-def run_tests():
+def site_checkout_state(site=None):
+    """Fingerprint of the website checkout the built-site tests read: HEAD + every changed/untracked path + a hash of the
+    tracked changes and of the untracked files' bytes, so a test that touches an already-modified file still shows.
+    None when there is no git checkout there."""
+    site = Path(site or os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
+    if not (site / ".git").exists():
+        return None
+    git = lambda *a: subprocess.run(["git", *a], cwd=site, capture_output=True).stdout  # noqa: E731
+    h = hashlib.sha256(git("diff", "HEAD", "--binary"))
+    for f in sorted(git("ls-files", "--others", "--exclude-standard", "-z").split(b"\0")):
+        if f and (site / f.decode()).is_file():
+            h.update(f + (site / f.decode()).read_bytes())
+    return {"head": git("rev-parse", "HEAD").decode().strip(),
+            "status": git("status", "--porcelain", "--untracked-files=all").decode(), "content": h.hexdigest()}
+
+
+def checkout_change(before, after, site=None):
+    """'' when the checkout is as it was; otherwise what changed + how to keep it safely (Dec 7 lesson
+    L-test-imported-site-builder: stash, never `git checkout -- .`, so legitimate uncommitted work survives)."""
+    if before == after:
+        return ""
+    site = site or os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site"
+    if before is None or after is None:
+        what = "the checkout appeared or disappeared"
+    elif before["head"] != after["head"]:
+        what = f"HEAD moved {before['head'][:7]} -> {after['head'][:7]}"
+    else:
+        was = set(before["status"].splitlines())
+        new = [ln[3:] for ln in after["status"].splitlines() if ln not in was]
+        what = (f"{len(new)} file(s) changed ({', '.join(new[:3])}{'...' if len(new) > 3 else ''})" if new
+                else "already-modified files changed again")
+    return (f"the test run changed the website checkout: {what}. Nothing may deploy from it. Keep everything with "
+            f"git -C {site} stash push --include-untracked -m 'test-run leftovers', then inspect the stash")
+
+
+def run_tests(cmd=None, site=None, save=True):
+    """The full suite (or `cmd`, for this function's own tests). Dec 7: the run fails when it changed the website
+    checkout, whatever pytest says: tests may read the built site, never write it."""
     env = dict(os.environ, OPENAI_API_KEY="", PEXELS_API_KEY="", PIXABAY_API_KEY="")
-    r = subprocess.run([sys.executable, "-m", "pytest", "-q", "-x", "tests"], cwd=ROOT, capture_output=True, text=True,
-                       env=env, timeout=1800)
+    before = site_checkout_state(site)
+    r = subprocess.run(cmd or [sys.executable, "-m", "pytest", "-q", "-x", "tests"], cwd=ROOT, capture_output=True,
+                       text=True, env=env, timeout=1800)
     tail = (r.stdout.strip().splitlines() or [""])[-1]
-    _save({"passed": r.returncode == 0, "summary": tail, "code": code_hash(),
-           "at": dt.datetime.now(ET).isoformat(timespec="seconds")}, TESTS)
-    return r.returncode == 0, tail
+    changed = checkout_change(before, site_checkout_state(site), site)
+    ok = r.returncode == 0 and not changed
+    if changed:
+        tail = f"{tail} | FAIL: {changed}"
+    if save:
+        _save({"passed": ok, "summary": tail, "code": code_hash(),
+               "at": dt.datetime.now(ET).isoformat(timespec="seconds")}, TESTS)
+    return ok, tail
 
 
 def gate(ep_path, platform="youtube-en"):

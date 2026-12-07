@@ -1305,12 +1305,12 @@
     "status": "confirmed",
     "text": "The test imported the builder instead of reading its source; other tests already warn 'importing it builds the whole site' and use ast, but nothing enforced it."
    },
-   "correction": "The test reads advisor_html's source with ast; the site checkout was restored with git checkout (only that build's files were changed).",
+   "correction": "The test reads advisor_html's source with ast; the site checkout was restored with git checkout after checking that only that build's files had changed (all mtimes inside the 5-second build, no untracked files). After the release, three more guards (tests/test_build_isolation.py): (1) studio.approvals.run_tests fingerprints the site checkout (HEAD, changed/untracked paths, content hash) before and after the suite and FAILS the run when it changed, so the release stops before its push; (2) tools/site_guides.py refuses to run as an import inside a test process aimed at a git checkout (temporary copies without .git still build); (3) studio.release holds a machine-wide lock, so a second release stops at once. Recovery from now on keeps legitimate uncommitted work: git -C <site> stash push --include-untracked -m 'test-run leftovers', inspect, and drop the stash only after checking it held nothing but the stray build; never git checkout -- . on a checkout that may hold someone's work.",
    "prevention": {
     "kind": "test",
     "ref": "tests/test_no_site_build_in_tests.py::NoSiteBuildOnImport::test_no_test_imports_the_site_builder"
    },
-   "measurement": "The guard test passes and the site checkout shows 0 changes after a full test run.",
+   "measurement": "The guard tests pass; a full test run leaves the site checkout fingerprint unchanged (run_tests fails otherwise); a second concurrent release prints 'another release is running'.",
    "repeats": [],
    "status": "fixed"
   }
