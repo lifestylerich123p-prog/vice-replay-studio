@@ -1,8 +1,25 @@
 {
- "pages": 308,
- "indexable": 93,
+ "pages": 312,
+ "indexable": 97,
  "sitemap": 93,
- "weakly_linked": [],
+ "weakly_linked": [
+  [
+   1,
+   "/es/mapa/lugares/"
+  ],
+  [
+   1,
+   "/es/mapa/talleres-de-tuneo/"
+  ],
+  [
+   1,
+   "/map/mod-shops/"
+  ],
+  [
+   1,
+   "/map/places/"
+  ]
+ ],
  "problems": [],
  "warnings": [
   "no meta description on /e/catdone/",
@@ -26,10 +43,16 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "weakly linked page (1 internal link in): /es/mapa/lugares/",
+  "weakly linked page (1 internal link in): /es/mapa/talleres-de-tuneo/",
+  "weakly linked page (1 internal link in): /map/mod-shops/",
+  "weakly linked page (1 internal link in): /map/places/",
+  "indexable page not in sitemap.xml: /es/mapa/lugares/",
+  "indexable page not in sitemap.xml: /es/mapa/talleres-de-tuneo/",
+  "indexable page not in sitemap.xml: /map/mod-shops/",
+  "indexable page not in sitemap.xml: /map/places/"
  ],
- "site_commit": "c4e3adc353ba",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-06T19:39"
+ "site_commit": "836e329202e2",
+ "checked_at": "2026-12-07T12:14"
 }

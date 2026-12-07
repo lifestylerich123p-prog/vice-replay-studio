@@ -369,7 +369,7 @@
  ],
  "activation": {
   "started": "2026-12-07T07:05-05:00",
-  "result": null,
+  "result": "ROLLED_BACK",
   "checks": [
    {
     "name": "regression: full test suite",
@@ -423,6 +423,8 @@
    "files": 1572
   },
   "live": {},
-  "failure": "/usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed."
+  "failure": "/usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed.",
+  "why": "/usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live",
+  "finished": "2026-12-07T07:14-05:00"
  }
 }
