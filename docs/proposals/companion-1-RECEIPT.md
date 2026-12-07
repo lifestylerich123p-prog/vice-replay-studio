@@ -1,4 +1,4 @@
-# Companion increment 1: installable app (prepared, NOT applied)
+# Companion increment 1: installable app (released Dec 7, live read-back PASS)
 
 **Status:** owner, Dec 6, "VICE REPLAY — COMPANION APP EXPANSION" #1 (decision `companion-app-dec6`). This is the
 **4th separate release on Mon Dec 7**. It runs only after Map v2, buying-pages and editorial v3 have each passed their
@@ -76,6 +76,11 @@ is untouched; the worker uses Cache Storage only).
    - Then:
      - `python -m studio.sitecheck --live` shows 0 problems;
      - a browser check on the live site: installable, controlled after reload, a visited page opens offline.
+
+**Result, Mon Dec 7:** released (studio `bed5eca`, site `fa5c403`; full suite 843 passed, 3 skipped). Every
+live read-back in step 6 passed: manifests EN/ES, `/sw.js` version = build (`c9d0e064f4`), `/offline/` noindex, icons, script
+tag on 4 pages, `/e/` counters 200, `sitecheck --live` 0 problems, live browser check PASS (controlled after reload, visited
+page offline, unvisited page shows the offline page, 0 JS errors). Record: ops-alerts `companion-1-live`.
 
 ## Rollback
 1. Set `APP_ENABLED = False` in `studio/siteapp.py`.
