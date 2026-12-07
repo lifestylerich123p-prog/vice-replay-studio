@@ -37,7 +37,7 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    A command refused by a tool-permission check: don't retry it another way; record the exact command and refusal in
    content/learn/lessons.md ("cycle: permission refusal") and report it as a failed step.
 3. `python -m studio.mapseries sync`.
-4. **Conservation mode (owner Dec 2, decision resource-conservation-dec2): book EVERY wake-up on the ops worker WITHOUT --ig; never book main-chat wake-ups or Instagram-queue wake-ups. The main chat's 1:05 PM run posts the Instagram queue once a day.** Otherwise (after the owner ends conservation): For each new upload, ONE wake-up 10 minutes after its slot (`create_trigger`, run_once_at = slot + 10 min in UTC,
+4. **Conservation mode (owner Dec 2, decision resource-conservation-dec2): book EVERY wake-up on the ops worker WITHOUT --ig; never book main-chat wake-ups or Instagram-queue wake-ups. The main chat's 1:05 PM run drains the Instagram queue once a day (`--queue --drain 4`: up to 4 due items, 60+ minutes apart; Dec 7 fix for the one-per-day backlog, see docs/OPS-JOBS.md ig-queue).** Otherwise (after the owner ends conservation): For each new upload, ONE wake-up 10 minutes after its slot (`create_trigger`, run_once_at = slot + 10 min in UTC,
    initiation human_schedule; never two for one video, list_triggers first):
    - no Instagram Reel near the slot: on the ops worker (persistent_session_id session_01CJRsWQGJvJCLhcnwhfBZM3), name
      "Ops · <weekday> <time> <slug> wake-up", prompt `Run job "wakeup <video id> <slug>[ es]" from docs/OPS-JOBS.md.`

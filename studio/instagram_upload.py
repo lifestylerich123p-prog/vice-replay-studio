@@ -4,6 +4,8 @@
     python -m studio.instagram_upload --check                                          # test the connection
     python -m studio.instagram_upload --episode episodes/<slug>.json [--item news]     # post an episode's Short
     python -m studio.instagram_upload --queue        # post the next due Reel of content/learn/reels_queue.json
+    python -m studio.instagram_upload --queue --drain 4   # post due items one by one, IG_MIN_GAP_MIN apart (run it in
+                                                          # the background: it waits between posts; cap still applies)
 
 Setup (once, owner): see content/archive/instagram-setup-2026-11-19.md. Needs:
 - env var IG_USER_ID (the Instagram account's numeric id; not secret),
@@ -165,6 +167,8 @@ def main():
     ap.add_argument("--episode", help="post this episode's Short (with --item news|tips for the extra Shorts)")
     ap.add_argument("--item", default="short")
     ap.add_argument("--queue", action="store_true", help="post the next due Reel from content/learn/reels_queue.json")
+    ap.add_argument("--drain", type=int, default=0, metavar="N",
+                    help="with --queue: post up to N due items, IG_MIN_GAP_MIN apart (waits between posts)")
     ap.add_argument("--carousel", help="post content/carousels/<slug>.json as a carousel (cards built by studio.ig_cards)")
     a = ap.parse_args()
     if not a.check:
@@ -189,7 +193,11 @@ def main():
     if not uid:
         sys.exit("IG_USER_ID is not set: Instagram isn't connected yet (content/archive/instagram-setup-2026-11-19.md).")
     if a.queue:
-        return run_queue(uid)
+        if a.drain > 1:
+            drain(uid, a.drain)
+        else:
+            run_queue(uid)
+        return
     if a.carousel:
         from .ig_cards import build
         spec = json.loads(Path(a.carousel).read_text())
@@ -273,6 +281,67 @@ QUEUE = ROOT / "content" / "learn" / "reels_queue.json"
 
 
 MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "4"))
+# Dec 7 (owner Week 2 directive, "within the established spacing"): never two of our posts closer than this, whoever
+# posted (account timestamps + the queue). Before, "one item per run" was the only spacing, and a run repeated three
+# times posted 3 Reels in 4 minutes (Dec 3 13:09-13:13).
+MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "60"))
+
+
+def spacing_wait(last, now, gap_min=None):
+    """Seconds still to wait before the next post may go up (0 = may post now). last/now: aware datetimes."""
+    gap_min = MIN_GAP_MIN if gap_min is None else gap_min
+    if last is None:
+        return 0
+    return max(0, int((last - now).total_seconds() + gap_min * 60))
+
+
+def _queue_last(q):
+    """Latest posted_at in the queue (ET wall time) as an aware datetime, or None."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    best = None
+    for i in q:
+        pa = str(i.get("posted_at", ""))
+        if not str(i.get("posted", "")).startswith("http"):
+            continue
+        try:
+            t = dt.datetime.strptime(pa, "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo("America/New_York"))
+        except ValueError:
+            continue
+        best = t if best is None or t > best else best
+    return best
+
+
+def due_count(q, now_str):
+    """Unposted items whose time has come (now_str: 'YYYY-MM-DD HH:MM' ET)."""
+    return sum(1 for i in q if not i.get("posted") and i.get("at", "9999") <= now_str)
+
+
+def drain(uid, max_posts, sleep=time.sleep):
+    """Post up to max_posts due items, one at a time, MIN_GAP_MIN apart (owner Dec 7: clear the backlog within the
+    spacing and the 4-a-day cap, never a duplicate). Each post re-reads the account first (cap, duplicates, spacing)."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    posted = 0
+    for _ in range(max_posts * 3):  # bounded: a post, or a wait for the spacing, per step
+        st = run_queue(uid)
+        if st == "posted":
+            posted += 1
+            if posted >= max_posts:
+                break
+        elif st == "gap":
+            pass
+        else:  # nothing due, cap reached, or a skip that posted nothing
+            break
+        q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+        now = dt.datetime.now(ZoneInfo("America/New_York"))
+        if not due_count(q, now.strftime("%Y-%m-%d %H:%M")):
+            break
+        wait = spacing_wait(_queue_last(q), now) or MIN_GAP_MIN * 60
+        print(f"waiting {wait // 60} min for the spacing rule before the next post ({posted} posted so far)", flush=True)
+        sleep(wait + 30)
+    print(f"drain finished: {posted} posted")
+    return posted
 
 
 def run_queue(uid):
@@ -290,7 +359,13 @@ def run_queue(uid):
     posted_today = max(posted_today, postguard.instagram_posted_today(recent))
     if posted_today >= MAX_PER_DAY:  # Nov 19: Meta restricted ads after 11 API posts on day one; new accounts go slow
         print(f"Daily limit reached ({posted_today}/{MAX_PER_DAY} posts today): due items wait for the next run tomorrow.")
-        return
+        return "cap"
+    nowdt = dt.datetime.now(ZoneInfo("America/New_York"))
+    lasts = [t for t in (postguard.instagram_last_post(recent), _queue_last(q)) if t]
+    wait = spacing_wait(max(lasts) if lasts else None, nowdt)
+    if wait and due_count(q, now):
+        print(f"Spacing: our last post was under {MIN_GAP_MIN} min ago; the next may go up in {wait // 60 + 1} min.")
+        return "gap"
     done_at = None  # campaign clips sharing one time slot go out together (owner: "two at the time")
     for it in q:
         if it.get("posted") or it["at"] > now:
@@ -355,11 +430,13 @@ def run_queue(uid):
             done_at = done_at or it["at"]
             continue
         break
-    if not any(i.get("posted_at") == now for i in q):
+    did = any(i.get("posted_at") == now and str(i.get("posted", "")).startswith("http") for i in q)
+    if not did:
         print("No Reel due right now.")
     left = [i for i in q if not i.get("posted")]
     print(f"{len(left)} Reel(s) still queued" + (f"; next at {min(i['at'] for i in left)} ET" if left else ""))
     _save_queue(q)
+    return "posted" if did else "none"
 
 
 if __name__ == "__main__":

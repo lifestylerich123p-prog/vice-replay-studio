@@ -36,6 +36,12 @@ cause + action to ops-alerts.jsonl (needs_owner only if it can't be fixed safely
 If a carousel spec is given: `python -m studio.ig_cards <spec>` (output/ isn't committed). Then
 `IG_USER_ID=17841454790873754 python -m studio.instagram_upload --queue` (max 4 posts/day; it posts one due item; run it
 again only if another item is due and the day's count allows). Log the posted link to ops-alerts.jsonl (needs_owner false).
+**Spacing + catch-up (Dec 7, owner Week 2 directive):** posts are at least 60 minutes apart (`IG_MIN_GAP_MIN`, measured
+from the account's latest post and the queue's latest `posted_at`); `--queue --drain 4` posts up to 4 due items in one
+run, waiting out each gap (run it as a background command, timeout 7200000). The 1:05 PM report runs the drain. Why the
+Dec 5-7 backlog happened: conservation mode (Dec 2) left the 1:05 PM report as the only Instagram run and it posted ONE
+item a day while about 3 arrive (2 EN Shorts + ~1 carousel); worker wake-ups can't post Instagram (media hosting needs a
+site-repo push). Duplicate guard unchanged: `postguard.instagram_duplicate` checks the caption key against the account.
 
 ## footage-mail (daily 12:41 PM ET; the worker does part 1, the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
@@ -106,7 +112,7 @@ lang slot in approved_queue.json first, then `place` the reserve (it lands in th
 proposal in proposals.json, claims with no blockers, a render and a passing `approvals evaluate` (only the 2-day fact-window review
 remains until placed); renders live in output/ (not committed): re-render before placing if the container was reset.
 
-## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only)
+## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only) — ENDED; trigger deleted Dec 7 (owner Week 2 directive)
 `python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,
 browser checks on an iPhone viewport incl. saved progress, axe-core accessibility, script hosts + secrets scan). It
 publishes nothing and logs a blocker itself. Commit content/learn (map-v2-release.json) with the job's normal release.
@@ -138,11 +144,22 @@ The full autonomous publishing run: follow docs/PUBLISH-RUN.md exactly (verify, 
 sources, studio.spend upload, mapseries sync, wake-ups booked on THIS session with create_trigger, read-back, release).
 Its owner summary goes into ops-alerts.jsonl (the 1:05 PM report is the one daily message).
 
-## inventory (daily 2:37 PM ET): held Shorts + reserves
+## inventory (daily 2:37 PM ET): momentum check + held Shorts + reserves
+0) **Momentum check first** (owner Dec 7 Week 2 directive: the separate 2:47 PM momentum run is folded into this job; its
+trigger trig_01BDJUjM9FysWFCqmPJsfA4s is disabled, rollback in docs/AUTOMATION.md): `python -m studio.status` +
+`python -m studio.opportunities`. If a Short is 3x+ its matched baseline AND the list has a "ready" verified follow-up
+that is not already an episode in episodes/ or booked in approved_queue.json, that follow-up is this run's first item:
+same gate standards as a reserve (claims ledger, voice, render, frames, `studio.approvals evaluate`), placed only into a
+FREE slot with `python -m studio.schedule place <slug> --lang en --priority followup` (never displacing an approved or
+numbered Short), and the ops-alerts line starts "MOMENTUM: <title> at <n> views/hour (<x>x baseline); follow-up <slug>
+<booked slot | held: why>". Otherwise the run's ops-alerts line includes "momentum: none". Never more than one
+follow-up per run, never a re-cut of the same video.
 1) content/learn/semantic-fixes.json + `python -m studio.approvals status`: take the held/blocked items with the nearest
 slot (both languages; the Spanish director also works on ES items, check the task ledger first): fix the claim with a
 source that EXPLICITLY states it (studio.sources), or cut the claim (cut-claims.json) and re-render, or drop the Short
 and fill its slot with a qualified reserve via `python -m studio.schedule place`. 2) Reserves: keep at least 3 (target 7)
 gate-qualified Shorts per language not yet booked (`python -m studio.oppscore` READY topics; claims ledger, voice,
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
-3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources).
+3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources). **Paused in the worker since Dec 7** (statuses flipped between containers
+because each container can read different source pages; ops-alerts Dec 7 4:30 PM): it resumes here once quote_verified
+stamps are committed from one environment, so every container classifies alike.

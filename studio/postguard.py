@@ -156,6 +156,17 @@ def instagram_duplicate(caption, recent):
     return None
 
 
+def instagram_last_post(recent):
+    """When the account's latest post went up (US Eastern, aware datetime), whoever made it; None if unknown."""
+    times = []
+    for _, _, ts in recent:
+        try:
+            times.append(dt.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").astimezone(ET))
+        except (ValueError, TypeError):
+            continue
+    return max(times) if times else None
+
+
 def instagram_posted_today(recent):
     """Posts the account made today (US Eastern), whoever made them."""
     today = dt.datetime.now(ET).date()

@@ -22,9 +22,9 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | Worker job | When (ET) | Trigger |
 |---|---|---|
 | es-director | daily 10:23 AM | trig_01PWrW7N5hSbyZFFaJZTce2Q |
-| map-v2-precheck | 11:17 AM, Dec 2-6 | trig_01ERzm86HQC58g8h1thMVQmC |
+| ~~map-v2-precheck~~ | ended Dec 6; trigger deleted Dec 7 (owner Week 2 directive; no code or test depended on it) | ~~trig_01ERzm86HQC58g8h1thMVQmC~~ |
 | footage intake (part 1) | daily 12:41 PM | trig_018C3gcRw3ny2uouZwyB44wj |
-| inventory (held Shorts + reserves + locintel daily) | daily 2:37 PM | trig_01WQ1ad6guJBVceAyxZxB5JB |
+| inventory (momentum check since Dec 7 + held Shorts + reserves; locintel paused in the worker) | daily 2:37 PM | trig_01WQ1ad6guJBVceAyxZxB5JB |
 | nightly-prep (docs/NIGHTLY-PREP.md) | daily 2:04 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_01GQ4pqMSkMCZcU4dYicyuF1 |
 | publish-run (docs/PUBLISH-RUN.md) | daily 3:45 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_019EgXm4Lqc6kaafDFWDdcax |
 | map-v2-activate | Mon Dec 7 7:37 AM | MAIN chat (pushes the site repo): trig_013c169M5tkQBbdK6HqpEx3y |
@@ -40,8 +40,8 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | trig_01DpEa4hojQ9uFfxLbMLq7xF autonomous publishing | daily 3:45 AM | main | numbers the map series, re-renders stale videos, runs tests if code changed, uploads ONLY gate-approved Shorts (EN + ES) scheduled for their slot, title swap | OK (tonight's first real run; untouched) |
 | trig_01AQ4TgsmpD4BDUjmTeJxe1n helper daily run | daily 5:13 AM | helper | research + 2 Shorts on branch `claude/daily-<date>`; never pushes main, posts or spends | OK |
 | trig_013tmcD9vz8dUNRShCpwjMdk owner report | daily 1:05 PM | main | (Dec 6, owner: step 2b `python -m studio.affscan --live` across both complete channel inventories incl. hand uploads, `--fix` + one owner line only when a tagged Amazon affiliate link is found; original saved in affiliate_cleanup before the edit, only tagged lines removed, disclosures kept, ambiguous links listed for the owner and never deleted automatically) (Dec 6, Impl 002.2: step 6b `python -m studio.guidelaunch --due`, buying-pages 7/14/30-day readouts only when one is due) verify published, calendar, learning, merge helper branch, TikTok files, comments, Instagram queue times, website (`studio.sitecheck --live` daily + after each publish, pins/guides/FAQ per verified Short, deal re-check), Mondays gear + monetization research (report-only), studio.growth + experiment results + GROWTH section, merges claude/scout-* branches, `studio.related` related-video checklist (NEW/CHANGED rows only), one owner message (Nov 29 website list: content pages vs /v/ redirects, indexed only if verified, pages with impressions, clicks, visitors/returning (Cloudflare), affiliate clicks/revenue, EN vs ES, best guides, improvements + results; Nov 28 owner list: published + upcoming, inventory per channel, growth/retention, website, affiliate, spending, verified balance, failures + recovery; lean runs) | OK |
-| trig_01BDJUjM9FysWFCqmPJsfA4s momentum | daily 2:47 PM | fresh | **report-only**: studio.opportunities → message to main chat | **fixed**: removed "owner replies approve" flow |
-| trig_01T8agB7rbk9ewL6C1w314Zr comment replies | daily 9:13 PM | fresh | English comment replies only, commits replied.json | **fixed**: dropped the 1:13 PM run (duplicated the 1 PM report's replies) |
+| trig_01BDJUjM9FysWFCqmPJsfA4s momentum | **DISABLED Dec 7** (owner Week 2 directive) | fresh | folded into the 2:37 PM inventory job (docs/OPS-JOBS.md step 0); its message to the main chat could not be delivered | rollback below |
+| trig_01T8agB7rbk9ewL6C1w314Zr comment replies | **DISABLED Dec 7** (owner Week 2 directive) | fresh | consolidated into the 2:04 AM nightly prep, which answers both channels (docs/NIGHTLY-PREP.md step 2); this run's push was refused | rollback below |
 | trig_01MTxMGMgd8nF44C6VxmmFHZ breaking news | every 3 h, Nov 17-30 only | fresh | report-only | OK: owner Phase 10 lets it end Nov 30 |
 | trig_01Ruh8nL2kasGH91G3capjhk weekly scout | Sun 11:37 AM | fresh | report-only: studio.growth, xplat, studio.competitors (+ owner's Nov 28 channel list, small outliers, Spanish searches, map-site features); saves to branch claude/scout-<date> and messages main (merged in the 1 PM report), never main/uploads | OK |
 | trig_01XX9xXTp8xfb4i3yYUFP9uF website publish | when poked | main | site files only | **fixed**: removed "owner replies approve to upload" |
@@ -124,3 +124,23 @@ stays off (its window ended Nov 30; owner Phase 10 #12).
   RESEARCH_REQUIRED, whatever the score (opportunities prints the potential score separately; oppscore uses the same rule).
 - **Spanish screen check**: the youtube-es gate blocks English words on a Spanish Short's headlines/cards.
 
+## Dec 7 job optimizations (owner Week 2 directive): rollback
+Applied Dec 7 ~5:45 PM ET; nothing else changed (schedules, models, gates and the publishing slots are as before).
+- **9:13 PM comment replies** `trig_01T8agB7rbk9ewL6C1w314Zr`: disabled, not deleted; its prompt is kept on the trigger.
+  Comment answers on BOTH channels continue in the 2:04 AM nightly prep (step 2; it reported "Comments: 0 EN / 0 ES" on
+  Dec 4-7). Rollback: `update_trigger trig_01T8agB7rbk9ewL6C1w314Zr enabled=true` (fresh session, 9:13 PM ET daily).
+- **2:47 PM momentum check** `trig_01BDJUjM9FysWFCqmPJsfA4s`: disabled, not deleted; its prompt is kept on the trigger.
+  Its check now runs as step 0 of the 2:37 PM inventory job (docs/OPS-JOBS.md). Rollback: `update_trigger
+  trig_01BDJUjM9FysWFCqmPJsfA4s enabled=true` and delete step 0 from the inventory section.
+- **Inventory trigger** `trig_01WQ1ad6guJBVceAyxZxB5JB`: renamed "Ops · daily 2:37 PM momentum + held Shorts + reserves";
+  its prompt can only be edited from the worker's own conversation, and the worker was asked to add "step 0 momentum
+  check first" to it. Old prompt (for rollback): `Run job "inventory" from docs/OPS-JOBS.md (held Shorts first, then
+  reserves toward 3-7 per language, then python -m studio.locintel daily). One or two items per run, same gate
+  standards; results to one line in content/learn/ops-alerts.jsonl.`
+- **map-v2-precheck** `trig_01ERzm86HQC58g8h1thMVQmC`: deleted (its Dec 2-6 window ended; it would have fired again on
+  Dec 6, 2027). Dependency check: no code, test, config or other trigger referenced it, only docs. Recreate (not
+  expected): worker session, cron `CRON_TZ=America/New_York 17 11 6 12 *`, prompt `Run job "map-v2-precheck" from
+  docs/OPS-JOBS.md (only on Dec 2-6, 2026; on any other date do nothing). ...`.
+- **Monitoring**: the Dec 8 nightly prep must report comment counts for both channels; the Dec 8 2:37 PM inventory line
+  must carry the momentum verdict; neither disabled trigger may fire. A main-chat check-in at 4:20 PM ET Dec 8 reads
+  ops-alerts.jsonl + list_triggers and re-enables a disabled job at once if its work was not done.

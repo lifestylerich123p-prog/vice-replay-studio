@@ -53,7 +53,8 @@ for usage.
   for 3 days each): compare outcome correctness (verification result, comment posted, IG posted), failures, context
   per call. Write the Ollama plan for the owner's computer (classification/metadata only; low-risk). Build qualified
   reserves (10+ per channel).
-  - Week 2 held Dec 6 (ops-focus-dec6): needs the owner's go-ahead.
+  - Week 2 held Dec 6 (ops-focus-dec6). Owner Dec 7 Week 2 directive §4: resume only trials with a valid measurement
+    plan, clear success criteria and no unresolved blocker; see "Week 2 experiments review" under Results.
 - **Week 3 (Dec 15-21): lower-cost configuration test** without touching publishing: helper and Spanish director on
   Sonnet for 3 days each with the same gates; quality compared on fact-check results, gate pass rate, owner-visible
   errors, retention of the resulting Shorts (n small: marked preliminary).
@@ -125,6 +126,24 @@ ops-focus-dec6) and the Sunday scout (weekly; read in the Monday report; a light
 The website publish hand-off (trig_01XX9xXTp8xfb4i3yYUFP9uF) is poke-only and has never fired: no cost; keep.
 Applied now without a trigger change: the main chat sends the ops worker only messages it must act on and batches
 the rest into the files it reads at job start (each FYI costs it ~1.4M context tokens).
+
+### Week 2 experiments review (Dec 7, owner Week 2 directive §4; decision week2-ops-growth-dec7)
+Test per trial: authorized before, measurement plan, success criterion (the benchmark rule above), no open blocker.
+Nothing new is registered here.
+| Trial | Verdict | Why (evidence) |
+|---|---|---|
+| Ops worker runs routine jobs on Sonnet (since Dec 2) | CONTINUE | Plan + criterion exist; Week 1: every wake-up verified public, 0 missed, 0 duplicates; one error class (locintel status flips) fixed in main, locintel paused in the worker until stamps come from one environment. Readout Dec 14. |
+| Spanish director on Sonnet (worker, since Dec 2) | CONTINUE, underpowered | Only 2 production runs (Dec 2, Dec 7); Dec 3-6 were check-only (conservation). One process error Dec 2 ("source unreachable" was wrong) caught before anything published (lesson L-source-access-assumed); 0 published accuracy regressions, 0 missed ES slots by failure. Decide at the Dec 14 check-in with n stated; revert on any accuracy regression. |
+| Same-task Sonnet vs Opus research A/B | RESUMED, armed | Plan from the Dec 1 benchmarks (quotes re-verified by main, status accuracy, minutes, tokens). Runs on the NEXT real research-verification task only; no task is created for it. |
+| 3 routine jobs to fresh small sessions (A/B) | HOLD | Unresolved blocker: fresh scheduled sessions can't push and their send_message to main isn't delivered (9:13 PM replies run "no push access"; 2:47 PM momentum verdict never arrived; both disabled Dec 7). The ops worker already gives the usage cut. Revisit only if that blocker is solved. |
+| Ollama plan (owner's computer) | HOLD | Needs the owner's computer; no measurement plan; not a trial. |
+| Reserves 10+ per channel | not an experiment | Stays the inventory rule (3 minimum, toward 7 per language): EN 2 / ES 2 on Dec 7. |
+| Week 3 items (helper/director on Sonnet, Dec 15-21) | not started | Judged at the Dec 14 check-in by the same test. |
+Content experiments (content/learn/experiments.json) keep their own rules: running ones continue (es-term-localizador,
+site-ps5pro-title, hardware-bridge-2026-12 with the wrong-SSD Short recorded apart and unconfirmed; en-howto-connected-set
+booked Dec 15-18); the 9 held Dec 7 stay HOLD, because their restart needs 3+ matched-age snapshots a day for a week and
+content/learn/history.jsonl had 1, 0, 0, 1, 1 a day Dec 2-6 and 6 on Dec 7, so the earliest restart is Dec 14, one
+experiment at a time.
 
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger

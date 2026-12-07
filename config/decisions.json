@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 37,
+ "version": 38,
  "updated": "2026-12-07",
- "sha": "d4b7e8bcb0d1",
+ "sha": "1ee07ca7be66",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -748,6 +748,21 @@
     "content/monetization/operating-costs.json",
     "studio/release.py"
    ]
+  },
+  {
+   "id": "week2-ops-growth-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "source": "owner Dec 7, 'VICE REPLAY — WEEK 2 OPERATIONS, GROWTH AND MONETIZATION' (after the Week 1 report)",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com, Instagram, scheduled jobs, December plan",
+   "rule": "Owner Dec 7 'Week 2 operations, growth and monetization'. 1 Maintenance: the three proposed job optimizations are authorized: consolidate the 9:13 PM comment-reply run into the 2:04 AM nightly prep (which already answers both channels), combine the 2:47 PM momentum check with the 2:37 PM ops inventory run, remove the expired map-v2-precheck job after confirming it has no remaining dependencies; verify that all required functionality still works, keep rollback instructions (docs/AUTOMATION.md) and monitor the next executions. 2 Instagram: post the overdue Reels within the existing spacing and 4-a-day cap, never a duplicate upload, find why the backlog accumulated and fix the cause. 3 Storage experiment: the existing measurement plan continues; the wrong-SSD Short's Related Video placement stays separate from the original experiment and is never marked linked until confirmed; track long-video performance, traffic sources, guide visits, affiliate activity and verified commissions. 4 Week 2 experiments: review them; resume only previously authorized trials with a valid measurement plan, clear success criteria and no unresolved blocker (the owner's written go-ahead for those, recorded in docs/DECEMBER-PLAN.md); invalid or underpowered ones stay on HOLD; no blind restarts, no unnecessary new experiments. 5 Creative: coordinate with Pedro's Creative Director assignment; beyond technical correctness: powerful opening hooks, immediate visual answers, engaging demonstrations, curiosity and progressive reveals, practical value, satisfying conclusions; study successful gaming and hardware creators without copying them. 6 Business: the PS5 SSD installation concept is the priority; the Xbox storage schedule continues; stronger links between useful videos, the website and approved affiliate products (within the affiliate gate and the licensing hold); English and Spanish audience research stay separate. 7 Rules: autonomous publishing schedules, factual accuracy, copyright, originality, cybersecurity, privacy, financial protection and backups unchanged; additional spending $0; no unnecessary new infrastructure or repeated approval requests; keep Pedro, Maintenance and My AI Projects informed. Milestone: verified revenue and measurable audience growth.",
+   "enforced_by": [
+    "docs/AUTOMATION.md",
+    "docs/OPS-JOBS.md",
+    "docs/DECEMBER-PLAN.md",
+    "studio/instagram_upload.py",
+    "studio/videoroute.py"
+   ]
   }
  ],
  "changelog": [
@@ -935,6 +950,11 @@
    "version": 37,
    "date": "2026-12-07",
    "why": "owner Dec 7 post-deployment growth priorities (post-deploy-growth-dec7)"
+  },
+  {
+   "version": 38,
+   "date": "2026-12-07",
+   "why": "owner Dec 7 Week 2 operations, growth and monetization (week2-ops-growth-dec7)"
   }
  ],
  "events": []
