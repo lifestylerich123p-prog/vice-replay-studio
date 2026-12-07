@@ -1244,6 +1244,29 @@
    "measurement": "No rebase stopped on a merged branch's commits in later runs (session logs)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-stale-site-checkout",
+   "date": "2026-12-07",
+   "areas": [
+    "publishing"
+   ],
+   "title": "Studio release stopped on a built-site test because the worker's site checkout was stale",
+   "what_happened": "After the Dec 7 Companion 2 release, the ops worker's 'release studio' stopped at tests/test_search_index.py (0 answers in the EN search index): its sibling vicereplay-site checkout still held an old build, because only the main chat pushes the site and nothing updated the worker's copy",
+   "expected": "Studio tests that read the built website see the same build that is live",
+   "evidence": "ops worker message Dec 7 08:22 ET: 615 passed, 1 failed (assertGreater(len(answers), 20, 'en')); live /js/search-en.json had 153 answers",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.release synced only the studio repo; the site checkout was never fast-forwarded in sessions that don't push the site (and a checkout cloned without a fetch refspec has no origin/main ref)"
+   },
+   "correction": "release studio now runs a site-current step before the tests: a clean site checkout is fast-forwarded to the fetched main (FETCH_HEAD); dirty/diverged checkouts are left untouched and reported; the step never fails the release",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_release_site.py::SiteCurrent"
+   },
+   "measurement": "No studio release stops on a built-site test while the live site passes it",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

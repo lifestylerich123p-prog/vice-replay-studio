@@ -54,6 +54,28 @@ def sync(repo):
     return code == 0, out.splitlines()[-1] if out else "rebased"
 
 
+def site_current(repo=None):
+    """Dec 7 (lesson L-stale-site-checkout): some studio tests read the BUILT website in the sibling site checkout. The
+    ops worker never pushes the site, so its checkout stayed at an old build and `release studio` stopped at a test the
+    live site passes. Before the tests, a clean site checkout is fast-forwarded to origin/main. Never fails the release:
+    a missing checkout means those tests skip; a dirty or diverged one is left untouched and reported (the tests decide)."""
+    repo = Path(repo or SITE)
+    if not (repo / ".git").exists():
+        return True, "no site checkout (built-site tests skip)"
+    code, out = _run(["git", "fetch", "-q", "origin", "main"], repo)
+    if code:
+        return True, "site fetch failed, checkout left as is: " + out[-120:]
+    # FETCH_HEAD, not origin/main: a checkout cloned without a fetch refspec never gets an origin/main ref
+    if _run(["git", "merge-base", "--is-ancestor", "FETCH_HEAD", "HEAD"], repo)[0] == 0:
+        return True, "site checkout current"
+    if _run(["git", "status", "--porcelain"], repo)[1].strip():
+        return True, "site checkout is behind origin/main but has local changes: left untouched"
+    code, out = _run(["git", "merge", "--ff-only", "-q", "FETCH_HEAD"], repo)
+    if code:
+        return True, "site checkout diverged from origin/main: left untouched"
+    return True, "site checkout fast-forwarded to origin/main"
+
+
 CODE_DIRS = ("studio/", "tools/", "tests/", "site/assets/", ".githooks/", "config/")
 
 
@@ -163,7 +185,8 @@ def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
     target = a[0] if a else "studio"
     if target == "studio":
-        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)), ("tests", lambda: tests_for_push(ROOT)),
+        steps = [("decisions", decisions_ok), ("committed", lambda: committed(ROOT)), ("sync", lambda: sync(ROOT)),
+                 ("site-current", site_current), ("tests", lambda: tests_for_push(ROOT)),
                  ("security", lambda: security(ROOT)), ("verify", lambda: verify_studio(ROOT))]
         ok = gate(steps, push(ROOT))
     elif target == "site":
