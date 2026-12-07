@@ -90,26 +90,26 @@
   {
    "headline": "EMERALD SPRINGS",
    "headline_es": "EMERALD SPRINGS",
-   "text": "Guides put it near Emerald Springs, in the field by the highway.",
-   "text_es": "Según las fuentes, está cerca de Emerald Springs, en el campo junto a la carretera.",
+   "text": "Guides put it near Emerald Springs.",
+   "text_es": "Según las fuentes, está cerca de Emerald Springs.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Emerald Springs: the field by the highway",
+    "text": "Near Emerald Springs",
     "pink": [
      "Emerald Springs"
     ],
-    "src": "GTABase · PowerPyx · VGC",
+    "src": "VGC · GTABase · PowerPyx",
     "seed": 216,
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Emerald Springs: el campo junto a la carretera",
+    "text": "Cerca de Emerald Springs",
     "pink": [
      "Emerald Springs"
     ],
-    "src": "GTABase · PowerPyx · VGC",
+    "src": "VGC · GTABase · PowerPyx",
     "seed": 216,
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    }
@@ -248,10 +248,10 @@
      "quote": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "2fa690316d71eb13"
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -266,10 +266,10 @@
      "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
      "publisher": "VGC (1981 Media)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ca1f5bef8034f885"
+      "at": "2026-12-07",
+      "sha": "f8d7e47706654526"
      },
      "support": "partial",
      "support_why": "White fox location; 'unique' and 'hides' not stated.",
@@ -284,14 +284,50 @@
      "quote": "The best spot is the area near Gellhorn International Raceway.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "4e73f7fe3a8a15f0"
+      "at": "2026-12-07",
+      "sha": "9c2c5ce4fc699403"
      },
      "support": "context",
      "support_why": "Raceway area spot; not the claim.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/unique-white-fox",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The Unique White Fox is a Mammal that appears in Grand Theft Auto VI",
+     "quote": "The Unique White Fox is a Mammal that appears in Grand Theft Auto VI",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "9c2c5ce4fc699403"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "asking you to find a rare Unique White Fox that’s in Emerald Springs",
+     "quote": "asking you to find a rare Unique White Fox that’s in Emerald Springs",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "156ba009b4f45682"
+     }
     }
    ],
    "audit": {
@@ -302,7 +338,7 @@
    }
   },
   {
-   "claim": "Location: near Emerald Springs, in the field by the highway (line 2)",
+   "claim": "Location: near Emerald Springs (line 2)",
    "material": true,
    "kind": "game",
    "evidence": [
@@ -315,10 +351,10 @@
      "quote": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "080a1ecde5aab65e"
+      "at": "2026-12-07",
+      "sha": "237cac8376397b41"
      },
      "support": "partial",
      "support_why": "Near Howe Dairy; 'field by highway' absent.",
@@ -333,10 +369,10 @@
      "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
      "publisher": "VGC (1981 Media)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ca1f5bef8034f885"
+      "at": "2026-12-07",
+      "sha": "f8d7e47706654526"
      },
      "support": "partial",
      "support_why": "Ponds west Emerald Springs; field by highway absent.",
@@ -351,10 +387,10 @@
      "quote": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "2fa690316d71eb13"
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -369,14 +405,32 @@
      "quote": "The best spot is the area near Gellhorn International Raceway.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "4e73f7fe3a8a15f0"
+      "at": "2026-12-07",
+      "sha": "9c2c5ce4fc699403"
      },
      "support": "context",
      "support_why": "Spot near raceway; different from claimed location.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "asking you to find a rare Unique White Fox that’s in Emerald Springs",
+     "quote": "asking you to find a rare Unique White Fox that’s in Emerald Springs",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "156ba009b4f45682"
+     }
     }
    ],
    "audit": {
@@ -386,7 +440,8 @@
     "conflicts": "Only PowerPyx names Howe Dairy (as Bret's clue: 'near Howe Dairy in north Emerald Springs'). VGC, GTABase (deck page) and PowerPyx's deck page all say Emerald Springs (field between the highway and the Emerald Springs amusement park / small ponds on the west border of Emerald Springs). GTABase's own animal page heatmap says the best spot is 'near Gellhorn International Raceway' (could not place the raceway relative to Howe Dairy from text).",
     "audit_verdict": "single-source",
     "rejudged": "GTABase ('field between the highway and the Emerald Springs amusement park'), PowerPyx (same), VGC ('West border of Emerald Springs'); Howe Dairy (PowerPyx clue only) dropped; no map pin (Emerald Springs isn't printed on Rockstar's map)"
-   }
+   },
+   "note": "Dec 7: narrowed from 'in the field by the highway' (only GTABase + PowerPyx, near-identical wording, possibly one origin) to 'near Emerald Springs' (VGC independent)"
   },
   {
    "claim": "Check the small ponds in that field (line 3)",
@@ -402,10 +457,10 @@
      "quote": "It roams the field between the highway and the Emerald Springs amusement park, often near one of the small ponds, sometimes right by the highway.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "2fa690316d71eb13"
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -420,10 +475,10 @@
      "quote": "It is located in the field between the highway and the Emerald Springs amusement park.",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9385cb3447038a4c"
+      "at": "2026-12-07",
+      "sha": "918727c52489ea94"
      },
      "support": "explicit",
      "support_why": "Field location; ponds absent.",
@@ -438,10 +493,10 @@
      "quote": "You are likely to find the fox near one of the small ponds in the area, potentially right beside the highway.",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "080a1ecde5aab65e"
+      "at": "2026-12-07",
+      "sha": "237cac8376397b41"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -456,10 +511,10 @@
      "quote": "It can primarily be found near two small ponds on the West border of Emerald Springs, North of Emerald River.",
      "publisher": "VGC (1981 Media)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ca1f5bef8034f885"
+      "at": "2026-12-07",
+      "sha": "f8d7e47706654526"
      },
      "support": "partial",
      "support_why": "Ponds west Emerald Springs; 'that field' not stated.",
@@ -474,10 +529,10 @@
      "quote": "Details Class Mammal Habitat Forest, Wetland",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "b92039d67ada05a1"
+      "at": "2026-12-07",
+      "sha": "2a0e5b7e24e39862"
      },
      "support": "context",
      "support_why": "Habitat listing only.",
@@ -507,10 +562,10 @@
      "quote": "After that, you must have been given the clue from Bret before the animal spawns.",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "080a1ecde5aab65e"
+      "at": "2026-12-07",
+      "sha": "237cac8376397b41"
      },
      "support": "context",
      "support_why": "Clue needed before spawn; not final target.",
@@ -525,10 +580,10 @@
      "quote": "When you finish a deck, Bret texts you the next one",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "2fa690316d71eb13"
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
      },
      "support": "context",
      "support_why": "Bret texts next deck; final target absent.",
@@ -543,10 +598,10 @@
      "quote": "After you successfully hunt the Unique Coyote, Bret will call once again, this time asking you to find a rare Unique White Fox that’s in Emerald Springs.",
      "publisher": "VGC (1981 Media)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ca1f5bef8034f885"
+      "at": "2026-12-07",
+      "sha": "f8d7e47706654526"
      },
      "support": "partial",
      "support_why": "Fox after coyote; 'final' not stated.",
@@ -561,14 +616,33 @@
      "quote": "The final animal Bret wants you to hunt is a fox that ate a famous parrot near Emerald Springs.",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9385cb3447038a4c"
+      "at": "2026-12-07",
+      "sha": "918727c52489ea94"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Bret's final target is the Unique White Fox",
+     "quote": "Bret's final target is the Unique White Fox",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "note": "GTABase and PowerPyx word this almost identically: may be one origin (not recorded in source-lineage.json)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
+     }
     }
    ],
    "audit": {
@@ -594,10 +668,10 @@
      "quote": "Clue: Bret said it has been seen near Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "080a1ecde5aab65e"
+      "at": "2026-12-07",
+      "sha": "237cac8376397b41"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -612,10 +686,10 @@
      "quote": "Target Deck #15: Snapmatic White Fox Reward: $18,250~, Bret’s Rebel (offroad truck)",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9385cb3447038a4c"
+      "at": "2026-12-07",
+      "sha": "918727c52489ea94"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -630,10 +704,10 @@
      "quote": "Bret's final target is the Unique White Fox (around $18,250), the fox that ate a famous parrot near Emerald Springs.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "2fa690316d71eb13"
+      "at": "2026-12-07",
+      "sha": "86f4f45fa34b869d"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -648,10 +722,10 @@
      "quote": "he’ll reward you with a Karin Rebel truck that you can register as your own",
      "publisher": "VGC (1981 Media)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "ca1f5bef8034f885"
+      "at": "2026-12-07",
+      "sha": "f8d7e47706654526"
      },
      "support": "context",
      "support_why": "Rebel truck reward; no price stated.",
