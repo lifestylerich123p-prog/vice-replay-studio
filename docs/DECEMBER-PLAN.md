@@ -53,6 +53,7 @@ for usage.
   for 3 days each): compare outcome correctness (verification result, comment posted, IG posted), failures, context
   per call. Write the Ollama plan for the owner's computer (classification/metadata only; low-risk). Build qualified
   reserves (10+ per channel).
+  - Week 2 held Dec 6 (ops-focus-dec6): needs the owner's go-ahead.
 - **Week 3 (Dec 15-21): lower-cost configuration test** without touching publishing: helper and Spanish director on
   Sonnet for 3 days each with the same gates; quality compared on fact-check results, gate pass rate, owner-visible
   errors, retention of the resulting Shorts (n small: marked preliminary).
@@ -78,6 +79,52 @@ measured tokens per day and per job, never estimated as dollars.
   (corroborated with only region precision), caught by the deterministic ceiling rule in studio.locintel; helpers were
   stricter than the evidence in 3. Verdict so far: Sonnet is adequate for quote-backed research when a deterministic
   re-check follows; keep Opus for synthesis and rule design. Same-task A/B still to run in Week 2.
+
+### Week 1 review (Dec 7, measurement only; ops-focus-dec6 in force, nothing switched)
+- **Usage, this container (main chat + its subagents), Dec 1-7** (`studio.usage --days 7`, saved to
+  content/learn/ai-usage.json; Dec 7 partial): 12,902 calls, 13,133,142 output tokens, 4.06B context
+  tokens read. By day (calls): Dec 1 4,895 (2,352 subagent) | Dec 2 782 | Dec 3 74 | Dec 4 210 | Dec 5 268 (conservation
+  mode) | Dec 6 2,764 | Dec 7 3,909 (owner directive days). Context per call ~260k on Dec 6-7 vs ~370k on Dec 1. The ops
+  worker, helper and fresh sessions run in other containers and are not in these numbers (their own figures below).
+- **Publishing reliability Dec 1-7** (`studio.approvals verify` + content/learn/publish-verify.jsonl): English 13 of 13
+  due slots public; Spanish 13 of 14 public, the 14th (Dec 1 7 PM tattoo, y5GdfhrwDvM) private on purpose since Dec 1.
+  Missed by failure: 0. Duplicates: 0. Late: none flagged (minute-level lateness is not measured). Tonight's EN 6 PM and
+  ES 7 PM were still scheduled at review time. Held for content reasons: 5 (black panther ES Dec 13, Ninja Turtles EN
+  Dec 12, fishing ES Dec 16, photo mode EN Dec 18, +1), each with a recorded reason in the brief.
+- **Task recovery**: `studio.tasks pending` = 0 unfinished tasks. **Brief**: current (docs/STATE.md).
+- **Reserves** (`studio.reserve list`): English 2 qualified (gift-digital-playstation, portal-needs-ps5), Spanish 2
+  (regalar-digital-playstation-es, portal-necesita-ps5-es): both below the 3 target. Two English records show FIX
+  (ps5-ssd-wrong-buy is already uploaded, so it never counts; xbox-storage-know-first is booked Dec 12 and the gate
+  re-evaluates it at its slot).
+- **Ops worker trial (Dec 1 measures)**: every wake-up verified public, 0 missed or duplicate posts. One error class the
+  main chat fixed later: location-registry statuses flipped between containers (unreadable sources), found by the worker,
+  restored, fixed in main (studio d7f8dde keep_when_unreadable). Model as served: Sonnet 5.5 (a little Haiku 5.5).
+  Session totals so far: 380k output tokens, 347M context read. Its context has grown to ~0.70M tokens per request (vs
+  ~94k on Dec 1), so even a one-line acknowledgement now reads ~1.4M tokens.
+
+### Scheduled-jobs redundancy check (Dec 7, REPORT ONLY: no trigger, model or schedule changed)
+Compared: list_triggers (enabled, 27) vs docs/OPS-JOBS.md + docs/AUTOMATION.md. Fresh-session models as served (last
+run's modelUsage): 9:13 PM replies, 2:47 PM momentum and the Sunday scout all ran on claude-fable-5-2 (trigger model
+unset = default). Proposals (each needs the owner's go-ahead):
+1. **Delete the 9:13 PM comment replies** (trig_01T8agB7rbk9ewL6C1w314Zr, fresh session): the 2:04 AM nightly prep
+   already answers comments on both channels (docs/NIGHTLY-PREP.md step 2), and this job's push is refused (its last
+   run: "no push access"), so its replied.json never reaches main. studio.replies skips answered threads, so nothing is
+   answered twice today; the waste is the run itself. Saving: ~0.73M context + ~3.5k output tokens per day
+   (~5.1M context per week).
+2. **Merge the 2:47 PM momentum check into the 2:37 PM ops inventory job, then delete it** (trig_01BDJUjM9FysWFCqmPJsfA4s,
+   fresh session): its only output is a send_message to the main chat, which scheduled sessions can't deliver (Dec 7),
+   so its verdict ("no momentum follow-up needed") is read by nobody; the 5:13 AM helper already runs studio.opportunities.
+   Merged form: one deterministic `python -m studio.opportunities` line in ops-alerts.jsonl, read by the 1:05 PM report.
+   Saving: ~0.45M context + ~1.8k output tokens per day (~3.2M context per week).
+3. **Delete map-v2-precheck** (trig_01ERzm86HQC58g8h1thMVQmC): its Dec 2-6 window is over, but it is still enabled and
+   would fire again on Dec 6, 2027. Saving: none now; prevents a stray run.
+Keep: the 1:05 PM report, 2:04 AM nightly prep, 3:45 AM publish run, 10:23 AM Spanish director, 12:41 PM footage intake,
+2:37 PM inventory, 5:13 AM helper, the per-slot wake-ups and today's 4:35 PM Instagram catch-up (one-shots), the Dec 8 reviews (frequency, long-form, Game
+Awards re-check), Game Awards night, the Take-Two follow-up, the December Week 3/4/end-of-month runs (gated on
+ops-focus-dec6) and the Sunday scout (weekly; read in the Monday report; a lighter model is a Week 3 candidate, held).
+The website publish hand-off (trig_01XX9xXTp8xfb4i3yYUFP9uF) is poke-only and has never fired: no cost; keep.
+Applied now without a trigger change: the main chat sends the ops worker only messages it must act on and batches
+the rest into the files it reads at job start (each FYI costs it ~1.4M context tokens).
 
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
