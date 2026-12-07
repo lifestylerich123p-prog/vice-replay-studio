@@ -369,7 +369,7 @@
  ],
  "activation": {
   "started": "2026-12-07T07:25-05:00",
-  "result": null,
+  "result": "ACTIVATED",
   "checks": [
    {
     "name": "regression: full test suite",
@@ -421,6 +421,16 @@
    "site_commit": "836e329202e2cd2714fdfed48376efffe665da2a",
    "archive": "output/backups/site-before-map-v2-20261207-0731.tar.gz",
    "files": 1578
-  }
+  },
+  "live": {
+   "/guides/gta-6-map-leonida-places/": "200, v2 on",
+   "/es/guias/mapa-gta-6/": "200, v2 on",
+   "/es/mapa/lugares/": "200",
+   "/es/mapa/talleres-de-tuneo/": "200",
+   "/map/mod-shops/": "200",
+   "/map/places/": "200"
+  },
+  "why": "live on EN + ES (4 category pages)",
+  "finished": "2026-12-07T07:38-05:00"
  }
 }
