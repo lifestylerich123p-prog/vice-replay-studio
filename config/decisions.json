@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 30,
+ "version": 31,
  "updated": "2026-12-07",
- "sha": "6db8c01b4412",
+ "sha": "72c6406d8b60",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -655,6 +655,19 @@
     "studio/sitecheck.py",
     "content/learn/competitor-sites.json"
    ]
+  },
+  {
+   "id": "session-efficiency-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Permanent: keep only sessions with a demonstrated operational purpose (today: main control, ops worker, daily helper, TikTok files); archive completed temporary research sessions (e.g. a fired scout run) once their useful findings are stored (Drive 'Creator HQ' / repo). Never wake an expensive specialist model (Fable) just to share information; Fable only for genuinely complex engineering or research problems other models cannot solve (docs/FABLE.md; session archived Dec 7, unarchive first). Routine operations use lightweight models and deterministic scripts. Inter-session messages are concise and actionable (a task or a needed answer, never FYI). Redundant scheduled jobs are investigated without interrupting working automations. Efficiency is measured by actual publications, website growth, revenue and resource consumption, never by activity.",
+   "source": "owner Dec 7 (after the sessions cleanup): 'Maintain only sessions with a demonstrated operational purpose...'",
+   "scope": "all Vice Replay sessions and scheduled tasks",
+   "enforced_by": [
+    "docs/FABLE.md",
+    "docs/HANDOFF.md",
+    "docs/OPS-JOBS.md"
+   ]
   }
  ],
  "changelog": [
@@ -807,6 +820,11 @@
    "version": 30,
    "date": "2026-12-07",
    "why": "eod-directive-dec6: owner end-of-day directive Dec 6 (growth/traffic/monetization priority, report contents, competitor + visual-quality rules)"
+  },
+  {
+   "version": 31,
+   "date": "2026-12-07",
+   "why": "session-efficiency-dec7: owner session/model efficiency rules after the Dec 7 cleanup"
   }
  ],
  "events": []
