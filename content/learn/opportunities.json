@@ -1,117 +1,30 @@
 {
- "at": "2026-12-01T18:07:02.685513+00:00",
+ "at": "2026-12-07T12:31:06.928283+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
-   "platform": "youtube-en",
-   "id": "yBc7KGUJWsc",
-   "title": "GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts",
-   "age_h": 77.1,
-   "views": 1057,
-   "format": "map",
-   "slug": "gta6-backrooms-where",
+   "platform": "tiktok",
+   "title": "GTA 6 white fox location 🦊 near Howe Dairy, east of Port Gellhorn (after Bret Vo",
+   "posted": "2026-11-30T18:13:13",
+   "age_h": 162.3,
+   "views": 830,
+   "lang": "en",
    "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 895,
-   "baseline": 236.5,
-   "baseline_n": 8,
-   "baseline_group": "same format",
-   "ratio": 3.8,
-   "family": "map",
+   "baseline": 241.0,
+   "baseline_n": 4,
+   "ratio": 3.4,
+   "family": "creatures",
    "ready": [],
    "scores": {},
    "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
+    "sharks"
    ],
    "research_required": [
     {
-     "key": "miami-la-perle",
+     "key": "sharks",
      "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.711
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.64
-    }
-   ],
-   "related_existing": []
-  },
-  {
-   "platform": "youtube-en",
-   "id": "cz0qm5w73AE",
-   "title": "GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shorts",
-   "age_h": 29.1,
-   "views": 389,
-   "format": "other",
-   "slug": "gta6-map-checklist",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 358,
-   "baseline": 63,
-   "baseline_n": 25,
-   "baseline_group": "same format",
-   "ratio": 5.7,
-   "family": "map",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
-   ],
-   "research_required": [
-    {
-     "key": "miami-la-perle",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.775
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.704
-    }
-   ],
-   "related_existing": []
-  },
-  {
-   "platform": "youtube-en",
-   "id": "UEZZx84mzQI",
-   "title": "GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts",
-   "age_h": 75.1,
-   "views": 391,
-   "format": "other",
-   "slug": "gta-tier-list-maps",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 379,
-   "baseline": 63,
-   "baseline_n": 25,
-   "baseline_group": "same format",
-   "ratio": 6.0,
-   "family": "map",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
-   ],
-   "research_required": [
-    {
-     "key": "miami-la-perle",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.748
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.677
+     "why": "status idea",
+     "potential_score": 0.633
     }
    ],
    "related_existing": []

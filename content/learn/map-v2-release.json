@@ -368,18 +368,18 @@
   }
  ],
  "activation": {
-  "started": "2026-12-07T07:05-05:00",
-  "result": "ROLLED_BACK",
+  "started": "2026-12-07T07:25-05:00",
+  "result": null,
   "checks": [
    {
     "name": "regression: full test suite",
     "ok": true,
-    "detail": "passing run on this exact code (last 36 h)"
+    "detail": "819 passed, 3 skipped in 229.59s (0:03:49)"
    },
    {
     "name": "regression: map v2 + map data tests",
     "ok": true,
-    "detail": "78 passed, 3 skipped in 41.73s"
+    "detail": "78 passed, 3 skipped in 41.71s"
    },
    {
     "name": "build: staging (on) + today's site (off)",
@@ -418,13 +418,9 @@
    }
   ],
   "backup": {
-   "site_commit": "c4e3adc353bab7b696949165e1c720528767defd",
-   "archive": "output/backups/site-before-map-v2-20261207-0707.tar.gz",
-   "files": 1572
-  },
-  "live": {},
-  "failure": "/usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed.",
-  "why": "/usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed. | restored, today's map is live",
-  "finished": "2026-12-07T07:14-05:00"
+   "site_commit": "836e329202e2cd2714fdfed48376efffe665da2a",
+   "archive": "output/backups/site-before-map-v2-20261207-0731.tar.gz",
+   "files": 1578
+  }
  }
 }

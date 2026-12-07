@@ -5403,16 +5403,37 @@
   "2026-12-07": {
    "window_et": [
     "2026-12-07T00:00-05:00",
-    "2026-12-07T03:01-05:00"
+    "2026-12-07T07:30-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-07T03:01-05:00",
+   "read_at_et": "2026-12-07T07:30-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 0,
-   "visits": 0,
+   "page_views": 6,
+   "visits": 6,
    "bot_page_views": 0,
-   "pages": {},
+   "pages": {
+    "/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-deals/": [
+     1,
+     1
+    ],
+    "/es/equipo/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-patch-notes/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     1,
+     1
+    ]
+   },
    "pages_truncated": false,
    "funnel_paths": [
     "/progress/",
@@ -5426,11 +5447,65 @@
     "/guides/gta-6-ps5-pro-worth-it/",
     "/es/guias/ps5-pro-gta-6-vale-la-pena/"
    ],
-   "refs": {},
-   "devices": {},
-   "countries": {},
+   "refs": {
+    "": [
+     5,
+     5
+    ],
+    "www.google.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 5,
+    "mobile": 1
+   },
+   "countries": {
+    "US": [
+     5,
+     5
+    ],
+    "MY": [
+     1,
+     1
+    ]
+   },
    "clicks": [],
-   "funnel": [],
+   "funnel": [
+    [
+     "2026-12-07T08:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-07T09:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-07T11:00:00Z",
+     "/es/equipo/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-07T11:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
    "minutes": [],
    "events": []
   }

@@ -1,7 +1,7 @@
 {
- "enabled": false,
+ "enabled": true,
  "release_date": "2026-12-07",
  "note": "Dec 7 map release switch (docs/DEC7-RELEASE.md). Set only by python -m studio.mapv2_release activate (all mandatory checks) or its rollback. VR_MAP_V2 in the environment overrides it for tests/staging.",
- "changed_at": "2026-12-07T07:09-05:00",
- "why": "rollback: /usr/local/bin/python -m studio.release studio: STOPPED at 'tests': nothing was pushed."
+ "changed_at": "2026-12-07T07:31-05:00",
+ "why": "Dec 7 release: every mandatory check passed"
 }
