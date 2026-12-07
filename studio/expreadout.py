@@ -8,6 +8,10 @@ website referrals. Do not make permanent format decisions based on seven videos 
 Arms: the Short in the experiment's slot that day (variant) and the Short in the channel's other slot that day
 (control), from approved_queue.json + the upload registries. Per video and age (24 h / 72 h / 7 d):
 * views: interpolated from our hourly snapshots (content/learn/history.jsonl; None when the age isn't bracketed);
+  where the snapshots don't bracket that age (before Dec 7 they were ~1 a day, lesson L-snapshot-gap), from the
+  video's YouTube Analytics daily totals (owner Dec 7, pedro-handoff-dec7: "resolve missing matched-age snapshots
+  using the existing analytics system"): cumulative views at each Pacific-time day end (Analytics days are PT),
+  interpolated inside the day, labelled `views_src`; a day Analytics hasn't finished yet = "pending", never 0;
 * engaged views, average % viewed, average view duration, subscribers gained, likes+comments+shares per 1,000 views,
   search share: YouTube Analytics over the day window [publish day, publish day + age], only once that window is
   older than Analytics' ~2-day lag ("pending" before that; a 0-9 view video's retention is "unavailable", never 0);
@@ -28,6 +32,9 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 ET = ZoneInfo("America/New_York")
+PT = ZoneInfo("America/Los_Angeles")  # YouTube Analytics day boundaries
+SRC_SNAP = "our snapshots"
+SRC_DAILY = "YouTube Analytics daily totals (PT days), interpolated within the day"
 AGES = (24, 72, 168, 672)  # owner Dec 1 (Autopilot #7): 24 h, 72 h, 7 d and 28 d
 SLOTS = {"en": ("8:00 AM", "6:00 PM"), "es": ("12:30 PM", "7:00 PM")}
 ANALYTICS_LAG_D = 2
@@ -62,11 +69,30 @@ def _published(day, slot):
     return dt.datetime.strptime(f"{day} {slot}", "%Y-%m-%d %I:%M %p").replace(tzinfo=ET)
 
 
-def applied_change(exp, day, slot):
-    for a in exp.get("applied", []):
-        if a.get("date") == day and a.get("slot") == slot:
+def _slot_key(slot):
+    try:
+        return dt.datetime.strptime(str(slot).strip(), "%I:%M %p").strftime("%H:%M")
+    except ValueError:
+        return str(slot)
+
+
+def applied_change(exp, day, slot, slug=None):
+    """The 'applied' note for that day and slot. When several notes share it (an item was re-placed), the note for
+    the Short that actually aired wins (Dec 7: es-title-natural's Dec 3 row read the jewelry note for the remote-play
+    Short); with none for that Short, the first note for the slot."""
+    notes = [a for a in exp.get("applied", []) if a.get("date") == day and _slot_key(a.get("slot")) == _slot_key(slot)]
+    for a in notes:
+        if slug and a.get("slug") == slug:
             return a.get("change", "")
-    return None
+    return notes[0].get("change", "") if notes else None
+
+
+def title_style(title):
+    """'old' = the pre-Nov 28 Spanish style (CAPS word + emoji + '#GTA6 #Shorts'), 'natural' = the variant style
+    (search phrase, one hashtag). '#Shorts' is the marker every old-style title carries and no natural one does."""
+    if not title:
+        return None
+    return "old" if "#shorts" in title.lower() else "natural"
 
 
 def measure(vid, published, now, tok=None, snaps=None, analytics=None):
@@ -79,6 +105,12 @@ def measure(vid, published, now, tok=None, snaps=None, analytics=None):
             res[h] = {"status": "not reached"}
             continue
         r = {"views": growth.views_at(snaps, vid, published.astimezone(dt.timezone.utc), h)}
+        if r["views"] is not None:
+            r["views_src"] = SRC_SNAP
+        elif getattr(analytics, "daily", None):
+            v = analytics.daily(vid, published, h)
+            if v is not None:
+                r.update(views=v, views_src=SRC_DAILY)
         start = published.date()
         end = start + dt.timedelta(days=max(0, h // 24 - 1))
         if (now.date() - end).days < ANALYTICS_LAG_D:
@@ -98,10 +130,64 @@ def measure(vid, published, now, tok=None, snaps=None, analytics=None):
     return res
 
 
+def views_from_daily(rows, published, hours, through):
+    """Views `hours` after `published` from YouTube Analytics daily rows [{"day": "YYYY-MM-DD", "views": n}] for ONE
+    video. Analytics days are Pacific time: the cumulative total is known at each PT day end; between two of those
+    moments (<= 24 h apart) it is interpolated, like views_at() does between snapshots. `through` = the last PT day the
+    channel's Analytics has finished (a day up to it with no row had 0 views); a target after it returns None."""
+    target = published + dt.timedelta(hours=hours)
+    by_day = {}
+    for r in rows or []:
+        try:
+            by_day[dt.date.fromisoformat(str(r["day"]))] = int(r.get("views") or 0)
+        except (KeyError, ValueError, TypeError):
+            return None
+    if not through:
+        return None
+    pts = [(published, 0)]
+    d, cum = published.astimezone(PT).date(), 0
+    while d <= through:
+        cum += by_day.get(d, 0)
+        pts.append((dt.datetime.combine(d + dt.timedelta(days=1), dt.time(0), tzinfo=PT), cum))
+        if pts[-1][0] >= target:
+            break
+        d += dt.timedelta(days=1)
+    for (t0, v0), (t1, v1) in zip(pts, pts[1:]):
+        if t0 <= target <= t1:
+            return round(v0 + (v1 - v0) * ((target - t0) / (t1 - t0) if t1 > t0 else 0))
+    return None
+
+
 def _analytics_fn(lang):
     from .retention import report
     from .youtube_upload import channel_ids, token_for
     tok = token_for(channel_ids()[lang], "YT_REFRESH_TOKEN" if lang == "en" else "YT_ES_REFRESH_TOKEN")
+    cache = {}
+
+    def through():
+        """Last PT day with finished channel Analytics: the day before the newest one it returns (one read per run)."""
+        if "through" not in cache:
+            today = dt.datetime.now(PT).date()
+            try:
+                rows = report(tok, metrics="views", dimensions="day", sort="day",
+                              startDate=(today - dt.timedelta(days=7)).isoformat(), endDate=today.isoformat())
+                # the newest day Analytics returns can still be partial (Dec 7: EN Dec 4 = 381 views vs 557-899 on
+                # Dec 1-3), so only days before it count as finished
+                cache["through"] = (max(dt.date.fromisoformat(r["day"]) for r in rows) - dt.timedelta(days=1)) if rows else None
+            except Exception:  # noqa: BLE001 - unknown = no fallback, never a guess
+                cache["through"] = None
+        return cache["through"]
+
+    def daily(vid, published, hours):
+        if vid not in cache:
+            start = published.astimezone(PT).date()
+            try:
+                cache[vid] = report(tok, metrics="views", dimensions="day", sort="day", filters=f"video=={vid}",
+                                    startDate=start.isoformat(),
+                                    endDate=min(start + dt.timedelta(days=29), dt.datetime.now(PT).date()).isoformat())
+            except Exception:  # noqa: BLE001
+                cache[vid] = None
+        return None if cache[vid] is None else views_from_daily(cache[vid], published, hours, through())
 
     def fn(vid, start, end):
         base = dict(startDate=start.isoformat(), endDate=end.isoformat(), filters=f"video=={vid}")
@@ -115,6 +201,7 @@ def _analytics_fn(lang):
         tot = sum(r["views"] for r in src)
         a["search_pct"] = round(100 * sum(r["views"] for r in src if r["insightTrafficSourceType"] == "YT_SEARCH") / tot, 1) if tot else None
         return a
+    fn.daily = daily
     return fn
 
 
@@ -131,9 +218,16 @@ def opening(slug):
 def pair_status(exp, variant, control):
     """Is this day's pair a fair comparison for the experiment's variable? Only the opening-frame experiment can be
     checked from the files; others count unless their 'applied' note says n/a."""
+    if variant.get("applied") is None:  # Dec 7: en-pinned-guide-link counted 3 "valid" pairs it never applied
+        return "excluded (no record that the variant was applied)"
     ch = (variant.get("applied") or "").lower()
     if ch.startswith("n/a") or ch.startswith("reverted"):
         return "excluded (" + ch[:40] + ")"
+    if exp.get("variable") == "title":  # Dec 7: a control that already aired a natural title isn't a control
+        if variant.get("title") and title_style(variant["title"]) != "natural":
+            return "excluded (variant aired the old title style)"
+        if control.get("title") and title_style(control["title"]) != "old":
+            return "excluded (control already aired a natural title)"
     if exp.get("variable") == "opening frame":
         if opening(variant["slug"]) != "map":
             return "excluded (variant doesn't open on a map card)"
@@ -157,6 +251,13 @@ def summarize(rows):
         for h in AGES:
             xs = [r["ages"][h].get("views") for r in rs if isinstance(r["ages"].get(h), dict) and r["ages"][h].get("views") is not None]
             out[arm][f"views_{h}h"] = round(statistics.median(xs), 1) if xs else None
+    src = {}
+    for r in rows:
+        if r.get("pair") == "valid":
+            for x in (r.get("ages") or {}).values():
+                if isinstance(x, dict) and x.get("views_src"):
+                    src[x["views_src"]] = src.get(x["views_src"], 0) + 1
+    out["views_sources"] = src  # which view cells came from snapshots vs Analytics daily totals
     n = min(out["variant"]["n"], out["control"]["n"])
     out["verdict"] = ("insufficient (n=%d per arm)" % n if n < PRELIM_N else
                       "preliminary (n=%d per arm; a decision needs %d+ over two weeks)" % (n, DECIDE_N) if n < DECIDE_N else
@@ -167,9 +268,11 @@ def summarize(rows):
 def readout(exp, now=None, analytics=None, snaps=None):
     now = now or dt.datetime.now(ET)
     rows = []
+    reg = _load("uploads.json" if exp.get("lang", "en") == "en" else "uploads-es.json")
     for day, arm, slot, slug, vid in arms(exp):
         r = {"date": day, "arm": arm, "slot": slot, "slug": slug, "video": vid,
-             "applied": applied_change(exp, day, slot) if arm == "variant" else None}
+             "title": (reg.get(vid) or {}).get("title") if vid else None,
+             "applied": applied_change(exp, day, slot, slug) if arm == "variant" else None}
         if vid:
             r["ages"] = measure(vid, _published(day, slot), now, snaps=snaps, analytics=analytics)
             r["site"] = site_refs(slug)
@@ -182,6 +285,28 @@ def readout(exp, now=None, analytics=None, snaps=None):
         for r in d.values():
             r["pair"] = st
     return {"id": exp["id"], "rows": rows, "summary": summarize(rows)}
+
+
+def save_readouts(exp, out, now=None):
+    """Store each checkpoint once under exp["readouts"]. A stored cell whose views were still unknown (None) is
+    completed later when a run measures them (e.g. from Analytics daily totals); a measured number is never
+    overwritten."""
+    now = now or dt.datetime.now(ET)
+    stored = {(r["date"], r["arm"], r["age"]): r for r in exp.setdefault("readouts", [])}
+    for r in out["rows"]:
+        for h, x in (r.get("ages") or {}).items():
+            if x.get("status") or str(x.get("analytics", "")).startswith("pending"):
+                continue
+            old = stored.get((r["date"], r["arm"], h))
+            if old is not None:
+                if old.get("views") is None and x.get("views") is not None:
+                    old.update(views=x["views"], views_src=x.get("views_src"),
+                               views_filled_at=now.isoformat(timespec="minutes"))
+                continue
+            rec = {"date": r["date"], "arm": r["arm"], "slug": r["slug"], "video": r["video"], "age": h,
+                   **{k: v for k, v in x.items() if k != "swiped_away"}, "read_at": now.isoformat(timespec="minutes")}
+            exp["readouts"].append(rec)
+            stored[(r["date"], r["arm"], h)] = rec
 
 
 def main(argv=None):
@@ -217,19 +342,13 @@ def main(argv=None):
                 note = (f" [{r['applied'][:40]}]" if r.get("applied") else "") + ("" if r.get("pair") == "valid" else f" <{r.get('pair')}>")
                 print(f"  {r['date']} {r['arm']:7} {r['slot']:8} {r['slug']}{note}: " + " | ".join(cells))
             s = o["summary"]
+            if s.get("views_sources"):
+                print("  view cells by source: " + "; ".join(f"{k}: {v}" for k, v in s["views_sources"].items()))
             print("  medians: " + "; ".join(f"{arm} n={s[arm]['n']} " + ", ".join(f"{h}h {s[arm][f'views_{h}h']}" for h in AGES)
                                             for arm in ("variant", "control")))
     if a.save:
         for o in outs:
-            e = next(x for x in reg["experiments"] if x["id"] == o["id"])
-            seen = {(r["date"], r["arm"], r["age"]) for r in e.setdefault("readouts", [])}
-            for r in o["rows"]:
-                for h, x in (r.get("ages") or {}).items():
-                    if x.get("status") or (r["date"], r["arm"], h) in seen or str(x.get("analytics", "")).startswith("pending"):
-                        continue
-                    e["readouts"].append({"date": r["date"], "arm": r["arm"], "slug": r["slug"], "video": r["video"],
-                                          "age": h, **{k: v for k, v in x.items() if k != "swiped_away"},
-                                          "read_at": dt.datetime.now(ET).isoformat(timespec="minutes")})
+            save_readouts(next(x for x in reg["experiments"] if x["id"] == o["id"]), o)
         path.write_text(json.dumps(reg, indent=1, ensure_ascii=False))
     return 0
 

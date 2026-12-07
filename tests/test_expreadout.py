@@ -74,3 +74,91 @@ class Ages(unittest.TestCase):
     def test_readout_covers_24h_72h_7d_and_28d(self):  # owner Dec 1 (Autopilot #7)
         from studio import expreadout
         self.assertEqual(expreadout.AGES, (24, 72, 168, 672))
+
+
+class DailyFallback(unittest.TestCase):
+    """Owner Dec 7 (pedro-handoff-dec7): missing matched-age snapshots are filled from the existing YouTube Analytics
+    daily totals (PT days), labelled, and never turned into zeros."""
+    PUB = dt.datetime(2026, 12, 1, 8, 0, tzinfo=ET)  # 5:00 AM PT; the PT day ends 19 h later
+
+    def rows(self):
+        return [{"day": "2026-12-01", "views": 190}, {"day": "2026-12-02", "views": 240}, {"day": "2026-12-04", "views": 30}]
+
+    def test_interpolates_between_pt_day_ends(self):
+        d = dt.date(2026, 12, 6)
+        self.assertEqual(ex.views_from_daily(self.rows(), self.PUB, 19, d), 190)        # exactly the end of PT Dec 1
+        self.assertEqual(ex.views_from_daily(self.rows(), self.PUB, 24, d), 240)        # 5 h into PT Dec 2: 190 + 240*5/24
+        self.assertEqual(ex.views_from_daily(self.rows(), self.PUB, 72, d), 436)        # Dec 3 no row = 0; 5 h into Dec 4
+        self.assertIsNone(ex.views_from_daily(self.rows(), self.PUB, 168, d))           # PT Dec 8 not finished yet
+        self.assertEqual(ex.views_from_daily(self.rows(), self.PUB, 168, dt.date(2026, 12, 9)), 460)
+
+    def test_unfinished_days_are_pending_not_zero(self):
+        self.assertIsNone(ex.views_from_daily(self.rows(), self.PUB, 72, dt.date(2026, 12, 2)))
+        self.assertIsNone(ex.views_from_daily(self.rows(), self.PUB, 24, None))
+        self.assertIsNone(ex.views_from_daily([{"day": "bad"}], self.PUB, 24, dt.date(2026, 12, 6)))
+
+    def test_measure_prefers_snapshots_and_labels_the_source(self):
+        fn = lambda *a: {}
+        fn.daily = lambda vid, pub, h: 999
+        snaps = [(dt.datetime(2026, 12, 1, 12, tzinfo=dt.timezone.utc), {"A": 50}),
+                 (dt.datetime(2026, 12, 2, 14, tzinfo=dt.timezone.utc), {"A": 150})]
+        r = ex.measure("A", self.PUB, self.PUB + dt.timedelta(days=8), snaps=snaps, analytics=fn)
+        self.assertEqual(r[24]["views_src"], ex.SRC_SNAP)
+        self.assertEqual((r[72]["views"], r[72]["views_src"]), (999, ex.SRC_DAILY))
+        fn.daily = lambda vid, pub, h: None
+        r = ex.measure("A", self.PUB, self.PUB + dt.timedelta(days=8), snaps=[], analytics=fn)
+        self.assertIsNone(r[72]["views"])
+        self.assertNotIn("views_src", r[72])
+
+
+class SaveReadouts(unittest.TestCase):
+    def out(self, views, src=None):
+        x = {"views": views, "pct_viewed": 70.0}
+        if src:
+            x["views_src"] = src
+        return {"rows": [{"date": "2026-12-01", "arm": "variant", "slug": "s", "video": "A", "ages": {72: x, 168: {"status": "not reached"}}}]}
+
+    def test_unknown_views_are_completed_later_but_numbers_never_overwritten(self):
+        exp = {}
+        ex.save_readouts(exp, self.out(None))
+        self.assertEqual(len(exp["readouts"]), 1)
+        self.assertIsNone(exp["readouts"][0]["views"])
+        ex.save_readouts(exp, self.out(340, ex.SRC_DAILY))
+        self.assertEqual((exp["readouts"][0]["views"], exp["readouts"][0]["views_src"]), (340, ex.SRC_DAILY))
+        ex.save_readouts(exp, self.out(999, ex.SRC_SNAP))
+        self.assertEqual(exp["readouts"][0]["views"], 340)
+        self.assertEqual(len(exp["readouts"]), 1)
+
+
+class TitlePairs(unittest.TestCase):
+    EXP = {"id": "es-title-natural", "lang": "es", "variable": "title",
+           "applied": [{"date": "2026-12-03", "slot": "7:00 PM", "slug": "gta6-sell-jewelry-where", "change": "jewelry title"},
+                       {"date": "2026-12-03", "slot": "07:00 PM", "slug": "gta6-remote-play-phone", "change": "already natural"}]}
+
+    def test_note_for_the_short_that_aired_wins(self):
+        self.assertEqual(ex.applied_change(self.EXP, "2026-12-03", "7:00 PM", "gta6-remote-play-phone"), "already natural")
+        self.assertEqual(ex.applied_change(self.EXP, "2026-12-03", "7:00 PM"), "jewelry title")
+
+    def test_control_with_a_natural_title_is_not_a_control(self):
+        v = {"slug": "a", "title": "Dónde encontrar el ovni en GTA 6 #GTA6", "applied": "title changed"}
+        self.assertEqual(ex.pair_status(self.EXP, v, {"slug": "b", "title": "GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts"}), "valid")
+        self.assertTrue(ex.pair_status(self.EXP, v, {"slug": "b", "title": "Lugares para meditar en GTA 6 #GTA6"}).startswith("excluded"))
+        self.assertTrue(ex.pair_status(self.EXP, dict(v, title="GTA 6: el OVNI 👽 #GTA6 #Shorts"),
+                                       {"slug": "b", "title": "X #GTA6 #Shorts"}).startswith("excluded"))
+
+
+class AppliedRecord(unittest.TestCase):
+    def test_variant_without_an_applied_record_is_not_a_fair_pair(self):
+        exp = {"id": "en-pinned-guide-link", "variable": "our first comment"}
+        self.assertTrue(ex.pair_status(exp, {"slug": "a", "applied": None}, {"slug": "b"}).startswith("excluded (no record"))
+        self.assertEqual(ex.pair_status(exp, {"slug": "a", "applied": "comment with the map line posted"}, {"slug": "b"}), "valid")
+
+
+class ClosedCount(unittest.TestCase):
+    def test_learning_metric_counts_closed_and_held_experiments(self):
+        from studio import lessons
+        reg = {"experiments": [{"id": "a", "status": "closed 2026-12-07: inconclusive"}, {"id": "b", "status": "on hold since"},
+                               {"id": "c", "status": "running"}],
+               "results": [{"id": "a", "closed": "2026-12-07", "verdict": "inconclusive"}]}
+        self.assertEqual(lessons.experiments(reg), "3 experiments registered, 1 closed with a recorded verdict (0 winner), "
+                                                   "1 on hold, 1 open (n >= 5 per arm before any winner)")

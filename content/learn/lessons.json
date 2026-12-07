@@ -1313,6 +1313,30 @@
    "measurement": "The guard tests pass; a full test run leaves the site checkout fingerprint unchanged (run_tests fails otherwise); a second concurrent release prints 'another release is running'.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-experiment-unapplied-arms",
+   "date": "2026-12-07",
+   "areas": [
+    "analytics",
+    "operations"
+   ],
+   "title": "Experiment readouts counted pairs whose variant never ran or whose control already had the variant",
+   "what_happened": "Closing the Nov 30-Dec 7 experiments (owner Dec 7, pedro-handoff-dec7): en-opening-map-first had 1 fair pair of 7 days (4 experiment slots held non-location Shorts, 1 was held, 1 uploaded before prep, Dec 4-6 had no applied record); en-pinned-guide-link was counted as 3 valid pairs but its variant (map line in the first comment) was never applied (0 placements, no applied record, no episode comment with the line); es-title-natural was counted as 6 pairs but 3 controls had already aired natural titles (the ES director applied the Nov 28 natural-title rule to the whole queue on Nov 29), so 3 fair pairs",
+   "expected": "Every counted pair has a recorded variant and a control without it; experiment slots hold eligible Shorts",
+   "evidence": "content/learn/experiments.json applied lists; episodes/gta6-mod-shops.json, gta6-ultimate-cars-where.json, gta6-military-base-jets.json pinned_comment without the line; content/learn/web-campaigns.json has no first-comment placement; uploads-es.json titles: controls Dec 3/5/6 without #Shorts",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "pair_status() counted a variant without an applied record as valid and only checked the opening-frame variable; slots were chosen by date, not by eligible content; a standard rollout (natural ES titles) overlapped the experiment that was meant to test it"
+   },
+   "correction": "expreadout: no applied record = excluded; title experiments exclude a control that already aired a natural title (#Shorts marker) and a variant that kept the old one; the applied note is matched to the Short that aired; the 4 ended experiments closed with honest verdicts; the planned chain held until running experiments are closed",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_expreadout.py::AppliedRecord::test_variant_without_an_applied_record_is_not_a_fair_pair"
+   },
+   "measurement": "Next slot experiment: applied records on >= 80% of experiment slots and 0 contaminated controls in its readout",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

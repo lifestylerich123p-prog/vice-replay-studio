@@ -130,11 +130,17 @@ def website_conversion():
             f"feature counts {ev if ev else 'not measured before Nov 29 evening'}")
 
 
-def experiments():
-    e = json.loads((LEARN / "experiments.json").read_text())
+def experiments(reg=None):
+    """Registered vs closed with a recorded verdict (content/learn/experiments.json "results", owner Dec 7
+    pedro-handoff-dec7: close existing experiments before registering more), running and on hold."""
+    e = reg if reg is not None else json.loads((LEARN / "experiments.json").read_text())
     ex = e.get("experiments", [])
-    decided = [x for x in ex if x.get("winner") or x.get("result") or x.get("verdict")]
-    return f"{len(ex)} experiments registered, {len(decided)} with a recorded result (n >= 5 per arm before any winner)"
+    closed = {r.get("id") for r in e.get("results", []) if r.get("closed")}
+    closed |= {x["id"] for x in ex if x.get("winner") or x.get("result") or x.get("verdict")}
+    held = [x for x in ex if str(x.get("status", "")).startswith("on hold") and x["id"] not in closed]
+    winners = [r for r in e.get("results", []) if r.get("winner")]
+    return (f"{len(ex)} experiments registered, {len(closed)} closed with a recorded verdict ({len(winners)} winner), "
+            f"{len(held)} on hold, {len(ex) - len(closed) - len(held)} open (n >= 5 per arm before any winner)")
 
 
 def costs():
