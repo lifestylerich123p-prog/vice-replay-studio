@@ -8,7 +8,7 @@ else the most-viewed other public video that shares the most clusters with the S
 Rows the owner already set are remembered (`done`), so the 1 PM report only lists NEW or CHANGED rows.
 
     python -m studio.related            # rebuild content/learn/related-videos.md and print what's new/changed
-    python -m studio.related done <id>… # the owner set these (or `done all`)
+    python -m studio.related done <id>… # the owner set these (or `done all`; `<id>=<follow id>` = what was actually set)
 """
 import json
 import sys
@@ -257,11 +257,14 @@ def build():
 
 
 def mark_done(ids):
+    """`<id>` records the stored suggestion; `<id>=<follow id>` records what the owner actually set (Dec 7: the stored
+    suggestion can be stale, e.g. made while the long video was still private)."""
     state = _load(STATE, {"done": {}, "todo": []})
     todo = {t["video"]: t["follow"] for t in state.get("todo", [])}
     for vid in (list(todo) if ids == ["all"] else ids):
-        if vid in todo:
-            state.setdefault("done", {})[vid] = todo[vid]
+        vid, _, follow = vid.partition("=")
+        if follow or vid in todo:
+            state.setdefault("done", {})[vid] = follow or todo[vid]
     STATE.write_text(json.dumps(state, indent=1) + "\n")
     return build()
 

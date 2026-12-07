@@ -1128,7 +1128,7 @@
    "id": "hardware-bridge-2026-12",
    "lang": "en+es (evaluated separately)",
    "variable": "a working route from a hardware video to the matching EXISTING guide (Impl 002.3 #3, Dec 6)",
-   "status": "prepared 2026-12-06; arm EN-2 waits for the owner (docs/OWNER-TODO.md #22), arm ES-3 for the first free Spanish slot (none free through the booked window on Dec 6); arm EN-1 is the Dec 7 buying-pages release already authorized",
+   "status": "running since 2026-12-07: arm EN-2 ACTIVATED ~4:05 PM ET (owner: OWNER-TODO #22 completed; MIvka1jBpJ0 public verified 4:06 PM ET; Related video on Wl6K3f5FtVU + Z8jQK8nZ1cQ owner-reported; wrong-SSD Short yqlYG-kIQgI unknown, recorded separately); arm EN-1 = the Dec 7 buying-pages release; arm ES-3 waits for a free Spanish slot",
    "why": "commercial pages get almost no arrivals: Nov 18-Dec 6 (19 stored days, Cloudflare) the storage guide had 0 page views, /v/hardware-yt-en/ 0, the channel profile links 1 each, while /links/ had 71 (Instagram bio route works: /v/ig/ 17). Shorts links/comments aren't clickable, no Related video is set yet (content/learn/related-videos.md: all NEW), and the only clickable hardware long video (MIvka1jBpJ0, description links to /guides/gta-6-storage/) is private since Nov 22",
    "arms": {
     "EN-1 search": {
@@ -1155,7 +1155,14 @@
    },
    "rules": "no new pages, merchants, tracking IDs or affiliate links; no Short displaced; EN and ES judged on their own numbers; clicks are not earnings; unavailable data stays n/a; one owner action, asked once",
    "experiment_slots": {},
-   "applied": [],
+   "applied": [
+    {
+     "at": "2026-12-07T16:05:00-05:00",
+     "arm": "EN-2 clickable route",
+     "what": "owner made MIvka1jBpJ0 public and set it as the Related video of Wl6K3f5FtVU and Z8jQK8nZ1cQ (owner-reported); correction comment on MIvka1jBpJ0 updated (correction first, read back)",
+     "readout": "guide-launches batch hardware-bridge-en2-2026-12: storage-guide page windows vs the stored baseline (0 page views in the 1/3/7 complete days before) + the long video's views, watch time, sources, RELATED_VIDEO detail and subscribers (studio.videoroute) at 24 h / 72 h / 7 d; money site-wide only, never attributed"
+    }
+   ],
    "acceptance": {
     "_set": "2026-12-06 (Impl 002.4 §7-8); report-only; each arm judged alone, EN and ES separately",
     "EN-1 search": "28 days after the buying-pages release: >= 3 Search Console clicks on the PS5 Pro query cluster (baseline Nov 6-Dec 4: 0 clicks / ~150 impressions, 28-day pull Dec 6: 0 / 123) with impressions not below half the baseline. 0 clicks again at >= 100 impressions = record the snippet hypothesis for the owner (the title stays frozen). Amazon clicks reported as clicks; earnings only from an Associates report.",

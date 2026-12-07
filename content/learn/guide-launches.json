@@ -522,7 +522,7 @@
   },
   {
    "id": "hardware-bridge-en2-2026-12",
-   "published_at": null,
+   "published_at": "2026-12-07T16:05:00-05:00",
    "checkpoints": [
     [
      "24 h",
@@ -540,7 +540,8 @@
    "release": {
     "what": "OWNER-TODO #22 (owner Dec 7 'Post-deployment growth priorities' #4: the existing Related Video task): long video MIvka1jBpJ0 public + set as Related video on Wl6K3f5FtVU and Z8jQK8nZ1cQ (+ optional yqlYG-kIQgI)",
     "experiment": "hardware-bridge-2026-12 arm EN-2",
-    "on_done": "set published_at to the owner's finish time (ET); store the baseline with --baseline hardware-bridge-en2-2026-12 --end <the day before>; storage-guide arrivals then read out at 24 h / 72 h / 7 d by the 1:05 PM report (--due --save); Related-video taps only from Studio screenshots; attribution 'probable' (the guide also gets direct visits); nothing unavailable shown as 0"
+    "on_done": "set published_at to the owner's finish time (ET); store the baseline with --baseline hardware-bridge-en2-2026-12 --end <the day before>; storage-guide arrivals then read out at 24 h / 72 h / 7 d by the 1:05 PM report (--due --save); Related-video taps only from Studio screenshots; attribution 'probable' (the guide also gets direct visits); nothing unavailable shown as 0",
+    "status": "ACTIVATED 2026-12-07 ~4:05 PM ET (owner-reported; public verified 4:06 PM ET)"
    },
    "pages": [
     {
@@ -548,7 +549,81 @@
      "lang": "en",
      "kind": "route"
     }
-   ]
+   ],
+   "activation": {
+    "owner_report": "owner Dec 7: 'OWNER-TODO #22 completed' (message received between 4:05:04 and 4:05:33 PM ET)",
+    "time_basis": "owner-reported completion time; YouTube does not expose when a private video was made public (snippet.publishedAt still shows the first upload, 2026-11-19T03:30:27Z)",
+    "verified": "2026-12-07 4:06 PM ET, YouTube Data API (our English channel): MIvka1jBpJ0 privacyStatus=public, 25 lifetime views, 1:58 long; description read back: dated correction first, PlayStation 'at least 212 GB' source, storage-guide link + affiliate disclosure, no Amazon links"
+   },
+   "videos": {
+    "long": "MIvka1jBpJ0",
+    "activated_at": "2026-12-07T16:05:00-05:00",
+    "shorts": {
+     "Wl6K3f5FtVU": {
+      "title": "GTA 6 says NOT ENOUGH SPACE? Do this first",
+      "status": "set (owner-reported Dec 7, #22 step 2)",
+      "views_at_activation": 984
+     },
+     "Z8jQK8nZ1cQ": {
+      "title": "GTA 6 on PS5 vs PS5 Pro: the verdict is in",
+      "status": "set (owner-reported Dec 7, #22 step 3)",
+      "views_at_activation": 1189
+     },
+     "yqlYG-kIQgI": {
+      "title": "Don't buy the wrong SSD for PS5",
+      "status": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
+      "views_at_activation": 902
+     }
+    },
+    "placement_evidence": "a Short's Related video can't be read by the API and youtube.com is refused by the cloud proxy, so placements are owner-reported; evidence = the Short's ID in the long video's RELATED_VIDEO traffic detail at a checkpoint (absence is not proof of a missing link); taps only from Studio screenshots",
+    "baseline": {
+     "public_before": "Nov 18-21 PT (public ~4 days after upload): 25 views, 6 watch minutes, avg view 38 s (33.0%), 0 subscribers; sources SUBSCRIBER 10, YT_SEARCH 9, RELATED_VIDEO 3 (Bwyj34WQo70, YtQhSfoC_SE, feTa-mNmjGk, 1 each), EXT_URL 3",
+     "private": "Nov 22 - Dec 7 ~4:05 PM ET: private (0 views by design, not a performance reading)",
+     "read": "2026-12-07, YouTube Analytics (data through Dec 5 PT)"
+    },
+    "readout": "python -m studio.guidelaunch --due --save (1:05 PM report, step 6b) prints the video lines via studio.videoroute once each PT window is complete in Analytics (~2-day lag): 24 h = Dec 7-8 PT, 72 h = Dec 7-10, 7 d = Dec 7-14"
+   },
+   "baseline_windows": {
+    "end": "2026-12-06",
+    "computed": "2026-12-07",
+    "pages": {
+     "/guides/gta-6-storage/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-06..2026-12-06",
+       "complete_days": 1,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-04..2026-12-06",
+       "complete_days": 3,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-30..2026-12-06",
+       "complete_days": 7,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

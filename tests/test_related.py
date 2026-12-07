@@ -100,3 +100,22 @@ class OrderAndDestination(unittest.TestCase):
     def test_a_short_follow_up_has_no_clickable_destination(self):
         from studio.related import destination
         self.assertIn("aren't clickable", destination("s1", {"s1": {"item": "short", "slug": "x"}}, "en"))
+
+
+class MarkDoneExplicitTarget(unittest.TestCase):
+    """Dec 7 (OWNER-TODO #22): the stored suggestion was made while the long video was private, so `done <id>` recorded
+    the wrong follow-up; `<id>=<follow>` records what the owner actually set, and a plain id still uses the suggestion."""
+    def test_explicit_target_wins_and_plain_id_uses_the_suggestion(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        import studio.related as rel
+        with tempfile.TemporaryDirectory() as tmp:
+            st = Path(tmp) / "state.json"
+            st.write_text(json.dumps({"done": {}, "todo": [{"lang": "en", "video": "A", "follow": "OLD"},
+                                                           {"lang": "en", "video": "B", "follow": "G"}]}))
+            with mock.patch.object(rel, "STATE", st), mock.patch.object(rel, "build", return_value=[]):
+                rel.mark_done(["A=LONG", "B", "C=LONG"])
+            done = json.loads(st.read_text())["done"]
+        self.assertEqual(done, {"A": "LONG", "B": "G", "C": "LONG"})

@@ -340,6 +340,96 @@
    "status": "cleared"
   },
   {
+   "file": "media/hardware/ps5-cover-off.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
+   "file": "media/hardware/ps5-format-screen.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
+   "file": "media/hardware/ps5-spacer-moved.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
+   "file": "media/hardware/ps5-spacer.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
+   "file": "media/hardware/ps5-ssd-in.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
+   "file": "media/hardware/ps5-unplugged.jpg",
+   "exists": false,
+   "episodes": [
+    "gta6-ps5-ssd-install"
+   ],
+   "rights_id": "owner-hardware-photos",
+   "source": "owner's own photos/video of their own console hardware and settings screens",
+   "creator": "Photos: the owner. Hardware: its manufacturer (shown as the product, never as our branding)",
+   "license": "owner's own capture of hardware they own",
+   "license_url": null,
+   "restrictions": "no serial numbers, receipts, addresses, faces or other personal details in frame; no manufacturer logos used as our branding; steps only from the manufacturer's own instructions; no Rockstar assets on these cards",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
    "file": "media/official/ambrosia-01.jpg",
    "exists": true,
    "episodes": [],
@@ -6867,6 +6957,7 @@
   "everygen-voice": 137,
   "kokoro-voice": 51,
   "owner-gameplay": 1,
+  "owner-hardware-photos": 6,
   "piper-voice": 44,
   "rockstar-official-gameplay": 32,
   "rockstar-official-screens": 175,

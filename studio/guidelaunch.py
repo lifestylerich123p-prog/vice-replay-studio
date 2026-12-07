@@ -276,6 +276,12 @@ def main(argv=None):
                     lines.append(f"    note: {b['readout_note']}")
                 if a.save:
                     b.setdefault("read_out", []).append(name)
+        if any(b.get("videos") for b in launches["batches"]):   # Dec 7 (OWNER-TODO #22): the route's video side
+            from . import videoroute
+            vlines = videoroute.due_lines(launches, None, save=a.save)
+            lines += vlines
+            if a.save and vlines:
+                LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
         if a.save and lines:
             LAUNCHES.write_text(json.dumps(launches, indent=1, ensure_ascii=False) + "\n")
         print("\n".join(lines) if lines else "no launch checkpoint due")
