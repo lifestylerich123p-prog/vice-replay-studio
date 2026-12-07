@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 33,
+ "version": 34,
  "updated": "2026-12-07",
- "sha": "093b05b6b82c",
+ "sha": "1c1535f3eec9",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -694,6 +694,19 @@
     "studio/approvals.py",
     "docs/proposals/audit-fixes-RECEIPT.md"
    ]
+  },
+  {
+   "id": "pedro-handoff-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "rule": "Owner Dec 7 'Pedro growth handoff and execution priorities' (My AI Projects reviewed Pedro's Dec 7 handoff + Dec 6 weekly scout). 1 Measurement first: resolve missing matched-age snapshots with the EXISTING analytics system; record 24 h/72 h/7 d; missing data is never zero; close existing experiments before registering new ones. 2 Bilingual car-selling pilot = the EXISTING planned EN + ES pair (gta6-sell-cars-where), no duplicate videos, no booked-date changes; consider Pedro's titles (EN 'Where to Sell Cars in GTA 6 (Chapter 2)', ES 'Dónde vender carros en GTA 6 | Capítulo 2'); verify every gameplay claim against the existing source records before production and HOLD the candidate if the evidence can't be authenticated; use the existing verified location area, never invented precise coordinates; readable first frame, one intentional map movement, enough narration time to understand the location; the bank-vault experiment stays separate. 3 Conversion: only verified language-matched channel links or an authorized Related Video pathway; never tell viewers to click non-clickable Shorts description links; map arrivals per 1,000 engaged views only where exact attribution is supported, otherwise website arrivals reported separately; each channel compared with its own 5 similar-length location Shorts at the same age (retention, stayed-to-watch %, map arrivals when available); no success claims on tiny samples. 4 Dec 13 search-demand scout: Google Trends YouTube Search for 'vender carros' / 'vender autos' / 'vender coches', Mexico, United States and Spain separately, same date range, insufficient data kept apart from low interest; no keyword-research credits. 5 Website: preserve the 5d74563 deployment; working links are a technical success, not conversion; measure qualified buying-guide visits -> Amazon clicks -> shipped commissions with existing reporting; affiliate links stay away from the map and social content; don't duplicate the hardware bridge video; no new affiliate programs. 6 Keep Pedro's research, Maintenance's safeguards and the controller workflow; no unnecessary sessions; this handoff authorizes NO new tracking infrastructure, spending, publishing-schedule changes or deployments; all legal, copyright, security, privacy and financial safeguards stay; report measurable outcomes, not just completed tasks.",
+   "source": "owner Dec 7, 'VICE REPLAY — PEDRO GROWTH HANDOFF AND EXECUTION PRIORITIES'",
+   "scope": "Vice Replay EN + ES channels, vicereplay.com",
+   "enforced_by": [
+    "studio/release.py",
+    "studio/approvals.py",
+    "studio/expreadout.py"
+   ]
   }
  ],
  "changelog": [
@@ -861,6 +874,11 @@
    "version": 33,
    "date": "2026-12-07",
    "why": "growth-phase-dec7: owner Dec 7 growth phase (small tested site releases, search-driven Shorts, clickable pathways, 24h/72h/7d learning, protection unchanged)"
+  },
+  {
+   "version": 34,
+   "date": "2026-12-07",
+   "why": "pedro-handoff-dec7: owner Dec 7 Pedro growth handoff (measurement first, car-selling pilot, conversion measurement, Dec 13 scout, funnel; no new infra/spend/schedule/deploy)"
   }
  ],
  "events": []
