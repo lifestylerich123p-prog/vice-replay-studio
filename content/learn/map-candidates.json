@@ -762,9 +762,11 @@
    "key": "bank-vault-how",
    "family": "howto",
    "title_en": "GTA 6 how to open a bank vault",
-   "title_es": "Cómo abrir una bóveda de banco en GTA 6",
+   "title_es": "Cómo robar bancos en GTA 6 (bóveda)",
    "search": [
-    "gta 6 how to open bank vault"
+    "gta 6 how to open bank vault",
+    "gta 6 can you rob banks in free roam",
+    "gta 6 como robar bancos"
    ],
    "keywords": [
     "bank",
@@ -773,10 +775,15 @@
    ],
    "place": null,
    "grid": null,
-   "claim_status": "theory",
-   "sources": [],
-   "status": "RESEARCH_REQUIRED",
-   "why": "Nov 30 search_demand: score 15, only partly answered by /guides/gta-6-make-money/. Check it isn't a story-mission spoiler before scripting; how-to only, calm opening (no violence in the first 7 s)."
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
+    "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/"
+   ],
+   "status": "READY",
+   "why": "Dec 6 scout (report in Drive Creator HQ): READY as a FREE-ROAM how-to only. 3 guides read directly, quotes machine-verified; PC Gamer + GamesRadar+ share a publisher (Future) = 1, GTABase = 2 independent. Usable (community-found, 2 independent): you can't open a big-bank vault yourself, a Gruppe 6 armored-truck guard opens it; follow at a distance and get in before the door closes; 8 big banks (4 Ocean Beach, 2 downtown, 1 Tequesta, 1 airport). Payout only as 'tens of thousands in marked bills' (figures differ; never per-bank numbers: GTABase lists one bank twice). NOT usable until a 2nd independent source: automatic four-star wanted level (GamesRadar only), Dye Pack Jammer (GTABase only). SPOILERS, never in a Short: the Chapter 3 story bank heist, Chapter 4 mission names (say 'later in the story' at most). Re-read each source (studio.sourcecheck) and build the claims ledger before scripting; calm opening, no violence in 7 s. ES: 'gta 6 como robar bancos' is the 1st YouTube suggestion for 'gta 6 como'; the Spanish director decides its own version.",
+   "updated": "2026-12-07"
   },
   {
    "key": "radio-songs-list",
