@@ -1207,5 +1207,45 @@
   "heard": "funciona desde el capítulo 1, así que ve hoy, ¿por qué?",
   "match": 0.76,
   "terms": {}
+ },
+ "e2d39dda13eb15f6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis esconde un portal al Váis Síti de dos mil dos.",
+  "heard": "que te hace y se esconde un portal al Vice City de 2002.",
+  "match": 0.56,
+  "terms": {
+   "Vice City": true,
+   "GTA": false
+  }
+ },
+ "ea6ed2cc94ea7604": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en la torre de radio Badger, en Ki Lento.",
+  "heard": "Empieza en la torre de radio Badger, en Key Lento.",
+  "match": 1.0,
+  "terms": {
+   "Key Lento": true
+  }
+ },
+ "ef3f330a55ae0590": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa doce interruptores en orden. Sin viaje rápido.",
+  "heard": "Activa 12. Interruptores en orden. Sin viajes rápido.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "d5d9a8a1ecb9c96e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Termina en la central T.H. Power Station, de noche.",
+  "heard": "Termina en la central TH Power Station, de noche.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "52473b013afe90f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El premio es la camisa y la moto de Tommy, porque",
+  "heard": "El premio es la camisa y la moto de Tommy, porque...",
+  "match": 1.0,
+  "terms": {}
  }
 }
