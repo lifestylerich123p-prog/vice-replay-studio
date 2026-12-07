@@ -517,7 +517,10 @@ def check_site(site=SITE, today=None):
         for url in sorted(indexable - listed):
             warnings.append(f"indexable page not in sitemap.xml: {url}")
     cut = ROOT / "content" / "learn" / "cut-claims.json"  # claims a video fact-check had to drop
-    phrases = [c["phrase"] for c in json.loads(cut.read_text()).get("claims", [])] if cut.exists() else []
+    # the phrase plus its recorded paraphrases/translations ("variants"): a page can carry the cut claim in other words
+    # (Dec 7: the Moses line was live as "right next to his garage" / "junto a su taller", never as the key phrase)
+    phrases = [p for c in (json.loads(cut.read_text()).get("claims", []) if cut.exists() else [])
+               for p in [c["phrase"], *(c.get("variants") or [])] if p]
     for url, doc in pages.items():
         text = html.unescape(re.sub(r"<[^>]+>", " ", doc)).lower()
         for ph in phrases:

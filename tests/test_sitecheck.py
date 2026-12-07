@@ -81,6 +81,22 @@ class SiteCheck(unittest.TestCase):
             sc.ROOT = old
         self.assertIn("cut claim still on the site: 'Benny Moré'", text)
 
+    def test_cut_claim_variant_on_site_is_a_problem(self):
+        # Dec 7: the cut Moses claim was live only in other words ("right next to his garage", "junto a su taller")
+        import studio.sitecheck as sc
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / "content" / "learn").mkdir(parents=True)
+        (tmp / "content" / "learn" / "cut-claims.json").write_text(json.dumps({"claims": [
+            {"phrase": "stolen too close to his garage", "variants": ["junto a su taller", ""]}]}))
+        site = self.build({"/": page("Home", "/", "<p>No lo robes junto a su taller.</p>")}, ["/"])
+        old, sc.ROOT = sc.ROOT, tmp
+        try:
+            text = " | ".join(check_site(site)["problems"])
+        finally:
+            sc.ROOT = old
+        self.assertIn("cut claim still on the site: 'junto a su taller'", text)
+        self.assertNotIn("'stolen too close to his garage'", text)
+
     def test_pins_need_two_sources_unless_official(self):
         f = Path(tempfile.mkdtemp()) / "pins.json"
         f.write_text(json.dumps({"cats": [{"id": "eggs"}, {"id": "places"}], "pins": [
