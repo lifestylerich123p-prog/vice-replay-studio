@@ -43,6 +43,12 @@
    "step": "report",
    "message": "topicscan + locintel daily (Dec 7)",
    "files": 6
+  },
+  {
+   "at": "2026-12-07T10:31:59.709812+00:00",
+   "step": "render",
+   "message": "Renders: white-fox, dexter-apartment-map, skunk-ape, giant-crab, vercetti-portal re-rendered (QA 0 blockers)",
+   "files": 2
   }
  ],
  "files": {
@@ -62,6 +68,8 @@
   "content/learn/locintel-changes.jsonl": "204c9eeebcd1444c779a87cdc2f34cdfa4f39cd23532f791385b4e1c558f2e5f",
   "content/learn/locintel-state.json": "6a57bd06a718630cc1ba7f849f4de948a0c749d9b72dbb80401119df25b42b9c",
   "content/learn/topic-backlog.json": "8eb9b8b4bf67e0f5bc8b5d2c259c761fb439fbac0077b4bca3c0eeee85cec30e",
-  "content/research/videos-registry.json": "faa5c6f10bcdb201cd3ec90c099f0a3dfd173be7592245a74fb56c0dfe66bc7b"
+  "content/research/videos-registry.json": "faa5c6f10bcdb201cd3ec90c099f0a3dfd173be7592245a74fb56c0dfe66bc7b",
+  "content/learn/quota.json": "8535107165d0aa4aac34051b0e66524a3784fdd7ea529cdcafc2ddc9410bb648",
+  "database/vice.db": "894d4620101c698a596e8d939838861225de0bc6bc93e3823f62446e08e34f91"
  }
 }
