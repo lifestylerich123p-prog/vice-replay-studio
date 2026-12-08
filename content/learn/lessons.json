@@ -1391,8 +1391,7 @@
    "date": "2026-12-08",
    "areas": [
     "website",
-    "testing",
-    "release"
+    "operations"
    ],
    "title": "Map search browser check raced the single-hit popup under CPU load",
    "what_happened": "Dec 8 studio release stopped at tests: test_map_v2_browser search-es-accents-typo timed out filling the Spanish map search box ('element is not visible') while a long-form render was running.",
