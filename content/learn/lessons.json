@@ -1337,6 +1337,30 @@
    "measurement": "Next slot experiment: applied records on >= 80% of experiment slots and 0 contaminated controls in its readout",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-oppscore-false-ready",
+   "date": "2026-12-08",
+   "areas": [
+    "research",
+    "scheduling"
+   ],
+   "title": "Topic scorer offered already-produced topics as READY",
+   "what_happened": "Dec 8: studio.oppscore ranked vehicle-ownership (EN 68, ES 48), garages and safehouses ES as READY although gta6-keep-stolen-car (uploaded EN+ES), gta6-garage-locations and gta6-comprar-casas-es exist",
+   "expected": "Covered topics show COVERED by <slug> so nobody produces a near-duplicate",
+   "evidence": "oppscore table Dec 8 ~11 PM ET before the fix; uploads.json/uploads-es.json entries for gta6-keep-stolen-car",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "covered_by() only matched the topic key's exact word inside a slug: plural keys ('garages') and concept keys ('vehicle-ownership', 'safehouses') never match slugs named after the action or the Spanish word"
+   },
+   "correction": "Singular stems + explicit per-language covered_by on map-candidates; recorded for the 3 topics; caught before any production",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_oppscore.py::CoveredByDec8"
+   },
+   "measurement": "oppscore READY rows checked against episodes/ at each 1 PM report; a duplicate found later = lessons repeat",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

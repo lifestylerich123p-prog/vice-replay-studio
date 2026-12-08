@@ -264,7 +264,7 @@
     "https://outputlag.com/guides/gta-6-safehouses/"
    ],
    "status": "verified",
-   "notes": "",
+   "notes": "Dec 8: covered_by recorded (the duplicate check missed these slugs); safehouses EN is the only uncovered language (an English take on gta6-comprar-casas-es, same claims).",
    "langs": [
     "en",
     "es"
@@ -286,6 +286,9 @@
     "conflicts": "gta6guide.fr lists 15 garages / 4 safehouses with different prices: outlier, not used",
     "demand": "autocomplete Nov 29: ES 'gta 6 comprar casas', 'se podra comprar casas en gta 6'; EN 'can you buy houses in gta 6'",
     "next": "Spanish-first Short (proposal in content/learn/proposals.json, produce Nov 30) + garages section in the vehicle guides (done Nov 29)"
+   },
+   "covered_by": {
+    "es": "gta6-comprar-casas-es"
    }
   },
   {
@@ -668,7 +671,11 @@
     "Gamer Guides: Vehicles: https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"
    ],
    "checked": "2026-11-29",
-   "notes": "topicscan Nov 29: 'how to register car' and 'how to remove advanced tracker' (EN YouTube suggestions). Cluster: vehicle-ownership (sell = gta6-sell-cars-where)."
+   "notes": "topicscan Nov 29: 'how to register car' and 'how to remove advanced tracker' (EN YouTube suggestions). Cluster: vehicle-ownership (sell = gta6-sell-cars-where). | Dec 8: covered_by recorded (the duplicate check missed these slugs); safehouses EN is the only uncovered language (an English take on gta6-comprar-casas-es, same claims).",
+   "covered_by": {
+    "en": "gta6-keep-stolen-car",
+    "es": "gta6-keep-stolen-car"
+   }
   },
   {
    "key": "garages",
@@ -711,7 +718,12 @@
     "single_source": "Bonita Court $34,000; locations (Mitchell = Kelly County east of Port Gellhorn, Store 'N' Bolt = Ambrosia, Atlantic Court = Ocean Beach: xboxplay only); storage capacity per garage: not found -> no map pins, no capacity claims yet",
     "demand": "EN autocomplete: 'gta 6 garage locations', 'gta 6 garages explained', 'gta 6 garage space'"
    },
-   "checked": "2026-11-29"
+   "checked": "2026-11-29",
+   "covered_by": {
+    "en": "gta6-garage-locations",
+    "es": "gta6-comprar-casas-es"
+   },
+   "notes": "Dec 8: covered_by recorded (the duplicate check missed these slugs); safehouses EN is the only uncovered language (an English take on gta6-comprar-casas-es, same claims)."
   },
   {
    "key": "tallaloko-knife",

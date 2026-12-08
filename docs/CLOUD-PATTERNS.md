@@ -243,6 +243,37 @@ Maintenance department's cloud experiments or its heavy-run window; where our do
 - Turn each incident into a lesson that names its enforcing test or gate, and fail CI if that check disappears.
 - Run uptime checks as plain scheduled scripts that open one issue and close it on recovery.
 
+## For Maintenance: what may carry over to What If Arena and Elite Vibes (owner Dec 8 'Growth phase')
+Written for Maintenance's evaluation. Vice Replay changes nothing in either business and has no access to their
+machines, credentials or data; everything below is a candidate with the condition that decides it. **Workers AI:** the
+owner's dedicated Workers AI token belongs to Maintenance's isolated shared-infrastructure evaluation. Vice Replay never
+requests, stores or uses it, and its own Cloudflare production setup (website DNS/proxy and a read-only analytics key)
+is not modified or migrated.
+
+What we know of each business comes only from records we can read: What If Arena runs a live worker app on the owner's
+Mac with fixed publishing slots, a local database and an archive, deploys only after a backup of its live folder, and
+tests with every paid key blanked (its own CLAUDE.md). Elite Vibes makes laptop and travel-packing videos
+(docs/AUDIO-DIRECTOR.md); we know nothing about its tooling, so its column says what to check first.
+
+| Pattern (section) | Carries over when | What If Arena | Elite Vibes |
+|---|---|---|---|
+| One gated push path with a code-hash test record (3.1, 3.2) | there is a repo and a test suite | likely fit: it already requires tests + backup before deploy; the hash binding closes "tests passed on older code" | check: is there a repo and tests? |
+| Switch, backup, read-back, automatic rollback (3.3) | a live config or folder is changed by automation | already practised (backup of the live folder); the read-back + auto-rollback step is the addition | applies to any scheduled publisher |
+| Versioned decisions file + session-start brief (4.1, 4.2) | more than one session or agent acts on owner rules | fit: owner rules today live in CLAUDE.md prose | fit if agents run it |
+| Durable task ledger: skip done, resume, back off (2.2) | jobs can be interrupted or re-run | fit for its worker jobs; must not touch the live database's own queue | check |
+| Fingerprinted approvals + reconcile with the platform before any retry + one emergency stop (4.4) | anything is published automatically | strong fit (it publishes on fixed slots) | strong fit if it publishes automatically |
+| Records instead of large files; rebuild and compare (4.3) | containers are short-lived | low value on a persistent Mac disk; useful only for cloud runs | check |
+| Lock on a git branch for one-winner claims (1.4) | two sessions can spend or post the same thing | fit only if two sessions share a paid tool | check |
+| Deterministic monitoring with one issue per problem (5.4) | there is a public endpoint to watch | only if it has a website or webhook | check |
+| Cheapest capable tool first; measure, never estimate as fact (5.1, 5.2) | always | fit ($0 development policy already) | fit |
+| Heavy tools in an isolated, pinned environment (5.3) | ML/audio tools with large dependencies | the evaluation Maintenance is already running | same |
+| Lessons with enforced checks (4.5) | incidents repeat | fit | fit |
+
+Results Maintenance can reuse without re-running them: the Analytics Engine evaluation was done as a local simulation
+with no billing and not deployed (docs/ANALYTICS-ENGINE-EVALUATION.md); website monitoring runs as plain GitHub Actions
+scripts with no AI session (`python -m studio.monitor`); the release tool's failure behaviour is covered by tests
+(tests/test_release_site.py, tests/test_build_isolation.py). Nothing here asks Maintenance to change its experiments; it is input for its decision.
+
 ## What we did not build / known gaps
 - No database or lock service. Coordination rides on git; concurrent edits to one JSON file still need hand merges.
 - The release lock covers one machine; across machines we rely on the remote refusing an unforced push.

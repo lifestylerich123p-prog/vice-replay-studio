@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 44,
+ "version": 45,
  "updated": "2026-12-08",
- "sha": "04be7195ee5e",
+ "sha": "287b27672418",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -841,6 +841,23 @@
     "config/audio-director.json",
     "docs/CLOUD-PATTERNS.md"
    ]
+  },
+  {
+   "id": "growth-phase-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'VICE REPLAY — GROWTH PHASE'",
+   "scope": "Publishing, reserves, growth priorities, long-form, cloud documentation for Maintenance, financial and security controls",
+   "rule": "Emergency-reserve objective achieved. Autonomous publishing continues through the gates with a ROLLING MINIMUM of 7 eligible unbooked reserve Shorts per language (config/channel.json reserve_minimum; studio.reserve list --check; the 2:37 PM inventory job refills below it). Additional effort shifts to audience growth and retention, follow-ups of high performers, website traffic and conversion, interactive-map improvements, affiliate monetization inside existing restrictions, Instagram growth, long-form educational guides (owner-requested, so the long-form hold's owner-request exception applies: useful searchable guides only, never compilations of Shorts, no new commercial use of Rockstar assets), original visual quality, and separate English and Spanish strategies. Which formats get more production is decided from actual analytics at matched ages (docs/DECEMBER-PLAN.md 'Growth phase' verdict; n<5 preliminary; never drop a format on one video). Document successful cloud architecture and operational techniques (docs/CLOUD-PATTERNS.md) so Maintenance can evaluate them for What If Arena and Elite Vibes; Maintenance alone handles the isolated shared-infrastructure evaluation with the owner's dedicated Workers AI token (Vice Replay never requests, stores or uses it). Do not modify Vice Replay's existing Cloudflare production environment and start no infrastructure migration. All licensing, publishing, financial, security and audio-validation requirements stay; $0 additional spending; no routine owner confirmation.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/reserve.py",
+    "studio/brief.py",
+    "tests/test_reserve.py",
+    "docs/OPS-JOBS.md",
+    "docs/CLOUD-PATTERNS.md",
+    "docs/DECEMBER-PLAN.md"
+   ]
   }
  ],
  "changelog": [
@@ -1063,6 +1080,11 @@
    "version": 44,
    "date": "2026-12-08",
    "why": "owner Dec 8 'Continued operations': four slots, reserves 3->7, diagram hardware, cloud patterns doc only, $0"
+  },
+  {
+   "version": 45,
+   "date": "2026-12-08",
+   "why": "owner Dec 8 'Growth phase': rolling reserve minimum 7/language, growth priorities, long-form guides as owner request, cloud docs for Maintenance (no Cloudflare production change)"
   }
  ],
  "events": []

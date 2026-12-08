@@ -8,7 +8,9 @@ the artifact hash. The render is deterministic (same code, voice, assets -> same
 reproduced, not stored; restore() re-renders and compares the hash.
 
     python -m studio.reserve register <slug> [--lang es] [--frames-checked "who/what"]
-    python -m studio.reserve list                       # reserves with their health (private/historical uploads never count)
+    python -m studio.reserve list [--check]             # reserves with their health (private/historical uploads never count)
+                                                        # + eligible count vs the rolling minimum (config reserve_minimum,
+                                                        # 7 per language since owner Dec 8); --check exits 1 below it
     python -m studio.reserve verify <slug> [--lang es]
     python -m studio.reserve restore <slug> [--lang es] # re-render from the record, compare the hash
     python -m studio.reserve place <slug> --lang es [--replace <held-slug>] [--slot "YYYY-MM-DD H:MM AM"]
@@ -284,9 +286,55 @@ def listing():
     return out
 
 
+RESTORABLE = "artifact missing: run restore"
+
+
+def minimum(root=ROOT):
+    """Rolling minimum of eligible unbooked reserves per language (owner Dec 8 'Growth phase': 7 each),
+    from config/channel.json reserve_minimum; 7 when the key is absent."""
+    cfg = _load(root / "config" / "channel.json", {}).get("reserve_minimum") or {}
+    return {lang: int(cfg.get(lang, 7)) for lang in ("en", "es")}
+
+
+def counts(rows=None, store=None, fast=False):
+    """Eligible reserves per language. Eligible = no problems, or only a missing artifact (restore() rebuilds it
+    deterministically). fast=True (session brief) skips the claims/artifact checks and counts registered, unplaced,
+    not-uploaded records whose episode is unchanged."""
+    out = {"en": 0, "es": 0}
+    if fast:
+        store = store if store is not None else _load(STORE, {"reserves": {}})
+        for k, rec in store["reserves"].items():
+            slug, lang = k.rsplit(":", 1)
+            if rec.get("placed") or lang not in out or (slug, "short") in uploaded(lang):
+                continue
+            try:
+                if episode_hash(slug) == rec.get("episode_sha256"):
+                    out[lang] += 1
+            except FileNotFoundError:
+                pass
+        return out
+    for k, probs in (rows if rows is not None else listing()):
+        lang = k.rsplit(":", 1)[1]
+        if lang in out and all(p == RESTORABLE for p in probs):
+            out[lang] += 1
+    return out
+
+
+def shortfall(have, need):
+    """Per-language deficit against the rolling minimum (only languages below it)."""
+    return {lang: need[lang] - have.get(lang, 0) for lang in need if have.get(lang, 0) < need[lang]}
+
+
+def summary_line(have, need):
+    short = shortfall(have, need)
+    line = f"reserves: EN {have['en']} / ES {have['es']} eligible (rolling minimum EN {need['en']} / ES {need['es']})"
+    return line + ("  BELOW MINIMUM: " + ", ".join(f"{l.upper()} needs {n}" for l, n in short.items()) if short else "")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["register", "list", "verify", "restore", "place"])
+    ap.add_argument("--check", action="store_true", help="with list: exit 1 when a language is below the minimum")
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--lang", default="es")
     ap.add_argument("--replace")
@@ -294,8 +342,13 @@ def main():
     ap.add_argument("--frames-checked", default="")
     a = ap.parse_args()
     if a.cmd == "list":
-        for k, probs in listing():
+        rows = listing()
+        for k, probs in rows:
             print(f"{'OK ' if not probs else 'FIX'} {k}" + ("" if not probs else "  " + "; ".join(probs)))
+        have, need = counts(rows), minimum()
+        print(summary_line(have, need))
+        if a.check and shortfall(have, need):
+            sys.exit(1)
     elif a.cmd == "register":
         r = register(a.slug, a.lang, a.frames_checked)
         print(f"registered {a.slug}:{a.lang} artifact {r['artifact']['sha256'][:12]} episode {r['episode_sha256'][:12]}")

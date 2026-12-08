@@ -47,3 +47,26 @@ class PlanQueue(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RollingMinimum(unittest.TestCase):
+    """Owner Dec 8 'Growth phase': a rolling minimum of 7 eligible unbooked reserves per language."""
+
+    def test_config_minimum_is_seven_per_language(self):
+        self.assertEqual(reserve.minimum(), {"en": 7, "es": 7})
+
+    def test_only_clean_or_restorable_rows_count(self):
+        rows = [("a:en", []), ("b:en", [reserve.RESTORABLE]), ("c:en", ["claims: one source"]),
+                ("d:es", []), ("e:es", ["already uploaded (private/historical uploads never count as reserves)"])]
+        self.assertEqual(reserve.counts(rows), {"en": 2, "es": 1})
+
+    def test_shortfall_and_summary_flag_a_language_below_the_minimum(self):
+        need = {"en": 7, "es": 7}
+        self.assertEqual(reserve.shortfall({"en": 8, "es": 5}, need), {"es": 2})
+        self.assertIn("BELOW MINIMUM: ES needs 2", reserve.summary_line({"en": 8, "es": 5}, need))
+        self.assertNotIn("BELOW", reserve.summary_line({"en": 7, "es": 7}, need))
+
+    def test_fast_count_skips_placed_and_changed_records(self):
+        store = {"reserves": {"nope-missing-episode:en": {"episode_sha256": "x"},
+                              "placed-one:es": {"placed": {"slot": None}}}}
+        self.assertEqual(reserve.counts(store=store, fast=True), {"en": 0, "es": 0})

@@ -55,3 +55,24 @@ class Predictions(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CoveredByDec8(unittest.TestCase):
+    """Dec 8: covered topics were offered as READY ('garages' vs gta6-garage-locations, 'vehicle-ownership' vs
+    gta6-keep-stolen-car); singular stems and an explicit per-language covered_by now catch them."""
+
+    def test_plural_key_matches_singular_slug(self):
+        self.assertEqual(o.covered_by({"key": "garages"}, ["gta6-garage-locations"]), "gta6-garage-locations")
+
+    def test_explicit_covered_by_is_per_language(self):
+        c = {"key": "safehouses", "covered_by": {"es": "gta6-comprar-casas-es"}}
+        slugs = ["gta6-comprar-casas-es"]
+        self.assertEqual(o.covered_by(c, slugs, "es"), "gta6-comprar-casas-es")
+        self.assertIsNone(o.covered_by(c, slugs, "en"))
+
+    def test_explicit_slug_must_exist(self):
+        self.assertIsNone(o.covered_by({"key": "zzzz", "covered_by": "gta6-missing"}, ["gta6-other"]))
+
+    def test_gate_reports_covered_for_the_language(self):
+        c = {"key": "vehicle-ownership", "covered_by": {"en": "gta6-keep-stolen-car"}}
+        self.assertTrue(o.gate(c, ["gta6-keep-stolen-car"], "en").startswith("COVERED by gta6-keep-stolen-car"))

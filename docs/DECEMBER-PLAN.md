@@ -174,6 +174,63 @@ experiment at a time.
   the Short, none near the map); the clip and backup Shorts carry no site link. No revenue is inferred from views or
   clicks.
 
+### Growth phase: format verdict from actual analytics (Dec 8 ~11 PM ET; owner 'Growth phase', decision growth-phase-dec8)
+Data: `python -m studio.growth` at 2026-12-08 03:57 UTC (public Shorts 48 h+, matched ages from history.jsonl; n<5 =
+preliminary; one video never decides a format). Reserves stay at a rolling minimum of 7 per language
+(`python -m studio.reserve list --check`); refills follow this verdict.
+
+**English** (77 Shorts; channel median 245 views at 72 h):
+
+| format | n | 72 h median | % viewed | verdict |
+|---|---|---|---|---|
+| location / "where is" | 15 | 329.5 | 85.0 | **MORE**: first choice for new production, search-phrase titles |
+| clustered series vs standalone | 27 / 50 | 286.5 / 194 | 77.9 / 63.7 | **MORE series**: follow-ups join an existing cluster |
+| secrets | 4 | 296 | 74.0 | keep (preliminary) |
+| ranking | 9 | 233 | 81.9 | keep inside the experiment share (high % viewed, views below median) |
+| experimental | 32 | 171 | 62.7 | **less**: the ~10% explore share only |
+| hardware how-to | 2 | 136 (wrong-SSD 908 at ~61 h) | 60.8 | keep and measure: the 5 new reserves go out interleaved, never two in a row; verdict at n>=5 |
+| news / patch / sales | weakest list, 12-31 views | | | stop (already no new generic news) |
+
+YouTube search brought 12,794 of the channel's views in 28 days (26%); the shoe-store phrase family alone ~4,300. Long-form
+guide #1 is therefore search-led (shops, below). Subscriber conversion is the weakest metric (16 subscribers, ~0 per
+1,000 engaged views): packaging stays series playlists + one-tap prompts; no per-video subscribe asks added.
+
+**Spanish** (30 Shorts; median 29 views at 72 h; decided on its own numbers):
+- Search is 619 of ~726 Spanish views in 28 days (85%); the Shorts feed 12%. The Spanish channel is a search channel:
+  natural "dónde / cómo" titles matter more than feed hooks.
+- location n=7, median 38 (72 h 58) vs experimental n=14, median 5.5: **more** search-led location and how-to Shorts
+  (ropa 329, backrooms 108, zapatos 69, Hialeah 59).
+- streamer news (about 6 Shorts, 0-1 views each): **stop**.
+- hardware (SSD 15 views at ~2.5 days, n=1): keep as a minority; the 4 Spanish hardware reserves take at most one in four
+  Spanish slots.
+- searches with no Short yet ("gta 6 mejores tiendas de ropa", "dónde comprar trajes": 3-4 views each) are small; a site
+  section first, a Short only if they grow.
+
+**Website** (Cloudflare estimate, 7 complete days Nov 30-Dec 6): 422 page views / 278 visits, +97% visits on the week
+before; 68 of 97 short-link views look like platforms checking links (not viewers). Google 14 visits. Top landings: gift
+guide 22, GTA 6 vs GTA 5 21, /es/guias/robar-cajeros-gta-6/ 21, jewelry 13. All four top landings already link to the
+map (checked in the site build; jewelry deep-links to pins). The map pages had ~77 page views (EN 61, ES 16; includes
+our own browser checks, which Cloudflare can't separate) but only 16 arrivals from outside, and tool use is tiny
+(filter 2, mark 1, reset 1). So the map's bottleneck is outside arrivals, not links or features: map work goes to
+bringing searchers to it (the shops long guide and map Shorts point to /map), and no new map feature is built until
+arrivals-to-use can be read on real visitors.
+
+**Instagram**: Reels median 5 likes (n=42) vs carousels 1 (n=8); views/reach unavailable (Meta permission
+instagram_manage_insights not granted). Reels first; carousels only for map/location topics.
+
+**Allocation until the next verdict** (Dec 15, or when a preliminary row reaches n>=5): English Shorts ~60% location /
+map, ~20% hardware how-to, ~10% secrets / tutorials, ~10% explore; Spanish ~70% search-led location / how-to, at most
+20% hardware, ~10% explore. Guidance inside config `content_mix`, not a change to it (that needs sustained evidence).
+
+**Topic scorer fix**: `studio.oppscore` offered vehicle-ownership, garages and Spanish safehouses as READY although
+episodes exist (lesson L-oppscore-false-ready). Singular stems + per-language `covered_by` fixed it (test
+tests/test_oppscore.py). Only genuine gap left READY: safehouses in English (an English take on gta6-comprar-casas-es).
+
+**Long-form educational guides** (owner-requested Dec 8, so the long-form hold's owner-request exception applies): guide
+#1 is search-led, "GTA 6 shops: where to buy shoes, clothes, masks and jewelry", brief in docs/LONGFORM-GUIDE-SHOPS.md.
+Built only from claims already verified in those Shorts' ledgers, our map cards and diagrams; no affiliate links
+(licensing hold); never a compilation of Shorts.
+
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
   main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram

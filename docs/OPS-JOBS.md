@@ -157,8 +157,11 @@ follow-up per run, never a re-cut of the same video.
 1) content/learn/semantic-fixes.json + `python -m studio.approvals status`: take the held/blocked items with the nearest
 slot (both languages; the Spanish director also works on ES items, check the task ledger first): fix the claim with a
 source that EXPLICITLY states it (studio.sources), or cut the claim (cut-claims.json) and re-render, or drop the Short
-and fill its slot with a qualified reserve via `python -m studio.schedule place`. 2) Reserves: keep at least 3 (target 7)
-gate-qualified Shorts per language not yet booked (`python -m studio.oppscore` READY topics; claims ledger, voice,
+and fill its slot with a qualified reserve via `python -m studio.schedule place`. 2) Reserves: keep a **rolling minimum
+of 7** (owner Dec 8 'Growth phase'; number in config/channel.json `reserve_minimum`) gate-qualified Shorts per language
+not yet booked; `python -m studio.reserve list --check` prints the count and exits 1 below it (ops-alerts line
+"RESERVES BELOW MINIMUM: EN n / ES n" when it fails). Refill from the format verdict in docs/DECEMBER-PLAN.md
+("Growth phase"): formats the analytics favour first (`python -m studio.oppscore` READY topics; claims ledger, voice,
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
 3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources). **Paused in the worker since Dec 7** (statuses flipped between containers
 because each container can read different source pages; ops-alerts Dec 7 4:30 PM): it resumes here once quote_verified

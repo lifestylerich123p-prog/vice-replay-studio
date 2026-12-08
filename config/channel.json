@@ -158,5 +158,10 @@
     "website": 5,
     "monetization": 5,
     "_note": "Owner Nov 28 starting hypothesis for studio.oppscore; tune from results (which scored topics actually won at matched ages). Fact verification, rights and production readiness are gates, never weights."
+  },
+  "reserve_minimum": {
+    "en": 7,
+    "es": 7,
+    "_note": "Owner Dec 8 'Growth phase': keep a rolling minimum of 7 eligible, unbooked reserve Shorts per language (studio.reserve counts / --check; the 2:37 PM inventory job refills below it)."
   }
 }

@@ -123,26 +123,35 @@ def website_factor(c, sc_pages, gaps):
     return round(min(1.0, 0.5 + imp / 400), 2)
 
 
-def covered_by(c, slugs):
-    """An existing episode about the same topic (duplicate prevention): its slug contains the topic's main word."""
+def covered_by(c, slugs, lang=None):
+    """An existing episode about the same topic (duplicate prevention): an explicit `covered_by` on the candidate
+    (a slug, or {"en": slug, "es": slug} per language), else a slug containing the topic's main word or its singular
+    (Dec 8: 'garages' missed gta6-garage-locations and 'vehicle-ownership' missed gta6-keep-stolen-car, so covered
+    topics were offered as READY)."""
+    explicit = c.get("covered_by")
+    if isinstance(explicit, dict):
+        explicit = explicit.get(lang) if lang else next((v for v in explicit.values() if v), None)
+    if explicit and explicit in slugs:
+        return explicit
     vague = GENERIC | {"howto", "spots", "spot", "guide", "stores", "store", "shops", "shop", "miami", "map", "mapa",
                        "rare", "best", "list"}
     words = [w for w in c.get("key", "").split("-") if len(w) >= 4 and w not in vague]
     if not words:  # fall back to the most specific keyword word
         words = sorted({w for p in phrases(c) for w in re.findall(r"[a-zñ]{4,}", p) if w not in vague}, key=len)[-1:]
     for w in words[:2]:
-        hit = next((s for s in slugs if w in s), None)
+        stems = [w] + ([w[:-1]] if len(w) >= 6 and w.endswith("s") else [])
+        hit = next((s for s in slugs if any(t in s for t in stems)), None)
         if hit:
             return hit
     return None
 
 
-def gate(c, slugs=()):
+def gate(c, slugs=(), lang=None):
     if c.get("status") == "produced":
         return "PRODUCED"
     if c.get("needs_capture"):  # owner Dec 6: waits for the owner's own capture, never a research target or a dependency
         return "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)"
-    dup = covered_by(c, slugs)
+    dup = covered_by(c, slugs, lang)
     if dup:
         return f"COVERED by {dup} (only a genuinely new angle)"
     from .sources import topic_readiness  # owner Nov 29: fan wikis or a pile of source lines never make a topic ready
@@ -227,7 +236,7 @@ def rank(candidates, inputs, fetch=news_count, w=None):
                  "monetization": MONEY.get(c.get("family"), 0.0)}
             s, cov = score(f, w)
             rank_value = round((s or 0) * cov / 100)  # thin data can't outrank well-measured topics
-            g = gate(c, slugs)
+            g = gate(c, slugs, lang)
             rows.append({"key": c["key"], "lang": lang, "score": s, "coverage_pct": cov, "rank_value": rank_value,
                          "gate": g, "factors": f,
                          # owner Nov 28: ~10% of flexible content explores promising topics with little data, so
