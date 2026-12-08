@@ -1,0 +1,933 @@
+{
+ "_note": "    python -m studio.audio_names            # English (Kokoro af_heart) + Spanish (Piper es_MX, dictionary applied)     python -m studio.audio_names --lang es  # one narrator only",
+ "cache": {
+  "6383ce8e476c9f30": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Abismo Key",
+   "spoken": "Next stop: Abismo Key.",
+   "heard": "Next stop, Abysmoky.",
+   "status": "listen"
+  },
+  "558eafb5d3572819": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Ambrosia",
+   "spoken": "Next stop: Ambrosia.",
+   "heard": "Next stop, Ambrosia.",
+   "status": "ok"
+  },
+  "2ccb802c4322ce2d": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Balsero",
+   "spoken": "Next stop: Balsero.",
+   "heard": "Next stop, Balcero.",
+   "status": "ok"
+  },
+  "c40de1fd528dde63": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Belpoint",
+   "spoken": "Next stop: Belpoint.",
+   "heard": "Next stop, Bell Point.",
+   "status": "listen"
+  },
+  "5f2f087fb09ff175": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Belville",
+   "spoken": "Next stop: Belville.",
+   "heard": "Next stop, Belleville.",
+   "status": "ok"
+  },
+  "d6e2633806e5c717": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Bluegrass",
+   "spoken": "Next stop: Bluegrass.",
+   "heard": "Next stop, bluegrass.",
+   "status": "ok"
+  },
+  "c8109abcc7510b43": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Borrachero Sound",
+   "spoken": "Next stop: Borrachero Sound.",
+   "heard": "Next stop, Borshero Sound.",
+   "status": "ok"
+  },
+  "c2f08d345539c4ac": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Capri",
+   "spoken": "Next stop: Capri.",
+   "heard": "Next stop, Capri.",
+   "status": "ok"
+  },
+  "e1ae11dcdf7702a7": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Cottonmouth Lake",
+   "spoken": "Next stop: Cottonmouth Lake.",
+   "heard": "Next stop, Cotton Mouth Lake.",
+   "status": "listen"
+  },
+  "ccc5ce7bef66a9ea": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Crosstown",
+   "spoken": "Next stop: Crosstown.",
+   "heard": "Next stop, cross down.",
+   "status": "listen"
+  },
+  "0bcb93645a005101": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Gambit Bay",
+   "spoken": "Next stop: Gambit Bay.",
+   "heard": "Next stop, Gambit Bay.",
+   "status": "ok"
+  },
+  "b372445e09404b15": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Grassrivers",
+   "spoken": "Next stop: Grassrivers.",
+   "heard": "Next stop, Grass Reverse.",
+   "status": "listen"
+  },
+  "572cac95d6c9a195": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Grayson",
+   "spoken": "Next stop: Grayson.",
+   "heard": "Next stop, Grayson.",
+   "status": "ok"
+  },
+  "58c80716afac1d86": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Gullet Marsh",
+   "spoken": "Next stop: Gullet Marsh.",
+   "heard": "Next stop, Gallant Marsh.",
+   "status": "ok"
+  },
+  "9eacbebc3fdc5d83": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Hamlet",
+   "spoken": "Next stop: Hamlet.",
+   "heard": "Next stop, Hamlet.",
+   "status": "ok"
+  },
+  "a2e52a24867644b7": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Howe Dairy",
+   "spoken": "Next stop: Howe Dairy.",
+   "heard": "Next stop, How Dairy.",
+   "status": "ok"
+  },
+  "ac4c4716bb80834c": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Key Lento",
+   "spoken": "Next stop: Key Lento.",
+   "heard": "Next stop, Kylento.",
+   "status": "listen"
+  },
+  "7ef311c8c0d8f888": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "La Perle",
+   "spoken": "Next stop: La Perle.",
+   "heard": "Next stop, La Purl.",
+   "status": "ok"
+  },
+  "b79857f6d6ca4032": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lake Leonida",
+   "spoken": "Next stop: Lake Leonida.",
+   "heard": "Next stop, Lake Leonida.",
+   "status": "ok"
+  },
+  "1035309281fd36cc": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lake Tallaloko",
+   "spoken": "Next stop: Lake Tallaloko.",
+   "heard": "Next stop, Lake Teleloco.",
+   "status": "listen"
+  },
+  "e7bc85160ad3af78": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Little Cuba",
+   "spoken": "Next stop: Little Cuba.",
+   "heard": "Next stop, Little Cuba.",
+   "status": "ok"
+  },
+  "81e9e50516b487c8": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Little Hardin Island",
+   "spoken": "Next stop: Little Hardin Island.",
+   "heard": "Next stop, Little Heart in Island.",
+   "status": "listen"
+  },
+  "8bbfd3e7ea3ae1ef": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lummox County",
+   "spoken": "Next stop: Lummox County.",
+   "heard": "Next stop, Lamox County.",
+   "status": "ok"
+  },
+  "f04ccfb0fc67f5fb": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Mile Zero Air Station",
+   "spoken": "Next stop: Mile Zero Air Station.",
+   "heard": "Next stop, Mile Zero Air Station.",
+   "status": "ok"
+  },
+  "3b826169fc8aa44e": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Millport",
+   "spoken": "Next stop: Millport.",
+   "heard": "Next stop, Millport.",
+   "status": "ok"
+  },
+  "377c5ec1880eacbf": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Mount Kalaga",
+   "spoken": "Next stop: Mount Kalaga.",
+   "heard": "Next stop, Mt. Kalaga.",
+   "status": "ok"
+  },
+  "8f1f2ffc810f9b2f": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Port Gellhorn",
+   "spoken": "Next stop: Port Gellhorn.",
+   "heard": "Next stop, Port Gellhorn.",
+   "status": "ok"
+  },
+  "1ce5025c41dc54fb": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Riquezas Keys",
+   "spoken": "Next stop: Riquezas Keys.",
+   "heard": "Next stop, Rikuwa's keys.",
+   "status": "listen"
+  },
+  "a16245b6e9291ff6": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Sahara Arena",
+   "spoken": "Next stop: Sahara Arena.",
+   "heard": "Next stop, Sahara Arena.",
+   "status": "ok"
+  },
+  "6beb2921e55fc11c": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Southwind",
+   "spoken": "Next stop: Southwind.",
+   "heard": "Next stop, Southwind.",
+   "status": "ok"
+  },
+  "0dbbb42f2c9bf8f7": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "T.H. Power Station",
+   "spoken": "Next stop: T.H. Power Station.",
+   "heard": "Next stop, TH Power Station.",
+   "status": "ok"
+  },
+  "34e6fd6f82604912": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Tequesta Retreat",
+   "spoken": "Next stop: Tequesta Retreat.",
+   "heard": "Next stop, techwester retreat.",
+   "status": "listen"
+  },
+  "c10cb67bee09f0f9": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vespucci Island",
+   "spoken": "Next stop: Vespucci Island.",
+   "heard": "Next stop, Visbucci Island.",
+   "status": "ok"
+  },
+  "16d10121fb4bff52": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vice Beach",
+   "spoken": "Next stop: Vice Beach.",
+   "heard": "Next stop, vice -beach.",
+   "status": "ok"
+  },
+  "b580ef5e691b7214": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vice City",
+   "spoken": "Next stop: Vice City.",
+   "heard": "Next stop, Vice City.",
+   "status": "ok"
+  },
+  "f0fc9e4a5a0a1c6b": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Washington Beach",
+   "spoken": "Next stop: Washington Beach.",
+   "heard": "Next stop, Washington Beach.",
+   "status": "ok"
+  },
+  "6cee8f48f74494c7": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Washington Island",
+   "spoken": "Next stop: Washington Island.",
+   "heard": "Next stop, Washington Island.",
+   "status": "ok"
+  },
+  "9103f7a12f672498": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Watson Bay",
+   "spoken": "Next stop: Watson Bay.",
+   "heard": "Next stop, Watson Bay.",
+   "status": "ok"
+  },
+  "0588a3cd58aa62a8": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Leonida",
+   "spoken": "Next stop: Leonida.",
+   "heard": "Next stop, Leonida.",
+   "status": "ok"
+  },
+  "201ed1b23a8b15e1": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Jason",
+   "spoken": "Next stop: Jason.",
+   "heard": "Next up, Jason.",
+   "status": "ok"
+  },
+  "e0a887a2d062569e": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lucia",
+   "spoken": "Next stop: Lucia.",
+   "heard": "Next stop, Lucia.",
+   "status": "ok"
+  },
+  "f30197ed6d70b614": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Jason Duval",
+   "spoken": "Next stop: Jason Duval.",
+   "heard": "Next stop, Jason Duvall.",
+   "status": "ok"
+  },
+  "1b28c65e16ad1c0d": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lucia Caminos",
+   "spoken": "Next stop: Lucia Caminos.",
+   "heard": "Next stop, Lucia Caminos.",
+   "status": "ok"
+  },
+  "e7642dba1d7685b6": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vercetti",
+   "spoken": "Next stop: Vercetti.",
+   "heard": "Next stop, Versetti.",
+   "status": "ok"
+  },
+  "63b17a5309111b2c": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Thrax",
+   "spoken": "Next stop: Thrax.",
+   "heard": "Next stop, Thrax.",
+   "status": "ok"
+  },
+  "0d7f913598b1dddb": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Stanier",
+   "spoken": "Next stop: Stanier.",
+   "heard": "Next stop, Stainier.",
+   "status": "ok"
+  },
+  "718c108d7033cb55": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Ammu-Nation",
+   "spoken": "Next stop: Ammu-Nation.",
+   "heard": "Next stop, Ammonation.",
+   "status": "listen"
+  },
+  "28f66a8497707aeb": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Pay 'n' Spray",
+   "spoken": "Next stop: Pay 'n' Spray.",
+   "heard": "Next stop, pay -and -spray.",
+   "status": "ok"
+  },
+  "55c1d5faf36abae9": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Rockstar Games",
+   "spoken": "Next stop: Rockstar Games.",
+   "heard": "Next stop, Rockstar Games.",
+   "status": "ok"
+  },
+  "ad677c6ed80220ae": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "GTA 6",
+   "spoken": "Next stop: GTA 6.",
+   "heard": "Next stop, GTA 6.",
+   "status": "ok"
+  },
+  "c155d7025cab19b5": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "PS5",
+   "spoken": "Next stop: PS5.",
+   "heard": "Next up, PS5.",
+   "status": "ok"
+  },
+  "e8c271bc1bafd3f3": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "PS5 Pro",
+   "spoken": "Next stop: PS5 Pro.",
+   "heard": "Next up, PS5 Pro.",
+   "status": "ok"
+  },
+  "aad2aafa16e655d3": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Xbox Series X",
+   "spoken": "Next stop: Xbox Series X.",
+   "heard": "Next stop, Xbox Series X.",
+   "status": "ok"
+  },
+  "717ad1530547a225": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "M.2 SSD",
+   "spoken": "Next stop: M.2 SSD.",
+   "heard": "Next stop, M2 SSD.",
+   "status": "listen"
+  },
+  "83239714479eb8c3": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "NVMe",
+   "spoken": "Next stop: NVMe.",
+   "heard": "Next stop NVMe.",
+   "status": "ok"
+  },
+  "6e423bdd5bc29020": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Abismo Key",
+   "spoken": "Próxima parada: Abismo Key.",
+   "heard": "Próxima parada. Abismo K.",
+   "status": "ok"
+  },
+  "355f10c2a9458cf7": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Ambrosia",
+   "spoken": "Próxima parada: Ambrosia.",
+   "heard": "Próxima parada. Ambrosia.",
+   "status": "ok"
+  },
+  "4191623cce7023f0": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Balsero",
+   "spoken": "Próxima parada: Balsero.",
+   "heard": "Próxima parada, Valcero.",
+   "status": "listen"
+  },
+  "62a8959ce86f5ea2": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Belpoint",
+   "spoken": "Próxima parada: Belpoint.",
+   "heard": "Próxima parada del POINT.",
+   "status": "listen"
+  },
+  "9be66a9c35f5b535": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Belville",
+   "spoken": "Próxima parada: Belville.",
+   "heard": "Próxima parada, del Ville.",
+   "status": "listen"
+  },
+  "95aacd2f3b0f0f36": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Bluegrass",
+   "spoken": "Próxima parada: Bluegrass.",
+   "heard": "Próxima parada, Bluegras.",
+   "status": "ok"
+  },
+  "1d98e46712ed99c6": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Borrachero Sound",
+   "spoken": "Próxima parada: Borrachero Sound.",
+   "heard": "Próxima parada, Borachero Sound.",
+   "status": "ok"
+  },
+  "7cda1e91b0821925": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Capri",
+   "spoken": "Próxima parada: Capri.",
+   "heard": "Próxima parada. Capri.",
+   "status": "ok"
+  },
+  "8d376299db139161": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Cottonmouth Lake",
+   "spoken": "Próxima parada: Cótonmauz Leik.",
+   "heard": "Próxima parada, Cotonous Lake.",
+   "status": "ok"
+  },
+  "ad3c8ec4fb585d5a": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Crosstown",
+   "spoken": "Próxima parada: Crosstown.",
+   "heard": "Próxima parada, crostón.",
+   "status": "ok"
+  },
+  "1fd9ca98f3688a72": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Gambit Bay",
+   "spoken": "Próxima parada: Gámbit Bei.",
+   "heard": "Próxima parada, Gambit Bay.",
+   "status": "ok"
+  },
+  "68fe09c427d065c8": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Grassrivers",
+   "spoken": "Próxima parada: Grass Ríver.",
+   "heard": "Próxima parada, Crust River.",
+   "status": "listen"
+  },
+  "45a0b59be3d5319d": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Grayson",
+   "spoken": "Próxima parada: Grayson.",
+   "heard": "Próxima parada, Grayson.",
+   "status": "ok"
+  },
+  "3ac2eab3a45f1606": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Gullet Marsh",
+   "spoken": "Próxima parada: Gullet Marsh.",
+   "heard": "Próxima parada, Cullet Mars.",
+   "status": "ok"
+  },
+  "292d069e919562ba": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Hamlet",
+   "spoken": "Próxima parada: Jámlet.",
+   "heard": "Próxima parada, come let.",
+   "status": "listen"
+  },
+  "28b6531362231df0": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Howe Dairy",
+   "spoken": "Próxima parada: Howe Dairy.",
+   "heard": "Próxima parada, Obedairi.",
+   "status": "listen"
+  },
+  "6533237ea783d4dd": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Key Lento",
+   "spoken": "Próxima parada: Ki Lento.",
+   "heard": "Próxima parada, ¡qui lento!",
+   "status": "listen"
+  },
+  "43b84161fb19098d": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "La Perle",
+   "spoken": "Próxima parada: La Perle.",
+   "heard": "Próxima parada, La Perle.",
+   "status": "ok"
+  },
+  "42cbdb229e883d43": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lake Leonida",
+   "spoken": "Próxima parada: Lake Leonida.",
+   "heard": "Próxima parada. La que leonida.",
+   "status": "listen"
+  },
+  "35cd2df8d70e191b": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lake Tallaloko",
+   "spoken": "Próxima parada: Lake Tallaloko.",
+   "heard": "Próxima parada, la que talla loco.",
+   "status": "listen"
+  },
+  "c77610cc6e9a98e0": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Little Cuba",
+   "spoken": "Próxima parada: Lítel Cuba.",
+   "heard": "Próxima parada, Little Cuba.",
+   "status": "ok"
+  },
+  "f62e71dbe1f7cc67": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Little Hardin Island",
+   "spoken": "Próxima parada: Little Hardin Island.",
+   "heard": "Próxima parada, Litle, Ardindisland.",
+   "status": "listen"
+  },
+  "09f77a784a768b9e": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lummox County",
+   "spoken": "Próxima parada: Lámox Caunti.",
+   "heard": "Próxima parada, LAMOX COUNTY",
+   "status": "ok"
+  },
+  "e8c6ea44c3e4af7d": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Mile Zero Air Station",
+   "spoken": "Próxima parada: Mile Zero Air Station.",
+   "heard": "Próxima parada, 1 .0 Air Station",
+   "status": "listen"
+  },
+  "25f7999de37c6185": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Millport",
+   "spoken": "Próxima parada: Millport.",
+   "heard": "Próxima parada, MiPort.",
+   "status": "ok"
+  },
+  "674e1d32b6274713": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Mount Kalaga",
+   "spoken": "Próxima parada: Maunt Kalaga.",
+   "heard": "Próxima parada. Mount Kalada.",
+   "status": "ok"
+  },
+  "315dad8384b6e2d8": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Port Gellhorn",
+   "spoken": "Próxima parada: Port Guéljorn.",
+   "heard": "Próxima parada, Port Kellhorn.",
+   "status": "ok"
+  },
+  "3d01f8d7d2d3b4c5": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Riquezas Keys",
+   "spoken": "Próxima parada: Riquezas Keys.",
+   "heard": "Próxima parada, Viquezas Case.",
+   "status": "listen"
+  },
+  "f9656f74acc6f405": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Sahara Arena",
+   "spoken": "Próxima parada: Sahara Arena.",
+   "heard": "Próxima parada, Sahara Arena.",
+   "status": "ok"
+  },
+  "015be8ffc5972307": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Southwind",
+   "spoken": "Próxima parada: Southwind.",
+   "heard": "Próxima parada, SoulTweend.",
+   "status": "listen"
+  },
+  "087134dfbda824d4": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "T.H. Power Station",
+   "spoken": "Próxima parada: T.H. Power Station.",
+   "heard": "Próxima parada, TH Power Station.",
+   "status": "ok"
+  },
+  "de8a69da60419b47": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Tequesta Retreat",
+   "spoken": "Próxima parada: Tequesta Retreat.",
+   "heard": "Próxima parada, ¿qué está retroed?",
+   "status": "listen"
+  },
+  "7a1e04723838f9fc": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vespucci Island",
+   "spoken": "Próxima parada: Vespucci Island.",
+   "heard": "Próxima parada de Spooksy Island.",
+   "status": "listen"
+  },
+  "510cab4bb072a9d7": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vice Beach",
+   "spoken": "Próxima parada: Váis Bich.",
+   "heard": "Próxima parada, Vice Beach.",
+   "status": "ok"
+  },
+  "aa5b370d4edec181": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vice City",
+   "spoken": "Próxima parada: Váis Síti.",
+   "heard": "Próxima parada, Vice City.",
+   "status": "ok"
+  },
+  "61b49c163eca044d": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Washington Beach",
+   "spoken": "Próxima parada: Washington Beach.",
+   "heard": "Próxima parada.",
+   "status": "listen"
+  },
+  "88a3853fd0cbbb4c": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Washington Island",
+   "spoken": "Próxima parada: Washington Island.",
+   "heard": "Próxima parada, Washington, Island.",
+   "status": "ok"
+  },
+  "0de4ab2b9c7bf425": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Watson Bay",
+   "spoken": "Próxima parada: Uátson Bei.",
+   "heard": "Próxima parada, What's on Bay.",
+   "status": "listen"
+  },
+  "d2ad9e8def2db290": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Leonida",
+   "spoken": "Próxima parada: Leonida.",
+   "heard": "Próxima parada, Leonida.",
+   "status": "ok"
+  },
+  "4f0f153841a51ac3": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Jason",
+   "spoken": "Próxima parada: Yéison.",
+   "heard": "Próxima parada, Jason.",
+   "status": "ok"
+  },
+  "91c8bfa115afacdf": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lucia",
+   "spoken": "Próxima parada: Lucía.",
+   "heard": "Próxima parada, Lucía.",
+   "status": "ok"
+  },
+  "1eae3b0977494d07": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Jason Duval",
+   "spoken": "Próxima parada: Yéison Duval.",
+   "heard": "Próxima parada, Jason Duval.",
+   "status": "ok"
+  },
+  "a0057dc2de94d0f3": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lucia Caminos",
+   "spoken": "Próxima parada: Lucía Caminos.",
+   "heard": "Próxima parada, Lucía Caminos.",
+   "status": "ok"
+  },
+  "881ce7391483b2e0": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vercetti",
+   "spoken": "Próxima parada: Vercetti.",
+   "heard": "Próxima parada, Bersetti.",
+   "status": "listen"
+  },
+  "1e4cfd1c1e6cd3de": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Thrax",
+   "spoken": "Próxima parada: Thrax.",
+   "heard": "Próxima parada. Trax.",
+   "status": "ok"
+  },
+  "92b07d9865d09b75": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Stanier",
+   "spoken": "Próxima parada: Stanier.",
+   "heard": "Próxima parada, Stanier.",
+   "status": "ok"
+  },
+  "00330922c3c9f18f": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Ammu-Nation",
+   "spoken": "Próxima parada: Amu Néishon.",
+   "heard": "Próxima parada, a Muneison.",
+   "status": "listen"
+  },
+  "7f54cdac526187de": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Pay 'n' Spray",
+   "spoken": "Próxima parada: Pei an Sprei.",
+   "heard": "Próxima parada. Payanspray.",
+   "status": "listen"
+  },
+  "5a3d0271e0dd1de4": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Rockstar Games",
+   "spoken": "Próxima parada: Rocstar Geims.",
+   "heard": "Próxima parada, Rockstar Haines.",
+   "status": "ok"
+  },
+  "67084a368d736aba": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "GTA 6",
+   "spoken": "Próxima parada: GTA 6.",
+   "heard": "Próxima parada, que te hacéis.",
+   "status": "listen"
+  },
+  "ee78fbf14207ff47": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "PS5",
+   "spoken": "Próxima parada: pe ese cinco.",
+   "heard": "Próxima parada, PS5.",
+   "status": "ok"
+  },
+  "ecea181411df1308": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "PS5 Pro",
+   "spoken": "Próxima parada: pe ese cinco Pro.",
+   "heard": "Próxima parada, PS5 Pro.",
+   "status": "ok"
+  },
+  "78c5003e730f4784": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Xbox Series X",
+   "spoken": "Próxima parada: Équisbox Series X.",
+   "heard": "Próxima parada, Xbox Series X.",
+   "status": "ok"
+  },
+  "d75c5a841d4e3da3": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "M.2 SSD",
+   "spoken": "Próxima parada: M.2 SSD.",
+   "heard": "Próxima parada, M .12 SSD.",
+   "status": "ok"
+  },
+  "50a233e84f44f5b1": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "NVMe",
+   "spoken": "Próxima parada: NVMe.",
+   "heard": "Próxima parada, NBME.",
+   "status": "listen"
+  }
+ },
+ "summary": {
+  "en": {
+   "voice": "af_heart",
+   "tested": 55,
+   "listen": [
+    "Abismo Key",
+    "Belpoint",
+    "Cottonmouth Lake",
+    "Crosstown",
+    "Grassrivers",
+    "Key Lento",
+    "Lake Tallaloko",
+    "Little Hardin Island",
+    "Riquezas Keys",
+    "Tequesta Retreat",
+    "Ammu-Nation",
+    "M.2 SSD"
+   ]
+  },
+  "es": {
+   "voice": "piper:es_MX-claude-high",
+   "tested": 55,
+   "listen": [
+    "Balsero",
+    "Belpoint",
+    "Belville",
+    "Grassrivers",
+    "Hamlet",
+    "Howe Dairy",
+    "Key Lento",
+    "Lake Leonida",
+    "Lake Tallaloko",
+    "Little Hardin Island",
+    "Mile Zero Air Station",
+    "Riquezas Keys",
+    "Southwind",
+    "Tequesta Retreat",
+    "Vespucci Island",
+    "Washington Beach",
+    "Watson Bay",
+    "Vercetti",
+    "Ammu-Nation",
+    "Pay 'n' Spray",
+    "GTA 6",
+    "NVMe"
+   ]
+  }
+ }
+}

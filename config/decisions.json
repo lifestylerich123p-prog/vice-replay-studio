@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 40,
+ "version": 41,
  "updated": "2026-12-08",
- "sha": "7a85c037aef6",
+ "sha": "e265624162e5",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -777,6 +777,22 @@
     "content/learn/audio-validation/",
     "docs/AUDIO-DIRECTOR.md"
    ]
+  },
+  {
+   "id": "overnight-autonomy-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "source": "owner Dec 7, 'VICE REPLAY — OVERNIGHT AUTONOMOUS EXECUTION ORDER, December 7-8, 2026' (message ended inside section 9)",
+   "scope": "All Vice Replay work (EN + ES channels, vicereplay.com, Instagram/TikTok files, monetization research, shared audio director)",
+   "rule": "PERMANENT operating policy: run Vice Replay as an independent media business: find opportunities, make routine decisions, execute, verify, improve. Don't ask the owner to re-approve previously authorized activities; consult this register before escalating. Reports state what was done, what remains unresolved and what happens next, and do not end with a question by default. Publishing: slots unchanged (EN 8:00 AM + 6:00 PM ET, ES 12:30 PM + 7:00 PM ET); eligible Shorts publish automatically only through the existing gates; verify inventory, publication, language, narration, titles/descriptions, official evidence, duplicates, audio/visual quality and platform; spot shortages before they happen and prepare replacements independently; separate permissions and records per channel; build toward a 7-day eligible reserve per language (studio.reserve). Content: official sources first; confirmed vs speculation always distinct; no fictional mechanics, unsupported prices or unconfirmed locations as fact; priorities: official Rockstar news, map locations, evidence-backed gameplay, characters, vehicles, businesses/activities, console/storage prep (PS5/Xbox), frequent questions. PS5 storage: original supporting content (correct SSD install, compatible specs, buying mistakes, storage management, model differences, USB limits, preparing for GTA 6), every technical claim checked against current official documentation, no repeats without new value, link Shorts to the storage guide where authorized, measure, never assume affiliate sales. Quality: English = immediate answer, clear narration, accurate pin, purposeful camera, concise, relevant CTA; Spanish = native phrasing (no literal translation), Spanish-only narration/captions/metadata, immediate payoff, correct regional terms, faithful meaning; channels evaluated independently. Website: mobile usability, accurate verified pins (never invented), fast, accessible, searchable, useful guides, relevant affiliate placements, returning visitors; keep regression tests, backups, rollback; no unnecessary redesigns; prioritize from real visitor data. Money: keep every affiliate hold; no reactivation of held programs/links; no contracts, financial applications or payout changes without authority; EN+ES disclosures; clicks, ordered, shipped, commissions and revenue tracked separately, traffic or clicks never called earnings. Social: keep the Instagram strategy and spacing; recover overdue posts without duplicates; adapt per platform; TikTok research within existing permissions; no new access or paid commitments. Audio director (owner facts, Dec 7): Gemini API connectivity + secure Keychain retrieval work on Maintenance's machine; Maintenance is evaluating models on 64 EN/ES calibration samples; autonomous audio approval is NOT yet validated; Audiobox Aesthetics testing (on that machine) is authorized after the Dec 8 noon production window. Claude provides representative EN/ES audio requirements, GTA 6 place/character pronunciation challenges, each channel's narrator identity and reusable audio and music standards, coordinating with Maintenance and Pedro.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/approvals.py",
+    "studio/reserve.py",
+    "docs/OPS-JOBS.md",
+    "studio/affiliate.py",
+    "config/audio-director.json"
+   ]
   }
  ],
  "changelog": [
@@ -979,6 +995,11 @@
    "version": 40,
    "date": "2026-12-08",
    "why": "audio-director-dec7: project all-projects + enforcement files (pilot doc, config, validation results)"
+  },
+  {
+   "version": 41,
+   "date": "2026-12-08",
+   "why": "overnight-autonomy-dec7: owner Dec 7-8 overnight autonomous execution order (permanent operating policy, 7-day reserve target, audio director facts)"
   }
  ],
  "events": []

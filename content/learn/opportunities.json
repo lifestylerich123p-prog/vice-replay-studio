@@ -1,30 +1,163 @@
 {
- "at": "2026-12-07T12:31:06.928283+00:00",
+ "at": "2026-12-08T00:55:01.244343+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
-   "platform": "tiktok",
-   "title": "GTA 6 white fox location 🦊 near Howe Dairy, east of Port Gellhorn (after Bret Vo",
-   "posted": "2026-11-30T18:13:13",
-   "age_h": 162.3,
-   "views": 830,
-   "lang": "en",
+   "platform": "youtube-en",
+   "id": "9TN_YeuP1Xk",
+   "title": "GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts",
+   "age_h": 11.9,
+   "views": 436,
+   "format": "other",
+   "slug": "gta6-interactive-map-howto",
    "sufficient": true,
-   "baseline": 241.0,
-   "baseline_n": 4,
-   "ratio": 3.4,
-   "family": "creatures",
+   "at_h": 11.9,
+   "views_at": 436,
+   "baseline": 47.0,
+   "baseline_n": 24,
+   "baseline_group": "same format",
+   "ratio": 9.3,
+   "family": "map",
    "ready": [],
    "scores": {},
    "research_next": [
-    "sharks"
+    "miami-la-perle",
+    "ocelot-jugular-where"
    ],
    "research_required": [
     {
-     "key": "sharks",
+     "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
-     "why": "status idea",
-     "potential_score": 0.633
+     "why": "status research",
+     "potential_score": 0.836
+    },
+    {
+     "key": "ocelot-jugular-where",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.765
+    }
+   ],
+   "related_existing": []
+  },
+  {
+   "platform": "youtube-en",
+   "id": "yqlYG-kIQgI",
+   "title": "Don't buy the wrong SSD for PS5 #GTA6 #Shorts",
+   "age_h": 35.9,
+   "views": 908,
+   "format": "other",
+   "slug": "gta6-ps5-ssd-wrong-buy",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 889,
+   "baseline": 63,
+   "baseline_n": 23,
+   "baseline_group": "same format",
+   "ratio": 14.1,
+   "family": null,
+   "ready": [],
+   "scores": {},
+   "research_next": [
+    "dec1-lead-1",
+    "dec1-lead-2",
+    "dec1-lead-3",
+    "dec1-lead-4",
+    "dec1-lead-5",
+    "dec1-lead-6",
+    "dec1-loc-garages-en",
+    "dec1-loc-site-pins",
+    "dec1-loc-shipwreck-en-es",
+    "dec1-loc-cards-pawn",
+    "dec6-en-1",
+    "dec6-en-2",
+    "dec6-en-3",
+    "dec6-en-4"
+   ],
+   "research_required": [
+    {
+     "key": "dec1-lead-1",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-2",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-3",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status HOLD",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-4",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-5",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-6",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-garages-en",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-site-pins",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY_AFTER_FREEZE",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-shipwreck-en-es",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status CANDIDATE",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-cards-pawn",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-1",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-2",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-3",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-4",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
     }
    ],
    "related_existing": []

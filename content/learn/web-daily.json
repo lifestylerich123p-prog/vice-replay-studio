@@ -5403,22 +5403,22 @@
   "2026-12-07": {
    "window_et": [
     "2026-12-07T00:00-05:00",
-    "2026-12-07T13:41-05:00"
+    "2026-12-07T19:53-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-07T13:41-05:00",
+   "read_at_et": "2026-12-07T19:53-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 30,
-   "visits": 22,
+   "page_views": 40,
+   "visits": 23,
    "bot_page_views": 1,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     10,
-     5
+     14,
+     6
     ],
     "/es/guias/mapa-gta-6/": [
-     2,
+     8,
      2
     ],
     "/": [
@@ -5501,11 +5501,11 @@
    ],
    "refs": {
     "": [
-     20,
-     20
+     21,
+     21
     ],
     "vicereplay.com": [
-     8,
+     17,
      0
     ],
     "l.instagram.com": [
@@ -5518,17 +5518,17 @@
     ]
    },
    "devices": {
-    "desktop": 23,
+    "desktop": 33,
     "mobile": 7
    },
    "countries": {
     "US": [
-     25,
+     32,
      20
     ],
     "MY": [
-     5,
-     2
+     8,
+     3
     ]
    },
    "clicks": [
@@ -5628,6 +5628,22 @@
     ],
     [
      "2026-12-07T18:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/es/guias/mapa-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T18:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T18:00:00Z",
      "/links/",
      "vicereplay.com",
      "/v/ig/",
@@ -5638,9 +5654,65 @@
      "2026-12-07T18:00:00Z",
      "/guides/gta-6-map-leonida-places/",
      "vicereplay.com",
+     "/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T18:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
      "/links/",
      1,
      0
+    ],
+    [
+     "2026-12-07T19:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T20:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T22:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-military-base-jets/",
+     2,
+     0
+    ],
+    [
+     "2026-12-07T23:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-07T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [
@@ -5709,6 +5781,17 @@
      "mobile",
      "US",
      1
+    ],
+    [
+     "2026-12-07T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-military-base-jets/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "MY",
+     2
     ]
    ],
    "events": []

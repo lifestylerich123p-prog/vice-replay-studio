@@ -128,7 +128,7 @@ Two level bugs were found and fixed during the dev phase before any held-out run
 | Resemblyzer (local, Apache-2.0) | used | Voice print per line. Spanish wrong-narrator separation is wide (clean >= 0.81 to the channel voice vs 0.55-0.57); English `af_sarah` vs `af_heart` is close (thin margin). A loud music bed lowers similarity, so narrator findings are skipped where music-over-speech already fails the clip. |
 | Meta Audiobox Aesthetics (local, CC-BY-4.0) | used | Four scores (CE enjoyment, CU usefulness, PC complexity, PQ quality) for the whole clip and 4 s windows. PQ separates planted noise (4.9-6.5) from clean clips (7.9-8.1). It did not by itself locate short defects. ~2.7 GB RAM. |
 | librosa (local, ISC) | tested | Beat tracking on our theme: 99.4 BPM vs 100 true, median beat 0.604 s vs 0.600 s (SD 8.5 ms), 128 onsets, 7.8 s CPU. Good enough to place SFX on beats; not yet wired into the renderer. |
-| Google Gemini API | **not tested** | No key in this environment, and the key request was refused here. The owner can add a free key (docs/OWNER-TODO.md #24). From Google's terms (search snippets, not first-hand): on the free tier prompts and responses may be used to improve Google products and may be read by human reviewers, so only already-public audio would be sent. Audio is billed at about 32 tokens per second of audio. One audio page says the Interactions beta infers responses only to English speech (a possible Spanish limit, unverified). Free daily request limits weren't found. No mocked results were used in its place. |
+| Google Gemini API | **not tested** | No key in this environment, and the key request was refused here. Dec 8 (owner): Gemini works on Maintenance's machine (secure Keychain), where the 64-sample calibration runs; OWNER-TODO #24 is closed. From Google's terms (search snippets, not first-hand): on the free tier prompts and responses may be used to improve Google products and may be read by human reviewers, so only already-public audio would be sent. Audio is billed at about 32 tokens per second of audio. One audio page says the Interactions beta infers responses only to English speech (a possible Spanish limit, unverified). Free daily request limits weren't found. No mocked results were used in its place. |
 | VERSA (Apache-2.0) | not installed | Its speech/music metric extras need a large ESPnet dependency tree; not worth adding before the local detectors show where a gap remains. Pedro to list which VERSA metrics would add something (e.g. reference-free speech quality, music-speech overlap). |
 | Auphonic | not tested | auphonic.com is refused by this environment's network. Free productions add a jingle, so they could only ever be a comparison, never a final export. |
 | ElevenLabs | not tested | api.elevenlabs.io is refused here and no account access was checked; nothing was spent. |
@@ -168,7 +168,7 @@ on the dev set only. After the freeze, any change needs a new, unseen held-out s
 - The defects are synthetic and the sets are small: 157 clips across three sets, with 12 source videos carrying
   defects (4 per set). Passing them does not prove general listening reliability.
 - **Creative judgments are not measured**: emotionally fitting music, a satisfying ending, the right sound effect for
-  a moment. Audiobox CE gives a number, but nothing here shows it matches a person's taste. Gemini (once a key exists) is the
+  a moment. Audiobox CE gives a number, but nothing here shows it matches a person's taste. Gemini (calibrating on Maintenance's machine) is the
   candidate for these and must go through its own blind test first.
 - **Mispronunciation is not covered** (0 of 4 on the fresh set): Whisper "corrects" a garbled word. Spanish keeps its
   pre-render dictionary check (`studio.pronounce_check --whisper`). A candidate method for later, since our narration
@@ -201,6 +201,31 @@ technical results, creative assessment (none yet), timestamped findings, PASS/FA
 critical finding. It becomes active only after: (1) a passing held-out set, (2) My AI Projects' independent review of
 the evidence, (3) a written scope (which channels, which defects, which video lengths), and (4) the owner's go-ahead
 recorded as a decision.
+
+## Channel audio requirements and GTA 6 name watchlist (Dec 8)
+
+Owner Dec 7-8 overnight order, section 9: Gemini now runs on Maintenance's machine (secure Keychain), where
+Maintenance is calibrating models on 64 EN/ES samples. Audiobox Aesthetics on that machine waits until after the Dec 8
+noon production window. Our part is the requirements:
+
+- `content/learn/audio-requirements.json` holds:
+  - each channel's narrator identity: English Kokoro af_heart; Spanish Piper es_MX, plus the legacy Viral Adam lines
+  - loudness and export targets
+  - the music and sound-effect standard (our own synthwave theme; the dembow beat for Spanish Latino Shorts; ducking
+    numbers)
+  - what a reviewer must flag (the owner's 13 defect types, defined for our Shorts)
+  - known false alarms
+  - 5 clean reference exports per language, by SHA-256
+- `python -m studio.audio_names` speaks 55 names (the 38 official map labels, characters, brands and hardware terms)
+  with each channel's own narrator and transcribes them with local Whisper. Dec 8 result:
+  - English: 12 flagged. 6 are spelling only; 6 are candidates: Abismo Key, Grassrivers, Lake Tallaloko,
+    Little Hardin Island, Riquezas Keys, Tequesta Retreat (Spanish-origin names read by an English voice).
+  - Spanish: 22 flagged; 13 are candidates. The clearest:
+    - Washington Beach vanished from the transcript.
+    - "Mile Zero Air Station" was heard as "1 .0".
+    - "Lake" was read with Spanish rules ("la que").
+  - A flag is something to listen to, not a verdict; the Spanish dictionary is only changed after its own bounded
+    test (pronunciation-es.json rules).
 
 ## How to run
 

@@ -1,0 +1,395 @@
+{
+ "_note": "Representative audio requirements for Vice Replay English and Spanish (owner Dec 7-8 overnight order, section 9; decisions overnight-autonomy-dec7 + audio-director-dec7). For Maintenance's model calibration and Pedro's research: this is what a correct Vice Replay soundtrack sounds like, what a reviewer must flag, and which flags are known false alarms. Numbers come from the renderer (studio/make_video.py, studio/sound.py) and config/channel.json; change them there, not here.",
+ "updated": "2026-12-08",
+ "shared_standard": {
+  "loudness": {
+   "integrated_lufs": -14,
+   "true_peak_dbtp": -1.5,
+   "lra": 11,
+   "how": "ffmpeg loudnorm on the final mix"
+  },
+  "export": {
+   "container": "mp4",
+   "audio": "AAC 48 kHz stereo",
+   "video": "1080x1920 Shorts, 8-60 s"
+  },
+  "speech_first": "narration is always intelligible over music and sound effects; music ducks under every line",
+  "evidence": "every assessment names the exact export SHA-256 and is an automated check, never called a human listen"
+ },
+ "channels": {
+  "vice-replay-en": {
+   "narrator": {
+    "engine": "Kokoro (local, free)",
+    "voice": "af_heart",
+    "rate": "+8% (renderer default)",
+    "identity": "one American English voice (Kokoro af_heart, owner Nov 22: the best-rated voice) on every English Short; one narrator per Short"
+   },
+   "language": "English only",
+   "delivery": [
+    "the answer in the first line (first frame = payoff)",
+    "concise, about 3.4 words per second",
+    "a relevant one-tap call to action at the end, e.g. 'Found it? Reply ✅'"
+   ],
+   "music": {
+    "source": "our own generated synthwave theme (studio/sound.py): no third-party music, never official GTA 6 music (radio, trailer songs, score: Content ID)",
+    "moods_bpm": {
+     "night": 100,
+     "hype": 124,
+     "tension": 112,
+     "bright": 118
+    },
+    "level": 0.16,
+    "ducking": {
+     "type": "sidechain on the narration",
+     "ratio": 6,
+     "threshold": 0.03,
+     "attack_ms": 15,
+     "release_ms": 350
+    },
+    "fade_in_s": 0.8,
+    "fade_out_s": 2.5,
+    "sfx": {
+     "transition": "swell (owner Nov 24 replaced the old whoosh)",
+     "hook": "impact at 0 s",
+     "card_text": "soft pop",
+     "level": 0.55
+    },
+    "game_audio": "only from the owner's own gameplay recorded with radio/music off; clip audio from any other source is always dropped"
+   }
+  },
+  "vice-replay-es": {
+   "narrator": {
+    "engine": "Piper (local, free, Apache-2.0)",
+    "voice": "piper:es_MX-claude-high",
+    "rate": "+8% unless the episode sets rate_es",
+    "identity": "one Mexican Spanish Piper voice on every new Spanish Short since Nov 26 (owner Nov 30: improve it, don't replace it)",
+    "legacy": "some older Spanish Shorts carry approved Everygen Viral Adam recordings (render manifest voice 'recorded:everygen-viral-adam'): a different voice by design, not a wrong narrator; a NEW paid line needs the owner's explicit yes"
+   },
+   "language": "Spanish only: narration, captions and metadata; natural Latin American phrasing, never a literal translation of the English script",
+   "pronunciation": "config/pronounce-es.json respellings (English place names said the way Spanish-speaking GTA creators say them) + evidence in content/learn/pronunciation-es.json; python -m studio.pronounce_check <episode> --whisper before every Spanish render",
+   "music": {
+    "source": "our own generated synthwave theme (studio/sound.py): no third-party music, never official GTA 6 music (radio, trailer songs, score: Content ID)",
+    "moods_bpm": {
+     "night": 100,
+     "hype": 124,
+     "tension": 112,
+     "bright": 118
+    },
+    "level": 0.16,
+    "ducking": {
+     "type": "sidechain on the narration",
+     "ratio": 6,
+     "threshold": 0.03,
+     "attack_ms": 15,
+     "release_ms": 350
+    },
+    "fade_in_s": 0.8,
+    "fade_out_s": 2.5,
+    "sfx": {
+     "transition": "swell (owner Nov 24 replaced the old whoosh)",
+     "hook": "impact at 0 s",
+     "card_text": "soft pop",
+     "level": 0.55
+    },
+    "game_audio": "only from the owner's own gameplay recorded with radio/music off; clip audio from any other source is always dropped",
+    "latino": "for Miami/Latino Shorts: our own dembow beat (studio/sound.py dembow, 96 BPM, owner Nov 24)"
+   }
+  }
+ },
+ "reviewer_must_flag": {
+  "missing_words": "a scripted word not spoken (4+ letters; names are judged separately)",
+  "mispronunciation": "a word or GTA 6 name said so that a viewer wouldn't recognize it (see pronunciation_watchlist); the local pilot could NOT detect this (0 of 4)",
+  "unnatural_narration": "robotic stress, wrong language rules (an English word read with Spanish rules or the reverse)",
+  "wrong_narrator": "a line in another voice than the channel's narrator (except legacy Viral Adam lines on Spanish Shorts)",
+  "music_over_speech": "music or effects make a line hard to follow",
+  "clipping": "audible distortion; peaks above -1.5 dBTP after normalization",
+  "noise": "hiss, hum or crackle under the narration",
+  "unexpected_silence": "0.6 s or more of dead air inside the narration",
+  "abrupt_cut": "a line or the music cut mid-word or mid-note",
+  "wrong_sfx": "an effect that doesn't match the moment (e.g. an impact on a calm line)",
+  "poor_sync": "captions or on-screen text more than about 0.2-0.3 s off the spoken words",
+  "music_mood": "music that fights the topic (e.g. hype under a calm how-to)",
+  "weak_ending": "the last line or the music fade lands badly"
+ },
+ "known_false_alarms": [
+  "loop Shorts end mid-sentence on purpose ('...because' / '...porque' / '...y'): the script ends open; that is not a truncated ending",
+  "Spanish Shorts with legacy Viral Adam lines: a different voice by design",
+  "the site address is spoken 'vicereplay dot com' / 'vicereplay punto com' while captions write vicereplay.com",
+  "lines under about 1.6 s are too short for a reliable voice print",
+  "speech recognition often writes GTA place names differently even when they're said fine (see pronunciation_watchlist 'spelling only')"
+ ],
+ "pronunciation_watchlist": {
+  "_how": "python -m studio.audio_names (each name spoken by the channel's own narrator in a carrier line, transcribed with local Whisper; cached in content/learn/audio-names-check.json). A flag is a candidate to listen to, not a verdict; a pass is not proof.",
+  "tested": {
+   "en": 55,
+   "es": 55
+  },
+  "en": [
+   {
+    "name": "Abismo Key",
+    "spoken_text": "Next stop: Abismo Key.",
+    "whisper_heard": "Next stop, Abysmoky.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Belpoint",
+    "spoken_text": "Next stop: Belpoint.",
+    "whisper_heard": "Next stop, Bell Point.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Cottonmouth Lake",
+    "spoken_text": "Next stop: Cottonmouth Lake.",
+    "whisper_heard": "Next stop, Cotton Mouth Lake.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Crosstown",
+    "spoken_text": "Next stop: Crosstown.",
+    "whisper_heard": "Next stop, cross down.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Grassrivers",
+    "spoken_text": "Next stop: Grassrivers.",
+    "whisper_heard": "Next stop, Grass Reverse.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Key Lento",
+    "spoken_text": "Next stop: Key Lento.",
+    "whisper_heard": "Next stop, Kylento.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Lake Tallaloko",
+    "spoken_text": "Next stop: Lake Tallaloko.",
+    "whisper_heard": "Next stop, Lake Teleloco.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Little Hardin Island",
+    "spoken_text": "Next stop: Little Hardin Island.",
+    "whisper_heard": "Next stop, Little Heart in Island.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Riquezas Keys",
+    "spoken_text": "Next stop: Riquezas Keys.",
+    "whisper_heard": "Next stop, Rikuwa's keys.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Tequesta Retreat",
+    "spoken_text": "Next stop: Tequesta Retreat.",
+    "whisper_heard": "Next stop, techwester retreat.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Ammu-Nation",
+    "spoken_text": "Next stop: Ammu-Nation.",
+    "whisper_heard": "Next stop, Ammonation.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "M.2 SSD",
+    "spoken_text": "Next stop: M.2 SSD.",
+    "whisper_heard": "Next stop, M2 SSD.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   }
+  ],
+  "es": [
+   {
+    "name": "Balsero",
+    "spoken_text": "Próxima parada: Balsero.",
+    "whisper_heard": "Próxima parada, Valcero.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Belpoint",
+    "spoken_text": "Próxima parada: Belpoint.",
+    "whisper_heard": "Próxima parada del POINT.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Belville",
+    "spoken_text": "Próxima parada: Belville.",
+    "whisper_heard": "Próxima parada, del Ville.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Grassrivers",
+    "spoken_text": "Próxima parada: Grass Ríver.",
+    "whisper_heard": "Próxima parada, Crust River.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "respelled 'Grass Ríver' but heard 'Crust River'"
+   },
+   {
+    "name": "Hamlet",
+    "spoken_text": "Próxima parada: Jámlet.",
+    "whisper_heard": "Próxima parada, come let.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "respelled 'Jámlet' but heard 'come let'"
+   },
+   {
+    "name": "Howe Dairy",
+    "spoken_text": "Próxima parada: Howe Dairy.",
+    "whisper_heard": "Próxima parada, Obedairi.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Key Lento",
+    "spoken_text": "Próxima parada: Ki Lento.",
+    "whisper_heard": "Próxima parada, ¡qui lento!",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Lake Leonida",
+    "spoken_text": "Próxima parada: Lake Leonida.",
+    "whisper_heard": "Próxima parada. La que leonida.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "'Lake' heard as 'la que': Spanish reading of an English word"
+   },
+   {
+    "name": "Lake Tallaloko",
+    "spoken_text": "Próxima parada: Lake Tallaloko.",
+    "whisper_heard": "Próxima parada, la que talla loco.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "'Lake' heard as 'la que': Spanish reading of an English word"
+   },
+   {
+    "name": "Little Hardin Island",
+    "spoken_text": "Próxima parada: Little Hardin Island.",
+    "whisper_heard": "Próxima parada, Litle, Ardindisland.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Mile Zero Air Station",
+    "spoken_text": "Próxima parada: Mile Zero Air Station.",
+    "whisper_heard": "Próxima parada, 1 .0 Air Station",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "heard '1 .0': Piper likely reads 'Mile' as Spanish 'mil' (thousand)"
+   },
+   {
+    "name": "Riquezas Keys",
+    "spoken_text": "Próxima parada: Riquezas Keys.",
+    "whisper_heard": "Próxima parada, Viquezas Case.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Southwind",
+    "spoken_text": "Próxima parada: Southwind.",
+    "whisper_heard": "Próxima parada, SoulTweend.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Tequesta Retreat",
+    "spoken_text": "Próxima parada: Tequesta Retreat.",
+    "whisper_heard": "Próxima parada, ¿qué está retroed?",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Vespucci Island",
+    "spoken_text": "Próxima parada: Vespucci Island.",
+    "whisper_heard": "Próxima parada de Spooksy Island.",
+    "assessment": "candidate: listen before the next script that says it"
+   },
+   {
+    "name": "Washington Beach",
+    "spoken_text": "Próxima parada: Washington Beach.",
+    "whisper_heard": "Próxima parada.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "the name vanished from the transcript (Whisper heard only 'Próxima parada.')"
+   },
+   {
+    "name": "Watson Bay",
+    "spoken_text": "Próxima parada: Uátson Bei.",
+    "whisper_heard": "Próxima parada, What's on Bay.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Vercetti",
+    "spoken_text": "Próxima parada: Vercetti.",
+    "whisper_heard": "Próxima parada, Bersetti.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Ammu-Nation",
+    "spoken_text": "Próxima parada: Amu Néishon.",
+    "whisper_heard": "Próxima parada, a Muneison.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "Pay 'n' Spray",
+    "spoken_text": "Próxima parada: Pei an Sprei.",
+    "whisper_heard": "Próxima parada. Payanspray.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   },
+   {
+    "name": "GTA 6",
+    "spoken_text": "Próxima parada: GTA 6.",
+    "whisper_heard": "Próxima parada, que te hacéis.",
+    "assessment": "candidate: listen before the next script that says it",
+    "why": "heard 'que te hacéis' in this carrier line; the dictionary rates 'GTA' as said right in full sentences (Nov 26 test), so retest in context before changing"
+   },
+   {
+    "name": "NVMe",
+    "spoken_text": "Próxima parada: NVMe.",
+    "whisper_heard": "Próxima parada, NBME.",
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+   }
+  ]
+ },
+ "reference_exports": {
+  "_note": "unmodified exports used as the 'clean' side of the blind tests (holdout2 set; SHA-256 first 16). Clean means no planted defect, not a human rating.",
+  "en": [
+   {
+    "file": "gta6-xbox-storage-know-first-short.mp4",
+    "sha256_16": "efcec43edc0a39aa"
+   },
+   {
+    "file": "gta6-alligators-where-short.mp4",
+    "sha256_16": "276010e0515013f5"
+   },
+   {
+    "file": "gta6-hunting-where-short.mp4",
+    "sha256_16": "6b517520bf0eee0d"
+   },
+   {
+    "file": "gta6-bank-vault-how-short.mp4",
+    "sha256_16": "f04d4e23b0f97c42"
+   },
+   {
+    "file": "gta6-map-size-scale-short.mp4",
+    "sha256_16": "0fc33c1f276eed21"
+   }
+  ],
+  "es": [
+   {
+    "file": "gta6-fuerza-gimnasios-es-short-es.mp4",
+    "sha256_16": "a20c7fa2eee23df5"
+   },
+   {
+    "file": "gta6-white-fox-where-short-es.mp4",
+    "sha256_16": "5e935f58d2759acb"
+   },
+   {
+    "file": "gta6-mercado-pulgas-es-short-es.mp4",
+    "sha256_16": "4997a77204627443"
+   },
+   {
+    "file": "gta6-3-lugares-secretos-es-short-es.mp4",
+    "sha256_16": "8a7bfbfb0534d748"
+   },
+   {
+    "file": "gta6-con-amigos-es-short-es.mp4",
+    "sha256_16": "62a82e973a4c1990"
+   }
+  ]
+ },
+ "for_maintenance": [
+  "use reviewer_must_flag and known_false_alarms as the rubric for the 64-sample calibration, and report EN and ES separately",
+  "test the pronunciation candidates in pronunciation_watchlist with Gemini: it is the one category the local pilot cannot judge",
+  "Audiobox Aesthetics runs on the Mac only after the Dec 8 noon production window (owner)"
+ ]
+}
