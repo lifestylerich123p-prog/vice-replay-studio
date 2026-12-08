@@ -1,0 +1,39 @@
+{
+ "gta6-shops-guide": {
+  "date": "2026-12-08",
+  "verdict": "fail",
+  "reviewer": "fresh-context AI reviewer (subagent, packet only)",
+  "kind": "AI assessment (fresh context, not the producer); not a human listen",
+  "video_sha256": "d31dae370de579610a66cce5e2b2b7926b04ffc9be1d32b13fbb02ed33d46538",
+  "findings": [
+   "Seg 9 (99.2-105.7 s): the heading 'WHICH FENCE, WHEN' appears twice, as the pink tag and again as the card title just below it, and the tag overlaps the card's top border. It looks like a template glitch. The footnote 'jewelry: Yasmani pays high' is about 10 px tall at 1080p and can't be read on a phone. Remove one of the two headings and enlarge or drop the footnote.",
+   "Seg 0 (3.2-14.6 s) and seg 12 (123.3-132.3 s): the top-left tag repeats the headline word for word ('GTA 6 SHOPS' / 'GTA 6 SHOPS', 'GARAGE DROP-OFF' / 'GARAGE DROP-OFF'). Seg 2, 3 and 5 tags restate the headline number ('SHOES: 17 STORES' + '17 SHOE STORES', and so on). That slot could carry the specific information that is missing from the screen (next item).",
+   "The card 'sub' lines in script.json never render (segs 0, 1, 2, 3, 5, 8, 12, 13). Seg 2 'Flip Flop House · Callus · WHS · Podium Sports', seg 3's five clothing types, seg 5 'Barnacle Beauties · Key Lento' and seg 12 'clear your wanted level first' appear only in the word-by-word captions, so the names a searcher needs are never held on screen.",
+   "Map segments (4, 6, 7, 10, 11): each pin sits on top of the place-name label it marks (Key Lento shows as 'Key', Vice Beach as 'VICE B', Ambrosia as 'Am', Little Cuba as 'LIT', and Port Gellhorn is partly covered), so the location name disappears when the pin appears. The VICE REPLAY logo collides with map labels (seg 4 @56 s 'MARIANA COUNTY', seg 7 @82 s 'MANIFEST' / 'Scrumpy's', seg 10 'Draper Island'). Captions and the 'Map: Rockstar Games (official)' credit sit on map labels with no backing (seg 4 MAROON / 1A, seg 7 SOUTH LEONARD COUNTY, seg 10 Borrachero / GELLHORN, seg 11 TEQUESTA RETREAT). Everything is still readable, but it is cluttered. Offset the pin labels so they include the place name, and add a backing strip behind captions on map cards.",
+   "Seg 7 (80.3-87.0 s): the tag reads only 'BLOOD SUGAR', without 'TATTOO', which is odd out of context. It is also what triggered all three QC 'violence focus' warnings, which are keyword false positives: no violence is shown. The tag stays up while the narration moves to Electric Fang Tattoo (Stockyard, Ultimate Edition only), which gets no pin or on-screen text, so the edition caveat is only spoken and captioned.",
+   "Seg 5 (68.6-74.3 s): '18 HAIR SALONS' plays over the clearly identifiable 'STOCK 305' storefront while the caption reads '...IS IN KEY LENTO', so it can look as though Stock 305 is the Key Lento salon. The same photo is also used in seg 0, seg 3 and thumbnail A. Use a neutral or salon background. Barnacle Beauties is never pinned, although seg 13 says 'the salon' is on the map.",
+   "Usefulness gaps for the target searches: for shoes, one store is named with only a county (Mariana County) and no pin; for clothes, there are only a count and the types, with no store named or located; for haircuts, one salon with no pin. The map-filter trick in seg 1 is the real answer for shoes and clothes, and the mask (seg 4) and fence (segs 8-12) parts are actionable, but someone searching 'gta 6 shoe store' gets a thin answer.",
+   "Opening (0-15 s): about 3.2 s of logo bumper with music only, then a roughly 5 s methodology line. The first actionable information (the map trick) arrives at about 0:15, about 10% of the runtime. Open on the payoff instead. The line 'where they disagree, I'll say so' (seg 0) is never followed up, since no disagreement is mentioned anywhere: drop the line or name a disagreement.",
+   "Seg 9 (99.2-105.7 s): 'There's one per chapter' is followed by 'the fences are Brian and Donnie' (plural), which sounds contradictory. Reword it, e.g. 'one fence location per chapter; in Chapter One it's run by Brian and Donnie'. The card's tags also mix two kinds of information: Ch 1 'PAYS LATER', Ch 2 'LOW RATES', although seg 10 says Dunk also pays later.",
+   "Seg 13 (132.7-145.3 s): 'The shoe store, the mask shop, the salon...' is vague after the video has said there are 17 shoe stores; name them (Flip Flop House, Chuck's Tackle & Shot, Barnacle Beauties). The ASR heard 'Visit vicereplay.com slash map' where script.json says 'Type vicereplay dot com slash map'. Check that the render used the final script; the difference is harmless either way.",
+   "Description: '17 footwear stores (Flip Flop House, Callus, WHS, Podium Sports)' lists brands as if they were stores, while the narration calls Callus, WHS and Podium Sports brands. Suggested wording: 'e.g. Flip Flop House; brands: Callus, WHS, Podium Sports'. The masks line drops the narration's hedge ('should have them') and says flatly 'any Ammu-Nation'. The sources list shows internal jargon '(reused ledger)' nine times, and two URL slugs are mission names ('buy-lucia-a-necklace', 'get-the-chop'). Give these clean labels.",
+   "Title and thumbnail: the jewelry/fence section (87.5-132.3 s, about 45 s, roughly 30% of the runtime) appears in neither the title nor thumbnail A, so 'gta 6 sell jewelry' searchers aren't targeted, and shop searchers get an unannounced detour. Thumbnail A is clean and readable at small size. Its 'WHERE TO BUY IT ALL' is a milder form of the 'every' claim but is scoped by 'SHOES · MASKS · TATTOOS', which is acceptable.",
+   "Audio is technically clean: -14.0 LUFS integrated, -1.4 dBTP true peak, LRA 2.2 LU, no silences or black frames, and every scripted line appears in the transcript. The ASR wrote 'Yasmani' as 'Yasmine' (twice), 'Flip Flop House' as 'Flophouse' and 'Key Lento' as 'Quilento'. That doesn't prove mispronunciation, but these are the key names the video exists to teach, so listen to them once.",
+   "Pacing, segs 5-7 (68.6-87.0 s): one salon and three tattoo shops in about 18 s, with two map zooms, feels rushed next to the 17 s mask segment. Otherwise there is no dead air and the gaps between segments are about 0.45 s."
+  ],
+  "must_fix": [
+   "Title (metadata title_options[0], the one that will be used): 'GTA 6 Shoe Store and Every Shop: Clothes, Masks, Tattoos' says 'Every Shop', which the video doesn't deliver. It names 1 of 17 shoe stores (by county only), 0 of 67 clothing stores, 1 of 18 salons and 3 of 11 tattoo shops, and covers no other shop types. The wording is also unnatural, and it doesn't match the video's own title card at 0-3 s ('GTA 6 SHOPS GUIDE: WHERE TO BUY SHOES, CLOTHES AND MASKS'). Use option 2, which matches that card, or another title without 'every'.",
+   "Seg 11 (115.9-122.8 s): the tag 'YASMANI: HIGH RATES' makes a general claim. The narration ('pays high for jewelry'), the pin label ('Yasmani · high for jewelry'), the seg 9 note and the description all limit it to jewelry, and seg 8 tells viewers that each fence pays most for particular items. The on-screen claim goes beyond the stated fact. Change it to 'YASMANI: HIGH FOR JEWELRY' (or 'YASMANI: PAYS NOW')."
+  ],
+  "scores": {
+   "usefulness": 3,
+   "visual_clarity": 3,
+   "pacing": 4,
+   "narration_card_match": 3,
+   "consistency": 3,
+   "title_thumbnail": 3,
+   "compliance": 5,
+   "audio": 5
+  }
+ }
+}

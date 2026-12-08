@@ -624,6 +624,107 @@
      }
     }
    }
+  },
+  {
+   "id": "shops-guide-2026-12",
+   "published_at": null,
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ]
+   ],
+   "release": {
+    "what": "Long-form guide #1 'GTA 6 Shoe Store and Every Shop' (episodes/gta6-shops-guide.json), released through the long-form gate (decision longform-autonomy-dec8), scheduled 7:00 AM ET",
+    "on_done": "published_at = the scheduled 7:00 AM ET once YouTube reports the video public (studio.approvals verify); baseline stored before release (--baseline shops-guide-2026-12 --end <day before>); 24 h / 72 h / 7 d read out by the 1:05 PM report (--due --save); Related-video placements only from the owner's report (no API); pending windows stay pending, never 0; no revenue attribution",
+    "status": "pending upload"
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-shopping-guide/",
+     "lang": "en",
+     "kind": "route"
+    }
+   ],
+   "videos": {
+    "long": null,
+    "activated_at": null,
+    "shorts": {
+     "CGAd-LB82d4": {
+      "title": "GTA 6 shoe store: where to buy shoes",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     },
+     "kKtexV69F-Q": {
+      "title": "clothing stores",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     },
+     "YlVyesTxTZg": {
+      "title": "mask",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     },
+     "WvHbn0jE1Ms": {
+      "title": "barber",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     },
+     "3BaP7cJUbNI": {
+      "title": "tattoo shops",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     },
+     "tvpqPOgIyJY": {
+      "title": "sell jewelry",
+      "status": "related video pending (owner action related:shops-guide-6)"
+     }
+    }
+   },
+   "baseline_windows": {
+    "end": "2026-12-07",
+    "computed": "2026-12-08",
+    "pages": {
+     "/guides/gta-6-shopping-guide/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 2,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

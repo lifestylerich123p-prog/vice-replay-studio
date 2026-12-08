@@ -93,3 +93,15 @@ by the same search data.
   --due` in the 1:05 PM report): views, watch time, average view %, subscribers per 1,000 views, traffic sources incl.
   RELATED_VIDEO from the 6 Shorts, the Shorts' own views; /v/map-yt-en/ clicks via studio.webcampaigns. Pending windows
   stay pending, never 0; no revenue attribution.
+
+## Shorts -> guide bridge: what can be automated (investigated Dec 8, no new permissions, no workaround of YouTube limits)
+| Path | Automatable with our existing access? | What we do |
+|---|---|---|
+| Related video on a Short (the one link YouTube makes clickable from a Short to a long video) | No: Studio only, no field in the YouTube Data API `videos` resource | One consolidated owner action with the 6 Studio links (`related:shops-guide-6`, `python -m studio.owner_actions`) |
+| Link in a Short's description or comment | Not clickable on Shorts (YouTube, Aug 2023: support.google.com/youtube/answer/13748639) | Not used; no second comment on the Shorts either (studio.comments: one top-level comment of ours per video) |
+| Cards / end screens on the long video | No public API (Studio only) | Not needed for Shorts -> guide; optional later for guide -> next guide |
+| Playlist | Yes (`playlistItems.insert`, already used by the uploader) | The guide joins "GTA 6 Map: Where to Find It", the playlist pinned first on the channel home |
+| Long video description links | Yes, clickable on long videos | Counted map link `/v/map-yt-en/` + the shopping guide page + the Spanish channel |
+| Website | Yes (our own property, `python -m studio.release site`) | Optional after the video is public: a "watch the video guide" link on /guides/gta-6-shopping-guide/ (no affiliate links on that page) |
+| Channel home shelf (`channelSections`) | API exists, but it changes the channel layout the owner set (map playlist first) | Not done; a proposal only if the guide series grows |
+Nothing here scrapes YouTube, automates the Studio web UI or uses an unofficial API (decision youtube-official-api-only).
