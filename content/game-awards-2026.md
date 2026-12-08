@@ -16,13 +16,31 @@ Owner asked Nov 23 ("1,2,4"). Facts checked Nov 23 in 2+ sources each; **re-chec
 - Players' Voice (fan vote) nominees were due Nov 30: check whether GTA VI is in it before Dec 8 (if yes, the
   pinned comments can say "vote at thegameawards.com").
 
+## Dec 8 re-check (scheduled prep run, 10:00 AM ET)
+- Show: still **Thu Dec 10, Peacock Theater, Los Angeles** (VGC nominations article, read directly Dec 8; ET start
+  time not re-read today, keep 7:30 PM ET from the Nov 23 check and confirm on results night).
+- Nominations: GTA VI **8** (Game of the Year, Game Direction, Narrative, Art Direction, Score, Audio Design,
+  Performance for Manni L. Perez; plus Action/Adventure from the Nov 23 list) in VGC and Shacknews, both read directly. "Most nominated" holds: Shacknews,
+  quoting Geoff Keighley's own post, gives Control Resonant and Resident Evil Requiem 6 each and Phantom Blade Zero 5.
+  VGC's headline agrees but its body text lists Control Resonant (8) and Resident Evil Requiem (8), contradicting its
+  own headline: treated as a VGC typo; a results-night Short says "8 nominations" and avoids "the most" unless
+  re-confirmed that night.
+- Wins record (9, Clair Obscur, TGA 2025): unchanged, not re-read today (nothing published depends on it now).
+- Players' Voice: **not confirmed**. Insider Gaming's headline reports GTA VI in the first wave; its page,
+  LevelUp's and thegameawards.com were refused by this environment's proxy, so it stays unverified. No booked Game
+  Awards Short exists, so no pinned comment changes.
+- Predictions Short (`gta6-game-awards-record`): **not booked**. No free slot on Dec 9 or Dec 10 (`studio.quota`:
+  Dec 9 3 scheduled, free none; Dec 10 free none), booked map Shorts are never displaced (continued-ops-dec8: all
+  four daily slots kept), and generic news/prediction Shorts are outside the map/how-to plan.
+- Results night (Dec 10) runs unchanged under its own scheduled run and every publishing check.
+
 ## Schedule
 | When (ET) | What | Status |
 |---|---|---|
 | Fri Nov 27, 11:00 AM | **8 nominations Short** `gta6-game-awards-8-noms` (Spanish Nov 28 only if the English one wins its first 24 h) | booked |
 | Sun Dec 6, 3:30 PM | **Long video** `gta6-game-awards-explained` (3:11, all 8 nominations); 4 PM Game Awards odds carousel on Instagram | booked |
-| Mon Dec 8, 10 AM | Fact re-check run (nominees, record, show time, Players' Voice); re-render the predictions Short if anything changed; keep Dec 10 light (see quota) | scheduled |
-| Wed Dec 9, 9:30 AM | **Predictions Short** `episodes/gta6-game-awards-record.json` ("GTA 6 can't break the Game Awards record", 18 s, our call 6 of 8). English; Spanish only if it wins its first 24 h (winners-only since Nov 23) | rendered, needs owner approval |
+| Mon Dec 8, 10 AM | Fact re-check run (nominees, record, show time, Players' Voice); re-render the predictions Short if anything changed; keep Dec 10 light (see quota) | done (see Dec 8 re-check) |
+| Wed Dec 9, 9:30 AM | **Predictions Short** `episodes/gta6-game-awards-record.json` ("GTA 6 can't break the Game Awards record", 18 s, our call 6 of 8). English; Spanish only if it wins its first 24 h (winners-only since Nov 23) | not booked Dec 8: no free slot, map Shorts not displaced |
 | Thu Dec 10, ~11:15 PM | **Results-night Short** (template A or B below): breaking news, auto-post under the standing breaking-news approval if it passes every rule in `.claude/commands/breaking-news.md` | scheduled run |
 | Fri Dec 11, 11:00 AM | **Scorecard Short** (template C): every category won/lost, "our call was 6". Needs owner approval (made on results night, sent with the night report) | made on results night |
 | Sun Dec 13, 3:30 PM | Weekly long video: "GTA 6 at The Game Awards: every win and loss, explained" (hub slot) | idea, plan in the Dec 11 daily run |
