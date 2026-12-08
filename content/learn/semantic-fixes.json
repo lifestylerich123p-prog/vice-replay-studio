@@ -1,532 +1,536 @@
 {
- "_note": "Dec 1 phase 2 semantic-audit worklist (durable): each booked Short whose narration states a part no two sources state explicitly. The 2:04 AM fact re-check and the 5:13 AM helper read this; fix = reword to the supported atomic facts (episode claims from_claim=...), re-render that language, re-run the gate. Never re-word with a hedge to get past the gate.",
- "items": [
-  {
-   "slug": "gta6-hunting-where",
-   "langs": [
-    "es",
-    "en"
-   ],
-   "slots": [
-    "Dec 13 7:00 PM ES",
-    "Dec 15 8:00 AM EN"
-   ],
-   "fix_by": "2026-12-12",
-   "unsupported": [
-    "'starts at Mount Kalaga' (Game8 only)",
-    "'far north' (PowerPyx only)",
-    "'Bret texts Jason' (PowerPyx only)",
-    "'Veteran Hunted' (no source)"
-   ],
-   "supported": [
-    "Lummox County",
-    "Chapter 2 after Coffee Break",
-    "Jason only"
-   ],
-   "suggested_en": "Guides say hunting starts in Lummox County, from Chapter 2 after Coffee Break. Jason goes alone.",
-   "status": "fixed 2026-12-07 (main chat, before fix_by Dec 12): narration, cards and descriptions EN + ES keep only the 2+ direct-read atomic facts (Lummox County, Chapter 2, Jason only, Bret buys what you hunt); Mount Kalaga, 'far north', 'Bret texts Jason', 'go alone', the mission name and the held fishing line removed (also from the hunting pin and both money guides; cut-claims added). ES pronounce check ok (loop line reworded). Needs re-render EN + ES and the gate before Dec 13 7 PM ES / Dec 15 8 AM EN."
-  },
-  {
-   "slug": "gta6-barber-shop-where",
-   "langs": [
-    "es"
-   ],
-   "slots": [
-    "Dec 7 12:30 PM ES"
-   ],
-   "fix_by": "2026-12-06",
-   "unsupported": [
-    "'Jason's first town' (no source)",
-    "'Barnacle Beauties in Key Lento' (Dexerto only in the ledger; look for a second explicit source, e.g. GTABase's salon list)"
-   ],
-   "supported": [
-    "18 salons (PowerPyx, GTABase)"
-   ],
-   "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'",
-   "status": "re-sourced 2026-12-02 under the one source policy: Barnacle Beauties in Key Lento = Dexerto + eGamers (editorial, explicit quotes machine-checked); GTABase no longer counts. Qualifies. 2:04 AM recheck Dec 5-6; if it fails: studio.reserve place gta6-meditar-lugares-es --lang es --replace gta6-barber-shop-where."
-  },
-  {
-   "slug": "gta6-tattoo-shops-where",
-   "langs": [
-    "es"
-   ],
-   "slots": [
-    "held from Dec 1 7:00 PM (video y5GdfhrwDvM private, no publish time)"
-   ],
-   "fix_by": "next free ES slot",
-   "unsupported": [
-    "'the first one is here' / 'closest at the start' (no source)",
-    "'orange heart icon' (PowerPyx only)",
-    "'Inked Mermaid in Key Lento' (GTABase only; PowerPyx: Mariana County)"
-   ],
-   "supported": [
-    "11 tattoo shops (PowerPyx, GTABase, Dexerto)",
-    "Electric Fang in Stockyard is Ultimate Edition only (Dexerto, GTABase, Shacknews relays Rockstar)",
-    "Black Spot Tattoo, Vice Beach; Blood Sugar Tattoo, Ambrosia (corroborated)"
-   ],
-   "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)",
-   "status": "held. Rework gta6-tattoo-shops-count-es (new slug; old record SCHEDULED for the private upload y5GdfhrwDvM which stays private) does NOT qualify under the one source policy for its place claims (Black Spot = Vice Beach, Blood Sugar = Ambrosia: Dexerto only + GTABase lead). 11 shops (Dexerto + PowerPyx) and Electric Fang Ultimate-only (Dexerto + PowerPyx) qualify but make a thin Short: not registered as a reserve. Revisit when a 2nd editorial source states the places, else drop. | Dec 6: owner authorized a corrected render through the normal process (work_order); old private upload unchanged. | Dec 8 (main chat): the blocker is met. GTABase's tattoo map (gtabase.com/gta-6/map/?feature=tattoo) was read directly with verified quotes for Black Spot = Vice Beach, Blood Sugar = Ambrosia and Electric Fang = Ultimate only; with Dexerto each is 2 independent / 2 inspected under studio.sources (ledger in episodes/gta6-shops-guide.json, reusable with python -m studio.sources lookup). The ES director may revisit the rework.",
-   "owner_authorization": "Impl 002.2 (owner Dec 6): \"Keep the existing video private. Allow the Spanish director to prepare a corrected render through the normal authorized production process, using existing resources. The new render must pass the independent Spanish release gates.\" \"Do not reupload previously published Shorts to correct numbering gaps.\"",
-   "work_order": "es-director, normal daily run: build the corrected Spanish Short (rework slug gta6-tattoo-shops-count-es or a new one) only from claims that pass python -m studio.sources (one source policy; look up evidence first with python -m studio.sources lookup tatuajes); Piper voice + python -m studio.pronounce_check <ep> --whisper; render; frames checked (ALL segments, ES card lettering included: lesson L-removed-claim-on-es-card); python -m studio.approvals evaluate <ep> --platform youtube-es at a FREE ES slot; book only if it passes. y5GdfhrwDvM stays private (never deleted, never made public). It takes the series number where it airs (studio.mapseries); no re-upload of any published Short to close the #29 gap. $0: no Everygen, no paid voice. If no place claim qualifies, keep it as a non-numbered count Short or drop it and say why in ops-alerts."
-  },
-  {
-   "slug": "gta6-early-helicopter",
-   "langs": [
-    "en",
-    "es"
-   ],
-   "slots": [
-    "held (was EN Dec 6 8:00 AM)"
-   ],
-   "fix_by": "when 2 explicit sources or gameplay exist",
-   "unsupported": [
-    "Southwind helipad / dock / parking lot: each from a single source"
-   ],
-   "action": "owner gameplay or two explicit sources naming the same spot"
-  },
-  {
-   "slug": "gta6-ninja-turtles-where",
-   "langs": [
-    "en"
-   ],
-   "slots": [
-    "held (was EN Dec 12 8:00 AM)"
-   ],
-   "fix_by": "after gameplay test E6 or two explicit sources",
-   "action": "resolve the location, then rewrite + render"
-  },
-  {
-   "slug": "gta6-ninja-turtles-where",
-   "langs": [
-    "es"
-   ],
-   "slots": [
-    "public since Nov 27 (ErpD84UKr20)"
-   ],
-   "fix_by": "next main-chat run",
-   "action": "PUBLIC_CLARIFY: dated description line: guides disagree on the location (Dexerto: water treatment facility north of Millport; GTABase files it under Waning Sands); 'desagüe'/'presa'/'escalera' have no source. The video itself is unchanged.",
-   "done": "2026-12-01: correction comment posted with studio.comments correct (read back); video unchanged; pin in Studio (manual)"
-  },
-  {
-   "slug": "gta6-backrooms-where",
-   "langs": [
-    "en",
-    "es"
-   ],
-   "slots": [
-    "public (yBc7KGUJWsc, 3N6MvIZAN1Q)"
-   ],
-   "fix_by": "next main-chat run",
-   "action": "PUBLIC_CLARIFY: dated description line: sources say a construction site on the southeast shore of Lake Tallaloko and call it the Mushroom Easter egg. Video unchanged.",
-   "done": "2026-12-01: correction comment posted with studio.comments correct (read back); video unchanged; pin in Studio (manual)"
-  },
-  {
-   "slug": "gta6-interactive-map-howto",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 8 12:30 PM ES (scheduled KYdaOJ_yEQA)"
-   ],
-   "fix_by": "2026-12-08 12:00 ET",
-   "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
-   "action": "METADATA_ONLY, unsupported claim in the title of a scheduled video: 'con todos los lugares', but the map has 52 verified places (site/map-pins.json; counts-from-data) and the description already says 'más de 50 lugares'. Change only the title of the scheduled video to a supported wording in natural Spanish (one hashtag, no CAPS word), e.g. 'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6'; update the episode short_es.title and uploads-es.json; log it as a factual correction (not a performance title test, so title-change-evidence does not apply). Video, description and slot unchanged. If it can't be done safely before the slot, leave it and report it.",
-   "status": "FIXED Dec 7 (ops worker): ES title of scheduled KYdaOJ_yEQA changed to \"Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6\" via videos.update (title only; still private, publishAt unchanged, read back); episode short_es.title, uploads-es.json and corrections-log updated."
-  },
-  {
-   "slug": "gta6-nombres-espanol-mapa-es",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 9 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-08",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6 tiene lugares en ESPAÑOL en el mapa 🗺️ #GTA6 #Shorts",
-   "suggested_title": "Lugares con nombre en español en el mapa de GTA 6 🗺️ #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
-   "status": "FIXED Dec 8 (ops worker): ES title -> \"Lugares con nombre en español en el mapa de GTA 6 #GTA6\" (natural phrase, GTA 6, one hashtag, 55 chars); episode short_es.title + title_options updated; evaluate again (fingerprint). Not an experiment arm."
-  },
-  {
-   "slug": "gta6-map-size-scale",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 10 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-09",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: qué tan GRANDE es el mapa 🗺️ #GTA6 #Shorts",
-   "suggested_title": "Qué tan grande es el mapa de GTA 6 🗺️ #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-mercado-pulgas-es",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 10 7:00 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-09",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: dónde está el MERCADO de pulgas 🛍️ #GTA6 #Shorts",
-   "suggested_title": "Dónde está el mercado de pulgas en GTA 6 🛍️ #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-white-fox-where",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 11 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-10",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: dónde está el ZORRO blanco 🦊 #GTA6 #Shorts",
-   "suggested_title": "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-skunk-ape-where",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 12 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-11",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
-   "suggested_title": "Dónde buscar al Pie Grande en GTA 6 🦍 #GTA6 (also drops 'existe', a claim the title doesn't need)",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-vercetti-portal",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 12 7:00 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-11",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6 esconde un PORTAL al Vice City de 2002 🌴 #GTA6 #Shorts",
-   "suggested_title": "Dónde está el portal al Vice City de 2002 en GTA 6 #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-skip-time-sleep",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 14 7:00 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-13",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
-   "suggested_title": "Cómo pasar el tiempo en GTA 6: dormir 🛏️ #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-sell-cars-where",
-   "langs": [
-    "es"
-   ],
-   "kind": "RE_RENDER + METADATA",
-   "slots": [
-    "Dec 15 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-14",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts",
-   "suggested_title": "Dónde vender carros robados en GTA 6 🚗 #GTA6 (the owner's own Nov 28 example)",
-   "action": "RE_RENDER + METADATA (Dec 7). (1) The script changed: segment 4 ('No lo robes junto a su taller') and the list row 'Robado al lado' were CUT (claim rests on one independent source, GTABase; claims_removed + cut-claims.json), the map line is longer (2.5 s+ rule) and the tracker line no longer names Randy's chapter. The main chat set factual text_es for the changed lines; review the Spanish wording natively, run python -m studio.pronounce_check gta6-sell-cars-where --whisper, then re-render the Spanish Short (Piper). The Dec 1 Spanish render is blocked by the gate until then. (2) Title: owner asked to consider Pedro's 'Dónde vender carros en GTA 6 | Capítulo 2'; pick carros / autos / coches from the Dec 13 Google Trends YouTube Search scout (MX, US, ES separately) and use the SAME word in title, narration and description (today: title 'carros', narration 'coches'). FALLBACK (owner Dec 7, decision usability-growth-dec7 #4): if no reliable scout result arrives before production, use 'carros' in the title, narration and description, recorded as an EDITORIAL FALLBACK, not a research-supported conclusion; owner Nov 28 title rule (natural search phrase, GTA 6, no CAPS word, max one hashtag). (3) Then python -m studio.approvals evaluate again. Slot and date unchanged; not an experiment arm.",
-   "updated": "2026-12-07 (main chat, owner 'Pedro growth handoff' #2: claim check)"
-  },
-  {
-   "slug": "gta6-sin-doblaje-es",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 15 7:00 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-14",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6 NO tiene doblaje al español... y es a propósito 🎙️ #GTA6 #Shorts",
-   "suggested_title": "one hashtag; keep 'y es a propósito' only if the claims ledger has it from a direct read, otherwise drop it",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-map-easter-eggs-filter",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 17 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-16",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: el MAPA de los easter eggs, gratis 🥚 #GTA6 #Shorts",
-   "suggested_title": "Mapa de easter eggs de GTA 6, gratis 🥚 #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-switch-characters-how",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 17 7:00 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-16",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: cómo CAMBIAR de personaje 🔄 #GTA6 #Shorts",
-   "suggested_title": "Cómo cambiar de personaje en GTA 6 🔄 #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "gta6-fast-travel-skip",
-   "langs": [
-    "es"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "Dec 22 12:30 PM ES (not uploaded yet)"
-   ],
-   "fix_by": "2026-12-21",
-   "added": "2026-12-07 (main chat, Shorts metadata review)",
-   "current_title": "GTA 6: viaje RÁPIDO por 100 dólares 🚕 #GTA6 #Shorts",
-   "suggested_title": "Viaje rápido en GTA 6 por 100 dólares 🚕 #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
-  },
-  {
-   "slug": "(EN batch) gta6-vintage-stanier, gta6-black-bear-where, gta6-dexter-apartment-map, gta6-skunk-ape-where, gta6-silent-hill-hotel, gta6-vercetti-portal, gta6-ghost-ship-where, gta6-hunting-where, gta6-fast-travel-skip, gta6-map-quiz-places, gta6-4-secrets",
-   "langs": [
-    "en"
-   ],
-   "kind": "METADATA_ONLY",
-   "slots": [
-    "EN Dec 9-17 (not uploaded yet)"
-   ],
-   "fix_by": "before each Short's upload (first: gta6-vintage-stanier, Dec 9 3:45 AM run)",
-   "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
-   "action": "METADATA_ONLY: hook_type and/or first_frame are not recorded (CLAUDE.md Phase 6-7: every Short records them; they feed the hook/first-frame learning readouts). Fill them from the rendered Short's real first frame (check.jpg), never from the script. Titles, video and slots unchanged."
-  }
- ],
- "policy_items": {
-  "_note": "Dec 2 afternoon, reassessed under the owner's clarified claim-level rule (source-policy.json; decision source-policy-claim-level): GTABase and other databases count like any site when read directly and explicit; search summaries, copies, unsupported entries, speculation and unclear provenance never count; a hedge never carries a material claim. 3 bookings blocked only by the old category rule are cleared (car dealership EN+ES, garage locations). Work in fix_by order; Dec 4-5 first. Owner: coordinate through this list; don't duplicate research (python -m studio.sources lookup <words> first).",
+  "_note": "Dec 1 phase 2 semantic-audit worklist (durable): each booked Short whose narration states a part no two sources state explicitly. The 2:04 AM fact re-check and the 5:13 AM helper read this; fix = reword to the supported atomic facts (episode claims from_claim=...), re-render that language, re-run the gate. Never re-word with a hedge to get past the gate.",
   "items": [
-   {
-    "slug": "gta6-mod-shops",
-    "lang": "en",
-    "slot": "2026-12-04 6:00 PM",
-    "fix_by": "2026-12-02",
-    "blocker": "'Rideout Customs is in Crosstown and needs the Ultimate Edition': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 2 (ops worker): atomic claims, Port Gellhorn line cut, title 2 shops, re-rendered, AUTO_APPROVED"
-   },
-   {
-    "slug": "gta6-hialeah-balsero-es",
-    "lang": "es",
-    "slot": "2026-12-04 7:00 PM",
-    "fix_by": "2026-12-02",
-    "blocker": "\"'Balseros' were the Cubans who came by raft in the 1994 rafter crisis\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
-    "status": "FIXED Dec 2: 1994 balseros line + 'Rockstar hasn't said' line cut (no readable reference host); official-map claims kept; re-rendered, AUTO_APPROVED"
-   },
-   {
-    "slug": "gta6-sahara-arena-where",
-    "lang": "es",
-    "slot": "2026-12-05 12:30 PM",
-    "fix_by": "2026-12-03",
-    "blocker": "\"Miami's Kaseya Center sits downtown on Biscayne Bay and is the Miami Heat's home\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
-    "status": "REPLACED Dec 2: 'Sahara Arena = Kaseya Center' has one readable explicit source (Dexerto) and Heat/NBA/ESPN/Wikipedia hosts are proxy-refused; slot given to reserve gta6-carro-paul-walker-es via studio.reserve place (journal in reserve-journal.jsonl). The Short stays unbooked; revisit if a 2nd readable source states it."
-   },
-   {
-    "slug": "gta6-ufo-where",
-    "lang": "en",
-    "slot": "2026-12-05 6:00 PM",
-    "fix_by": "2026-12-03",
-    "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
-    "action": "conflict: correct the line to what the explicit sources say, or cut it",
-    "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
-   },
-   {
-    "slug": "gta6-ufo-where",
-    "lang": "es",
-    "slot": "2026-12-05 7:00 PM",
-    "fix_by": "2026-12-03",
-    "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
-    "action": "conflict: correct the line to what the explicit sources say, or cut it",
-    "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
-   },
-   {
-    "slug": "gta6-ultimate-cars-where",
-    "lang": "en",
-    "slot": "2026-12-05 8:00 AM",
-    "fix_by": "2026-12-03",
-    "blocker": "\"The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 2: Cheetah claim split (GamesRadar+PowerPyx explicit quotes); re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
-   },
-   {
-    "slug": "gta6-ps5-pro-worth-it-buy",
-    "lang": "es",
-    "slot": "2026-12-06 12:30 PM",
-    "fix_by": "2026-12-04",
-    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: 'GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)' (needs 2 independent sources read directly that state it, an official source or our gameplay",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 2: 30 FPS both (Shacknews+eGamers+Dexerto), Pro-only RT shadows + PSSR clarity (VGC+PC Gamer+eGamers); 1440p/near-4K/steadier lines cut (single readable source); EN back in Thu Dec 3 6 PM (AUTO_APPROVED), ES waits for the 2-day recheck"
-   },
-   {
-    "slug": "gta6-vice-city-real-miami",
-    "lang": "en",
-    "slot": "2026-12-06 6:00 PM",
-    "fix_by": "2026-12-04",
-    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Little Cuba is modelled on Miami's Little Havana\" (needs 2 independent sources read directly that state it, an official source or our gameplay)",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
-    "status": "REPLACED Dec 2: all 5 real-world Miami claims rest on search summaries; only Dexerto (downtown) is readable, Forbes/Axios/Miami New Times/allthings.how/gtaintel are proxy-refused. Slot Dec 6 6 PM given to general EN reserve gta6-thrax-location (studio.reserve place). Revisit when 2 readable reference pages exist."
-   },
-   {
-    "slug": "gta6-alligators-where",
-    "lang": "es",
-    "slot": "2026-12-06 7:00 PM",
-    "fix_by": "2026-12-04",
-    "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "REPLACED Dec 2 (ES Dec 6 7 PM): Grassrivers/wetland claims are mostly eGamers; no second independent explicit source found; slot given to general ES reserve gta6-primera-persona-es. EN Dec 9 8 AM item still open (fix_by Dec 7)."
-   },
-   {
-    "slug": "gta6-military-base-jets",
-    "lang": "en",
-    "slot": "2026-12-07 6:00 PM",
-    "fix_by": "2026-12-05",
-    "blocker": "'Guides say the jets are by the hangars on the airfield': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 2: hangars/north-half lines dropped (hangars = GamesRadar only; north half = PowerPyx only, eGamers copies it, cut-claims); the line now says the jets are parked on the base airfield (PowerPyx + GamesRadar+ explicit); re-rendered; NEEDS_REVIEW only for the 2-day window."
-   },
-   {
-    "slug": "gta6-3-lugares-secretos-es",
-    "lang": "es",
-    "slot": "2026-12-09 7:00 PM",
-    "fix_by": "2026-12-07",
-    "blocker": "'A house in Belville appeared in a photo hidden in the 2021 San Andreas remaster': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "REPLACED Dec 6: Belville/San Andreas-remaster house has no directly readable source (Kotaku bot-protected) and the Arthur Morgan hat + gameplay lines are search-summary only; slot Dec 9 7PM given to general ES reserve gta6-fuerza-gimnasios-es via studio.reserve place (NEEDS_REVIEW only for the 2-day recheck window). Short stays unbooked; revisit with a readable explicit source."
-   },
-   {
-    "slug": "gta6-alligators-where",
-    "lang": "en",
-    "slot": "2026-12-09 8:00 AM",
-    "fix_by": "2026-12-07",
-    "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "REPLACED Dec 3: same single-source (eGamers) Grassrivers claim as the ES one; Dec 9 8 AM slot given to general EN reserve gta6-scuba-gear-where via studio.reserve place (NEEDS_REVIEW only for the 2-day recheck window). Short stays unbooked; revisit if a 2nd readable explicit source appears."
-   },
-   {
-    "slug": "gta6-map-size-scale",
-    "lang": "es",
-    "slot": "2026-12-10 12:30 PM",
-    "fix_by": "2026-12-08",
-    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
-   },
-   {
-    "slug": "gta6-white-fox-where",
-    "lang": "es",
-    "slot": "2026-12-11 12:30 PM",
-    "fix_by": "2026-12-09",
-    "blocker": "\"GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
-   },
-   {
-    "slug": "gta6-comprar-casas-es",
-    "lang": "es",
-    "slot": "2026-12-13 12:30 PM",
-    "fix_by": "2026-12-11",
-    "blocker": "\"In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "REPLACED Dec 7: key claim (no houses, garages only) has one explicit direct source (GTABase) + VGC partial; needs a 2nd explicit one. Slot Dec 13 12:30PM given to general ES reserve gta6-relacion-jason-lucia-es via studio.reserve place (NEEDS_REVIEW only for the 2-day window). Short stays unbooked; revisit with a 2nd explicit readable source."
-   },
-   {
-    "slug": "gta6-map-size-scale",
-    "lang": "en",
-    "slot": "2026-12-13 6:00 PM",
-    "fix_by": "2026-12-11",
-    "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
-   },
-   {
-    "slug": "gta6-hunting-where",
-    "lang": "es",
-    "slot": "2026-12-13 7:00 PM",
-    "fix_by": "2026-12-11",
-    "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 7: re-read under the current source policy: 13/13 quotes found, studio.sources no blockers."
-   },
-   {
-    "slug": "gta6-map-spanish-words",
-    "lang": "en",
-    "slot": "2026-12-14 8:00 AM",
-    "fix_by": "2026-12-12",
-    "blocker": "\"'balsero' means rafter, the word for the Cubans who crossed to Florida on rafts in 1994\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
-   },
-   {
-    "slug": "gta6-hunting-where",
-    "lang": "en",
-    "slot": "2026-12-15 8:00 AM",
-    "fix_by": "2026-12-13",
-    "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
-    "status": "FIXED Dec 7: re-read under the current source policy: 13/13 quotes found, studio.sources no blockers."
-   },
-   {
-    "slug": "gta6-sell-jewelry-where",
-    "lang": "es",
-    "slot": "2026-12-16 12:30 PM",
-    "fix_by": "2026-12-14",
-    "blocker": "'Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
-   },
-   {
-    "slug": "gta6-switch-characters-how",
-    "lang": "es",
-    "slot": "2026-12-17 7:00 PM",
-    "fix_by": "2026-12-15",
-    "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
-   },
-   {
-    "slug": "gta6-switch-characters-how",
-    "lang": "en",
-    "slot": "2026-12-18 6:00 PM",
-    "fix_by": "2026-12-16",
-    "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
-    "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
-   }
-  ]
- }
+    {
+      "slug": "gta6-hunting-where",
+      "langs": [
+        "es",
+        "en"
+      ],
+      "slots": [
+        "Dec 13 7:00 PM ES",
+        "Dec 15 8:00 AM EN"
+      ],
+      "fix_by": "2026-12-12",
+      "unsupported": [
+        "'starts at Mount Kalaga' (Game8 only)",
+        "'far north' (PowerPyx only)",
+        "'Bret texts Jason' (PowerPyx only)",
+        "'Veteran Hunted' (no source)"
+      ],
+      "supported": [
+        "Lummox County",
+        "Chapter 2 after Coffee Break",
+        "Jason only"
+      ],
+      "suggested_en": "Guides say hunting starts in Lummox County, from Chapter 2 after Coffee Break. Jason goes alone.",
+      "status": "fixed 2026-12-07 (main chat, before fix_by Dec 12): narration, cards and descriptions EN + ES keep only the 2+ direct-read atomic facts (Lummox County, Chapter 2, Jason only, Bret buys what you hunt); Mount Kalaga, 'far north', 'Bret texts Jason', 'go alone', the mission name and the held fishing line removed (also from the hunting pin and both money guides; cut-claims added). ES pronounce check ok (loop line reworded). Needs re-render EN + ES and the gate before Dec 13 7 PM ES / Dec 15 8 AM EN."
+    },
+    {
+      "slug": "gta6-barber-shop-where",
+      "langs": [
+        "es"
+      ],
+      "slots": [
+        "Dec 7 12:30 PM ES"
+      ],
+      "fix_by": "2026-12-06",
+      "unsupported": [
+        "'Jason's first town' (no source)",
+        "'Barnacle Beauties in Key Lento' (Dexerto only in the ledger; look for a second explicit source, e.g. GTABase's salon list)"
+      ],
+      "supported": [
+        "18 salons (PowerPyx, GTABase)"
+      ],
+      "action": "find a 2nd explicit source for Barnacle Beauties in Key Lento or reword to the corroborated Captain Starlings Barber Shop (Ambrosia); drop 'first town'",
+      "status": "re-sourced 2026-12-02 under the one source policy: Barnacle Beauties in Key Lento = Dexerto + eGamers (editorial, explicit quotes machine-checked); GTABase no longer counts. Qualifies. 2:04 AM recheck Dec 5-6; if it fails: studio.reserve place gta6-meditar-lugares-es --lang es --replace gta6-barber-shop-where."
+    },
+    {
+      "slug": "gta6-tattoo-shops-where",
+      "langs": [
+        "es"
+      ],
+      "slots": [
+        "held from Dec 1 7:00 PM (video y5GdfhrwDvM private, no publish time)"
+      ],
+      "fix_by": "next free ES slot",
+      "unsupported": [
+        "'the first one is here' / 'closest at the start' (no source)",
+        "'orange heart icon' (PowerPyx only)",
+        "'Inked Mermaid in Key Lento' (GTABase only; PowerPyx: Mariana County)"
+      ],
+      "supported": [
+        "11 tattoo shops (PowerPyx, GTABase, Dexerto)",
+        "Electric Fang in Stockyard is Ultimate Edition only (Dexerto, GTABase, Shacknews relays Rockstar)",
+        "Black Spot Tattoo, Vice Beach; Blood Sugar Tattoo, Ambrosia (corroborated)"
+      ],
+      "action": "rework around the supported facts, re-render ES, gate, book a free ES slot; the old private upload stays private (never deleted)",
+      "status": "held. Rework gta6-tattoo-shops-count-es (new slug; old record SCHEDULED for the private upload y5GdfhrwDvM which stays private) does NOT qualify under the one source policy for its place claims (Black Spot = Vice Beach, Blood Sugar = Ambrosia: Dexerto only + GTABase lead). 11 shops (Dexerto + PowerPyx) and Electric Fang Ultimate-only (Dexerto + PowerPyx) qualify but make a thin Short: not registered as a reserve. Revisit when a 2nd editorial source states the places, else drop. | Dec 6: owner authorized a corrected render through the normal process (work_order); old private upload unchanged. | Dec 8 (main chat): the blocker is met. GTABase's tattoo map (gtabase.com/gta-6/map/?feature=tattoo) was read directly with verified quotes for Black Spot = Vice Beach, Blood Sugar = Ambrosia and Electric Fang = Ultimate only; with Dexerto each is 2 independent / 2 inspected under studio.sources (ledger in episodes/gta6-shops-guide.json, reusable with python -m studio.sources lookup). The ES director may revisit the rework.",
+      "owner_authorization": "Impl 002.2 (owner Dec 6): \"Keep the existing video private. Allow the Spanish director to prepare a corrected render through the normal authorized production process, using existing resources. The new render must pass the independent Spanish release gates.\" \"Do not reupload previously published Shorts to correct numbering gaps.\"",
+      "work_order": "es-director, normal daily run: build the corrected Spanish Short (rework slug gta6-tattoo-shops-count-es or a new one) only from claims that pass python -m studio.sources (one source policy; look up evidence first with python -m studio.sources lookup tatuajes); Piper voice + python -m studio.pronounce_check <ep> --whisper; render; frames checked (ALL segments, ES card lettering included: lesson L-removed-claim-on-es-card); python -m studio.approvals evaluate <ep> --platform youtube-es at a FREE ES slot; book only if it passes. y5GdfhrwDvM stays private (never deleted, never made public). It takes the series number where it airs (studio.mapseries); no re-upload of any published Short to close the #29 gap. $0: no Everygen, no paid voice. If no place claim qualifies, keep it as a non-numbered count Short or drop it and say why in ops-alerts."
+    },
+    {
+      "slug": "gta6-early-helicopter",
+      "langs": [
+        "en",
+        "es"
+      ],
+      "slots": [
+        "held (was EN Dec 6 8:00 AM)"
+      ],
+      "fix_by": "when 2 explicit sources or gameplay exist",
+      "unsupported": [
+        "Southwind helipad / dock / parking lot: each from a single source"
+      ],
+      "action": "owner gameplay or two explicit sources naming the same spot"
+    },
+    {
+      "slug": "gta6-ninja-turtles-where",
+      "langs": [
+        "en"
+      ],
+      "slots": [
+        "held (was EN Dec 12 8:00 AM)"
+      ],
+      "fix_by": "after gameplay test E6 or two explicit sources",
+      "action": "resolve the location, then rewrite + render"
+    },
+    {
+      "slug": "gta6-ninja-turtles-where",
+      "langs": [
+        "es"
+      ],
+      "slots": [
+        "public since Nov 27 (ErpD84UKr20)"
+      ],
+      "fix_by": "next main-chat run",
+      "action": "PUBLIC_CLARIFY: dated description line: guides disagree on the location (Dexerto: water treatment facility north of Millport; GTABase files it under Waning Sands); 'desagüe'/'presa'/'escalera' have no source. The video itself is unchanged.",
+      "done": "2026-12-01: correction comment posted with studio.comments correct (read back); video unchanged; pin in Studio (manual)"
+    },
+    {
+      "slug": "gta6-backrooms-where",
+      "langs": [
+        "en",
+        "es"
+      ],
+      "slots": [
+        "public (yBc7KGUJWsc, 3N6MvIZAN1Q)"
+      ],
+      "fix_by": "next main-chat run",
+      "action": "PUBLIC_CLARIFY: dated description line: sources say a construction site on the southeast shore of Lake Tallaloko and call it the Mushroom Easter egg. Video unchanged.",
+      "done": "2026-12-01: correction comment posted with studio.comments correct (read back); video unchanged; pin in Studio (manual)"
+    },
+    {
+      "slug": "gta6-interactive-map-howto",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 8 12:30 PM ES (scheduled KYdaOJ_yEQA)"
+      ],
+      "fix_by": "2026-12-08 12:00 ET",
+      "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
+      "action": "METADATA_ONLY, unsupported claim in the title of a scheduled video: 'con todos los lugares', but the map has 52 verified places (site/map-pins.json; counts-from-data) and the description already says 'más de 50 lugares'. Change only the title of the scheduled video to a supported wording in natural Spanish (one hashtag, no CAPS word), e.g. 'Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6'; update the episode short_es.title and uploads-es.json; log it as a factual correction (not a performance title test, so title-change-evidence does not apply). Video, description and slot unchanged. If it can't be done safely before the slot, leave it and report it.",
+      "status": "FIXED Dec 7 (ops worker): ES title of scheduled KYdaOJ_yEQA changed to \"Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6\" via videos.update (title only; still private, publishAt unchanged, read back); episode short_es.title, uploads-es.json and corrections-log updated."
+    },
+    {
+      "slug": "gta6-nombres-espanol-mapa-es",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 9 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-08",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6 tiene lugares en ESPAÑOL en el mapa 🗺️ #GTA6 #Shorts",
+      "suggested_title": "Lugares con nombre en español en el mapa de GTA 6 🗺️ #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED Dec 8 (ops worker): ES title -> \"Lugares con nombre en español en el mapa de GTA 6 #GTA6\" (natural phrase, GTA 6, one hashtag, 55 chars); episode short_es.title + title_options updated; evaluate again (fingerprint). Not an experiment arm."
+    },
+    {
+      "slug": "gta6-map-size-scale",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 10 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-09",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: qué tan GRANDE es el mapa 🗺️ #GTA6 #Shorts",
+      "suggested_title": "Qué tan grande es el mapa de GTA 6 🗺️ #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 7 (main, e282389): ES titles already natural search phrases (GTA 6, one hashtag, no CAPS word); verified by ES director Dec 8."
+    },
+    {
+      "slug": "gta6-mercado-pulgas-es",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 10 7:00 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-09",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: dónde está el MERCADO de pulgas 🛍️ #GTA6 #Shorts",
+      "suggested_title": "Dónde está el mercado de pulgas en GTA 6 🛍️ #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 7 (main, e282389): ES titles already natural search phrases (GTA 6, one hashtag, no CAPS word); verified by ES director Dec 8."
+    },
+    {
+      "slug": "gta6-white-fox-where",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 11 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-10",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: dónde está el ZORRO blanco 🦊 #GTA6 #Shorts",
+      "suggested_title": "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-skunk-ape-where",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 12 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-11",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
+      "suggested_title": "Dónde buscar al Pie Grande en GTA 6 🦍 #GTA6 (also drops 'existe', a claim the title doesn't need)",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-vercetti-portal",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 12 7:00 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-11",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6 esconde un PORTAL al Vice City de 2002 🌴 #GTA6 #Shorts",
+      "suggested_title": "Dónde está el portal al Vice City de 2002 en GTA 6 #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-skip-time-sleep",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 14 7:00 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-13",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
+      "suggested_title": "Cómo pasar el tiempo en GTA 6: dormir 🛏️ #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-sell-cars-where",
+      "langs": [
+        "es"
+      ],
+      "kind": "RE_RENDER + METADATA",
+      "slots": [
+        "Dec 15 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-14",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts",
+      "suggested_title": "Dónde vender carros robados en GTA 6 🚗 #GTA6 (the owner's own Nov 28 example)",
+      "action": "RE_RENDER + METADATA (Dec 7). (1) The script changed: segment 4 ('No lo robes junto a su taller') and the list row 'Robado al lado' were CUT (claim rests on one independent source, GTABase; claims_removed + cut-claims.json), the map line is longer (2.5 s+ rule) and the tracker line no longer names Randy's chapter. The main chat set factual text_es for the changed lines; review the Spanish wording natively, run python -m studio.pronounce_check gta6-sell-cars-where --whisper, then re-render the Spanish Short (Piper). The Dec 1 Spanish render is blocked by the gate until then. (2) Title: owner asked to consider Pedro's 'Dónde vender carros en GTA 6 | Capítulo 2'; pick carros / autos / coches from the Dec 13 Google Trends YouTube Search scout (MX, US, ES separately) and use the SAME word in title, narration and description (today: title 'carros', narration 'coches'). FALLBACK (owner Dec 7, decision usability-growth-dec7 #4): if no reliable scout result arrives before production, use 'carros' in the title, narration and description, recorded as an EDITORIAL FALLBACK, not a research-supported conclusion; owner Nov 28 title rule (natural search phrase, GTA 6, no CAPS word, max one hashtag). (3) Then python -m studio.approvals evaluate again. Slot and date unchanged; not an experiment arm.",
+      "updated": "2026-12-07 (main chat, owner 'Pedro growth handoff' #2: claim check)"
+    },
+    {
+      "slug": "gta6-sin-doblaje-es",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 15 7:00 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-14",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6 NO tiene doblaje al español... y es a propósito 🎙️ #GTA6 #Shorts",
+      "suggested_title": "one hashtag; keep 'y es a propósito' only if the claims ledger has it from a direct read, otherwise drop it",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-map-easter-eggs-filter",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 17 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-16",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: el MAPA de los easter eggs, gratis 🥚 #GTA6 #Shorts",
+      "suggested_title": "Mapa de easter eggs de GTA 6, gratis 🥚 #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-switch-characters-how",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 17 7:00 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-16",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: cómo CAMBIAR de personaje 🔄 #GTA6 #Shorts",
+      "suggested_title": "Cómo cambiar de personaje en GTA 6 🔄 #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "gta6-fast-travel-skip",
+      "langs": [
+        "es"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "Dec 22 12:30 PM ES (not uploaded yet)"
+      ],
+      "fix_by": "2026-12-21",
+      "added": "2026-12-07 (main chat, Shorts metadata review)",
+      "current_title": "GTA 6: viaje RÁPIDO por 100 dólares 🚕 #GTA6 #Shorts",
+      "suggested_title": "Viaje rápido en GTA 6 por 100 dólares 🚕 #GTA6",
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+    },
+    {
+      "slug": "(EN batch) gta6-vintage-stanier, gta6-black-bear-where, gta6-dexter-apartment-map, gta6-skunk-ape-where, gta6-silent-hill-hotel, gta6-vercetti-portal, gta6-ghost-ship-where, gta6-hunting-where, gta6-fast-travel-skip, gta6-map-quiz-places, gta6-4-secrets",
+      "langs": [
+        "en"
+      ],
+      "kind": "METADATA_ONLY",
+      "slots": [
+        "EN Dec 9-17 (not uploaded yet)"
+      ],
+      "fix_by": "before each Short's upload (first: gta6-vintage-stanier, Dec 9 3:45 AM run)",
+      "added": "2026-12-07 (main chat, Shorts metadata review docs/SHORTS-METADATA-REVIEW-2026-12-07.md)",
+      "action": "METADATA_ONLY: hook_type and/or first_frame are not recorded (CLAUDE.md Phase 6-7: every Short records them; they feed the hook/first-frame learning readouts). Fill them from the rendered Short's real first frame (check.jpg), never from the script. Titles, video and slots unchanged."
+    }
+  ],
+  "policy_items": {
+    "_note": "Dec 2 afternoon, reassessed under the owner's clarified claim-level rule (source-policy.json; decision source-policy-claim-level): GTABase and other databases count like any site when read directly and explicit; search summaries, copies, unsupported entries, speculation and unclear provenance never count; a hedge never carries a material claim. 3 bookings blocked only by the old category rule are cleared (car dealership EN+ES, garage locations). Work in fix_by order; Dec 4-5 first. Owner: coordinate through this list; don't duplicate research (python -m studio.sources lookup <words> first).",
+    "items": [
+      {
+        "slug": "gta6-mod-shops",
+        "lang": "en",
+        "slot": "2026-12-04 6:00 PM",
+        "fix_by": "2026-12-02",
+        "blocker": "'Rideout Customs is in Crosstown and needs the Ultimate Edition': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 2 (ops worker): atomic claims, Port Gellhorn line cut, title 2 shops, re-rendered, AUTO_APPROVED"
+      },
+      {
+        "slug": "gta6-hialeah-balsero-es",
+        "lang": "es",
+        "slot": "2026-12-04 7:00 PM",
+        "fix_by": "2026-12-02",
+        "blocker": "\"'Balseros' were the Cubans who came by raft in the 1994 rafter crisis\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+        "status": "FIXED Dec 2: 1994 balseros line + 'Rockstar hasn't said' line cut (no readable reference host); official-map claims kept; re-rendered, AUTO_APPROVED"
+      },
+      {
+        "slug": "gta6-sahara-arena-where",
+        "lang": "es",
+        "slot": "2026-12-05 12:30 PM",
+        "fix_by": "2026-12-03",
+        "blocker": "\"Miami's Kaseya Center sits downtown on Biscayne Bay and is the Miami Heat's home\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+        "status": "REPLACED Dec 2: 'Sahara Arena = Kaseya Center' has one readable explicit source (Dexerto) and Heat/NBA/ESPN/Wikipedia hosts are proxy-refused; slot given to reserve gta6-carro-paul-walker-es via studio.reserve place (journal in reserve-journal.jsonl). The Short stays unbooked; revisit if a 2nd readable source states it."
+      },
+      {
+        "slug": "gta6-ufo-where",
+        "lang": "en",
+        "slot": "2026-12-05 6:00 PM",
+        "fix_by": "2026-12-03",
+        "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+        "action": "conflict: correct the line to what the explicit sources say, or cut it",
+        "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
+      },
+      {
+        "slug": "gta6-ufo-where",
+        "lang": "es",
+        "slot": "2026-12-05 7:00 PM",
+        "fix_by": "2026-12-03",
+        "blocker": "'The UFO happens only at night': one source disagrees (outlier vs 4 explicit independent sources): https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+        "action": "conflict: correct the line to what the explicit sources say, or cut it",
+        "status": "FIXED Dec 2: night/hour claims cut (sources conflict: after 10 PM / midnight / after 2 AM / Dexerto 2 PM); the Short now says 'guides disagree on the hour' with PowerPyx+GTABase quotes; EN+ES re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
+      },
+      {
+        "slug": "gta6-ultimate-cars-where",
+        "lang": "en",
+        "slot": "2026-12-05 8:00 AM",
+        "fix_by": "2026-12-03",
+        "blocker": "\"The '95 Grotti Cheetah is in a garage on Tequesta Retreat, Chapter 5\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 2: Cheetah claim split (GamesRadar+PowerPyx explicit quotes); re-rendered; NEEDS_REVIEW only for the 2-day recheck window"
+      },
+      {
+        "slug": "gta6-ps5-pro-worth-it-buy",
+        "lang": "es",
+        "slot": "2026-12-06 12:30 PM",
+        "fix_by": "2026-12-04",
+        "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: 'GTA 6 runs at 30 FPS on both PS5 and PS5 Pro (no 60 FPS mode)' (needs 2 independent sources read directly that state it, an official source or our gameplay",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 2: 30 FPS both (Shacknews+eGamers+Dexerto), Pro-only RT shadows + PSSR clarity (VGC+PC Gamer+eGamers); 1440p/near-4K/steadier lines cut (single readable source); EN back in Thu Dec 3 6 PM (AUTO_APPROVED), ES waits for the 2-day recheck"
+      },
+      {
+        "slug": "gta6-vice-city-real-miami",
+        "lang": "en",
+        "slot": "2026-12-06 6:00 PM",
+        "fix_by": "2026-12-04",
+        "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Little Cuba is modelled on Miami's Little Havana\" (needs 2 independent sources read directly that state it, an official source or our gameplay)",
+        "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source",
+        "status": "REPLACED Dec 2: all 5 real-world Miami claims rest on search summaries; only Dexerto (downtown) is readable, Forbes/Axios/Miami New Times/allthings.how/gtaintel are proxy-refused. Slot Dec 6 6 PM given to general EN reserve gta6-thrax-location (studio.reserve place). Revisit when 2 readable reference pages exist."
+      },
+      {
+        "slug": "gta6-alligators-where",
+        "lang": "es",
+        "slot": "2026-12-06 7:00 PM",
+        "fix_by": "2026-12-04",
+        "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "REPLACED Dec 2 (ES Dec 6 7 PM): Grassrivers/wetland claims are mostly eGamers; no second independent explicit source found; slot given to general ES reserve gta6-primera-persona-es. EN Dec 9 8 AM item still open (fix_by Dec 7)."
+      },
+      {
+        "slug": "gta6-military-base-jets",
+        "lang": "en",
+        "slot": "2026-12-07 6:00 PM",
+        "fix_by": "2026-12-05",
+        "blocker": "'Guides say the jets are by the hangars on the airfield': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 2: hangars/north-half lines dropped (hangars = GamesRadar only; north half = PowerPyx only, eGamers copies it, cut-claims); the line now says the jets are parked on the base airfield (PowerPyx + GamesRadar+ explicit); re-rendered; NEEDS_REVIEW only for the 2-day window."
+      },
+      {
+        "slug": "gta6-3-lugares-secretos-es",
+        "lang": "es",
+        "slot": "2026-12-09 7:00 PM",
+        "fix_by": "2026-12-07",
+        "blocker": "'A house in Belville appeared in a photo hidden in the 2021 San Andreas remaster': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "REPLACED Dec 6: Belville/San Andreas-remaster house has no directly readable source (Kotaku bot-protected) and the Arthur Morgan hat + gameplay lines are search-summary only; slot Dec 9 7PM given to general ES reserve gta6-fuerza-gimnasios-es via studio.reserve place (NEEDS_REVIEW only for the 2-day recheck window). Short stays unbooked; revisit with a readable explicit source."
+      },
+      {
+        "slug": "gta6-alligators-where",
+        "lang": "en",
+        "slot": "2026-12-09 8:00 AM",
+        "fix_by": "2026-12-07",
+        "blocker": "\"Grassrivers (the southern swamp) is GTA 6's alligator region\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "REPLACED Dec 3: same single-source (eGamers) Grassrivers claim as the ES one; Dec 9 8 AM slot given to general EN reserve gta6-scuba-gear-where via studio.reserve place (NEEDS_REVIEW only for the 2-day recheck window). Short stays unbooked; revisit if a 2nd readable explicit source appears."
+      },
+      {
+        "slug": "gta6-map-size-scale",
+        "lang": "es",
+        "slot": "2026-12-10 12:30 PM",
+        "fix_by": "2026-12-08",
+        "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
+      },
+      {
+        "slug": "gta6-white-fox-where",
+        "lang": "es",
+        "slot": "2026-12-11 12:30 PM",
+        "fix_by": "2026-12-09",
+        "blocker": "\"GTA 6 has a unique white fox (line 1: 'GTA 6 hides a white fox')\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
+      },
+      {
+        "slug": "gta6-comprar-casas-es",
+        "lang": "es",
+        "slot": "2026-12-13 12:30 PM",
+        "fix_by": "2026-12-11",
+        "blocker": "\"In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "REPLACED Dec 7: key claim (no houses, garages only) has one explicit direct source (GTABase) + VGC partial; needs a 2nd explicit one. Slot Dec 13 12:30PM given to general ES reserve gta6-relacion-jason-lucia-es via studio.reserve place (NEEDS_REVIEW only for the 2-day window). Short stays unbooked; revisit with a 2nd explicit readable source."
+      },
+      {
+        "slug": "gta6-map-size-scale",
+        "lang": "en",
+        "slot": "2026-12-13 6:00 PM",
+        "fix_by": "2026-12-11",
+        "blocker": "reported but below the evidence standard can't carry a material claim, even hedged: \"Rockstar North says Leonida is about twice the size of GTA 5's map\" (needs 2 independent sources read directly that state it, an official source or our gam",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 7 (ops worker): re-read under the current source policy: studio.sourcecheck all quotes found, studio.sources no blockers (map-size: Rockstar twice-size claim corroborated by VGC + Game Informer/GTABase + PC Gamer; white-fox: 24/24 quotes). No change to the Short needed; the 2-day recheck still applies at its slot."
+      },
+      {
+        "slug": "gta6-hunting-where",
+        "lang": "es",
+        "slot": "2026-12-13 7:00 PM",
+        "fix_by": "2026-12-11",
+        "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 7: re-read under the current source policy: 13/13 quotes found, studio.sources no blockers."
+      },
+      {
+        "slug": "gta6-map-spanish-words",
+        "lang": "en",
+        "slot": "2026-12-14 8:00 AM",
+        "fix_by": "2026-12-12",
+        "blocker": "\"'balsero' means rafter, the word for the Cubans who crossed to Florida on rafts in 1994\": reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "real-world fact: read one reference page directly (studio.sourcecheck grep) + a second qualifying source"
+      },
+      {
+        "slug": "gta6-hunting-where",
+        "lang": "en",
+        "slot": "2026-12-15 8:00 AM",
+        "fix_by": "2026-12-13",
+        "blocker": "'The marker is in the very north': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED Dec 7: re-read under the current source policy: 13/13 quotes found, studio.sources no blockers."
+      },
+      {
+        "slug": "gta6-sell-jewelry-where",
+        "lang": "es",
+        "slot": "2026-12-16 12:30 PM",
+        "fix_by": "2026-12-14",
+        "blocker": "'Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)': reported: must be worded as hedged (reportedly / fans say / según / no confirmado), not as fact",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+      },
+      {
+        "slug": "gta6-switch-characters-how",
+        "lang": "es",
+        "slot": "2026-12-17 7:00 PM",
+        "fix_by": "2026-12-15",
+        "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+      },
+      {
+        "slug": "gta6-switch-characters-how",
+        "lang": "en",
+        "slot": "2026-12-18 6:00 PM",
+        "fix_by": "2026-12-16",
+        "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+      }
+    ]
+  }
 }

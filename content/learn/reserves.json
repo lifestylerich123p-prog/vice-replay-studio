@@ -1643,6 +1643,58 @@
     "replaced": "gta6-map-spanish-words",
     "at": "2026-12-08T05:32:29-05:00"
    }
+  },
+  "gta6-bank-vault-how:es": {
+   "slug": "gta6-bank-vault-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-08T10:24:08-05:00",
+   "episode_sha256": "0129f594f87bb39626cb95031a17e4fd92ea2abe40752f482f122fa03a0eaf44",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+     "https://www.gtabase.com/gta-6/articles/how-to-open-bank-vaults-in-gta-6",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-08",
+    "factcheck_note": "Dec 8 2:04 AM: sourcecheck all quotes re-read directly, studio.sources no blockers, patchwatch Nov 30 + money-glitch headlines not relevant to these claims, re-rendered, vice publish no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": null
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "2b215779c80d03408e18aa9e22c69653f0a1b4ef12d11fa6a425d8adb736fa5a"
+   },
+   "artifact": {
+    "path": "output/gta6-bank-vault-how/gta6-bank-vault-how-short-es.mp4",
+    "bytes": 10448684,
+    "sha256": "f450bf9a2abafec9f06f18b7a12b5d8138579eb7758bde482851a09032d0a81b",
+    "duration_s": 31.02,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-bank-vault-how.json",
+    "python -m studio.make_video episodes/gta6-bank-vault-how.json --short --es",
+    "python -m studio.reserve verify gta6-bank-vault-how --lang es"
+   ]
   }
  }
 }
