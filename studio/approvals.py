@@ -397,6 +397,9 @@ def piper_unclear(segs, voice_es):
 
 def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None, run_gate=True, store=None):
     """The 10 conditions. Returns (blockers, reviews, info): blockers = must be fixed; reviews = must be decided."""
+    if item == "main":  # owner Dec 8 (decision longform-autonomy-dec8): long videos have their own release gate
+        from . import longform
+        return longform.checks(ep_path, publish, now, run_gate, store, platform)
     ep_path = Path(ep_path)
     ep = json.loads(ep_path.read_text())
     slug, now = ep["slug"], now or dt.datetime.now(ET)
@@ -417,7 +420,7 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         review.append(f"{publish[1]} is not an auto-publishing slot ({' / '.join(cfg['slots'])}): book a plan slot")
     if when is not None:
         d = store if store is not None else _load()
-        same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("state") in
+        same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("item") != "main" and r.get("state") in
                     ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and str(r.get("publish", [""])[0]) ==
                     when.date().isoformat() and k != key_of(slug, item, platform)]
         if len(same_day) >= cfg["max_per_day"]:
@@ -568,7 +571,8 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
         transition(rec, "NEEDS_REVIEW", "; ".join(review)[:200])
     else:
         transition(rec, "QA_PASSED", "all technical checks passed")
-        transition(rec, "AUTO_APPROVED", "all 10 publishing conditions passed")
+        transition(rec, "AUTO_APPROVED", "all long-form release checks passed" if item == "main" else
+                   "all 10 publishing conditions passed")
     d[k] = rec
     _save(d)
     return rec
@@ -586,6 +590,10 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
         raise Blocked(str(e))
     if not cfg["on"]:
         raise Blocked(f"auto-publishing is paused ({cfg['paused_reason'] or 'switched off'})")
+    if item == "main":
+        from . import longform
+        if not longform.cfg()["on"]:
+            raise Blocked("long-form auto-publishing is off (config/channel.json auto_publish_longform)")
     if not rec:
         raise Blocked(f"{slug} ({item}) has not passed the publishing gate on {platform} (python -m studio.approvals "
                       f"evaluate ...)")

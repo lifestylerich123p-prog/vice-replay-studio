@@ -8,6 +8,9 @@ session** (`list_triggers` → `update_trigger`), then update this file. Times a
 **Canonical sources (don't restate numbers elsewhere, point here):**
 - Publishing slots and caps: `config/channel.json` `auto_publish` (English 8:00 AM + 6:00 PM, max 2) and
   `auto_publish_es` (Spanish 12:30 PM + 7:00 PM, max 2). Owner Phase 10: slots are opportunities, not quotas.
+- Long videos (owner Dec 8, decision longform-autonomy-dec8): `config/channel.json` `auto_publish_longform` (7:00 AM ET,
+  max per week there); gate `studio/longform.py` (called by `studio.approvals evaluate --item main`); the long-form hold
+  is superseded, so jobs that skipped a long video "while it is on hold" now skip it unless it passed this gate.
 - Gate conditions: `studio/approvals.py`. Mix targets: `config/channel.json` `content_mix` (`studio.mix`).
 - Money: `studio.credits` (verified balance) + `studio.everygen_claim` (claim before any paid call).
 

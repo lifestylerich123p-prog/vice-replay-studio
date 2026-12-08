@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 46,
+ "version": 47,
  "updated": "2026-12-08",
- "sha": "0848edb2187d",
+ "sha": "39494d6c79c0",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -151,11 +151,12 @@
    "id": "long-form-hold",
    "project": "vice-replay-en",
    "since": "2026-11-26",
-   "rule": "No new long videos until the Dec 4 review shows search traction (owner-requested tutorials excepted)",
+   "rule": "SUPERSEDED Dec 8 by longform-autonomy-dec8 (owner: permanent long-form authority within the approved strategy). Kept for history: no new long videos until the Dec 4 review shows search traction (owner-requested tutorials excepted)",
    "source": "owner Phase 6/10",
    "enforced_by": [
     "docs/AUTOMATION.md"
-   ]
+   ],
+   "superseded_by": "longform-autonomy-dec8"
   },
   {
    "id": "push-through-release",
@@ -873,6 +874,21 @@
     "content/learn/weekly-targets.json",
     "docs/DECEMBER-PLAN.md"
    ]
+  },
+  {
+   "id": "longform-autonomy-dec8",
+   "project": "vice-replay-en",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'I authorize rendering the shops long-form guide. Establish permanent autonomous authority for long-form content production...'",
+   "scope": "Long-form (horizontal) videos on the English channel: research, scripting, rendering, editing, thumbnails, metadata, quality validation, publication",
+   "rule": "PERMANENT. Long-form production inside the approved channel strategy needs no per-video owner approval: research, scripting, rendering, editing, thumbnails, metadata and quality validation are autonomous. Automatic publication ONLY after the long-form release gate passes (studio/longform.py via studio.approvals evaluate --item main): release rules (switch, English channel, long-form slot 7:00 AM ET, max per week in config/channel.json auto_publish_longform), factual verification (2+ sources, claim ledger without blockers, facts re-checked within 2 days, no removed/cut claim in render or linked page), licensing (Take-Two request unanswered: description keeps the not-affiliated line, no affiliate/Amazon/sponsor/paid-promotion/discount-code text, nothing marked monetized/sponsored, no affiliate line in the first comment), render/QA (1920x1080, audio, duration range, 1280x720 thumbnail, studio.vice publish), duplicates, an INDEPENDENT quality check (fresh-context reviewer that did not make the video, bound to the file's SHA-256, recorded as an AI assessment, never a human listen) and the test suite on the current code. Shops guide first: useful information and original visual explanations, engaging pacing, clear narration, no filler, website references within the licensing restrictions, effective thumbnail and search title, eligible Shorts pointing to the guide, readouts at 24 h / 72 h / 7 d. Long videos are searchable guides/tutorials, never compilations of Shorts, and never take one of the four daily Shorts slots. Keep 4 daily Shorts slots and 7 eligible reserves per language; keep the Spanish map-terminology hold until reliable sources exist; continue other productive work instead of waiting. $0 additional spending; no routine owner confirmation.",
+   "enforced_by": [
+    "studio/longform.py",
+    "studio/approvals.py",
+    "studio/youtube_upload.py",
+    "tests/test_longform.py",
+    "config/channel.json"
+   ]
   }
  ],
  "changelog": [
@@ -1105,6 +1121,11 @@
    "version": 46,
    "date": "2026-12-08",
    "why": "owner Dec 8 'Growth-phase strategy accepted': priorities, 40/25/20/10/5 effort split, weekly growth targets from actual performance (growth-allocation-dec8)"
+  },
+  {
+   "version": 47,
+   "date": "2026-12-08",
+   "why": "owner Dec 8: permanent long-form autonomy within strategy; automatic publication only through the long-form release gate (longform-autonomy-dec8); long-form-hold superseded"
   }
  ],
  "events": []

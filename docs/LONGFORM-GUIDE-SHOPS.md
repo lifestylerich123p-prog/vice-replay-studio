@@ -70,6 +70,26 @@ by the same search data.
   the publish check shows no blockers. Advice left on purpose: "violence focus" word matches on the shop name "Blood
   Sugar" and on "stolen jewelry" (selling items, no violence shown).
 - Shorter than the 3-5 min plan (2:28): every line kept is a two-source fact; it was not padded.
-- NOT uploaded. The upload tool runs only after the owner's yes in chat, so the owner either posts the file or says
-  yes and the main chat runs `python -m studio.ship episodes/gta6-shops-guide.json --upload main --title 1`, then
-  places the /map description link with `python -m studio.webcampaigns place` and starts the 24 h/72 h/7 d/28 d readout.
+- (Superseded Dec 8 morning) This render was not uploaded: the owner then gave permanent long-form authority (decision
+  longform-autonomy-dec8) with automatic publication only through the long-form release gate.
+
+## Dec 8 upgrade + release (decision longform-autonomy-dec8)
+- Gate: `studio/longform.py` (called by `studio.approvals evaluate --item main`): release rules (7:00 AM ET long-form
+  slot, max 2 a week, never a Shorts slot), facts, licensing (no affiliate/sponsor/promo text, not-affiliated line, no
+  affiliate line in the first comment until a written Take-Two answer), render/QA, duplicates, an independent quality
+  check bound to the file's SHA-256, tests on the current code.
+- Upgrades: chapters renamed without numbers and merged so none is under YouTube's 10 s minimum (the first render's
+  description jumped 5 -> 7 -> 8 -> 10 because short chapters were dropped; tattoos had no chapter); an original
+  comparison card "WHICH FENCE, WHEN" (Ch 1 Brian + Donnie, Key Lento, pays later / Ch 2 Dunk, Port Gellhorn, low
+  rates / Ch 3 Yasmani, Little Cuba, pays now) replaces the plain Chapter 1 card; every row is an existing confirmed
+  claim. Description link is the counted `https://vicereplay.com/v/map-yt-en/` (clickable on long videos); the outro
+  keeps the typed /map; the appended guide link is /guides/gta-6-shopping-guide/ (live page checked: no Amazon or
+  sponsored links).
+- Eligible Shorts that can send viewers to the guide (all public, English): shoe store CGAd-LB82d4, clothing stores
+  kKtexV69F-Q, mask YlVyesTxTZg, barber WvHbn0jE1Ms, tattoo shops 3BaP7cJUbNI, sell jewelry tvpqPOgIyJY. The bridge is
+  YouTube's Related video on each (Studio only: owner-actions queue); a second comment isn't possible (studio.comments
+  allows one top-level comment of ours per video).
+- Measurement: guide-launches batch `shops-guide-2026-12` (24 h / 72 h / 7 d, studio.videoroute via `studio.guidelaunch
+  --due` in the 1:05 PM report): views, watch time, average view %, subscribers per 1,000 views, traffic sources incl.
+  RELATED_VIDEO from the 6 Shorts, the Shorts' own views; /v/map-yt-en/ clicks via studio.webcampaigns. Pending windows
+  stay pending, never 0; no revenue attribution.

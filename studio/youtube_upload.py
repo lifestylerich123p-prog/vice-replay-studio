@@ -5,7 +5,9 @@
     python -m studio.youtube_upload episodes/<slug>.json --approve all --title 2   # use title option 2
     python -m studio.youtube_upload --test                                         # private test upload
 
-Only run this after the owner approves in chat. Campaign clips are never uploaded by this script.
+Every item must have passed its gate first (studio/approvals.py: Shorts; studio/longform.py: long videos, owner Dec 8
+decision longform-autonomy-dec8); require() is asked again right before each upload. Campaign clips are never uploaded
+by this script.
 Needs YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN (environment settings; get the refresh token
 once with tools/youtube_auth.py on the owner's computer).
 What it sets: title, description, tags, Gaming category, not made for kids, scheduled publish time
@@ -470,7 +472,7 @@ def main():
         return
 
     if not a.episode or not a.approve:
-        sys.exit("Give the episode and --approve (only after the owner approved in chat).")
+        sys.exit("Give the episode and --approve (each item must have passed its gate: studio.approvals evaluate).")
     ep = json.loads(Path(a.episode).read_text())
     if ep.get("es_only"):  # Nov 22: a whole episode made for the Spanish channel (e.g. gta6-money-chart-es)
         print(f"{ep['slug']}: Spanish channel only; nothing to upload on the English channel "
@@ -497,7 +499,9 @@ def main():
         title = titles[min(a.title, len(titles)) - 1]
         pin_main = ep.get("pinned_comment")
         aff_cfg = ROOT / "content" / "affiliate.json"
-        if pin_main and ep.get("pin_affiliate", True) and aff_cfg.exists():
+        from . import longform
+        # Dec 8: licensing hold: no affiliate line on a long video until a written permission is saved
+        if pin_main and ep.get("pin_affiliate", True) and aff_cfg.exists() and longform.licensing_cleared():
             from . import affiliate  # Dec 1: same property gate as descriptions (YouTube isn't a listed property)
             cfg = json.loads(aff_cfg.read_text())
             names = affiliate.sets_for(ep, cfg, prop="youtube-en")
@@ -538,16 +542,12 @@ def main():
     # the site guide may spell the slug "gta-6-..." while the episode says "gta6-..."
     # Nov 22: only exact slug matches got a link, so almost no video sent viewers to the site. Now: the episode's own
     # "guide" (site/guides/<slug>.json), else a same-name guide, else the guides index.
-    gslug = next((g for g in (ep.get("guide"), slug, slug.replace("gta6-", "gta-6-", 1))
-                  if g and (ROOT / "site" / "guides" / f"{g}.json").exists()), "")
-    guide_url = f"https://vicereplay.com/guides/{gslug}/" if gslug else "https://vicereplay.com/guides/"
+    # Dec 8: one function (studio/longform.py) builds the sent description, so the long-form gate checks exactly it
+    from . import longform
     guard = None
     recent = None
     for key, path, title, desc, tg, when, thumb, pin, es, timings, playlist in jobs:
-        if guide_url and "vicereplay.com/guides" not in desc:
-            desc = desc.rstrip() + (f"\n\nFull guide: {guide_url}" if gslug else f"\n\nMore GTA 6 guides: {guide_url}")
-        if channel_ids().get("es") and "vicereplayes" not in desc.lower():  # Nov 24: feed the Spanish channel
-            desc = desc.rstrip() + "\n🇪🇸 En español: https://www.youtube.com/@vicereplayes"
+        desc = longform.final_description(ep, desc, es_channel=bool(channel_ids().get("es")), root=ROOT)
         if key in done:
             print(f"skip {key}: already uploaded ({done[key]['url']})")
             continue

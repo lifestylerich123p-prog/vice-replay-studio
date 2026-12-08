@@ -39,8 +39,10 @@ location + password 🦀"); map Shorts are a numbered series per channel (`pytho
 rendering a new spot, `sync` after uploads; English playlist "GTA 6 Map: Where to Find It" pinned first on the channel
 home); one-tap comment prompts ("Found it? Reply ✅ — or 😭"); follow-ups to a taking-off Short via
 `studio.opportunities`, booked in FREE slots (never displace an approved, numbered Short); every map Short also goes to
-the TikTok files. **Long videos**: on hold until the Dec 4 review shows search traction for the ATM/map-secrets guides;
-then only useful searchable guides, never compilations of Shorts. Instagram: owner cap 4 posts/day. Reviews (all
+the TikTok files. **Long videos** (owner Dec 8, decision longform-autonomy-dec8): produced autonomously as useful searchable
+guides/tutorials (never compilations of Shorts); they publish automatically only through the long-form gate
+(`python -m studio.longform check|review|status`, then `studio.approvals evaluate <ep> --item main --at "<date> 7:00 AM"`:
+facts, licensing, QA, independent quality check on the exact file), 7:00 AM ET, never in a Shorts slot. Instagram: owner cap 4 posts/day. Reviews (all
 report-only): Dec 3 Spanish week, Dec 5 slot test, Dec 8 frequency.
 
 **Phase 3 (owner Nov 26, "Data-driven growth and autonomous optimization")**: both channels stay autonomous through
