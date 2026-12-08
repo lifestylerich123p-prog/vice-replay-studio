@@ -21,7 +21,7 @@
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete: 'gta 6 legendary animals locations', 'gta 6 white fox')",
  "short_description": "Where to find the white fox in GTA 6: guides put it near Emerald Springs, in the field between the highway and the amusement park, often by the small ponds (GTABase, PowerPyx, VGC). It's Bret Vogel's final hunting target, so finish his other hunting jobs first. Guides list its payout at over $10,000 (PowerPyx: $10,500 to $18,250). No story spoilers.\n\n📍 Map Spot #14 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources (read directly Dec 1): GTABase, PowerPyx, VGC.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
-  "title": "Dónde encontrar el zorro blanco en GTA 6 🦊 #GTA6",
+  "title": "¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald Springs #GTA6",
   "description": "Dónde encontrar el zorro blanco en GTA 6: según las guías, está cerca de Emerald Springs, en el campo entre la carretera y el parque de diversiones, muchas veces junto a los estanques pequeños (GTABase, PowerPyx, VGC). Es el último encargo de caza de Bret, así que primero termina los anteriores. Según las guías, paga más de 10.000 dólares. Fuentes: GTABase, PowerPyx, VGC.\n\n📍 Lugar #37 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 zorro blanco",
@@ -61,7 +61,7 @@
    "headline": "WHITE FOX",
    "headline_es": "ZORRO BLANCO",
    "text": "GTA 6 hides a white fox, and it lives right here.",
-   "text_es": "En GTA seis se esconde un zorro blanco, y vive justo aquí.",
+   "text_es": "¿Dónde encontrar el zorro blanco en GTA seis? Cerca de Emerald Springs.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -92,7 +92,7 @@
    "headline": "EMERALD SPRINGS",
    "headline_es": "EMERALD SPRINGS",
    "text": "Guides put it near Emerald Springs.",
-   "text_es": "Según las fuentes, está cerca de Emerald Springs.",
+   "text_es": "Eso dicen las fuentes. Y un truco:",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -200,7 +200,7 @@
    "headline": "FOUND IT?",
    "headline_es": "¿LO ENCONTRASTE?",
    "text": "Found it? Comment yes, because",
-   "text_es": "¿Lo encontraste? Comenta sí, porque",
+   "text_es": "¿Lo encontraste? Comenta sí. Y si te preguntan:",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -740,5 +740,6 @@
     "conflicts": "No number conflict between direct sources: PowerPyx range $10,500-$18,250 and deck reward $18,250~; GTABase 'around $18,250'. VGC names only the reward truck (Karin Rebel), no cash figure."
    }
   }
- ]
+ ],
+ "hook_type_es": "question"
 }

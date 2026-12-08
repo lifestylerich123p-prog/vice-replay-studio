@@ -45,11 +45,30 @@ makes product links only through your login (content/research/2026-12-01/impact-
 
 ## B. Traffic to the buying pages
 
-### 5. Search Console: Spanish sitemap + indexing requests (10 min)
-0 Spanish pages had search impressions in 28 days (not proof they aren't indexed). https://search.google.com/search-console
-→ vicereplay.com → Indexing → Sitemaps → add `sitemap-es.xml`; then URL inspection → "Request indexing" for
-https://vicereplay.com/es/guias/ , https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/ ,
-https://vicereplay.com/guides/gta-6-shopping-guide/ , https://vicereplay.com/es/ (a few per day). **Amazon first:** also https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ and https://vicereplay.com/guides/gta-6-gift-guide/ (our two buying pages just off Google's first page, position ~11; both updated Nov 30). Steps: docs/SEARCH-CONSOLE-STEPS.md. Also request https://vicereplay.com/gear/ (updated Dec 1).
+### 5. Search Console: Spanish sitemap + indexing requests (about 15 min; updated Dec 8 after the search audit)
+Why: 14 of our 60 English pages had Google impressions in the last 7 days and 0 of the 40 Spanish pages. The audit
+found no technical block (all 100 sitemap URLs return 200, canonicals and hreflang valid; the one gap, the two homepages
+not naming each other, is fixed in the Dec 8 site release). Only Search Console shows whether Google indexed them.
+Open https://search.google.com/search-console and pick vicereplay.com, then:
+1. **Indexing → Sitemaps:** check `https://vicereplay.com/sitemap.xml` is listed; add `https://vicereplay.com/sitemap-es.xml` → Submit.
+2. **Indexing → Pages**, filter "sitemap-es.xml": screenshot the "Why pages aren't indexed" table and paste it here.
+3. **Performance → Search results**, date range 3 months, filter Page → "URLs containing" `/es/`: screenshot (our
+   automatic snapshot covers only 7 days).
+4. **URL inspection** (search bar at the top): paste each URL below, click "Test live URL", check that
+   "User-declared canonical" equals "Google-selected canonical", then **Request indexing**. Google allows only a
+   few a day: if it says the quota is used up, continue tomorrow in this order:
+   1. https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ (our page with the most impressions, position ~20)
+   2. https://vicereplay.com/guides/gta-6-gift-guide/ (updated Dec 8; Christmas window)
+   3. https://vicereplay.com/guides/gta-6-patch-notes/ (rewritten Dec 8 for 1.003.001)
+   4. https://vicereplay.com/es/guias/gta-6-notas-del-parche/
+   5. https://vicereplay.com/es/
+   6. https://vicereplay.com/es/guias/ps5-pro-gta-6-vale-la-pena/
+   7. https://vicereplay.com/es/guias/regalos-gta-6/
+   8. https://vicereplay.com/es/guias/
+   9. https://vicereplay.com/es/equipo/
+   10. https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/
+5. Tell the main chat "done: 5" with the screenshots; we read the reasons and fix what is ours. Background:
+   docs/SEARCH-CONSOLE-STEPS.md.
 
 ### 6. Related video on the 5 highest-opportunity Shorts (1 minute each)
 Links under a Short aren't clickable; "Related video" is the only tap from a Short (79 of 137 link hits so far were

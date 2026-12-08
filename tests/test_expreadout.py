@@ -20,6 +20,12 @@ class Arms(unittest.TestCase):
         self.assertIn(("2026-12-01", "variant", "8:00 AM", "gta6-sahara-arena-where", "A"), rows)
         self.assertIn(("2026-12-01", "control", "6:00 PM", "gta6-sell-jewelry-where", "B"), rows)
 
+    def test_dict_slot_record_does_not_crash(self):  # Dec 8: a {variant, control, slot} record crashed the readout
+        exp = dict(EXP, experiment_slots={"2026-12-01": {"variant": "x", "control": "y", "slot": "8:00 AM"}})
+        rows = ex.arms(exp, QUEUE, UPLOADS)
+        self.assertIn(("2026-12-01", "variant", "8:00 AM", "gta6-sahara-arena-where", "A"), rows)
+        self.assertIn(("2026-12-01", "control", "6:00 PM", "gta6-sell-jewelry-where", "B"), rows)
+
     def test_fair_pair_rules(self):
         v = {"slug": "gta6-sahara-arena-where", "applied": "already map-first"}
         c = {"slug": "gta6-sell-jewelry-where"}

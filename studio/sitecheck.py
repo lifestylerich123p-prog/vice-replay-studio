@@ -504,6 +504,9 @@ def check_site(site=SITE, today=None):
             elif lang != "x-default" and target != url and target in alts and canon.get(url) == url:
                 if not any(h == DOMAIN + url for _, h in alts[target]):
                     problems.append(f"hreflang not reciprocal: {url} -> {target} (no link back)")
+    for home, other in (("/", "/es/"), ("/es/", "/")):  # Dec 8 search audit: the homepages had no hreflang pair
+        if home in alts and other in alts and not any(lang != "x-default" and h == DOMAIN + other for lang, h in alts[home]):
+            problems.append(f"homepage {home} has no hreflang link to {other}")
     sm = site / "sitemap.xml"
     listed = set()
     if not sm.exists():

@@ -48,7 +48,10 @@ UNIQUE = "unavailable (Cloudflare Web Analytics offers no unique-visitor measure
 FUNNEL_PATHS = ["/progress/", "/es/progreso/", "/links/", "/guides/gta-6-map-leonida-places/", "/es/guias/mapa-gta-6/",
                 "/gear/", "/es/equipo/", "/",
                 # Impl 002.2 (owner Dec 6): the buying pages' arrivals by referring page (homepage -> PS5 Pro guide)
-                "/guides/gta-6-ps5-pro-worth-it/", "/es/guias/ps5-pro-gta-6-vale-la-pena/"]
+                "/guides/gta-6-ps5-pro-worth-it/", "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+                # Dec 8 (growth + monetization directive): where storage/SSD and gift-guide arrivals come from
+                "/guides/gta-6-gift-guide/", "/guides/gta-6-storage/", "/guides/gta-6-best-ssd/", "/guides/gta-6-xbox-storage-size/",
+                "/es/guias/espacio-gta-6/", "/es/guias/mejor-ssd-gta-6/", "/es/guias/gta-6-xbox-almacenamiento/", "/es/guias/regalos-gta-6/"]
 SOCIAL_HOSTS = ["www.facebook.com", "m.facebook.com", "l.facebook.com", "lm.facebook.com", "web.facebook.com",
                 "l.instagram.com", "www.instagram.com", "instagram.com", "www.youtube.com", "m.youtube.com", "youtube.com",
                 "www.tiktok.com", "tiktok.com", "t.co"]
@@ -286,6 +289,10 @@ def period(store, first, last):
                 out["events"][path] = out["events"].get(path, 0) + n
     out["spanish_page_views"] = sum(pv for p, (pv, _) in out["pages"].items() if p.startswith("/es/"))
     out["redirect_clicks"] = sum(c[3] for c in out["clicks"])
+    # Dec 8 (Amazon zero-clicks audit): the 600 ms /v/ redirect often leaves before its own page view is reported, so
+    # the pages it opens (funnel rows whose referring path is /v/...) count more of those taps: 92 vs 33 to Dec 8
+    out["v_referred_page_views"] = sum(r[4] for d in have for r in d.get("funnel", [])
+                                       if (r[3] or "").startswith("/v/") and not (r[3] or "").startswith("/v/test-"))
     return out
 
 

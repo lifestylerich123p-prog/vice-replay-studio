@@ -616,7 +616,7 @@ def grouped_cards(items, base, lang):
     order = ["map", "tips", "money", "news", "tech", "story", "archive"]
     out = ""
     for tp in order:
-        group = [g for g in items if topic(g[0]) == tp]
+        group = [g for g in items if topic(g[0]) == tp and g[0] not in CANONICAL]  # Dec 8: no card for a canonicalised duplicate
         if not group:
             continue
         out += f'<h2 class="cat">{TOPIC_NAMES[lang][tp]}</h2><div class="cards">' + "".join(
@@ -1605,9 +1605,11 @@ GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 # Spanish searchers ask for most (es-demand-and-guides.md), linking to the hub. No duplicate full listing on both.
 page("es/guias/", "Todas las guías de GTA 6 en español · Vice Replay", "Todas las guías de GTA 6 en español por tema: mapa y lugares, consejos, trucos, dinero, carros, ropa, consolas y noticias. Con fuentes y sin spoilers.",
      art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
-     + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
+     + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + (_mapv2.category_links(_map_v2_categories(), "es") if MAP_V2 else "") + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
 ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta-6", "como-ganar-dinero-gta-6", "carros-robados-gta-6",
-              "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6"]   # order = Spanish demand ranking, Nov 30
+              "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6",   # order = Spanish demand ranking, Nov 30
+              "ps5-pro-gta-6-vale-la-pena", "gta-6-notas-del-parche", "regalos-gta-6"]  # Dec 8 search audit: high-value pages /es/ did not link
+ALT.update({"": "es/", "es/": ""})  # Dec 8 search audit: / and /es/ had no hreflang pair ("" = the hand-written English home)
 _es_by = {g[0]: g for g in GUIDES_ES}
 _es_pop = "".join(f'<a class="card pic" href="/es/guias/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(_es_by[s][1])}" '
                   f'loading="lazy"><span><b>{html.escape(_es_by[s][1])}</b><small>{html.escape(_es_by[s][2])}</small></span></a>' for s in ES_POPULAR if s in _es_by)
@@ -1675,7 +1677,7 @@ card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{_mapv2.category_links(_map_v2_categories(), "en") if MAP_V2 else ""}{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
 
 # links page
 latest = GUIDES[0]
@@ -2143,7 +2145,7 @@ def refresh_home():
                    "<h1>Your GTA&nbsp;6 companion. <span>Find it. Track it.</span></h1>", doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r"<title>[^<]*</title>", "<title>Vice Replay: GTA 6 Map, Progress Tracker &amp; Guides</title>", doc2, count=1)
     doc2 = _re.sub(r'<meta name="description" content="[^"]*"',
-                   f'<meta name="description" content="Free GTA 6 companion: Rockstar\'s official Leonida map with {spots_line()}, a progress and completion tracker saved on your device, and quick sourced guides. No account, no spoilers."',
+                   f'<meta name="description" content="Free GTA 6 companion: the official Leonida map with {spots_line()}, a progress tracker saved on your device and sourced guides. No spoilers."',
                    doc2, count=1)
     doc2 = _re.sub(r'\s*<style id="vr-home-actions">.*?</style>', "", doc2, flags=_re.S)
     head, sep, rest = doc2.partition("</head>")  # Nov 29: earlier builds left blank lines in the head; keep it tidy
@@ -2176,7 +2178,10 @@ def refresh_home():
                        "sameAs": [YT, YT_ES, "https://www.tiktok.com/@vicereplay00", "https://www.instagram.com/vice.replaytv/"]}], ensure_ascii=False)
     doc2 = _re.sub(r'<script type="application/ld\+json" id="vr-org">.*?</script>', "", doc2, flags=_re.S)
     doc2 = _re.sub(r"\s+</head>", "\n</head>", doc2, count=1)  # Nov 24 audit: every build left one more blank line here
+    doc2 = _re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', "", doc2)  # Dec 8 search audit: / <-> /es/ hreflang
     head_extra = style + f'<script type="application/ld+json" id="vr-org">{org}</script>'
+    head_extra += (f'<link rel="alternate" hreflang="en" href="{DOMAIN}/"><link rel="alternate" hreflang="es" href="{DOMAIN}/es/">'
+                   f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}/">')
     if 'rel="manifest"' not in doc2:
         head_extra += ('<link rel="apple-touch-icon" href="/favicon.png"><link rel="manifest" href="/site.webmanifest">'
                        '<link rel="alternate" type="application/rss+xml" title="Vice Replay: GTA 6 news and guides" href="/feed.xml">')
@@ -2776,6 +2781,12 @@ QUICK_PICKS = {
          (QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
          (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
         'Not sure what fits? <a href="#vr-advisor">Storage advisor ↓</a>'),
+    # Dec 8 (Amazon zero-clicks audit): the most-visited buying page had its first link ~287 words / 2.8 phone screens down
+    "guides/gta-6-gift-guide/": ("en", "lede", "Quick answer: match their console",
+        "<b>PS5:</b> a DualSense controller or Sony's PULSE wireless headset. <b>Xbox Series X|S:</b> an Xbox Wireless Controller or the Xbox Wireless Headset. Each is the console maker's own, made for that console.",
+        [(QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"),
+         (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
+        'Other budgets and last-minute digital gifts: <a href="#vr-gifts">Gift finder ↓</a>'),
     "es/guias/mejor-ssd-gta-6/": ("es", "lede", "Respuesta rápida",
         "Cualquier PS5 (original, Slim o Pro) usa un <b>SSD M.2 NVMe, PCIe Gen4, con disipador</b> (Sony permite de 250 GB a 8 TB). 1 TB alcanza para GTA 6 y algunos juegos grandes; 2 TB, para toda tu biblioteca.",
         [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],

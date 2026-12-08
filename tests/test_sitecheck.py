@@ -47,6 +47,17 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("without tag=vicereplay-20", text)
         self.assertIn("not a direct amazon.com link", text)
 
+    def test_homepages_must_name_each_other(self):
+        # Dec 8 search audit: / and /es/ had no hreflang pair while every guide pair did
+        pair = (f'<link rel="alternate" hreflang="en" href="{D}/"><link rel="alternate" hreflang="es" href="{D}/es/">'
+                f'<link rel="alternate" hreflang="x-default" href="{D}/">')
+        unpaired = self.build({"/": page("Home", "/", '<a href="/es/">es</a>'), "/es/": page("Inicio", "/es/", '<a href="/">en</a>')},
+                              ["/", "/es/"])
+        self.assertIn("homepage / has no hreflang link to /es/", " | ".join(check_site(unpaired)["problems"]))
+        paired = self.build({"/": page("Home", "/", '<a href="/es/">es</a>', alts=pair),
+                             "/es/": page("Inicio", "/es/", '<a href="/">en</a>', alts=pair)}, ["/", "/es/"])
+        self.assertFalse([x for x in check_site(paired)["problems"] if "homepage" in x])
+
     def test_wrong_language_and_late_or_missing_disclosure(self):
         es_in_english = page("A es", "/es/guias/a/").replace('<html lang="es">', '<html lang="en">')
         link = '<a href="https://www.amazon.com/dp/B0TEST?tag=vicereplay-20">buy</a>'

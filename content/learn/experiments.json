@@ -1080,16 +1080,102 @@
    "id": "es-native-hook",
    "lang": "es",
    "variable": "first spoken line",
-   "status": "on hold since 2026-12-07 (owner Dec 7 pedro-handoff-dec7: 'Prioritize closing existing experiments before registering additional ones'; Pedro Dec 6 scout: fix the snapshot gap before more experiments start). Restart only after the running experiments are closed and history.jsonl shows >= 3 snapshots a day for a week; then one at a time, eligible Shorts in both slots, every application recorded.",
-   "variant": "first line is a natural Latin American Spanish question-answer hook ('¿Buscas X en GTA 6? Está aquí:') naming the place in the first 2 s",
+   "status": "running from 2026-12-10 (owner Dec 8 growth-monetization-dec8: 'For Spanish, test search-first questions, location guides and practical gameplay answers'); the only Spanish variable running; applied only to Spanish Shorts not rendered yet, each application recorded under 'applied' by the Spanish director before the render",
+   "variant": "first spoken line and title are the exact Spanish search question plus the answer ('¿Dónde vender joyas en GTA 6? En Little Cuba'), the place or answer named within 2 s",
    "control": "current first line",
    "applies_to": "Spanish location Shorts",
-   "experiment_slots": {},
-   "applied": [],
+   "experiment_slots": {
+    "2026-12-10": "7:00 PM",
+    "2026-12-11": "12:30 PM",
+    "2026-12-12": "7:00 PM",
+    "2026-12-18": "12:30 PM"
+   },
+   "applied": [
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-mercado-pulgas-es",
+     "lang": "es",
+     "first_line_es": "¿Dónde está el mercado de pulgas en GTA seis? Justo aquí: Tisha-Wocka.",
+     "title_es": "¿Dónde está el mercado de pulgas en GTA 6? Junto a Balsero #GTA6",
+     "control_same_day": "gta6-map-size-scale",
+     "date": "2026-12-10",
+     "slot": "7:00 PM",
+     "change": "first line 'GTA seis tiene su propio mercado de pulgas: Tisha-Wocka.' -> '¿Dónde está el mercado de pulgas en GTA seis? Justo aquí: Tisha-Wocka.'; title 'Dónde está el mercado de pulgas en GTA 6 🛍️ #GTA6' -> '¿Dónde está el mercado de pulgas en GTA 6? Junto a Balsero #GTA6'; hook_type_es -> question; first frame already the map pin on the Tisha-Wocka label (answer visible). Spanish fields only, answer from the claims ledger; pronounce_check + preflight --lang es passed 2026-12-08 (not rendered)"
+    },
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-white-fox-where",
+     "lang": "es",
+     "first_line_es": "¿Dónde encontrar el zorro blanco en GTA seis? Cerca de Emerald Springs.",
+     "title_es": "¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald Springs #GTA6",
+     "control_same_day": "gta6-giant-crab",
+     "date": "2026-12-11",
+     "slot": "12:30 PM",
+     "change": "first line 'En GTA seis se esconde un zorro blanco, y vive justo aquí.' -> '¿Dónde encontrar el zorro blanco en GTA seis? Cerca de Emerald Springs.'; title 'Dónde encontrar el zorro blanco en GTA 6 🦊 #GTA6' -> '¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald Springs #GTA6'; hook_type_es -> question; line 2 'Según las fuentes, está cerca de Emerald Springs.' -> 'Eso dicen las fuentes. Y un truco:' (no repeat, hedge kept); loop line 'Comenta sí, porque' -> 'Comenta sí. Y si te preguntan:'; first frame unchanged (kinetic card, the answer is spoken, not on the card). Spanish fields only, answer from the claims ledger; pronounce_check + preflight --lang es passed 2026-12-08 (not rendered)"
+    },
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-vercetti-portal",
+     "lang": "es",
+     "first_line_es": "¿Cómo conseguir la camisa de Tommy Vercetti en GTA seis? Con el portal al Vice City de dos mil dos.",
+     "title_es": "¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un portal #GTA6",
+     "control_same_day": "gta6-skunk-ape-where",
+     "date": "2026-12-12",
+     "slot": "7:00 PM",
+     "change": "first line 'GTA seis esconde un portal al Vice City de dos mil dos.' -> '¿Cómo conseguir la camisa de Tommy Vercetti en GTA seis? Con el portal al Vice City de dos mil dos.'; title 'Cómo conseguir la camisa de Tommy Vercetti en GTA 6 #GTA6' -> '¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un portal #GTA6'; hook_type_es -> question; loop line 'la moto de Tommy, porque' -> 'la moto de Tommy. Y si te preguntan:'; the exact search question is ~3 s spoken, so the answer lands at ~3 s, not ~2 s; Spanish script 50 -> 61 words. Spanish fields only, answer from the claims ledger; pronounce_check + preflight --lang es passed 2026-12-08 (not rendered)"
+    },
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-carro-paul-walker-es",
+     "lang": "es",
+     "first_line_es": "¿Dónde está el carro de Paul Walker en GTA seis? Escondido en una isla.",
+     "title_es": "¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6",
+     "control_same_day": "gta6-xbox-almacenamiento-es",
+     "date": "2026-12-18",
+     "slot": "12:30 PM",
+     "change": "first line 'En GTA seis, el carro de Paul Walker está escondido en una isla.' -> '¿Dónde está el carro de Paul Walker en GTA seis? Escondido en una isla.'; title 'Dónde está el carro de Paul Walker en GTA 6 #GTA6' -> '¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6'; hook_type_es -> question; first frame unchanged (kinetic card over a photo, the answer is spoken, not on the card); the control's Spanish title is already a question without the answer. Spanish fields only, answer from the claims ledger; pronounce_check + preflight --lang es passed 2026-12-08 (not rendered)"
+    }
+   ],
    "basis": "owner Dec 2 'Spanish-native hooks'; pronunciation check stays mandatory",
-   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): views, engaged views, average % viewed, subscribers gained, likes+comments+shares per 1,000 views, search share; viewed vs swiped away from Studio screenshots only; website referrals only through counted /v/ links",
+   "measure": "python -m studio.expreadout at 24 h / 72 h / 7 d: views and search views per Short (primary; Spanish subscribers per 1k can't be measured at ~11 views per Short, report counts only), average % viewed; same-day pairs only",
    "rules": "one variable at a time per channel; variant and control on the same day in the channel's two slots; no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent",
-   "status_before_hold": "planned (after es-length-short)"
+   "status_before_hold": "planned (after es-length-short)",
+   "status_before_hold_2": "on hold since 2026-12-07 (owner Dec 7 pedro-handoff-dec7: 'Prioritize closing existing experiments before registering additional ones'; Pedro Dec 6 scout: fix the snapshot gap before more experiments start). Restart only after the running experiments are closed and history.jsonl shows >= 3 snapshots a day for a week; then one at a time, eligible Shorts in both slots, every application recorded.",
+   "skipped": [
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-sell-jewelry-where",
+     "lang": "es",
+     "date": "2026-12-16",
+     "slot": "12:30 PM",
+     "control_same_day": "gta6-con-amigos-es",
+     "why": "not applied: studio.preflight --lang es already fails before any change (3 material claims 'reported': Little Cuba/top rate, Dunk pays less, pawn shops vs fences; each needs 2 independent sources read directly that state it); apply only after the evidence passes, then record it under 'applied'",
+     "proposed_first_line_es": "¿Dónde vender joyas en GTA seis? En Little Cuba.",
+     "proposed_title_es": "¿Dónde vender joyas en GTA 6? En Little Cuba #GTA6"
+    }
+   ],
+   "pairs": {
+    "2026-12-10": {
+     "variant": "gta6-mercado-pulgas-es",
+     "control": "gta6-map-size-scale",
+     "slot": "7:00 PM"
+    },
+    "2026-12-11": {
+     "variant": "gta6-white-fox-where",
+     "control": "gta6-giant-crab",
+     "slot": "12:30 PM"
+    },
+    "2026-12-12": {
+     "variant": "gta6-vercetti-portal",
+     "control": "gta6-skunk-ape-where",
+     "slot": "7:00 PM"
+    },
+    "2026-12-18": {
+     "variant": "gta6-carro-paul-walker-es",
+     "control": "gta6-xbox-almacenamiento-es",
+     "slot": "12:30 PM"
+    }
+   }
   },
   {
    "id": "en-cta-map-value",
@@ -1188,6 +1274,67 @@
     "rules": "missing data = unavailable, never 0; n < 5 per arm = preliminary; no causal claim; one video never proves a format",
     "stayed_to_watch": "Studio 'stayed to watch' only from an owner screenshot (/stats); otherwise unavailable (never estimated)",
     "engagement_ratio": "engaged views / views, reported as its own metric (owner Dec 6), not as stayed-to-watch"
+   }
+  },
+  {
+   "id": "en-named-next",
+   "lang": "en",
+   "variable": "end-card follow pill (series continuity + reason to follow)",
+   "status": "running from 2026-12-11 (owner Dec 8 growth-monetization-dec8: 'Test stronger opening hooks, series continuity and relevant subscription CTAs'); the only English variable running; opening-hook test (en-benefit-headline) waits until this one is read",
+   "variant": "the last card's pill names the next booked answer: 'NEXT: SKUNK APE · FOLLOW'",
+   "control": "bare number: 'SPOT #N NEXT: FOLLOW'",
+   "applies_to": "numbered English map-series Shorts not rendered yet on Dec 8 (no re-render of a finished Short)",
+   "applied": [
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-dexter-apartment-map",
+     "cta": "NEXT: SKUNK APE · FOLLOW",
+     "promise": "gta6-skunk-ape-where EN 2026-12-11 6:00 PM",
+     "date": "2026-12-11",
+     "slot": "8:00 AM",
+     "change": "end-card pill 'SPOT #N NEXT: FOLLOW' -> 'NEXT: SKUNK APE · FOLLOW' (names gta6-skunk-ape-where EN 2026-12-11 6:00 PM)"
+    },
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-silent-hill-hotel",
+     "cta": "NEXT: VERCETTI · FOLLOW",
+     "promise": "gta6-vercetti-portal EN 2026-12-13 8:00 AM",
+     "date": "2026-12-12",
+     "slot": "6:00 PM",
+     "change": "end-card pill 'SPOT #N NEXT: FOLLOW' -> 'NEXT: VERCETTI · FOLLOW' (names gta6-vercetti-portal EN 2026-12-13 8:00 AM)"
+    },
+    {
+     "at": "2026-12-08",
+     "slug": "gta6-vercetti-portal",
+     "cta": "NEXT: MAP SIZE · FOLLOW",
+     "promise": "gta6-map-size-scale EN 2026-12-13 6:00 PM",
+     "date": "2026-12-13",
+     "slot": "8:00 AM",
+     "change": "end-card pill 'SPOT #N NEXT: FOLLOW' -> 'NEXT: MAP SIZE · FOLLOW' (names gta6-map-size-scale EN 2026-12-13 6:00 PM)"
+    }
+   ],
+   "basis": "Dec 8 conversion investigation (YouTube Analytics, data to Dec 6): 16 location Shorts, 6,512 views, 0 subscribers in 28 days; post-launch numbered Shorts 9 Shorts / 4,503 views / 1 subscriber; every Short already ends on a follow pill, so the test changes what the pill promises, not whether there is one",
+   "measure": "python -m studio.expreadout (24 h / 72 h / 7 d per pair): subscribers gained per 1,000 engaged views (primary, 72 h and 7 d), views of the named next Short (secondary); subscribers per 1k compared only with 5+ Shorts and 3,000+ views per arm, so 14 days are exploratory: at ~0.2 subscribers per 1k only a 5x lift would show",
+   "rules": "one variable at a time per channel; a moved or held named Short means its promise is re-checked before upload (the pill names the next answer, so a swap breaks it); no permanent format decision before 10+ fair pairs over at least two weeks with 72 h and 7 d agreeing; the owner decides anything permanent",
+   "pairs": {
+    "2026-12-11": {
+     "variant": "gta6-dexter-apartment-map",
+     "control": "gta6-skunk-ape-where"
+    },
+    "2026-12-12": {
+     "variant": "gta6-silent-hill-hotel",
+     "control": null,
+     "note": "unpaired (the other slot is a non-series Short): read against the matched-age location baseline only"
+    },
+    "2026-12-13": {
+     "variant": "gta6-vercetti-portal",
+     "control": "gta6-map-size-scale"
+    }
+   },
+   "experiment_slots": {
+    "2026-12-11": "8:00 AM",
+    "2026-12-12": "6:00 PM",
+    "2026-12-13": "8:00 AM"
    }
   }
  ],

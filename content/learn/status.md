@@ -1,15 +1,15 @@
-# Vice Replay status (Tue Dec 8, 2:37 PM ET, `python -m studio.status`)
+# Vice Replay status (Tue Dec 8, 3:30 PM ET, `python -m studio.status`)
 
 ## Health
-Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
-- 🟡 Learner is 1.7 days old (last refresh Dec 5): run python -m studio.learn --mine so the scorecard sees the new Shorts
-- 🟡 5 Reels are overdue in reels_queue.json: run studio.instagram_upload --queue
-- 🟡 Website: live updates page: newest line is from Nov 30, 3 PM ET (7 days ago): add today's news to site/live.json
+Last check (2026-12-08 19:35 UTC, `python -m studio.doctor`)
+- 🔴 Booked EN short gta6-black-bear-where (Thu 8:00 AM) isn't ready: not rendered. Re-render it now
+- 🔴 Disk: 1.7 GB free
+- 🟡 Map series numbers out of order (a Short was moved): EN gta6-ghost-ship-where is #22, says #23, EN gta6-hunting-where is #23, says #24, EN gta6-sell-cars-where is #24, says #25, EN gta6-garage-locations is #25, says #26: run `python -m studio.mapseries number`, then re-render with `python -m studio.ship`
+- 🟡 Website: live updates page: newest line is from Nov 30, 3 PM ET (8 days ago): add today's news to site/live.json
+- 🟡 Today's daily run is on GitHub (claude/daily-2026-12-08) but not merged yet: python -m studio.runsafe inbox, then python -m studio.runsafe merge claude/daily-2026-12-08
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
 - ⚠️ OWNER Mon 4:45 PM december-plan-week1 [main]: FOR THE NEXT 1:05 PM REPORT (one line + 3 proposals). Week 1 (Dec 1-7): EN 13/13 due slots public, ES 13/14 (tattoo y5GdfhrwDvM private on purpose), 0 missed by
-- Mon 12:42 PM wakeup AIm2QYbVff8 gta6-barber-shop-where es [worker]: ES 12:30 PM Short (the barber-shop replacement-candidate that qualified under the source policy) verified public on YouTube; comment posted (no --ig).
-- Mon 1:25 PM es-director [worker]: URGENT metadata item done before its 12:00 ET Dec 8 deadline: ES title of scheduled gta6-interactive-map-howto (KYdaOJ_yEQA) corrected from "con todos los lugar
 - Mon 1:55 PM daily-report [main]: 1:05 PM report (Dec 7): approvals verify = only the held tattoo ES (y5GdfhrwDvM, private by design); calcheck --live 1 known problem (same tattoo); sitecheck --
 - Mon 2:50 PM inventory [worker]: hunting-where ES Dec 13 7PM + EN Dec 15 cleared (13/13 quotes, no blockers under the current policy). comprar-casas-es ES Dec 13 12:30PM REPLACED by general ES 
 - Mon 4:30 PM locintel-review [worker]: Review of the 26 location-registry status flips (main asked): NOT evidence-based. The registry classifier gives opposite statuses depending on which container r
@@ -30,6 +30,8 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - Tue 2:35 PM longform-check [main]: Long-form (Analytics thru Dec 5, lifetime, preliminary): ATM guide 6 views (2 search) / 4 min / 43.6% viewed / +0 subs; map-secrets 4 views (2 search) / 2 min /
 - Tue 2:35 PM amazon-recovery [main]: Amazon recovery live (site 125059f, verified 14:10 ET): quick answer+pick on 10 storage/gear pages, on-page affiliate click count from Dec 9, funnel in studio.f
 - Tue 2:35 PM instagram [main]: Instagram Dec 8: Reels DgsnJmbBX8K (13:05) + DgsuPG_oTsz (14:08) posted; drain fix (after a spacing gap it waits the measured remainder, not 60 min; test added)
+- Tue 2:50 PM inventory [worker]: momentum: none (winners interactive-map 5.4x and ps5-ssd 10x have no READY unbooked follow-up; opportunities READY none). Held items: ninja-turtles EN Dec 12 an
+- Tue 3:07 PM upgrades [main]: Dec 8 upgrade pass (studio eae13b52 + site 8292a3b9 released, live-verified): patch-notes guides EN+ES now cover update 1.003.001 (4 sources) + live hubs; new p
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
@@ -41,7 +43,7 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - 322 views: GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Sh
 - 18 views: GTA 6 Focus: how to raise it #GTA6 #Shorts
 - 🔥 TAKING OFF: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Short (505 views, 16/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~18,252 units usable today (~121 uploads), resets 3 AM ET
+- Quota: ~18,210 units usable today (~121 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 0 subscribers, 996 views, 36 videos
@@ -66,20 +68,20 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - 66 views: GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts
 - 15 views: No compres el SSD equivocado para PS5 #GTA6
 - 53 views: Dónde encontrar el ovni en GTA 6 #GTA6
-- 29 views: ¿Vale la pena la PS5 Pro para GTA 6? #GTA6
-- 52 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
+- 30 views: ¿Vale la pena la PS5 Pro para GTA 6? #GTA6
+- 53 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
 - 13 views: Dónde cortarte el pelo en GTA 6 💈 #GTA6
-- 12 views: GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6
+- 14 views: GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6
 - 1 views: Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6
 - ⏰ Tue 7:00 PM: Dónde está el dinero del loro en GTA 6 #GTA6
 - ⏰ Wed 12:30 PM: Lugares con nombre en español en el mapa de GTA 6 #GTA6
 - ⏰ Wed 7:00 PM: Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6
 
 ## Instagram
-- Posted today: 2
+- Posted today: 3
   - gta6-interactive-map-howto: https://www.instagram.com/reel/DgsnJmbBX8K/
   - gta6-military-base-jets: https://www.instagram.com/reel/DgsuPG_oTsz/
-- Next 12-08 08:05: gta6-focus-how-to-raise
+  - gta6-focus-how-to-raise: https://www.instagram.com/reel/Dgs1VbdSiII/
 - Next 12-08 18:05: gta6-atm-robbery-guide
 - Next 12-09 08:05: gta6-bank-vault-how
 - Next 12-09 18:05: gta6-vintage-stanier
@@ -88,7 +90,7 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - Website, last 7 complete days ET (Dec 1-Dec 7) ESTIMATE (Cloudflare sampled): 395 page views, 290 visits (arrivals from outside, not people)
 - Previous 7 days (Nov 24-Nov 30): 286 page views, 149 visits; change +38% page views, +95% visits
 - Counter health: OK, 181 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 2:37 PM ET): 17 page views, 14 visits
+- Today (PARTIAL, through 3:30 PM ET): 17 page views, 14 visits
 - Visits by source: Direct / none 258, Google 10, Facebook 8, Instagram 5, DuckDuckGo 5, YouTube 3, Other 1 (sum 290)
 - Top landing pages (visits): /guides/gta-6-gift-guide/ 27, / 26, /guides/gta-6-vs-gta-5/ 21, /es/guias/robar-cajeros-gta-6/ 21, /guides/gta-6-map-leonida-places/ 15, /v/ig/ 14
 - Spanish pages: 81 page views; redirect clicks (/v/ + typed short paths): 17
@@ -98,19 +100,19 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - Includes the owner's own visits and our browser checks (Cloudflare can't separate them)
 
 ## Learning
-- Lessons: 60 (15 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
+- Lessons: 62 (15 open/monitoring); 3 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift); unenforced: none
 - First-pass publishing: 31/52 (60%) approved items never hit a quality hold (quality holds: QA 6, English words on the Spanish Short's scr 3, title doesn't start with GTA 6 2)
 - Corrections after production: 54 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (145.2 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
+- Everygen: 56 credits VERIFIED (provider reading 2026-12-08T20:17:37Z, 56 purchased + 0 plan)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18
 - released/failed setup:ledger-check (setup only, nothing spent)
 - released/failed setup:spanish-check (test only)
-- reconcile 2026-11-30T08:14 -> 2026-12-01T13:02: balance -0, ledger 0: matches the ledger
 - reconcile 2026-12-01T13:02 -> 2026-12-02T18:22: balance -0, ledger 0: matches the ledger
+- reconcile 2026-12-02T18:22 -> 2026-12-08T20:17: balance -0, ledger 0: matches the ledger
 - provider-history audit (2026-11-19 -> 2026-11-30): chain CLOSES at the verified reading; 933 purchased credits: what-if-arena 700, vice-replay 196, clipcircuit (inferred) 37; plan 500: vice-replay 277, what-if-arena 89, what-if-arena (probable, unverified) 97, unidentified 37; failed generations 0
 - attributed vice-replay: experiment 266, production 207 (total 473)
 - attributed what-if-arena: experiment 186, production 688, development 12 (total 886)

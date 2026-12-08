@@ -135,7 +135,7 @@ class QuickPicks(unittest.TestCase):
         base = set(json.loads((ROOT / "rights" / "licensing-requests.json").read_text())["commercial_baseline"]["affiliate_pages"])
         block = BUILD[BUILD.index("QUICK_PICKS = {"):BUILD.index("def quick_pick_box")]
         keys = re.findall(r'^    "([a-z0-9/-]+/)": \("(?:en|es)"', block, re.M)
-        self.assertEqual(len(keys), 10)
+        self.assertEqual(len(keys), 11)  # Dec 8: + gift guide (on the baseline; match-their-console picks)
         for k in keys:
             self.assertIn("/" + k, base)
         self.assertNotRegex(block, r"[$€]\s?\d|\d+\.\d\d\b")            # no typed prices

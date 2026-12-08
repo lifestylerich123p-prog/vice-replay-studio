@@ -2,32 +2,7 @@
  "pages": 321,
  "indexable": 100,
  "sitemap": 100,
- "weakly_linked": [
-  [
-   2,
-   "/es/mapa/fauna/"
-  ],
-  [
-   2,
-   "/es/mapa/lugares/"
-  ],
-  [
-   2,
-   "/es/mapa/talleres-de-tuneo/"
-  ],
-  [
-   2,
-   "/map/mod-shops/"
-  ],
-  [
-   2,
-   "/map/places/"
-  ],
-  [
-   2,
-   "/map/wildlife/"
-  ]
- ],
+ "weakly_linked": [],
  "problems": [],
  "warnings": [
   "no meta description on /e/aff/",
@@ -57,13 +32,8 @@
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
   "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
-  "weakly linked page (2 internal links in): /es/mapa/fauna/",
-  "weakly linked page (2 internal links in): /es/mapa/lugares/",
-  "weakly linked page (2 internal links in): /es/mapa/talleres-de-tuneo/",
-  "weakly linked page (2 internal links in): /map/mod-shops/",
-  "weakly linked page (2 internal links in): /map/places/",
-  "weakly linked page (2 internal links in): /map/wildlife/"
+  "site checkout has uncommitted changes (23 file(s)): publish or discard them"
  ],
- "site_commit": "8292a3b9a177",
- "checked_at": "2026-12-08T20:06"
+ "site_commit": "a21903401d47",
+ "checked_at": "2026-12-08T20:30"
 }

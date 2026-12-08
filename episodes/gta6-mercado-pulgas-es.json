@@ -11,7 +11,7 @@
  "short_title": "GTA 6: where the Tisha-Wocka flea market is #GTA6 #Shorts",
  "short_description": "Spanish-channel-only location discovery (Phase 9): Tisha-Wocka Flea Market, labelled on Rockstar's official map.",
  "short_es": {
-  "title": "Dónde está el mercado de pulgas en GTA 6 🛍️ #GTA6",
+  "title": "¿Dónde está el mercado de pulgas en GTA 6? Junto a Balsero #GTA6",
   "description": "GTA 6 ubicaciones: el mercado de pulgas Tisha-Wocka está marcado en el mapa oficial de Rockstar, al norte del aeropuerto de Vice City y junto al barrio Balsero. La descripción de Vice City de Rockstar lo menciona por sus 'marcas de imitación' (según Game Informer). Una wiki de fans dice que se inspira en el mercado de pulgas de Opa-locka, en Miami; Rockstar no lo ha confirmado. Sin spoilers.\n\n📍 Lugar #36 de nuestra serie del mapa de GTA 6.\n\nMapa: Rockstar Games (mapa oficial de Leonida). Fuentes: Game Informer, The Games Wiki.",
   "tags": [
    "GTA 6 mercado de pulgas",
@@ -47,7 +47,7 @@
  ],
  "site_target_es": "/es/guias/mapa-gta-6/",
  "hook_type": "immediate-answer",
- "hook_type_es": "immediate-answer",
+ "hook_type_es": "question",
  "first_frame": "map-pin (zoom): Tisha-Wocka Flea Market label on Rockstar's official map",
  "format_test": "Spanish-first location discovery (Phase 9 #10.3)",
  "claim_status": "community-found",
@@ -141,7 +141,7 @@
    "headline": "MERCADO DE PULGAS",
    "headline_es": "MERCADO DE PULGAS",
    "text": "GTA 6 has its own flea market: Tisha-Wocka.",
-   "text_es": "GTA seis tiene su propio mercado de pulgas: Tisha-Wocka.",
+   "text_es": "¿Dónde está el mercado de pulgas en GTA seis? Justo aquí: Tisha-Wocka.",
    "keep_media": true,
    "chart": {
     "type": "map",

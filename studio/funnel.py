@@ -88,6 +88,10 @@ def funnel(store=None, now=None, site=SITE):
     return {"window": f"{p['first']}..{p['last']} ET", "complete": p["complete"], "exact": p["exact"],
             "visits": p["visits"], "page_views": p["page_views"],
             "from_youtube": {"referrer_visits": yt, "counted_link_clicks": yt_links},
+            # every counted /v/ link (Shorts, bio, channel): redirect loads vs the arrivals they sent; the larger is the
+            # better count of taps (same rule as studio.webcampaigns); only funnel pages report referring paths
+            "video_link_taps": {"redirect_loads": sum(c[3] for c in p["clicks"] if c[1].startswith("/v/") and not c[1].startswith("/v/test-")),
+                                "arrivals_from_v_links": p.get("v_referred_page_views", 0)},
             "site_affiliate_clicks": site_affiliate_clicks(store.get("days") or {}, p["first"], p["last"]),
             "buying_guide_page_views": sum(bg.values()), "buying_guides": {k: v for k, v in bg.items() if v},
             "buying_guide_count": len(guides), "hub_page_views_with_picks": hub_pv, "amazon": amz, "period": p}
@@ -126,6 +130,9 @@ def lines(f=None):
     yt = f["from_youtube"]
     L = [f"Funnel, video -> site ({f['window']}): {yt['referrer_visits']} visits with a YouTube referrer + "
          f"{yt['counted_link_clicks']} clicks on our counted video/channel links (/v/...); YouTube views: studio.learn / Studio",
+         f"Funnel, all counted /v/ links ({f['window']}): {max(f['video_link_taps']['redirect_loads'], f['video_link_taps']['arrivals_from_v_links'])} taps "
+         f"(larger of {f['video_link_taps']['redirect_loads']} redirect loads and {f['video_link_taps']['arrivals_from_v_links']} arrivals they sent; "
+         "taps, not people)",
          f"Funnel, website side ({f['window']}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
          f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}); "
          f"home + links pages, which also carry a few picks: {f['hub_page_views_with_picks']} page views",

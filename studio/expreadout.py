@@ -58,6 +58,8 @@ def arms(exp, queue=None, uploads=None):
             vid_of.setdefault(u.get("slug"), vid)
     out = []
     for day, vslot in sorted((exp.get("experiment_slots") or {}).items()):
+        if isinstance(vslot, dict):  # Dec 8: a {variant, control, slot} record crashed the 1 PM readout; read its slot
+            vslot = vslot.get("slot")
         cslot = next(s for s in SLOTS[lang] if s != vslot)
         for arm, slot in (("variant", vslot), ("control", cslot)):
             slug = by_slot.get((day, slot))
