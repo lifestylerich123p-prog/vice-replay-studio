@@ -1409,6 +1409,30 @@
    "measurement": "Releases on Dec 8+ do not stop on search-es-accents-typo; a repeat goes through studio.lessons repeat.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-named-vehicle-wrong-photo",
+   "date": "2026-12-08",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "A card or line named a car over a photo of a different car (twice)",
+   "what_happened": "Independent reviews of the vehicles long guide failed two renders for the same mistake: review 2, the '64 MAMBA GT FOR RANDY card on an off-road truck photo; review 4, the opening card and narration naming the Mamba GT for 14 s over a close-up of a different, specific car (wyman-car-collection-02). Render 5 had the same opening and still passed review 3.",
+   "expected": "A background behind a card or line that names a vehicle shows that vehicle's official photo or no specific vehicle.",
+   "evidence": "scratchpad review results for reviews 2 and 4 (Dec 8), recorded in content/learn/longform-reviews.json; docs/LONGFORM-GUIDE-VEHICLES.md",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Backgrounds were picked for mood (car photos for a car video) and checked by eye card by card; no rule tied a named vehicle to the photo behind it, and the Mamba GT has no official picture, so any car photo was the wrong car. The review-2 fix changed only the card the reviewer named."
+   },
+   "correction": "Seg 0 moved to a car-free official shot (vice-city-01); every card naming the Mamba GT sits on a skyline; render 7 goes to a fresh review.",
+   "prevention": {
+    "kind": "gate",
+    "ref": "studio/vehicle_photos.py::def problems"
+   },
+   "measurement": "studio.longform check blocks with 'card photo:' when a named vehicle plays over a different vehicle's photo; tests/test_vehicle_photos.py; 0 of 179 episodes flagged today, both failed versions of the guide flagged.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

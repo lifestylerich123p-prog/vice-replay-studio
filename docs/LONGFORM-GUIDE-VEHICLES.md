@@ -95,8 +95,21 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
 - Render 6 (Dec 8, 2:39, SHA dd6b3eb1...b6b8): chapters 0:00 / 0:14 / 0:35 / 0:52 / 1:06 / 1:24 / 1:38 / 1:50 / 2:08 /
   2:22 (each at or just after its cut; the 1:24 chapter starts 0.49 s after the seg 7 cut, inside the next line's
   first words' lead-in), `studio.vice publish` no blockers, -14.2 LUFS, true peak -1.4 dBFS, 0 silences, 0 black runs.
-  Every changed card checked on the contact sheets (seg 0, 1, 2, 4, 6, 9, 10). Review 4 (fresh-context, packet only)
-  started on this SHA.
+  Every changed card checked on the contact sheets (seg 0, 1, 2, 4, 6, 9, 10).
+- Review 4 (render 6, SHA dd6b3eb1..., fresh-context reviewer, packet only, Dec 8): FAIL, one must-fix (recorded with
+  `studio.longform review --verdict fail`): the opening card's sub line and the narration name the Mamba GT for 14 s
+  over a close-up of a different, specific car (wyman-car-collection-02, also in render 5), the same kind of error as
+  review 2. Both earlier failures confirmed fixed; timing presented consistently everywhere. Fixed for render 7: seg 0
+  on a car-free official shot (vice-city-01, the Vice City sign). Findings also applied: seg 2 narration says who gets
+  the location ("sends your location to the cops", claim 2's GTABase quote, matching the card); seg 9 narration says
+  what the card says (Pay 'n' Spray and Randy "also buy cars with a Standard tracker", claim 19); the description's
+  timing line names PowerPyx and Shacknews like the card; seg 8 card order follows the narration ("BUY GARAGES." then
+  "NO HOUSES."); seg 4's sub removed (it duplicated the caption); seg 7 moved off the Stanier shown in seg 4
+  (vice-city-11). Not done: Pay 'n' Spray / Randy locations (no per-location verification; "guides count 19" stays),
+  registration cost (sources conflict), what happens to a destroyed registered car (no source), thumbnail wording,
+  the sub/caption overlap on seg 5 and 11 (different wording). Prevention: `studio.vehicle_photos` (a blocker in the
+  long-form gate; lesson L-named-vehicle-wrong-photo) flags any card or line naming a vehicle over a different
+  vehicle's photo, including photos the renderer picked itself.
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256

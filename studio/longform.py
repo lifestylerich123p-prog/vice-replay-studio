@@ -17,7 +17,8 @@ Checks (blockers must be fixed; reviews hold the video as NEEDS_REVIEW):
             no removed/cut claim in the render or on the page it links to
   format    a searchable guide/tutorial (owner: never a compilation of Shorts), title mentions GTA 6, <= 100 chars
   render    current render (newer than the episode), 1920x1080, audio stream, duration inside the configured range,
-            1280x720 custom thumbnail; studio.vice publish (rights, safety, QC: frames, loudness, captions, silent start)
+            1280x720 custom thumbnail; studio.vice publish (rights, safety, QC: frames, loudness, captions, silent start);
+            no card or line that names a vehicle over a photo of a different one (studio.vehicle_photos)
   licensing the description as it will be sent keeps the not-affiliated line and carries no affiliate, Amazon,
             sponsor, paid-promotion or discount-code text (Take-Two request unanswered: no new commercial use); the
             episode is not marked monetized/sponsored; the pinned comment gets the same scan
@@ -182,6 +183,8 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
                          f"episodes/{slug}.json)")
         block.extend("sources: " + p for p in sources.rendered_claim_problems(ep, video))
         block.extend("sources: " + p for p in sources.site_claim_problems(ep, ("en",)))
+        from . import vehicle_photos  # reviews 2 + 4 of the vehicles guide (lesson L-named-vehicle-wrong-photo)
+        block.extend("card photo: " + p for p in vehicle_photos.problems(ep, slug))
         p = ap._probe(video) or {}
         info["duration"] = round(p.get("dur", 0), 1)
         if (p.get("w"), p.get("h")) != (1920, 1080):
