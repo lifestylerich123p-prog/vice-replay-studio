@@ -10,7 +10,7 @@ Razer links live on the gear pages · Amazon payment info · #22 storage video p
 - **URGENT** (security / financial / account risk): none.
 - **PRIORITY:** none open. #22 (storage long video + Related video) was DONE Dec 7 ~4:05 PM ET and verified (section D, #22);
   its 24 h / 72 h / 7 d readouts run in the 1:05 PM report.
-- **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#20; #23 PS5 photos for the SSD install Short (Dec 7, optional, only with an SSD at hand). (#8 research sites: done Dec 1, verified.)
+- **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#20; #23 PS5 photos for the SSD install Short (Dec 7, optional, only with an SSD at hand; since Dec 8 not needed to publish: the Short runs on our own diagrams, EN + ES reserves; photos would only upgrade it, don't re-ask). (#8 research sites: done Dec 1, verified.)
 - **HOLD** (waiting on evidence, not on you): booked Shorts whose sources are being re-read directly now that the hosts are open (Dec 1 audit); anything that still can't be verified stays held with its series number. Candidate list: content/research/2026-12-01/candidates.md.
 - **AUTO** (done without you): publishing through the gate, wake-ups (studio.wakeup), Instagram queue, fact audits,
   affiliate scans, site fixes, research, backups check (1:35 PM).
