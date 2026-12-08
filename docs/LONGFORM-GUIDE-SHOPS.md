@@ -49,3 +49,17 @@ owner-request exception). This is the first one, chosen from data, not taste.
 24 h / 72 h / 7 d / 28 d views, average view duration and search share (studio.growth), plus clicks on /map from its
 description (studio.webcampaigns `place`). One long video never proves or kills the format; the next guide is chosen
 by the same search data.
+
+## Production record (Dec 8, main chat)
+- Episode: `episodes/gta6-shops-guide.json`, 14 segments / 11 chapters, ~410 words, 16:9, render in
+  `output/gta6-shops-guide/`. 26 claims, every one confirmed with 2+ directly read sources and machine-verified quotes
+  (56/56, `python -m studio.sourcecheck episode gta6-shops-guide --apply`); fact check recorded Dec 8.
+- Changed from the plan above because a second direct source was missing: Flip Flop House is named by county
+  (Mariana) only, not by street (Sunbelt Highway is in search summaries only); no Stock 305 "Ultimate only" line (one
+  direct source); no prices, no store counters, no jewelry "rating" wording (narrowed to Game8/GTABase/GamesRadar's
+  "pays high / pays low").
+- Added because two direct sources agree: wear style to cover your face (PC Gamer + GamesRadar), fences by chapter
+  (Brian and Donnie in Key Lento, Ch. 1; Dunk, Ch. 2; Yasmani, Ch. 3), drop box vs pay on the spot, garage drop-off
+  from Chapter 3, clear your wanted level before selling, Style > Footwear map filter, 67 clothing stores in 5 types.
+- Conflicts recorded in the ledger: LibertyCity's 68 stores (summary only) vs 67; PC Gamer's extra condition and fee
+  for the garage drop-off.

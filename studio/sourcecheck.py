@@ -251,7 +251,11 @@ def adopt(audit_path, apply=False, root=ROOT):
     return slug, added, created
 
 
-def access(hosts):
+def access(hosts, fetch=None):
+    """Dec 8 (lesson: a bare domain such as pcgamer.com was recorded proxy-refused while www.pcgamer.com reads fine):
+    when a bare two-label host is refused by the proxy, the www. host is tried too and the entry says which host
+    was actually tested ("via")."""
+    fetch = fetch or fetch_raw
     try:
         cur = json.loads(ACCESS.read_text())
     except (OSError, ValueError):
@@ -260,10 +264,17 @@ def access(hosts):
                     "bot-protected = the SITE's own bot check (e.g. Cloudflare 403), not our network policy: never "
                     "worked around, use another source; proxy-refused = this environment's network policy.")
     for h in hosts:
-        code, body, rc = fetch_raw(f"https://{h}/", timeout=25)
-        cur["hosts"][h] = {"status": classify(code, body, rc), "http": code, "tested": today(),
-                           "server": None}
-        print(f"{h:32} {cur['hosts'][h]['status']} (HTTP {code})")
+        code, body, rc = fetch(f"https://{h}/", timeout=25)
+        status, via = classify(code, body, rc), None
+        if status == "proxy-refused" and not h.startswith("www.") and h.count(".") == 1:
+            c2, b2, r2 = fetch(f"https://www.{h}/", timeout=25)
+            s2 = classify(c2, b2, r2)
+            if s2 != "proxy-refused":
+                code, status, via = c2, s2, f"www.{h}"
+        cur["hosts"][h] = {"status": status, "http": code, "tested": today(), "server": None}
+        if via:
+            cur["hosts"][h]["via"] = via
+        print(f"{h:32} {status} (HTTP {code})" + (f" via {via}" if via else ""))
     ACCESS.write_text(json.dumps(cur, indent=1, ensure_ascii=False) + "\n")
     return cur
 

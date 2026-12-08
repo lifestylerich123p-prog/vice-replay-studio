@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-08 | gta6-shops-guide | video | GTA 6 Shops Guide: Where to Buy Shoes, Clothes and Masks (long-form #1, 16:9, owner posts) | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | - |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |

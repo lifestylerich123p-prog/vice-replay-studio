@@ -4,13 +4,13 @@
   "www.gtabase.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-06",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.powerpyx.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-06",
+   "tested": "2026-12-08",
    "server": null
   },
   "egamers.io": {
@@ -46,7 +46,7 @@
   "www.dexerto.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-06",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.videogameschronicle.com": {
@@ -58,7 +58,7 @@
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-04",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.tweaktown.com": {
@@ -76,7 +76,7 @@
   "www.gamesradar.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.shacknews.com": {
@@ -657,6 +657,48 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-07",
+   "server": null
+  },
+  "www.pcgamesn.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "xboxplay.games": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.xboxplay.games": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "gamertweak.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.playnews.gg": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.keengamer.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.gtaboss.gg": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
    "server": null
   }
  },

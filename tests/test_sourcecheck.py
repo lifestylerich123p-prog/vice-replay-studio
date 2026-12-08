@@ -105,3 +105,32 @@ class SemanticSupportGate(unittest.TestCase):
         c = {"claim": "X is in Salton", "kind": "game", "evidence": [self.ev("https://www.powerpyx.com/a", "explicit"),
                                                                      self.ev("https://www.powerpyx.com/b", "contradicts")]}
         self.assertEqual(sources.verdict(c)[0], "conflicting")
+
+
+class AccessWww(unittest.TestCase):
+    """Dec 8: a bare domain refused by the proxy is retried as www. before it is recorded as refused."""
+    def run_access(self, answers):
+        calls = []
+        def fake(url, timeout=25):
+            calls.append(url)
+            return answers[url]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(sourcecheck, "ACCESS", Path(d) / "a.json"):
+            cur = sourcecheck.access(list({u.split("/")[2] for u in answers if "www." not in u} or answers), fetch=fake)
+        return cur, calls
+
+    def test_bare_domain_refused_but_www_readable_is_readable_via_www(self):
+        cur, calls = self.run_access({"https://example.com/": (0, "", 56),
+                                      "https://www.example.com/": (200, "x" * 2000, 0)})
+        self.assertEqual(cur["hosts"]["example.com"]["status"], "readable")
+        self.assertEqual(cur["hosts"]["example.com"]["via"], "www.example.com")
+        self.assertEqual(calls, ["https://example.com/", "https://www.example.com/"])
+
+    def test_both_refused_stays_refused_without_via(self):
+        cur, _ = self.run_access({"https://example.com/": (0, "", 56), "https://www.example.com/": (0, "", 56)})
+        self.assertEqual(cur["hosts"]["example.com"]["status"], "proxy-refused")
+        self.assertNotIn("via", cur["hosts"]["example.com"])
+
+    def test_readable_bare_domain_is_not_retried(self):
+        cur, calls = self.run_access({"https://example.com/": (200, "x" * 2000, 0)})
+        self.assertEqual(cur["hosts"]["example.com"]["status"], "readable")
+        self.assertEqual(calls, ["https://example.com/"])
