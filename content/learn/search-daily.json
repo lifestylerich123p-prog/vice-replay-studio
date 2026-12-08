@@ -1,5 +1,5 @@
 {
- "covered_to": "2026-12-04",
+ "covered_to": "2026-12-06",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows)",
  "pages": {
   "/": {
@@ -72,6 +72,16 @@
     "clicks": 0,
     "impressions": 5,
     "position": 6.0
+   },
+   "2026-12-05": {
+    "clicks": 0,
+    "impressions": 8,
+    "position": 6.0
+   },
+   "2026-12-06": {
+    "clicks": 2,
+    "impressions": 10,
+    "position": 10.8
    }
   },
   "/guides/gta-6-ps5-pro-worth-it/": {
@@ -139,6 +149,16 @@
     "clicks": 0,
     "impressions": 5,
     "position": 8.8
+   },
+   "2026-12-05": {
+    "clicks": 0,
+    "impressions": 3,
+    "position": 14.6667
+   },
+   "2026-12-06": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 49.0
    }
   },
   "/links/": {

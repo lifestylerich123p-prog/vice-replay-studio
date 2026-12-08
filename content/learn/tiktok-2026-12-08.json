@@ -1,0 +1,46 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-08 ~1:40 PM ET, last_7dT (videos created Dec 1 - Dec 7); the Social Media connector was not used",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-02T21:54:21",
+   "GTA 6 gift guide 🎁 PS5 or Xbox? Here's what actually works. Free gift finder: vicereplay.com/gifts (our site has affiliate links) #gta6 #gamergifts #christmasgifts #ps5 #xbox",
+   0,
+   14.51,
+   0,
+   0
+  ],
+  [
+   "2026-12-02T21:47:44",
+   "GTA 6: esta casa ya salió en un juego de 2021 🏠 #gta6 #gtavi #gta6español",
+   0,
+   1.02,
+   25.434,
+   0
+  ],
+  [
+   "2026-12-02T21:46:56",
+   "GTA 6 easter egg: players found this house in a 2021 game 🏠 #gta6 #gtavi #gta6secrets",
+   0,
+   1.63,
+   20.421,
+   0
+  ],
+  [
+   "2026-12-04T18:48:51",
+   "GTA 6: can you keep a stolen car? Here's how 🚗 Save this for when you play 📌 #gta6 #gtavi #gta6tips",
+   0,
+   26.82,
+   21.238,
+   0
+  ]
+ ],
+ "note": "Raw connector values. All 4 posts (Dec 2-4) show views 0 with a positive average watch time: the connector has not reported their views, so readers treat them as unavailable, never as 0. duration 0 = photo/carousel post. Newest post in the window: Dec 4 6:48 PM UTC; no TikTok post reported Dec 5-7 (owner posts by hand; the connector may also lag). 4 rows."
+}

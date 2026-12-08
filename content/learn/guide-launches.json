@@ -132,7 +132,8 @@
    ],
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "read_out_note": "24 h + 72 h were read out by hand (Dec 1-3 runs, commit 0bf37aa 'Dec 3 readout') before studio.guidelaunch --due existed; 7 d and 28 d come through the 1:05 PM report (6b)"
   },
@@ -215,7 +216,14 @@
        "days": "2026-11-29..2026-12-05",
        "complete_days": 7,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 0,
+        "impressions": 17,
+        "position": 17.3,
+        "days_with_impressions": 6,
+        "days": "2026-11-29..2026-12-05"
+       }
       },
       "14 d": {
        "page_views": 8,
@@ -226,7 +234,14 @@
        "days": "2026-11-22..2026-12-05",
        "complete_days": 14,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 1,
+        "impressions": 176,
+        "position": 11.8,
+        "days_with_impressions": 12,
+        "days": "2026-11-22..2026-12-05"
+       }
       },
       "30 d": {
        "page_views": 8,
@@ -238,7 +253,14 @@
        "complete_days": 18,
        "from_home": 0,
        "from_links": 0,
-       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)",
+       "search": {
+        "clicks": 1,
+        "impressions": 211,
+        "position": 12.0,
+        "days_with_impressions": 14,
+        "days": "2026-11-06..2026-12-05"
+       }
       }
      },
      "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
@@ -251,7 +273,14 @@
        "days": "2026-11-29..2026-12-05",
        "complete_days": 7,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 0,
+        "impressions": 0,
+        "position": "no impressions",
+        "days_with_impressions": 0,
+        "days": "2026-11-29..2026-12-05"
+       }
       },
       "14 d": {
        "page_views": 1,
@@ -262,7 +291,14 @@
        "days": "2026-11-22..2026-12-05",
        "complete_days": 14,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 0,
+        "impressions": 0,
+        "position": "no impressions",
+        "days_with_impressions": 0,
+        "days": "2026-11-22..2026-12-05"
+       }
       },
       "30 d": {
        "page_views": 1,
@@ -274,7 +310,14 @@
        "complete_days": 18,
        "from_home": 0,
        "from_links": 0,
-       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)",
+       "search": {
+        "clicks": 0,
+        "impressions": 0,
+        "position": "no impressions",
+        "days_with_impressions": 0,
+        "days": "2026-11-06..2026-12-05"
+       }
       }
      },
      "/links/": {
@@ -287,7 +330,14 @@
        "days": "2026-11-29..2026-12-05",
        "complete_days": 7,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8.0,
+        "days_with_impressions": 1,
+        "days": "2026-11-29..2026-12-05"
+       }
       },
       "14 d": {
        "page_views": 50,
@@ -298,7 +348,14 @@
        "days": "2026-11-22..2026-12-05",
        "complete_days": 14,
        "from_home": 0,
-       "from_links": 0
+       "from_links": 0,
+       "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8.0,
+        "days_with_impressions": 1,
+        "days": "2026-11-22..2026-12-05"
+       }
       },
       "30 d": {
        "page_views": 71,
@@ -310,7 +367,14 @@
        "complete_days": 18,
        "from_home": 0,
        "from_links": 0,
-       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)",
+       "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 8.0,
+        "days_with_impressions": 1,
+        "days": "2026-11-06..2026-12-05"
+       }
       }
      },
      "/": {
@@ -323,7 +387,14 @@
        "days": "2026-11-29..2026-12-05",
        "complete_days": 7,
        "from_home": 0,
-       "from_links": 1
+       "from_links": 1,
+       "search": {
+        "clicks": 6,
+        "impressions": 47,
+        "position": 9.7,
+        "days_with_impressions": 7,
+        "days": "2026-11-29..2026-12-05"
+       }
       },
       "14 d": {
        "page_views": 84,
@@ -334,7 +405,14 @@
        "days": "2026-11-22..2026-12-05",
        "complete_days": 14,
        "from_home": 0,
-       "from_links": 1
+       "from_links": 1,
+       "search": {
+        "clicks": 23,
+        "impressions": 146,
+        "position": 12.9,
+        "days_with_impressions": 14,
+        "days": "2026-11-22..2026-12-05"
+       }
       },
       "30 d": {
        "page_views": 123,
@@ -346,10 +424,18 @@
        "complete_days": 18,
        "from_home": 0,
        "from_links": 1,
-       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)"
+       "partial": "18 of 30 days stored: not a full 30-day measurement (website data starts Nov 18)",
+       "search": {
+        "clicks": 24,
+        "impressions": 163,
+        "position": 13.1,
+        "days_with_impressions": 15,
+        "days": "2026-11-06..2026-12-05"
+       }
       }
      }
-    }
+    },
+    "search_added": "2026-12-08"
    },
    "affiliate_baseline": {
     "as_of": "2026-12-06 (python -m studio.revenue report + python -m studio.affiliate status)",
