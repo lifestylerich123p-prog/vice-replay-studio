@@ -6387,7 +6387,7 @@
   "slug": "gta6-car-dealership",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:12 ET",
@@ -6508,6 +6508,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-07 7:00 PM ET"
+   ],
+   [
+    "2026-12-07 19:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6525,7 +6531,8 @@
    "title: 'GTA 6 car dealership: you can't buy cars there 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "4bd556f9cbfc51fe4df05dea6b9f161ee1cc148b4f2dcf5b517e64c6ede54296",
-  "video_id": "b-qtu45Pnf0"
+  "video_id": "b-qtu45Pnf0",
+  "published_verified": "2026-12-07 19:11 ET"
  },
  "gta6-red-dead-easter-eggs:short:youtube-en": {
   "slug": "gta6-red-dead-easter-eggs",

@@ -420,6 +420,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-07"
+  },
+  "pin:b-qtu45Pnf0": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on b-qtu45Pnf0",
+   "link": "https://studio.youtube.com/video/b-qtu45Pnf0/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Qué coche vas a registrar primero? 🚗👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-08"
   }
  }
 }
