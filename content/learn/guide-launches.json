@@ -725,6 +725,69 @@
      }
     }
    }
+  },
+  {
+   "id": "vehicles-guide-2026-12",
+   "published_at": null,
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ]
+   ],
+   "release": {
+    "what": "Long-form guide #2 'GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars' (episodes/gta6-advanced-tracker-guide.json), through the long-form gate (decision longform-autonomy-dec8), slot Tue 2026-12-15 7:00 AM ET",
+    "on_done": "baseline stored before release (--baseline vehicles-guide-2026-12 --end 2026-12-12, by the Dec 13 check-in); published_at and videos.activated_at = 2026-12-15T07:00:00-05:00 only once studio.approvals verify reports the video public; 24 h / 72 h / 7 d read out by the 1:05 PM report (--due --save); Related-video placements only from the owner's report (no API); pending windows stay pending, never 0; no revenue attribution",
+    "status": "produced 2026-12-08 (render + independent review pending); not uploaded"
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-stolen-cars-guide/",
+     "lang": "en",
+     "kind": "route"
+    }
+   ],
+   "videos": {
+    "long": null,
+    "activated_at": null,
+    "shorts": {
+     "ICl4UfUd3eg": {
+      "title": "How to keep a stolen car in GTA 6",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     },
+     "3ZnShxwD4vQ": {
+      "title": "GTA 6 Ultimate Edition cars: where to get them",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     },
+     "EhUFepOB3EA": {
+      "title": "GTA 6 mod shop locations",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     },
+     "ChmiOLulOvo": {
+      "title": "GTA 6: where to find Paul Walker's car",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     }
+    },
+    "shorts_pending_upload": {
+     "gta6-car-dealership": {
+      "title": "GTA 6 car dealership (EN slot Dec 10 6:00 PM)",
+      "status": "video ID after upload; related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     },
+     "gta6-buy-houses": {
+      "title": "Can you buy houses in GTA 6? (EN slot Dec 14 8:00 AM)",
+      "status": "video ID after upload; related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     }
+    },
+    "_note": "shorts_pending_upload: slugs whose video ID is known only after the 3:45 AM upload; the Dec 13 check-in moves each into 'shorts' under its YouTube ID (from content/learn/uploads.json)."
+   }
   }
  ]
 }

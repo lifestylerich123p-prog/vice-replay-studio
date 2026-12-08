@@ -952,7 +952,7 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
     parts, chapters, t = [], [], 0.0
     cuts, impacts, timings = [], [0.0], []  # sound effects: impact on the hook, whoosh on every cut
     pops = []  # soft pops where a lettering card lands a word or number (studio/vicecards.py)
-    if not vertical:
+    if not vertical and ep.get("intro", True):  # Dec 8: "intro": false = first word within 1 s (long-form review 4)
         intro = render_intro(ep["title"], work, enc, w, h)
         parts.append(intro)
         t += duration(intro)
