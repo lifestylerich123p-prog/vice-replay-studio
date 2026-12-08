@@ -36,37 +36,32 @@
  },
  "gta6-advanced-tracker-guide": {
   "date": "2026-12-08",
-  "verdict": "fail",
-  "reviewer": "fresh-context independent reviewer (review 4, packet only)",
+  "verdict": "pass",
+  "reviewer": "fresh-context independent reviewer (review 5, packet only)",
   "kind": "AI assessment (fresh context, not the producer); not a human listen",
-  "video_sha256": "dd6b3eb1c617127bfa23b4abe16e2a441c169c4c269e9b6022f5d5c8b803b6b8",
+  "video_sha256": "daac3144ee75947c8e183da0bc37b75a68ab01951411802a4b908b4e857c03d4",
   "findings": [
-   "Seg 2 (24.2-35.1 s, frame 32.9 s): the card's big lettering says 'SLOW DOWN? THE COPS FIND YOU'. The narration and description only say the tracker 'gives away your location' and never mention police. The card states a consequence the script does not. Either say in the narration who receives the location, or change the card to 'IT GIVES AWAY YOUR LOCATION'.",
-   "Seg 9 (109.9-127.3 s): the card row 'Ch 3 · Pay 'n' Spray, Randy — STANDARD TRACKER TOO' makes a claim the narration does not ('...and Randy, the car fence, buy cars too'). The description does not make it either. The row also implies Randy buys Standard-tracker cars. Make the line and the card say the same thing.",
-   "Description, 'Guides disagree on timing' line: it credits only PowerPyx with the Mamba GT / Chapter 3 side, while the narration and the seg 6 card also cite Shacknews ('AFTER MAMBA GT'). Add Shacknews so all three agree. The timing itself is otherwise consistent everywhere: 'after Mamba GT' in seg 0, seg 1, seg 5, seg 9, the recap, the chapters and the description, with 'Chapter 3 or 4' in seg 6 and seg 10.",
-   "Seg 8 (98.6-109.4 s, frame 101.8 s): the card shows 'NO HOUSES.' alone while the voice is still on 'Buy a garage... the Vice City Real Estate app'. 'BUY GARAGES.' appears only later, so the card order is the reverse of the narration. Also, the header 'WHERE TO KEEP CARS' sits on a photo of a motorcycle.",
-   "Duplicate on-screen text: at seg 4 (50.6 s) the plated sub 'guides count 19 of them' and the caption 'GUIDES COUNT 19 OF THEM.' show at the same time. Near-duplicates appear at seg 5 (63.2 s: sub 'then any Pay 'n' Spray registers...' plus caption 'ANY PAY 'N' SPRAY CAN') and seg 11 (152.3 s: 'vicereplay.com · free' plus 'IS FREE ON VICEREPLAY.COM'). Remove the sub or offset its timing.",
-   "Seg 3 (35.6-44.9 s): the corner 'VICE REPLAY' logo nearly disappears on the bright cyan map. At 43.0 s the numbered pin circle covers part of the map's 'PORT' label. Everything is still readable, but it looks unpolished.",
-   "Usefulness: the video says 'any Pay 'n' Spray' (19 of them) and 'Randy, the car fence' but never says how to find either, such as a map icon or a location. It gives no registration cost and does not say what to do on arrival. A viewer searching 'where to sell cars GTA 6' or 'how to register cars GTA 6' gets the 'who' and 'when' but not the 'how to find it'. One sourced line or a quick map of Pay 'n' Spray spots would close the gap.",
-   "Seg 7 (83.7-98.1 s): the narration contrasts an impounded registered car with a destroyed unregistered car. It never says what happens to a registered car that is destroyed, yet the card's 'COMES BACK' implies the car always returns. State it if the sources support it. The impound tips (map Personal section, Scooter Bros app) are spoken only and are not on the card.",
-   "Footage repetition: seg 7 reuses the Stanier taxi from seg 4 about 40 s earlier. QC warns the video shares 35% of its shots with 3T1de9Fnygg, a repetitive-content risk, so rotate the backgrounds.",
-   "Rights traceability: the QC rights entries list only the 8 scripted backgrounds. They do not list the backgrounds the renderer picked for seg 6 (gas station with 'Ricardo Tires' sign), seg 7 (Stanier close-up) and seg 11 (white sports car at 'Pegassi Residences South Tower'), or the seg 3 map, which carries a 'Map: Rockstar Games (official)' credit on screen. These look like official screenshots; confirm they come from the vetted pool.",
-   "Unhedged claims: 'most of the best high-end cars have one' (seg 2 narration and description) is a superlative stated flatly. 'Guides count 19 of them' is attributed to guides, which is fine. Make sure the superlative meets the description's claim that 'every fact here comes from at least two guides'.",
-   "ASR heard '64-to-class Mamba GT' for ''64 Declasse Mamba GT' (54.7-61.1 s). This is probably an ASR mishearing of a proper noun, but a quick listen is worth it to confirm 'Declasse' is clear. All other lines are complete and match the script.",
-   "Opening/title: the first sentence is context ('There's no car dealership in GTA 6'). The title's keyword answer, Advanced tracker at any Pay 'n' Spray after the Mamba GT, comes at about 6-12 s. That is acceptable, but it could come first. The cyan 'GTA 6 CARS' lettering on the cyan car (0-14 s) has lower contrast than the other cards, though the glow keeps it readable.",
-   "Thumbnail-a ('ADVANCED TRACKER / KEEP STOLEN CARS / GTA 6 · REGISTER & SELL') is readable and honest but repeats the title almost word for word. A complementary hook, such as the 'after Mamba GT' answer or '3 tracker types', would add more."
+   "Earlier failures re-checked, all fixed: (1) the opening now says where Advanced-tracker cars are registered, 'any Pay 'n' Spray, after Randy's Mamba GT job' (heard at 5.9-12.0 s). Seg 5, the seg 10 recap, the chapters and the description all agree. (2) The seg 5 '64 MAMBA GT / FOR RANDY' card (52.8-66.4 s) sits on a night city skyline (vice-city-08) with no vehicle in it. (4) The opening card (0-14 s) sits on the Vice City sign with a plane overhead. No car close-up appears there. No other card or line names a car or place over a photo of a different specific car or place. Port Gellhorn (seg 3) is shown on the official map.",
+   "Seg 3 (36-45 s): the pin circle and label sit on top of the map's own 'PORT GELLHORN' lettering, so part of 'PORT' is covered. The pin is also only town-level ('Port Gellhorn area'). The label is honest, but viewers asking 'where' get no exact garage spot. Move the pin and label off the printed name. If 2+ guides agree on the garage spot, pin it there.",
+   "Seg 4 / seg 9 (46-52 s, 110-129 s): the video says 'any Pay 'n' Spray' and 'Guides count 19', but never says how to find one (map icon or area). It never says where Randy is either, so 'where to sell cars GTA 6' is only partly answered on screen. The website link covers the rest. Polish only.",
+   "Seg 7 (84-99 s): the useful recovery steps (map > Personal shows where; Scooter Bros app gets it back) are only spoken. The card shows just COMES BACK / GONE IF DESTROYED, with a large empty gap between its two rows. A third row (impounded -> Scooter Bros app) would make it actionable on screen.",
+   "Seg 0 at 80% (~11 s) and seg 5 at 80% (~64 s): the sub plate and the burned-in caption show almost the same words at once ('advanced tracker: Pay 'n' Spray after Mamba GT' over 'AFTER RANDY'S MAMBA GT JOB.'; 'then any Pay 'n' Spray registers Advanced-tracker cars' over 'ANY PAY 'N' SPRAY CAN'). Nothing overlaps, but these frames are busy.",
+   "Timing is consistent everywhere: 'after Mamba GT' is used throughout, the seg 6 card and narration attribute the Ch 3 vs Ch 4 split, and the recap says 'Chapter 3 or 4'. The opening short answer, the seg 1 card and the 0:53 chapter title give 'after Mamba GT' with no hint of the disagreement until 1:07. Optional: add 'Ch 3 or 4' to the opening sub plate so early leavers get the caveat too.",
+   "QC footage-reuse WARN: 41% of shots are shared with MIvka1jBpJ0. Rotate some stills to lower the repetitive-content risk.",
+   "The QC rights list names 10 stills, but the video shows 11 distinct stills plus the official Leonida map. Either the seg 6 tyre-shop/gas-station street or the seg 11 Pegassi Residences shot is missing from the list, and so is the map (seg 3). Confirm both come from media/official.",
+   "Seg 2 (24-36 s) shows a Grotti Cheetah close-up under 'ADVANCED TRACKER', and thumbnail A shows a teal 'Sirius' car under 'ADVANCED TRACKER'. Neither names a car, so there is no mismatch, but viewers may assume those cars have Advanced trackers. Acceptable.",
+   "Audio is clean: -14.2 LUFS integrated, true peak -1.4 dBFS, LRA 2.0, no silences and no black frames. The transcript contains every scripted line. ASR heard '64-to-class Mamba GT' for ''64 Declasse' at 55-61 s. That is probably an ASR proper-noun slip, but a 5-second listen would confirm 'Declasse' is clear.",
+   "Minor visuals: in seg 3 at 30%, the VICE REPLAY corner logo has low contrast on the bright green map. In seg 8, the 'WHERE TO KEEP CARS' header sits over a motorbike rather than a car; the garage door fits, so this is acceptable."
   ],
-  "must_fix": [
-   "Seg 0 (0:00-0:14; frames open_0.5/2.0/3.5 s, 4.4 s, 11.3 s): this card names the Mamba GT in its plated sub line ('advanced tracker: Pay 'n' Spray after Mamba GT'), and the voice says 'after Randy's Mamba GT job' at about 6-12 s. The only picture for all 14 seconds is a close-up of one specific, different car: the teal fastback from bg wyman-car-collection-02. Thumbnail-a uses the same photo, and its 'SIRIUS' badge is visible there. Nothing in the packet identifies this car as the '64 Declasse Mamba GT. A viewer can take the teal car for the Mamba GT they are told to steal. This is the same card-names-a-car-on-the-wrong-car error that failed review 2, now in the hook. Fix: use a background that shows nothing specific for seg 0 (for example a skyline like seg 5's vice-city-08), or a verified official shot of the Mamba GT."
-  ],
+  "must_fix": [],
   "scores": {
    "usefulness": 4,
    "visual_clarity": 4,
    "pacing": 4,
-   "narration_card_match": 3,
-   "consistency": 4,
-   "title_thumbnail": 4,
-   "compliance": 5,
+   "narration_card_match": 5,
+   "consistency": 5,
+   "title_thumbnail": 5,
+   "compliance": 4,
    "audio": 5
   }
  }

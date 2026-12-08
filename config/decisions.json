@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 47,
+ "version": 48,
  "updated": "2026-12-08",
- "sha": "39494d6c79c0",
+ "sha": "ceeb0c16ebfb",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -889,6 +889,22 @@
     "tests/test_longform.py",
     "config/channel.json"
    ]
+  },
+  {
+   "id": "render-integrity-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'Continue independently. No additional approval is required. Complete render 7, perform the mandatory QA checks and obtain an independent review of the exact final artifact. Do not revert to defective earlier renders. For the database, use a transaction-safe SQLite backup or snapshot...'",
+   "scope": "Every rendered video that goes through a review or gate; committing database/vice.db; the named-subject/visual rule and its reuse by the other channels",
+   "rule": "PERMANENT. (1) A render that failed QA or an independent review is never a fallback: fix, re-render, run QA (studio.vice publish, studio.vehicle_photos) and get a fresh independent review bound to the exact final file's SHA-256 before the gate can pass. (2) database/vice.db is committed only from a transaction-safe snapshot (python -m studio.dbsnap stage: copy under SQLite's SHARED lock, or the online backup API in WAL mode, integrity-checked), never git add database/vice.db, never by waiting for a render to finish. (3) A name (vehicle now; any registry subject later) plays only over its exact picture or a non-specific one; a different known subject or an unlabeled specific one blocks (studio.vehicle_photos in the long-form gate). The reusable pattern is docs/PATTERN-VISUAL-CONSISTENCY.md; Maintenance and Pedro adapt it for What If Arena (species, scientific visuals, narration timing, past defects) and Elite Vibes (products) in their own environments, never inside Vice Replay production. Keep the Dec 13 fact re-check and the Dec 15 7:00 AM ET target. $0 additional spending.",
+   "enforced_by": [
+    "studio/dbsnap.py",
+    "tests/test_dbsnap.py",
+    "studio/vehicle_photos.py",
+    "studio/longform.py",
+    "tests/test_vehicle_photos.py",
+    "docs/PATTERN-VISUAL-CONSISTENCY.md"
+   ]
   }
  ],
  "changelog": [
@@ -1126,6 +1142,11 @@
    "version": 47,
    "date": "2026-12-08",
    "why": "owner Dec 8: permanent long-form autonomy within strategy; automatic publication only through the long-form release gate (longform-autonomy-dec8); long-form-hold superseded"
+  },
+  {
+   "version": 48,
+   "date": "2026-12-08",
+   "why": "owner Dec 8: never revert to a defective render (fresh SHA-bound review of the exact final file), vice.db only via studio.dbsnap stage, named-subject/visual gate + reusable pattern for other channels built outside Vice Replay (render-integrity-dec8)"
   }
  ],
  "events": []

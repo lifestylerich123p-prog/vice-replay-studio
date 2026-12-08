@@ -116,6 +116,18 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   (no specific car), seg 2 "drive fast and it can't send your location", seg 7 on a skyline, seg 8 "NO HOUSES." only
   when the narration says it, seg 9 Pay 'n' Spray + Randy. Renders 5 and 6 are not fallbacks (owner Dec 8: never revert
   to a defective render).
+- Review 5 (render 7, SHA daac3144..., fresh-context reviewer, packet only, Dec 8; an AI assessment, not a human
+  listen): PASS, no must-fix (recorded with `studio.longform review --verdict pass`). Failures 1, 2 and 4 confirmed
+  fixed; scores usefulness 4, visual clarity 4, pacing 4, narration-card match 5, consistency 5, title/thumbnail 5,
+  compliance 4, audio 5. Polish notes for a later version (not re-rendered, each would need a new review): seg 3 pin
+  covers the map's own PORT GELLHORN lettering; no "where is a Pay 'n' Spray / Randy" step; seg 7 card leaves out the
+  Scooter Bros app / map > Personal steps the narration gives; seg 0 + 5 small line repeats the caption; ASR heard
+  "Declasse" as "to-class" near 0:55 (narration clarity unverified by a human); QC WARN 41% shared stills with
+  MIvka1jBpJ0 (same official screenshots, different cards and narration). Rights: all 11 stills are media/official
+  (class record rockstar-official-screens) plus the official map; the per-episode provenance list comes from the
+  episode JSON, so auto-picked stills (seg 6 vice-city-22, seg 11 car-grotti-cheetah-01) are covered by the class
+  record but not listed by name. Gate after the review: `studio.longform check --at "2026-12-15 7:00 AM"` =
+  NEEDS_REVIEW only for the fact re-check, which the Dec 13 check-in does (within 2 days of the slot).
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
