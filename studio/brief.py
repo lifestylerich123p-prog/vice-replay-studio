@@ -70,6 +70,12 @@ def lines(root=ROOT, now=None):
             out.append("- " + reserve.summary_line(reserve.counts(fast=True), reserve.minimum(root)))
     except Exception as e:  # the brief never fails
         out.append(f"- reserves: unavailable ({type(e).__name__})")
+    try:  # weekly growth targets (owner Dec 8 'Growth-phase strategy accepted' #6; studio.targets)
+        if root == ROOT:
+            from . import targets
+            out.append("- " + targets.brief_line())
+    except Exception as e:  # the brief never fails
+        out.append(f"- weekly targets: unavailable ({type(e).__name__})")
     pend = tasks.pending(path=learn / "task-ledger.json")
     out.append(f"- unfinished tasks: {len(pend)}" + ("".join(f"\n    {t.get('status')}: {k}" for k, t in pend[:6])))
     corr = [json.loads(x) for x in (learn / "corrections-log.jsonl").read_text().splitlines() if x.strip()] \

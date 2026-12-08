@@ -231,6 +231,45 @@ tests/test_oppscore.py). Only genuine gap left READY: safehouses in English (an 
 Built only from claims already verified in those Shorts' ledgers, our map cards and diagrams; no affiliate links
 (licensing hold); never a compilation of Shorts.
 
+### Weekly growth targets + effort split (Dec 8 ~12:30 AM ET; owner "Growth-phase strategy accepted", decision growth-allocation-dec8)
+
+Tool: `python -m studio.targets` (fetch / set / review; store content/learn/weekly-targets.json; tests/test_targets.py).
+Weeks run Monday-Sunday. Baseline = the latest COMPLETE 7 days each source has (never a partial week scaled up); target =
+ceil(baseline x (1 + rate)), at least baseline + min_step (config/channel.json `weekly_targets`). Quality lines are floors
+(the week's new Shorts at least match the channel's own median at the same age). Money lines come only from imported
+network reports. The 1:05 PM report fetches daily, reviews + sets on Mondays and re-scores on Wednesdays (Analytics lag).
+
+Week of Dec 7-13 (set Dec 8 ~12:30 AM ET):
+
+| Area | Line | Baseline (window) | Target |
+|---|---|---|---|
+| acquisition | EN YouTube views | 5,642 (Nov 29-Dec 5) | 5,925 (+5%: EN fell from 8,349 the week before; stop the decline) |
+| acquisition | EN views from YouTube search | 1,832 | 2,016 (+10%) |
+| acquisition | EN net subscribers | 0 | +2 |
+| acquisition | ES YouTube views | 653 | 751 (+15%: ES grew from 213) |
+| acquisition | ES views from YouTube search | 552 | 635 |
+| acquisition | ES net subscribers | 0 | +1 |
+| acquisition | Instagram followers (end of week) | 39 (Dec 7 reading) | 41 |
+| quality | EN Shorts of the week: median views at 72 h / % viewed | channel medians 245 / 68.5% | at least the same |
+| quality | ES Shorts of the week: median views at 72 h / % viewed | 29 / 56.2% | at least the same |
+| website | arrivals from outside sites (search, social, video, links) | 41 (Nov 30-Dec 6) | 48 |
+| website | arrivals from search engines | 20 | 24 |
+| website | arrivals landing on the map pages (EN + ES) | 16 | 20 |
+| website | Spanish page views | 82 | 91 |
+| monetization | Amazon items shipped / earnings | no imported Associates report covers any week | no target until one is imported (OWNER-TODO #1); clicks are never revenue |
+| long-form | shops guide rendered + QA-passed | - | done by Sun Dec 13 |
+| infrastructure | site stayed up (no failed uptime run, no site-down issue) | - | yes |
+
+Effort split (config/channel.json `effort_allocation`): about 40% audience acquisition, 25% content quality and retention,
+20% website traffic and monetization, 10% long-form, 5% infrastructure. `studio.targets review` prints a report-only
+suggestion (move 5 points from an area that hit every scored line to the one that missed most; needs 2+ scored lines per
+area); the split changes only with 2+ weeks of the same evidence, recorded here.
+
+What each area works on this week: acquisition = English location series + follow-ups of the strongest formats, Spanish
+"donde / como" search Shorts, Instagram Reels first; quality = statement hooks, payoff in the first frame, retention checks
+on every render; website = search-led guide improvements on the pages that already get outside arrivals (no new map
+features until real-visitor data); long-form = the shops guide; infrastructure = keep releases and monitors green only.
+
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
   main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram

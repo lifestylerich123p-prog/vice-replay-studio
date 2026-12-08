@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 45,
+ "version": 46,
  "updated": "2026-12-08",
- "sha": "287b27672418",
+ "sha": "0848edb2187d",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -858,6 +858,21 @@
     "docs/CLOUD-PATTERNS.md",
     "docs/DECEMBER-PLAN.md"
    ]
+  },
+  {
+   "id": "growth-allocation-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'Growth-phase strategy accepted'",
+   "scope": "Priorities, discretionary effort split, weekly growth targets, monetization measurement, long-form, infrastructure",
+   "rule": "Growth-phase strategy accepted; continue autonomously. Priorities: (1) English: location-based content, recurring series and follow-ups of high-performing formats; (2) Spanish: search-driven donde/como content first; (3) Website: more QUALIFIED EXTERNAL ARRIVALS through content and search optimization before spending time on new map features; (4) Monetization: measure actual conversions and earnings (imported Associates reports), never clicks as revenue; (5) Long-form: proceed with the first shops guide (docs/LONGFORM-GUIDE-SHOPS.md); (6) Analytics: measurable WEEKLY growth targets set from actual performance (python -m studio.targets; content/learn/weekly-targets.json; baselines are complete weeks, unavailable data stays unavailable, targets are reviewed weekly and never met by weakening a gate); (7) Infrastructure: preserve existing stability; Maintenance owns the shared Cloudflare initiative. Keep 7 eligible reserve Shorts per language. Discretionary effort approximately 40% audience acquisition, 25% content quality and retention, 20% website traffic and monetization, 10% long-form, 5% infrastructure maintenance (config/channel.json effort_allocation), adjusted from measured results and recorded with the evidence. All licensing, financial, publishing, privacy and security restrictions stay; $0 additional spending; no routine approval.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/targets.py",
+    "tests/test_targets.py",
+    "content/learn/weekly-targets.json",
+    "docs/DECEMBER-PLAN.md"
+   ]
   }
  ],
  "changelog": [
@@ -1085,6 +1100,11 @@
    "version": 45,
    "date": "2026-12-08",
    "why": "owner Dec 8 'Growth phase': rolling reserve minimum 7/language, growth priorities, long-form guides as owner request, cloud docs for Maintenance (no Cloudflare production change)"
+  },
+  {
+   "version": 46,
+   "date": "2026-12-08",
+   "why": "owner Dec 8 'Growth-phase strategy accepted': priorities, 40/25/20/10/5 effort split, weekly growth targets from actual performance (growth-allocation-dec8)"
   }
  ],
  "events": []

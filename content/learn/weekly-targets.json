@@ -1,0 +1,910 @@
+{
+ "weeks": {
+  "2026-12-07": {
+   "set_at": "2026-12-08T05:00+00:00",
+   "week": "2026-12-07..2026-12-13",
+   "targets": {
+    "yt_en_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 5642,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0.05,
+     "target": 5925
+    },
+    "yt_en_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 1832,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0.1,
+     "target": 2016
+    },
+    "yt_en_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 0,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0,
+     "target": 2
+    },
+    "yt_es_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 653,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0.15,
+     "target": 751
+    },
+    "yt_es_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 552,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0.15,
+     "target": 635
+    },
+    "yt_es_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 0,
+     "baseline_from": "2026-11-29..2026-12-05",
+     "rate": 0,
+     "target": 1
+    },
+    "ig_followers": {
+     "area": "acquisition",
+     "kind": "level",
+     "label": "Instagram followers (end of week)",
+     "source": "Instagram Graph API followers_count",
+     "baseline": 39,
+     "baseline_from": "reading 2026-12-08T00:00",
+     "rate": 0.05,
+     "target": 41
+    },
+    "yt_en_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's English Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 245.0,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-08)",
+     "rate": null,
+     "target": 245.0
+    },
+    "yt_en_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's English Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 68.5,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-08)",
+     "rate": null,
+     "target": 68.5
+    },
+    "yt_es_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's Spanish Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 29.0,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-08)",
+     "rate": null,
+     "target": 29.0
+    },
+    "yt_es_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's Spanish Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 56.2,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-08)",
+     "rate": null,
+     "target": 56.2
+    },
+    "web_external": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from outside sites (search, social, video, links)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 41,
+     "baseline_from": "2026-11-30..2026-12-06",
+     "rate": 0.15,
+     "target": 48
+    },
+    "web_search": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from search engines",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 20,
+     "baseline_from": "2026-11-30..2026-12-06",
+     "rate": 0.2,
+     "target": 24
+    },
+    "web_map": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Arrivals that land on the map pages (EN + ES)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 16,
+     "baseline_from": "2026-11-30..2026-12-06",
+     "rate": 0.2,
+     "target": 20
+    },
+    "web_es": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Spanish page views",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 82,
+     "baseline_from": "2026-11-30..2026-12-06",
+     "rate": 0.1,
+     "target": 91
+    },
+    "amz_shipped": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon items shipped",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "amz_earnings": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon earnings, USD",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "longform": {
+     "area": "long_form",
+     "kind": "milestone",
+     "label": "Shops long guide rendered and QA-passed",
+     "source": "output/<slug>/ + episode qa",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    },
+    "site_ok": {
+     "area": "infrastructure",
+     "kind": "guard",
+     "label": "Website stayed up (no failed uptime run, no site-down issue)",
+     "source": "GitHub Actions site monitor",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    }
+   },
+   "allocation": {
+    "audience_acquisition": 40,
+    "content_quality_retention": 25,
+    "website_traffic_monetization": 20,
+    "long_form": 10,
+    "infrastructure": 5
+   }
+  }
+ },
+ "youtube": {
+  "en": {
+   "days": {
+    "2026-11-13": {
+     "views": 37,
+     "search": 1,
+     "subs_net": 0
+    },
+    "2026-11-14": {
+     "views": 1697,
+     "search": 59,
+     "subs_net": 1
+    },
+    "2026-11-15": {
+     "views": 2258,
+     "search": 65,
+     "subs_net": 0
+    },
+    "2026-11-16": {
+     "views": 1593,
+     "search": 89,
+     "subs_net": 0
+    },
+    "2026-11-17": {
+     "views": 3839,
+     "search": 241,
+     "subs_net": 3
+    },
+    "2026-11-18": {
+     "views": 5750,
+     "search": 464,
+     "subs_net": 7
+    },
+    "2026-11-19": {
+     "views": 16579,
+     "search": 5903,
+     "subs_net": 5
+    },
+    "2026-11-20": {
+     "views": 3613,
+     "search": 1061,
+     "subs_net": 0
+    },
+    "2026-11-21": {
+     "views": 894,
+     "search": 197,
+     "subs_net": 1
+    },
+    "2026-11-22": {
+     "views": 718,
+     "search": 394,
+     "subs_net": -2
+    },
+    "2026-11-23": {
+     "views": 1148,
+     "search": 239,
+     "subs_net": 0
+    },
+    "2026-11-24": {
+     "views": 308,
+     "search": 108,
+     "subs_net": 0
+    },
+    "2026-11-25": {
+     "views": 1419,
+     "search": 419,
+     "subs_net": 0
+    },
+    "2026-11-26": {
+     "views": 1269,
+     "search": 500,
+     "subs_net": 0
+    },
+    "2026-11-27": {
+     "views": 1415,
+     "search": 726,
+     "subs_net": 0
+    },
+    "2026-11-28": {
+     "views": 2128,
+     "search": 496,
+     "subs_net": 0
+    },
+    "2026-11-29": {
+     "views": 662,
+     "search": 373,
+     "subs_net": 0
+    },
+    "2026-11-30": {
+     "views": 620,
+     "search": 289,
+     "subs_net": 0
+    },
+    "2026-12-01": {
+     "views": 557,
+     "search": 288,
+     "subs_net": 0
+    },
+    "2026-12-02": {
+     "views": 899,
+     "search": 316,
+     "subs_net": 0
+    },
+    "2026-12-03": {
+     "views": 721,
+     "search": 214,
+     "subs_net": 0
+    },
+    "2026-12-04": {
+     "views": 381,
+     "search": 156,
+     "subs_net": 0
+    },
+    "2026-12-05": {
+     "views": 1802,
+     "search": 196,
+     "subs_net": 0
+    },
+    "2026-11-10": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-11": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-12": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    }
+   },
+   "through": "2026-12-05",
+   "fetched_at": "2026-12-08T05:00+00:00"
+  },
+  "es": {
+   "days": {
+    "2026-11-21": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-22": {
+     "views": 11,
+     "search": 10,
+     "subs_net": 0
+    },
+    "2026-11-23": {
+     "views": 7,
+     "search": 2,
+     "subs_net": 0
+    },
+    "2026-11-24": {
+     "views": 13,
+     "search": 11,
+     "subs_net": 0
+    },
+    "2026-11-25": {
+     "views": 9,
+     "search": 9,
+     "subs_net": 0
+    },
+    "2026-11-26": {
+     "views": 3,
+     "search": 3,
+     "subs_net": 0
+    },
+    "2026-11-27": {
+     "views": 5,
+     "search": 5,
+     "subs_net": 0
+    },
+    "2026-11-28": {
+     "views": 27,
+     "search": 27,
+     "subs_net": 0
+    },
+    "2026-11-29": {
+     "views": 149,
+     "search": 148,
+     "subs_net": 0
+    },
+    "2026-11-30": {
+     "views": 82,
+     "search": 79,
+     "subs_net": 0
+    },
+    "2026-12-01": {
+     "views": 93,
+     "search": 85,
+     "subs_net": 0
+    },
+    "2026-12-02": {
+     "views": 63,
+     "search": 62,
+     "subs_net": 0
+    },
+    "2026-12-03": {
+     "views": 76,
+     "search": 65,
+     "subs_net": 0
+    },
+    "2026-12-04": {
+     "views": 66,
+     "search": 58,
+     "subs_net": 0
+    },
+    "2026-12-05": {
+     "views": 124,
+     "search": 55,
+     "subs_net": 0
+    },
+    "2026-11-10": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-11": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-12": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-13": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-14": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-15": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-16": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-17": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-18": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-19": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    },
+    "2026-11-20": {
+     "views": 0,
+     "search": 0,
+     "subs_net": 0
+    }
+   },
+   "through": "2026-12-05",
+   "fetched_at": "2026-12-08T05:00+00:00"
+  }
+ },
+ "ig_followers": [
+  [
+   "2026-12-07T23:59-05:00",
+   39
+  ],
+  [
+   "2026-12-08T00:00-05:00",
+   39
+  ]
+ ],
+ "site_health": {
+  "at": "2026-12-08T05:00+00:00",
+  "issues": [
+   {
+    "label": "site-functional",
+    "number": 3,
+    "created": "2026-12-07T20:42:59Z",
+    "closed": null
+   },
+   {
+    "label": "site-functional",
+    "number": 2,
+    "created": "2026-11-30T14:10:17Z",
+    "closed": "2026-11-30T14:15:19Z"
+   }
+  ],
+  "runs": [
+   [
+    "2026-12-03T00:34:41Z",
+    "success"
+   ],
+   [
+    "2026-12-03T03:14:11Z",
+    "success"
+   ],
+   [
+    "2026-12-03T05:42:40Z",
+    "success"
+   ],
+   [
+    "2026-12-03T07:58:32Z",
+    "success"
+   ],
+   [
+    "2026-12-03T10:46:14Z",
+    "success"
+   ],
+   [
+    "2026-12-03T13:06:35Z",
+    "success"
+   ],
+   [
+    "2026-12-03T15:38:48Z",
+    "success"
+   ],
+   [
+    "2026-12-03T17:47:10Z",
+    "success"
+   ],
+   [
+    "2026-12-03T19:32:56Z",
+    "success"
+   ],
+   [
+    "2026-12-03T21:34:31Z",
+    "success"
+   ],
+   [
+    "2026-12-03T23:21:58Z",
+    "success"
+   ],
+   [
+    "2026-12-04T01:34:49Z",
+    "success"
+   ],
+   [
+    "2026-12-04T03:23:35Z",
+    "success"
+   ],
+   [
+    "2026-12-04T04:52:29Z",
+    "success"
+   ],
+   [
+    "2026-12-04T06:05:43Z",
+    "success"
+   ],
+   [
+    "2026-12-04T07:29:58Z",
+    "success"
+   ],
+   [
+    "2026-12-04T08:51:46Z",
+    "success"
+   ],
+   [
+    "2026-12-04T09:58:43Z",
+    "success"
+   ],
+   [
+    "2026-12-04T11:02:59Z",
+    "success"
+   ],
+   [
+    "2026-12-04T12:08:55Z",
+    "success"
+   ],
+   [
+    "2026-12-04T13:44:57Z",
+    "success"
+   ],
+   [
+    "2026-12-04T14:52:46Z",
+    "success"
+   ],
+   [
+    "2026-12-04T16:07:40Z",
+    "success"
+   ],
+   [
+    "2026-12-04T17:24:53Z",
+    "success"
+   ],
+   [
+    "2026-12-04T18:32:19Z",
+    "success"
+   ],
+   [
+    "2026-12-04T19:44:54Z",
+    "success"
+   ],
+   [
+    "2026-12-04T20:36:35Z",
+    "success"
+   ],
+   [
+    "2026-12-04T21:32:22Z",
+    "success"
+   ],
+   [
+    "2026-12-04T22:31:43Z",
+    "success"
+   ],
+   [
+    "2026-12-04T23:32:41Z",
+    "success"
+   ],
+   [
+    "2026-12-05T00:35:37Z",
+    "success"
+   ],
+   [
+    "2026-12-05T02:10:10Z",
+    "success"
+   ],
+   [
+    "2026-12-05T03:27:07Z",
+    "success"
+   ],
+   [
+    "2026-12-05T04:36:49Z",
+    "success"
+   ],
+   [
+    "2026-12-05T05:37:32Z",
+    "success"
+   ],
+   [
+    "2026-12-05T06:46:01Z",
+    "success"
+   ],
+   [
+    "2026-12-05T08:03:58Z",
+    "success"
+   ],
+   [
+    "2026-12-05T08:57:43Z",
+    "success"
+   ],
+   [
+    "2026-12-05T09:58:06Z",
+    "success"
+   ],
+   [
+    "2026-12-05T10:58:34Z",
+    "success"
+   ],
+   [
+    "2026-12-05T11:55:47Z",
+    "success"
+   ],
+   [
+    "2026-12-05T13:05:33Z",
+    "success"
+   ],
+   [
+    "2026-12-05T14:15:47Z",
+    "success"
+   ],
+   [
+    "2026-12-05T15:05:14Z",
+    "success"
+   ],
+   [
+    "2026-12-05T15:53:13Z",
+    "success"
+   ],
+   [
+    "2026-12-05T16:54:00Z",
+    "success"
+   ],
+   [
+    "2026-12-05T17:51:14Z",
+    "success"
+   ],
+   [
+    "2026-12-05T18:39:04Z",
+    "success"
+   ],
+   [
+    "2026-12-05T19:41:58Z",
+    "success"
+   ],
+   [
+    "2026-12-05T20:36:08Z",
+    "success"
+   ],
+   [
+    "2026-12-05T21:27:27Z",
+    "success"
+   ],
+   [
+    "2026-12-05T22:23:41Z",
+    "success"
+   ],
+   [
+    "2026-12-05T23:21:09Z",
+    "success"
+   ],
+   [
+    "2026-12-06T00:08:00Z",
+    "success"
+   ],
+   [
+    "2026-12-06T01:41:51Z",
+    "success"
+   ],
+   [
+    "2026-12-06T02:41:28Z",
+    "success"
+   ],
+   [
+    "2026-12-06T03:44:23Z",
+    "success"
+   ],
+   [
+    "2026-12-06T04:50:21Z",
+    "success"
+   ],
+   [
+    "2026-12-06T05:47:38Z",
+    "success"
+   ],
+   [
+    "2026-12-06T06:46:16Z",
+    "success"
+   ],
+   [
+    "2026-12-06T08:02:24Z",
+    "success"
+   ],
+   [
+    "2026-12-06T08:56:07Z",
+    "success"
+   ],
+   [
+    "2026-12-06T09:57:02Z",
+    "success"
+   ],
+   [
+    "2026-12-06T10:56:30Z",
+    "success"
+   ],
+   [
+    "2026-12-06T11:52:27Z",
+    "success"
+   ],
+   [
+    "2026-12-06T13:00:25Z",
+    "success"
+   ],
+   [
+    "2026-12-06T14:06:46Z",
+    "success"
+   ],
+   [
+    "2026-12-06T14:57:34Z",
+    "success"
+   ],
+   [
+    "2026-12-06T15:51:44Z",
+    "success"
+   ],
+   [
+    "2026-12-06T16:37:41Z",
+    "success"
+   ],
+   [
+    "2026-12-06T17:31:31Z",
+    "success"
+   ],
+   [
+    "2026-12-06T18:21:53Z",
+    "success"
+   ],
+   [
+    "2026-12-06T19:26:09Z",
+    "success"
+   ],
+   [
+    "2026-12-06T20:27:17Z",
+    "success"
+   ],
+   [
+    "2026-12-06T21:27:04Z",
+    "success"
+   ],
+   [
+    "2026-12-06T22:25:36Z",
+    "success"
+   ],
+   [
+    "2026-12-06T23:23:27Z",
+    "success"
+   ],
+   [
+    "2026-12-07T00:23:05Z",
+    "success"
+   ],
+   [
+    "2026-12-07T01:58:35Z",
+    "success"
+   ],
+   [
+    "2026-12-07T03:01:59Z",
+    "success"
+   ],
+   [
+    "2026-12-07T04:17:37Z",
+    "success"
+   ],
+   [
+    "2026-12-07T05:41:46Z",
+    "success"
+   ],
+   [
+    "2026-12-07T07:02:20Z",
+    "success"
+   ],
+   [
+    "2026-12-07T08:49:07Z",
+    "success"
+   ],
+   [
+    "2026-12-07T10:01:43Z",
+    "success"
+   ],
+   [
+    "2026-12-07T11:15:51Z",
+    "success"
+   ],
+   [
+    "2026-12-07T12:27:11Z",
+    "success"
+   ],
+   [
+    "2026-12-07T13:58:27Z",
+    "success"
+   ],
+   [
+    "2026-12-07T15:09:54Z",
+    "success"
+   ],
+   [
+    "2026-12-07T16:30:14Z",
+    "success"
+   ],
+   [
+    "2026-12-07T17:35:53Z",
+    "success"
+   ],
+   [
+    "2026-12-07T18:39:26Z",
+    "success"
+   ],
+   [
+    "2026-12-07T20:19:47Z",
+    "success"
+   ],
+   [
+    "2026-12-07T21:27:06Z",
+    "success"
+   ],
+   [
+    "2026-12-07T22:37:58Z",
+    "success"
+   ],
+   [
+    "2026-12-07T23:44:33Z",
+    "success"
+   ],
+   [
+    "2026-12-08T00:42:40Z",
+    "success"
+   ],
+   [
+    "2026-12-08T02:10:49Z",
+    "success"
+   ],
+   [
+    "2026-12-08T03:25:29Z",
+    "success"
+   ],
+   [
+    "2026-12-08T04:39:56Z",
+    "success"
+   ]
+  ]
+ }
+}

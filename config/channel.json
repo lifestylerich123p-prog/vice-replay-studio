@@ -163,5 +163,47 @@
     "en": 7,
     "es": 7,
     "_note": "Owner Dec 8 'Growth phase': keep a rolling minimum of 7 eligible, unbooked reserve Shorts per language (studio.reserve counts / --check; the 2:37 PM inventory job refills below it)."
+  },
+  "effort_allocation": {
+    "audience_acquisition": 40,
+    "content_quality_retention": 25,
+    "website_traffic_monetization": 20,
+    "long_form": 10,
+    "infrastructure": 5,
+    "_note": "Owner Dec 8 'Growth-phase strategy accepted': approximate split of discretionary effort; adjust from measured results (python -m studio.targets) and record the evidence in docs/DECEMBER-PLAN.md."
+  },
+  "weekly_targets": {
+    "_note": "Owner Dec 8 #6 'measurable weekly growth targets based on actual performance' (studio.targets). Target = ceil(baseline x (1+rate)), at least baseline + min_step; baseline = the latest complete 7 days. Rates from the Dec 8 readings: EN views fell from 8,349 (Nov 23-29) to 5,642 (Nov 29-Dec 5) after launch, so +5% asks to stop the decline; EN search is the lever we optimise (+10%); ES views grew 213 -> 653 and are 85% search (+15%); website visits +97% week on week on a small base (+15-20%). Review every Monday; change a rate only with 2+ weeks of evidence.",
+    "rates": {
+      "yt_en_views": 0.05,
+      "yt_en_search_views": 0.1,
+      "yt_en_subs_net": 0,
+      "yt_es_views": 0.15,
+      "yt_es_search_views": 0.15,
+      "yt_es_subs_net": 0,
+      "ig_followers": 0.05,
+      "web_external": 0.15,
+      "web_search": 0.2,
+      "web_map": 0.2,
+      "web_es": 0.1,
+      "amz_shipped": 0.1,
+      "amz_earnings": 0.1
+    },
+    "min_step": {
+      "yt_en_views": 50,
+      "yt_en_search_views": 25,
+      "yt_en_subs_net": 2,
+      "yt_es_views": 20,
+      "yt_es_search_views": 15,
+      "yt_es_subs_net": 1,
+      "ig_followers": 2,
+      "web_external": 5,
+      "web_search": 3,
+      "web_map": 3,
+      "web_es": 5,
+      "amz_shipped": 1,
+      "amz_earnings": 1
+    },
+    "longform_slug": "gta6-shops-guide"
   }
 }
