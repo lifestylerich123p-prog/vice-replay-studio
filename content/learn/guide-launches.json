@@ -877,7 +877,7 @@
   },
   {
    "id": "amazon-recovery-2026-12-08",
-   "published_at": null,
+   "published_at": "2026-12-08T14:03:00-05:00",
    "why": "owner Dec 8 'AMAZON ASSOCIATES — MONETIZATION RECOVERY': quick answer + pick under the opening paragraph (first affiliate link 4.2-8.5 -> 1.3-1.6 phone screens on storage/gear pages; PS5 Pro 9.8 -> 3.8) and the on-page affiliate click count (/e/aff/, /e/affrz/) on all 24 baseline pages",
    "checkpoints": [
     [
@@ -1465,7 +1465,8 @@
       }
      }
     }
-   }
+   },
+   "live_verified": "Dec 8 14:10 ET: 10/10 pages phone + desktop serve the quick box (disclosure first, direct tagged links, no prices), counter script present, 0 JS errors; one test click with Amazon aborted opened a new tab and fired /e/aff/ once (answered locally, never counted)"
   }
  ]
 }

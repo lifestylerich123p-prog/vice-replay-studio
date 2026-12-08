@@ -50,6 +50,20 @@ affiliate pages, no links next to the map, no prices, no title rewrites on the P
 - Ordered items are not earnings; only shipped, non-returned items earn.
 - With ~15 page views a week on the storage/gear pages, a week of data can show whether the boxes get clicked at all,
   not a conversion rate. The binding constraint is qualified traffic to these pages.
+- **Measurement risk:** the feature-count pipeline (same blank counted pages) recorded 4 events on Nov 30 and none
+  since, while the map pages had 82 page views in Dec 1-7. The mechanism is unchanged since Nov 30 (the Dec 7 service
+  worker skips /e/ and /v/), so "very few real interactions" is the likely reason, but it is not proven: this cloud
+  container can't reach Cloudflare's beacon host, so we can't run a positive control from here (it also means none of
+  our own browser tests can be counted). Rule: if buying-page views continue and no `/e/aff/` row arrives by the 7-day
+  readout (Dec 15), the on-page count is reported as **unverified**, never as zero clicks.
+
+## Live verification (Dec 8, 14:10 ET, after the site release)
+
+All 10 pages, phone (iPhone 13) and desktop (1280x800): quick box present, disclosure before the first link, links
+`https://www.amazon.com/dp/<ASIN>?tag=vicereplay-20` only, no prices, counter script present, 0 JavaScript errors.
+One test click on the storage guide (Amazon request aborted, counter answered locally) opened a new tab to the tagged
+listing and fired `/e/aff/` once. `/e/aff/` and `/e/affrz/` answer 200 with noindex. Baseline launch batch
+`amazon-recovery-2026-12-08` published_at 2026-12-08 14:03 ET.
 
 ## Owner-only options (no action needed for the changes above)
 

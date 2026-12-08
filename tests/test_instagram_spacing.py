@@ -67,6 +67,29 @@ def test_drain_stops_at_cap_and_when_nothing_is_due(monkeypatch, tmp_path):
     assert (n, calls, slept) == (1, 1, [])
 
 
+def test_drain_after_a_gap_waits_the_measured_remainder_not_an_hour(monkeypatch, tmp_path):
+    """Dec 8: the account's last post was 57 min ago but the queue's rounded time said 60+; the drain slept 60 min
+    instead of 3, and the next Reel fell past the run's timeout."""
+    qf = tmp_path / "reels_queue.json"
+    qf.write_text(json.dumps([{"at": "2000-01-01 08:05"},
+                              {"at": "2000-01-01 07:05", "posted": "https://www.instagram.com/reel/x/", "posted_at": "2000-01-01 07:10"}]))
+    monkeypatch.setattr(ig, "QUEUE", qf)
+    seq = iter(["gap", "posted", "none"])
+
+    def fake_run(uid):
+        st = next(seq, "none")
+        if st == "gap":
+            ig.LAST_GAP_WAIT[0] = 180
+        return st
+    monkeypatch.setattr(ig, "run_queue", fake_run)
+    slept = []
+    n = ig.drain("uid", 4, sleep=slept.append)
+    assert n == 1
+    assert slept[0] == 180 + 30                      # the measured 3 minutes (+30 s margin), not 60 min
+    assert slept[1] >= ig.MIN_GAP_MIN * 60           # after a post: the full spacing again
+    assert ig.LAST_GAP_WAIT[0] == 0
+
+
 def test_drain_never_exceeds_its_limit(monkeypatch, tmp_path):
     n, calls, _ = _drain_with(monkeypatch, tmp_path, ["posted"] * 10, [{"at": "2000-01-01 08:05"}])
     assert n == 4 and calls == 4

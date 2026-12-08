@@ -285,6 +285,7 @@ MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "4"))
 # posted (account timestamps + the queue). Before, "one item per run" was the only spacing, and a run repeated three
 # times posted 3 Reels in 4 minutes (Dec 3 13:09-13:13).
 MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "60"))
+LAST_GAP_WAIT = [0]  # seconds the last "gap" answer of run_queue still had to wait (account + queue timestamps)
 
 
 def spacing_wait(last, now, gap_min=None):
@@ -337,7 +338,12 @@ def drain(uid, max_posts, sleep=time.sleep):
         now = dt.datetime.now(ZoneInfo("America/New_York"))
         if not due_count(q, now.strftime("%Y-%m-%d %H:%M")):
             break
-        wait = spacing_wait(_queue_last(q), now) or MIN_GAP_MIN * 60
+        # Dec 8: after a "gap" step, wait what THAT step measured (it includes the account's own, later timestamp);
+        # the queue's minute-rounded time alone often reads 0 there, and the old fallback then slept a full hour
+        # when 3 minutes were left (the 2nd Reel then fell past the run's timeout).
+        gap = LAST_GAP_WAIT[0] if st == "gap" else 0
+        LAST_GAP_WAIT[0] = 0
+        wait = max(gap, spacing_wait(_queue_last(q), now)) or (5 * 60 if st == "gap" else MIN_GAP_MIN * 60)
         print(f"waiting {wait // 60} min for the spacing rule before the next post ({posted} posted so far)", flush=True)
         sleep(wait + 30)
     print(f"drain finished: {posted} posted")
@@ -365,6 +371,7 @@ def run_queue(uid):
     wait = spacing_wait(max(lasts) if lasts else None, nowdt)
     if wait and due_count(q, now):
         print(f"Spacing: our last post was under {MIN_GAP_MIN} min ago; the next may go up in {wait // 60 + 1} min.")
+        LAST_GAP_WAIT[0] = wait
         return "gap"
     done_at = None  # campaign clips sharing one time slot go out together (owner: "two at the time")
     for it in q:
