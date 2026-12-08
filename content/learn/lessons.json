@@ -1466,7 +1466,7 @@
    "date": "2026-12-08",
    "areas": [
     "analytics",
-    "reporting"
+    "operations"
    ],
    "title": "Scorecard printed 0 Spanish search pages when the snapshot had no page list",
    "what_happened": "studio.outcomes organic_search() read only the 28-day page list; the Dec 2 Search Console snapshot (and Windsor totals snapshots) carry totals and a 7-day list instead, so the business scorecard printed 'Spanish pages with impressions (28 d): 0' and older totals as if current.",

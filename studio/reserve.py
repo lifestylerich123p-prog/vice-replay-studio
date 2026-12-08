@@ -31,6 +31,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from . import approvals, sources
 
@@ -38,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "content" / "learn" / "reserves.json"
 QUEUE = ROOT / "content" / "learn" / "approved_queue.json"
 JOURNAL = ROOT / "content" / "learn" / "reserve-journal.jsonl"
+CHECK = ROOT / "content" / "learn" / "reserve-check.json"  # last full `list` result, read by the session brief
 PLATFORM = {"en": "youtube-en", "es": "youtube-es"}
 SUFFIX = {"en": "short", "es": "short-es"}
 
@@ -331,6 +333,22 @@ def summary_line(have, need):
     return line + ("  BELOW MINIMUM: " + ", ".join(f"{l.upper()} needs {n}" for l, n in short.items()) if short else "")
 
 
+def brief_line(root=ROOT, now=None, check=None, max_age_h=12):
+    """Session-brief line. Dec 8: the brief printed the fast count as 'eligible' (ES 8) while the full check said ES 7
+    (a render whose file no longer matched its approval). A full check from the last `max_age_h` hours wins; otherwise
+    the fast count is labelled as unchecked."""
+    need = minimum(root)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rec = _load(check or CHECK, {})
+    try:
+        at = dt.datetime.fromisoformat(rec["at"])
+        if (now - at).total_seconds() <= max_age_h * 3600:
+            return summary_line(rec["have"], need) + f" [full check {at.astimezone(ZoneInfo('America/New_York')).strftime('%b %d %H:%M')} ET]"
+    except (KeyError, ValueError, TypeError):
+        pass
+    return summary_line(counts(fast=True), need) + " [quick count, not fully checked: python -m studio.reserve list]"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["register", "list", "verify", "restore", "place"])
@@ -347,6 +365,8 @@ def main():
             print(f"{'OK ' if not probs else 'FIX'} {k}" + ("" if not probs else "  " + "; ".join(probs)))
         have, need = counts(rows), minimum()
         print(summary_line(have, need))
+        _atomic_write(CHECK, {"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "have": have,
+                              "fix": [k for k, p in rows if p and not all(x == RESTORABLE for x in p)]})
         if a.check and shortfall(have, need):
             sys.exit(1)
     elif a.cmd == "register":

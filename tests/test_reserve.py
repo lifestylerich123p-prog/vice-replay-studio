@@ -70,3 +70,21 @@ class RollingMinimum(unittest.TestCase):
         store = {"reserves": {"nope-missing-episode:en": {"episode_sha256": "x"},
                               "placed-one:es": {"placed": {"slot": None}}}}
         self.assertEqual(reserve.counts(store=store, fast=True), {"en": 0, "es": 0})
+
+class BriefLineTest(unittest.TestCase):
+    def test_fresh_full_check_wins_and_old_one_falls_back_to_a_labelled_quick_count(self):
+        import datetime as dt
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        f = Path(tempfile.mkdtemp()) / "reserve-check.json"
+        now = dt.datetime(2026, 12, 8, 20, 0, tzinfo=dt.timezone.utc)
+        f.write_text(json.dumps({"at": "2026-12-08T19:37:00+00:00", "have": {"en": 8, "es": 7}}))
+        line = reserve.brief_line(now=now, check=f)
+        self.assertIn("EN 8 / ES 7", line)
+        self.assertIn("full check Dec 08 14:37 ET", line)
+        with mock.patch.object(reserve, "counts", return_value={"en": 8, "es": 8}):
+            old = reserve.brief_line(now=now + dt.timedelta(hours=13), check=f)
+        self.assertIn("EN 8 / ES 8", old)
+        self.assertIn("quick count, not fully checked", old)

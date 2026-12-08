@@ -64,10 +64,10 @@ def lines(root=ROOT, now=None):
     out.append("- next slots: " + "; ".join(f"{d[5:]} {t} {l} {s} [{st}]" for d, t, l, s, st in slots[:6]))
     if holds:
         out.append(f"- held ({len(holds)}): " + " | ".join(holds[:4]) + (" ..." if len(holds) > 4 else ""))
-    try:  # rolling reserve minimum (owner Dec 8 'Growth phase'); fast count, the 2:37 PM job runs the full check
+    try:  # rolling reserve minimum (owner Dec 8 'Growth phase'): the last full check (2:37 PM job) when fresh, else the fast count labelled unchecked
         from . import reserve
         if root == ROOT:
-            out.append("- " + reserve.summary_line(reserve.counts(fast=True), reserve.minimum(root)))
+            out.append("- " + reserve.brief_line(root))
     except Exception as e:  # the brief never fails
         out.append(f"- reserves: unavailable ({type(e).__name__})")
     try:  # weekly growth targets (owner Dec 8 'Growth-phase strategy accepted' #6; studio.targets)
