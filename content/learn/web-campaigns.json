@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-12-07T08:01+00:00",
- "data_through": "2026-12-07T03:01-05:00",
+ "evaluated_at": "2026-12-08T14:28+00:00",
+ "data_through": "2026-12-08T08:50-05:00",
  "placements": [
   {
    "id": "ig",
@@ -453,8 +453,7 @@
      "by_source": {
       "YouTube": 1
      },
-     "final": false,
-     "so_far_through": "2026-12-07T03:01-05:00"
+     "final": true
     }
    }
   },
@@ -492,8 +491,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-07T03:01-05:00"
+     "final": true
     }
    }
   },
@@ -531,8 +529,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-07T03:01-05:00"
+     "final": true
     }
    }
   },
@@ -570,8 +567,48 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
+     "final": true
+    }
+   }
+  },
+  {
+   "id": "map-yt-en",
+   "paths": [
+    "/v/map-yt-en/"
+   ],
+   "placed_utc": "2026-12-09T12:00:00Z",
+   "where": "Shops long guide description (bE_jtmXjhaY, public 7:00 AM ET Dec 9)",
+   "platform": "yt-en",
+   "topic": "map",
+   "lang": "en",
+   "note": "SHARED PATH: /v/map-yt-en/ is also in the Nov 30 tutorial (i8oDacRQUK8). Clicks from Dec 9 are both videos together; compare with that path's own Dec 1-8 daily rate before reading any of it as the guide's. Not attributable per video.",
+   "checkpoints": {
+    "24h": {
+     "clicks": 0,
+     "likely_automated": 0,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
      "final": false,
-     "so_far_through": "2026-12-07T03:01-05:00"
+     "so_far_through": "2026-12-08T08:50-05:00"
+    },
+    "72h": {
+     "clicks": 0,
+     "likely_automated": 0,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
+     "final": false,
+     "so_far_through": "2026-12-08T08:50-05:00"
+    },
+    "7d": {
+     "clicks": 0,
+     "likely_automated": 0,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
+     "final": false,
+     "so_far_through": "2026-12-08T08:50-05:00"
     }
    }
   }

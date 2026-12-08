@@ -1,4 +1,4 @@
-# Owner checklist: one prioritized list (updated 2026-12-07: #22 DONE and verified)
+# Owner checklist: one prioritized list (updated 2026-12-08: #24 shops guide added)
 
 Only things the system can't do (your login, no API, or your decision). Highest revenue impact first. Tell the main chat
 "done: <number>" and it is checked and ticked; nothing is marked done until verified. Per-video Studio actions also live in
@@ -8,7 +8,8 @@ Razer links live on the gear pages · Amazon payment info · #22 storage video p
 
 ## Today at a glance (owner Dec 1: AUTO / HOLD / OWNER / URGENT)
 - **URGENT** (security / financial / account risk): none.
-- **PRIORITY:** none open. #22 (storage long video + Related video) was DONE Dec 7 ~4:05 PM ET and verified (section D, #22);
+- **PRIORITY:** #24 (Wed Dec 9 after 7:00 AM ET, ~7 min): Related video on 6 shop Shorts -> the new shops guide, and pin
+  our comment on the guide (section B, #24). #22 (storage long video + Related video) was DONE Dec 7 ~4:05 PM ET and verified (section D, #22);
   its 24 h / 72 h / 7 d readouts run in the 1:05 PM report.
 - **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#20; #23 PS5 photos for the SSD install Short (Dec 7, optional, only with an SSD at hand; since Dec 8 not needed to publish: the Short runs on our own diagrams, EN + ES reserves; photos would only upgrade it, don't re-ask). (#8 research sites: done Dec 1, verified.)
 - **HOLD** (waiting on evidence, not on you): booked Shorts whose sources are being re-read directly now that the hosts are open (Dec 1 audit); anything that still can't be verified stays held with its series number. Candidate list: content/research/2026-12-01/candidates.md.
@@ -56,12 +57,30 @@ scanners, 0 likely human). Open each link → Details → **Related video** → 
 
 | # | Short (views) | Open | Select this Related video | Why |
 |---|---|---|---|---|
-| 1 | Shoe store (1,258) | https://studio.youtube.com/video/CGAd-LB82d4/edit | "GTA 6 mask location: your first one is here" (YlVyesTxTZg) | same shopping question cluster, our best Short's audience gets the next answer |
+| 1 | Shoe store (1,258) | ~~https://studio.youtube.com/video/CGAd-LB82d4/edit~~ | replaced by #24 (pick the shops guide instead) | the guide answers the whole shopping cluster |
 | 2 | Backrooms (1,046) | https://studio.youtube.com/video/yBc7KGUJWsc/edit | "GTA 6 Map: Every Secret and Exactly Where..." (long, nbxIU7S67c4) | long video: its description link to the map guide IS clickable |
 | 3 | Not enough space (981) | https://studio.youtube.com/video/Wl6K3f5FtVU/edit | "GTA 6 vs GTA 5 on PS5: 30 FPS vs 60" (sEg8EWL2XPA) | same hardware question cluster |
 | 4 | Don't grind money in Chapter 1 (580) | https://studio.youtube.com/video/vkvg5KPqb70/edit | "GTA 6 ATM Robbery Guide..." (long, n78uk6y2gKE) | long video with a clickable link to the ATM guide |
 | 5 | Easiest early money is underwater (403) | https://studio.youtube.com/video/Ocu-HYE9Ygw/edit | "GTA 6 ATM Robbery Guide..." (long, n78uk6y2gKE) | same money cluster, clickable long video |
 The rest (content/learn/related-videos.md, incl. the two tracker promos) can wait.
+
+### 24. Shops guide: Related video on 6 Shorts + pin our comment (Wed Dec 9 after 7:00 AM ET, ~7 min)
+The guide "GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them" (bE_jtmXjhaY) goes public at 7:00 AM ET Dec 9; before
+that it doesn't appear in the Related video picker. Signed in as Vice Replay (@ViceReplayTV-q8s):
+
+| # | Short | Open | Do |
+|---|---|---|---|
+| 1 | Shoe store | https://studio.youtube.com/video/CGAd-LB82d4/edit | Details → Related video → pick the shops guide (bE_jtmXjhaY) → Save |
+| 2 | Clothing store | https://studio.youtube.com/video/kKtexV69F-Q/edit | same |
+| 3 | Mask | https://studio.youtube.com/video/YlVyesTxTZg/edit | same |
+| 4 | Barber | https://studio.youtube.com/video/WvHbn0jE1Ms/edit | same |
+| 5 | Tattoo shops | https://studio.youtube.com/video/3BaP7cJUbNI/edit | same |
+| 6 | Sell jewelry | https://studio.youtube.com/video/tvpqPOgIyJY/edit | same |
+| 7 | Pin | https://studio.youtube.com/video/bE_jtmXjhaY/comments | find our comment "Which shop do you need first? Reply 👟 shoes, 🎭 masks or 🖋 tattoos…" (posted by the system ~7:25 AM ET) → ⋮ → Pin |
+
+Reply "done: 24" (or the numbers you did). The API can't read either setting back, so your reply is the record; the
+readout then confirms the Related videos indirectly when the guide shows RELATED_VIDEO traffic from these Shorts. Why manual: YouTube's API has no Related-video field
+and no pin call (docs/LONGFORM-GUIDE-SHOPS.md, automation table). Queue keys: related:shops-guide-6, pin:bE_jtmXjhaY.
 
 ### 7. Channel links on both YouTube channels (3 min)
 Clickable route for people who tap the channel name. English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details

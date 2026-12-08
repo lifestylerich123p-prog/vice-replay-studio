@@ -106,6 +106,17 @@ by the same search data.
 | Channel home shelf (`channelSections`) | API exists, but it changes the channel layout the owner set (map playlist first) | Not done; a proposal only if the guide series grows |
 Nothing here scrapes YouTube, automates the Studio web UI or uses an unofficial API (decision youtube-official-api-only).
 
+Re-checked Dec 8 (owner: "investigate permitted automation alternatives for those remaining manual actions"):
+| Route | Related video on a Short | Pin a comment | Verdict |
+|---|---|---|---|
+| YouTube Data API v3 (our token) | no field on `videos` | no pin method or "pinned" field on `comments`/`commentThreads` | not possible |
+| vidIQ connector (`vidiq_update_video`) | title, description, tags, privacy, publish time only | replies only (`vidiq_reply_to_comment`) | not possible; also a third-party write path (not used) |
+| Windsor.ai YouTube connector (write actions listed read-only) | playlist add/remove, video details, upload | reply, moderate, delete only | not possible |
+| Studio web UI automation (browser) | possible technically | possible technically | not permitted (official APIs only; it would also need the owner's Google login) |
+| Channel trailer for non-subscribers (`channels.update` brandingSettings, official) | n/a (channel page, not Shorts) | n/a | possible, but it changes the channel layout the owner set: proposal only, not done |
+So the two items stay one consolidated owner action (docs/OWNER-TODO.md #24); each can't be read back by the API either,
+so the owner's "done" is the record and RELATED_VIDEO traffic in the readout is the indirect check.
+
 ## Independent review history (fresh-context AI reviewer each time, packet only; an AI assessment, not a human listen)
 - Review 1 (render SHA d31dae37…): FAIL. Must-fix: the title "GTA 6 Shoe Store and Every Shop" overclaimed; the
   "YASMANI: HIGH RATES" tag was too general (he pays high for jewelry). Fixed: search-led title "GTA 6 Shoe Store,
