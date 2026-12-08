@@ -10529,7 +10529,7 @@
   "slug": "gta6-focus-how-to-raise",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:00 ET",
@@ -10596,6 +10596,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-08 8:00 AM ET"
+   ],
+   [
+    "2026-12-08 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10615,7 +10621,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "a75d171c1792a02f2c9812b1ab9ebf6debcba919fa072686428663b51936df24",
-  "video_id": "LO_CoEgjwQU"
+  "video_id": "LO_CoEgjwQU",
+  "published_verified": "2026-12-08 08:10 ET"
  },
  "gta6-ps5-ssd-wrong-buy:short:youtube-en": {
   "slug": "gta6-ps5-ssd-wrong-buy",
