@@ -214,7 +214,7 @@ class SearchLayers(unittest.TestCase):
             out = buf.getvalue()
             self.assertIn("ranking improved (avg position 17.9 -> 9.0", out)
             self.assertIn("arrivals 3 ->", out)
-            self.assertIn("affiliate clicks: not measurable per page", out)
+            self.assertIn("affiliate clicks: per page from Dec 9 as page views with an affiliate-link click (our on-page count, not Amazon's)", out)
             self.assertIn("earnings: only from imported reports", out)
             self.assertIn("note: no attribution", out)
 

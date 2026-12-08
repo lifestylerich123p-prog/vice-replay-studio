@@ -37,7 +37,35 @@ OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' sr
 # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
 # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
 EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift",  # gift: finder used (Dec 2)
-          "install", "standalone", "answer")  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session)
+          "install", "standalone", "answer",  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session)
+          "aff", "affrz")  # Dec 8 (owner, Amazon monetization recovery): an Amazon (aff) / Razer (affrz) affiliate link was clicked on our page, once per page view; the link itself stays a direct merchant link (AFF_COUNT_JS)
+# Dec 8 (owner, "AMAZON ASSOCIATES — MONETIZATION RECOVERY": measure the funnel up to the affiliate click): pages that
+# carry affiliate links count THAT an affiliate link was clicked, by merchant, at most once per page view per merchant,
+# with the same blank counted page as every feature count. The link is untouched (direct amazon.com / Razer link, no
+# redirect, no cloaking, no extra parameter); the click opens in a new tab, so this page stays and loads the count.
+# Nothing about the product travels: the counted page's referrer is the guide's own path, which is how webstats knows
+# which guide sent the click. Off with "don't count my visits". Our count is NOT Amazon's click count (Amazon also
+# counts clicks from browsers that turned counting off, and drops some) and never revenue.
+AFF_COUNT_MARK = "vr-aff-count"
+AFF_COUNT_SINCE = "2026-12-09"   # first COMPLETE ET day with the count live (site release Dec 8 afternoon); earlier days: not measured, never 0
+AFF_EVENTS = {"/e/aff/": "amazon", "/e/affrz/": "razer"}
+AFF_COUNT_JS = ('<script id="' + AFF_COUNT_MARK + '">(function(){var S={};function k(a){var h=(a.hostname||"").toLowerCase();'
+                'if(/(^|\\.)amazon\\.com$/.test(h))return"aff";if(a.getAttribute("data-merchant")==="razer"||/razer|a9yw\\.net$/.test(h))return"affrz";return""}'
+                'function c(e){var t=e.target,a=t&&t.closest?t.closest(\'a[rel~="sponsored"]\'):null;if(!a)return;var n=k(a);if(!n||S[n])return;S[n]=1;'
+                'try{if(localStorage.getItem("vr-no-count"))return}catch(x){return}'
+                'var f=document.createElement("iframe");f.src="/e/"+n+"/";f.hidden=true;f.tabIndex=-1;f.title="";f.setAttribute("aria-hidden","true");'
+                'document.body.appendChild(f);setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f)},8000)}'
+                'document.addEventListener("click",c,true);document.addEventListener("auxclick",function(e){if(e.button===1)c(e)},true)})()</script>')
+
+
+def add_aff_count(doc):
+    """The page with the affiliate click count added before </body> (once), only when it carries a sponsored link."""
+    if AFF_COUNT_MARK in doc or 'rel="sponsored' not in doc or "</body>" not in doc:
+        return doc
+    i = doc.rfind("</body>")
+    return doc[:i] + AFF_COUNT_JS + doc[i:]
+
+
 # Nov 30 privacy inventory (docs/PRIVACY-FEATURE-COUNTS.md): "first" (no saved progress before this action) and
 # "catdone" (a category just became complete) were derived from the progress saved in the browser, so they failed the
 # rule "no tracker progress leaves the device without consent". Their pages stay (an old cached script may still load

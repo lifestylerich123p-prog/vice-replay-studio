@@ -1,5 +1,5 @@
 {
- "pages": 319,
+ "pages": 321,
  "indexable": 100,
  "sitemap": 100,
  "weakly_linked": [
@@ -30,6 +30,8 @@
  ],
  "problems": [],
  "warnings": [
+  "no meta description on /e/aff/",
+  "no meta description on /e/affrz/",
   "no meta description on /e/answer/",
   "no meta description on /e/catdone/",
   "no meta description on /e/export/",
@@ -60,10 +62,9 @@
   "weakly linked page (2 internal links in): /es/mapa/talleres-de-tuneo/",
   "weakly linked page (2 internal links in): /map/mod-shops/",
   "weakly linked page (2 internal links in): /map/places/",
-  "weakly linked page (2 internal links in): /map/wildlife/"
+  "weakly linked page (2 internal links in): /map/wildlife/",
+  "site checkout has uncommitted changes (43 file(s)): publish or discard them"
  ],
- "site_commit": "999db547b61a",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-08T18:05"
+ "site_commit": "69807fdfab06",
+ "checked_at": "2026-12-08T18:41"
 }

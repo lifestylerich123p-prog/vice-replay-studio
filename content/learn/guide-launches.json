@@ -874,6 +874,598 @@
     },
     "_note": "shorts_pending_upload: slugs whose video ID is known only after the 3:45 AM upload; the Dec 13 check-in moves each into 'shorts' under its YouTube ID (from content/learn/uploads.json)."
    }
+  },
+  {
+   "id": "amazon-recovery-2026-12-08",
+   "published_at": null,
+   "why": "owner Dec 8 'AMAZON ASSOCIATES — MONETIZATION RECOVERY': quick answer + pick under the opening paragraph (first affiliate link 4.2-8.5 -> 1.3-1.6 phone screens on storage/gear pages; PS5 Pro 9.8 -> 3.8) and the on-page affiliate click count (/e/aff/, /e/affrz/) on all 24 baseline pages",
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ],
+    [
+     "28 d",
+     28
+    ]
+   ],
+   "pages": [
+    {
+     "path": "/guides/gta-6-best-ssd/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/guides/gta-6-storage/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/guides/gta-6-xbox-storage-size/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/guides/gta-6-ps5-pro-worth-it/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/gear/",
+     "lang": "en",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/guias/mejor-ssd-gta-6/",
+     "lang": "es",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/guias/espacio-gta-6/",
+     "lang": "es",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/guias/gta-6-xbox-almacenamiento/",
+     "lang": "es",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+     "lang": "es",
+     "kind": "improved"
+    },
+    {
+     "path": "/es/equipo/",
+     "lang": "es",
+     "kind": "improved"
+    }
+   ],
+   "readout_note": "affiliate_click_views = page views with an Amazon/Razer link click on that page (our count, from Dec 9; not Amazon's; never revenue). Amazon clicks/orders/earnings: owner dashboard snapshot or imported report, site-wide only. One week of a few dozen page views is not evidence of a lift either way.",
+   "baseline_windows": {
+    "end": "2026-12-07",
+    "computed": "2026-12-08",
+    "pages": {
+     "/guides/gta-6-best-ssd/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/guides/gta-6-storage/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/guides/gta-6-xbox-storage-size/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 2,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/guides/gta-6-ps5-pro-worth-it/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "7 d": {
+       "page_views": 3,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 2,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "28 d": {
+       "page_views": 8,
+       "arrivals": 4,
+       "internal_arrivals": 0,
+       "from_video_links": 2,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": 0,
+       "from_links": 0
+      }
+     },
+     "/gear/": {
+      "24 h": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 1,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "72 h": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 1,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "7 d": {
+       "page_views": 3,
+       "arrivals": 2,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 1,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 1,
+       "from_links": 0
+      },
+      "28 d": {
+       "page_views": 9,
+       "arrivals": 3,
+       "internal_arrivals": 5,
+       "from_video_links": 0,
+       "to_map_or_tracker": 2,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": 1,
+       "from_links": 2
+      }
+     },
+     "/es/guias/mejor-ssd-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/es/guias/espacio-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/es/guias/gta-6-xbox-almacenamiento/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 20 of 20 days)",
+       "from_links": "unavailable (referring-page rows not collected on 20 of 20 days)"
+      }
+     },
+     "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "7 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": 0,
+       "from_links": 0
+      }
+     },
+     "/es/equipo/": {
+      "24 h": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-07..2026-12-07",
+       "complete_days": 1,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "72 h": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-05..2026-12-07",
+       "complete_days": 3,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "7 d": {
+       "page_views": 3,
+       "arrivals": 2,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-01..2026-12-07",
+       "complete_days": 7,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "from_home": 0,
+       "from_links": 0
+      },
+      "28 d": {
+       "page_views": 7,
+       "arrivals": 6,
+       "internal_arrivals": 1,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-11-18..2026-12-07",
+       "complete_days": 20,
+       "affiliate_click_views": "not measured (on-page count starts 2026-12-09)",
+       "partial": "20 of 28 days stored: not a full 28-day measurement",
+       "from_home": 0,
+       "from_links": 0
+      }
+     }
+    }
+   }
   }
  ]
 }

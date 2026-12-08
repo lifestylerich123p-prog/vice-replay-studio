@@ -1744,12 +1744,12 @@ page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and 
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated December 6, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+<p class="lede">Last updated December 8, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the link itself goes straight to the store). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
@@ -1774,12 +1774,12 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
 
 page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
-<p class="lede">Actualizado el 6 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<p class="lede">Actualizado el 8 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
 <h2>Este sitio</h2>
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el enlace va directo a la tienda). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
@@ -2742,10 +2742,106 @@ def plain_thumbs_on_shop_pages():
     return swapped, len(made)
 
 
+# Dec 8 (owner, "AMAZON ASSOCIATES — MONETIZATION RECOVERY"): the live audit found the first affiliate link 2.8-9.8 phone
+# screens down on every buying guide (0 above the fold). Each storage/gear page now answers its purchase question right
+# under the opening paragraph: the requirement in one line (summarized from the page's own sourced sections), the one
+# listing the page already recommends, the disclosure FIRST, and the free route where the page has one. Rules: only
+# pages on the licensing baseline (rights/licensing-requests.json), only products already linked on that page (the build
+# stops otherwise), direct amazon.com links, no prices, no new imagery (these pages use our own graphics).
+QP_DISC = {"en": "Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these products; check compatibility with your console before you buy.",
+           "es": "Enlace de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos, sin costo extra para ti. No hemos probado estos productos; revisa la compatibilidad con tu consola antes de comprar."}
+QP_SSD = "B0BHJGV9WR"; QP_XBOX = "B0H8YDQQKW"; QP_DS = "B0FY6Y9WZT"; QP_XCTL = "B0F1J1JTKP"; QP_PULSE = "B0HNMCHPBB"; QP_XHS = "B0DH689JGY"
+QUICK_PICKS = {
+    "guides/gta-6-best-ssd/": ("en", "lede", "Quick answer",
+        "Any PS5 (original, Slim or Pro) takes an <b>M.2 NVMe SSD, PCIe Gen4, with a heatsink</b> (Sony allows 250 GB to 8 TB). 1 TB fits GTA 6 plus a few big games; 2 TB fits a full library.",
+        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)")],
+        'Xbox Series X|S? Only an official Storage Expansion Card runs games: <a href="/guides/gta-6-xbox-storage-size/">Xbox storage guide</a>. Not sure? <a href="/gear/#ps5">Storage advisor</a>.'),
+    "guides/gta-6-storage/": ("en", "lede", "Quick answer",
+        "Try the free fixes below first (check what's using space, delete games you can download again, clear captures). Still full? <b>PS5:</b> an M.2 NVMe SSD (PCIe Gen4) with a heatsink. <b>Xbox Series X|S:</b> an official Storage Expansion Card (a USB drive stores games but can't play them).",
+        [(QP_SSD, "PS5: Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)"),
+         (QP_XBOX, "Xbox Series X|S: SanDisk Optimus GX C50 2 TB expansion card (officially licensed)")],
+        'Not sure which fits your console? <a href="/gear/#vr-advisor">Storage advisor</a>.'),
+    "guides/gta-6-xbox-storage-size/": ("en", "lede", "Quick answer",
+        "On Xbox Series X|S, the only add-on that runs GTA 6 like the internal drive is an <b>official Storage Expansion Card</b> (\"officially licensed\" or the Designed for Xbox badge). Skip M.2-to-CFexpress adapters. Free space first: see below.",
+        [(QP_XBOX, "SanDisk Optimus GX C50 2 TB (officially licensed for Xbox Series X|S)")],
+        'On PS5? <a href="/guides/gta-6-best-ssd/">Best SSD for GTA 6</a>.'),
+    "guides/gta-6-ps5-pro-worth-it/": ("en", "verdict", "Keeping your PS5? The upgrade that fixes a real problem",
+        "GTA 6 targets 30 FPS on every console. If your console is full, <b>that's</b> the problem worth fixing: free fixes first, then an M.2 NVMe SSD (PCIe Gen4) with a heatsink, Sony's rule for every PS5.",
+        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)")],
+        '<a href="#keeping-your-ps5-what-x27-s-worth-buying-and-what-isn-x27-t">What else is (and isn\'t) worth buying ↓</a>'),
+    "gear/": ("en", "disclosure", "Most asked: the short list",
+        "What people ask us about most. Each pick is explained further down the page.",
+        [(QP_SSD, "PS5 full: Samsung 990 PRO with Heatsink 1 TB SSD"), (QP_XBOX, "Xbox full: SanDisk Optimus GX C50 2 TB expansion card"),
+         (QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
+         (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
+        'Not sure what fits? <a href="#vr-advisor">Storage advisor ↓</a>'),
+    "es/guias/mejor-ssd-gta-6/": ("es", "lede", "Respuesta rápida",
+        "Cualquier PS5 (original, Slim o Pro) usa un <b>SSD M.2 NVMe, PCIe Gen4, con disipador</b> (Sony permite de 250 GB a 8 TB). 1 TB alcanza para GTA 6 y algunos juegos grandes; 2 TB, para toda tu biblioteca.",
+        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],
+        '¿Xbox Series X|S? Solo una tarjeta de expansión oficial corre los juegos: <a href="/es/guias/gta-6-xbox-almacenamiento/">guía de Xbox</a>. ¿Dudas? <a href="/es/equipo/#ps5">Asistente de almacenamiento</a>.'),
+    "es/guias/espacio-gta-6/": ("es", "lede", "Respuesta rápida",
+        "Prueba primero los trucos gratis de abajo (mira qué ocupa espacio, borra juegos que puedes volver a descargar, limpia capturas). ¿Sigue lleno? <b>PS5:</b> un SSD M.2 NVMe (PCIe Gen4) con disipador. <b>Xbox Series X|S:</b> una tarjeta de expansión oficial (un disco USB guarda juegos pero no los corre).",
+        [(QP_SSD, "PS5: Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)"),
+         (QP_XBOX, "Xbox Series X|S: tarjeta SanDisk Optimus GX C50 de 2 TB (licencia oficial)")],
+        '¿No sabes cuál sirve? <a href="/es/equipo/#vr-advisor">Asistente de almacenamiento</a>.'),
+    "es/guias/gta-6-xbox-almacenamiento/": ("es", "lede", "Respuesta rápida",
+        "En Xbox Series X|S, lo único que corre GTA 6 como el disco interno es una <b>tarjeta de expansión oficial</b> (\"con licencia oficial\" o con el sello Designed for Xbox). Evita los adaptadores de M.2 a CFexpress. Primero libera espacio gratis: mira abajo.",
+        [(QP_XBOX, "SanDisk Optimus GX C50 de 2 TB (licencia oficial para Xbox Series X|S)")],
+        '¿Juegas en PS5? <a href="/es/guias/mejor-ssd-gta-6/">Mejor SSD para GTA 6</a>.'),
+    "es/guias/ps5-pro-gta-6-vale-la-pena/": ("es", "verdict", "¿Te quedas con tu PS5? La mejora que resuelve un problema real",
+        "GTA 6 apunta a 30 FPS en todas las consolas. Si tu consola está llena, <b>ese</b> es el problema que vale la pena resolver: primero lo gratis, luego un SSD M.2 NVMe (PCIe Gen4) con disipador, la regla de Sony para toda PS5.",
+        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],
+        '<a href="#te-quedas-con-tu-ps5-qué-vale-la-pena-comprar-y-qué-no">Qué más vale la pena (y qué no) ↓</a>'),
+    "es/equipo/": ("es", "lede", "Lo más pedido: la lista corta",
+        "Lo que más nos preguntan. Cada opción se explica más abajo en la página.",
+        [(QP_SSD, "PS5 lleno: SSD Samsung 990 PRO con disipador de 1 TB"), (QP_XBOX, "Xbox lleno: tarjeta SanDisk Optimus GX C50 de 2 TB"),
+         (QP_DS, "Control de PS5: DualSense (Midnight Black)"), (QP_XCTL, "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
+         (QP_PULSE, "Audífonos para PS5: PlayStation PULSE inalámbricos"), (QP_XHS, "Audífonos para Xbox: Xbox Wireless Headset")],
+        '¿No sabes qué sirve? <a href="#vr-advisor">Asistente de almacenamiento ↓</a>'),
+}
+
+
+def quick_pick_box(lang, title, answer, picks, foot):
+    tail = " en Amazon EE. UU." if lang == "es" else " on Amazon"
+    lis = "".join(f'<a class="item" href="https://www.amazon.com/dp/{a}?tag=vicereplay-20" target="_blank" rel="sponsored noopener">'
+                  f'{html.escape(label)}{tail}<span aria-hidden="true">→</span></a>' for a, label in picks)
+    return (f'<!--QUICKPICK--><div class="box quickpick" id="quick-answer"><h3>{html.escape(title)}</h3>'
+            f'<p class="sources" style="margin:0 0 8px">{QP_DISC[lang]}</p><p>{answer}</p><div class="btns">{lis}</div>'
+            f'<p class="sources" style="margin:10px 0 0">{foot}</p></div><!--/QUICKPICK-->')
+
+
+def install_quick_picks():
+    base = set(json.load(open(os.path.join(STUDIO, "rights", "licensing-requests.json")))["commercial_baseline"]["affiliate_pages"])
+    n = 0
+    for path, (lang, where, title, answer, picks, foot) in QUICK_PICKS.items():
+        if "/" + path not in base:
+            raise SystemExit(f"quick pick on {path}: not on the licensing baseline (no new commercial pages)")
+        f = os.path.join(SITE, path, "index.html")
+        doc = open(f, encoding="utf-8").read()
+        doc = _re.sub(r"(?s)<!--QUICKPICK-->.*?<!--/QUICKPICK-->", "", doc)
+        for a, _ in picks:
+            if f"/dp/{a}" not in doc:
+                raise SystemExit(f"quick pick on {path}: {a} isn't already recommended on the page (pick only what the page vets)")
+        box = quick_pick_box(lang, title, answer, picks, foot)
+        if where == "verdict":
+            m = _re.search(r'(?s)<div class="box verdict">.*?</ul></div>', doc)
+        elif where == "disclosure":
+            m = _re.search(r'<p class="fine" id="disclosure-top">.*?</p>', doc)
+        else:
+            m = _re.search(r'(?s)<p class="lede">.*?</p>', doc)
+        if not m:
+            raise SystemExit(f"quick pick on {path}: insertion point ({where}) not found")
+        doc = doc[:m.end()] + box + doc[m.end():]
+        open(f, "w", encoding="utf-8").write(doc)
+        n += 1
+    return n
+
+
 print("original thumbnails on shop pages (swapped, cards made):", plain_thumbs_on_shop_pages())
 print("advisor on", install_advisor())
 print("gift finder on", install_giftfinder())
 print("holiday links on", install_holiday_links())
+print("quick answer + pick on", install_quick_picks(), "buying pages")
 print("fonts self-hosted on", self_host_fonts(), "pages")
 
 
@@ -2765,6 +2861,26 @@ def counter_loader_everywhere():
 
 
 print("counter loader added to", counter_loader_everywhere(), "hand-made pages")
+
+
+def aff_count_everywhere():
+    """Dec 8 (owner, Amazon monetization recovery): every page that carries an affiliate link (rel="sponsored") gets
+    the affiliate click count (studio.sitelinks.AFF_COUNT_JS: once per page view per merchant, blank counted page
+    /e/aff/ or /e/affrz/, link untouched). Pages without affiliate links get nothing."""
+    from studio.sitelinks import add_aff_count
+    n = 0
+    for f in _glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        if os.sep + "r" + os.sep in f or os.sep + "e" + os.sep in f:
+            continue
+        t = open(f, encoding="utf-8").read()
+        t2 = add_aff_count(t)
+        if t2 != t:
+            open(f, "w", encoding="utf-8").write(t2)
+            n += 1
+    return n
+
+
+print("affiliate click count on", aff_count_everywhere(), "pages")
 
 
 def page_words(doc):

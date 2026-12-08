@@ -4,7 +4,10 @@ revenue" #10-#11). Reads what we already store; no network.
     python -m studio.funnel            # funnel stages + milestone progress (last 7 complete ET days)
 
 Stages, each with its own source and period, never mixed:
+  video -> site                               YouTube-referred visits + clicks on our counted /v/ links (Cloudflare)
   website visits / buying-guide page views   Cloudflare (studio.webstats store), last 7 complete ET days
+  on-site affiliate clicks (Dec 8)            page views with an Amazon/Razer link click, per page (/e/aff/, /e/affrz/;
+                                              our count, not Amazon's; "not measured" before it went live)
   affiliate clicks / ordered / shipped / earnings   Amazon Associates: an imported report (studio.revenue) or, failing
                                                     that, the owner's latest dashboard snapshot, labelled with ITS period
 Ordered items are not earnings; only shipped, non-returned items earn, and a commission is "confirmed" only when an
@@ -37,6 +40,31 @@ def buying_guides(site=SITE):
     return sorted(out)
 
 
+def site_affiliate_clicks(days, first, last):
+    """Dec 8 (owner, Amazon monetization recovery): page views with an affiliate-link click on OUR pages, per merchant
+    and per page, from the blank counted pages /e/aff/ (Amazon) and /e/affrz/ (Razer) (studio.sitelinks.AFF_COUNT_JS).
+    Not Amazon's click count (browsers with "don't count my visits" are missing here; Amazon filters some clicks), never
+    revenue. Days before the count went live are "not measured", never 0; a window that starts earlier says so."""
+    from .sitelinks import AFF_COUNT_SINCE, AFF_EVENTS
+    if last < AFF_COUNT_SINCE:
+        return f"not measured (the on-page affiliate click count starts {AFF_COUNT_SINCE})"
+    keys = [k for k in sorted(days) if max(first, AFF_COUNT_SINCE) <= k <= last and days[k].get("complete") and "events" in days[k]]
+    if not keys:
+        return f"not measured yet (no complete day since {AFF_COUNT_SINCE})"
+    out = {"amazon": 0, "razer": 0, "by_page": {}, "days": f"{keys[0]}..{keys[-1]}"}
+    for k in keys:
+        for _h, path, rp, n in days[k].get("events") or []:
+            m = AFF_EVENTS.get(path)
+            if not m:
+                continue
+            out[m] += n
+            pg = out["by_page"].setdefault(rp or "(page unknown)", {"amazon": 0, "razer": 0})
+            pg[m] += n
+    if first < AFF_COUNT_SINCE:
+        out["partial"] = f"measured from {AFF_COUNT_SINCE} only"
+    return out
+
+
 def funnel(store=None, now=None, site=SITE):
     store = store if store is not None else webstats.load()
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -55,8 +83,12 @@ def funnel(store=None, now=None, site=SITE):
            if a else {"source": f"owner dashboard snapshot {snap['as_of']} ({snap['period']})", "clicks": snap.get("clicks"),
                       "ordered": snap.get("ordered"), "shipped": snap.get("shipped"), "earnings": snap.get("earnings")}
            if snap else {"source": NA})
+    yt = p["ref_groups"].get("YouTube", [0, 0])[1]
+    yt_links = sum(c[3] for c in p["clicks"] if "-yt-" in c[1] or "/channel-" in c[1] or "/canal-es-" in c[1])
     return {"window": f"{p['first']}..{p['last']} ET", "complete": p["complete"], "exact": p["exact"],
             "visits": p["visits"], "page_views": p["page_views"],
+            "from_youtube": {"referrer_visits": yt, "counted_link_clicks": yt_links},
+            "site_affiliate_clicks": site_affiliate_clicks(store.get("days") or {}, p["first"], p["last"]),
             "buying_guide_page_views": sum(bg.values()), "buying_guides": {k: v for k, v in bg.items() if v},
             "buying_guide_count": len(guides), "hub_page_views_with_picks": hub_pv, "amazon": amz, "period": p}
 
@@ -85,9 +117,19 @@ def lines(f=None):
     a = f["amazon"]
     show = lambda v, money=False: NA if v is None else (f"${v:,.2f}" if money else f"{v:,}")  # noqa: E731
     top = ", ".join(f"{k} {v}" for k, v in sorted(f["buying_guides"].items(), key=lambda x: -x[1])[:4]) or "none viewed"
-    L = [f"Funnel, website side ({f['window']}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
+    sa = f["site_affiliate_clicks"]
+    sa_txt = sa if isinstance(sa, str) else (
+        f"Amazon {sa['amazon']}, Razer {sa['razer']} page views with an affiliate-link click ({sa['days']}"
+        + (f"; {sa['partial']}" if sa.get("partial") else "") + "; by page: "
+        + (", ".join(f"{pg} {v['amazon'] + v['razer']}" for pg, v in sorted(sa["by_page"].items(), key=lambda x: -(x[1]['amazon'] + x[1]['razer']))[:5]) or "none")
+        + "; our count, not Amazon's, never revenue)")
+    yt = f["from_youtube"]
+    L = [f"Funnel, video -> site ({f['window']}): {yt['referrer_visits']} visits with a YouTube referrer + "
+         f"{yt['counted_link_clicks']} clicks on our counted video/channel links (/v/...); YouTube views: studio.learn / Studio",
+         f"Funnel, website side ({f['window']}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
          f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}); "
          f"home + links pages, which also carry a few picks: {f['hub_page_views_with_picks']} page views",
+         f"Funnel, on-site affiliate clicks: {sa_txt}",
          f"Funnel, Amazon side ({a['source']}): affiliate clicks {show(a.get('clicks'))} -> ordered {show(a.get('ordered'))} -> "
          f"shipped {show(a.get('shipped'))} -> earnings {show(a.get('earnings'), True)} (ordered items are not earnings)",
          "Milestones (experimental, last 7 complete days): " + "; ".join(f"{k}: {v}" for k, v in goals(f))]

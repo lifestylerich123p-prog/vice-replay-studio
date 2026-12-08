@@ -17,7 +17,8 @@ clicks and actual earnings"):
 stores page-level Search Console rows (date, page, clicks, impressions, position) per day in
 content/learn/search-daily.json (a day is updated, never deleted). Each checkpoint then reads search per window
 (clicks, impressions, impression-weighted position) and the --due line prints the layers separately: demand/ranking
-(search), arrivals (Cloudflare), affiliate clicks (not measurable per page), earnings (imported reports only). A window
+(search), arrivals (Cloudflare), affiliate clicks (per page from Dec 9: our on-page count, not Amazon's),
+earnings (imported reports only). A window
 with fewer stored days than its length says so ("partial"); it is never read as the full period. A stored baseline is
 never overwritten: --baseline on a batch that has one only adds missing search windows.
 
@@ -70,6 +71,17 @@ def page_window(web, path, first, last):
                 to_map += row[4]
     out = {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
            "days": f"{days[0]}..{days[-1]}", "complete_days": len(days)}
+    # Dec 8 (owner, Amazon monetization recovery): page views on THIS page with an affiliate-link click (our count from
+    # /e/aff/ + /e/affrz/, not Amazon's; never revenue). Days before the count went live: not measured, never 0.
+    from .sitelinks import AFF_COUNT_SINCE, AFF_EVENTS
+    aff_days = [k for k in days if k >= AFF_COUNT_SINCE and "events" in web[k]]   # a day read without event rows: not measured
+    if not aff_days:
+        out["affiliate_click_views"] = f"not measured (on-page count starts {AFF_COUNT_SINCE})"
+    else:
+        out["affiliate_click_views"] = sum(r[3] for k in aff_days for r in (web[k].get("events") or [])
+                                           if r[1] in AFF_EVENTS and r[2] == path)
+        if len(aff_days) < len(days):
+            out["affiliate_click_views_note"] = f"measured on {len(aff_days)} of {len(days)} days (count starts {AFF_COUNT_SINCE})"
     span = (dt.date.fromisoformat(last) - dt.date.fromisoformat(first)).days + 1
     if len(days) < span:   # e.g. the 30-day window before Dec 5 has 18 days (website data starts Nov 18)
         out["partial"] = f"{len(days)} of {span} days stored: not a full {span}-day measurement"
@@ -148,7 +160,8 @@ def search_reading(before, after):
            f"{before['clicks']} -> {after['clicks']}; {demand}{prelim}"
 
 
-LAYERS_NOTE = ("affiliate clicks: not measurable per page (direct merchant links; site-wide only from imported reports); "
+LAYERS_NOTE = ("affiliate clicks: per page from Dec 9 as page views with an affiliate-link click (our on-page count, not Amazon's); "
+               "Amazon's own clicks only site-wide (dashboard snapshot or imported report); "
                "earnings: only from imported reports (python -m studio.revenue report), never from traffic or clicks")
 
 

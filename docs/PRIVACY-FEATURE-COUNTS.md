@@ -1,6 +1,6 @@
 # Privacy assessment: feature counts and site analytics
 
-Nov 29, 2026: first assessment (6 counts). **Nov 30, 2026: full inventory of all 11 counts** (owner, "NEXT AUTONOMOUS
+Nov 29, 2026: first assessment (6 counts). Dec 8: `aff`/`affrz` added (see below). **Nov 30, 2026: full inventory of all 11 counts** (owner, "NEXT AUTONOMOUS
 DEVELOPMENT PHASE" #1: exact payloads, destinations, retention, purpose; whether IPs/identifiers are processed; whether
 consent or disclosure is needed; disable anything that fails; keep synthetic tests out; "Do not describe analytics as
 anonymous without verifying the underlying implementation").
@@ -26,6 +26,15 @@ method, once per visit (sessionStorage flag, not sent), off with "don't count my
 copies on the device (browser Cache Storage: at most 40 pages + 150 site files, own origin only, never `/e/` or `/v/`,
 never sent anywhere); /privacy/ and /es/privacidad/ say so. Rollback: `APP_ENABLED = False` in studio/siteapp.py.
 
+**Dec 8, 2026 (owner, "AMAZON ASSOCIATES — MONETIZATION RECOVERY": measure the funnel up to the affiliate click):**
+2 counts added (`aff`, `affrz`), only on pages that already carry affiliate links (studio/sitelinks.py `AFF_COUNT_JS`,
+added by the site build). Same blank-page method; nothing about the product travels (no ASIN, no link, no label): the
+counted page's referrer is the guide's own path, which is how studio.webstats/studio.funnel know which guide sent the
+click. The link itself is untouched: a direct amazon.com (or Razer) link, no redirect, no cloaking, nothing appended;
+it opens in a new tab, so the guide stays open and loads the count. Off with "don't count my visits". /privacy/ and
+/es/privacidad/ say so (updated Dec 8). Our number is page views with a click, **not Amazon's click count** and never
+revenue. Tests: tests/test_affcount.py (a real-browser run that aborts every Amazon/Razer request).
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
@@ -45,6 +54,8 @@ Cloudflare counter every page has. Nothing else is sent.
 | install | the browser reports the site was installed as an app (`appinstalled`); once per visit | is the app used? | added Dec 6 |
 | standalone | a visit opened from the home screen (installed app); once per visit | repeat use of the app | added Dec 6 |
 | answer | an answer opened from the site search; the click leaves a one-time sessionStorage note, the next page counts it (never the query); once per visit | are search answers used? | added Dec 6 |
+| aff | an Amazon affiliate link clicked on one of our pages (delegated click/middle-click listener on `a[rel~=sponsored]`); once per page view | which guides send buyers to Amazon (funnel step before Amazon's own count) | added Dec 8 |
+| affrz | a Razer (Impact) affiliate link clicked on /gear/ or /es/equipo/; once per page view | same, Razer | added Dec 8 |
 | first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
 | catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
 | test | our own end-to-end checks only | monitoring | never reported as use |

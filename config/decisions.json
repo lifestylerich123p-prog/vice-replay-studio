@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 49,
+ "version": 50,
  "updated": "2026-12-08",
- "sha": "3cce1cdb02bf",
+ "sha": "c10dae613d1c",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -919,6 +919,23 @@
     "studio/dbsnap.py",
     "tests/test_dbsnap.py"
    ]
+  },
+  {
+   "id": "amazon-recovery-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'AMAZON ASSOCIATES — MONETIZATION RECOVERY'",
+   "scope": "vicereplay.com buying guides on the commercial baseline, affiliate measurement (studio.funnel, studio.webstats, studio.revenue), YouTube/Instagram routing to those guides without affiliate links",
+   "rule": "Amazon Associates monetization recovery (owner dashboard Dec 8: last 30 days 42 clicks, $0 commissions, $0 bounties; Dec 1-7: 0 clicks, 0 orders, 0 shipped, $0). Investigate why affiliate traffic stopped; audit links, tracking IDs, buying-guide traffic, outbound click events and product placement; prioritize commercially permitted buying guides (gaming storage, PS5/Xbox accessories, controllers, monitors, headsets, other relevant products) that solve genuine purchasing problems, not generic advertisements; measure the complete funnel video views -> website visits -> affiliate clicks -> orders -> actual commissions (earnings only from imported Associates reports; our on-page click count is never Amazon's click count and never revenue). Rockstar licensing restrictions stay: affiliate links only on the commercial_baseline pages in rights/licensing-requests.json, never in restricted content (YouTube/Instagram are not listed properties; no links next to the map; no new affiliate pages). No artificial clicks, incentivized purchases or self-purchases (tests abort Amazon requests; link checks open Amazon untagged). Regular channel publishing continues through the gates. Additional spending $0. Report measurable results, not more links.",
+   "enforced_by": [
+    "rights/licensing-requests.json",
+    "studio/sitecheck.py",
+    "studio/affiliate.py",
+    "studio/sitelinks.py",
+    "studio/funnel.py",
+    "studio/revenue.py",
+    "docs/AFFILIATE-RECOVERY-2026-12-08.md"
+   ]
   }
  ],
  "changelog": [
@@ -1166,6 +1183,11 @@
    "version": 49,
    "date": "2026-12-08",
    "why": "owner Dec 8: Mac Maintenance permanent authorization and optimization (all projects; Vice Replay dependency register)"
+  },
+  {
+   "version": 50,
+   "date": "2026-12-08",
+   "why": "owner Dec 8: Amazon Associates monetization recovery (amazon-recovery-dec8)"
   }
  ],
  "events": []
