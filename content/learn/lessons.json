@@ -1451,7 +1451,7 @@
    "correction": "tests/conftest.py: autouse fixture points studio.vice.db.DB_PATH at a per-test temp file for every test.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_dbsnap.py::def test_tests_never_touch_the_live_database"
+    "ref": "tests/test_dbsnap.py::test_tests_never_touch_the_live_database"
    },
    "measurement": "rights_audit row count unchanged by a release; git status shows no vice.db change after studio.release.",
    "repeats": [],
