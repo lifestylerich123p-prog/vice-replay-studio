@@ -527,6 +527,65 @@
    "claim": "Moses refuses cars stolen too close to his garage",
    "why": "Dec 7 claim check (owner 'Pedro growth handoff' #2): one independent origin (GTABase); eGamers repeats it but compiles other guides; GamesRadar, PC Gamer, Game8, PowerPyx don't say it. Removed from the Short; the map pin + EN/ES how-to guides change in site data now and go live with the next authorized site release.",
    "from": "episodes/gta6-sell-cars-where.json"
+  },
+  {
+   "phrase": "Nine1Nine",
+   "variants": [
+    "NW 8th Street"
+   ],
+   "status": "unverified",
+   "claim": "The Silent Hill (Marbelle) hotel is on NW 8th Street near the Nine1Nine club",
+   "why": "Dec 8 ledger audit: VGC repeats Dexerto's sentence word for word (one origin); Game8 and VICE say southern Crosstown only",
+   "from": "episodes/gta6-silent-hill-hotel.json",
+   "checked": "2026-12-08"
+  },
+  {
+   "phrase": "Crowex",
+   "variants": [
+    "reloj Crowex"
+   ],
+   "status": "unverified",
+   "claim": "The Silent Hill hotel safe holds a Crowex watch",
+   "why": "Dec 8 ledger audit: only VGC names the brand",
+   "from": "episodes/gta6-silent-hill-hotel.json",
+   "checked": "2026-12-08"
+  },
+  {
+   "phrase": "keeper's journal",
+   "variants": [
+    "diario del farero",
+    "lighthouse keeper's journal"
+   ],
+   "status": "disputed",
+   "claim": "The ghost ship clue is the lighthouse keeper's journal",
+   "why": "Dec 8 ledger audit: GTABase 'logbook', Dexerto 'blue book', VICE 'sailors' diary'; nobody says keeper's",
+   "from": "episodes/gta6-ghost-ship-where.json",
+   "checked": "2026-12-08"
+  },
+  {
+   "phrase": "bed doesn't save",
+   "variants": [
+    "bed does not save",
+    "cama no guarda",
+    "Bed ≠ save"
+   ],
+   "status": "unverified",
+   "claim": "Sleeping in a safehouse bed doesn't save the game",
+   "why": "Dec 8 ledger audit: only Game8 says so directly (KeenGamer/GamePro seen in search results only); readable save guides don't mention the bed",
+   "from": "episodes/gta6-skip-time-sleep.json",
+   "checked": "2026-12-08"
+  },
+  {
+   "phrase": "switching characters resets",
+   "variants": [
+    "or switching characters",
+    "cambiar de personaje lo reinicia"
+   ],
+   "status": "unverified",
+   "claim": "Switching characters resets the Vercetti switch puzzle",
+   "why": "Dec 8 ledger audit: only Dexerto says so; fast travel resetting it has 4 sources",
+   "from": "episodes/gta6-vercetti-portal.json",
+   "checked": "2026-12-08"
   }
  ]
 }

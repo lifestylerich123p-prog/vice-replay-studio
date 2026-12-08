@@ -21,10 +21,10 @@
   "How to get Tommy Vercetti's shirt in GTA 6 #GTA6 #Shorts",
   "GTA 6 hides a portal to 2002 Vice City 🌀 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6's Tommy Vercetti easter egg: a 12-switch puzzle that starts at the Badger radio tower in Key Lento and ends at the T.H. Power Station east of Hamlet, between 7 PM and 6 AM. The reward: Tommy Vercetti's shirt and bike. Fast travel or switching characters resets it. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #20 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GameSpot, Dexerto, PCGamesN, TheGamer, The Click.",
+ "short_description": "GTA 6's Tommy Vercetti easter egg: a 12-switch puzzle that starts at the Badger radio tower in Key Lento and ends at the T.H. Power Station east of Hamlet, between 7 PM and 6 AM. The reward: Tommy Vercetti's shirt and bike. Fast travel resets it. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #20 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, Game8, Video Games Chronicle, Shacknews, GamesRadar, Kotaku.",
  "short_es": {
   "title": "Cómo conseguir la camisa de Tommy Vercetti en GTA 6 #GTA6",
-  "description": "El easter egg de Tommy Vercetti en GTA 6: 12 interruptores desde la torre de radio Badger en Key Lento hasta la central T.H. Power Station, entre las 7 PM y las 6 AM. Premio: la camisa y la moto de Tommy. Fuentes: GameSpot, Dexerto, PCGamesN, TheGamer, The Click.\n\n📍 Lugar #40 de nuestra serie del mapa de GTA 6.",
+  "description": "El easter egg de Tommy Vercetti en GTA 6: 12 interruptores desde la torre de radio Badger en Key Lento hasta la central T.H. Power Station, entre las 7 PM y las 6 AM. Premio: la camisa y la moto de Tommy. Fuentes: Dexerto, Game8, Video Games Chronicle, Shacknews, GamesRadar, Kotaku.\n\n📍 Lugar #40 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 Tommy Vercetti",
    "GTA 6 portal",
@@ -126,7 +126,7 @@
      "12 switches"
     ],
     "seed": 42,
-    "src": "GameSpot · Dexerto · PCGamesN"
+    "src": "Game8 · VGC · Dexerto"
    },
    "chart_es": {
     "type": "text",
@@ -135,7 +135,7 @@
      "12 interruptores"
     ],
     "seed": 42,
-    "src": "GameSpot · Dexerto · PCGamesN"
+    "src": "Game8 · VGC · Dexerto"
    }
   },
   {
@@ -200,12 +200,14 @@
  "spot_es": 40,
  "claims": [
   {
-   "claim": "It starts at the Badger R&D tower in Key Lento",
+   "claim": "It starts at the Badger R&D radio tower in Key Lento",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "Badger",
-    "Key Lento"
+    "Key Lento",
+    "radio tower",
+    "torre de radio"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -225,7 +227,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "abe784b71195dfde"
+      "sha": "58ab965e972c3ab9"
      }
     },
     {
@@ -233,20 +235,57 @@
      "type": "guide",
      "published": "2026-11-24",
      "checked": "direct",
-     "supports": "by first flicking a power switch in Key Lento",
-     "quote": "by first flicking a power switch in Key Lento",
+     "supports": "There’s a radio tower in Key Lento – the tallest tower in the area – with a switch in a room near the top.",
+     "quote": "There’s a radio tower in Key Lento – the tallest tower in the area – with a switch in a room near the top.",
      "publisher": "VGC",
      "copies": null,
-     "support": "explicit",
-     "support_why": "quote states the claim",
-     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "support": "partial",
+     "support_why": "radio tower in Key Lento as the start; doesn't name Badger",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "280a71fa1c3aa0ec"
+      "sha": "c307b4a0f30f491b"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Tommy Vercetti Easter egg begins at the Badger R&D radio tower in Key Lento",
+     "quote": "The Tommy Vercetti Easter egg begins at the Badger R&D radio tower in Key Lento",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151526/tommy-vercetti-shirt-bike-reactor-2-easter-egg-gta6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The first location you need to visit is the Badger R&D Tower in Key Lento.",
+     "quote": "The first location you need to visit is the Badger R&D Tower in Key Lento.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a00b5caaa985d1c9"
      }
     }
-   ]
+   ],
+   "limitations": "Guides call it the 'Badger R&D Tower' (Game8, Shacknews) or 'Badger R&D radio tower' (Dexerto); VGC says 'a radio tower in Key Lento'. 'Badger' is not a printed map label; the map card pins Key Lento (printed label). Guides from Nov 23-Dec 1 (game version at launch; Nov 30 patch not re-tested by anyone we read)."
   },
   {
    "claim": "You activate 12 LPL substations in order",
@@ -255,7 +294,8 @@
    "keywords": [
     "twelve",
     "12 switches",
-    "doce"
+    "doce",
+    "12 interruptores"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -275,7 +315,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "abe784b71195dfde"
+      "sha": "58ab965e972c3ab9"
      }
     },
     {
@@ -283,20 +323,39 @@
      "type": "guide",
      "published": "2026-11-24",
      "checked": "direct",
-     "supports": "there are 12 substations run by LPL",
-     "quote": "there are 12 substations run by LPL",
+     "supports": "With the radio tower and 12 substations activated in the correct order",
+     "quote": "With the radio tower and 12 substations activated in the correct order",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
-     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "280a71fa1c3aa0ec"
+      "sha": "c307b4a0f30f491b"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "There are 12 Leonida Power and Light (LPL) substations scattered across GTA 6 … each containing a specific button or lever you must activate in the correct sequence",
+     "quote": "There are 12 Leonida Power and Light (LPL) substations scattered across GTA 6 ... each containing a specific button or lever you must activate in the correct sequence",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
      }
     }
-   ]
+   ],
+   "limitations": "Sources say buttons or levers ('flip switches', 'pull the lever'); the script's 'switches' covers both. Shacknews counts 13 stops (tower + 12 substations)."
   },
   {
    "claim": "No fast travel during the run",
@@ -324,7 +383,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "abe784b71195dfde"
+      "sha": "58ab965e972c3ab9"
      }
     },
     {
@@ -342,19 +401,57 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "280a71fa1c3aa0ec"
+      "sha": "c307b4a0f30f491b"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151526/tommy-vercetti-shirt-bike-reactor-2-easter-egg-gta6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "you must not use any form of quick travel",
+     "quote": "you must not use any form of quick travel",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a00b5caaa985d1c9"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Avoid dying, being caught by the cops, fast traveling, and switching characters while completing the puzzle, as doing so resets your progress",
+     "quote": "Avoid dying, being caught by the cops, fast traveling, and switching characters while completing the puzzle, as doing so resets your progress",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
      }
     }
-   ]
+   ],
+   "limitations": "VGC: RydeMe fast travel and auto-driving break it; Game8: any loading state (dying, Busted, repairing the vehicle). The script only says 'Don't fast travel', which all four state."
   },
   {
-   "claim": "Finish at the T.H. Power Station between 7 PM and 6 AM",
+   "claim": "Finish at the T.H. Power Station (Reactor 2) between 7 PM and 6 AM",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "T.H.",
     "7 PM",
-    "after dark"
+    "after dark",
+    "de noche"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -374,7 +471,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "abe784b71195dfde"
+      "sha": "58ab965e972c3ab9"
      }
     },
     {
@@ -382,20 +479,57 @@
      "type": "guide",
      "published": "2026-12-01",
      "checked": "direct",
-     "supports": "This indicates the second reactor between 7pm and 6am.",
-     "quote": "This indicates the second reactor between 7pm and 6am.",
+     "supports": "T.H. Power Station – Reactor 2 portal … This indicates the second reactor between 7pm and 6am.",
+     "quote": "T.H. Power Station – Reactor 2 portal ... This indicates the second reactor between 7pm and 6am.",
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
-     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "b9e7aec04ee1f4d8"
+      "sha": "a00b5caaa985d1c9"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Vice City portal is located inside Reactor 2 at the LPL Turtle Head (T.H.) Power Station … Enter the facility between 7 PM and 6 AM in-game time.",
+     "quote": "The Vice City portal is located inside Reactor 2 at the LPL Turtle Head (T.H.) Power Station ... Enter the facility between 7 PM and 6 AM in-game time.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "go to Reactor 2 between 7 PM and 6 AM … The T.H. Power Station (Turtle Head Power Station) can be found on an island East of Hamlet.",
+     "quote": "go to Reactor 2 between 7 PM and 6 AM ... The T.H. Power Station (Turtle Head Power Station) can be found on an island East of Hamlet.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c307b4a0f30f491b"
      }
     }
-   ]
+   ],
+   "limitations": "'T.H. Power Station' is the label printed on Rockstar's map (studio/mappins.py PLACES); 'Turtle Head' is the guides' expansion (Dexerto, VGC). In-game clock time. VGC: go as a single protagonist; unsure whether Lucia can open it (Jason solo works)."
   },
   {
    "claim": "The reward is Tommy Vercetti's shirt and bike",
@@ -423,7 +557,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "abe784b71195dfde"
+      "sha": "58ab965e972c3ab9"
      }
     },
     {
@@ -441,7 +575,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "b9e7aec04ee1f4d8"
+      "sha": "a00b5caaa985d1c9"
      }
     },
     {
@@ -459,10 +593,242 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "280a71fa1c3aa0ec"
+      "sha": "c307b4a0f30f491b"
      }
     }
-   ]
+   ],
+   "limitations": "Shirt = Tommy's blue Hawaiian shirt; bike = Malibu (Zombie Bobber) motorcycle (VGC, Shacknews). Shacknews: keep a spare garage slot or the bike may be lost."
+  },
+  {
+   "claim": "The easter egg ends in a portal into a retro recreation of 2002's GTA: Vice City",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "portal to 2002",
+    "portal al Vice City",
+    "Vice City portal"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Walk through the portal to enter a recreation of the original 2002 GTA: Vice City.",
+     "quote": "Walk through the portal to enter a recreation of the original 2002 GTA: Vice City.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-coolest-easter-egg-so-far-is-so-intricate-that-only-real-vice-city-sickos-would-ever-find-it/",
+     "type": "news",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "it opens up a literal portal to the '1980s setting and 2002 graphics of GTA: Vice City",
+     "quote": "it opens up a literal portal to the '1980s setting and 2002 graphics of GTA: Vice City",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0dc5555a121b6566"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151526/tommy-vercetti-shirt-bike-reactor-2-easter-egg-gta6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "you will get sucked into the portal and appear in a retro version of Vice City",
+     "quote": "you will get sucked into the portal and appear in a retro version of Vice City",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a00b5caaa985d1c9"
+     }
+    },
+    {
+     "url": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+     "type": "news",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "found a portal that teleported Jason back to the original Malibu Club, as seen in Vice City on PS2",
+     "quote": "found a portal that teleported Jason back to the original Malibu Club, as seen in Vice City on PS2",
+     "publisher": "Kotaku",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "f74976d9ba746c6f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you'll find an electric portal on one of the reactors … with the graphics switching to a PS2-style look reminiscent of GTA: Vice City",
+     "quote": "you'll find an electric portal on one of the reactors ... with the graphics switching to a PS2-style look reminiscent of GTA: Vice City",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "58ab965e972c3ab9"
+     }
+    }
+   ],
+   "limitations": "A short retro (PS2-style) Malibu Club section, not the whole 2002 game; Kotaku reproduced it themselves. No story spoilers involved. Covers the title 'Tommy Vercetti Portal' and the short title 'Vice City portal' too."
+  },
+  {
+   "claim": "The T.H. Power Station is east of Hamlet (EN description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "east of Hamlet"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Reactor 2 at the LPL Turtle Head (T.H.) Power Station , east of Hamlet in southern Vice-Dale County",
+     "quote": "Reactor 2 at the LPL Turtle Head (T.H.) Power Station , east of Hamlet in southern Vice-Dale County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "The T.H. Power Station (Turtle Head Power Station) can be found on an island East of Hamlet.",
+     "quote": "The T.H. Power Station (Turtle Head Power Station) can be found on an island East of Hamlet.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c307b4a0f30f491b"
+     }
+    }
+   ],
+   "limitations": "Consistent with Rockstar's printed map: the T.H. Power Station label sits east (slightly south) of the Hamlet label (studio/mappins.py PLACES). Game8 says 'South Vice Dale County'; Shacknews 'the massive power station at Grassrivers' is the 12th substation, not the finish."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Switching characters during the run resets the puzzle (EN description: 'Fast travel or switching characters resets it')",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "switching characters",
+    "cambiar de personaje"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Avoid dying, being caught by the cops, fast traveling, and switching characters while completing the puzzle, as doing so resets your progress",
+     "quote": "Avoid dying, being caught by the cops, fast traveling, and switching characters while completing the puzzle, as doing so resets your progress",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "a82c42a6c08a53f8"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639766",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You must travel between and activate all 12 LPL substations continuously without triggering a loading state",
+     "quote": "You must travel between and activate all 12 LPL substations continuously without triggering a loading state",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "partial",
+     "support_why": "any loading state breaks it (dying, Busted, repairing); doesn't name character switching",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "58ab965e972c3ab9"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "fast travelling using the RydeMe service or auto-driving with Jason or Lucia will break this easter egg",
+     "quote": "fast travelling using the RydeMe service or auto-driving with Jason or Lucia will break this easter egg",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "context",
+     "support_why": "names fast travel and auto-driving, not switching characters",
+     "support_by": "map-intelligence agent Dec 8 (fresh direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c307b4a0f30f491b"
+     }
+    }
+   ],
+   "limitations": "SINGLE SOURCE: only Dexerto states that switching characters resets it. Not found on Game8, VGC, Shacknews, GamesRadar or Kotaku (read Dec 8); pushsquare, ggrecon, altchar are proxy-refused, GameSpot bot-protected. The narration and cards never say it: only the EN short_description does. Fix: 'Fast travel resets it.' (corroborated) or find a 2nd source.",
+   "removed": "2026-12-08 main chat: only Dexerto says character switching resets it (ledger batch B); fast travel (4 sources) kept"
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "description: 'Fast travel resets it.' (switching characters had one source); source credits now name the outlets actually read (Dexerto, Game8, VGC, Shacknews, GamesRadar, Kotaku)"
   }
  ]
 }

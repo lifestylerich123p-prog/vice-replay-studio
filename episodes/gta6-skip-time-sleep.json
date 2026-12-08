@@ -20,10 +20,10 @@
  "title_rule": "search phrase first ('gta 6 how to skip time', 'gta 6 change time of day')",
  "hook_type": "statement",
  "first_frame": "kinetic card 'SKIP TO NIGHT' on a Vice City photo",
- "short_description": "How to skip time in GTA 6: go to any safehouse you've unlocked, use the bed and pick when you want to wake up. The clock jumps straight there: handy for night jobs or a sunset drive. Tip from the guides: make a manual save after you wake up. Taxis can take you home if you're far away. No story spoilers.\n\nSources: KeenGamer, Video Games Chronicle, PowerPyx, TalkEsport.\n\nMore GTA 6 how-tos at vicereplay.com (Guides).",
+ "short_description": "How to skip time in GTA 6: go to any safehouse you've unlocked, use the bed and pick when you want to wake up. The clock jumps straight there: handy for night jobs or a sunset drive. Tip: save manually from the pause menu. Taxis can take you home if you're far away. No story spoilers.\n\nSources: Video Games Chronicle, PowerPyx, Game8, GTABase, GamesRadar.\n\nMore GTA 6 how-tos at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
-  "description": "Cómo pasar el tiempo en GTA 6: ve a cualquier refugio desbloqueado, usa la cama y elige a qué hora despertar. El reloj salta directo: ideal para trabajos de noche. Consejo: guarda la partida al despertar. Fuentes: KeenGamer, Video Games Chronicle, PowerPyx.",
+  "description": "Cómo pasar el tiempo en GTA 6: ve a cualquier refugio desbloqueado, usa la cama y elige a qué hora despertar. El reloj salta directo: ideal para trabajos de noche. Consejo: guarda a mano desde el menú de pausa. Fuentes: Video Games Chronicle, PowerPyx, Game8, GTABase.",
   "tags": [
    "GTA 6 pasar el tiempo",
    "GTA 6 dormir",
@@ -148,7 +148,7 @@
     "pink": [
      "jumps"
     ],
-    "src": "KeenGamer · VGC · TalkEsport",
+    "src": "PowerPyx · Game8 · VGC",
     "seed": 302,
     "bg": "photo:media/official/vice-city-27.jpg"
    },
@@ -158,7 +158,7 @@
     "pink": [
      "salta"
     ],
-    "src": "KeenGamer · VGC · TalkEsport",
+    "src": "PowerPyx · Game8 · VGC",
     "seed": 302,
     "bg": "photo:media/official/vice-city-27.jpg"
    }
@@ -166,26 +166,26 @@
   {
    "headline": "THEN SAVE",
    "headline_es": "LUEGO GUARDA",
-   "text": "Then make a manual save. The bed doesn't save for you.",
-   "text_es": "Luego guarda a mano. La cama no guarda por ti.",
+   "text": "Then make a manual save from the pause menu.",
+   "text_es": "Luego guarda a mano desde el menú de pausa.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Bed ≠ save. Save after you wake up",
+    "text": "Save from the pause menu",
     "pink": [
      "Save"
     ],
-    "src": "KeenGamer",
+    "src": "PowerPyx · Game8 · GTABase",
     "seed": 303,
     "bg": "photo:media/official/leonida-keys-02.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Cama ≠ guardar. Guarda al despertar",
+    "text": "Guarda desde el menú de pausa",
     "pink": [
      "Guarda"
     ],
-    "src": "KeenGamer",
+    "src": "PowerPyx · Game8 · GTABase",
     "seed": 303,
     "bg": "photo:media/official/leonida-keys-02.jpg"
    }
@@ -248,5 +248,450 @@
  "cta": "NEXT: PHOTO MODE · FOLLOW",
  "experiment": [
   "en-howto-connected-set"
+ ],
+ "claims": [
+  {
+   "claim": "To skip time, go to one of your safehouses, use the bed (Rest > Sleep) and pick when to wake up",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "safehouse",
+    "use the bed",
+    "wake-up",
+    "refugio",
+    "usa la cama",
+    "despertar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "sleep at any safehouse, then choose the time of day to skip to",
+     "quote": "To change the time of day in GTA 6, sleep at any safehouse. From here, you'll be able to choose what time of day you want to skip to",
+     "publisher": "Video Games Chronicle",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "afbdcc96db5c6760"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638659",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "rest at any unlocked safehouse, then pick when you want to wake up",
+     "quote": "The fastest and most reliable way to change the time of day is by resting at any unlocked Safehouse , such as Jason's house in Key Lento. You can then pick when you want to wake up to skip time.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "717b6ee2b30c8e5a"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "safehouse bed > Rest > Sleep > pick a wake-up time",
+     "quote": "First, go to your safehouse bed and select the Rest option . Second, pick the Sleep option . Finally, pick one of the following times",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d18c822d0a9567ad"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-skip-time-pass/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "lie down, choose sleep, pick the wake-up time (morning, noon, evening or night)",
+     "quote": "When you lie down and choose to sleep, you also get to pick what time your character wakes up, setting your alarm for morning, noon, evening or night accordingly.",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "98098dca5cfba6f1"
+     }
+    }
+   ],
+   "limitations": "Launch-week guides (Nov 18-25, 2026), no official Rockstar page. Game8's sleep page says beds elsewhere in Leonida don't work (safehouse beds only); a Dexerto news piece (search summary only) mentions sleeping at a campsite in one story context: the Short only says 'a safehouse', which every source supports."
+  },
+  {
+   "claim": "After sleeping, the clock jumps straight to the wake-up time you picked",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "clock jumps",
+    "reloj salta"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "sleeping skips time until the chosen slot: Morning 7AM / Noon 12:30PM / Evening 6PM / Night 0:01AM",
+     "quote": "You can skip time in GTA 6 (Grand Theft Auto VI) by sleeping in your bed. This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "5c84e71a91207d43"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638600",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the bed fast-forwards to a specific time",
+     "quote": "Interacting with the bed allows you to fast-forward to a specific time",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "235a91718dc9414f"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "choose the time of day you skip to",
+     "quote": "you'll be able to choose what time of day you want to skip to",
+     "publisher": "Video Games Chronicle",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "afbdcc96db5c6760"
+     }
+    }
+   ],
+   "limitations": "Exact slot times differ slightly (PowerPyx/Game8: night 12:01 AM; GTABase: 12 AM); the Short gives no exact times."
+  },
+  {
+   "claim": "Night is one of the wake-up options, so sleeping can take you straight to night",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "one bed away",
+    "a una cama",
+    "SKIP TO",
+    "SALTA A LA"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Night (0:01AM) is one of the four sleep slots",
+     "quote": "This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim (night is one of the four sleep slots)",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "5c84e71a91207d43"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Sleep Until Night: 12 AM is one of the bed options",
+     "quote": "Sleep Until Night: 12 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d18c822d0a9567ad"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-skip-time-pass/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "the alarm can be set for night",
+     "quote": "setting your alarm for morning, noon, evening or night accordingly",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "98098dca5cfba6f1"
+     }
+    }
+   ],
+   "limitations": "A search summary (unidentified guide, not read) mentioned an early two-option alarm (morning/noon) at Jason's bed; every guide read directly lists night as an option. Not re-tested by us."
+  },
+  {
+   "claim": "You make a manual save yourself from the pause menu (Game > Save Game) in free roam",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "manual save",
+    "guarda a mano"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-save/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "manual saves through the pause menu anywhere in free roam",
+     "quote": "Manually saving the game in GTA 6 (Grand Theft Auto VI) works through the pause menu anywhere during free-roam.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2edcbc3b1a5b2a0b"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-save/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "manual save from the pause menu in free roam",
+     "quote": "You can manually save in GTA 6 from the pause menu while you're in free roam.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "351899a603442f83"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638533",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "manual save any time in free roam via the pause menu",
+     "quote": "You can manually save your progress at any time during free roam by accessing the pause menu.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b2c6e460a18f9631"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "manual saving via the pause menu",
+     "quote": "Saving the game manually is very convenient and requires navigating to the pause menu.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2e84c9ccc422ca87"
+     }
+    }
+   ],
+   "limitations": "Saving is blocked during missions, while wanted, and during the prologue (GTABase, VGC); the Short's advice is for free roam after waking up, where all sources say saving works."
+  },
+  {
+   "claim": "A taxi/RydeMe ride can take you back to your safehouse if you're far away (description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Taxis can take you home"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "RydeMe destinations include your current safehouse",
+     "quote": "you can select from the following destinations: Your current safehouse",
+     "publisher": "Video Games Chronicle",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fdf4ef4b0b120da5"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "RydeMe driver can take you back to your safehouse",
+     "quote": "Here you can request for a driver to pick you up and take you back to your safehouse",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6eaed06344bea9c7"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "fast travel home, then sleep",
+     "quote": "you might as well fast travel home instead and sleep",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "5c84e71a91207d43"
+     }
+    }
+   ],
+   "limitations": "Only in the EN description. RydeMe unlocks later in the story (guides differ on chapter); Paradise Taxi covers the time before (see gta6-fast-travel-skip ledger)."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Sleeping in the bed does not save the game (unlike earlier GTA games)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "bed doesn't save",
+    "bed ≠ save",
+    "cama no guarda"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638600",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "resting in bed does not save your game; it only skips time",
+     "quote": "Unlike traditional GTA titles, resting in bed does not save your game, but strictly functions as a time-skipping mechanic. You can always save your game in the Pause Menu.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "235a91718dc9414f"
+     }
+    },
+    {
+     "url": "https://www.gamepro.de/artikel/gta-6-schlafen-speichern,3464273.html",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "headline (search result only, page proxy-refused): 'GTA 6 lässt mich beim Schlafen nicht mehr speichern' (GTA 6 no longer lets me save when sleeping)",
+     "publisher": "GamePro (DE)",
+     "copies": null,
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://thegameswiki.com/gta6/wiki/how-to-sleep-and-skip-time",
+     "type": "wiki",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "search summary only (page proxy-refused): going to bed does not save your progress; it only skips time; save from the pause menu",
+     "publisher": "The Games Wiki",
+     "copies": null,
+     "accessed": "2026-12-08"
+    }
+   ],
+   "limitations": "Only ONE source read directly states it (Game8). GamePro and The Games Wiki agree but were seen only in search results (proxy-refused); KeenGamer's save/sleep guides are proxy-refused too. Readable save guides (PowerPyx, Dexerto, GTABase, PC Gamer, GamesRadar, VGC) describe pause-menu saving without mentioning the bed either way. One search summary (unidentified guide) claimed sleeping triggers an autosave; a later search found no support for it. Below the 2-source bar: hold the line or cut 'The bed doesn't save for you' / 'La cama no guarda por ti'.",
+   "removed": "2026-12-08 main chat: only Game8 says the bed doesn't save (ledger batch C, reported); 'manual save from the pause menu' (4 sources) kept"
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "segment 4 + descriptions: 'manual save from the pause menu' instead of 'the bed doesn't save' (one source); card/description credits name the outlets actually read"
+  }
  ]
 }

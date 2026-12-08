@@ -13,13 +13,13 @@
   "Where is the Vapid Stanier in GTA 6? 🚗 #GTA6 #Shorts",
   "GTA 6 Vintage Pack car: where it's parked 🚗 #GTA6 #Shorts"
  ],
- "short_description": "Got GTA 6's Vintage Vice City Pack? Your '55 Vapid Stanier and its garage wait outside the Ocean View Hotel. A task appears in the map index under Exploration (guides place it in Chapter 3). The pack was included with purchases made by November 19 (Rockstar); since November 20 the Xbox and PlayStation stores sell it as a separate add-on. No story spoilers. Every spot: vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #15 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, Gfinity.",
+ "short_description": "Got GTA 6's Vintage Vice City Pack? Your '55 Vapid Stanier waits outside the Ocean View Hotel, and the pack adds a garage. A task appears in the map index under Exploration (guides place it in Chapter 3). The pack was included with purchases made by November 19 (Rockstar); since November 20 the Xbox and PlayStation stores sell it as a separate add-on. No story spoilers. Every spot: vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #15 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, Gfinity.",
  "short_playlist": "GTA 6 Map: Where to Find It",
  "pinned_comment": "Found it? Reply ✅ — or 😭 if you're still looking 👇",
  "short_pinned_comment_es": "¿Lo encontraste? Responde ✅ — o 😭 si sigues buscando 👇",
  "short_es": {
   "title": "GTA 6: tu Stanier del 55 está AQUÍ 🚗 #GTA6 #Shorts",
-  "description": "¿Tienes el pack Vintage Vice City? Tu Vapid Stanier del 55 y su garaje te esperan frente al Ocean View Hotel. Aparece una tarea en el índice del mapa, en Exploración. Fuentes: PC Gamer, GTABase, VGC, GamesRadar.",
+  "description": "¿Tienes el pack Vintage Vice City? Tu Vapid Stanier del 55 te espera frente al Ocean View Hotel, y el paquete añade un garaje. Aparece una tarea en el índice del mapa, en Exploración. Fuentes: PC Gamer, GTABase, VGC, GamesRadar.",
   "tags": [
    "GTA 6 pack Vintage",
    "GTA 6 Vapid Stanier",
@@ -217,10 +217,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "731d0df24979f1fa"
+      "at": "2026-12-07",
+      "sha": "301e2c3f8ae40d9d"
      }
     },
     {
@@ -235,10 +235,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "65df8d2e7b27fcf5"
+      "at": "2026-12-07",
+      "sha": "bae31f48c76b3146"
      }
     },
     {
@@ -253,13 +253,14 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f88701f49a78e002"
+      "at": "2026-12-07",
+      "sha": "b52a0bb3583552a7"
      }
     }
-   ]
+   ],
+   "limitations": "Street name differs between guides (GTABase: Shore Drive; not said in the Short). launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "It comes with its own garage",
@@ -284,10 +285,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "731d0df24979f1fa"
+      "at": "2026-12-07",
+      "sha": "301e2c3f8ae40d9d"
      }
     },
     {
@@ -302,13 +303,32 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "04483d251e4e0811"
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "quote": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "official pack listing: the pack includes the '55 Vapid Stanier and a garage",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c3ec2db25e223f40"
      }
     }
-   ]
+   ],
+   "limitations": "Where the garage is: see the separate claim (GamesRadar: Bonita Court Garage north of Washington Beach). launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "From Chapter 3 the task appears in the Exploration section of the map index",
@@ -335,10 +355,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "731d0df24979f1fa"
+      "at": "2026-12-07",
+      "sha": "301e2c3f8ae40d9d"
      }
     },
     {
@@ -353,10 +373,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "731d0df24979f1fa"
+      "at": "2026-12-07",
+      "sha": "301e2c3f8ae40d9d"
      }
     },
     {
@@ -371,10 +391,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "04483d251e4e0811"
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
      }
     },
     {
@@ -389,13 +409,378 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "04483d251e4e0811"
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151407/find-ultimate-edition-vice-city-pack-bonuses-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "'55 Vapid Stanier & Garage Chapter 3 Exploration section of the map index",
+     "quote": "'55 Vapid Stanier & Garage Chapter 3 Exploration section of the map index",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "table row: the '55 Vapid Stanier & Garage, Chapter 3, Exploration section of the map index (not a Future plc outlet)",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7aa54107f189b85c"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Gets marked on map with purple icon shortly after Chapter 3 - Main Mission: Welcome to Vice City",
+     "quote": "Gets marked on map with purple icon shortly after Chapter 3 - Main Mission: Welcome to Vice City",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "partial",
+     "support_why": "Chapter 3 (after 'Welcome to Vice City'), doesn't name the Exploration section",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "96ad113a836efa10"
      }
     }
-   ]
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "The Ocean View Hotel is a landmark returning from GTA Vice City (2002)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "from GTA Vice City",
+    "de GTA Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/ocean-view-hotel-gta-6-location-guide-where-to-find-the-vapid-55-stainer/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Returning from GTA: Vice City, The Ocean View Hotel is one of the most recognisable returning landmarks in the game.",
+     "quote": "Returning from GTA: Vice City, The Ocean View Hotel is one of the most recognisable returning landmarks in the game.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b52a0bb3583552a7"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/vapid-stanier-55",
+     "type": "guide",
+     "published": "2026-06-25",
+     "checked": "direct",
+     "supports": "Just like in GTA Vice City ... this car can always be found parked in front of Ocean View Hotel in Shore Drive",
+     "quote": "Just like in GTA Vice City ... this car can always be found parked in front of Ocean View Hotel in Shore Drive",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "says the Stanier stood in front of the Ocean View Hotel in GTA Vice City too, i.e. the hotel is the Vice City one",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bae31f48c76b3146"
+     }
+    }
+   ],
+   "limitations": "Guides, not Rockstar; script line short[1] 'the one from GTA Vice City'"
+  },
+  {
+   "claim": "The Vintage Vice City Pack came with purchases made before Nov 19, 2026 23:59:59 (description: 'included with purchases made by November 19')",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "November 19",
+    "purchases made by"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Purchase prior to 19 November 2026 23:59:59 to receive: -The Vintage Vice City Pack",
+     "quote": "Purchase prior to 19 November 2026 23:59:59 to receive: -The Vintage Vice City Pack",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d69dc08843f864ab"
+     }
+    }
+   ],
+   "limitations": "The description credits Rockstar: Rockstar's Nov 19 Newswire post said it (read directly Nov 30 for gta6-vintage-pack-still), but the Newswire page renders by script (no text to machine-check on Dec 7 ET); the official Xbox Store listing is the machine-checked source. US store page."
+  },
+  {
+   "claim": "Since Nov 20 the Vintage Vice City Pack is sold separately as an add-on on the Xbox and PlayStation stores",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "separate add-on",
+    "add-on"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Published by Rockstar Games Developed by Rockstar Games Release date 11/20/2026",
+     "quote": "Published by Rockstar Games Developed by Rockstar Games Release date 11/20/2026",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "the pack's own add-on listing, released Nov 20",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c3ec2db25e223f40"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Add-ons for this game Grand Theft Auto VI: Vintage Vice City Pack",
+     "quote": "Add-ons for this game Grand Theft Auto VI: Vintage Vice City Pack",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d69dc08843f864ab"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Grand Theft Auto VI: Vintage Vice City Pack PS5 Item",
+     "quote": "Grand Theft Auto VI: Vintage Vice City Pack PS5 Item",
+     "publisher": "PlayStation (Sony)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "listed under the GTA VI page's Add-Ons (PlayStation); no date on the page",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "23966a49b6e58993"
+     }
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/ultimate-edition",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Digital Add-On Vintage Vice City Pack Purchase this add-on to get unique benefits",
+     "quote": "Digital Add-On Vintage Vice City Pack Purchase this add-on to get unique benefits",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "5cd40df73acc4019"
+     }
+    }
+   ],
+   "limitations": "US store pages; prices not typed; availability/price can differ by region. PlayStation page shows no date."
+  },
+  {
+   "claim": "The map card's pin sits at the Vice Beach label (nearest printed label to the Ocean View Hotel)",
+   "material": false,
+   "kind": "game",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The option to collect a uniquely-styled '55 Vapid Stainer vehicle from Vice Beach",
+     "quote": "The option to collect a uniquely-styled '55 Vapid Stainer vehicle from Vice Beach",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "places the car collection in Vice Beach",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "quote": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "context",
+     "support_why": "official text names Ocean Beach (not a label on Rockstar's map)",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c3ec2db25e223f40"
+     }
+    }
+   ],
+   "limitations": "Only GamesRadar names Vice Beach; the narration and card label say 'Ocean View Hotel', not Vice Beach. Pin placement only (no spoken claim)."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "The pack's garage also waits outside the Ocean View Hotel (descriptions: 'Your '55 Vapid Stanier and its garage wait outside the Ocean View Hotel' / 'y su garaje te esperan frente al Ocean View Hotel')",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "and its garage wait",
+    "y su garaje te esperan"
+   ],
+   "wording": "fact",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you've collected the vehicle from outside the Ocean View Hotel, you'll also unlock the Bonita Court Garage north of Washington Beach to store it in",
+     "quote": "Once you've collected the vehicle from outside the Ocean View Hotel, you'll also unlock the Bonita Court Garage north of Washington Beach to store it in",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "support": "contradicts",
+     "support_why": "puts the garage at a separate place (Bonita Court Garage, north of Washington Beach), unlocked after collecting the car; its location header lists the two places separately",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Location: Ocean View Hotel (Stainer) and North of Washington Beach (Bonita Court Garage)",
+     "quote": "Location: Ocean View Hotel (Stainer) and North of Washington Beach (Bonita Court Garage)",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "support": "contradicts",
+     "support_why": "two separate locations: the hotel for the car, north of Washington Beach for the garage",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "37e01fc435ce35db"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "directing you to head to Ocean View Hotel to collect the '55 Vapid Stanier & Garage, where it's located",
+     "quote": "directing you to head to Ocean View Hotel to collect the '55 Vapid Stanier & Garage, where it's located",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "partial",
+     "support_why": "the task is called '55 Vapid Stanier & Garage and sends you to the hotel; 'where it's located' is about the car, it doesn't say the garage is there",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "301e2c3f8ae40d9d"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "type": "official",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "quote": "featuring a timeless '55 Vapid Stanier sedan and garage alongside Ocean Beach",
+     "publisher": "Xbox Store (Microsoft)",
+     "copies": null,
+     "support": "context",
+     "support_why": "official: a garage 'alongside Ocean Beach', not 'outside the hotel'",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c3ec2db25e223f40"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+     "type": "guide",
+     "published": "2026-06-24",
+     "checked": "direct",
+     "supports": "store it in the Shore Court personal garage that's just a stone's throw from the glistening sands of Ocean Beach",
+     "quote": "store it in the Shore Court personal garage that's just a stone's throw from the glistening sands of Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "context",
+     "support_why": "GTABase quoting the pack's official description: a 'Shore Court' garage near Ocean Beach, not 'outside the hotel'; names a different garage than GamesRadar (Bonita Court)",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eda8a4b080a16c3c"
+     }
+    }
+   ],
+   "limitations": "No source says the garage is outside the hotel. Sources also disagree on WHICH garage: GamesRadar = Bonita Court Garage north of Washington Beach; the pack text quoted by GTABase = Shore Court personal garage 'a stone's throw from the glistening sands of Ocean Beach' (GTABase's own Bonita Court page says Vice Beach). The SCRIPT only says 'It comes with its own garage' (official, corroborated); the problem is the two descriptions.",
+   "removed": "2026-12-08 main chat: no source puts the garage at the hotel; GamesRadar and GTABase name different garages elsewhere (ledger batch A, disputed)"
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "descriptions: the car waits outside the hotel and the pack adds a garage (where the garage is was disputed); claim moved to claims_removed"
   }
  ]
 }

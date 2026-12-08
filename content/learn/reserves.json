@@ -1007,6 +1007,108 @@
    ],
    "pool": "holiday",
    "counts_toward_reserve_target": false
+  },
+  "gta6-ps5-ssd-install:en": {
+   "slug": "gta6-ps5-ssd-install",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "en-ps5-ssd-install-steps",
+   "registered": "2026-12-07T21:23:46-05:00",
+   "episode_sha256": "40f7e51d820cf5059ea502f40c151814fa79c51c2fe45a2b6880ec98e97c230e",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation install page (13/13 quotes machine-verified) + PlayStation cover-removal page agree; manufacturer procedure, diagrams only",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 7 ET: EN check.jpg + hook/step 3/prompt frames at half size; diagrams legible, ILLUSTRATION tag visible, CTA COMMENT YES"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "542c1ec141e0edabe438b49a98e8e087b610a04b0153d83dcc3bd45129ca8c24"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short.mp4",
+    "bytes": 6996763,
+    "sha256": "a2647909e609116866dcbf9078c6fe1076d08f74c89fc739657c579db35a45f0",
+    "duration_s": 24.17,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-ssd-install.json",
+    "python -m studio.make_video episodes/gta6-ps5-ssd-install.json --short",
+    "python -m studio.reserve verify gta6-ps5-ssd-install --lang en"
+   ]
+  },
+  "gta6-ps5-ssd-install:es": {
+   "slug": "gta6-ps5-ssd-install",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "en-ps5-ssd-install-steps",
+   "registered": "2026-12-07T21:23:46-05:00",
+   "episode_sha256": "40f7e51d820cf5059ea502f40c151814fa79c51c2fe45a2b6880ec98e97c230e",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation install page (13/13 quotes machine-verified) + PlayStation cover-removal page agree; manufacturer procedure, diagrams only",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 7 ET: 7-frame ES contact sheet; Spanish diagrams legible, ILUSTRACIÓN tag visible, captions clean; pronunciation check 7/7 ok with Whisper"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "542c1ec141e0edabe438b49a98e8e087b610a04b0153d83dcc3bd45129ca8c24"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short-es.mp4",
+    "bytes": 9193458,
+    "sha256": "e56283f603ff8baa74729b8a45c6057beceaca568f703222e575cdbf18406a60",
+    "duration_s": 34.64,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-ssd-install.json",
+    "python -m studio.make_video episodes/gta6-ps5-ssd-install.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-ssd-install --lang es"
+   ]
   }
  }
 }

@@ -194,7 +194,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "d75e5db12c339050"
+      "sha": "ac2946e34a8e4501"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -227,7 +227,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "a8681e7124669899"
+      "sha": "6623833341e82d4f"
      },
      "support": "partial",
      "support_why": "Says Washington Island; no Vice City or TV-show link.",
@@ -245,7 +245,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "7bfc269e2f07a3bc"
+      "sha": "be347a85fd107979"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -257,7 +257,8 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-3-lugares-secretos-es.json",
     "conflicts": "Only the ledger wording 'east of Vice City' is contested: Dexerto, Shacknews and GTABase put Washington Island IN Vice City ('head over to Vice City, specifically Washington Island .'), while Game8 says 'the northern part of Washington Island , northeast of Vice City'. The script line itself says only 'on Washington Island', which all five sources agree on."
-   }
+   },
+   "limitations": "Shacknews: 'a pretty faithful recreation of the one Dexter lives in'; Game8 (audit Dec 1) puts Washington Island 'northeast of Vice City' while Dexerto, Shacknews, GTABase say IN Vice City; the line says 'in Vice City'. Washington Island is a printed map label. The Click and TheGamer are search-summary leads only (bot-protected / proxy-refused)."
   },
   {
    "claim": "The apartment is in the Trinity Apartments complex",
@@ -284,7 +285,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "d75e5db12c339050"
+      "sha": "ac2946e34a8e4501"
      }
     },
     {
@@ -302,10 +303,11 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "7bfc269e2f07a3bc"
+      "sha": "be347a85fd107979"
      }
     }
-   ]
+   ],
+   "limitations": "Trinity Apartments is the guides' name, not a printed map label."
   },
   {
    "claim": "You can't enter the apartment",
@@ -335,7 +337,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "d75e5db12c339050"
+      "sha": "ac2946e34a8e4501"
      }
     },
     {
@@ -353,10 +355,11 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "7bfc269e2f07a3bc"
+      "sha": "be347a85fd107979"
      }
     }
-   ]
+   ],
+   "limitations": "Launch version (guides Nov 20-21); no patch note we read changes it."
   },
   {
    "claim": "Dexter's tools are on the roof of the building",
@@ -384,7 +387,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "d75e5db12c339050"
+      "sha": "ac2946e34a8e4501"
      }
     },
     {
@@ -402,7 +405,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "7bfc269e2f07a3bc"
+      "sha": "be347a85fd107979"
      }
     },
     {
@@ -420,10 +423,11 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "a8681e7124669899"
+      "sha": "6623833341e82d4f"
      }
     }
-   ]
+   ],
+   "limitations": "Guides describe the rooftop items as a kill kit / syringes / weapons of choice; the card's 'His tools?' covers these. Nothing graphic is shown."
   }
  ]
 }

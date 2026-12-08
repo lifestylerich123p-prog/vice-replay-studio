@@ -227,10 +227,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "c46811be5851b04e"
+      "at": "2026-12-07",
+      "sha": "1bf93cdd13927270"
      }
     },
     {
@@ -245,10 +245,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f8d7e47706654526"
+      "at": "2026-12-07",
+      "sha": "7c73086035dc10d1"
      }
     },
     {
@@ -263,13 +263,14 @@
      "support": "partial",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "0b17a81b0df8c114"
+      "at": "2026-12-07",
+      "sha": "bc042a8cccd7c0a0"
      }
     }
-   ]
+   ],
+   "limitations": "Guides place it on/near the road loop south of Hamlet; roaming animal, exact spawn varies. launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "Bret texts you about the bear",
@@ -293,10 +294,10 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "c46811be5851b04e"
+      "at": "2026-12-07",
+      "sha": "1bf93cdd13927270"
      }
     },
     {
@@ -311,13 +312,85 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-06",
+     "accessed": "2026-12-07",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f8d7e47706654526"
+      "at": "2026-12-07",
+      "sha": "7c73086035dc10d1"
      }
     }
-   ]
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "The black bear is one of the unique (Snapmatic) animals of Bret Vogel's hunting questline ('legendary animal')",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "hunt",
+    "caza",
+    "Snapmatic",
+    "legendary",
+    "legendario"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions",
+     "quote": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "1bf93cdd13927270"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Legendary animal: Unique Black Bear",
+     "quote": "Legendary animal: Unique Black Bear",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "PC Gamer's label 'legendary animal' (title, card sub)",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "1bf93cdd13927270"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Every Snapmatic Unique Animal location that Bret asks you to hunt ... Hamlet, Unique Black Bear location",
+     "quote": "Every Snapmatic Unique Animal location that Bret asks you to hunt ... Hamlet, Unique Black Bear location",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "the black bear is listed among the Snapmatic unique animals Bret asks you to hunt",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "7c73086035dc10d1"
+     }
+    }
+   ],
+   "limitations": "'Legendary animal' is PC Gamer's label; VGC/the game call it a unique (Snapmatic) animal. launch-week guides (game version not stated); not tested in our own gameplay"
   }
  ]
 }

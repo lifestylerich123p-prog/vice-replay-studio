@@ -34,6 +34,11 @@ channel median on the competitors we track, and our own Nov 22-Dec 6 data put se
   practical question or the common mistake as a WRONG/RIGHT `versus` on the real photo; then one numbered step per
   photo (the photo IS the proof), then the finished result on screen (the satisfying conclusion), then a prompt.
   Steps only from the manufacturer's own instructions (claims ledger).
+- diagram-demo (20-29 s, owner Dec 7 handoff review #6: the photo-free alternative when our own pictures aren't
+  available): the same order as proof-demo, drawn as OUR OWN diagrams (studio/diagrams.py -> media/diagrams/, rights
+  record vice-replay-diagrams, every picture tagged ILLUSTRATION) on `diagram` cards over the Vice City set. Diagrams
+  explain, they don't prove: the review's `proof` check stays false for it, and details that differ between product
+  models are left out of the drawings.
 
 Creative standard (owner Dec 7 #2; `review`, report-only, the gate stays the only blocker): immediate attention,
 a useful answer, visual proof, an original demonstration, sustained interest, a satisfying conclusion, measured by
@@ -77,8 +82,15 @@ RECIPES = {
         "first_frame": "the common mistake or practical question as WRONG/RIGHT on our own real photo",
         "seconds": (20, 29), "words": (50, 75),
     },
+    "diagram-demo": {
+        "label": "Diagram demo on our own drawings (20-29 s)",
+        "format": "tutorial", "category": "tutorial", "hook_type": "mistake",
+        "first_frame": "the common mistake as a WRONG/RIGHT diagram we drew (tagged ILLUSTRATION)",
+        "seconds": (20, 29), "words": (50, 75),
+    },
 }
 OWN_MEDIA = ("media/hardware/", "media/gameplay/")  # our own captures: the 'original demonstration' pictures
+OWN_DIAGRAMS = "media/diagrams/"  # our own drawings (studio/diagrams.py): they demonstrate, they don't prove
 
 WPS = 2.6  # Kokoro af_heart at our speed: ~2.6 words a second (Nov 22-Dec 6 renders)
 
@@ -175,7 +187,27 @@ def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, optio
                           {"type": "kinetic", "lines": [f"{TODO}: IT WORKED"], "pink": [], "bg": _photo(result)},
                           payoff=False, result=True))
         short.append(_seg("YOUR TURN", f"{TODO}: one-tap prompt.",
-                          {"type": "kinetic", "lines": ["WORKED?", "✅ OR 😭"], "pink": ["✅"]}))
+                          {"type": "kinetic", "lines": ["WORKED?", "COMMENT YES"], "pink": ["COMMENT YES"]}))
+    elif recipe == "diagram-demo":
+        st = _steps(steps) or [{"at": "", "label": f"{TODO}: step 1"}]
+        img = f"media/diagrams/{TODO}"
+        short = [_seg((question or f"{TODO}: the question").upper(),
+                      f"{TODO}: the question or the mistake in under 12 words.",
+                      {"type": "diagram", "img": f"{img}/mistake-en.png", "bg": "vice"},
+                      chart_es={"type": "diagram", "img": f"{img}/mistake-es.png", "bg": "vice", "locale": "es"},
+                      payoff=False)]
+        for n, s_ in enumerate(st, 1):
+            short.append(_seg(f"STEP {n}", f"{TODO}: step {n} in one sentence, the manufacturer's words.",
+                              {"type": "diagram", "img": f"{img}/step{n}-en.png", "n": n, "of": len(st), "bg": "vice"},
+                              chart_es={"type": "diagram", "img": f"{img}/step{n}-es.png", "n": n, "of": len(st),
+                                        "bg": "vice", "locale": "es"}, payoff=False))
+        short.append(_seg("THE RESULT", f"{TODO}: what you see when it worked.",
+                          {"type": "diagram", "img": f"{img}/result-en.png", "bg": "vice"},
+                          chart_es={"type": "diagram", "img": f"{img}/result-es.png", "bg": "vice", "locale": "es"},
+                          payoff=False, result=True))
+        short.append(_seg("YOUR TURN", f"{TODO}: one-tap prompt.",
+                          {"type": "kinetic", "lines": ["WORKED?", "COMMENT YES"], "pink": ["COMMENT YES"], "bg": "vice"}))
+        ep["card_photos"] = False
     else:  # map-challenge
         opts = [o.strip() for o in (options or "").split(";") if o.strip()] or [f"{TODO}: A", f"{TODO}: B", f"{TODO}: C"]
         place = place or opts[0]
@@ -247,7 +279,30 @@ def check(ep):
                 out.append(f"proof-demo: photo not here yet: {bg[6:]}")
         if not any(s.get("result") for s in segs):
             out.append("proof-demo: no 'result' segment (the finished state on screen)")
+    elif recipe == "diagram-demo":
+        if first != "diagram":
+            out.append("diagram-demo: card 1 must be the WRONG/RIGHT diagram")
+        for i, s in enumerate(segs[:-1]):
+            for key in ("chart", "chart_es"):
+                ch = s.get(key) or {}
+                img = str(ch.get("img", ""))
+                if ch.get("type") != "diagram" or not img.startswith(OWN_DIAGRAMS):
+                    out.append(f"diagram-demo: segment {i + 1} {key} needs our own diagram (type diagram, img "
+                               f"{OWN_DIAGRAMS}...)")
+                elif not (ROOT / img).exists():
+                    out.append(f"diagram-demo: diagram not drawn yet: {img} (python -m studio.diagrams <set>)")
+        if ep.get("card_photos") is not False:
+            out.append("diagram-demo: set \"card_photos\": false (no automatic game screenshot behind the drawings)")
+        if not any(s.get("result") for s in segs):
+            out.append("diagram-demo: no 'result' segment (the finished state on screen)")
     for i, s in enumerate(segs):
+        for key in ("chart", "chart_es"):  # Dec 8: Anton has no emoji glyphs; '✅ OR 😭' rendered as two boxes
+            ch = s.get(key) or {}
+            drawn = " ".join(str(x) for x in (ch.get("lines") or []) + [ch.get("label", ""), ch.get("text", ""),
+                                                                         ch.get("title", "")])
+            if EMOJI.search(drawn):
+                out.append(f"segment {i + 1} {key}: emoji in card lettering (the headline font draws them as boxes; "
+                           f"keep emoji for titles/comments)")
         if s.get("chart") and not s.get("chart_es"):
             out.append(f"segment {i + 1}: chart without chart_es")
     if not ep.get("claims"):
@@ -281,6 +336,7 @@ def _auto(ep):
     return cardphotos.enabled(ep)
 
 
+EMOJI = re.compile("[\u2600-\u27bf\u2b00-\u2bff\U0001f000-\U0001faff]")
 PLUG = re.compile(r"\b(link|our site|website|profile|gift guide|subscribe|follow)\b", re.I)
 
 
@@ -312,8 +368,11 @@ def review(ep):
     own = [s for s in segs if any(str(v).startswith(OWN_MEDIA) or str(v)[6:].startswith(OWN_MEDIA)
                                   for v in (s.get("media"), (s.get("chart") or {}).get("bg")) if v)]
     mapped = any((s.get("chart") or {}).get("type") == "map" for s in segs)
-    out.append(("demonstration", bool(own or mapped), f"{len(own)} card(s) on our own captures" if own else
-                ("shown on our own map pins/route" if mapped else "stated, not shown: no own capture or map work")))
+    drawn = [s for s in segs if str((s.get("chart") or {}).get("img", "")).startswith(OWN_DIAGRAMS)]
+    out.append(("demonstration", bool(own or mapped or drawn), f"{len(own)} card(s) on our own captures" if own else
+                ("shown on our own map pins/route" if mapped else
+                 (f"illustrated on {len(drawn)} of our own diagrams (explains, not a real capture)" if drawn else
+                  "stated, not shown: no own capture or map work"))))
     longest = max(_secs(s) for s in segs)
     runs, run, prev = 1, 1, None
     for s in segs:

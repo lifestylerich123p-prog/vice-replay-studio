@@ -12,6 +12,7 @@ Everything here is drawn by us, no game images:
     "chart": {"type": "versus", "a": ["GTA 5", "32 HOURS"], "b": ["GTA 6", "80 HOURS"], "winner": "b"}
     "chart": {"type": "tier", "title": "EASTER EGGS", "rows": [["S", "Tower egg"], ["A", ["Chiliad", "Bigfoot"]]]}
     "chart": {"type": "headline", "kicker": "PLAYERS REPORT", "text": "A real Easter egg", "ticker": "..."}
+    "chart": {"type": "diagram", "img": "media/diagrams/ps5-ssd/step3-en.png", "n": 3, "of": 4}  (our own drawings)
 
 Lines and labels appear one after another across the segment (studio.charts.render passes the length as `_dur`).
 Every card can also set "bg": "gradient" to use the older chart backdrop; the older chart types can set "bg": "vice".
@@ -528,6 +529,56 @@ def meter_frame(base, spec, t, w, h):
     return img.convert("RGB")
 
 
+_DIAGRAMS = {}
+
+
+def _diagram(path, bw, bh):
+    """An original diagram (studio/diagrams.py) fitted inside bw x bh, cached per size."""
+    key = (str(path), bw, bh)
+    if key not in _DIAGRAMS:
+        from pathlib import Path
+        f = Path(path)
+        if not f.is_absolute():
+            f = Path(__file__).resolve().parent.parent / f
+        im = Image.open(f).convert("RGB")
+        r = min(bw / im.width, bh / im.height)
+        _DIAGRAMS[key] = im.resize((max(1, int(im.width * r)), max(1, int(im.height * r))), Image.LANCZOS)
+    return _DIAGRAMS[key]
+
+
+def diagram_frame(base, spec, t, w, h):
+    """An original how-to diagram, big in the card area (HR4, Dec 8: the photo-free SSD install Short). `img` is the
+    picture from studio/diagrams.py (it carries its own labels and ILLUSTRATION tag); `n`/`of` draw the step dots
+    above it like a countdown card. The diagram punches in over 0.3 s, then zooms very slowly so the frame keeps moving;
+    a cover segment shows it from frame one."""
+    img = base.copy().convert("RGBA")
+    x0, y0, x1, y1 = region(w, h)
+    if h > w:  # Shorts: wider and a little taller than the lettering region (still clear of the captions and the
+        x0, y0, x1, y1 = int(w * 0.03), int(h * 0.285), int(w * 0.97), int(h * 0.625)  # right-hand buttons' band)
+    d = ImageDraw.Draw(img)
+    total, n = int(spec.get("of") or 0), int(spec.get("n") or 0)
+    top = y0
+    if total:
+        r = int(w * 0.014)
+        gap = r * 4
+        sx = (x0 + x1) / 2 - gap * (total - 1) / 2
+        for k in range(total):
+            cx = sx + gap * k
+            d.ellipse([cx - r, y0 - r, cx + r, y0 + r], fill=brand.PINK if k + 1 == n else (90, 60, 120))
+        top = y0 + r * 3
+    pic = _diagram(spec["img"], x1 - x0, y1 - top)
+    dur = float(spec.get("_dur", 3.0))
+    p = 1.0 if spec.get("cover") else _ease(t / 0.3)
+    s = (0.92 + 0.08 * p) * (1.0 + 0.035 * max(0.0, min(1.0, t / max(dur, 0.1))))
+    pw, ph = int(pic.width * s), int(pic.height * s)
+    sprite = pic.resize((pw, ph), Image.BILINEAR).convert("RGBA")
+    if p < 1.0:
+        sprite.putalpha(int(255 * p))
+    cx, cy = (x0 + x1) / 2, top + (y1 - top) / 2
+    img.alpha_composite(sprite, (int(cx - pw / 2), int(cy - ph / 2)))
+    return img.convert("RGB")
+
+
 def hits(spec, dur):
     """When each word, number or item lands on the card (seconds into the segment): the renderer puts a soft pop
     there. A cover segment (first frame shows everything) skips the first beat, which the hook impact covers."""
@@ -538,6 +589,8 @@ def hits(spec, dur):
         return out[1:] if spec.get("cover") else out
     if kind == "countdown":
         return [0.2, 0.52]
+    if kind == "diagram":
+        return [] if spec.get("cover") else [0.15]
     if kind == "meter":
         return [1.3, 1.45]
     if kind == "versus":
@@ -553,5 +606,5 @@ def hits(spec, dur):
     return []
 
 
-DRAW = {"kinetic": kinetic_frame, "countdown": countdown_frame, "meter": meter_frame, "versus": versus_frame, "tier": tier_frame,
+DRAW = {"kinetic": kinetic_frame, "countdown": countdown_frame, "diagram": diagram_frame, "meter": meter_frame, "versus": versus_frame, "tier": tier_frame,
         "headline": headline_frame}

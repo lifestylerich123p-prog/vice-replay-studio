@@ -527,5 +527,34 @@
    "https://openai.com/policies/service-terms/"
   ],
   "copyright_status": "not guaranteed exclusive copyrighted property: AI-generated output may not be protectable and similar images can exist; never claimed as exclusive"
+ },
+ {
+  "id": "vice-replay-diagrams",
+  "asset_class": "original how-to diagrams drawn by our own code (studio/diagrams.py)",
+  "match": [
+   "media/diagrams/*"
+  ],
+  "owner": "Vice Replay (drawn from plain shapes by studio/diagrams.py)",
+  "permission": "our own work",
+  "license_url": null,
+  "commercial_use": "yes (our own work)",
+  "creator_restrictions": "no manufacturer logos or product trade dress, no photos, no game images; every picture tagged ILLUSTRATION; steps only from the manufacturer's own instructions; details that differ between product models left out",
+  "music_rights": "n/a (stills)",
+  "campaign": null,
+  "attribution": "description says the diagrams are our illustrations of the manufacturer's steps",
+  "expires": null,
+  "content_id_risk": "none",
+  "platforms_allowed": [
+   "YouTube",
+   "Instagram",
+   "TikTok",
+   "vicereplay.com"
+  ],
+  "destinations_allowed": [
+   "vice-replay",
+   "vice-replay-es"
+  ],
+  "status": "cleared",
+  "notes": "Added Dec 8 (owner Dec 7 handoff review #6: an original diagram-based SSD install Short instead of waiting for the owner's photos)."
  }
 ]

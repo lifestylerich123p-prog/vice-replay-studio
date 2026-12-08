@@ -202,7 +202,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "9b6a0ace650c7a5e"
+      "sha": "55c62466c5f0dd41"
      }
     },
     {
@@ -220,7 +220,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "2d671f41148927f9"
+      "sha": "2c23ac2332bb0451"
      }
     },
     {
@@ -238,10 +238,11 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "35b421f9b607e227"
+      "sha": "ae0b9f058d100027"
      }
     }
-   ]
+   ],
+   "limitations": "ES description says 'en los canales de Gullet Marsh': sources say the outpost is in the swamp, 'surrounded by water' (Dexerto) and reached by boat (Game8), not 'canals' word for word (descriptive). launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "First turn the power back on",
@@ -269,7 +270,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "35b421f9b607e227"
+      "sha": "ae0b9f058d100027"
      }
     },
     {
@@ -287,10 +288,11 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "6a71326119f94e6f"
+      "sha": "fcd2ca6660cad37a"
      }
     }
-   ]
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "The PC password is CLEAVES",
@@ -317,7 +319,7 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "35b421f9b607e227"
+      "sha": "ae0b9f058d100027"
      }
     },
     {
@@ -335,22 +337,23 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "6a71326119f94e6f"
+      "sha": "fcd2ca6660cad37a"
      }
     }
    ],
-   "note": "Game8's two pages are one publisher; VGC is the independent second"
+   "note": "Game8's two pages are one publisher; VGC is the independent second",
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "After the computer, the giant crab attacks",
-   "material": false,
+   "material": true,
    "kind": "instruction",
    "keywords": [
-    "run",
-    "corre"
+    "Then run",
+    "luego corre"
    ],
-   "wording": "hedged",
-   "confidence": "medium",
+   "wording": "fact",
+   "confidence": "high",
    "evidence": [
     {
      "url": "https://game8.co/games/GTA-6/archives/638651",
@@ -367,10 +370,183 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "91e27a1e4ce0f00f"
+      "sha": "350c93e711723f7a"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Exiting the PC will cause Karkinos to attack you in a scripted battle.",
+     "quote": "Exiting the PC will cause Karkinos to attack you in a scripted battle.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ae0b9f058d100027"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "this triggers a scripted ambush in which a massive mutant crab drops from above and pins you to the floor",
+     "quote": "this triggers a scripted ambush in which a massive mutant crab drops from above and pins you to the floor",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "exiting the computer triggers the crab's ambush",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "55c62466c5f0dd41"
      }
     }
-   ]
+   ],
+   "limitations": "'Then run' is our advice, not a source claim (VGC: the crab flees once you break free). launch-week guides (game version not stated); not tested in our own gameplay",
+   "audit_dec7": "was material false / hedged with Game8 only; VGC + Dexerto (read directly Dec 7 ET) state the attack too -> corroborated, recorded as material fact"
+  },
+  {
+   "claim": "The power comes back at a breaker box / power switch outside the main building",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "breaker box",
+    "cuadro eléctrico"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "locate the breaker box outside the main research building and restore power to the facility",
+     "quote": "locate the breaker box outside the main research building and restore power to the facility",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "55c62466c5f0dd41"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639378",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Go around the back of the main building and interact with the electrical breaker box on the wall",
+     "quote": "Go around the back of the main building and interact with the electrical breaker box on the wall",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2c23ac2332bb0451"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "The building in the center of the fenced-off compound has a power switch around the rear",
+     "quote": "The building in the center of the fenced-off compound has a power switch around the rear",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "a power switch at the back of the building (VGC says 'switch', the others 'breaker box')",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ae0b9f058d100027"
+     }
+    }
+   ],
+   "limitations": "Dexerto 'outside', Game8 'back of the main building', VGC 'around the rear': same spot. launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "Guides disagree on whether you can fight the crab: Dexerto says it can't be killed or fought again, VGC says you can hunt it later for Bret (EN description: 'Guides disagree on whether you can fight the crab off')",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "Guides disagree"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "No, the Giant Crab cannot be killed",
+     "quote": "No, the Giant Crab cannot be killed",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Dexerto's side of the disagreement",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "55c62466c5f0dd41"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "with no opportunity to chase it down or fight it again",
+     "quote": "with no opportunity to chase it down or fight it again",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Dexerto's side of the disagreement",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "55c62466c5f0dd41"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "you can still hunt the Karkinos crab for cash from Bret",
+     "quote": "you can still hunt the Karkinos crab for cash from Bret",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "VGC's side of the disagreement",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ae0b9f058d100027"
+     }
+    }
+   ],
+   "limitations": "Only in the English description (already published Nov 27); the Spanish Short and description don't say it."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "title": "How to install an SSD in PS5 for GTA 6",
  "slug": "gta6-ps5-ssd-install",
- "recipe": "proof-demo",
+ "recipe": "diagram-demo",
  "format": "tutorial",
  "category": "tutorial",
  "use_gameplay": false,
@@ -9,7 +9,7 @@
  "sfx": false,
  "claim_status": "confirmed",
  "hook_type": "mistake",
- "first_frame": "WRONG/RIGHT versus over our own photo of the open expansion slot with the spacer and screw visible",
+ "first_frame": "WRONG/RIGHT diagram we drew of the M.2 slot: spacer not at the SSD's length (✗) vs at its length with the screw in (✓); tagged ILLUSTRATION",
  "short_title": "How to install an SSD in PS5 for GTA 6 🔧",
  "short_title_options": [
   "How to install an SSD in PS5 for GTA 6 🔧",
@@ -17,16 +17,30 @@
   "Installing a PS5 SSD for GTA 6? Do this first",
   "How to add PS5 storage for GTA 6 (no deleting games)"
  ],
- "short_description": "How to install an M.2 SSD in a PS5, in PlayStation's own steps: power off, unplug and let it cool, touch metal for static, remove the cover and the expansion slot cover, move the spacer to your SSD's length, fit it with a heatsink (tilt in all the way, press down, screw it), then power on and follow the formatting guide. Formatting erases the SSD. Never power on with the cover off. Steps differ a little between the CFI-1000 and CFI-2000/7000 models: check PlayStation's page for yours.\n\nFree PS5 + Xbox storage checklist + finder: vicereplay.com/gifts. Links on our site may be affiliate links.\n\nPhotos: our own console. Source: PlayStation Support (How to add an M.2 SSD to a PS5 console).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "short_description": "How to install an M.2 SSD in a PS5, in PlayStation's own steps: power off, unplug and let it cool, touch metal for static, remove the cover and the expansion slot cover, move the spacer to your SSD's length, fit it with a heatsink (tilt in all the way, press down, screw it), then power on and follow the formatting guide. Formatting erases the SSD. Never power on with the cover off. Steps differ a little between the CFI-1000 and CFI-2000/7000 models: check PlayStation's page for yours.\n\nFree PS5 + Xbox storage checklist + finder: vicereplay.com/gifts. Links on our site may be affiliate links.\n\nDiagrams: our own illustrations of PlayStation's published steps, not photos of a console; follow PlayStation's page for your model. Source: PlayStation Support (How to add an M.2 SSD to a PS5 console).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
  "short_es": {
-  "title": "NOT BOOKED: Spanish needs its own evidence (proposal en-ps5-ssd-install-steps)",
-  "description": "not booked"
+  "title": "Cómo instalar un SSD en PS5 para GTA 6 🔧",
+  "title_options": [
+   "Cómo instalar un SSD en PS5 para GTA 6 🔧",
+   "Instalar SSD M.2 en PS5 paso a paso para GTA 6"
+  ],
+  "description": "Cómo instalar un SSD M.2 en una PS5, con los pasos de PlayStation: apágala, desconecta todos los cables y deja que se enfríe, toca un objeto metálico para quitar la estática, retira la cubierta y la tapa de la ranura de expansión, mueve el separador al largo de tu SSD, colócalo con disipador (inclínalo, mételo hasta el fondo, bájalo y atorníllalo) y enciende la consola: aparece la guía de formateo. Formatear borra el SSD. Nunca la enciendas sin la cubierta. Los pasos cambian un poco entre los modelos CFI-1000 y CFI-2000/7000: revisa la página de PlayStation para el tuyo.\n\nGuía gratis + buscador: vicereplay.com/regalos. Los enlaces de nuestra web pueden ser de afiliado.\n\nDiagramas: ilustraciones propias de los pasos publicados por PlayStation, no fotos de una consola; sigue la página de PlayStation para tu modelo. Fuente: PlayStation Support (Cómo agregar una SSD M.2 a la consola PS5). Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "SSD PS5",
+   "instalar SSD PS5",
+   "SSD M.2 PS5",
+   "almacenamiento PS5",
+   "GTA 6 almacenamiento",
+   "GTA VI"
+  ]
  },
  "short_playlist": "GTA 6 Shorts",
- "pinned_comment": "Did it work? Reply ✅ — or 😭",
- "short_pinned_comment_es": "¿Lo encontraste? Responde ✅ — o 😭",
+ "pinned_comment": "Did it work? Comment YES 👇 Stuck on a step? Tell us which one.",
+ "short_pinned_comment_es": "¿Funcionó? Comenta SÍ 👇 ¿Te trabaste en un paso? Dinos cuál.",
  "sources": [
-  "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+  "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+  "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/"
  ],
  "claims": [
   {
@@ -70,6 +84,22 @@
      "quote_verified": {
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Quita el tornillo y el separador; luego, ajusta este último al tamaño de la SSD M.2.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
      }
     }
    ]
@@ -117,6 +147,38 @@
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
      }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Sony's separate cover-removal page: same first step before any cover comes off",
+     "quote": "After you have turned off your PS5® console and unplugged the AC power cord and cables, wait for your console to cool down before removing and attaching the covers.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "279feffa9fea1379"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Apaga la consola PS5. Luego, retira todos los cables y dispositivos de la consola PS5. Espera un momento para que la consola PS5 se enfríe.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
     }
    ]
   },
@@ -145,6 +207,22 @@
      "quote_verified": {
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "toca un objeto metálico conectado a tierra para eliminar la electricidad estática de tu cuerpo",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
      }
     }
    ]
@@ -175,6 +253,22 @@
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
      }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "no debes encender la consola ni jugar con ella sin la cubierta puesta",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
     }
    ]
   },
@@ -204,6 +298,22 @@
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
      }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Quita el tornillo de la tapa de la ranura de expansión y, luego, retira la cubierta.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
     }
    ]
   },
@@ -232,6 +342,22 @@
      "quote_verified": {
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "requiere una disipación de calor eficaz con un sistema de refrigeración, como un disipador de calor y una lámina de transferencia de calor",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
      }
     }
    ]
@@ -279,6 +405,38 @@
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
      }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Inclina la SSD M.2 en diagonal hacia arriba e insértala firmemente en el conector de expansión.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Inclina la SSD M.2 hacia abajo y fíjala con el tornillo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
     }
    ]
   },
@@ -307,6 +465,22 @@
      "quote_verified": {
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Cuando la consola PS5 se encienda, aparecerá la guía de formateo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
      }
     }
    ]
@@ -337,6 +511,22 @@
       "at": "2026-12-07",
       "sha": "e3238a1b143ca317"
      }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spanish (es-MX) edition of PlayStation's install page, for the Spanish Short",
+     "quote": "Cuando se formatea la unidad SSD M.2, se borran todos los datos guardados en ella.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "eeeeb1a7049b6972"
+     }
     }
    ]
   }
@@ -345,33 +535,17 @@
   {
    "headline": "MOVE THIS SPACER FIRST",
    "headline_es": "MUEVE ESTE SEPARADOR",
-   "text": "Putting an SSD in your PS5? Move this spacer first.",
-   "text_es": "¿Vas a ponerle un SSD a tu PS5? Mueve este separador primero.",
+   "text": "Before an SSD goes in your PS5, move this spacer.",
+   "text_es": "Antes de ponerle un SSD a tu PS5, mueve este separador.",
    "chart": {
-    "type": "versus",
-    "a": [
-     "SPACER NOT MOVED",
-     "✗"
-    ],
-    "b": [
-     "SPACER AT YOUR SSD'S LENGTH",
-     "✓"
-    ],
-    "winner": "b",
-    "bg": "photo:media/hardware/ps5-spacer.jpg"
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/spacer-en.png",
+    "bg": "vice"
    },
    "chart_es": {
-    "type": "versus",
-    "a": [
-     "SEPARADOR SIN MOVER",
-     "✗"
-    ],
-    "b": [
-     "SEPARADOR AL LARGO DEL SSD",
-     "✓"
-    ],
-    "winner": "b",
-    "bg": "photo:media/hardware/ps5-spacer.jpg",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/spacer-es.png",
+    "bg": "vice",
     "locale": "es"
    },
    "payoff": false,
@@ -383,21 +557,19 @@
    "text": "Turn it off, unplug every cable, let it cool, touch metal.",
    "text_es": "Apágala, desconecta todos los cables, deja que se enfríe y toca metal.",
    "chart": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step1-en.png",
+    "bg": "vice",
     "n": 1,
-    "of": 4,
-    "label": "Off, unplugged, cooled",
-    "sub": "PlayStation's steps",
-    "bg": "photo:media/hardware/ps5-unplugged.jpg"
+    "of": 4
    },
    "chart_es": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step1-es.png",
+    "bg": "vice",
+    "locale": "es",
     "n": 1,
-    "of": 4,
-    "label": "Apagada, sin cables, fría",
-    "sub": "Pasos de PlayStation",
-    "bg": "photo:media/hardware/ps5-unplugged.jpg",
-    "locale": "es"
+    "of": 4
    },
    "payoff": false
   },
@@ -407,21 +579,19 @@
    "text": "Cover off, then the slot cover. Never power on like this.",
    "text_es": "Quita la tapa y luego la tapa de la ranura. Nunca la enciendas así.",
    "chart": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step2-en.png",
+    "bg": "vice",
     "n": 2,
-    "of": 4,
-    "label": "Cover + slot cover off",
-    "sub": "PlayStation's steps",
-    "bg": "photo:media/hardware/ps5-cover-off.jpg"
+    "of": 4
    },
    "chart_es": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step2-es.png",
+    "bg": "vice",
+    "locale": "es",
     "n": 2,
-    "of": 4,
-    "label": "Tapa y tapa de ranura fuera",
-    "sub": "Pasos de PlayStation",
-    "bg": "photo:media/hardware/ps5-cover-off.jpg",
-    "locale": "es"
+    "of": 4
    },
    "payoff": false
   },
@@ -431,21 +601,19 @@
    "text": "Remove the screw, then move the spacer to your SSD's length.",
    "text_es": "Quita el tornillo y mueve el separador al largo de tu SSD.",
    "chart": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step3-en.png",
+    "bg": "vice",
     "n": 3,
-    "of": 4,
-    "label": "Spacer to your SSD's length",
-    "sub": "PlayStation's steps",
-    "bg": "photo:media/hardware/ps5-spacer-moved.jpg"
+    "of": 4
    },
    "chart_es": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step3-es.png",
+    "bg": "vice",
+    "locale": "es",
     "n": 3,
-    "of": 4,
-    "label": "Separador al largo del SSD",
-    "sub": "Pasos de PlayStation",
-    "bg": "photo:media/hardware/ps5-spacer-moved.jpg",
-    "locale": "es"
+    "of": 4
    },
    "payoff": false
   },
@@ -455,21 +623,19 @@
    "text": "Heatsink on, tilt it in all the way, press down, screw it.",
    "text_es": "Con disipador, inclínalo, mételo hasta el fondo, bájalo y atorníllalo.",
    "chart": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step4-en.png",
+    "bg": "vice",
     "n": 4,
-    "of": 4,
-    "label": "Heatsink on, tilt in, screw",
-    "sub": "PlayStation's steps",
-    "bg": "photo:media/hardware/ps5-ssd-in.jpg"
+    "of": 4
    },
    "chart_es": {
-    "type": "countdown",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/step4-es.png",
+    "bg": "vice",
+    "locale": "es",
     "n": 4,
-    "of": 4,
-    "label": "Disipador, inclinar, atornillar",
-    "sub": "Pasos de PlayStation",
-    "bg": "photo:media/hardware/ps5-ssd-in.jpg",
-    "locale": "es"
+    "of": 4
    },
    "payoff": false
   },
@@ -477,28 +643,16 @@
    "headline": "THE RESULT",
    "headline_es": "EL RESULTADO",
    "text": "Cover on, power up: the format guide appears. Formatting erases the SSD.",
-   "text_es": "Tapa puesta y enciende: aparece la guía de formateo. Formatear borra el SSD.",
+   "text_es": "Pon la tapa y enciende: te pedirá formatear el SSD, y eso elimina sus datos.",
    "chart": {
-    "type": "kinetic",
-    "lines": [
-     "FORMAT GUIDE",
-     "ON SCREEN"
-    ],
-    "pink": [
-     "ON SCREEN"
-    ],
-    "bg": "photo:media/hardware/ps5-format-screen.jpg"
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/result-en.png",
+    "bg": "vice"
    },
    "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "GUÍA DE FORMATEO",
-     "EN PANTALLA"
-    ],
-    "pink": [
-     "EN PANTALLA"
-    ],
-    "bg": "photo:media/hardware/ps5-format-screen.jpg",
+    "type": "diagram",
+    "img": "media/diagrams/ps5-ssd/result-es.png",
+    "bg": "vice",
     "locale": "es"
    },
    "payoff": false,
@@ -507,28 +661,30 @@
   {
    "headline": "YOUR TURN",
    "headline_es": "TU TURNO",
-   "text": "Worked? Reply ✅ — or 😭",
-   "text_es": "¿Funcionó? Responde ✅ — o 😭",
+   "text": "Did it work? Comment yes.",
+   "text_es": "¿Te funcionó? Escribe sí en los comentarios.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "WORKED?",
-     "✅ OR 😭"
+     "COMMENT YES"
     ],
     "pink": [
-     "✅"
-    ]
+     "COMMENT YES"
+    ],
+    "bg": "vice"
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿FUNCIONÓ?",
-     "✅ O 😭"
+     "COMENTA SÍ"
     ],
     "pink": [
-     "✅"
+     "COMENTA SÍ"
     ],
-    "locale": "es"
+    "locale": "es",
+    "bg": "vice"
    }
   }
  ],
@@ -548,5 +704,24 @@
   "note": "owner holiday mix: gear Shorts are marked experiments; first proof-demo format (owner Dec 7 'Post-deployment growth priorities' #2-#3)"
  },
  "facts_note": "Dec 7 main chat: PlayStation Support install page read directly (cache sha e3238a1b143ca317); spacer step confirmed for BOTH model groups; no product names, prices or affiliate links in the Short. Re-check within 2 days of publishing.",
- "photos_needed": "TODO: the owner's own photos (rights/gameplay-shot-list.md #22): until all 6 are in media/hardware/ this Short can't render or pass the gate. Match the steps to the console's model group (sticker on the back: CFI-1xxx vs CFI-2xxx/7xxx)."
+ "photos_needed": "OPTIONAL since Dec 8 (owner handoff review #6): the Short now runs on our own diagrams (studio/diagrams.py ps5-ssd -> media/diagrams/ps5-ssd/, recipe diagram-demo). If the owner's 6 photos arrive (rights/gameplay-shot-list.md #22), a photo proof-demo can replace them; the photo chart specs are in git history (commit b7b0048). Don't ask for the photos again while other work remains.",
+ "card_photos": false,
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "photo backgrounds replaced by our own diagrams (owner Dec 7 handoff review #6); recipe proof-demo -> diagram-demo; description says diagrams, not photos"
+  },
+  {
+   "at": "2026-12-08",
+   "what": "second official source: PlayStation's cover-removal page (read directly; supports turn off / unplug / cool before covers come off). Independent install guides (Tom's Hardware, Push Square, Digital Trends) are outside the network allowlist; GameSpot bot-protected: not used"
+  },
+  {
+   "at": "2026-12-08",
+   "what": "Spanish version: own evidence from PlayStation's es-MX install page (quotes machine-checked), Spanish title/description; Spanish diagrams already drawn"
+  },
+  {
+   "at": "2026-12-08",
+   "what": "ES narration: 'guía de formateo' -> 'te pide formatear' (pronunciation avoid-list), 'borra' -> 'elimina' (Whisper heard 'Bora'), CTA 'Comenta sí' -> 'Escribe sí en los comentarios' (heard 'así'); 'la PS5 te pide' -> 'te pedirá' (Whisper merged 'PS5 te')"
+  }
+ ]
 }

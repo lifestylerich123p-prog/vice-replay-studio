@@ -887,19 +887,18 @@
    "cat": "eggs",
    "at": "Crosstown",
    "src": [
+    "Game8",
+    "VICE",
     "VGC",
-    "Dexerto",
-    "Hold to Reset",
-    "TheClick",
-    "Playnews"
+    "Dexerto"
    ],
    "en": {
     "t": "Silent Hill hotel (Marbelle Hotel)",
-    "d": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The safe downstairs opens with code 955214."
+    "d": "An abandoned hotel in southern Crosstown with a For Sale sign. Go in the back door and upstairs: fog covers the city. The safe opens with code 955214, and opening it clears the fog."
    },
    "es": {
     "t": "Hotel de Silent Hill (Marbelle Hotel)",
-    "d": "Un hotel abandonado en el sur de Crosstown, en NW 8th Street, cerca del club Nine1Nine. Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La caja fuerte de abajo se abre con el código 955214."
+    "d": "Un hotel abandonado en el sur de Crosstown, con un letrero de Se Vende. Entra por la puerta de atrás y sube: la niebla cubre la ciudad. La caja fuerte se abre con el código 955214 y al abrirla se va la niebla."
    },
    "aliases": [
     "silent hill",
@@ -916,6 +915,12 @@
      "date": "2026-12-01",
      "why": "phase 2 re-verification (content/research/2026-12-01/pins/silent-hill-hotel-marbelle-hotel.json): unsupported-detail: 'ground-floor safe' (VGC says downstairs, GTABase says basement; none says ground floor). Rest matches VGC (NW 8th Street, Nine1Nine, rear entrance, fog, 955214",
      "from_en": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The ground-floor safe code is 955214."
+    },
+    {
+     "date": "2026-12-08",
+     "why": "Dec 8 ledger audit (episodes/gta6-silent-hill-hotel.json): 'NW 8th Street near the Nine1Nine club' and 'the lights die' rest on one origin (VGC repeats Dexerto's sentence); Game8 and VICE added as independent sources",
+     "from_en": "An abandoned hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club. Go in the back door and upstairs: the lights die and fog covers the city. The safe downstairs opens with code 955214.",
+     "from_es": "Un hotel abandonado en el sur de Crosstown, en NW 8th Street, cerca del club Nine1Nine. Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La caja fuerte de abajo se abre con el código 955214."
     }
    ]
   },

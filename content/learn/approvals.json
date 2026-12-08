@@ -11289,5 +11289,119 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "fc9c1c7a9b398aafbd8d74edb6d45d18e8e53d40adc9c369857644bb53f21e61"
+ },
+ "gta6-ps5-ssd-install:short:youtube-en": {
+  "slug": "gta6-ps5-ssd-install",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-07 21:12 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 21:12 ET",
+    "RENDERED",
+    "BLOCKED",
+    "fewer than 2 sources in the episode"
+   ],
+   [
+    "2026-12-07 21:21 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 21:21 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-ps5-ssd-install-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-ps5-ssd-install.json --short)"
+   ],
+   [
+    "2026-12-07 21:23 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 21:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 21:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-20",
+   "8:00 AM"
+  ],
+  "title": "How to install an SSD in PS5 for GTA 6 🔧",
+  "video": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short.mp4",
+  "duration": 24.2,
+  "spec_hash": "90aac0e0d7e4999e5df869cca96f93f82952eac2ba668d9bb5b2e518fde7bc4b",
+  "evaluated_at": "2026-12-07 21:23 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "a2647909e609116866dcbf9078c6fe1076d08f74c89fc739657c579db35a45f0"
+ },
+ "gta6-ps5-ssd-install:short:youtube-es": {
+  "slug": "gta6-ps5-ssd-install",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-07 21:21 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-07 21:21 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-07 21:21 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-21",
+   "12:30 PM"
+  ],
+  "title": "Cómo instalar un SSD en PS5 para GTA 6 🔧",
+  "video": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short-es.mp4",
+  "duration": 34.6,
+  "spec_hash": "79fe91cecf1722d1a36d3cd8580f142d80e811f14b4f5cd545f2dca27dcf9b48",
+  "evaluated_at": "2026-12-07 21:21 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "e56283f603ff8baa74729b8a45c6057beceaca568f703222e575cdbf18406a60"
  }
 }

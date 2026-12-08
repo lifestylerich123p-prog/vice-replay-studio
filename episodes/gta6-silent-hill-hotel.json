@@ -19,10 +19,10 @@
   "Where is the Silent Hill hotel in GTA 6? #GTA6 #Shorts"
  ],
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete: 'gta 6 silent hill easter egg')",
- "short_description": "The GTA 6 Silent Hill easter egg: the abandoned Marbelle Hotel in southern Crosstown, on NW 8th Street near the Nine1Nine club (boarded-up windows, a For Sale sign). Go in through the unlocked back door and head upstairs: the lights go out and fog covers the city. The ground-floor safe code is 955214 (cash and a Crowex watch inside); opening it is the surest way to clear the fog. No story spoilers.\n\n📍 Map Spot #19 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: VGC, Dexerto, Hold to Reset, TheClick, Playnews, gta6.house.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
+ "short_description": "The GTA 6 Silent Hill easter egg: the abandoned Marbelle Hotel in southern Crosstown (look for the For Sale sign). Go in through the back door and head upstairs: fog covers the city. The safe code is 955214 (cash and a watch inside); opening it clears the fog. No story spoilers.\n\n📍 Map Spot #19 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Game8, VICE, VGC, Dexerto.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: el SECRETO de Silent Hill (clave 955214) 😱 #GTA6 #Shorts",
-  "description": "El easter egg de Silent Hill en GTA 6: el Marbelle Hotel abandonado, en el sur de Crosstown (NW 8th Street, cerca del club Nine1Nine). Entra por la puerta de atrás y sube: se apagan las luces y la niebla cubre la ciudad. La clave de la caja fuerte de la planta baja es 955214 (dinero y un reloj Crowex). Fuentes: VGC, Dexerto, Hold to Reset, TheClick, Playnews.\n\n📍 Lugar #26 de nuestra serie del mapa de GTA 6: todos están en la lista \"GTA 6 Map: Where to Find It\".",
+  "description": "El easter egg de Silent Hill en GTA 6: el Marbelle Hotel abandonado, en el sur de Crosstown (busca el letrero de Se Vende). Entra por la puerta de atrás y sube: la niebla cubre la ciudad. La clave de la caja fuerte es 955214 (dinero y un reloj). Fuentes: Game8, VICE, VGC, Dexerto.\n\n📍 Lugar #26 de nuestra serie del mapa de GTA 6: todos están en la lista \"GTA 6 Map: Where to Find It\".",
   "tags": [
    "GTA 6 Silent Hill",
    "GTA 6 easter egg Silent Hill",
@@ -105,14 +105,14 @@
     "at": "Crosstown",
     "label": "Marbelle Hotel",
     "n": 1,
-    "src": "VGC · Dexerto · Hold to Reset"
+    "src": "VGC · Game8 · VICE"
    },
    "chart_es": {
     "type": "map",
     "at": "Crosstown",
     "label": "Marbelle Hotel",
     "n": 1,
-    "src": "VGC · Dexerto · Hold to Reset",
+    "src": "VGC · Game8 · VICE",
     "locale": "es"
    }
   },
@@ -128,7 +128,7 @@
     "pink": [
      "upstairs"
     ],
-    "src": "VGC · Dexerto",
+    "src": "VGC · Game8 · VICE",
     "seed": 202,
     "bg": "photo:media/official/vice-city-22.jpg"
    },
@@ -138,7 +138,7 @@
     "pink": [
      "sube"
     ],
-    "src": "VGC · Dexerto",
+    "src": "VGC · Game8 · VICE",
     "seed": 202,
     "bg": "photo:media/official/vice-city-22.jpg"
    }
@@ -146,26 +146,26 @@
   {
    "headline": "FOG",
    "headline_es": "NIEBLA",
-   "text": "The lights die, and fog swallows the city.",
-   "text_es": "Se apagan las luces y la niebla cubre la ciudad.",
+   "text": "Then fog swallows the city.",
+   "text_es": "Luego la niebla cubre la ciudad.",
    "keep_media": true,
    "chart": {
     "type": "text",
-    "text": "Lights out. Fog everywhere.",
+    "text": "Fog everywhere.",
     "pink": [
      "Fog"
     ],
-    "src": "Hold to Reset · TheClick",
+    "src": "Game8 · VICE",
     "seed": 203,
     "bg": "photo:media/official/vice-city-08.jpg"
    },
    "chart_es": {
     "type": "text",
-    "text": "Sin luz. Niebla por todas partes.",
+    "text": "Niebla por todas partes.",
     "pink": [
      "Niebla"
     ],
-    "src": "Hold to Reset · TheClick",
+    "src": "Game8 · VICE",
     "seed": 203,
     "bg": "photo:media/official/vice-city-08.jpg"
    }
@@ -182,7 +182,7 @@
     "pink": [
      "955214"
     ],
-    "src": "VGC · Playnews · gta6.house",
+    "src": "VGC · Game8 · VICE",
     "seed": 204,
     "bg": "photo:media/official/vice-city-03.jpg"
    },
@@ -192,7 +192,7 @@
     "pink": [
      "955214"
     ],
-    "src": "VGC · Playnews · gta6.house",
+    "src": "VGC · Game8 · VICE",
     "seed": 204,
     "bg": "photo:media/official/vice-city-03.jpg"
    }
@@ -261,8 +261,10 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "530e9838cb57f9e0"
-     }
+      "sha": "6a99242f26075c34"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
@@ -279,10 +281,49 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "da9daeee039dccb6"
+      "sha": "b70a647c35da283f"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The Marbelle Hotel or Silent Hill hotel is located in the southern area of Crosstown",
+     "quote": "The Marbelle Hotel or Silent Hill hotel is located in the southern area of Crosstown",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b5b059f33c2c65a9"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Located in Crosstown, a neighborhood across the interstate from downtown Vice City, the Marbelle Hotel appears to be abandoned",
+     "quote": "Located in Crosstown, a neighborhood across the interstate from downtown Vice City, the Marbelle Hotel appears to be abandoned",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "partial",
+     "support_why": "Crosstown, but not 'southern'",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
      }
     }
-   ]
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "Go in the back door and head upstairs",
@@ -310,8 +351,10 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "530e9838cb57f9e0"
-     }
+      "sha": "6a99242f26075c34"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
@@ -328,19 +371,39 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "da9daeee039dccb6"
+      "sha": "b70a647c35da283f"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "they can make their way inside through an open back door ... On the top floor, the door at the head of the stairs opens on its own",
+     "quote": "they can make their way inside through an open back door ... On the top floor, the door at the head of the stairs opens on its own",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
      }
     }
-   ]
+   ],
+   "limitations": "Game8 says 'enter through the south door' (consistent if the back faces south, not shown). launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
-   "claim": "The lights go out and fog covers the city",
+   "claim": "After the stairwell sequence, fog covers the city",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "fog",
-    "Fog",
-    "lights"
+    "niebla"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -360,8 +423,10 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "530e9838cb57f9e0"
-     }
+      "sha": "6a99242f26075c34"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
@@ -378,10 +443,49 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "da9daeee039dccb6"
+      "sha": "b70a647c35da283f"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "As you enter the door to the rooftop after the staircase event, you'll notice a thick fog everywhere",
+     "quote": "As you enter the door to the rooftop after the staircase event, you'll notice a thick fog everywhere",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b5b059f33c2c65a9"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "the streets below have apparently become Silent Hill, if the thick, obscuring fog is anything to go by",
+     "quote": "the streets below have apparently become Silent Hill, if the thick, obscuring fog is anything to go by",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
      }
     }
-   ]
+   ],
+   "limitations": "Dec 7 ET: split from 'the lights go out' (separate claim below). launch-week guides (game version not stated); not tested in our own gameplay"
   },
   {
    "claim": "The safe code is 955214",
@@ -409,8 +513,10 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "530e9838cb57f9e0"
-     }
+      "sha": "6a99242f26075c34"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
     },
     {
      "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
@@ -427,10 +533,554 @@
      "accessed": "2026-12-07",
      "quote_verified": {
       "at": "2026-12-07",
-      "sha": "da9daeee039dccb6"
+      "sha": "b70a647c35da283f"
+     },
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Above that drawing are the six numbers you need to open the safe: 955214",
+     "quote": "Above that drawing are the six numbers you need to open the safe: 955214",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b5b059f33c2c65a9"
      }
     }
-   ]
+   ],
+   "limitations": "Where the code is shown differs (rooftop note / stairwell wall): not said. launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "Opening the safe is the surest way to clear the fog (EN description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "clear the fog"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "open the locked safe mentioned above. This is the most reliable way to end the supernatural encounter and restore normal weather",
+     "quote": "open the locked safe mentioned above. This is the most reliable way to end the supernatural encounter and restore normal weather",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The fog remains, both inside the hotel and outside, until the player finds the code to open the safe. At that point, the fog dissipates",
+     "quote": "The fog remains, both inside the hotel and outside, until the player finds the code to open the safe. At that point, the fog dissipates",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
+     }
+    }
+   ],
+   "limitations": "Dexerto also lists leaving the area or switching characters. launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "The abandoned hotel has a For Sale sign outside (descriptions)",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "For Sale"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The hotel is fairly easy to recognise thanks to its boarded-up windows and For Sale sign outside",
+     "quote": "The hotel is fairly easy to recognise thanks to its boarded-up windows and For Sale sign outside",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Look for a rundown hotel with boarded-up windows and a For Sale sign outside",
+     "quote": "Look for a rundown hotel with boarded-up windows and a For Sale sign outside",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "ignoring the \"For Sale\" sign",
+     "quote": "ignoring the \"For Sale\" sign",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
+     }
+    }
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
+  },
+  {
+   "claim": "The safe holds cash and a watch (descriptions)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "cash",
+    "dinero"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Here's what you can collect: Cash Crowex Ambassador 'Breakfast' watch",
+     "quote": "Here's what you can collect: Cash Crowex Ambassador 'Breakfast' watch",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "names the exact watch model (original detail, not in Dexerto): counted separately",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The safe is located on the hotel's ground floor and contains cash and a watch",
+     "quote": "The safe is located on the hotel's ground floor and contains cash and a watch",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "At that point, the fog dissipates, and the player can grab some cash",
+     "quote": "At that point, the fog dissipates, and the player can grab some cash",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "partial",
+     "support_why": "cash only",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
+     }
+    }
+   ],
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "The hotel is on NW 8th Street near the Nine1Nine club (descriptions EN + ES)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "nw 8th",
+    "nine1nine"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "You'll find the abandoned building on NW 8th Street, close to the Nine1Nine nightclub",
+     "quote": "You'll find the abandoned building on NW 8th Street, close to the Nine1Nine nightclub",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You'll find the abandoned building on NW 8th Street, near the Nine1Nine nightclub",
+     "quote": "You'll find the abandoned building on NW 8th Street, near the Nine1Nine nightclub",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640138",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The Marbelle Hotel or Silent Hill hotel is located in the southern area of Crosstown",
+     "quote": "The Marbelle Hotel or Silent Hill hotel is located in the southern area of Crosstown",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "context",
+     "support_why": "Game8 gives southern Crosstown 'just beside Pizza Pete', no street or club",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b5b059f33c2c65a9"
+     }
+    }
+   ],
+   "limitations": "Only VGC and Dexerto name the street and club, in the same sentence (one origin). No other readable source found Dec 7 ET (Hold to Reset, Playnews, TheClick, gta6.house, The Droid Guy: proxy-refused or bot-protected). Not in the narration or cards: descriptions only.",
+   "removed": "2026-12-08 main chat: VGC repeats Dexerto's sentence: one origin (ledger batch A)"
+  },
+  {
+   "claim": "The safe is on the ground floor (descriptions: 'ground-floor safe' / 'caja fuerte de la planta baja')",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ground-floor",
+    "planta baja"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Once you've entered, you'll find a safe on the ground floor",
+     "quote": "Once you've entered, you'll find a safe on the ground floor",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Inside, you'll find a locked safe on the ground floor",
+     "quote": "Inside, you'll find a locked safe on the ground floor",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-has-a-secret-haunted-hotel-that-looks-straight-out-of-silent-hill-heres-how-to-find-it/",
+     "type": "news",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "After heading inside, players will spot a safe located in a back corner",
+     "quote": "After heading inside, players will spot a safe located in a back corner",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "partial",
+     "support_why": "the safe is seen right after entering (before going upstairs) but 'ground floor' isn't stated",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "2817e49a11d48bd0"
+     }
+    },
+    {
+     "url": "https://www.playnews.gg/en/guides/marbelle-hotel-safe-code-in-gta-6-where-to-find-it-and-what-s-inside-silent-hill-easter-egg",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "accessed": "2026-12-07",
+     "supports": "search summary (Dec 7 ET): the safe is in a ground-floor office (page proxy-refused: not read)",
+     "publisher": "Playnews",
+     "copies": null
+    }
+   ],
+   "limitations": "One origin read directly (VGC repeats Dexerto) + VICE implies it + Playnews (search summary only, lead). A search summary also mentioned 'a safe in the basement' from an unnamed listing: unresolved. Descriptions only.",
+   "removed": "2026-12-08 main chat: one origin (VGC/Dexerto shared sentence)"
+  },
+  {
+   "claim": "The safe's watch is a Crowex (descriptions: 'a Crowex watch' / 'un reloj Crowex')",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "crowex"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Here's what you can collect: Cash Crowex Ambassador 'Breakfast' watch",
+     "quote": "Here's what you can collect: Cash Crowex Ambassador 'Breakfast' watch",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The safe is located on the hotel's ground floor and contains cash and a watch",
+     "quote": "The safe is located on the hotel's ground floor and contains cash and a watch",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "partial",
+     "support_why": "'a watch', no brand",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    },
+    {
+     "url": "https://www.talkesport.com/gta-6/gta-6-marbelle-hotel-safe-code/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "accessed": "2026-12-07",
+     "supports": "search summary (Dec 7 ET): the safe holds a Crowex Ambassador 'Breakfast' watch (page proxy-refused: not read)",
+     "publisher": "TalkEsport",
+     "copies": null
+    }
+   ],
+   "limitations": "Brand read directly only on VGC; TalkEsport only as a search summary (lead). Descriptions only.",
+   "removed": "2026-12-08 main chat: only VGC names the brand"
+  },
+  {
+   "claim": "The lights go out during the stairwell sequence",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "lights die",
+    "lights out",
+    "se apagan las luces",
+    "sin luz"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The lights will begin flickering before going out completely",
+     "quote": "The lights will begin flickering before going out completely",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The lights will begin flickering before going out completely",
+     "quote": "The lights will begin flickering before going out completely",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    }
+   ],
+   "limitations": "Only VGC and Dexerto say it, in the identical sentence (one origin). Game8 and VICE describe the red symbols/whispers and the fog but not the lights. Marked non-material (atmosphere, not where/how/code): the main chat decides; script line short[3] states it as fact.",
+   "removed": "2026-12-08 main chat: only the shared VGC/Dexerto sentence; Game8 and VICE don't mention it"
+  },
+  {
+   "claim": "The hotel has boarded-up windows (EN description)",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "boarded-up"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The hotel is fairly easy to recognise thanks to its boarded-up windows and For Sale sign outside",
+     "quote": "The hotel is fairly easy to recognise thanks to its boarded-up windows and For Sale sign outside",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6a99242f26075c34"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Look for a rundown hotel with boarded-up windows and a For Sale sign outside",
+     "quote": "Look for a rundown hotel with boarded-up windows and a For Sale sign outside",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "same_reporting": "vgc-dexerto-marbelle",
+     "same_reporting_why": "VGC (Nov 25) repeats Dexerto's (Nov 20) sentences on this point almost word for word (e.g. 'You'll find the abandoned building on NW 8th Street', 'The lights will begin flickering before going out completely'): the two count once for it (direct comparison Dec 7 ET)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "b70a647c35da283f"
+     }
+    }
+   ],
+   "limitations": "One origin (VGC repeats Dexerto's sentence). Visual identification detail, non-material.",
+   "removed": "2026-12-08 main chat: only the shared VGC/Dexerto sentence"
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "cut single-origin details (NW 8th St/Nine1Nine, ground-floor safe, Crowex, lights out, boarded-up); narration line 4 now 'Then fog swallows the city.'; credits name Game8, VICE, VGC, Dexerto"
   }
  ]
 }

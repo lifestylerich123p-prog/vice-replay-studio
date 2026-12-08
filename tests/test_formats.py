@@ -89,6 +89,28 @@ class ProofDemo(unittest.TestCase):
         self.assertTrue(any("needs our own photo" in i for i in formats.check(ep)))
 
 
+class DiagramDemo(unittest.TestCase):
+    """Owner Dec 7 handoff review #6: an original diagram version when photos are missing (episode-format.md)."""
+
+    def test_pilot_episode_passes_and_uses_our_own_drawings(self):
+        ep = json.load(open("episodes/gta6-ps5-ssd-install.json"))
+        self.assertEqual(ep["recipe"], "diagram-demo")
+        self.assertEqual(formats.check(ep), [])
+        self.assertIs(ep["card_photos"], False)
+
+    def test_foreign_picture_and_emoji_lettering_are_flagged(self):
+        ep = json.load(open("episodes/gta6-ps5-ssd-install.json"))
+        ep["short"][1]["chart"] = {"type": "diagram", "img": "media/official/leonida-map-poster.jpg"}
+        self.assertTrue(any("needs our own diagram" in i for i in formats.check(ep)))
+        ep = json.load(open("episodes/gta6-ps5-ssd-install.json"))
+        ep["short"][-1]["chart"]["lines"] = ["WORKED?", "\u2705 OR \U0001f62d"]
+        self.assertTrue(any("emoji" in i.lower() for i in formats.check(ep)))
+
+    def test_missing_drawing_is_flagged(self):
+        ep = json.load(open("episodes/gta6-ps5-ssd-install.json"))
+        ep["short"][2]["chart"]["img"] = "media/diagrams/ps5-ssd/not-drawn-en.png"
+        self.assertTrue(any("not drawn yet" in i for i in formats.check(ep)))
+
 def _seg(text, chart, **kw):
     return dict({"text": text, "chart": chart}, **kw)
 

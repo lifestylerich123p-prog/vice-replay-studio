@@ -114,7 +114,7 @@ def script_tags(vid, ups):
     return {"picture": pic, "opener": "question" if first.endswith("?") else "statement", "card": card_type(charts)}
 
 
-VICE_TYPES = {"kinetic", "countdown", "versus", "tier", "headline", "meter"}
+VICE_TYPES = {"kinetic", "countdown", "versus", "tier", "headline", "meter", "diagram"}
 # Groups we no longer make: shown in the tables for the record, never turned into "DO MORE" advice (Nov 23).
 RETIRED = {("picture", "trailer/screenshots"): "no trailer images in any video since Nov 23 (owner)",
            ("kind", "campaign clip"): "campaign clips post on ClipCircuit since Nov 20 (owner)",

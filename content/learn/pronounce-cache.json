@@ -1410,5 +1410,86 @@
   "heard": "Vas a tener muchas estrellas. Deja el carro de escape cerca. Esalió. Escribe sí o no en los comentarios.",
   "match": 0.92,
   "terms": {}
+ },
+ "ac1e85789064afbb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de ponerle un SSD a tu pe ese cinco, mueve este separador.",
+  "heard": "Antes de ponerle un SSD a tu PS5 mueve este separador.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "ed21f3f2bd717631": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Apágala, desconecta todos los cables, deja que se enfríe y toca metal.",
+  "heard": "Apádala, desconecta todos los cables, deja que se enfride y toca metal.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "09381a1532525898": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Quita la tapa y luego la tapa de la ranura. Nunca la enciendas así.",
+  "heard": "quita, la tapa y luego la tapa de la ranura. Nunca la enciendas así.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "613a8503f06e6a73": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Quita el tornillo y mueve el separador al largo de tu SSD.",
+  "heard": "quita el tornillo y mueve el separador al largo de tu SSD.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "fd8edb46505f541e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con disipador, inclínalo, mételo hasta el fondo, bájalo y atorníllalo.",
+  "heard": "Con disipador, inclínalo, mételo hasta el fondo, bájalo y atorníllalo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "13dfe64cbad15aa2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tapa puesta y enciende: aparece la guía de formateo. Formatear borra el SSD.",
+  "heard": "Tapa puesta y enciende. Aparece la guida de Formateo, Formatear Bora, el SSD.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "fd78cfa053ac2efd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Funcionó? Comenta sí.",
+  "heard": "Funcionó. Comenta así.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "bbfc4d2b4b52286a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tapa puesta y enciende: la pe ese cinco te pide formatear el SSD, y eso elimina sus datos.",
+  "heard": "Tapa puesta y enciende, la P -S5T pide formatear el SSD, y eso, elimina sus datos.",
+  "match": 0.88,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "db4c33befd8d4343": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó? Escribe sí en los comentarios.",
+  "heard": "He funcionó. Escribe si en los comentarios.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "e987933d48e85cbe": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tapa puesta y enciende: te pedirá formatear el SSD, y eso elimina sus datos.",
+  "heard": "Papá puesta y enciende, te pedirá formatear el SSD, y eso, elimina sus datos.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "07d4411db6d89116": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pon la tapa y enciende: te pedirá formatear el SSD, y eso elimina sus datos.",
+  "heard": "Pon la tapa y enciende, te pedirá formatear el SSD y eso, elimina sus datos.",
+  "match": 1.0,
+  "terms": {}
  }
 }

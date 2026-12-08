@@ -121,8 +121,15 @@ Per-segment keys (all optional) in `short` / `segments`:
   `proof-demo` (20-29 s, owner Dec 7 'Post-deployment growth priorities'): a real demonstration on OUR OWN pictures
   (media/hardware/ or media/gameplay/): a WRONG/RIGHT `versus` on the photo (the mistake or practical question), one
   numbered step per photo, the finished result on screen (`"result": true`), then the prompt; pilot
-  episodes/gta6-ps5-ssd-install.json (waits for the owner's photos, OWNER-TODO #23). Card photo backgrounds now go
-  through the rights gate like footage.
+  episodes/gta6-ps5-ssd-install.json was planned on the owner's photos (OWNER-TODO #23, optional since Dec 8). Card
+  photo backgrounds now go through the rights gate like footage.
+  `diagram-demo` (20-29 s, owner Dec 7 handoff review #6: an original diagram version when photos are missing): every
+  step on OUR OWN drawings (`{"type": "diagram", "img": "media/diagrams/<set>/<name>-en.png", "n": 3, "of": 4}`, made by
+  `python -m studio.diagrams <set>`, rights entry `vice-replay-diagrams`), `"card_photos": false`, a result card, then
+  the prompt. Drawings show only the manufacturer's published steps: no logos, trade dress, console photos or game
+  images, and every drawing carries the ILLUSTRATION tag; the description says they are illustrations, not photos.
+  The review scores it as explaining, never as proof. Lettering never uses emoji (Anton has no emoji glyphs:
+  `formats.check` blocks them). Pilot: episodes/gta6-ps5-ssd-install.json (EN + ES).
 - **Creative standard (owner Dec 7, decision post-deploy-growth-dec7 #2)**: before booking a Short run
   `python -m studio.formats review episodes/<slug>.json`: immediate attention (first line <= 12 words on a real picture,
   a payoff picture, a quiz or a versus), a useful answer (an answer card within ~8 s), visual proof (>= 60% of cards on a

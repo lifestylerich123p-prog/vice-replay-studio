@@ -243,5 +243,349 @@
  "cta": "NEXT: SKIP TIME · FOLLOW",
  "experiment": [
   "en-howto-connected-set"
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has no fast-travel menu: you can't pick a spot on the map and teleport; you ride a Paradise Taxi or a RydeMe car instead",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "fast travel menu",
+    "menú de viaje rápido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "no map-pick fast travel system; in-game transport services (Paradise Taxi, RydeMe) instead",
+     "quote": "Instead of a typical fast travel system that lets you pick a spot on the GTA 6 map ... the game keeps you in the world with in-game transport services: Paradise Taxi and a brand-new rideshare app, RydeMe",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bea66e4345f7230a"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can't click on the map and fast travel; call the taxi company or use RydeMe",
+     "quote": "You can't simply click on the map and fast travel. Instead, you must call the taxi company or use the RydeMe app to fast travel.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ec9fe482323fdb7a"
+     }
+    }
+   ],
+   "limitations": "Guides from launch week (Nov 18-19, 2026); no official Rockstar page read. 'Menu' = a map-pick teleport; both sources say none exists."
+  },
+  {
+   "claim": "Call a Paradise Taxi from your phone (available right after the first mission), then pick your destination",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Paradise Taxi",
+    "first mission",
+    "primera misión",
+    "Pick the spot",
+    "Elige el destino"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Paradise Taxi available after the first mission (Gone Fishing); call it from Contacts; select your destination when the driver arrives",
+     "quote": "Paradise Taxi is available from the start of the game, after the first mission, Gone Fishing ... Select Contacts > All Contacts > Paradise Taxi ... When your driver arrives, select your destination.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bea66e4345f7230a"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "taxis available after the first mission (Gone Fishing); Contacts > Paradise Taxi; set a destination marker",
+     "quote": "Taxis are available from the start of the game, after finishing the first mission in Chapter 1 Gone Fishing ... click Contacts > All Contacts > Paradise Taxi ... Set a destination marker on the world map",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ec9fe482323fdb7a"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638528",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Paradise Taxi fast travel available as soon as the open world starts",
+     "quote": "Basic fast travel is available as soon as you enter the open world using the Paradise Taxi contact.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "partial",
+     "support_why": "says 'as soon as you enter the open world', not 'after the first mission' (consistent, not the exact wording)",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "d1c60fc065b1a3dc"
+     }
+    }
+   ],
+   "limitations": "GTABase and PowerPyx word the unlock almost alike ('from the start of the game, after ... the first mission'); both give their own extra details (GTABase: remote keys/swamps unreachable; PowerPyx: works on undiscovered areas) and no lineage is recorded, so they count as two. Mission name not used on screen (spoiler-light). GamesRadar says only 'early on in Chapter 1'."
+  },
+  {
+   "claim": "Later in the story the RydeMe phone app does the same fast travel (book a ride, then pay to skip it)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "RydeMe"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can fast travel with the RydeMe app",
+     "quote": "In GTA 6, you can fast travel using the RydeMe app.",
+     "publisher": "Video Games Chronicle",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fdf4ef4b0b120da5"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "RydeMe appears on the phone once you have a bank account; skip the ride to fast travel",
+     "quote": "Once your account is active, the RydeMe app appears on your phone automatically. ... To skip the ride and fast travel, hold L2 / LT and press Triangle / Y",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bea66e4345f7230a"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "RydeMe unlocks later (PowerPyx: Chapter 2) and is faster than calling the taxi company",
+     "quote": "In Chapter 2 you unlock the RydeMe app which is faster than calling the Taxi company.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ec9fe482323fdb7a"
+     }
+    }
+   ],
+   "limitations": "Guides disagree on WHEN RydeMe unlocks: VGC, VICE, Game8, Shacknews and GTABase tie it to the Buck Me mission (VICE/Game8/Shacknews: Chapter 1); PowerPyx and GamesRadar say Chapter 2. The Short only says 'later' and the description states the disagreement, so the line holds either way."
+  },
+  {
+   "claim": "Skipping the ride costs $100, on top of the fare (taxi or RydeMe)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "one hundred dollars",
+    "cien dólares",
+    "$100"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "skip fee is always $100 regardless of distance, on top of the regular ride fee",
+     "quote": "The fast travel fee is always $100 regardless of distance and is added on top of the regular ride fee you already paid.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ec9fe482323fdb7a"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "skip = $100 on top of the original fee",
+     "quote": "Skipping the entire ride costs $100 on top of the original fee.",
+     "publisher": "Video Games Chronicle",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fdf4ef4b0b120da5"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-fast-travel-in-gta-6-and-unlock-the-rydeme-app/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "skip = $100 on top of the regular fare",
+     "quote": "Skipping a ride costs $100 on top of the regular fare.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0fbe8bcbbae76825"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "an extra $100 to skip either ride (Paradise Taxi or RydeMe)",
+     "quote": "The extra $100 to skip either ride",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bea66e4345f7230a"
+     }
+    }
+   ],
+   "limitations": "Price as of launch-week guides (Nov 18-19, 2026); a patch could change it (studio.patchwatch). GamesRadar also says 'an additional $100'. BuckMe Premium (Chapter 3, per GamesRadar) gives 20% off RydeMe journeys; the Short doesn't mention it."
+  },
+  {
+   "claim": "RydeMe rides are paid from your BuckMe bank account (description)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "BuckMe"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "RydeMe draws from your BuckMe online bank account",
+     "quote": "with RydeMe drawing specifically from your BuckMe online bank account",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6eaed06344bea9c7"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "RydeMe charges your bank account, which you get in the Buck Me mission",
+     "quote": "Paradise Taxi takes the cash you're carrying, while RydeMe charges your bank account ... Before you can use RydeMe, you'll need a bank account, which you get in the Buck Me mission",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "bea66e4345f7230a"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the Buck Me bank account pays for apps including RydeMe",
+     "quote": "At the end of Buck Me, you will set up a bank account, which lets you pay for things through apps, including RydeMe.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-07",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "9867d4725bba64e3"
+     }
+    }
+   ],
+   "limitations": "Only in the description (EN); not on screen."
+  }
  ]
 }
