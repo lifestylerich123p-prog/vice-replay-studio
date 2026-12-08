@@ -25,6 +25,11 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
+| 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |
+| 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | - |
+| 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
+| 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
 | 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | - |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
