@@ -1484,6 +1484,31 @@
    "measurement": "Scorecard never shows a 0 for a field the snapshot doesn't contain (test); snapshot age printed in every run.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-checked-after-render",
+   "date": "2026-12-08",
+   "areas": [
+    "editing",
+    "scripting",
+    "publishing"
+   ],
+   "title": "Script problems found only after the render (first-pass 60%)",
+   "what_happened": "Of 52 gate-approved Shorts, 21 hit a quality hold first: 12 were script/text problems (claim wording or confidence, English on Spanish cards, titles, a question hook, an 80-word script, an unvetted card picture, emoji) and 8 were renders made stale by later script edits",
+   "expected": "A rendered Short passes the gate's quality checks on its first evaluation",
+   "evidence": "studio.lessons first_pass_approval Dec 8: 31/52 (60%); holds listed from content/learn/approvals.json history",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The claim ledger and the gate's text checks ran only at evaluation, after rendering, so each finding meant an edit plus a re-render"
+   },
+   "correction": "studio/preflight.py runs the gate's own text checks (claims ledger, sources.evaluate, viewcheck, Spanish screen/title/voice, emoji) before studio.ship renders; ship stops on a blocker (--skip-preflight WHY is logged)",
+   "prevention": {
+    "kind": "code",
+    "ref": "tests/test_preflight.py::test_claims_are_validated_before_the_render"
+   },
+   "measurement": "first_pass_publishing_approval >= 80% by Dec 22 (studio.lessons) and the preflight first-try rate (python -m studio.preflight --stats)",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

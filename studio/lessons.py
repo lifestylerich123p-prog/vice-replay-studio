@@ -177,6 +177,7 @@ def metrics(d=None):
         "by_area": dict(sorted(by_area.items(), key=lambda kv: -kv[1])),
         "first_pass_publishing_approval": _safe(first_pass_approval),
         "factual_corrections_after_production": _safe(cut_claims),
+        "preflight_first_try": _safe(lambda: __import__("studio.preflight", fromlist=["stats"]).stats()),
         "duplicate_prevention_incidents": f"{NA} as a series (postguard blocks aren't logged yet); duplicates that reached YouTube since Nov 23: 0 known",
         "worker_failures": "from the 1 PM report's scheduled-job check (RECOVERED/UNRESOLVED); lessons logged: "
                            + str(sum(1 for x in les if "operations" in x["areas"])),

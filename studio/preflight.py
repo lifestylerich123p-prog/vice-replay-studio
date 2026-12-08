@@ -1,0 +1,154 @@
+"""Pre-render check: the publishing gate's text checks, run BEFORE a Short is rendered.
+
+Owner Dec 8 (decision growth-monetization-dec8): "Validate factual claims before rendering. Reduce unnecessary
+rerenders and late-stage content changes. Target an improvement from 60% first-pass acceptance to at least 80%,
+without weakening mandatory checks."
+
+Why: of the 52 Shorts the gate approved by Dec 8, 21 hit a quality hold first (studio.lessons first_pass_approval). 12 of
+those holds were text the gate could have read before any render (unsupported/over-confident claims, English on the
+Spanish cards, titles, a question hook, an 80-word script, a picture outside the vetted pool); 8 were renders that went
+stale because the script changed after rendering. Catching the text problems first means one render instead of two.
+
+This adds no new rule and changes none: every check is the SAME function the gate (studio.approvals.checks) and the
+QA (studio.vice publish -> viewcheck) already call, so a Short that passes here can still be stopped by the gate, and
+the gate still runs every check on the rendered file. The one difference: the claim ledger is required before the
+render (the gate requires it before publishing anyway, from config/channel.json claims_required_from).
+
+    python -m studio.preflight episodes/<slug>.json            # both languages the episode has
+    python -m studio.preflight episodes/<slug>.json --lang en  # one language
+    python -m studio.preflight --stats                         # pass rate from content/learn/preflight-log.jsonl
+
+studio.ship runs it first and stops on a blocker; `studio.ship ... --skip-preflight "why"` renders anyway (logged here,
+never used for a scheduled Short: the gate's own checks still apply in full).
+"""
+import argparse
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LOG = ROOT / "content" / "learn" / "preflight-log.jsonl"
+
+
+def _shorts(ep):
+    """(item key, segments, English title, Spanish title) for each Short in the episode."""
+    if ep.get("short"):
+        yield "short", ep["short"], ep.get("short_title") or ep.get("title") or "", (ep.get("short_es") or {}).get("title")
+    for s in ep.get("shorts") or []:
+        yield s.get("id"), s.get("segments") or [], s.get("title") or "", (s.get("es") or {}).get("title")
+
+
+def wants_spanish(ep):
+    """The Spanish render is made unless the episode is English-only (studio.ship --no-es is a run option, not data)."""
+    return bool(ep.get("es_only") or ep.get("short_es") or any((s.get("es") or {}) for s in ep.get("shorts") or [])
+                or all(x.get("text_es") for _, segs, _, _ in _shorts(ep) for x in segs))
+
+
+def check(ep, langs=("en", "es"), today=None):
+    """(blockers, advice): what the gate would hold on this script, before rendering it."""
+    from . import approvals, sources
+    from .vice import viewcheck
+    today = today or dt.date.today()
+    block, advice = [], []
+    shorts = list(_shorts(ep))
+    if not shorts:
+        return block, advice
+    # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)
+    if len(ep.get("sources") or []) < 2:
+        block.append("fewer than 2 sources in the episode")
+    if ep.get("claims"):
+        sv = sources.evaluate(ep)  # unsupported / over-confident / cut / removed claims, wording vs evidence
+        block += ["claims: " + b for b in sv["blockers"]]
+        advice += ["claims: " + a for a in sv["advice"][:5]]
+    else:
+        try:
+            req_from = json.loads((ROOT / "config" / "channel.json").read_text()).get("claims_required_from")
+        except (OSError, ValueError):
+            req_from = None
+        if req_from and today.isoformat() >= req_from:
+            block.append("no claim ledger yet: validate the claims before rendering (\"claims\": evidence read "
+                         "directly, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)")
+    # 2-5: the QA's script checks (hooks, script length, card pictures, layouts, titles with '#<number>')
+    vb, vw = viewcheck.check(ep)
+    block += ["QA: " + b for b in vb]
+    advice += vw
+    for key, segs, title_en, title_es in shorts:
+        emo = approvals.emoji_on_card(segs)
+        if emo:
+            block.append(f"{key}: emoji on a card (no emoji glyphs in the card fonts): " + "; ".join(emo[:3]))
+        if "en" in langs and not ep.get("es_only") and title_en and "GTA" not in title_en.upper():
+            block.append(f"{key}: English title doesn't mention GTA 6: {title_en!r}")
+        if "es" in langs and wants_spanish(ep):
+            if not all(x.get("text_es") for x in segs):
+                block.append(f"{key}: a segment has no Spanish line (text_es)")
+            if not title_es:
+                block.append(f"{key}: no Spanish title")
+            elif "GTA" not in title_es.upper():
+                block.append(f"{key}: Spanish title doesn't mention GTA 6: {title_es!r}")
+            eng = approvals.english_on_spanish(segs)
+            if eng:
+                block.append(f"{key}: English words on the Spanish Short's screen: " + "; ".join(eng[:3]))
+            try:
+                voice = ep.get("voice_es") or json.loads((ROOT / "config" / "channel.json").read_text()).get("voice_es")
+            except (OSError, ValueError):
+                voice = "piper:es_MX"
+            unclear = approvals.piper_unclear(segs, voice)
+            if unclear:
+                block.append(f"{key}: Spanish narration the free voice can't say clearly: " + "; ".join(unclear[:2]))
+    return block, advice
+
+
+def log(slug, block, skipped=None, path=None):
+    path = Path(path or LOG)
+    rec = {"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": slug, "pass": not block,
+           "blockers": [b[:160] for b in block[:8]]}
+    if skipped:
+        rec["skipped"] = skipped
+    with path.open("a") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return rec
+
+
+def stats(path=None):
+    """First-try pass rate: of the episodes checked, how many passed on their first preflight (later fixes count as
+    second tries). Measures the script quality reaching the render step, next to the gate's first-pass metric."""
+    path = Path(path or LOG)
+    if not path.exists():
+        return "preflight: no runs logged yet"
+    first = {}
+    skips = 0
+    for line in path.read_text().splitlines():
+        try:
+            r = json.loads(line)
+        except ValueError:
+            continue
+        first.setdefault(r["slug"], r["pass"])
+        skips += 1 if r.get("skipped") else 0
+    if not first:
+        return "preflight: no runs logged yet"
+    ok = sum(1 for v in first.values() if v)
+    return f"preflight: {ok}/{len(first)} episodes ({ok / len(first):.0%}) passed on the first check; skipped {skips}x"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("episode", nargs="?")
+    ap.add_argument("--lang", choices=("en", "es"))
+    ap.add_argument("--stats", action="store_true")
+    ap.add_argument("--no-log", action="store_true", help="don't record this run (dry checks)")
+    a = ap.parse_args(argv)
+    if a.stats or not a.episode:
+        print(stats())
+        return 0
+    ep = json.loads(Path(a.episode).read_text())
+    block, advice = check(ep, (a.lang,) if a.lang else ("en", "es"))
+    if not a.no_log:
+        log(ep.get("slug", Path(a.episode).stem), block)
+    print(json.dumps({"slug": ep.get("slug"), "pass": not block, "blockers": block, "advice": advice[:10]},
+                     indent=1, ensure_ascii=False))
+    return 1 if block else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

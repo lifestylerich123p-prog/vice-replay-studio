@@ -274,6 +274,22 @@ with no billing and not deployed (docs/ANALYTICS-ENGINE-EVALUATION.md); website 
 scripts with no AI session (`python -m studio.monitor`); the release tool's failure behaviour is covered by tests
 (tests/test_release_site.py, tests/test_build_isolation.py). Nothing here asks Maintenance to change its experiments; it is input for its decision.
 
+### Added Dec 8 (owner 'Growth and monetization directive'): proven patterns, each with the file that implements it
+Each one is running in Vice Replay production and covered by tests; none needs a paid service or new infrastructure.
+
+| Pattern | What it fixes | Where (Vice Replay) | Carries over when |
+|---|---|---|---|
+| Pre-render check that calls the publishing gate's OWN text checks (no copy of the rules) and refuses to render on a blocker; every run is logged so the first-try rate is measurable | late rejections after an expensive render (our first-pass approval was 60%); a separate rule copy would drift from the gate | `studio/preflight.py`, `studio/ship.py` (`--skip-preflight WHY` is logged), `tests/test_preflight.py` | any pipeline where a render or generation costs time or money before a gate judges it |
+| First-pass metric that excludes process holds (missing slot, stale test run) so it measures content quality only | a metric that blames content for scheduling noise | `studio/lessons.py` `first_pass_approval`, `PROCESS_HOLDS` | there is an approval history |
+| Missing data is "n/a", never 0, in every report and score | an unreported number read as a real zero (e.g. "0 views" from a failed fetch) | `studio/outcomes.py`, `studio/opportunities.py` | always |
+| Cached heavy checks are labelled with their age in the session brief ("[full check Dec 08 15:00 ET]") instead of re-run at every start | slow session starts vs. silently stale numbers | `studio/reserve.py` `brief_line` | a start-up brief shows counts from an expensive check |
+| Search-engine ping only for URLs whose sitemap `lastmod` changed since the last accepted submission | re-submitting unchanged pages (rate limits, noise) | `studio/indexnow.py` | there is a public website with a sitemap |
+| Version-lag guard: pages that state a "latest version" are flagged when a newer one is recorded | outdated "latest patch" claims staying live | `studio/site_stale.py` `patch_version_warnings` | content states a current version or price |
+| Health check confirms a finished branch is actually merged (`git merge-base --is-ancestor`) before calling it done | work reported done but never on main | `studio/doctor.py` | more than one session or branch writes to one repo |
+
+Readout rule that goes with all of them: compare at matched ages (24 h / 72 h / 7 d), one language or channel at a time,
+n < 5 = preliminary (`studio/expreadout.py`, `studio/growth.py`).
+
 ## What we did not build / known gaps
 - No database or lock service. Coordination rides on git; concurrent edits to one JSON file still need hand merges.
 - The release lock covers one machine; across machines we rely on the remote refusing an unforced push.

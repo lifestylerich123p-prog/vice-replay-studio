@@ -155,11 +155,25 @@ def main():
     ap.add_argument("--no-es", action="store_true", help="skip the Spanish-voice Shorts")
     ap.add_argument("--no-es-upload", action="store_true", help="with --upload: don't post the Spanish versions")
     ap.add_argument("--tiktok", action="store_true", help="push the Shorts to the tiktok-files branch (main chat)")
+    ap.add_argument("--skip-preflight", metavar="WHY", help="render although the pre-render check fails (logged; the "
+                    "publishing gate still runs every check on the rendered file)")
     a = ap.parse_args()
     ep_path = (ROOT / a.episode).resolve() if not Path(a.episode).is_absolute() else Path(a.episode)
     ep = json.loads(ep_path.read_text())
     slug = ep["slug"]
     out = ROOT / "output" / slug
+
+    # owner Dec 8 (growth-monetization-dec8): claims and the gate's text checks BEFORE rendering (studio/preflight.py)
+    from . import preflight
+    block, _adv = preflight.check(ep, ("en",) if a.no_es else ("en", "es"))
+    preflight.log(slug, block, skipped=a.skip_preflight if block else None)
+    if block and not a.skip_preflight:
+        print("PREFLIGHT: not rendering; fix these first (the gate would hold them after the render):")
+        for b in block:
+            print("-", b)
+        sys.exit(2)
+    if block:
+        print(f"PREFLIGHT: {len(block)} problem(s) skipped ({a.skip_preflight}); the gate will still hold them")
 
     r = run([PY, "-m", "studio.gameplay"])
     print("gameplay:", (r.stdout.strip().splitlines() or ["(nothing new)"])[-1][:120])

@@ -17,7 +17,7 @@ non-GTA campaign; What If Arena = AI videos.
    URLs for `sources`, and label rumors/leaks ("reportedly", "according to leaks").
 2. **Write** `episodes/<slug>.json` exactly as `content/episode-format.md` says (read it first: segments, hook in the
    first 2-10 s, Shorts that loop, follow badge, pinned comment, Spanish `text_es`, affiliate rules, playlists).
-3. **Render + check in one command**: `python -m studio.ship episodes/<slug>.json` (gameplay pull, main video,
+3. **Render + check in one command**: `python -m studio.ship episodes/<slug>.json` (first the pre-render check `studio.preflight`: claims ledger + the gate's text checks, stops on a blocker (owner Dec 8); then gameplay pull, main video,
    Shorts, Spanish-voice Shorts, `output/<slug>/check.jpg`). Read check.jpg once: captions readable, headline not
    clipped, no black bars/frames; read `output/<slug>/description.txt`. (Manual: `studio.make_video` with
    `--preview`, `--short`, `--short --es`.)
