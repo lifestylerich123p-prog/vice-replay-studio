@@ -1634,7 +1634,15 @@
     "python -m studio.pronounce_check episodes/gta6-buy-houses.json",
     "python -m studio.make_video episodes/gta6-buy-houses.json --short",
     "python -m studio.reserve verify gta6-buy-houses --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-14",
+     "8:00 AM"
+    ],
+    "replaced": "gta6-map-spanish-words",
+    "at": "2026-12-08T05:32:29-05:00"
+   }
   }
  }
 }

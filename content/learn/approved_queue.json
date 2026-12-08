@@ -1026,10 +1026,15 @@
   {
    "slug": "gta6-map-spanish-words",
    "item": "short",
-   "en": [
-    "2026-12-14",
-    "8:00 AM"
-   ]
+   "replaced_by": "2026-12-08: gta6-buy-houses (studio.reserve place)",
+   "en_held": {
+    "slot": [
+     "2026-12-14",
+     "8:00 AM"
+    ],
+    "why": "Dec 8: the word meanings (balsero = rafter / 1994 rafters; riquezas = riches; abismo = abyss) rest on search summaries only; every dictionary/reference host is proxy-refused and no readable gaming article states them. The meanings are the payoff, so no rewording; slot given to reserve gta6-buy-houses. Release only with two direct reads.",
+    "at": "2026-12-08"
+   }
   },
   {
    "slug": "gta6-mercado-pulgas-es",
@@ -1398,6 +1403,15 @@
     "12:30 PM"
    ],
    "from_reserve": "2026-12-07"
+  },
+  {
+   "slug": "gta6-buy-houses",
+   "item": "short",
+   "en": [
+    "2026-12-14",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-08"
   }
  ],
  "paused": [
