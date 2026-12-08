@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T13:17",
+ "at": "2026-12-08T02:45",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -67,13 +67,13 @@
   {
    "key": "garages",
    "lang": "en",
-   "score": 55,
+   "score": 57,
    "coverage_pct": 85,
-   "rank_value": 47,
+   "rank_value": 48,
    "gate": "READY",
    "factors": {
     "search": 0.75,
-    "freshness": 0.0,
+    "freshness": 0.1,
     "history": 0.64,
     "usefulness": 1.0,
     "competition": null,
@@ -103,13 +103,13 @@
   {
    "key": "garages",
    "lang": "es",
-   "score": 58,
+   "score": 62,
    "coverage_pct": 60,
-   "rank_value": 35,
+   "rank_value": 37,
    "gate": "READY",
    "factors": {
     "search": null,
-    "freshness": 0.0,
+    "freshness": 0.1,
     "history": 1.0,
     "usefulness": 1.0,
     "competition": null,
@@ -499,13 +499,13 @@
   {
    "key": "clothing-stores",
    "lang": "es",
-   "score": 71,
+   "score": 68,
    "coverage_pct": 60,
-   "rank_value": 43,
+   "rank_value": 41,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.3,
+    "freshness": 0.2,
     "history": 1.0,
     "usefulness": 1.0,
     "competition": null,
@@ -695,24 +695,6 @@
    "explore": false
   },
   {
-   "key": "clothing-stores",
-   "lang": "en",
-   "score": 59,
-   "coverage_pct": 60,
-   "rank_value": 35,
-   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.3,
-    "history": 0.64,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
    "key": "map-legend-howto",
    "lang": "es",
    "score": 58,
@@ -745,6 +727,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "clothing-stores",
+   "lang": "en",
+   "score": 55,
+   "coverage_pct": 60,
+   "rank_value": 33,
+   "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.2,
+    "history": 0.64,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
