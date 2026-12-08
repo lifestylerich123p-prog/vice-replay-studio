@@ -1,0 +1,46 @@
+"""database/vice.db is committed from a transaction-safe snapshot (studio/dbsnap.py, owner Dec 8)."""
+import sqlite3
+import subprocess
+
+from studio import dbsnap
+
+
+def _db(path, rows=3):
+    c = sqlite3.connect(str(path))
+    c.execute("CREATE TABLE t (id INTEGER PRIMARY KEY, v TEXT)")
+    c.executemany("INSERT INTO t (v) VALUES (?)", [(f"r{i}",) for i in range(rows)])
+    c.commit()
+    return c
+
+
+def test_snapshot_excludes_an_uncommitted_write(tmp_path):
+    src = tmp_path / "live.db"
+    _db(src).close()
+    writer = sqlite3.connect(str(src), isolation_level=None)
+    writer.execute("BEGIN")
+    writer.execute("INSERT INTO t (v) VALUES ('in-flight')")  # a render mid-transaction
+    snap, rep = dbsnap.snapshot(src, tmp_path / "snap.db")
+    writer.execute("ROLLBACK")
+    writer.close()
+    assert rep["integrity"] == "ok" and rep["tables"] == 1
+    n = sqlite3.connect(str(snap)).execute("SELECT count(*) FROM t").fetchone()[0]
+    assert n == 3  # the committed state only
+
+
+def test_stage_puts_the_snapshot_in_the_index_not_the_live_file(tmp_path):
+    repo = tmp_path / "repo"
+    (repo / "database").mkdir(parents=True)
+    subprocess.run(["git", "init", "-q"], cwd=repo, check=True)
+    live = repo / "database" / "vice.db"
+    _db(live).close()
+    before = live.read_bytes()
+    blob, rep = dbsnap.stage(repo)
+    assert rep["integrity"] == "ok"
+    staged = subprocess.run(["git", "ls-files", "-s", "database/vice.db"], cwd=repo, capture_output=True,
+                            text=True, check=True).stdout
+    assert blob in staged
+    assert live.read_bytes() == before  # the live file is never rewritten
+    out = tmp_path / "from-index.db"
+    out.write_bytes(subprocess.run(["git", "cat-file", "blob", blob], cwd=repo, capture_output=True,
+                                   check=True).stdout)
+    assert sqlite3.connect(str(out)).execute("SELECT count(*) FROM t").fetchone()[0] == 3

@@ -59,6 +59,10 @@ the exact file that passed QA right before uploading, and only auto-publishes at
 - **Held video**: `python -m studio.approvals status` lists every BLOCKED/NEEDS_REVIEW reason; fix the cause (re-render,
   re-check facts, change format), it is evaluated again at the next run.
 - **Never run two `studio.ship` at once**: each ends by deleting its work folders and running `studio.tidy`.
+- **Committing `database/vice.db`** (owner Dec 8): `python -m studio.dbsnap stage`, never `git add database/vice.db`.
+  It copies the database with SQLite's online backup API (the state after the last committed transaction, even while
+  a render or release is writing), refuses a copy that fails `PRAGMA integrity_check`, and stages the copy without
+  touching the live file. If a writer was still running, stage again after it finishes.
 
 ## Platforms
 - English YouTube: automatic through the gate.

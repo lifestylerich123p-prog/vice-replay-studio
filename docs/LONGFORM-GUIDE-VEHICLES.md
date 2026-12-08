@@ -110,6 +110,12 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   the sub/caption overlap on seg 5 and 11 (different wording). Prevention: `studio.vehicle_photos` (a blocker in the
   long-form gate; lesson L-named-vehicle-wrong-photo) flags any card or line naming a vehicle over a different
   vehicle's photo, including photos the renderer picked itself.
+- Render 7 (Dec 8, 2:40, SHA daac3144...03d4): chapters 0:00 / 0:14 / 0:36 / 0:53 / 1:07 / 1:24 / 1:39 / 1:50 / 2:09 /
+  2:24 (each at or just after its cut), `studio.vice publish` no blockers, `studio.vehicle_photos` OK, -14.2 LUFS, true
+  peak -1.4 dBFS, captions 5% word error, 0 silences, 0 black runs. Contact sheets checked: seg 0 on the Vice City sign
+  (no specific car), seg 2 "drive fast and it can't send your location", seg 7 on a skyline, seg 8 "NO HOUSES." only
+  when the narration says it, seg 9 Pay 'n' Spray + Randy. Renders 5 and 6 are not fallbacks (owner Dec 8: never revert
+  to a defective render).
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
