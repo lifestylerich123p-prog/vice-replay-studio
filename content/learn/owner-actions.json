@@ -466,6 +466,17 @@
    "status": "pending",
    "added": "2026-12-08",
    "checklist": "docs/OWNER-TODO.md #24"
+  },
+  "pin:KYdaOJ_yEQA": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on KYdaOJ_yEQA",
+   "link": "https://studio.youtube.com/video/KYdaOJ_yEQA/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Qué lugar ponemos en el mapa? Dinos 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-08"
   }
  }
 }

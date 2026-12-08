@@ -5965,7 +5965,7 @@
   "slug": "gta6-interactive-map-howto",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:08 ET",
@@ -6068,6 +6068,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-08 12:30 PM ET"
+   ],
+   [
+    "2026-12-08 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6085,7 +6091,8 @@
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)"
   ],
   "video_sha256": "a98aa3fcea9ac40f94b5a61581d5a48b960fee614a7ee7573485df3d7f893641",
-  "video_id": "KYdaOJ_yEQA"
+  "video_id": "KYdaOJ_yEQA",
+  "published_verified": "2026-12-08 12:40 ET"
  },
  "gta6-military-base-jets:short:youtube-en": {
   "slug": "gta6-military-base-jets",
