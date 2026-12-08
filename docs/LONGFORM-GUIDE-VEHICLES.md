@@ -20,15 +20,18 @@ docs/LONGFORM-PERFORMANCE.md.
   sponsor text.
 - Pinned-comment text: "Which car are you keeping first? Reply 🚗 with its name (full guide: vicereplay.com/v/vehicles-yt-en/)".
 - Playlist: "GTA 6 Map: Where to Find It".
-- Thumbnails: A "ADVANCED TRACKER / keep stolen cars" on an official car-collection screenshot; B "KEEP STOLEN CARS /
-  3 kinds of cars explained" (review 1: "keep any car" overpromised).
+- Thumbnails: A "ADVANCED TRACKER / keep stolen cars" with the badge "GTA 6 · REGISTER & SELL" (review 2: the old badge
+  repeated "stolen cars") on an official car-collection screenshot; B "KEEP STOLEN CARS / 3 kinds of cars explained"
+  (review 1: "keep any car" overpromised).
+- Opening answers the title within the first card: "Short answer for Advanced-tracker cars: any Pay 'n' Spray, after
+  Randy's Mamba GT job" (review 2). End card held 1.5 s longer (`"pad": 1.5`) so a 5-second end screen fits.
 - Long-guide card subs: 16:9 kinetic cards now show their `sub` line inside the card when `"sub_in_card": true`
   (the names a searcher needs: "then any Pay 'n' Spray registers Advanced-tracker cars", "Vice City Real Estate app"),
   plated above the caption band (tests/test_vicecards.py).
 
 ## Claims ledger
-21 material claims, every one CORROBORATED (2+ independent sources read directly; `studio.sources`: no blockers).
-71 quotes re-read on the live pages Dec 8 (`studio.sourcecheck episode --apply`: 71/71 found; PowerPyx reworded its
+22 material claims, every one CORROBORATED (2+ independent sources read directly; `studio.sources`: no blockers).
+75 quotes re-read on the live pages Dec 8 (`studio.sourcecheck episode --apply`: 75/75 found; PowerPyx reworded its
 advanced-tracker page Dec 7, so its quote was replaced with the current sentence). Reused verified claims
 carry `reused_from` (gta6-keep-stolen-car, gta6-car-dealership, gta6-sell-cars-where, gta6-buy-houses). New direct
 reads: GTABase tracker + personal-vehicle guides, Shacknews tracker article, PowerPyx advanced-tracker guide,
@@ -43,8 +46,16 @@ says the same.
 Stated as a disagreement (attributed wording): when Advanced-tracker registration opens. PowerPyx: after the Mamba GT,
 a Chapter 3 mission. GTABase and Game8: Chapter 4. The on-screen card compares the same thing in all three rows.
 
+Who buys cars (added after review 2): Moses only no-tracker cars in Chapter 2 (6 sources); from Chapter 3 any Pay 'n'
+Spray and Randy buy cars too (GTABase "Moses (Chapter 2) Pay 'n' Spray (Chapter 3) Randy (Chapter 3)", GamesRadar+
+"Finally in Chapter 3, you'll unlock Randy, who can deal with all kinds of cars regardless of their trackers", eGamers);
+Advanced-tracker cars sell at Pay 'n' Sprays after Randy's Mamba GT job (Shacknews 151427 "Pay 'n' Spray locations will
+now purchase cars with Advanced trackers", GTABase "If you wish to sell any car with an Advanced Tracker ... complete
+Randy's request to steal a Declasse '64 Mamba GT at Leaf Links").
+
 Left out (one source only, or guides conflict): tracker colours; repairing at a gas station before selling; Randy's
-location; "15 wishlist cars"; the 8-garage count; registration and recovery fees (GamesRadar+ "significant" vs our
+location (only PC Gamer, "Randy (high end vehicles) Balsero, Vice City", read Dec 8; GamesRadar+ fences and Randy-cars
+pages and the GTABase sell page name no place; games.gg bot-protected); "15 wishlist cars"; the 8-garage count; registration and recovery fees (GamesRadar+ "significant" vs our
 site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-shop counts; garage prices.
 
 ## Independent review history
@@ -53,8 +64,21 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   Findings also fixed: timing card mixed "Randy's missions" with "registration" (now like with like), impound card
   wording, a speedboat picture behind the Mamba GT card (now a car), "keep any car" thumbnail, "three trackers" chapter
   (only two are trackers), "Driving fast stops it" (ASR heard "Everything fast"; now "Keep driving fast, and it can't").
-  Not added: the name of Moses' Chapter 2 mission in seg 3 (no source we read ties registration to it by name) and
-  Pay 'n' Sprays buying tracked cars (one direct source).
+  Not added: the name of Moses' Chapter 2 mission in seg 3 (no source we read ties registration to it by name).
+- Review 2 (render 4, SHA b3818f82..., fresh-context reviewer, Dec 8): FAIL. Review 1's must-fix confirmed fixed and
+  consistent (opening -> seg 5 -> recap -> description). New must-fix: the seg 5 card "'64 MAMBA GT / FOR RANDY" sat
+  on a generic car-collection photo of an off-road truck, so the card labelled the wrong vehicle. No Mamba GT image
+  exists in the official pool, so seg 5 now uses a skyline shot with no single car (vice-city-08). Findings also
+  fixed: selling now names the buyers (Moses, any Pay 'n' Spray, Randy) and when Advanced-tracker cars sell (new claim,
+  2 direct sources); one wording for the Advanced trigger ("after Randy's Mamba GT") with "in Chapter 3 or 4" in the
+  recap; the impound card compares like with like ("Registered car: comes back / Unregistered car: gone if
+  destroyed"); the map pin reads "Port Gellhorn area" (placed by town, not the garage spot); headings no longer repeat
+  their card text (seg 4, 5, 8, 11); seg 5 chapter title names Pay 'n' Spray; the caption shows "vicereplay.com"
+  (narration still says "dot com"); PC Gamer added to the description's source names; thumbnail badge. Kept as is:
+  the Pay 'n' Spray locations are not shown (the map pins aren't verified per location; "guides count 19" stays),
+  registration cost (sources conflict, see Left out), tracker-removal citations (they support the three-kinds claims),
+  "PowerPyx" and "Declasse" pronunciations (the screen shows the spelling at the same moment; re-checked by ASR in review 3, not a human listen).
+  Rights: every auto-picked card photo comes from media/official through `studio.cardphotos` (the vetted pool).
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256

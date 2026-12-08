@@ -35,7 +35,7 @@ Impact reports, account security.
   check-in verifies public, posts the comment and sets published_at in guide-launches.json (batch shops-guide-2026-12,
   read out at 24 h / 72 h / 7 d by the 1:05 PM report). Owner actions queued: related:shops-guide-6, pin:bE_jtmXjhaY.
   Record: docs/LONGFORM-GUIDE-SHOPS.md. Long videos publish autonomously through the long-form gate (decision
-  longform-autonomy-dec8); next: vehicles / advanced tracker guide, Tue Dec 15 (docs/LONGFORM-NEXT.md).
+  longform-autonomy-dec8); next: vehicles / advanced tracker guide, Tue Dec 15 7:00 AM ET (docs/LONGFORM-GUIDE-VEHICLES.md: 22-claim ledger, reviews 1-2 failed and fixed, review 3 on render 5; Sun Dec 13 check-in re-checks facts, runs the gate and schedules the upload; Tue Dec 15 check-in verifies public, posts the comment, starts measurement).
 - **What to produce next:** EN location / "where is" Shorts and series follow-ups; ES search-driven "dónde / cómo";
   website: qualified external arrivals through content + search before new map features.
 - **Monitoring:** site-functional issue (map search "not visible") was a stale browser check, not a broken site: the
