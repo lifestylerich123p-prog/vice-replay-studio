@@ -22,18 +22,21 @@ comment), 2:37 PM inventory, 10:23 AM Spanish director, 1:05 PM report (+ Instag
 Sat Dec 5 report, Dec 7 map release (main). **Owner-only:** TikTok posting, Studio pins/related videos, Amazon and
 Impact reports, account security.
 
-## Where we are (refreshed Dec 8, early morning ET; replace this section, don't append)
-- **Slots:** all four daily slots running through the gates (EN 8:00 AM / 6:00 PM, ES 12:30 / 7:00 PM ET, max 2 each).
-  Dec 8: EN focus-how-to-raise + ATM guide, ES interactive map + dinero del loro are SCHEDULED. Dec 9 items need the
-  2:04 AM fact re-check (NEEDS_REVIEW only on the 2-day window).
-- **Reserves:** EN 8 / ES 7 (target 7 each), all OK in `python -m studio.reserve list`. Tonight's adds: PS5 USB extended
-  storage, save recent gameplay, back up to USB (EN only), clips to phone, screenshots. Diagram-based cards, every claim
-  machine-quoted from PlayStation Support (en-us + es-mx; en-gb for backup). Statement hooks only.
-- **Holds kept:** black panther, ninja turtles, fishing pays, photo mode, primera persona (source conflicts / no post-patch
-  source). Not touched.
-- **Measurement checkpoints:** EN map 24 h Dec 8 8 AM; wrong-SSD 72 h Dec 9 8 AM; ES map 24 h Dec 9 12:30 PM ET. Hooks and
-  selection change only on those readings (matched ages; n<5 = preliminary; under 10 views = unavailable, not 0).
+## Where we are (refreshed Dec 8, ~midnight ET; replace this section, don't append)
+- **Phase:** owner Dec 8 "Growth phase" (decision v45 growth-phase-dec8). Autonomous publishing through the gates, all
+  four slots (EN 8:00 AM / 6:00 PM, ES 12:30 / 7:00 PM ET, max 2 each).
+- **Reserves:** rolling minimum 7 per language (config/channel.json reserve_minimum). Now EN 8 / ES 7;
+  `python -m studio.reserve list --check` exits 1 below it; the session brief prints the count; the 2:37 PM inventory
+  job refills from the format verdict.
+- **What to produce (docs/DECEMBER-PLAN.md "Growth phase" verdict):** EN more location / "where is" Shorts and series
+  (72 h median 329.5 vs channel 245); hardware how-to measured until n>=5; news stopped. ES is a search channel (85% of
+  views from search): more natural "dónde / cómo" location Shorts, no streamer news, hardware at most 1 in 4 slots.
+- **Next production:** (1) English "Can you buy houses in GTA 6?" from gta6-comprar-casas-es's claims (only READY gap
+  after the scorer fix); (2) long-form guide #1 "GTA 6 shops" per docs/LONGFORM-GUIDE-SHOPS.md (clothing ledger and the
+  mask wording check come first).
+- **Holds kept:** black panther, ninja turtles, fishing pays, photo mode, primera persona.
+- **Checkpoints:** EN map 24 h Dec 8 8 AM; wrong-SSD 72 h Dec 9 8 AM; ES map 24 h Dec 9 12:30 PM ET.
+- **Maintenance:** cloud applicability table for What If Arena / Elite Vibes in docs/CLOUD-PATTERNS.md + Drive doc
+  section 18. The Workers AI token is Maintenance's; Vice Replay's Cloudflare production is unchanged.
 - **Money/security:** $0 additional spend; Everygen untouched; licensing hold and affiliate rules unchanged; autonomous
-  audio approval inactive; Mac Maintenance and Cloud Ops kept separate (cloud techniques documented in
-  docs/CLOUD-PATTERNS.md, nothing migrated).
-- **Next:** read the 24 h/72 h checkpoints, pick the next follow-ups from them; keep reserves at 7+ as slots consume them.
+  audio approval inactive.
