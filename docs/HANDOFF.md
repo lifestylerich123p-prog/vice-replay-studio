@@ -30,8 +30,12 @@ Impact reports, account security.
   reserve "Can you buy houses in GTA 6?" (gta6-buy-houses: re-check its facts within 2 days of whatever slot it gets).
 - **Weekly targets:** `python -m studio.targets` (week of Dec 7, 17 lines from actual baselines; YouTube lines wait for
   Analytics days after Dec 5; Amazon lines have no baseline until an Associates report is imported). Review Mon Dec 14.
-- **Long-form #1 (shops guide):** rendered + QA passed, NOT uploaded (upload needs the owner's yes; record and command
-  in docs/LONGFORM-GUIDE-SHOPS.md "Production record").
+- **Long-form #1 (shops guide):** 4 independent reviews (FAIL, FAIL, PASS, PASS on the exact file), long-form gate
+  PASS, uploaded scheduled as bE_jtmXjhaY for 7:00 AM ET Wed Dec 9 (API read-back verified). A one-time 7:25 AM ET
+  check-in verifies public, posts the comment and sets published_at in guide-launches.json (batch shops-guide-2026-12,
+  read out at 24 h / 72 h / 7 d by the 1:05 PM report). Owner actions queued: related:shops-guide-6, pin:bE_jtmXjhaY.
+  Record: docs/LONGFORM-GUIDE-SHOPS.md. Long videos publish autonomously through the long-form gate (decision
+  longform-autonomy-dec8); next: vehicles / advanced tracker guide, Tue Dec 15 (docs/LONGFORM-NEXT.md).
 - **What to produce next:** EN location / "where is" Shorts and series follow-ups; ES search-driven "dónde / cómo";
   website: qualified external arrivals through content + search before new map features.
 - **Monitoring:** site-functional issue (map search "not visible") was a stale browser check, not a broken site: the

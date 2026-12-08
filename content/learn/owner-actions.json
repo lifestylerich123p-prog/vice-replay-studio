@@ -442,6 +442,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-08"
+  },
+  "related:shops-guide-6": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Set the Related video on 6 shop Shorts to the new shops guide (after 7:00 AM ET Wed Dec 9)",
+   "link": "https://studio.youtube.com/video/CGAd-LB82d4/edit",
+   "steps": "Do this after 7:00 AM ET Wed Dec 9, when the guide is public (a scheduled video doesn't show in the picker). For each link: Details > Related video > pick 'GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them' (bE_jtmXjhaY) > Save. 1) shoe store https://studio.youtube.com/video/CGAd-LB82d4/edit 2) clothing https://studio.youtube.com/video/kKtexV69F-Q/edit 3) mask https://studio.youtube.com/video/YlVyesTxTZg/edit 4) barber https://studio.youtube.com/video/WvHbn0jE1Ms/edit 5) tattoo https://studio.youtube.com/video/3BaP7cJUbNI/edit 6) sell jewelry https://studio.youtube.com/video/tvpqPOgIyJY/edit. Then reply 'related done' so the 24 h/72 h/7 d readout counts the guide's Shorts traffic from that time.",
+   "priority": 1,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-08"
+  },
+  "pin:bE_jtmXjhaY": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on the shops guide (after the system posts it on Dec 9)",
+   "link": "https://studio.youtube.com/video/bE_jtmXjhaY/comments",
+   "steps": "After 7:00 AM ET Dec 9 the system posts 'Which shop do you need first? Reply 👟 shoes, 🎭 masks or 🖋 tattoos...'. Open the link (signed in as this channel), find that comment, ⋮ > Pin.",
+   "priority": 2,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-08"
   }
  }
 }

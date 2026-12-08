@@ -129,3 +129,27 @@ Nothing here scrapes YouTube, automates the Studio web UI or uses an unofficial 
   map pins/labels sit on the place name at the final zoom, map captions have no backing plate, card "sub" lines don't
   render in 16:9, a 3.2 s title sting before the first word. Shoes stay one named store (Flip Flop House, Mariana
   County): no second shoe store has two direct reads.
+- Review 4 (render SHA 53570dfa…, the exact uploaded file): PASS, no must-fix (usefulness 4, visual clarity 4, pacing 4,
+  narration/card match 4, consistency 4, title/thumbnail 4, compliance 5, audio 5). Final: no further render.
+  Its findings for guide #2 and the renderer (not fixed here): cut the 3.2 s opening sting to 1 s or less; put the place
+  in the top label of every map card ("MASKS: KEY LENTO", "DUNK: PORT GELLHORN") because pins cover the map's own name;
+  the watermark disappears on the cyan map; show the key spoken tips (mask Wear Style, Ammu-Nation) as on-screen lines;
+  give the title topic (shoes) a pinned map card when a second direct read allows it; don't reuse one background in
+  the opening and a later card. Electric Fang = Ultimate Edition only rests on two reads (Dexerto page + GTABase map
+  label; both are in SOURCES). Whisper heard "Key Lento" as "Quilento" and "Ammu-Nation" as "ammunition": both names are
+  already on the pronunciation watchlist (content/learn/audio-requirements.json, status "listen"); an optional human
+  listen at 0:57, 1:11 and 1:43.
+
+## Release (Dec 8)
+- Long-form gate PASS (`studio.longform check`, review bound to SHA 53570dfa…, tests on the current code) and
+  `studio.approvals evaluate gta6-shops-guide --item main` AUTO_APPROVED -> SCHEDULED.
+- Uploaded as https://www.youtube.com/watch?v=bE_jtmXjhaY, private with publishAt 2026-12-09 12:00 UTC (7:00 AM ET).
+  API read-back: channel Vice Replay, title exact, uploadStatus processed, 2:28, HD, English captions, custom thumbnail,
+  16 tags, description with chapters, /v/map-yt-en/ link, Full guide link, 🇪🇸 line and the not-affiliated line, no
+  Amazon/sponsor text; in playlist "GTA 6 Map: Where to Find It".
+- Measurement: content/learn/guide-launches.json batch shops-guide-2026-12 (baseline stored Dec 7; video id set;
+  published_at waits for YouTube to report it public); 24 h / 72 h / 7 d read out by the 1:05 PM report
+  (`studio.guidelaunch --due --save`). The link placement is recorded (`studio.webcampaigns`), but /v/map-yt-en/ is
+  shared with the Nov 30 tutorial (i8oDacRQUK8): its clicks are both videos together.
+- After it goes public: the pinned comment is posted by a one-time 7:25 AM ET check-in (verify public first); owner
+  actions `related:shops-guide-6` (6 Shorts' Related video, after 7:00 AM ET) and `pin:bE_jtmXjhaY` are queued.

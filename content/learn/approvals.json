@@ -12208,5 +12208,61 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "61b9d846f306341fa92305744a009e163179cc617d07b315d62637ca46794e60"
+ },
+ "gta6-shops-guide:main:youtube-en": {
+  "slug": "gta6-shops-guide",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-08 09:09 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 09:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-08 09:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-08 09:10 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-08 09:10 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-09 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-09",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them",
+  "video": "output/gta6-shops-guide/gta6-shops-guide.mp4",
+  "duration": 147.4,
+  "spec_hash": "600f21f51e0380f2056ebf70ed951af95bee220ca295a00405ecce4b17a4df13",
+  "evaluated_at": "2026-12-08 09:09 ET",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "main: facts: segments[7]: Next, Blood Sugar Tattoo. You will find it in Ambrosia. (violence focus: remove or rewrite (channel rules))",
+   "main: facts: segments[7].headline: BLOOD SUGAR: AMBROSIA (violence focus: remove or rewrite (channel rules))",
+   "main: facts: description: Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this  (violence focus: remove or rewrite (channel rules))"
+  ],
+  "video_sha256": "53570dfac7244e0349a9e1c9b52c5d4e2d49cdd934322f7ac9a7deb32b49ea16",
+  "video_id": "bE_jtmXjhaY"
  }
 }

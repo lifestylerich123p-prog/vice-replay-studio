@@ -645,7 +645,7 @@
    "release": {
     "what": "Long-form guide #1 'GTA 6 Shoe Store and Every Shop' (episodes/gta6-shops-guide.json), released through the long-form gate (decision longform-autonomy-dec8), scheduled 7:00 AM ET",
     "on_done": "published_at = the scheduled 7:00 AM ET once YouTube reports the video public (studio.approvals verify); baseline stored before release (--baseline shops-guide-2026-12 --end <day before>); 24 h / 72 h / 7 d read out by the 1:05 PM report (--due --save); Related-video placements only from the owner's report (no API); pending windows stay pending, never 0; no revenue attribution",
-    "status": "pending upload"
+    "status": "scheduled: uploaded private 2026-12-08 as bE_jtmXjhaY, publishAt 2026-12-09 7:00 AM ET (API read-back verified); published_at set only once studio.approvals verify reports it public"
    },
    "pages": [
     {
@@ -655,8 +655,8 @@
     }
    ],
    "videos": {
-    "long": null,
-    "activated_at": null,
+    "long": "bE_jtmXjhaY",
+    "activated_at": "2026-12-08",
     "shorts": {
      "CGAd-LB82d4": {
       "title": "GTA 6 shoe store: where to buy shoes",

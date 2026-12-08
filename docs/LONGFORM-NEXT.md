@@ -41,6 +41,9 @@ n = 13 videos, so this is a pattern, not a proof.
   the chapter disagreement said aloud, Moses line re-checked against cut-claims.json, `python -m studio.sources`
   re-run (every claim re-read within 2 days of the slot), counted link to /guides/gta-6-stolen-cars-guide/
   (`/v/<topic>-yt-en/`), playlist "GTA 6 Map: Where to Find It".
+- Carry over from the shops guide's final review (review 4, docs/LONGFORM-GUIDE-SHOPS.md): first narrated word
+  within 1 s (no 3.2 s sting), the place name in every map card's top label, key spoken tips also as on-screen lines,
+  no background reused between the opening and a later card. Check these before the independent review.
 - Slot: 7:00 AM ET, Tue Dec 15 (one week after the shops guide so its 72 h checkpoint on Dec 12 is clean, and the day
   before the EN sell-cars Short so that Short can point at it). Gate: `python -m studio.longform check`, a fresh
   independent review of the exact file, then `studio.approvals evaluate --item main`.
