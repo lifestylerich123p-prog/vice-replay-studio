@@ -1,5 +1,5 @@
 {
- "_note": "Representative audio requirements for Vice Replay English and Spanish (owner Dec 7-8 overnight order, section 9; decisions overnight-autonomy-dec7 + audio-director-dec7). For Maintenance's model calibration and Pedro's research: this is what a correct Vice Replay soundtrack sounds like, what a reviewer must flag, and which flags are known false alarms. Numbers come from the renderer (studio/make_video.py, studio/sound.py) and config/channel.json; change them there, not here.",
+ "_note": "Representative audio requirements for Vice Replay English and Spanish (owner Dec 7-8 overnight order, section 9; decisions overnight-autonomy-dec7 + audio-director-dec7). For the model calibration on the owner's Mac (the owner calls that session Maintenance; the cloud ops worker confirmed Dec 8 it has no Gemini access) and Pedro's research: this is what a correct Vice Replay soundtrack sounds like, what a reviewer must flag, and which flags are known false alarms. Numbers come from the renderer (studio/make_video.py, studio/sound.py) and config/channel.json; change them there, not here.",
  "updated": "2026-12-08",
  "shared_standard": {
   "loudness": {

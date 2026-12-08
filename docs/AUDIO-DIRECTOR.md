@@ -128,7 +128,7 @@ Two level bugs were found and fixed during the dev phase before any held-out run
 | Resemblyzer (local, Apache-2.0) | used | Voice print per line. Spanish wrong-narrator separation is wide (clean >= 0.81 to the channel voice vs 0.55-0.57); English `af_sarah` vs `af_heart` is close (thin margin). A loud music bed lowers similarity, so narrator findings are skipped where music-over-speech already fails the clip. |
 | Meta Audiobox Aesthetics (local, CC-BY-4.0) | used | Four scores (CE enjoyment, CU usefulness, PC complexity, PQ quality) for the whole clip and 4 s windows. PQ separates planted noise (4.9-6.5) from clean clips (7.9-8.1). It did not by itself locate short defects. ~2.7 GB RAM. |
 | librosa (local, ISC) | tested | Beat tracking on our theme: 99.4 BPM vs 100 true, median beat 0.604 s vs 0.600 s (SD 8.5 ms), 128 onsets, 7.8 s CPU. Good enough to place SFX on beats; not yet wired into the renderer. |
-| Google Gemini API | **not tested** | No key in this environment, and the key request was refused here. Dec 8 (owner): Gemini works on Maintenance's machine (secure Keychain), where the 64-sample calibration runs; OWNER-TODO #24 is closed. From Google's terms (search snippets, not first-hand): on the free tier prompts and responses may be used to improve Google products and may be read by human reviewers, so only already-public audio would be sent. Audio is billed at about 32 tokens per second of audio. One audio page says the Interactions beta infers responses only to English speech (a possible Spanish limit, unverified). Free daily request limits weren't found. No mocked results were used in its place. |
+| Google Gemini API | **not tested** | No key in this environment, and the key request was refused here. Dec 8 (owner): Gemini works on "Maintenance's" machine (secure Keychain), where the 64-sample calibration runs; OWNER-TODO #24 is closed. The cloud ops worker (the session our records call Maintenance) confirmed Dec 8 that it has no Gemini access and runs no calibration, so the owner's "Maintenance" here is a session on the owner's Mac (Keychain is macOS) that this chat can't message; it reads these files from the public repo. From Google's terms (search snippets, not first-hand): on the free tier prompts and responses may be used to improve Google products and may be read by human reviewers, so only already-public audio would be sent. Audio is billed at about 32 tokens per second of audio. One audio page says the Interactions beta infers responses only to English speech (a possible Spanish limit, unverified). Free daily request limits weren't found. No mocked results were used in its place. |
 | VERSA (Apache-2.0) | not installed | Its speech/music metric extras need a large ESPnet dependency tree; not worth adding before the local detectors show where a gap remains. Pedro to list which VERSA metrics would add something (e.g. reference-free speech quality, music-speech overlap). |
 | Auphonic | not tested | auphonic.com is refused by this environment's network. Free productions add a jingle, so they could only ever be a comparison, never a final export. |
 | ElevenLabs | not tested | api.elevenlabs.io is refused here and no account access was checked; nothing was spent. |
@@ -168,7 +168,7 @@ on the dev set only. After the freeze, any change needs a new, unseen held-out s
 - The defects are synthetic and the sets are small: 157 clips across three sets, with 12 source videos carrying
   defects (4 per set). Passing them does not prove general listening reliability.
 - **Creative judgments are not measured**: emotionally fitting music, a satisfying ending, the right sound effect for
-  a moment. Audiobox CE gives a number, but nothing here shows it matches a person's taste. Gemini (calibrating on Maintenance's machine) is the
+  a moment. Audiobox CE gives a number, but nothing here shows it matches a person's taste. Gemini (calibrating on the owner's Mac) is the
   candidate for these and must go through its own blind test first.
 - **Mispronunciation is not covered** (0 of 4 on the fresh set): Whisper "corrects" a garbled word. Spanish keeps its
   pre-render dictionary check (`studio.pronounce_check --whisper`). A candidate method for later, since our narration
@@ -202,11 +202,29 @@ critical finding. It becomes active only after: (1) a passing held-out set, (2) 
 the evidence, (3) a written scope (which channels, which defects, which video lengths), and (4) the owner's go-ahead
 recorded as a decision.
 
+## Security and resource review of the local audio tools (ops worker, Dec 8)
+
+The ops worker reviewed the package list only; it could not inspect this container's venv
+(`~/.cache/vice-replay/venvs/audio`). Licences fit local, non-redistributed use: Resemblyzer Apache-2.0, librosa ISC,
+faster-whisper MIT, torch BSD-3, audiobox-aesthetics CC-BY-4.0 (attribution only if its output is ever published).
+Open before the approval type could be activated:
+
+- Model files are pickles. `studio/audiodirector.py` loads only library defaults: Resemblyzer's bundled weights and
+  audiobox's default checkpoint via `initialize_predictor()`, never a user-supplied path. Whether those libraries load
+  with `weights_only=True` is **not verified**.
+- Pin exact versions and hashes in the venv's requirements. The `setuptools<81` pin is fine only if it is pinned on
+  purpose. Run `pip-audit` once inside the venv.
+- Once the model cache is warm, run one evaluation with `HF_HUB_OFFLINE=1` to prove no network is needed.
+- Disk: about 6.2 GB venv plus 1.5 GB models. `output/audiolab` stays out of git; prune it after each evaluation.
+- If this ever runs in the ops worker's container, it goes through heavy-run: the 4 GB RAM peak would crowd a render
+  plus tests.
+
 ## Channel audio requirements and GTA 6 name watchlist (Dec 8)
 
-Owner Dec 7-8 overnight order, section 9: Gemini now runs on Maintenance's machine (secure Keychain), where
-Maintenance is calibrating models on 64 EN/ES samples. Audiobox Aesthetics on that machine waits until after the Dec 8
-noon production window. Our part is the requirements:
+Owner Dec 7-8 overnight order, section 9: Gemini now runs on "Maintenance's" machine (secure Keychain), where models
+are being calibrated on 64 EN/ES samples. That is a session on the owner's Mac, not the cloud ops worker (which confirmed
+Dec 8 it has no Gemini access). Audiobox Aesthetics on that machine waits until after the Dec 8 noon production window.
+Our part is the requirements:
 
 - `content/learn/audio-requirements.json` holds:
   - each channel's narrator identity: English Kokoro af_heart; Spanish Piper es_MX, plus the legacy Viral Adam lines

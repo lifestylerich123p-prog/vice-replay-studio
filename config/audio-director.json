@@ -96,7 +96,8 @@
     "open_before_activation": [
       "verify the 0.28 s caption offset on gta6-garage-locations-short",
       "My AI Projects independent review",
-      "owner go-ahead recorded as a decision"
+      "owner go-ahead recorded as a decision",
+      "ops worker security review (Dec 8): confirm weights_only or pinned model sources, pin versions + hashes and run pip-audit in the venv, one offline run with HF_HUB_OFFLINE=1"
     ]
   }
 }
