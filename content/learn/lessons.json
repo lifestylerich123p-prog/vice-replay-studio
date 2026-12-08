@@ -1385,6 +1385,31 @@
    "measurement": "site-functional issue closes on the next scheduled run; no site-functional FAIL on map-en/map-es for 7 days unless the map is really broken.",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-browser-test-popup-race",
+   "date": "2026-12-08",
+   "areas": [
+    "website",
+    "testing",
+    "release"
+   ],
+   "title": "Map search browser check raced the single-hit popup under CPU load",
+   "what_happened": "Dec 8 studio release stopped at tests: test_map_v2_browser search-es-accents-typo timed out filling the Spanish map search box ('element is not visible') while a long-form render was running.",
+   "expected": "The browser check passes regardless of machine load (it passed in three releases earlier the same day).",
+   "evidence": "release log Dec 8 11:21 ET: 1 failed, 418 passed; pytest: page.fill('.vrsearch') waited 30 s, element not visible; vr-map-v2.js go(n, true) opens the popup 850 ms later and uncover() hides the open legend it overlaps.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Timing race in the check: after a one-hit search it reopened the legend before the delayed popup opened; the popup then hid the open legend, so the next fill could not type. Under load the popup landed before the next fill."
+   },
+   "correction": "tools/map_v2_check.js settleSearch(): when one pin is left, wait for its popup, close it, then reopen the legend before typing again; 15/15 browser tests pass while a render runs.",
+   "prevention": {
+    "kind": "code",
+    "ref": "tools/map_v2_check.js::async function settleSearch"
+   },
+   "measurement": "Releases on Dec 8+ do not stop on search-es-accents-typo; a repeat goes through studio.lessons repeat.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -74,6 +74,18 @@ async function openPin(page, url, id) {
   });
 }
 
+// A search with exactly one hit flies to that pin and opens its popup ~850 ms later (go(n, true)), and an open popup
+// hides the open legend it overlaps (uncover). Dec 8: under CPU load that popup opened after the test had reopened the
+// legend, so the next fill waited 30 s for a hidden search box. Wait for the popup, close it, then reopen the legend.
+async function settleSearch(page) {
+  if (await page.locator('#vrmap .leaflet-marker-icon').count() === 1) {
+    await page.waitForSelector('#vrmap .leaflet-popup', { timeout: 10000 });
+    await page.evaluate(() => document.querySelector('#vrmap .leaflet-popup-close-button').click());
+    await page.waitForSelector('#vrmap .leaflet-popup', { state: 'detached', timeout: 5000 });
+  }
+  if (!(await page.locator('.vrlegend').evaluate(e => e.classList.contains('open')))) await page.click('.vrlegend .vrtoggle');
+}
+
 async function boxes(page, sel) {
   return page.$$eval(sel, els => els.filter(e => e.offsetParent !== null || getComputedStyle(e).position === 'fixed')
     .map(e => { const r = e.getBoundingClientRect(); return { w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 }; })
@@ -106,7 +118,7 @@ async function boxes(page, sel) {
       out[q] = await page.$$eval('#vrmap .leaflet-marker-icon', els => els.map(e => e.getAttribute('title')));
       if (!out[q].some(t => /Barnacle Beauties/.test(t))) throw new Error(`"${q}" did not find Barnacle Beauties: ${out[q].join(', ')}`);
       if (out[q].length >= all) throw new Error(`"${q}" did not filter (${out[q].length}/${all})`);
-      if (!(await page.locator('.vrlegend').evaluate(e => e.classList.contains('open')))) await page.click('.vrlegend .vrtoggle');
+      await settleSearch(page);
     }
     await page.fill('.vrsearch', 'gta 6');
     await page.waitForTimeout(150);
