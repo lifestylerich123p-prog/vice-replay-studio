@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 38,
- "updated": "2026-12-07",
- "sha": "1ee07ca7be66",
+ "version": 40,
+ "updated": "2026-12-08",
+ "sha": "7a85c037aef6",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -763,6 +763,20 @@
     "studio/instagram_upload.py",
     "studio/videoroute.py"
    ]
+  },
+  {
+   "id": "audio-director-dec7",
+   "project": "all-projects",
+   "since": "2026-12-07",
+   "source": "owner Dec 7, 'SHARED AI AUDIO DIRECTOR — AUTONOMOUS AUDIO AND MUSIC SYSTEM'",
+   "scope": "Audio review, music and sound design for Elite Vibes, What If Arena, Vice Replay EN and Vice Replay ES (Vice Replay builds and tests here; other projects run where their files are)",
+   "rule": "Owner Dec 7 'Shared AI audio director'. Goal: the owner no longer listens to every finished video. Additional spending $0: no new subscriptions, purchased credits, payment-method activation or paid credits (ElevenLabs included) without authorization. Start with the smallest practical pilot on EXISTING exports (no unnecessary new renders); keep each soundtrack tied to the exact export SHA-256. Blind validation: known-good + intentionally defective variants, EN and ES, answers hidden from the reviewer, compared with reference assessments; measure false approvals, false rejections, detection, timestamp accuracy, processing time and resources; a separate held-out set before any production approval; critical planted defects must never be falsely cleared; a small test never proves universal listening reliability. Tools in the owner's order: Gemini API (real audio/video understanding, free quota, data handling, commercial terms), Meta Audiobox Aesthetics (measure resources first), VERSA, FFmpeg (mixing, normalization, ducking, fades, clipping, export validation), librosa (beats/sync), Auphonic (comparison only; free output carries a jingle, never a final export), ElevenLabs (existing access only). Music library (Pedro researches; Claude implements): licensed music/SFX with asset id, source URL, license evidence, platforms, mood, tempo, duration, attribution, Content ID notes, usage; API/automation permission checked separately from each asset license; never bypass site restrictions; prefer reusable licensed assets over paid generation. Per-video sound-design plan (opening sound, narration timing, music mood, atmosphere, SFX timestamps, ducking, transitions, ending payoff); alternative mixes only when needed; separate sound identity per channel. Reuse existing Whisper, FFmpeg, narrator identification, loudness and sync tools. No personal information, credentials or sensitive project material to external AI services; review provider retention/training policies. An autonomous audio-review approval type is introduced ONLY after independent validation with documented scope; each approval records export SHA-256, reviewer + model identity and version, audio coverage, technical results, creative assessment, timestamped findings, PASS/FAIL/HOLD and evidence; an AI assessment is never called a human listen; existing owner rejections are never bypassed. Roles: Pedro research, Claude implementation, Maintenance resources/security/isolation (heavy local model runs via heavy-run), My AI Projects adoption review. Normal authorized production continues in parallel; routine research and technical decisions need no approval.",
+   "enforced_by": [
+    "studio/audiodirector.py",
+    "config/audio-director.json",
+    "content/learn/audio-validation/",
+    "docs/AUDIO-DIRECTOR.md"
+   ]
   }
  ],
  "changelog": [
@@ -955,6 +969,16 @@
    "version": 38,
    "date": "2026-12-07",
    "why": "owner Dec 7 Week 2 operations, growth and monetization (week2-ops-growth-dec7)"
+  },
+  {
+   "version": 39,
+   "date": "2026-12-07",
+   "why": "owner Dec 7 shared AI audio director (audio-director-dec7)"
+  },
+  {
+   "version": 40,
+   "date": "2026-12-08",
+   "why": "audio-director-dec7: project all-projects + enforcement files (pilot doc, config, validation results)"
   }
  ],
  "events": []

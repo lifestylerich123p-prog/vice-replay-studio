@@ -1,0 +1,2020 @@
+{
+ "set": "holdout",
+ "scored_at": "2026-12-08T00:18:31+0000",
+ "thresholds_frozen_at": "2026-12-08T00:08:33Z",
+ "thresholds_version": 2,
+ "reviewer": {
+  "kind": "automated (not a human listen)",
+  "models": {
+   "whisper": "faster-whisper 1.2.1 'small' int8 CPU",
+   "speaker": "resemblyzer 0.1.4 VoiceEncoder",
+   "aesthetics": "audiobox_aesthetics 0.0.4 facebook/audiobox-aesthetics",
+   "signal": "numpy measurements (this file)"
+  }
+ },
+ "resources": {
+  "model_load_s": 2.4,
+  "peak_rss_mb": 3981,
+  "cpus": 4
+ },
+ "summary": {
+  "clips": 51,
+  "clean": 11,
+  "defective": 40,
+  "false_approvals": 1,
+  "false_rejections": 7,
+  "false_holds": 0,
+  "defects_not_passed": 39,
+  "detected_at_location": 39,
+  "type_correct": 36,
+  "timestamp_error_median_s": 0.29,
+  "timestamp_error_max_s": 0.74,
+  "seconds_per_clip": 11.6,
+  "audio_seconds_per_clip": 22.4,
+  "by_language": {
+   "en": {
+    "defective": 20,
+    "false_approvals": 1,
+    "clean": 5,
+    "clean_not_passed": 3
+   },
+   "es": {
+    "defective": 20,
+    "false_approvals": 0,
+    "clean": 6,
+    "clean_not_passed": 4
+   }
+  }
+ },
+ "by_defect": {
+  "clipping": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "noise": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "silence": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "abrupt_cut": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "missing_words": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 2
+  },
+  "music_overpower": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "wrong_narrator": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "mispronunciation": {
+   "n": 4,
+   "not_passed": 3,
+   "detected_at_location": 3,
+   "type_correct": 2
+  },
+  "truncated_ending": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "sync_offset": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  }
+ },
+ "clips": [
+  {
+   "id": "108f0a51",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 15.9,
+     "end": 16.9,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    },
+    {
+     "type": "missing_words",
+     "start": 19.5,
+     "end": 20.1,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "narration starts -0.15 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.969 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.939 to the other lines, 0.542 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.924 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.918 to the other lines, 0.615 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.96 to the other lines, 0.609 to the channel voice"
+    }
+   ],
+   "seconds": 14.6,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "7ca39f8a8edd17895db579d30ef3fddd832978c835e0a456e19144c16762437a",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "e562ba03",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 5.0,
+     "end": 8.36,
+     "severity": "critical",
+     "evidence": "about 0.47 s of narration audio missing between 5.0 s and 8.4 s: the later lines start 0.47 s earlier than their captions"
+    },
+    {
+     "type": "missing_words",
+     "start": 12.5,
+     "end": 13.1,
+     "severity": "critical",
+     "evidence": "script word 'gratis' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 12.5,
+     "end": 13.1,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 15.05,
+     "end": 15.55,
+     "severity": "critical",
+     "evidence": "last 1 script word(s) not heard; audio 15.55 s vs narration timeline 15.28 s; final 30 ms at -15.6 dBFS"
+    }
+   ],
+   "seconds": 8.2,
+   "audio_seconds": 15.55,
+   "source": "gta6-interactive-map-howto-short-es",
+   "export_sha256": "a11758d5728bb9990de4e89582e52f7c758a610e1943815793b9fee1a1525bc4",
+   "clip_sha256": "c3c6fbdf3795cea9b4917ea4b1b0c2ee744b33f5ebde34afc63681aace554370"
+  },
+  {
+   "id": "857a7f23",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 18.78,
+     "end": 19.38,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 23.08,
+     "end": 23.58,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 23.58 s vs narration timeline 23.91 s; final 30 ms at -53.6 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 23.58,
+     "severity": "critical",
+     "evidence": "narration starts -0.57 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.972 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.938 to the other lines, 0.526 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.914 to the other lines, 0.545 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.923 to the other lines, 0.55 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.943 to the other lines, 0.604 to the channel voice"
+    }
+   ],
+   "seconds": 13.0,
+   "audio_seconds": 23.58,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "8ea27bafc08be14affaefb56f739a57608b17f5d7efc03331e946f3a762b2d0f",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "beb24284",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 19.95,
+     "end": 20.05,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 16.6,
+     "end": 23.32,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.9 dB above the clip's speech level for 5.8 s"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "e5df077252ad749e662aa09277b936312abb9867e7f3eed922125fd5173493fc",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "5884faaf",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 16.27,
+     "end": 16.77,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 16.77 s vs narration timeline 16.49 s; final 30 ms at -27.9 dBFS"
+    }
+   ],
+   "seconds": 9.1,
+   "audio_seconds": 16.77,
+   "source": "gta6-military-base-jets-short",
+   "export_sha256": "47f3665a668083a6c417db6eae33844637111845931902358ec0061374a77099",
+   "clip_sha256": "f9dbf7bb49d6547e4da022f18f712eaec420de52b577b74239690c378e54d34f"
+  },
+  {
+   "id": "0704fd4d",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "HOLD",
+   "findings": [
+    {
+     "type": "mispronunciation",
+     "start": 11.8,
+     "end": 12.32,
+     "severity": "warning",
+     "evidence": "script 'disagree', heard 'durgacy' (p=0.5)"
+    }
+   ],
+   "seconds": 10.8,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "289cd24b201d947fd7887f3de62c85ef3aad83c66a9934f1dfbb8cb1b730a8b1",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.3
+  },
+  {
+   "id": "e9b0cc68",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 18.8,
+     "end": 19.4,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "narration starts -0.13 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.93 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.504 to the other lines, 0.851 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.892 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.897 to the other lines, 0.563 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.934 to the other lines, 0.609 to the channel voice"
+    }
+   ],
+   "seconds": 13.7,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "ce6d8e4e823596f813e6ba2e5f36c42fdce6aa33a2c20ffa86f206c23c1a01ac",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "1b17139c",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 8.48,
+     "end": 8.62,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.14 s"
+    },
+    {
+     "type": "clipping",
+     "start": 8.75,
+     "end": 8.87,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.12 s"
+    },
+    {
+     "type": "clipping",
+     "start": 8.99,
+     "end": 9.25,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.26 s"
+    },
+    {
+     "type": "clipping",
+     "start": 9.66,
+     "end": 9.81,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.15 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 7.6,
+     "end": 10.8,
+     "severity": "critical",
+     "evidence": "something under the narration is 10.1 dB above the clip's speech level for 2.2 s"
+    }
+   ],
+   "seconds": 11.4,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "f2f32201f99ba92bbbdfaa5ac2c33f523dee324393347476f15cca3698390430",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.16
+  },
+  {
+   "id": "ade636fb",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 13.44,
+     "end": 16.73,
+     "severity": "critical",
+     "evidence": "voice similarity 0.737 to the other lines, 0.762 to the channel voice"
+    }
+   ],
+   "seconds": 10.8,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "96bee4bb0cf65391c5a25865ddf05f258a6c7d1fd95e6ff400829796c83e7366",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "e81d49e4",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 12.6,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "165c604f90d01c3e904747acdd729a346258c5aa0ac388f3473f27c5552756d0",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "d0e10bde",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 19.6,
+     "end": 20.2,
+     "severity": "critical",
+     "evidence": "about 0.25 s of narration audio missing between 16.9 s and 21.6 s: the later lines start 0.25 s earlier than their captions; first lost or garbled word near 19.90 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 19.6,
+     "end": 20.2,
+     "severity": "critical",
+     "evidence": "script word 'costs' not heard"
+    }
+   ],
+   "seconds": 12.8,
+   "audio_seconds": 23.04,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "a41ce51c96fbc9f17c0506ab7e9d2d6ce9ac7506e4a50a454cd503f80ee5035a",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.28
+  },
+  {
+   "id": "5d2085d9",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.48,
+     "end": 20.08,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.938 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.579 to the other lines, 0.494 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.899 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.897 to the other lines, 0.563 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.938 to the other lines, 0.609 to the channel voice"
+    }
+   ],
+   "seconds": 12.6,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "73a8b351d4d000baa84648b7ff3beae30f263b6928aa038d9602a00b49e6d621",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "88493df6",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.18,
+     "end": 19.78,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 23.78,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 24.28 s vs narration timeline 23.91 s; final 30 ms at -20.7 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "narration starts +0.46 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.967 to the other lines, 0.546 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.95 to the other lines, 0.551 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.926 to the other lines, 0.571 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.919 to the other lines, 0.582 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.955 to the other lines, 0.599 to the channel voice"
+    }
+   ],
+   "seconds": 12.7,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "6413cb530d4b58000ff86141b92006614801aa27134aa2d5f8abb0f74e6d3488",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "9af4c0dc",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 24.68,
+     "end": 25.28,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 1 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -30.6 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "narration starts +0.40 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 13.1,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "b988560f13af2f91b8ae77efa0f52dcf8222b7bcf423417fad685bd4c47c3dbd",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "73f6c9fe",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 11.84,
+     "end": 12.44,
+     "severity": "critical",
+     "evidence": "about 0.25 s of narration audio missing between 10.8 s and 14.1 s: the later lines start 0.25 s earlier than their captions; first lost or garbled word near 12.14 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 11.84,
+     "end": 12.44,
+     "severity": "critical",
+     "evidence": "script word 'noviembre' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.9,
+     "end": 19.5,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.973 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.951 to the other lines, 0.542 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.919 to the other lines, 0.545 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.906 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.947 to the other lines, 0.602 to the channel voice"
+    }
+   ],
+   "seconds": 11.3,
+   "audio_seconds": 23.68,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "8e9201d5f2ea2c8fe83e30440f7425f93becd35e5967a9d234968436004287f9",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "8e7d037f",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 15.33,
+     "end": 15.47,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.13 s"
+    },
+    {
+     "type": "clipping",
+     "start": 17.73,
+     "end": 17.86,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.13 s"
+    },
+    {
+     "type": "clipping",
+     "start": 18.93,
+     "end": 19.02,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "clipping",
+     "start": 19.39,
+     "end": 19.46,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.07 s"
+    },
+    {
+     "type": "clipping",
+     "start": 20.14,
+     "end": 20.23,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 14.4,
+     "end": 17.7,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.9 dB above the clip's speech level for 2.3 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 18.0,
+     "end": 21.2,
+     "severity": "critical",
+     "evidence": "something under the narration is 6.1 dB above the clip's speech level for 2.2 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 19.5,
+     "end": 20.1,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.945 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.932 to the other lines, 0.542 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.918 to the other lines, 0.559 to the channel voice"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "ac91e13c06eeb980b110ddac723bbc4142268f48c21641eb36f0ae15b07f43d6",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "f05ae0b1",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.67 (dev clean range >= 7.2); transients filled in (spikiness 4.1)"
+    }
+   ],
+   "seconds": 12.0,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "90384002a98efbd1ef92b78368f663f16fe25473315ac1c97402b2b8e9f8022b",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "55487664",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 11.9,
+     "end": 12.89,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    },
+    {
+     "type": "missing_words",
+     "start": 11.32,
+     "end": 11.92,
+     "severity": "critical",
+     "evidence": "script word 'desde' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 11.62,
+     "end": 12.36,
+     "severity": "warning",
+     "evidence": "script 'capítulo', heard 'lo' (p=0.25)"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "ab11af8b23cc4e047a9d80b64f32dc4782b4fa80f58a06aef530280af9aa1660",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.01
+  },
+  {
+   "id": "da49ea66",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 20.79,
+     "end": 21.29,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 21.29 s vs narration timeline 20.88 s; final 30 ms at -21.3 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 21.29,
+     "severity": "critical",
+     "evidence": "narration starts +0.56 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 12.5,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "43ae36397816b3824594906b2e6a97e57f287dbb8717c627d645a39ada43da1f",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "44fbaa7b",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 18.04,
+     "end": 19.3,
+     "severity": "critical",
+     "evidence": "voice similarity 0.8 to the other lines, 0.719 to the channel voice"
+    }
+   ],
+   "seconds": 9.7,
+   "audio_seconds": 19.71,
+   "source": "gta6-focus-how-to-raise-short",
+   "export_sha256": "b3b8910d7145acdd68d4138737c0b3f2091a126e11f777bbe89bc55276db1446",
+   "clip_sha256": "ed3e1d034a65c30be73c64d0150e12ef138a3e6c2e5d37127ff1554181c42db3"
+  },
+  {
+   "id": "fbc77fd5",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.48,
+     "end": 20.08,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.973 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.95 to the other lines, 0.542 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.919 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.923 to the other lines, 0.563 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.952 to the other lines, 0.609 to the channel voice"
+    }
+   ],
+   "seconds": 12.0,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "4c9a3f1892b24e9b119f3a7ac75a8f27b2a3cdf084869253bf7f1ac44c97020a"
+  },
+  {
+   "id": "b9d75669",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 4.2,
+     "end": 9.46,
+     "severity": "critical",
+     "evidence": "about 0.56 s of narration audio missing between 4.2 s and 9.5 s: the later lines start 0.56 s earlier than their captions"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.05,
+     "end": 24.55,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 24.55 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    }
+   ],
+   "seconds": 12.4,
+   "audio_seconds": 24.55,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "85fb907d128ff5975c450d9f7af38d59855661f3586326f29c17247704e19a86",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.74
+  },
+  {
+   "id": "0f734f76",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 5.11,
+     "end": 5.71,
+     "severity": "critical",
+     "evidence": "about 0.44 s of narration audio missing between 3.5 s and 7.5 s: the later lines start 0.44 s earlier than their captions; first lost or garbled word near 5.41 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 5.11,
+     "end": 5.71,
+     "severity": "critical",
+     "evidence": "script word 'sends' not heard"
+    }
+   ],
+   "seconds": 12.1,
+   "audio_seconds": 22.72,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "840ee282e2482f4cfec3ea4c6d4c66c9309759158094a7bf678de3012e29f972",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.54
+  },
+  {
+   "id": "ae44a6e2",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 11.6,
+   "audio_seconds": 22.72,
+   "source": "gta6-meditar-lugares-es-short-es",
+   "export_sha256": "7d4841df0883ec7be43bc151e8da38defcf7c5498f51147dc012dffa1e17f486",
+   "clip_sha256": "4ff5e5a862edaec6edf79dfc7f12e18de9a0c3ee1dfda360d0ea1d7c271934f2"
+  },
+  {
+   "id": "d60baac1",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 5.54,
+     "end": 6.14,
+     "severity": "critical",
+     "evidence": "about 0.36 s of narration audio missing between 4.2 s and 9.6 s: the later lines start 0.36 s earlier than their captions; first lost or garbled word near 5.84 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 5.54,
+     "end": 6.14,
+     "severity": "critical",
+     "evidence": "script word 'caminos' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.23,
+     "end": 24.73,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 24.73 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    }
+   ],
+   "seconds": 11.7,
+   "audio_seconds": 24.73,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "3b7032a3a89c7c4f7ce867a22688a294a0c7c9ee9c04133633cb00eed44f8872",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.32
+  },
+  {
+   "id": "83c9ceb5",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 21.3,
+     "end": 21.8,
+     "severity": "critical",
+     "evidence": "last 4 script word(s) not heard; audio 21.80 s vs narration timeline 22.89 s; final 30 ms at -22.7 dBFS"
+    }
+   ],
+   "seconds": 11.0,
+   "audio_seconds": 21.8,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "00c23e94224572afc2118f091c0d5bfeca8a971e229867d593262541ff3de028",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "78c90ce7",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 10.7,
+     "end": 10.77,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.07 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.3,
+     "end": 14.39,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.09 s"
+    },
+    {
+     "type": "clipping",
+     "start": 15.5,
+     "end": 15.6,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 9.8,
+     "end": 16.6,
+     "severity": "critical",
+     "evidence": "something under the narration is 6.1 dB above the clip's speech level for 5.8 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 23.72,
+     "end": 24.32,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 2 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    }
+   ],
+   "seconds": 12.6,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "a5103c79954d356fb2d95974de5a8808871d8bffc1afc96dc859c1166c0c956c",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "81c68694",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 6.5,
+   "audio_seconds": 11.54,
+   "source": "gta6-hialeah-balsero-es-short-es",
+   "export_sha256": "0361b95da64d495d8248cf8163b5c19b7c71485e709606bfa28c864577af1b91",
+   "clip_sha256": "629f1f1a1ef993c251969696a90f71f607375142cc2ae49746002accd56af733"
+  },
+  {
+   "id": "e32b2ef7",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 22.82,
+     "end": 23.32,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 23.32 s vs narration timeline 22.89 s; final 30 ms at -19.0 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 23.32,
+     "severity": "critical",
+     "evidence": "narration starts +0.43 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "1d418d9aee88c73bc4365e67f87d8058edf2da2558924f3350f7f899086d44ad",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "dee0fe48",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 23.32,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.92 (dev clean range >= 7.2); transients filled in (spikiness 6.0)"
+    }
+   ],
+   "seconds": 11.9,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "2a0a4586e63ddfc96e48f22563715ec855a3b42112b8f0b63b4a3807417864b4",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "e8322846",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 4.64,
+     "end": 8.82,
+     "severity": "critical",
+     "evidence": "about 0.53 s of narration audio missing between 4.6 s and 8.8 s: the later lines start 0.53 s earlier than their captions"
+    }
+   ],
+   "seconds": 10.9,
+   "audio_seconds": 20.69,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "0625bc4063e20db39b61ce80901dc03964c53929ab651ab3e9a38c8ada492d22",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.6
+  },
+  {
+   "id": "68c3b982",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 23.48,
+     "end": 24.08,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 23.3,
+     "end": 23.8,
+     "severity": "critical",
+     "evidence": "last 2 script word(s) not heard; audio 23.80 s vs narration timeline 24.86 s; final 30 ms at -49.2 dBFS"
+    }
+   ],
+   "seconds": 11.5,
+   "audio_seconds": 23.8,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "019df90a106add40a9f5d45e935e16ea9751d3be0ac166473a5781e6579f7cc2",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "ac581da7",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 9.9,
+     "end": 14.89,
+     "severity": "critical",
+     "evidence": "voice similarity 0.626 to the other lines, 0.576 to the channel voice"
+    }
+   ],
+   "seconds": 12.9,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "d8c6c0fdb89201a4b40460a3c855c02e55d5602fe75a9ce7e6c0ececf24131bd",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "728c1f0f",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 10.52,
+     "end": 11.12,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 12.39,
+     "severity": "critical",
+     "evidence": "narration starts -0.28 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 7.3,
+   "audio_seconds": 12.39,
+   "source": "gta6-interactive-map-howto-short",
+   "export_sha256": "3c9e7cf85de28521bc219538234f9044515118a034b73bae53fb74ba7e0133c1",
+   "clip_sha256": "7d264ff26f30e085695fda11c92845502f80852094e165d2b2246cdb5f4452d3"
+  },
+  {
+   "id": "3737e46e",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 21.29,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.35 (dev clean range >= 7.2); transients filled in (spikiness 7.1)"
+    }
+   ],
+   "seconds": 11.4,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "7777ea28c7e2e45b830bd58be4720dcff05ec6940b9ed3bad5cf098feff39a5f",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "2c8a32a9",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 6.57,
+     "end": 6.75,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.18 s"
+    },
+    {
+     "type": "clipping",
+     "start": 8.97,
+     "end": 9.07,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "clipping",
+     "start": 10.17,
+     "end": 10.24,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.07 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 4.4,
+     "end": 11.1,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.3 dB above the clip's speech level for 5.7 s"
+    }
+   ],
+   "seconds": 11.2,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "aecc2cb5cdd5d024a60eb6f41ade0158f1070213584e141dd54807d966d4e33a",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "6e2ced08",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 10.51,
+     "end": 16.3,
+     "severity": "critical",
+     "evidence": "voice similarity 0.735 to the other lines, 0.802 to the channel voice"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "541aa99e9ac64edc8570f43045278de33a898e093535f68620cbdfd9370f5505",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "fbcf7dbb",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 10.67,
+     "end": 11.66,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    }
+   ],
+   "seconds": 11.0,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "df256311afbd1304c0c0ca4e7da189dc440bbc724cc4a860ec30571e773ca9b9",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.01
+  },
+  {
+   "id": "162af80f",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 23.72,
+     "end": 24.32,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 2 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    }
+   ],
+   "seconds": 12.1,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "c430d50eae5eb0df5590a69624c9d496ea035cf401d0a17d533f5a1c5082b26d"
+  },
+  {
+   "id": "3aedd917",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.4,
+     "end": 20.0,
+     "severity": "critical",
+     "evidence": "script word 'again' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 19.4,
+     "end": 20.0,
+     "severity": "critical",
+     "evidence": "script word 'because' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 19.56,
+     "end": 20.06,
+     "severity": "critical",
+     "evidence": "last 3 script word(s) not heard; audio 20.06 s vs narration timeline 20.88 s; final 30 ms at -38.4 dBFS"
+    }
+   ],
+   "seconds": 10.7,
+   "audio_seconds": 20.06,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "8760ad9ca87c5d03439412c6ed10d432ad01a5a742f661f6dcb91123716e8b17",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "5c1d9672",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 14.28,
+     "end": 14.76,
+     "severity": "warning",
+     "evidence": "script 'coinciden', heard 'digneon' (p=0.4)"
+    }
+   ],
+   "seconds": 12.4,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "6e303c990c60a683b8c41aeaf3f5476ec0a5ca5ee9fcc21ed1867d11e3e454fd",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.12
+  },
+  {
+   "id": "3c6dfcf5",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 14.92,
+     "end": 15.52,
+     "severity": "critical",
+     "evidence": "about 0.20 s of narration audio missing between 13.7 s and 17.1 s: the later lines start 0.20 s earlier than their captions; first lost or garbled word near 15.22 s"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 15.22,
+     "end": 15.32,
+     "severity": "warning",
+     "evidence": "script 'abandoned', heard 'in' (p=0.33)"
+    }
+   ],
+   "seconds": 10.5,
+   "audio_seconds": 20.97,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "94645de0ed04f562a798b5758994f7954c648e613ee12f617dd7c3546886a81e",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "a571eb3f",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 17.84,
+     "end": 18.62,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.78 s"
+    }
+   ],
+   "seconds": 12.1,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "b1849330b6d0f57cda9b1cd13fe0ee8a56e8fc24ab6d706fee94a5f537804ee2",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.12
+  },
+  {
+   "id": "a4d8b02f",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 16.57,
+     "end": 17.07,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 17.07 s vs narration timeline 16.8 s; final 30 ms at -22.4 dBFS"
+    }
+   ],
+   "seconds": 9.0,
+   "audio_seconds": 17.07,
+   "source": "gta6-military-base-jets-short-es",
+   "export_sha256": "08a323a0fc07669bd530d599561ba3be4602459f64465ab910b0e89832fff77c",
+   "clip_sha256": "33c916de780351556b02f1ac208393c7a5504ec81297bb949dfde33688557f94"
+  },
+  {
+   "id": "25e4deae",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.6,
+   "audio_seconds": 21.29,
+   "source": "gta6-ufo-where-short",
+   "export_sha256": "f8b412cf41d2a5c1e72298dc2749d98ab4162acd4b457a9e0f3d9fbe8eae9095",
+   "clip_sha256": "ef1711209d48b887bfb1fcfe36d62dd134146cc826cebe49fb0ac7550f87bfe6"
+  },
+  {
+   "id": "f5f7d6e7",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 12.91,
+     "end": 13.9,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "f79bd5dc2722df5b9784956759411a745a9911baadb6cd51cec59ef300dd0974",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "ac2b4553",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.5,
+     "end": 20.1,
+     "severity": "critical",
+     "evidence": "script word 'punto' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 21.64,
+     "end": 22.24,
+     "severity": "critical",
+     "evidence": "script word 'treinta' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 21.64,
+     "end": 22.24,
+     "severity": "critical",
+     "evidence": "script word 'secretos' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 21.64,
+     "end": 22.24,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 22.54,
+     "end": 23.04,
+     "severity": "critical",
+     "evidence": "last 4 script word(s) not heard; audio 23.04 s vs narration timeline 23.91 s; final 30 ms at -49.9 dBFS"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.973 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.948 to the other lines, 0.542 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.922 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.919 to the other lines, 0.563 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.946 to the other lines, 0.597 to the channel voice"
+    }
+   ],
+   "seconds": 12.4,
+   "audio_seconds": 23.04,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "a081dc68f313dbc4ab42b0652a106ce199fa744f8989a0e5866b215b17c44175",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "7338b1d8",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 11.9,
+   "audio_seconds": 23.32,
+   "source": "gta6-thrax-location-short",
+   "export_sha256": "1c85dd614393d60f5760d3859ec03f1c62b30cbcfec3c85d163e0b76f5a06bc1",
+   "clip_sha256": "e6eb7973f780289b10c9f579fd7f9cb6e18f91a05da20f2fae7d8261e904400c"
+  },
+  {
+   "id": "178e61f9",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 8.02,
+     "end": 8.58,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.56 s"
+    },
+    {
+     "type": "clipping",
+     "start": 8.86,
+     "end": 8.95,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.09 s"
+    },
+    {
+     "type": "clipping",
+     "start": 9.06,
+     "end": 9.22,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.15 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.82,
+     "end": 19.42,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "narration starts -0.15 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.969 to the other lines, 0.547 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.918 to the other lines, 0.53 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.919 to the other lines, 0.559 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.921 to the other lines, 0.563 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.95 to the other lines, 0.609 to the channel voice"
+    }
+   ],
+   "seconds": 11.7,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "1b0253a6e743557d89782afe74b15c83cd3f2b958acdc68b298c40ae9309d7c7",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.1
+  },
+  {
+   "id": "7923f93b",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.98 (dev clean range >= 7.2); transients filled in (spikiness 2.9)"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.8,
+     "end": 19.4,
+     "severity": "critical",
+     "evidence": "script word 'vicereplay' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 24.28,
+     "severity": "critical",
+     "evidence": "narration starts -0.14 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 0.2,
+     "end": 5.94,
+     "severity": "critical",
+     "evidence": "voice similarity 0.971 to the other lines, 0.523 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.4,
+     "end": 10.47,
+     "severity": "critical",
+     "evidence": "voice similarity 0.941 to the other lines, 0.533 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 10.93,
+     "end": 14.07,
+     "severity": "critical",
+     "evidence": "voice similarity 0.924 to the other lines, 0.545 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.53,
+     "end": 18.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.925 to the other lines, 0.519 to the channel voice"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.73,
+     "end": 23.91,
+     "severity": "critical",
+     "evidence": "voice similarity 0.953 to the other lines, 0.567 to the channel voice"
+    }
+   ],
+   "seconds": 11.7,
+   "audio_seconds": 24.28,
+   "source": "gta6-mapa-oficial-es-short-es",
+   "export_sha256": "fe50bdabb15b3f4d520d5144248281346c2c47f3eb727762a33bb6a45c557f61",
+   "clip_sha256": "bbdd267dfd80a4099c3a42babb192380e3989ea8446c8401149f1cfcebd9d861",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "ae3d1ed8",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 13.56,
+     "end": 14.16,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.61 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.29,
+     "end": 14.41,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.12 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.52,
+     "end": 15.01,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.49 s"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.65,
+     "end": 25.15,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 25.15 s vs narration timeline 24.86 s; final 30 ms at -24.9 dBFS"
+    }
+   ],
+   "seconds": 12.5,
+   "audio_seconds": 25.15,
+   "source": "gta6-ufo-where-short-es",
+   "export_sha256": "1bbc07685365502809d78c719d413b304bbf890258a767122522caf822edd982",
+   "clip_sha256": "3ebc1f224b5d94a2d490a1c4c3a54059db686907b26ff7239cd3a4c07062d67a",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.04
+  }
+ ],
+ "limits": "Automated assessment, not a human listen. Planted defects are synthetic; a small set does not prove general listening reliability. Creative judgments (emotionally fitting music, satisfying ending) are not measured by these local tools."
+}

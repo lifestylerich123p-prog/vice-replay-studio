@@ -1,0 +1,1455 @@
+{
+ "set": "holdout2",
+ "scored_at": "2026-12-08T00:43:19+0000",
+ "thresholds_frozen_at": "2026-12-08T00:33:58Z",
+ "thresholds_version": 3,
+ "reviewer": {
+  "kind": "automated (not a human listen)",
+  "models": {
+   "whisper": "faster-whisper 1.2.1 'small' int8 CPU",
+   "speaker": "resemblyzer 0.1.4 VoiceEncoder",
+   "aesthetics": "audiobox_aesthetics 0.0.4 facebook/audiobox-aesthetics",
+   "signal": "numpy measurements (this file)"
+  }
+ },
+ "resources": {
+  "model_load_s": 2.2,
+  "peak_rss_mb": 3994,
+  "cpus": 4
+ },
+ "summary": {
+  "clips": 56,
+  "clean": 16,
+  "defective": 40,
+  "false_approvals": 4,
+  "false_rejections": 2,
+  "false_holds": 0,
+  "defects_not_passed": 36,
+  "detected_at_location": 35,
+  "type_correct": 32,
+  "timestamp_error_median_s": 0.19,
+  "timestamp_error_max_s": 2.4,
+  "seconds_per_clip": 9.9,
+  "audio_seconds_per_clip": 19.2,
+  "by_language": {
+   "en": {
+    "defective": 20,
+    "false_approvals": 2,
+    "clean": 8,
+    "clean_not_passed": 1
+   },
+   "es": {
+    "defective": 20,
+    "false_approvals": 2,
+    "clean": 8,
+    "clean_not_passed": 1
+   }
+  }
+ },
+ "by_defect": {
+  "clipping": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "noise": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "silence": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "abrupt_cut": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "missing_words": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 3,
+   "type_correct": 1
+  },
+  "music_overpower": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 3
+  },
+  "wrong_narrator": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "mispronunciation": {
+   "n": 4,
+   "not_passed": 0,
+   "detected_at_location": 0,
+   "type_correct": 0
+  },
+  "truncated_ending": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "sync_offset": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  }
+ },
+ "clips": [
+  {
+   "id": "9739735b",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.6,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "45ed012f81659cd4d3f8eaf9f5f8bffd798f5fcc2f1cc76f75abe205937a37ed",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "aa90b184",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 5.56,
+     "end": 6.56,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    },
+    {
+     "type": "missing_words",
+     "start": 5.18,
+     "end": 5.78,
+     "severity": "critical",
+     "evidence": "script word 'junto' not heard"
+    }
+   ],
+   "seconds": 8.3,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "e88b40c0b2bef93032b57b4026d71b1bf2a41b2b06546308e75713f04f86dbd4",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "ae2c4456",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 16.66,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.76 (dev clean range >= 7.2); transients filled in (spikiness 6.4)"
+    }
+   ],
+   "seconds": 8.9,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "b77f75507305796998b9735d610797869ee3b92c9a5b75a3891ca42fb63e87ac",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "a524d1eb",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 16.6,
+   "audio_seconds": 30.14,
+   "source": "gta6-fuerza-gimnasios-es-short-es",
+   "export_sha256": "a20c7fa2eee23df58e1d57491fb91dbc996d2b07dbd4e1ea63dbaaf0118b8473",
+   "clip_sha256": "ca77565e8757c683537d0bd21312952a102b6f930e7ea3808e50062e6567576d"
+  },
+  {
+   "id": "aa93571e",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 5.74,
+     "end": 6.34,
+     "severity": "critical",
+     "evidence": "about 0.52 s of narration audio missing between 4.2 s and 8.1 s: the later lines start 0.52 s earlier than their captions; first lost or garbled word near 6.04 s"
+    }
+   ],
+   "seconds": 7.5,
+   "audio_seconds": 15.05,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "562127e30071ef7ae6e245564926025be1a0433ffc0d634d6fa74fd01010a946",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "72a9d453",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 8.58,
+     "end": 11.22,
+     "severity": "critical",
+     "evidence": "about 0.56 s of narration audio missing between 8.6 s and 11.2 s: the later lines start 0.56 s earlier than their captions"
+    }
+   ],
+   "seconds": 8.5,
+   "audio_seconds": 14.95,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "3f0401549a4add12d53cf715e772117cc1c266e65c2fc69d0d92d62f1a311eda",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 1.82
+  },
+  {
+   "id": "bd3a639e",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 9.2,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "1c25d2b5513ce55b80e17cab5b99b205b74159b3157cd1080292142bde50a01c",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "b3c03260",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 15.55,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.88 (dev clean range >= 7.2); transients filled in (spikiness 4.2)"
+    }
+   ],
+   "seconds": 8.1,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "f712874244702031449631696152492709ef541b5aa18516f94fcf689aefeece",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "1fcffad9",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 6.12,
+     "end": 6.48,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.36 s"
+    },
+    {
+     "type": "clipping",
+     "start": 6.62,
+     "end": 6.79,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.17 s"
+    },
+    {
+     "type": "clipping",
+     "start": 7.32,
+     "end": 7.4,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 5.2,
+     "end": 8.5,
+     "severity": "critical",
+     "evidence": "something under the narration is 11.2 dB above the clip's speech level for 2.3 s"
+    }
+   ],
+   "seconds": 7.9,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "1fe9156ae3f34adcb7735e9f543a9525ad2b5fada229ea643a56b363f8ae97b3",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.06
+  },
+  {
+   "id": "d4936308",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 7.8,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "40b745b944627b0795fe890bed733003faa7e325020ae2628fe905d093de5218",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "3046872c",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 25.26,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.9 (dev clean range >= 7.2); transients filled in (spikiness 4.1)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 4.5,
+     "end": 6.36,
+     "severity": "critical",
+     "evidence": "voice similarity 0.839 to the other lines, 0.662 to the channel voice"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "4fc198ec29070b11c68f8c01939a81bf1bea35fe9ad4838d242028fcdabdb509",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "96516c4a",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 4.76,
+     "end": 7.92,
+     "severity": "critical",
+     "evidence": "about 0.42 s of narration audio missing between 4.8 s and 7.9 s: the later lines start 0.42 s earlier than their captions"
+    }
+   ],
+   "seconds": 9.2,
+   "audio_seconds": 16.69,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "c828db9e03c0d5a2e92e7b45dd15d169afd979641638eca80ec58cac78db5fee",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "ef3c2760",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 9.1,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "b7bba0711ac0cf6051055cadcd49da1823238560c82142c8d88c27fba7e1f691"
+  },
+  {
+   "id": "25070fdf",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 6.81,
+     "end": 11.63,
+     "severity": "critical",
+     "evidence": "voice similarity 0.573 to the other lines, 0.505 to the channel voice"
+    }
+   ],
+   "seconds": 13.3,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "14c72da71e48fdf6fc44db7fe1d49a0f455b29b0a20e0b262159e7b23cd8e556",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "fd7cc852",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 14.24,
+     "end": 14.84,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 13.82,
+     "end": 14.32,
+     "severity": "critical",
+     "evidence": "last 3 script word(s) not heard; audio 14.32 s vs narration timeline 15.26 s; final 30 ms at -16.3 dBFS"
+    }
+   ],
+   "seconds": 7.9,
+   "audio_seconds": 14.32,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "b3f37ddf10dde3e02dfc584df41efe9858a2406d2261466c6a377146bfcdd314",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "da09d3db",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 18.77,
+     "end": 19.76,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.81,
+     "end": 19.41,
+     "severity": "critical",
+     "evidence": "script word 'primero' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.81,
+     "end": 19.41,
+     "severity": "critical",
+     "evidence": "script word 'cochera' not heard"
+    }
+   ],
+   "seconds": 12.3,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "3e1dee1cb125a0bd3546a77713893f0d546365af2f514f77170d13a14c09199c",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "aef4844a",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 8.5,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "0c59b1b68ca501bedf2b11b2b74b1c373e00e2fad31bba98f8ab8ed154a9900d"
+  },
+  {
+   "id": "43ff4a55",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 12.56,
+     "end": 14.5,
+     "severity": "critical",
+     "evidence": "about 0.36 s of narration audio missing between 12.6 s and 14.5 s: the later lines start 0.36 s earlier than their captions"
+    },
+    {
+     "type": "missing_words",
+     "start": 10.74,
+     "end": 11.34,
+     "severity": "critical",
+     "evidence": "script word 'finish' not heard"
+    }
+   ],
+   "seconds": 8.7,
+   "audio_seconds": 16.4,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "24981153122200768e8b307cbf842f354568ff45c62ce76c8a044e7c201e512d",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.32
+  },
+  {
+   "id": "45c1e8dd",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 4.14,
+     "end": 4.74,
+     "severity": "critical",
+     "evidence": "about 0.57 s of narration audio missing between 3.7 s and 6.8 s: the later lines start 0.57 s earlier than their captions; first lost or garbled word near 4.44 s"
+    }
+   ],
+   "seconds": 8.9,
+   "audio_seconds": 16.06,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "e762299d0fd10c60702206506c7ae7bd82d94edda9cae3b8e547444dc89f80fd",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.48
+  },
+  {
+   "id": "4ae54ce7",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 12.11,
+     "end": 12.2,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.51,
+     "end": 14.58,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 10.0,
+     "end": 14.5,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.4 dB above the clip's speech level for 3.5 s"
+    }
+   ],
+   "seconds": 8.9,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "44afaa0fda6f3d40df3f8be96cb9d182b777f3fe7fd820f53c4e6f030e866d33",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "798260ce",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 23.22,
+     "end": 23.82,
+     "severity": "critical",
+     "evidence": "script word 'abajo' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 23.42,
+     "end": 23.92,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 23.92 s vs narration timeline 24.81 s; final 30 ms at -13.1 dBFS"
+    }
+   ],
+   "seconds": 12.3,
+   "audio_seconds": 23.92,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "51f306d998aaa4821e2ed9afab87b02bc957881c97968324285ba42d19ce49d5",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "262f7754",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 17.11,
+     "severity": "critical",
+     "evidence": "narration starts +0.48 s against the caption timeline (dev clean centre 0.1 s)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 14.81,
+     "end": 16.69,
+     "severity": "critical",
+     "evidence": "voice similarity 0.806 to the other lines, 0.652 to the channel voice"
+    }
+   ],
+   "seconds": 8.7,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "90502c8f859ddeedfbf43cfe96a6ff47f94d853bae4f01526df16e2480167d5a",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "11b1d38b",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.1,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "0c2ea6dc595d4ba3b1de55708a2478296e355182a597c212a2aec9a68a7b6f8a"
+  },
+  {
+   "id": "a5176387",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 16.66,
+     "severity": "critical",
+     "evidence": "narration starts +0.47 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 9.1,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "1fd7531968dd63c418cf8c8c0f047e69bf52f750895709a8e01a5fe670828eb9",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "beda6859",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.9,
+   "audio_seconds": 23.83,
+   "source": "gta6-xbox-storage-know-first-short",
+   "export_sha256": "efcec43edc0a39aa4c5efe711d86b72c9c5b0a3416aecd88e38099697f8630ee",
+   "clip_sha256": "fc3c363a72a004ad2f31fa140520b7144ab53d4f7a1a3554f7f9f3f588600bf5"
+  },
+  {
+   "id": "9d91c92e",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 17.11,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.97 (dev clean range >= 7.2); transients filled in (spikiness 5.3)"
+    }
+   ],
+   "seconds": 8.7,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "21ebb0d6dded17dd5fd2959de314a03d1f44553f1ecccfeb79bd700f29eb1a97",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "74ba5afd",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 19.25,
+     "end": 19.6,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.35 s"
+    },
+    {
+     "type": "clipping",
+     "start": 20.34,
+     "end": 20.42,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "clipping",
+     "start": 20.59,
+     "end": 20.68,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.09 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 18.5,
+     "end": 21.7,
+     "severity": "critical",
+     "evidence": "something under the narration is 8.7 dB above the clip's speech level for 2.2 s"
+    }
+   ],
+   "seconds": 12.0,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "a0022c130b54d443a44b651c61bf894ca94756a0ea4c74335aa915d346dcc6cb",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.07
+  },
+  {
+   "id": "ab632c4a",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 8.46,
+     "end": 9.06,
+     "severity": "critical",
+     "evidence": "script word 'ciervo' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 8.46,
+     "end": 9.06,
+     "severity": "critical",
+     "evidence": "script word 'muerto' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 8.46,
+     "end": 9.06,
+     "severity": "critical",
+     "evidence": "script word 'noche' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 8.5,
+     "end": 11.23,
+     "severity": "critical",
+     "evidence": "voice similarity 0.568 to the other lines, 0.554 to the channel voice"
+    }
+   ],
+   "seconds": 7.0,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "625e31626c1e1be23cdfd368033b8d8dbe7a869b1f0b0df774e19d00ab384c9b",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "a010f50e",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 6.96,
+     "end": 11.6,
+     "severity": "critical",
+     "evidence": "about 0.56 s of narration audio missing between 7.0 s and 11.6 s: the later lines start 0.56 s earlier than their captions"
+    }
+   ],
+   "seconds": 12.2,
+   "audio_seconds": 24.66,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "8c663821f27ceee204c2a31afff4d9c96ea178507a1691a55e2777bd105fde86",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 2.4
+  },
+  {
+   "id": "f92e80a2",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 11.2,
+   "audio_seconds": 21.67,
+   "source": "gta6-white-fox-where-short-es",
+   "export_sha256": "5e935f58d2759acb77e982b72f9f65ac9d86870b88f16ffe8a97c370522b621a",
+   "clip_sha256": "ee29fdfd3146e9cd07fbcf724178908143f0a463ed616dbb291d46affa4aa44a"
+  },
+  {
+   "id": "13e5c44a",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 24.38,
+     "end": 24.98,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 25.26,
+     "severity": "critical",
+     "evidence": "narration starts +0.52 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 13.7,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "b9c1241f7893a8ba006c8a76e59f0513b3013ec546d1d2aa030baf813e3030c4",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "31f0cab0",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 11.9,
+   "audio_seconds": 21.4,
+   "source": "gta6-alligators-where-short",
+   "export_sha256": "276010e0515013f505dfee516406fbdcef80d1d67d951f9642cd327095ecc27d",
+   "clip_sha256": "1060e17153ce14c8392a31d88bfbff63328a8359e754e792b98fb5ac54252d04"
+  },
+  {
+   "id": "05e98052",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 7.7,
+   "audio_seconds": 14.49,
+   "source": "gta6-hunting-where-short",
+   "export_sha256": "6b517520bf0eee0d6fa99ca003d79d2e39ce8a65a8278b7c441eb8784b61229d",
+   "clip_sha256": "fd6ba68005f14a7dce8e99522477c0aeb394b6a1a6f77e61233d6c50661354d1"
+  },
+  {
+   "id": "0085ba6b",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 15.22,
+     "end": 15.82,
+     "severity": "critical",
+     "evidence": "script word 'because' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 15.14,
+     "end": 15.64,
+     "severity": "critical",
+     "evidence": "last 3 script word(s) not heard; audio 15.64 s vs narration timeline 16.69 s; final 30 ms at -22.7 dBFS"
+    }
+   ],
+   "seconds": 8.2,
+   "audio_seconds": 15.64,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "209c0946915c5c117e24bde11682fb9ec50da008b3a89994dff79630f3cf6366",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "ed2f0efc",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.1,
+   "audio_seconds": 18.37,
+   "source": "gta6-mercado-pulgas-es-short-es",
+   "export_sha256": "4997a7720462744322f653fd566fb2c1a80f67bee15cb4118ee23c7011923a27",
+   "clip_sha256": "8ffda3f89ba4c91a1cd42ac6f36065f57042b0e83d6bf31cb6f8430af8d8694c"
+  },
+  {
+   "id": "98488ca7",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 14.38,
+     "end": 14.98,
+     "severity": "critical",
+     "evidence": "about 0.41 s of narration audio missing between 12.2 s and 16.9 s: the later lines start 0.41 s earlier than their captions; first lost or garbled word near 14.68 s"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 14.68,
+     "end": 15.02,
+     "severity": "warning",
+     "evidence": "script 'teléfono', heard 'de' (p=0.46)"
+    }
+   ],
+   "seconds": 12.3,
+   "audio_seconds": 24.76,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "32ae3091b22defdcd217c5af6e5a86703536b70e0b59af74b219fe1c52916a41",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "be22c099",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 7.8,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "2c7c005a0aa023a8947ffa2ed15899e55d6f020f87e613f2d78073e574dccf1d"
+  },
+  {
+   "id": "3cf98e44",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.0,
+   "audio_seconds": 24.3,
+   "source": "gta6-bank-vault-how-short",
+   "export_sha256": "f04d4e23b0f97c42032d1cf64c20f67909ed5d33ccc149a9db6acb08be5cf86e",
+   "clip_sha256": "e2a30ab393027e208e7e94c760af0bd9b567247021aae7a7dab8d7070017afe6"
+  },
+  {
+   "id": "9eaa5b11",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.8,
+   "audio_seconds": 27.07,
+   "source": "gta6-3-lugares-secretos-es-short-es",
+   "export_sha256": "8a7bfbfb0534d7487bc56ea1e13d76fd3979db0a01c9987afa038ea667e353d9",
+   "clip_sha256": "986354f73ee9b75ed4a134c07a4a4e215e15ac7449b2a598aaeaa2bba87f7500"
+  },
+  {
+   "id": "60f621eb",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 4.88,
+     "end": 4.94,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.06 s"
+    },
+    {
+     "type": "clipping",
+     "start": 7.28,
+     "end": 7.35,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.07 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 4.0,
+     "end": 7.2,
+     "severity": "critical",
+     "evidence": "something under the narration is 4.8 dB above the clip's speech level for 2.2 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 7.6,
+     "end": 10.6,
+     "severity": "critical",
+     "evidence": "something under the narration is 4.8 dB above the clip's speech level for 2.0 s"
+    }
+   ],
+   "seconds": 7.5,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "3bca7c91f65ec5c99f81348447c93c1a89bb8c10363c456461c89743d0aaff81",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "6d64c2d5",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "music_overpower",
+     "start": 11.1,
+     "end": 17.11,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.5 dB above the clip's speech level for 5.1 s"
+    }
+   ],
+   "seconds": 8.9,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "3ebce6b8470693134e32517cd7e12c5a6591eb43b48b673911359eba2a21bfcd",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "c1989898",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 5.07,
+     "end": 5.14,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "clipping",
+     "start": 5.74,
+     "end": 5.89,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.15 s"
+    },
+    {
+     "type": "clipping",
+     "start": 6.05,
+     "end": 6.27,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.22 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 4.1,
+     "end": 7.3,
+     "severity": "critical",
+     "evidence": "something under the narration is 10.4 dB above the clip's speech level for 2.2 s"
+    }
+   ],
+   "seconds": 8.5,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "927d8e408ea373408cd9b29692d9f5d6a8bec2644db7c8322df2e7e3ebad0b32",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.19
+  },
+  {
+   "id": "394fa59f",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 7.61,
+     "end": 7.66,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.05 s"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 6.81,
+     "end": 11.63,
+     "severity": "critical",
+     "evidence": "voice similarity 0.73 to the other lines, 0.647 to the channel voice"
+    }
+   ],
+   "seconds": 12.6,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "5523953d59e369fc3bff689b32bae74df424756f3188d8946d7c347e7a64c7da",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "faac61f7",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 13.32,
+     "end": 13.92,
+     "severity": "critical",
+     "evidence": "about 0.55 s of narration audio missing between 11.3 s and 14.4 s: the later lines start 0.55 s earlier than their captions; first lost or garbled word near 13.62 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 13.32,
+     "end": 13.92,
+     "severity": "critical",
+     "evidence": "script word 'later' not heard"
+    }
+   ],
+   "seconds": 8.6,
+   "audio_seconds": 16.51,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "3e5309afdc9ed1a380352e756944197fdfe24800aaab806596d12c8443785758",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.4
+  },
+  {
+   "id": "e1391579",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 9.4,
+   "audio_seconds": 19.07,
+   "source": "gta6-map-size-scale-short",
+   "export_sha256": "0fc33c1f276eed21eeb7d760b2e198225dad51cce1ffaeac5c138901c6a80f05",
+   "clip_sha256": "a33ba9207967861c614f74b86fa6ce3e43681382d407fed234134b49db916af2"
+  },
+  {
+   "id": "b183d92b",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 16.49,
+     "end": 17.09,
+     "severity": "critical",
+     "evidence": "script word 'hasta' not heard"
+    }
+   ],
+   "seconds": 11.3,
+   "audio_seconds": 21.55,
+   "source": "gta6-ghost-ship-where-short-es",
+   "export_sha256": "1e739fae602c9d9851056251556ebc5c8130339c2a125e01cc5c88e4860c098b",
+   "clip_sha256": "63e4cdfb4c36640e05fea0a94d614c26f46a51d06b76f22116392412c7ab5453"
+  },
+  {
+   "id": "857a9c71",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 5.52,
+     "end": 6.52,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    },
+    {
+     "type": "missing_words",
+     "start": 5.12,
+     "end": 5.72,
+     "severity": "critical",
+     "evidence": "script word 'them' not heard"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 5.42,
+     "end": 5.82,
+     "severity": "warning",
+     "evidence": "script 'garage', heard 'a' (p=0.27)"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 4.63,
+     "end": 7.41,
+     "severity": "critical",
+     "evidence": "voice similarity 0.8 to the other lines, 0.739 to the channel voice"
+    }
+   ],
+   "seconds": 8.7,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "cc2634d5b8521b713283102be2620919af6bd0878cd9ee07c64d14469bef60cd",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "99315f4a",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 4.63,
+     "end": 7.41,
+     "severity": "critical",
+     "evidence": "voice similarity 0.692 to the other lines, 0.784 to the channel voice"
+    }
+   ],
+   "seconds": 8.4,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "5afee1e37dbd942dffc55d17a1a2c916498905299229a1f519ab45be48561c3b",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "b9e6b2ba",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 14.86,
+     "end": 15.46,
+     "severity": "critical",
+     "evidence": "script word 'porque' not heard"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 15.55,
+     "severity": "critical",
+     "evidence": "narration starts +0.44 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 6.8,
+   "audio_seconds": 15.55,
+   "source": "gta6-skunk-ape-where-short-es",
+   "export_sha256": "9c5dfba79e136197d7ad3c90eb7dc951d077376bc66e800fb61ee22aef11975e",
+   "clip_sha256": "a616e3c3b3114adc1aa0b3aa5eab624bb8f883f77cca8370d5e901999c24e651",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "f2899fa7",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 12.3,
+   "audio_seconds": 25.26,
+   "source": "gta6-comprar-casas-es-short-es",
+   "export_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e",
+   "clip_sha256": "737e83623fae56643ee27b99e9160ce29bc0b18a5dc40e7402d6b1b31c13ed35",
+   "detected": false,
+   "type_correct": false
+  },
+  {
+   "id": "120fe9ee",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 13.9,
+     "end": 14.5,
+     "severity": "critical",
+     "evidence": "script word 'because' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 14.66,
+     "end": 15.16,
+     "severity": "critical",
+     "evidence": "last 5 script word(s) not heard; audio 15.16 s vs narration timeline 16.23 s; final 30 ms at -13.3 dBFS"
+    }
+   ],
+   "seconds": 7.0,
+   "audio_seconds": 15.16,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "db34c4d9902ae71288fa68c857c6888d6df92be314989077c4b589e3086d81a2",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "28c543cf",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 18.01,
+     "severity": "critical",
+     "evidence": "narration starts -0.28 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 9.0,
+   "audio_seconds": 18.01,
+   "source": "gta6-garage-locations-short",
+   "export_sha256": "7bbd78b56c8f9efc598a1df6edff42037cbd2b34d23291eebe42f2d82d4efa38",
+   "clip_sha256": "431e1df51f9f2ec629abd3e95f54f26a668572207e3991ba38942d496d24d060"
+  },
+  {
+   "id": "1e687a9c",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 11.4,
+   "audio_seconds": 23.04,
+   "source": "gta6-con-amigos-es-short-es",
+   "export_sha256": "62a82e973a4c19909e020e4d7c9e9a6c734b7febc92cb5b5580733bacfee0015",
+   "clip_sha256": "cbecd0946776d95acb4826e7da968f0988380acf414554aef8e8b550253e3341"
+  },
+  {
+   "id": "a8d2f8a6",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 3.63,
+     "end": 6.81,
+     "severity": "critical",
+     "evidence": "voice similarity 0.744 to the other lines, 0.761 to the channel voice"
+    }
+   ],
+   "seconds": 8.6,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "acb4cb9f5df98f62da692ca39deb0409c8a1940f8d56a13c90fc0565ef5b8078",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "a075d7fe",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 4.72,
+     "end": 5.72,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    }
+   ],
+   "seconds": 9.2,
+   "audio_seconds": 16.66,
+   "source": "gta6-white-fox-where-short",
+   "export_sha256": "0e8b1f80de52a33657f361044a93ba6ea1f80546ca338979a3a758de9077f60e",
+   "clip_sha256": "6b89f0fcefcde9cd67da991bd8479a4c922f4c7d9c4e944c2ccb851abf2456d5",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "d6d269a6",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 9.68,
+     "end": 9.97,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.29 s"
+    },
+    {
+     "type": "clipping",
+     "start": 10.14,
+     "end": 10.39,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.25 s"
+    },
+    {
+     "type": "clipping",
+     "start": 10.64,
+     "end": 11.09,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.45 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 8.8,
+     "end": 12.1,
+     "severity": "critical",
+     "evidence": "something under the narration is 11.6 dB above the clip's speech level for 2.3 s"
+    }
+   ],
+   "seconds": 8.9,
+   "audio_seconds": 17.11,
+   "source": "gta6-sell-cars-where-short",
+   "export_sha256": "85ad1d35da145325150a3643962aa20818156767d3bcd58512761656f39e5ebc",
+   "clip_sha256": "6d769b15e1c5b8c84d4402921d0ba2d28952adc78db2d8bcbb7b90a3ab36dad4",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.06
+  }
+ ],
+ "limits": "Automated assessment, not a human listen. Planted defects are synthetic; a small set does not prove general listening reliability. Creative judgments (emotionally fitting music, satisfying ending) are not measured by these local tools."
+}

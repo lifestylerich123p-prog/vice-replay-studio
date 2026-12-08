@@ -1,0 +1,1507 @@
+{
+ "set": "dev",
+ "scored_at": "2026-12-08T00:33:58+0000",
+ "thresholds_frozen_at": "2026-12-08T00:08:33Z",
+ "thresholds_version": 2,
+ "reviewer": {
+  "kind": "automated (not a human listen)",
+  "models": {
+   "whisper": "faster-whisper 1.2.1 'small' int8 CPU",
+   "speaker": "resemblyzer 0.1.4 VoiceEncoder",
+   "aesthetics": "audiobox_aesthetics 0.0.4 facebook/audiobox-aesthetics",
+   "signal": "numpy measurements (this file)"
+  }
+ },
+ "resources": {
+  "model_load_s": 2.3,
+  "peak_rss_mb": 3766,
+  "cpus": 4
+ },
+ "summary": {
+  "clips": 50,
+  "clean": 10,
+  "defective": 40,
+  "false_approvals": 0,
+  "false_rejections": 0,
+  "false_holds": 1,
+  "defects_not_passed": 40,
+  "detected_at_location": 40,
+  "type_correct": 37,
+  "timestamp_error_median_s": 0.18,
+  "timestamp_error_max_s": 0.83,
+  "seconds_per_clip": 12.3,
+  "audio_seconds_per_clip": 24.2,
+  "by_language": {
+   "en": {
+    "defective": 20,
+    "false_approvals": 0,
+    "clean": 5,
+    "clean_not_passed": 0
+   },
+   "es": {
+    "defective": 20,
+    "false_approvals": 0,
+    "clean": 5,
+    "clean_not_passed": 1
+   }
+  }
+ },
+ "by_defect": {
+  "clipping": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "noise": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "silence": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "abrupt_cut": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "missing_words": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 2
+  },
+  "music_overpower": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "wrong_narrator": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "mispronunciation": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 3
+  },
+  "truncated_ending": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  },
+  "sync_offset": {
+   "n": 4,
+   "not_passed": 4,
+   "detected_at_location": 4,
+   "type_correct": 4
+  }
+ },
+ "clips": [
+  {
+   "id": "14a0f9e7",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 9.68,
+     "end": 9.74,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.07 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 11.2,
+     "end": 14.4,
+     "severity": "critical",
+     "evidence": "something under the narration is 4.4 dB above the clip's speech level for 2.2 s"
+    },
+    {
+     "type": "abrupt_cut",
+     "start": 18.48,
+     "end": 22.84,
+     "severity": "critical",
+     "evidence": "about 0.51 s of narration audio missing between 18.5 s and 22.8 s: the later lines start 0.51 s earlier than their captions"
+    }
+   ],
+   "seconds": 16.2,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "babf15fc52ba90ea2dcb3afeafc4b546b31f4f2b88f8431eecac01e2d650b813",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "2a96fb1a",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 21.27,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 4.75 (dev clean range >= 7.2); transients filled in (spikiness 5.2)"
+    }
+   ],
+   "seconds": 11.0,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "9f1fc9819fef47b32eb0e8b8480e016bb699a46e3ae67c73ee8eca7316860b44",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "72fdf202",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 8.0,
+   "audio_seconds": 14.89,
+   "source": "gta6-barber-shop-where-short-es",
+   "export_sha256": "320c9ef8474b8a92a821f1f92487310e2d3475a7c34d322c7da88487c292d64e",
+   "clip_sha256": "90447ad14566b35e730058f06a6ac48f01a995e2d27208479880cecc0810c003"
+  },
+  {
+   "id": "66d22876",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "HOLD",
+   "findings": [
+    {
+     "type": "mispronunciation",
+     "start": 7.7,
+     "end": 8.08,
+     "severity": "warning",
+     "evidence": "script 'supported', heard 'setrapud' (p=0.35)"
+    }
+   ],
+   "seconds": 12.8,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "d24567ed6f5072fefcd132afb158972c04a092299c0c140f147bdcb64b76e385",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.18
+  },
+  {
+   "id": "8ca81811",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 10.61,
+     "end": 10.71,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.21,
+     "end": 14.31,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 8.2,
+     "end": 15.3,
+     "severity": "critical",
+     "evidence": "something under the narration is 6.7 dB above the clip's speech level for 6.1 s"
+    }
+   ],
+   "seconds": 12.8,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "1627aaf82a57802e25a32a30edd4fd10ec76717b3b2e83baa9cce38e0db0b95a",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "4720771f",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 18.96,
+     "end": 19.56,
+     "severity": "critical",
+     "evidence": "about 0.76 s of narration audio missing between 18.3 s and 22.6 s: the later lines start 0.76 s earlier than their captions; first lost or garbled word near 19.26 s"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 19.26,
+     "end": 19.7,
+     "severity": "warning",
+     "evidence": "script 'juegos', heard 'jojeus' (p=0.57)"
+    }
+   ],
+   "seconds": 13.4,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "ff6a5f7beae905071d3c92be41d561a6c0f7e5c39c3f09083826ec8218bbd59d",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.26
+  },
+  {
+   "id": "e2257159",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 12.15,
+     "end": 23.27,
+     "severity": "critical",
+     "evidence": "voice similarity 0.565 to the other lines, 0.564 to the channel voice"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "2384d36a14d0bcc358a0fb61a39c148c4d1eadb493871d7c82892958e48b64b8",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "230d977e",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.7,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "212cf0379746adc56eb4fbae41b8273aefbc9ac9dc1ec92d9e6d4b99bd7edf91"
+  },
+  {
+   "id": "d1bc52d9",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 5.07,
+     "end": 6.06,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    }
+   ],
+   "seconds": 12.7,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "baaeb7432bc56ac3dfa389d6f12611b2c86630db92236bd82efb48c40f5a5bde",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "6e36aab0",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 10.48,
+     "end": 11.08,
+     "severity": "critical",
+     "evidence": "about 0.41 s of narration audio missing between 10.3 s and 18.6 s: the later lines start 0.41 s earlier than their captions; first lost or garbled word near 10.78 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 10.48,
+     "end": 11.08,
+     "severity": "critical",
+     "evidence": "script word 'tracker' not heard"
+    }
+   ],
+   "seconds": 11.2,
+   "audio_seconds": 20.83,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "fd69eda2cb93ce9330dc725c3d54a89c5baacca35c6a8ef360cd14778f2f1098",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.12
+  },
+  {
+   "id": "dd2e1609",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 2.97,
+     "end": 8.16,
+     "severity": "critical",
+     "evidence": "voice similarity 0.728 to the other lines, 0.773 to the channel voice"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "f0be20bd14bb97975cfe8871edadded8175b54b8fc39ab1c4777b64079ccea5e",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "8cdb305f",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 26.54,
+     "severity": "critical",
+     "evidence": "narration starts +0.42 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 14.4,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "eaa95de5b346733595e0c5b197edefee32cd082e69e0d26299e54999370b20f5",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "47469a4d",
+   "lang": "en",
+   "defect": "mispronunciation",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 7.48,
+     "end": 8.08,
+     "severity": "critical",
+     "evidence": "script word 'guides' not heard"
+    }
+   ],
+   "seconds": 10.5,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "6e6db7ac7ca0dde03272c0145d6e68ae88fbc7cb0ba7bc3a085032f32a04900e",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "b4d66a3a",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 7.3,
+     "end": 7.9,
+     "severity": "critical",
+     "evidence": "about 0.28 s of narration audio missing between 4.1 s and 8.6 s: the later lines start 0.28 s earlier than their captions; first lost or garbled word near 7.60 s"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 16.02,
+     "end": 17.14,
+     "severity": "warning",
+     "evidence": "script 'segundo', heard 'mbps' (p=0.57)"
+    }
+   ],
+   "seconds": 13.3,
+   "audio_seconds": 26.7,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "0a98c8585cf3de04bbeac34bc698141f6e0fa5ca3e9aa3abeeca008ce98585cd",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "6a50df4d",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.4,
+   "audio_seconds": 20.29,
+   "source": "gta6-dinero-del-loro-es-short-es",
+   "export_sha256": "b31ad7ca075b190325a3d6972a0d5175670a97101dd66b16e8b4e2dec320e2ed",
+   "clip_sha256": "665a894d696cd9401f46b60c34fd8edeb06b969b5b20315a64b8eea5318f0096"
+  },
+  {
+   "id": "fc891b4a",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 27.16,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 6.21 (dev clean range >= 7.2); transients filled in (spikiness 4.6)"
+    }
+   ],
+   "seconds": 13.1,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "60e49da47dda70f21628d2bec7edc26e223e7ad2074939a5e886daa7e7f6018e",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "5bd86d40",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.4,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "61c35a9b1f12deccd2fe616c9b458fa58daed65a277999a27246674c29e45c00"
+  },
+  {
+   "id": "aec6f024",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 10.3,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "b5b8a6dc8a8b54ce5c374ee47e95d9d20f166a0d65dea9ab1cc897c5ec06b313"
+  },
+  {
+   "id": "e25a7605",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 6.07,
+     "end": 6.53,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.46 s"
+    },
+    {
+     "type": "clipping",
+     "start": 6.65,
+     "end": 6.84,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.20 s"
+    },
+    {
+     "type": "clipping",
+     "start": 6.97,
+     "end": 7.02,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.05 s"
+    },
+    {
+     "type": "clipping",
+     "start": 7.15,
+     "end": 7.27,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.12 s"
+    },
+    {
+     "type": "clipping",
+     "start": 7.39,
+     "end": 7.48,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.09 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 5.3,
+     "end": 8.3,
+     "severity": "critical",
+     "evidence": "something under the narration is 11.3 dB above the clip's speech level for 2.0 s"
+    }
+   ],
+   "seconds": 10.6,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "2956c62104e4b6f7b12494b863c677b071686d9f593979acb843fbe0c73953f1",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.01
+  },
+  {
+   "id": "616499c9",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 10.71,
+     "end": 11.71,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    },
+    {
+     "type": "abrupt_cut",
+     "start": 18.44,
+     "end": 22.84,
+     "severity": "critical",
+     "evidence": "about 0.51 s of narration audio missing between 18.4 s and 22.8 s: the later lines start 0.51 s earlier than their captions"
+    },
+    {
+     "type": "missing_words",
+     "start": 10.38,
+     "end": 10.98,
+     "severity": "critical",
+     "evidence": "script word 'ocho' not heard"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 16.46,
+     "end": 17.28,
+     "severity": "warning",
+     "evidence": "script 'segundo', heard 'ms' (p=0.19)"
+    }
+   ],
+   "seconds": 13.6,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "472211f3a3d05024a44d11c6045bdd2176585cdac48ff3453cf70ca84430f595",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "f52ddf5d",
+   "lang": "en",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 7.3,
+     "end": 8.29,
+     "severity": "critical",
+     "evidence": "0.99 s of digital silence inside a narration line"
+    }
+   ],
+   "seconds": 10.7,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "61143b7ffcf37080388d80888a68fa37bdda6eb57d421e15b5a594ade1d22056",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.01
+  },
+  {
+   "id": "3b1287ff",
+   "lang": "en",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "wrong_narrator",
+     "start": 5.84,
+     "end": 9.75,
+     "severity": "critical",
+     "evidence": "voice similarity 0.806 to the other lines, 0.783 to the channel voice"
+    }
+   ],
+   "seconds": 10.9,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "d36a5dc30ab4e361c45385594e7cf03ba33571373a26afc2cc65ab08c7cf92e0",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "26a2c0bd",
+   "lang": "es",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 18.4,
+     "end": 19.0,
+     "severity": "critical",
+     "evidence": "about 0.23 s of narration audio missing between 12.3 s and 23.6 s: the later lines start 0.23 s earlier than their captions; first lost or garbled word near 18.70 s"
+    }
+   ],
+   "seconds": 13.0,
+   "audio_seconds": 26.26,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "527c534ff69a32ef90e3055b97ce033269966d71b5fadf69328e0ec8461b860d",
+   "detected": true,
+   "type_correct": false
+  },
+  {
+   "id": "153e7c2a",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 9.0,
+   "audio_seconds": 16.96,
+   "source": "gta6-ultimate-cars-where-short",
+   "export_sha256": "910225392f57314e81f41d9000a957fc839bea3786bc5b0b45e11cf3b3d540cf",
+   "clip_sha256": "17cf48ab81f04e091fdc6d94dd009c4c1ee70fab5beb40c10faa3c13c5a5a914"
+  },
+  {
+   "id": "2d1c9af0",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 15.98,
+     "end": 16.08,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "clipping",
+     "start": 16.38,
+     "end": 16.59,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.21 s"
+    },
+    {
+     "type": "clipping",
+     "start": 16.69,
+     "end": 16.78,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "clipping",
+     "start": 16.89,
+     "end": 17.07,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.17 s"
+    },
+    {
+     "type": "clipping",
+     "start": 17.17,
+     "end": 17.48,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.31 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 15.1,
+     "end": 18.5,
+     "severity": "critical",
+     "evidence": "something under the narration is 10.1 dB above the clip's speech level for 2.4 s"
+    }
+   ],
+   "seconds": 13.3,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "2ffb908ee9a6cfbeffce402132bbd9fc6b4b01929563edb9bff6d6b21a2d4188",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "26bb7dbd",
+   "lang": "es",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 7.6,
+     "end": 8.63,
+     "severity": "critical",
+     "evidence": "samples at full scale for 1.03 s"
+    },
+    {
+     "type": "abrupt_cut",
+     "start": 18.46,
+     "end": 22.84,
+     "severity": "critical",
+     "evidence": "about 0.53 s of narration audio missing between 18.5 s and 22.8 s: the later lines start 0.53 s earlier than their captions"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 16.48,
+     "end": 17.06,
+     "severity": "warning",
+     "evidence": "script 'segundo', heard 'mhz' (p=0.27)"
+    }
+   ],
+   "seconds": 14.4,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "b2639b8d1fd243b1b5a9d0e4d4da01d4d499830829064c39dd0d63da6bd93287",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "3b618676",
+   "lang": "en",
+   "defect": "clipping",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 14.48,
+     "end": 14.66,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.18 s"
+    },
+    {
+     "type": "clipping",
+     "start": 14.76,
+     "end": 15.02,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.25 s"
+    },
+    {
+     "type": "clipping",
+     "start": 15.43,
+     "end": 15.63,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.20 s"
+    },
+    {
+     "type": "clipping",
+     "start": 15.77,
+     "end": 15.94,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.18 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 13.5,
+     "end": 16.9,
+     "severity": "critical",
+     "evidence": "something under the narration is 9.9 dB above the clip's speech level for 2.4 s"
+    }
+   ],
+   "seconds": 13.3,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "a70d20dcf0678e038eb1c1dede080fb45d204c3acd930d16cf8313cee3d8ab8d",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "a8948c89",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 24.88,
+     "end": 25.48,
+     "severity": "critical",
+     "evidence": "script word 'hace' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.5,
+     "end": 25.0,
+     "severity": "critical",
+     "evidence": "last 3 script word(s) not heard; audio 25.00 s vs narration timeline 26.18 s; final 30 ms at -53.5 dBFS"
+    }
+   ],
+   "seconds": 13.1,
+   "audio_seconds": 25.0,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "fed2f66715d55a719fc649014ebe762a1a9048477643881b93210732bf34c363",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "3bbbe9ea",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 7.56,
+     "end": 8.16,
+     "severity": "critical",
+     "evidence": "about 0.54 s of narration audio missing between 6.8 s and 11.7 s: the later lines start 0.54 s earlier than their captions; first lost or garbled word near 7.86 s"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 25.94,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "10c8dc5f33cefd6a1e80a4fc1dbad159affd322adc4928357ef4ac095f928a35",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.78
+  },
+  {
+   "id": "0316909e",
+   "lang": "es",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 12.96,
+     "end": 13.09,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.13 s"
+    },
+    {
+     "type": "clipping",
+     "start": 15.36,
+     "end": 15.46,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.10 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 12.0,
+     "end": 18.8,
+     "severity": "critical",
+     "evidence": "something under the narration is 6.6 dB above the clip's speech level for 5.8 s"
+    }
+   ],
+   "seconds": 14.0,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "9a793cfa281e950279463de524ac96f04e449e1cc29e9414fccdc639d3a3d37c",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "7c26847f",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 5.76,
+     "end": 6.36,
+     "severity": "critical",
+     "evidence": "about 0.61 s of narration audio missing between 5.9 s and 9.7 s: the later lines start 0.61 s earlier than their captions; first lost or garbled word near 6.06 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 5.76,
+     "end": 6.36,
+     "severity": "critical",
+     "evidence": "script word 'garage' not heard"
+    }
+   ],
+   "seconds": 11.7,
+   "audio_seconds": 20.67,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "b389e626dc4f00b57c818f20cc09d738c1b35c4c6977ffeeb59fd7245f07e607",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.44
+  },
+  {
+   "id": "d4c28c2e",
+   "lang": "en",
+   "defect": "music_overpower",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "clipping",
+     "start": 7.97,
+     "end": 8.1,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.13 s"
+    },
+    {
+     "type": "clipping",
+     "start": 11.46,
+     "end": 11.54,
+     "severity": "critical",
+     "evidence": "samples at full scale for 0.08 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 6.9,
+     "end": 10.1,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.6 dB above the clip's speech level for 2.2 s"
+    },
+    {
+     "type": "music_overpower",
+     "start": 9.4,
+     "end": 12.6,
+     "severity": "critical",
+     "evidence": "something under the narration is 5.0 dB above the clip's speech level for 2.2 s"
+    }
+   ],
+   "seconds": 11.4,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "a751b1925d2dce9948f460b198d83bfcabf7a6850a8d66626b4cba1a768f48d5",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "96d0cc5f",
+   "lang": "en",
+   "defect": "missing_words",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 13.84,
+     "end": 14.44,
+     "severity": "critical",
+     "evidence": "about 0.53 s of narration audio missing between 13.9 s and 18.5 s: the later lines start 0.53 s earlier than their captions; first lost or garbled word near 14.14 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 13.84,
+     "end": 14.44,
+     "severity": "critical",
+     "evidence": "script word 'only' not heard"
+    }
+   ],
+   "seconds": 13.6,
+   "audio_seconds": 25.85,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "77f27df761ab65d27faa8591d8100e6c430625326c58ee054d7c0abfeac4684a",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.64
+  },
+  {
+   "id": "2eae05cf",
+   "lang": "es",
+   "defect": "mispronunciation",
+   "verdict": "HOLD",
+   "findings": [
+    {
+     "type": "mispronunciation",
+     "start": 19.56,
+     "end": 20.02,
+     "severity": "warning",
+     "evidence": "script 'adelante', heard 'atnaled' (p=0.58)"
+    }
+   ],
+   "seconds": 14.2,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "2dac447902714cef7b98fffbdc9178e17eae025a98056314b260d9c67085a56f",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.1
+  },
+  {
+   "id": "43435cc5",
+   "lang": "es",
+   "defect": "wrong_narrator",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "about 2.86 s of narration audio missing between 14.1 s and 20.5 s: the later lines start 2.86 s earlier than their captions; first lost or garbled word near 19.27 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'guarda' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'juegos' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'pero' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'copiarlos' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'para' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 18.97,
+     "end": 19.57,
+     "severity": "critical",
+     "evidence": "script word 'jugar' not heard"
+    },
+    {
+     "type": "wrong_narrator",
+     "start": 18.33,
+     "end": 22.79,
+     "severity": "critical",
+     "evidence": "voice similarity 0.57 to the other lines, 0.542 to the channel voice"
+    }
+   ],
+   "seconds": 12.5,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "0c5733adfe57747b44242c499cbf741d889ebdfac2e0ea02d93d28d8950cdf26",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "482c9cbc",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 8.3,
+   "audio_seconds": 14.91,
+   "source": "gta6-mod-shops-short",
+   "export_sha256": "d6ed92ee046b95ee2f08dda998fad64f957de82854cef589887466a7063a4b3b",
+   "clip_sha256": "7af57030c4e0b138bad0166b7841b2798b9ae1cef73615f519e62858a3db472b"
+  },
+  {
+   "id": "010c4759",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 13.1,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "1ad560ae7c43089bb80e1eb4e9a355b0174e579af64b09077786e7d75a03a565"
+  },
+  {
+   "id": "254b0c4e",
+   "lang": "en",
+   "defect": "clean",
+   "verdict": "PASS",
+   "findings": [],
+   "seconds": 8.9,
+   "audio_seconds": 17.66,
+   "source": "gta6-atm-robbery-guide-short",
+   "export_sha256": "00f9178f0e4ae0489d8fce1bce0b89bf05cc4f03abc938cab5256e2bf7e3c661",
+   "clip_sha256": "38a8755a73962941c31a497ff5d5b01faa5b2593cf3808bd5c72ae85614430e3"
+  },
+  {
+   "id": "6b4013ef",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 19.66,
+     "end": 20.26,
+     "severity": "critical",
+     "evidence": "script word 'your' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 19.66,
+     "end": 20.26,
+     "severity": "critical",
+     "evidence": "script word 'next' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 19.28,
+     "end": 19.78,
+     "severity": "critical",
+     "evidence": "last 5 script word(s) not heard; audio 19.78 s vs narration timeline 20.9 s; final 30 ms at -29.8 dBFS"
+    }
+   ],
+   "seconds": 9.9,
+   "audio_seconds": 19.78,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "71abb2649b1d3c85779742dd8d55fb25c9faebde62c852a121f538c7320e8dd8",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "88daf401",
+   "lang": "es",
+   "defect": "silence",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "silence",
+     "start": 8.68,
+     "end": 9.68,
+     "severity": "critical",
+     "evidence": "1.00 s of digital silence inside a narration line"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 9.22,
+     "end": 9.78,
+     "severity": "warning",
+     "evidence": "script 'fuentes', heard 'tres' (p=0.04)"
+    }
+   ],
+   "seconds": 13.5,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "ad0e1d603783036f107d428588a3082eb0815b3e6c8cb28f5ae7d318d074d586",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.0
+  },
+  {
+   "id": "5e8766ed",
+   "lang": "es",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 26.54,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.4 (dev clean range >= 7.2); transients filled in (spikiness 4.5)"
+    }
+   ],
+   "seconds": 13.6,
+   "audio_seconds": 26.54,
+   "source": "gta6-keep-stolen-car-short-es",
+   "export_sha256": "6b644f0d843b0f859b5292a90c333c00c19bd4e797de4ac05f1724821ff39818",
+   "clip_sha256": "4af3e0117aa958470cb95a0c01808dd6d8389596afe33671069e345467d97652",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "9c1caaf7",
+   "lang": "en",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 6.5,
+     "end": 7.1,
+     "severity": "critical",
+     "evidence": "about 0.52 s of narration audio missing between 3.1 s and 8.2 s: the later lines start 0.52 s earlier than their captions; first lost or garbled word near 6.80 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 6.5,
+     "end": 7.1,
+     "severity": "critical",
+     "evidence": "script word 'drives' not heard"
+    }
+   ],
+   "seconds": 12.8,
+   "audio_seconds": 25.81,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "930580fa53df06c1f40c4b8a0b6618d3f2d40b20280b48ee6266075ab7010961",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.83
+  },
+  {
+   "id": "90fbbd11",
+   "lang": "en",
+   "defect": "noise",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "noise",
+     "start": 0,
+     "end": 26.41,
+     "severity": "critical",
+     "evidence": "Audiobox production quality 5.81 (dev clean range >= 7.2); transients filled in (spikiness 5.5)"
+    }
+   ],
+   "seconds": 13.3,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "42acea59e6aaceb000becfb86ab2d5e6dcf6ccb0fe4b2fa208d0fc7742f7efbd",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "519088f5",
+   "lang": "es",
+   "defect": "clean",
+   "verdict": "HOLD",
+   "findings": [
+    {
+     "type": "mispronunciation",
+     "start": 5.86,
+     "end": 6.16,
+     "severity": "warning",
+     "evidence": "script 'consigues', heard 'cides' (p=0.47)"
+    }
+   ],
+   "seconds": 11.0,
+   "audio_seconds": 21.08,
+   "source": "gta6-car-dealership-short-es",
+   "export_sha256": "57dd94fb47c87a6bcb60d46f4b8887b5a756c4ec01ea359fdd17b1c98ab2d7f7",
+   "clip_sha256": "4f59f19f1b1ff751988a46858e50b9e135097105c7e219d07d8e6bf6421e890a"
+  },
+  {
+   "id": "f3fe39c0",
+   "lang": "es",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 25.68,
+     "end": 26.28,
+     "severity": "critical",
+     "evidence": "script word 'nuestro' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 25.68,
+     "end": 26.28,
+     "severity": "critical",
+     "evidence": "script word 'perfil' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 25.3,
+     "end": 25.8,
+     "severity": "critical",
+     "evidence": "last 3 script word(s) not heard; audio 25.80 s vs narration timeline 26.75 s; final 30 ms at -14.6 dBFS"
+    },
+    {
+     "type": "mispronunciation",
+     "start": 16.48,
+     "end": 17.08,
+     "severity": "warning",
+     "evidence": "script 'segundo', heard 'mhz' (p=0.34)"
+    }
+   ],
+   "seconds": 12.8,
+   "audio_seconds": 25.8,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "33937d6a80cee3cd1ba4d9c5ffe254304feead8171ce88101843cbf0afe43c9d",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "20203626",
+   "lang": "en",
+   "defect": "truncated_ending",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "missing_words",
+     "start": 24.6,
+     "end": 25.2,
+     "severity": "critical",
+     "evidence": "script word 'link' not heard"
+    },
+    {
+     "type": "missing_words",
+     "start": 24.6,
+     "end": 25.2,
+     "severity": "critical",
+     "evidence": "script word 'profile' not heard"
+    },
+    {
+     "type": "truncated_ending",
+     "start": 24.36,
+     "end": 24.86,
+     "severity": "critical",
+     "evidence": "last 4 script word(s) not heard; audio 24.86 s vs narration timeline 25.97 s; final 30 ms at -13.8 dBFS"
+    }
+   ],
+   "seconds": 12.6,
+   "audio_seconds": 24.86,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "0cc29bd7c6b42a4108096893f2780952ebab2cd57204dcff1b67e05a8b5d2447",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.5
+  },
+  {
+   "id": "b0c4312d",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 21.27,
+     "severity": "critical",
+     "evidence": "narration starts +0.41 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 10.8,
+   "audio_seconds": 21.27,
+   "source": "gta6-keep-stolen-car-short",
+   "export_sha256": "70301f61723f826498c750bd9740542bb3eb6dd995c4662aeb03e3aa68ed81b6",
+   "clip_sha256": "2e0883ec53916b1743b7550e501a9d592c360aacefae77bd0f36f35682fdf431",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "dbf4a8b2",
+   "lang": "en",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 26.41,
+     "severity": "critical",
+     "evidence": "narration starts +0.48 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 13.0,
+   "audio_seconds": 26.41,
+   "source": "gta6-ps5-ssd-wrong-buy-short",
+   "export_sha256": "74c2de66ababc7d21ada8b5b8fc2fc92e0a42d022842ccf90d87c92b0a0f774b",
+   "clip_sha256": "3c960838dd528b4ee72105148da0ac968dbcf49031af59519f71ebaf8e702ea9",
+   "detected": true,
+   "type_correct": true
+  },
+  {
+   "id": "83f73f16",
+   "lang": "es",
+   "defect": "abrupt_cut",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "abrupt_cut",
+     "start": 14.38,
+     "end": 14.98,
+     "severity": "critical",
+     "evidence": "about 0.57 s of narration audio missing between 14.1 s and 17.9 s: the later lines start 0.57 s earlier than their captions; first lost or garbled word near 14.68 s"
+    },
+    {
+     "type": "missing_words",
+     "start": 14.38,
+     "end": 14.98,
+     "severity": "critical",
+     "evidence": "script word 'recomienda' not heard"
+    }
+   ],
+   "seconds": 13.2,
+   "audio_seconds": 26.56,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "5980904442d0dc49ce2f67cda7db58e1786f4595897a99f8ced53315b6f66ba4",
+   "detected": true,
+   "type_correct": true,
+   "timestamp_error_s": 0.57
+  },
+  {
+   "id": "f341e07a",
+   "lang": "es",
+   "defect": "sync_offset",
+   "verdict": "FAIL",
+   "findings": [
+    {
+     "type": "truncated_ending",
+     "start": 26.66,
+     "end": 27.16,
+     "severity": "critical",
+     "evidence": "last 0 script word(s) not heard; audio 27.16 s vs narration timeline 26.75 s; final 30 ms at -34.1 dBFS"
+    },
+    {
+     "type": "sync_offset",
+     "start": 0,
+     "end": 27.16,
+     "severity": "critical",
+     "evidence": "narration starts +0.51 s against the caption timeline (dev clean centre 0.1 s)"
+    }
+   ],
+   "seconds": 13.7,
+   "audio_seconds": 27.16,
+   "source": "gta6-ps5-ssd-equivocado-es-short-es",
+   "export_sha256": "5b7b543961106a7cd23dd10be5dedc2dd9c94cbd31e79088fdc7f1427c12be8c",
+   "clip_sha256": "7e6cc60ff713c1f7cbca513b2e00800fb4dab472ca9016c1a73e4de1961f5536",
+   "detected": true,
+   "type_correct": true
+  }
+ ],
+ "limits": "Automated assessment, not a human listen. Planted defects are synthetic; a small set does not prove general listening reliability. Creative judgments (emotionally fitting music, satisfying ending) are not measured by these local tools."
+}

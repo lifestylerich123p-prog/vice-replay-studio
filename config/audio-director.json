@@ -1,0 +1,102 @@
+{
+  "_note": "Shared AI audio director (owner Dec 7, decision audio-director-dec7). Thresholds are set on the dev set ONLY, then frozen (frozen_at) before the held-out set is reviewed once; changing them after that needs a new held-out set. 'approval_type' stays inactive until independent validation with documented scope. Every result is an automated assessment, never a human listen.",
+  "version": 3,
+  "frozen_at": "2026-12-08T00:33:58Z",
+  "thresholds": {
+    "clip_min_s": 0.05,
+    "silence_min_s": 0.6,
+    "pq_min": 7.2,
+    "spikiness_noise_max": 15,
+    "bump_db": 3.0,
+    "bump_min_s": 1.5,
+    "missing_min_letters": 4,
+    "short_tol_s": 0.15,
+    "tail_missing_words": 2,
+    "end_db": -35,
+    "sub_min_letters": 6,
+    "sub_max_p": 0.6,
+    "offset_center": 0.1,
+    "offset_tol_s": 0.2,
+    "sim_others_min_en": 0.83,
+    "sim_others_min_es": 0.75,
+    "sim_ref_min_es": 0.7,
+    "cut_step_s": 0.2,
+    "clip_long_s": 0.5,
+    "voice_min_line_s": 1.6
+  },
+  "approval_type": {
+    "name": "automated-audio-review",
+    "active": false,
+    "why_inactive": "pilot only: needs a passing held-out set, an independent check by My AI Projects and a documented scope before any production approval",
+    "record_fields": [
+      "export_sha256",
+      "reviewer",
+      "models_and_versions",
+      "audio_coverage_s",
+      "technical_results",
+      "creative_assessment",
+      "findings_with_timestamps",
+      "verdict PASS|FAIL|HOLD",
+      "evidence",
+      "label: automated assessment, not a human listen"
+    ],
+    "never": [
+      "call an automated assessment a human listen",
+      "override an owner rejection",
+      "clear a clip with any critical finding"
+    ]
+  },
+  "identities": {
+    "vice-replay-en": {
+      "voice": "Kokoro af_heart (local, free)",
+      "music": "own generated synthwave (studio/sound.py: night 100 BPM, hype 124, tension 112, bright 118)",
+      "transition": "config/channel.json transition_sound",
+      "loudness": "-14 LUFS, -1.5 dBTP"
+    },
+    "vice-replay-es": {
+      "voice": "Piper es_MX-claude-high (local, free)",
+      "music": "own synthwave + own dembow 'latino' beat for Miami/Latino Shorts",
+      "transition": "config/channel.json transition_sound",
+      "loudness": "-14 LUFS, -1.5 dBTP"
+    },
+    "what-if-arena": {
+      "defined_in": "its own project (read-only from here)"
+    },
+    "elite-vibes": {
+      "defined_in": "its own project; files not reachable from this container"
+    }
+  },
+  "calibration": "v3: v2 dev thresholds kept; general fixes after the first held-out set (loop endings, expected narrator from the render manifest, site-address wording, Whisper end padding, no voice print for lines under 1.6 s). Dev at freeze: 0 false approvals, 0 false rejections, 1 HOLD on a clean Spanish clip, 40/40 defects flagged at the planted place. Validated next on holdout2 (fresh videos), reviewed once.",
+  "frozen_code_sha256": {
+    "studio/audiodirector.py": "fc23bc1143c3810d"
+  },
+  "history": [
+    {
+      "version": 2,
+      "frozen_at": "2026-12-08T00:08:33Z",
+      "code_sha256": {
+        "studio/audiodirector.py": "8b57cf12b95d9d43"
+      },
+      "held_out": "holdout (51 clips) reviewed once: 1 false approval (EN mispronunciation of a capitalised word), 7 of 11 clean clips rejected (loop-Short endings read as truncation, an approved second Spanish narrator read as wrong narrator, site address wording, one short line); not good enough. Results kept in content/learn/audio-validation/holdout.json."
+    }
+  ],
+  "proposed_scope": {
+    "status": "proposed, not active; for My AI Projects' adoption review",
+    "covers": "technical audio defects only (clipping, noise, dropouts, abrupt cuts, missing words, music over speech, wrong narrator, truncated ending, caption sync) on Vice Replay EN/ES Shorts rendered by our own pipeline",
+    "not_covered": [
+      "pronunciation",
+      "music emotional fit",
+      "sound-effect choice",
+      "ending payoff",
+      "long videos",
+      "Elite Vibes",
+      "What If Arena"
+    ],
+    "evidence": "content/learn/audio-validation/{dev,holdout,holdout2}.json; docs/AUDIO-DIRECTOR.md",
+    "open_before_activation": [
+      "verify the 0.28 s caption offset on gta6-garage-locations-short",
+      "My AI Projects independent review",
+      "owner go-ahead recorded as a decision"
+    ]
+  }
+}
