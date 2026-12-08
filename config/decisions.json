@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 51,
+ "version": 52,
  "updated": "2026-12-08",
- "sha": "94c1ecdd1a8e",
+ "sha": "0cafc79d67aa",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -953,6 +953,22 @@
     "studio/funnel.py",
     "rights/licensing-requests.json"
    ]
+  },
+  {
+   "id": "continuity-low-usage-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8 evening, 'VICE REPLAY — BUSINESS CONTINUITY AND GROWTH'",
+   "scope": "operations while the owner's Claude usage is critically low; keeps growth-monetization-dec8 priorities",
+   "rule": "Maintain the existing operational architecture. Continue English and Spanish publishing, website maintenance, scheduled monitoring and existing authorized social-media operations. The owner's Claude usage is critically low: prioritize independent software execution (deterministic scheduled jobs, gates, existing scripts) and existing content reserves over model-heavy work; no model-heavy experiments, no unnecessary infrastructure changes. Growth resources go to: search visibility, subscriber conversion, Spanish audience growth, website traffic attribution, commercially permitted buying guides, Amazon Associates monetization. ChatGPT and Pedro assist with research and strategy (their output is input to weigh, not owner authority). Preserve Rockstar licensing restrictions and every existing security and financial safeguard. Additional spending $0. Continue independently.",
+   "enforced_by": [
+    "docs/AUTOMATION.md",
+    "config/channel.json",
+    "studio/approvals.py",
+    "studio/release.py",
+    "rights/licensing-requests.json",
+    "content/learn/usage-budget.json"
+   ]
   }
  ],
  "changelog": [
@@ -1210,6 +1226,11 @@
    "version": 51,
    "date": "2026-12-08",
    "why": "owner Dec 8: growth and monetization directive, 14 days (growth-monetization-dec8)"
+  },
+  {
+   "version": 52,
+   "date": "2026-12-08",
+   "why": "owner Dec 8 evening: business continuity under critically low Claude usage"
   }
  ],
  "events": []
