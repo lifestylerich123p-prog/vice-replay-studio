@@ -25,13 +25,13 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| 2026-12-08 | gta6-shops-guide | video | GTA 6 Shops Guide: Where to Buy Shoes, Clothes and Masks (long-form #1, 16:9, owner posts) | - |
-| 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | - |
+| 2026-12-08 | gta6-shops-guide | video | GTA 6 Shops Guide: Where to Buy Shoes, Clothes and Masks | - |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | - |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
+| 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | - |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
 | 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | - |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
@@ -321,6 +321,7 @@ Read this first instead of searching the repo.
 | 2026-11-18 | /guides/gta-6-best-settings/ | Best TV and Console Settings for GTA 6 (PS5 and Xbox) |
 | 2026-11-19 | /guides/gta-6-best-ssd/ | Best SSD for GTA 6 on PS5 (212 GB): What to Buy and What to Skip |
 | 2026-11-19 | /guides/gta-6-black-friday/ | GTA 6 Black Friday 2026: What Was on Sale (Controllers, Storage) |
+| 2026-12-08 | /guides/gta-6-buy-houses/ | Can You Buy Houses in GTA 6? Garages and Safehouses Explained |
 | 2026-11-30 | /guides/gta-6-character-customization/ | GTA 6 Customization: What You Can Change on Jason & Lucia |
 | 2026-11-18 | /guides/gta-6-characters/ | GTA 6 Characters: The Main Cast Explained (No Spoilers) |
 | 2026-11-22 | /es/guias/gta-6-cifras-semana-lanzamiento/ | Ventas y récords de GTA 6: las cifras del lanzamiento |
