@@ -81,7 +81,7 @@
     }
   ],
   "proposed_scope": {
-    "status": "proposed, not active; for My AI Projects' adoption review",
+    "status": "evaluated on its own Dec 8: technically promising, operationally not ready; not active (full audio approval stays OFF)",
     "covers": "technical audio defects only (clipping, noise, dropouts, abrupt cuts, missing words, music over speech, wrong narrator, truncated ending, caption sync) on Vice Replay EN/ES Shorts rendered by our own pipeline",
     "not_covered": [
       "pronunciation",
@@ -94,10 +94,45 @@
     ],
     "evidence": "content/learn/audio-validation/{dev,holdout,holdout2}.json; docs/AUDIO-DIRECTOR.md",
     "open_before_activation": [
-      "verify the 0.28 s caption offset on gta6-garage-locations-short",
+      "fresh held-out set with v4 rules for the early-offset artifact (never tuned on existing sets)",
       "My AI Projects independent review",
-      "owner go-ahead recorded as a decision",
-      "ops worker security review (Dec 8): confirm weights_only or pinned model sources, pin versions + hashes and run pip-audit in the venv, one offline run with HF_HUB_OFFLINE=1"
+      "owner go-ahead recorded as a decision"
+    ],
+    "qualified_defects": {
+      "clipping": "+12 dB then hard clip, 1.5 s: 8/8 held-out",
+      "noise": "white noise -32 dBFS RMS whole clip: 8/8",
+      "silence": "1.0 s digital dropout mid-line: 8/8",
+      "abrupt_cut": "0.6 s removed mid-word, no crossfade: 8/8",
+      "missing_words": "one word removed (10 ms crossfades): 8/8 held, 7/8 placed, type named right 3/8",
+      "music_overpower": "bed +4 dB over narration for 6 s: 8/8",
+      "wrong_narrator": "one line in a same-gender stand-in voice, line >= 2 s: 8/8",
+      "truncated_ending": "last words cut: 8/8",
+      "sync_offset": "soundtrack 350 ms LATE: 8/8; early-direction flags are Whisper first-word artifacts (verified Dec 8 on gta6-garage-locations-short)"
+    },
+    "not_qualified": [
+      "mispronunciation (0/4 on holdout2)",
+      "names in the wrong language",
+      "defects smaller than the tested sizes",
+      "music emotional fit",
+      "sound-effect choice",
+      "ending payoff",
+      "long videos",
+      "other channels"
+    ],
+    "clean_false_holds": "2/16 on holdout2 (12.5%; one-sided 95% upper bound ~34%): Whisper miss 'hasta' + early-offset artifact",
+    "closed": [
+      "Dec 8: garage-locations 0.28 s caption offset = false alarm (frames + muted re-transcription)",
+      "Dec 8: package security (studio.audiosec: safe loading verified, 84 packages hash-locked, pip-audit 0 unaccepted, offline PASS, cleanup)"
     ]
+  },
+  "security": {
+    "_note": "Owner Dec 7 handoff review, section 4. Tool: python -m studio.audiosec lock|verify|audit|offline|clean; results in content/learn/audio-security.json.",
+    "model_loading": "torch 2.15 torch.load defaults to weights_only=True (Resemblyzer's bundled pretrained.pt); audiobox loads facebook/audiobox-aesthetics via from_pretrained (safetensors, no pickle); faster-whisper loads CTranslate2 model.bin (not pickle). studio/audiodirector.py never passes a user-supplied model path.",
+    "accepted_risks": {
+      "PYSEC-2026-3447": "setuptools <83 (CVE-2026-59890): MANIFEST.in exclude patterns when BUILDING an sdist. The audio venv never builds sdists; it only runs installed wheels. setuptools stays <81 because webrtcvad (Resemblyzer's voice-activity dependency) imports pkg_resources, which setuptools 81 removed.",
+      "GHSA-xmj3-9gf7-h52w": "setuptools legacy wheel install path on WINDOWS writing outside the egg dir. This venv is Linux-only and installs with pip, not setuptools' legacy path."
+    },
+    "network": "After the model cache is warm the reviewer runs with HF_HUB_OFFLINE=1 and no network (studio.audiosec offline).",
+    "cleanup": "studio.audiosec clean removes output/audiolab/_work (regenerable TTS intermediates) only; set folders with key.json/review.json are blind-test evidence and are never deleted."
   }
 }

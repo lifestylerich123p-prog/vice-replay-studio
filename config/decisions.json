@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 41,
+ "version": 42,
  "updated": "2026-12-08",
- "sha": "e265624162e5",
+ "sha": "df10f5605cde",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -793,6 +793,22 @@
     "studio/affiliate.py",
     "config/audio-director.json"
    ]
+  },
+  {
+   "id": "handoff-review-dec7",
+   "project": "vice-replay",
+   "since": "2026-12-07",
+   "source": "owner Dec 7 evening, 'VICE REPLAY — EXECUTIVE HANDOFF REVIEW' (after the overnight handoff)",
+   "scope": "All Vice Replay work; the shared audio director; the two Maintenance departments",
+   "rule": "PERMANENT. Overnight direction accepted: continue autonomously, no routine approvals; EN/ES slots, licensing hold, $0 spending, affiliate restrictions and release safeguards unchanged; never infer revenue from clicks or traffic. DEPARTMENT SEPARATION: MAC MAINTENANCE (a session on the owner's Mac) = Gemini API + Keychain, EN/ES audio calibration, Audiobox Aesthetics, local resource monitoring, shared independent validation. VICE REPLAY CLOUD OPS (the cloud ops worker, session_01CJRsWQGJvJCLhcnwhfBZM3, called 'Maintenance' in older records) = cloud infrastructure, package security, deployment safeguards, Vice Replay operational monitoring. Neither department is assumed to have the other's credentials or execution environment; findings travel through the shared records (repo files, the shared Drive doc), not by assuming access. AUDIO: the 72/72 technical result is promising, not approval. Finish the caption-offset test and the package security checks (safe model loading, version + hash pinning, vulnerability audit, offline run, safe cleanup); evaluate the narrow technical scope on its own, separately from full audio approval; full autonomous audio approval stays OFF; mispronunciation detection (0/4) is inadequate, so narrator and pronunciation safeguards stay as they are; document exactly which defects the technical reviewer is qualified to detect. Never interrupt mature production systems to introduce experimental audio technology. INVENTORY: keep the booked calendar; claims ledgers nearest-first; routine fact re-checks resolved automatically; immediate target 7 unbooked eligible reserves per language; source-conflict holds stay. GROWTH: follow-ups to the SSD and interactive-map winners first; the 6 owner SSD photos are still outstanding: build an original diagram-based version when it teaches as well without misrepresenting the installation or breaking licensing, and do not keep asking for the photos while other productive work remains. INSTAGRAM: recover overdue eligible posts within 4/day and 60-minute spacing; never publish future-dated items early just to drain the queue; verify actual publication; keep duplicate prevention. COORDINATION: share actionable findings through the existing records; avoid expensive inter-session messages; send consolidated updates, not acknowledgments; keep credentials and business data separated. Priority: audience growth, monetization, reliable bilingual publishing, a bigger content reserve.",
+   "enforced_by": [
+    "config/audio-director.json",
+    "docs/AUDIO-DIRECTOR.md",
+    "studio/reserve.py",
+    "studio/approvals.py",
+    "studio/instagram_upload.py",
+    "docs/OPS-JOBS.md"
+   ]
   }
  ],
  "changelog": [
@@ -1000,6 +1016,11 @@
    "version": 41,
    "date": "2026-12-08",
    "why": "overnight-autonomy-dec7: owner Dec 7-8 overnight autonomous execution order (permanent operating policy, 7-day reserve target, audio director facts)"
+  },
+  {
+   "version": 42,
+   "date": "2026-12-08",
+   "why": "owner Dec 7 executive handoff review: Mac Maintenance vs Cloud Ops separation, audio validation limits, inventory/IG/SSD priorities"
   }
  ],
  "events": []

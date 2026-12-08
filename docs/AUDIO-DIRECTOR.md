@@ -179,19 +179,61 @@ on the dev set only. After the freeze, any change needs a new, unseen held-out s
   pilot ran on Vice Replay EN/ES only; the other channels run the same commands where their files are.
 - Only the Short soundtrack was tested, not long videos.
 
-## Proposed scope for the approval type (for My AI Projects' review; not active)
+## What the technical reviewer is qualified to detect (Dec 8)
 
-The evidence supports a narrow first scope, and nothing wider:
+Owner Dec 7 handoff review: document exactly which defects the reviewer is qualified to detect. "Qualified" here means:
+planted at the stated size, never passed on either held-out set (frozen v3 thresholds), 4 per set, 8 held-out clips per
+type. With 8 of 8, the true catch rate for that type and size is at least about 69% (one-sided 95%). With all 72
+technical clips together it is at least about 96%. Smaller defects than the planted size are **not** covered.
 
-- **What**: technical audio defects only (clipping, noise, dropouts, cuts, missing words, music over speech,
-  wrong narrator, truncated ending, caption sync), on Vice Replay EN/ES Shorts rendered by our own pipeline.
-- **How it's used**: FAIL holds a video and names the timestamp. PASS means "no technical defect found by an automated
-  check". It is never "approved by listening", never covers pronunciation or creative quality, and never replaces the
-  existing gate (`studio.vice publish` QC, Spanish pronunciation check, fact checks).
-- **Not covered**: pronunciation, emotional fit of music, sound-effect choice, ending payoff, long videos, Elite Vibes
-  and What If Arena (not tested here).
-- **Open before activation**: the 2 clean-clip rejections (one caption offset to verify on the garage Short), My AI
-  Projects' independent review of this evidence, and the owner's go-ahead recorded as a decision.
+| Defect | Size tested (held-out) | Held-out result | Notes |
+|---|---|---|---|
+| Clipping | +12 dB then hard clip at full scale, 1.5 s | 8/8 caught, placed, named | |
+| Background noise | white noise at -32 dBFS RMS, whole clip | 8/8 | quieter hiss not tested |
+| Dropout | 1.0 s digital silence inside a narration line | 8/8 | shorter gaps not tested |
+| Abrupt cut | 0.6 s removed mid-word, no crossfade | 8/8 | |
+| Missing word | one word removed with 10 ms crossfades | 8/8 held, 7/8 placed | type named right in only 3/8: it holds, but the label can be wrong |
+| Music over speech | bed 4 dB louder than the narration for 6 s | 8/8 | type named right 7/8 |
+| Wrong narrator | one line in a same-gender stand-in voice | 8/8 | needs a line of 2 s or more (shorter is too short for a voice print) |
+| Truncated ending | last words cut | 8/8 | loop Shorts that end mid-sentence on purpose are allowed |
+| Caption sync | whole soundtrack 350 ms **late** | 8/8 | early "offsets" are false alarms (see the caption test below) |
+
+**Not qualified** (keep every existing safeguard): mispronunciation (0/4 on the second held-out set; the 3/4 on the
+first set was scored on older measurements), names said in the wrong language, music emotional fit, sound-effect
+choice, ending payoff, any defect smaller than the sizes above, long videos, other channels.
+
+### Caption-offset test (Dec 8): false alarm, captions are in sync
+
+The second held-out set rejected the clean gta6-garage-locations-short.mp4 for a steady -0.28 s "caption offset".
+Checked on the real video:
+
+- frames at 4.80 / 4.95 / 5.10 / 5.25 s and 9.80-10.25 s: the new caption ("WYATT MOTORS IS", "ACCORDING TO GUIDES,")
+  appears at about 5.2 s and 10.2 s;
+- with everything before 5.25 s muted, Whisper still hears "Wyatt Motors is in Ambrosia" (better than before), so the
+  voice starts after 5.25 s, when the caption appears.
+
+Whisper put the first word of each line about 0.3 s too early, into the transition sound before the voice. The
+captions themselves follow the real speech (`make_video.caption_file` times each word from the aligned speech).
+Consequence: the sync check catches a soundtrack that is late by 350 ms, but a flag in the EARLY direction needs a frame
+check before anyone acts on it. A possible v4 fix (ignore early offsets, or measure voice onset from energy) must be
+tested on a fresh held-out set, never tuned on these sets.
+
+## Narrow technical scope: evaluated on its own (not active)
+
+Evaluated separately from full audio approval, as the owner asked. **Full autonomous audio approval stays OFF.**
+
+- **What it could do**: a hold-only screen for the defects in the table above, on Vice Replay EN/ES Shorts rendered by
+  our own pipeline. FAIL holds a video and names the timestamp. PASS means "no technical defect found by an automated
+  check", never "approved by listening". It never replaces the gate (`studio.vice publish` QC, the Spanish
+  pronunciation check, fact checks).
+- **Evidence for**: 72/72 technical defects held across both held-out sets, EN and ES alike.
+- **Evidence against activating now**: on the clean test set 2 of 16 clean Shorts were held (12.5%; with n=16 the true
+  rate could be as high as about 34%). One was a Whisper miss ("hasta"), the other the early-offset artifact above.
+  Each false hold could cost a slot. It needs 4 GB RAM and about 12 s per clip, on this container only (the cloud ops
+  worker has no venv). The defects were planted at one size each.
+- **Verdict**: technically promising, operationally not ready. It isn't wired into the production gate (owner: don't
+  interrupt mature production systems with experimental audio technology). The next step is a fresh held-out set with
+  v4 rules for the early-offset artifact, then My AI Projects' review, then the owner's go-ahead as a decision.
 
 ## Approval type (inactive)
 
@@ -202,22 +244,40 @@ critical finding. It becomes active only after: (1) a passing held-out set, (2) 
 the evidence, (3) a written scope (which channels, which defects, which video lengths), and (4) the owner's go-ahead
 recorded as a decision.
 
-## Security and resource review of the local audio tools (ops worker, Dec 8)
+## Package security of the local audio tools (Dec 8, done)
 
-The ops worker reviewed the package list only; it could not inspect this container's venv
-(`~/.cache/vice-replay/venvs/audio`). Licences fit local, non-redistributed use: Resemblyzer Apache-2.0, librosa ISC,
-faster-whisper MIT, torch BSD-3, audiobox-aesthetics CC-BY-4.0 (attribution only if its output is ever published).
-Open before the approval type could be activated:
+Asked for by the cloud ops worker's review (packages only) and authorized in the owner's Dec 7 handoff review, section 4.
+Tool: `python -m studio.audiosec lock|verify|audit|offline|clean`. Results: `content/learn/audio-security.json`.
 
-- Model files are pickles. `studio/audiodirector.py` loads only library defaults: Resemblyzer's bundled weights and
-  audiobox's default checkpoint via `initialize_predictor()`, never a user-supplied path. Whether those libraries load
-  with `weights_only=True` is **not verified**.
-- Pin exact versions and hashes in the venv's requirements. The `setuptools<81` pin is fine only if it is pinned on
-  purpose. Run `pip-audit` once inside the venv.
-- Once the model cache is warm, run one evaluation with `HF_HUB_OFFLINE=1` to prove no network is needed.
-- Disk: about 6.2 GB venv plus 1.5 GB models. `output/audiolab` stays out of git; prune it after each evaluation.
-- If this ever runs in the ops worker's container, it goes through heavy-run: the 4 GB RAM peak would crowd a render
-  plus tests.
+- **Safe model loading: verified.** torch 2.15 `torch.load` defaults to `weights_only=True`, which covers Resemblyzer's
+  bundled `pretrained.pt`. Audiobox loads `facebook/audiobox-aesthetics` via `from_pretrained` (safetensors, no
+  pickle). faster-whisper loads a CTranslate2 `model.bin` (not a pickle). Our code never passes a user-supplied model
+  path. The three model files' SHA-256 and Hugging Face snapshot revisions are in `config/audio-models.lock.json`.
+- **Pinning: done.** `config/audio-venv.lock` lists all 84 packages at exact versions with PyPI sha256 hashes, so a
+  rebuild is `pip install --require-hashes --no-deps -r config/audio-venv.lock`. `studio.audiosec verify` fails on
+  any drift in versions or model files.
+- **Vulnerability audit: done.** pip-audit 2.10.1 (installed in its own venv, outside the audited one) found 3
+  advisories, all in setuptools 80.10.2. Both are accepted with reasons in `config/audio-director.json` `security`:
+  one only affects building source distributions, the other only Windows legacy installs. The `setuptools<81` pin is
+  on purpose: webrtcvad imports `pkg_resources`, which setuptools 81 removed.
+- **Offline run: PASS.** All three models loaded and reviewed one held-out clip with `HF_HUB_OFFLINE=1` and every
+  proxy pointed at a closed port, so no network is needed once the cache is warm.
+- **Cleanup: done.** `clean` removed `output/audiolab/_work` (52 MB of regenerable speech intermediates). It refuses
+  any folder holding `key.json` / `review.json` (the blind-test evidence). Disk: venv 6.2 GB, models 1.5 GB, sets
+  about 316 MB, all outside git.
+- Licences fit local, non-redistributed use: Resemblyzer Apache-2.0, librosa ISC, faster-whisper MIT, torch BSD-3,
+  audiobox-aesthetics CC-BY-4.0 (attribution only if its output is ever published).
+- If this ever runs in the cloud ops worker's container, it goes through heavy-run: the 4 GB RAM peak would crowd a
+  render plus tests.
+
+## Departments (owner Dec 7 handoff review, decision handoff-review-dec7)
+
+- **Mac Maintenance** (a session on the owner's Mac): Gemini API + Keychain, EN/ES calibration (64 samples), Audiobox
+  Aesthetics there, local resource monitoring, shared independent validation.
+- **Vice Replay Cloud Ops** (the cloud ops worker): cloud infrastructure, package security, deployment safeguards,
+  operational monitoring.
+- This main chat ran the local pilot above. Neither department has the other's credentials or machine; findings
+  travel through these repo files and the shared Drive doc.
 
 ## Channel audio requirements and GTA 6 name watchlist (Dec 8)
 

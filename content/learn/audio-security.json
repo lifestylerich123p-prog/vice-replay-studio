@@ -1,0 +1,67 @@
+{
+ "_note": "Audio-review venv security checks (studio.audiosec). Report-only; the audio approval type is inactive and nothing here touches production rendering or the publishing gate.",
+ "lock": {
+  "at": "2026-12-08T01:49:08+0000",
+  "packages": 84,
+  "no_hashes": []
+ },
+ "verify": {
+  "at": "2026-12-08T01:49:09+0000",
+  "ok": true,
+  "problems": []
+ },
+ "audit": {
+  "at": "2026-12-08T01:49:10+0000",
+  "packages": 84,
+  "vulnerabilities": [
+   {
+    "package": "setuptools",
+    "version": "80.10.2",
+    "id": "PYSEC-2026-3447",
+    "fix": [
+     "83.0.0"
+    ]
+   },
+   {
+    "package": "setuptools",
+    "version": "80.10.2",
+    "id": "PYSEC-2026-3447",
+    "fix": [
+     "83.0.0"
+    ]
+   },
+   {
+    "package": "setuptools",
+    "version": "80.10.2",
+    "id": "GHSA-xmj3-9gf7-h52w",
+    "fix": [
+     "84.1.0"
+    ]
+   }
+  ],
+  "unaccepted": [],
+  "tool": "pip-audit (PyPI advisory service)"
+ },
+ "offline": {
+  "at": "2026-12-08T01:49:46+0000",
+  "clip": "9739735b",
+  "ok": true,
+  "seconds": 26.5,
+  "speech": 52,
+  "speaker": true,
+  "aesthetics": {
+   "CE": 6.78,
+   "CU": 7.98,
+   "PC": 5.14,
+   "PQ": 8.16
+  },
+  "env": "HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, all proxies -> 127.0.0.1:9 (closed)"
+ },
+ "clean": {
+  "at": "2026-12-08T01:49:46+0000",
+  "removed": [
+   "output/audiolab/_work"
+  ],
+  "freed_mb": 51.6
+ }
+}
