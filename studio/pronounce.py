@@ -6,6 +6,10 @@ config/pronounce-<lang>.json: {"terms": {"Vice City": "Vais Síti", ...}}. Whole
 first. Respellings follow how Spanish-speaking GTA creators say them (English names said the English way, written
 so the Mexican Spanish Piper voice reads them like that). Test a change with
 `python -m studio.voice_eval` (word match + per-term check).
+
+Careful (Dec 8): a language's whole file is part of every render's inputs (studio.renderdeps.lexicon_hash), so creating
+or editing config/pronounce-<lang>.json makes EVERY unpublished render in that language stale for the publishing gate.
+To fix one name in one video, give that segment a voice-only "say" / "say_es" line instead (studio/make_video.py).
 """
 import json
 import re
