@@ -79,6 +79,8 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   registration cost (sources conflict, see Left out), tracker-removal citations (they support the three-kinds claims),
   "PowerPyx" and "Declasse" pronunciations (the screen shows the spelling at the same moment; re-checked by ASR in review 3, not a human listen).
   Rights: every auto-picked card photo comes from media/official through `studio.cardphotos` (the vetted pool).
+- Render 5 (Dec 8, 2:37, SHA 2acb8256...d757): 10 chapters kept, no renderer WARNING, `studio.vice publish` no
+  blockers, -14.2 LUFS, 0 silences, 0 black runs. Review 3 (fresh-context reviewer, packet only): pending.
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
