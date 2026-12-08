@@ -1,4 +1,4 @@
-# Vice Replay status (Tue Dec 8, 1:09 PM ET, `python -m studio.status`)
+# Vice Replay status (Tue Dec 8, 2:37 PM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
@@ -25,6 +25,11 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - Tue 8:12 AM wakeup LO_CoEgjwQU gta6-focus-how-to-raise [worker]: verified public; comment posted
 - Tue 10:45 AM es-director [worker]: ES titles due Dec 9-10 (map-size-scale, mercado-pulgas) already natural, marked FIXED; registered ES reserve gta6-bank-vault-how:es (READY dec7-es-bancos, ledge
 - Tue 12:42 PM wakeup KYdaOJ_yEQA gta6-interactive-map-howto es [worker]: verified public; comment posted
+- Tue 2:25 PM tiktok-files [main]: Dec 9 TikTok files pushed to tiktok-files (4a42ee6): bank-vault-how EN, nombres-espanol-mapa-es ES, vintage-stanier EN, fuerza-gimnasios-es ES. Re-rendered from
+- Tue 2:25 PM daily-report [main]: 1:05 PM report (Dec 8): approvals verify = only the held tattoo ES (by design); calcheck --live no problems; sitecheck --live 0 problems/31 warnings; affscan --
+- Tue 2:35 PM longform-check [main]: Long-form (Analytics thru Dec 5, lifetime, preliminary): ATM guide 6 views (2 search) / 4 min / 43.6% viewed / +0 subs; map-secrets 4 views (2 search) / 2 min /
+- Tue 2:35 PM amazon-recovery [main]: Amazon recovery live (site 125059f, verified 14:10 ET): quick answer+pick on 10 storage/gear pages, on-page affiliate click count from Dec 9, funnel in studio.f
+- Tue 2:35 PM instagram [main]: Instagram Dec 8: Reels DgsnJmbBX8K (13:05) + DgsuPG_oTsz (14:08) posted; drain fix (after a spacing gap it waits the measured remainder, not 60 min; test added)
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
@@ -33,13 +38,13 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - ⏰ Wed 7:00 AM: GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them
 - ⏰ Wed 8:00 AM: GTA 6 how to open a bank vault 🏦 #GTA6
 - ⏰ Wed 6:00 PM: GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗 #GTA6 #
-- 299 views: GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Sh
+- 322 views: GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Sh
 - 18 views: GTA 6 Focus: how to raise it #GTA6 #Shorts
-- 🔥 TAKING OFF: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Short (505 views, 17/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~18,269 units usable today (~121 uploads), resets 3 AM ET
+- 🔥 TAKING OFF: GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Short (505 views, 16/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
+- Quota: ~18,252 units usable today (~121 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
-- 0 subscribers, 948 views, 36 videos
+- 0 subscribers, 996 views, 36 videos
 - 1 views: Jugaba GTA 6 para CERO personas... hasta que llegó Ibai 😭 #G
 - 0 views: IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts
 - 12 views: GTA 6: cuánto CUESTA en cada país 💸 #GTA6 #Shorts
@@ -71,9 +76,9 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - ⏰ Wed 7:00 PM: Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6
 
 ## Instagram
-- Posted today: 1
+- Posted today: 2
   - gta6-interactive-map-howto: https://www.instagram.com/reel/DgsnJmbBX8K/
-- Next 12-07 18:05: gta6-military-base-jets
+  - gta6-military-base-jets: https://www.instagram.com/reel/DgsuPG_oTsz/
 - Next 12-08 08:05: gta6-focus-how-to-raise
 - Next 12-08 18:05: gta6-atm-robbery-guide
 - Next 12-09 08:05: gta6-bank-vault-how
@@ -82,8 +87,8 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 ## Website
 - Website, last 7 complete days ET (Dec 1-Dec 7) ESTIMATE (Cloudflare sampled): 395 page views, 290 visits (arrivals from outside, not people)
 - Previous 7 days (Nov 24-Nov 30): 286 page views, 149 visits; change +38% page views, +95% visits
-- Counter health: OK, 178 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 1:09 PM ET): 14 page views, 11 visits
+- Counter health: OK, 181 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 2:37 PM ET): 17 page views, 14 visits
 - Visits by source: Direct / none 258, Google 10, Facebook 8, Instagram 5, DuckDuckGo 5, YouTube 3, Other 1 (sum 290)
 - Top landing pages (visits): /guides/gta-6-gift-guide/ 27, / 26, /guides/gta-6-vs-gta-5/ 21, /es/guias/robar-cajeros-gta-6/ 21, /guides/gta-6-map-leonida-places/ 15, /v/ig/ 14
 - Spanish pages: 81 page views; redirect clicks (/v/ + typed short paths): 17
@@ -98,7 +103,7 @@ Last check (2026-12-07 13:44 UTC, `python -m studio.doctor`)
 - Corrections after production: 54 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (143.8 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
+- Everygen: UNVERIFIED. Last provider reading 2026-12-02T18:22:54Z (145.2 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18
