@@ -11,7 +11,7 @@
   "GTA 6: Where to Buy Clothes, Masks, Haircuts and Tattoos",
   "Every GTA 6 Shop You Need (and Where to Sell Jewelry)"
  ],
- "description": "Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this guide comes from at least two guides we read directly; where they disagree we say so, and we skip what only one guide says. No story spoilers.\n\nFind any store: Map > Style (the T-shirt icon) > pick a type, like Footwear.\nShoes: guides count 17 footwear stores (Flip Flop House, Callus, WHS, Podium Sports).\nClothes: guides count 67 clothing stores in five types; shoe shops are counted separately.\nMasks: Chuck's Tackle & Shot in Key Lento from the start; any Ammu-Nation after that. Set its Wear Style so it covers your face.\nHaircuts: guides count 18 salons, including Barnacle Beauties in Key Lento.\nTattoos: guides count 11 shops: Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Stockyard, Ultimate Edition only).\nJewelry: a fence, not a pawn shop (hover a fence on the map to see its rates). Chapter 1: Brian and Donnie (Key Lento). Chapter 2: Dunk (Port Gellhorn), low rates, pays later through a drop box. Chapter 3: Yasmani (Little Cuba), high for jewelry, pays on the spot; from Chapter 3 you can also leave goods at your own garage. Clear your wanted level before you sell.\n\nFree interactive map: vicereplay.com/map\n\nSources: PowerPyx, The Click GG, PC Gamer, GamesRadar+, Game8, GTABase.",
+ "description": "Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this guide comes from at least two guides we read directly; where they disagree we say so, and we skip what only one guide says. No story spoilers.\n\nFind any store: Map > Style (the T-shirt icon) > pick a type, like Footwear.\nShoes: guides count 17 footwear stores (Flip Flop House, Callus, WHS, Podium Sports).\nClothes: guides count 67 clothing stores in five types; shoe shops are counted separately.\nMasks: Chuck's Tackle & Shot in Key Lento from the start; any Ammu-Nation after that. Set its Wear Style so it covers your face.\nHaircuts: guides count 18 salons, including Barnacle Beauties in Key Lento.\nTattoos: guides count 11 shops: Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Stockyard, Ultimate Edition only).\nJewelry: a fence, not a pawn shop (hover a fence on the map to see its rates). Chapter 1: Brian and Donnie (Key Lento). Chapter 2: Dunk (Port Gellhorn), low rates, pays later through a drop box. Chapter 3: Yasmani (Little Cuba), high for jewelry, pays on the spot; from Chapter 3 you can also leave goods at your own garage. Clear your wanted level before you sell.\n\nFree interactive map: vicereplay.com/map\n\nSources: PowerPyx, The Click GG, PC Gamer, GamesRadar+, Game8, GTABase, Dexerto.",
  "thumbnail": {
   "line1": "GTA 6 SHOPS",
   "line2": "where to buy it all",
@@ -49,8 +49,6 @@
   "GTAVI"
  ],
  "affiliate": [],
- "music": "none",
- "sfx": false,
  "hook_type": "payoff",
  "first_frame": "GTA 6 SHOPS / WHERE TO BUY IT ALL on the Stock 305 storefront",
  "sources": [
@@ -65,7 +63,15 @@
   "Game8 - where to sell jewelry: https://game8.co/games/GTA-6/archives/639589",
   "GTABase - GTA 6 fence locations: https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
   "PC Gamer - GTA 6 fence locations: https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
-  "Salon and tattoo facts: claims ledgers of gta6-barber-shop-where and gta6-tattoo-shops-where"
+  "PowerPyx - salon/tattoo facts (reused ledger): https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+  "Dexerto - salon/tattoo facts (reused ledger): https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+  "GTABase - salon/tattoo facts (reused ledger): https://www.gtabase.com/gta-6/map/?feature=haircut",
+  "GTABase - salon/tattoo facts (reused ledger): https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
+  "GTABase - salon/tattoo facts (reused ledger): https://www.gtabase.com/gta-6/missions/get-the-chop",
+  "egamers.io - salon/tattoo facts (reused ledger): https://egamers.io/gta-6-get-the-chop-guide-how-to-finish-the-barnacle-beauties-haircut-errand/",
+  "Dexerto - salon/tattoo facts (reused ledger): https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/",
+  "GTABase - salon/tattoo facts (reused ledger): https://www.gtabase.com/gta-6/map/?feature=tattoo",
+  "Dexerto - salon/tattoo facts (reused ledger): https://www.dexerto.com/wikis/gta-6/businesses/tattoo-shops/electric-fang-tattoo/"
  ],
  "guide": "gta-6-shopping-guide",
  "research_note": "Dec 8 owner 'Growth-phase strategy accepted': 'Long-form: proceed with the first shops guide'. Brief: docs/LONGFORM-GUIDE-SHOPS.md. Not a compilation of Shorts: one searchable how-to guide, every line from a claim with 2+ direct sources. Dropped for lack of a second direct source: Flip Flop House street (Sunbelt Highway), Stock 305 Ultimate-only, store counters, prices.",

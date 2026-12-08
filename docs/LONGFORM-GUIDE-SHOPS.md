@@ -63,3 +63,13 @@ by the same search data.
   from Chapter 3, clear your wanted level before selling, Style > Footwear map filter, 67 clothing stores in 5 types.
 - Conflicts recorded in the ledger: LibertyCity's 68 stores (summary only) vs 67; PC Gamer's extra condition and fee
   for the garage drop-off.
+- Render (Dec 8, ~1 AM ET): `output/gta6-shops-guide/gta6-shops-guide.mp4`, 1920x1080, 2:28, -14 LUFS, thumbnails A
+  (Stock 305 photo, "where to buy it all") and B (official map, "fence, not pawn shop"), description + tags + chapters.
+  The first render used `"music": "none"` and `studio.vice publish` blocked it ("first second is silent": the 3 s
+  intro had no sound); the episode now uses the default night theme (our own synthwave, as the ATM guide) and SFX, and
+  the publish check shows no blockers. Advice left on purpose: "violence focus" word matches on the shop name "Blood
+  Sugar" and on "stolen jewelry" (selling items, no violence shown).
+- Shorter than the 3-5 min plan (2:28): every line kept is a two-source fact; it was not padded.
+- NOT uploaded. The upload tool runs only after the owner's yes in chat, so the owner either posts the file or says
+  yes and the main chat runs `python -m studio.ship episodes/gta6-shops-guide.json --upload main --title 1`, then
+  places the /map description link with `python -m studio.webcampaigns place` and starts the 24 h/72 h/7 d/28 d readout.

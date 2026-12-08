@@ -91,10 +91,22 @@ async function mapCheck(page, lang) {
   if (n < 30) throw new Error(`only ${n} markers drawn`);
   const count = (await page.locator('.vrcount').first().textContent() || '').trim();
   if (!/\d+\s*\/\s*\d+/.test(count)) throw new Error(`progress counter unreadable: "${count}"`);
+  // Dec 8: since the Dec 7 usability release a map narrower than 760 px (this page column too) starts with the
+  // "Layers & search" panel closed, as on phones; open it the way a visitor does (it must open) before typing.
+  // A search that finds a spot closes the compact panel again so the map shows, so it is reopened before clearing.
+  const search = page.locator('.vrsearch').first();
+  const openSearch = async () => {
+    if (await search.isVisible()) return;
+    await page.click('.vrlegend .vrtoggle');
+    await search.waitFor({ state: 'visible', timeout: 5000 })
+      .catch(() => { throw new Error('the "Layers & search" button did not open the search box'); });
+  };
+  await openSearch();
   await page.fill('.vrsearch', lang === 'es' ? 'cangrejo' : 'crab');
   await page.waitForTimeout(500);
   const hit = await markers(page);
   if (!(hit >= 1 && hit < n)) throw new Error(`search didn't filter the map (${n} -> ${hit})`);
+  await openSearch();
   await page.fill('.vrsearch', '');
   await page.waitForTimeout(400);
   if (await markers(page) !== n) throw new Error('clearing the search did not bring every marker back');

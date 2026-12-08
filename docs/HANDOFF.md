@@ -22,21 +22,24 @@ comment), 2:37 PM inventory, 10:23 AM Spanish director, 1:05 PM report (+ Instag
 Sat Dec 5 report, Dec 7 map release (main). **Owner-only:** TikTok posting, Studio pins/related videos, Amazon and
 Impact reports, account security.
 
-## Where we are (refreshed Dec 8, ~midnight ET; replace this section, don't append)
-- **Phase:** owner Dec 8 "Growth phase" (decision v45 growth-phase-dec8). Autonomous publishing through the gates, all
-  four slots (EN 8:00 AM / 6:00 PM, ES 12:30 / 7:00 PM ET, max 2 each).
-- **Reserves:** rolling minimum 7 per language (config/channel.json reserve_minimum). Now EN 8 / ES 7;
-  `python -m studio.reserve list --check` exits 1 below it; the session brief prints the count; the 2:37 PM inventory
-  job refills from the format verdict.
-- **What to produce (docs/DECEMBER-PLAN.md "Growth phase" verdict):** EN more location / "where is" Shorts and series
-  (72 h median 329.5 vs channel 245); hardware how-to measured until n>=5; news stopped. ES is a search channel (85% of
-  views from search): more natural "dónde / cómo" location Shorts, no streamer news, hardware at most 1 in 4 slots.
-- **Next production:** (1) English "Can you buy houses in GTA 6?" from gta6-comprar-casas-es's claims (only READY gap
-  after the scorer fix); (2) long-form guide #1 "GTA 6 shops" per docs/LONGFORM-GUIDE-SHOPS.md (clothing ledger and the
-  mask wording check come first).
+## Where we are (refreshed Dec 8, ~1:30 AM ET; replace this section, don't append)
+- **Phase:** owner Dec 8 "Growth-phase strategy accepted" (decision v46 growth-allocation-dec8): effort ~40%
+  acquisition / 25% quality / 20% website + money / 10% long-form / 5% infrastructure, adjusted only on measured
+  results. Autonomous publishing through the gates, all four slots (EN 8:00 AM / 6:00 PM, ES 12:30 / 7:00 PM ET).
+- **Reserves:** rolling minimum 7 per language. Now EN 9 / ES 7 (`python -m studio.reserve list --check`); newest EN
+  reserve "Can you buy houses in GTA 6?" (gta6-buy-houses: re-check its facts within 2 days of whatever slot it gets).
+- **Weekly targets:** `python -m studio.targets` (week of Dec 7, 17 lines from actual baselines; YouTube lines wait for
+  Analytics days after Dec 5; Amazon lines have no baseline until an Associates report is imported). Review Mon Dec 14.
+- **Long-form #1 (shops guide):** rendered + QA passed, NOT uploaded (upload needs the owner's yes; record and command
+  in docs/LONGFORM-GUIDE-SHOPS.md "Production record").
+- **What to produce next:** EN location / "where is" Shorts and series follow-ups; ES search-driven "dónde / cómo";
+  website: qualified external arrivals through content + search before new map features.
+- **Monitoring:** site-functional issue (map search "not visible") was a stale browser check, not a broken site: the
+  Dec 7 usability release closes the Layers & search panel on maps under 760 px. tools/functional_check.js now opens it
+  like a visitor (lesson L-monitor-stale-after-ux-change); the issue closes itself on the next scheduled run.
 - **Holds kept:** black panther, ninja turtles, fishing pays, photo mode, primera persona.
 - **Checkpoints:** EN map 24 h Dec 8 8 AM; wrong-SSD 72 h Dec 9 8 AM; ES map 24 h Dec 9 12:30 PM ET.
-- **Maintenance:** cloud applicability table for What If Arena / Elite Vibes in docs/CLOUD-PATTERNS.md + Drive doc
-  section 18. The Workers AI token is Maintenance's; Vice Replay's Cloudflare production is unchanged.
+- **Maintenance:** owns the shared Cloudflare initiative and the Workers AI token; cloud patterns in
+  docs/CLOUD-PATTERNS.md + Drive doc section 18. Vice Replay's Cloudflare production is unchanged.
 - **Money/security:** $0 additional spend; Everygen untouched; licensing hold and affiliate rules unchanged; autonomous
   audio approval inactive.

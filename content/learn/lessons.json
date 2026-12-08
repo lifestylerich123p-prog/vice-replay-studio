@@ -1361,6 +1361,30 @@
    "measurement": "oppscore READY rows checked against episodes/ at each 1 PM report; a duplicate found later = lessons repeat",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-monitor-stale-after-ux-change",
+   "date": "2026-12-08",
+   "areas": [
+    "website",
+    "monitoring"
+   ],
+   "title": "Browser check went stale after the usability release closed the map panel by default",
+   "what_happened": "The Dec 7 usability release started maps narrower than 760 px with the 'Layers & search' panel closed (intended). tools/functional_check.js still typed into .vrsearch without opening it, so map-en/map-es failed every 6 h from Dec 7 20:39Z and kept a critical site-functional issue (#3) open for about 9 h while the live map worked for visitors.",
+   "expected": "A release that changes how a page is used updates the deterministic browser check in the same change, and the check keeps passing on the live site.",
+   "evidence": "GitHub Actions site-functional runs Dec 7 20:39Z and Dec 8 02:31Z: FAIL map-en/map-es 'page.fill: Timeout 30000ms ... element is not visible'; local Playwright probe Dec 8: .vrsearch has a 0x0 box inside a closed .vrlegend; after the fix all 10 checks PASS against vicereplay.com.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The usability release was verified with the release's own live checks and a phone run, but the scheduled functional check was not run against the new default (panel closed on narrow maps; a found spot closes it again)."
+   },
+   "correction": "functional_check.js opens the 'Layers & search' panel the way a visitor does before typing and again before clearing, and fails with a clear message if the button stops opening it.",
+   "prevention": {
+    "kind": "code",
+    "ref": "tools/functional_check.js::const openSearch = async"
+   },
+   "measurement": "site-functional issue closes on the next scheduled run; no site-functional FAIL on map-en/map-es for 7 days unless the map is really broken.",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }
