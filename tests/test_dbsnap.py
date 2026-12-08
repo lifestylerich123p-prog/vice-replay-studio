@@ -44,3 +44,42 @@ def test_stage_puts_the_snapshot_in_the_index_not_the_live_file(tmp_path):
     out.write_bytes(subprocess.run(["git", "cat-file", "blob", blob], cwd=repo, capture_output=True,
                                    check=True).stdout)
     assert sqlite3.connect(str(out)).execute("SELECT count(*) FROM t").fetchone()[0] == 3
+    # rollback-journal database at rest: the staged bytes are the live bytes, so git status stays clean
+    assert rep["method"] == "locked-copy"
+    assert subprocess.run(["git", "diff", "--quiet", "--", "database/vice.db"], cwd=repo).returncode == 0
+
+
+def test_writer_cannot_commit_while_the_copy_holds_the_lock(tmp_path, monkeypatch):
+    src = tmp_path / "live.db"
+    _db(src).close()
+    seen = {}
+    real = dbsnap.shutil.copyfile
+
+    def copy_while_a_writer_tries(a, b):
+        w = sqlite3.connect(str(src), timeout=0, isolation_level=None)
+        w.execute("BEGIN")
+        w.execute("INSERT INTO t (v) VALUES ('racing')")
+        try:
+            w.execute("COMMIT")
+            seen["committed"] = True
+        except sqlite3.OperationalError:  # database is locked: the SHARED lock blocks the commit
+            seen["committed"] = False
+        real(a, b)
+        w.execute("ROLLBACK") if w.in_transaction else None
+        w.close()
+
+    monkeypatch.setattr(dbsnap.shutil, "copyfile", copy_while_a_writer_tries)
+    snap, rep = dbsnap.snapshot(src, tmp_path / "snap.db")
+    assert seen["committed"] is False
+    assert rep["integrity"] == "ok"
+    assert sqlite3.connect(str(snap)).execute("SELECT count(*) FROM t").fetchone()[0] == 3
+
+
+def test_wal_database_uses_the_backup_api(tmp_path):
+    src = tmp_path / "wal.db"
+    c = _db(src)
+    c.execute("PRAGMA journal_mode=WAL")
+    c.close()
+    snap, rep = dbsnap.snapshot(src, tmp_path / "snap.db")
+    assert rep["method"] == "backup-api" and rep["integrity"] == "ok"
+    assert sqlite3.connect(str(snap)).execute("SELECT count(*) FROM t").fetchone()[0] == 3
