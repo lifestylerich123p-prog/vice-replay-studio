@@ -147,7 +147,7 @@ def brief_text(d=None, full=False):
     n = BRIEF_RULE_CHARS
     while True:  # more rules later = shorter lines, never a bigger hook output
         text = "\n".join([head] + [f"- {x['id']}: {_short(x['rule'], n)}" for x in d["decisions"]])
-        if len(text) <= BRIEF_BUDGET or n <= 40:
+        if len(text) <= BRIEF_BUDGET or n <= 15:  # floor: id + a few words; the full rule is one command away
             return text
         n -= 5
 
