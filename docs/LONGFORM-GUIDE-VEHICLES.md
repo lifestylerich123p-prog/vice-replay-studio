@@ -92,6 +92,11 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   Not done (no source or out of scope): registration cost (sources conflict), tracker removal as its own section,
   whether no-tracker cars register at a Pay 'n' Spray after Ch 2, the Port Gellhorn pin label overlap (readable).
   Fallback: render 5 + its review-3 record stay valid for SHA 2acb8256... (episode at commit a1510eef).
+- Render 6 (Dec 8, 2:39, SHA dd6b3eb1...b6b8): chapters 0:00 / 0:14 / 0:35 / 0:52 / 1:06 / 1:24 / 1:38 / 1:50 / 2:08 /
+  2:22 (each at or just after its cut; the 1:24 chapter starts 0.49 s after the seg 7 cut, inside the next line's
+  first words' lead-in), `studio.vice publish` no blockers, -14.2 LUFS, true peak -1.4 dBFS, 0 silences, 0 black runs.
+  Every changed card checked on the contact sheets (seg 0, 1, 2, 4, 6, 9, 10). Review 4 (fresh-context, packet only)
+  started on this SHA.
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
