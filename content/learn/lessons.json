@@ -1367,7 +1367,7 @@
    "date": "2026-12-08",
    "areas": [
     "website",
-    "monitoring"
+    "operations"
    ],
    "title": "Browser check went stale after the usability release closed the map panel by default",
    "what_happened": "The Dec 7 usability release started maps narrower than 760 px with the 'Layers & search' panel closed (intended). tools/functional_check.js still typed into .vrsearch without opening it, so map-en/map-es failed every 6 h from Dec 7 20:39Z and kept a critical site-functional issue (#3) open for about 9 h while the live map worked for visitors.",
