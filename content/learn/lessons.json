@@ -1433,6 +1433,29 @@
    "measurement": "studio.longform check blocks with 'card photo:' when a named vehicle plays over a different vehicle's photo; tests/test_vehicle_photos.py; 0 of 179 episodes flagged today, both failed versions of the guide flagged.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-tests-write-live-db",
+   "date": "2026-12-08",
+   "areas": [
+    "operations"
+   ],
+   "title": "Tests wrote rows into the live database's rights audit log",
+   "what_happened": "Every full test run (each studio.release) appended rights_audit rows with test inputs (subject 'a', media/somewhere-else/x.jpg, media/not-registered.mp4) to the live database/vice.db, so the production audit log was polluted and every release left vice.db modified.",
+   "expected": "Tests use temporary databases only; the live database changes only through real work.",
+   "evidence": "Dec 8: rights_audit grew 7067 -> 7074 between commits 3d1f094 and 981ea6d with only a release in between; rows 7068-7074 are test fixtures from tests/test_charts.py and tests/test_formats.py.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.vice.db.DB_PATH points at the live file and only some tests monkeypatched it; tests that ran the rights check through other modules did not."
+   },
+   "correction": "tests/conftest.py: autouse fixture points studio.vice.db.DB_PATH at a per-test temp file for every test.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_dbsnap.py::def test_tests_never_touch_the_live_database"
+   },
+   "measurement": "rights_audit row count unchanged by a release; git status shows no vice.db change after studio.release.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

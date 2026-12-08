@@ -83,3 +83,15 @@ def test_wal_database_uses_the_backup_api(tmp_path):
     snap, rep = dbsnap.snapshot(src, tmp_path / "snap.db")
     assert rep["method"] == "backup-api" and rep["integrity"] == "ok"
     assert sqlite3.connect(str(snap)).execute("SELECT count(*) FROM t").fetchone()[0] == 3
+
+
+def test_tests_never_touch_the_live_database():
+    """tests/conftest.py points studio.vice.db at a temp file (lesson L-tests-write-live-db)."""
+    from studio.vice import db, sources
+    from studio import dbsnap as d
+    assert db.DB_PATH != d.DB
+    before = d.DB.stat().st_mtime_ns if d.DB.exists() else None
+    con = sources.connect()
+    sources.audit(con, "a", "vice-replay", False, ["test"], "rights.check")
+    con.close()
+    assert (d.DB.stat().st_mtime_ns if d.DB.exists() else None) == before
