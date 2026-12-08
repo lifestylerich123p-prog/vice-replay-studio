@@ -847,7 +847,7 @@
    ]
   },
   {
-   "claim": "Guides disagree on timing: PowerPyx says Advanced-tracker registration opens after the Mamba GT, a Chapter 3 mission; GTABase and Game8 say Chapter 4",
+   "claim": "Guides disagree on timing: PowerPyx and Shacknews tie Advanced-tracker registration to the Mamba GT (PowerPyx calls it a Chapter 3 mission); GTABase and Game8 say Chapter 4",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -987,6 +987,24 @@
      "support_why": "Randy chapter 3 requirement; Mamba not named.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)",
      "reused_from": "gta6-keep-stolen-car"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "after the Mamba GT delivery and Randy's call, an Advanced-tracker car can be registered at a Pay 'n' Spray",
+     "copies": null,
+     "quote": "The first is that you take it to a Pay ‘n’ Spray and register it so that you’re now the rightful owner.",
+     "publisher": "Shacknews",
+     "accessed": "2026-12-08",
+     "support": "explicit",
+     "support_why": "Shacknews ties Advanced-tracker registration to the Mamba GT delivery (no chapter given).",
+     "quote_verified": {
+      "at": "2026-12-08",
+      "sha": "7c351077fdd7ef23"
+     },
+     "support_by": "main chat 2026-12-08 direct read (vehicles long-form review 3 follow-up)"
     }
    ]
   },
@@ -1749,7 +1767,7 @@
     "pink": [
      "REGISTER IT."
     ],
-    "sub": "no tracker · standard · advanced",
+    "sub": "advanced tracker: Pay 'n' Spray after Mamba GT",
     "seed": 411,
     "bg": "photo:media/official/wyman-car-collection-02.jpg",
     "sub_in_card": true
@@ -1779,7 +1797,8 @@
     ],
     "good": [
      "CHAPTER 2"
-    ]
+    ],
+    "bg": "photo:media/official/vice-city-10.jpg"
    }
   },
   {
@@ -1791,12 +1810,12 @@
     "type": "kinetic",
     "lines": [
      "SLOW DOWN?",
-     "THEY FIND YOU"
+     "THE COPS FIND YOU"
     ],
     "pink": [
-     "THEY FIND YOU"
+     "THE COPS FIND YOU"
     ],
-    "sub": "advanced tracker: keep your speed up",
+    "sub": "drive fast and it can't send your location",
     "seed": 412,
     "bg": "photo:media/official/car-grotti-cheetah-02.jpg",
     "sub_in_card": true
@@ -1824,13 +1843,13 @@
    "chart": {
     "type": "kinetic",
     "lines": [
-     "19 PAY 'N' SPRAYS",
-     "STANDARD TRACKER OK"
+     "ANY PAY 'N' SPRAY",
+     "FROM EARLY CH 3"
     ],
     "pink": [
-     "STANDARD TRACKER OK"
+     "FROM EARLY CH 3"
     ],
-    "sub": "from early Chapter 3",
+    "sub": "guides count 19 of them",
     "seed": 413,
     "bg": "photo:media/official/car-vapid-stanier-01.jpg",
     "sub_in_card": true
@@ -1860,7 +1879,7 @@
   {
    "headline": "GUIDES DISAGREE ON WHEN",
    "chapter": "When: guides disagree",
-   "text": "One warning: guides disagree on the timing. PowerPyx says it opens after the Mamba GT, a Chapter 3 mission. GTABase and Game8 say Advanced-tracker registration comes in Chapter 4. If it isn't open yet, keep playing the story.",
+   "text": "One warning: guides disagree on the timing. PowerPyx and Shacknews tie it to the Mamba GT, and PowerPyx calls that a Chapter 3 mission. GTABase and Game8 say Advanced-tracker registration comes in Chapter 4. If it isn't open yet, keep playing the story.",
    "keep_media": true,
    "chart": {
     "type": "list",
@@ -1868,6 +1887,10 @@
      [
       "PowerPyx",
       "MAMBA GT · CH 3"
+     ],
+     [
+      "Shacknews",
+      "AFTER MAMBA GT"
      ],
      [
       "GTABase",
@@ -1879,7 +1902,7 @@
      ]
     ]
    },
-   "say": "One warning: guides disagree on the timing. PowerPyx says it opens after the Mamba G T, a Chapter 3 mission. GTABase and Game8 say Advanced-tracker registration comes in Chapter 4. If it isn't open yet, keep playing the story."
+   "say": "One warning: guides disagree on the timing. PowerPyx and Shack News tie it to the Mamba G T, and PowerPyx calls that a Chapter 3 mission. GTABase and Game8 say Advanced-tracker registration comes in Chapter 4. If it isn't open yet, keep playing the story."
   },
   {
    "headline": "WHY REGISTER",
@@ -1937,7 +1960,7 @@
      ],
      [
       "Ch 3 · Pay 'n' Spray, Randy",
-      "TRACKED CARS TOO"
+      "STANDARD TRACKER TOO"
      ],
      [
       "Advanced tracker",
@@ -1949,8 +1972,9 @@
      ]
     ],
     "good": [
-     "TRACKED CARS TOO"
-    ]
+     "STANDARD TRACKER TOO"
+    ],
+    "bg": "photo:media/official/vice-city-03.jpg"
    },
    "say": "Rather sell? In Chapter 2, Moses buys only cars with no tracker. From Chapter 3, any Pay and Spray and Randy, the car fence, buy cars too. After Randy's Mamba G T job, Pay and Sprays buy Advanced-tracker cars as well. Bring it in clean: damage lowers the price."
   },
@@ -1975,7 +1999,8 @@
       "Advanced",
       "PAY 'N' SPRAY · AFTER MAMBA GT"
      ]
-    ]
+    ],
+    "bg": "photo:media/official/vice-city-15.jpg"
    }
   },
   {

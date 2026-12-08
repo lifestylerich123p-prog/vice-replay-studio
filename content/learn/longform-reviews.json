@@ -33,5 +33,36 @@
    "compliance": 5,
    "audio": 5
   }
+ },
+ "gta6-advanced-tracker-guide": {
+  "date": "2026-12-08",
+  "verdict": "pass",
+  "reviewer": "fresh-context independent reviewer (review 3, packet only)",
+  "kind": "AI assessment (fresh context, not the producer); not a human listen",
+  "video_sha256": "2acb8256bb181ff6720e0da8387c28d0c10bafd5409490835cc1686bb6fcd757",
+  "findings": [
+   "Picture vs named car (the brief's name/picture check, applied to the remaining cards): the '64 MAMBA GT headline card (seg 5) is fixed, but three list cards still name the Mamba GT as a milestone pill over a different specific vehicle. Seg 10 recap (126-140 s, 'PAY 'N' SPRAY · AFTER MAMBA GT') sits on a darkened off-road 4x4 with a roof light bar, the same kind of vehicle the second review flagged. Seg 9 selling (108-126 s) sits on a lowrider sedan with spade rims, and seg 1 (14.6-23.7 s) on a white striped sports car. The seg 0 caption 'AFTER RANDY'S MAMBA GT JOB.' (~11 s) also plays over the full-frame teal 'Sirius' coupe. In each case the car is not the card's subject, and on seg 1/9/10 it is dimmed under the panel, so viewers are unlikely to read it as the Mamba GT. That is why these are not must-fix. Still, swap at least seg 10 to a background with no specific vehicle, as seg 5 now does.",
+   "Advanced-tracker timing is never flatly contradicted. Seg 10 narration reconciles it with 'after Randy's Mamba GT, in Chapter 3 or 4', and seg 6 gives the disagreement plus 'If it isn't open yet, keep playing the story'. But the headline answer 'after Randy's Mamba GT job' is stated unhedged in the seg 0 'Short answer', the seg 1 card, the seg 5 card and sub, the seg 9 selling line and card, the seg 10 card, the 0:52 chapter title and the description lead. Meanwhile the seg 6 card attributes that trigger to PowerPyx alone ('MAMBA GT · CH 3') against GTABase/Game8 ('CHAPTER 4'). If GTABase/Game8 also tie the unlock to the Mamba GT or Randy's call, show that on the seg 6 card (e.g. 'AFTER RANDY'S CALL · CH 4'). If they don't, the description's 'Every fact here comes from at least two guides' overclaims for the video's main answer.",
+   "Seg 9 (108-126 s) selling card: the row 'Ch 3 · Pay 'n' Spray, Randy' has the pill 'TRACKED CARS TOO', which reads as all tracked cars, Advanced included. The very next row then says Advanced only 'AFTER MAMBA GT'. The narration says only 'buy cars too'. Change the pill to 'STANDARD TRACKER TOO' so the card can't be read as 'sell Advanced-tracker cars from early Ch 3'.",
+   "Description CHAPTERS: '1:21 Why register' and '1:36 Garages' are about 1 s early. The segments start at 82.2 s and 97.05 s (ASR hears 'Why register at all?' at 82.4 s and 'Want more room?' at 97.3 s), so each click lands on the last words of the previous section. Use 1:22 and 1:37. All other chapter times match their segment starts, and every chapter is at least 10 s long.",
+   "Usefulness gaps (polish, not errors):\n- The video never says what a Standard tracker does, or what happens if you keep one before Chapter 3.\n- It doesn't say whether no-tracker cars can also be registered at a Pay 'n' Spray after Chapter 2 (the recap says only 'Moses · Ch 2').\n- There is no word on registration cost or how the register prompt works.\n- Tracker removal isn't covered, although the description cites two tracker-removal/disable guides.\n- Seg 2's 'THEY FIND YOU' never says who finds you.",
+   "Opening (0-14 s): the first card shows 'GTA 6 CARS / STEAL IT. REGISTER IT.' with the sub 'no tracker · standard · advanced'. The title leads with 'Advanced Tracker', but that answer ('any Pay 'n' Spray, after Randy's Mamba GT job') appears only in narration and captions at 5.9-12 s. Putting it on the card would give the first frame the payoff.",
+   "Seg 3 map (35.6-44.9 s): at ~43 s the pin ring and label sit on the printed 'PORT GELLHORN' map name and hide part of 'PORT'. The text is still readable because the header and pin label repeat the place. The cyan 'REPLAY' in the top-left watermark nearly disappears on the cyan map.",
+   "Redundant stacked text (polish):\n- Seg 5 at ~63 s: the sub 'then any Pay 'n' Spray registers Advanced-tracker cars' and the caption 'ANY PAY 'N' SPRAY CAN' are on screen together.\n- Seg 2: the header 'ADVANCED TRACKER' is repeated in the sub 'advanced tracker: keep your speed up'.\n- Seg 4: the header 'STANDARD TRACKER CARS' is followed by the headline 'STANDARD TRACKER OK'.\n- Seg 11: 'FREE GUIDE + SOURCES' / 'FULL GUIDE' / 'free'.",
+   "Seg 8 (97-108 s): 'WHERE TO KEEP CARS / NO HOUSES. BUY GARAGES.' plays over a dirt bike in front of a garage door. A car in a garage would match the line better. The card names no specific vehicle, so this is not a rule issue.",
+   "Unhedged on-screen claims next to hedged narration:\n- The seg 4 headline '19 PAY 'N' SPRAYS' is stated flatly, while the narration says 'Guides count 19'.\n- 'Most of the best high-end cars have one' (seg 2 and the description) is an unhedged generalization.\nConsider 'GUIDES COUNT 19' or similar.",
+   "ASR heard '64-to-class Mamba GT' (54.7 s) and 'Power Pick' (69.7 s) for ''64 Declasse' and 'PowerPyx'. This is probably ASR mishearing proper nouns, not proof of mispronunciation, but a quick human listen at those two spots is worthwhile. Every scripted line is otherwise present and in order in the transcript."
+  ],
+  "must_fix": [],
+  "scores": {
+   "usefulness": 4,
+   "visual_clarity": 4,
+   "pacing": 4,
+   "narration_card_match": 4,
+   "consistency": 4,
+   "title_thumbnail": 5,
+   "compliance": 5,
+   "audio": 5
+  }
  }
 }

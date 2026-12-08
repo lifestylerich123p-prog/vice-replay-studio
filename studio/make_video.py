@@ -888,6 +888,14 @@ def fmt_ts(t):
     return f"{t // 60}:{t % 60:02d}"
 
 
+def chapter_ts(t, pad=0.45):
+    """A chapter's whole-second time. Every segment ends with a silent "pad" (default 0.45 s), so the first whole
+    second at or after (cut - pad) lands in that silence or just after the cut, never on the previous section's last
+    words. Dec 8 review: flooring put two chapters ~1 s early (81.99999 s -> 1:21, 96.85 s -> 1:36)."""
+    import math
+    return fmt_ts(max(0, math.ceil(round(t - pad, 3))))
+
+
 def youtube_chapters(chapters):
     """YouTube chapters need: first at 0:00, at least 3, each >= 10 s. Returns (kept, dropped)."""
     kept, dropped = [], []
@@ -1222,11 +1230,11 @@ def main():
         thumbs.render(ep, base, out_dir)
         ch, dropped = youtube_chapters(chapters)
         for s, n in dropped:  # Dec 8: a silently dropped chapter hid the guide's key topic
-            print(f"  WARNING: chapter '{n}' at {fmt_ts(s)} dropped (under 10 s after the previous one); "
+            print(f"  WARNING: chapter '{n}' at {chapter_ts(s)} dropped (under 10 s after the previous one); "
                   "merge it: give the earlier segment a combined label and set \"chapter\": false here")
         desc = [ep.get("description", ep["title"]), ""]
         if len(ch) >= 3:
-            desc += ["CHAPTERS"] + [f"{fmt_ts(s)} {n}" for s, n in ch] + [""]
+            desc += ["CHAPTERS"] + [f"{chapter_ts(s)} {n}" for s, n in ch] + [""]
         if used_footage:
             desc += ["Grand Theft Auto VI footage and screenshots: Rockstar Games, used for news and commentary.", ""]
         if ep.get("sources"):

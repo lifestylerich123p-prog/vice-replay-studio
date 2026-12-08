@@ -80,7 +80,18 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   "PowerPyx" and "Declasse" pronunciations (the screen shows the spelling at the same moment; re-checked by ASR in review 3, not a human listen).
   Rights: every auto-picked card photo comes from media/official through `studio.cardphotos` (the vetted pool).
 - Render 5 (Dec 8, 2:37, SHA 2acb8256...d757): 10 chapters kept, no renderer WARNING, `studio.vice publish` no
-  blockers, -14.2 LUFS, 0 silences, 0 black runs. Review 3 (fresh-context reviewer, packet only): pending.
+  blockers, -14.2 LUFS, 0 silences, 0 black runs.
+- Review 3 (render 5, SHA 2acb8256..., fresh-context reviewer, packet only, Dec 8): PASS, no must-fix (scores 4-5 of
+  5; recorded with `studio.longform review`). Polish applied in render 6: the cards that name the Mamba GT (seg 1, 9,
+  10) now sit on car-free official skylines (vice-city-10/03/15), like seg 5; the seg 9 pill "TRACKED CARS TOO" ->
+  "STANDARD TRACKER TOO" (it could be read as Advanced from early Ch 3); the timing card and narration name both guides
+  that tie the trigger to the Mamba GT (PowerPyx + Shacknews; Shacknews quote added to claim 11); seg 4 shows "guides
+  count 19" instead of a flat "19 PAY 'N' SPRAYS"; seg 2 says who finds you ("THE COPS", claim 2's GTABase quote); the
+  first card's sub carries the short answer; chapter times use the first whole second at or after (cut - 0.45 s
+  silent pad) instead of floor (review 3: 1:21 and 1:36 landed ~1 s early; `make_video.chapter_ts`, tested).
+  Not done (no source or out of scope): registration cost (sources conflict), tracker removal as its own section,
+  whether no-tracker cars register at a Pay 'n' Spray after Ch 2, the Port Gellhorn pin label overlap (readable).
+  Fallback: render 5 + its review-3 record stay valid for SHA 2acb8256... (episode at commit a1510eef).
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
