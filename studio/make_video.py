@@ -888,6 +888,19 @@ def fmt_ts(t):
     return f"{t // 60}:{t % 60:02d}"
 
 
+def youtube_chapters(chapters):
+    """YouTube chapters need: first at 0:00, at least 3, each >= 10 s. Returns (kept, dropped)."""
+    kept, dropped = [], []
+    for s, n in chapters:
+        if not kept:
+            kept.append((0.0, n))
+        elif s - kept[-1][0] >= 10:
+            kept.append((s, n))
+        else:
+            dropped.append((s, n))
+    return kept, dropped
+
+
 def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, name):
     """Render one video (main or a Short) and return (final_path, chapters, used_footage)."""
     out_dir = ROOT / "output" / slug
@@ -1007,7 +1020,8 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
             pops += [t + x for x in hits if x < d - 0.1]
         # long card videos (Nov 23) mark only section starts with "chapter"; then headlines don't make chapters
         only_marked = any(x.get("chapter") for x in segments) and len(segments) > 12
-        if seg.get("chapter") or (seg.get("headline") and not only_marked):
+        # "chapter": false = this segment continues the previous chapter (Dec 8: merge sections under 10 s)
+        if seg.get("chapter") is not False and (seg.get("chapter") or (seg.get("headline") and not only_marked)):
             chapters.append((0.0 if i == 0 and vertical else t, seg.get("chapter") or seg["headline"]))
         if t > 0:
             cuts.append(t)
@@ -1206,13 +1220,10 @@ def main():
         # Thumbnails A/B/C for YouTube Studio's "Test & Compare" (studio/thumbs.py; `thumbnail.variants` test ideas)
         from . import thumbs
         thumbs.render(ep, base, out_dir)
-        # YouTube chapters need: first at 0:00, at least 3, each >= 10s
-        ch = []
-        for s, n in chapters:
-            if not ch:
-                ch.append((0.0, n))
-            elif s - ch[-1][0] >= 10:
-                ch.append((s, n))
+        ch, dropped = youtube_chapters(chapters)
+        for s, n in dropped:  # Dec 8: a silently dropped chapter hid the guide's key topic
+            print(f"  WARNING: chapter '{n}' at {fmt_ts(s)} dropped (under 10 s after the previous one); "
+                  "merge it: give the earlier segment a combined label and set \"chapter\": false here")
         desc = [ep.get("description", ep["title"]), ""]
         if len(ch) >= 3:
             desc += ["CHAPTERS"] + [f"{fmt_ts(s)} {n}" for s, n in ch] + [""]

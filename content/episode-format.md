@@ -6,6 +6,8 @@ Moved out of CLAUDE.md so runs that don't write episodes don't load it. Every ru
    - `segments`: 6-9 segments, 25-45 words each, about 2-4 minutes in total. Each has a short `headline`
      (2-4 words, shown on screen), a `chapter` name, the narration `text`, and an optional `media`
      (a clip or screenshot path in `media/`; leave null for a generated neon background).
+     YouTube drops a chapter that starts under 10 s after the previous one (the render prints a WARNING):
+     give the earlier segment a combined name and set `"chapter": false` on the short one (Dec 8).
    - Segment 1 is the hook: state the payoff in the first 10 seconds. No "hey guys, welcome back".
    - The last segment asks a specific question for the comments, then asks people to subscribe.
    - Title options for automatic swaps: `title_options` (3, main video), `short_title_options` (2-3, main Short) and
@@ -168,7 +170,8 @@ Per-segment keys (all optional) in `short` / `segments`:
     studio/vicecards.py): they play on our animated Vice City set (sunset sky, striped sun, palm silhouettes, a neon
     grid floor that scrolls), with neon chrome lettering that punches in. Lead new Shorts with these:
     `{"type": "kinetic", "lines": ["VICE CITY", "IS B TIER"], "pink": ["B TIER"], "sub": "..."}` (1-4 big lines, one at a
-    time: the hook and the closing question), `{"type": "countdown", "n": 2, "of": 4, "label": "Bigfoot is real",
+    time: the hook and the closing question; in 16:9 the `sub` line is skipped unless `"sub_in_card": true`, which
+    holds it inside the card above the captions: use it in long guides for the names a searcher needs, Dec 8), `{"type": "countdown", "n": 2, "of": 4, "label": "Bigfoot is real",
     "sub": "..."}` (listicle items: "4 secrets", "5 things"), `{"type": "versus", "a": ["GTA 5", "32 HOURS"], "b":
     ["GTA 6", "80 HOURS"], "winner": "b"}` (VS / this-or-that; the winner lights up at 60%), `{"type": "tier", "title":
     "...", "rows": [["S", ["GTA 6 · 99"]], ["A", []]], "static": ["B"]}` (fill one row per segment; `static` rows were

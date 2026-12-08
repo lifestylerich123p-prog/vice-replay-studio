@@ -1584,12 +1584,13 @@
     ],
     "sub": "no tracker · standard · advanced",
     "seed": 411,
-    "bg": "photo:media/official/wyman-car-collection-02.jpg"
+    "bg": "photo:media/official/wyman-car-collection-02.jpg",
+    "sub_in_card": true
    }
   },
   {
    "headline": "THREE KINDS OF CARS",
-   "chapter": "Three kinds of cars",
+   "chapter": "Three trackers (and what Advanced does)",
    "text": "Every car you steal falls into one of three groups: no tracker, a Standard tracker, or an Advanced tracker. Each one unlocks at a different point in the story.",
    "keep_media": true,
    "chart": {
@@ -1614,8 +1615,8 @@
    }
   },
   {
-   "headline": "ADVANCED TRACKER: DRIVE FAST",
-   "chapter": "What an Advanced tracker does",
+   "headline": "ADVANCED TRACKER",
+   "chapter": false,
    "text": "Advanced trackers are the dangerous ones. Slow down for a few seconds, and it gives away your location. Driving fast stops it. And most of the best high-end cars have one.",
    "keep_media": true,
    "chart": {
@@ -1629,12 +1630,13 @@
     ],
     "sub": "advanced tracker: keep your speed up",
     "seed": 412,
-    "bg": "photo:media/official/car-grotti-cheetah-02.jpg"
+    "bg": "photo:media/official/car-grotti-cheetah-02.jpg",
+    "sub_in_card": true
    }
   },
   {
    "headline": "MOSES · PORT GELLHORN",
-   "chapter": "Chapter 2: Moses (no tracker)",
+   "chapter": "Moses (Ch 2) and Pay 'n' Spray (Ch 3)",
    "text": "Your first stop is Moses' garage in Port Gellhorn. After his Chapter 2 mission, bring him a car with no tracker, and register it. Now it's yours to keep.",
    "keep_media": true,
    "chart": {
@@ -1647,7 +1649,7 @@
   },
   {
    "headline": "PAY 'N' SPRAY · STANDARD",
-   "chapter": "Early Chapter 3: Pay 'n' Spray (Standard)",
+   "chapter": false,
    "say": "Early in Chapter 3, any Pay and Spray can register cars with a Standard tracker. Guides count nineteen of them.",
    "text": "Early in Chapter 3, any Pay 'n' Spray can register cars with a Standard tracker. Guides count 19 of them.",
    "keep_media": true,
@@ -1662,7 +1664,8 @@
     ],
     "sub": "from early Chapter 3",
     "seed": 413,
-    "bg": "photo:media/official/car-vapid-stanier-01.jpg"
+    "bg": "photo:media/official/car-vapid-stanier-01.jpg",
+    "sub_in_card": true
    }
   },
   {
@@ -1682,7 +1685,8 @@
     ],
     "sub": "then Advanced-tracker cars can be registered",
     "seed": 414,
-    "bg": "photo:media/official/car-squalo-01.jpg"
+    "bg": "photo:media/official/car-squalo-01.jpg",
+    "sub_in_card": true
    }
   },
   {
@@ -1746,7 +1750,8 @@
     ],
     "sub": "Vice City Real Estate app · after Daily Driver",
     "seed": 415,
-    "bg": "photo:media/official/safehouse-vehicles-02.jpg"
+    "bg": "photo:media/official/safehouse-vehicles-02.jpg",
+    "sub_in_card": true
    }
   },
   {
@@ -1814,7 +1819,8 @@
      "LINK BELOW"
     ],
     "sub": "vicereplay.com · free",
-    "seed": 416
+    "seed": 416,
+    "sub_in_card": true
    }
   }
  ]

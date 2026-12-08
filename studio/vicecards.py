@@ -246,6 +246,11 @@ def kinetic_frame(base, spec, t, w, h):
     x0, y0, x1, y1 = region(w, h)
     if spec.get("band") == "top" and h > w:  # payoff hook: lettering on top, the answer (pin, board) stays visible below
         y0, y1 = int(h * 0.075), int(h * float(spec.get("band_y1", 0.285)))
+    # Dec 8 (shops-guide reviews: the key names were only spoken): "sub_in_card" keeps a 16:9 card's sub line on screen,
+    # inside the card area above the captions; the lettering shrinks to make room
+    in_card = bool(spec.get("sub")) and bool(spec.get("sub_in_card")) and w > h and spec.get("band") != "top"
+    if in_card:
+        y1 -= int(h * 0.085)
     lines = [str(x) for x in spec.get("lines") or str(spec.get("text", "")).split("|")][:4]
     n = len(lines)
     times = _times(n, spec.get("_dur", 3.0))
@@ -280,6 +285,18 @@ def kinetic_frame(base, spec, t, w, h):
         tw, cx = f.getlength(sub), (x0 + x1) / 2
         yy = y1 + int(h * 0.006)
         d.rounded_rectangle([cx - tw / 2 - 18, yy - 8, cx + tw / 2 + 18, yy + f.size + 14], radius=14, fill=(13, 7, 23, 200))
+        d.text((cx - tw / 2, yy), sub, font=f, fill=brand.WHITE)
+    elif in_card and t > times[-1] + 0.2:
+        d = ImageDraw.Draw(img)
+        f = brand.font(brand.BODY_FONT, int(h * 0.05))
+        sub = str(spec["sub"])
+        while f.getlength(sub) > (x1 - x0) * 0.9 and f.size > 20:
+            f = brand.font(brand.BODY_FONT, f.size - 2)
+        tw, cx = f.getlength(sub), (x0 + x1) / 2
+        yy = y1 + int(h * 0.012)  # plate spans y1+0.004h .. y1+0.073h: inside the reserved 0.085h, above the captions
+        px, pt, pb = int(w * 0.01), int(h * 0.008), int(h * 0.011)
+        d.rounded_rectangle([cx - tw / 2 - px, yy - pt, cx + tw / 2 + px, yy + f.size + pb], radius=max(4, int(h * 0.013)),
+                            fill=(13, 7, 23, 210))
         d.text((cx - tw / 2, yy), sub, font=f, fill=brand.WHITE)
     return img.convert("RGB")
 

@@ -11,6 +11,10 @@ docs/LONGFORM-PERFORMANCE.md.
   "How to Keep Stolen Cars in GTA 6 (All 3 Trackers)", "GTA 6 Cars: How to Register Advanced Tracker Cars".
 - Opens on the answer: no 3-second intro sting (`"intro": false`, new episode option, review-4 carry-over "first word
   within 1 s"); the kinetic hook card carries the title.
+- Chapters: the first render lost "What an Advanced tracker does" and "Pay 'n' Spray" (each under 10 s after the
+  previous chapter, so YouTube's rule dropped them silently). Fixed by merging: "Three trackers (and what Advanced
+  does)" and "Moses (Ch 2) and Pay 'n' Spray (Ch 3)", with `"chapter": false` on the short sections; the renderer now
+  prints a WARNING for any dropped chapter (`youtube_chapters`, tests/test_chapters.py).
 - Description: one line per step, the timing disagreement stated, counted link `/v/vehicles-yt-en/` (first use of that
   path, so its clicks are attributable to this video), sources by name, no affiliate links (licensing hold), no
   sponsor text.

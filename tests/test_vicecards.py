@@ -23,6 +23,23 @@ def test_kinetic_sub_line_only_on_vertical_cards():
     assert draw(216, 384, True) != draw(216, 384, False)  # vertical Short: sub line drawn
 
 
+def test_landscape_sub_in_card_stays_above_the_caption_band(monkeypatch):
+    """Dec 8: long guides opt in with "sub_in_card"; the line is drawn inside the card area, never in the captions."""
+    from PIL import ImageDraw
+    boxes, real = [], ImageDraw.ImageDraw.rounded_rectangle
+    monkeypatch.setattr(ImageDraw.ImageDraw, "rounded_rectangle",
+                        lambda self, xy, *a, **k: (boxes.append(xy), real(self, xy, *a, **k))[1])
+    w, h = 640, 360
+    still, hz = vicecards.sky(w, h, 0)
+    bg = vicecards.frame_bg(still, hz, 2.8, w, h)
+    spec = {"type": "kinetic", "lines": ["NO HOUSES.", "BUY GARAGES."], "_dur": 3.0,
+            "sub": "Real estate app · after Daily Driver"}
+    vicecards.kinetic_frame(bg, spec, 2.8, w, h)
+    assert boxes == []                                       # without the opt-in, 16:9 still skips it
+    vicecards.kinetic_frame(bg, dict(spec, sub_in_card=True), 2.8, w, h)
+    assert len(boxes) == 1 and boxes[0][3] <= vicecards.region(w, h)[3]  # plate ends above the caption band
+
+
 def test_every_card_draws_a_full_frame():
     specs = [{"type": "kinetic", "lines": ["13 YEARS", "IT'S HERE"], "pink": ["IT'S HERE"], "sub": "x"},
              {"type": "countdown", "n": 2, "of": 4, "label": "Bigfoot is real", "sub": "the Skunk Ape"},
