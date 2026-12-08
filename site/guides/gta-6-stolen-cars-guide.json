@@ -39,7 +39,7 @@
   ],
   [
    "Garages: more space (and why you can't buy a house)",
-   "<p>In story mode you can't buy houses, apartments or businesses: safehouses come with the story, and the only property you buy is <b>garages</b> (VGC, HappyGamer, gta.guide). Registering a car makes it yours; a garage is where you keep it. When your personal-vehicle slots are full, sell a registered car or buy another garage.</p><ul class=\"list\"><li><b>How:</b> from Chapter 2 (after the mission \"Daily Driver\", guides say), your phone's <b>Vice City Real Estate</b> app sells <b>eight garages</b>.</li></ul><table><thead><tr><th>Garage</th><th>Price</th></tr></thead><tbody><tr><td>Mitchell Auto Center (cheapest)</td><td>$4,000</td></tr><tr><td>7th Avenue Garage</td><td>$12,000</td></tr><tr><td>Store 'N' Bolt</td><td>$16,800</td></tr><tr><td>Atlantic Court Garage (most expensive)</td><td>$40,000</td></tr><tr><td>Persistence Road Garage, Wyatt Motors, Vela Rota Drive Garage, Bonita Court Garage</td><td>guides list different prices: check the app</td></tr></tbody></table><p>Prices from guides that agree (Mobalytics, Beebom, games.gg, VGC); patches can change them, and the app's price is the one that counts. According to Mobalytics and games.gg, each garage you buy adds one slot for a registered vehicle.</p>"
+   "<p>In story mode you can't buy houses, apartments or businesses: safehouses come with the story, and the only property you buy is <b>garages</b> (VGC, HappyGamer, gta.guide). Registering a car makes it yours; a garage is where you keep it. When your personal-vehicle slots are full, sell a registered car or buy another garage.</p><ul class=\"list\"><li><b>How:</b> from Chapter 2 (after the mission \"Daily Driver\", guides say), your phone's <b>Vice City Real Estate</b> app sells <b>eight garages</b>.</li></ul><table><thead><tr><th>Garage</th><th>VGC, Game8</th><th>GTABase</th></tr></thead><tbody><tr><td>Mitchell Auto Center</td><td>$4,000</td><td>$5,000</td></tr><tr><td>Persistence Road Garage</td><td>$7,600</td><td>$9,500</td></tr><tr><td>7th Avenue Garage</td><td>$12,000</td><td>$15,000</td></tr><tr><td>Store 'N' Bolt</td><td>$16,800</td><td>$16,800</td></tr><tr><td>Wyatt Motors</td><td>$21,600</td><td>$27,000</td></tr><tr><td>Vela Rota Drive Garage</td><td>$24,000</td><td>$30,000</td></tr><tr><td>Bonita Court Garage</td><td>$34,000</td><td>$42,500</td></tr><tr><td>Atlantic Court Garage</td><td>$40,000</td><td>$50,000</td></tr></tbody></table><p>The guides we read directly disagree on prices: VGC and Game8 list $4,000 to $40,000, GTABase $5,000 to $50,000 (they match only on Store 'N' Bolt). Both put Mitchell Auto Center as the cheapest and Atlantic Court Garage as the most expensive. Check the price in the app: it's the one that counts, and patches can change it.</p><p>According to Mobalytics and games.gg, each garage you buy adds one slot for a registered vehicle. Houses, safehouses and how to buy a garage: <a href=\"/guides/gta-6-buy-houses/\">Can you buy houses in GTA 6?</a></p>"
   ]
  ],
  "note": "From post-launch guides (Nov 2026); patches can change fees and details. Checked November 29, 2026 (advanced trackers corrected: they can be cleared later via Randy's Mamba GT request, per Destructoid, Shacknews and VICE). Impound and lost-car section added November 29, 2026; we don't print a retrieval fee because guides report different amounts.",
@@ -62,7 +62,7 @@
   ],
   [
    "What's the cheapest garage in GTA 6?",
-   "Mitchell Auto Center at $4,000, according to the guides that list all eight (Mobalytics, Beebom, games.gg, VGC); the most expensive is Atlantic Court Garage at $40,000. Check the app: patches can change prices."
+   "Mitchell Auto Center, according to both VGC and GTABase; the most expensive is Atlantic Court Garage. The guides disagree on the prices (VGC and Game8: $4,000 and $40,000; GTABase: $5,000 and $50,000), so check the app."
   ],
   [
    "Where is the impound in GTA 6?",
@@ -161,8 +161,16 @@
   [
    "tracker.gg: Pay 'n' Spray map",
    "https://tracker.gg/gta6/map/resprays"
+  ],
+  [
+   "Game8: All garage locations",
+   "https://game8.co/games/GTA-6/archives/639430"
+  ],
+  [
+   "GTABase: GTA 6 properties and garages",
+   "https://www.gtabase.com/gta-6/properties/"
   ]
  ],
  "pair": "carros-robados-gta-6",
- "modified": "2026-11-30"
+ "modified": "2026-12-08"
 }

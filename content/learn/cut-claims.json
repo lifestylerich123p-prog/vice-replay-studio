@@ -586,6 +586,18 @@
    "why": "Dec 8 ledger audit: only Dexerto says so; fast travel resetting it has 4 sources",
    "from": "episodes/gta6-vercetti-portal.json",
    "checked": "2026-12-08"
+  },
+  {
+   "phrase": "Prices from guides that agree",
+   "variants": [
+    "Precios de guías que coinciden",
+    "Precios en los que coinciden"
+   ],
+   "status": "disputed",
+   "claim": "GTA 6 garage prices: the guides agree ($4,000 Mitchell Auto Center ... $40,000 Atlantic Court)",
+   "why": "Dec 8 direct re-read: VGC and Game8 list $4,000-$40,000 (all 8 match), GTABase $5,000-$50,000 (match only on Store 'N' Bolt $16,800); both agree Mitchell Auto Center is cheapest and Atlantic Court most expensive. Site tables now show both columns.",
+   "from": "site/guides/gta-6-stolen-cars-guide.json, carros-robados-gta-6.json, comprar-casas-gta-6.json",
+   "checked": "2026-12-08"
   }
  ]
 }

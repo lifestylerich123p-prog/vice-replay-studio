@@ -19,7 +19,7 @@
   ],
   [
    "Cómo comprar un garaje",
-   "<ol class=\"list\"><li>Avanza hasta el <b>Capítulo 2</b>: según VGC y Bloxodes, la app <b>Vice City Real Estate</b> aparece en tu teléfono después de la misión \"Daily Driver\".</li><li>Abre la app, elige un garaje y págalo.</li><li>Las guías cuentan <b>ocho garajes en venta</b>.</li></ol><table><thead><tr><th>Garaje</th><th>Precio</th></tr></thead><tbody><tr><td>Mitchell Auto Center (el más barato)</td><td>$4,000</td></tr><tr><td>7th Avenue Garage</td><td>$12,000</td></tr><tr><td>Store 'N' Bolt</td><td>$16,800</td></tr><tr><td>Atlantic Court Garage (el más caro)</td><td>$40,000</td></tr><tr><td>Persistence Road Garage, Wyatt Motors, Vela Rota Drive Garage, Bonita Court Garage</td><td>las guías dan precios distintos: revisa la app</td></tr></tbody></table><p>Precios en los que coinciden Mobalytics, Beebom, games.gg y VGC. Los parches pueden cambiarlos: vale el precio de la app.</p>"
+   "<ol class=\"list\"><li>Avanza hasta el <b>Capítulo 2</b>: según VGC y Bloxodes, la app <b>Vice City Real Estate</b> aparece en tu teléfono después de la misión \"Daily Driver\".</li><li>Abre la app, elige un garaje y págalo.</li><li>Las guías cuentan <b>ocho garajes en venta</b>.</li></ol><table><thead><tr><th>Garaje</th><th>VGC, Game8</th><th>GTABase</th></tr></thead><tbody><tr><td>Mitchell Auto Center</td><td>$4,000</td><td>$5,000</td></tr><tr><td>Persistence Road Garage</td><td>$7,600</td><td>$9,500</td></tr><tr><td>7th Avenue Garage</td><td>$12,000</td><td>$15,000</td></tr><tr><td>Store 'N' Bolt</td><td>$16,800</td><td>$16,800</td></tr><tr><td>Wyatt Motors</td><td>$21,600</td><td>$27,000</td></tr><tr><td>Vela Rota Drive Garage</td><td>$24,000</td><td>$30,000</td></tr><tr><td>Bonita Court Garage</td><td>$34,000</td><td>$42,500</td></tr><tr><td>Atlantic Court Garage</td><td>$40,000</td><td>$50,000</td></tr></tbody></table><p>Las guías que leímos directamente no coinciden en los precios: VGC y Game8 dan de $4,000 a $40,000 y GTABase de $5,000 a $50,000 (solo coinciden en Store 'N' Bolt). Las dos ponen a Mitchell Auto Center como el más barato y a Atlantic Court Garage como el más caro. Revisa el precio en la app: es el que vale, y los parches pueden cambiarlo.</p>"
   ],
   [
    "¿Cuántos carros caben?",
@@ -50,7 +50,7 @@
   ],
   [
    "¿Cuál es el garaje más barato de GTA 6?",
-   "Mitchell Auto Center, por $4,000, según las guías que listan los ocho; el más caro es Atlantic Court Garage, por $40,000. Revisa la app: los parches pueden cambiar los precios."
+   "Mitchell Auto Center, según VGC y GTABase; el más caro es Atlantic Court Garage. Las guías no coinciden en los precios (VGC y Game8: $4,000 y $40,000; GTABase: $5,000 y $50,000), así que revisa la app."
   ],
   [
    "¿Cuántos carros caben en un garaje de GTA 6?",
@@ -101,8 +101,16 @@
   [
    "Tienda de Xbox: Vintage Vice City Pack",
    "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x"
+  ],
+  [
+   "Game8: All Garage Locations (precios)",
+   "https://game8.co/games/GTA-6/archives/639430"
+  ],
+  [
+   "GTABase: GTA 6 properties and garages",
+   "https://www.gtabase.com/gta-6/properties/"
   ]
  ],
- "pair": null,
- "modified": "2026-11-30"
+ "pair": "gta-6-buy-houses",
+ "modified": "2026-12-08"
 }

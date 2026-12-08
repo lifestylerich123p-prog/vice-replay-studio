@@ -11890,5 +11890,61 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3a53bf63f56f0651fe1491fe7b1b273dead2be4c0eec8a21114d6cd6820cb570"
+ },
+ "gta6-buy-houses:short:youtube-en": {
+  "slug": "gta6-buy-houses",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-08 00:18 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 00:18 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-buy-houses-short.mp4: title/description changed: python -m studio.make_video episodes/gta6-buy-houses.json --short --meta-only"
+   ],
+   [
+    "2026-12-08 00:18 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 00:18 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-08 00:18 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-22",
+   "6:00 PM"
+  ],
+  "title": "GTA 6: can you buy houses? Here's what you can own 🏠 #GTA6 #Shorts",
+  "video": "output/gta6-buy-houses/gta6-buy-houses-short.mp4",
+  "duration": 19.4,
+  "spec_hash": "1bfbbac2350652ff3693c83567fcbcc45ef400b990d49b2853be2a03c742fc0a",
+  "evaluated_at": "2026-12-08 00:18 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6: can you buy houses? Here's what you can own 🏠' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "61b9d846f306341fa92305744a009e163179cc617d07b315d62637ca46794e60"
  }
 }

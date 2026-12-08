@@ -28,7 +28,11 @@
    "/map/wildlife/"
   ]
  ],
- "problems": [],
+ "problems": [
+  "cut claim still on the site: 'Precios de guías que coinciden' on /es/guias/carros-robados-gta-6/ (content/learn/cut-claims.json)",
+  "cut claim still on the site: 'Precios en los que coinciden' on /es/guias/comprar-casas-gta-6/ (content/learn/cut-claims.json)",
+  "cut claim still on the site: 'Prices from guides that agree' on /guides/gta-6-stolen-cars-guide/ (content/learn/cut-claims.json)"
+ ],
  "warnings": [
   "no meta description on /e/answer/",
   "no meta description on /e/catdone/",
@@ -63,5 +67,5 @@
   "weakly linked page (2 internal links in): /map/wildlife/"
  ],
  "site_commit": "7f2ba30f1efd",
- "checked_at": "2026-12-08T02:30"
+ "checked_at": "2026-12-08T05:20"
 }

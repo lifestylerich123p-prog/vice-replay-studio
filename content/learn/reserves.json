@@ -1574,6 +1574,67 @@
     "python -m studio.make_video episodes/gta6-ps5-screenshot.json --short --es",
     "python -m studio.reserve verify gta6-ps5-screenshot --lang es"
    ]
+  },
+  "gta6-buy-houses:en": {
+   "slug": "gta6-buy-houses",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "oppscore-safehouses-en",
+   "registered": "2026-12-08T00:18:52-05:00",
+   "episode_sha256": "3b327d24f507a03d6ec349f72fecf22496b6b2df1483949a981a06b2cae52112",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-08"
+    ],
+    "evidence_urls": [
+     "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+     "https://cyber.sports.ru/games/blogs/3639437.html",
+     "https://game8.co/games/GTA-6/archives/639430",
+     "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+     "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "https://www.gtabase.com/gta-6/properties/",
+     "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+     "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-08",
+    "factcheck_note": "Dec 8 direct re-read: VGC (no houses/residential in story mode; garages via Real Estate app after Daily Driver, Ch. 2), GTABase properties (garages only property; safehouses not bought), Game8 + PowerPyx (Daily Driver unlock). Claim 0 narrowed to no houses/apartments.",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "0.1s opener NO HOUSES FOR SALE; 5.5s safehouses card; 9s list Houses NO / Apartments NO / Garages YES; 13s Chapter 2 Daily Driver; 17.5s loop card on the opener's skyline (burning-plane picture replaced)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-02.jpg",
+     "media/official/safehouse-vehicles-01.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/wyman-car-collection-03.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "9bd1ee46a16b73eeb2f6608ab09eeab199e53117768ce36728dde5198040877b"
+   },
+   "artifact": {
+    "path": "output/gta6-buy-houses/gta6-buy-houses-short.mp4",
+    "bytes": 6748054,
+    "sha256": "61b9d846f306341fa92305744a009e163179cc617d07b315d62637ca46794e60",
+    "duration_s": 19.39,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-buy-houses.json",
+    "python -m studio.make_video episodes/gta6-buy-houses.json --short",
+    "python -m studio.reserve verify gta6-buy-houses --lang en"
+   ]
   }
  }
 }

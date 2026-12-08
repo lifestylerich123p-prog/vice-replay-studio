@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T04:02",
+ "at": "2026-12-08T05:21",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -553,13 +553,13 @@
   {
    "key": "clothing-stores",
    "lang": "en",
-   "score": 53,
+   "score": 50,
    "coverage_pct": 60,
-   "rank_value": 32,
+   "rank_value": 30,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.2,
+    "freshness": 0.1,
     "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
@@ -571,13 +571,13 @@
   {
    "key": "clothing-stores",
    "lang": "es",
-   "score": 53,
+   "score": 50,
    "coverage_pct": 60,
-   "rank_value": 32,
+   "rank_value": 30,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.2,
+    "freshness": 0.1,
     "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
