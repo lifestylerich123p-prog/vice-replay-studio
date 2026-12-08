@@ -1112,7 +1112,7 @@
     "status": "confirmed",
     "text": "studio.sitecheck checked structure (links, canonicals, hreflang, affiliate rules) but not page text over time or across pages; dates and shared labels were hand-maintained"
    },
-   "correction": "Dec 6: hubs/deals/gear/storage/home rewritten with explicit dates and the PlayStation 'clear at least 212 GB on a PS5' / Xbox Store 'about 210 GB' wording; Fuentes + /es/ logo on every Spanish page; sitemap lastmod compared with the published checkout. Dec 6 (repeat #1): the check now reads titles, meta/og/twitter descriptions and JSON-LD text too, not only the body.",
+   "correction": "Dec 6: hubs/deals/gear/storage/home rewritten with explicit dates and the PlayStation 'clear at least 212 GB on a PS5' / Xbox Store 'about 210 GB' wording; Fuentes + /es/ logo on every Spanish page; sitemap lastmod compared with the published checkout. Dec 6 (repeat #1): the check now reads titles, meta/og/twitter descriptions and JSON-LD text too, not only the body. Dec 8 (repeat #2): patch pages EN+ES, builder 'latest' lines, ES hub and site/live.json updated to 1.003.001 the same day from 4 sources; studio.site_stale.patch_version_warnings now fails the freshness check (doctor + site build) when the two patch-notes guides disagree, when any 'latest is X' line in tools/site_guides.py differs from them, or when a GTA 6 headline studio.patchwatch saw names a newer update; patchwatch prints SITE BEHIND at 2:04 AM (test: tests/test_site_stale.py::test_patch_pages_behind_or_inconsistent).",
    "prevention": {
     "kind": "code",
     "ref": "tests/test_sitecheck.py::test_preview_text_and_faq_data_are_checked"
@@ -1122,9 +1122,13 @@
     {
      "date": "2026-12-06",
      "evidence": "Dec 6 live read-back after the audit release: /gear/ og:description still said 'Storage for the 212 GB download' and the homepage og:description said 'updated daily'; sitecheck only read the page body. Fixed both; sitecheck now also reads the title, meta/og/twitter descriptions and JSON-LD text (tests/test_sitecheck.py::test_preview_text_and_faq_data_are_checked)."
+    },
+    {
+     "date": "2026-12-08",
+     "evidence": "Dec 8: GTA 6 update 1.003.001 came out Dec 8 (VICE, Kotaku, Shacknews, VGC); the patch-notes guides EN+ES, 5 'latest is 1.003' lines in tools/site_guides.py and the ES live hub still called 1.003 (Nov 30) the latest. studio.patchwatch only runs at 2:04 AM and nothing compared its headlines with the pages."
     }
    ],
-   "status": "monitoring"
+   "status": "fixed"
   },
   {
    "id": "L-evaluate-keeps-slot",
@@ -1454,6 +1458,30 @@
     "ref": "tests/test_dbsnap.py::test_tests_never_touch_the_live_database"
    },
    "measurement": "rights_audit row count unchanged by a release; git status shows no vice.db change after studio.release.",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-unavailable-shown-as-zero",
+   "date": "2026-12-08",
+   "areas": [
+    "analytics",
+    "reporting"
+   ],
+   "title": "Scorecard printed 0 Spanish search pages when the snapshot had no page list",
+   "what_happened": "studio.outcomes organic_search() read only the 28-day page list; the Dec 2 Search Console snapshot (and Windsor totals snapshots) carry totals and a 7-day list instead, so the business scorecard printed 'Spanish pages with impressions (28 d): 0' and older totals as if current.",
+   "expected": "Unavailable data shows as n/a with the reason; the window and the snapshot's age are stated.",
+   "evidence": "Dec 8: python -m studio.outcomes showed '(28 d): 0' while content/learn/searchconsole-2026-12-02.json has no pages_28d key; fresh Windsor pull 2026-12-08: 148 impressions / 7 clicks / 14 pages (7 d).",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "organic_search() assumed one snapshot shape (pages_28d) and defaulted a missing list to an empty list, which counts as 0."
+   },
+   "correction": "organic_search() reads 7d or totals, takes the window from the snapshot's source, uses pages_28d or pages_7d when present, else prints n/a (no page list in this snapshot), and adds the snapshot age; fresh snapshot content/learn/searchconsole-2026-12-08.json saved.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_outcomes.py::OrganicSearchSnapshotTest"
+   },
+   "measurement": "Scorecard never shows a 0 for a field the snapshot doesn't contain (test); snapshot age printed in every run.",
    "repeats": [],
    "status": "fixed"
   }

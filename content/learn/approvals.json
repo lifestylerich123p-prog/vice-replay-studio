@@ -7385,6 +7385,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-12-08 14:44 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 14:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-08 14:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-26: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -7393,18 +7411,18 @@
   ],
   "title": "GTA 6 legendary animals: black bear location 🐻 #GTA6 #Shorts",
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short.mp4",
-  "duration": 11.8,
-  "spec_hash": "b049e744f3370bfae208922313fb985c1785c4d608d9fcc76bcb88df02fef104",
-  "evaluated_at": "2026-11-29 04:02 ET",
+  "duration": 10.0,
+  "spec_hash": "6d99a2dd2e2abaa6d501094884cd2db4f23b6ce38a31330e7dd7e3d4fde8e7fd",
+  "evaluated_at": "2026-12-08 14:44 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-11-26: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "77b630ceff1e16f13bff916b1626d8f601fc4909beef06dfca00b42c309df50f"
+  "video_sha256": "57913686a3114a4fbd931e9c7c425305cdadfe2194df0cdc3871ead26488e9bb"
  },
  "gta6-map-size-scale:short:youtube-en": {
   "slug": "gta6-map-size-scale",

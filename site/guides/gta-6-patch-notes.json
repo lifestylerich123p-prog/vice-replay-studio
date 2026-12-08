@@ -2,20 +2,24 @@
  "slug": "gta-6-patch-notes",
  "pair": "gta-6-notas-del-parche",
  "lang": "en",
- "title": "GTA 6 Update 1.003 Patch Notes (Nov 30): The Fixes That Matter",
- "h1": "GTA 6 update 1.003: <span>patch notes</span>",
- "desc": "Rockstar's notes for GTA 6 update 1.003.000 (Title Update 930.087.001, Nov 30, 2026): stuck missions, crashes, weather, Xbox frame rate, BuckMe interest. Download size and the earlier 1.002.002 fixes.",
+ "title": "GTA 6 Update 1.003.001 Patch Notes (Dec 8): Every Fix",
+ "h1": "GTA 6 update 1.003.001: <span>patch notes</span>",
+ "desc": "Rockstar's notes for GTA 6 update 1.003.001 (Dec 8, 2026): Fully Catered, Power Play and The Cartel Heist mission fixes, autosaves, heat haze, Wanted levels and pop-in. Download size, plus the Nov 30 update 1.003.000.",
  "date": "2026-11-23",
  "video": "",
  "card": [
   "PATCH NOTES",
-  "UPDATE 1.003",
+  "UPDATE 1.003.001",
   "vice-city-12.jpg"
  ],
- "lede": "Update <b>1.003.000</b> (Rockstar calls it Title Update <b>930.087.001</b>) came out on <b>November 30, 2026</b> for PS5 and Xbox Series X|S. Like 1.002.002, it fixes problems rather than adding content. It's about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S (VICE; GamesRadar says about 1.2 GB and 2.3 GB). Below are the fixes most players will notice, summarized from Rockstar's notes as published by VICE, GamesRadar and Dexerto. No story spoilers.",
+ "lede": "Update <b>1.003.001</b> came out on <b>December 8, 2026</b> for PS5 and Xbox Series X|S (VICE, Kotaku). Like the updates before it, it fixes problems rather than adding content: three missions that wouldn't progress, autosaves, the heat haze effect and more. It's about 600 MB on PS5 and about 1.7 GB on Xbox Series X|S (VICE, VGC). Rockstar's notes page still files it under Title Update <b>930.087.001</b>, the same label it used for the November 30 update 1.003.000, which is why some sites call today's patch 930.087.001 (Kotaku, Shacknews, VGC). Below: every fix in Rockstar's notes as quoted by Shacknews, Kotaku and VGC, then the November 30 fixes. No story spoilers.",
  "sections": [
   [
-   "The fixes most players will notice",
+   "Update 1.003.001 (Dec 8): every fix",
+   "<p>Rockstar's notes, as quoted word for word by Shacknews, Kotaku and VGC (Rockstar's support page didn't open for us today).</p><p><b>Missions that wouldn't progress</b></p><ul class=\"list\"><li><b>Fully Catered:</b> the mission appeared twice in the mission list and crashed on completion.</li><li><b>Power Play:</b> you couldn't photograph the objective items or flip the whiteboard.</li><li><b>The Cartel Heist:</b> the explosive bags were missing from the van after you died on the mission.</li></ul><p><b>Everything else</b></p><ul class=\"list\"><li><b>Autosaves:</b> improved autosaves that weren't working as expected.</li><li><b>Heat haze:</b> a graphics problem with the heat haze effect.</li><li><b>Player models:</b> players appearing merged, or invisible.</li><li><b>Joey's Mod Shop:</b> getting stuck in it.</li><li><b>Phone:</b> clipping through the map while using the in-game phone.</li><li><b>Wanted levels:</b> not being applied correctly.</li><li><b>Store page:</b> tiles linking to the wrong place.</li><li><b>Pop-in:</b> objects visibly popping in (\"LOD pops\").</li><li><b>Text:</b> in-game text problems across the supported languages.</li></ul><p>The notes have no known-issues list and give no date for the next update.</p>"
+  ],
+  [
+   "The update before it: 1.003.000 (Nov 30)",
    "<ul class=\"list\"><li><b>Stuck missions:</b> fixes for progress blockers in every chapter, including the missions Missing Tourists, It's a Date and Catering Truck.</li><li><b>Catering Truck showing up twice:</b> after the update, close GTA 6 completely and start it again. Rockstar says the restart fixes it.</li><li><b>Weather and time:</b> weather getting stuck or changing very fast, and a Chapter 2 bug that stopped the clock.</li><li><b>Crashes:</b> crashes, black screens, and missing or out-of-sync audio.</li><li><b>Xbox frame rate:</b> the wrong frame rate after resuming the game on Xbox Series X|S.</li><li><b>Phone:</b> getting stuck in first person after using the phone.</li><li><b>Autosave warning:</b> the \"unable to autosave\" warning showing by mistake.</li><li><b>GPS:</b> several in-game GPS problems.</li><li><b>Wanted level:</b> getting a wanted level with no witnesses around.</li><li><b>Money and shops:</b> BuckMe interest payments being blocked, owned clothes disappearing from the wardrobe, and some Ultimate Edition content not appearing.</li><li><b>Activities:</b> Stunt Jumps not registering (so the reward wouldn't unlock), aiming in pool and mini golf, and falling off the boat while fishing.</li></ul><p>Rockstar's full list has more than 100 fixes (GamesRadar). This is the part that changes how the game plays.</p>"
   ],
   [
@@ -23,7 +27,7 @@
    "<ol class=\"list\"><li>If GTA 6 is open, close it so update 1.003 can install (on PS5 it shows as version 1.003.000).</li><li>Start the game again after the update. For Catering Truck, closing the game completely and restarting it is the fix Rockstar describes.</li><li>The update won't download? <a href=\"/guides/gta-6-storage/\">Free up space first</a>.</li></ol>"
   ],
   [
-   "The update before it: 1.002.002 (Nov 23)",
+   "Earlier: 1.002.002 (Nov 23)",
    "<p>The first update with patch notes had <b>7 fixes</b>: crashes, weather staying the same for too long, autosaves, phone calls that didn't arrive (including ones needed for the story), not being able to lose a wanted level, the gym's deadlift bar, and partners not handing over bags to sell to fences (VICE, Dot Esports, Comicbook). It was about 604 MB on PS5 and up to 1.6 GB on Xbox Series X|S. Before it, <b>1.002.000</b> (Nov 13) and <b>1.002.001</b> (Nov 16) came out before launch with no notes (GGRecon, Forbes).</p>"
   ],
   [
@@ -31,11 +35,19 @@
    "<p>There's still no 60 FPS mode on consoles: the Xbox fix is about the frame rate after resuming the game, not a new performance mode. Rockstar told Kotaku that even the PS5 Pro stays at 30 FPS. PC still has no official date: <a href=\"/guides/gta-6-pc-release-date/\">what's known</a>.</p>"
   ]
  ],
- "note": "We'll update this page when the next update or its notes arrive. Last checked December 7, 2026.",
+ "note": "We'll update this page when the next update or its notes arrive. Last checked December 8, 2026.",
  "faq": [
   [
    "What's the latest GTA 6 update?",
-   "1.003.000 (Title Update 930.087.001), released Nov 30, 2026 (as of this page's date)."
+   "1.003.001, released Dec 8, 2026 for PS5 and Xbox Series X|S (as of this page's date). Rockstar's notes page files it under Title Update 930.087.001, the same label as the Nov 30 update 1.003.000."
+  ],
+  [
+   "What did GTA 6 update 1.003.001 fix?",
+   "Three missions that wouldn't progress (Fully Catered, Power Play and The Cartel Heist), plus autosaves, the heat haze effect, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map with the phone, Wanted levels, Store page links, pop-in and in-game text."
+  ],
+  [
+   "How big is update 1.003.001?",
+   "About 600 MB on PS5 and about 1.7 GB on Xbox Series X|S (VICE, VGC)."
   ],
   [
    "What did GTA 6 update 1.003 fix?",
@@ -59,6 +71,22 @@
   ]
  ],
  "sources": [
+  [
+   "VICE: GTA 6 update 1.003.001 patch notes (Dec 8)",
+   "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+  ],
+  [
+   "Shacknews: GTA 6 Title Update 930.087.001 patch notes (Dec 8, Rockstar's notes)",
+   "https://www.shacknews.com/article/151573/grand-theft-auto-6-title-update-930087001-patch-notes"
+  ],
+  [
+   "Kotaku: Stuck in a broken GTA 6 mission? The latest patch could fix that (Dec 8)",
+   "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155"
+  ],
+  [
+   "VGC: GTA 6 has a new update which fixes more autosave issues and other mission bugs (Dec 8)",
+   "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/"
+  ],
   [
    "VICE: GTA 6 update 1.003.000 patch notes (Nov 30)",
    "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
@@ -100,5 +128,5 @@
    "https://www.forbes.com/sites/brianmazique/2026/11/17/gta-6-just-got-a-second-update-before-anyone-can-play-it-and-rockstar-still-isnt-saying-what-it-changes/"
   ]
  ],
- "modified": "2026-12-07"
+ "modified": "2026-12-08"
 }

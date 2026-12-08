@@ -13,6 +13,7 @@ be computed says "unavailable" and why; it is never shown as zero. Visits are ar
 lags ~2 days; zero Spanish impressions is "none yet", not proof of non-indexing.
 """
 import argparse
+import datetime as dt
 import json
 import sys
 from pathlib import Path
@@ -40,11 +41,22 @@ def organic_search():
     if not snaps:
         return _row("Organic search", NA, "Search Console (Windsor)", "no snapshot saved yet")
     d = json.loads(snaps[-1].read_text())
-    es = {p: v for p, v in d.get("pages_28d", {}).items() if p.startswith("/es/")}
-    w7 = d.get("7d", {})
-    return _row("Organic search", f"{w7.get('clicks', NA)} clicks / {w7.get('impressions', NA)} impressions ({w7.get('window', '7 d')}); "
-                f"Spanish pages with impressions (28 d): {len(es)}",
-                f"{snaps[-1].name}", "Search Console lags ~2 days; 0 Spanish impressions = none yet, not proof of non-indexing")
+    # Dec 8: the saved snapshots keep the 7-day sums under "totals" (no "7d" key) and many have no "pages_28d";
+    # reading only "7d" showed "unavailable" for every snapshot, and a missing page list printed a false "0".
+    w7 = d.get("7d") or d.get("totals") or {}
+    window = w7.get("window") or ("7 d" if "last_7d" in d.get("source", "") or "7d" in d else "window not stated")
+    if "pages_28d" in d:
+        es = sum(1 for p in d["pages_28d"] if p.startswith("/es/"))
+        es_txt = f"Spanish pages with impressions (28 d): {es}"
+    elif "pages_7d" in d:
+        es = sum(1 for p in d["pages_7d"] if p.startswith("/es/"))
+        es_txt = f"pages with impressions (7 d): {len(d['pages_7d'])}, Spanish: {es}"
+    else:
+        es_txt = f"Spanish pages with impressions (28 d): {NA} (no page list in this snapshot)"
+    age = (dt.date.today() - dt.date.fromisoformat(snaps[-1].stem.split("searchconsole-")[1])).days
+    return _row("Organic search", f"{w7.get('clicks', NA)} clicks / {w7.get('impressions', NA)} impressions ({window}); {es_txt}",
+                f"{snaps[-1].name} ({age} d old)",
+                "Search Console lags ~2 days; 0 Spanish impressions = none yet, not proof of non-indexing")
 
 
 COUNTING_STARTED = "2026-11-29"   # feature counts went live Nov 29 ~5:55 PM ET (docs/PRIVACY-FEATURE-COUNTS.md)

@@ -136,6 +136,11 @@ def main(argv=None):
     store["versions"], store["headlines"] = sorted(seen_v), sorted(seen_h)[-300:]
     store["checked"] = dt.datetime.now().isoformat(timespec="minutes")
     STORE.write_text(json.dumps(store, indent=1, ensure_ascii=False))
+    # Dec 8: a newer GTA 6 version in the headlines than on our patch-notes pages = the website is behind (lead only:
+    # the notes still need 2+ sources before the pages change)
+    from .site_stale import patch_version_warnings
+    for w in patch_version_warnings(ROOT):
+        print(f"SITE BEHIND: {w}")
     return 0
 
 

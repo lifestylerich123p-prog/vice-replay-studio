@@ -543,13 +543,13 @@ def faq_html(faq, lang="en"):
 NOTICES = {
  "gta-6-unlock-time": 'GTA 6 is out: it unlocked on November 19, 2026. This page explains how the staggered launch worked. What\'s new now: <a href="/guides/gta-6-launch-live/">live updates</a>.',
  "gta-6-new-zealand-trick": 'GTA 6 has been out everywhere since November 19, so there\'s no reason to change your region now. What\'s new: <a href="/guides/gta-6-launch-live/">live updates</a>.',
- "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003 (Nov 30): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
- "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003 (Nov 30), fixed missions that got stuck, crashes and the weather: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+ "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003.001 (Dec 8): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
+ "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003.001 (Dec 8), fixed three missions that wouldn\'t progress, autosaves and more: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
  "gta-6-launch-streams": 'Launch night is over. Who won it: <a href="/guides/gta-6-streaming-records/">GTA 6 streaming records</a>.',
  "gta-6-game-awards-nominations": 'The show is Thursday, December 10, at 7:30 PM Eastern. Our full preview: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026</a>.',
  "gta-6-reviews": 'Metacritic still shows 99 for the PS5 version, now from 158 critic reviews.',
  "hora-de-lanzamiento-gta-6": 'GTA 6 ya salió: se desbloqueó el 19 de noviembre de 2026. Esta página explica cómo funcionó el lanzamiento. Lo nuevo: <a href="/es/guias/gta-6-lanzamiento-en-vivo/">noticias en vivo</a>.',
- "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003 (30 nov) arregló misiones trabadas, cierres y el clima: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
+ "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003.001 (8 dic) arregló tres misiones que no avanzaban, el autoguardado y más: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
 }
 NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
 NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
@@ -1150,7 +1150,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 <p class="lede">GTA 6 came out on <b>November 19, 2026</b> on PS5 and Xbox Series X|S. Every confirmed update since then is on this page, newest first.</p>
 <div class="box"><h3>Coming up (Eastern)</h3><ul class="list" style="margin:0">
 <li data-ends="2026-12-10"><b>Thu Dec 10, 7:30 PM:</b> The Game Awards. GTA 6 has 8 nominations, the most this year. <a href="/guides/gta-6-game-awards/">Our preview</a></li>
-<li><b>Next patch:</b> no date announced. The latest is 1.003 (Nov 30). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
+<li><b>Next patch:</b> no date announced. The latest is 1.003.001 (Dec 8). <a href="/guides/gta-6-patch-notes/">Patch notes</a></li>
 <li><b>PC:</b> no official date. A report says early 2027; Rockstar hasn't confirmed it. <a href="/guides/gta-6-pc-release-date/">What's known</a></li></ul></div>
 <h2>Latest updates</h2>
 {"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES)}
@@ -1229,9 +1229,10 @@ guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias 
 <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
 <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
 <li data-ends="2026-12-10"><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
-<li><b>Próximo parche:</b> sin fecha anunciada. El último es el 1.003 (30 nov). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
+<li><b>Próximo parche:</b> sin fecha anunciada. El último es el 1.003.001 (8 dic). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
 <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
 <h2>Últimas noticias</h2>
+<div class="note"><b>8 dic</b><br>Rockstar lanzó la actualización 1.003.001 para PS5 y Xbox Series X|S: arregla tres misiones que no avanzaban («Fully Catered», «Power Play» y «The Cartel Heist»), el autoguardado, el efecto de calima y el nivel de búsqueda. Pesa unos 600 MB en PS5 y 1,7 GB en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Todos los arreglos</a>.</div>
 <div class="note"><b>30 nov</b><br>Rockstar lanzó la actualización 1.003 (Title Update 930.087.001) para PS5 y Xbox Series X|S: arregla misiones trabadas en todos los capítulos, cierres, el clima y la tasa de cuadros al reanudar en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Qué arregla</a>.</div>
 <div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
 <div class="note"><b>23 nov</b><br>Rockstar publicó por fin notas del parche: la actualización 1.002.002 trae 7 arreglos. <a href="/es/guias/gta-6-notas-del-parche/">Los 7 arreglos</a>.</div>
@@ -2952,4 +2953,7 @@ def ping_indexnow(urls):
     return urllib.request.urlopen(r, timeout=30).status
 
 if __name__ == "__main__" and "--ping" in __import__("sys").argv:
-    print("IndexNow:", ping_indexnow([f"{DOMAIN}/{u}" for u, _ in urls]))
+    # Dec 8: only pages whose sitemap lastmod changed since the last accepted submission, answer recorded
+    # (content/learn/indexnow.json); the old ping sent every page each time and kept no record
+    from studio import indexnow as _inow
+    print("IndexNow:", _inow.submit())

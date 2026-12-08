@@ -28,3 +28,24 @@ class Outcomes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OrganicSearchSnapshotTest(unittest.TestCase):
+    """Dec 8: saved snapshots keep 7-day sums under "totals"; a missing page list is unavailable, never 0."""
+
+    def test_totals_snapshot_and_missing_pages_list(self):
+        import json as _json
+        import tempfile
+        from pathlib import Path as _P
+        from unittest import mock as _mock
+        from studio import outcomes
+        with tempfile.TemporaryDirectory() as tmp:
+            snap = _P(tmp) / "searchconsole-2026-12-02.json"
+            snap.write_text(_json.dumps({"source": "Windsor searchconsole, last_7d",
+                                         "totals": {"clicks": 3, "impressions": 95, "queries": 46}}))
+            with _mock.patch.object(outcomes, "LEARN", _P(tmp)):
+                row = outcomes.organic_search()
+        text = _json.dumps(row)
+        self.assertIn("3 clicks / 95 impressions", text)
+        self.assertNotIn("(28 d): 0", text)
+        self.assertIn("no page list", text)

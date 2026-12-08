@@ -49,6 +49,51 @@ def _month_day(text, today):
     return d.replace(year=d.year - 1) if d > today else d
 
 
+# Dec 8: update 1.003.001 came out and the site still said "latest is 1.003" in six places. The patch-notes guides'
+# titles are the site's record of the latest update; every "latest" line must agree with them, and a newer GTA 6
+# version in the headlines studio.patchwatch saw (content/learn/patches.json) means the pages are behind.
+PATCH_GUIDES = ("gta-6-patch-notes.json", "gta-6-notas-del-parche.json")
+_VER = r"1\.\d{3}(?:\.\d{3})?"
+HEADLINE_VER = re.compile(rf"(?:update|patch|parche|actualizaci[oó]n)\s*v?({_VER})\b", re.I)
+GTA6 = re.compile(r"gta ?(6|vi)\b|grand theft auto (6|vi)\b", re.I)
+LATEST_LINE = re.compile(rf"(?:latest is|latest update is|latest update,|último es el|La actualización) ({_VER})\b")
+
+
+def _vkey(v):
+    """'1.003' == '1.003.000' < '1.003.001'"""
+    parts = [int(x) for x in v.split(".")]
+    return tuple(parts + [0] * (3 - len(parts)))
+
+
+def patch_version_warnings(root):
+    root = Path(root)
+    guide_v = {}
+    for name in PATCH_GUIDES:
+        f = root / "site" / "guides" / name
+        if f.exists():
+            vs = re.findall(_VER, json.loads(f.read_text()).get("title", ""))
+            if vs:
+                guide_v[name] = max(vs, key=_vkey)
+    if not guide_v:
+        return []
+    out = []
+    if len({_vkey(v) for v in guide_v.values()}) > 1:
+        out.append("patch-notes guides disagree on the latest update: " + ", ".join(f"{k} says {v}" for k, v in guide_v.items()))
+    site_v = max(guide_v.values(), key=_vkey)
+    src = root / "tools" / "site_guides.py"
+    if src.exists():
+        for v in sorted({v for v in LATEST_LINE.findall(src.read_text()) if _vkey(v) != _vkey(site_v)}):
+            out.append(f"tools/site_guides.py still calls {v} the latest update; the patch-notes guide says {site_v}")
+    store = root / "content" / "learn" / "patches.json"
+    if store.exists():
+        seen = [v for h in json.loads(store.read_text()).get("headlines", []) if GTA6.search(h) for v in HEADLINE_VER.findall(h)]
+        newest = max(seen, key=_vkey) if seen else None
+        if newest and _vkey(newest) > _vkey(site_v):
+            out.append(f"patch headlines mention GTA 6 update {newest} but the patch-notes guides say {site_v}: verify the "
+                       "notes (2+ sources) and update both guides, the 'latest' lines in tools/site_guides.py and site/live.json")
+    return out
+
+
 ENDED = re.compile(r"\b(?:offers?|deals?|sales?|ofertas?|descuentos?)\b[^.<]{0,100}?\b(?:ended on|ended nov|have all ended|are over|terminaron|se acabaron)", re.I)
 
 
@@ -75,6 +120,7 @@ def freshness(studio_root, today=None, max_days=3):
     checked = _month_day(m.group(1), today) if m else None
     if checked and (today - checked).days > max_days:
         out.append(f"deal prices last checked {m.group(1)} ({(today - checked).days} days ago): re-check DEALS in tools/site_guides.py")
+    out += patch_version_warnings(root)
     live = root / "site" / "live.json"
     if live.exists():
         items = json.loads(live.read_text())

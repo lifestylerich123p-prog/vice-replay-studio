@@ -59,3 +59,25 @@ def test_offers_ended_needs_verified_end_dates(tmp_path):
     assert not any("end dates" in w for w in freshness(ok, today))
     verified = _deal_page(tmp_path, "The PS Plus offer ended on Nov 30.", expiry_verified=["PlayStation Blog, read Nov 30"])
     assert not any("end dates" in w for w in freshness(verified, today))
+
+
+def test_patch_pages_behind_or_inconsistent(tmp_path):
+    import json
+    from studio.site_stale import patch_version_warnings
+    g = tmp_path / "site" / "guides"
+    g.mkdir(parents=True)
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "content" / "learn").mkdir(parents=True)
+    (g / "gta-6-patch-notes.json").write_text(json.dumps({"title": "GTA 6 Update 1.003.001 Patch Notes (Dec 8)"}))
+    (g / "gta-6-notas-del-parche.json").write_text(json.dumps({"title": "GTA 6 actualización 1.003.001"}))
+    (tmp_path / "tools" / "site_guides.py").write_text('x = "The latest is 1.003.001 (Dec 8)."\n')
+    store = tmp_path / "content" / "learn" / "patches.json"
+    store.write_text(json.dumps({"headlines": ["GTA 6 Update 1.003 Out Now", "Madden NFL 27 Update 1.011 Slides Out"]}))
+    assert patch_version_warnings(tmp_path) == []  # older GTA 6 version + another game's newer version: fine
+    store.write_text(json.dumps({"headlines": ["GTA 6 Update 1.004 Patch Notes"]}))
+    assert any("1.004" in w for w in patch_version_warnings(tmp_path))
+    store.write_text(json.dumps({"headlines": []}))
+    (tmp_path / "tools" / "site_guides.py").write_text('x = "El último es el 1.003 (30 nov)."\n')
+    assert any("still calls 1.003 the latest" in w for w in patch_version_warnings(tmp_path))
+    (g / "gta-6-notas-del-parche.json").write_text(json.dumps({"title": "GTA 6 1.003 notas"}))
+    assert any("disagree" in w for w in patch_version_warnings(tmp_path))

@@ -98,6 +98,17 @@ def map_gaps(items, load_episode, start, days=7):
     return [d for d in ((start + dt.timedelta(days=k)).isoformat() for k in range(days)) if d not in have]
 
 
+def _branch_in_main(sha, branch, main="origin/main"):
+    """True when the helper branch's tip (sha from ls-remote) is already contained in main (merged under any title)."""
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", branch], cwd=ROOT, timeout=60, capture_output=True)
+        r = subprocess.run(["git", "merge-base", "--is-ancestor", sha, main], cwd=ROOT, timeout=60, capture_output=True)
+        return r.returncode == 0
+    except Exception:  # noqa: BLE001 - an unknown answer stays "not merged" (the warning is the safe side)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--fix", action="store_true")
@@ -328,6 +339,10 @@ def main():
             merged = log or subprocess.run(["git", "log", "origin/main", f"--since={since}", f"--grep=Merge {br}",
                                             "--format=%h"], cwd=ROOT, capture_output=True, text=True,
                                            timeout=60).stdout.strip()
+            if not merged and on_gh:
+                # Dec 8: merges are titled "Merge daily run Dec 8" (no branch name, lower case), so the greps above
+                # missed a merged run. The reliable test: the branch tip is already contained in origin/main.
+                merged = _branch_in_main(on_gh.split()[0], br)
             if merged:
                 ok.append("Today's daily run is saved on GitHub and merged")
             elif on_gh:
