@@ -6625,7 +6625,7 @@
   "slug": "gta6-atm-robbery-guide",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:18 ET",
@@ -6740,6 +6740,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-08 6:00 PM ET"
+   ],
+   [
+    "2026-12-08 18:46 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6760,7 +6766,8 @@
    "news: views: Short 'news' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "636ea56985c886e99a08d61a2becf5982991c4a714635212878b5d0a16486d9c",
-  "video_id": "WIjcIcp3jn4"
+  "video_id": "WIjcIcp3jn4",
+  "published_verified": "2026-12-08 18:46 ET"
  },
  "gta6-ghost-ship-where:short:youtube-en": {
   "slug": "gta6-ghost-ship-where",

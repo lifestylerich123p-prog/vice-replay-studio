@@ -477,6 +477,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-08"
+  },
+  "pin:WIjcIcp3jn4": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on WIjcIcp3jn4",
+   "link": "https://studio.youtube.com/video/WIjcIcp3jn4/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Winch pickup or tow truck: which one are'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-08"
   }
  }
 }
