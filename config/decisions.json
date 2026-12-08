@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 42,
+ "version": 43,
  "updated": "2026-12-08",
- "sha": "df10f5605cde",
+ "sha": "6bd130dad470",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -809,6 +809,22 @@
     "studio/instagram_upload.py",
     "docs/OPS-JOBS.md"
    ]
+  },
+  {
+   "id": "audio-split-dec8",
+   "project": "vice-replay",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'Correction acknowledged. Preserve the separation between Mac Maintenance and Vice Replay Cloud Ops'",
+   "scope": "Audio validation work split between this main session, Mac Maintenance and Cloud Ops; the inactive automated-audio-review approval",
+   "rule": "Keep Mac Maintenance and Vice Replay Cloud Ops separate. The main Vice Replay session runs the audio package checks itself (studio.audiosec verify, audit, offline, clean) and generates and caches the pronunciation watchlist samples (studio.audio_names: takes in content/learn/audio-names-samples/ with a SHA-256 manifest). Mac Maintenance installs no duplicate audio models for this, and no session asks the Mac for Gemini credentials. content/learn/audio-requirements.json is shared with Mac Maintenance through the public repo plus a pointer in the shared Drive coordination doc; routine results return the same way, without session messages. Automated audio approval stays OFF until every acceptance requirement in docs/AUDIO-DIRECTOR.md is met. Normal bilingual production, publishing, website, analytics and monetization continue meanwhile. $0 additional spending; no routine confirmations.",
+   "enforced_by": [
+    "studio/audio_names.py",
+    "tests/test_audio_names.py",
+    "studio/audiosec.py",
+    "config/audio-director.json",
+    "content/learn/audio-requirements.json",
+    "docs/AUDIO-DIRECTOR.md"
+   ]
   }
  ],
  "changelog": [
@@ -1021,6 +1037,11 @@
    "version": 42,
    "date": "2026-12-08",
    "why": "owner Dec 7 executive handoff review: Mac Maintenance vs Cloud Ops separation, audio validation limits, inventory/IG/SSD priorities"
+  },
+  {
+   "version": 43,
+   "date": "2026-12-08",
+   "why": "owner Dec 8: Mac Maintenance / Cloud Ops separation kept; main session runs audio package checks and caches watchlist samples; requirements shared via repo + Drive pointer; audio approval stays off until its acceptance requirements are met"
   }
  ],
  "events": []

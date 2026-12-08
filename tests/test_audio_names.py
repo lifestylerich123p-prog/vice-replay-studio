@@ -36,6 +36,20 @@ class AudioNamesTests(unittest.TestCase):
             for w in req["pronunciation_watchlist"][lang]:
                 self.assertIn("assessment", w)
 
+    def test_saved_samples_match_manifest_and_cache(self):
+        """Owner Dec 8: the main session caches the watchlist takes; Mac Maintenance plays them as they are."""
+        man = json.loads((audio_names.SAMPLES / "manifest.json").read_text())["samples"]
+        cache = json.loads((ROOT / "content" / "learn" / "audio-names-check.json").read_text())["cache"]
+        saved = {e["sample"]: e for e in cache.values() if e.get("sample")}
+        self.assertEqual(len(man), len(audio_names.names()) * 2)
+        for m in man:
+            f = audio_names.SAMPLES.parent / m["sample"]
+            self.assertTrue(f.exists(), m["sample"])
+            self.assertEqual(audio_names.sha256(f), m["sha256"], m["sample"])
+            self.assertEqual(saved[m["sample"]]["heard"], m["heard"])  # transcript is of the saved take
+        on_disk = {str(f.relative_to(audio_names.SAMPLES.parent)) for f in audio_names.SAMPLES.glob("*/*.mp3")}
+        self.assertEqual(on_disk, {m["sample"] for m in man})
+
 
 if __name__ == "__main__":
     unittest.main()

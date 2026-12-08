@@ -1,0 +1,1105 @@
+{
+ "_note": "GTA 6 name watchlist samples, made and cached by the main Vice Replay session (python -m studio.audio_names). Each file is the channel's own narrator saying the carrier line; 'heard' is local Whisper on that same take. 'listen' = a candidate to check, not a verdict; 'ok' is not proof of good pronunciation. Mac Maintenance: play these as they are; don't re-synthesize them.",
+ "samples": [
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Abismo Key",
+   "spoken": "Next stop: Abismo Key.",
+   "heard": "Next stop, Abysmoky.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/6383ce8e476c9f30.mp3",
+   "sha256": "ff6ebe87e3e57b0637b2304c3e0ca82f86aa6d446ccccf9ea6f1229b8af394d5"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Ambrosia",
+   "spoken": "Next stop: Ambrosia.",
+   "heard": "Next stop, Ambrosia.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/558eafb5d3572819.mp3",
+   "sha256": "2d6293629f18d74ee5832b3f630a64617cd5843a3930cbdb59152a7adc2f23d1"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Balsero",
+   "spoken": "Next stop: Balsero.",
+   "heard": "Next stop, Balcero.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/2ccb802c4322ce2d.mp3",
+   "sha256": "a39df72fc44e680bc5ab0f46f1e6cf071b3fd6b904aca5c104f78863e377c56c"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Belpoint",
+   "spoken": "Next stop: Belpoint.",
+   "heard": "Next stop, Bell Point.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/c40de1fd528dde63.mp3",
+   "sha256": "fb3f89b33367ce3e738fe8e57264781b07474fa913641e8ced0abb482c7eee26"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Belville",
+   "spoken": "Next stop: Belville.",
+   "heard": "Next stop, Belleville.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/5f2f087fb09ff175.mp3",
+   "sha256": "9b4692fcb011c963ba64f5f57caa6583cbb130de8d5d9b508d5ef8bdf267bb97"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Bluegrass",
+   "spoken": "Next stop: Bluegrass.",
+   "heard": "Next stop, bluegrass.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/d6e2633806e5c717.mp3",
+   "sha256": "b6a21249c7dd456647c654211431eac71baa222de111b1349ed33424ce9ff4db"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Borrachero Sound",
+   "spoken": "Next stop: Borrachero Sound.",
+   "heard": "Next stop, Borshero Sound.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/c8109abcc7510b43.mp3",
+   "sha256": "1db91c728b451c14b5139b9e55d4a7d8eabb1d8238eab947fc12a7be8740547d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Capri",
+   "spoken": "Next stop: Capri.",
+   "heard": "Next stop, Capri.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/c2f08d345539c4ac.mp3",
+   "sha256": "a14730320ca700ba244483c8ea33e142f11afdebc1d2df7ddf199bf56f9e41ae"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Cottonmouth Lake",
+   "spoken": "Next stop: Cottonmouth Lake.",
+   "heard": "Next stop, Cotton Mouth Lake.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/e1ae11dcdf7702a7.mp3",
+   "sha256": "a016e1bf748e5093471dedb2acd3208ca4e77e45d9f78f8cf8e22e6014ed140b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Crosstown",
+   "spoken": "Next stop: Crosstown.",
+   "heard": "Next stop, cross down.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/ccc5ce7bef66a9ea.mp3",
+   "sha256": "2119ed71afed310eec48fc62afa7f22fbac23f3b0806117f2bbf42bfada5e8d7"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Gambit Bay",
+   "spoken": "Next stop: Gambit Bay.",
+   "heard": "Next stop, Gambit Bay.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/0bcb93645a005101.mp3",
+   "sha256": "669e447086f9a1057b189116b697d4c471d5a5fd0ea8a97c6f18a6a9eefc11ec"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Grassrivers",
+   "spoken": "Next stop: Grassrivers.",
+   "heard": "Next stop, Grass Reverse.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/b372445e09404b15.mp3",
+   "sha256": "93dceb3b3c06a0976217a1a4ee7ecd87037b8039cf62733811f4ec8f8cd13750"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Grayson",
+   "spoken": "Next stop: Grayson.",
+   "heard": "Next stop, Grayson.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/572cac95d6c9a195.mp3",
+   "sha256": "702f2febe5352d9878df1f6c64231ead5a196569beb94bcf032c32c17a59d5df"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Gullet Marsh",
+   "spoken": "Next stop: Gullet Marsh.",
+   "heard": "Next stop, Gallant Marsh.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/58c80716afac1d86.mp3",
+   "sha256": "0ee43b2d65adacae64a9eecd790b39121e8920683e341f40c52381b3d95fe57a"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Hamlet",
+   "spoken": "Next stop: Hamlet.",
+   "heard": "Next stop, Hamlet.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/9eacbebc3fdc5d83.mp3",
+   "sha256": "7c7851b514858b76c1b05f96c2eed09f075276ebf00fb6f8c8d5e9c3e325bbba"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Howe Dairy",
+   "spoken": "Next stop: Howe Dairy.",
+   "heard": "Next stop, How Dairy.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/a2e52a24867644b7.mp3",
+   "sha256": "7a6c489694816e179b036fd8bdd471ccfc0906cfd25490eb01ee584f9808118b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Key Lento",
+   "spoken": "Next stop: Key Lento.",
+   "heard": "Next stop, Kylento.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/ac4c4716bb80834c.mp3",
+   "sha256": "da9bdc62428bc08e8bb9ac4c2727f2bce99f811f8a9cf3a69bf643a236dfd53e"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "La Perle",
+   "spoken": "Next stop: La Perle.",
+   "heard": "Next stop, La Purl.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/7ef311c8c0d8f888.mp3",
+   "sha256": "80e1ce21b1188532c7f30017bb7988bf55c77d73066763b6a9aa72cec3e4bbc3"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lake Leonida",
+   "spoken": "Next stop: Lake Leonida.",
+   "heard": "Next stop, Lake Leonida.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/b79857f6d6ca4032.mp3",
+   "sha256": "3d08246421eae4d2b369af1da5ab32fd427b961a01f37c3660d2e36a33b2a17a"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lake Tallaloko",
+   "spoken": "Next stop: Lake Tallaloko.",
+   "heard": "Next stop, Lake Teleloco.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/1035309281fd36cc.mp3",
+   "sha256": "e262f298fa90517b47e824aef5a9bd42caaf91f597637beb8e5f0a0193b931af"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Little Cuba",
+   "spoken": "Next stop: Little Cuba.",
+   "heard": "Next stop, Little Cuba.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/e7bc85160ad3af78.mp3",
+   "sha256": "94d19bca2859b1bb8598ca04c21566b2f10571fb25f309918e622d259138ac72"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Little Hardin Island",
+   "spoken": "Next stop: Little Hardin Island.",
+   "heard": "Next stop, Little Heart in Island.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/81e9e50516b487c8.mp3",
+   "sha256": "898d83e2cd73d579fd158aa4f54460ae779c2e6cbdb225f06fa640b72b6ff723"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lummox County",
+   "spoken": "Next stop: Lummox County.",
+   "heard": "Next stop, Lamox County.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/8bbfd3e7ea3ae1ef.mp3",
+   "sha256": "aa26b0b5b5f9ec009591d1fc818e882bf9a1cf689897915d782997b4afa79d4b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Mile Zero Air Station",
+   "spoken": "Next stop: Mile Zero Air Station.",
+   "heard": "Next stop, Mile Zero Air Station.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/f04ccfb0fc67f5fb.mp3",
+   "sha256": "8539601ee60e9e4946c983d77df3f9ec59286e33216869125e17bea2968e4bea"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Millport",
+   "spoken": "Next stop: Millport.",
+   "heard": "Next stop, Millport.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/3b826169fc8aa44e.mp3",
+   "sha256": "d5a951a43789ccc57ac1274864cc682515dd7108d10cc2c3c60fac1cc75d3372"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Mount Kalaga",
+   "spoken": "Next stop: Mount Kalaga.",
+   "heard": "Next stop, Mt. Kalaga.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/377c5ec1880eacbf.mp3",
+   "sha256": "93cd19ed007c3dd981a52dd9ff2c167b896d9245a8658b15323a0318a7c84f74"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Port Gellhorn",
+   "spoken": "Next stop: Port Gellhorn.",
+   "heard": "Next stop, Port Gellhorn.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/8f1f2ffc810f9b2f.mp3",
+   "sha256": "8d6a3269c8a72022302e6ea68ce7cf41f93b0fb129372d17a7fc4c729472370d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Riquezas Keys",
+   "spoken": "Next stop: Riquezas Keys.",
+   "heard": "Next stop, Rikuwa's keys.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/1ce5025c41dc54fb.mp3",
+   "sha256": "182c60b2bd570d529a5f626f0636b4b9070d0d80fcb8dd73b13112731d3e9d9e"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Sahara Arena",
+   "spoken": "Next stop: Sahara Arena.",
+   "heard": "Next stop, Sahara Arena.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/a16245b6e9291ff6.mp3",
+   "sha256": "c5657703c248b8b8ffddfa9de36952935b27638a0daeeda91a7399c5b557aabb"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Southwind",
+   "spoken": "Next stop: Southwind.",
+   "heard": "Next stop, Southwind.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/6beb2921e55fc11c.mp3",
+   "sha256": "27b9fbcf277289e2f207a2de5722988eef703aefbd70ec9fd98480370ba2510d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "T.H. Power Station",
+   "spoken": "Next stop: T.H. Power Station.",
+   "heard": "Next stop, TH Power Station.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/0dbbb42f2c9bf8f7.mp3",
+   "sha256": "5e01d42a740a9ab4d6c5c855dceddd3d8f9d7b5e0d5a7f54a11535bd9a39f3e4"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Tequesta Retreat",
+   "spoken": "Next stop: Tequesta Retreat.",
+   "heard": "Next stop, techwester retreat.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/34e6fd6f82604912.mp3",
+   "sha256": "ed5e2f8bfd32960a5282a4ecda278c5229bdb47dfc14cf7b74a3b768ffbde29d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vespucci Island",
+   "spoken": "Next stop: Vespucci Island.",
+   "heard": "Next stop, Visbucci Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/c10cb67bee09f0f9.mp3",
+   "sha256": "71cd7c4851816a4447ca9292e1d65c261a1ebf0df892ef079200d151f762bc60"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vice Beach",
+   "spoken": "Next stop: Vice Beach.",
+   "heard": "Next stop, vice -beach.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/16d10121fb4bff52.mp3",
+   "sha256": "172dd7f2133f8c4d636040b0e9007f6b602b973d53fdffab5c2bd233031c36b8"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vice City",
+   "spoken": "Next stop: Vice City.",
+   "heard": "Next stop, Vice City.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/b580ef5e691b7214.mp3",
+   "sha256": "08e5492b786a9af13b042b3ce63ed3a31ccadb74434f3b6c6ef89c7e05e9d13f"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Washington Beach",
+   "spoken": "Next stop: Washington Beach.",
+   "heard": "Next stop, Washington Beach.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/f0fc9e4a5a0a1c6b.mp3",
+   "sha256": "d99cb387740333fe4fbe6bcf37642beaa0b1020b384babf7d63dc1758e381c86"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Washington Island",
+   "spoken": "Next stop: Washington Island.",
+   "heard": "Next stop, Washington Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/6cee8f48f74494c7.mp3",
+   "sha256": "5710d68074768895e096e094d9ff05aed247be9fe559ef5c30a734a673ad116f"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Watson Bay",
+   "spoken": "Next stop: Watson Bay.",
+   "heard": "Next stop, Watson Bay.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/9103f7a12f672498.mp3",
+   "sha256": "19c0c6425931d8b9a787806f6ab7da0b1977f1fcd62ea736cd2a4e5951afca1b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Leonida",
+   "spoken": "Next stop: Leonida.",
+   "heard": "Next stop, Leonida.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/0588a3cd58aa62a8.mp3",
+   "sha256": "c7d16918f258b21dc5abacfecf877f6ad27b6e0de1a9640708a7adda82034464"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Jason",
+   "spoken": "Next stop: Jason.",
+   "heard": "Next up, Jason.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/201ed1b23a8b15e1.mp3",
+   "sha256": "b089c46b2a313d782a5f67ea01dbebb2dcc13fa5400cde6cc0eeba2f064919cd"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lucia",
+   "spoken": "Next stop: Lucia.",
+   "heard": "Next stop, Lucia.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/e0a887a2d062569e.mp3",
+   "sha256": "e99e79af79f3fe23aab434ba2f624941a2a86cb1cf129743aa0baec3749ec42f"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Jason Duval",
+   "spoken": "Next stop: Jason Duval.",
+   "heard": "Next stop, Jason Duvall.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/f30197ed6d70b614.mp3",
+   "sha256": "cdb67d566f1259ac8b3f48fc98b659f4474bc60dcdd951dd776d7e80a0927dfa"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Lucia Caminos",
+   "spoken": "Next stop: Lucia Caminos.",
+   "heard": "Next stop, Lucia Caminos.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/1b28c65e16ad1c0d.mp3",
+   "sha256": "d6cd0551be4734bc8f8c7635dc2bac438b614719d90b4b3586c19b7d00d3a528"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Vercetti",
+   "spoken": "Next stop: Vercetti.",
+   "heard": "Next stop, Versetti.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/e7642dba1d7685b6.mp3",
+   "sha256": "addcc062160a69b510e09c7421f9f8e1013c9e08a8e6b32a7d5fd10b53327268"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Thrax",
+   "spoken": "Next stop: Thrax.",
+   "heard": "Next stop, Thrax.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/63b17a5309111b2c.mp3",
+   "sha256": "b80095f6e6595a31e9246f617885f913f99413681ea59969556a332f423a1a6f"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Stanier",
+   "spoken": "Next stop: Stanier.",
+   "heard": "Next stop, Stainier.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/0d7f913598b1dddb.mp3",
+   "sha256": "a787f9d983f6adf9b02f4789a1391a6bd4331f8c35915d247f1f25d98cc00ca3"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Ammu-Nation",
+   "spoken": "Next stop: Ammu-Nation.",
+   "heard": "Next stop, Ammonation.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/718c108d7033cb55.mp3",
+   "sha256": "3b3ce85521120f5a9d0a46f358733315f015916141aee5f6e8107e2ce22b2ecf"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Pay 'n' Spray",
+   "spoken": "Next stop: Pay 'n' Spray.",
+   "heard": "Next stop, pay -and -spray.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/28f66a8497707aeb.mp3",
+   "sha256": "b11ecdd786873c48fb257d906ea5949600dbd83e137828ad8b91e2db98416aa6"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Rockstar Games",
+   "spoken": "Next stop: Rockstar Games.",
+   "heard": "Next stop, Rockstar Games.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/55c1d5faf36abae9.mp3",
+   "sha256": "cd3ac5517a81583ed28cd145fe2690aec9cd1559fc18c3596e66b0ed15f02ed8"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "GTA 6",
+   "spoken": "Next stop: GTA 6.",
+   "heard": "Next stop, GTA 6.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/ad677c6ed80220ae.mp3",
+   "sha256": "c907d2d03b23c66bbb0b66bd978543ad204995d9536eb65456a9cccf8e9c604e"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "PS5",
+   "spoken": "Next stop: PS5.",
+   "heard": "Next up, PS5.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/c155d7025cab19b5.mp3",
+   "sha256": "8736409b37d31452f09cefeddd8fbd8d80b710c40fce9ff8bef0d73932daee6d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "PS5 Pro",
+   "spoken": "Next stop: PS5 Pro.",
+   "heard": "Next up, PS5 Pro.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/e8c271bc1bafd3f3.mp3",
+   "sha256": "78603fd16acc2f4104e1d0936d67935d24ed8f57eb7b2d77fc3223ffdb34bf44"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Xbox Series X",
+   "spoken": "Next stop: Xbox Series X.",
+   "heard": "Next stop, Xbox Series X.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/aad2aafa16e655d3.mp3",
+   "sha256": "a0019dc1f494a5f412d0fa15b2dd08c5da653fa42fd4a30b1021fb2f2f846eb7"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "M.2 SSD",
+   "spoken": "Next stop: M.2 SSD.",
+   "heard": "Next stop, M2 SSD.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/717ad1530547a225.mp3",
+   "sha256": "3dd30dcef252045d21231c117e70796ae2c30824527d7c919f9684a3ce1f8c16"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "NVMe",
+   "spoken": "Next stop: NVMe.",
+   "heard": "Next stop NVMe.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/83239714479eb8c3.mp3",
+   "sha256": "8ce21f7d82b90b6909853a7ab09c37713e5be8184233a12023af3e8232cb910e"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Abismo Key",
+   "spoken": "Próxima parada: Abismo Key.",
+   "heard": "Próxima parada, abismo que",
+   "status": "ok",
+   "sample": "audio-names-samples/es/6e423bdd5bc29020.mp3",
+   "sha256": "850b58677669c378536a10bbe576826c93a036561ffede2fba47dae8b50911d9"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Ambrosia",
+   "spoken": "Próxima parada: Ambrosia.",
+   "heard": "Próxima parada. Ambrosia.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/355f10c2a9458cf7.mp3",
+   "sha256": "8b81bdfb208139bc8f0e37e8d078c4975b5c68ba9323d35549193b871d267109"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Balsero",
+   "spoken": "Próxima parada: Balsero.",
+   "heard": "Próxima parada, Valcero.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/4191623cce7023f0.mp3",
+   "sha256": "2276bc059e4d969340791a58cd4b575ccca83b43ddf02eb6ad253723d5a12113"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Belpoint",
+   "spoken": "Próxima parada: Belpoint.",
+   "heard": "Próxima parada del point.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/62a8959ce86f5ea2.mp3",
+   "sha256": "a5f4fbf398cc7fe6e982cae8916afc4a14de40de0ee53ee29d064606d3af9ce6"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Belville",
+   "spoken": "Próxima parada: Belville.",
+   "heard": "Próxima parada, del Ville.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/9be66a9c35f5b535.mp3",
+   "sha256": "1d41562b87933717729260d5697af1273953fc58a92787ee87a83cb871be33a3"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Bluegrass",
+   "spoken": "Próxima parada: Bluegrass.",
+   "heard": "Próxima parada, Bluigras.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/95aacd2f3b0f0f36.mp3",
+   "sha256": "2d1664a532b0689be4b6159cda0af7e411f579d0df20fd96e864f31540f8f415"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Borrachero Sound",
+   "spoken": "Próxima parada: Borrachero Sound.",
+   "heard": "Próxima parada, Borrachero Sound.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/1d98e46712ed99c6.mp3",
+   "sha256": "f7e14e45a390b6af71448aba2dd501a9929d5ef055c80d7bdaf562603086606e"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Capri",
+   "spoken": "Próxima parada: Capri.",
+   "heard": "Próxima parada. Capri.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/7cda1e91b0821925.mp3",
+   "sha256": "689a5a3e3be3ef643949dfce370d7c6a9ca0a7dcc3bf17aa8852e4edfe5a2f36"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Cottonmouth Lake",
+   "spoken": "Próxima parada: Cótonmauz Leik.",
+   "heard": "Próxima parada, Kotonos Lake.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/8d376299db139161.mp3",
+   "sha256": "1554f72fdcc7daabb4021036d37854e172ee91d4ae33a98c6ccbac3e79c52686"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Crosstown",
+   "spoken": "Próxima parada: Crosstown.",
+   "heard": "Próxima parada, Clostone.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/ad3c8ec4fb585d5a.mp3",
+   "sha256": "c763317ff2d963576da68a12f1603d02c6e5f23d353978d258fafedec6ffcc73"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Gambit Bay",
+   "spoken": "Próxima parada: Gámbit Bei.",
+   "heard": "Próxima parada, Cambit Bay.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/1fd9ca98f3688a72.mp3",
+   "sha256": "683865e1c9a01246fd380361f57f513cfd88821d167ebcbab921a4d069a0d8ae"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Grassrivers",
+   "spoken": "Próxima parada: Grass Ríver.",
+   "heard": "Próxima parada, CrustLiver.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/68fe09c427d065c8.mp3",
+   "sha256": "e6e54411b64b5239eac7df27a58ce829d7a8f05e7355ace2fc369f336f6a345f"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Grayson",
+   "spoken": "Próxima parada: Grayson.",
+   "heard": "Próxima parada, Kreison.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/45a0b59be3d5319d.mp3",
+   "sha256": "a56fb6098b809f921c1416565c708e56704e57bb7f68488e10c273fb27152e15"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Gullet Marsh",
+   "spoken": "Próxima parada: Gullet Marsh.",
+   "heard": "Próxima parada, Cullet Marge.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/3ac2eab3a45f1606.mp3",
+   "sha256": "2ad494cad67be3d22a106ce6dc935e85c74e85c3a73a88e3c4e6401ec276761b"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Hamlet",
+   "spoken": "Próxima parada: Jámlet.",
+   "heard": "Próxima parada, Kamlet.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/292d069e919562ba.mp3",
+   "sha256": "27c8b76a22c7d8005a80b979d69db853ba4c9fdb94ca62285dce1e5bfd9c59da"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Howe Dairy",
+   "spoken": "Próxima parada: Howe Dairy.",
+   "heard": "Próxima parada.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/28b6531362231df0.mp3",
+   "sha256": "3774ac436003d0839f7c7b9e53f0b30371cc05b8ecc1a07ac0da72302222dae9"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Key Lento",
+   "spoken": "Próxima parada: Ki Lento.",
+   "heard": "Próxima parada, ¡qui lento!",
+   "status": "listen",
+   "sample": "audio-names-samples/es/6533237ea783d4dd.mp3",
+   "sha256": "84f234fdde695bcd0ae58c96af9b68215c297814373669211e0729b939abdf01"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "La Perle",
+   "spoken": "Próxima parada: La Perle.",
+   "heard": "Próxima parada, La Perle.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/43b84161fb19098d.mp3",
+   "sha256": "83be2a57929a807cc5a9b9075650f551b64de26ddbab988f0e55fa5133189f92"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lake Leonida",
+   "spoken": "Próxima parada: Lake Leonida.",
+   "heard": "Próxima parada, La que leonida.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/42cbdb229e883d43.mp3",
+   "sha256": "9dae14e82e8740b623a5db83a1b50648e028ccda88c536507366c0e2cfadb285"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lake Tallaloko",
+   "spoken": "Próxima parada: Lake Tallaloko.",
+   "heard": "Próxima parada, la que talla loco.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/35cd2df8d70e191b.mp3",
+   "sha256": "b1fbff3d8ea2e8f748c7d13a9f4e5ee13261c84e797d78b37da78de3f5941fdc"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Little Cuba",
+   "spoken": "Próxima parada: Lítel Cuba.",
+   "heard": "Próxima parada, Little Cuba.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/c77610cc6e9a98e0.mp3",
+   "sha256": "8391147b32477361970fadec5198252d9386d399236a440cf74d860c6b5430ab"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Little Hardin Island",
+   "spoken": "Próxima parada: Little Hardin Island.",
+   "heard": "Próxima parada, Litle, Ardindisland.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/f62e71dbe1f7cc67.mp3",
+   "sha256": "8fadda457ef6f2202f43078a7cb491621d9cd81dc72bd99ec7b081465724e389"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lummox County",
+   "spoken": "Próxima parada: Lámox Caunti.",
+   "heard": "Próxima parada, LAMOX COUNTY",
+   "status": "ok",
+   "sample": "audio-names-samples/es/09f77a784a768b9e.mp3",
+   "sha256": "8aedfd4f85dd5dcaf2a95194b74720d2fde59bf306429087093004a1b8ae5f63"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Mile Zero Air Station",
+   "spoken": "Próxima parada: Mile Zero Air Station.",
+   "heard": "Próxima parada, 1 .0 Air Station.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/e8c6ea44c3e4af7d.mp3",
+   "sha256": "a1330e560e1675b7b45f93defae616640c2a496b16ebeaa7f87c5ac26229d2b6"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Millport",
+   "spoken": "Próxima parada: Millport.",
+   "heard": "Próxima parada, Miiport.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/25f7999de37c6185.mp3",
+   "sha256": "96af765ceddb75016bee20189110d58397cb3a102ef9b698d82ca499c7a855e9"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Mount Kalaga",
+   "spoken": "Próxima parada: Maunt Kalaga.",
+   "heard": "Próxima parada. Mount Calada.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/674e1d32b6274713.mp3",
+   "sha256": "53b1294f42cf42b91156c81902b9c7a4cb40c8ba2e754ab54eb172d775b011bf"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Port Gellhorn",
+   "spoken": "Próxima parada: Port Guéljorn.",
+   "heard": "Próxima parada, Port Kelhoun.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/315dad8384b6e2d8.mp3",
+   "sha256": "591a6b5876a7daa8b60e51d70fc95986dad2a5d434de5d0e2890736c2cdba27b"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Riquezas Keys",
+   "spoken": "Próxima parada: Riquezas Keys.",
+   "heard": "Próxima parada, viquesas case.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/3d01f8d7d2d3b4c5.mp3",
+   "sha256": "54ee1d0aed775fa0373fca8f27d1868940e020fc2069fe1c1954fd6a234ae73f"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Sahara Arena",
+   "spoken": "Próxima parada: Sahara Arena.",
+   "heard": "Próxima parada, Sahara Arena.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/f9656f74acc6f405.mp3",
+   "sha256": "54f35a9d85fed14bcfef910ef97c881fca1c3ddefe9b3659c66870c3bb4d9399"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Southwind",
+   "spoken": "Próxima parada: Southwind.",
+   "heard": "Próxima parada. So clean.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/015be8ffc5972307.mp3",
+   "sha256": "3c8987cf9f29a572a5080a6a0259870bfaac53cf54e4629f53d8cd259c628f7d"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "T.H. Power Station",
+   "spoken": "Próxima parada: T.H. Power Station.",
+   "heard": "Próxima parada, TH Power Station.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/087134dfbda824d4.mp3",
+   "sha256": "7045df8849604859ebabffcfeebf8cc3e0fc974864ecd873ec7bf81ec992cd11"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Tequesta Retreat",
+   "spoken": "Próxima parada: Tequesta Retreat.",
+   "heard": "Próxima parada, te questa Retreat.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/de8a69da60419b47.mp3",
+   "sha256": "92c0ffb19ea439bbdcbfc1177ddeddcea64ce84498c30d7c665e2ff4359ac799"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vespucci Island",
+   "spoken": "Próxima parada: Vespucci Island.",
+   "heard": "Próxima parada de Spooksy Island.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/7a1e04723838f9fc.mp3",
+   "sha256": "3de158edcd3f67690e43232e723e09fe18664e314c1f76863b6ce21948c644e9"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vice Beach",
+   "spoken": "Próxima parada: Váis Bich.",
+   "heard": "Próxima parada. Vice Beach.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/510cab4bb072a9d7.mp3",
+   "sha256": "52ea485939d8d37b9b9bb331c4548dc9aa5d715f5ebe4f3cfa5296bd8bce237b"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vice City",
+   "spoken": "Próxima parada: Váis Síti.",
+   "heard": "Próxima parada, Vice City.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/aa5b370d4edec181.mp3",
+   "sha256": "3534d299d2e68c642e5443c2e44612a5db714124c1c3501d82b0670284491445"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Washington Beach",
+   "spoken": "Próxima parada: Washington Beach.",
+   "heard": "Próxima parada.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/61b49c163eca044d.mp3",
+   "sha256": "a4de15b26efcd66b4551add242f8af7691dcd5682eed71e3f164ed2801cf90c1"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Washington Island",
+   "spoken": "Próxima parada: Washington Island.",
+   "heard": "Próxima parada, Washington, Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/88a3853fd0cbbb4c.mp3",
+   "sha256": "eb6c915aa4b1b36b3e1a0d0d81131baae9bcbfa820d78d71d3e2d70a4ff00c17"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Watson Bay",
+   "spoken": "Próxima parada: Uátson Bei.",
+   "heard": "Próxima parada, Watson Bay.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/0de4ab2b9c7bf425.mp3",
+   "sha256": "86f50a75aed309e556be66c93f45a1d3cabb711b424b56fc2cb00aa17d1202ab"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Leonida",
+   "spoken": "Próxima parada: Leonida.",
+   "heard": "Próxima parada, Leonida.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/d2ad9e8def2db290.mp3",
+   "sha256": "89482fbfce56222d30d00e7f1ba2867f2faa3a5c44d5fe0cab048475ad1c20b0"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Jason",
+   "spoken": "Próxima parada: Yéison.",
+   "heard": "Próxima parada, Jason.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/4f0f153841a51ac3.mp3",
+   "sha256": "533489f5fa3d96e74c5a4443df0bbaf25d3f56d430bf743832024a5d14cfe985"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lucia",
+   "spoken": "Próxima parada: Lucía.",
+   "heard": "Próxima parada, Lucía.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/91c8bfa115afacdf.mp3",
+   "sha256": "d2daa76be0a4037dc384ffa2ccb0124dd2dba113ea7e41288c89adc8cffe88d3"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Jason Duval",
+   "spoken": "Próxima parada: Yéison Duval.",
+   "heard": "Próxima parada, Jason Duval.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/1eae3b0977494d07.mp3",
+   "sha256": "419e0e6f25f645b1c8870750b71ec1f26abc989df1467e996b265625bc38a75c"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Lucia Caminos",
+   "spoken": "Próxima parada: Lucía Caminos.",
+   "heard": "Próxima parada, Lucía Caminos.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/a0057dc2de94d0f3.mp3",
+   "sha256": "b62ac5f36d6117dc240eab91ba6336a6d5310027e35be5f4d24d9ab33b4e431c"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Vercetti",
+   "spoken": "Próxima parada: Vercetti.",
+   "heard": "Próxima parada, Dersetti.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/881ce7391483b2e0.mp3",
+   "sha256": "de6619c93ab0d5477e108fae521a4968471b887a816e3fa104484571f1e1e796"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Thrax",
+   "spoken": "Próxima parada: Thrax.",
+   "heard": "Próxima parada, tracks.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/1e4cfd1c1e6cd3de.mp3",
+   "sha256": "5689d224828ff11a08b85f946929728de41288ba1873be9ba8ae3b68cbe4ef43"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Stanier",
+   "spoken": "Próxima parada: Stanier.",
+   "heard": "Próxima parada, Stanier.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/92b07d9865d09b75.mp3",
+   "sha256": "1737c976f002babcbc8f4629282ceb6bd850acf7e3bbeebeb47cc85ce477086f"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Ammu-Nation",
+   "spoken": "Próxima parada: Amu Néishon.",
+   "heard": "Próxima parada, a Muneison.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/00330922c3c9f18f.mp3",
+   "sha256": "588fbde87b3d85a0c731af64344142b9c282e288b63e77025dc9a9e072a78fac"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Pay 'n' Spray",
+   "spoken": "Próxima parada: Pei an Sprei.",
+   "heard": "Próxima parada. Pay and spray.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/7f54cdac526187de.mp3",
+   "sha256": "238860d22690d658c7980320324974e896ff1caeb786bf42c303b25e4cd55688"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Rockstar Games",
+   "spoken": "Próxima parada: Rocstar Geims.",
+   "heard": "Próxima parada, Boxstar Hames.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/5a3d0271e0dd1de4.mp3",
+   "sha256": "b8bef2c20e4a170eb27b4df80cb8e634d23b71e489749409db241bbe099ea069"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "GTA 6",
+   "spoken": "Próxima parada: GTA 6.",
+   "heard": "Próxima parada, ¿qué te hacéis?",
+   "status": "listen",
+   "sample": "audio-names-samples/es/67084a368d736aba.mp3",
+   "sha256": "44f90c33d41f834326eaa3ec76b2598807c790ad93b316d35d6d46a781791944"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "PS5",
+   "spoken": "Próxima parada: pe ese cinco.",
+   "heard": "Próxima parada, PS5.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/ee78fbf14207ff47.mp3",
+   "sha256": "1020990f4cff56e13ba9e8f360c80bd468249268c3cfc328ef0bfb0fabbec2c9"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "PS5 Pro",
+   "spoken": "Próxima parada: pe ese cinco Pro.",
+   "heard": "Próxima parada, PS5 Pro.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/ecea181411df1308.mp3",
+   "sha256": "724e800d06fa99bca7dacf9c38a5882fb8c18ea518ff54e9a63f261c73ff5fdb"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Xbox Series X",
+   "spoken": "Próxima parada: Équisbox Series X.",
+   "heard": "Próxima parada, Xbox Series X.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/78c5003e730f4784.mp3",
+   "sha256": "47a3420a2bb6462fb514fa8cc49ddff16a17eafe39414c37b1c62bb5e09f1faf"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "M.2 SSD",
+   "spoken": "Próxima parada: M.2 SSD.",
+   "heard": "Próxima parada, M .12CCD.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/d75c5a841d4e3da3.mp3",
+   "sha256": "8c30295a2804c3d22c6e7a684673d14774702ee9fe7c8c9d25e36524be6cd619"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "NVMe",
+   "spoken": "Próxima parada: NVMe.",
+   "heard": "Próxima parada, NBME.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/50a233e84f44f5b1.mp3",
+   "sha256": "c4ddf4c4a74b1be30131d05f06bc81d4e44e96d166bfab6f3f5cb153ba213c76"
+  }
+ ]
+}

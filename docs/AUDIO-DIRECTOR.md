@@ -6,7 +6,8 @@ finished video. The rule from the directive: test whether the tools can actually
 another large approval system.
 
 **Status: pilot only. The approval type `automated-audio-review` is defined but NOT active**
-(config/audio-director.json `approval_type.active: false`). Every result here is an automated assessment and
+(config/audio-director.json `approval_type.active: false`; owner Dec 8: it stays off until the acceptance
+requirements below are met). Every result here is an automated assessment and
 never a human listen.
 
 ## What was built
@@ -235,6 +236,21 @@ Evaluated separately from full audio approval, as the owner asked. **Full autono
   interrupt mature production systems with experimental audio technology). The next step is a fresh held-out set with
   v4 rules for the early-offset artifact, then My AI Projects' review, then the owner's go-ahead as a decision.
 
+### Acceptance requirements before activation (owner Dec 8: approval stays OFF until all are met)
+
+All of these come from the existing records (config/audio-director.json `why_inactive` and the results above); none
+is met yet:
+
+1. A fresh held-out set, scored once with the v4 rules (early-offset artifact handled), passes every technical defect.
+2. Clean Shorts held by mistake: a rate stated with its confidence interval, low enough not to cost slots (now 2/16).
+3. Mispronunciation: either detected on a held-out set (now 0/4) or explicitly outside the documented scope, with
+   the Spanish pronunciation check staying in the gate either way.
+4. A documented scope (hold-only screen, our own EN/ES renders, never "approved by listening").
+5. The Mac Maintenance calibration (Gemini, Audiobox Aesthetics), reported EN and ES separately, as independent
+   validation.
+6. My AI Projects' independent check.
+7. The owner's go-ahead, recorded as a decision.
+
 ## Approval type (inactive)
 
 `automated-audio-review` records: exact export SHA-256, reviewer and model identities with versions, audio coverage,
@@ -278,6 +294,16 @@ Tool: `python -m studio.audiosec lock|verify|audit|offline|clean`. Results: `con
   operational monitoring.
 - This main chat ran the local pilot above. Neither department has the other's credentials or machine; findings
   travel through these repo files and the shared Drive doc.
+- **Dec 8 split (owner, decision `audio-split-dec8`)**:
+  - This main session generates and caches the pronunciation watchlist samples (`python -m studio.audio_names`; takes
+    in `content/learn/audio-names-samples/`, manifest with SHA-256). Mac Maintenance plays them as they are and
+    installs no duplicate audio models (no Kokoro, Piper or Whisper there for this).
+  - No Vice Replay session asks the Mac for Gemini credentials; the key stays in its Keychain.
+  - This session runs the audio package checks itself: `python -m studio.audiosec verify|audit|offline|clean`
+    (Dec 8: lock matches; 84 packages, 3 advisories, all covered by recorded accepted risks; offline run PASS in
+    13.8 s; nothing to clean).
+  - `content/learn/audio-requirements.json` is shared through the public repo plus a pointer in the shared Drive
+    coordination doc; routine results come back the same way, without session messages.
 
 ## Channel audio requirements and GTA 6 name watchlist (Dec 8)
 
@@ -304,6 +330,10 @@ Our part is the requirements:
     - "Lake" was read with Spanish rules ("la que").
   - A flag is something to listen to, not a verdict; the Spanish dictionary is only changed after its own bounded
     test (pronunciation-es.json rules).
+- Dec 8 re-take, with every take now saved: English (Kokoro) flagged the same 12 names. Spanish (Piper) takes differ
+  from run to run: 25 flagged on the saved take; 7 of them passed on the first take, and 4 first-take flags passed
+  this time. So one Spanish take is not a stable verdict: test the saved takes, and judge a name on more than one
+  take before changing the dictionary.
 
 ## How to run
 

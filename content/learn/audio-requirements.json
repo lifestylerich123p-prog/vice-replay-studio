@@ -119,7 +119,7 @@
   "speech recognition often writes GTA place names differently even when they're said fine (see pronunciation_watchlist 'spelling only')"
  ],
  "pronunciation_watchlist": {
-  "_how": "python -m studio.audio_names (each name spoken by the channel's own narrator in a carrier line, transcribed with local Whisper; cached in content/learn/audio-names-check.json). A flag is a candidate to listen to, not a verdict; a pass is not proof.",
+  "_how": "python -m studio.audio_names, run by the main Vice Replay session (owner Dec 8): each name spoken by the channel's own narrator in a carrier line, transcribed with local Whisper; cached in content/learn/audio-names-check.json. Every take is saved as an MP3 in content/learn/audio-names-samples/<lang>/ and listed with its SHA-256 in content/learn/audio-names-samples/manifest.json; 'saved_take_heard' is Whisper on that saved file. A flag is a candidate to listen to, not a verdict; a pass is not proof.",
   "tested": {
    "en": 55,
    "es": 55
@@ -129,73 +129,109 @@
     "name": "Abismo Key",
     "spoken_text": "Next stop: Abismo Key.",
     "whisper_heard": "Next stop, Abysmoky.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/6383ce8e476c9f30.mp3",
+    "saved_take_heard": "Next stop, Abysmoky.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Belpoint",
     "spoken_text": "Next stop: Belpoint.",
     "whisper_heard": "Next stop, Bell Point.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/c40de1fd528dde63.mp3",
+    "saved_take_heard": "Next stop, Bell Point.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Cottonmouth Lake",
     "spoken_text": "Next stop: Cottonmouth Lake.",
     "whisper_heard": "Next stop, Cotton Mouth Lake.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/e1ae11dcdf7702a7.mp3",
+    "saved_take_heard": "Next stop, Cotton Mouth Lake.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Crosstown",
     "spoken_text": "Next stop: Crosstown.",
     "whisper_heard": "Next stop, cross down.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/ccc5ce7bef66a9ea.mp3",
+    "saved_take_heard": "Next stop, cross down.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Grassrivers",
     "spoken_text": "Next stop: Grassrivers.",
     "whisper_heard": "Next stop, Grass Reverse.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/b372445e09404b15.mp3",
+    "saved_take_heard": "Next stop, Grass Reverse.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Key Lento",
     "spoken_text": "Next stop: Key Lento.",
     "whisper_heard": "Next stop, Kylento.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/ac4c4716bb80834c.mp3",
+    "saved_take_heard": "Next stop, Kylento.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Lake Tallaloko",
     "spoken_text": "Next stop: Lake Tallaloko.",
     "whisper_heard": "Next stop, Lake Teleloco.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/1035309281fd36cc.mp3",
+    "saved_take_heard": "Next stop, Lake Teleloco.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Little Hardin Island",
     "spoken_text": "Next stop: Little Hardin Island.",
     "whisper_heard": "Next stop, Little Heart in Island.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/81e9e50516b487c8.mp3",
+    "saved_take_heard": "Next stop, Little Heart in Island.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Riquezas Keys",
     "spoken_text": "Next stop: Riquezas Keys.",
     "whisper_heard": "Next stop, Rikuwa's keys.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/1ce5025c41dc54fb.mp3",
+    "saved_take_heard": "Next stop, Rikuwa's keys.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Tequesta Retreat",
     "spoken_text": "Next stop: Tequesta Retreat.",
     "whisper_heard": "Next stop, techwester retreat.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/en/34e6fd6f82604912.mp3",
+    "saved_take_heard": "Next stop, techwester retreat.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Ammu-Nation",
     "spoken_text": "Next stop: Ammu-Nation.",
     "whisper_heard": "Next stop, Ammonation.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/718c108d7033cb55.mp3",
+    "saved_take_heard": "Next stop, Ammonation.",
+    "saved_take_status": "listen"
    },
    {
     "name": "M.2 SSD",
     "spoken_text": "Next stop: M.2 SSD.",
     "whisper_heard": "Next stop, M2 SSD.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/en/717ad1530547a225.mp3",
+    "saved_take_heard": "Next stop, M2 SSD.",
+    "saved_take_status": "listen"
    }
   ],
   "es": [
@@ -203,142 +239,272 @@
     "name": "Balsero",
     "spoken_text": "Próxima parada: Balsero.",
     "whisper_heard": "Próxima parada, Valcero.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/4191623cce7023f0.mp3",
+    "saved_take_heard": "Próxima parada, Valcero.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Belpoint",
     "spoken_text": "Próxima parada: Belpoint.",
     "whisper_heard": "Próxima parada del POINT.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/62a8959ce86f5ea2.mp3",
+    "saved_take_heard": "Próxima parada del point.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Belville",
     "spoken_text": "Próxima parada: Belville.",
     "whisper_heard": "Próxima parada, del Ville.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/9be66a9c35f5b535.mp3",
+    "saved_take_heard": "Próxima parada, del Ville.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Grassrivers",
     "spoken_text": "Próxima parada: Grass Ríver.",
     "whisper_heard": "Próxima parada, Crust River.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "respelled 'Grass Ríver' but heard 'Crust River'"
+    "why": "respelled 'Grass Ríver' but heard 'Crust River'",
+    "sample": "audio-names-samples/es/68fe09c427d065c8.mp3",
+    "saved_take_heard": "Próxima parada, CrustLiver.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Hamlet",
     "spoken_text": "Próxima parada: Jámlet.",
     "whisper_heard": "Próxima parada, come let.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "respelled 'Jámlet' but heard 'come let'"
+    "why": "respelled 'Jámlet' but heard 'come let'",
+    "sample": "audio-names-samples/es/292d069e919562ba.mp3",
+    "saved_take_heard": "Próxima parada, Kamlet.",
+    "saved_take_status": "ok"
    },
    {
     "name": "Howe Dairy",
     "spoken_text": "Próxima parada: Howe Dairy.",
     "whisper_heard": "Próxima parada, Obedairi.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/28b6531362231df0.mp3",
+    "saved_take_heard": "Próxima parada.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Key Lento",
     "spoken_text": "Próxima parada: Ki Lento.",
     "whisper_heard": "Próxima parada, ¡qui lento!",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/6533237ea783d4dd.mp3",
+    "saved_take_heard": "Próxima parada, ¡qui lento!",
+    "saved_take_status": "listen"
    },
    {
     "name": "Lake Leonida",
     "spoken_text": "Próxima parada: Lake Leonida.",
     "whisper_heard": "Próxima parada. La que leonida.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "'Lake' heard as 'la que': Spanish reading of an English word"
+    "why": "'Lake' heard as 'la que': Spanish reading of an English word",
+    "sample": "audio-names-samples/es/42cbdb229e883d43.mp3",
+    "saved_take_heard": "Próxima parada, La que leonida.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Lake Tallaloko",
     "spoken_text": "Próxima parada: Lake Tallaloko.",
     "whisper_heard": "Próxima parada, la que talla loco.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "'Lake' heard as 'la que': Spanish reading of an English word"
+    "why": "'Lake' heard as 'la que': Spanish reading of an English word",
+    "sample": "audio-names-samples/es/35cd2df8d70e191b.mp3",
+    "saved_take_heard": "Próxima parada, la que talla loco.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Little Hardin Island",
     "spoken_text": "Próxima parada: Little Hardin Island.",
     "whisper_heard": "Próxima parada, Litle, Ardindisland.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/f62e71dbe1f7cc67.mp3",
+    "saved_take_heard": "Próxima parada, Litle, Ardindisland.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Mile Zero Air Station",
     "spoken_text": "Próxima parada: Mile Zero Air Station.",
     "whisper_heard": "Próxima parada, 1 .0 Air Station",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "heard '1 .0': Piper likely reads 'Mile' as Spanish 'mil' (thousand)"
+    "why": "heard '1 .0': Piper likely reads 'Mile' as Spanish 'mil' (thousand)",
+    "sample": "audio-names-samples/es/e8c6ea44c3e4af7d.mp3",
+    "saved_take_heard": "Próxima parada, 1 .0 Air Station.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Riquezas Keys",
     "spoken_text": "Próxima parada: Riquezas Keys.",
     "whisper_heard": "Próxima parada, Viquezas Case.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/3d01f8d7d2d3b4c5.mp3",
+    "saved_take_heard": "Próxima parada, viquesas case.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Southwind",
     "spoken_text": "Próxima parada: Southwind.",
     "whisper_heard": "Próxima parada, SoulTweend.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/015be8ffc5972307.mp3",
+    "saved_take_heard": "Próxima parada. So clean.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Tequesta Retreat",
     "spoken_text": "Próxima parada: Tequesta Retreat.",
     "whisper_heard": "Próxima parada, ¿qué está retroed?",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/de8a69da60419b47.mp3",
+    "saved_take_heard": "Próxima parada, te questa Retreat.",
+    "saved_take_status": "ok"
    },
    {
     "name": "Vespucci Island",
     "spoken_text": "Próxima parada: Vespucci Island.",
     "whisper_heard": "Próxima parada de Spooksy Island.",
-    "assessment": "candidate: listen before the next script that says it"
+    "assessment": "candidate: listen before the next script that says it",
+    "sample": "audio-names-samples/es/7a1e04723838f9fc.mp3",
+    "saved_take_heard": "Próxima parada de Spooksy Island.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Washington Beach",
     "spoken_text": "Próxima parada: Washington Beach.",
     "whisper_heard": "Próxima parada.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "the name vanished from the transcript (Whisper heard only 'Próxima parada.')"
+    "why": "the name vanished from the transcript (Whisper heard only 'Próxima parada.')",
+    "sample": "audio-names-samples/es/61b49c163eca044d.mp3",
+    "saved_take_heard": "Próxima parada.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Watson Bay",
     "spoken_text": "Próxima parada: Uátson Bei.",
     "whisper_heard": "Próxima parada, What's on Bay.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/0de4ab2b9c7bf425.mp3",
+    "saved_take_heard": "Próxima parada, Watson Bay.",
+    "saved_take_status": "ok"
    },
    {
     "name": "Vercetti",
     "spoken_text": "Próxima parada: Vercetti.",
     "whisper_heard": "Próxima parada, Bersetti.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/881ce7391483b2e0.mp3",
+    "saved_take_heard": "Próxima parada, Dersetti.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Ammu-Nation",
     "spoken_text": "Próxima parada: Amu Néishon.",
     "whisper_heard": "Próxima parada, a Muneison.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/00330922c3c9f18f.mp3",
+    "saved_take_heard": "Próxima parada, a Muneison.",
+    "saved_take_status": "listen"
    },
    {
     "name": "Pay 'n' Spray",
     "spoken_text": "Próxima parada: Pei an Sprei.",
     "whisper_heard": "Próxima parada. Payanspray.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/7f54cdac526187de.mp3",
+    "saved_take_heard": "Próxima parada. Pay and spray.",
+    "saved_take_status": "ok"
    },
    {
     "name": "GTA 6",
     "spoken_text": "Próxima parada: GTA 6.",
     "whisper_heard": "Próxima parada, que te hacéis.",
     "assessment": "candidate: listen before the next script that says it",
-    "why": "heard 'que te hacéis' in this carrier line; the dictionary rates 'GTA' as said right in full sentences (Nov 26 test), so retest in context before changing"
+    "why": "heard 'que te hacéis' in this carrier line; the dictionary rates 'GTA' as said right in full sentences (Nov 26 test), so retest in context before changing",
+    "sample": "audio-names-samples/es/67084a368d736aba.mp3",
+    "saved_take_heard": "Próxima parada, ¿qué te hacéis?",
+    "saved_take_status": "listen"
    },
    {
     "name": "NVMe",
     "spoken_text": "Próxima parada: NVMe.",
     "whisper_heard": "Próxima parada, NBME.",
-    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)"
+    "assessment": "spelling only (Whisper wrote it differently; the sound is plausible)",
+    "sample": "audio-names-samples/es/50a233e84f44f5b1.mp3",
+    "saved_take_heard": "Próxima parada, NBME.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Cottonmouth Lake",
+    "spoken_text": "Próxima parada: Cótonmauz Leik.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/8d376299db139161.mp3",
+    "saved_take_heard": "Próxima parada, Kotonos Lake.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Crosstown",
+    "spoken_text": "Próxima parada: Crosstown.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/ad3c8ec4fb585d5a.mp3",
+    "saved_take_heard": "Próxima parada, Clostone.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Grayson",
+    "spoken_text": "Próxima parada: Grayson.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/45a0b59be3d5319d.mp3",
+    "saved_take_heard": "Próxima parada, Kreison.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Gullet Marsh",
+    "spoken_text": "Próxima parada: Gullet Marsh.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/3ac2eab3a45f1606.mp3",
+    "saved_take_heard": "Próxima parada, Cullet Marge.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Thrax",
+    "spoken_text": "Próxima parada: Thrax.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/1e4cfd1c1e6cd3de.mp3",
+    "saved_take_heard": "Próxima parada, tracks.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "Rockstar Games",
+    "spoken_text": "Próxima parada: Rocstar Geims.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/5a3d0271e0dd1de4.mp3",
+    "saved_take_heard": "Próxima parada, Boxstar Hames.",
+    "saved_take_status": "listen"
+   },
+   {
+    "name": "M.2 SSD",
+    "spoken_text": "Próxima parada: M.2 SSD.",
+    "whisper_heard": null,
+    "assessment": "flagged on the Dec 8 saved take only (first take passed; Piper takes vary): listen",
+    "sample": "audio-names-samples/es/d75c5a841d4e3da3.mp3",
+    "saved_take_heard": "Próxima parada, M .12CCD.",
+    "saved_take_status": "listen"
    }
-  ]
+  ],
+  "takes_vary": "Dec 8 re-take: English (Kokoro) flagged the same 12 names both times. Spanish (Piper) takes differ between runs: 7 names flagged only on the saved take (Cottonmouth Lake, Crosstown, Grayson, Gullet Marsh, M.2 SSD, Rockstar Games, Thrax) and 4 flagged only on the first take (Hamlet, Pay 'n' Spray, Tequesta Retreat, Watson Bay). One Spanish take is not a stable verdict; test the saved takes, and judge a name on more than one take before changing the dictionary."
  },
  "reference_exports": {
   "_note": "unmodified exports used as the 'clean' side of the blind tests (holdout2 set; SHA-256 first 16). Clean means no planted defect, not a human rating.",
@@ -389,7 +555,10 @@
  },
  "for_maintenance": [
   "use reviewer_must_flag and known_false_alarms as the rubric for the 64-sample calibration, and report EN and ES separately",
-  "test the pronunciation candidates in pronunciation_watchlist with Gemini: it is the one category the local pilot cannot judge",
-  "Audiobox Aesthetics runs on the Mac only after the Dec 8 noon production window (owner)"
+  "test the pronunciation candidates with Gemini using the cached takes in content/learn/audio-names-samples/ (manifest.json gives name, spoken text, SHA-256): play them as they are; the main Vice Replay session makes and caches these samples, so the Mac installs no voice, Whisper or other duplicate audio models for this",
+  "Gemini credentials stay in the Mac's Keychain; no Vice Replay session asks for them, and the cloud container has no key",
+  "results come back through the shared Drive coordination doc or a file on the Mac session's own branch; the main chat merges them. No session messages needed for routine results",
+  "Audiobox Aesthetics runs on the Mac only after the Dec 8 noon production window (owner)",
+  "autonomous audio approval stays OFF until its acceptance requirements in docs/AUDIO-DIRECTOR.md are met (owner Dec 8)"
  ]
 }

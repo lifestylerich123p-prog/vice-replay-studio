@@ -6,12 +6,12 @@
   "no_hashes": []
  },
  "verify": {
-  "at": "2026-12-08T01:49:09+0000",
+  "at": "2026-12-08T02:33:16+0000",
   "ok": true,
   "problems": []
  },
  "audit": {
-  "at": "2026-12-08T01:49:10+0000",
+  "at": "2026-12-08T02:33:19+0000",
   "packages": 84,
   "vulnerabilities": [
    {
@@ -43,10 +43,10 @@
   "tool": "pip-audit (PyPI advisory service)"
  },
  "offline": {
-  "at": "2026-12-08T01:49:46+0000",
+  "at": "2026-12-08T02:33:36+0000",
   "clip": "9739735b",
   "ok": true,
-  "seconds": 26.5,
+  "seconds": 13.8,
   "speech": 52,
   "speaker": true,
   "aesthetics": {
@@ -58,10 +58,8 @@
   "env": "HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, all proxies -> 127.0.0.1:9 (closed)"
  },
  "clean": {
-  "at": "2026-12-08T01:49:46+0000",
-  "removed": [
-   "output/audiolab/_work"
-  ],
-  "freed_mb": 51.6
+  "at": "2026-12-08T02:33:42+0000",
+  "removed": [],
+  "freed_mb": 0.0
  }
 }
