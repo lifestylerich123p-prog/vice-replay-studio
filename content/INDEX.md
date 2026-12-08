@@ -33,7 +33,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | - |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
-| 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | - |
+| 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | short: EvXCsH-n8vc |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
@@ -80,7 +80,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-silent-hill-hotel | Short | GTA 6 Silent Hill Easter Egg: Marbelle Hotel Location and Safe Code | es short: UICiUaDoCDg |
 | 2026-11-26 | gta6-sell-jewelry-where | Short | GTA 6: Where to Sell Jewelry (Best Fence) | short: tvpqPOgIyJY |
 | 2026-11-26 | gta6-sahara-arena-where | Short | GTA 6 Sahara Arena: where it is and the real Miami arena behind it | short: ZLwBq7i72Hs |
-| 2026-11-26 | gta6-nombres-espanol-mapa-es | Short | GTA 6: los lugares con nombre en español del mapa | - |
+| 2026-11-26 | gta6-nombres-espanol-mapa-es | Short | GTA 6: los lugares con nombre en español del mapa | es short: lXLnT5SN06Q |
 | 2026-11-26 | gta6-no-mission-replay | Short | GTA 6 Has No Mission Replay: How to Save Instead | - |
 | 2026-11-26 | gta6-ninja-turtles-where | Short | GTA 6 Ninja Turtles Easter Egg: Where to Find It | es short: ErpD84UKr20 |
 | 2026-11-26 | gta6-mask-where | Short | Where to Buy a Mask in GTA 6 | short: YlVyesTxTZg, es short: 7Dl2SpNcn0E |
@@ -106,7 +106,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-vs-gta5-online | Short | GTA 6 vs GTA 5 Online: Two Weeks Then, No Date Now | - |
 | 2026-11-24 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
 | 2026-11-24 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
-| 2026-11-24 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | - |
+| 2026-11-24 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | short: KMB747OGgkQ |
 | 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | - |
 | 2026-11-24 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
 | 2026-11-24 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo, es short: XoBFswmrvuQ |

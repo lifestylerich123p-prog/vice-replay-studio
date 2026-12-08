@@ -6915,7 +6915,7 @@
   "slug": "gta6-nombres-espanol-mapa-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:19 ET",
@@ -7018,6 +7018,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-09 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -7028,17 +7058,18 @@
   "video": "output/gta6-nombres-espanol-mapa-es/gta6-nombres-espanol-mapa-es-short-es.mp4",
   "duration": 21.4,
   "spec_hash": "fd890111c1ae314de7ca2a6fa0c6dea4e200be2a7a7c920d8480a1279d009483",
-  "evaluated_at": "2026-12-08 02:15 ET",
+  "evaluated_at": "2026-12-08 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "bf2deb6168f0c9eae4db20e547f7dc8984e4e0c8feeec5f1f6a5baf025a8af97"
+  "video_sha256": "bf2deb6168f0c9eae4db20e547f7dc8984e4e0c8feeec5f1f6a5baf025a8af97",
+  "video_id": "lXLnT5SN06Q"
  },
  "gta6-vintage-stanier:short:youtube-en": {
   "slug": "gta6-vintage-stanier",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:19 ET",
@@ -7129,6 +7160,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-08 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-09 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -7139,14 +7200,15 @@
   "video": "output/gta6-vintage-stanier/gta6-vintage-stanier-short.mp4",
   "duration": 16.6,
   "spec_hash": "d543735b14f20e52b242eaddccd5f197ff46dbb939c620f85f11e996ee37ea3c",
-  "evaluated_at": "2026-12-08 02:14 ET",
+  "evaluated_at": "2026-12-08 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "205f9a5a9aead78f57e5ca82cba7e1e22d4bcc1253cab8305a687a512da7dc16"
+  "video_sha256": "205f9a5a9aead78f57e5ca82cba7e1e22d4bcc1253cab8305a687a512da7dc16",
+  "video_id": "KMB747OGgkQ"
  },
  "gta6-3-lugares-secretos-es:short:youtube-es": {
   "slug": "gta6-3-lugares-secretos-es",
@@ -9650,7 +9712,7 @@
   "slug": "gta6-fuerza-gimnasios-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 11:32 ET",
@@ -9741,6 +9803,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-08 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-09 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -9751,14 +9843,15 @@
   "video": "output/gta6-fuerza-gimnasios-es/gta6-fuerza-gimnasios-es-short-es.mp4",
   "duration": 30.1,
   "spec_hash": "43c725f522104c8fad91e7228e066bf39f7a4fde59429569e740908385bac761",
-  "evaluated_at": "2026-12-08 02:13 ET",
+  "evaluated_at": "2026-12-08 03:50 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "0225a2e665c5bd09c0ae9383a6e994643bc1f1dd2a18952470bd4a90ed42d3b6"
+  "video_sha256": "0225a2e665c5bd09c0ae9383a6e994643bc1f1dd2a18952470bd4a90ed42d3b6",
+  "video_id": "1vq86-l_KY0"
  },
  "gta6-meditar-lugares-es:short:youtube-es": {
   "slug": "gta6-meditar-lugares-es",
@@ -11266,7 +11359,7 @@
   "slug": "gta6-bank-vault-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 08:36 ET",
@@ -11321,6 +11414,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-08 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-08 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-08 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-09 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -11331,14 +11454,15 @@
   "video": "output/gta6-bank-vault-how/gta6-bank-vault-how-short.mp4",
   "duration": 24.2,
   "spec_hash": "6af0dc618b96253cd438176ed2faf985a80103996da6bae0da5a788595f1d621",
-  "evaluated_at": "2026-12-08 02:12 ET",
+  "evaluated_at": "2026-12-08 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "16e1c8b017498864d0cec55575b34d65190a4e17ca0459af93f6204a8c63f037"
+  "video_sha256": "16e1c8b017498864d0cec55575b34d65190a4e17ca0459af93f6204a8c63f037",
+  "video_id": "EvXCsH-n8vc"
  },
  "gta6-bank-vault-how:short:youtube-es": {
   "slug": "gta6-bank-vault-how",
