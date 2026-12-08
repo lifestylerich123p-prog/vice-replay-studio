@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 48,
+ "version": 49,
  "updated": "2026-12-08",
- "sha": "ceeb0c16ebfb",
+ "sha": "3cce1cdb02bf",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -905,6 +905,20 @@
     "tests/test_vehicle_photos.py",
     "docs/PATTERN-VISUAL-CONSISTENCY.md"
    ]
+  },
+  {
+   "id": "mac-maintenance-dec8",
+   "project": "all-projects",
+   "since": "2026-12-08",
+   "source": "owner Dec 8, 'MAC MAINTENANCE — PERMANENT AUTHORIZATION AND OPTIMIZATION'",
+   "scope": "Mac Maintenance (the session on the owner's Mac): backups, Seagate/Time Machine monitoring, Claude resource optimization, background services, cloud-first infrastructure; every business controller for dependency checks and reporting",
+   "rule": "PERMANENT. BACKUPS: routine, reversible backup-coverage improvements are authorized for good; adding authorized business folders to the existing secure backup procedures needs no repeated approval. Continue encrypted off-site backups, integrity checks, restoration tests and credential-exposure scans; complete the independent backup-tool code review and the operational database integrity checks; implement the proposed nightly Git bundle backup only after its review and validation; preserve existing backups and recovery checkpoints. SEAGATE/TIME MACHINE: the Seagate was disconnected on purpose; a normal eject after a completed backup is never a hardware failure. Monitoring distinguishes intentional disconnection, unexpected disconnection, confirmed interrupted backup, successful backup, and evidence unavailable because of restricted permissions; do not broaden security permissions unnecessarily. CLAUDE RESOURCES: investigate the 104,520-token starting context with reversible, measured before/after trials; coordinate with Vice Replay before disabling vidIQ (Vice Replay's answer and production dependencies: docs/MAC-MAINTENANCE-DEPENDENCIES.md); evaluate Superpowers vs Megapowers and keep the more useful one; remove the duplicate AI video editor connector only after confirming the retained integration covers the required functionality; never remove a working production dependency. BACKGROUND SERVICES: confirm whether Ollama is needed by any business or planned local-model experiment; if unused, stop its background service first and measure, without uninstalling it or deleting models until dependencies are confirmed; same dependency check for other background services. CLOUD-FIRST: continue the Cloudflare Mac-off pilot and the Shared Studio Core with Vice Replay as the reference architecture (docs/CLOUD-PATTERNS.md); priorities: less Mac dependence, lower AI resource use, reliable task recovery, independent audio validation; coordinate with Pedro and every business controller. Departments stay separate (audio-split-dec8): Vice Replay Cloud Ops changes nothing on the Mac and answers dependency checks through the shared records. REPORTING (all controllers): consolidate routine reports; alert the owner only when an actual problem needs attention, never by repeating known conditions. Additional spending $0; continue independently within existing permissions.",
+   "enforced_by": [
+    "docs/MAC-MAINTENANCE-DEPENDENCIES.md",
+    "docs/CLOUD-PATTERNS.md",
+    "studio/dbsnap.py",
+    "tests/test_dbsnap.py"
+   ]
   }
  ],
  "changelog": [
@@ -1147,6 +1161,11 @@
    "version": 48,
    "date": "2026-12-08",
    "why": "owner Dec 8: never revert to a defective render (fresh SHA-bound review of the exact final file), vice.db only via studio.dbsnap stage, named-subject/visual gate + reusable pattern for other channels built outside Vice Replay (render-integrity-dec8)"
+  },
+  {
+   "version": 49,
+   "date": "2026-12-08",
+   "why": "owner Dec 8: Mac Maintenance permanent authorization and optimization (all projects; Vice Replay dependency register)"
   }
  ],
  "events": []
