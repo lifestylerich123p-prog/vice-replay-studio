@@ -11,7 +11,7 @@
   "GTA 6 Shops Guide: Where to Buy Shoes, Clothes and Masks",
   "GTA 6: Where to Buy Clothes, Masks, Haircuts and Tattoos"
  ],
- "description": "Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this guide comes from at least two guides we read directly; we skip what only one guide says. No story spoilers.\n\nFind any store: Map > Style (the T-shirt icon) > pick a type, like Footwear.\nShoes: guides count 17 footwear stores, e.g. Flip Flop House (Mariana County); brands to look for: Callus, WHS, Podium Sports.\nClothes: guides count 67 clothing stores in five types; shoe shops are counted separately.\nMasks: Chuck's Tackle & Shot in Key Lento from the start; after that, Ammu-Nation gun stores should have them. Set the mask's Wear Style so it covers your face.\nHaircuts: guides count 18 salons, including Barnacle Beauties in Key Lento.\nTattoos: guides count 11 shops: Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Stockyard, Ultimate Edition only).\nJewelry: a fence, not a pawn shop (hover a fence on the map to see its rates). Chapter 1: Brian and Donnie (Key Lento). Chapter 2: Dunk (Port Gellhorn), low rates, pays later through a drop box. Chapter 3: Yasmani (Little Cuba), high for jewelry, pays on the spot; from Chapter 3 you can also leave goods at your own garage. Clear your wanted level before you sell.\n\nFree interactive map: https://vicereplay.com/v/map-yt-en/\n\nSources: PowerPyx, The Click GG, PC Gamer, GamesRadar+, Game8, GTABase, Dexerto, egamers.io.",
+ "description": "Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this guide comes from at least two guides we read directly; we skip what only one guide says. No story spoilers.\n\nFind any store: Map > Style (the T-shirt icon) > pick a type, like Footwear.\nShoes: guides count 17 footwear stores, e.g. Flip Flop House (Mariana County); brands to look for: Callus, WHS, Podium Sports.\nClothes: guides count 67 clothing stores in five types; shoe shops are counted separately.\nMasks: Chuck's Tackle & Shot in Key Lento from the start; after that, Ammu-Nation gun stores should have them. Set the mask's Wear Style so it covers your face.\nHaircuts: guides count 18 salons, including Barnacle Beauties in Key Lento.\nTattoos: guides count 11 shops, including Black Spot (Vice Beach), Blood Sugar (Ambrosia), Electric Fang (Stockyard, Ultimate Edition only).\nJewelry: a fence, not a pawn shop (hover a fence on the map to see its rates). Chapter 1: Brian and Donnie (Key Lento). Chapter 2: Dunk (Port Gellhorn), low rates, pays later through a drop box. Chapter 3: Yasmani (Little Cuba), high for jewelry, pays on the spot; from Chapter 3 you can also leave goods at your own garage. Clear your wanted level before you sell.\n\nFree interactive map: https://vicereplay.com/v/map-yt-en/\n\nSources: PowerPyx, The Click GG, PC Gamer, GamesRadar+, Game8, GTABase, Dexerto, egamers.io.",
  "thumbnail": {
   "line1": "GTA 6 SHOPS",
   "line2": "where to buy it all",
@@ -1606,7 +1606,7 @@
   },
   {
    "headline": "YASMANI: PAYS NOW",
-   "text": "From Chapter Three, Yasmani in Little Cuba pays high for jewelry, and he pays on the spot. So save your jewelry for him.",
+   "text": "From Chapter Three, Yasmani in Little Cuba pays high for jewelry, and he pays on the spot.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -1617,7 +1617,7 @@
    }
   },
   {
-   "headline": "FROM CHAPTER 3",
+   "headline": "SELL FROM YOUR GARAGE",
    "text": "Also from Chapter Three, you can leave stolen goods at your own garage to be picked up.",
    "keep_media": true,
    "chart": {
@@ -1629,7 +1629,8 @@
     "pink": [
      "GARAGE DROP-OFF"
     ],
-    "seed": 319
+    "seed": 319,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
    }
   },
   {
@@ -1645,7 +1646,8 @@
     "pink": [
      "WANTED LEVEL"
     ],
-    "seed": 323
+    "seed": 323,
+    "bg": "photo:media/official/vice-city-08.jpg"
    }
   },
   {

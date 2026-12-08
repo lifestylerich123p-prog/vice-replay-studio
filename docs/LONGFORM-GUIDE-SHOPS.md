@@ -117,6 +117,14 @@ Nothing here scrapes YouTube, automates the Studio web UI or uses an unofficial 
   wanted-level rule split into two cards, pinned comment no longer calls jewelry a shop, source labels match their
   pages (+ egamers.io in the summary). "Visit" vs "Type" in the outro was a small-model ASR mishear: medium.en hears
   "Type vicereplay.com slash map"; the review packet now uses medium.en.
+- Review 3 (render SHA da0bc740…): PASS, no must-fix (scores 4/4/4/4/4/4/5/5). Its findings drove one bounded final
+  polish pass (the next review is final unless it finds a must-fix): "So save your jewelry for him" removed (advice no
+  source states; the ledger says Yasmani pays high for jewelry and pays on the spot), "SELL FROM YOUR GARAGE" replaces
+  the doubled "Chapter 3" tag, the garage card uses the official safehouse shot and the wanted-level card the Vice City
+  night skyline (no more three uses of one storefront), "including" in the description's tattoo line. Checked and not
+  changed: Electric Fang = Ultimate Edition only has two independent direct reads (Dexerto + GTABase's map label "Only
+  open with the Ultimate Edition"); the official Electric Fang tattoo screenshot is not used (shirtless character,
+  posed figures).
 - Not fixed (renderer-level, every map card; residuals for a later renderer pass that must not stale booked Shorts):
   map pins/labels sit on the place name at the final zoom, map captions have no backing plate, card "sub" lines don't
   render in 16:9, a 3.2 s title sting before the first word. Shoes stay one named store (Flip Flop House, Mariana
