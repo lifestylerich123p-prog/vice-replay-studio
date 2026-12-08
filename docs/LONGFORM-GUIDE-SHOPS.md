@@ -105,3 +105,19 @@ by the same search data.
 | Website | Yes (our own property, `python -m studio.release site`) | Optional after the video is public: a "watch the video guide" link on /guides/gta-6-shopping-guide/ (no affiliate links on that page) |
 | Channel home shelf (`channelSections`) | API exists, but it changes the channel layout the owner set (map playlist first) | Not done; a proposal only if the guide series grows |
 Nothing here scrapes YouTube, automates the Studio web UI or uses an unofficial API (decision youtube-official-api-only).
+
+## Independent review history (fresh-context AI reviewer each time, packet only; an AI assessment, not a human listen)
+- Review 1 (render SHA d31dae37…): FAIL. Must-fix: the title "GTA 6 Shoe Store and Every Shop" overclaimed; the
+  "YASMANI: HIGH RATES" tag was too general (he pays high for jewelry). Fixed: search-led title "GTA 6 Shoe Store,
+  Clothes and Masks: Where to Buy Them", "YASMANI: PAYS NOW", fence comparison card, store names in headlines, a
+  voice-only respelling of Port Gellhorn (segment `say`, never a lexicon file: that would stale every English render).
+- Review 2 (render SHA 29c6c959…): FAIL. Must-fix: the tattoo map beat pinned Blood Sugar Tattoo while the voice
+  said Electric Fang is Ultimate Edition only. Fixed: two beats (Blood Sugar pinned in Ambrosia; Electric Fang card
+  "STOCKYARD · ULTIMATE EDITION"). Also fixed from its findings: duplicated clothes tag, the garage drop-off and the
+  wanted-level rule split into two cards, pinned comment no longer calls jewelry a shop, source labels match their
+  pages (+ egamers.io in the summary). "Visit" vs "Type" in the outro was a small-model ASR mishear: medium.en hears
+  "Type vicereplay.com slash map"; the review packet now uses medium.en.
+- Not fixed (renderer-level, every map card; residuals for a later renderer pass that must not stale booked Shorts):
+  map pins/labels sit on the place name at the final zoom, map captions have no backing plate, card "sub" lines don't
+  render in 16:9, a 3.2 s title sting before the first word. Shoes stay one named store (Flip Flop House, Mariana
+  County): no second shoe store has two direct reads.
