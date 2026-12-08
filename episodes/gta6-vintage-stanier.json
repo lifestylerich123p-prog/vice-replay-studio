@@ -782,5 +782,7 @@
    "at": "2026-12-08",
    "what": "descriptions: the car waits outside the hotel and the pack adds a garage (where the garage is was disputed); claim moved to claims_removed"
   }
- ]
+ ],
+ "hook_type": "immediate-answer",
+ "first_frame": "map card 'YOUR '55 STANIER IS PARKED HERE' on Rockstar's official map, pin on the Ocean View Hotel (Vice Beach label)"
 }

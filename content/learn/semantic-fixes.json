@@ -147,7 +147,8 @@
    "added": "2026-12-07 (main chat, Shorts metadata review)",
    "current_title": "GTA 6 tiene lugares en ESPAÑOL en el mapa 🗺️ #GTA6 #Shorts",
    "suggested_title": "Lugares con nombre en español en el mapa de GTA 6 🗺️ #GTA6",
-   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+   "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+   "status": "FIXED Dec 8 (ops worker): ES title -> \"Lugares con nombre en español en el mapa de GTA 6 #GTA6\" (natural phrase, GTA 6, one hashtag, 55 chars); episode short_es.title + title_options updated; evaluate again (fingerprint). Not an experiment arm."
   },
   {
    "slug": "gta6-map-size-scale",
