@@ -1,0 +1,387 @@
+{
+ "recipe": "diagram-demo",
+ "format": "tutorial",
+ "category": "tutorial",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "confirmed",
+ "hook_type": "mistake",
+ "short_playlist": "GTA 6 Shorts",
+ "series": "Gear",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "card_photos": false,
+ "title": "How to back up your PS5 to USB for GTA 6",
+ "slug": "gta6-ps5-backup-usb",
+ "first_frame": "WRONG/RIGHT diagram we drew: restoring right away erases everything on the console (✗) vs backing up to a USB drive first (✓); tagged ILLUSTRATION",
+ "short_title": "How to back up your PS5 to USB for GTA 6 💾",
+ "short_title_options": [
+  "How to back up your PS5 to USB for GTA 6 💾",
+  "Restoring a PS5 backup erases it: back up first (GTA 6)",
+  "PS5 backup to USB before you make room for GTA 6"
+ ],
+ "short_description": "Restoring a PS5 backup erases all data saved on the console, so back up first. PlayStation's own steps: use a USB drive formatted FAT32 or exFAT, go to Settings > System > System Software > Back Up and Restore > Back Up Your PS5, and don't turn the console off while it runs. The backup covers games and apps, saved data, screenshots and video clips, and settings, but not games and apps saved on USB extended storage or an M.2 SSD.\n\nDiagrams: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to back up and restore PS5 console data).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "pinned_comment": "Backed up? Comment YES 👇 Stuck on a step? Tell us which one.",
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+  "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#ps5tips"
+ ],
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "storage follow-up (before moving or formatting storage); owner Dec 8 'Continue original diagram-based hardware content'"
+ },
+ "facts_note": "Dec 8 main chat: PlayStation Support backup page read directly (en-us). English only: the es-mx page's erase sentence says 'Al realizar copias de seguridad ... borrará' (when backing up) where en-us says 'When restoring data', so no Spanish version until the pages agree. Re-check within 2 days of publishing.",
+ "languages": [
+  "en"
+ ],
+ "claims": [
+  {
+   "claim": "Restoring data erases all data saved on the console",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "erases",
+    "Restoring"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "When restoring data, your PS5 console will erase all data saved on your console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (en-gb)",
+     "quote": "When restoring data, your PS5 console will erase all data saved on your console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "FAT32 or exFAT formatted USB drives are supported for backups",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "FAT32",
+    "exFAT"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "FAT32 or exFAT formatted USB drives are supported.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (en-gb)",
+     "quote": "FAT32 or exFAT formatted USB drives are supported.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Don't turn the console off while backing up or restoring",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "turn",
+    "off"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Don’t turn off your PS5® console while backing up or restoring data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (en-gb)",
+     "quote": "Don’t turn off your PS5® console while backing up or restoring data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Back up: Settings > System > System Software > Back Up and Restore > Back Up Your PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings",
+    "System Software",
+    "Back Up Your PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Go to Settings > System . Select System Software > Back Up and Restore > Back Up Your PS5 .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (en-gb)",
+     "quote": "Go to Settings > System . Select System Software > Back Up and Restore > Back Up Your PS5 .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The backup covers games and apps, saved data, screenshots and video clips, settings",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "games and apps",
+    "settings"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "You can back up the following data: Games and apps Saved data Screenshots and video clips Settings",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (en-gb)",
+     "quote": "You can back up the following data: Games and apps Saved data Screenshots and video clips Settings",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Games and apps on USB extended storage or an M.2 SSD aren't included in the backup",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "M.2",
+    "USB storage"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "Games and apps saved in your extended USB storage or M.2 SSD storage aren't included in backup data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "c6bf71052bc81aa3"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (en-gb)",
+     "quote": "Games and apps saved in your extended USB storage or M.2 SSD storage aren't included in backup data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0a2af9c36e58f4b1"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BACK UP FIRST",
+   "text": "Restoring a PS5 backup erases everything saved on the console. So back up first.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-backup/mistake-en.png",
+    "bg": "vice"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Use a USB drive formatted FAT32 or exFAT, and don't turn the PS5 off while it runs.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-backup/step1-en.png",
+    "bg": "vice",
+    "n": 1,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Settings, System, System Software, Back Up and Restore, Back Up Your PS5.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-backup/step2-en.png",
+    "bg": "vice",
+    "n": 2,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "WHAT'S SAVED",
+   "text": "Saves, captures, settings, games and apps are backed up. Games on an M.2 SSD or USB storage aren't.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-backup/result-en.png",
+    "bg": "vice"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Backed up? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BACKED UP?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "new diagram-demo reserve, English only (owner Dec 8 'Continued operations')"
+  }
+ ]
+}

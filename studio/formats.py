@@ -239,6 +239,7 @@ def check(ep):
     segs = ep.get("short") or []
     if not segs:
         return ["no short segments"]
+    keys = ("chart", "chart_es") if ep.get("short_es") else ("chart",)  # no short_es = an English-only Short
     blob = json.dumps(ep, ensure_ascii=False)
     if TODO in blob:
         out.append(f"{blob.count(TODO)} TODO left")
@@ -283,7 +284,7 @@ def check(ep):
         if first != "diagram":
             out.append("diagram-demo: card 1 must be the WRONG/RIGHT diagram")
         for i, s in enumerate(segs[:-1]):
-            for key in ("chart", "chart_es"):
+            for key in keys:
                 ch = s.get(key) or {}
                 img = str(ch.get("img", ""))
                 if ch.get("type") != "diagram" or not img.startswith(OWN_DIAGRAMS):
@@ -303,7 +304,7 @@ def check(ep):
             if EMOJI.search(drawn):
                 out.append(f"segment {i + 1} {key}: emoji in card lettering (the headline font draws them as boxes; "
                            f"keep emoji for titles/comments)")
-        if s.get("chart") and not s.get("chart_es"):
+        if s.get("chart") and not s.get("chart_es") and "chart_es" in keys:
             out.append(f"segment {i + 1}: chart without chart_es")
     if not ep.get("claims"):
         out.append("no claims ledger (studio.sources): the gate will block it")

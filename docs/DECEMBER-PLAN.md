@@ -145,6 +145,35 @@ booked Dec 15-18); the 9 held Dec 7 stay HOLD, because their restart needs 3+ ma
 content/learn/history.jsonl had 1, 0, 0, 1, 1 a day Dec 2-6 and 6 on Dec 7, so the earliest restart is Dec 14, one
 experiment at a time.
 
+### Follow-ups from the SSD and map Shorts (Dec 7 evening ET; owner 'Continued operations', decision continued-ops-dec8)
+- **Evidence (matched ages, content/learn/history.jsonl):** EN wrong-SSD Short 889 views at 24 h against an EN median
+  of 82 at 24 h (n=10 Shorts with a bracketed 24 h point: preliminary), 908 at about 61 h (flattened). EN
+  interactive-map Short 436 at about 11 h (its 24 h point is Dec 8 8 AM ET). ES SSD Short 15 views at about 2.5 days:
+  one Spanish hardware Short, which never proves a format fails. ES map Short publishes Dec 8 12:30 PM ET.
+- **Selection:** English follow-ups are diagram-based console how-tos on PlayStation's own published steps, opening
+  on the mistake as WRONG/RIGHT (the wrong-SSD pattern), made as reserves: USB extended storage (EN + ES), save recent
+  gameplay (EN + ES; it fits the channel's "wildest moments" promise), back up to USB (EN only: the es-mx page's erase
+  sentence differs from en-us). Spanish keeps hardware a minority and leans on locations and secrets.
+- **Second batch, same night (capture series):** PS5 clips to your phone through PlayStation App auto-upload (EN + ES;
+  under 3 minutes, not 4K, 14 days in the app) and screenshots (EN + ES; Take Screenshot, Screenshot Format HDR on a
+  compatible display, up to 15 recent captures in the create menu). Every claim quotes the en-us and es-mx pages
+  (machine-checked); the backup Short gained the en-gb copy of its page as a second official source (the gate needs 2).
+- **Hooks:** the gate's QA refused question openings ("Need room for GTA 6?", "Missed a wild GTA 6 moment?"): our own
+  data has questions first keeping 35% vs 60% for statements. All five openings are now statements with the payoff in
+  the first line (e.g. "Park your PS5 games on a USB drive to make room for GTA 6"); tests/test_formats.py keeps it.
+- **Reserves (owner: three to seven per language):** registered Dec 8 with `studio.reserve register` after contact
+  sheets were read and 1080x1920 + AAC probed: **EN 8** (gift, portal, SSD install, USB, save clip, backup, phone,
+  screenshot) and **ES 7** (regalar, portal, SSD install, USB, save clip, phone, screenshot); `python -m studio.reserve
+  list` shows all OK. Each is NEEDS_REVIEW only on the 2-day fact window, so it is re-checked before it takes a slot.
+- **Not used as a Spanish reserve:** gta6-primera-persona-es stays on its Dec 5 source hold (the Nov 30 patch changed
+  first-person behaviour; no readable post-patch source yet).
+- **Not yet measurable:** 72 h points and retention (Analytics lags; under 10 views reads as unavailable, never 0).
+  Checkpoints: EN map 24 h Dec 8 8 AM, wrong-SSD 72 h Dec 9 8 AM, ES map 24 h Dec 9 12:30 PM ET; the scheduled
+  check-ins read them, and hooks or selection change only on those readings.
+- **Monetization:** only the USB Short points to the free storage checklist on vicereplay.com (disclosure, no links in
+  the Short, none near the map); the clip and backup Shorts carry no site link. No revenue is inferred from views or
+  clicks.
+
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
   main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram

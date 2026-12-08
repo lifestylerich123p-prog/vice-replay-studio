@@ -1,0 +1,423 @@
+{
+ "recipe": "diagram-demo",
+ "format": "tutorial",
+ "category": "tutorial",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "confirmed",
+ "hook_type": "mistake",
+ "short_playlist": "GTA 6 Shorts",
+ "series": "Gear",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "card_photos": false,
+ "title": "How to take GTA 6 screenshots on PS5",
+ "slug": "gta6-ps5-screenshot",
+ "first_frame": "WRONG/RIGHT diagram we drew: a phone photo of the TV (✗ glare and blur) vs Take Screenshot from the create menu (✓ the game's own image); tagged ILLUSTRATION",
+ "short_title": "How to take GTA 6 screenshots on PS5 📸",
+ "short_title_options": [
+  "How to take GTA 6 screenshots on PS5 📸",
+  "Stop filming your TV: GTA 6 screenshots on PS5",
+  "GTA 6 screenshots on PS5: Take Screenshot + HDR"
+ ],
+ "short_description": "Stop taking photos of your TV. PlayStation's own steps: press the create button on your controller to open the create menu, then select Take Screenshot. For better pictures, go to Settings > Captures and Broadcasts > Captures > Screenshot Format to enable HDR and change the file type (HDR is enabled only while your console is connected to a compatible display). The create menu's Recently created card shows up to 15 of your most recent screenshots and video clips.\n\nDiagrams: our own illustrations of PlayStation's published steps. Source: PlayStation Support (Capture PS5 gameplay and screenshots).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "short_es": {
+  "title": "Cómo tomar capturas de pantalla de GTA 6 en PS5 📸",
+  "title_options": [
+   "Cómo tomar capturas de pantalla de GTA 6 en PS5 📸",
+   "Deja de grabar la tele: capturas de GTA 6 en PS5"
+  ],
+  "description": "Deja de tomarle fotos a la tele. Los pasos de PlayStation: presiona el botón crear de tu control para abrir el menú crear y selecciona Capturar pantalla. Para mejores capturas ve a Configuración > Capturas y transmisiones > Capturas > Formato de captura de pantalla, donde puedes habilitar HDR y cambiar el tipo de archivo (HDR solo está habilitado cuando la consola está conectada a una pantalla compatible). La tarjeta Creado recientemente del menú crear muestra hasta 15 de tus capturas de pantalla y videoclips más recientes.\n\nDiagramas: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Capturar partidas y capturas de pantalla en PS5). Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "captura de pantalla PS5",
+   "capturas GTA 6",
+   "botón crear PS5",
+   "HDR capturas PS5",
+   "GTA VI"
+  ]
+ },
+ "pinned_comment": "Took one? Comment YES 👇 Show us your best GTA 6 shot in words.",
+ "short_pinned_comment_es": "¿Tomaste una? Comenta SÍ 👇 Descríbenos tu mejor captura de GTA 6.",
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+  "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#ps5tips"
+ ],
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "capture series (save a clip, clips to phone, screenshots); owner Dec 8 'Continue original diagram-based hardware content'"
+ },
+ "facts_note": "Dec 8 main chat: PlayStation Support capture page read directly in en-us and es-mx (menu names quoted from each: es-mx 'Capturar pantalla', 'Formato de captura de pantalla'). The 'photo of your TV' side is our editorial contrast, not a sourced claim. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Press the create button to open the create menu; select Take Screenshot",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "create button",
+    "Take Screenshot"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Press the create button on your DualSense™ wireless controller to open the create menu.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Take Screenshot Take a screenshot of your current game screen.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Presiona el botón crear en tu control inalámbrico DualSense™ para abrir el menú crear.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Capturar pantalla Haz una captura de la pantalla de tu juego actual.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings > Captures and Broadcasts > Captures > Screenshot Format: enable HDR and change the file type",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Captures and Broadcasts",
+    "Screenshot Format",
+    "HDR"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "From the home screen, select Settings > Captures and Broadcasts . Select Captures , and then select one of the following settings.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Screenshot Format Enable HDR (High Dynamic Range) and change the file type your screenshots are saved as.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "En la pantalla de inicio, selecciona Configuración > Capturas y transmisiones . Selecciona Capturas y, luego, selecciona una de las siguientes configuraciones.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Formato de captura de pantalla Habilita HDR (alto rango dinámico) y cambia el tipo de archivo en el que se guardan las capturas de pantalla.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "HDR is enabled only while the console is connected to a compatible display",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "compatible display"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 note",
+     "quote": "HDR is enabled only while your console is connected to a compatible display.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 note (es)",
+     "quote": "HDR solo está habilitado cuando la consola está conectada a una pantalla compatible.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The create menu's Recently created card shows up to 15 of the most recent screenshots and video clips",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "15",
+    "Recently created"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "You can view up to 15 of your most recent screenshots and video clips.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (es)",
+     "quote": "Puedes ver hasta 15 de las capturas de pantalla y los videoclips más recientes.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "STOP FILMING YOUR TV",
+   "text": "Stop taking photos of your TV. Your PS5 can screenshot GTA 6 for you.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/mistake-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "DEJA DE GRABAR LA TELE",
+   "text_es": "Deja de tomarle fotos a la tele. La PS5 puede hacer capturas de GTA 6 por ti.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/mistake-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Press the create button on your controller, then select Take Screenshot.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/step1-en.png",
+    "bg": "vice",
+    "n": 1,
+    "of": 2
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Presiona el botón crear de tu control y selecciona Capturar pantalla.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/step1-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 1,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 2",
+   "text": "In Settings, Captures and Broadcasts, Captures, Screenshot Format, turn on HDR. It needs a compatible display.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/step2-en.png",
+    "bg": "vice",
+    "n": 2,
+    "of": 2
+   },
+   "headline_es": "PASO 2",
+   "text_es": "En Configuración, Capturas y transmisiones, Capturas, Formato de captura de pantalla, activa HDR. Necesitas una pantalla compatible.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/step2-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 2,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "FIND THEM",
+   "text": "Done. The create menu shows up to 15 of your newest screenshots and clips.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/result-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "ENCUÉNTRALAS",
+   "text_es": "Listo. El menú crear muestra hasta 15 de tus capturas y videoclips más recientes.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-shot/result-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Took one? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TOOK ONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   },
+   "headline_es": "TU TURNO",
+   "text_es": "¿Tomaste una? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TOMASTE UNA?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
+    "bg": "vice"
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "new diagram-demo reserve (owner Dec 8 'Continued operations': reserves to 7 per language)"
+  }
+ ]
+}

@@ -618,7 +618,13 @@
     "python -m studio.reserve verify gta6-ps5-ssd-wrong-buy --lang en"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false
+   "counts_toward_reserve_target": false,
+   "placed": {
+    "slot": null,
+    "replaced": null,
+    "at": "2026-12-07T23:45:00-05:00",
+    "note": "already on YouTube (uploads.json yqlYG-kIQgI, uploaded 2026-12-05); marked placed Dec 8 so it no longer shows as a reserve"
+   }
   },
   "gta6-xbox-storage-know-first:en": {
    "slug": "gta6-xbox-storage-know-first",
@@ -670,7 +676,16 @@
     "python -m studio.reserve verify gta6-xbox-storage-know-first --lang en"
    ],
    "pool": "holiday",
-   "counts_toward_reserve_target": false
+   "counts_toward_reserve_target": false,
+   "placed": {
+    "slot": [
+     "2026-12-12",
+     "8:00 AM"
+    ],
+    "replaced": null,
+    "at": "2026-12-07T23:45:00-05:00",
+    "note": "booked through the calendar, not studio.reserve place; marked placed Dec 8 so reserve counts stay accurate"
+   }
   },
   "gta6-ps5-ssd-equivocado-es:es": {
    "slug": "gta6-ps5-ssd-equivocado-es",
@@ -1108,6 +1123,456 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-ssd-install.json",
     "python -m studio.make_video episodes/gta6-ps5-ssd-install.json --short --es",
     "python -m studio.reserve verify gta6-ps5-ssd-install --lang es"
+   ]
+  },
+  "gta6-ps5-usb-make-room:en": {
+   "slug": "gta6-ps5-usb-make-room",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:48-05:00",
+   "episode_sha256": "f5125eaead11c6137a2f20b1afbdf5df685d99a13d40695f6d965234a7446ecb",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support extended-storage pages en-us + es-mx (14/14 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet, diagrams verified on the first render; re-render changed only the opening narration (statement hook); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",
+    "bytes": 7955408,
+    "sha256": "0898c25cf809b8c562327ab0ac4165d5fd5f9bd16ea14f94e6b9017d4e781c86",
+    "duration_s": 29.48,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-usb-make-room.json",
+    "python -m studio.make_video episodes/gta6-ps5-usb-make-room.json --short",
+    "python -m studio.reserve verify gta6-ps5-usb-make-room --lang en"
+   ]
+  },
+  "gta6-ps5-usb-make-room:es": {
+   "slug": "gta6-ps5-usb-make-room",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:48-05:00",
+   "episode_sha256": "f5125eaead11c6137a2f20b1afbdf5df685d99a13d40695f6d965234a7446ecb",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support extended-storage pages en-us + es-mx (14/14 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet, diagrams verified on the first render; re-render changed only the opening narration (statement hook); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short-es.mp4",
+    "bytes": 9331963,
+    "sha256": "946ee7145e3392cd195d9f5e427c44c3b8d3c86cda521645a51b632d084b27e1",
+    "duration_s": 35.31,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-usb-make-room.json",
+    "python -m studio.make_video episodes/gta6-ps5-usb-make-room.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-usb-make-room --lang es"
+   ]
+  },
+  "gta6-ps5-save-clip:en": {
+   "slug": "gta6-ps5-save-clip",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:48-05:00",
+   "episode_sha256": "03a0838f83e81156da0ebc53dadea0b22e94916e2abeae499979b4bc648f541e",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support capture pages en-us + es-mx (8/8 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet, diagrams verified on the first render; re-render changed only the opening narration (statement hook); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-save-clip/gta6-ps5-save-clip-short.mp4",
+    "bytes": 5871338,
+    "sha256": "4834265fcb18d62131fb9dda2088cae68db2dfbbd5e0d2cf66541a43e6d0b999",
+    "duration_s": 20.91,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-save-clip.json",
+    "python -m studio.make_video episodes/gta6-ps5-save-clip.json --short",
+    "python -m studio.reserve verify gta6-ps5-save-clip --lang en"
+   ]
+  },
+  "gta6-ps5-save-clip:es": {
+   "slug": "gta6-ps5-save-clip",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:48-05:00",
+   "episode_sha256": "03a0838f83e81156da0ebc53dadea0b22e94916e2abeae499979b4bc648f541e",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support capture pages en-us + es-mx (8/8 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet, diagrams verified on the first render; re-render changed only the opening narration (statement hook); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-save-clip/gta6-ps5-save-clip-short-es.mp4",
+    "bytes": 6539986,
+    "sha256": "5dfec82732bc1b15f5e64aba65fe3b6f0466a115a89979cc39413e5b9e76b114",
+    "duration_s": 23.71,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-save-clip.json",
+    "python -m studio.make_video episodes/gta6-ps5-save-clip.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-save-clip --lang es"
+   ]
+  },
+  "gta6-ps5-backup-usb:en": {
+   "slug": "gta6-ps5-backup-usb",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:49-05:00",
+   "episode_sha256": "1a725bcf5d274037c37ad7ec55b88f2cab365e99510888597b24cf9618a0aabf",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-gb/support/hardware/back-up-ps5-data-USB/",
+     "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support backup pages en-us + en-gb (12/12 quotes machine-verified); es-mx inconsistent, English only",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet read; re-render added only the en-gb source (no visual change); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-backup-usb/gta6-ps5-backup-usb-short.mp4",
+    "bytes": 7010012,
+    "sha256": "ebfa030b7f692d6fabb7aa658e48a0e299d5b28586577fd8c7be19bb98c46308",
+    "duration_s": 27.3,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-backup-usb.json",
+    "python -m studio.make_video episodes/gta6-ps5-backup-usb.json --short",
+    "python -m studio.reserve verify gta6-ps5-backup-usb --lang en"
+   ]
+  },
+  "gta6-ps5-clips-to-phone:en": {
+   "slug": "gta6-ps5-clips-to-phone",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:49-05:00",
+   "episode_sha256": "9f6fa58d33b7f7f2dfe745ee697d4eeaaade4e3cd39c301d81319eaf5fbcb31b",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support PS App captures pages en-us + es-mx (12/12 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short.mp4",
+    "bytes": 6596318,
+    "sha256": "09395d13fef32e5d93d827cf3263b5cc8e90760e59149da52fe6e123ceeede2d",
+    "duration_s": 24.39,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
+    "python -m studio.make_video episodes/gta6-ps5-clips-to-phone.json --short",
+    "python -m studio.reserve verify gta6-ps5-clips-to-phone --lang en"
+   ]
+  },
+  "gta6-ps5-screenshot:en": {
+   "slug": "gta6-ps5-screenshot",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:49-05:00",
+   "episode_sha256": "9cd5fc6a084785aa7ffb4942d3774840d9ba1bdb96a2334b99cfb6179027e855",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support capture pages en-us + es-mx (12/12 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short.mp4",
+    "bytes": 6221082,
+    "sha256": "27cf09da2b0c376e08a46e5d19b2796398a8611a76190e54ad0e6f1d60c7a639",
+    "duration_s": 22.8,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-screenshot.json",
+    "python -m studio.make_video episodes/gta6-ps5-screenshot.json --short",
+    "python -m studio.reserve verify gta6-ps5-screenshot --lang en"
+   ]
+  },
+  "gta6-ps5-clips-to-phone:es": {
+   "slug": "gta6-ps5-clips-to-phone",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:49-05:00",
+   "episode_sha256": "9f6fa58d33b7f7f2dfe745ee697d4eeaaade4e3cd39c301d81319eaf5fbcb31b",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support PS App captures pages en-us + es-mx (12/12 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
+    "bytes": 8172494,
+    "sha256": "7e8190a62e71c62cc0099d7c80c3afb4e5ade95b03a4cc9bffefe7482c4dd1ff",
+    "duration_s": 31.79,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
+    "python -m studio.make_video episodes/gta6-ps5-clips-to-phone.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-clips-to-phone --lang es"
+   ]
+  },
+  "gta6-ps5-screenshot:es": {
+   "slug": "gta6-ps5-screenshot",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-07T22:39:49-05:00",
+   "episode_sha256": "9cd5fc6a084785aa7ffb4942d3774840d9ba1bdb96a2334b99cfb6179027e855",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-07",
+    "factcheck_note": "re-checked Dec 8: PlayStation Support capture pages en-us + es-mx (12/12 quotes machine-verified)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short-es.mp4",
+    "bytes": 7424322,
+    "sha256": "3a53bf63f56f0651fe1491fe7b1b273dead2be4c0eec8a21114d6cd6820cb570",
+    "duration_s": 27.62,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-screenshot.json",
+    "python -m studio.make_video episodes/gta6-ps5-screenshot.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-screenshot --lang es"
    ]
   }
  }

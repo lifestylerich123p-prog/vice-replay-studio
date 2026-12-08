@@ -1,0 +1,358 @@
+{
+ "recipe": "diagram-demo",
+ "format": "tutorial",
+ "category": "tutorial",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "confirmed",
+ "hook_type": "mistake",
+ "short_playlist": "GTA 6 Shorts",
+ "series": "Gear",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "card_photos": false,
+ "title": "How to save a GTA 6 clip on PS5 after it happened",
+ "slug": "gta6-ps5-save-clip",
+ "first_frame": "WRONG/RIGHT timeline we drew: 'Start New Recording' begins after the moment (✗ too late) vs 'Save Recent Gameplay' already covers it (✓); tagged ILLUSTRATION",
+ "short_title": "How to save a GTA 6 clip on PS5 after it happened 🎬",
+ "short_title_options": [
+  "How to save a GTA 6 clip on PS5 after it happened 🎬",
+  "Missed a GTA 6 moment? Save it on PS5 like this",
+  "How to clip GTA 6 on PS5 (Save Recent Gameplay)"
+ ],
+ "short_description": "Missed a wild GTA 6 moment? Your PS5 was already recording. PlayStation's own steps: press the create button on your controller to open the create menu, then select Save Recent Gameplay. Recent gameplay is recorded continuously and automatically, and you can save anywhere from the last 15 seconds up to 1 hour. Some content can't be captured: some scenes are blocked and won't be in your clip.\n\nDiagrams: our own illustrations of PlayStation's published steps. Source: PlayStation Support (Capture PS5 gameplay and screenshots).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "short_es": {
+  "title": "Cómo guardar un clip de GTA 6 en PS5 🎬",
+  "title_options": [
+   "Cómo guardar un clip de GTA 6 en PS5 🎬",
+   "¿Te perdiste un momento de GTA 6? Guárdalo así en PS5"
+  ],
+  "description": "¿Te perdiste un momento épico en GTA 6? Tu PS5 ya lo estaba grabando. Los pasos de PlayStation: presiona el botón crear de tu control para abrir el menú crear y selecciona Guardar partida reciente. Tu partida reciente se graba de forma continua y automática, y puedes guardar desde los últimos 15 segundos hasta una hora. Cierto tipo de contenido no se puede capturar: algunas escenas están bloqueadas y no se incluirán en tu clip.\n\nDiagramas: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Capturar partidas y capturas de pantalla en PS5). Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "guardar clip PS5",
+   "grabar partida PS5",
+   "botón crear PS5",
+   "GTA 6 clips",
+   "GTA VI"
+  ]
+ },
+ "pinned_comment": "Saved one? Comment YES 👇 What's the wildest GTA 6 moment you caught?",
+ "short_pinned_comment_es": "¿Guardaste uno? Comenta SÍ 👇 ¿Cuál fue tu momento más loco en GTA 6?",
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+  "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#ps5tips"
+ ],
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "console how-to on our own diagrams that ties to the channel's promise (GTA's wildest moments); owner Dec 8 'Continue original diagram-based hardware content'"
+ },
+ "facts_note": "Dec 8 main chat: PlayStation Support capture page read directly in en-us and es-mx (menu names quoted from each). Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "PS5 records recent gameplay continuously and automatically",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "recording",
+    "recorded"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "Video of your recent gameplay is continuously and automatically recorded.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "El video de tu partida reciente se graba de forma continua y automática.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Press the create button to open the create menu; select Save Recent Gameplay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "create button",
+    "Save Recent Gameplay"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Press the create button on your DualSense™ wireless controller to open the create menu.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Presiona el botón crear en tu control inalámbrico DualSense™ para abrir el menú crear.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can save from the last 15 seconds up to 1 hour of gameplay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "15 seconds",
+    "hour"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "You can save anywhere from the last 15 seconds up to 1 hour of gameplay.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Puedes guardar en cualquier punto desde los últimos 15 segundos hasta una hora de partida.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some scenes are blocked and won't be included in video clips",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "blocked"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "Some scenes are blocked and won't be included in your video clips.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "fc2c91914a95735b"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (es)",
+     "quote": "Algunas escenas están bloqueadas y no se incluirán en tus videoclips.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "286784a520d46515"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "ALREADY RECORDED",
+   "text": "Your PS5 records your recent gameplay automatically, so that wild GTA 6 moment you missed is still there. Here's how to save it.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/mistake-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "YA ESTÁ GRABADO",
+   "text_es": "La PS5 graba tu partida reciente de forma automática, así que ese momento épico de GTA 6 sigue ahí. Así lo guardas.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/mistake-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Press the create button on your controller, then select Save Recent Gameplay.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/step1-en.png",
+    "bg": "vice",
+    "n": 1,
+    "of": 2
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Presiona el botón crear de tu control y selecciona Guardar partida reciente.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/step1-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 1,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Save anywhere from the last 15 seconds up to one hour.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/step2-en.png",
+    "bg": "vice",
+    "n": 2,
+    "of": 2
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Guarda desde los últimos 15 segundos hasta una hora.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/step2-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 2,
+    "of": 2
+   },
+   "payoff": false
+  },
+  {
+   "headline": "SAVED",
+   "text": "Done. Some scenes are blocked and won't be in your clip.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/result-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "LISTO",
+   "text_es": "Listo. Algunas escenas están bloqueadas y no saldrán en tu clip.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-clip/result-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Saved one? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAVED ONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   },
+   "headline_es": "TU TURNO",
+   "text_es": "¿Guardaste uno? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿GUARDASTE UNO?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
+    "bg": "vice"
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "new diagram-demo reserve (owner Dec 8 'Continued operations')"
+  }
+ ]
+}

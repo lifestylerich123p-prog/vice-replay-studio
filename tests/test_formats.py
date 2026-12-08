@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from studio import charts, formats
+from studio import charts, diagrams, formats
 
 
 class RecipeScaffolds(unittest.TestCase):
@@ -111,6 +111,36 @@ class DiagramDemo(unittest.TestCase):
         ep["short"][2]["chart"]["img"] = "media/diagrams/ps5-ssd/not-drawn-en.png"
         self.assertTrue(any("not drawn yet" in i for i in formats.check(ep)))
 
+    def test_dec8_diagram_reserves_pass_and_english_only_needs_no_spanish_cards(self):
+        for slug in ("gta6-ps5-usb-make-room", "gta6-ps5-save-clip", "gta6-ps5-backup-usb", "gta6-ps5-clips-to-phone",
+                     "gta6-ps5-screenshot"):
+            ep = json.load(open(f"episodes/{slug}.json"))
+            self.assertEqual(formats.check(ep), [], slug)
+            # the gate's QA keeps statement openings (questions first held 35% vs 60%): no opening question
+            self.assertNotIn("?", ep["short"][0]["text"], slug)
+            self.assertNotIn("?", ep["short"][0].get("text_es", ""), slug)
+        for name in ("ps5-phone", "ps5-shot"):
+            self.assertIn(name, diagrams.SETS)
+            for key, fn in diagrams.SETS[name].items():
+                for lang in ("en", "es"):
+                    self.assertEqual(fn(lang).size, (diagrams.W, diagrams.H), (name, key, lang))
+        ep = json.load(open("episodes/gta6-ps5-backup-usb.json"))
+        self.assertNotIn("short_es", ep)  # es-mx page's erase sentence differs from en-us: English only
+        bilingual = json.load(open("episodes/gta6-ps5-usb-make-room.json"))
+        del bilingual["short"][1]["chart_es"]
+        self.assertTrue(any("chart without chart_es" in i for i in formats.check(bilingual)))
+
+    def test_generic_layouts_fit_the_longest_spanish_menu_name(self):
+        from PIL import ImageDraw
+        img = diagrams.menu_path("es", diagrams.USB_FORMAT)
+        self.assertEqual(img.size, (diagrams.W, diagrams.H))
+        d = ImageDraw.Draw(img)
+        lab = "FORMATEAR COMO ALMACENAMIENTO AMPLIADO USB"
+        s = diagrams._fit(d, lab, 50, diagrams.W - 460 - 120)
+        self.assertLessEqual(d.textlength(lab, font=diagrams._f(int(s * diagrams.FS))), diagrams.W - 460 - 120)
+        self.assertEqual(diagrams._caps("SuperSpeed USB 5 Gbps · exFAT"), "SUPERSPEED USB 5 Gbps · exFAT")
+        self.assertEqual(diagrams.LANGS["ps5-backup"], ("en",))
+
 def _seg(text, chart, **kw):
     return dict({"text": text, "chart": chart}, **kw)
 
@@ -179,6 +209,6 @@ if __name__ == "__main__":
 def test_recipes_fit_the_publish_word_limit():
     """Dec 7: the step-tutorial recipe asked for 110-160 words while studio.vice publish blocks any Short over 75 words,
     so a recipe-perfect pilot could never pass the gate. Every recipe's range must sit inside the gate's limit."""
-    from studio import formats
+    from studio import diagrams, formats
     for name, r in formats.RECIPES.items():
         assert r["words"][1] <= 75, name

@@ -1491,5 +1491,222 @@
   "heard": "Pon la tapa y enciende, te pedirá formatear el SSD y eso, elimina sus datos.",
   "match": 1.0,
   "terms": {}
+ },
+ "aaffbf2876b6b8f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sin espacio para GTA 6? Guarda juegos de pe ese cinco en un USB. Ahí no se pueden jugar.",
+  "heard": "Sin espacio para GTA 6, guarda juegos de PS5 en un USB, ahí no se pueden jugar.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "eedc2d8956772966": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conéctala directo, sin concentrador: USB de 5 gigabits o posterior, de 250 gigas a 8 teras.",
+  "heard": "Conecta la directo sin concentrador USB de 5 gigabitso posterior de 250 gigas a 8 teras.",
+  "match": 0.81,
+  "terms": {}
+ },
+ "5e5269e0d772729f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Configuración, Almacenamiento, Almacenamiento ampliado USB, Formatear. Formatear borra la unidad.",
+  "heard": "configuración, almacenamiento, almacenamiento ampliado USB, formatear, formatear por a la unidad.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "55438c7bda65020a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Biblioteca de juegos, selecciona el juego, botón de opciones, Mover juegos y aplicaciones.",
+  "heard": "Biblioteca de juegos, selecciona el juego botón de opciones, mover juegos y aplicaciones.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8a4b07b29728c5b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Listo, espacio libre. Para jugar uno, cópialo de vuelta a la consola.",
+  "heard": "Listo, espacio libre, para jugar uno, copie lo de vuelta a la consola.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "aabef4ed09d0c0c8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Hiciste espacio? Comenta sí.",
+  "heard": "Hiciste espacio, comenta así.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "49bd36dce38ee141": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te perdiste un momento épico en GTA 6? Tranquilo, tu pe ese cinco ya lo estaba grabando.",
+  "heard": "te perdiste un momento épico, en GTA VI, tranquilo, tupe, ese 5 ya lo estaba grabando.",
+  "match": 0.77,
+  "terms": {
+   "PS5": false,
+   "GTA": true
+  }
+ },
+ "38fcadf36e71d43c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona el botón crear de tu control y selecciona Guardar partida reciente.",
+  "heard": "Presionan el botón crear de tu control y selecciona guardar partida reciente.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "eaf47e730285b241": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda desde los últimos 15 segundos hasta una hora.",
+  "heard": "Guarda desde los últimos 15 segundos hasta una hora.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "25fb86693e2cc3b1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Listo. Algunas escenas están bloqueadas y no saldrán en tu clip.",
+  "heard": "Listo, algunas escenas están bloqueadas y no saldrán en tu clip.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d2247c908a8ad0fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Guardaste uno? Comenta sí.",
+  "heard": "Guardaste uno, comenta así.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "c6fa5beea3e3fb18": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te perdiste un momento épico en GTA 6? Tranquilo, la pe ese cinco ya lo estaba grabando.",
+  "heard": "Te perdiste de un momento épico, en GTA VI, tranquilo, la PS5 ya lo estaba de abando.",
+  "match": 0.81,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "9abde4b193fe56d3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres tus clips de GTA 6 en el celular? Solo se cargan solos los de menos de tres minutos y sin 4K.",
+  "heard": "Quieres tus clips de GTA 6 en el celular. Solo se cargan solos los de menos de 3 minutos y sin 4K.",
+  "match": 0.95,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "631a5b888a218a54": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la Pléisteishon App: Biblioteca, Capturas, Activar.",
+  "heard": "en la PlayStation App, Vividoteca, Capturas, Activar.",
+  "match": 0.86,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "550b8153145e0e81": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la pe ese cinco: Configuración, Capturas y transmisiones, Capturas, activa Descarga automática.",
+  "heard": "En la PS5, configuración, capturas y transmisiones, capturas, activa de escarra automática.",
+  "match": 0.87,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "2901bba4d2ec73b6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Deja la pe ese cinco vinculada, en modo de reposo y con Mantenerse conectado a Internet activado.",
+  "heard": "Deja la PS5 vinculada en modo de reposo y con mantenerse conectado va Internet activado.",
+  "match": 0.93,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "692186096de9fd00": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Listo. Tus clips quedan en la app durante 14 días.",
+  "heard": "Listo, tus clips quedan en la app durante 14 dinas.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "13eefa4e448ed7aa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó? Comenta sí.",
+  "heard": "¿Qué funcionó? Comenta así.",
+  "match": 0.5,
+  "terms": {}
+ },
+ "77cc1c9050ca7e3d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo lograste? Comenta sí.",
+  "heard": "¿Lo lograste? Comenta así.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "b1356a266ed5d027": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda tus juegos de pe ese cinco en un USB y hazle espacio a GTA 6. Ahí no se pueden jugar.",
+  "heard": "Guarda tus juegos de PS5 en un USB y hazle espacio a GTA VI, ahí no se pueden jugar.",
+  "match": 0.95,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "954988a2968d81df": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La pe ese cinco graba tu partida reciente de forma automática, así que ese momento épico de GTA 6 sigue ahí. Así lo guardas.",
+  "heard": "La P -S5 graba tu partida reciente de forma automática, así que en ese momento, épico de GTA 6 CD -I, así lo guardas.",
+  "match": 0.83,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "c47cb57db93f20c2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tus clips de GTA 6 pueden llegar solos a tu celular, pero solo los de menos de tres minutos y sin 4K.",
+  "heard": "Tus clips de GTA 6 pueden llegar solos a tu celular, pero solo los de menos de 3 minutos y sin 4K.",
+  "match": 0.95,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4b49ee6da81917a8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Deja de tomarle fotos a la tele. La pe ese cinco puede hacer capturas de GTA 6 por ti.",
+  "heard": "Deja de tomarle fotos a la tele, la PS5 puede hacer capturas de GTA 6 por ti.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "3d30c27aa32b638a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona el botón crear de tu control y selecciona Capturar pantalla.",
+  "heard": "Presiona el botón crear de tu control y selecciona Capturar pantalla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "03a385a4fc703267": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Configuración, Capturas y transmisiones, Capturas, Formato de captura de pantalla, activa HDR. Necesitas una pantalla compatible.",
+  "heard": "En configuración, capturas y transmisiones, capturas, formato de captura de pantalla, activa HDR. Necesitas una pantalla compatible.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5464f708ad8f3983": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Listo. El menú crear muestra hasta 15 de tus capturas y videoclips más recientes.",
+  "heard": "Listo, el menú crear muestra hasta 15 de tus capturas y videoclips más recientes.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f790d8a77258be21": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tomaste una? Comenta sí.",
+  "heard": "Tomaste una. Comenta así.",
+  "match": 0.75,
+  "terms": {}
  }
 }

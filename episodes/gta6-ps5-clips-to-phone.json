@@ -1,0 +1,472 @@
+{
+ "recipe": "diagram-demo",
+ "format": "tutorial",
+ "category": "tutorial",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "confirmed",
+ "hook_type": "mistake",
+ "short_playlist": "GTA 6 Shorts",
+ "series": "Gear",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "card_photos": false,
+ "title": "How to get GTA 6 clips from PS5 to your phone",
+ "slug": "gta6-ps5-clips-to-phone",
+ "first_frame": "WRONG/RIGHT diagram we drew: a clip over 3 minutes or in 4K doesn't auto-upload (✗) vs one under 3 minutes, not 4K, lands in the PlayStation App (✓); tagged ILLUSTRATION",
+ "short_title": "How to get GTA 6 clips from PS5 to your phone 📱",
+ "short_title_options": [
+  "How to get GTA 6 clips from PS5 to your phone 📱",
+  "GTA 6 clips on your phone: PS5 auto-upload in 3 steps",
+  "How to send GTA 6 clips from PS5 to the PS App"
+ ],
+ "short_description": "Want your GTA 6 clips on your phone? PlayStation's own steps: in PlayStation App, select Library, go to Captures and select Enable. On your PS5, go to Settings > Captures and Broadcasts > Captures and turn on Auto-Upload. Your PS5 needs to be linked to PlayStation App, left in rest mode, with Stay Connected to the Internet enabled. Gameplay videos under 3 minutes long that are non-4K upload, and they stay in the app for 14 days after they're created. Available in countries/regions where PS App is available.\n\nDiagrams: our own illustrations of PlayStation's published steps. Source: PlayStation Support (View PS5 game captures in PlayStation App).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "short_es": {
+  "title": "Cómo pasar clips de GTA 6 de la PS5 al celular 📱",
+  "title_options": [
+   "Cómo pasar clips de GTA 6 de la PS5 al celular 📱",
+   "Clips de GTA 6 en tu celular: descarga automática de PS5"
+  ],
+  "description": "¿Quieres tus clips de GTA 6 en el celular? Los pasos de PlayStation: en PlayStation App selecciona Biblioteca, ve a Capturas y selecciona Activar. En tu PS5 ve a Configuración > Capturas y transmisiones > Capturas y activa Descarga automática. Tu PS5 debe estar vinculada a la PlayStation App, en modo de reposo y con Mantenerse conectado a Internet activado. Se cargan los videos de partidas de menos de 3 minutos que no sean en 4K, y quedan en la app durante 14 días después de su creación. Disponible en países o regiones donde PS App está disponible.\n\nDiagramas: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Ver capturas de juegos de PS5 en PlayStation App). Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "clips PS5 celular",
+   "PlayStation App capturas",
+   "descarga automática PS5",
+   "GTA 6 clips",
+   "GTA VI"
+  ]
+ },
+ "pinned_comment": "Got it working? Comment YES 👇 Stuck on a step? Tell us which one.",
+ "short_pinned_comment_es": "¿Lo lograste? Comenta SÍ 👇 ¿Te atoraste en un paso? Dinos cuál.",
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+  "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#ps5tips"
+ ],
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "clip follow-up to the save-clip Short (share your GTA 6 moments); owner Dec 8 'Continue original diagram-based hardware content'"
+ },
+ "facts_note": "Dec 8 main chat: PlayStation Support PS App captures page read directly in en-us and es-mx (menu names quoted from each; es-mx calls Auto-Upload 'Descarga automática'). Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Only gameplay videos under 3 minutes long that are non-4K are uploaded",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "3 minutes",
+    "4K"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "Gameplay videos under 3 minutes long that are non-4K.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "Videos de partidas de menos de 3 minutos de duración que no sean en 4K.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In PlayStation App select Library, go to Captures and select Enable",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Library",
+    "Captures",
+    "Enable"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Open PlayStation App and select Library . Go to Captures and select Enable .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Abre PlayStation App y selecciona Biblioteca . Ve a Capturas y selecciona Activar .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On PS5: Settings > Captures and Broadcasts > Captures, turn on Auto-Upload",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Captures and Broadcasts",
+    "Auto-Upload"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Go to Settings > Captures and Broadcasts > Captures . Turn on Auto-Upload .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Ve a Configuración > Capturas y transmisiones > Capturas . Activa Descarga automática .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PS5 must be linked to PlayStation App, left in rest mode, with Stay Connected to the Internet enabled",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "linked",
+    "rest mode",
+    "Stay Connected"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Your PS5 console needs to be linked to PlayStation App. Your PS5 console needs to be left in rest mode and have the Stay Connected to the Internet setting enabled.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Tu consola PS5 debe estar vinculada a la PlayStation App. Tu consola PS5 debe dejarse en modo de reposo y tener activada la configuración Mantenerse conectado a Internet .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Captures are available in PlayStation App for 14 days after they are created",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "14 days"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "Your captures of games will then be available in PlayStation App for 14 days after they are created on your PS5 console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (es)",
+     "quote": "Tus capturas de juegos estarán disponibles en PlayStation App durante 14 días después de su creación en la consola PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Available in countries/regions where PS App is available",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "countries",
+    "regions"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "This feature is available in countries/regions where PS App is available.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "ee36aa8490804945"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-game-captures-ps-app/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Esta función está disponible en países o regiones donde la aplicación PS App está disponible.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "0eafa2f212d28336"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CLIPS TO YOUR PHONE",
+   "text": "Your GTA 6 clips can land on your phone by themselves, but only clips under three minutes and not in 4K.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/mistake-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "CLIPS A TU CELULAR",
+   "text_es": "Tus clips de GTA 6 pueden llegar solos a tu celular, pero solo los de menos de tres minutos y sin 4K.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/mistake-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "In the PlayStation App: Library, Captures, Enable.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step1-en.png",
+    "bg": "vice",
+    "n": 1,
+    "of": 3
+   },
+   "headline_es": "PASO 1",
+   "text_es": "En la PlayStation App: Biblioteca, Capturas, Activar.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step1-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 1,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 2",
+   "text": "On the PS5: Settings, Captures and Broadcasts, Captures, turn on Auto-Upload.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step2-en.png",
+    "bg": "vice",
+    "n": 2,
+    "of": 3
+   },
+   "headline_es": "PASO 2",
+   "text_es": "En la PS5: Configuración, Capturas y transmisiones, Capturas, activa Descarga automática.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step2-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 2,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Leave the PS5 linked, in rest mode, with Stay Connected to the Internet on.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step3-en.png",
+    "bg": "vice",
+    "n": 3,
+    "of": 3
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Deja la PS5 vinculada, en modo de reposo y con Mantenerse conectado a Internet activado.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/step3-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 3,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "ON YOUR PHONE",
+   "text": "Done. Your clips stay in the app for 14 days.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/result-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "EN TU CELULAR",
+   "text_es": "Listo. Tus clips quedan en la app durante 14 días.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-phone/result-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Got it? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   },
+   "headline_es": "TU TURNO",
+   "text_es": "¿Lo lograste? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO LOGRASTE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
+    "bg": "vice"
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "new diagram-demo reserve (owner Dec 8 'Continued operations')"
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "recipe": "diagram-demo",
+ "format": "tutorial",
+ "category": "tutorial",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "confirmed",
+ "hook_type": "mistake",
+ "short_playlist": "GTA 6 Shorts",
+ "series": "Gear",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "card_photos": false,
+ "title": "How to move PS5 games to USB to make room for GTA 6",
+ "slug": "gta6-ps5-usb-make-room",
+ "first_frame": "WRONG/RIGHT diagram we drew: a USB drive with a play icon (✗ can't play PS5 games from it) vs games parked on it and copied back to the console (✓); tagged ILLUSTRATION",
+ "short_title": "How to move PS5 games to USB to make room for GTA 6",
+ "short_title_options": [
+  "How to move PS5 games to USB to make room for GTA 6",
+  "No space for GTA 6? Move PS5 games to a USB drive",
+  "PS5 USB extended storage for GTA 6: the 3 steps",
+  "Make room for GTA 6 without deleting PS5 games"
+ ],
+ "short_description": "Out of space for GTA 6? Move other PS5 games to a USB drive instead of deleting them, in PlayStation's own steps: use a SuperSpeed USB 5 Gbps or later drive, 250 GB to 8 TB, plugged straight into the console (no USB hub); go to Settings > Storage > USB Extended Storage > Format as USB Extended Storage (formatting erases the drive); then Game Library, highlight a game, options button, Move Games and Apps. PS5 games can't be played from the USB drive: to play one again, Game Library > Installed tab > options button > Copy.\n\nFree PS5 + Xbox storage checklist + finder: vicereplay.com/gifts. Links on our site may be affiliate links.\n\nDiagrams: our own illustrations of PlayStation's published steps, not photos of a console. Source: PlayStation Support (USB extended storage on PS5 consoles).\nNot affiliated with Rockstar Games or Sony Interactive Entertainment.",
+ "short_es": {
+  "title": "Cómo mover juegos de PS5 a un USB para GTA 6 💾",
+  "title_options": [
+   "Cómo mover juegos de PS5 a un USB para GTA 6 💾",
+   "Sin espacio para GTA 6: mueve juegos de PS5 a un USB"
+  ],
+  "description": "¿Sin espacio para GTA 6? Mueve otros juegos de PS5 a una unidad USB en vez de borrarlos, con los pasos de PlayStation: una unidad SuperSpeed USB 5 Gbps o posterior, de 250 GB a 8 TB, conectada directo a la consola (sin concentrador USB); ve a Configuración > Almacenamiento > Almacenamiento ampliado USB > Formatear como almacenamiento ampliado USB (formatear borra la unidad); luego Biblioteca de juegos, selecciona el juego, botón de opciones, Mover juegos y aplicaciones. Los juegos de PS5 no se pueden jugar desde el USB: para volver a jugar uno, Biblioteca de juegos > pestaña Instalado > botón de opciones > Copiar.\n\nGuía gratis + buscador: vicereplay.com/regalos. Los enlaces de nuestra web pueden ser de afiliado.\n\nDiagramas: ilustraciones propias de los pasos publicados por PlayStation, no fotos de una consola. Fuente: PlayStation Support (Almacenamiento ampliado USB en consolas PS5). Vice Replay es un canal de fans, no afiliado a Sony, Rockstar Games ni Take-Two.",
+  "tags": [
+   "almacenamiento ampliado USB PS5",
+   "mover juegos PS5 USB",
+   "espacio PS5",
+   "GTA 6 almacenamiento",
+   "GTA VI"
+  ]
+ },
+ "pinned_comment": "Made room? Comment YES 👇 Stuck on a step? Tell us which one.",
+ "short_pinned_comment_es": "¿Hiciste espacio? Comenta SÍ 👇 ¿Te trabaste en un paso? Dinos cuál.",
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#ps5",
+  "#ps5storage"
+ ],
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "follow-up to the wrong-SSD Short (EN 889 views at 24 h vs EN median 82, n=10, preliminary): the free storage route; owner Dec 8 'Continue original diagram-based hardware content'"
+ },
+ "facts_note": "Dec 8 main chat: PlayStation Support USB extended storage page read directly in en-us and es-mx (menu names quoted from each). No product names, prices or affiliate links in the Short. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "PS5 games can't be played directly from USB extended storage; the game is copied back to console storage to play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB",
+    "copy",
+    "play"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + result",
+     "quote": "PlayStation®5 games can't be played directly from USB extended storage, so make sure to copy PS5® game data back to your console storage when you want to play the game again.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + result (es)",
+     "quote": "Los juegos de PlayStation®5 no se pueden jugar directamente desde el almacenamiento ampliado USB; asegúrate de copiar los datos del juego de PS5® al almacenamiento de la consola cuando quieras volver a jugar.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The drive must be SuperSpeed USB 5 Gbps or later, 250 GB minimum, 8 TB maximum",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "250",
+    "8 terabytes"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "SuperSpeed USB 5 Gbps or later. 250 GB minimum, 8 TB maximum capacity.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "SuperSpeed USB 5 Gbps o posterior. 250 GB mínimo, 8 TB máximo de capacidad",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The drive can't be connected through a USB hub",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hub"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "You can't connect the drive through a USB hub.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "No puedes conectar la unidad a través de un concentrador USB.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Format it: Settings > Storage > USB Extended Storage > Format as USB Extended Storage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings",
+    "Storage",
+    "Format"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Go to Settings > Storage . Select USB Extended Storage > Format as USB Extended Storage",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Ve a Configuración > Almacenamiento . Selecciona Almacenamiento ampliado USB > Formatear como almacenamiento ampliado USB",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Formatting the drive erases the data saved on it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "erases"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 warning",
+     "quote": "When you format a USB drive, any data saved on the drive is erased.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 warning (es)",
+     "quote": "Cuando formateas una unidad USB, se borran todos los datos guardados en ella.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Move: Game Library, highlight the game, options button, Move Games and Apps",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Game Library",
+    "Move Games and Apps"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Go to your Game Library , highlight the data you want to move, press the options button, and then select Move Games and Apps .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Ve a tu Biblioteca de juegos , selecciona los datos que quieres mover, presiona el botón de opciones y selecciona Mover juegos y aplicaciones .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To play again: Installed tab, highlight the game, options button, Copy to console storage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "copy"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result",
+     "quote": "Highlight the game you want to copy back, press the options button, and then select Copy to save it to your console storage.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "6f49faa7abd3c9ac"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "result (es)",
+     "quote": "Selecciona el juego que deseas copiar de nuevo, presiona el botón opciones y, luego, selecciona Copiar para guardarlo en el almacenamiento de la consola.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-07",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-07",
+      "sha": "013278af0c014553"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PARK GAMES ON USB",
+   "text": "Park your PS5 games on a USB drive to make room for GTA 6. You can't play them there.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/mistake-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "GUARDA JUEGOS EN USB",
+   "text_es": "Guarda tus juegos de PS5 en un USB y hazle espacio a GTA 6. Ahí no se pueden jugar.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/mistake-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Plug it straight in, no hub: SuperSpeed USB 5 gigabit or later, 250 gigabytes to 8 terabytes.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step1-en.png",
+    "bg": "vice",
+    "n": 1,
+    "of": 3
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Conéctala directo, sin concentrador: USB de 5 gigabits o posterior, de 250 gigas a 8 teras.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step1-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 1,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Settings, Storage, USB Extended Storage, Format. Formatting erases the drive.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step2-en.png",
+    "bg": "vice",
+    "n": 2,
+    "of": 3
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Configuración, Almacenamiento, Almacenamiento ampliado USB, Formatear. Formatear borra la unidad.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step2-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 2,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Game Library, highlight a game, options button, Move Games and Apps.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step3-en.png",
+    "bg": "vice",
+    "n": 3,
+    "of": 3
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Biblioteca de juegos, selecciona el juego, botón de opciones, Mover juegos y aplicaciones.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/step3-es.png",
+    "bg": "vice",
+    "locale": "es",
+    "n": 3,
+    "of": 3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "THE RESULT",
+   "text": "Space freed. To play one again, copy it back to console storage.",
+   "chart": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/result-en.png",
+    "bg": "vice"
+   },
+   "headline_es": "EL RESULTADO",
+   "text_es": "Listo, espacio libre. Para jugar uno, cópialo de vuelta a la consola.",
+   "chart_es": {
+    "type": "diagram",
+    "img": "media/diagrams/ps5-usb/result-es.png",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Made room? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MADE ROOM?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   },
+   "headline_es": "TU TURNO",
+   "text_es": "¿Hiciste espacio? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿HICISTE ESPACIO?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
+    "bg": "vice"
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-08",
+   "what": "new diagram-demo reserve (owner Dec 8 'Continued operations': reserves 3 -> 7 per language, diagram-based hardware content)"
+  }
+ ]
+}

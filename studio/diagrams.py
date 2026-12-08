@@ -322,14 +322,466 @@ def result(lang):
     return img
 
 
+# ---------- generic layouts (Dec 8, owner 'Continue original diagram-based hardware content') ----------
+# Data-driven: a menu path, a list of rules, a timeline. Labels come only from the platform's own support pages
+# (English from en-us, Spanish from es-mx: the words on the console's own menus), quoted in the episode's ledger.
+DARK_PINK = (60, 14, 48)
+
+
+def _fit(d, text, size, maxw, head=True):
+    """The largest size (in _t units, before FS) up to `size` at which `text` fits in `maxw` pixels."""
+    s = size
+    while s > 18 and d.textlength(text, font=_f(int(s * FS), head)) > maxw:
+        s -= 2
+    return s
+
+
+def _caps(text):
+    """Upper case for the cards, keeping unit and file-system names as the support pages write them."""
+    out = text.upper()
+    for a, b in (("GBPS", "Gbps"), ("EXFAT", "exFAT")):
+        out = out.replace(a, b)
+    return out
+
+
+def _title(d, text, color=CYAN):
+    _t(d, text, (W / 2, 100), _fit(d, text, 64, W - 260), color)
+
+
+def _note(d, text, kind, y=H - 150):
+    color = PINK if kind == "warn" else CYAN
+    s = _fit(d, text, 50, W - 520)
+    f = _f(int(s * FS))
+    tw = d.textlength(text, font=f)
+    x = (W - tw) / 2 + 60
+    (_warn if kind == "warn" else _check)(d, x - 90, y - (6 if kind == "warn" else 0), 40 if kind == "warn" else 34,
+                                           color)
+    _t(d, text, (x, y), s, color, anchor="lm")
+
+
+def _usb(d, cx, cy, s=1.0, color=LINE, fill=PANEL):
+    """A generic USB drive: body plus connector (no brand, no product shape)."""
+    bw, bh = 150 * s, 230 * s
+    d.rounded_rectangle([cx - bw / 2, cy - bh / 2 + 50 * s, cx + bw / 2, cy + bh / 2], radius=int(22 * s), fill=fill,
+                        outline=color, width=6)
+    d.rectangle([cx - 52 * s, cy - bh / 2 - 10 * s, cx + 52 * s, cy - bh / 2 + 50 * s], outline=color, width=6)
+    for dx in (-22, 22):
+        d.rectangle([cx + (dx - 9) * s, cy - bh / 2 + 6 * s, cx + (dx + 9) * s, cy - bh / 2 + 24 * s], fill=color)
+
+
+def _box(d, cx, cy, w=300, h=210, color=LINE, label=None, size=40):
+    """A generic console: a plain box (the real shape differs between model groups)."""
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], radius=30, fill=PANEL, outline=color, width=6)
+    if label:
+        _t(d, label, (cx, cy), _fit(d, label, size, w - 40), color)
+
+
+def _games(d, x0, y0, n, color=CYAN, w=54, h=76, gap=14):
+    for i in range(n):
+        x = x0 + i * (w + gap)
+        d.rounded_rectangle([x, y0, x + w, y0 + h], radius=8, fill=(40, 30, 66), outline=color, width=4)
+        d.polygon([(x + w * 0.38, y0 + h * 0.32), (x + w * 0.38, y0 + h * 0.68), (x + w * 0.7, y0 + h * 0.5)],
+                  fill=color)
+
+
+def menu_path(lang, spec):
+    """A menu path top to bottom (each box one menu), the last one highlighted; `kind: button` = a controller button."""
+    img, d = _base(lang)
+    _title(d, spec["title"][lang], spec.get("title_color", CYAN))
+    path = spec["path"]
+    note = spec.get("note")
+    n = len(path)
+    top, bottom, gap = 200, H - (250 if note else 120), 50
+    bh = min(124, (bottom - top - gap * (n - 1)) / n)
+    y = top + max(0, (bottom - top - n * bh - gap * (n - 1)) / 2)
+    x0, x1 = 230, W - 230
+    for i, p in enumerate(path):
+        lab = _caps(p[lang])
+        last = i == n - 1
+        if p.get("kind") == "button":
+            bx0, bx1 = W / 2 - 430, W / 2 + 430
+            d.rounded_rectangle([bx0, y, bx1, y + bh], radius=int(bh / 2), fill=PANEL, outline=YELLOW, width=6)
+            d.ellipse([bx0 + 30, y + bh / 2 - 26, bx0 + 82, y + bh / 2 + 26], outline=YELLOW, width=6)
+            _t(d, lab, ((bx0 + bx1) / 2 + 30, y + bh / 2), _fit(d, lab, 50, bx1 - bx0 - 180), YELLOW)
+        else:
+            d.rounded_rectangle([x0, y, x1, y + bh], radius=22, fill=DARK_PINK if last else PANEL,
+                                outline=PINK if last else LINE, width=7 if last else 4)
+            _t(d, lab, (W / 2, y + bh / 2), _fit(d, lab, 50, x1 - x0 - 120), WHITE)
+        if not last:
+            _arrow(d, (W / 2, y + bh + 6), (W / 2, y + bh + gap - 6), YELLOW, 9, 24)
+        y += bh + gap
+    if note:
+        _note(d, note[lang].upper(), note.get("kind", "warn"))
+    return img
+
+
+def rules(lang, spec):
+    """A short list: each row a check (ok), a cross (no) or a warning (warn)."""
+    img, d = _base(lang)
+    _title(d, spec["title"][lang], spec.get("title_color", CYAN))
+    rows = spec["rows"]
+    top, bottom = 200, H - 110
+    rh = (bottom - top) / len(rows)
+    for i, r in enumerate(rows):
+        cy = top + rh * i + rh / 2
+        kind = r.get("kind", "ok")
+        color = CYAN if kind == "ok" else PINK
+        d.rounded_rectangle([170, cy - rh / 2 + 16, W - 170, cy + rh / 2 - 16], radius=26, fill=PANEL, outline=color,
+                            width=5)
+        {"ok": _check, "no": _cross, "warn": _warn}[kind](d, 290, cy - (6 if kind == "warn" else 0),
+                                                          46 if kind == "warn" else 40, color)
+        lab = _caps(r[lang])
+        _t(d, lab, (390, cy), _fit(d, lab, 56, W - 170 - 390 - 50), WHITE, anchor="lm")
+    return img
+
+
+def _timeline(d, y, x0=180, x1=1820, now=1560, color=LINE):
+    d.line([(x0, y), (x1, y)], fill=color, width=8)
+    d.line([(now, y - 70), (now, y + 70)], fill=YELLOW, width=8)
+
+
+def _star(d, cx, cy, r, color=YELLOW):
+    pts = []
+    for k in range(10):
+        a = math.radians(-90 + k * 36)
+        rr = r if k % 2 == 0 else r * 0.45
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(pts, fill=color)
+
+
+# ---------- set: PS5 USB extended storage (make room without deleting games) ----------
+def usb_mistake(lang):
+    """WRONG: play PS5 games from the USB drive. RIGHT: park them there, copy back to play."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "JUEGOS DE PS5 EN UN USB" if es else "PS5 GAMES ON A USB DRIVE", WHITE)
+    d.line([(W / 2, 200), (W / 2, 960)], fill=DIM, width=3)
+    # left: playing from it (no)
+    cx = W / 4
+    _usb(d, cx, 520, 1.25, PINK)
+    d.polygon([(cx - 40, 540), (cx - 40, 660), (cx + 60, 600)], fill=PINK)
+    _cross(d, cx + 190, 330, 50)
+    _t(d, "JUGAR DESDE EL USB" if es else "PLAY FROM IT", (cx, 820), 58, PINK)
+    _t(d, "NO SE PUEDE" if es else "CAN'T", (cx, 900), 48, WHITE, head=False)
+    # right: storing on it (yes), copy back to play
+    cx = 3 * W / 4
+    _usb(d, cx - 180, 540, 1.1, CYAN)
+    _games(d, cx - 237, 560, 2, CYAN, 46, 64, 22)
+    _box(d, cx + 220, 560, 260, 190, LINE, "CONSOLA" if es else "CONSOLE", 36)
+    _arrow(d, (cx - 60, 520), (cx + 80, 520), YELLOW, 10, 30)
+    _check(d, cx + 230, 330, 48)
+    _t(d, "GUARDARLOS AHÍ" if es else "STORE THEM THERE", (cx, 820), 58, CYAN)
+    _t(d, "CÓPIALOS PARA JUGAR" if es else "COPY BACK TO PLAY", (cx, 900), 48, WHITE, head=False)
+    return img
+
+
+USB_DRIVE = {"title": {"en": "THE DRIVE", "es": "LA UNIDAD"}, "rows": [
+    {"kind": "ok", "en": "SuperSpeed USB 5 Gbps or later", "es": "SuperSpeed USB 5 Gbps o posterior"},
+    {"kind": "ok", "en": "250 GB minimum, 8 TB maximum", "es": "250 GB mínimo, 8 TB máximo"},
+    {"kind": "no", "en": "No USB hub: plug it in directly", "es": "Sin concentrador USB: directo a la consola"}]}
+USB_FORMAT = {"title": {"en": "FORMAT IT", "es": "FORMATÉALA"}, "path": [
+    {"en": "Settings", "es": "Configuración"}, {"en": "Storage", "es": "Almacenamiento"},
+    {"en": "USB Extended Storage", "es": "Almacenamiento ampliado USB"},
+    {"en": "Format as USB Extended Storage", "es": "Formatear como almacenamiento ampliado USB"}],
+    "note": {"kind": "warn", "en": "Formatting erases the drive", "es": "Formatear borra la unidad"}}
+USB_MOVE = {"title": {"en": "MOVE THE GAMES", "es": "MUEVE LOS JUEGOS"}, "path": [
+    {"en": "Game Library", "es": "Biblioteca de juegos"},
+    {"en": "Highlight the game", "es": "Selecciona el juego"},
+    {"kind": "button", "en": "Options button", "es": "Botón de opciones"},
+    {"en": "Move Games and Apps", "es": "Mover juegos y aplicaciones"}]}
+
+
+def usb_result(lang):
+    """Space freed on the console; the parked PS5 game is copied back to play."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "LISTO: ESPACIO LIBRE" if es else "DONE: SPACE FREED", CYAN)
+    x0, x1 = 200, W - 200
+    # console storage: used part + freed part
+    y = 300
+    _t(d, "ALMACENAMIENTO DE LA CONSOLA" if es else "CONSOLE STORAGE", (x0, y - 70), 44, WHITE, anchor="lm")
+    d.rounded_rectangle([x0, y, x1, y + 120], radius=24, fill=PANEL, outline=LINE, width=5)
+    d.rounded_rectangle([x0 + 8, y + 8, x0 + 640, y + 112], radius=18, fill=(70, 56, 104))
+    for x in range(x0 + 680, x1 - 20, 46):
+        d.line([(x, y + 60), (min(x + 24, x1 - 20), y + 60)], fill=CYAN, width=8)
+    _t(d, "ESPACIO LIBRE" if es else "FREE SPACE", ((x0 + 680 + x1) / 2, y + 60), 52, CYAN, plate=True)
+    # USB extended storage with the parked games
+    y = 660
+    _t(d, "ALMACENAMIENTO AMPLIADO USB" if es else "USB EXTENDED STORAGE", (x0, y - 70), 44, WHITE, anchor="lm")
+    d.rounded_rectangle([x0, y, x1, y + 120], radius=24, fill=PANEL, outline=CYAN, width=5)
+    _games(d, x0 + 40, y + 22, 6, CYAN, 54, 76, 22)
+    _t(d, "PARA JUGAR UNO: COPIAR" if es else "TO PLAY ONE: COPY", (x0 + 1000, y + 60), 46, YELLOW, plate=True)
+    _arrow(d, (x1 - 110, y - 20), (x1 - 110, 300 + 140), YELLOW, 10, 32)
+    return img
+
+
+# ---------- set: PS5 save recent gameplay (the moment you missed is already recorded) ----------
+def clip_mistake(lang):
+    """WRONG: start a new recording after the moment. RIGHT: save the recent gameplay that already has it."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "¿TE PERDISTE EL MOMENTO?" if es else "MISSED THE MOMENT?", WHITE)
+    now, moment = 1500, 1050
+    for y, ok in ((420, False), (800, True)):
+        color = CYAN if ok else PINK
+        _timeline(d, y, 340, 1820, now)
+        _star(d, moment, y, 44)
+        if ok:
+            d.rounded_rectangle([700, y - 40, now - 8, y + 40], radius=14, outline=CYAN, width=6)
+            lab = "GUARDAR PARTIDA RECIENTE" if es else "SAVE RECENT GAMEPLAY"
+        else:
+            d.rounded_rectangle([now + 8, y - 40, 1820, y + 40], radius=14, outline=PINK, width=6)
+            lab = "INICIAR NUEVA GRABACIÓN" if es else "START NEW RECORDING"
+        _t(d, lab, (340, y - 110), 50, color, anchor="lm")
+        (_check if ok else _cross)(d, 200, y, 46)
+    for y in (420, 800):
+        _t(d, "AHORA" if es else "NOW", (now, y + 110), 40, YELLOW)
+    _t(d, "YA LO TIENE" if es else "IT'S ALREADY IN", (1050, 940), 44, CYAN, head=False)
+    _t(d, "DEMASIADO TARDE" if es else "TOO LATE", (1660, 330), 36, PINK, head=False)
+    return img
+
+
+CLIP_MENU = {"title": {"en": "OPEN THE CREATE MENU", "es": "ABRE EL MENÚ CREAR"}, "path": [
+    {"kind": "button", "en": "Create button", "es": "Botón crear"},
+    {"en": "Create menu", "es": "Menú crear"},
+    {"en": "Save Recent Gameplay", "es": "Guardar partida reciente"}]}
+
+
+def clip_length(lang):
+    """How much: from the last 15 seconds up to 1 hour before now."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "ELIGE CUÁNTO GUARDAR" if es else "PICK HOW MUCH", CYAN)
+    now, y = 1700, 560
+    _timeline(d, y, 200, 1840, now)
+    _t(d, "AHORA" if es else "NOW", (now, y + 120), 44, YELLOW)
+    # short end: the last 15 seconds; long end: up to 1 hour
+    d.rounded_rectangle([1540, y - 44, now - 8, y + 44], radius=14, fill=DARK_PINK, outline=PINK, width=6)
+    _t(d, "15 SEG" if es else "15 SEC", (1600, y - 130), 50, PINK)
+    d.rounded_rectangle([300, y - 44, now - 8, y + 44], radius=14, outline=CYAN, width=6)
+    _t(d, "HASTA 1 HORA" if es else "UP TO 1 HOUR", (800, y - 130), 56, CYAN)
+    _arrow(d, (1500, y + 170), (360, y + 170), CYAN, 9, 30)
+    _t(d, "DESDE LOS ÚLTIMOS 15 SEGUNDOS HASTA UNA HORA" if es else "ANYWHERE FROM THE LAST 15 SECONDS UP TO 1 HOUR",
+       (W / 2, y + 290), 40, WHITE, head=False)
+    return img
+
+
+def clip_result(lang):
+    """Saved; some scenes are blocked and won't be in the clip."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "LISTO" if es else "SAVED", CYAN)
+    x0, y0, x1, y1 = 560, 220, 1440, 700
+    d.rounded_rectangle([x0, y0, x1, y1], radius=24, fill=PANEL, outline=CYAN, width=7)
+    for x in range(x0 + 40, x1 - 40, 90):  # film strip holes
+        d.rectangle([x, y0 + 22, x + 44, y0 + 56], fill=(70, 56, 104))
+        d.rectangle([x, y1 - 56, x + 44, y1 - 22], fill=(70, 56, 104))
+    _star(d, (x0 + x1) / 2 - 120, (y0 + y1) / 2, 70)
+    _check(d, (x0 + x1) / 2 + 140, (y0 + y1) / 2, 70)
+    _note(d, ("Algunas escenas están bloqueadas" if es else "Some scenes are blocked").upper(), "warn", 820)
+    _t(d, "NO SE INCLUIRÁN EN TU CLIP" if es else "THEY WON'T BE IN YOUR CLIP", (W / 2, 920), 44, WHITE, head=False)
+    return img
+
+
+# ---------- set: PS5 back up to USB (English only: the es-mx page's erase sentence differs from en-us) ----------
+def backup_mistake(lang):
+    """WRONG: restore without a backup (restoring erases the console). RIGHT: back up to USB first."""
+    img, d = _base(lang)
+    _title(d, "RESTORING ERASES THE CONSOLE", WHITE)
+    d.line([(W / 2, 200), (W / 2, 960)], fill=DIM, width=3)
+    cx = W / 4
+    _box(d, cx, 520, 420, 300, PINK)
+    for i in range(3):
+        d.rounded_rectangle([cx - 150 + i * 105, 450, cx - 70 + i * 105, 590], radius=10, outline=DIM, width=4)
+    _cross(d, cx, 520, 120, PINK, 18)
+    _t(d, "RESTORE RIGHT AWAY", (cx, 820), 58, PINK)
+    _t(d, "ERASES EVERYTHING ON IT", (cx, 900), 44, WHITE, head=False)
+    cx = 3 * W / 4
+    _box(d, cx - 170, 540, 280, 220, LINE, "CONSOLE", 36)
+    _usb(d, cx + 240, 560, 1.0, CYAN)
+    _arrow(d, (cx - 10, 540), (cx + 150, 540), YELLOW, 10, 30)
+    _check(d, cx + 240, 320, 48)
+    _t(d, "BACK UP FIRST", (cx, 820), 58, CYAN)
+    _t(d, "TO A USB DRIVE", (cx, 900), 44, WHITE, head=False)
+    return img
+
+
+BACKUP_BEFORE = {"title": {"en": "BEFORE YOU START"}, "rows": [
+    {"kind": "ok", "en": "USB drive formatted FAT32 or exFAT"},
+    {"kind": "warn", "en": "Don't turn the PS5 off while it runs"}]}
+BACKUP_PATH = {"title": {"en": "BACK IT UP"}, "path": [
+    {"en": "Settings"}, {"en": "System"}, {"en": "System Software"}, {"en": "Back Up and Restore"},
+    {"en": "Back Up Your PS5"}]}
+BACKUP_WHAT = {"title": {"en": "WHAT'S IN THE BACKUP"}, "rows": [
+    {"kind": "ok", "en": "Games and apps · saved data"},
+    {"kind": "ok", "en": "Screenshots and video clips · settings"},
+    {"kind": "no", "en": "Not games on an M.2 SSD or USB extended storage"}]}
+
+
+# ---------- set: PS5 clips to your phone (PlayStation App auto-upload) ----------
+def _phone(d, cx, cy, s=1.0, color=LINE):
+    w, h = 220 * s, 400 * s
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], radius=int(34 * s), fill=PANEL, outline=color,
+                        width=6)
+    d.rounded_rectangle([cx - 30 * s, cy - h / 2 + 18 * s, cx + 30 * s, cy - h / 2 + 30 * s], radius=6, fill=color)
+
+
+def _clip(d, cx, cy, w, h, color):
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], radius=14, fill=(40, 30, 66), outline=color,
+                        width=5)
+    d.polygon([(cx - h * 0.18, cy - h * 0.25), (cx - h * 0.18, cy + h * 0.25), (cx + h * 0.24, cy)], fill=color)
+
+
+def phone_mistake(lang):
+    """Only clips under 3 minutes and not 4K upload to the app (WRONG: long or 4K clip; RIGHT: short, non-4K)."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "CLIPS A TU CELULAR" if es else "CLIPS TO YOUR PHONE", WHITE)
+    d.line([(W / 2, 200), (W / 2, 960)], fill=DIM, width=3)
+    for cx, ok in ((W / 4, False), (3 * W / 4, True)):
+        color = CYAN if ok else PINK
+        _clip(d, cx - 190, 500, 260 if not ok else 170, 150, color)
+        _phone(d, cx + 170, 520, 0.8, color if ok else DIM)
+        if ok:
+            _arrow(d, (cx - 80, 500), (cx + 60, 500), YELLOW, 10, 30)
+            _clip(d, cx + 170, 530, 120, 80, CYAN)
+            _check(d, cx + 280, 300, 46)
+        else:
+            _cross(d, cx + 170, 520, 60, PINK, 14)
+            _cross(d, cx + 280, 300, 46)
+        if es:
+            top, sub = (("MENOS DE 3 MIN, SIN 4K", "LLEGA A LA APP") if ok else ("MÁS DE 3 MIN O EN 4K", "NO SE CARGA SOLO"))
+        else:
+            top, sub = (("UNDER 3 MIN, NOT 4K", "UPLOADS TO THE APP") if ok else ("OVER 3 MIN OR 4K", "WON'T AUTO-UPLOAD"))
+        _t(d, top, (cx, 820), _fit(d, top, 56, W / 2 - 80), color)
+        _t(d, sub, (cx, 900), 44, WHITE, head=False)
+    return img
+
+
+PHONE_APP = {"title": {"en": "ON YOUR PHONE", "es": "EN TU CELULAR"}, "path": [
+    {"en": "PlayStation App", "es": "PlayStation App"}, {"en": "Library", "es": "Biblioteca"},
+    {"en": "Captures", "es": "Capturas"}, {"en": "Enable", "es": "Activar"}]}
+PHONE_PS5 = {"title": {"en": "ON YOUR PS5", "es": "EN TU PS5"}, "path": [
+    {"en": "Settings", "es": "Configuración"}, {"en": "Captures and Broadcasts", "es": "Capturas y transmisiones"},
+    {"en": "Captures", "es": "Capturas"}, {"en": "Auto-Upload: on", "es": "Descarga automática: activada"}]}
+PHONE_LEAVE = {"title": {"en": "LEAVE THE PS5 LIKE THIS", "es": "DEJA LA PS5 ASÍ"}, "rows": [
+    {"kind": "ok", "en": "Linked to PlayStation App", "es": "Vinculada a la PlayStation App"},
+    {"kind": "ok", "en": "In rest mode", "es": "En modo de reposo"},
+    {"kind": "ok", "en": "Stay Connected to the Internet: on", "es": "Mantenerse conectado a Internet: activado"}]}
+
+
+def phone_result(lang):
+    """The clips are in the app for 14 days after they're made."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "LISTO: EN TU CELULAR" if es else "DONE: ON YOUR PHONE", CYAN)
+    _phone(d, W / 2 - 330, 560, 1.4, CYAN)
+    for k, y in enumerate((420, 560, 700)):
+        _clip(d, W / 2 - 330, y, 200, 100, CYAN if k == 0 else LINE)
+    _t(d, "14", (W / 2 + 260, 500), 220, YELLOW)
+    _t(d, "DÍAS EN LA APP" if es else "DAYS IN THE APP", (W / 2 + 260, 700), 60, WHITE)
+    _t(d, "DESPUÉS DE CREAR EL CLIP" if es else "AFTER THE CLIP IS MADE", (W / 2 + 260, 790), 40, DIM, head=False)
+    return img
+
+
+# ---------- set: GTA 6 screenshots on PS5 (create menu + screenshot format) ----------
+def _tv(d, cx, cy, w, h, color):
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], radius=16, fill=(40, 30, 66), outline=color,
+                        width=6)
+    d.rectangle([cx - 40, cy + h / 2, cx + 40, cy + h / 2 + 30], fill=color)
+    d.rectangle([cx - 110, cy + h / 2 + 30, cx + 110, cy + h / 2 + 42], fill=color)
+
+
+def shot_mistake(lang):
+    """WRONG: a phone photo of the TV. RIGHT: Take Screenshot from the create menu (the game's own image)."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "CAPTURAS DE GTA 6" if es else "GTA 6 SCREENSHOTS", WHITE)
+    d.line([(W / 2, 200), (W / 2, 960)], fill=DIM, width=3)
+    # left: phone held up to a TV, glare lines
+    cx = W / 4
+    _tv(d, cx - 60, 470, 420, 260, DIM)
+    for k in range(3):
+        d.line([(cx - 200 + k * 60, 380), (cx - 120 + k * 60, 540)], fill=(120, 110, 160), width=6)
+    _phone(d, cx + 180, 560, 0.7, PINK)
+    _cross(d, cx + 280, 300, 46)
+    # right: create menu -> image file
+    cx = 3 * W / 4
+    d.rounded_rectangle([cx - 250, 420, cx - 50, 480], radius=30, outline=YELLOW, width=6)
+    d.ellipse([cx - 232, 436, cx - 204, 464], outline=YELLOW, width=5)
+    _arrow(d, (cx - 30, 450), (cx + 60, 450), YELLOW, 10, 30)
+    d.rounded_rectangle([cx + 80, 360, cx + 300, 540], radius=12, fill=(40, 30, 66), outline=CYAN, width=6)
+    d.polygon([(cx + 100, 520), (cx + 170, 430), (cx + 220, 490), (cx + 250, 460), (cx + 285, 520)], fill=CYAN)
+    _check(d, cx + 280, 300, 46)
+    for x, ok in ((W / 4, False), (3 * W / 4, True)):
+        color = CYAN if ok else PINK
+        if es:
+            top, sub = (("CAPTURAR PANTALLA", "LA IMAGEN DEL JUEGO") if ok else ("FOTO A LA TELE", "REFLEJOS Y BORROSA"))
+        else:
+            top, sub = (("TAKE SCREENSHOT", "THE GAME'S OWN IMAGE") if ok else ("PHOTO OF YOUR TV", "GLARE AND BLUR"))
+        _t(d, top, (x, 820), _fit(d, top, 56, W / 2 - 80), color)
+        _t(d, sub, (x, 900), 44, WHITE, head=False)
+    return img
+
+
+SHOT_MENU = {"title": {"en": "OPEN THE CREATE MENU", "es": "ABRE EL MENÚ CREAR"}, "path": [
+    {"kind": "button", "en": "Create button", "es": "Botón crear"},
+    {"en": "Create menu", "es": "Menú crear"},
+    {"en": "Take Screenshot", "es": "Capturar pantalla"}]}
+SHOT_FORMAT = {"title": {"en": "BETTER PICTURES", "es": "MEJORES CAPTURAS"}, "path": [
+    {"en": "Settings", "es": "Configuración"}, {"en": "Captures and Broadcasts", "es": "Capturas y transmisiones"},
+    {"en": "Captures", "es": "Capturas"}, {"en": "Screenshot Format: HDR + file type",
+                                           "es": "Formato de captura de pantalla: HDR"}],
+    "note": {"kind": "warn", "en": "HDR only on a compatible display", "es": "HDR solo con una pantalla compatible"}}
+
+
+def shot_result(lang):
+    """Find them in the create menu: Recently created shows up to 15 of the newest screenshots and clips."""
+    img, d = _base(lang)
+    es = lang == "es"
+    _title(d, "ENCUÉNTRALAS EN EL MENÚ CREAR" if es else "FIND THEM IN THE CREATE MENU", CYAN)
+    x0, y0, x1, y1 = 200, 260, 1100, 760
+    d.rounded_rectangle([x0, y0, x1, y1], radius=24, fill=PANEL, outline=CYAN, width=7)
+    _t(d, "CREADO RECIENTEMENTE" if es else "RECENTLY CREATED", ((x0 + x1) / 2, y0 + 70), 46, CYAN)
+    for r in range(2):
+        for c in range(4):
+            bx, by = x0 + 70 + c * 200, y0 + 150 + r * 160
+            d.rounded_rectangle([bx, by, bx + 170, by + 120], radius=10, fill=(40, 30, 66),
+                                outline=CYAN if (r, c) == (0, 0) else LINE, width=5)
+            d.polygon([(bx + 15, by + 105), (bx + 60, by + 50), (bx + 95, by + 85), (bx + 120, by + 65),
+                       (bx + 155, by + 105)], fill=CYAN if (r, c) == (0, 0) else DIM)
+    _t(d, "HASTA" if es else "UP TO", (1470, 280), 60, WHITE)
+    _t(d, "15", (1470, 490), 230, YELLOW)
+    size = _fit(d, "CAPTURAS Y VIDEOCLIPS", 52, 800)
+    _t(d, "CAPTURAS Y VIDEOCLIPS" if es else "NEWEST SCREENSHOTS", (1470, 690), size, WHITE)
+    _t(d, "MÁS RECIENTES" if es else "AND CLIPS", (1470, 775), size, WHITE)
+    return img
+
+
+def _spec(fn, spec):
+    return lambda lang: fn(lang, spec)
+
+
 SETS = {"ps5-ssd": {"spacer": spacer, "step1": step1, "step2": step2, "step3": step3, "step4": step4,
-                    "result": result}}
+                    "result": result},
+        "ps5-usb": {"mistake": usb_mistake, "step1": _spec(rules, USB_DRIVE), "step2": _spec(menu_path, USB_FORMAT),
+                    "step3": _spec(menu_path, USB_MOVE), "result": usb_result},
+        "ps5-clip": {"mistake": clip_mistake, "step1": _spec(menu_path, CLIP_MENU), "step2": clip_length,
+                     "result": clip_result},
+        "ps5-phone": {"mistake": phone_mistake, "step1": _spec(menu_path, PHONE_APP),
+                      "step2": _spec(menu_path, PHONE_PS5), "step3": _spec(rules, PHONE_LEAVE), "result": phone_result},
+        "ps5-shot": {"mistake": shot_mistake, "step1": _spec(menu_path, SHOT_MENU),
+                     "step2": _spec(menu_path, SHOT_FORMAT), "result": shot_result},
+        "ps5-backup": {"mistake": backup_mistake, "step1": _spec(rules, BACKUP_BEFORE),
+                       "step2": _spec(menu_path, BACKUP_PATH), "result": _spec(rules, BACKUP_WHAT)}}
+LANGS = {"ps5-backup": ("en",)}  # the es-mx backup page's erase sentence differs from en-us: no Spanish version
 
 
-def build(name, langs=("en", "es")):
+def build(name, langs=None):
     out = OUT / name
     out.mkdir(parents=True, exist_ok=True)
     made = []
+    langs = langs or LANGS.get(name, ("en", "es"))
     for key, fn in SETS[name].items():
         for lang in langs:
             p = out / f"{key}-{lang}.png"
