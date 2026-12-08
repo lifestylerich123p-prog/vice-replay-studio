@@ -5403,15 +5403,15 @@
   "2026-12-07": {
    "window_et": [
     "2026-12-07T00:00-05:00",
-    "2026-12-07T23:00-05:00"
+    "2026-12-08T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-07T23:00-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-08T05:15-05:00",
    "sample_interval": 1.0,
    "exact": true,
    "page_views": 51,
    "visits": 30,
-   "bot_page_views": 1,
+   "bot_page_views": 0,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
      16,
@@ -5533,10 +5533,7 @@
      1
     ]
    },
-   "devices": {
-    "desktop": 44,
-    "mobile": 7
-   },
+   "devices": {},
    "countries": {
     "US": [
      41,
@@ -5769,129 +5766,100 @@
      0
     ]
    ],
-   "minutes": [
-    [
-     "2026-12-07T13:00:00Z",
-     "/guides/gta-6-map-leonida-places/",
-     "vicereplay.com",
-     "/v/gta6-interactive-map-howto/",
-     "Chrome",
-     "Windows",
-     "desktop",
-     "MY",
+   "minutes": [],
+   "events": []
+  },
+  "2026-12-08": {
+   "window_et": [
+    "2026-12-08T00:00-05:00",
+    "2026-12-08T05:15-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-08T05:15-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 10,
+   "visits": 9,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-jewelry/": [
+     3,
      2
     ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-reviews/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-launch-checklist/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-size/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-best-settings/": [
+     1,
+     1
+    ],
+    "/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-unlock-time/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/"
+   ],
+   "refs": {
+    "": [
+     9,
+     9
+    ],
+    "vicereplay.com": [
+     1,
+     0
+    ]
+   },
+   "devices": {
+    "desktop": 8,
+    "mobile": 2
+   },
+   "countries": {
+    "US": [
+     10,
+     9
+    ]
+   },
+   "clicks": [],
+   "funnel": [
     [
-     "2026-12-07T13:00:00Z",
-     "/v/gta6-interactive-map-howto/",
+     "2026-12-08T09:00:00Z",
+     "/",
      "",
      "",
-     "Chrome",
-     "Windows",
-     "desktop",
-     "MY",
-     1
-    ],
-    [
-     "2026-12-07T13:01:00Z",
-     "/guides/gta-6-map-leonida-places/",
-     "vicereplay.com",
-     "/v/gta6-interactive-map-howto/",
-     "Chrome",
-     "Windows",
-     "desktop",
-     "MY",
-     1
-    ],
-    [
-     "2026-12-07T13:24:00Z",
-     "/links/",
-     "vicereplay.com",
-     "/v/ig/",
-     "Unknown",
-     "Unknown",
-     "mobile",
-     "US",
-     1
-    ],
-    [
-     "2026-12-07T18:34:00Z",
-     "/v/ig/",
-     "l.instagram.com",
-     "",
-     "Unknown",
-     "Unknown",
-     "mobile",
-     "US",
-     1
-    ],
-    [
-     "2026-12-07T18:34:00Z",
-     "/links/",
-     "vicereplay.com",
-     "/v/ig/",
-     "Unknown",
-     "Unknown",
-     "mobile",
-     "US",
-     1
-    ],
-    [
-     "2026-12-07T23:00:00Z",
-     "/guides/gta-6-map-leonida-places/",
-     "vicereplay.com",
-     "/v/gta6-military-base-jets/",
-     "Chrome",
-     "Windows",
-     "desktop",
-     "MY",
-     2
-    ],
-    [
-     "2026-12-08T02:00:00Z",
-     "/gear/",
-     "www.youtube.com",
-     "",
-     "Chrome",
-     "MacOSX",
-     "desktop",
-     "US",
-     1
-    ],
-    [
-     "2026-12-08T02:03:00Z",
-     "/guides/gta-6-gift-guide/",
-     "www.youtube.com",
-     "",
-     "Chrome",
-     "MacOSX",
-     "desktop",
-     "US",
-     1
-    ],
-    [
-     "2026-12-08T02:04:00Z",
-     "/progress/",
-     "vicereplay.com",
-     "/v/channel-progress/",
-     "Chrome",
-     "MacOSX",
-     "desktop",
-     "US",
-     1
-    ],
-    [
-     "2026-12-08T02:04:00Z",
-     "/v/channel-progress/",
-     "",
-     "",
-     "Chrome",
-     "MacOSX",
-     "desktop",
-     "US",
+     1,
      1
     ]
    ],
+   "minutes": [],
    "events": []
   }
  }

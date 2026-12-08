@@ -1,0 +1,28 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-08",
+ "checkpoints": [
+  {
+   "at": "2026-12-08T10:17:03.070535+00:00",
+   "step": "topic",
+   "message": "Dec 8: topicscan + locintel daily; Dec 11-14 backlog ledger audit",
+   "files": 14
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "706c36a6fa0f116b896d1e538423f421bfb1cacf332871158fc5341548f59140",
+  "content/learn/backlog-demand.json": "36b7104e8e78b2e9fb023ff928db72044bd2dfe9ec11a65c833ec6ed06a5c378",
+  "content/learn/evidence-reuse.jsonl": "39d324da1171ecc5d04ef95b6cbf011a72a25eb54eb8332c77d3491f1a7bcf65",
+  "content/learn/history.jsonl": "780b7ecf5e9449a6a21089266ad243685d1db0721a91f6446d0b89de473180f6",
+  "content/learn/location-registry.json": "ec44a6a9e1e00d21a39fa430f2446dcd08b3e0d6d16766a8fef0fcfc50442277",
+  "content/learn/locintel-changes.jsonl": "dbc96ec7653a990c72df5702bf5e33443bc59df693795229d561a634e0c9005d",
+  "content/learn/locintel-state.json": "cfd50a456c758ae1f9f5909e63bc6343cd8697333662e18039868e8568802ceb",
+  "content/learn/quota.json": "4b908ea7f09793dd7d2b7428f0e69569e3ead11bcf73d93e3165e2ed42dabd69",
+  "content/learn/research-access.json": "384b83495a5f8ba5e3dd59253d4f60d1be57c775778b48c3b45483a291df0954",
+  "content/learn/source-reads.jsonl": "753f2d27d8079d9dc42dfab66c8141e4b2dd250ad744f237721b690f6e05252e",
+  "content/learn/status.md": "4251eff5b75cb480006e08dff67220b1dc0cf467826f1630a570f0429cf7ce05",
+  "content/learn/topic-backlog.json": "d5663fca281f68d34a291fe7c7005cc27cfd3b6eff0f18115566d7dc070ea982",
+  "content/learn/web-daily.json": "3419cc0684486914ed0a7e5499192a5930cdc84d14c85940468f06ba415ce4f6",
+  "content/research/videos-registry.json": "5df3becace208e96c0af37fdf34c92fa0da4bb9e3b29aff6e18aa188626f160a"
+ }
+}

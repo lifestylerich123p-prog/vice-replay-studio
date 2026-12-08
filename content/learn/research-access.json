@@ -262,19 +262,19 @@
   "en.wikipedia.org": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.britannica.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.history.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.uscis.gov": {
@@ -292,7 +292,7 @@
   "www.loc.gov": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "history.state.gov": {
@@ -304,19 +304,19 @@
   "www.pbs.org": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.npr.org": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.miamiherald.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-08",
    "server": null
   },
   "www.cbsnews.com": {
@@ -696,6 +696,96 @@
    "server": null
   },
   "www.gtaboss.gg": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.spanishdict.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.vocabulary.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "dle.rae.es": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.wordreference.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "dictionary.cambridge.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.collinsdictionary.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "en.wiktionary.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "es.wiktionary.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.merriam-webster.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.nytimes.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.latimes.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.reverso.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "context.reverso.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "www.linguee.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-08",
+   "server": null
+  },
+  "translate.google.com": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-08",
