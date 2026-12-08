@@ -1708,5 +1708,43 @@
   "heard": "Tomaste una. Comenta así.",
   "match": 0.75,
   "terms": {}
+ },
+ "1def359dcbc5a69c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un hotel de GTA seis convierte la ciudad en Sáilent Jil.",
+  "heard": "Un hotel de GTA 6 convierte la ciudad en Silent Hill.",
+  "match": 0.91,
+  "terms": {
+   "Silent Hill": true,
+   "GTA": true
+  }
+ },
+ "f785d4dcc04a53cf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Marbelle Hotel, en el sur de Crosstown.",
+  "heard": "El Marbelle d 'Hotel en el sur de Costón.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "1f88a88ce5e73c3a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra por la puerta de atrás y sube las escaleras.",
+  "heard": "Entra por la puerta de atrás y sube las escaleras.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "de6e4c89abf2b9c7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego la niebla cubre la ciudad.",
+  "heard": "Luego, la niebla cubre la ciudad.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "97a48ad5d28abf01": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La clave de la caja fuerte: nueve, cinco, cinco, dos, uno, cuatro.",
+  "heard": "La clave de la caja fuerte 9 -5 -5 -2 -1 -4",
+  "match": 0.5,
+  "terms": {}
  }
 }

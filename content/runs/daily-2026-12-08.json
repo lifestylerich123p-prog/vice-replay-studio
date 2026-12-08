@@ -7,6 +7,12 @@
    "step": "topic",
    "message": "Dec 8: topicscan + locintel daily; Dec 11-14 backlog ledger audit",
    "files": 14
+  },
+  {
+   "at": "2026-12-08T10:24:14.581672+00:00",
+   "step": "render",
+   "message": "Dec 8: rendered gta6-silent-hill-hotel (EN Dec 12 6PM) + gta6-xbox-storage-know-first (EN Dec 12 8AM); no new bookings",
+   "files": 5
   }
  ],
  "files": {
@@ -17,12 +23,16 @@
   "content/learn/location-registry.json": "ec44a6a9e1e00d21a39fa430f2446dcd08b3e0d6d16766a8fef0fcfc50442277",
   "content/learn/locintel-changes.jsonl": "dbc96ec7653a990c72df5702bf5e33443bc59df693795229d561a634e0c9005d",
   "content/learn/locintel-state.json": "cfd50a456c758ae1f9f5909e63bc6343cd8697333662e18039868e8568802ceb",
-  "content/learn/quota.json": "4b908ea7f09793dd7d2b7428f0e69569e3ead11bcf73d93e3165e2ed42dabd69",
+  "content/learn/quota.json": "93fc534fc3d618318067d83fcac9873c6d50c5e858e927d3823aae12b5b7f47b",
   "content/learn/research-access.json": "384b83495a5f8ba5e3dd59253d4f60d1be57c775778b48c3b45483a291df0954",
   "content/learn/source-reads.jsonl": "753f2d27d8079d9dc42dfab66c8141e4b2dd250ad744f237721b690f6e05252e",
   "content/learn/status.md": "4251eff5b75cb480006e08dff67220b1dc0cf467826f1630a570f0429cf7ce05",
   "content/learn/topic-backlog.json": "d5663fca281f68d34a291fe7c7005cc27cfd3b6eff0f18115566d7dc070ea982",
   "content/learn/web-daily.json": "3419cc0684486914ed0a7e5499192a5930cdc84d14c85940468f06ba415ce4f6",
-  "content/research/videos-registry.json": "5df3becace208e96c0af37fdf34c92fa0da4bb9e3b29aff6e18aa188626f160a"
+  "content/research/videos-registry.json": "5df3becace208e96c0af37fdf34c92fa0da4bb9e3b29aff6e18aa188626f160a",
+  "content/INDEX.md": "09cd54e75d64e931a9a2526fede2a7692d2a127537c95a996d90a146e07404e0",
+  "content/learn/pronounce-cache.json": "e71acc611c2c3fc661297b5941a74e47b6d18db7d139d67f5e4ef6f5735fc5f9",
+  "content/runs/daily-2026-12-08-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "7eb44e182def224e960c673cd246b17f663c7624f1aaf4732fb46ee1846322a6"
  }
 }

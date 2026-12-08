@@ -48,7 +48,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-portal-necesita-ps5-es | Short | Antes de regalar un PlayStation Portal: necesita una PS5 | - |
 | 2026-12-02 | gta6-meditar-lugares-es | Short | Lugares para meditar en GTA 6 (y para qué sirve) | es short: g62Ny_RGMD4 |
 | 2026-12-02 | gta6-gift-digital-playstation | Short | How to gift GTA 6 digitally on PlayStation | - |
-| 2026-12-02 | gta6-fuerza-gimnasios-es | Short | Cómo ponerte fuerte en GTA 6: gimnasios y peso | - |
+| 2026-12-02 | gta6-fuerza-gimnasios-es | Short | Cómo ponerte fuerte en GTA 6: gimnasios y peso | es short: 1vq86-l_KY0 |
 | 2026-12-02 | gta6-focus-how-to-raise | Short | GTA 6 Focus: how to raise it | short: LO_CoEgjwQU |
 | 2026-12-02 | gta6-dinero-del-loro-es | Short | Dónde está el dinero del loro en GTA 6 | es short: CIfW98SSsJI |
 | 2026-12-02 | gta6-carro-paul-walker-es | Short | Dónde está el carro de Paul Walker en GTA 6 | - |
