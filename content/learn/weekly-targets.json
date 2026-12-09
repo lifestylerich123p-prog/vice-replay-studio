@@ -201,7 +201,195 @@
     "website_traffic_monetization": 20,
     "long_form": 10,
     "infrastructure": 5
-   }
+   },
+   "result": {
+    "yt_en_views": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 5925,
+     "status": "PENDING"
+    },
+    "yt_en_search_views": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 2016,
+     "status": "PENDING"
+    },
+    "yt_en_subs_net": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 2,
+     "status": "PENDING"
+    },
+    "yt_es_views": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 751,
+     "status": "PENDING"
+    },
+    "yt_es_search_views": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 635,
+     "status": "PENDING"
+    },
+    "yt_es_subs_net": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "Analytics has days through 2026-12-06 only",
+     "target": 1,
+     "status": "PENDING"
+    },
+    "ig_followers": {
+     "value": 40,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "latest reading so far 2026-12-09T13:14",
+     "target": 41,
+     "status": "PENDING"
+    },
+    "yt_en_cohort_72h": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "n=0 of 0 public Shorts in the audit; n<5: preliminary; audit at 2026-12-08T12:45Z is too early for every Short to reach its age",
+     "target": 245.0,
+     "status": "PENDING"
+    },
+    "yt_en_cohort_pct": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "n=0 of 0 public Shorts in the audit; n<5: preliminary; audit at 2026-12-08T12:45Z is too early for every Short to reach its age",
+     "target": 68.5,
+     "status": "PENDING"
+    },
+    "yt_es_cohort_72h": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "n=0 of 0 public Shorts in the audit; n<5: preliminary; audit at 2026-12-08T12:45Z is too early for every Short to reach its age",
+     "target": 29.0,
+     "status": "PENDING"
+    },
+    "yt_es_cohort_pct": {
+     "value": null,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "n=0 of 0 public Shorts in the audit; n<5: preliminary; audit at 2026-12-08T12:45Z is too early for every Short to reach its age",
+     "target": 56.2,
+     "status": "PENDING"
+    },
+    "web_external": {
+     "value": 9,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people; 3/7 days stored or a day still partial",
+     "target": 48,
+     "status": "PENDING"
+    },
+    "web_search": {
+     "value": 4,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people; 3/7 days stored or a day still partial",
+     "target": 24,
+     "status": "PENDING"
+    },
+    "web_map": {
+     "value": 16,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people; 3/7 days stored or a day still partial",
+     "target": 20,
+     "status": "PENDING"
+    },
+    "web_es": {
+     "value": 20,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people; 3/7 days stored or a day still partial",
+     "target": 91,
+     "status": "PENDING"
+    },
+    "amz_shipped": {
+     "value": null,
+     "complete": true,
+     "window": "2026-12-07..2026-12-13",
+     "note": "no imported Associates report covers this week (clicks are never revenue)",
+     "target": null,
+     "status": "NO BASELINE"
+    },
+    "amz_earnings": {
+     "value": null,
+     "complete": true,
+     "window": "2026-12-07..2026-12-13",
+     "note": "no imported Associates report covers this week (clicks are never revenue)",
+     "target": null,
+     "status": "NO BASELINE"
+    },
+    "longform": {
+     "value": 1,
+     "complete": true,
+     "window": "2026-12-07..2026-12-13",
+     "note": "output/gta6-shops-guide/gta6-shops-guide.mp4",
+     "target": 1,
+     "status": "HIT"
+    },
+    "site_ok": {
+     "value": 0,
+     "complete": false,
+     "window": "2026-12-07..2026-12-13",
+     "note": "46 uptime runs, 0 failed; 1 site-down/functional issue(s); reading 2026-12-09T18:14Z, week not over",
+     "target": 1,
+     "status": "PENDING"
+    }
+   },
+   "reviewed_at": "2026-12-09T18:14+00:00",
+   "by_area": {
+    "acquisition": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 7
+    },
+    "quality": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 4
+    },
+    "website": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 4
+    },
+    "monetization": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 2
+    },
+    "long_form": {
+     "HIT": 1,
+     "MISS": 0,
+     "other": 0
+    },
+    "infrastructure": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 1
+    }
+   },
+   "allocation_suggestion": "no change: fewer than 2 scored lines per area (or no allocation configured)"
   }
  },
  "youtube": {
@@ -318,8 +506,8 @@
      "subs_net": 0
     },
     "2026-12-05": {
-     "views": 1802,
-     "search": 196,
+     "views": 1797,
+     "search": 198,
      "subs_net": 0
     },
     "2026-11-10": {
@@ -336,10 +524,15 @@
      "views": 0,
      "search": 0,
      "subs_net": 0
+    },
+    "2026-12-06": {
+     "views": 1492,
+     "search": 241,
+     "subs_net": 1
     }
    },
-   "through": "2026-12-05",
-   "fetched_at": "2026-12-08T18:09+00:00"
+   "through": "2026-12-06",
+   "fetched_at": "2026-12-09T18:14+00:00"
   },
   "es": {
    "days": {
@@ -415,7 +608,7 @@
     },
     "2026-12-05": {
      "views": 124,
-     "search": 55,
+     "search": 60,
      "subs_net": 0
     },
     "2026-11-10": {
@@ -472,10 +665,15 @@
      "views": 0,
      "search": 0,
      "subs_net": 0
+    },
+    "2026-12-06": {
+     "views": 175,
+     "search": 113,
+     "subs_net": 0
     }
    },
-   "through": "2026-12-05",
-   "fetched_at": "2026-12-08T18:09+00:00"
+   "through": "2026-12-06",
+   "fetched_at": "2026-12-09T18:14+00:00"
   }
  },
  "ig_followers": [
@@ -490,10 +688,14 @@
   [
    "2026-12-08T13:09-05:00",
    39
+  ],
+  [
+   "2026-12-09T13:14-05:00",
+   40
   ]
  ],
  "site_health": {
-  "at": "2026-12-08T18:10+00:00",
+  "at": "2026-12-09T18:14+00:00",
   "issues": [
    {
     "label": "site-functional",
@@ -951,6 +1153,70 @@
    ],
    [
     "2026-12-08T17:58:16Z",
+    "success"
+   ],
+   [
+    "2026-12-08T19:03:50Z",
+    "success"
+   ],
+   [
+    "2026-12-08T20:11:54Z",
+    "success"
+   ],
+   [
+    "2026-12-08T21:14:59Z",
+    "success"
+   ],
+   [
+    "2026-12-08T22:20:24Z",
+    "success"
+   ],
+   [
+    "2026-12-08T23:26:20Z",
+    "success"
+   ],
+   [
+    "2026-12-09T00:33:34Z",
+    "success"
+   ],
+   [
+    "2026-12-09T01:58:57Z",
+    "success"
+   ],
+   [
+    "2026-12-09T03:16:33Z",
+    "success"
+   ],
+   [
+    "2026-12-09T04:56:10Z",
+    "success"
+   ],
+   [
+    "2026-12-09T06:45:49Z",
+    "success"
+   ],
+   [
+    "2026-12-09T08:53:33Z",
+    "success"
+   ],
+   [
+    "2026-12-09T10:53:46Z",
+    "success"
+   ],
+   [
+    "2026-12-09T12:42:03Z",
+    "success"
+   ],
+   [
+    "2026-12-09T14:38:26Z",
+    "success"
+   ],
+   [
+    "2026-12-09T16:25:37Z",
+    "success"
+   ],
+   [
+    "2026-12-09T17:59:49Z",
     "success"
    ]
   ]

@@ -5772,37 +5772,45 @@
   "2026-12-08": {
    "window_et": [
     "2026-12-08T00:00-05:00",
-    "2026-12-08T15:30-05:00"
+    "2026-12-09T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-08T15:30-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-09T13:13-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 17,
-   "visits": 14,
+   "page_views": 24,
+   "visits": 16,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     2
+    ],
     "/es/guias/mapa-gta-6/": [
      4,
      2
+    ],
+    "/": [
+     3,
+     3
     ],
     "/guides/gta-6-jewelry/": [
      3,
      2
     ],
-    "/": [
+    "/v/gta6-atm-robbery-guide/": [
      2,
-     2
-    ],
-    "/guides/gta-6-map-leonida-places/": [
-     2,
-     2
+     0
     ],
     "/guides/gta-6-character-customization/": [
      1,
      1
     ],
     "/guides/gta-6-reviews/": [
+     1,
+     1
+    ],
+    "/contact/": [
      1,
      1
     ],
@@ -5846,28 +5854,36 @@
    ],
    "refs": {
     "": [
-     12,
-     12
+     13,
+     13
     ],
     "vicereplay.com": [
-     3,
+     8,
      0
     ],
     "m.facebook.com": [
      2,
      2
+    ],
+    "www.google.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "desktop": 12,
-    "mobile": 5
+    "desktop": 18,
+    "mobile": 6
    },
    "countries": {
     "US": [
-     15,
-     12
+     21,
+     13
     ],
     "CA": [
+     1,
+     1
+    ],
+    "IN": [
      1,
      1
     ],
@@ -5876,7 +5892,14 @@
      1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-08T23:00:00Z",
+     "/v/gta6-atm-robbery-guide/",
+     "vicereplay.com",
+     2
+    ]
+   ],
    "funnel": [
     [
      "2026-12-08T09:00:00Z",
@@ -5925,6 +5948,22 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-08T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-atm-robbery-guide/",
+     3,
+     0
+    ],
+    [
+     "2026-12-09T00:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [
@@ -5938,6 +5977,264 @@
      "mobile",
      "US",
      2
+    ],
+    [
+     "2026-12-08T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-atm-robbery-guide/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     3
+    ],
+    [
+     "2026-12-08T23:00:00Z",
+     "/v/gta6-atm-robbery-guide/",
+     "vicereplay.com",
+     "/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-09": {
+   "window_et": [
+    "2026-12-09T00:00-05:00",
+    "2026-12-09T13:14-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-09T13:14-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 24,
+   "visits": 12,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     8,
+     2
+    ],
+    "/guides/gta-6-jewelry/": [
+     4,
+     4
+    ],
+    "/map/": [
+     3,
+     1
+    ],
+    "/es/guias/regalos-gta-6/": [
+     3,
+     1
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     2,
+     0
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     1
+    ],
+    "/es/progreso/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     1,
+     1
+    ],
+    "/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "vicereplay.com": [
+     12,
+     0
+    ],
+    "": [
+     10,
+     10
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ],
+    "www.bing.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 20,
+    "mobile": 3,
+    "tablet": 1
+   },
+   "countries": {
+    "US": [
+     20,
+     10
+    ],
+    "ES": [
+     3,
+     1
+    ],
+    "IQ": [
+     1,
+     1
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-09T12:00:00Z",
+     "/map/",
+     "",
+     1
+    ],
+    [
+     "2026-12-09T12:00:00Z",
+     "/map/",
+     "vicereplay.com",
+     2
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-09T10:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-09T11:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "www.bing.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-09T11:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/es/guias/regalos-gta-6/",
+     2,
+     0
+    ],
+    [
+     "2026-12-09T12:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/map/",
+     5,
+     0
+    ],
+    [
+     "2026-12-09T14:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-09T15:00:00Z",
+     "/es/progreso/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-09T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/map/",
+     1,
+     0
+    ],
+    [
+     "2026-12-09T15:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-09T12:28:00Z",
+     "/map/",
+     "vicereplay.com",
+     "/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2026-12-09T12:28:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/map/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     5
+    ],
+    [
+     "2026-12-09T12:28:00Z",
+     "/map/",
+     "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-09T15:43:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/map/",
+     "Chrome",
+     "MacOSX",
+     "desktop",
+     "US",
+     1
     ]
    ],
    "events": []
