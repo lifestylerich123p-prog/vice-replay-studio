@@ -1,0 +1,46 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-09",
+ "checkpoints": [
+  {
+   "at": "2026-12-09T10:15:26.730825+00:00",
+   "step": "episode",
+   "message": "Dec 9: gta6-sin-doblaje-es claims ledger (PlayStation official, 6/6 quotes), unverified details cut",
+   "files": 5
+  },
+  {
+   "at": "2026-12-09T10:28:21.038218+00:00",
+   "step": "render",
+   "message": "Dec 9: rendered sin-doblaje-es, buy-houses, hunting-where, fast-travel-skip; topicscan + locintel daily",
+   "files": 12
+  },
+  {
+   "at": "2026-12-09T10:28:44.688208+00:00",
+   "step": "report",
+   "message": "Dec 9: locintel re-verify of 4 locations with changed source pages (28/42 quotes found)",
+   "files": 4
+  }
+ ],
+ "files": {
+  "content/learn/evidence-reuse.jsonl": "263db5993867ce588e4b36abfede6f9b9c71e01c03a961c50a517e26e6c95179",
+  "content/learn/research-access.json": "0b9f4abe75b4aec49cf200e0de82e050354ce698cc4d0131366c68121dc613e6",
+  "content/learn/reserve-check.json": "8ca458ff0029e7514a325710a4f238ed3c58030cc3a6ef437ffc4f2650b5df7c",
+  "content/learn/source-reads.jsonl": "e561a7d307cf8a4f8eee35d1a79103c3efeb345ff01c1a0a89f22d4c6385ec9c",
+  "episodes/gta6-sin-doblaje-es.json": "8900b67fa3afb7fcc788413466a3eb6d5e650a60a425131c41505735a06d612e",
+  "content/INDEX.md": "5d6d38a5d0b36eb396280670219a0de0cbe63577e5f36316cf448501121d738c",
+  "content/learn/location-registry.json": "d7f0142d3cbcbf5762645854bc5fe44e1df1541549c7b80a11c2f8ad16a3e0d5",
+  "content/learn/locintel-changes.jsonl": "d5468f31c4a1bec3caeff3f8eea4a19ac28f253bd89d7e3181b75b1fe4060cb3",
+  "content/learn/locintel-state.json": "8d1ec31a9a43431a0d3654a99930421fbc58db0495fff20a5f787c10a9badca5",
+  "content/learn/preflight-log.jsonl": "408ef08c4d14273a37037f41ca3f9112ed947c3502de9dcab5b5e4a767b32b87",
+  "content/learn/pronounce-cache.json": "02970fd3ece7d3fb7cb6f0a6bc953342de072c93d88626ca076d54b50235b48f",
+  "content/learn/quota.json": "b65235506ce5ec7df3fef298c4bf3c44792a4181cb78c13b2cf0049d4aa2c459",
+  "content/learn/topic-backlog.json": "76ad1aa4ef880595d05c4963a53d509c1cd70582f343f5f0f1f5a57a1b304f79",
+  "content/research/videos-registry.json": "511935bfaf6dfdafa025b8991f48ced7578721412b9427acfeb8d69fbf27c75c",
+  "content/runs/daily-2026-12-09-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "12e0199633cb9f90b9c7de8c85c5098fb908376fc151ef5eaa385a40444f3d53",
+  "content/research/2026-12-01/locations/loc-a01.json": "35c907903076997a9d07796252ce054cea6bb33fcd24cbc9480787ea12938461",
+  "content/research/2026-12-01/locations/loc-a04.json": "0fc02ceeabd009af92e40ea03c6ac6458b4172fff1b17863a414f3018a877438",
+  "content/research/2026-12-01/locations/loc-a05.json": "450181b8cd3db4d362eeb03c83b456e984b68fc2020cc3f1ae3e576e7391fac1",
+  "content/research/2026-12-01/locations/loc-a09.json": "63b0e6fbb86594178612b2b71ec6ea98a6f58671657dd64c5667bbea237f9120"
+ }
+}
