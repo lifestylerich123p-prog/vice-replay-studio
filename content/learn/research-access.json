@@ -118,7 +118,7 @@
   "support.rockstargames.com": {
    "status": "error-92",
    "http": 0,
-   "tested": "2026-12-08",
+   "tested": "2026-12-09",
    "server": null
   },
   "beebom.com": {
@@ -256,7 +256,7 @@
   "www.rockstargames.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-07",
+   "tested": "2026-12-09",
    "server": null
   },
   "en.wikipedia.org": {
@@ -382,7 +382,7 @@
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-07",
+   "tested": "2026-12-09",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -418,7 +418,7 @@
   "www.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-02",
+   "tested": "2026-12-09",
    "server": null
   },
   "www.razer.com": {
@@ -789,6 +789,60 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-08",
+   "server": null
+  },
+  "vandal.elespanol.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "www.vidaextra.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "www.c5n.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "foro3d.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "www.3djuegos.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "www.xataka.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "as.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "www.eurogamer.es": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
+   "server": null
+  },
+  "store.playstation.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-09",
    "server": null
   }
  },

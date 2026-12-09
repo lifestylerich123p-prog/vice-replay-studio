@@ -1,0 +1,19 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-09",
+ "checkpoints": [
+  {
+   "at": "2026-12-09T10:15:26.730825+00:00",
+   "step": "episode",
+   "message": "Dec 9: gta6-sin-doblaje-es claims ledger (PlayStation official, 6/6 quotes), unverified details cut",
+   "files": 5
+  }
+ ],
+ "files": {
+  "content/learn/evidence-reuse.jsonl": "263db5993867ce588e4b36abfede6f9b9c71e01c03a961c50a517e26e6c95179",
+  "content/learn/research-access.json": "0b9f4abe75b4aec49cf200e0de82e050354ce698cc4d0131366c68121dc613e6",
+  "content/learn/reserve-check.json": "8ca458ff0029e7514a325710a4f238ed3c58030cc3a6ef437ffc4f2650b5df7c",
+  "content/learn/source-reads.jsonl": "51f8278b64ff82687f4707fb078e5ce034da68495100c139f05a84f87c84074e",
+  "episodes/gta6-sin-doblaje-es.json": "8900b67fa3afb7fcc788413466a3eb6d5e650a60a425131c41505735a06d612e"
+ }
+}
