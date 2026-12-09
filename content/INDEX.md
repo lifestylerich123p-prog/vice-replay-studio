@@ -68,9 +68,9 @@ Read this first instead of searching the repo.
 | 2026-11-28 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
 | 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Cars in Chapter 2 (Moses, Port Gellhorn) | - |
 | 2026-11-28 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | short: Q2nchRdrpBo, es short: KHXBfzGIfb8 |
-| 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | - |
+| 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | es short: K_CNBPZKlsI |
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
-| 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | - |
+| 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | es short: _4eMhXE17qU |
 | 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
 | 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
