@@ -1,8 +1,13 @@
 {
- "at": "2026-12-09T10:14:15+00:00",
+ "at": "2026-12-09T15:23:35+00:00",
  "have": {
-  "en": 8,
-  "es": 8
+  "en": 6,
+  "es": 6
  },
- "fix": []
+ "fix": [
+  "gta6-gift-digital-playstation:en",
+  "gta6-regalar-digital-playstation-es:es",
+  "gta6-portal-needs-ps5:en",
+  "gta6-portal-necesita-ps5-es:es"
+ ]
 }

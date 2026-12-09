@@ -9114,24 +9114,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-09 10:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-09 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
    "2026-12-14",
    "7:00 PM"
   ],
-  "title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
+  "title": "Cómo pasar el tiempo en GTA 6: duerme en un refugio #GTA6",
   "video": "output/gta6-skip-time-sleep/gta6-skip-time-sleep-short-es.mp4",
-  "duration": 22.0,
-  "spec_hash": "02c3b91d71a2e35808dd7233d9e05a3091206fe42f634ed348b3b0448ce7be09",
-  "evaluated_at": "2026-11-29 04:08 ET",
+  "duration": 21.8,
+  "spec_hash": "256eca3cb2acac764576f85b455b16377945b9a4b8263eea9cf728392ce1dfe2",
+  "evaluated_at": "2026-12-09 10:25 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
-  "advice": [],
-  "video_sha256": "3d7570e80fe2d09aaf32b24a0e0e2ef38b02295d4a4bdd3855166508e80e3444"
+  "advice": [
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "4bcc9352e22f53d5ac13b5bce5a1128d70fd5f60fedf6a5c27452dc9b4b3d68b"
  },
  "gta6-sell-cars-where:short:youtube-en": {
   "slug": "gta6-sell-cars-where",

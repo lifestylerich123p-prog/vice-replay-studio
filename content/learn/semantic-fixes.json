@@ -197,7 +197,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: dónde está el ZORRO blanco 🦊 #GTA6 #Shorts",
       "suggested_title": "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "already natural (main e282389)"
     },
     {
       "slug": "gta6-skunk-ape-where",
@@ -212,7 +214,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
       "suggested_title": "Dónde buscar al Pie Grande en GTA 6 🦍 #GTA6 (also drops 'existe', a claim the title doesn't need)",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "already natural (main e282389)"
     },
     {
       "slug": "gta6-vercetti-portal",
@@ -227,7 +231,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6 esconde un PORTAL al Vice City de 2002 🌴 #GTA6 #Shorts",
       "suggested_title": "Dónde está el portal al Vice City de 2002 en GTA 6 #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "already natural (main e282389)"
     },
     {
       "slug": "gta6-skip-time-sleep",
@@ -242,7 +248,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: cómo PASAR el tiempo 🛏️ #GTA6 #Shorts",
       "suggested_title": "Cómo pasar el tiempo en GTA 6: dormir 🛏️ #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 9 ES director: title -> \"Cómo pasar el tiempo en GTA 6: duerme en un refugio #GTA6\" (57 chars), ES re-rendered, evaluated (NEEDS_REVIEW only for the 2-day recheck)"
     },
     {
       "slug": "gta6-sell-cars-where",
