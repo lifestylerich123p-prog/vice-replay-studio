@@ -12460,7 +12460,7 @@
   "slug": "gta6-shops-guide",
   "item": "main",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-08 09:09 ET",
@@ -12491,6 +12491,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-09 7:00 AM ET"
+   ],
+   [
+    "2026-12-09 07:28 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -12510,6 +12516,7 @@
    "main: facts: description: Where to buy shoes, clothes, masks, haircuts and tattoos in GTA 6, and where to sell stolen jewelry. Every fact in this  (violence focus: remove or rewrite (channel rules))"
   ],
   "video_sha256": "53570dfac7244e0349a9e1c9b52c5d4e2d49cdd934322f7ac9a7deb32b49ea16",
-  "video_id": "bE_jtmXjhaY"
+  "video_id": "bE_jtmXjhaY",
+  "published_verified": "2026-12-09 07:28 ET"
  }
 }
