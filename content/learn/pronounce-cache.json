@@ -1746,5 +1746,44 @@
   "heard": "La clave de la caja fuerte 9 -5 -5 -2 -1 -4",
   "match": 0.5,
   "terms": {}
+ },
+ "b142b2783657bd80": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Dónde está el mercado de pulgas en GTA seis? Justo aquí: Tisha-Wocka.",
+  "heard": "donde está el mercado de pulgas en GTA 6, justo de aquí, Tizabocca.",
+  "match": 0.77,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "60f5e6dd10a96f8f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está al norte del aeropuerto, junto a Balsero.",
+  "heard": "Está al norte del aeropuerto, junto a Balcero.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "0d2595f34eb5ef48": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Rocstar, es famoso por sus marcas de imitación.",
+  "heard": "Según Rockstar, es famoso por sus marcas de imitación.",
+  "match": 1.0,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "c2156748598788bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y según una wiki de fans, se inspira en la pulga de Opa-locka, en Miami.",
+  "heard": "Y según una wiki de fans, se inspira en la pulga de Opa Loca, en Miami.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "7b008c769c18cf1b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cómo le dices tú: pulga, pulguero o tianguis?",
+  "heard": "Como le dices tu pulga pulver o teandis.",
+  "match": 0.75,
+  "terms": {}
  }
 }

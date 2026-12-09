@@ -6279,7 +6279,7 @@
   "slug": "gta6-car-dealership",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:11 ET",
@@ -6370,6 +6370,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-09 02:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-09 02:11 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -6379,16 +6397,14 @@
   "title": "GTA 6 car dealership: you can't buy cars there 🚗 #GTA6 #Shorts",
   "video": "output/gta6-car-dealership/gta6-car-dealership-short.mp4",
   "duration": 16.4,
-  "spec_hash": "c56242d744bf1e499cbed0d54c383f392905e90380bf79e3e16f6fc61c3a7509",
-  "evaluated_at": "2026-12-01 10:37 ET",
+  "spec_hash": "723a042bd049c97ea36408313c1526668b2095dfa6c6b5eb1d899d6960bafef5",
+  "evaluated_at": "2026-12-09 02:11 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 car dealership: you can't buy cars there 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "511216e9eeea8f9e12b7ab308f61047c9fc3704c4126cd486feefd6360db05a8"
+  "video_sha256": "dd4ec8fef4fe797d02e22f9cfb56b6f43ba6f4c24edadd6983ededecc871364c"
  },
  "gta6-car-dealership:short:youtube-es": {
   "slug": "gta6-car-dealership",
@@ -7337,7 +7353,7 @@
   "slug": "gta6-black-bear-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:19 ET",
@@ -7410,6 +7426,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-09 02:05 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:05 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-black-bear-where-short.mp4"
+   ],
+   [
+    "2026-12-09 02:07 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-09 02:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7419,17 +7465,14 @@
   "title": "GTA 6 legendary animals: black bear location 🐻 #GTA6 #Shorts",
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short.mp4",
   "duration": 10.0,
-  "spec_hash": "6d99a2dd2e2abaa6d501094884cd2db4f23b6ce38a31330e7dd7e3d4fde8e7fd",
-  "evaluated_at": "2026-12-08 14:44 ET",
+  "spec_hash": "508d7d7f1f460fa9b35ca586fb62b5e586d95b60046eb0a5ce8fdba659832073",
+  "evaluated_at": "2026-12-09 02:07 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "57913686a3114a4fbd931e9c7c425305cdadfe2194df0cdc3871ead26488e9bb"
+  "video_sha256": "686f5637ef6d6214017323a85f8adc35fe7876627584080ab4ad644c8cb809f8"
  },
  "gta6-map-size-scale:short:youtube-en": {
   "slug": "gta6-map-size-scale",
@@ -7515,7 +7558,7 @@
   "slug": "gta6-map-size-scale",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -7570,32 +7613,57 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-09 02:05 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:05 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-map-size-scale-short-es.mp4"
+   ],
+   [
+    "2026-12-09 02:09 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-09 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-10",
    "12:30 PM"
   ],
-  "title": "GTA 6: qué tan GRANDE es el mapa 🗺️ #GTA6 #Shorts",
+  "title": "Qué tan grande es el mapa de GTA 6 🗺️ #GTA6",
   "video": "output/gta6-map-size-scale/gta6-map-size-scale-short-es.mp4",
-  "duration": 24.8,
-  "spec_hash": "25083c1a7db5d3c4b4a005811de6176865bc5eb5bca706eb8ab4a568f9f49f22",
-  "evaluated_at": "2026-11-29 04:02 ET",
+  "duration": 14.8,
+  "spec_hash": "477fd0f734d178a12390c66c0730b88cc6c15942c6fe17e465ad48effba7541a",
+  "evaluated_at": "2026-12-09 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
-  "advice": [
-   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
-  ],
-  "video_sha256": "186d71d912374732fd359a19959286334b059365775bf0878537580c403b4b36"
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "a1656f4067707aa8894efce761b7ece09f33c4047e875b157ab41eceda35e1d4"
  },
  "gta6-mercado-pulgas-es:short:youtube-es": {
   "slug": "gta6-mercado-pulgas-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -7650,23 +7718,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-09 02:13 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 02:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-09 02:13 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-10",
    "7:00 PM"
   ],
-  "title": "GTA 6: dónde está el MERCADO de pulgas 🛍️ #GTA6 #Shorts",
+  "title": "¿Dónde está el mercado de pulgas en GTA 6? Junto a Balsero #GTA6",
   "video": "output/gta6-mercado-pulgas-es/gta6-mercado-pulgas-es-short-es.mp4",
-  "duration": 18.2,
-  "spec_hash": "65e5b192175e3cd1c3ce715cc519f2a2548feacaf7aa5c1c32e4dd124b67519a",
-  "evaluated_at": "2026-11-29 04:02 ET",
+  "duration": 19.3,
+  "spec_hash": "6df54b2351f9c299eafb64485d393d5a934af879f330a708187ff031b8d5932e",
+  "evaluated_at": "2026-12-09 02:13 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "3aa88a54135e285a00af5686efbeb509724cb91e54639cb57de3657f8604e93a"
+  "video_sha256": "02dbd12e04139bdee9b36a33aa6dbbc712d38c03a495ddf95974f287010fcff6"
  },
  "gta6-dexter-apartment-map:short:youtube-en": {
   "slug": "gta6-dexter-apartment-map",
