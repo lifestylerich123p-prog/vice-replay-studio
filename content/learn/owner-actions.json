@@ -499,6 +499,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-09"
+  },
+  "pin:EvXCsH-n8vc": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on EvXCsH-n8vc",
+   "link": "https://studio.youtube.com/video/EvXCsH-n8vc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did it work? Reply yes 🏦 — or no 😭 if th'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-09"
   }
  }
 }

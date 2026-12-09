@@ -11613,7 +11613,7 @@
   "slug": "gta6-bank-vault-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 08:36 ET",
@@ -11698,6 +11698,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-09 8:00 AM ET"
+   ],
+   [
+    "2026-12-09 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -11716,7 +11722,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "16e1c8b017498864d0cec55575b34d65190a4e17ca0459af93f6204a8c63f037",
-  "video_id": "EvXCsH-n8vc"
+  "video_id": "EvXCsH-n8vc",
+  "published_verified": "2026-12-09 08:10 ET"
  },
  "gta6-bank-vault-how:short:youtube-es": {
   "slug": "gta6-bank-vault-how",
