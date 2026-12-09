@@ -488,6 +488,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-08"
+  },
+  "pin:CIfW98SSsJI": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on CIfW98SSsJI",
+   "link": "https://studio.youtube.com/video/CIfW98SSsJI/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Encontraste el dinero del loro? ✅ o 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-09"
   }
  }
 }
