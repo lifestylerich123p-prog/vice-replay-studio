@@ -12551,5 +12551,49 @@
   "video_sha256": "53570dfac7244e0349a9e1c9b52c5d4e2d49cdd934322f7ac9a7deb32b49ea16",
   "video_id": "bE_jtmXjhaY",
   "published_verified": "2026-12-09 07:28 ET"
+ },
+ "gta6-snap-gun-how-to:short:youtube-en": {
+  "slug": "gta6-snap-gun-how-to",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-09 14:42 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-09 14:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-09 14:42 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "8:00 AM"
+  ],
+  "title": "How to get the Snap Gun in GTA 6 #GTA6 #Shorts",
+  "video": "output/gta6-snap-gun-how-to/gta6-snap-gun-how-to-short.mp4",
+  "duration": 17.3,
+  "spec_hash": "fc9c4fd8c0ca62ce64f882fc89c56bfe5c84e334d50447cdab4f3bd66f04711e",
+  "evaluated_at": "2026-12-09 14:42 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "3bff5a97ceab87da3a1c60e4f99f10f5c5f42cea11b26551b681c967edbc6f07"
  }
 }

@@ -1,0 +1,417 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 Snap Gun: how to get it",
+ "slug": "gta6-snap-gun-how-to",
+ "style": "vice (lettering cards on official photos; evergreen how-to, candidate dec1-en-10)",
+ "short_title": "How to get the Snap Gun in GTA 6 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to get the Snap Gun in GTA 6 #GTA6 #Shorts",
+  "GTA 6 Snap Gun: why you don't have it yet #GTA6 #Shorts",
+  "Where is the Snap Gun in GTA 6? Chapter 3 #GTA6 #Shorts"
+ ],
+ "short_description": "How to get the Snap Gun in GTA 6, according to guides: it is a Chapter 3 unlock. Yasmani's jewelry jobs open in Chapter 3; bring him the first item and he gives you the Snap Gun. Use it at a locked door: move the left stick to find the sweet spot, then tap R2/RT until the meter fills. It opens doors quietly, without tripping the door alarm. No story spoilers.\n\nSources: PowerPyx, Shacknews, Game8, GTABase, GamesRadar+, Dexerto.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which chapter are you in? Reply 👇",
+ "tags": [
+  "GTA 6 Snap Gun",
+  "GTA 6 how to get snap gun",
+  "GTA 6 Yasmani",
+  "GTA 6 locked doors",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "en-snap-gun",
+ "hook_type": "immediate-answer",
+ "first_frame": "Leonida card 'NO SNAP GUN? IT'S CHAPTER 3'",
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-equipment/",
+  "https://www.shacknews.com/article/151471/how-get-snap-gun-gta-6",
+  "https://game8.co/games/GTA-6/archives/640147",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+ ],
+ "facts_note": "Dec 9 ops inventory: built from Dec 1 audit opp-en-10 (every stated fact has 2+ independent sources read directly; conflicting/single-source points left out, mission name kept off the video). EN reserve (not booked).",
+ "short": [
+  {
+   "headline": "NO SNAP GUN?",
+   "text": "The Snap Gun is not in Chapter 2. It unlocks in Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO SNAP GUN?",
+     "IT'S CHAPTER 3"
+    ],
+    "pink": [
+     "IT'S CHAPTER 3"
+    ],
+    "sub": "not in Chapter 2",
+    "seed": 541
+   },
+   "src": "PowerPyx · Game8 · GTABase"
+  },
+  {
+   "headline": "TURN IN ITEM ONE",
+   "text": "Turn in Yasmani's first jewelry item, and he hands over the Snap Gun.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST ITEM",
+     "TO YASMANI"
+    ],
+    "pink": [
+     "TO YASMANI"
+    ],
+    "sub": "he gives you the Snap Gun",
+    "seed": 543
+   }
+  },
+  {
+   "headline": "USE IT",
+   "text": "At a locked door, find the sweet spot with the left stick, then tap R2 or RT.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LEFT STICK",
+     "+ TAP R2 / RT"
+    ],
+    "pink": [
+     "+ TAP R2 / RT"
+    ],
+    "sub": "fill the meter",
+    "seed": 544
+   }
+  },
+  {
+   "headline": "NO ALARM",
+   "text": "It opens doors quietly, with no alarm.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "QUIET DOORS",
+     "NO ALARM"
+    ],
+    "pink": [
+     "NO ALARM"
+    ],
+    "sub": "unlike kicking them in",
+    "seed": 545
+   }
+  },
+  {
+   "headline": "YOUR CHAPTER?",
+   "text": "Which chapter are you in?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH CHAPTER",
+     "ARE YOU IN?"
+    ],
+    "pink": [
+     "ARE YOU IN?"
+    ],
+    "sub": "comment below",
+    "seed": 546
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Snap Gun is a Chapter 3 story unlock (not in Chapter 2)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 3",
+    "Snap Gun"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-equipment/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "#9 – Snap Gun Automatically available from Chapter 3: Yasmani’s Jewelry Jobs",
+     "quote": "#9 – Snap Gun Automatically available from Chapter 3: Yasmani’s Jewelry Jobs",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "5ed94cd64412c3dd"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151471/how-get-snap-gun-gta-6",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Snap Gun is unlocked in Chapter 3 of GTA 6’s story",
+     "quote": "The Snap Gun is unlocked in Chapter 3 of GTA 6’s story",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "0bc1fa09805f398f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640147",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The Snap Gun is received by completing one of Yasmani's Jewelry Jobs during Chapter 3 and visiting him in the Vape & Smoke Shop",
+     "quote": "The Snap Gun is received by completing one of Yasmani's Jewelry Jobs during Chapter 3 and visiting him in the Vape & Smoke Shop",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "65df9618043475bb"
+     }
+    }
+   ],
+   "limitations": "Based on published guides, not tested by us; guides differ on the exact trigger mission, which the Short leaves out"
+  },
+  {
+   "claim": "Yasmani's Jewelry Jobs open after a Chapter 3 story mission",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 3",
+    "Yasmani",
+    "Jewelry Jobs"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "The mission is unlocked by completing the Chapter 3 story mission Boobie Time, after which Yasmani contacts you about the jobs",
+     "quote": "The mission is unlocked by completing the Chapter 3 story mission Boobie Time, after which Yasmani contacts you about the jobs",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "322a83b718625fa1"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "You'll need to complete Yasmani's Jewelry Jobs in Chapter 3, a fence-specific GTA 6 mission that unlocks after you've completed Boobie Time",
+     "quote": "You'll need to complete Yasmani's Jewelry Jobs in Chapter 3, a fence-specific GTA 6 mission that unlocks after you've completed Boobie Time",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "d0672099e48d057a"
+     }
+    }
+   ],
+   "limitations": "Based on published guides, not tested by us; guides differ on the exact trigger mission, which the Short leaves out"
+  },
+  {
+   "claim": "Deliver the first jewelry-job item to Yasmani and he gives you the Snap Gun",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "first item",
+    "Yasmani",
+    "Snap Gun"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640147",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The Snap Gun is received by completing one of Yasmani's Jewelry Jobs during Chapter 3 and visiting him in the Vape & Smoke Shop",
+     "quote": "The Snap Gun is received by completing one of Yasmani's Jewelry Jobs during Chapter 3 and visiting him in the Vape & Smoke Shop",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "65df9618043475bb"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "deliver the first item to Yasmani straight away: he gives you the Snap Gun, which opens doors without setting off alarms",
+     "quote": "deliver the first item to Yasmani straight away: he gives you the Snap Gun, which opens doors without setting off alarms",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "322a83b718625fa1"
+     }
+    }
+   ],
+   "limitations": "Based on published guides, not tested by us; guides differ on the exact trigger mission, which the Short leaves out"
+  },
+  {
+   "claim": "Use it: left stick to find the sweet spot, then tap R2/RT until the meter fills",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "left",
+    "stick",
+    "sweet spot",
+    "trigger"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Use the left analogue stick to find the lock's sweet spot, then press the right trigger until the meter fills",
+     "quote": "Use the left analogue stick to find the lock's sweet spot, then press the right trigger until the meter fills",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "173da608a108bd16"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640147",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Hold the left joystick in the position where the icon glows pink and the controller vibrates , then press RT/R2 repeatedly until the gauges are filled",
+     "quote": "Hold the left joystick in the position where the icon glows pink and the controller vibrates , then press RT/R2 repeatedly until the gauges are filled",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "65df9618043475bb"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151471/how-get-snap-gun-gta-6",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Using the Snap Gun requires the completion of a minigame in which you move the left stick while tapping R2/RT",
+     "quote": "Using the Snap Gun requires the completion of a minigame in which you move the left stick while tapping R2/RT",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "0bc1fa09805f398f"
+     }
+    }
+   ],
+   "limitations": "Based on published guides, not tested by us; guides differ on the exact trigger mission, which the Short leaves out"
+  },
+  {
+   "claim": "It opens locked doors quietly, without tripping the door alarm",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "without",
+    "alarm",
+    "Snap Gun"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640147",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Kicking down doors will often notify enemies and may even trigger alarms , while the Snap Gun completely removes this problem",
+     "quote": "Kicking down doors will often notify enemies and may even trigger alarms , while the Snap Gun completely removes this problem",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "65df9618043475bb"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/equipment/snap-gun/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Mechanical lockpick used to get past locked doors quietly and without tripping alarms",
+     "quote": "Mechanical lockpick used to get past locked doors quietly and without tripping alarms",
+     "publisher": "Dexerto (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "aab20be9f3d07b5f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "deliver the first item to Yasmani straight away: he gives you the Snap Gun, which opens doors without setting off alarms",
+     "quote": "deliver the first item to Yasmani straight away: he gives you the Snap Gun, which opens doors without setting off alarms",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-09",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-09",
+      "sha": "322a83b718625fa1"
+     }
+    }
+   ],
+   "limitations": "Based on published guides, not tested by us; guides differ on the exact trigger mission, which the Short leaves out"
+  }
+ ]
+}
