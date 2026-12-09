@@ -93,9 +93,9 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | - |
 | 2026-11-26 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | short: L40wbOLcOYU |
 | 2026-11-26 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | short: kKtexV69F-Q, es short: _JbXp_B8p1g |
-| 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | es short: b-qtu45Pnf0 |
+| 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | short: 6j7fonCRcvc, es short: b-qtu45Pnf0 |
 | 2026-11-26 | gta6-black-panther-where | Short | GTA 6 Legendary Animals: Where to Find the Black Panther | - |
-| 2026-11-26 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | - |
+| 2026-11-26 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | short: VFz0YZBT7gg |
 | 2026-11-26 | gta6-barber-shop-where | Short | Where to Get a Haircut in GTA 6 | short: WvHbn0jE1Ms, es short: AIm2QYbVff8 |
 | 2026-11-26 | gta6-backrooms-where | Short | Where to Find the Backrooms in GTA 6 | short: yBc7KGUJWsc, es short: 3N6MvIZAN1Q |
 | 2026-11-26 | gta6-alligators-where | Short | Where to Find Alligators in GTA 6 | - |
@@ -370,7 +370,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |
 | 2026-11-24 | /es/guias/precio-gta-6/ | Precio de GTA 6 en cada país: México, España, Colombia y más |
 | 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS y lo que cambia |
-| 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos para un fan de GTA 6: qué sirve en su consola (Navidad 2026) |
+| 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos de GTA 6 para Navidad 2026: qué sirve en su consola |
 | 2026-11-25 | /es/guias/robar-cajeros-gta-6/ | Cómo robar cajeros en GTA 6: el método del cabrestante |
 | 2026-11-24 | /es/guias/secretos-gta-6/ | Easter eggs de GTA 6: todas las ubicaciones (mapa) |
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar tenis (mapa) |
