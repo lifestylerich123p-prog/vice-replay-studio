@@ -13,6 +13,12 @@
    "step": "render",
    "message": "Dec 9: rendered sin-doblaje-es, buy-houses, hunting-where, fast-travel-skip; topicscan + locintel daily",
    "files": 12
+  },
+  {
+   "at": "2026-12-09T10:28:44.688208+00:00",
+   "step": "report",
+   "message": "Dec 9: locintel re-verify of 4 locations with changed source pages (28/42 quotes found)",
+   "files": 4
   }
  ],
  "files": {
@@ -31,6 +37,10 @@
   "content/learn/topic-backlog.json": "76ad1aa4ef880595d05c4963a53d509c1cd70582f343f5f0f1f5a57a1b304f79",
   "content/research/videos-registry.json": "511935bfaf6dfdafa025b8991f48ced7578721412b9427acfeb8d69fbf27c75c",
   "content/runs/daily-2026-12-09-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "database/vice.db": "12e0199633cb9f90b9c7de8c85c5098fb908376fc151ef5eaa385a40444f3d53"
+  "database/vice.db": "12e0199633cb9f90b9c7de8c85c5098fb908376fc151ef5eaa385a40444f3d53",
+  "content/research/2026-12-01/locations/loc-a01.json": "35c907903076997a9d07796252ce054cea6bb33fcd24cbc9480787ea12938461",
+  "content/research/2026-12-01/locations/loc-a04.json": "0fc02ceeabd009af92e40ea03c6ac6458b4172fff1b17863a414f3018a877438",
+  "content/research/2026-12-01/locations/loc-a05.json": "450181b8cd3db4d362eeb03c83b456e984b68fc2020cc3f1ae3e576e7391fac1",
+  "content/research/2026-12-01/locations/loc-a09.json": "63b0e6fbb86594178612b2b71ec6ea98a6f58671657dd64c5667bbea237f9120"
  }
 }
