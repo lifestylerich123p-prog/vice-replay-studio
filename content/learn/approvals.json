@@ -7137,7 +7137,7 @@
   "slug": "gta6-vintage-stanier",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:19 ET",
@@ -7258,6 +7258,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-09 6:00 PM ET"
+   ],
+   [
+    "2026-12-09 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -7276,7 +7282,8 @@
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "205f9a5a9aead78f57e5ca82cba7e1e22d4bcc1253cab8305a687a512da7dc16",
-  "video_id": "KMB747OGgkQ"
+  "video_id": "KMB747OGgkQ",
+  "published_verified": "2026-12-09 18:10 ET"
  },
  "gta6-3-lugares-secretos-es:short:youtube-es": {
   "slug": "gta6-3-lugares-secretos-es",

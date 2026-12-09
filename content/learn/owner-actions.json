@@ -521,6 +521,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-09"
+  },
+  "pin:KMB747OGgkQ": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on KMB747OGgkQ",
+   "link": "https://studio.youtube.com/video/KMB747OGgkQ/comments",
+   "steps": "open the link (signed in as this channel), find our comment (\"Found it? Reply ✅ — or 😭 if you're still\"...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-09"
   }
  }
 }
