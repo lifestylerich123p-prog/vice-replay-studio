@@ -7798,7 +7798,7 @@
   "slug": "gta6-map-size-scale",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -7913,6 +7913,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-10 12:30 PM ET"
+   ],
+   [
+    "2026-12-10 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -7928,7 +7934,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "a1656f4067707aa8894efce761b7ece09f33c4047e875b157ab41eceda35e1d4",
-  "video_id": "_4eMhXE17qU"
+  "video_id": "_4eMhXE17qU",
+  "published_verified": "2026-12-10 12:40 ET"
  },
  "gta6-mercado-pulgas-es:short:youtube-es": {
   "slug": "gta6-mercado-pulgas-es",
