@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | - |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |
@@ -74,7 +75,7 @@ Read this first instead of searching the repo.
 | 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
 | 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
-| 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | - |
+| 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | es short: OGRl6McD_WY |
 | 2026-11-26 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | es short: 2W1-Kq9EaXc |
 | 2026-11-26 | gta6-tattoo-shops-where | Short | GTA 6 Tattoo Shop Locations: All 11 and Where to Start | short: 3BaP7cJUbNI, es short: y5GdfhrwDvM |
 | 2026-11-26 | gta6-special-cars-tier-list | Short | GTA 6's Special Cars, Ranked | - |
@@ -115,7 +116,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-sunken-treasure | Short | GTA 6 Sunken Treasure: Easy Early Money | short: Ocu-HYE9Ygw |
 | 2026-11-24 | gta6-stunt-jumps | Short | GTA 6 Stunt Jumps: 130 of Them, and How to Find Them | - |
 | 2026-11-24 | gta6-stream-wars | video | GTA 6 Stream Wars: IShowSpeed vs Everyone (Real Numbers) | news: fmE0eA1ayf4 |
-| 2026-11-24 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | - |
+| 2026-11-24 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | short: nklvEI0B65E |
 | 2026-11-24 | gta6-shoe-store-where | Short | GTA 6 Shoe Store: Where to Buy Shoes | short: CGAd-LB82d4, es short: WvWchuwOPws |
 | 2026-11-24 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
 | 2026-11-24 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | short: iUMOzeRaG7A |
@@ -127,10 +128,10 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-impound-app | Short | GTA 6 Impound: Get Your Car Back Without the Cops | - |
 | 2026-11-24 | gta6-illojuan-vs-rubius-es | Short | IlloJuan vs Rubius: el duelo de espectadores de GTA 6 | es short: eR7xVAfZyvs |
 | 2026-11-24 | gta6-ibai-cero-espectadores-es | Short | Ibai y el streamer de GTA 6 con cero espectadores | es short: cr78tg_xvmw |
-| 2026-11-24 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | short: sZvpH1td1jU |
+| 2026-11-24 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | short: sZvpH1td1jU, es short: tPMFnWPspqQ |
 | 2026-11-24 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
 | 2026-11-24 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | - |
-| 2026-11-24 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | - |
+| 2026-11-24 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | short: JnPmmVmyqgo |
 | 2026-11-24 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
 | 2026-11-24 | gta6-cops-remember | Short | GTA 6 Cops Remember Your Outfit: How to Lose Them | short: h9gMGI8gUiU |
 | 2026-11-24 | gta6-bad-bunny-radio-es | Short | Bad Bunny tiene su propia radio en GTA 6 | es short: fLmdQepmNpw |

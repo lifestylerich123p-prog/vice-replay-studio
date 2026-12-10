@@ -391,7 +391,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-26 13:16 ET",
@@ -500,6 +500,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-10 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-11 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -510,11 +540,12 @@
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short.mp4",
   "duration": 12.3,
   "spec_hash": "464dc8987d4d6fae89186ce74e2bf4a8bf7979e9a3a8c278e07d11cb957c506b",
-  "evaluated_at": "2026-12-10 02:07 ET",
+  "evaluated_at": "2026-12-10 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "61d43ec12359d80498c3f161834c5911fa38a2bdeb31bdd0ff310a2e1bc5603b"
+  "video_sha256": "61d43ec12359d80498c3f161834c5911fa38a2bdeb31bdd0ff310a2e1bc5603b",
+  "video_id": "nklvEI0B65E"
  },
  "gta6-ninja-turtles-where:short:youtube-es": {
   "slug": "gta6-ninja-turtles-where",
@@ -2545,7 +2576,7 @@
   "slug": "gta6-giant-crab",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:51 ET",
@@ -2618,6 +2649,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-11 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -2628,11 +2689,12 @@
   "video": "output/gta6-giant-crab/gta6-giant-crab-short-es.mp4",
   "duration": 14.8,
   "spec_hash": "68cd51de9fdf76e2ae1891fed2d6507bf025f9cee2d8b8fcea31fd0e83c5083a",
-  "evaluated_at": "2026-12-10 02:10 ET",
+  "evaluated_at": "2026-12-10 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "5bfce638ab46d02eabb26670edecc8367547274e264a00548b89f6f2a7541ec4"
+  "video_sha256": "5bfce638ab46d02eabb26670edecc8367547274e264a00548b89f6f2a7541ec4",
+  "video_id": "tPMFnWPspqQ"
  },
  "gta6-barber-shop-where:short:youtube-es": {
   "slug": "gta6-barber-shop-where",
@@ -4058,7 +4120,7 @@
   "slug": "gta6-white-fox-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -4143,6 +4205,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-11 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -4153,11 +4245,12 @@
   "video": "output/gta6-white-fox-where/gta6-white-fox-where-short-es.mp4",
   "duration": 20.0,
   "spec_hash": "0994a1946f4a4c3733e1b414ddce18bda6cbf4c3abf3d1a516c07804570951e6",
-  "evaluated_at": "2026-12-10 02:09 ET",
+  "evaluated_at": "2026-12-10 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "7fcbeeefabcb31a3321868de1c6b02a02aed5458eb99c81a6dfe3598396f3d40"
+  "video_sha256": "7fcbeeefabcb31a3321868de1c6b02a02aed5458eb99c81a6dfe3598396f3d40",
+  "video_id": "OGRl6McD_WY"
  },
  "gta6-mapa-oficial-es:short:youtube-es": {
   "slug": "gta6-mapa-oficial-es",
@@ -7940,7 +8033,7 @@
   "slug": "gta6-dexter-apartment-map",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -8013,6 +8106,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-10 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-11 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -8023,13 +8146,14 @@
   "video": "output/gta6-dexter-apartment-map/gta6-dexter-apartment-map-short.mp4",
   "duration": 12.1,
   "spec_hash": "f4699bfad638043ebb232b921cb4f383054d9576d3f38e552af493a339229d6f",
-  "evaluated_at": "2026-12-10 02:06 ET",
+  "evaluated_at": "2026-12-10 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 Dexter easter egg: his apartment is here 👀' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "e56ba29cb5624a1ccd8fae4e35cc92bffce258cdb7027e5fbc88cc5c24323c91"
+  "video_sha256": "e56ba29cb5624a1ccd8fae4e35cc92bffce258cdb7027e5fbc88cc5c24323c91",
+  "video_id": "JnPmmVmyqgo"
  },
  "gta6-skunk-ape-where:short:youtube-es": {
   "slug": "gta6-skunk-ape-where",
