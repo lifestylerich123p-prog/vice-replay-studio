@@ -7,10 +7,31 @@
    "step": "episode",
    "message": "Dec 10: gta6-sell-jewelry-where claims fixed (Game8 explicit direct reads, 14/14 quotes)",
    "files": 2
+  },
+  {
+   "at": "2026-12-10T10:35:34.033258+00:00",
+   "step": "render",
+   "message": "Dec 10: rendered sell-jewelry (ES fix + direct-read src labels), sell-cars (ES comment line), skip-time-sleep, ghost-ship; topicscan + locintel daily + re-verify 4 locations",
+   "files": 17
   }
  ],
  "files": {
-  "content/learn/source-reads.jsonl": "6a804850e612c26abef3be8bc69f3f33910179bd7214a859a949b91983428e99",
-  "episodes/gta6-sell-jewelry-where.json": "32579c09e948061c03e5464133355cd52706ff79f7d2b9abb25422f8b2bd94e4"
+  "content/learn/source-reads.jsonl": "78313eae53fc18af2f2cbf97aec7a1306763342600b668f675b5b66ac925fbca",
+  "episodes/gta6-sell-jewelry-where.json": "801fbdde5783b9dab24cf6aba4a8ea36d84407d74e5ee1e0a84d9fee9b02d4e5",
+  "content/learn/location-registry.json": "879d3c236b58923f37b3a235aa6f36d67581955c8730ed6a5aaad8a8da562192",
+  "content/learn/locintel-changes.jsonl": "da1b5827dba9f574d3ba5faef0429f3bd8fb1e52fb22596a71de9d76191a533b",
+  "content/learn/locintel-state.json": "4d5d8e708ac61d356973529187053c37a10c341c55dfa8a51c5e92fc8b97cbe4",
+  "content/learn/preflight-log.jsonl": "78f4915b0aa269e3ebf1f2906924f5051f597b981d52535778b908dfee0f2be0",
+  "content/learn/pronounce-cache.json": "4845519ba0fff32178126c9aee3780c7dec168ef62ab3990059a25f77bef8cec",
+  "content/learn/quota.json": "f9fc8acbe1a5b16c80803385735ed578132554fb96b4582a22b15a409637d23c",
+  "content/learn/topic-backlog.json": "253e0dbf1f8793b2bc5b636cf25f124b0e758ae6fd48a8e09144061adc67f9e4",
+  "content/research/2026-12-01/locations/loc-a02.json": "eb75953e8ff81d77dc8458c4a4e3a6693537b980444f0213744f343ab925559e",
+  "content/research/2026-12-01/locations/loc-a06.json": "f28d5f2fcb464f20c4b6598f05e44c59bd5d3c2a6f3b6d11396d4be3a69190ff",
+  "content/research/2026-12-01/locations/loc-a10.json": "5e217dc81b2e55f69117193e65a12650fdd597b6401d01651db09e5de8385608",
+  "content/research/2026-12-01/locations/loc-a11.json": "60554fc09a41de83edd7dcb418a4cb01d2d8bcdc031fd49b7ebcc23515a2b36b",
+  "content/research/videos-registry.json": "6e0f997cc676e33c5227fb7b37187353c857d01c0b597047480f958328889784",
+  "content/runs/daily-2026-12-10-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "b8b738644df631969723202c20660fe09dcba6928191a87ef9ce299ee4a97911",
+  "episodes/gta6-sell-cars-where.json": "a5b44a698c123dda52d4a9a48b491d429da17c8994afffb34c366e73a99a42d7"
  }
 }

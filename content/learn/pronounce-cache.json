@@ -1829,5 +1829,103 @@
   "heard": "Lo pagarías, comenta sí o no porque.",
   "match": 1.0,
   "terms": {}
+ },
+ "f5d5aad06fea4304": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Dímelo abajo, porque",
+  "heard": "¿Lo encontraste? Dímelo abajo, ¿por qué?",
+  "match": 0.73,
+  "terms": {}
+ },
+ "ba7b0205fb1fd9ad": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El primer lugar para vender coches robados en GTA seis es Port Guéljorn.",
+  "heard": "El primer lugar para vender coches probados en GTA VI Sport Kill Horn.",
+  "match": 0.62,
+  "terms": {
+   "Port Gellhorn": false,
+   "GTA": true
+  }
+ },
+ "c288f4144dac4dbd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Moses te los compra en su taller, desde el capítulo dos.",
+  "heard": "Moses te los compra en su taller desde el capítulo 2.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "7fe85de8c21e920c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Llévale un coche sin rastreador. Los daños bajan el precio.",
+  "heard": "Llévale un coche sin rastrador. Los daños bajan el precio.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "1ad3a332b75b6829": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Coche con rastreador? Se vende más adelante en la historia.",
+  "heard": "Coche con rastreador se vende más adelante en la historia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "411102315e41ad13": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste a Moses? Comenta sí, porque",
+  "heard": "Encontraste a Moses, comenta así por qué.",
+  "match": 0.62,
+  "terms": {}
+ },
+ "095d4bda70a58727": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La noche en GTA seis está a una cama de distancia.",
+  "heard": "La noche en GTA VI está a una cama de distancia.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "36263beebfcc0bf7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a un refugio, usa la cama y elige a qué hora despertar.",
+  "heard": "Ve a un refugio, usa, la cama y elige a qué hora despertar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d57adf023f9984bc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El reloj salta directo a esa hora.",
+  "heard": "El reloj salta directo a esa pora.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "115a0c8335622ca6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego guarda a mano desde el menú de pausa.",
+  "heard": "Luego guarda a mano desde el menú de pausa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5a8507f5b47137c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: Váis Síti de noche es la mejor vista del juego.",
+  "heard": "Nuestra opinión, Vice City de Noche es la mejor vista del juego.",
+  "match": 1.0,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "71a75e2c0d3a5ed5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegas de día o de noche? Comenta, porque",
+  "heard": "Juegas de día o de noche. Comenta, ¿Por qué?",
+  "match": 0.82,
+  "terms": {}
+ },
+ "d741c008128d537e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste a Moses? Dímelo abajo, porque",
+  "heard": "Encontraste a Moses. Dímelo abajo. ¿Por qué?",
+  "match": 0.77,
+  "terms": {}
  }
 }

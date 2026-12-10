@@ -104,14 +104,14 @@
     "at": "Little Cuba",
     "label": "Yasmani (fence)",
     "n": 1,
-    "src": "Game8 · Beebom · Sportskeeda"
+    "src": "Game8 · GTABase"
    },
    "chart_es": {
     "type": "map",
     "at": "Little Cuba",
     "label": "Yasmani (perista)",
     "n": 1,
-    "src": "Game8 · Beebom · Sportskeeda",
+    "src": "Game8 · GTABase",
     "locale": "es"
    }
   },
@@ -127,7 +127,7 @@
     "pink": [
      "Chapter 3"
     ],
-    "src": "Game8 · Libertycity",
+    "src": "Game8 · GTABase · GamesRadar",
     "seed": 242,
     "bg": "photo:media/official/vice-city-15.jpg"
    },
@@ -137,7 +137,7 @@
     "pink": [
      "capítulo 3"
     ],
-    "src": "Game8 · Libertycity",
+    "src": "Game8 · GTABase · GamesRadar",
     "seed": 242,
     "bg": "photo:media/official/vice-city-15.jpg"
    }
@@ -154,7 +154,7 @@
     "pink": [
      "Dunk"
     ],
-    "src": "Sportskeeda · Libertycity",
+    "src": "GTABase · Game8",
     "seed": 243,
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
@@ -164,7 +164,7 @@
     "pink": [
      "Dunk"
     ],
-    "src": "Sportskeeda · Libertycity",
+    "src": "GTABase · Game8",
     "seed": 243,
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    }
@@ -200,7 +200,7 @@
    "headline": "FOUND HIM?",
    "headline_es": "¿LO ENCONTRASTE?",
    "text": "Found him? Comment yes, because",
-   "text_es": "¿Lo encontraste? Comenta sí, porque",
+   "text_es": "¿Lo encontraste? Dímelo abajo, porque",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
