@@ -5752,26 +5752,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-10 10:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-10 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the last passing test run is older than 36 h (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-06",
-   "12:30 PM"
+   "2026-12-15",
+   "7:00 PM"
   ],
-  "title": "GTA 6 NO tiene doblaje al español... y es a propósito 🎙️ #GTA6 #Shorts",
+  "title": "¿GTA 6 tiene doblaje al español? Voces en inglés #GTA6",
   "video": "output/gta6-sin-doblaje-es/gta6-sin-doblaje-es-short-es.mp4",
   "duration": 24.2,
-  "spec_hash": "806ddd72b598d7c4c30adc4940a431e4769c0ba03e74f9456fe601e1911841ac",
-  "evaluated_at": "2026-11-28 03:54 ET",
+  "spec_hash": "d54db06193b1aa9bd263cce994dca700d2691a1548d4fdb6284bf20aae35937a",
+  "evaluated_at": "2026-12-10 10:25 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "fd7019dd5e40884747d6d7e1ecb27bcaf6d544b2a28a0d88e510d493a1fc4cfe"
+  "video_sha256": "49b342ddce52ccf9db2973b308d0dd5dcd89e3901e6c351ddb0232d74c0a1dba"
  },
  "gta6-alligators-where:short:youtube-en": {
   "slug": "gta6-alligators-where",
