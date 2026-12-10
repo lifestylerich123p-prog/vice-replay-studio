@@ -532,6 +532,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-09"
+  },
+  "pin:1vq86-l_KY0": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on 1vq86-l_KY0",
+   "link": "https://studio.youtube.com/video/1vq86-l_KY0/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Quién entrena más en tu partida, Jason '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-10"
   }
  }
 }

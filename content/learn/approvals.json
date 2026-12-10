@@ -9985,7 +9985,7 @@
   "slug": "gta6-fuerza-gimnasios-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 11:32 ET",
@@ -10106,6 +10106,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-09 7:00 PM ET"
+   ],
+   [
+    "2026-12-09 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10124,7 +10130,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "0225a2e665c5bd09c0ae9383a6e994643bc1f1dd2a18952470bd4a90ed42d3b6",
-  "video_id": "1vq86-l_KY0"
+  "video_id": "1vq86-l_KY0",
+  "published_verified": "2026-12-09 19:10 ET"
  },
  "gta6-meditar-lugares-es:short:youtube-es": {
   "slug": "gta6-meditar-lugares-es",
