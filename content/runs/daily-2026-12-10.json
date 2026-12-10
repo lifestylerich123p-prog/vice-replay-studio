@@ -1,0 +1,16 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-10",
+ "checkpoints": [
+  {
+   "at": "2026-12-10T10:14:37.603069+00:00",
+   "step": "episode",
+   "message": "Dec 10: gta6-sell-jewelry-where claims fixed (Game8 explicit direct reads, 14/14 quotes)",
+   "files": 2
+  }
+ ],
+ "files": {
+  "content/learn/source-reads.jsonl": "6a804850e612c26abef3be8bc69f3f33910179bd7214a859a949b91983428e99",
+  "episodes/gta6-sell-jewelry-where.json": "32579c09e948061c03e5464133355cd52706ff79f7d2b9abb25422f8b2bd94e4"
+ }
+}

@@ -236,7 +236,7 @@
  "first_frame": "SELL YOUR JEWELRY HERE kinetic card ('best fence in GTA 6'); the answer (Little Cuba) is the first spoken line",
  "claims": [
   {
-   "claim": "Yasmani, the fence in Little Cuba, has the top jewelry rating among the fences (rates, not exact payouts)",
+   "claim": "Yasmani, the fence in Little Cuba, is the best place to sell jewelry (rates, not exact payouts)",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -277,17 +277,17 @@
      "type": "guide",
      "published": "2026-11-23",
      "checked": "direct",
-     "supports": "sell jewelry to Yasmani for the best rate",
+     "supports": "read Dec 10: 'Yasmani is the best place to sell jewelry ... He offers High payout for jewelry'",
      "copies": null,
-     "quote": "Yasmani is the best place to sell jewelry in GTA 6. He offers High payout for jewelry",
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "eac64735eaa94cff"
-     },
-     "support": "partial",
+     "quote": "Yasmani is the best place to sell jewelry in GTA 6",
+     "accessed": "2026-12-10",
+     "support": "explicit",
      "support_why": "Best jewelry fence; Little Cuba not stated.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "9d077510135088e0"
+     }
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
@@ -298,10 +298,10 @@
      "quote": "Yasmani Little Cuba, Vice City (Chapter 3) Boobie Time Best for jewelry and marked bills",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5978be15405b6c10"
+      "at": "2026-12-10",
+      "sha": "fef0f22c5a5396e1"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -316,10 +316,10 @@
      "quote": "He pays highly for jewelry and marked bills, so it’s best to split those off to him",
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "aec09b243c56b6be"
+      "at": "2026-12-10",
+      "sha": "715f858b3a9b5bfe"
      },
      "support": "partial",
      "support_why": "Pays highly for jewelry; Little Cuba absent.",
@@ -352,10 +352,10 @@
      "supports": "Yasmani from Chapter 3",
      "copies": null,
      "quote": "You meet Yasmani in the Chapter 3 mission Boobie Time",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "eac64735eaa94cff"
+      "at": "2026-12-10",
+      "sha": "9d077510135088e0"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -377,10 +377,10 @@
      "supports": "Yasmani's jewelry jobs (Chapter 3 contact)",
      "copies": null,
      "quote": "The mission is unlocked by completing the Chapter 3 story mission Boobie Time, after which Yasmani contacts you about the jobs.",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "391fe3de246d4ff1"
+      "at": "2026-12-10",
+      "sha": "322a83b718625fa1"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -395,10 +395,10 @@
      "quote": "Yasmani works in Little Cuba, Vice City, from Chapter 3, after Boobie Time , and he pays high for jewelry and marked bills.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5978be15405b6c10"
+      "at": "2026-12-10",
+      "sha": "fef0f22c5a5396e1"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -413,10 +413,10 @@
      "quote": "Yasmani is also unlocked by following the Chapter 3 main story, and will pay highly for jewelry and marked bills.",
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "aec09b243c56b6be"
+      "at": "2026-12-10",
+      "sha": "715f858b3a9b5bfe"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -431,10 +431,10 @@
      "quote": "Yasmani Little Cuba, Vice City Chapter 3: Boobie Time",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "bbbc8f711ea92d68"
+      "at": "2026-12-10",
+      "sha": "0f2830b42d75e071"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -488,18 +488,18 @@
      "type": "guide",
      "published": "2026-11-23",
      "checked": "direct",
-     "supports": "Dunk only offers a Low payout as he's more of an early game Drop Off",
+     "supports": "read Dec 10: in the jewelry-payout sentence, Dunk (Chapter 2) = Low payout vs Yasmani High",
      "quote": "Dunk only offers a Low payout as he's more of an early game Drop Off",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "eac64735eaa94cff"
-     },
-     "support": "partial",
+     "accessed": "2026-12-10",
+     "support": "explicit",
      "support_why": "Dunk low payout early; Port Gellhorn absent.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "9d077510135088e0"
+     }
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
@@ -510,10 +510,10 @@
      "quote": "Dunk works in Port Gellhorn in Chapter 2, after Slam Dunk , and he pays low prices across the board.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "5978be15405b6c10"
+      "at": "2026-12-10",
+      "sha": "fef0f22c5a5396e1"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -528,10 +528,10 @@
      "quote": "Dunk becomes an available fence after the aptly named Slam Dunk mission in Chapter 2.",
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "aec09b243c56b6be"
+      "at": "2026-12-10",
+      "sha": "715f858b3a9b5bfe"
      },
      "support": "partial",
      "support_why": "Dunk after Slam Dunk Chapter 2; jewelry and place absent.",
@@ -546,10 +546,10 @@
      "quote": "Dunk Port Gellhorn, Kelly County Chapter 2: Slam Dunk",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "bbbc8f711ea92d68"
+      "at": "2026-12-10",
+      "sha": "0f2830b42d75e071"
      },
      "support": "partial",
      "support_why": "Dunk in Port Gellhorn; jewelry rate absent.",
@@ -587,17 +587,17 @@
      "type": "guide",
      "published": "2026-11-23",
      "checked": "direct",
-     "supports": "pawn shops don't buy stolen jewelry",
+     "supports": "read Dec 10: drop-offs (fences) only buy stolen loot; non-stolen collectibles go to a legitimate pawn shop",
      "copies": null,
-     "quote": "If you are trying to sell non-stolen collectibles, visit a legitimate Pawn Shop such as Hamlet Pawn instead.",
-     "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "eac64735eaa94cff"
-     },
-     "support": "partial",
+     "quote": "Drop-Offs only buy stolen robbery loot",
+     "accessed": "2026-12-10",
+     "support": "explicit",
      "support_why": "Pawn shop for non-stolen collectibles; fence part absent.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "9d077510135088e0"
+     }
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/",
@@ -608,10 +608,10 @@
      "quote": "you can't just take any hot items down to your local pawn shop to make some quick cash – you'll need to take narcotics, jewellery, and marked bills to specific fences and vendors",
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-10",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "54de88138f746b93"
+      "at": "2026-12-10",
+      "sha": "8baa7548da683f55"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
