@@ -844,6 +844,13 @@
    "http": 0,
    "tested": "2026-12-09",
    "server": null
+  },
+  "gamesradar.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-10",
+   "server": null,
+   "via": "www.gamesradar.com"
   }
  },
  "owner_change": {

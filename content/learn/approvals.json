@@ -391,7 +391,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-26 13:16 ET",
@@ -482,6 +482,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-10 02:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 02:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -490,16 +508,13 @@
   ],
   "title": "GTA 6 Bigfoot location (Skunk Ape) 👣 #GTA6 #Shorts",
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short.mp4",
-  "duration": 12.9,
-  "spec_hash": "4dce55c1e8da1963883c580c639c9f0eaf17153301da6632cc82819a58daec73",
-  "evaluated_at": "2026-11-29 04:03 ET",
+  "duration": 12.3,
+  "spec_hash": "464dc8987d4d6fae89186ce74e2bf4a8bf7979e9a3a8c278e07d11cb957c506b",
+  "evaluated_at": "2026-12-10 02:07 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "12adefac360c403317935dc67bb1b565d18f0c56aa6cc099f8b1eaa4bed9775a"
+  "video_sha256": "61d43ec12359d80498c3f161834c5911fa38a2bdeb31bdd0ff310a2e1bc5603b"
  },
  "gta6-ninja-turtles-where:short:youtube-es": {
   "slug": "gta6-ninja-turtles-where",
@@ -2530,7 +2545,7 @@
   "slug": "gta6-giant-crab",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:51 ET",
@@ -2585,24 +2600,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-10 02:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 02:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 02:10 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-11",
    "7:00 PM"
   ],
-  "title": "GTA 6 tiene un CANGREJO gigante: está aquí 🦀 #GTA6 #Shorts",
+  "title": "Cangrejo gigante en GTA 6: dónde está y contraseña 🦀 #GTA6",
   "video": "output/gta6-giant-crab/gta6-giant-crab-short-es.mp4",
   "duration": 14.8,
-  "spec_hash": "dd8f97152d05235de3dc41523636389a16ea03ea66309bca75eb976214fd919f",
-  "evaluated_at": "2026-11-29 03:47 ET",
+  "spec_hash": "68cd51de9fdf76e2ae1891fed2d6507bf025f9cee2d8b8fcea31fd0e83c5083a",
+  "evaluated_at": "2026-12-10 02:10 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "8ee1093f3e23552e9530f8744b7c91d5efdaaeb2ff64ac79ec2068328e6f4132"
+  "video_sha256": "5bfce638ab46d02eabb26670edecc8367547274e264a00548b89f6f2a7541ec4"
  },
  "gta6-barber-shop-where:short:youtube-es": {
   "slug": "gta6-barber-shop-where",
@@ -4028,7 +4058,7 @@
   "slug": "gta6-white-fox-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -4095,23 +4125,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-10 02:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-11",
    "12:30 PM"
   ],
-  "title": "GTA 6: dónde está el ZORRO blanco 🦊 #GTA6 #Shorts",
+  "title": "¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald Springs #GTA6",
   "video": "output/gta6-white-fox-where/gta6-white-fox-where-short-es.mp4",
-  "duration": 21.6,
-  "spec_hash": "1cc8382f745d51001a30e5def165751fd892b6900b07fef587eada23fd4cc649",
-  "evaluated_at": "2026-12-01 10:36 ET",
+  "duration": 20.0,
+  "spec_hash": "0994a1946f4a4c3733e1b414ddce18bda6cbf4c3abf3d1a516c07804570951e6",
+  "evaluated_at": "2026-12-10 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "6efbfacb62245f894e5683f7b85c06b50d0e3a963fedfd477910e11471a6f237"
+  "video_sha256": "7fcbeeefabcb31a3321868de1c6b02a02aed5458eb99c81a6dfe3598396f3d40"
  },
  "gta6-mapa-oficial-es:short:youtube-es": {
   "slug": "gta6-mapa-oficial-es",
@@ -7894,7 +7940,7 @@
   "slug": "gta6-dexter-apartment-map",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -7949,6 +7995,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-10 02:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 02:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 02:06 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7957,18 +8021,15 @@
   ],
   "title": "GTA 6 Dexter easter egg: his apartment is here 👀 #GTA6 #Shorts",
   "video": "output/gta6-dexter-apartment-map/gta6-dexter-apartment-map-short.mp4",
-  "duration": 13.2,
-  "spec_hash": "114f2ac5b6fa18d1573122098617859e19a74ad7467cdbeda62c1e724b2303c3",
-  "evaluated_at": "2026-11-29 04:03 ET",
+  "duration": 12.1,
+  "spec_hash": "f4699bfad638043ebb232b921cb4f383054d9576d3f38e552af493a339229d6f",
+  "evaluated_at": "2026-12-10 02:06 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 Dexter easter egg: his apartment is here 👀' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "843675425c6e0bc0855a07b9215fdbfd5bbb9fbb44416b9afa4c27cbcad58485"
+  "video_sha256": "e56ba29cb5624a1ccd8fae4e35cc92bffce258cdb7027e5fbc88cc5c24323c91"
  },
  "gta6-skunk-ape-where:short:youtube-es": {
   "slug": "gta6-skunk-ape-where",

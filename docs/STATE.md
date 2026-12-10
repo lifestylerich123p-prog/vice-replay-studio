@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-09 01:15 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-10 02:10 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,9 +19,9 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-09 18:00 EN gta6-vintage-stanier [SCHEDULED]; 12-09 19:00 ES gta6-fuerza-gimnasios-es [SCHEDULED]; 12-10 08:00 EN gta6-black-bear-where [SCHEDULED]; 12-10 12:30 ES gta6-map-size-scale [SCHEDULED]; 12-10 18:00 EN gta6-car-dealership [SCHEDULED]; 12-10 19:00 ES gta6-mercado-pulgas-es [SCHEDULED]
+- next slots: 12-10 08:00 EN gta6-black-bear-where [SCHEDULED]; 12-10 12:30 ES gta6-map-size-scale [SCHEDULED]; 12-10 18:00 EN gta6-car-dealership [SCHEDULED]; 12-10 19:00 ES gta6-mercado-pulgas-es [SCHEDULED]; 12-11 08:00 EN gta6-dexter-apartment-map [AUTO_APPROVED]; 12-11 12:30 ES gta6-white-fox-where [AUTO_APPROVED]
 - held (6): 2026-12-13 12:30 PM ES gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni | 2026-12-12 8:00 AM EN gta6-ninja-turtles-where: Dec 1 phase 2: location conflicting (Dexerto: water treatment facility | 2026-12-16 12:30 PM ES gta6-fishing-pays: Dec 1 direct-read audit: catch-and-release rests on one independent so | 2026-12-14 8:00 AM EN gta6-map-spanish-words: Dec 8: the word meanings (balsero = rafter / 1994 rafters; riquezas =  ...
-- reserves: EN 6 / ES 6 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: EN needs 1, ES needs 1 [full check Dec 09 10:23 ET]
+- reserves: EN 7 / ES 6 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: ES needs 1 [full check Dec 09 14:42 ET]
 - weekly targets: week of Dec 07 17 set
 - unfinished tasks: 0
 - recent corrections: site:latest-patch -> Latest patch 1.003.000 = Title Update 930.087.001 ; site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G
@@ -32,16 +32,16 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-09T19:12 worker · wakeup 1vq86-l_KY0 gta6-fuerza-gimnasios-es es: verified public; comment posted
+- 2026-12-09T18:12 worker · wakeup KMB747OGgkQ gta6-vintage-stanier: verified public; comment posted
+- 2026-12-09T15:30 worker · inventory: momentum: none (winners interactive-map 5.0x, ps5-ssd 9.3x: no READY unbooked follow-up). Held: none due (tracker-promo Dec 19 / early-helicopter Dec 20 later). Reserves: built EN reserve gta6-snap-gun-how-to (candidate 
+- 2026-12-09T14:25 main · tiktok-files: Dec 10 TikTok files pushed to tiktok-files (6c9706a): black-bear-where EN, map-size-scale ES (re-rendered: the local copy was a stale 20 s render, upload is 14.8 s), car-dealership EN, mercado-pulgas-es ES; durations mat
+- 2026-12-09T13:40 main · daily-report: 1:05 PM report (Dec 9): approvals verify = only the held tattoo ES y5GdfhrwDvM (by design; calcheck's one line is the same item); sitecheck --live 0 problems/27 warnings; affscan --live 0 tagged/0 ambiguous; Gmail affili
+- 2026-12-09T13:35 main · instagram-queue: Instagram Dec 9 (1 PM drain): Reel https://www.instagram.com/reel/DgvMdqwTRNF/ posted; 3 Reels still queued, next due 6:05 PM ET (evening drain); cap/spacing enforced
 - 2026-12-09T12:42 worker · wakeup lXLnT5SN06Q gta6-nombres-espanol-mapa-es es: verified public; comment posted
 - 2026-12-09T10:50 worker · es-director: ES reserves eligible 8 (brief) / 6 (reserve list), calendar full; semantic-fixes: ES titles white-fox, skunk-ape, vercetti-portal already natural (main), skip-time-sleep title changed to natural phrase + re-rendered + ev
 - 2026-12-09T08:12 worker · wakeup EvXCsH-n8vc gta6-bank-vault-how: verified public; comment posted
 - 2026-12-09T03:50 worker · publish-run: verified (only held tattoo y5GdfhrwDvM private by design); uploaded+scheduled EN black-bear-where VFz0YZBT7gg (Dec 10 8AM), ES map-size-scale _4eMhXE17qU (12:30PM), EN car-dealership 6j7fonCRcvc (6PM), ES mercado-pulgas-
-- 2026-12-09T02:25 worker · nightly-prep: patchwatch quiet (only Online/leak headlines + non-Rockstar items, nothing changes our claims); fact re-checks done+stamped: black-bear-where EN Dec 10, car-dealership EN Dec 10, map-size-scale ES Dec 10, mercado-pulgas 
-- 2026-12-08T19:12 worker · wakeup CIfW98SSsJI gta6-dinero-del-loro-es es: verified public; comment posted
-- 2026-12-08T18:50 worker · wakeup WIjcIcp3jn4 gta6-atm-robbery-guide: verified public; comment posted
-- 2026-12-08T16:22 main · job-optimizations-check: job optimizations verified Dec 8: nightly-prep logged comment counts EN 0 / ES 0 (replies step ran); inventory logged 'momentum: none'; the retired 9:13 PM replies and 2:47 PM momentum scheduled tasks are still disabled 
-- 2026-12-08T16:35 main · growth-monetization: Dec 8 growth directive released (studio 65be43c, site ccb3877, live-verified): / and /es/ hreflang pair + sitecheck rule; ES popular list + map categories on both hubs; gift-guide match-your-console quick pick (baseline 
-- 2026-12-08T15:07 main · upgrades: Dec 8 upgrade pass (studio eae13b52 + site 8292a3b9 released, live-verified): patch-notes guides EN+ES now cover update 1.003.001 (4 sources) + live hubs; new patch-lag check (studio.site_stale.patch_version_warnings, al
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
