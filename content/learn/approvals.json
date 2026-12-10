@@ -7537,7 +7537,7 @@
   "slug": "gta6-black-bear-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:19 ET",
@@ -7670,6 +7670,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-10 8:00 AM ET"
+   ],
+   [
+    "2026-12-10 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -7687,7 +7693,8 @@
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "686f5637ef6d6214017323a85f8adc35fe7876627584080ab4ad644c8cb809f8",
-  "video_id": "VFz0YZBT7gg"
+  "video_id": "VFz0YZBT7gg",
+  "published_verified": "2026-12-10 08:10 ET"
  },
  "gta6-map-size-scale:short:youtube-en": {
   "slug": "gta6-map-size-scale",
