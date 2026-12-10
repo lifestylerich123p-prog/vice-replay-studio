@@ -1,0 +1,22 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-10 ~1:12 PM ET, last_7dT (videos created Dec 3 - Dec 10); the Social Media connector was not used",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-04T18:48:51",
+   "GTA 6: can you keep a stolen car? Here's how 🚗 Save this for when you play 📌 #gta6 #gtavi #gta6tips",
+   0,
+   26.82,
+   21.238,
+   0
+  ]
+ ],
+ "note": "Raw connector values. 1 row: the Dec 4 stolen-car post shows views 0 with a positive average watch time, so its views are unavailable (never 0). No TikTok post reported Dec 5-10 (owner posts by hand; the connector may also lag)."
+}

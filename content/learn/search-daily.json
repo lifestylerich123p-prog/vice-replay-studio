@@ -1,5 +1,5 @@
 {
- "covered_to": "2026-12-07",
+ "covered_to": "2026-12-08",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows)",
  "pages": {
   "/": {
@@ -87,6 +87,23 @@
     "clicks": 1,
     "impressions": 4,
     "position": 6.5
+   },
+   "2026-12-08": {
+    "clicks": 0,
+    "impressions": 6,
+    "position": 3.1667
+   }
+  },
+  "/gear/": {
+   "2026-11-26": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 4.0
+   },
+   "2026-12-07": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 2.0
    }
   },
   "/guides/gta-6-patch-notes/": {
@@ -198,6 +215,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 20.0
+   },
+   "2026-12-08": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 54.0
    }
   },
   "/links/": {
