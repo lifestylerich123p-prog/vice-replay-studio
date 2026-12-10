@@ -565,6 +565,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-10"
+  },
+  "pin:6j7fonCRcvc": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 6j7fonCRcvc",
+   "link": "https://studio.youtube.com/video/6j7fonCRcvc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Which car are you registering first? 🚗👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-10"
   }
  }
 }
