@@ -606,7 +606,8 @@
     }
    ],
    "read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ]
   },
   {
@@ -714,8 +715,45 @@
     }
    },
    "read_out": [
+    "24 h",
+    "72 h"
+   ],
+   "video_read_out": [
     "24 h"
-   ]
+   ],
+   "video_readouts": {
+    "24 h": {
+     "window": "2026-12-07..2026-12-08 PT",
+     "long": {
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": "n/a (0 views)"
+     },
+     "sources": {},
+     "related_from": {},
+     "shorts": {
+      "Wl6K3f5FtVU": {
+       "placement": "set (owner-reported Dec 7, #22 step 2)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "Z8jQK8nZ1cQ": {
+       "placement": "set (owner-reported Dec 7, #22 step 3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "yqlYG-kIQgI": {
+       "placement": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
+       "short_views": 78,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    }
+   }
   },
   {
    "id": "shops-guide-2026-12",
@@ -816,7 +854,10 @@
       }
      }
     }
-   }
+   },
+   "read_out": [
+    "24 h"
+   ]
   },
   {
    "id": "vehicles-guide-2026-12",

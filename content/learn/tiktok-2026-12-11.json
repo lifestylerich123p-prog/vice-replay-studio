@@ -1,0 +1,38 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-11 ~1:50 PM ET, last_7dT; the Social Media connector was not used",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-11T02:02:32",
+   "PS5 games can park on USB, but PS4 games get VIP parking 😂 #PS5 #PS4 #PlayStation #GamingTips",
+   0,
+   0,
+   17.216,
+   0
+  ],
+  [
+   "2026-12-11T01:54:42",
+   "PS5 storage full? Don’t delete the whole game yet 👀 Look for Customize and remove the add-ons you don’t use. Not every game supports it. #PS5 #PS5Tips #GamingTips",
+   0,
+   0,
+   16.513,
+   0
+  ],
+  [
+   "2026-12-11T01:51:09",
+   "Your PS5 SSD Might Not Fit 👀 Check the width and thickness with the heatsink installed before you buy. #PS5 #PS5SSD #GamingTips",
+   0,
+   2.37,
+   16.513,
+   0
+  ]
+ ],
+ "note": "Raw connector values. 3 rows, all owner-posted PS5 storage videos from Dec 10 8:51-9:02 PM ET (under a day old at pull time). Views 0 are not reported yet (connector lag), never read as 0; the SSD-fit post shows a positive average watch time with views 0, so its views are unavailable. Same minutes as the 3 Instagram Reels outside our queue on Dec 10 (8:53-9:03 PM ET): consistent with the owner cross-posting these TikToks to Instagram."
+}

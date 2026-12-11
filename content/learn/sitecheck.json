@@ -3,12 +3,7 @@
  "indexable": 100,
  "sitemap": 100,
  "weakly_linked": [],
- "problems": [
-  "expired dated item still on /es/guias/gta-6-lanzamiento-en-vivo/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it",
-  "expired dated item still on /guides/gta-6-launch-live/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it",
-  "live: expired dated item still on /guides/gta-6-launch-live/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it",
-  "live: expired dated item still on /es/guias/gta-6-lanzamiento-en-vivo/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it"
- ],
+ "problems": [],
  "warnings": [
   "no meta description on /e/aff/",
   "no meta description on /e/affrz/",
@@ -38,11 +33,8 @@
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
   "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
  ],
- "site_commit": "b5d4de768d6a",
+ "site_commit": "8f13683d4b0e",
  "live_checked": 14,
- "live_failed": [
-  "expired dated item still on /guides/gta-6-launch-live/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it",
-  "expired dated item still on /es/guias/gta-6-lanzamiento-en-vivo/ (ended 2026-12-10): rebuild the site, tools/site_guides.py drops it"
- ],
- "checked_at": "2026-12-11T18:12"
+ "live_failed": [],
+ "checked_at": "2026-12-11T18:20"
 }
