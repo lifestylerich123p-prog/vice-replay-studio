@@ -13,11 +13,17 @@
    "step": "render",
    "message": "Dec 11: switch-characters card src + descriptions to direct-read sources; rendered switch-characters + map-quiz; topicscan + locintel daily + re-verify loc-a03/a07/a12",
    "files": 12
+  },
+  {
+   "at": "2026-12-11T10:35:25.161495+00:00",
+   "step": "report",
+   "message": "Dec 11: rendered gta6-4-secrets + re-rendered switch-characters; QA 0 blockers",
+   "files": 4
   }
  ],
  "files": {
   "content/learn/evidence-reuse.jsonl": "647af8e89a5cfc414b4d1096907a7a7e10843639a6f44eaf3a8dd77ba03ecb53",
-  "content/learn/preflight-log.jsonl": "9a2585f6a83d9660050f08e97f97904a4c2a1d7ff364d40ba4ac5d2fc67ae562",
+  "content/learn/preflight-log.jsonl": "b9ca5fc23c78b8d27c6cde47bdfa687abc73f0e9d92d0b659bdfd667d59d769e",
   "content/learn/source-reads.jsonl": "92119521242383d20b1a5aaa0afec0d53ffde1659d747279f0ca01c6e2f9cae5",
   "episodes/gta6-4-secrets.json": "6a81bee8c2c218de4ec1e4ca9c9783998d2ab4cd65c8b0438bbb5d6e0c4980a6",
   "episodes/gta6-map-quiz-places.json": "0084bf9d9a4e71274978bd15dad8af14fe2ce7646742311fac29e6f02cdfeb90",
@@ -30,6 +36,9 @@
   "content/learn/topic-backlog.json": "204b348bc7b335f3abc6a46649b9e44c7dcc5c04c88ffa7eaf4cf8fd6263dc11",
   "content/research/2026-12-01/locations/loc-a03.json": "4a7461f1dff7d436ae285e535a1888074fbdd8ae5abc9cfe47942e336bc49932",
   "content/research/2026-12-01/locations/loc-a07.json": "f5a5781c1fc91ac9e38990a1543bbe000b2c16893977aa576164b3799870e5f5",
-  "content/research/2026-12-01/locations/loc-a12.json": "694b5a1575d52afbafdb75c5680e828051ef17a753f9eb6eed97b5957dab22e5"
+  "content/research/2026-12-01/locations/loc-a12.json": "694b5a1575d52afbafdb75c5680e828051ef17a753f9eb6eed97b5957dab22e5",
+  "content/learn/quota.json": "13f45ecebe35e69bf399a68ffc5de56dd5f22f1af4972f245cbcb97b80f02247",
+  "content/runs/daily-2026-12-11-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "b1ffdd3640fe771b11c00cbd83abb8c9a7a23c9d8a0813a7729b0e093c3b4542"
  }
 }
