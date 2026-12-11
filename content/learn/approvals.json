@@ -8125,7 +8125,7 @@
   "slug": "gta6-dexter-apartment-map",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -8228,6 +8228,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-11 8:00 AM ET"
+   ],
+   [
+    "2026-12-11 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8245,7 +8251,8 @@
    "title: 'GTA 6 Dexter easter egg: his apartment is here 👀' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "e56ba29cb5624a1ccd8fae4e35cc92bffce258cdb7027e5fbc88cc5c24323c91",
-  "video_id": "JnPmmVmyqgo"
+  "video_id": "JnPmmVmyqgo",
+  "published_verified": "2026-12-11 08:10 ET"
  },
  "gta6-skunk-ape-where:short:youtube-es": {
   "slug": "gta6-skunk-ape-where",
