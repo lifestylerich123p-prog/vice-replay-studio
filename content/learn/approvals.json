@@ -391,7 +391,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-26 13:16 ET",
@@ -530,6 +530,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-11 6:00 PM ET"
+   ],
+   [
+    "2026-12-11 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -545,7 +551,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "61d43ec12359d80498c3f161834c5911fa38a2bdeb31bdd0ff310a2e1bc5603b",
-  "video_id": "nklvEI0B65E"
+  "video_id": "nklvEI0B65E",
+  "published_verified": "2026-12-11 18:10 ET"
  },
  "gta6-ninja-turtles-where:short:youtube-es": {
   "slug": "gta6-ninja-turtles-where",
