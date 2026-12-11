@@ -3126,27 +3126,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-28: re-check within 2"
+   ],
+   [
+    "2026-12-11 10:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-11 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-11-28: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-03",
+   "2026-12-17",
    "12:30 PM"
   ],
-  "title": "GTA 6: el MAPA de los easter eggs, gratis 🥚 #GTA6 #Shorts",
+  "title": "Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6",
   "video": "output/gta6-map-easter-eggs-filter/gta6-map-easter-eggs-filter-short-es.mp4",
   "duration": 15.5,
-  "spec_hash": "0617952a705bf43cc5ddf2259862d5cf5278eb54b99321347b00e139df1a3282",
-  "evaluated_at": "2026-11-29 03:48 ET",
+  "spec_hash": "6ee7da596e3fd3abba1e5c838e2cc90874eb8c0ca094dab9d10c6016a4b63378",
+  "evaluated_at": "2026-12-11 10:25 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
    "facts last re-checked 2026-11-28: re-check within 2 days of the slot"
   ],
   "advice": [
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
    "title: 'GTA 6 easter eggs map: only the secrets, free 🥚' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "3faf75a375c8fe35642b28d409ee97f77e55af3d2369ebcec74b9c9b5272ff2d"
+  "video_sha256": "76cee47a1f873e734755347e66298fbf94a03c4c4225dd31fbb59c07f6f79200"
  },
  "gta6-tattoo-shops-where:short:youtube-es": {
   "slug": "gta6-tattoo-shops-where",
@@ -13118,5 +13135,105 @@
    "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "82dbd1c4f1dd3399033db097c5fdc9533bd829dfad047cc47189f68d73b21d23"
+ },
+ "gta6-switch-characters-how:short:youtube-es": {
+  "slug": "gta6-switch-characters-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-11 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 10:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "sources: gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 ind"
+   ],
+   [
+    "2026-12-11 10:29 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-11 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-17",
+   "7:00 PM"
+  ],
+  "title": "Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6",
+  "video": "output/gta6-switch-characters-how/gta6-switch-characters-how-short-es.mp4",
+  "duration": 25.3,
+  "spec_hash": "b79d4dc5d99761e94e5d45d53544054920f3c13cc3d5b26ad510f04cc1dc7a40",
+  "evaluated_at": "2026-12-11 10:29 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "6762a77395a7a2eb7d8bbcdb111cbd217145f348b7de686b39f5eeae162ea626"
+ },
+ "gta6-switch-characters-how:short:youtube-en": {
+  "slug": "gta6-switch-characters-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-11 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-11 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-18",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 how to switch characters 🔄 #GTA6 #Shorts",
+  "video": "output/gta6-switch-characters-how/gta6-switch-characters-how-short.mp4",
+  "duration": 21.5,
+  "spec_hash": "9cc871988dfc8a078acde8fa1b3905146ba359b4f0b9f6f66ec47c799d8b4d24",
+  "evaluated_at": "2026-12-11 10:29 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "b803cb6dd3e04b8881c09c58741ad9e7625626b758bed649ec0e4602ab634319"
  }
 }

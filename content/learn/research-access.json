@@ -524,10 +524,11 @@
    "server": null
   },
   "tweaktown.com": {
-   "status": "proxy-refused",
-   "http": 0,
-   "tested": "2026-12-06",
-   "server": null
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-11",
+   "server": null,
+   "via": "www.tweaktown.com"
   },
   "www.ibtimes.co.uk": {
    "status": "proxy-refused",
@@ -848,7 +849,7 @@
   "gamesradar.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-10",
+   "tested": "2026-12-11",
    "server": null,
    "via": "www.gamesradar.com"
   },
@@ -869,6 +870,32 @@
    "http": 0,
    "tested": "2026-12-10",
    "server": null
+  },
+  "keengamer.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-11",
+   "server": null
+  },
+  "gfinityesports.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-11",
+   "server": null
+  },
+  "powerpyx.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-11",
+   "server": null,
+   "via": "www.powerpyx.com"
+  },
+  "pcgamer.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-11",
+   "server": null,
+   "via": "www.pcgamer.com"
   }
  },
  "owner_change": {

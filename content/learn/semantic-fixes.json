@@ -298,7 +298,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: el MAPA de los easter eggs, gratis 🥚 #GTA6 #Shorts",
       "suggested_title": "Mapa de easter eggs de GTA 6, gratis 🥚 #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 11 ES director: ES title -> \"Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6\" (55 chars; 11 eggs = current site/map-pins.json count), ES re-rendered, evaluated (NEEDS_REVIEW only for the 2-day recheck)"
     },
     {
       "slug": "gta6-switch-characters-how",
@@ -313,7 +315,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: cómo CAMBIAR de personaje 🔄 #GTA6 #Shorts",
       "suggested_title": "Cómo cambiar de personaje en GTA 6 🔄 #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 11 ES director: ES title -> \"Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6\" (56 chars); ES+EN re-rendered; evaluated"
     },
     {
       "slug": "gta6-fast-travel-skip",
@@ -531,7 +535,9 @@
         "slot": "2026-12-17 7:00 PM",
         "fix_by": "2026-12-15",
         "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
-        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED",
+        "note": "Dec 11 ES director: claims re-read directly (PowerPyx, GamesRadar+, Game8, GTABase: 11/11 quotes); controls + Chapter 2 unlock now direct (4 readable sources), the reported Rob Nelson claim (PC Gamer/GamesRadar same group, TweakTown bot-protected) replaced by \"some missions limit switching\" (PowerPyx, GamesRadar, GTABase); EN description trimmed (no Rockstar attribution, no unverified tap line); both languages re-rendered, NEEDS_REVIEW only for the 2-day recheck"
       },
       {
         "slug": "gta6-switch-characters-how",
@@ -539,7 +545,9 @@
         "slot": "2026-12-18 6:00 PM",
         "fix_by": "2026-12-16",
         "blocker": "gameplay instruction without a directly read source (held) can't carry a material claim, even hedged: 'Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)' (needs 2 independent sources read directly that state it, an ",
-        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve"
+        "action": "needs a 2nd qualifying source (read directly, explicitly states it, independent); else hold + place a reserve",
+        "status": "FIXED",
+        "note": "Dec 11 ES director: claims re-read directly (PowerPyx, GamesRadar+, Game8, GTABase: 11/11 quotes); controls + Chapter 2 unlock now direct (4 readable sources), the reported Rob Nelson claim (PC Gamer/GamesRadar same group, TweakTown bot-protected) replaced by \"some missions limit switching\" (PowerPyx, GamesRadar, GTABase); EN description trimmed (no Rockstar attribution, no unverified tap line); both languages re-rendered, NEEDS_REVIEW only for the 2-day recheck"
       }
     ]
   }
