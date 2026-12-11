@@ -1,44 +1,5 @@
 {
- "at": "2026-12-10T19:37:45.245294+00:00",
+ "at": "2026-12-11T19:37:29.783788+00:00",
  "ratio_rule": 3.0,
- "winners": [
-  {
-   "platform": "youtube-en",
-   "id": "9TN_YeuP1Xk",
-   "title": "GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts",
-   "age_h": 78.6,
-   "views": 483,
-   "format": "other",
-   "slug": "gta6-interactive-map-howto",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 481,
-   "baseline": 116.5,
-   "baseline_n": 12,
-   "baseline_group": "same format",
-   "ratio": 4.1,
-   "family": "map",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "miami-la-perle",
-    "ocelot-jugular-where"
-   ],
-   "research_required": [
-    {
-     "key": "miami-la-perle",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status research",
-     "potential_score": 0.716
-    },
-    {
-     "key": "ocelot-jugular-where",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.645
-    }
-   ],
-   "related_existing": []
-  }
- ]
+ "winners": []
 }
