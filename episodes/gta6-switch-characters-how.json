@@ -20,10 +20,10 @@
  "title_rule": "search phrase first ('gta 6 how to switch characters'); answered on the site (gta-6-how-to) but no Short yet",
  "hook_type": "statement",
  "first_frame": "kinetic card 'SWITCH TO LUCIA' on a Vice City photo",
- "short_description": "How to switch characters in GTA 6: according to guides, hold Right on the D-pad and press R1 (PS5) or RB (Xbox). A quick tap of Right does something else, so hold it. Free switching opens in Chapter 2 (guides differ on the exact mission), and Rockstar has said story moments can lock it. No story spoilers.\n\nSources: KeenGamer, Gfinity, PowerPyx, PC Gamer, GamesRadar.\n\nMore GTA 6 how-tos at vicereplay.com (Guides).",
+ "short_description": "How to switch characters in GTA 6: according to guides, hold Right on the D-pad and press R1 (PS5) or RB (Xbox). Free switching opens in Chapter 2, after the mission Coffee Break, and Rockstar has said story moments can lock it. No story spoilers.\n\nSources: PowerPyx, GamesRadar, GTABase.\n\nMore GTA 6 how-tos at vicereplay.com (Guides).",
  "short_es": {
   "title": "GTA 6: cómo CAMBIAR de personaje 🔄 #GTA6 #Shorts",
-  "description": "Cómo cambiar de personaje en GTA 6: según las guías, mantén derecha en la cruceta y pulsa R1 (PS5) o RB (Xbox). El cambio libre se abre en el capítulo 2 (las guías no coinciden en la misión exacta). Fuentes: KeenGamer, Gfinity, PowerPyx, PC Gamer.",
+  "description": "Cómo cambiar de personaje en GTA 6: según las guías, mantén derecha en la cruceta y pulsa R1 (PS5) o RB (Xbox). El cambio libre se abre en el capítulo 2, después de la misión Coffee Break, y Rockstar dijo que la historia puede bloquearlo. Fuentes: PowerPyx, GamesRadar, GTABase.",
   "tags": [
    "GTA 6 cambiar personaje",
    "GTA 6 Lucia",
@@ -50,13 +50,14 @@
   "#gta6tips"
  ],
  "sources": [
-  "KeenGamer - How to switch between Jason and Lucia: https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/",
-  "Gfinity - How to switch between Jason & Lucia: https://www.gfinityesports.com/article/how-to-switch-between-jason-lucia-in-gta-6",
   "PowerPyx (GTA 6 guide): https://www.powerpyx.com/?p=370478",
   "PC Gamer - you can't swap whenever you want: https://www.pcgamer.com/games/grand-theft-auto/gta-6s-story-is-too-important-for-rockstar-to-let-you-swap-between-lucia-and-jason-whenever-you-want/",
-  "GamesRadar - switching limited by story progression: https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/"
+  "GamesRadar - switching limited by story progression: https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/",
+  "PowerPyx - How to switch between Lucia & Jason: https://www.powerpyx.com/?p=370478",
+  "GamesRadar - How to change between Jason and Lucia: https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+  "GTABase - How to play as Lucia (and switch characters): https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6"
  ],
- "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24). | Nov 29 main-chat review: opening line attributed (same Chapter 2 claim), unsourced 'a quick tap does something else' replaced by 'hold it, don't just tap it' (what the guides describe); controls + Chapter 2 re-checked (GFinity, PowerPyx, KeenGamer, SVG; exact mission differs, so only 'Chapter 2'). Nov 29: PC Gamer + GamesRadar are sister outlets (Future plc) so they now count once; TweakTown + Mein-MMO (Famitsu interview coverage) added as independent reporting.",
+ "facts_note": "Nov 29 web search (search summaries; fetches blocked, all hedged): hold D-pad Right + R1/RB (KeenGamer, Gfinity, PowerPyx, controls tables); free switching Chapter 2, exact mission disputed (Breakfast Run vs Coffee Break) -> just 'Chapter 2'; story can lock it (Rob Nelson via PC Gamer/GamesRadar). Pre-launch 'D-pad Down' claims ignored. Our site guide gta-6-how-to says the same (Nov 24). | Nov 29 main-chat review: opening line attributed (same Chapter 2 claim), unsourced 'a quick tap does something else' replaced by 'hold it, don't just tap it' (what the guides describe); controls + Chapter 2 re-checked (GFinity, PowerPyx, KeenGamer, SVG; exact mission differs, so only 'Chapter 2'). Nov 29: PC Gamer + GamesRadar are sister outlets (Future plc) so they now count once; TweakTown + Mein-MMO (Famitsu interview coverage) added as independent reporting. | Dec 11 daily run: controls + Chapter 2 (after Coffee Break) + story locks read directly on PowerPyx, GamesRadar (guide + Rob Nelson interview) and GTABase; quotes machine-verified; KeenGamer/Gfinity (unreadable here) dropped from cards and descriptions.",
  "claims": [
   {
    "claim": "Switch characters by holding D-pad Right and pressing R1 (PS5) / RB (Xbox)",
@@ -374,7 +375,7 @@
     "pink": [
      "Hold"
     ],
-    "src": "KeenGamer · Gfinity",
+    "src": "PowerPyx · GamesRadar",
     "seed": 322,
     "bg": "photo:media/official/vice-city-17.jpg"
    },
@@ -384,7 +385,7 @@
     "pink": [
      "Mantén"
     ],
-    "src": "KeenGamer · Gfinity",
+    "src": "PowerPyx · GamesRadar",
     "seed": 322,
     "bg": "photo:media/official/vice-city-17.jpg"
    }
@@ -401,7 +402,7 @@
     "pink": [
      "Chapter 2"
     ],
-    "src": "KeenGamer · PC Gamer",
+    "src": "PowerPyx · GamesRadar",
     "seed": 323,
     "bg": "photo:media/official/vice-city-27.jpg"
    },
@@ -411,7 +412,7 @@
     "pink": [
      "capítulo 2"
     ],
-    "src": "KeenGamer · PC Gamer",
+    "src": "PowerPyx · GamesRadar",
     "seed": 323,
     "bg": "photo:media/official/vice-city-27.jpg"
    }
@@ -445,7 +446,7 @@
    "headline": "JASON OR LUCIA?",
    "headline_es": "¿JASON O LUCIA?",
    "text": "Team Jason or Team Lucia? Comment, because",
-   "text_es": "¿Team Jason o Team Lucia? Comenta, porque",
+   "text_es": "¿Equipo Jason o equipo Lucia? Dímelo abajo, porque",
    "keep_media": true,
    "chart": {
     "type": "kinetic",

@@ -110,7 +110,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
 | 2026-11-24 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
 | 2026-11-24 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | short: KMB747OGgkQ |
-| 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | - |
+| 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | es short: PqW97ApTpx0 |
 | 2026-11-24 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
 | 2026-11-24 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo, es short: XoBFswmrvuQ |
 | 2026-11-24 | gta6-trading-cards | Short | GTA 6 Has 480 Trading Cards: How to Cash Them | - |

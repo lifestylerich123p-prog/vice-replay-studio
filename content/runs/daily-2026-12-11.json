@@ -7,14 +7,29 @@
    "step": "episode",
    "message": "Dec 11: claims ledgers for gta6-4-secrets (lines corrected to sources), gta6-map-quiz-places, gta6-switch-characters-how (direct reads)",
    "files": 6
+  },
+  {
+   "at": "2026-12-11T10:29:25.207145+00:00",
+   "step": "render",
+   "message": "Dec 11: switch-characters card src + descriptions to direct-read sources; rendered switch-characters + map-quiz; topicscan + locintel daily + re-verify loc-a03/a07/a12",
+   "files": 12
   }
  ],
  "files": {
   "content/learn/evidence-reuse.jsonl": "647af8e89a5cfc414b4d1096907a7a7e10843639a6f44eaf3a8dd77ba03ecb53",
-  "content/learn/preflight-log.jsonl": "265dc8d0ad0c69d921165ba9802193c5ae73b1ecc96fa02396d8bb88499cbdfd",
-  "content/learn/source-reads.jsonl": "5a7aebb74ca56a20227202989672f33d140179b2811c4734959d82f9446ab892",
+  "content/learn/preflight-log.jsonl": "9a2585f6a83d9660050f08e97f97904a4c2a1d7ff364d40ba4ac5d2fc67ae562",
+  "content/learn/source-reads.jsonl": "92119521242383d20b1a5aaa0afec0d53ffde1659d747279f0ca01c6e2f9cae5",
   "episodes/gta6-4-secrets.json": "6a81bee8c2c218de4ec1e4ca9c9783998d2ab4cd65c8b0438bbb5d6e0c4980a6",
   "episodes/gta6-map-quiz-places.json": "0084bf9d9a4e71274978bd15dad8af14fe2ce7646742311fac29e6f02cdfeb90",
-  "episodes/gta6-switch-characters-how.json": "9864ef7dd722bcb8ac1c6bea02b42f40268fef2736dab66418941bd9ac2e55ed"
+  "episodes/gta6-switch-characters-how.json": "a588c61e2304993638e72d055b08c919ab2fb22c666008d55c04d9ebf37f2ac9",
+  "content/INDEX.md": "ed420d45cdedb88ac5d44d7b28bdca16f4ff15786bed6bd2ce9d62e76a359303",
+  "content/learn/location-registry.json": "863f6d857ff9075413ad8da8a805922c98522f9a6152f2b1456eb737cd1aa653",
+  "content/learn/locintel-changes.jsonl": "4e37fde8ee4867aefdbad7851109413810ed31b2e8ddcb915a77d16d311a6785",
+  "content/learn/locintel-state.json": "9a95e975ca66c6ddd7e6c4d9cf437330e2a1f660003b446d17c084de069c311a",
+  "content/learn/pronounce-cache.json": "583b7813402034cc7fa781f28038ee91985b357876a66d4769367891d57bd481",
+  "content/learn/topic-backlog.json": "204b348bc7b335f3abc6a46649b9e44c7dcc5c04c88ffa7eaf4cf8fd6263dc11",
+  "content/research/2026-12-01/locations/loc-a03.json": "4a7461f1dff7d436ae285e535a1888074fbdd8ae5abc9cfe47942e336bc49932",
+  "content/research/2026-12-01/locations/loc-a07.json": "f5a5781c1fc91ac9e38990a1543bbe000b2c16893977aa576164b3799870e5f5",
+  "content/research/2026-12-01/locations/loc-a12.json": "694b5a1575d52afbafdb75c5680e828051ef17a753f9eb6eed97b5957dab22e5"
  }
 }
