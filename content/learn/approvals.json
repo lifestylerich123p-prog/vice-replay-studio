@@ -2947,7 +2947,7 @@
   "slug": "gta6-silent-hill-hotel",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 03:53 ET",
@@ -3002,6 +3002,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-12-11 02:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 02:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -3010,16 +3028,13 @@
   ],
   "title": "GTA 6 Silent Hill easter egg + safe code 🌫️ #GTA6 #Shorts",
   "video": "output/gta6-silent-hill-hotel/gta6-silent-hill-hotel-short.mp4",
-  "duration": 16.3,
-  "spec_hash": "cef9410a2c638badd47d031855b977c5446e9cf8f73262203dd5279d6c13e2ef",
-  "evaluated_at": "2026-11-29 03:48 ET",
+  "duration": 15.4,
+  "spec_hash": "47d32150b0185aac7978d17734b461375fb2251bc6cf9b5d897f0a2f11288827",
+  "evaluated_at": "2026-12-11 02:07 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "6cc13ddbcaeac23f3e61d58dfcb436c4036b255bf0fbf0d8d3f66cda0cc061d7"
+  "video_sha256": "21d0805e2fa0646839982815dabbf791ffd5f893946c1c4042dd3e15c796b71b"
  },
  "gta6-map-easter-eggs-filter:short:youtube-es": {
   "slug": "gta6-map-easter-eggs-filter",
@@ -8205,7 +8220,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8260,24 +8275,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-11 02:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 02:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 02:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-12",
    "12:30 PM"
   ],
-  "title": "GTA 6: el PIE GRANDE existe y aquí se busca 🦍 #GTA6 #Shorts",
+  "title": "Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6",
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short-es.mp4",
-  "duration": 15.5,
-  "spec_hash": "ef0322ef85237aeda2d343a79bef62af3c3bc3cd821581dc07284372cc6a53a9",
-  "evaluated_at": "2026-11-29 04:03 ET",
+  "duration": 15.7,
+  "spec_hash": "dc8eceb9976de355c310f0114b0e2a00b6ddca8e41d5202a2d4bca4f7a3571e7",
+  "evaluated_at": "2026-12-11 02:08 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "8cfacac4c83087a11469b64fc1293c0979bc71f60c456a89e00c5edb20eb6d85"
+  "video_sha256": "ec289260f85c1ea14024cb28dfacac06e34d54c807c198a218eb4901750bce56"
  },
  "gta6-vercetti-portal:short:youtube-en": {
   "slug": "gta6-vercetti-portal",
@@ -8361,7 +8391,7 @@
   "slug": "gta6-vercetti-portal",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8416,24 +8446,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-11 02:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 02:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 02:10 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-12",
    "7:00 PM"
   ],
-  "title": "GTA 6 esconde un PORTAL al Vice City de 2002 🌴 #GTA6 #Shorts",
+  "title": "¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un portal #GTA6",
   "video": "output/gta6-vercetti-portal/gta6-vercetti-portal-short-es.mp4",
-  "duration": 18.2,
-  "spec_hash": "d4a708c59a4804b5a3440dcc809f8b733121ea8ad61a0772659d34c6866d7fe6",
-  "evaluated_at": "2026-11-29 04:03 ET",
+  "duration": 22.5,
+  "spec_hash": "36f625ec5feb2c8ba74c7ef661639ea9869d7bf22e0ae655a64aef614aa3546b",
+  "evaluated_at": "2026-12-11 02:10 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "0bf29eb8416e5cfc2941431eba518cc24a506d3fc6de646105934fd5826a5fc7"
+  "video_sha256": "9be5478247e66c061f789110f887e41c4828d09e777ed120e85a198519b715f3"
  },
  "gta6-map-spanish-words:short:youtube-en": {
   "slug": "gta6-map-spanish-words",
