@@ -25,7 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | - |
+| 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | - |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
@@ -80,7 +80,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | es short: 2W1-Kq9EaXc |
 | 2026-11-26 | gta6-tattoo-shops-where | Short | GTA 6 Tattoo Shop Locations: All 11 and Where to Start | short: 3BaP7cJUbNI, es short: y5GdfhrwDvM |
 | 2026-11-26 | gta6-special-cars-tier-list | Short | GTA 6's Special Cars, Ranked | - |
-| 2026-11-26 | gta6-silent-hill-hotel | Short | GTA 6 Silent Hill Easter Egg: Marbelle Hotel Location and Safe Code | es short: UICiUaDoCDg |
+| 2026-11-26 | gta6-silent-hill-hotel | Short | GTA 6 Silent Hill Easter Egg: Marbelle Hotel Location and Safe Code | short: nNZJRpb-oes, es short: UICiUaDoCDg |
 | 2026-11-26 | gta6-sell-jewelry-where | Short | GTA 6: Where to Sell Jewelry (Best Fence) | short: tvpqPOgIyJY |
 | 2026-11-26 | gta6-sahara-arena-where | Short | GTA 6 Sahara Arena: where it is and the real Miami arena behind it | short: ZLwBq7i72Hs |
 | 2026-11-26 | gta6-nombres-espanol-mapa-es | Short | GTA 6: los lugares con nombre en español del mapa | es short: lXLnT5SN06Q |
@@ -117,7 +117,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-sunken-treasure | Short | GTA 6 Sunken Treasure: Easy Early Money | short: Ocu-HYE9Ygw |
 | 2026-11-24 | gta6-stunt-jumps | Short | GTA 6 Stunt Jumps: 130 of Them, and How to Find Them | - |
 | 2026-11-24 | gta6-stream-wars | video | GTA 6 Stream Wars: IShowSpeed vs Everyone (Real Numbers) | news: fmE0eA1ayf4 |
-| 2026-11-24 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | short: nklvEI0B65E |
+| 2026-11-24 | gta6-skunk-ape-where | Short | Where to Find GTA 6's Bigfoot | short: nklvEI0B65E, es short: IPPeEUzHTDk |
 | 2026-11-24 | gta6-shoe-store-where | Short | GTA 6 Shoe Store: Where to Buy Shoes | short: CGAd-LB82d4, es short: WvWchuwOPws |
 | 2026-11-24 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
 | 2026-11-24 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | short: iUMOzeRaG7A |

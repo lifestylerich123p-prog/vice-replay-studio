@@ -2947,7 +2947,7 @@
   "slug": "gta6-silent-hill-hotel",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 03:53 ET",
@@ -3020,6 +3020,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-11 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-12 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -3030,11 +3060,12 @@
   "video": "output/gta6-silent-hill-hotel/gta6-silent-hill-hotel-short.mp4",
   "duration": 15.4,
   "spec_hash": "47d32150b0185aac7978d17734b461375fb2251bc6cf9b5d897f0a2f11288827",
-  "evaluated_at": "2026-12-11 02:07 ET",
+  "evaluated_at": "2026-12-11 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "21d0805e2fa0646839982815dabbf791ffd5f893946c1c4042dd3e15c796b71b"
+  "video_sha256": "21d0805e2fa0646839982815dabbf791ffd5f893946c1c4042dd3e15c796b71b",
+  "video_id": "nNZJRpb-oes"
  },
  "gta6-map-easter-eggs-filter:short:youtube-es": {
   "slug": "gta6-map-easter-eggs-filter",
@@ -8220,7 +8251,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8293,6 +8324,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:48 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-11 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-12 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -8303,11 +8364,12 @@
   "video": "output/gta6-skunk-ape-where/gta6-skunk-ape-where-short-es.mp4",
   "duration": 15.7,
   "spec_hash": "dc8eceb9976de355c310f0114b0e2a00b6ddca8e41d5202a2d4bca4f7a3571e7",
-  "evaluated_at": "2026-12-11 02:08 ET",
+  "evaluated_at": "2026-12-11 03:48 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "ec289260f85c1ea14024cb28dfacac06e34d54c807c198a218eb4901750bce56"
+  "video_sha256": "ec289260f85c1ea14024cb28dfacac06e34d54c807c198a218eb4901750bce56",
+  "video_id": "IPPeEUzHTDk"
  },
  "gta6-vercetti-portal:short:youtube-en": {
   "slug": "gta6-vercetti-portal",
@@ -8391,7 +8453,7 @@
   "slug": "gta6-vercetti-portal",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8464,6 +8526,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-12 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -8474,11 +8566,12 @@
   "video": "output/gta6-vercetti-portal/gta6-vercetti-portal-short-es.mp4",
   "duration": 22.5,
   "spec_hash": "36f625ec5feb2c8ba74c7ef661639ea9869d7bf22e0ae655a64aef614aa3546b",
-  "evaluated_at": "2026-12-11 02:10 ET",
+  "evaluated_at": "2026-12-11 03:51 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "9be5478247e66c061f789110f887e41c4828d09e777ed120e85a198519b715f3"
+  "video_sha256": "9be5478247e66c061f789110f887e41c4828d09e777ed120e85a198519b715f3",
+  "video_id": "PqW97ApTpx0"
  },
  "gta6-map-spanish-words:short:youtube-en": {
   "slug": "gta6-map-spanish-words",
@@ -12890,7 +12983,7 @@
   "slug": "gta6-game-awards-goty-win",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-10 23:46 ET",
@@ -12927,6 +13020,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-11 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-11 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-11 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-12 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -12937,13 +13060,14 @@
   "video": "output/gta6-game-awards-goty-win/gta6-game-awards-goty-win-short.mp4",
   "duration": 15.9,
   "spec_hash": "bb0158575d8e239ca6e74764bfb1a4f608852cd2f6b02e4c6126c345783679aa",
-  "evaluated_at": "2026-12-10 23:46 ET",
+  "evaluated_at": "2026-12-11 03:50 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "5a5e9e760dcadf78ddeccf8cfc71ff1c9a5d808c9c948bca2c4cfe0dada2ee4d"
+  "video_sha256": "c5ffb006cbc4b0c468207bd214fb668359a818e6cdddf43885cd9d4ba6d4fe0d",
+  "video_id": "Gz3qqmgAV9I"
  },
  "gta6-game-awards-goty-win:short:youtube-es": {
   "slug": "gta6-game-awards-goty-win",
