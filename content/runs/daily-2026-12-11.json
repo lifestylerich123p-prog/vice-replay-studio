@@ -1,0 +1,20 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-11",
+ "checkpoints": [
+  {
+   "at": "2026-12-11T10:16:56.317800+00:00",
+   "step": "episode",
+   "message": "Dec 11: claims ledgers for gta6-4-secrets (lines corrected to sources), gta6-map-quiz-places, gta6-switch-characters-how (direct reads)",
+   "files": 6
+  }
+ ],
+ "files": {
+  "content/learn/evidence-reuse.jsonl": "647af8e89a5cfc414b4d1096907a7a7e10843639a6f44eaf3a8dd77ba03ecb53",
+  "content/learn/preflight-log.jsonl": "265dc8d0ad0c69d921165ba9802193c5ae73b1ecc96fa02396d8bb88499cbdfd",
+  "content/learn/source-reads.jsonl": "5a7aebb74ca56a20227202989672f33d140179b2811c4734959d82f9446ab892",
+  "episodes/gta6-4-secrets.json": "6a81bee8c2c218de4ec1e4ca9c9783998d2ab4cd65c8b0438bbb5d6e0c4980a6",
+  "episodes/gta6-map-quiz-places.json": "0084bf9d9a4e71274978bd15dad8af14fe2ce7646742311fac29e6f02cdfeb90",
+  "episodes/gta6-switch-characters-how.json": "9864ef7dd722bcb8ac1c6bea02b42f40268fef2736dab66418941bd9ac2e55ed"
+ }
+}

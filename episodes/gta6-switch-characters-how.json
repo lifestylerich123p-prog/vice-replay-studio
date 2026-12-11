@@ -70,6 +70,38 @@
    "confidence": "medium",
    "evidence": [
     {
+     "url": "https://www.powerpyx.com/?p=370478",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "hold D-Pad Right + R1/RB",
+     "quote": "by holding D-Pad Right and R1/RB",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "dba47ed235fe1e00"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "hold right on d-pad + R1/RB",
+     "quote": "hold right on the d-pad and press R1/RB to switch between the characters",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "a1fb9242e14201f1"
+     }
+    },
+    {
      "url": "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/",
      "type": "guide",
      "published": null,
@@ -83,14 +115,6 @@
      "published": null,
      "checked": "search-summary",
      "supports": "hold Right on the D-pad, R1/RB",
-     "copies": null
-    },
-    {
-     "url": "https://www.powerpyx.com/?p=370478",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "partner menu on Right",
      "copies": null
     }
    ]
@@ -109,6 +133,54 @@
    "confidence": "medium",
    "evidence": [
     {
+     "url": "https://www.powerpyx.com/?p=370478",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "unlocks in Chapter 2 after Coffee Break",
+     "quote": "Later in Chapter 2, after Main Mission: Coffee Break , you unlock the ability to switch between Lucia and Jason",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "dba47ed235fe1e00"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "available after a Chapter 2 milestone",
+     "quote": "The option will become available once you hit a certain milestone in Chapter 2",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "a1fb9242e14201f1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "free switching after Coffee Break (a Chapter 2 mission per GTABase's mission page)",
+     "quote": "After Coffee Break, you can freely switch between Jason and Lucia",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "e71291a3f6012674"
+     }
+    },
+    {
      "url": "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/",
      "type": "guide",
      "published": null,
@@ -123,19 +195,11 @@
      "checked": "search-summary",
      "supports": "Chapter 2 mission unlock",
      "copies": null
-    },
-    {
-     "url": "https://www.powerpyx.com/?p=370478",
-     "type": "guide",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "switching comes later in Chapter 2 (after Coffee Break); guides differ on the exact mission",
-     "copies": null
     }
    ]
   },
   {
-   "claim": "Story moments can block switching (Rockstar's Rob Nelson)",
+   "claim": "Switching isn't always available: story moments and some missions block it (Rockstar's Rob Nelson; guides)",
    "material": true,
    "kind": "reporting",
    "keywords": [
@@ -145,19 +209,59 @@
    "confidence": "medium",
    "evidence": [
     {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/",
+     "type": "news",
+     "published": "2026-08-31",
+     "checked": "direct",
+     "supports": "Rob Nelson (Rockstar North) via Famitsu, translated by GamesRadar+",
+     "quote": "During the story, there are times where you can't switch from one character for some reason",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "829180ae4101c7ce"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=370478",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "switching not always available",
+     "quote": "Note that in some situations this isn’t available",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "dba47ed235fe1e00"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "restrictions on swapping",
+     "quote": "There are infrequent restrictions to swapping characters in GTA 6",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "a1fb9242e14201f1"
+     }
+    },
+    {
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-story-is-too-important-for-rockstar-to-let-you-swap-between-lucia-and-jason-whenever-you-want/",
      "type": "news",
      "published": null,
      "checked": "search-summary",
      "supports": "Rob Nelson: limited by story progression",
-     "copies": null
-    },
-    {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/",
-     "type": "news",
-     "published": null,
-     "checked": "search-summary",
-     "supports": "Rockstar: not whenever you want",
      "copies": null
     },
     {
