@@ -1973,5 +1973,64 @@
   "heard": "Se lo mereciera, dime, ¿por qué?",
   "match": 0.55,
   "terms": {}
+ },
+ "2894524e8da91227": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, GTA seis no te deja cambiar de personaje al empezar. Así es cuándo.",
+  "heard": "Según las fuentes, que te haces no te deja cambiar de personaje al empezar, así es cuando",
+  "match": 0.85,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "3a2b3e893c28f01b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes: mantén derecha en la cruceta y pulsa R1 o RB.",
+  "heard": "Según las fuentes, mantén derecha en la cruzeta y pulsa R1RB.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "5e0688d3c0c1e5b9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantenlo, no lo toques solo una vez.",
+  "heard": "Manténlo, no lo toques solo una vez.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "80b409de3b67e43c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, se abre en el capítulo dos, y la historia podría bloquearlo.",
+  "heard": "Según las fuentes, se abre en el capítulo 2 y la historia podría bloquearlo.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "a7d3473e04c6a87c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: el lado de Lucía vale la espera.",
+  "heard": "Nuestra opinión, el lado de Lucira vale la espera.",
+  "match": 0.89,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "bb49c5f26478baaa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Team Yéison o Team Lucía? Comenta, porque",
+  "heard": "Te am Jason o te am Lucida. Comenta. ¿Por qué?",
+  "match": 0.35,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "90cef43347abbea1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Equipo Yéison o equipo Lucía? Dímelo abajo, porque",
+  "heard": "Equipo Jason, Equipo Lucida. Dímelo abajo, ¿Por qué?",
+  "match": 0.62,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
  }
 }

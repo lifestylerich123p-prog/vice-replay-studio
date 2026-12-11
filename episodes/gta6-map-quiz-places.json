@@ -20,10 +20,10 @@
   "GTA 6 quiz: where in Leonida is this? #GTA6 #Shorts",
   "GTA 6 map quiz: most fans miss number 3 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 map quiz: three of Rockstar's official screenshots, one from each region. Guess the place, then we zoom Rockstar's official Leonida map to it: the Leonida Keys, Mount Kalaga National Park and Port Gellhorn. Score yourself out of 3. Sources: Rockstar Games (official site, screenshots and map), GamesRadar, PC Gamer, Beebom.",
+ "short_description": "GTA 6 map quiz: three of Rockstar's official screenshots, one from each region. Guess the place, then we zoom Rockstar's official Leonida map to it: the Leonida Keys, Mount Kalaga National Park and Port Gellhorn. Score yourself out of 3. Sources: Rockstar Games (official screenshots and map), GamesRadar, PC Gamer.",
  "short_es": {
   "title": "QUIZ del mapa de GTA 6: ¿dónde es esto? 🗺️ #GTA6 #Shorts",
-  "description": "Quiz del mapa de GTA 6: tres capturas oficiales de Rockstar, una por región. Adivina el lugar y después lo marcamos en el mapa oficial de Leonida: Leonida Keys, Mount Kalaga y Port Gellhorn. Fuentes: Rockstar Games, GamesRadar, PC Gamer, Beebom.",
+  "description": "Quiz del mapa de GTA 6: tres capturas oficiales de Rockstar, una por región. Adivina el lugar y después lo marcamos en el mapa oficial de Leonida: Leonida Keys, Mount Kalaga y Port Gellhorn. Fuentes: Rockstar Games, GamesRadar, PC Gamer.",
   "tags": [
    "GTA 6 español",
    "quiz GTA 6",
@@ -58,8 +58,7 @@
   "Rockstar Games - Grand Theft Auto VI official site (Leonida's regions): https://www.rockstargames.com/VI",
   "Rockstar Games - official screenshots and Leonida map (downloads): https://www.rockstargames.com/VI/downloads",
   "GamesRadar - Every GTA 6 location revealed: https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
-  "PC Gamer - Charting the GTA 6 map: https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
-  "Beebom - All GTA 6 locations in Leonida: https://beebom.com/gta-6-locations/"
+  "PC Gamer - Charting the GTA 6 map: https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
  ],
  "facts_note": "Region names and which screenshot shows which region come from Rockstar's official site/downloads (files named by region); the six regions are listed the same way by GamesRadar, PC Gamer and Beebom. The Keys pin sits on Key Lento (the region name itself isn't a pin in studio/mappins).",
  "short": [
@@ -246,14 +245,14 @@
     "at": "Port Gellhorn",
     "label": "Port Gellhorn",
     "n": 3,
-    "src": "Rockstar · Beebom"
+    "src": "Rockstar · PC Gamer"
    },
    "chart_es": {
     "type": "map",
     "at": "Port Gellhorn",
     "label": "Port Gellhorn",
     "n": 3,
-    "src": "Rockstar · Beebom"
+    "src": "Rockstar · PC Gamer"
    }
   },
   {
@@ -285,5 +284,140 @@
     "seed": 45
    }
   }
- ]
+ ],
+ "claims": [
+  {
+   "claim": "The three quiz pictures are Rockstar's official screenshots of the Leonida Keys, Mount Kalaga and Port Gellhorn",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "official GTA 6 shots",
+    "Leonida Keys",
+    "Mount Kalaga",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": "2026-11-04",
+     "checked": "visual",
+     "supports": "Rockstar's screenshot pack sections (file names kept as Rockstar named them, content/owner.md): leonida-keys-01, mount-kalaga-04, port-gellhorn-06; viewed Dec 11: seaplane over the Keys bridge, red-cliff canyon highway, sunset trailer town",
+     "copies": null,
+     "accessed": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "claim": "Mount Kalaga National Park is a GTA 6 region",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Mount Kalaga National Park"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": "2026-11-04",
+     "checked": "visual",
+     "supports": "MOUNT KALAGA printed on Rockstar's official Leonida map (studio.mappins.PLACES)",
+     "copies": null,
+     "accessed": "2026-12-11"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+     "type": "guide",
+     "published": "2025-05-06",
+     "checked": "direct",
+     "supports": "region list: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park",
+     "quote": "Mount Kalaga National Park",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "a1cad7a22d037d21"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+     "type": "guide",
+     "published": "2025-05-13",
+     "checked": "direct",
+     "supports": "Mount Kalaga National Park, Lummox County",
+     "quote": "Lummox County Mount Kalaga National Park",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "98a375561211d820"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Leonida Keys and Port Gellhorn are GTA 6 regions",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "The Leonida Keys",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": "2026-11-04",
+     "checked": "visual",
+     "supports": "PORT GELLHORN and KEY LENTO (in the Keys) printed on Rockstar's official map; Rockstar's pack section 'Leonida Keys'",
+     "copies": null,
+     "accessed": "2026-12-11"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+     "type": "guide",
+     "published": "2025-05-06",
+     "checked": "direct",
+     "supports": "region list",
+     "quote": "Vice City Leonida Keys Grassrivers Port Gellhorn",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "a1cad7a22d037d21"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+     "type": "guide",
+     "published": "2025-05-13",
+     "checked": "direct",
+     "supports": "Port Gellhorn, Kelly County",
+     "quote": "Kelly County Port Gellhorn",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-11",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-11",
+      "sha": "98a375561211d820"
+     }
+    }
+   ]
+  }
+ ],
+ "hook_type": "question",
+ "first_frame": "kinetic card 'NAME THESE 3 GTA 6 PLACES' on the official Leonida Keys screenshot (quiz format: experiment-type question opener)"
 }
