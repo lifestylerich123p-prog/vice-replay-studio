@@ -4183,7 +4183,7 @@
   "slug": "gta6-white-fox-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:57 ET",
@@ -4298,6 +4298,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-11 12:30 PM ET"
+   ],
+   [
+    "2026-12-11 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -4313,7 +4319,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "7fcbeeefabcb31a3321868de1c6b02a02aed5458eb99c81a6dfe3598396f3d40",
-  "video_id": "OGRl6McD_WY"
+  "video_id": "OGRl6McD_WY",
+  "published_verified": "2026-12-11 12:40 ET"
  },
  "gta6-mapa-oficial-es:short:youtube-es": {
   "slug": "gta6-mapa-oficial-es",
