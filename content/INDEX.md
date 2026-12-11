@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | - |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | - |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |

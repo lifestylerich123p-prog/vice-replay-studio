@@ -1093,9 +1093,10 @@
     "6:00 PM"
    ],
    "es": [
-    "2026-12-14",
-    "7:00 PM"
-   ]
+    "2026-12-25",
+    "12:30 PM"
+   ],
+   "moved_by": "2026-12-11: studio.schedule gave 2026-12-14 7:00 PM to gta6-game-awards-goty-win (timely, experimental); this one is experimental (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-ps5-pro-worth-it-buy",
@@ -1265,10 +1266,11 @@
    "slug": "gta6-xbox-storage-know-first",
    "item": "short",
    "en": [
-    "2026-12-12",
+    "2026-12-25",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-02"
+   "from_reserve": "2026-12-02",
+   "moved_by": "2026-12-11: studio.schedule gave 2026-12-12 8:00 AM to gta6-game-awards-goty-win (timely, experimental); this one is experimental (over target) and wasn't uploaded yet"
   },
   {
    "slug": "gta6-ps5-ssd-equivocado-es",
@@ -1412,6 +1414,18 @@
     "8:00 AM"
    ],
    "from_reserve": "2026-12-08"
+  },
+  {
+   "slug": "gta6-game-awards-goty-win",
+   "item": "short",
+   "en": [
+    "2026-12-12",
+    "8:00 AM"
+   ],
+   "es": [
+    "2026-12-14",
+    "7:00 PM"
+   ]
   }
  ],
  "paused": [

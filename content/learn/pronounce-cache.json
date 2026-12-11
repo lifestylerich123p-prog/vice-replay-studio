@@ -1927,5 +1927,51 @@
   "heard": "Encontraste a Moses. Dímelo abajo. ¿Por qué?",
   "match": 0.77,
   "terms": {}
+ },
+ "f4123ee3deb4a283": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis ganó el Juego del Año en The Game Awards.",
+  "heard": "que te A6 ganó el juego del año en Tegame Awards.",
+  "match": 0.64,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "099ec8391294fc4d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "También ganó Mejor Dirección, Narrativa, Banda Sonora, Diseño de Audio, Actuación y Acción y Aventura.",
+  "heard": "también ganó mejor dirección, narrativa, banda sonora, diseño de audio, actuación y dacción y aventura.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "8fa2c434bd674f41": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ganó siete de sus ocho nominaciones. Su única derrota: Dirección de Arte, ante Zelda.",
+  "heard": "Cano 7 de sus pocho nominaciones, su única derrota, dirección de arte, ante Zelda.",
+  "match": 0.79,
+  "terms": {}
+ },
+ "4bf5d45ec46370e8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo merecía? Dime, porque",
+  "heard": "Lo merecí la, dime, ¿por qué?",
+  "match": 0.4,
+  "terms": {}
+ },
+ "1e2b0d1c66af84e3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis ganó el premio al Juego del Año.",
+  "heard": "que TH -6 ganó el premio al juego del año.",
+  "match": 0.74,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "affc80f51af79872": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se lo merecía? Dime, porque",
+  "heard": "Se lo mereciera, dime, ¿por qué?",
+  "match": 0.55,
+  "terms": {}
  }
 }

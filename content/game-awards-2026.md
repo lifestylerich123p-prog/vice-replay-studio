@@ -34,6 +34,20 @@ Owner asked Nov 23 ("1,2,4"). Facts checked Nov 23 in 2+ sources each; **re-chec
   four daily slots kept), and generic news/prediction Shorts are outside the map/how-to plan.
 - Results night (Dec 10) runs unchanged under its own scheduled run and every publishing check.
 
+## Results night (Dec 10, run 11:20 PM ET - 12:10 AM)
+- **GTA VI won Game of the Year** and 7 of its 8 nominations (GOTY, Game Direction, Narrative, Score and Music, Audio Design,
+  Performance for Manni L. Perez, Action/Adventure). Only loss: **Best Art Direction -> The Legend of Zelda: Ocarina of Time**.
+  Polygon: it also won the separate fan-voted award (Players' Voice), which explains VGC's "8 awards" lede.
+- Read directly Dec 11 ~04:30-04:55 UTC: VGC complete list + Polygon (quotes machine-verified by studio.sourcecheck), Kotaku list
+  (read by curl; its page blocks the studio checker, so not counted). thegameawards.com is proxy-refused here; its search
+  snapshot still showed nominees only, so the official-list condition of the routine could not be met.
+- Short `gta6-game-awards-goty-win` (template A): ledger CORROBORATED, ship + check.jpg ok, vice publish no blockers,
+  approvals tests 1070 passed. **Not posted with --now** (official list unreadable); booked through the gate instead:
+  EN Fri Dec 12 8:00 AM (AUTO_APPROVED; moved the experimental xbox-storage Short to Dec 25), ES Mon Dec 14 7:00 PM
+  (moved skip-time-sleep to Dec 25; needs its re-check within 2 days of the slot), Instagram Reel queued Dec 12 08:05.
+- Not done tonight (routine: no scorecard Short, no long video): winners on the website guides (plan line above) left to
+  the daily run.
+
 ## Schedule
 | When (ET) | What | Status |
 |---|---|---|

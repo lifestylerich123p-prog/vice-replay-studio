@@ -34,13 +34,13 @@
   "www.gamespot.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-01",
+   "tested": "2026-12-10",
    "server": null
   },
   "www.ign.com": {
-   "status": "readable",
-   "http": 200,
-   "tested": "2026-12-06",
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-10",
    "server": null
   },
   "www.dexerto.com": {
@@ -52,7 +52,7 @@
   "www.videogameschronicle.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-10",
    "server": null
   },
   "www.pcgamer.com": {
@@ -70,7 +70,7 @@
   "kotaku.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-10",
    "server": null
   },
   "www.gamesradar.com": {
@@ -94,7 +94,7 @@
   "www.polygon.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-01",
+   "tested": "2026-12-10",
    "server": null
   },
   "www.eurogamer.net": {
@@ -310,7 +310,7 @@
   "www.npr.org": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-08",
+   "tested": "2026-12-10",
    "server": null
   },
   "www.miamiherald.com": {
@@ -851,6 +851,24 @@
    "tested": "2026-12-10",
    "server": null,
    "via": "www.gamesradar.com"
+  },
+  "thegameawards.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-10",
+   "server": null
+  },
+  "variety.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-10",
+   "server": null
+  },
+  "www.theverge.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-10",
+   "server": null
   }
  },
  "owner_change": {

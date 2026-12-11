@@ -12840,5 +12840,107 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3bff5a97ceab87da3a1c60e4f99f10f5c5f42cea11b26551b681c967edbc6f07"
+ },
+ "gta6-game-awards-goty-win:short:youtube-en": {
+  "slug": "gta6-game-awards-goty-win",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-10 23:46 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-12",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 wins Game of the Year at The Game Awards 2026 #GTA6 #Shorts",
+  "video": "output/gta6-game-awards-goty-win/gta6-game-awards-goty-win-short.mp4",
+  "duration": 15.9,
+  "spec_hash": "bb0158575d8e239ca6e74764bfb1a4f608852cd2f6b02e4c6126c345783679aa",
+  "evaluated_at": "2026-12-10 23:46 ET",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "5a5e9e760dcadf78ddeccf8cfc71ff1c9a5d808c9c948bca2c4cfe0dada2ee4d"
+ },
+ "gta6-game-awards-goty-win:short:youtube-es": {
+  "slug": "gta6-game-awards-goty-win",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-10 23:46 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-10 23:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-10: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-14",
+   "7:00 PM"
+  ],
+  "title": "GTA 6 GANA el Juego del Año en The Game Awards 2026 🏆 #GTA6",
+  "video": "output/gta6-game-awards-goty-win/gta6-game-awards-goty-win-short-es.mp4",
+  "duration": 19.8,
+  "spec_hash": "0b8004c98fbfbe8ff519f06f820ea34acd821c37f6f30c334451c50e1474fac4",
+  "evaluated_at": "2026-12-10 23:46 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-10: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "82dbd1c4f1dd3399033db097c5fdc9533bd829dfad047cc47189f68d73b21d23"
  }
 }

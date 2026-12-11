@@ -1,0 +1,272 @@
+{
+ "series": "Explained",
+ "format": "news",
+ "mood": "hype",
+ "use_gameplay": false,
+ "style": "vice (GTA 6-style lettering cards, Nov 23)",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "Shorts"
+ ],
+ "title": "GTA 6 Wins Game of the Year at The Game Awards 2026",
+ "slug": "gta6-game-awards-goty-win",
+ "plan": "Game Awards results night (content/game-awards-2026.md template A), owner-approved Game Awards exception; built Dec 10-11 night from VGC + Kotaku direct reads.",
+ "experiment": true,
+ "hook_type": "immediate-answer",
+ "first_frame": "kinetic card 'GTA 6 WINS / GAME OF THE YEAR' (the result)",
+ "short_title": "GTA 6 wins Game of the Year at The Game Awards 2026 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 wins Game of the Year at The Game Awards 2026 #GTA6 #Shorts",
+  "GTA 6 won 7 of its 8 Game Awards nominations #GTA6 #Shorts",
+  "GTA 6 lost only one award at The Game Awards #GTA6 #Shorts"
+ ],
+ "short_description": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 (Thursday, December 10).\n\nGTA VI won 7 of its 8 nominations: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance (Manni L. Perez as Lucia Caminos) and Best Action/Adventure. Its one loss: Best Art Direction, won by The Legend of Zelda: Ocarina of Time. Did it deserve it?\n\nSources: VGC, Polygon and Kotaku winner lists.\n\n#ViceReplayBreaking",
+ "short_es": {
+  "title": "GTA 6 GANA el Juego del Año en The Game Awards 2026 🏆 #GTA6",
+  "description": "GTA VI ganó el premio al Juego del Año en The Game Awards 2026 (jueves 10 de diciembre).\n\nGTA VI ganó 7 de sus 8 nominaciones: Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Banda Sonora, Mejor Diseño de Audio, Mejor Actuación (Manni L. Perez como Lucía Caminos) y Mejor Juego de Acción/Aventura. Su única derrota: Mejor Dirección de Arte, que ganó The Legend of Zelda: Ocarina of Time. ¿Lo merecía?\n\nFuentes: listas de ganadores de VGC, Polygon y Kotaku.\n\n#ViceReplayBreaking",
+  "tags": [
+   "GTA 6 Juego del Año",
+   "The Game Awards 2026",
+   "GTA 6 GOTY",
+   "GTA 6 premios",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ },
+ "pinned_comment": "Did GTA 6 deserve Game of the Year? Reply ✅ or ❌",
+ "short_pinned_comment_es": "¿GTA 6 merecía el Juego del Año? Responde ✅ o ❌",
+ "tags": [
+  "GTA 6 Game of the Year",
+  "GTA 6 GOTY",
+  "The Game Awards 2026",
+  "Game Awards winners",
+  "GTA 6 Game Awards",
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#thegameawards",
+  "#goty"
+ ],
+ "sources": [
+  "VGC - The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year: https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+  "Polygon - 'GTA 6' wins Game of the Year in near sweep at The Game Awards: https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+  "Kotaku - Here Are All Of The 2026 Game Award Winners (And Losers): https://kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151"
+ ],
+ "guide": "gta-6-game-awards",
+ "claims": [
+  {
+   "claim": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026",
+   "material": true,
+   "kind": "event",
+   "keywords": [
+    "won Game of the Year",
+    "wins Game of the Year",
+    "GOTY: GTA VI",
+    "ganó el Juego del Año",
+    "GANA el Juego del Año"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+     "type": "news",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "article lede + bold winner in the Game of the Year list",
+     "quote": "Grand Theft Auto 6 has won Game of the Year at The Game Awards.",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-10",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "163973b9c8dd68d0"
+     }
+    },
+    {
+     "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+     "type": "news",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "headline + article: GTA 6 won Game of the Year",
+     "quote": "GTA 6 wins Game of the Year in near sweep at The Game Awards",
+     "publisher": "Polygon",
+     "copies": null,
+     "accessed": "2026-12-10",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "f77fed5ffdea686a"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA VI was nominated in 8 categories and won 7 of them (Game of the Year, Game Direction, Narrative, Score and Music, Audio Design, Performance for Manni L. Perez, Action/Adventure); its only loss was Best Art Direction, won by The Legend of Zelda: Ocarina of Time",
+   "material": true,
+   "kind": "event",
+   "keywords": [
+    "seven of its eight",
+    "siete de sus ocho",
+    "Art Direction",
+    "Dirección de Arte",
+    "7 OF 8",
+    "7 DE 8",
+    "also won",
+    "También ganó"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "note": "VGC's bolded list and Polygon agree: GTA VI won every nominated category except Best Art Direction (Zelda: Ocarina of Time). VGC's lede says '8 awards': Polygon explains GTA VI also won the separate fan-voted award (Players' Voice), not one of its 8 nominations. The video says '7 of its 8 nominations' and never states a total awards count. Kotaku's list (read directly by curl, its page blocks the studio checker) agrees; not counted.",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+     "type": "news",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "bolded winners: GTA VI in GOTY, Game Direction, Narrative, Score & Music, Audio Design, Performance, Action/Adventure; Art Direction bold = The Legend of Zelda: Ocarina of Time (Nintendo)",
+     "quote": "Manni L. Perez, Grand Theft Auto VI",
+     "publisher": "VGC",
+     "copies": null,
+     "accessed": "2026-12-10",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "163973b9c8dd68d0"
+     }
+    },
+    {
+     "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+     "type": "news",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "nominated in 8 categories (listed); won all except Best Art Direction, which went to The Legend of Zelda: Ocarina of Time",
+     "quote": "GTA 6 won every award it was nominated for except Best Art Direction",
+     "publisher": "Polygon",
+     "copies": null,
+     "accessed": "2026-12-10",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-10",
+      "sha": "f77fed5ffdea686a"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "GTA 6 WINS GOTY",
+   "headline_es": "JUEGO DEL AÑO",
+   "text": "GTA 6 won Game of the Year at The Game Awards.",
+   "text_es": "GTA seis ganó el premio al Juego del Año.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 WINS",
+     "GAME OF THE YEAR"
+    ],
+    "pink": [
+     "GAME OF THE YEAR"
+    ],
+    "seed": 7
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 GANA",
+     "JUEGO DEL AÑO"
+    ],
+    "pink": [
+     "JUEGO DEL AÑO"
+    ],
+    "seed": 7
+   }
+  },
+  {
+   "headline": "IT ALSO WON",
+   "headline_es": "TAMBIÉN GANÓ",
+   "text": "It also won Game Direction, Narrative, Score, Audio Design, Performance and Action-Adventure.",
+   "text_es": "También ganó Mejor Dirección, Narrativa, Banda Sonora, Diseño de Audio, Actuación y Acción y Aventura.",
+   "keep_media": true,
+   "chart": {
+    "type": "headline",
+    "kicker": "THE GAME AWARDS 2026",
+    "text": "GOTY: GTA VI",
+    "ticker": "also won: Game Direction · Narrative · Score & Music · Audio Design · Performance · Action/Adventure",
+    "seed": 7,
+    "src": "VGC · Polygon"
+   },
+   "chart_es": {
+    "type": "headline",
+    "kicker": "THE GAME AWARDS 2026",
+    "text": "GOTY: GTA VI",
+    "ticker": "también: Dirección · Narrativa · Banda Sonora · Diseño de Audio · Actuación · Acción/Aventura",
+    "seed": 7,
+    "src": "VGC · Polygon"
+   }
+  },
+  {
+   "headline": "7 OF 8",
+   "headline_es": "7 DE 8",
+   "text": "It won seven of its eight nominations. The only loss: Art Direction, to Zelda.",
+   "text_es": "Ganó siete de sus ocho nominaciones. Su única derrota: Dirección de Arte, ante Zelda.",
+   "keep_media": true,
+   "chart": {
+    "type": "meter",
+    "value": 7,
+    "max": 8,
+    "label": "nominations won",
+    "sub": "only loss: Art Direction (Zelda)",
+    "seed": 7,
+    "src": "VGC · Polygon"
+   },
+   "chart_es": {
+    "type": "meter",
+    "value": 7,
+    "max": 8,
+    "label": "nominaciones ganadas",
+    "sub": "única derrota: Dirección de Arte (Zelda)",
+    "seed": 7,
+    "src": "VGC · Polygon"
+   }
+  },
+  {
+   "headline": "DESERVED?",
+   "headline_es": "¿LO MERECÍA?",
+   "text": "Did it deserve it? Tell me, because",
+   "text_es": "¿Se lo merecía? Dime, porque",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT",
+     "DESERVE IT?"
+    ],
+    "pink": [
+     "DESERVE IT?"
+    ],
+    "seed": 7
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE LO",
+     "MERECÍA?"
+    ],
+    "pink": [
+     "MERECÍA?"
+    ],
+    "seed": 7
+   }
+  }
+ ]
+}
