@@ -7948,7 +7948,7 @@
   "slug": "gta6-mercado-pulgas-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -8051,6 +8051,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-10 7:00 PM ET"
+   ],
+   [
+    "2026-12-10 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8066,7 +8072,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "02dbd12e04139bdee9b36a33aa6dbbc712d38c03a495ddf95974f287010fcff6",
-  "video_id": "K_CNBPZKlsI"
+  "video_id": "K_CNBPZKlsI",
+  "published_verified": "2026-12-10 19:10 ET"
  },
  "gta6-dexter-apartment-map:short:youtube-en": {
   "slug": "gta6-dexter-apartment-map",

@@ -576,6 +576,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-10"
+  },
+  "pin:K_CNBPZKlsI": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on K_CNBPZKlsI",
+   "link": "https://studio.youtube.com/video/K_CNBPZKlsI/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Cómo le dicen en tu país: pulga, pulgue'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-11"
   }
  }
 }
