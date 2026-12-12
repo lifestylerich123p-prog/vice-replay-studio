@@ -42,7 +42,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
 | 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | - |
-| 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | - |
+| 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | es short: zapDsfFlt4s |
 | 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | - |
 | 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
 | 2026-12-02 | gta6-ps5-ssd-equivocado-es | Short | No compres el SSD equivocado para PS5 | es short: 6HlIW0v_ZnI |
@@ -73,7 +73,7 @@ Read this first instead of searching the repo.
 | 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | es short: K_CNBPZKlsI |
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
 | 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | short: AraCKANiXk0, es short: _4eMhXE17qU |
-| 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
+| 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | es short: WbnvYPEgOyM |
 | 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
 | 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | es short: OGRl6McD_WY |
