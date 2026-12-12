@@ -620,6 +620,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-11"
+  },
+  "pin:tPMFnWPspqQ": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on tPMFnWPspqQ",
+   "link": "https://studio.youtube.com/video/tPMFnWPspqQ/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Huir o pelear con el cangrejo? 🦀👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-12"
   }
  }
 }

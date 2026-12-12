@@ -2583,7 +2583,7 @@
   "slug": "gta6-giant-crab",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:51 ET",
@@ -2686,6 +2686,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-11 7:00 PM ET"
+   ],
+   [
+    "2026-12-11 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -2701,7 +2707,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "5bfce638ab46d02eabb26670edecc8367547274e264a00548b89f6f2a7541ec4",
-  "video_id": "tPMFnWPspqQ"
+  "video_id": "tPMFnWPspqQ",
+  "published_verified": "2026-12-11 19:10 ET"
  },
  "gta6-barber-shop-where:short:youtube-es": {
   "slug": "gta6-barber-shop-where",
