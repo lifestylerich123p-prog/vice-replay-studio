@@ -631,6 +631,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-12"
+  },
+  "pin:Gz3qqmgAV9I": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on Gz3qqmgAV9I",
+   "link": "https://studio.youtube.com/video/Gz3qqmgAV9I/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did GTA 6 deserve Game of the Year? Repl'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-12"
   }
  }
 }
