@@ -7809,7 +7809,7 @@
   "slug": "gta6-map-size-scale",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:20 ET",
@@ -7864,6 +7864,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-12 02:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-12 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-12 02:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -7872,18 +7890,13 @@
   ],
   "title": "GTA 6 map size: how big Leonida really is 🗺️ #GTA6 #Shorts",
   "video": "output/gta6-map-size-scale/gta6-map-size-scale-short.mp4",
-  "duration": 22.3,
-  "spec_hash": "f20cadbf2fd5159e18de978fcdde38e6b2b68d6f2942493dcc70e5addf28381f",
-  "evaluated_at": "2026-11-29 04:02 ET",
+  "duration": 13.7,
+  "spec_hash": "e003717c8136b1064ce42589c6872c08f62a680d8ada62efb8b47ed50ece37a2",
+  "evaluated_at": "2026-12-12 02:07 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-  ],
-  "advice": [
-   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
-  ],
-  "video_sha256": "b0658f098d4339ae55eca5635018965d6747efc1ba983ef90a24f79784a4e11b"
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "e6c13d241e2a9e19abe13438cd26d94fc39276f6ca619bef1a809efc383a0f5f"
  },
  "gta6-map-size-scale:short:youtube-es": {
   "slug": "gta6-map-size-scale",
@@ -8420,7 +8433,7 @@
   "slug": "gta6-vercetti-portal",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8475,6 +8488,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-12 02:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-12 02:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-12 02:06 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -8484,15 +8515,12 @@
   "title": "GTA 6 Vice City portal: where to find it 🌀 #GTA6 #Shorts",
   "video": "output/gta6-vercetti-portal/gta6-vercetti-portal-short.mp4",
   "duration": 15.3,
-  "spec_hash": "72cd8bba0ea9d5f5e5ba97ac6881df63309382fd35f5227d91d1667c637d18e4",
-  "evaluated_at": "2026-11-29 04:03 ET",
+  "spec_hash": "9cadd4f6bc0f608dab95f9c3eb7db1a23fc9d0f27eca38998b6a8c4b2b348f0c",
+  "evaluated_at": "2026-12-12 02:06 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "06e67b4bcb96b8d90e6ecb3df342b4074007a05dcdbb898d6927bfc6b00ea599"
+  "video_sha256": "7043799c14a89276ea3238013bd537c6792e04b94faa96866453ba48dc0a42a8"
  },
  "gta6-vercetti-portal:short:youtube-es": {
   "slug": "gta6-vercetti-portal",
@@ -8778,7 +8806,7 @@
   "slug": "gta6-hunting-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -8821,6 +8849,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-12 02:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-12 02:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-12 02:10 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -8829,15 +8875,13 @@
   ],
   "title": "Dónde empezar a cazar en GTA 6 🦌 #GTA6",
   "video": "output/gta6-hunting-where/gta6-hunting-where-short-es.mp4",
-  "duration": 19.4,
-  "spec_hash": "7c8bc0dcb1f27e99f916e860acb4fec1eb39c159d1a1086272b771e6a8aa4e8e",
-  "evaluated_at": "2026-12-01 10:37 ET",
+  "duration": 20.6,
+  "spec_hash": "e6690f31da651285e33bef1507afedb1009cebf0d206a604aecd0e0122bd9434",
+  "evaluated_at": "2026-12-12 02:10 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "c9f547a48ae2b4f4a578f007c1dda85ab910173f57054e115a725fb6e208ea88"
+  "video_sha256": "a767538437e37113eb21820b380867c5a125ea2e526a2b5bc89b921de148dae4"
  },
  "gta6-fast-travel-skip:short:youtube-en": {
   "slug": "gta6-fast-travel-skip",
@@ -10967,7 +11011,7 @@
   "slug": "gta6-relacion-jason-lucia-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 12:35 ET",
@@ -11004,6 +11048,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-12 02:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-12 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-12 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -11013,16 +11075,14 @@
   "title": "Cómo subir la relación de Jason y Lucía en GTA 6 #GTA6",
   "video": "output/gta6-relacion-jason-lucia-es/gta6-relacion-jason-lucia-es-short-es.mp4",
   "duration": 18.7,
-  "spec_hash": "3879a49ed6574d935bad5c4803af3e3f8b075f5694422eb310912d5712458bdd",
-  "evaluated_at": "2026-12-07 14:39 ET",
+  "spec_hash": "578bb180930a7e6130da8c2f28ad851b0102f928cfbca99baa954ffcbfeed11c",
+  "evaluated_at": "2026-12-12 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
   ],
-  "video_sha256": "f0c570bfa5aa533fdb44900e51d3762c10ec9d19bfd7e7b789672df8cc6e842d"
+  "video_sha256": "387f71fb0d6d58b5718f38a9ea7dae120294d927828a8e56dbe26eb064dec83b"
  },
  "gta6-thrax-location:short:youtube-en": {
   "slug": "gta6-thrax-location",

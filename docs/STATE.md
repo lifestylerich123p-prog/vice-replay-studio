@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-11 01:24 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-12 02:10 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,9 +19,9 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-11 18:00 EN gta6-skunk-ape-where [SCHEDULED]; 12-11 19:00 ES gta6-giant-crab [SCHEDULED]; 12-12 08:00 EN gta6-game-awards-goty-win [SCHEDULED]; 12-12 12:30 ES gta6-skunk-ape-where [SCHEDULED]; 12-12 18:00 EN gta6-silent-hill-hotel [SCHEDULED]; 12-12 19:00 ES gta6-vercetti-portal [SCHEDULED]
+- next slots: 12-12 08:00 EN gta6-game-awards-goty-win [SCHEDULED]; 12-12 12:30 ES gta6-skunk-ape-where [SCHEDULED]; 12-12 18:00 EN gta6-silent-hill-hotel [SCHEDULED]; 12-12 19:00 ES gta6-vercetti-portal [SCHEDULED]; 12-13 08:00 EN gta6-vercetti-portal [AUTO_APPROVED]; 12-13 12:30 ES gta6-relacion-jason-lucia-es [AUTO_APPROVED]
 - held (6): 2026-12-13 12:30 PM ES gta6-black-panther-where: Dec 1 direct-read audit: the Belpoint Island animal is the purple 'Uni | 2026-12-12 8:00 AM EN gta6-ninja-turtles-where: Dec 1 phase 2: location conflicting (Dexerto: water treatment facility | 2026-12-16 12:30 PM ES gta6-fishing-pays: Dec 1 direct-read audit: catch-and-release rests on one independent so | 2026-12-14 8:00 AM EN gta6-map-spanish-words: Dec 8: the word meanings (balsero = rafter / 1994 rafters; riquezas =  ...
-- reserves: EN 9 / ES 8 eligible (rolling minimum EN 7 / ES 7) [quick count, not fully checked: python -m studio.reserve list]
+- reserves: EN 9 / ES 8 eligible (rolling minimum EN 7 / ES 7) [full check Dec 11 14:37 ET]
 - weekly targets: week of Dec 07 17 set
 - unfinished tasks: 0
 - recent corrections: site:latest-patch -> Latest patch 1.003.000 = Title Update 930.087.001 ; site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G
@@ -32,16 +32,16 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-11T19:12 worker · wakeup tPMFnWPspqQ gta6-giant-crab es: verified public; comment posted
+- 2026-12-11T18:12 worker · wakeup nklvEI0B65E gta6-skunk-ape-where: verified public; comment posted
+- 2026-12-11T14:50 worker · inventory: momentum: none (no Short at 3x+ matched baseline, no READY follow-up). Held: none due (tracker-promo Dec 19 / early-helicopter Dec 20 BLOCKED, fix_by later). Reserves EN 9 / ES 8 eligible (min 7/7): no production needed 
+- 2026-12-11T14:15 main · instagram-queue: Instagram Dec 11 (1 PM drain): Reels https://www.instagram.com/reel/Dg0V-YkBud5/ (1:12 PM) + https://www.instagram.com/reel/Dg0dGeAhOe9/ (~2:12 PM) posted with 60-min spacing; 3 queued items not due yet (next 6:05 PM ET)
 - 2026-12-11T14:40 main · tiktok-files: Dec 12 TikTok files pushed to tiktok-files (f41511f): game-awards-goty-win EN, skunk-ape-where ES, silent-hill-hotel EN, vercetti-portal ES (3 re-rendered from the committed episodes); durations match the approved upload
 - 2026-12-11T13:55 main · daily-report: 1:05 PM report (Dec 11): approvals verify + calcheck = only the held tattoo ES y5GdfhrwDvM (by design); affscan 0/0; sitecheck --live 4 problems (expired Dec 10 Game Awards item on launch-live EN/ES) -> fixed by site rel
 - 2026-12-11T12:42 worker · wakeup OGRl6McD_WY gta6-white-fox-where es: verified public; comment posted
 - 2026-12-11T10:55 worker · es-director: ES reserves 8 eligible, calendar full; done: map-easter-eggs-filter ES title -> natural phrase (11 eggs = current map-pins count) + re-rendered + evaluated; switch-characters-how policy item cleared: claims re-read direc
 - 2026-12-11T08:12 worker · wakeup JnPmmVmyqgo gta6-dexter-apartment-map: verified public; comment posted
 - 2026-12-11T03:50 worker · publish-run: verified (only held tattoo y5GdfhrwDvM private by design); uploaded+scheduled EN game-awards-goty-win Gz3qqmgAV9I (Dec 12 8AM, main item, gate-approved), ES skunk-ape-where IPPeEUzHTDk (12:30PM), EN silent-hill-hotel nNZ
-- 2026-12-11T02:40 worker · nightly-prep: patchwatch: 1.003.001 / Dec 8 headlines = patch already in patches.json (covered; no claim in the Dec 12 slots touched), quiet; fact re-checks done+stamped, re-rendered and AUTO_APPROVED for Dec 12: silent-hill-hotel EN 
-- 2026-12-11T04:47 main chat · game-awards-results: GOTY = GTA VI (7/8 nominations; lost Art Direction to Zelda OoT), VGC+Polygon direct. Official list unreadable (proxy) -> no --now post; gta6-game-awards-goty-win booked EN Dec 12 8 AM (AUTO_APPROVED), ES Dec 14 7 PM, IG
-- 2026-12-10T19:12 worker · wakeup K_CNBPZKlsI gta6-mercado-pulgas-es es: verified public; comment posted
-- 2026-12-10T18:12 worker · wakeup 6j7fonCRcvc gta6-car-dealership: verified public; comment posted
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
