@@ -72,7 +72,7 @@ Read this first instead of searching the repo.
 | 2026-11-28 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | short: Q2nchRdrpBo, es short: KHXBfzGIfb8 |
 | 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | es short: K_CNBPZKlsI |
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
-| 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | es short: _4eMhXE17qU |
+| 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | short: AraCKANiXk0, es short: _4eMhXE17qU |
 | 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | - |
 | 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
@@ -110,7 +110,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-vs-gta5-map | Short | GTA 6 vs GTA 5: The Map Is About Twice the Size | - |
 | 2026-11-24 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
 | 2026-11-24 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | short: KMB747OGgkQ |
-| 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | es short: PqW97ApTpx0 |
+| 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | short: txzA3kZageg, es short: PqW97ApTpx0 |
 | 2026-11-24 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
 | 2026-11-24 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo, es short: XoBFswmrvuQ |
 | 2026-11-24 | gta6-trading-cards | Short | GTA 6 Has 480 Trading Cards: How to Cash Them | - |
@@ -334,7 +334,7 @@ Read this first instead of searching the repo.
 | 2026-11-22 | /guides/gta-6-darts/ | Does GTA 6 Have Darts? No, and Rockstar Explains Why (Pool Is In) |
 | 2026-11-24 | /guides/gta-6-deals/ | GTA 6 Deals and Discount Codes: What's Real (Checked) |
 | 2026-11-24 | /guides/gta-6-easter-eggs/ | GTA 6 Easter Eggs: Every Location So Far (Map) |
-| 2026-11-23 | /guides/gta-6-game-awards/ | GTA 6 at The Game Awards 2026: All 8 Nominations, Rivals and Odds |
+| 2026-11-23 | /guides/gta-6-game-awards/ | GTA 6 Wins Game of the Year at The Game Awards 2026: All Results |
 | 2026-11-18 | /guides/gta-6-gift-guide/ | GTA 6 Gift Guide 2026: Best Gifts for a GTA 6 Fan (PS5 and Xbox) |
 | 2026-11-24 | /guides/gta-6-hacker-sentence/ | Did They Catch the GTA 6 Hacker? Arion Kurtaj's Sentence Explained (Nov 2026) |
 | 2026-11-21 | /guides/gta-6-how-long-to-beat/ | How Long Is GTA 6? Story Length, Real Finish Times and 100% (No Spoilers) |
@@ -352,7 +352,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-online/ | Does GTA 6 Have Online? GTA 6 Online Release Date: What's Confirmed |
 | 2026-11-23 | /guides/gta-6-patch-notes/ | GTA 6 Update 1.003.001 Patch Notes (Dec 8): Every Fix |
 | 2026-11-18 | /guides/gta-6-physical-edition/ | GTA 6 Physical Edition: No Disc in the Box? What You're Actually Buying |
-| 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 en The Game Awards 2026: sus 8 nominaciones |
+| 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 gana el Juego del Año en The Game Awards 2026 |
 | 2026-11-19 | /guides/gta-6-ps5-pro-worth-it/ | Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy |
 | 2026-11-24 | /guides/gta-6-radio-stations/ | GTA 6 Radio Stations: Every Station and Its Hosts (V-Rock, Flash FM and More) |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
