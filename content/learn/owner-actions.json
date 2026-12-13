@@ -708,6 +708,17 @@
    "why": "",
    "status": "pending",
    "added": "2026-12-13"
+  },
+  "pin:zapDsfFlt4s": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on zapDsfFlt4s",
+   "link": "https://studio.youtube.com/video/zapDsfFlt4s/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿En qué nivel va tu relación con Lucía? '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-13"
   }
  }
 }
