@@ -128,6 +128,16 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   episode JSON, so auto-picked stills (seg 6 vice-city-22, seg 11 car-grotti-cheetah-01) are covered by the class
   record but not listed by name. Gate after the review: `studio.longform check --at "2026-12-15 7:00 AM"` =
   NEEDS_REVIEW only for the fact re-check, which the Dec 13 check-in does (within 2 days of the slot).
+- Dec 13 fact re-check (scheduled check-in): 74/76 quotes found. The 2 missing were the same PowerPyx page
+  (Dale Mamba walkthrough), re-read fresh: PowerPyx now lists the Mamba GT mission as **Chapter 4** ("After delivering
+  around 5 cars for Randy's Wish List and reaching Chapter 4 of the story, he will contact you"), so render 7's line
+  "PowerPyx calls that a Chapter 3 mission" and the recap's "in Chapter 3 or 4" no longer match the sources. Render 7
+  was NOT uploaded (held). Corrected: seg 6 (PowerPyx, GTABase and Game8 all put it in Chapter 4 but name different
+  steps; PowerPyx and Shacknews tie it to the Mamba GT), its card ("MAMBA GT · CH 4"), seg 10 recap ("in Chapter 4"),
+  the description's timing line, claims 10 and 12 (new direct quotes; the "first Randy mission is Chapter 3" quote
+  stays on claim 9, which is unchanged). Re-check after the edit: 75/75 quotes found, `studio.sources` no blockers.
+  The website already said Chapter 4 (gta-6-stolen-cars-guide), so no other asset changed. Render 8 + a new
+  fresh-context review are required before the gate can pass.
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256
