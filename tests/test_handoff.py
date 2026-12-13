@@ -263,15 +263,16 @@ class _FakeOpener:
 
 def test_github_models_non_json_reply_is_diagnosed_and_next_model_tried(monkeypatch):
     ok = json.dumps({"choices": [{"message": {"content": " 184 files "}}]}).encode()
-    fake = _FakeOpener([_FakeResp(b""), _FakeResp(b"<html>login</html>"), _FakeResp(ok, ctype="application/json")])
+    fake = _FakeOpener([_FakeResp(b"")] * 3 + [_FakeResp(b"<html>login</html>")] * 3
+                       + [_FakeResp(ok, ctype="application/json")])
     monkeypatch.setenv("GITHUB_TOKEN", "test-only-not-a-token")
-    monkeypatch.setattr(handoff, "_gh_models_call",
-                        lambda tok, prompt, model, _o=handoff._gh_models_call: _o(tok, prompt, model, opener=fake))
+    monkeypatch.setattr(handoff, "_gh_models_call", lambda tok, prompt, model, version=None,
+                        _o=handoff._gh_models_call: _o(tok, prompt, model, opener=fake, version=version))
     model, text = handoff.llm_github_models("count", ["m1", "m2", "m3"])
     assert (model, text) == ("m3", "184 files")
-    assert [s[:2] for s in fake.seen] == [("POST", "m1"), ("POST", "m2"), ("POST", "m3")]
-    assert all(s[2] == "2022-11-28" for s in fake.seen)
-    fake = _FakeOpener([_FakeResp(b""), _FakeResp(b"")])
+    assert [s[:2] for s in fake.seen] == [("POST", "m1")] * 3 + [("POST", "m2")] * 3 + [("POST", "m3")]
+    assert [s[2] for s in fake.seen[:3]] == ["2026-03-10", "2022-11-28", None]  # each API version, then none
+    fake = _FakeOpener([_FakeResp(b"")] * 6)
     with pytest.raises(RuntimeError) as e:
         handoff.llm_github_models("count", ["m1", "m2"])
     assert "HTTP 200 text/html, 0 bytes" in str(e.value)

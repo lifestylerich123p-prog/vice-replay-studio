@@ -360,14 +360,15 @@ def llm_github_models(prompt, models):
         raise NoPermission("no GITHUB_TOKEN in this environment")
     errors = []
     for model in models if isinstance(models, list) else [models]:
-        try:
-            return model, _gh_models_call(tok, prompt, model)
-        except (NoPermission, UsageLimit):
-            raise
-        except urllib.error.HTTPError as e:
-            errors.append(f"{model}: HTTP {e.code}")
-        except BadReply as e:
-            errors.append(f"{model}: {e}")
+        for version in GM_VERSIONS:  # the API version moves; one free request per variant, no side effects
+            try:
+                return model, _gh_models_call(tok, prompt, model, version=version)
+            except (NoPermission, UsageLimit):
+                raise
+            except urllib.error.HTTPError as e:
+                errors.append(f"{model}@{version or 'none'}: HTTP {e.code}")
+            except BadReply as e:
+                errors.append(f"{model}@{version or 'none'}: {e}")
     raise RuntimeError("no listed model answered: " + "; ".join(errors))
 
 
@@ -381,17 +382,20 @@ class _KeepPost(urllib.request.HTTPRedirectHandler):
 
 GM_URL = "https://models.github.ai/inference/chat/completions"
 GM_HOSTS = {"models.github.ai", "models.inference.ai.azure.com"}
+GM_VERSIONS = ("2026-03-10", "2022-11-28", None)
 
 
-def _gh_models_call(tok, prompt, model, opener=None):
+def _gh_models_call(tok, prompt, model, opener=None, version="2026-03-10"):
     body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 60, "temperature": 0}
-    req = urllib.request.Request(GM_URL, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
-                                          "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"})
+    headers = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "Accept": "application/json"}
+    if version:
+        headers["X-GitHub-Api-Version"] = version
+    req = urllib.request.Request(GM_URL, data=json.dumps(body).encode(), method="POST", headers=headers)
     opener = opener or urllib.request.build_opener(_KeepPost)
     try:
         with opener.open(req, timeout=60) as r:
             raw, status, ctype = r.read(), r.status, r.headers.get("content-type", "?")
+            final = r.geturl() if hasattr(r, "geturl") else GM_URL
     except urllib.error.HTTPError as e:
         detail = e.read()[:200].decode(errors="replace")
         if e.code in (401, 403):
@@ -404,7 +408,8 @@ def _gh_models_call(tok, prompt, model, opener=None):
         return json.loads(raw)["choices"][0]["message"]["content"].strip()
     except (ValueError, KeyError, IndexError, TypeError):
         snippet = re.sub(r"\s+", " ", raw[:120].decode(errors="replace"))
-        raise BadReply(f"HTTP {status} {ctype}, {len(raw)} bytes, not a chat completion: {snippet!r}")
+        where = "" if final == GM_URL else f" from {urllib.parse.urlparse(final).path}"
+        raise BadReply(f"HTTP {status} {ctype}{where}, {len(raw)} bytes, not a chat completion: {snippet!r}")
 
 
 def k_llm(params, outs, op):
