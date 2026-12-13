@@ -1,0 +1,28 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-12",
+ "checkpoints": [
+  {
+   "at": "2026-12-12T10:17:20.680166+00:00",
+   "step": "render",
+   "message": "Dec 12: gta6-garage-locations count claim confirmed (GTABase explicit) + rendered; topicscan + locintel daily + re-verify",
+   "files": 14
+  }
+ ],
+ "files": {
+  "content/INDEX.md": "76234810e03e7e31f81b31f50654927254120bf3d6c2d0757b06922df60d481b",
+  "content/learn/location-registry.json": "c5dd0fe8216e0580dffd56efbe3a488b902c063cc9e64499c2696b58a8fe0abe",
+  "content/learn/locintel-changes.jsonl": "9e0a4335b53e4a7d9a9467bd4fae2495104d97143e7b928951b68972790f6f00",
+  "content/learn/locintel-state.json": "9e2e42084ad094e8ed126896445af9cca5cbff8e687181dda5e7fc41691cdd9c",
+  "content/learn/preflight-log.jsonl": "d5c03a4ca490d1d551c92a89ab0026c002e32dd6b047fd94ae985a16ba39f57c",
+  "content/learn/quota.json": "ce184f58d4166b176b9687c8fccafc3f5d6a7b56c7b75c11bd0a4856d32e260c",
+  "content/learn/source-reads.jsonl": "cda0fcf4c279a28b7dfd7fa19b31df60961891b6ded352a42e38f17515f7f9fe",
+  "content/learn/topic-backlog.json": "b9ab6b55a063bb13b3ffef14f26c087db7bb0eafdd4d7a918b058563a8bd5c69",
+  "content/research/2026-12-01/locations/loc-a13.json": "d897c4482039e1960af23b33c27ca3e3e3fb03d3120677e532e813788ad67d9a",
+  "content/research/2026-12-01/locations/loc-a18.json": "0e8dadcb3c5c6e2e31b4fb66c2ff0d6706a7010f613c501f2b71882321a26786",
+  "content/research/videos-registry.json": "5bef04a3543ae2a215ef617404ff5e76f9a7e3c79f935a4fbf145e13f76f08d5",
+  "content/runs/daily-2026-12-12-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "989efdbaf14f366f1bd23dd6faf7285f08d6921b59690abd4f9812f69c8a85f8",
+  "episodes/gta6-garage-locations.json": "0d8592b533781ccfe9a3facb6a765627aa2bb1342d5fa83f9ce8986628ebddb1"
+ }
+}
