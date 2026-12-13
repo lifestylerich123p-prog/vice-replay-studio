@@ -138,6 +138,22 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   stays on claim 9, which is unchanged). Re-check after the edit: 75/75 quotes found, `studio.sources` no blockers.
   The website already said Chapter 4 (gta-6-stolen-cars-guide), so no other asset changed. Render 8 + a new
   fresh-context review are required before the gate can pass.
+- Render 8 (Dec 13, SHA 95d98663...8a43, 2:40): chapters 0:00 / 0:14 / 0:36 / 0:53 / 1:07 / 1:24 / 1:39 / 1:50 / 2:10 /
+  2:23; `studio.vice publish` no blockers; `studio.vehicle_photos` OK; -14.2 LUFS, true peak -1.4 dBFS, captions 6% word
+  error, 0 silences, 0 black runs; QC WARN 41% shared stills with MIvka1jBpJ0 (unchanged).
+- Review 6 (render 8, SHA 95d98663..., fresh-context reviewer, packet only, Dec 13; an AI assessment, not a human
+  listen): PASS, no must-fix; scores usefulness 4, visual clarity 4, pacing 4, narration-card match 5, consistency 4,
+  title/thumbnail 5, compliance 5, audio 5. Earlier failures 1, 2 and 4 confirmed fixed; the rewritten timing is
+  consistent in seg 6, the seg 10 recap, the chapters and the description. Polish notes for a later version (each would
+  need a new review): seg 6 could say why the video follows the Mamba GT version and run shorter; the opening's big
+  lettering could carry the Advanced answer sooner; recap card could add "· CH 4" to the Advanced row; seg 7 card
+  "COMES BACK" covers the impound case only; ASR again heard "Declasse" as "to-class" (human listen not done).
+- Gate + upload (Dec 13): `studio.approvals factcheck` stamped, `studio.longform check` PASS, `studio.approvals evaluate`
+  AUTO_APPROVED, uploaded as 8r0zwaZrGd4 (private, publishAt 2026-12-15T12:00:00Z read back from the API; thumbnail,
+  English subtitles and the "GTA 6 Map: Where to Find It" playlist reported ok by the uploader; processing 1000/1000
+  parts at read-back). guide-launches.json: videos.long set, car-dealership (6j7fonCRcvc) and buy-houses (8oPQBaq1BQQ)
+  moved into shorts, baseline stored (Dec 6-12). Placement /v/vehicles-yt-en/ recorded for 2026-12-15T12:00Z. Owner
+  item #25 + queue keys related:vehicles-guide-6, pin:8r0zwaZrGd4.
 
 ## Release plan
 1. Render, `studio.vice publish`, packet + fresh-context independent review bound to the file's SHA-256

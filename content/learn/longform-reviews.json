@@ -35,23 +35,24 @@
   }
  },
  "gta6-advanced-tracker-guide": {
-  "date": "2026-12-08",
+  "date": "2026-12-13",
   "verdict": "pass",
-  "reviewer": "fresh-context independent reviewer (review 5, packet only)",
+  "reviewer": "fresh-context independent reviewer (review 6, packet only)",
   "kind": "AI assessment (fresh context, not the producer); not a human listen",
-  "video_sha256": "daac3144ee75947c8e183da0bc37b75a68ab01951411802a4b908b4e857c03d4",
+  "video_sha256": "95d986639f5de4b83323701dcec426a1c387a72a4f1feb646493c63784908a43",
   "findings": [
-   "Earlier failures re-checked, all fixed: (1) the opening now says where Advanced-tracker cars are registered, 'any Pay 'n' Spray, after Randy's Mamba GT job' (heard at 5.9-12.0 s). Seg 5, the seg 10 recap, the chapters and the description all agree. (2) The seg 5 '64 MAMBA GT / FOR RANDY' card (52.8-66.4 s) sits on a night city skyline (vice-city-08) with no vehicle in it. (4) The opening card (0-14 s) sits on the Vice City sign with a plane overhead. No car close-up appears there. No other card or line names a car or place over a photo of a different specific car or place. Port Gellhorn (seg 3) is shown on the official map.",
-   "Seg 3 (36-45 s): the pin circle and label sit on top of the map's own 'PORT GELLHORN' lettering, so part of 'PORT' is covered. The pin is also only town-level ('Port Gellhorn area'). The label is honest, but viewers asking 'where' get no exact garage spot. Move the pin and label off the printed name. If 2+ guides agree on the garage spot, pin it there.",
-   "Seg 4 / seg 9 (46-52 s, 110-129 s): the video says 'any Pay 'n' Spray' and 'Guides count 19', but never says how to find one (map icon or area). It never says where Randy is either, so 'where to sell cars GTA 6' is only partly answered on screen. The website link covers the rest. Polish only.",
-   "Seg 7 (84-99 s): the useful recovery steps (map > Personal shows where; Scooter Bros app gets it back) are only spoken. The card shows just COMES BACK / GONE IF DESTROYED, with a large empty gap between its two rows. A third row (impounded -> Scooter Bros app) would make it actionable on screen.",
-   "Seg 0 at 80% (~11 s) and seg 5 at 80% (~64 s): the sub plate and the burned-in caption show almost the same words at once ('advanced tracker: Pay 'n' Spray after Mamba GT' over 'AFTER RANDY'S MAMBA GT JOB.'; 'then any Pay 'n' Spray registers Advanced-tracker cars' over 'ANY PAY 'N' SPRAY CAN'). Nothing overlaps, but these frames are busy.",
-   "Timing is consistent everywhere: 'after Mamba GT' is used throughout, the seg 6 card and narration attribute the Ch 3 vs Ch 4 split, and the recap says 'Chapter 3 or 4'. The opening short answer, the seg 1 card and the 0:53 chapter title give 'after Mamba GT' with no hint of the disagreement until 1:07. Optional: add 'Ch 3 or 4' to the opening sub plate so early leavers get the caveat too.",
-   "QC footage-reuse WARN: 41% of shots are shared with MIvka1jBpJ0. Rotate some stills to lower the repetitive-content risk.",
-   "The QC rights list names 10 stills, but the video shows 11 distinct stills plus the official Leonida map. Either the seg 6 tyre-shop/gas-station street or the seg 11 Pegassi Residences shot is missing from the list, and so is the map (seg 3). Confirm both come from media/official.",
-   "Seg 2 (24-36 s) shows a Grotti Cheetah close-up under 'ADVANCED TRACKER', and thumbnail A shows a teal 'Sirius' car under 'ADVANCED TRACKER'. Neither names a car, so there is no mismatch, but viewers may assume those cars have Advanced trackers. Acceptable.",
-   "Audio is clean: -14.2 LUFS integrated, true peak -1.4 dBFS, LRA 2.0, no silences and no black frames. The transcript contains every scripted line. ASR heard '64-to-class Mamba GT' for ''64 Declasse' at 55-61 s. That is probably an ASR proper-noun slip, but a 5-second listen would confirm 'Declasse' is clear.",
-   "Minor visuals: in seg 3 at 30%, the VICE REPLAY corner logo has low contrast on the bright green map. In seg 8, the 'WHERE TO KEEP CARS' header sits over a motorbike rather than a car; the garage door fits, so this is acceptable."
+   "Timing hedge (seg 0 @0:06-0:12, seg 1 card, seg 5, seg 9, seg 10, chapter 0:53, description): the Advanced unlock is stated flatly as 'after Randy's Mamba GT job', but seg 6 (1:07-1:24) says only PowerPyx and Shacknews tie it to the Mamba GT while GTABase and Game8 name other Chapter 4 steps. This is not a contradiction: the split is disclosed, every chapter mention says Chapter 4, and 'If it isn't open yet, keep playing the story' is safe advice. Still, one short clause in seg 6 saying why the video follows the Mamba GT version (for example 'we go with the two that name a step') would make the choice clear instead of leaving it implied.",
+   "Seg 6 (1:07-1:24, 17 s, the longest segment) is mostly about which website says what. It is honest and the card is clean, but it is the least actionable stretch for a searcher. It could be tightened to about 10-12 s, keeping the Chapter 4 point and the 'keep playing' advice.",
+   "Opening first frame (0:00-~0:05): the headline is the generic 'GTA 6 CARS'. The Advanced-tracker answer, which matches the title, only appears on screen as the small sub line at ~0:11 (spoken at 0:06-0:12). Putting 'ADVANCED TRACKER: ANY PAY 'N' SPRAY' in the big lettering earlier would match the 'gta 6 advanced tracker' search intent faster.",
+   "Seg 3 (0:36-0:45, map): the pink pin ring sits on top of Rockstar's printed 'PORT GELLHORN' label (the word PORT is partly covered). The cyan 'REPLAY' in the top-left logo has low contrast on the light-cyan map. Both are still readable. The pin label itself, 'Moses' garage · Port Gellhorn area', is clear and honestly hedged with 'area'.",
+   "Where to sell (seg 9, 1:50-2:10): Randy is named as a buyer but the video never says where to find him, and there's no hint for finding Pay 'n' Sprays (for example the map icon). 'Any Pay 'n' Spray' plus the 'Guides count 19' line and the guide link cover the need, so this is polish only.",
+   "Seg 7 card (1:24-1:39): 'Registered car COMES BACK' next to 'Unregistered car GONE IF DESTROYED' suggests that a destroyed registered car also comes back. The narration only explains the impound case (busted or wasted). The card matches the script, but the comparison is uneven; 'Registered car: IMPOUNDED, GET IT BACK' would say exactly what is narrated.",
+   "Text density on kinetic cards (seg 0 @0:11, seg 5 @1:04): a header, two big lines, a sub line and a live caption are all on screen at once, and in seg 5 the sub line and the caption both say 'any Pay 'n' Spray'. Everything is legible at phone size, but it's busy.",
+   "Background photos where no vehicle or place is named (pass under the brief's rule, noted for polish): seg 4 puts a Vapid Stanier taxi under 'STANDARD TRACKER CARS', seg 8 puts a dirt bike under 'WHERE TO KEEP CARS', and thumbnail-a puts a specific teal 'Sirius' car under 'ADVANCED TRACKER'. None of them names a vehicle, so nothing is mislabelled, but a viewer could read each one as an example of that tracker type.",
+   "Audio/ASR (seg 5 @~0:56-0:58): the ASR heard '64-to-class Mamba GT' for ''64 Declasse Mamba GT'. That may just be a mishearing, but a quick human listen to check that 'Declasse' is clearly spoken is worth doing. At seg 9 @~1:56 the ASR heard 'pay and spray in Randy' for 'and Randy', probably also a mishearing. Every other line is present and complete, and caption QC shows 6% WER.",
+   "QC warning: the video shares 41% of its shots with MIvka1jBpJ0 (repetitive-content risk). The cards and narration are original and on a different topic, so this is not blocking, but rotating a few backgrounds would lower the overlap.",
+   "Recap card (seg 10, 2:10-2:23): the Standard row shows 'CH 3' but the Advanced row has no 'CH 4', which is only spoken. Adding '· CH 4' would make the card match the narration and the 'When: Chapter 4' chapter exactly.",
+   "Tail: the narration ends at ~2:36 and the file runs to 2:40.5, so there are ~4.4 s of music only on the 'FULL GUIDE / LINK BELOW' card. That's fine for an end screen; it is not dead air in the body of the video."
   ],
   "must_fix": [],
   "scores": {
@@ -59,9 +60,9 @@
    "visual_clarity": 4,
    "pacing": 4,
    "narration_card_match": 5,
-   "consistency": 5,
+   "consistency": 4,
    "title_thumbnail": 5,
-   "compliance": 4,
+   "compliance": 5,
    "audio": 5
   }
  }

@@ -686,6 +686,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-13"
+  },
+  "related:vehicles-guide-6": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Set the Related video on 6 car Shorts to the vehicles guide (after 7:00 AM ET Tue Dec 15)",
+   "link": "https://studio.youtube.com/video/ICl4UfUd3eg/edit",
+   "steps": "After the guide 'GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars' (8r0zwaZrGd4) is public (7:00 AM ET Dec 15), signed in as Vice Replay, open each Short: https://studio.youtube.com/video/ICl4UfUd3eg/edit , https://studio.youtube.com/video/3ZnShxwD4vQ/edit , https://studio.youtube.com/video/EhUFepOB3EA/edit , https://studio.youtube.com/video/ChmiOLulOvo/edit , https://studio.youtube.com/video/6j7fonCRcvc/edit , https://studio.youtube.com/video/8oPQBaq1BQQ/edit -> Details -> Related video -> pick the vehicles guide (8r0zwaZrGd4) -> Save. Reply 'done: 25'.",
+   "priority": 1,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-13"
+  },
+  "pin:8r0zwaZrGd4": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on the vehicles guide (after the system posts it, Dec 15 ~7:25 AM ET)",
+   "link": "https://studio.youtube.com/video/8r0zwaZrGd4/comments",
+   "steps": "Find our comment 'Which car are you keeping first? Reply 🚗 with its name (full guide: vicereplay.com/v/vehicles-yt-en/)' -> ⋮ -> Pin. Reply 'done: 25'.",
+   "priority": 2,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-13"
   }
  }
 }

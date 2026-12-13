@@ -966,7 +966,7 @@
    "release": {
     "what": "Long-form guide #2 'GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars' (episodes/gta6-advanced-tracker-guide.json), through the long-form gate (decision longform-autonomy-dec8), slot Tue 2026-12-15 7:00 AM ET",
     "on_done": "baseline stored before release (--baseline vehicles-guide-2026-12 --end 2026-12-12, by the Dec 13 check-in); published_at and videos.activated_at = 2026-12-15T07:00:00-05:00 only once studio.approvals verify reports the video public; 24 h / 72 h / 7 d read out by the 1:05 PM report (--due --save); Related-video placements only from the owner's report (no API); pending windows stay pending, never 0; no revenue attribution",
-    "status": "produced 2026-12-08 (render + independent review pending); not uploaded"
+    "status": "uploaded 2026-12-13 as 8r0zwaZrGd4 (render 8 after the Dec 13 fact re-check; independent review 6 passed on SHA 95d98663...; gate AUTO_APPROVED), private, scheduled 2026-12-15 7:00 AM ET; published_at/activated_at stay null until it is public"
    },
    "pages": [
     {
@@ -976,7 +976,7 @@
     }
    ],
    "videos": {
-    "long": null,
+    "long": "8r0zwaZrGd4",
     "activated_at": null,
     "shorts": {
      "ICl4UfUd3eg": {
@@ -994,19 +994,63 @@
      "ChmiOLulOvo": {
       "title": "GTA 6: where to find Paul Walker's car",
       "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
-     }
-    },
-    "shorts_pending_upload": {
-     "gta6-car-dealership": {
-      "title": "GTA 6 car dealership (EN slot Dec 10 6:00 PM)",
-      "status": "video ID after upload; related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
      },
-     "gta6-buy-houses": {
-      "title": "Can you buy houses in GTA 6? (EN slot Dec 14 8:00 AM)",
-      "status": "video ID after upload; related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     "6j7fonCRcvc": {
+      "title": "GTA 6 car dealership: you can't buy cars there",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
+     },
+     "8oPQBaq1BQQ": {
+      "title": "GTA 6: can you buy houses? Here's what you can own",
+      "status": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)"
      }
     },
+    "shorts_pending_upload": {},
     "_note": "shorts_pending_upload: slugs whose video ID is known only after the 3:45 AM upload; the Dec 13 check-in moves each into 'shorts' under its YouTube ID (from content/learn/uploads.json)."
+   },
+   "baseline_windows": {
+    "end": "2026-12-12",
+    "computed": "2026-12-13",
+    "pages": {
+     "/guides/gta-6-stolen-cars-guide/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-12..2026-12-12",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-10..2026-12-12",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": 0,
+       "from_video_links": 0,
+       "to_map_or_tracker": 0,
+       "days": "2026-12-06..2026-12-12",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 4 of 7 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      }
+     }
+    }
    }
   },
   {

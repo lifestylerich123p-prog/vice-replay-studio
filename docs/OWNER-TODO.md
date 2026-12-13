@@ -1,4 +1,4 @@
-# Owner checklist: one prioritized list (updated 2026-12-08: #24 shops guide added; #15 Instagram insights: exact steps)
+# Owner checklist: one prioritized list (updated 2026-12-13: #25 vehicles guide added; 2026-12-08: #24 shops guide added; #15 Instagram insights: exact steps)
 
 Only things the system can't do (your login, no API, or your decision). Highest revenue impact first. Tell the main chat
 "done: <number>" and it is checked and ticked; nothing is marked done until verified. Per-video Studio actions also live in
@@ -10,7 +10,8 @@ Razer links live on the gear pages · Amazon payment info · #22 storage video p
 - **URGENT** (security / financial / account risk): none.
 - **PRIORITY:** #24 (Wed Dec 9 after 7:00 AM ET, ~7 min): Related video on 6 shop Shorts -> the new shops guide, and pin
   our comment on the guide (section B, #24). #22 (storage long video + Related video) was DONE Dec 7 ~4:05 PM ET and verified (section D, #22);
-  its 24 h / 72 h / 7 d readouts run in the 1:05 PM report.
+  its 24 h / 72 h / 7 d readouts run in the 1:05 PM report. #25 (Tue Dec 15 after 7:00 AM ET, ~7 min): Related video on
+  6 car Shorts -> the new vehicles guide (8r0zwaZrGd4), and pin our comment on it (section B, #25).
 - **OWNER** (needs your login or decision): #1-#3 (getting paid), #5-#7 (traffic), #9-#15, decisions #16-#20; #23 PS5 photos for the SSD install Short (Dec 7, optional, only with an SSD at hand; since Dec 8 not needed to publish: the Short runs on our own diagrams, EN + ES reserves; photos would only upgrade it, don't re-ask). (#8 research sites: done Dec 1, verified.)
 - **HOLD** (waiting on evidence, not on you): booked Shorts whose sources are being re-read directly now that the hosts are open (Dec 1 audit); anything that still can't be verified stays held with its series number. Candidate list: content/research/2026-12-01/candidates.md.
 - **AUTO** (done without you): publishing through the gate, wake-ups (studio.wakeup), Instagram queue, fact audits,
@@ -100,6 +101,24 @@ that it doesn't appear in the Related video picker. Signed in as Vice Replay (@V
 Reply "done: 24" (or the numbers you did). The API can't read either setting back, so your reply is the record; the
 readout then confirms the Related videos indirectly when the guide shows RELATED_VIDEO traffic from these Shorts. Why manual: YouTube's API has no Related-video field
 and no pin call (docs/LONGFORM-GUIDE-SHOPS.md, automation table). Queue keys: related:shops-guide-6, pin:bE_jtmXjhaY.
+
+### 25. Vehicles guide: Related video on 6 car Shorts + pin our comment (Tue Dec 15 after 7:00 AM ET, ~7 min)
+The guide "GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars" (8r0zwaZrGd4) goes public at 7:00 AM ET Dec 15;
+before that it doesn't appear in the Related video picker. Signed in as Vice Replay (@ViceReplayTV-q8s):
+
+| # | Short | Open | Do |
+|---|---|---|---|
+| 1 | How to keep a stolen car | https://studio.youtube.com/video/ICl4UfUd3eg/edit | Details → Related video → pick the vehicles guide (8r0zwaZrGd4) → Save |
+| 2 | Ultimate Edition cars | https://studio.youtube.com/video/3ZnShxwD4vQ/edit | same |
+| 3 | Mod shop locations | https://studio.youtube.com/video/EhUFepOB3EA/edit | same |
+| 4 | Paul Walker's car | https://studio.youtube.com/video/ChmiOLulOvo/edit | same |
+| 5 | Car dealership | https://studio.youtube.com/video/6j7fonCRcvc/edit | same |
+| 6 | Can you buy houses | https://studio.youtube.com/video/8oPQBaq1BQQ/edit | same |
+| 7 | Pin | https://studio.youtube.com/video/8r0zwaZrGd4/comments | find our comment "Which car are you keeping first? Reply 🚗 with its name…" (posted by the system ~7:25 AM ET) → ⋮ → Pin |
+
+Reply "done: 25" (or the numbers you did). The API can't read either setting back, so your reply is the record; the
+readout then confirms the Related videos indirectly when the guide shows RELATED_VIDEO traffic from these Shorts.
+Queue keys: related:vehicles-guide-6, pin:8r0zwaZrGd4.
 
 ### 7. Channel links on both YouTube channels (3 min)
 Clickable route for people who tap the channel name. English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details

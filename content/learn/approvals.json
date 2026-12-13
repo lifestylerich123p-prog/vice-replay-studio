@@ -13776,5 +13776,57 @@
   ],
   "advice": [],
   "video_sha256": "82a85ab4e7ec159f2616c3befac3e8f27540067f8addc013056eca43581d8a3e"
+ },
+ "gta6-advanced-tracker-guide:main:youtube-en": {
+  "slug": "gta6-advanced-tracker-guide",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-13 11:48 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 11:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 11:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-13 11:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-13 11:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-15 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-15",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars",
+  "video": "output/gta6-advanced-tracker-guide/gta6-advanced-tracker-guide.mp4",
+  "duration": 160.5,
+  "spec_hash": "166d8d02492da26ebe6eafa7e6b1a42a0d60973374596d5a7b83388a08fd3d11",
+  "evaluated_at": "2026-12-13 11:48 ET",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "95d986639f5de4b83323701dcec426a1c387a72a4f1feb646493c63784908a43",
+  "video_id": "8r0zwaZrGd4"
  }
 }
