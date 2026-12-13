@@ -150,8 +150,10 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
   "COMES BACK" covers the impound case only; ASR again heard "Declasse" as "to-class" (human listen not done).
 - Gate + upload (Dec 13): `studio.approvals factcheck` stamped, `studio.longform check` PASS, `studio.approvals evaluate`
   AUTO_APPROVED, uploaded as 8r0zwaZrGd4 (private, publishAt 2026-12-15T12:00:00Z read back from the API; thumbnail,
-  English subtitles and the "GTA 6 Map: Where to Find It" playlist reported ok by the uploader; processing 1000/1000
-  parts at read-back). guide-launches.json: videos.long set, car-dealership (6j7fonCRcvc) and buy-houses (8oPQBaq1BQQ)
+  English subtitles and the "GTA 6 Map: Where to Find It" playlist reported ok by the uploader). Second read-back
+  (Dec 13, ~12:05 PM ET): private, publishAt 2026-12-15T12:00:00Z, uploadStatus processed, processing succeeded,
+  thumbnails available (maxres), in the map playlist at position 25. Note for ad-hoc read-backs: query
+  youtube.googleapis.com (as studio code does); www.googleapis.com returned no items for our private videos here. guide-launches.json: videos.long set, car-dealership (6j7fonCRcvc) and buy-houses (8oPQBaq1BQQ)
   moved into shorts, baseline stored (Dec 6-12). Placement /v/vehicles-yt-en/ recorded for 2026-12-15T12:00Z. Owner
   item #25 + queue keys related:vehicles-guide-6, pin:8r0zwaZrGd4.
 
