@@ -1213,6 +1213,32 @@
    "attempts": 0,
    "last_error": null,
    "retry_after": null
+  },
+  "verify:txzA3kZageg": {
+   "input": "b30bb8d1eaf45ac5",
+   "status": "done",
+   "started": "2026-12-13T13:10:59Z",
+   "deps": [],
+   "output": "public",
+   "verification": "YouTube privacyStatus=public",
+   "last_success": "2026-12-13T13:11:00Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:txzA3kZageg": {
+   "input": "b30bb8d1eaf45ac5",
+   "status": "done",
+   "started": "2026-12-13T13:11:00Z",
+   "deps": [],
+   "output": "decisions v53 (2026-12-13, 75 rules, sha b9e19bf65bc9) loaded",
+   "verification": null,
+   "last_success": "2026-12-13T13:11:03Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
   }
  }
 }

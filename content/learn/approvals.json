@@ -8544,7 +8544,7 @@
   "slug": "gta6-vercetti-portal",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8647,6 +8647,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-13 8:00 AM ET"
+   ],
+   [
+    "2026-12-13 08:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8662,7 +8668,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "7043799c14a89276ea3238013bd537c6792e04b94faa96866453ba48dc0a42a8",
-  "video_id": "txzA3kZageg"
+  "video_id": "txzA3kZageg",
+  "published_verified": "2026-12-13 08:10 ET"
  },
  "gta6-vercetti-portal:short:youtube-es": {
   "slug": "gta6-vercetti-portal",
