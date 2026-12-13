@@ -144,6 +144,16 @@ def test_unavailable_until_reset_then_routable_again(world):
     assert code == 0, out
 
 
+def test_marking_available_resets_the_shared_allowance_for_every_member(world):
+    task = opened(world)
+    assert run(world, "claude", "run", task, "--as", "claude-main", "--fault", "exhaust:1")[0] == 0
+    code, out = run(world, "claude", "claim", task, "--as", "claude-ops-worker")
+    assert code == 1 and "shared allowance" in out, out  # the pool blocks the other Claude session too
+    assert run(world, "other", "mark", "claude-main", "--state", "available", "--source", "weekly reset")[0] == 0
+    code, out = run(world, "claude", "claim", task, "--as", "claude-ops-worker")
+    assert code == 0, out
+
+
 def test_stale_balance_and_paid_operators_are_never_routed(world):
     task = opened(world)
     for _ in range(3):  # advance to the optional AI step

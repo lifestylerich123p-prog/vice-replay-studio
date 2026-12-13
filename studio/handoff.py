@@ -721,9 +721,10 @@ def main(argv=None):
                 raise Refused(f"{a.op} does not run in {here()}")
             print(f"{a.op}: lease {claim(a.task, a.op, cfg)} on {a.task}")
         elif a.cmd == "mark":
-            append([{"act": "status", "op": a.op, "state": a.state, "until": a.until, "source": a.source[:200],
-                     "by": here(), "t": iso(now())}], lambda S: None)
-            print(f"{a.op}: {a.state}")
+            pool = (cfg["operators"].get(a.op) or {}).get("pool")  # a shared allowance resets for every member
+            append([{"act": "status", "op": a.op, "pool": pool, "state": a.state, "until": a.until,
+                     "source": a.source[:200], "by": here(), "t": iso(now())}], lambda S: None)
+            print(f"{a.op}: {a.state}" + (f" (shared allowance {pool})" if pool else ""))
         elif a.cmd == "status":
             status(a.task)
         elif a.cmd == "heartbeat":
