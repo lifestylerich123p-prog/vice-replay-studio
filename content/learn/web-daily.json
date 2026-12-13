@@ -7123,17 +7123,53 @@
   "2026-12-13": {
    "window_et": [
     "2026-12-13T00:00-05:00",
-    "2026-12-13T06:31-05:00"
+    "2026-12-13T16:54-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-13T06:31-05:00",
+   "read_at_et": "2026-12-13T16:54-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 1,
-   "visits": 1,
+   "page_views": 20,
+   "visits": 9,
    "bot_page_views": 0,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
+     4,
+     1
+    ],
+    "/es/guias/regalos-gta-6/": [
+     3,
+     0
+    ],
+    "/es/": [
+     3,
+     2
+    ],
+    "/es/progreso/": [
+     2,
+     0
+    ],
+    "/v/gta6-vercetti-portal/": [
+     2,
+     2
+    ],
+    "/": [
+     2,
+     2
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     0
+    ],
+    "/es/guias/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-buy-houses/": [
      1,
      1
     ]
@@ -7160,21 +7196,57 @@
     "/es/guias/regalos-gta-6/"
    ],
    "refs": {
+    "vicereplay.com": [
+     11,
+     0
+    ],
     "": [
+     7,
+     7
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ],
+    "www.google.com": [
      1,
      1
     ]
    },
    "devices": {
-    "mobile": 1
+    "mobile": 11,
+    "desktop": 9
    },
    "countries": {
+    "ES": [
+     9,
+     2
+    ],
     "CA": [
+     6,
+     3
+    ],
+    "US": [
+     3,
+     2
+    ],
+    "KR": [
+     1,
+     1
+    ],
+    "VE": [
      1,
      1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-13T13:00:00Z",
+     "/v/gta6-vercetti-portal/",
+     "",
+     2
+    ]
+   ],
    "funnel": [
     [
      "2026-12-13T10:00:00Z",
@@ -7183,9 +7255,126 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-13T11:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-13T12:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-13T12:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/es/guias/regalos-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-vercetti-portal/",
+     3,
+     0
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-13T14:00:00Z",
+     "/es/progreso/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-13T15:00:00Z",
+     "/es/progreso/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-13T19:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
     ]
    ],
-   "minutes": [],
+   "minutes": [
+    [
+     "2026-12-13T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-vercetti-portal/",
+     "ChromeDerivative",
+     "Windows",
+     "desktop",
+     "CA",
+     1
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/v/gta6-vercetti-portal/",
+     "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "CA",
+     1
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-vercetti-portal/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "CA",
+     2
+    ],
+    [
+     "2026-12-13T13:00:00Z",
+     "/v/gta6-vercetti-portal/",
+     "",
+     "",
+     "ChromeDerivative",
+     "Windows",
+     "desktop",
+     "CA",
+     1
+    ]
+   ],
    "events": []
   }
  }
