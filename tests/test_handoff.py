@@ -7,6 +7,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -225,3 +226,50 @@ def test_heartbeat_flags_missed_jobs_and_lists_stalled_auto_resume_tasks(world, 
     assert res["resumable"] == [task]  # released by the exhausted operator; github-actions can take it
     early = handoff.heartbeat(cfg, t=dt.datetime(2026, 12, 13, 8, 0, tzinfo=dt.timezone.utc), alerts=alerts)
     assert not any("publish-run" in p["what"] for p in early["problems"])  # 3 AM ET: checks Dec 12, which ran
+
+
+class _FakeResp:
+    def __init__(self, raw, status=200, ctype="text/html"):
+        self.raw, self.status, self.headers = raw, status, {"content-type": ctype}
+
+    def read(self):
+        return self.raw
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+class _FakeOpener:
+    def __init__(self, replies):
+        self.replies, self.seen = list(replies), []
+
+    def open(self, req, timeout=None):
+        self.seen.append((req.get_method(), json.loads(req.data)["model"], req.get_header("X-github-api-version")))
+        return self.replies.pop(0)
+
+
+def test_github_models_non_json_reply_is_diagnosed_and_next_model_tried(monkeypatch):
+    ok = json.dumps({"choices": [{"message": {"content": " 184 files "}}]}).encode()
+    fake = _FakeOpener([_FakeResp(b""), _FakeResp(b"<html>login</html>"), _FakeResp(ok, ctype="application/json")])
+    monkeypatch.setenv("GITHUB_TOKEN", "test-only-not-a-token")
+    monkeypatch.setattr(handoff, "_gh_models_call",
+                        lambda tok, prompt, model, _o=handoff._gh_models_call: _o(tok, prompt, model, opener=fake))
+    model, text = handoff.llm_github_models("count", ["m1", "m2", "m3"])
+    assert (model, text) == ("m3", "184 files")
+    assert [s[:2] for s in fake.seen] == [("POST", "m1"), ("POST", "m2"), ("POST", "m3")]
+    assert all(s[2] == "2022-11-28" for s in fake.seen)
+    fake = _FakeOpener([_FakeResp(b""), _FakeResp(b"")])
+    with pytest.raises(RuntimeError) as e:
+        handoff.llm_github_models("count", ["m1", "m2"])
+    assert "HTTP 200 text/html, 0 bytes" in str(e.value)
+
+
+def test_redirect_keeps_the_post_body_only_for_models_hosts():
+    h = handoff._KeepPost()
+    req = urllib.request.Request(handoff.GM_URL, data=b"{}", method="POST")
+    again = h.redirect_request(req, None, 302, "Found", {}, "https://models.github.ai/inference/v2")
+    assert again.get_method() == "POST" and again.data == b"{}"
+    assert h.redirect_request(req, None, 302, "Found", {}, "https://example.com/login") is None

@@ -40,6 +40,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -348,6 +349,10 @@ def k_combine(_params, outs, _op):
     return {"files_total": len(merged), "manifest_sha256": digest(merged)}
 
 
+class BadReply(RuntimeError):
+    """The endpoint answered, but not with a chat-completion JSON (recorded with status and content type)."""
+
+
 def llm_github_models(prompt, models):
     """Free GitHub Models inference with the job token; tries the listed models in order (catalog ids change)."""
     tok = os.environ.get("GITHUB_TOKEN")
@@ -361,17 +366,32 @@ def llm_github_models(prompt, models):
             raise
         except urllib.error.HTTPError as e:
             errors.append(f"{model}: HTTP {e.code}")
+        except BadReply as e:
+            errors.append(f"{model}: {e}")
     raise RuntimeError("no listed model answered: " + "; ".join(errors))
 
 
-def _gh_models_call(tok, prompt, model):
+class _KeepPost(urllib.request.HTTPRedirectHandler):
+    """Follow a redirect WITH the same POST body (urllib would turn a 301/302 POST into an empty GET)."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if code in (301, 302, 303, 307, 308) and urllib.parse.urlparse(newurl).hostname in GM_HOSTS:
+            return urllib.request.Request(newurl, data=req.data, headers=dict(req.header_items()), method="POST")
+        return None  # anything else surfaces as an HTTPError with its code
+
+
+GM_URL = "https://models.github.ai/inference/chat/completions"
+GM_HOSTS = {"models.github.ai", "models.inference.ai.azure.com"}
+
+
+def _gh_models_call(tok, prompt, model, opener=None):
     body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 60, "temperature": 0}
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
+    req = urllib.request.Request(GM_URL, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
-                                          "Accept": "application/vnd.github+json"})
+                                          "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"})
+    opener = opener or urllib.request.build_opener(_KeepPost)
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)["choices"][0]["message"]["content"].strip()
+        with opener.open(req, timeout=60) as r:
+            raw, status, ctype = r.read(), r.status, r.headers.get("content-type", "?")
     except urllib.error.HTTPError as e:
         detail = e.read()[:200].decode(errors="replace")
         if e.code in (401, 403):
@@ -380,6 +400,11 @@ def _gh_models_call(tok, prompt, model):
             ra = e.headers.get("retry-after")
             raise UsageLimit(f"HTTP 429: {detail}", now() + dt.timedelta(seconds=int(ra)) if ra and ra.isdigit() else None)
         raise
+    try:
+        return json.loads(raw)["choices"][0]["message"]["content"].strip()
+    except (ValueError, KeyError, IndexError, TypeError):
+        snippet = re.sub(r"\s+", " ", raw[:120].decode(errors="replace"))
+        raise BadReply(f"HTTP {status} {ctype}, {len(raw)} bytes, not a chat completion: {snippet!r}")
 
 
 def k_llm(params, outs, op):
