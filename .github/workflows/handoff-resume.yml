@@ -1,0 +1,37 @@
+# Operator handoff recovery (owner Dec 13, decision ai-orchestration-dec13). Started by hand or by the ops-heartbeat
+# workflow with a task id. It continues that task from its checkpoint on the claude/handoff-ledger branch as
+# 'github-actions' (deterministic steps) and 'github-models' (free GitHub Models inference with this job's token;
+# paid usage stays off). No schedule of its own, no publishing, no uploads, no secrets beyond the job token. Writes
+# only to the ledger branch (studio/handoff.py pushes nothing else).
+name: handoff-resume
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "handoff task id (python -m studio.handoff status)"
+        required: true
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: handoff-${{ inputs.task }}
+  cancel-in-progress: false
+jobs:
+  resume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            studio
+            config
+      - name: Resume from the ledger checkpoint, then verify independently
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TASK: ${{ inputs.task }}
+        run: |
+          python3 -m studio.handoff resume "$TASK"
+          python3 -m studio.handoff status "$TASK"
+          python3 -m studio.handoff verify "$TASK" --out /tmp/verify.json || true
+          cat /tmp/verify.json

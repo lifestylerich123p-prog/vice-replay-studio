@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 52,
- "updated": "2026-12-08",
- "sha": "0cafc79d67aa",
+ "version": 53,
+ "updated": "2026-12-13",
+ "sha": "b9e19bf65bc9",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -969,6 +969,22 @@
     "rights/licensing-requests.json",
     "content/learn/usage-budget.json"
    ]
+  },
+  {
+   "id": "ai-orchestration-dec13",
+   "project": "vice-replay",
+   "since": "2026-12-13",
+   "source": "owner Dec 13, 'VICE REPLAY — ADAPTIVE AI ORCHESTRATION & CLOUD CONTINUITY'",
+   "scope": "handing unfinished work between AI operators (Claude sessions, GitHub Actions, GitHub Models, later Codex/Gemini/Groq) and Mac-independent detection of missed scheduled AI jobs; Vice Replay is the reference implementation for What If Arena, Elite Vibes Only and CardHunter AI",
+   "rule": "When one AI runs out of allowance, becomes unavailable or loses connectivity, an authorized operator continues its unfinished task from the last checkpoint through studio.handoff: one shared ledger (branch claude/handoff-ledger), fencing leases (one holder; a stale holder's writes are refused), steps strictly in order, each side-effect key at most once, routing by availability, shared allowance pools (a subscription is not API credit; Claude sessions share one plan), capabilities, permissions, environment, cost and reliability. Only free operators are ever routed (deterministic, included subscription, free tier); paid operators (Everygen, invideo) and Workers AI are never routed; a stale or missing balance blocks any metered operator; a permission failure is never retried automatically by the same operator. Non-Claude agents follow AGENTS.md: they never publish, post, upload, spend or push to main. The ops-heartbeat workflow (deterministic) opens one issue when an expected scheduled job left no log line and dispatches handoff-resume for stalled auto-resume tasks. Pilot phase: non-production tasks only; no change to publishing schedules, existing videos or website functionality; no second publisher or scheduler. Additional spending $0; no new subscriptions; no credentials in the public repo.",
+   "enforced_by": [
+    "studio/handoff.py",
+    "config/operators.json",
+    "tests/test_handoff.py",
+    ".github/workflows/handoff-resume.yml",
+    ".github/workflows/ops-heartbeat.yml",
+    "AGENTS.md"
+   ]
   }
  ],
  "changelog": [
@@ -1231,6 +1247,11 @@
    "version": 52,
    "date": "2026-12-08",
    "why": "owner Dec 8 evening: business continuity under critically low Claude usage"
+  },
+  {
+   "version": 53,
+   "date": "2026-12-13",
+   "why": "v53: ai-orchestration-dec13 (operator handoff ledger, failover routing, ops heartbeat; owner Dec 13)"
   }
  ],
  "events": []

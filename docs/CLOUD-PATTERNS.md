@@ -68,6 +68,17 @@ Maintenance department's cloud experiments or its heavy-run window; where our do
   (scheduled and private included) before posting; for Instagram, the account's latest posts and today's real count.
   It came from a video uploaded twice (`L-duplicate-upload`). Reuse: check the platform, not a cache.
 
+### 1.6 Operator handoff between AIs (Dec 13)
+- **Problem.** On Dec 12 the ops worker hit the weekly plan limit and its jobs stopped silently for ~22 hours; the
+  main session draws on the same allowance, so "another Claude session" was no failover.
+- **Here.** `studio/handoff.py` (docs/AI-ORCHESTRATION.md): the 1.4 git-branch lock extended with fencing leases,
+  ordered checkpoints, side-effect keys, shared allowance pools and routing to free operators (GitHub Actions,
+  GitHub Models). `ops-heartbeat.yml` flags a scheduled job with no log line by its deadline and dispatches
+  `handoff-resume.yml` for stalled tasks. Tests: `tests/test_handoff.py` (exhaustion, crash takeover, concurrent
+  claims, unavailable provider, stale balance, permission failure, duplicate effect).
+- **Reuse and limits.** Needs only git and Actions; remaining Claude allowance is not readable, so exhaustion is
+  detected when a run fails or is marked.
+
 ## 2. Scheduling
 
 ### 2.1 One register, thin triggers, reversible changes
@@ -296,8 +307,8 @@ n < 5 = preliminary (`studio/expreadout.py`, `studio/growth.py`).
 - Renders are rebuilt from records but are not byte-identical across containers; safety comes from re-evaluation.
 - Containers can read different web sources: one evidence job gave different results per container and is paused in
   the worker until verification stamps are committed from one environment (`docs/OPS-JOBS.md`, inventory step 3).
-- Nothing compares the hand-kept job register with the live scheduler, and scheduled AI jobs have no external
-  heartbeat: a job that silently does not run shows up only as a missing line in the daily report or a check-in.
+- Nothing compares the hand-kept job register with the live scheduler. Since Dec 13 the `ops-heartbeat` workflow
+  flags a scheduled AI job that left no log line by its deadline (1.6); it cannot see why the job did not run.
 - One remote holds code and state. Private records that cannot go in a public repo, and the private denylist, exist
   only in the container; the backup proposals in `docs/BACKUPS.md` were not adopted. Where the denylist is not
   configured, exact private values are not checked (pattern checks still run).

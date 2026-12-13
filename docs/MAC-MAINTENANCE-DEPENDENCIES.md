@@ -110,6 +110,7 @@ Vice Replay is the reference for the Cloudflare Mac-off pilot and the Shared Stu
 | Reduced Mac dependence | Scheduled cloud tasks plus GitHub Actions. The website monitor runs with no AI session. |
 | Lower AI usage | Deterministic jobs; the ops worker on a smaller model; one consolidated report. |
 | Reliable task recovery | `studio.runsafe` (checkpoint/recover), `studio.tasks`, `studio.wakeup`, and the gated `studio.release`. |
+| AI failover (Dec 13) | `studio.handoff` + `ops-heartbeat` / `handoff-resume` workflows: unfinished work continues in GitHub Actions when the Claude allowance runs out; no Mac needed (docs/AI-ORCHESTRATION.md). |
 | Independent audio validation | `docs/AUDIO-DIRECTOR.md`, `config/audio-director.json`, `content/learn/audio-requirements.json`. Mac Maintenance installs no duplicate audio models for Vice Replay. |
 | Accuracy | `docs/PATTERN-VISUAL-CONSISTENCY.md` (named-subject / visual check pattern) |
 

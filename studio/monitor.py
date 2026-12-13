@@ -285,7 +285,8 @@ def gh(method, path, token, body=None):
 
 
 ISSUE_TITLES = {"site-down": "site down", "site-check": "daily check problems",
-                "site-functional": "a feature is broken (browser test)"}
+                "site-functional": "a feature is broken (browser test)",
+                "ops-heartbeat": "a scheduled job or handoff task did not run (studio.handoff heartbeat)"}
 
 
 def sync_issue(result, label, repo, token, api=gh):
