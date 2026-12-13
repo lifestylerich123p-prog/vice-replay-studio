@@ -24,15 +24,15 @@
  "short_description": "Where to sell cars in GTA 6: in Chapter 2, Moses in Port Gellhorn (Kelly County) buys stolen cars without a tracker once you've done his job. Damage lowers the price. Cars with trackers sell later in the story (guides disagree on exactly when). Payouts in guides vary a lot: check the offer in-game. No story spoilers.\n\n📍 Map Spot #24 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: GTABase, GamesRadar, Game8, PowerPyx, PC Gamer.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde vender carros robados en GTA 6 🚗 #GTA6",
-  "description": "Dónde vender coches robados en GTA 6: Moses, en Port Gellhorn, compra coches sin rastreador desde su trabajo del capítulo 2. Los daños bajan el precio. Los coches con rastreador se venden más adelante en la historia. Fuentes: GTABase, GamesRadar, Game8, PowerPyx, PC Gamer.\n\n📍 Lugar #43 de nuestra serie del mapa de GTA 6.",
+  "description": "Dónde vender carros robados en GTA 6: Moses, en Port Gellhorn, compra carros sin rastreador desde su trabajo del capítulo 2. Los daños bajan el precio. Los carros con rastreador se venden más adelante en la historia. Fuentes: GTABase, GamesRadar, Game8, PowerPyx, PC Gamer.\n\n📍 Lugar #43 de nuestra serie del mapa de GTA 6.",
   "tags": [
-   "GTA 6 vender coches",
+   "GTA 6 vender carros",
    "GTA 6 Moses",
    "GTA 6 Port Gellhorn",
    "GTA 6 español",
    "GTA 6 dinero"
   ],
-  "title_rule": "Dec 7 (owner Nov 28 title rule + Dec 7 continuation): natural Latin American search phrase that mentions GTA 6, no CAPS word, one hashtag, 'carros' not 'coches'. Evidence on the Spanish channel's own data: search is ~71% of its views and only 'dónde/cómo' answers drew views (docs/ES-RECOVERY.md); unpublished, so no published title changes. Was: 'GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts'."
+  "title_rule": "Dec 7 (owner Nov 28 title rule + Dec 7 continuation): natural Latin American search phrase that mentions GTA 6, no CAPS word, one hashtag, 'carros' not 'coches'. Evidence on the Spanish channel's own data: search is ~71% of its views and only 'dónde/cómo' answers drew views (docs/ES-RECOVERY.md); unpublished, so no published title changes. Was: 'GTA 6: dónde VENDER coches robados 🚗 #GTA6 #Shorts'. | Dec 13: no Google Trends scout result arrived; EDITORIAL FALLBACK (owner Dec 7, usability-growth-dec7 #4): 'carros' used in title, narration, cards and description (not research-supported)."
  },
  "pinned_comment": "Found Moses? Reply ✅ — or 😭 if you're still looking 👇",
  "short_pinned_comment_es": "¿Encontraste a Moses? Responde ✅ — o 😭 si sigues buscando 👇",
@@ -68,7 +68,7 @@
    "headline": "SELL CARS HERE",
    "headline_es": "VENDE AQUÍ",
    "text": "The first place to sell stolen cars in GTA 6 is Port Gellhorn.",
-   "text_es": "El primer lugar para vender coches robados en GTA seis es Port Gellhorn.",
+   "text_es": "El primer lugar para vender carros robados en GTA seis es Port Gellhorn.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -86,7 +86,7 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "VENDE COCHES",
+     "VENDE CARROS",
      "ROBADOS AQUÍ"
     ],
     "pink": [
@@ -115,7 +115,7 @@
     "type": "map",
     "style": "zoom",
     "at": "Port Gellhorn",
-    "label": "Moses (coches)",
+    "label": "Moses (carros)",
     "n": 1,
     "src": "GTABase · Game8 · PowerPyx",
     "locale": "es"
@@ -125,7 +125,7 @@
    "headline": "NO TRACKERS",
    "headline_es": "SIN RASTREADOR",
    "text": "Bring him a car with no tracker. Damage lowers the price.",
-   "text_es": "Llévale un coche sin rastreador. Los daños bajan el precio.",
+   "text_es": "Llévale un carro sin rastreador. Los daños bajan el precio.",
    "keep_media": true,
    "chart": {
     "type": "list",
@@ -170,7 +170,7 @@
    "headline": "TRACKED? LATER",
    "headline_es": "¿RASTREADOR? DESPUÉS",
    "text": "Got a car with a tracker? Fences take those later in the story.",
-   "text_es": "¿Coche con rastreador? Se vende más adelante en la historia.",
+   "text_es": "¿Carro con rastreador? Se vende más adelante en la historia.",
    "keep_media": true,
    "chart": {
     "type": "text",

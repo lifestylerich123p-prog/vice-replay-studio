@@ -13735,5 +13735,46 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "b803cb6dd3e04b8881c09c58741ad9e7625626b758bed649ec0e4602ab634319"
+ },
+ "gta6-sell-cars-where:short:youtube-es": {
+  "slug": "gta6-sell-cars-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-13 11:44 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 11:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-13 11:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-15",
+   "12:30 PM"
+  ],
+  "title": "Dónde vender carros robados en GTA 6 🚗 #GTA6",
+  "video": "output/gta6-sell-cars-where/gta6-sell-cars-where-short-es.mp4",
+  "duration": 20.1,
+  "spec_hash": "ae9ea4f9607ad3ed9647513368bca32d44588ee48c95409249eb1be809a81746",
+  "evaluated_at": "2026-12-13 11:44 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "82a85ab4e7ec159f2616c3befac3e8f27540067f8addc013056eca43581d8a3e"
  }
 }

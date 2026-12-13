@@ -2032,5 +2032,29 @@
    "Jason": true,
    "Lucia": true
   }
+ },
+ "f4358d9c8ee16c95": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El primer lugar para vender carros robados en GTA seis es Port Guéljorn.",
+  "heard": "El primer lugar para vender carros robados en GTA VI Sport Galehorn.",
+  "match": 0.72,
+  "terms": {
+   "Port Gellhorn": true,
+   "GTA": true
+  }
+ },
+ "185cf0f21c98550d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Llévale un carro sin rastreador. Los daños bajan el precio.",
+  "heard": "Llévale un carro sin rastrador. Los taños bajan el precio.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "f0b3165e8f18db92": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Carro con rastreador? Se vende más adelante en la historia.",
+  "heard": "Carro con astrador se vende más adelante en la historia.",
+  "match": 0.9,
+  "terms": {}
  }
 }
