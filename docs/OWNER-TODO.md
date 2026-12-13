@@ -121,7 +121,8 @@ readout then confirms the Related videos indirectly when the guide shows RELATED
 Queue keys: related:vehicles-guide-6, pin:8r0zwaZrGd4.
 Can this be automated? Checked again Dec 13 against YouTube's official API definition (Dec 10, 2026 revision): no.
 It has no field for a Short's Related video and no way to pin a comment, and scripting YouTube Studio would break
-YouTube's terms. This step stays manual; it's re-checked each time a new guide is uploaded. Details:
+YouTube's terms. This step stays manual (owner confirmed Dec 13: keep #25 manual, no unofficial Studio automation, no
+further resources on it); only the read-only check is repeated each time a new guide is uploaded. Details:
 docs/LONGFORM-GUIDE-SHOPS.md, "Re-checked Dec 13".
 
 ### 7. Channel links on both YouTube channels (3 min)

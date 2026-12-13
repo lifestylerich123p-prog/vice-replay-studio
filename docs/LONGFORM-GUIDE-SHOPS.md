@@ -130,7 +130,8 @@ reference on developers.google.com isn't reachable from this session (proxy refu
 | Third-party tools (vidIQ, Windsor, others) | they write only through the same Data API (checked Dec 8); a tool that claimed to do more would be using one of the routes above | no official path |
 
 Verdict: there's no officially supported way to automate #25 today, so it stays one consolidated owner action (about
-7 minutes per guide) and nothing in production was changed. It can only become automatable if YouTube adds a field
+7 minutes per guide) and nothing in production was changed. Owner confirmed Dec 13: keep it a manual owner task, keep
+only the read-only check below, never develop unofficial YouTube Studio automation, spend nothing more on this. It can only become automatable if YouTube adds a field
 or method to the Data API. Re-check at each new long-guide upload (read-only; it reads the public API definition, not
 a quota-counted data call):
 `curl -s "https://youtube.googleapis.com/\$discovery/rest?version=v3" | grep -o -i -E 'relatedVideo|linkedVideo|setPinned|isPinned' | wc -l`
