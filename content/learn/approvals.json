@@ -2961,7 +2961,7 @@
   "slug": "gta6-silent-hill-hotel",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:53 ET",
@@ -3064,6 +3064,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-12 6:00 PM ET"
+   ],
+   [
+    "2026-12-13 06:27 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -3079,7 +3085,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "21d0805e2fa0646839982815dabbf791ffd5f893946c1c4042dd3e15c796b71b",
-  "video_id": "nNZJRpb-oes"
+  "video_id": "nNZJRpb-oes",
+  "published_verified": "2026-12-13 06:27 ET"
  },
  "gta6-map-easter-eggs-filter:short:youtube-es": {
   "slug": "gta6-map-easter-eggs-filter",
@@ -8340,7 +8347,7 @@
   "slug": "gta6-skunk-ape-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8443,6 +8450,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-12 12:30 PM ET"
+   ],
+   [
+    "2026-12-13 06:27 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8458,7 +8471,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "ec289260f85c1ea14024cb28dfacac06e34d54c807c198a218eb4901750bce56",
-  "video_id": "IPPeEUzHTDk"
+  "video_id": "IPPeEUzHTDk",
+  "published_verified": "2026-12-13 06:27 ET"
  },
  "gta6-vercetti-portal:short:youtube-en": {
   "slug": "gta6-vercetti-portal",
@@ -8588,7 +8602,7 @@
   "slug": "gta6-vercetti-portal",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:21 ET",
@@ -8691,6 +8705,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-12 7:00 PM ET"
+   ],
+   [
+    "2026-12-13 06:27 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -8706,7 +8726,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "9be5478247e66c061f789110f887e41c4828d09e777ed120e85a198519b715f3",
-  "video_id": "PqW97ApTpx0"
+  "video_id": "PqW97ApTpx0",
+  "published_verified": "2026-12-13 06:27 ET"
  },
  "gta6-map-spanish-words:short:youtube-en": {
   "slug": "gta6-map-spanish-words",

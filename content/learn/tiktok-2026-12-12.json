@@ -1,0 +1,70 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-13 ~6:40 AM ET (late run of the Dec 12 report), last_7d; the Social Media connector was not used",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-11T02:02:32",
+   "PS5 games can park on USB, but PS4 games get VIP parking 😂 #PS5 #PS4 #PlayStation #GamingTips",
+   0,
+   0.9,
+   17.216,
+   0
+  ],
+  [
+   "2026-12-11T01:54:42",
+   "PS5 storage full? Don’t delete the whole game yet 👀 Look for Customize and remove the add-ons you don’t use. Not every game supports it. #PS5 #PS5Tips #GamingTips",
+   0,
+   1.26,
+   16.513,
+   0
+  ],
+  [
+   "2026-12-11T01:51:09",
+   "Your PS5 SSD Might Not Fit 👀 Check the width and thickness with the heatsink installed before you buy. #PS5 #PS5SSD #GamingTips",
+   0,
+   1.79,
+   16.513,
+   0
+  ],
+  [
+   "2026-12-12T03:45:48",
+   "¿Dónde está el Grotti Cheetah del ’95 en GTA 6? 🏎️📍 Tequesta Retreat, capítulo 5 (Ultimate Edition). El GPS dice «llegaste»… bro, mira abajo 😂 #GTA6 #GTAEnEspañol #ViceCity #ViceReplay",
+   0,
+   0,
+   19.609,
+   0
+  ],
+  [
+   "2026-12-12T03:30:07",
+   "GTA 6 ganó Juego del Año y yo dizque «una misión más»… 20 minutos después: 0 misiones 😂🌴 #GTA6 #ViceCity #GTAEnEspañol #Spanglish #ViceReplay",
+   0,
+   10.48,
+   22.016,
+   0
+  ],
+  [
+   "2026-12-12T03:16:00",
+   "GTA 6 Won Game of the Year. Then Justice Dropped the Score 🌴🎧 #GTA6 #ViceCity #TheGameAwards #Justice #ViceReplay",
+   0,
+   3.99,
+   18.615,
+   0
+  ],
+  [
+   "2026-12-12T03:07:04",
+   "PS5 Controller Charges but Won’t Pair? Check the Cable 🔌 #PS5 #DualSense #PS5Tips #ControllerFix #ViceReplay",
+   0,
+   1.32,
+   18.914,
+   0
+  ]
+ ],
+ "note": "Raw connector values. 7 rows: the 3 owner PS5-storage posts of Dec 10 plus 4 owner posts Dec 11 10:07-10:45 PM ET (controller pairing, Game Awards EN + ES, Grotti Cheetah ES). Every row still reports views 0 while 6 rows show a positive average watch time, so view counts are unavailable from the connector (lag or field not populated), never read as 0 views. average_time_watched is non-additive."
+}

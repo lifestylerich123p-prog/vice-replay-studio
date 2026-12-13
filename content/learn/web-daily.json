@@ -6683,25 +6683,33 @@
   "2026-12-11": {
    "window_et": [
     "2026-12-11T00:00-05:00",
-    "2026-12-11T13:19-05:00"
+    "2026-12-12T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-11T13:19-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-13T06:27-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 9,
-   "visits": 6,
+   "page_views": 16,
+   "visits": 9,
    "bot_page_views": 1,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     4,
-     1
-    ],
-    "/guides/gta-6-jewelry/": [
-     2,
+     7,
      2
     ],
+    "/guides/gta-6-jewelry/": [
+     4,
+     3
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     0
+    ],
     "/map/wildlife/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-gift-guide/": [
      1,
      1
     ],
@@ -6737,30 +6745,46 @@
    ],
    "refs": {
     "": [
-     6,
-     6
+     7,
+     7
     ],
     "vicereplay.com": [
-     3,
+     7,
      0
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ],
+    "www.bing.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "desktop": 6,
-    "mobile": 3
+    "desktop": 10,
+    "mobile": 6
    },
    "countries": {
-    "US": [
-     4,
-     4
-    ],
     "TW": [
-     3,
-     1
+     6,
+     2
+    ],
+    "US": [
+     6,
+     5
     ],
     "KR": [
      2,
      1
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "AR": [
+     1,
+     0
     ]
    },
    "clicks": [],
@@ -6796,6 +6820,38 @@
      "/map/wildlife/",
      1,
      0
+    ],
+    [
+     "2026-12-11T22:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "www.bing.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-11T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-11T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-skunk-ape-where/",
+     2,
+     0
+    ],
+    [
+     "2026-12-12T00:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
     ]
    ],
    "minutes": [
@@ -6809,8 +6865,327 @@
      "desktop",
      "TW",
      2
+    ],
+    [
+     "2026-12-11T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-skunk-ape-where/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "TW",
+     2
     ]
    ],
+   "events": []
+  },
+  "2026-12-12": {
+   "window_et": [
+    "2026-12-12T00:00-05:00",
+    "2026-12-13T00:00-05:00"
+   ],
+   "complete": true,
+   "read_at_et": "2026-12-13T06:27-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 24,
+   "visits": 11,
+   "bot_page_views": 7,
+   "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     2
+    ],
+    "/es/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-game-awards/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-patch-notes/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-jewelry/": [
+     2,
+     2
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     1,
+     1
+    ],
+    "/e/install/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     1
+    ],
+    "/v/gta6-silent-hill-hotel/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-criminal-profile/": [
+     1,
+     1
+    ],
+    "/e/standalone/": [
+     1,
+     0
+    ],
+    "/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "vicereplay.com": [
+     13,
+     0
+    ],
+    "": [
+     5,
+     5
+    ],
+    "www.google.com": [
+     3,
+     3
+    ],
+    "www.bing.com": [
+     2,
+     2
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 13,
+    "mobile": 11
+   },
+   "countries": {
+    "MX": [
+     14,
+     4
+    ],
+    "US": [
+     8,
+     5
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "RU": [
+     1,
+     1
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-12T23:00:00Z",
+     "/v/gta6-silent-hill-hotel/",
+     "vicereplay.com",
+     1
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-12T06:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/es/",
+     1,
+     0
+    ],
+    [
+     "2026-12-12T09:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-12T09:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-12T12:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-12T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-12T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-silent-hill-hotel/",
+     2,
+     0
+    ],
+    [
+     "2026-12-12T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-jewelry/",
+     1,
+     0
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-12T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-silent-hill-hotel/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "MX",
+     2
+    ],
+    [
+     "2026-12-12T23:00:00Z",
+     "/v/gta6-silent-hill-hotel/",
+     "vicereplay.com",
+     "/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "MX",
+     1
+    ]
+   ],
+   "events": [
+    [
+     "2026-12-12T06:00:00Z",
+     "/e/standalone/",
+     "/es/",
+     1
+    ],
+    [
+     "2026-12-12T06:00:00Z",
+     "/e/install/",
+     "/es/",
+     1
+    ]
+   ]
+  },
+  "2026-12-13": {
+   "window_et": [
+    "2026-12-13T00:00-05:00",
+    "2026-12-13T06:31-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-13T06:31-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 1,
+   "visits": 1,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 1
+   },
+   "countries": {
+    "CA": [
+     1,
+     1
+    ]
+   },
+   "clicks": [],
+   "funnel": [
+    [
+     "2026-12-13T10:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [],
    "events": []
   }
  }

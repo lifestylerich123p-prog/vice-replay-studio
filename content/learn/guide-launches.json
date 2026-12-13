@@ -719,7 +719,8 @@
     "72 h"
    ],
    "video_read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ],
    "video_readouts": {
     "24 h": {
@@ -749,6 +750,37 @@
       "yqlYG-kIQgI": {
        "placement": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
        "short_views": 78,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "72 h": {
+     "window": "2026-12-07..2026-12-10 PT",
+     "long": {
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": "n/a (0 views)"
+     },
+     "sources": {},
+     "related_from": {},
+     "shorts": {
+      "Wl6K3f5FtVU": {
+       "placement": "set (owner-reported Dec 7, #22 step 2)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "Z8jQK8nZ1cQ": {
+       "placement": "set (owner-reported Dec 7, #22 step 3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "yqlYG-kIQgI": {
+       "placement": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
+       "short_views": 92,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
@@ -856,8 +888,63 @@
     }
    },
    "read_out": [
+    "24 h",
+    "72 h"
+   ],
+   "video_read_out": [
     "24 h"
-   ]
+   ],
+   "video_readouts": {
+    "24 h": {
+     "window": "2026-12-09..2026-12-10 PT",
+     "long": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 1,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "CGAd-LB82d4": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 29,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "kKtexV69F-Q": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "YlVyesTxTZg": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 2,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "WvHbn0jE1Ms": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 41,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3BaP7cJUbNI": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "tvpqPOgIyJY": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 14,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    }
+   }
   },
   {
    "id": "vehicles-guide-2026-12",
@@ -1515,7 +1602,8 @@
    },
    "live_verified": "Dec 8 14:10 ET: 10/10 pages phone + desktop serve the quick box (disclosure first, direct tagged links, no prices), counter script present, 0 JS errors; one test click with Amazon aborted opened a new tab and fired /e/aff/ once (answered locally, never counted)",
    "read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ]
   }
  ]
