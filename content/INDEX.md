@@ -25,7 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I |
+| 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | - |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
@@ -33,10 +33,10 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | - |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
-| 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | - |
+| 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
 | 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | - |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
-| 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | short: EvXCsH-n8vc |
+| 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | short: EvXCsH-n8vc, es short: RkxLHrUxR5U |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | - |
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
@@ -92,7 +92,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | short: cz0qm5w73AE, es short: 3cEEhbofoUs |
 | 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk, es short: KYdaOJ_yEQA |
 | 2026-11-26 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | es short: 9vkJW_iUlxc |
-| 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | - |
+| 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | short: AkMYmj5c4oo |
 | 2026-11-26 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | short: L40wbOLcOYU |
 | 2026-11-26 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | short: kKtexV69F-Q, es short: _JbXp_B8p1g |
 | 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | short: 6j7fonCRcvc, es short: b-qtu45Pnf0 |

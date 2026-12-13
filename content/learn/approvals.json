@@ -7075,7 +7075,7 @@
   "slug": "gta6-ghost-ship-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:18 ET",
@@ -7148,6 +7148,54 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "the last passing test run is older than 36 h (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:45 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:45 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-13 06:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-14 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -7158,15 +7206,14 @@
   "video": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short.mp4",
   "duration": 18.2,
   "spec_hash": "423414d430f6bdb747dad99234ac710e99f1210c8b339d0c5c01331b32a3f521",
-  "evaluated_at": "2026-12-13 06:32 ET",
+  "evaluated_at": "2026-12-13 06:45 ET",
   "blockers": [],
-  "reviews": [
-   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "ab585ec1724e48b3def534f7848852d180fc7f79cd920226640c10d0757c7ef7"
+  "video_sha256": "ab585ec1724e48b3def534f7848852d180fc7f79cd920226640c10d0757c7ef7",
+  "video_id": "AkMYmj5c4oo"
  },
  "gta6-ghost-ship-where:short:youtube-es": {
   "slug": "gta6-ghost-ship-where",
@@ -12407,7 +12454,7 @@
   "slug": "gta6-bank-vault-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 08:36 ET",
@@ -12462,6 +12509,54 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "the last passing test run is older than 36 h (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-14 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -12472,16 +12567,15 @@
   "video": "output/gta6-bank-vault-how/gta6-bank-vault-how-short-es.mp4",
   "duration": 31.1,
   "spec_hash": "7d3b02dc46db8f9a1143f9c873a0d3b62a578907604bd92b4ce916bd0ef8f4ce",
-  "evaluated_at": "2026-12-13 06:34 ET",
+  "evaluated_at": "2026-12-13 06:44 ET",
   "blockers": [],
-  "reviews": [
-   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "a5f080e3c34c432b9930193e88a1fff8a3bb09aa0d362b2001c6abc0a180fced"
+  "video_sha256": "a5f080e3c34c432b9930193e88a1fff8a3bb09aa0d362b2001c6abc0a180fced",
+  "video_id": "RkxLHrUxR5U"
  },
  "gta6-ps5-ssd-install:short:youtube-en": {
   "slug": "gta6-ps5-ssd-install",
@@ -13088,7 +13182,7 @@
   "slug": "gta6-buy-houses",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-08 00:18 ET",
@@ -13155,6 +13249,54 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "the last passing test run is older than 36 h (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:43 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:45 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-13 06:45 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-14 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -13165,16 +13307,15 @@
   "video": "output/gta6-buy-houses/gta6-buy-houses-short.mp4",
   "duration": 19.4,
   "spec_hash": "623e047b316d44d0973fed6b9c5e4db288f6145f83b7882db8ddadc7f4e5e3d6",
-  "evaluated_at": "2026-12-13 06:30 ET",
+  "evaluated_at": "2026-12-13 06:44 ET",
   "blockers": [],
-  "reviews": [
-   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6: can you buy houses? Here's what you can own 🏠' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "327202929408e96b88514ed060e1d6b9b2c457a84b5ec4fd78a573d78a72117e"
+  "video_sha256": "327202929408e96b88514ed060e1d6b9b2c457a84b5ec4fd78a573d78a72117e",
+  "video_id": "8oPQBaq1BQQ"
  },
  "gta6-shops-guide:main:youtube-en": {
   "slug": "gta6-shops-guide",
@@ -13384,7 +13525,7 @@
   "slug": "gta6-game-awards-goty-win",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-10 23:46 ET",
@@ -13421,6 +13562,54 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "the last passing test run is older than 36 h (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-13 06:44 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-14 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -13431,15 +13620,14 @@
   "video": "output/gta6-game-awards-goty-win/gta6-game-awards-goty-win-short-es.mp4",
   "duration": 19.4,
   "spec_hash": "aa91b401a4f81ddf8f557c2fd7d2d435d1d351473d6b30d26c2e5db874291bbd",
-  "evaluated_at": "2026-12-13 06:36 ET",
+  "evaluated_at": "2026-12-13 06:44 ET",
   "blockers": [],
-  "reviews": [
-   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "3aac1ba56eaf2062b9bd0608bda5645f74ae4da20522c33dd00026c53f81d94e"
+  "video_sha256": "3aac1ba56eaf2062b9bd0608bda5645f74ae4da20522c33dd00026c53f81d94e",
+  "video_id": "Y_xunC3RaAc"
  },
  "gta6-switch-characters-how:short:youtube-es": {
   "slug": "gta6-switch-characters-how",
