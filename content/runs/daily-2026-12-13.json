@@ -1,0 +1,30 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-13",
+ "checkpoints": [
+  {
+   "at": "2026-12-13T11:39:08.989313+00:00",
+   "step": "render",
+   "message": "Dec 13: rendered Dec 19 PlayStation Shorts (portal EN/ES, gift-digital EN/ES; ES Portal card lines shortened after clipping); topicscan + locintel daily/weekly + re-verify",
+   "files": 16
+  }
+ ],
+ "files": {
+  "content/INDEX.md": "76234810e03e7e31f81b31f50654927254120bf3d6c2d0757b06922df60d481b",
+  "content/learn/location-registry.json": "11641dc7657f57c7994903e876f1409674e220538757a69432240dab04009c50",
+  "content/learn/locintel-changes.jsonl": "21e18d86521e46fc4a3df252d9cf2ebdfe533579f44d9ff2252537353aaa76a0",
+  "content/learn/locintel-state.json": "778673841ffaa9e92cdbb9528a920681fb39dbee2cc0845e0af61b788a0f94dd",
+  "content/learn/locintel-weekly.md": "a9b35e82cd00841794261e7feb8ef203e199a3ad7d6bbcd2f07dc412503932d4",
+  "content/learn/preflight-log.jsonl": "20ba7fa52ae40111c59f322e41f83c2d0afa6398af6db785ec20fbfcf296de3a",
+  "content/learn/pronounce-cache.json": "90568aecd226417482d68ed36bfa5b06a5a93346a2e5d055bd5f5b607616ffe1",
+  "content/learn/quota.json": "346f1ce1ecb36f1fd2c2565572324935c565ed889f3dfaaad46e4c99957ea560",
+  "content/learn/source-reads.jsonl": "991da7ebeb96047fa7e50bab63d61465936a243e5c350312697ab0c9648c9206",
+  "content/learn/topic-backlog.json": "7ae8ae035108456577b765f64ef5ebf4b8ca9cf7ad96ea86cb66decb78c9c781",
+  "content/research/2026-12-01/locations/loc-a18.json": "9dc161dcf0fb40ba8aeb371105cd6698868f3569b25ecd0eb1d576e014cde762",
+  "content/research/2026-12-01/locations/loc-a19.json": "c4a87d9f4fb34cc8ca2a66d87f91378b2c0c8b4a9c91d662920cd0a9a3dd7dd3",
+  "content/research/videos-registry.json": "c6c1bae08ae19a313c63a8ca01d4f34f90a76e303a1104cc96386d1ff34a4e7d",
+  "content/runs/daily-2026-12-13-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "566fe64a58b27c4fbf0d4d399bdf26a49ac8f2a13882a193734bddbd361cb077",
+  "episodes/gta6-portal-necesita-ps5-es.json": "b432f17c17b756819b630d2ce89da4087f8510562e57ba00eb4b6624099f3409"
+ }
+}
