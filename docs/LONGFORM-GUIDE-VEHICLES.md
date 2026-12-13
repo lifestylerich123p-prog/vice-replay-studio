@@ -166,6 +166,14 @@ site's "small"); Moses' "stolen too close to his garage" rule (cut claim); mod-s
    baseline (`studio.guidelaunch --baseline vehicles-guide-2026-12 --end 2026-12-12`), placement record for
    `/v/vehicles-yt-en/`, owner checklist item with the six Related-video links.
 3. Tue Dec 15 check-in: verify public, post the comment, set published_at + videos.activated_at, first video readout.
+4. Readouts (owner Dec 13: "continue with the planned launch verification and 24-hour, 72-hour and seven-day
+   analytics"; nothing new built): once activated_at is set, the 1:05 PM report's step 6b (`studio.guidelaunch --due
+   --save`, which calls `studio.videoroute`) records each video checkpoint for the Pacific-time window starting Dec 15:
+   24 h = Dec 15-16 (first due Dec 17), 72 h = Dec 15-18 (due Dec 19), 7 d = Dec 15-22 (due Dec 23). YouTube
+   Analytics lags about 2 days, so a checkpoint stays "pending" (never 0) until its days are in, then it is saved.
+   Page lines come from the Dec 6-12 baseline; money lines only from imported reports, never attributed to the guide.
+5. OWNER-TODO #25 automation: re-checked Dec 13, no official method (docs/LONGFORM-GUIDE-SHOPS.md "Re-checked
+   Dec 13"); repeat that one-line check at the next long-guide upload.
 
 ## Feeder Shorts (Related video, owner action after 7:00 AM ET Dec 15)
 Public: How to keep a stolen car (ICl4UfUd3eg), Ultimate Edition cars (3ZnShxwD4vQ), mod shops (EhUFepOB3EA), Paul

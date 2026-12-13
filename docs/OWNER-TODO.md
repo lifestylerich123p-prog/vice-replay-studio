@@ -119,6 +119,10 @@ before that it doesn't appear in the Related video picker. Signed in as Vice Rep
 Reply "done: 25" (or the numbers you did). The API can't read either setting back, so your reply is the record; the
 readout then confirms the Related videos indirectly when the guide shows RELATED_VIDEO traffic from these Shorts.
 Queue keys: related:vehicles-guide-6, pin:8r0zwaZrGd4.
+Can this be automated? Checked again Dec 13 against YouTube's official API definition (Dec 10, 2026 revision): no.
+It has no field for a Short's Related video and no way to pin a comment, and scripting YouTube Studio would break
+YouTube's terms. This step stays manual; it's re-checked each time a new guide is uploaded. Details:
+docs/LONGFORM-GUIDE-SHOPS.md, "Re-checked Dec 13".
 
 ### 7. Channel links on both YouTube channels (3 min)
 Clickable route for people who tap the channel name. English: https://studio.youtube.com/channel/UCzk9Wts3WFynOHZQJRWOQIw/editing/details

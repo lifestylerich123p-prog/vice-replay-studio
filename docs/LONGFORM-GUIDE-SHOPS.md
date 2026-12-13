@@ -117,6 +117,28 @@ Re-checked Dec 8 (owner: "investigate permitted automation alternatives for thos
 So the two items stay one consolidated owner action (docs/OWNER-TODO.md #24); each can't be read back by the API either,
 so the owner's "done" is the record and RELATED_VIDEO traffic in the readout is the indirect check.
 
+Re-checked Dec 13 for OWNER-TODO #25 (owner: "Investigate whether item #25 can eventually be automated through an
+officially supported method without violating YouTube policies. Do not make unnecessary changes to the working
+production system."). Source: the YouTube Data API v3 discovery document, the API's own machine-readable definition of
+every resource, field and method, read from youtube.googleapis.com (revision 20261210, i.e. Dec 10, 2026). The HTML
+reference on developers.google.com isn't reachable from this session (proxy refusal), so it was not re-read.
+| Question | What the official definition shows | Verdict |
+|---|---|---|
+| Set a Short's Related video | `Video` parts: ageGating, brandPartner, contentDetails, fileDetails, liveStreamingDetails, localizations, monetizationDetails, paidProductPlacementDetails, player, processingDetails, projectDetails, recordingDetails, snippet, statistics, status, suggestions, topicDetails; `snippet` and `status` have no related/linked-video field, and no method anywhere sets one | not automatable |
+| Pin our comment | `comments`: delete, insert, list, markAsSpam, setModerationStatus, update; `commentThreads`: insert, list; no pin method and no pinned field on `Comment`/`CommentThread` ("pinned" appears only in Super Chat text for live chat) | not automatable |
+| Script the Studio website or app | YouTube's Terms of Service forbid automated access unless YouTube permits it (not re-fetched: youtube.com isn't reachable from the cloud sessions); decision youtube-official-api-only forbids private endpoints, cookies and Studio browser automation; it would also need the owner's Google login inside a session | not permitted |
+| Third-party tools (vidIQ, Windsor, others) | they write only through the same Data API (checked Dec 8); a tool that claimed to do more would be using one of the routes above | no official path |
+
+Verdict: there's no officially supported way to automate #25 today, so it stays one consolidated owner action (about
+7 minutes per guide) and nothing in production was changed. It can only become automatable if YouTube adds a field
+or method to the Data API. Re-check at each new long-guide upload (read-only; it reads the public API definition, not
+a quota-counted data call):
+`curl -s "https://youtube.googleapis.com/\$discovery/rest?version=v3" | grep -o -i -E 'relatedVideo|linkedVideo|setPinned|isPinned' | wc -l`
+It printed 0 on Dec 13. If it ever prints more than 0, read that field's description; wiring it into the uploader is
+then a normal change (tests + `studio.release`) under youtube-official-api-only. Side check, no change needed: the
+definition says a Short's custom thumbnail should be set only after processing finishes; our uploader sets custom
+thumbnails only on long videos (Shorts upload without one), so nothing is affected.
+
 ## Independent review history (fresh-context AI reviewer each time, packet only; an AI assessment, not a human listen)
 - Review 1 (render SHA d31dae37…): FAIL. Must-fix: the title "GTA 6 Shoe Store and Every Shop" overclaimed; the
   "YASMANI: HIGH RATES" tag was too general (he pays high for jewelry). Fixed: search-led title "GTA 6 Shoe Store,
