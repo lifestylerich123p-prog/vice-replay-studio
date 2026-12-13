@@ -2056,5 +2056,85 @@
   "heard": "Carro con astrador se vende más adelante en la historia.",
   "match": 0.9,
   "terms": {}
+ },
+ "c18994d7199756ae": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de regalar un Pléisteishon Portal: necesita una pe ese cinco.",
+  "heard": "Antes de regalar un PlayStation Portal, necesita una P -S5.",
+  "match": 0.84,
+  "terms": {
+   "PlayStation": true,
+   "PS5": true
+  }
+ },
+ "be24763dd93e18d7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sony dice que hace falta una consola pe ese cinco y una cuenta de Pléisteishon.",
+  "heard": "Sony dice que hace falta una consola PS5, ir una cuenta de PlayStation.",
+  "match": 0.92,
+  "terms": {
+   "PlayStation": true,
+   "PS5": true
+  }
+ },
+ "8f5f60762a29a1ee": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La pe ese cinco debe estar encendida o en modo reposo, y emparejada con el Portal.",
+  "heard": "La PS5 debe estar encendida o en modo reposo y emparejada con el portal.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "4ae90ce99a910938": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sony pide una conexión de al menos cinco megabits, y recomienda quince o más.",
+  "heard": "Sony pide una conexión de al menos 5 Mbps y recomienda 15 o más.",
+  "match": 0.79,
+  "terms": {}
+ },
+ "164d9e89c762ffe1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La lista de regalos, en el enlace de nuestro perfil.",
+  "heard": "la lista de regalos en el enlace de nuestro perfil.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "03be504c8b70220a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para regalar GTA seis en digital en Pléisteishon, usa una tarjeta de regalo.",
+  "heard": "Para regalar GTA 6 en digital en PlayStation, usa una tarjeta de regalo.",
+  "match": 0.92,
+  "terms": {
+   "PlayStation": true,
+   "GTA": true
+  }
+ },
+ "f3228e64efc8025a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sony dice que las tarjetas de Pléisteishon Store son la forma habitual de regalar juegos digitales.",
+  "heard": "Sony dice que las tarjetas de PlayStation Store son la forma habitual de regalar juegos digitales.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "8c81a31fdcd84acb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis se vende en digital en Pléisteishon Store para pe ese cinco.",
+  "heard": "que te hace y se vende en digital en PlayStation Store para P -S5.",
+  "match": 0.64,
+  "terms": {
+   "PlayStation": true,
+   "PS5": true,
+   "GTA": false
+  }
+ },
+ "2dc9ee91a08dee57": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pero la tarjeta no sirve para productos físicos ni mercancía.",
+  "heard": "Pero la tarjeta no sirve para productos físicos ni mercancila.",
+  "match": 0.9,
+  "terms": {}
  }
 }
