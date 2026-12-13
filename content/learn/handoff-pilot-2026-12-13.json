@@ -1,0 +1,180 @@
+{
+ "what": "Live pilot of AI operator handoff (owner Dec 13 'Adaptive AI orchestration & cloud continuity', decision ai-orchestration-dec13). Non-production task: SHA-256 manifest of episodes/*.json at a pinned commit (deterministic, independently recomputable) + an optional free AI summary step.",
+ "date": "2026-12-13",
+ "verified_by": "python -m studio.handoff verify, run independently in the Claude cloud container after GitHub Actions finished (different machine): lease chain, writer = holder, contiguous steps, every deterministic step recomputed",
+ "pilots": [
+  {
+   "n": 1,
+   "commit": "6218fbf4a6",
+   "scenario": "Claude plan exhausted (simulated) after step 2; ops-heartbeat workflow (no AI) found the stalled task and dispatched recovery by itself",
+   "heartbeat_run": "https://github.com/lifestylerich123p-prog/vice-replay-studio/actions/runs/49106758369",
+   "recovery_run": "https://github.com/lifestylerich123p-prog/vice-replay-studio/actions/runs/49106771364",
+   "verify": {
+    "task": "pilot:manifest:6218fbf4a6",
+    "status": "done",
+    "leases": 5,
+    "invariants_ok": true,
+    "problems": [],
+    "steps_match_recomputation": {
+     "0": true,
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "result": {
+     "files_total": 184,
+     "manifest_sha256": "f215ac9d49d2041b91ac5330f63fd5d77fe5471b17042ab4a65b4983ae670c09"
+    },
+    "result_matches": true,
+    "timeline": [
+     "claim claude-main 1 2026-12-13T11:58:54Z",
+     "step claude-main 0 1 2026-12-13T11:58:57Z",
+     "step claude-main 1 1 2026-12-13T11:58:59Z",
+     "release claude-main 1 2026-12-13T11:59:01Z",
+     "claim github-actions 2 2026-12-13T11:59:26Z",
+     "step github-actions 2 2 2026-12-13T11:59:36Z",
+     "step github-actions 3 2 2026-12-13T11:59:44Z",
+     "step github-actions 4 2 2026-12-13T11:59:46Z",
+     "release github-actions 2 2026-12-13T11:59:47Z",
+     "claim github-models 3 2026-12-13T11:59:49Z",
+     "fail github-models 5 3 2026-12-13T11:59:51Z",
+     "claim github-actions 4 2026-12-13T11:59:53Z",
+     "skip github-actions 5 4 2026-12-13T11:59:54Z",
+     "claim github-actions 5 2026-12-13T11:59:55Z",
+     "done github-actions 5 2026-12-13T11:59:57Z"
+    ]
+   },
+   "ai_step": "github-models: reply was not JSON (JSONDecodeError); recorded as a failure, not retried by the same operator, optional step skipped"
+  },
+  {
+   "n": 2,
+   "commit": "9083218b3e",
+   "scenario": "live concurrent claims: 3 claims fired at once from 3 separate clones against the real ledger; then stale/duplicate writes; then exhaustion and heartbeat recovery",
+   "race": {
+    "claude-main (clone 1)": "REFUSED: leased to claude-ops-worker (lease 1)",
+    "claude-ops-worker (clone 2)": "WON lease 1",
+    "claude-main (clone 3)": "REFUSED: leased to claude-ops-worker (lease 1)"
+   },
+   "stale_writes": [
+    "(a) the race loser (claude-main, never held a lease) tries to write step 1:",
+    "REFUSED as expected: claude-main lease 1 step 1: stale lease: claude-main holds lease 1, but the task is open at lease 2 (nobody): fenced out, nothing written",
+    "(c) a delayed duplicate of the race winner (old lease 1) tries to redo step 1, then to write step 3:",
+    "REFUSED as expected: claude-ops-worker lease 1 step 1: stale lease: claude-ops-worker holds lease 1, but the task is open at lease 2 (nobody): fenced out, nothing written",
+    "REFUSED as expected: claude-ops-worker lease 1 step 3: stale lease: claude-ops-worker holds lease 1, but the task is open at lease 2 (nobody): fenced out, nothing written",
+    "(d) the exhausted holder's own lease 2 after it released:",
+    "REFUSED as expected: claude-ops-worker lease 2 step 3: stale lease: claude-ops-worker holds lease 2, but the task is open at lease 2 (nobody): fenced out, nothing written"
+   ],
+   "heartbeat_run": "https://github.com/lifestylerich123p-prog/vice-replay-studio/actions/runs/49108053365",
+   "recovery_run": "https://github.com/lifestylerich123p-prog/vice-replay-studio/actions/runs/49108067283",
+   "verify": {
+    "task": "pilot:manifest:9083218b3e",
+    "status": "done",
+    "leases": 6,
+    "invariants_ok": true,
+    "problems": [],
+    "steps_match_recomputation": {
+     "0": true,
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "result": {
+     "files_total": 184,
+     "manifest_sha256": "f215ac9d49d2041b91ac5330f63fd5d77fe5471b17042ab4a65b4983ae670c09"
+    },
+    "result_matches": true,
+    "timeline": [
+     "claim claude-ops-worker 1 2026-12-13T12:12:03Z",
+     "claim claude-ops-worker 2 2026-12-13T12:12:21Z",
+     "step claude-ops-worker 0 2 2026-12-13T12:12:23Z",
+     "step claude-ops-worker 1 2 2026-12-13T12:12:25Z",
+     "release claude-ops-worker 2 2026-12-13T12:12:27Z",
+     "claim github-actions 3 2026-12-13T12:13:00Z",
+     "step github-actions 2 3 2026-12-13T12:13:10Z",
+     "step github-actions 3 3 2026-12-13T12:13:19Z",
+     "step github-actions 4 3 2026-12-13T12:13:20Z",
+     "release github-actions 3 2026-12-13T12:13:22Z",
+     "claim github-models 4 2026-12-13T12:13:24Z",
+     "fail github-models 5 4 2026-12-13T12:13:26Z",
+     "claim github-actions 5 2026-12-13T12:13:27Z",
+     "skip github-actions 5 5 2026-12-13T12:13:29Z",
+     "claim github-actions 6 2026-12-13T12:13:30Z",
+     "done github-actions 6 2026-12-13T12:13:32Z"
+    ]
+   },
+   "ai_step": "github-models: HTTP 200 text/plain 'OK' (4 bytes) instead of a chat completion; skipped"
+  },
+  {
+   "n": 3,
+   "commit": "1d9e5d0d66",
+   "scenario": "exhaustion, recovery dispatched directly; AI step tried API versions 2026-03-10, 2022-11-28 and none",
+   "recovery_run": "https://github.com/lifestylerich123p-prog/vice-replay-studio/actions/runs/49109587144",
+   "verify": {
+    "task": "pilot:manifest:1d9e5d0d66",
+    "status": "done",
+    "leases": 5,
+    "invariants_ok": true,
+    "problems": [],
+    "steps_match_recomputation": {
+     "0": true,
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "result": {
+     "files_total": 184,
+     "manifest_sha256": "f215ac9d49d2041b91ac5330f63fd5d77fe5471b17042ab4a65b4983ae670c09"
+    },
+    "result_matches": true,
+    "timeline": [
+     "claim claude-main 1 2026-12-13T12:28:45Z",
+     "step claude-main 0 1 2026-12-13T12:28:48Z",
+     "step claude-main 1 1 2026-12-13T12:28:50Z",
+     "release claude-main 1 2026-12-13T12:28:52Z",
+     "claim github-actions 2 2026-12-13T12:29:06Z",
+     "step github-actions 2 2 2026-12-13T12:29:17Z",
+     "step github-actions 3 2 2026-12-13T12:29:27Z",
+     "step github-actions 4 2 2026-12-13T12:29:29Z",
+     "release github-actions 2 2026-12-13T12:29:30Z",
+     "claim github-models 3 2026-12-13T12:29:31Z",
+     "fail github-models 5 3 2026-12-13T12:29:35Z",
+     "claim github-actions 4 2026-12-13T12:29:36Z",
+     "skip github-actions 5 4 2026-12-13T12:29:38Z",
+     "claim github-actions 5 2026-12-13T12:29:39Z",
+     "done github-actions 5 2026-12-13T12:29:40Z"
+    ]
+   },
+   "ai_step": "github-models: every model x API version answered HTTP 200 text/plain 'OK' (no redirect); skipped. Not diagnosable from the Claude container (models.github.ai is blocked here)."
+  }
+ ],
+ "tested": {
+  "interruption_recovery": "PASS live (3/3: exact checkpoint continued, no step repeated)",
+  "concurrent_claims": "PASS live (1 of 3 won) + unit test (3 races)",
+  "unavailable_providers": "PASS live (exhausted shared pool excludes both Claude sessions; needs-owner-setup / advisory / excluded operators never routed) + unit test (routable again after reset)",
+  "stale_balance": "PASS unit test (metered operator with a balance older than 24 h or missing is not routed); no live metered operator exists by design",
+  "permission_failures": "PASS unit test (not retried by the same operator; optional step skipped) + live (failed AI step not retried, skipped)",
+  "duplicate_execution": "PASS live (stale-lease and duplicate step writes fenced out, nothing written) + unit test (side-effect key recorded once)"
+ },
+ "found_and_fixed_during_pilot": [
+  "GitHub Models call: keep POST body across redirects, diagnose non-JSON replies, try listed models/API versions (commits 43e5b36, 1d9e5d0)",
+  "mark <op> --state available now also resets the shared allowance pool (commit 9083218)"
+ ],
+ "heartbeat_issue": "https://github.com/lifestylerich123p-prog/vice-replay-studio/issues/5 (real finding: es-director and inventory had no Dec 12 run during the worker outage)",
+ "cost": {
+  "additional_spending_usd": 0,
+  "github_actions": "public repository: free minutes",
+  "github_models": "free tier with the workflow token; paid usage not enabled",
+  "paid_ai_or_credits": "none",
+  "claude": "this session only (included plan)"
+ },
+ "limitations": [
+  "GitHub Models free AI step does not work yet (HTTP 200 'OK' reply); the deterministic failover does not depend on it",
+  "Remaining Claude allowance cannot be read by software: exhaustion is recorded when a run fails or is marked",
+  "Codex cloud, Gemini/Antigravity and Groq need one owner setup step each before they can be routed",
+  "Production jobs (publishing, uploads) are not routed through the handoff during the pilot"
+ ],
+ "production_untouched": "no change to publishing schedules, videos, website, triggers or publishers; ledger branch claude/handoff-ledger only"
+}

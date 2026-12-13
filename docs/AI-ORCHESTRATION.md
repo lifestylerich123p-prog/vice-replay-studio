@@ -31,7 +31,7 @@ spend or push to main.
 |---|---|---|
 | Claude Code CLI + Claude Code on the web | Yes; one plan allowance (5-hour + weekly windows) shared by every session; no API reports the remaining allowance | `claude-main`, `claude-ops-worker` (pool `claude-plan`) |
 | GitHub Actions | Yes, free on this public repo | `github-actions`: deterministic steps, heartbeat, recovery |
-| GitHub Models | Free tier with the workflow token (`models: read`); result of the live pilot in `content/learn/handoff-pilot-2026-12-13.json` | `github-models`: small AI steps |
+| GitHub Models | Endpoint reachable with the workflow token (`models: read`), but in 3 live runs it answered HTTP 200 "OK" instead of a completion: NOT working yet; failures are recorded and the optional AI step skipped | `github-models`: small AI steps (once fixed) |
 | claude-code-action | Needs `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token`; uses the SAME exhausted allowance, so it is no failover | not routed |
 | Codex cloud / codex-action | Codex cloud is started from ChatGPT on the repo (`@codex` on GitHub); no task-creation API found; codex-action needs an OpenAI API key (paid) | `codex-cloud`: needs owner setup; reads `AGENTS.md` |
 | ChatGPT / ChatGPT Work / Pedro | Browser apps (developer-mode MCP connectors); no API to hand a task to them | advisory (research input, never authority) |
@@ -42,6 +42,21 @@ spend or push to main.
 | Everygen / invideo | MCP with OAuth, paid credits/plan | never routed (claim-before-spend stays) |
 | Cloudflare Workers AI / AI Gateway | Free neuron allowance, but owner rule: no Workers AI token | excluded |
 | Groq | Free tier without a card, needs a key, rate limits unverified | `groq`: needs owner setup |
+
+## Live pilot (Dec 13): results
+
+Evidence: `content/learn/handoff-pilot-2026-12-13.json` (run links, timelines, independent verification).
+
+| Test | Result |
+|---|---|
+| Interruption recovery | 3/3 live: Claude exhausted after step 2, GitHub Actions continued at step 3, every step recomputed independently and matched |
+| Automatic detection | The no-AI heartbeat found the stalled task and dispatched recovery by itself (and opened issue #5 for the real Dec 12 missed jobs) |
+| Concurrent claims | Live: 3 simultaneous claims from 3 clones, exactly 1 won |
+| Duplicate execution | Live: stale-lease and duplicate step writes refused, nothing written |
+| Unavailable provider / shared allowance | Live: both Claude sessions excluded while the plan was exhausted; only free operators routed |
+| Stale balance, permission failure | Unit tests (no metered operator is live by design); failed AI step not retried |
+| Free AI step (GitHub Models) | Not working yet (HTTP 200 "OK"); does not affect the deterministic failover |
+| Cost | $0 |
 
 ## Owner steps that would add operators (each optional, none costs money)
 

@@ -1509,6 +1509,30 @@
    "measurement": "first_pass_publishing_approval >= 80% by Dec 22 (studio.lessons) and the preflight first-try rate (python -m studio.preflight --stats)",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-silent-worker-outage",
+   "date": "2026-12-13",
+   "areas": [
+    "publishing",
+    "scheduling"
+   ],
+   "title": "Ops worker stopped silently for ~22 h when the shared Claude plan hit its weekly limit",
+   "what_happened": "From Dec 12 ~8 AM to Dec 13 6:26 AM ET every ops-worker run returned a usage-limit error; nightly-prep and publish-run ran late, es-director and inventory for Dec 12 never ran. Nothing alerted; the gap showed up only in the late 1 PM report.",
+   "expected": "A missed scheduled job is detected and flagged by something that does not depend on the same Claude allowance, and unfinished work can continue elsewhere.",
+   "evidence": "worker transcripts 429 'monthly spend limit / weekly limit resets'; origin/main 520b374 + 0103f2c (late); heartbeat Dec 13: es-director and inventory have no line for 2026-12-12 (issue #5)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "All Claude sessions share one plan allowance and nothing outside Claude checked that jobs ran."
+   },
+   "correction": "Deterministic ops-heartbeat workflow (GitHub Actions, twice a day) checks expected job log lines and opens one issue; studio.handoff routes unfinished tasks to free non-Claude operators.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_handoff.py::test_heartbeat_flags_missed_jobs_and_lists_stalled_auto_resume_tasks"
+   },
+   "measurement": "ops-heartbeat issue opened within 12 h of any missed expected job; time from Claude exhaustion to continuation in the pilots (under 1 minute after dispatch)",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }
