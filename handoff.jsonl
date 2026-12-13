@@ -11,3 +11,4 @@
 {"act": "release", "lease": 2, "op": "github-actions", "t": "2026-12-13T11:59:47Z", "task": "pilot:manifest:6218fbf4a6", "why": "step 6 ai-summary: missing capability llm-api"}
 {"act": "claim", "env": "github-actions", "lease": 3, "op": "github-models", "t": "2026-12-13T11:59:49Z", "task": "pilot:manifest:6218fbf4a6"}
 {"act": "fail", "class": "error", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)", "lease": 3, "op": "github-models", "step": 5, "t": "2026-12-13T11:59:51Z", "task": "pilot:manifest:6218fbf4a6"}
+{"act": "claim", "env": "github-actions", "lease": 4, "op": "github-actions", "t": "2026-12-13T11:59:53Z", "task": "pilot:manifest:6218fbf4a6"}
