@@ -12650,7 +12650,7 @@
   "slug": "gta6-bank-vault-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 08:36 ET",
@@ -12753,6 +12753,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-14 12:30 PM ET"
+   ],
+   [
+    "2026-12-14 12:41 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -12771,7 +12777,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "a5f080e3c34c432b9930193e88a1fff8a3bb09aa0d362b2001c6abc0a180fced",
-  "video_id": "RkxLHrUxR5U"
+  "video_id": "RkxLHrUxR5U",
+  "published_verified": "2026-12-14 12:41 ET"
  },
  "gta6-ps5-ssd-install:short:youtube-en": {
   "slug": "gta6-ps5-ssd-install",
