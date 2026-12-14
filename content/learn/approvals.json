@@ -5696,7 +5696,7 @@
   "slug": "gta6-early-helicopter",
   "item": "short",
   "platform": "youtube-en",
-  "state": "BLOCKED",
+  "state": "NEEDS_REVIEW",
   "history": [
    [
     "2026-11-27 04:04 ET",
@@ -5811,6 +5811,24 @@
     "RENDERED",
     "BLOCKED",
     "gta6-early-helicopter-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-early-helicopter.json --short)"
+   ],
+   [
+    "2026-12-14 16:30 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 16:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-14 16:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -5821,15 +5839,15 @@
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short.mp4",
   "duration": 14.0,
   "spec_hash": "4cd20ee34f918ec593fd8d5cd73e9e05915fdecbea5f22121b654e031b4cab91",
-  "evaluated_at": "2026-12-14 09:05 ET",
-  "blockers": [
-   "gta6-early-helicopter-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-early-helicopter.json --short)"
-  ],
+  "evaluated_at": "2026-12-14 16:30 ET",
+  "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "a752a97e35ae7c6ddc78d23ab8d069eb6d5977513d2a628c2381f4a2aec140c2"
+  "advice": [
+   "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
+  ],
+  "video_sha256": "196abd66f298b852967483f1791b44763c38a2cb370a9576b3b393db1564e476"
  },
  "gta6-sin-doblaje-es:short:youtube-es": {
   "slug": "gta6-sin-doblaje-es",
