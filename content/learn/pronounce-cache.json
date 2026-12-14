@@ -2173,5 +2173,40 @@
   "heard": "Desde el estacionamiento, el helicóptero está en el muelle.",
   "match": 1.0,
   "terms": {}
+ },
+ "256e6ca5cfe28767": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La Snap Gun no está en el capítulo dos. Se desbloquea en el capítulo tres.",
+  "heard": "La Snapgun no estar en el capítulo 2, se desbloquea en el capítulo 3.",
+  "match": 0.69,
+  "terms": {}
+ },
+ "259b1daed99634a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entrégale a Yasmani el primer objeto de joyería y te da la Snap Gun.",
+  "heard": "Entrégale a Yasmani en el primer objeto de joyerida y te da la snapgun.",
+  "match": 0.79,
+  "terms": {}
+ },
+ "3fc36df23b3e45a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En una puerta cerrada, busca el punto exacto con el stick izquierdo y toca R2 o RT.",
+  "heard": "En una puerta cerrada, busca el punto exacto con el stick izquierdo y toca R2 o RT.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "eed2ff71c06b058f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre las puertas en silencio, sin alarma.",
+  "heard": "Abre las puertas en silencio, sin alarma.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "591105583f101e36": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿En qué capítulo vas?",
+  "heard": "en qué capítulo vas.",
+  "match": 1.0,
+  "terms": {}
  }
 }
