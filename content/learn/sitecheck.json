@@ -1,7 +1,7 @@
 {
- "pages": 321,
- "indexable": 100,
- "sitemap": 100,
+ "pages": 323,
+ "indexable": 102,
+ "sitemap": 102,
  "weakly_linked": [],
  "problems": [],
  "warnings": [
@@ -33,8 +33,6 @@
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
   "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
  ],
- "site_commit": "edc014ba216f",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-14T14:07"
+ "site_commit": "d17e364e6ef7",
+ "checked_at": "2026-12-14T14:20"
 }
