@@ -138,7 +138,7 @@ Nothing new is registered here.
 | 3 routine jobs to fresh small sessions (A/B) | HOLD | Unresolved blocker: fresh scheduled sessions can't push and their send_message to main isn't delivered (9:13 PM replies run "no push access"; 2:47 PM momentum verdict never arrived; both disabled Dec 7). The ops worker already gives the usage cut. Revisit only if that blocker is solved. |
 | Ollama plan (owner's computer) | HOLD | Needs the owner's computer; no measurement plan; not a trial. |
 | Reserves 10+ per channel | not an experiment | Stays the inventory rule (3 minimum, toward 7 per language): EN 2 / ES 2 on Dec 7. |
-| Week 3 items (helper/director on Sonnet, Dec 15-21) | not started | Judged at the Dec 14 check-in by the same test. |
+| Week 3 items (helper/director on Sonnet, Dec 15-21) | judged Dec 14 | See "Week 3 check-in (Dec 14)" below: director PASS (already on Sonnet); 5:13 AM helper NOT STARTED (blocker). |
 Content experiments (content/learn/experiments.json) keep their own rules: running ones continue (es-term-localizador,
 site-ps5pro-title, hardware-bridge-2026-12 with the wrong-SSD Short recorded apart and unconfirmed; en-howto-connected-set
 booked Dec 15-18); the 9 held Dec 7 stay HOLD, because their restart needs 3+ matched-age snapshots a day for a week and
@@ -269,6 +269,46 @@ What each area works on this week: acquisition = English location series + follo
 "donde / como" search Shorts, Instagram Reels first; quality = statement hooks, payoff in the first frame, retention checks
 on every render; website = search-led guide improvements on the pages that already get outside arrivals (no new map
 features until real-visitor data); long-form = the shops guide; infrastructure = keep releases and monitors green only.
+
+### Week 3 check-in (Dec 14 ~4:30 PM ET; scheduled check-in, decision weekly-growth-dec14: no new infrastructure without need)
+**Main-container usage, measured** (`python -m studio.usage --days 14 --save`; this container's sessions only, the ops
+worker's own usage is not in this file):
+| Week | Calls | Output tokens | Context read | Context per call |
+|---|---|---|---|---|
+| Dec 1-7 | 15,428 | 15.76M | 4,667M | ~303K |
+| Dec 8-14 (Dec 14 partial) | 6,561 | 5.49M | 1,565M | ~239K |
+Calls -57%, context read -66%. Spikes: Dec 1 (4,895 calls), Dec 6-8 (2,764 / 6,435 / 4,643: owner directives Dec 6-8
+built the site, map and long-form work); quiet days Dec 9-12 (6-189 calls). The main chat's daily report is the largest
+remaining driver.
+
+**Week 2 close (benchmark rule):**
+- Ops worker routine jobs on Sonnet: **PASS**. Dec 8-14: 22 wake-ups all verified public, 8 publish runs verified,
+  7 nightly-prep, 6 inventory, 6 Spanish-director runs; 0 missed or duplicate posts; 0 accuracy regressions; 0 owner
+  interventions. One ~20 h worker outage (Dec 12 ~8 AM to Dec 13 6:26 AM ET) was infrastructure, recovered without the
+  owner. Already permanent (decision ops-worker-authorized): no trigger changed.
+- Fresh small sessions: **HOLD**, blocker unchanged (fresh scheduled sessions can't push; their send_message to main
+  isn't delivered).
+
+**Week 3 test:**
+- Spanish director on Sonnet (ops worker since Dec 2): **PASS**, n = 6 production runs Dec 8-14 (n = 8 since Dec 2);
+  ES reserves 7/7 (rebuilt from 6/7 on Dec 14); 0 published accuracy regressions; 0 ES slots missed by failure. No change
+  needed: it already runs on Sonnet.
+- 5:13 AM helper on Sonnet: **NOT STARTED**. Its trigger is bound to a persistent Opus session, and a persistent
+  session keeps its own model, so changing the trigger's model has no effect. A Sonnet trial needs a new session, which
+  is new infrastructure; weekly-growth-dec14 and session-efficiency-dec7 rule that out without demonstrated need.
+  Offered to the owner in the weekly report.
+
+**Week 4 Pro-mode configuration (draft; only passed changes are applied, and none is new):**
+| Job | Now | Week 4 | Basis |
+|---|---|---|---|
+| Ops worker jobs (wake-ups, publish run, nightly prep, inventory, footage intake) | Sonnet, ops worker | unchanged | PASS Week 2; permanent |
+| Spanish director | Sonnet, ops worker | unchanged | PASS Week 3 |
+| Main chat 1:05 PM report + releases | Opus, main | unchanged | no trial; largest driver, kept lean |
+| 5:13 AM helper | Opus, persistent session | unchanged unless the owner picks a candidate | no passed trial |
+| Sunday scout | fresh session, default model | unchanged unless the owner picks a candidate | no passed trial |
+Candidates for the owner (not auto-applied, no passed trial): (a) pause the 5:13 AM helper, since the inventory job
+already keeps reserves at 7, reverting if either language stays below 7 for 2 days; (b) set the Sunday scout's model to
+Sonnet (a fresh-session trigger, so the change would take effect). No trigger, model or schedule was changed today.
 
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
