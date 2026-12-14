@@ -28,10 +28,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Vice City Pawn Vice City A pawn shop in Crosstown, Vice City.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
-     },
      "support": "explicit",
      "support_why": "pawn shop in Crosstown, Vice City",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -48,10 +44,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Vice City Pawn Vice City A pawn shop in Crosstown, Vice City.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
-     },
      "support": "explicit",
      "support_why": "pawn shop in Crosstown stated",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -63,8 +55,8 @@
      "published": "2026-11-19",
      "quote": "Southside, Salton, Crosstown, Rockridge, and many more",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9de98c393805906c"
+      "at": "2026-12-14",
+      "sha": "c0b377648bed9722"
      },
      "support": "partial",
      "support_why": "area list; pawn shops not mentioned in quote",
@@ -83,8 +75,8 @@
      "published": "2026-10-06",
      "quote": "Pawn shops buy your duplicate collectible cards",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "explicit",
      "support_why": "pawn shops buy duplicate cards",
@@ -97,8 +89,8 @@
      "published": "2026-10-06",
      "quote": "Selling a card doesn't remove it from your collection",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "explicit",
      "support_why": "selling card keeps collection",
@@ -111,8 +103,8 @@
      "published": "2026-11-19",
      "quote": "You should sell Collectible Cards at pawnshops",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9de98c393805906c"
+      "at": "2026-12-14",
+      "sha": "c0b377648bed9722"
      },
      "support": "partial",
      "support_why": "sell cards at pawnshops; duplicates not stated",
@@ -125,8 +117,8 @@
      "published": "2026-11-19",
      "quote": "Even if you sell your cards, your progress does not reset",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9de98c393805906c"
+      "at": "2026-12-14",
+      "sha": "c0b377648bed9722"
      },
      "support": "explicit",
      "support_why": "progress does not reset after selling",
@@ -145,8 +137,8 @@
      "published": "2026-11-23",
      "quote": "Drop-Offs only buy stolen robbery loot",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9d077510135088e0"
+      "at": "2026-12-14",
+      "sha": "a595b0d2b168ce12"
      },
      "support": "partial",
      "support_why": "drop-offs buy stolen loot; pawn shops not addressed",
@@ -159,8 +151,8 @@
      "published": "2026-11-23",
      "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9d077510135088e0"
+      "at": "2026-12-14",
+      "sha": "a595b0d2b168ce12"
      },
      "support": "partial",
      "support_why": "legitimate pawn shop for collectibles; inferential",
@@ -173,8 +165,8 @@
      "published": "2026-10-06",
      "quote": "Fences are black-market contacts who turn stolen goods into cash.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "partial",
      "support_why": "fences buy stolen goods; pawn shops not addressed",
@@ -187,8 +179,8 @@
      "published": "2026-10-06",
      "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "partial",
      "support_why": "fence for jewelry/bills; pawn shops not addressed",
@@ -207,8 +199,8 @@
      "published": "2026-11-18",
      "quote": "Go to the pawn shop in Port Gellhorn, pull out your gun and threaten the staff",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "14ffa46e5bc091a9"
+      "at": "2026-12-14",
+      "sha": "ec67fd0aef205254"
      },
      "support": "partial",
      "support_why": "pawn shop robbery in Port Gellhorn; mission name absent",
@@ -221,8 +213,8 @@
      "published": "2026-11-18",
      "quote": "Take the bag to Dunk 's trailer in Port Gellhorn to sell the loot.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "14ffa46e5bc091a9"
+      "at": "2026-12-14",
+      "sha": "ec67fd0aef205254"
      },
      "support": "partial",
      "support_why": "loot sold at Dunk's trailer; pawn shop not mentioned",
@@ -242,8 +234,8 @@
      "published": "2026-11-23",
      "quote": "Drop-Offs only buy stolen robbery loot",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9d077510135088e0"
+      "at": "2026-12-14",
+      "sha": "a595b0d2b168ce12"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -264,8 +256,8 @@
      "published": "2026-10-06",
      "quote": "Fences are black-market contacts who turn stolen goods into cash.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -286,8 +278,8 @@
      "published": "2026-10-06",
      "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "f7c1297b2360f09d"
+      "at": "2026-12-14",
+      "sha": "e8b70f6d6ac67770"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -308,8 +300,8 @@
      "published": "2026-11-23",
      "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9d077510135088e0"
+      "at": "2026-12-14",
+      "sha": "a595b0d2b168ce12"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -337,8 +329,8 @@
      "published": "2026-11-18",
      "quote": "Go to the pawn shop in Port Gellhorn, pull out your gun and threaten the staff",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "14ffa46e5bc091a9"
+      "at": "2026-12-14",
+      "sha": "ec67fd0aef205254"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -359,8 +351,8 @@
      "published": "2026-11-18",
      "quote": "Take the bag to Dunk 's trailer in Port Gellhorn to sell the loot.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "14ffa46e5bc091a9"
+      "at": "2026-12-14",
+      "sha": "ec67fd0aef205254"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",

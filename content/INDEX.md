@@ -143,7 +143,7 @@ Read this first instead of searching the repo.
 | 2026-11-23 | gta6-update-no-patch-notes | Short | GTA 6 Got 3 Updates and Zero Patch Notes | short: KI-6wP_Jhik (private) |
 | 2026-11-23 | gta6-ultimate-vs-standard | Short | GTA 6: The $100 Edition Beat the $80 One | short: Aln9RLi-KjY |
 | 2026-11-23 | gta6-tier-list-critics | Short | GTA 6 Tier List: Every GTA Ranked by Critics | short: jQbv5GPR3dk, es short: dKw9tqx_TNg |
-| 2026-11-23 | gta6-sin-doblaje-es | Short | GTA 6 no tiene doblaje al español | - |
+| 2026-11-23 | gta6-sin-doblaje-es | Short | GTA 6 no tiene doblaje al español | es short: 50RIu7Upgvk |
 | 2026-11-23 | gta6-precio-por-pais-es | Short | GTA 6: cuánto cuesta en cada país | es short: z6DxRDo3eSA |
 | 2026-11-23 | gta6-patch-notes-7-fixes | Short | Rockstar Finally Posted GTA 6 Patch Notes: 7 Fixes | short: jVcY1N4bBHU |
 | 2026-11-23 | gta6-little-cuba-es | Short | GTA 6 está lleno de Cuba | es short: zZqDI8Gou10 |

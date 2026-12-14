@@ -1,0 +1,29 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-14",
+ "checkpoints": [
+  {
+   "at": "2026-12-14T10:19:54.803036+00:00",
+   "step": "render",
+   "message": "Dec 14: gta6-early-helicopter ES line fixed (preflight 'gu\u00eda' blocker), card 2 moved to top band (caption overlap), rendered; topicscan + locintel daily + re-verify loc-a20/a21",
+   "files": 15
+  }
+ ],
+ "files": {
+  "content/INDEX.md": "887a7362fc444c19050ba1a645216476685d5492a8d7458bd268f84fb5baa708",
+  "content/learn/location-registry.json": "012c016fe116358428e463e2e1292a0c2c5e992d86bc70a775eaac2ecae22e89",
+  "content/learn/locintel-changes.jsonl": "ace47b55dfb8ec34fcc1dc08c7838b8fd4bcd153d1cdd8abe7e4241dd072bada",
+  "content/learn/locintel-state.json": "d697d1712b03ef6723daeaeb0087e155f519b96df3bcc783c5c45674893c5c05",
+  "content/learn/preflight-log.jsonl": "9db2913dc85d5464f48140dd01ea8869a9b9c15ddd756160a478a8e45dcd05cf",
+  "content/learn/pronounce-cache.json": "30cbd79fd9f8614940b131ee3f6194a7e6696466d3ca946b47bf1f6cd6bd9095",
+  "content/learn/quota.json": "9418ac745a5cf50f0529446817dae1723353b826e9cb0c3bfc96116bd7a21956",
+  "content/learn/source-reads.jsonl": "4dcc1d6ee1bf6de62b7afa6d793153859bc322362f8893c50b39a8abdfe35ad6",
+  "content/learn/topic-backlog.json": "8d921179aa71386cbe1450da9c4c9429664217e4a2a19b6a0ee4c33c462eb1be",
+  "content/research/2026-12-01/locations/loc-a20.json": "901a18b90d0c81d57f3f533c3b42ee1ce91b7bdd05cdaca3a5b00377ed9684a3",
+  "content/research/2026-12-01/locations/loc-a21.json": "c397aaaa3ae08eb74779cb18555d884b5f3ab2b982936950d016b7f9b71f9344",
+  "content/research/videos-registry.json": "d23b5a3791ada87241b2acf558c9f552f92b21de16cfc321480489a418b286b7",
+  "content/runs/daily-2026-12-14-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "d61ead65e877bd672d0d918d66aabb8e79127eb093b53aa7517f63659c439618",
+  "episodes/gta6-early-helicopter.json": "ace0442108c1fccec9dc1de1d1d1cabfede4878e4bf948fe7856303dc283e541"
+ }
+}
