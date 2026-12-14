@@ -382,7 +382,7 @@
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-09",
+   "tested": "2026-12-14",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -418,7 +418,7 @@
   "www.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-09",
+   "tested": "2026-12-14",
    "server": null
   },
   "www.razer.com": {
@@ -896,6 +896,12 @@
    "tested": "2026-12-11",
    "server": null,
    "via": "www.pcgamer.com"
+  },
+  "www.amazon.com": {
+   "status": "error-202",
+   "http": 202,
+   "tested": "2026-12-14",
+   "server": null
   }
  },
  "owner_change": {

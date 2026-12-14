@@ -56,7 +56,7 @@ def enabled(env=None, config=None):
 STATUS_LABELS = {
     "OFFICIAL_CONFIRMED": {"en": "Official", "es": "Oficial"},
     "GAMEPLAY_CONFIRMED": {"en": "Tested by us", "es": "Probado por nosotros"},
-    "INDEPENDENTLY_CORROBORATED": {"en": "Confirmed by 2+ sources", "es": "Confirmado por 2+ fuentes"},
+    "INDEPENDENTLY_CORROBORATED": {"en": "2+ independent sources agree", "es": "Coinciden 2+ fuentes independientes"},
     "APPROXIMATE": {"en": "Approximate area", "es": "Zona aproximada"},
     "CONFLICTING": {"en": "Sources disagree", "es": "Las fuentes no coinciden"},
     "COMMUNITY_REPORTED": {"en": "Reported by guides, not yet re-checked",
@@ -223,19 +223,19 @@ CATEGORY_TEXT = {
         "es": {"title": "Tiendas de GTA 6: dónde están en el mapa", "h1": "Tiendas de GTA 6 <span>en el mapa</span>",
                "desc": "Dónde están las tiendas de ropa, zapatos, tatuajes y más en GTA 6, en nuestro mapa de Leonida con cómo sabemos dónde está cada una.",
                "intro": "Ropa, zapatos, máscaras, tatuajes, peluquerías y más: todas las tiendas de nuestro mapa, con la zona y cómo sabemos dónde está cada una.",
-               "noun": "tiendas", "count": "{n} de {m} tiendas confirmadas", "conf": "confirmadas", "all": "Las {m} tiendas"}},
+               "noun": "tiendas", "count": "{n} de {m} tiendas contrastadas", "conf": "contrastadas", "all": "Las {m} tiendas"}},
 }
 UI = {
-    "en": {"confirmed": "confirmed", "of": "of", "count": "{n} of {m} {noun} confirmed", "by_label": "Labels",
+    "en": {"confirmed": "cross-checked", "of": "of", "count": "{n} of {m} {noun} cross-checked", "by_label": "Labels",
            "open": "Open the map with only {noun}", "open_sub": "Tap a pin for details. Found spots are saved in this browser only.",
-           "all": "All {m} {noun}", "rest": "Not confirmed yet", "show": "📍 Show on the map", "src": "Sources",
+           "all": "All {m} {noun}", "rest": "Not cross-checked yet", "show": "📍 Show on the map", "src": "Sources",
            "videos": "Our videos about these spots", "short": "▶ Short", "long": "▶ Video guide",
            "labels": "How we label each location",
            "fine": "Counts come from our location registry (built {date}) and include only what's on our map, not the game's full total.",
            "how": "How we check facts", "cats": "Map categories", "crumb_home": "Vice Replay", "crumb_map": "GTA 6 map"},
-    "es": {"confirmed": "confirmados", "of": "de", "count": "{n} de {m} {noun} confirmados", "by_label": "Etiquetas",
+    "es": {"confirmed": "contrastados", "of": "de", "count": "{n} de {m} {noun} contrastados", "by_label": "Etiquetas",
            "open": "Abrir el mapa solo con {noun}", "open_sub": "Toca un pin para ver los detalles. Lo que encuentres se guarda solo en este navegador.",
-           "all": "Los {m} {noun}", "rest": "Todavía sin confirmar", "show": "📍 Ver en el mapa", "src": "Fuentes",
+           "all": "Los {m} {noun}", "rest": "Todavía sin contrastar", "show": "📍 Ver en el mapa", "src": "Fuentes",
            "videos": "Nuestros videos de esta lista", "short": "▶ Short", "long": "▶ Guía en video",
            "labels": "Cómo etiquetamos cada lugar",
            "fine": "Las cifras salen de nuestro registro de lugares (generado el {date}) y cuentan solo lo que está en nuestro mapa, no el total del juego.",
@@ -344,7 +344,7 @@ def category_body(s, lang, pin_videos, video_ok, built):
 
 
 def category_links(qual, lang):
-    """'Map categories: Mod shops (7 confirmed) · ...' for the map pages (only pages that exist)."""
+    """'Map categories: Mod shops (7 cross-checked) · ...' for the map pages (only pages that exist)."""
     if not qual:
         return ""
     T = UI[lang]

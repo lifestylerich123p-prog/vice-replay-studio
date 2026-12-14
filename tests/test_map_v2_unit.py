@@ -156,7 +156,7 @@ class Labels(unittest.TestCase):
             self.assertTrue(lab["en"] and lab["es"], st)
             self.assertTrue(mapv2.STATUS_MEANING[st]["en"] and mapv2.STATUS_MEANING[st]["es"], st)
         want = {"OFFICIAL_CONFIRMED": "Official", "GAMEPLAY_CONFIRMED": "Tested by us",
-                "INDEPENDENTLY_CORROBORATED": "Confirmed by 2+ sources", "APPROXIMATE": "Approximate area",
+                "INDEPENDENTLY_CORROBORATED": "2+ independent sources agree", "APPROXIMATE": "Approximate area",
                 "CONFLICTING": "Sources disagree", "COMMUNITY_REPORTED": "Reported by guides, not yet re-checked"}
         for st, en in want.items():
             self.assertEqual(mapv2.STATUS_LABELS[st]["en"], en)
@@ -222,7 +222,7 @@ class Categories(unittest.TestCase):
         vids = {"p0": {"en": {"id": "abcdefghijk", "long": False}}, "p1": {"en": {"id": "zzzzzzzzzzz", "long": False}}}
         body = mapv2.category_body(s, "en", vids, lambda v: True, "2026-12-01")
         self.assertIn('data-reliable="5" data-total="6"', body)
-        self.assertIn("5 of 6 mod shops confirmed</b>. Labels: Confirmed by 2+ sources (5) · Approximate area (1).", body)
+        self.assertIn("5 of 6 mod shops cross-checked</b>. Labels: 2+ independent sources agree (5) · Approximate area (1).", body)
         self.assertNotIn("Official", re.sub(r"<[^>]+>", "", body.split('class="vrcat-labels"')[0]))  # no label it doesn't carry
         self.assertIn('href="/guides/gta-6-map-leonida-places/?layer=mods"', body)
         self.assertIn('href="/guides/gta-6-map-leonida-places/#p0"', body)
@@ -231,7 +231,7 @@ class Categories(unittest.TestCase):
         self.assertNotIn("abcdefghijk", mapv2.category_body(s, "en", vids, lambda v: False, "2026-12-01"))  # not public
         self.assertNotRegex(body, r"amazon|amzn|sponsored|tag=|<img|<picture")   # licensing hold: no affiliate, no images
         es = mapv2.category_body(s, "es", vids, lambda v: True, "2026-12-01")
-        self.assertIn("5 de 6 talleres confirmados", es)
+        self.assertIn("5 de 6 talleres contrastados", es)
         self.assertIn('href="/es/guias/mapa-gta-6/?layer=mods"', es)
         self.assertIn("Zona aproximada", es)
 
