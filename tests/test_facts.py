@@ -64,6 +64,17 @@ class Impact(unittest.TestCase):
         self.assertIn("x", pin["coords"])
         self.assertEqual(len(pin["sources"]), 2)
 
+    def test_reel_queue_scan_reads_captions_not_timestamps(self):
+        # Dec 13: a Reel posted at "2026-12-13 16:50" normalized to "... 13 16 ..." and matched the cut phrase "13-16".
+        root = repo()
+        q = root / "content" / "learn" / "reels_queue.json"
+        q.write_text(json.dumps([{"episode": "episodes/x.json", "posted_at": "2026-12-13 16:50", "at": "2026-12-13 18:05"}]))
+        self.assertFalse([h for h in facts.impact("13-16", root, site=root / "none", now=NOW)
+                          if h["asset"].endswith("reels_queue.json")])
+        q.write_text(json.dumps([{"caption": "For the other 13-16 stores, check the map", "at": "2026-12-14 08:05"}]))
+        self.assertTrue([h for h in facts.impact("13-16", root, site=root / "none", now=NOW)
+                         if h["asset"].endswith("reels_queue.json")])
+
     def test_real_repo_has_no_uncorrected_cut_claim_on_viewer_facing_assets(self):
         bad = [r for r in facts.audit() if r["class"] in ("UNPUBLISHED", "SCHEDULED", "PUBLIC_MISLEADING")]
         self.assertEqual(bad, [], bad)

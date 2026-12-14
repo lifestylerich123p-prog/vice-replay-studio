@@ -1533,6 +1533,30 @@
    "measurement": "ops-heartbeat issue opened within 12 h of any missed expected job; time from Claude exhaustion to continuation in the pilots (under 1 minute after dispatch)",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-cut-claim-timestamp-false-match",
+   "date": "2026-12-14",
+   "areas": [
+    "publishing",
+    "editing"
+   ],
+   "title": "Cut-claim scan matched a timestamp in the Reels queue",
+   "what_happened": "The release stopped at tests: test_real_repo_has_no_uncorrected_cut_claim flagged reels_queue.json for the cut phrase '13-16'; no caption contained it",
+   "expected": "Only viewer-facing caption text is scanned for cut claims",
+   "evidence": "posted_at '2026-12-13 16:50' (Reel Dg54yaAy2_e) normalizes to '... 2026 12 13 16 50 ...', which contains ' 13 16 '",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.facts impact scanned the whole reels_queue.json text, timestamps included"
+   },
+   "correction": "scan only caption and comment fields (REEL_TEXT_FIELDS)",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_facts.py::Impact::test_reel_queue_scan_reads_captions_not_timestamps"
+   },
+   "measurement": "release tests pass while posted_at times look like cut number ranges; real cut phrases in captions still flagged",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

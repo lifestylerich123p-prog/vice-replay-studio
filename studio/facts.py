@@ -216,6 +216,9 @@ def normalize(text):
     return " ".join(str(_NUM[w]) if w in _NUM else w for w in t.split())
 
 
+REEL_TEXT_FIELDS = ("caption", "comment")  # viewer-facing text in reels_queue.json items (not timestamps, URLs, notes)
+
+
 def _match(text, phrase):
     p = normalize(phrase)
     return bool(p) and f" {p} " in f" {normalize(text)} "
@@ -290,7 +293,12 @@ def _impact_one(phrase, root, site, now, original):
             hits.append({"asset": item["file"], "class": "RECORDING",
                          "action": "re-record from the current site (tools/record_map_demo.js), then re-render the Shorts using it"})
     for f in (root / "content" / "learn" / "reels_queue.json",):
-        if f.exists() and _match(f.read_text(errors="ignore"), phrase):
+        # Only the text viewers see (caption, first comment). Dec 13: scanning the whole file matched the cut phrase
+        # "13-16" inside a posted_at timestamp ("2026-12-13 16:50" normalizes to "... 13 16 ...").
+        queue = _load(f, [])
+        text = " ".join(str(it.get(k) or "") for it in (queue if isinstance(queue, list) else [])
+                        if isinstance(it, dict) for k in REEL_TEXT_FIELDS)
+        if _match(text, phrase):
             hits.append({"asset": str(f.relative_to(root)), "class": "UNPUBLISHED", "action": "fix the caption"})
     return hits
 
