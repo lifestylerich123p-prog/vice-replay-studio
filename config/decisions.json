@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 54,
+ "version": 55,
  "updated": "2026-12-14",
- "sha": "0a8724c7dbdb",
+ "sha": "920f57742195",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1000,6 +1000,22 @@
     "studio/approvals.py",
     "studio/release.py"
    ]
+  },
+  {
+   "id": "weekly-growth-dec14",
+   "project": "vice-replay",
+   "since": "2026-12-14",
+   "source": "owner Dec 14, 'VICE REPLAY — WEEKLY EXECUTIVE DIRECTIVE'",
+   "scope": "week of Mon Dec 14 - Sun Dec 20, 2026; keeps overnight-continuity-dec13, continuity-low-usage-dec8, ai-orchestration-dec13 and every gate, licensing, security and spending rule",
+   "rule": "Goal: grow Vice Replay into a reliable, autonomous, profitable media business while preserving what works. This week: consistent EN + ES production; protect every scheduled publication; build the reserve of release-eligible Shorts (rolling minimum EN 7 / ES 7, more is better); monitor GTA 6 developments from verified sources for new opportunities; improve YouTube, TikTok (files only, owner posts) and Instagram; keep the interactive map, site accuracy, SEO and reliability; develop legitimate affiliate and monetization opportunities (existing affiliate rules unchanged); analyze real audience behaviour (matched ages) and apply it to future videos; complete the existing long-form assignments (vehicles guide Dec 15 launch + 24 h/72 h/7 d readouts, shops guide readouts). Routine decisions are made independently; recover automatically from technical failures when safe; keep accurate records; avoid unnecessary owner approvals. Prefer deterministic local automation over Claude consumption; no major architectural change without a demonstrated need. Coordinate with Pedro, Codex and Maintenance only when useful; Vice Replay stays operationally independent of What If Arena and Elite Vibes and their problems never interrupt production. Backups, copyright compliance, factual accuracy, security and duplicate-publication safeguards stay in force. Additional out-of-pocket spending $0 without the owner's explicit authorization. Contact the owner only for owner-only decisions, significant operational failures or meaningful business milestones (the daily 1:05 PM run keeps its short report in the main chat). End of week (Sun Dec 20 evening): ONE consolidated weekly report covering publications, audience growth, website performance, affiliate results, available reserves, technical reliability and next week's priorities, every number with its source and window, missing data = unavailable.",
+   "enforced_by": [
+    "docs/AUTOMATION.md",
+    "docs/OPS-JOBS.md",
+    "studio/approvals.py",
+    "studio/release.py",
+    "studio/reserve.py",
+    "studio/outcomes.py"
+   ]
   }
  ],
  "changelog": [
@@ -1272,6 +1288,11 @@
    "version": 54,
    "date": "2026-12-14",
    "why": "v54: overnight-continuity-dec13 (continue overnight ops unchanged, protect Dec 15 guide, #25 manual, no Arena/Elite infra, one report; owner Dec 13)"
+  },
+  {
+   "version": 55,
+   "date": "2026-12-14",
+   "why": "owner Dec 14 weekly executive directive (weekly-growth-dec14): growth week, reserves, weekly consolidated report Sun Dec 20"
   }
  ],
  "events": []

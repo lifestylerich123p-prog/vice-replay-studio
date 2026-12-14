@@ -68,6 +68,7 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | trig_01PvFza59EuBJ1Gsm74QXGYM | Tue Dec 8 10:00 AM | Game Awards prep | **fixed**: removed Viral Adam spend + owner-approval ask + 9:30 AM slot; predictions Short only as a gate-passing experiment in a real slot |
 | trig_016dqSyTodgJDJEH5he8xubb | Tue Dec 8 10:40 AM | posting-frequency review | **fixed**: was going to edit code/CLAUDE.md for the old 3-a-day plan; now report-only (2 a day vs a 3rd slot, owner decides) |
 | trig_01PHr6YJZgTwz5Knn3vo65N5 | Thu Dec 10 11:20 PM | Game Awards results night | **fixed**: posts only if every gate check passes (claims ledger, vice publish, tests, 2+ sources); free voices; Spanish only through its gate; stale quota assumption removed (uploads have their own API bucket) |
+| "weekly consolidated report (Sun Dec 20)" (main chat) | Sun Dec 20 8:23 PM | owner Dec 14 weekly directive (decision weekly-growth-dec14): ONE report on publications, audience growth, website, affiliate results, reserves, reliability, next week's priorities; deterministic tools only, full copy private in Drive "Creator HQ" | OK (read-only apart from routine state + release) |
 
 Checked for every job: posting frequency, manual-approval wording, Spanish pause, publishing policy (gate), budget
 assumptions (no Everygen spend without a claim; Vice Replay zero-credit first), channel references, deprecated commands,
