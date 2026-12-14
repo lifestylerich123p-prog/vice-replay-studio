@@ -144,6 +144,33 @@ class SiteGuard(unittest.TestCase):
         self.assertTrue(m["complete"])
 
 
+class LongForm(unittest.TestCase):
+    """Dec 14: the shops guide was QA-passed and published (Dec 9) from another worker's container, so no local render
+    existed and the week scored a false MISS; the gate's record is the evidence when the file isn't here."""
+    def setUp(self):
+        import tempfile
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "content" / "learn").mkdir(parents=True)
+
+    def approvals(self, recs):
+        (self.tmp / "content" / "learn" / "approvals.json").write_text(json.dumps(recs))
+
+    def test_gate_record_counts_when_render_is_elsewhere(self):
+        self.approvals({"gta6-x-guide:main:youtube-en": {"state": "PUBLISHED", "video_id": "abc",
+                        "history": [["d", "RENDERED", "QA_PASSED", "ok"], ["d", "SCHEDULED", "PUBLISHED", ""]]}})
+        m = t.longform("gta6-x-guide", WEEK, WEEK + dt.timedelta(days=6), self.tmp)
+        self.assertEqual(m["value"], 1)
+        self.assertTrue(m["complete"])
+
+    def test_short_or_unpassed_record_does_not_count(self):
+        self.approvals({"gta6-x-guide:short:youtube-en": {"state": "PUBLISHED", "history": [["d", "RENDERED", "QA_PASSED", ""]]},
+                        "gta6-x-guide:main:youtube-en": {"state": "BLOCKED", "history": [["d", "RENDERED", "BLOCKED", "QA"]]}})
+        self.assertEqual(t.longform("gta6-x-guide", WEEK, WEEK + dt.timedelta(days=6), self.tmp)["value"], 0)
+
+    def test_no_record_no_render(self):
+        self.assertEqual(t.longform("gta6-x-guide", WEEK, WEEK + dt.timedelta(days=6), self.tmp)["value"], 0)
+
+
 class Allocation(unittest.TestCase):
     ALLOC = {"audience_acquisition": 40, "content_quality_retention": 25, "website_traffic_monetization": 20,
              "long_form": 10, "infrastructure": 5}

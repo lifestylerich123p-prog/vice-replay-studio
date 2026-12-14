@@ -56,7 +56,8 @@ METRICS = {
     "web_es": ("website", "flow", "Spanish page views", "Cloudflare Web Analytics"),
     "amz_shipped": ("monetization", "flow", "Amazon items shipped", "imported Associates report (studio.revenue)"),
     "amz_earnings": ("monetization", "flow", "Amazon earnings, USD", "imported Associates report (studio.revenue)"),
-    "longform": ("long_form", "milestone", "Shops long guide rendered and QA-passed", "output/<slug>/ + episode qa"),
+    "longform": ("long_form", "milestone", "This week's long guide (config targets.longform_slug) rendered and QA-passed",
+                 "output/<slug>/ or the gate's QA record"),
     "site_ok": ("infrastructure", "guard", "Website stayed up (no failed uptime run, no site-down issue)",
                 "GitHub Actions site monitor"),
 }
@@ -209,6 +210,19 @@ def ig_level(store, first, last, now=None):
 def longform(slug, first, last, root=ROOT):
     mp4 = sorted((root / "output" / slug).glob("*.mp4")) if (root / "output" / slug).exists() else []
     main = [f for f in mp4 if "short" not in f.name.lower()]
+    if not main:
+        # Dec 14: the render may live in another worker's container (or be tidied away after upload); the gate's own
+        # record of the main video passing QA is the evidence then (shops guide: QA-passed and published Dec 9)
+        try:
+            recs = json.loads((root / "content" / "learn" / "approvals.json").read_text())
+        except (OSError, ValueError):
+            recs = {}
+        recs = recs.get("items", recs) if isinstance(recs, dict) else {}
+        for key, r in sorted(recs.items()):
+            if key.startswith(f"{slug}:main:") and isinstance(r, dict) and any(
+                    len(h) > 2 and h[2] == "QA_PASSED" for h in r.get("history", [])):
+                return _m(1, True, first, last, f"approvals: {key} QA-passed, now {r.get('state')}"
+                          + (f" ({r['video_id']})" if r.get("video_id") else ""))
     return _m(1 if main else 0, today_et() > last or bool(main), first, last,
               f"{main[0].relative_to(root)}" if main else f"no render in output/{slug}/ yet")
 
