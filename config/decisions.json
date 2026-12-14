@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 53,
- "updated": "2026-12-13",
- "sha": "b9e19bf65bc9",
+ "version": 54,
+ "updated": "2026-12-14",
+ "sha": "0a8724c7dbdb",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -985,6 +985,21 @@
     ".github/workflows/ops-heartbeat.yml",
     "AGENTS.md"
    ]
+  },
+  {
+   "id": "overnight-continuity-dec13",
+   "project": "vice-replay",
+   "since": "2026-12-13",
+   "source": "owner Dec 13 night, 'Continue your existing autonomous overnight operations without architectural changes'",
+   "scope": "overnight and following-day operations from Dec 13; keeps continuity-low-usage-dec8 and ai-orchestration-dec13",
+   "rule": "Continue the existing autonomous overnight operations without architectural changes: scheduled YouTube publications (EN + ES through the gates), Instagram within its cap, TikTok file preparation (owner posts by hand), website health and the normal recovery procedures. Protect Tuesday Dec 15's vehicles guide launch (scheduled 7:00 AM ET; the 7:25 AM check verifies it public, posts the comment and starts the readouts). OWNER-TODO #25 (Related video + pinned comment) stays a manual owner task; only the read-only API check is repeated, no unofficial YouTube Studio automation. Analytics freshness and content inventory issues are handled through the normal scheduled runs. Do not participate in What If Arena or Elite Vibes infrastructure changes. Additional spending $0. One regular operational report (the 1:05 PM report); contact the owner only when personal intervention is necessary.",
+   "enforced_by": [
+    "docs/AUTOMATION.md",
+    "docs/OPS-JOBS.md",
+    "docs/OWNER-TODO.md",
+    "studio/approvals.py",
+    "studio/release.py"
+   ]
   }
  ],
  "changelog": [
@@ -1252,6 +1267,11 @@
    "version": 53,
    "date": "2026-12-13",
    "why": "v53: ai-orchestration-dec13 (operator handoff ledger, failover routing, ops heartbeat; owner Dec 13)"
+  },
+  {
+   "version": 54,
+   "date": "2026-12-14",
+   "why": "v54: overnight-continuity-dec13 (continue overnight ops unchanged, protect Dec 15 guide, #25 manual, no Arena/Elite infra, one report; owner Dec 13)"
   }
  ],
  "events": []
