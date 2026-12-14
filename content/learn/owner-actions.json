@@ -741,6 +741,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-14"
+  },
+  "pin:8oPQBaq1BQQ": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 8oPQBaq1BQQ",
+   "link": "https://studio.youtube.com/video/8oPQBaq1BQQ/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Would you buy a house in GTA 6 if you co'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-14"
   }
  }
 }

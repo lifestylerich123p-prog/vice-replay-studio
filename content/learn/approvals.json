@@ -13367,7 +13367,7 @@
   "slug": "gta6-buy-houses",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-08 00:18 ET",
@@ -13482,6 +13482,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-14 8:00 AM ET"
+   ],
+   [
+    "2026-12-14 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13500,7 +13506,8 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "327202929408e96b88514ed060e1d6b9b2c457a84b5ec4fd78a573d78a72117e",
-  "video_id": "8oPQBaq1BQQ"
+  "video_id": "8oPQBaq1BQQ",
+  "published_verified": "2026-12-14 08:10 ET"
  },
  "gta6-shops-guide:main:youtube-en": {
   "slug": "gta6-shops-guide",
