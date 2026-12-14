@@ -2136,5 +2136,42 @@
   "heard": "Pero la tarjeta no sirve para productos físicos ni mercancila.",
   "match": 0.9,
   "terms": {}
+ },
+ "db80e6f8d432c867": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Buscas un helicóptero al principio de GTA seis?",
+  "heard": "Buscas un helicóptero al principio de GTA VI.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "c875d578c4c518bc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a Sherwin Boatworks, en Southwind.",
+  "heard": "ve a Sherwin Botworks en SoulTwin.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "4964fd3c80eeadda": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el estacionamiento, mira hacia el agua y cruza la puerta abierta.",
+  "heard": "Desde el estacionamiento, Mirasia, el agua y cruza la puerta abierta.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "a1879ea6cc3328a3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca el Buckingham Maverick en el muelle.",
+  "heard": "Buscar el buquinda maverick en el muelle.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "14322e7767ec11d2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el estacionamiento, el helicóptero está en el muelle.",
+  "heard": "Desde el estacionamiento, el helicóptero está en el muelle.",
+  "match": 1.0,
+  "terms": {}
  }
 }

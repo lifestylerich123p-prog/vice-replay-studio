@@ -94,7 +94,8 @@
      "IN SOUTHWIND"
     ],
     "sub": "the parking lot is your landmark",
-    "seed": 61
+    "seed": 61,
+    "band": "top"
    },
    "chart_es": {
     "type": "kinetic",
@@ -106,7 +107,8 @@
      "EN SOUTHWIND"
     ],
     "sub": "el estacionamiento es tu referencia",
-    "seed": 61
+    "seed": 61,
+    "band": "top"
    }
   },
   {
@@ -173,7 +175,7 @@
    "headline": "LOT → DOCK",
    "headline_es": "ESTACIONAMIENTO → MUELLE",
    "text": "The lot gets you there; the dock is where you look.",
-   "text_es": "El estacionamiento te guía; el helicóptero está en el muelle.",
+   "text_es": "Desde el estacionamiento, el helicóptero está en el muelle.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
