@@ -719,6 +719,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-13"
+  },
+  "pin:AraCKANiXk0": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on AraCKANiXk0",
+   "link": "https://studio.youtube.com/video/AraCKANiXk0/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Which part of Leonida are you exploring '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-14"
+  },
+  "pin:WbnvYPEgOyM": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on WbnvYPEgOyM",
+   "link": "https://studio.youtube.com/video/WbnvYPEgOyM/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Encontraste a Bret? Responde ✅ — o 😭 si'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-14"
   }
  }
 }
