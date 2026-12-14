@@ -5806,7 +5806,7 @@
   "slug": "gta6-sin-doblaje-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:05 ET",
@@ -5879,6 +5879,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-15 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -5889,13 +5919,14 @@
   "video": "output/gta6-sin-doblaje-es/gta6-sin-doblaje-es-short-es.mp4",
   "duration": 24.2,
   "spec_hash": "e16e79492f9884d6a1a5c8911a8f58157c717ec435019fcaed845f94c2eaabd6",
-  "evaluated_at": "2026-12-14 02:09 ET",
+  "evaluated_at": "2026-12-14 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "49b342ddce52ccf9db2973b308d0dd5dcd89e3901e6c351ddb0232d74c0a1dba"
+  "video_sha256": "49b342ddce52ccf9db2973b308d0dd5dcd89e3901e6c351ddb0232d74c0a1dba",
+  "video_id": "50RIu7Upgvk"
  },
  "gta6-alligators-where:short:youtube-en": {
   "slug": "gta6-alligators-where",
@@ -8907,7 +8938,7 @@
   "slug": "gta6-hunting-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -8980,6 +9011,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 03:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 03:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-15 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -8990,11 +9051,12 @@
   "video": "output/gta6-hunting-where/gta6-hunting-where-short.mp4",
   "duration": 15.2,
   "spec_hash": "dd29d18c53619da35efd05b459592870a949e238849242f64e326af02b609ae2",
-  "evaluated_at": "2026-12-14 02:07 ET",
+  "evaluated_at": "2026-12-14 03:46 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "8beaaa0e6bd0661b2b8166db82bf384122557365c6f98cc55776a0a76275235c"
+  "video_sha256": "8beaaa0e6bd0661b2b8166db82bf384122557365c6f98cc55776a0a76275235c",
+  "video_id": "VNb02-qFeWU"
  },
  "gta6-hunting-where:short:youtube-es": {
   "slug": "gta6-hunting-where",
@@ -9119,7 +9181,7 @@
   "slug": "gta6-fast-travel-skip",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -9174,6 +9236,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-14 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-15 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -9184,11 +9276,12 @@
   "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short.mp4",
   "duration": 17.2,
   "spec_hash": "5a5d71b55b490dc02982d1aa008024acaf1e4466b465f280eab0d64b3b882034",
-  "evaluated_at": "2026-12-14 02:08 ET",
+  "evaluated_at": "2026-12-14 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "304e4c0007e34346617383fef8ec6f30431977402ece01bb23850a2305ffcd0f"
+  "video_sha256": "304e4c0007e34346617383fef8ec6f30431977402ece01bb23850a2305ffcd0f",
+  "video_id": "SvfJV_165WU"
  },
  "gta6-fast-travel-skip:short:youtube-es": {
   "slug": "gta6-fast-travel-skip",
@@ -13807,7 +13900,7 @@
   "slug": "gta6-sell-cars-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-13 11:44 ET",
@@ -13844,6 +13937,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-14 03:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-15 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -13854,11 +13977,12 @@
   "video": "output/gta6-sell-cars-where/gta6-sell-cars-where-short-es.mp4",
   "duration": 20.1,
   "spec_hash": "98fa26a5f30172d2692741067b508cf8f8285e34a9772d1b020f26395b0016a5",
-  "evaluated_at": "2026-12-14 02:08 ET",
+  "evaluated_at": "2026-12-14 03:47 ET",
   "blockers": [],
   "reviews": [],
   "advice": [],
-  "video_sha256": "82a85ab4e7ec159f2616c3befac3e8f27540067f8addc013056eca43581d8a3e"
+  "video_sha256": "82a85ab4e7ec159f2616c3befac3e8f27540067f8addc013056eca43581d8a3e",
+  "video_id": "IK-laHLQJ_I"
  },
  "gta6-advanced-tracker-guide:main:youtube-en": {
   "slug": "gta6-advanced-tracker-guide",

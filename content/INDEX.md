@@ -34,7 +34,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
-| 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | - |
+| 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | main: 8r0zwaZrGd4 |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
 | 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | short: EvXCsH-n8vc, es short: RkxLHrUxR5U |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
@@ -68,13 +68,13 @@ Read this first instead of searching the repo.
 | 2026-11-29 | gta6-map-walkthrough | Short |  | - |
 | 2026-11-29 | gta6-keep-stolen-car | Short | How to Keep a Stolen Car in GTA 6 | short: ICl4UfUd3eg, es short: ebh3EME5HAo |
 | 2026-11-28 | gta6-skip-time-sleep | Short | GTA 6: How to Skip Time (Sleep to Change Day or Night) | - |
-| 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Cars in Chapter 2 (Moses, Port Gellhorn) | - |
+| 2026-11-28 | gta6-sell-cars-where | Short | GTA 6: Where to Sell Cars in Chapter 2 (Moses, Port Gellhorn) | es short: IK-laHLQJ_I |
 | 2026-11-28 | gta6-ps5-pro-worth-it-buy | Short | Is PS5 Pro Worth It for GTA 6? Who Should Buy | short: Q2nchRdrpBo, es short: KHXBfzGIfb8 |
 | 2026-11-27 | gta6-mercado-pulgas-es | Short | GTA 6: dónde está el mercado de pulgas Tisha-Wocka | es short: K_CNBPZKlsI |
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
 | 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | short: AraCKANiXk0, es short: _4eMhXE17qU |
-| 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | es short: WbnvYPEgOyM |
-| 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | - |
+| 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | short: VNb02-qFeWU, es short: WbnvYPEgOyM |
+| 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | short: SvfJV_165WU |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
 | 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | es short: OGRl6McD_WY |
 | 2026-11-26 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | es short: 2W1-Kq9EaXc |
