@@ -72,8 +72,8 @@
    "slug": "gta6-4-secrets",
    "item": "short",
    "en": [
-    "2026-12-17",
-    "6:00 PM"
+    "2026-12-19",
+    "8:00 AM"
    ],
    "approved": "Nov 23 6:45 AM (APPROVE; GTA 6-style countdown cards)",
    "moved": "Nov 24 (owner 'Research those maps pictures more / Approve everything'): map Shorts get earlier slots; now shows where each secret is (official map zooms)",
@@ -89,6 +89,11 @@
      "at": "2026-11-29T03:26",
      "lang": "en",
      "why": "Players are asking now how to keep stolen cars and remove trackers; the evergreen secrets Short (secrets share already over target) takes the later slot."
+    },
+    {
+     "at": "2026-12-14T14:06",
+     "lang": "en",
+     "why": "Dec 14 audit: Dec 19 had no English map Short (doctor map_gaps) while Dec 17 had two; the holiday Portal Short moves 2 days earlier in the gift window"
     }
    ]
   },
@@ -1309,8 +1314,15 @@
    "slug": "gta6-portal-needs-ps5",
    "item": "short",
    "en": [
-    "2026-12-19",
-    "8:00 AM"
+    "2026-12-17",
+    "6:00 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-14T14:06",
+     "lang": "en",
+     "why": "Dec 14 audit: Dec 19 had no English map Short (doctor map_gaps) while Dec 17 had two; the holiday Portal Short moves 2 days earlier in the gift window"
+    }
    ]
   },
   {
