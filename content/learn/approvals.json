@@ -5806,7 +5806,7 @@
   "slug": "gta6-sin-doblaje-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-27 04:05 ET",
@@ -5861,6 +5861,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the last passing test run is older than 36 h (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-14 02:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 02:09 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -5870,13 +5888,10 @@
   "title": "¿GTA 6 tiene doblaje al español? Voces en inglés #GTA6",
   "video": "output/gta6-sin-doblaje-es/gta6-sin-doblaje-es-short-es.mp4",
   "duration": 24.2,
-  "spec_hash": "d54db06193b1aa9bd263cce994dca700d2691a1548d4fdb6284bf20aae35937a",
-  "evaluated_at": "2026-12-10 10:25 ET",
+  "spec_hash": "e16e79492f9884d6a1a5c8911a8f58157c717ec435019fcaed845f94c2eaabd6",
+  "evaluated_at": "2026-12-14 02:09 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the last passing test run is older than 36 h (python -m studio.approvals tests)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
@@ -8892,7 +8907,7 @@
   "slug": "gta6-hunting-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -8947,6 +8962,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-14 02:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 02:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -8955,15 +8988,13 @@
   ],
   "title": "GTA 6 hunting: where to start 🦌 #GTA6 #Shorts",
   "video": "output/gta6-hunting-where/gta6-hunting-where-short.mp4",
-  "duration": 14.4,
-  "spec_hash": "1325a1f20e8f1f53451be2eb2347f356bdfa1fefef882becc48fbb2c2c62f55d",
-  "evaluated_at": "2026-12-01 10:37 ET",
+  "duration": 15.2,
+  "spec_hash": "dd29d18c53619da35efd05b459592870a949e238849242f64e326af02b609ae2",
+  "evaluated_at": "2026-12-14 02:07 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "6b517520bf0eee0d6fa99ca003d79d2e39ce8a65a8278b7c441eb8784b61229d"
+  "video_sha256": "8beaaa0e6bd0661b2b8166db82bf384122557365c6f98cc55776a0a76275235c"
  },
  "gta6-hunting-where:short:youtube-es": {
   "slug": "gta6-hunting-where",
@@ -9088,7 +9119,7 @@
   "slug": "gta6-fast-travel-skip",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -9125,6 +9156,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -9134,15 +9183,12 @@
   "title": "GTA 6 fast travel: the $100 skip 🚕 #GTA6 #Shorts",
   "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short.mp4",
   "duration": 17.2,
-  "spec_hash": "bcf3c74f6bca4a6a9e96f64e24d8b57a3cf78f5795a7e05e7b22214a6f2e77ef",
-  "evaluated_at": "2026-11-29 04:04 ET",
+  "spec_hash": "5a5d71b55b490dc02982d1aa008024acaf1e4466b465f280eab0d64b3b882034",
+  "evaluated_at": "2026-12-14 02:08 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "f9aae0df1ec326461671d3bc8e44d40dbba7e37e637e3e858a162ed89a4886bb"
+  "video_sha256": "304e4c0007e34346617383fef8ec6f30431977402ece01bb23850a2305ffcd0f"
  },
  "gta6-fast-travel-skip:short:youtube-es": {
   "slug": "gta6-fast-travel-skip",
@@ -13761,7 +13807,7 @@
   "slug": "gta6-sell-cars-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-13 11:44 ET",
@@ -13780,6 +13826,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-14 02:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -13789,12 +13853,10 @@
   "title": "Dónde vender carros robados en GTA 6 🚗 #GTA6",
   "video": "output/gta6-sell-cars-where/gta6-sell-cars-where-short-es.mp4",
   "duration": 20.1,
-  "spec_hash": "ae9ea4f9607ad3ed9647513368bca32d44588ee48c95409249eb1be809a81746",
-  "evaluated_at": "2026-12-13 11:44 ET",
+  "spec_hash": "98fa26a5f30172d2692741067b508cf8f8285e34a9772d1b020f26395b0016a5",
+  "evaluated_at": "2026-12-14 02:08 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [],
   "video_sha256": "82a85ab4e7ec159f2616c3befac3e8f27540067f8addc013056eca43581d8a3e"
  },
