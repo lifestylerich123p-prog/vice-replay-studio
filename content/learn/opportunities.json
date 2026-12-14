@@ -1,5 +1,88 @@
 {
- "at": "2026-12-13T21:45:30.640225+00:00",
+ "at": "2026-12-14T19:38:11.504390+00:00",
  "ratio_rule": 3.0,
- "winners": []
+ "winners": [
+  {
+   "platform": "youtube-en",
+   "id": "AraCKANiXk0",
+   "title": "GTA 6 map size: how big Leonida really is 🗺️ #GTA6 #Shorts",
+   "age_h": 20.6,
+   "views": 1074,
+   "format": "map",
+   "slug": "gta6-map-size-scale",
+   "sufficient": true,
+   "at_h": 20.6,
+   "views_at": 1074,
+   "baseline": 249.0,
+   "baseline_n": 14,
+   "baseline_group": "same format",
+   "ratio": 4.3,
+   "family": "map",
+   "ready": [],
+   "scores": {},
+   "research_next": [
+    "miami-la-perle",
+    "ocelot-jugular-where"
+   ],
+   "research_required": [
+    {
+     "key": "miami-la-perle",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status research",
+     "potential_score": 0.751
+    },
+    {
+     "key": "ocelot-jugular-where",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.68
+    }
+   ],
+   "related_existing": []
+  },
+  {
+   "platform": "youtube-en",
+   "id": "txzA3kZageg",
+   "title": "GTA 6 Vice City portal: where to find it 🌀 #GTA6 #Shorts",
+   "age_h": 30.6,
+   "views": 1172,
+   "format": "map",
+   "slug": "gta6-vercetti-portal",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 1170,
+   "baseline": 250.5,
+   "baseline_n": 12,
+   "baseline_group": "same format",
+   "ratio": 4.7,
+   "family": "easter-eggs",
+   "ready": [],
+   "scores": {},
+   "research_next": [],
+   "research_required": [],
+   "related_existing": []
+  },
+  {
+   "platform": "youtube-en",
+   "id": "nNZJRpb-oes",
+   "title": "GTA 6 Silent Hill easter egg + safe code 🌫️ #GTA6 #Shorts",
+   "age_h": 44.6,
+   "views": 1120,
+   "format": "map",
+   "slug": "gta6-silent-hill-hotel",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 1108,
+   "baseline": 250.5,
+   "baseline_n": 12,
+   "baseline_group": "same format",
+   "ratio": 4.4,
+   "family": "easter-eggs",
+   "ready": [],
+   "scores": {},
+   "research_next": [],
+   "research_required": [],
+   "related_existing": []
+  }
+ ]
 }
