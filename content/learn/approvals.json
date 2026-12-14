@@ -7168,7 +7168,7 @@
   "slug": "gta6-ghost-ship-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:18 ET",
@@ -7289,6 +7289,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-14 6:00 PM ET"
+   ],
+   [
+    "2026-12-14 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -7306,7 +7312,8 @@
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "ab585ec1724e48b3def534f7848852d180fc7f79cd920226640c10d0757c7ef7",
-  "video_id": "AkMYmj5c4oo"
+  "video_id": "AkMYmj5c4oo",
+  "published_verified": "2026-12-14 18:10 ET"
  },
  "gta6-ghost-ship-where:short:youtube-es": {
   "slug": "gta6-ghost-ship-where",
