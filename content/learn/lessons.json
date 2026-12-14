@@ -1557,6 +1557,30 @@
    "measurement": "release tests pass while posted_at times look like cut number ranges; real cut phrases in captions still flagged",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-site-sweeps-read-as-trend",
+   "date": "2026-12-14",
+   "areas": [
+    "analytics",
+    "website"
+   ],
+   "title": "Site-wide automated sweeps read as a traffic trend",
+   "what_happened": "Two one-off sweeps (Dec 1: ~85 single-page loads in 8 minutes from an unidentified browser; Dec 6: 114 loads from ChatGPT's site audit in ~10 minutes) were counted as readers, so the week-over-week website numbers showed +9% visits / -12% page views (Dec 6-12) and -45% / -54% (Dec 7-13); the Dec 14 audit quoted them as trends",
+   "expected": "Week-over-week website changes reflect readers; one-off audits and crawlers are reported apart",
+   "evidence": "Cloudflare minute/browser rows: Dec 6 Chrome/macOS 1:55-2:05 PM ET = 114 of 134 page views (owner relayed the ChatGPT audit at 2:02 PM); Dec 1 exact record: 87 of 93 pages viewed exactly once, 107 of 118 with no referrer, sampled minute rows 4:52-5:00 PM ET. Without them the latest week is +3% page views (230 vs 223)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The report compared raw weekly totals; Cloudflare can't tell an audit browser from a reader and nothing flagged a day at 5x the usual"
+   },
+   "correction": "content/learn/web-sweeps.json records verified sweeps with evidence; studio.webstats adds a comparison without them and warns about any unexplained 3x+ no-referrer spike",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_webstats.py::Store::test_sweep_spikes_are_flagged_and_verified_sweeps_taken_out"
+   },
+   "measurement": "Daily report website block: every 3x+ spike is either listed in web-sweeps.json with evidence or shown with the warning; no week-over-week claim made on a window holding an unexplained spike",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

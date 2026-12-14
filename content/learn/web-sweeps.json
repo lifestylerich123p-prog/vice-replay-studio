@@ -1,0 +1,15 @@
+{
+  "about": "Verified automated sweeps of vicereplay.com (audits, crawlers): page loads that ran the counter but were not readers. studio.webstats takes them out of the week-over-week comparison (raw numbers stay as Cloudflare reports them). Add a day only after a minute/browser breakdown; sizes are estimates when Cloudflare sampled the day.",
+  "days": {
+    "2026-12-01": {
+      "page_views": 85, "visits": 85, "estimate": true, "range_page_views": [78, 93],
+      "what": "unidentified crawler",
+      "evidence": "Breakdown Dec 14: 87 of the day's 93 pages viewed exactly once, each as a new arrival with no referrer (ordinary days: 1-15); Cloudflare's minute rows put the sweep at 4:52-5:00 PM ET from a browser/OS Cloudflare could not identify, desktop, US. Not ours: no session activity then, the site-functional check ran 4:18-4:25 PM and blocks the counter, HTTP monitors don't run the counter, the only IndexNow ping was 5:33 AM; no owner or partner audit message Dec 1-2. Source unknown."
+    },
+    "2026-12-06": {
+      "page_views": 114, "visits": 103, "estimate": true,
+      "what": "ChatGPT site audit",
+      "evidence": "Breakdown Dec 14: 114 page views / 103 visits / 50 pages from Chrome on macOS desktop, 1:55-2:05 PM ET (about 100 in the minute 2:00 PM), almost all with no referrer; that browser had no other views that day. The owner relayed ChatGPT's independent website audit ('All 93 main sitemap URLs loaded successfully...') at 2:02 PM ET. Cloudflare sampled this day (interval 1.5), so the size is an estimate."
+    }
+  }
+}

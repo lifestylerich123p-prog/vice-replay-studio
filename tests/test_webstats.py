@@ -127,6 +127,30 @@ class Store(unittest.TestCase):
         self.assertIn("affiliate clicks unavailable", text)
         self.assertNotIn(FAKE_ACCT, json.dumps(st))                           # the account ID is never stored
 
+    def test_sweep_spikes_are_flagged_and_verified_sweeps_taken_out(self):
+        # Dec 14 breakdown: Dec 1 (crawler) and Dec 6 (ChatGPT audit) were site-wide sweeps, not readers
+        def day(pv, noref):
+            return {"complete": True, "exact": True, "page_views": pv, "visits": noref, "refs": {"": [noref, noref]},
+                    "pages": {}, "window_et": ["", ""]}
+        st = {"days": {(dt.date(2026, 11, 20) + dt.timedelta(days=i)).isoformat(): day(25, 10) for i in range(24)}}
+        st["days"]["2026-12-06"] = day(134, 112)
+        st["days"]["2026-12-01"] = day(91, 20)            # a busy day of internal browsing is not a sweep
+        cur = webstats.period(st, dt.date(2026, 12, 6), dt.date(2026, 12, 12))
+        prev = webstats.period(st, dt.date(2026, 11, 29), dt.date(2026, 12, 5))
+        self.assertEqual([d.isoformat() for d, _, _ in webstats.spike_days(st, dt.date(2026, 11, 29), dt.date(2026, 12, 12))],
+                         ["2026-12-06"])
+        text = "\n".join(webstats.spike_lines(st, cur, prev, sweeps={}))
+        self.assertIn("⚠ Dec 6: 134 page views", text)                         # unexplained: warn, never subtract
+        self.assertNotIn("Without verified", text)
+        sweeps = {"2026-12-06": {"page_views": 114, "visits": 103, "what": "site audit"}}
+        text = "\n".join(webstats.spike_lines(st, cur, prev, sweeps=sweeps))
+        self.assertNotIn("⚠", text)
+        self.assertIn(f"{cur['page_views'] - 114:,} vs {prev['page_views']:,} page views", text)
+        self.assertIn("Dec 6 114 (site audit)", text)
+        self.assertEqual(cur["page_views"], 6 * 25 + 134)                       # raw totals are never changed
+        stored = webstats.load_sweeps()                                         # the real file parses and has evidence
+        self.assertTrue(stored and all(v.get("evidence") and v["page_views"] > 0 for v in stored.values()))
+
     def test_errors_are_unavailable_not_zero(self):
         call, _ = fake_call({"errors": [{"message": "not authorized for that account"}], "data": None})
         with self.assertRaises(webstats.Unavailable) as e:

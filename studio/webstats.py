@@ -23,6 +23,9 @@ Owner Nov 29 ("Website traffic, audience conversion and revenue") accuracy rules
 - Comparisons use equivalent periods: the last 7 complete ET days against the 7 complete days before them.
 - Every number includes the owner's own visits and our browser checks; Cloudflare can't separate them, so small
   changes are never called audience growth. Missing data is "unavailable", never 0.
+- Sweeps (Dec 14 breakdown of the Dec 1 and Dec 6 spikes): a day at 3x+ the usual page views, mostly with no referrer,
+  is flagged as a possible automated sweep; once a minute/browser breakdown verifies one, it goes in
+  content/learn/web-sweeps.json and the report adds a comparison without it (raw totals stay as Cloudflare reports them).
 """
 import argparse
 import datetime as dt
@@ -37,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 DAILY = LEARN / "web-daily.json"
 BASELINE = LEARN / "web-baseline.json"
+SWEEPS = LEARN / "web-sweeps.json"      # verified automated sweeps (audits, crawlers), with evidence; see spike_lines()
 API = "https://api.cloudflare.com/client/v4/"
 HOST = "vicereplay.com"
 ET = ZoneInfo("America/New_York")
@@ -343,6 +347,55 @@ def window(store, start, end):
     return out
 
 
+def load_sweeps(path=None):
+    try:
+        return json.loads(Path(path or SWEEPS).read_text()).get("days", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def spike_days(store, first, last, factor=3, min_pv=60, noref_share=0.8):
+    """Days in first..last whose page views are >= factor x the median of the 14 stored days before, mostly with no
+    referrer: the signature of a site-wide sweep (Dec 1 crawler, Dec 6 audit), not readers. A flag, never a verdict."""
+    out = []
+    for i in range((last - first).days + 1):
+        day = first + dt.timedelta(days=i)
+        d = store["days"].get(day.isoformat())
+        if not d or not d.get("complete") or d["page_views"] < min_pv:
+            continue
+        before = sorted(store["days"][k]["page_views"] for k in
+                        ((day - dt.timedelta(days=j)).isoformat() for j in range(1, 15)) if k in store["days"])
+        if len(before) < 7:
+            continue
+        med = before[len(before) // 2]
+        noref = (d.get("refs", {}).get("") or [0, 0])[0]
+        if d["page_views"] >= factor * max(med, 1) and noref >= noref_share * d["page_views"]:
+            out.append((day, d["page_views"], med))
+    return out
+
+
+def spike_lines(store, cur, prev, sweeps=None):
+    """Week-over-week with verified sweeps taken out, and a warning for any spike nobody has explained yet."""
+    sweeps = load_sweeps() if sweeps is None else sweeps
+    L, adj = [], {}
+    for p in (cur, prev):
+        first, last = dt.date.fromisoformat(p["first"]), dt.date.fromisoformat(p["last"])
+        cut = {k: v for k, v in sweeps.items() if p["first"] <= k <= p["last"]}
+        adj[p["first"]] = (p["page_views"] - sum(v["page_views"] for v in cut.values()),
+                           p["visits"] - sum(v["visits"] for v in cut.values()), cut)
+        for day, pv, med in spike_days(store, first, last):
+            if day.isoformat() not in sweeps:
+                L.append(f"⚠ {day:%b %-d}: {pv} page views, {pv / max(med, 1):.0f}x the usual {med}, mostly with no "
+                         f"referrer: possibly an automated sweep. Break it down (minute/browser) before calling it a trend; "
+                         f"record verified sweeps in content/learn/web-sweeps.json")
+    (cpv, cvi, ccut), (ppv, pvi, pcut) = adj[cur["first"]], adj[prev["first"]]
+    if ccut or pcut:
+        what = "; ".join(f"{dt.date.fromisoformat(k):%b %-d} {v['page_views']} ({v['what']})" for k, v in sorted({**pcut, **ccut}.items()))
+        L.append(f"Without verified automated sweeps ({what}): {cpv:,} vs {ppv:,} page views ({_pct(cpv, ppv)}), "
+                 f"{cvi:,} vs {pvi:,} visits ({_pct(cvi, pvi)}); sweep sizes are estimates, small numbers")
+    return L
+
+
 def last_complete(store, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     return now.astimezone(ET).date() - dt.timedelta(days=1)
@@ -368,6 +421,8 @@ def report_lines(store, now=None):
                  f"{_pct(cur['page_views'], prev['page_views'])} page views, {_pct(cur['visits'], prev['visits'])} visits")
     else:
         L.append(f"Previous 7 days ({lab(prev)}): not comparable (data starts {FIRST_DAY:%b %-d}; {prev['days_stored']}/7 days)")
+    if prev["days_stored"] == 7:
+        L += spike_lines(store, cur, prev)
     # counter health (Nov 29: every page now loads the counter through the "don't count me" loader; this container
     # can't reach Cloudflare's hosts to watch it fire, so the data itself is the check)
     loader_live = dt.datetime(2026, 11, 29, 22, 55, tzinfo=dt.timezone.utc)
