@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-15 02:10 AM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-15 01:15 PM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,9 +19,9 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-15 08:00 EN gta6-hunting-where [SCHEDULED]; 12-15 12:30 ES gta6-sell-cars-where [SCHEDULED]; 12-15 18:00 EN gta6-fast-travel-skip [SCHEDULED]; 12-15 19:00 ES gta6-sin-doblaje-es [SCHEDULED]; 12-16 08:00 EN gta6-sell-cars-where [AUTO_APPROVED]; 12-16 12:30 ES gta6-sell-jewelry-where [AUTO_APPROVED]
+- next slots: 12-15 18:00 EN gta6-fast-travel-skip [SCHEDULED]; 12-15 19:00 ES gta6-sin-doblaje-es [SCHEDULED]; 12-16 08:00 EN gta6-sell-cars-where [SCHEDULED]; 12-16 12:30 ES gta6-sell-jewelry-where [SCHEDULED]; 12-16 18:00 EN gta6-skip-time-sleep [SCHEDULED]; 12-16 19:00 ES gta6-con-amigos-es [SCHEDULED]
 - held (3): 2026-12-16 12:30 PM ES gta6-fishing-pays: Dec 1 direct-read audit: catch-and-release rests on one independent so | 2026-12-18 8:00 AM EN gta6-photo-mode-how: Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather c | 2026-12-16 7:00 PM ES gta6-photo-mode-how: Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather c
-- reserves: EN 9 / ES 7 eligible (rolling minimum EN 7 / ES 7) [full check Dec 14 14:38 ET]
+- reserves: EN 9 / ES 7 eligible (rolling minimum EN 7 / ES 7) [quick count, not fully checked: python -m studio.reserve list]
 - weekly targets: week of Dec 14 17 set; last week 4 HIT, 3 MISS, 2 NO BASELINE, 10 PENDING
 - unfinished tasks: 0
 - recent corrections: site:latest-patch -> Latest patch 1.003.000 = Title Update 930.087.001 ; site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G
@@ -32,16 +32,16 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-15T13:25 main · daily-report: 1:05 PM report (Dec 15, Tuesday): approvals verify = only the held tattoo ES (y5GdfhrwDvM, private by design); calcheck --live the same one known item; sitecheck --live 0 problems (27 title-length warnings); affscan --li
+- 2026-12-15T13:20 main · affiliate-mail: Gmail read-only (from:impact.com OR razer OR from:amazon.com) newer_than:1d -rakuten: 0 threads; nothing to record.
+- 2026-12-15T12:42 worker · wakeup IK-laHLQJ_I gta6-sell-cars-where es: verified public; comment posted
+- 2026-12-15T11:00 worker · es-director: ES reserves 7/7 eligible, calendar full; semantic-fixes: fast-travel-skip ES title -> natural phrase (taxi + RydeMe) + pronounce ok + re-rendered + evaluated (NEEDS_REVIEW only for the 2-day recheck, Dec 22 12:30 PM); re
+- 2026-12-15T08:12 worker · wakeup VNb02-qFeWU gta6-hunting-where: verified public; comment posted
+- 2026-12-15T07:32 main · vehicles-guide-check: Vehicles long guide 8r0zwaZrGd4 PUBLISHED 7:00 AM ET (approvals verify, read back from YouTube). Comment posted + confirmed on YouTube (lc=UgyQ-24pSxrMxPExV0J4AaABAg). guide-launches vehicles-guide-2026-12: published_at 
+- 2026-12-15T03:50 worker · publish-run: verified (only held tattoo y5GdfhrwDvM private by design); uploaded+scheduled EN sell-cars-where fvh7YL7d4mg (Dec 16 8AM), ES sell-jewelry-where x8xg-VsTFzY (12:30PM, spot #45), EN skip-time-sleep Z3274fnz-6Y (6PM), ES c
+- 2026-12-15T02:45 worker · nightly-prep: patchwatch quiet (1.003.001 / Dec 8 headlines = patch already in patches.json; none touches the Dec 16 claims); fact re-checks done+stamped, re-rendered and AUTO_APPROVED for Dec 16: sell-cars-where EN 8AM, sell-jewelry-
 - 2026-12-14T19:12 worker · wakeup Y_xunC3RaAc gta6-game-awards-goty-win es: verified public; comment posted
 - 2026-12-14T18:12 worker · wakeup AkMYmj5c4oo gta6-ghost-ship-where: verified public; comment posted
-- 2026-12-14T18:07 main · instagram-queue: Instagram Dec 14 (evening drain): Reel https://www.instagram.com/reel/Dg8mFnOhgAb/ posted at 6:05 PM ET (3 of the 4/day cap today); the 6:03 PM first pass ran 2 min before due time and posted 0, re-run at 6:05 posted 1. 
-- 2026-12-14T16:55 main · audit-fix: AU2 helicopter (EN Dec 20 8:00 AM, map spot #26): spec fixed by the 5:13 AM helper (6552a75, already in main); EN Short re-rendered here (13.9 s, 1080x1920 + audio, frames checked); studio.vice publish 0 blockers; approv
-- 2026-12-14T16:45 main · december-plan: Week 3 check-in (DECEMBER-PLAN.md, fcea408): main-container calls Dec 1-7 15,428 -> Dec 8-14 6,561 (-57%), context read -66%. Week 2 close: ops worker on Sonnet PASS (already permanent); fresh small sessions HOLD (can't 
-- 2026-12-14T14:50 worker · inventory: momentum: none to build (3 EN winners vs matched baseline: map-size-scale 4.3x, vercetti-portal 4.7x, silent-hill-hotel 4.4x, all ~1.1k views at 20-24 h, but studio.opportunities lists no READY unbooked follow-up; easter
-- 2026-12-14T15:20 main · instagram-queue: Instagram Dec 14 (1 PM drain): Reels https://www.instagram.com/reel/Dg8EagSC4FS/ and https://www.instagram.com/reel/Dg8LecZu3W5/ posted 60 min apart (2 of the 4/day cap); 3 still queued, the next not due until 6:05 PM ET
-- 2026-12-14T13:25 main · daily-report: 1:05 PM report (Dec 14, Monday): approvals verify = only the held tattoo ES (y5GdfhrwDvM, private by design); calcheck --live the same one known item; sitecheck --live 323 pages, 102 indexable = 102 in sitemap, live d17e
-- 2026-12-14T12:42 worker · wakeup RkxLHrUxR5U gta6-bank-vault-how es: verified public; comment posted
-- 2026-12-14T11:20 worker · es-director: ES reserves were 6/7: built the Spanish version of the EN reserve gta6-snap-gun-how-to (same 13/13 directly read quotes ledger; natural Latin American text, ES cards + title, pronounce ok, frames checked, QA no blockers,
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 

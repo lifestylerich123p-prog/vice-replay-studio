@@ -582,7 +582,10 @@
      "reading": "both layers moved before any change: avg position fell 11.1 -> 18.2 (page 1 bottom to page 2), and on Dec 4 at position 8.8 the page drew 5 impressions vs 19-39/day at position 8.8-10.9 on Nov 23-26 (a demand drop after launch week). Query rows: 'is ps5 pro worth it for gta 6' at 8-9 on Nov 21-26, 11-30 from Dec 1. Preliminary: 24 impressions after Nov 27."
     }
    },
-   "readout_note": "No attribution: PS5 Pro EN search impressions and position fell before the release (Nov 27-Dec 4), so a recovery is not evidence the patch worked without matched windows, position at a similar level and a reason beyond timing; 30 d windows before Dec 5 hold 18 days; clicks are not earnings."
+   "readout_note": "No attribution: PS5 Pro EN search impressions and position fell before the release (Nov 27-Dec 4), so a recovery is not evidence the patch worked without matched windows, position at a similar level and a reason beyond timing; 30 d windows before Dec 5 hold 18 days; clicks are not earnings.",
+   "read_out": [
+    "7 d"
+   ]
   },
   {
    "id": "editorial-patch-notes-2026-12",
@@ -607,7 +610,8 @@
    ],
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ]
   },
   {
@@ -716,7 +720,8 @@
    },
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "video_read_out": [
     "24 h",
@@ -892,7 +897,8 @@
     "72 h"
    ],
    "video_read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ],
    "video_readouts": {
     "24 h": {
@@ -940,6 +946,55 @@
       "tvpqPOgIyJY": {
        "placement": "related video pending (owner action related:shops-guide-6)",
        "short_views": 14,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "72 h": {
+     "window": "2026-12-09..2026-12-12 PT",
+     "long": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 1,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "CGAd-LB82d4": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 47,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "kKtexV69F-Q": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "YlVyesTxTZg": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 2,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "WvHbn0jE1Ms": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 98,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3BaP7cJUbNI": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "tvpqPOgIyJY": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 27,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
