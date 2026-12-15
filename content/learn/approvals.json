@@ -9039,7 +9039,7 @@
   "slug": "gta6-hunting-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -9142,6 +9142,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-15 8:00 AM ET"
+   ],
+   [
+    "2026-12-15 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -9157,7 +9163,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "8beaaa0e6bd0661b2b8166db82bf384122557365c6f98cc55776a0a76275235c",
-  "video_id": "VNb02-qFeWU"
+  "video_id": "VNb02-qFeWU",
+  "published_verified": "2026-12-15 08:10 ET"
  },
  "gta6-hunting-where:short:youtube-es": {
   "slug": "gta6-hunting-where",

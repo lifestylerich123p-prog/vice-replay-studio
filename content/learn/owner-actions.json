@@ -785,6 +785,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-15"
+  },
+  "pin:VNb02-qFeWU": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on VNb02-qFeWU",
+   "link": "https://studio.youtube.com/video/VNb02-qFeWU/comments",
+   "steps": "open the link (signed in as this channel), find our comment (\"Found Bret? Reply ✅ — or 😭 if you're sti\"...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-15"
   }
  }
 }
