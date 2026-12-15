@@ -807,6 +807,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-15"
+  },
+  "pin:SvfJV_165WU": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on SvfJV_165WU",
+   "link": "https://studio.youtube.com/video/SvfJV_165WU/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Worth $100 to skip the drive? Reply ✅ — '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-15"
   }
  }
 }
