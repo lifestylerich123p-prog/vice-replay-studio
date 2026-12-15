@@ -334,7 +334,9 @@
       "added": "2026-12-07 (main chat, Shorts metadata review)",
       "current_title": "GTA 6: viaje RÁPIDO por 100 dólares 🚕 #GTA6 #Shorts",
       "suggested_title": "Viaje rápido en GTA 6 por 100 dólares 🚕 #GTA6",
-      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm."
+      "action": "METADATA_ONLY: the title still uses the old CAPS word + two hashtags. The es-title-natural experiment window was Nov 30-Dec 6, so this slot is outside it and follows the owner's Nov 28 default: a natural Latin American Spanish search phrase that mentions GTA 6, no required CAPS word, max one hashtag, under 60 characters. The ES director writes the final title (the suggestion is a starting point, not a native review), then studio.approvals evaluate again (the fingerprint changes). Narration, video and slot unchanged; not an experiment arm.",
+      "status": "FIXED",
+      "note": "Dec 15 ES director: ES title -> \"Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6\" (48 chars; matches the Short: taxi + RydeMe), pronounce ok, ES re-rendered, evaluated (NEEDS_REVIEW only for the 2-day recheck, slot Dec 22 12:30 PM)"
     },
     {
       "slug": "(EN batch) gta6-vintage-stanier, gta6-black-bear-where, gta6-dexter-apartment-map, gta6-skunk-ape-where, gta6-silent-hill-hotel, gta6-vercetti-portal, gta6-ghost-ship-where, gta6-hunting-where, gta6-fast-travel-skip, gta6-map-quiz-places, gta6-4-secrets",

@@ -9432,24 +9432,41 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-15 10:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-15 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-15 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-14: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-14",
+   "2026-12-22",
    "12:30 PM"
   ],
-  "title": "GTA 6: viaje RÁPIDO por 100 dólares 🚕 #GTA6 #Shorts",
+  "title": "Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6",
   "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short-es.mp4",
-  "duration": 20.7,
-  "spec_hash": "e9770115be0bf5b4f8e223475973420dab66450745ec5c10bbb036c2940c8d02",
-  "evaluated_at": "2026-11-29 04:04 ET",
+  "duration": 20.5,
+  "spec_hash": "d0a2ca30cd450f212efded27ff0a0c1083fbf0eeada24ebeeaa4ffe1c6aa413a",
+  "evaluated_at": "2026-12-15 10:25 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-14: re-check within 2 days of the slot"
   ],
   "advice": [],
-  "video_sha256": "e20e8411af6aaddbf3652e05457e85f6fc0b94d252d8bdc310cad10f5bcf4d78"
+  "video_sha256": "3f19f070650e9a857237629d996bdcae71d5453dbfbba7d83ab70bdd569880cd"
  },
  "gta6-ps5-pro-worth-it-buy:short:youtube-en": {
   "slug": "gta6-ps5-pro-worth-it-buy",
