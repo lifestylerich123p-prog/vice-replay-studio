@@ -796,6 +796,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-15"
+  },
+  "pin:IK-laHLQJ_I": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on IK-laHLQJ_I",
+   "link": "https://studio.youtube.com/video/IK-laHLQJ_I/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Encontraste a Moses? Responde ✅ — o 😭 s'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-15"
   }
  }
 }
