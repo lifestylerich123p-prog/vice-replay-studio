@@ -56,7 +56,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-dinero-del-loro-es | Short | Dónde está el dinero del loro en GTA 6 | es short: CIfW98SSsJI |
 | 2026-12-02 | gta6-carro-paul-walker-es | Short | Dónde está el carro de Paul Walker en GTA 6 | - |
 | 2026-12-01 | gta6-garage-locations | Short | GTA 6 Garage Locations You Can Buy | - |
-| 2026-12-01 | gta6-con-amigos-es | Short | GTA 6: ¿se puede jugar con amigos? | - |
+| 2026-12-01 | gta6-con-amigos-es | Short | GTA 6: ¿se puede jugar con amigos? | es short: 8m3So4BjX5o |
 | 2026-11-30 | gta6-vintage-pack-still | Short | GTA 6 Vintage Vice City Pack: Can You Still Get It? | short: _t_fxQHTfE8 |
 | 2026-11-30 | gta6-remote-play-phone | Short | GTA 6 on Phone: How to Play It With Remote Play | short: 5FjdsEt3kjg, es short: rzqQdm2WVxE |
 | 2026-11-30 | gta6-ps4-xbox-one-es | Short | ¿Se puede jugar GTA 6 en PS4 o Xbox One? | es short: v7CS0RzwxAc |

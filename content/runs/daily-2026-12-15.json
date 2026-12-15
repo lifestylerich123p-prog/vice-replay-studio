@@ -1,0 +1,25 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-15",
+ "checkpoints": [
+  {
+   "at": "2026-12-15T10:15:14.133706+00:00",
+   "step": "report",
+   "message": "Dec 15: backlog Dec 18-21 verified (all ready); photo-mode re-research (still single-source); topicscan + locintel daily + re-verify",
+   "files": 11
+  }
+ ],
+ "files": {
+  "content/INDEX.md": "e490023a27ca5266d3026460f4482dd91ec1f5a104ed766135b4c3be5be7d215",
+  "content/learn/location-registry.json": "6205ffcf37d9d6908eed2dab8f6e0e05d3c6cfcae7c085229e433bb2507643e1",
+  "content/learn/locintel-changes.jsonl": "dece1e25485b7c38628c31ae69d9eb489f0e9b937c62d782bfeda756dbe4e44c",
+  "content/learn/locintel-state.json": "5de899aeb471c00aa554a9de1ec31cc07f6c40ed5826280fec403f8aa0357e45",
+  "content/learn/source-reads.jsonl": "a856aa9819bacb3cae763fc14ba706e95b4900b875fc9cff1c2c23c78c37d672",
+  "content/learn/topic-backlog.json": "87f5795b5bfbd5d70dc28265cc98dd3d059fff8fdaa4a21a3931d893f0d45bea",
+  "content/research/2026-12-01/locations/loc-a22.json": "b094f26daf334cb9b99817fe889d3762afe5c4f5de1ccf05f161961101481187",
+  "content/research/2026-12-01/locations/loc-b01.json": "62854f5c88ab5a95f719e9967032c3f8344d4128758bc0e9aa096f980aaff244",
+  "content/research/2026-12-01/locations/loc-b02.json": "0b9ab25637630d1ff5345e5f9a44829e78f3b7bb324288f7c2be59bde0297936",
+  "content/research/videos-registry.json": "59115f0043229308fd3650ce5ef4eb409291be051fd3f0d9ee6d70616f162788",
+  "content/runs/daily-2026-12-15-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ }
+}
