@@ -13778,7 +13778,7 @@
   "slug": "gta6-game-awards-goty-win",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-10 23:46 ET",
@@ -13863,6 +13863,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-14 7:00 PM ET"
+   ],
+   [
+    "2026-12-14 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13880,7 +13886,8 @@
    "title: 'GTA 6 wins Game of the Year at The Game Awards 2026' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "3aac1ba56eaf2062b9bd0608bda5645f74ae4da20522c33dd00026c53f81d94e",
-  "video_id": "Y_xunC3RaAc"
+  "video_id": "Y_xunC3RaAc",
+  "published_verified": "2026-12-14 19:10 ET"
  },
  "gta6-switch-characters-how:short:youtube-es": {
   "slug": "gta6-switch-characters-how",
