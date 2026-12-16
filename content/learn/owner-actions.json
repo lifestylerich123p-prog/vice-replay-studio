@@ -840,6 +840,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-16"
+  },
+  "pin:x8xg-VsTFzY": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on x8xg-VsTFzY",
+   "link": "https://studio.youtube.com/video/x8xg-VsTFzY/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Lo encontraste? Responde ✅ — o 😭 si sig'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-16"
   }
  }
 }
