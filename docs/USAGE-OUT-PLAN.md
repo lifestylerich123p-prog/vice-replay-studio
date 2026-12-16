@@ -33,6 +33,17 @@ one more day:
 Every slot through Sunday is booked (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM). Monday Dec 21 is handled by the
 normal runs after the reset.
 
+## Website while Claude is out (re-checked Dec 16, 9 AM ET)
+- Nothing to do. vicereplay.com is a static site on Cloudflare and changes only when we release, so nothing on it
+  changes or breaks from our side while Claude is out. Dec 16: key EN/ES pages, map, /progress/, /gear/,
+  /es/equipo/ and the sitemap all load; SSL valid to Jan 15, 2027 (Cloudflare renews it); domain 336 days; 102
+  sitemap pages; 0 stale phrases on the live pages; uptime/daily/heartbeat checks all green; no open issues.
+- If GitHub opens a `site-down` issue, it's on Cloudflare's side: it closes by itself on recovery, no repo change.
+- Dated content is written to stay true: the deals page says prices were checked "on December 14" and is due for its
+  next review Dec 21 (after the reset). The live-updates page's newest line is Dec 11 (no verified news since): fine.
+- Affiliate emails (Amazon, Razer/Impact): just keep them; the daily mail check resumes after the reset. Razer links
+  show only on /gear/ and /es/equipo/ and can wait a few days.
+
 ## TikTok (you post by hand)
 Branch `tiktok-files`, folder `v/`: `v/POSTING-LIST.md` lists every file through Sunday with its caption and time.
 Post a file only after its YouTube Short is public (same title); if that Short was held or replaced, skip it.
