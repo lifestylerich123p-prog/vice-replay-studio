@@ -1243,10 +1243,7 @@
   {
    "slug": "gta6-garage-locations",
    "item": "short",
-   "en": [
-    "2026-12-18",
-    "8:00 AM"
-   ]
+   "replaced_by": "2026-12-16: gta6-snap-gun-how-to (studio.reserve place)"
   },
   {
    "slug": "gta6-carro-paul-walker-es",
@@ -1462,6 +1459,15 @@
     "7:00 PM"
    ],
    "booked_note": "2026-12-16 main: booked a free Sunday slot from the eligible reserves (owner Dec 16: prepare in case weekly usage runs out before Sunday); nothing displaced"
+  },
+  {
+   "slug": "gta6-snap-gun-how-to",
+   "item": "short",
+   "en": [
+    "2026-12-18",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-16"
   }
  ],
  "paused": [

@@ -128,7 +128,7 @@
    "headline": "TARJETA DE EXPANSIÓN",
    "headline_es": "TARJETA DE EXPANSIÓN",
    "text": "The table says the Seagate card can, and Xbox's page says it keeps the console's SSD speed.",
-   "text_es": "La tabla dice que la tarjeta de Seagate sí, y Xbox dice en su página que mantiene la velocidad del SSD.",
+   "text_es": "La tabla dice que la tarjeta de Seagate sí, y Xbox dice que está diseñada para igualar el rendimiento del SSD.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -213,11 +213,11 @@
      "quote": "USB 3.1 HDD/SSD Seagate Expansion Card Stores any Xbox game Yes Yes",
      "publisher": "Xbox Wire",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-16",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "67c240d37ec5460d"
+      "at": "2026-12-16",
+      "sha": "34427bb68e10f310"
      }
     }
    ]
@@ -244,17 +244,17 @@
      "quote": "Plays games optimized for Xbox Series X|S No Yes",
      "publisher": "Xbox Wire",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-16",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "67c240d37ec5460d"
+      "at": "2026-12-16",
+      "sha": "34427bb68e10f310"
      }
     }
    ]
   },
   {
-   "claim": "Xbox's product page says the Seagate Storage Expansion Card keeps the same peak speed and performance as the console's internal SSD",
+   "claim": "Xbox Wire says the Seagate Storage Expansion Card is designed to match the performance of the console's internal SSD",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -266,19 +266,19 @@
    "confidence": "high",
    "evidence": [
     {
-     "url": "https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card",
+     "url": "https://news.xbox.com/en-us/2021/10/21/new-seagate-storage-expansion-cards/",
      "type": "official",
-     "published": null,
+     "published": "2021-10-21",
      "checked": "direct",
-     "supports": "card keeps internal SSD performance",
-     "quote": "maintaining the same peak speed and performance as the console's internal SSD",
-     "publisher": "Xbox",
+     "supports": "designed to match the exact performance of the internal storage of the Xbox Series X|S",
+     "quote": "designed to match the exact performance of the internal storage of the Xbox Series X|S",
+     "publisher": "Xbox Wire (Microsoft, official)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-16",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "9934c57ab73b596a"
+      "at": "2026-12-16",
+      "sha": "89f3563f64296e6c"
      }
     }
    ]

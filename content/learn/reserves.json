@@ -1749,7 +1749,15 @@
     "python -m studio.pronounce_check episodes/gta6-snap-gun-how-to.json",
     "python -m studio.make_video episodes/gta6-snap-gun-how-to.json --short",
     "python -m studio.reserve verify gta6-snap-gun-how-to --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-18",
+     "8:00 AM"
+    ],
+    "replaced": "gta6-garage-locations",
+    "at": "2026-12-16T05:31:49-05:00"
+   }
   },
   "gta6-snap-gun-how-to:es": {
    "slug": "gta6-snap-gun-how-to",

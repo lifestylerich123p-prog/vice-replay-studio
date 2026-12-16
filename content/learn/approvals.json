@@ -11754,7 +11754,7 @@
   "slug": "gta6-carro-paul-walker-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 12:35 ET",
@@ -11809,6 +11809,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -11818,12 +11836,10 @@
   "title": "¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6",
   "video": "output/gta6-carro-paul-walker-es/gta6-carro-paul-walker-es-short-es.mp4",
   "duration": 24.6,
-  "spec_hash": "de02a312f9a7e29afb36e3e55ea472488da50fc8fb2cb8e500e04eb09a408355",
-  "evaluated_at": "2026-12-16 03:55 ET",
+  "spec_hash": "1b54af089433ab75b2c3d76b749a1fb31f2fd309834e45266f37d6c707eeb52f",
+  "evaluated_at": "2026-12-16 05:33 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
@@ -12671,7 +12687,7 @@
   "slug": "gta6-xbox-almacenamiento-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -12792,6 +12808,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -12800,18 +12834,16 @@
   ],
   "title": "¿Vas a regalar almacenamiento para Xbox? #GTA6",
   "video": "output/gta6-xbox-almacenamiento-es/gta6-xbox-almacenamiento-es-short-es.mp4",
-  "duration": 28.4,
-  "spec_hash": "6be35f04f58d7e4d02f6f57dd35ad77339eb19692fed288bb6a97909de98db9d",
-  "evaluated_at": "2026-12-16 03:57 ET",
+  "duration": 28.8,
+  "spec_hash": "2b474d233708b11e3aed2f16de1732d86b001f79ba8943f3cb1d6ef52537ab53",
+  "evaluated_at": "2026-12-16 05:33 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "3e0a18b391e5223668fd447959dcf029e8cae17f65bc1759e2783a3d3b7f85c2"
+  "video_sha256": "71dfe0d78d9278c4babef2d45cd45c7430e9a9c51e14310eb75619ac157caedc"
  },
  "gta6-gift-digital-playstation:short:youtube-en": {
   "slug": "gta6-gift-digital-playstation",
@@ -14148,7 +14180,7 @@
   "slug": "gta6-snap-gun-how-to",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-09 14:42 ET",
@@ -14185,21 +14217,37 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-14: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-16 05:31 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:31 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
-   "2026-12-30",
+   "2026-12-18",
    "8:00 AM"
   ],
   "title": "How to get the Snap Gun in GTA 6 #GTA6 #Shorts",
   "video": "output/gta6-snap-gun-how-to/gta6-snap-gun-how-to-short.mp4",
   "duration": 17.3,
-  "spec_hash": "e7e4548bb55345720f1b57d142027568a9b27e84d68169de0e005353bbc4182c",
-  "evaluated_at": "2026-12-14 10:27 ET",
+  "spec_hash": "a1550284e3b510ef1cc4e38926a89974046f9c6842986954817da5b92569136e",
+  "evaluated_at": "2026-12-16 05:31 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-14: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"

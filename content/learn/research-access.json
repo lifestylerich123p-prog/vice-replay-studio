@@ -902,6 +902,13 @@
    "http": 202,
    "tested": "2026-12-14",
    "server": null
+  },
+  "xbox.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-16",
+   "server": null,
+   "via": "www.xbox.com"
   }
  },
  "owner_change": {
