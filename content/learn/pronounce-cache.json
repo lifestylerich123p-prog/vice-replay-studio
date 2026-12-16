@@ -2208,5 +2208,49 @@
   "heard": "en qué capítulo vas.",
   "match": 1.0,
   "terms": {}
+ },
+ "472f8fee1cfd4e02": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Focus es cuánto tiempo puedes ralentizar el tiempo en una pelea. Esto es lo que lo sube.",
+  "heard": "El focus es cuánto tiempo puedes pralentizar el tiempo en una pelea. Esto es lo que lo sube.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "a03036baba630990": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los retos del campo de tiro, el golf, el billar y la pesca lo entrenan.",
+  "heard": "Los retos del campo de tiro, el golf, el billá y la pesca lo entrenan.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "6e41096207fe140e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La meditación también sirve, y la canasta en la casa de Yéison.",
+  "heard": "La meditación también sirve y la canasta en la casa de Jason.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "822af39d8144efbb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las acciones que van con tu perfil criminal también lo suben.",
+  "heard": "Las acciones que van con tu perfil criminal también lo suben.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "701ef5a824254fbf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El café y el té solo dan un efecto corto.",
+  "heard": "El café y el té solo dan un efecto corto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d8cfca5b9eb725c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo probaste? Cuéntame abajo.",
+  "heard": "Lo probaste, cuéntame abajo.",
+  "match": 1.0,
+  "terms": {}
  }
 }

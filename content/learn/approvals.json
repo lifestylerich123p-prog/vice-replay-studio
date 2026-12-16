@@ -14975,5 +14975,50 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "bc609a649962fc8e8b260cd884054b36a761411505505bd8b04247501f0cd355"
+ },
+ "gta6-focus-how-to-raise:short:youtube-es": {
+  "slug": "gta6-focus-how-to-raise",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-16 10:27 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 10:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-16 10:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-16: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "7:00 PM"
+  ],
+  "title": "Cómo subir el Focus en GTA 6 #GTA6",
+  "video": "output/gta6-focus-how-to-raise/gta6-focus-how-to-raise-short-es.mp4",
+  "duration": 24.6,
+  "spec_hash": "3a5832ba8d69f799d3c61e2559f84cccb3dc9567dcc517f41f7eff100617ca3f",
+  "evaluated_at": "2026-12-16 10:27 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-16: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "c6a954670f2ea28bd341609542b7c98cfeb9d395d765f7f8f308a98cb317d84a"
  }
 }
