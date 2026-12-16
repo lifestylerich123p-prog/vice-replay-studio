@@ -23,7 +23,7 @@ one more day:
 | Claude stops... | Shorts already scheduled on YouTube through |
 |---|---|
 | before Wed Dec 16, 3:45 AM | Wed Dec 16 (all 4 slots already scheduled) |
-| after the Wed 3:45 AM run | Fri Dec 18 |
+| after the Wed 3:45 AM run | Thu Dec 17 + Fri 6 PM EN (Fri's other 3 being re-checked and uploaded today) |
 | after the Thu Dec 17 3:45 AM run | Sat Dec 19 |
 | after the Fri Dec 18 3:45 AM run | Sun Dec 20 (whole day) |
 
