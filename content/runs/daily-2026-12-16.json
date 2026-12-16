@@ -7,6 +7,12 @@
    "step": "render",
    "message": "Dec 16: rendered gta6-ps5-ssd-install (EN+ES), gta6-ps5-usb-make-room (ES), gta6-scuba-gear-where (EN); topicscan + locintel daily + re-verify",
    "files": 13
+  },
+  {
+   "at": "2026-12-16T10:25:23.541178+00:00",
+   "step": "report",
+   "message": "Dec 16: source-reads log from loc-b03/b04 re-check",
+   "files": 1
   }
  ],
  "files": {
@@ -16,7 +22,7 @@
   "content/learn/locintel-state.json": "a041d06848f9f70407008cf807994f86182d0bdb59c2740d64905bc705fec080",
   "content/learn/preflight-log.jsonl": "a76bad7bd75c3116f2c2681e00146f94599c6df7eed3697bcf01e55e3efef39c",
   "content/learn/quota.json": "219b76f2d95a4e835fa3271f88aa875d758017d312712ba25248fe44507fca6c",
-  "content/learn/source-reads.jsonl": "e82db1c24acad9998d5ef37bc158933fd6cd80932d832a857c5920dddb1cd4a0",
+  "content/learn/source-reads.jsonl": "7a4fe490f56824a27a6adc4eb70f6b41b9cdc32e2bab359620633304fc62ab8a",
   "content/learn/topic-backlog.json": "53b3aaf8f09d72f7d8a7165ff49627e4c3bebc00f79bff7ae8685dad5d051c1b",
   "content/research/2026-12-01/locations/loc-b03.json": "c2c1d07bc286b78bbe49aceda72908f0a0e5491ea184551eda5b46dee101d803",
   "content/research/2026-12-01/locations/loc-b04.json": "0215a9f5e18b3cf04ce7bcdfe452264373306acfb6d59de4b189423a7cea777a",
