@@ -204,52 +204,52 @@
    },
    "result": {
     "yt_en_views": {
-     "value": 5206,
-     "complete": false,
+     "value": 9288,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 5925,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_en_search_views": {
-     "value": 1487,
-     "complete": false,
+     "value": 2137,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 2016,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_en_subs_net": {
      "value": 2,
-     "complete": false,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 2,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_es_views": {
-     "value": 354,
-     "complete": false,
+     "value": 657,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 751,
-     "status": "PENDING"
+     "status": "MISS"
     },
     "yt_es_search_views": {
-     "value": 291,
-     "complete": false,
+     "value": 535,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 635,
-     "status": "PENDING"
+     "status": "MISS"
     },
     "yt_es_subs_net": {
      "value": 1,
-     "complete": false,
+     "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "Analytics has days through 2026-12-11 (lags 2-3 days)",
+     "note": "",
      "target": 1,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "ig_followers": {
      "value": 41,
@@ -343,7 +343,7 @@
      "value": 1,
      "complete": true,
      "window": "2026-12-07..2026-12-13",
-     "note": "approvals: gta6-shops-guide:main:youtube-en QA-passed, now PUBLISHED (bE_jtmXjhaY)",
+     "note": "output/gta6-advanced-tracker-guide/gta6-advanced-tracker-guide.mp4",
      "target": 1,
      "status": "HIT"
     },
@@ -356,12 +356,12 @@
      "status": "MISS"
     }
    },
-   "reviewed_at": "2026-12-14T18:15+00:00",
+   "reviewed_at": "2026-12-16T18:13+00:00",
    "by_area": {
     "acquisition": {
-     "HIT": 1,
-     "MISS": 0,
-     "other": 6
+     "HIT": 5,
+     "MISS": 2,
+     "other": 0
     },
     "quality": {
      "HIT": 0,
@@ -759,13 +759,18 @@
      "subs_net": 0
     },
     "2026-12-12": {
-     "views": 1516,
-     "search": 256,
+     "views": 1513,
+     "search": 262,
+     "subs_net": 0
+    },
+    "2026-12-13": {
+     "views": 2577,
+     "search": 389,
      "subs_net": 0
     }
    },
-   "through": "2026-12-12",
-   "fetched_at": "2026-12-15T18:13+00:00"
+   "through": "2026-12-13",
+   "fetched_at": "2026-12-16T18:12+00:00"
   },
   "es": {
    "days": {
@@ -930,13 +935,18 @@
      "subs_net": 1
     },
     "2026-12-12": {
-     "views": 135,
-     "search": 100,
+     "views": 133,
+     "search": 98,
+     "subs_net": 0
+    },
+    "2026-12-13": {
+     "views": 170,
+     "search": 146,
      "subs_net": 0
     }
    },
-   "through": "2026-12-12",
-   "fetched_at": "2026-12-15T18:13+00:00"
+   "through": "2026-12-13",
+   "fetched_at": "2026-12-16T18:12+00:00"
   }
  },
  "ig_followers": [
@@ -975,10 +985,14 @@
   [
    "2026-12-15T13:13-05:00",
    43
+  ],
+  [
+   "2026-12-16T13:12-05:00",
+   43
   ]
  ],
  "site_health": {
-  "at": "2026-12-15T18:13+00:00",
+  "at": "2026-12-16T18:13+00:00",
   "issues": [
    {
     "label": "site-functional",
@@ -1002,7 +1016,7 @@
     "label": "site-check",
     "number": 7,
     "created": "2026-12-15T12:09:17Z",
-    "closed": null
+    "closed": "2026-12-16T11:27:46Z"
    },
    {
     "label": "site-check",
@@ -1886,6 +1900,106 @@
    ],
    [
     "2026-12-15T18:06:51Z",
+    "success"
+   ],
+   [
+    "2026-12-15T19:34:40Z",
+    "success"
+   ],
+   [
+    "2026-12-15T20:51:27Z",
+    "success"
+   ],
+   [
+    "2026-12-15T21:58:33Z",
+    "success"
+   ],
+   [
+    "2026-12-15T23:22:21Z",
+    "success"
+   ],
+   [
+    "2026-12-16T00:38:35Z",
+    "success"
+   ],
+   [
+    "2026-12-16T01:50:51Z",
+    "success"
+   ],
+   [
+    "2026-12-16T02:33:13Z",
+    "success"
+   ],
+   [
+    "2026-12-16T03:19:30Z",
+    "success"
+   ],
+   [
+    "2026-12-16T04:06:12Z",
+    "success"
+   ],
+   [
+    "2026-12-16T04:50:53Z",
+    "success"
+   ],
+   [
+    "2026-12-16T05:29:52Z",
+    "success"
+   ],
+   [
+    "2026-12-16T06:17:51Z",
+    "success"
+   ],
+   [
+    "2026-12-16T07:27:51Z",
+    "success"
+   ],
+   [
+    "2026-12-16T08:29:59Z",
+    "success"
+   ],
+   [
+    "2026-12-16T09:29:19Z",
+    "success"
+   ],
+   [
+    "2026-12-16T10:26:42Z",
+    "success"
+   ],
+   [
+    "2026-12-16T11:24:25Z",
+    "success"
+   ],
+   [
+    "2026-12-16T12:20:52Z",
+    "success"
+   ],
+   [
+    "2026-12-16T13:27:52Z",
+    "success"
+   ],
+   [
+    "2026-12-16T14:26:08Z",
+    "success"
+   ],
+   [
+    "2026-12-16T15:20:24Z",
+    "success"
+   ],
+   [
+    "2026-12-16T16:03:06Z",
+    "success"
+   ],
+   [
+    "2026-12-16T16:45:18Z",
+    "success"
+   ],
+   [
+    "2026-12-16T17:22:47Z",
+    "success"
+   ],
+   [
+    "2026-12-16T18:10:13Z",
     "success"
    ]
   ]

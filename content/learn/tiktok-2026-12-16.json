@@ -1,0 +1,102 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-16 ~1:20 PM ET, last_7dT (videos created Dec 10 - Dec 16); Windsor Social Media connector disabled account-wide Dec 6, this pull did not use it",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-11T02:02:32",
+   "PS5 games can park on USB, but PS4 games get VIP parking 😂 #PS5 #PS4 #PlayStation #GamingTips",
+   0,
+   0.9,
+   17.216,
+   0
+  ],
+  [
+   "2026-12-11T01:54:42",
+   "PS5 storage full? Don’t delete the whole game yet 👀 Look for Customize and remove the add-ons you don’t use. Not every game supports it. #PS5 #PS5Tips #GamingTips",
+   0,
+   1.05,
+   16.513,
+   0
+  ],
+  [
+   "2026-12-11T01:51:09",
+   "Your PS5 SSD Might Not Fit 👀 Check the width and thickness with the heatsink installed before you buy. #PS5 #PS5SSD #GamingTips",
+   0,
+   1.79,
+   16.513,
+   0
+  ],
+  [
+   "2026-12-12T03:45:48",
+   "¿Dónde está el Grotti Cheetah del ’95 en GTA 6? 🏎️📍 Tequesta Retreat, capítulo 5 (Ultimate Edition). El GPS dice «llegaste»… bro, mira abajo 😂 #GTA6 #GTAEnEspañol #ViceCity #ViceReplay",
+   0,
+   0,
+   19.609,
+   0
+  ],
+  [
+   "2026-12-12T03:30:07",
+   "GTA 6 ganó Juego del Año y yo dizque «una misión más»… 20 minutos después: 0 misiones 😂🌴 #GTA6 #ViceCity #GTAEnEspañol #Spanglish #ViceReplay",
+   0,
+   10.48,
+   22.016,
+   0
+  ],
+  [
+   "2026-12-12T03:16:00",
+   "GTA 6 Won Game of the Year. Then Justice Dropped the Score 🌴🎧 #GTA6 #ViceCity #TheGameAwards #Justice #ViceReplay",
+   0,
+   3.99,
+   18.615,
+   0
+  ],
+  [
+   "2026-12-12T03:07:04",
+   "PS5 Controller Charges but Won’t Pair? Check the Cable 🔌 #PS5 #DualSense #PS5Tips #ControllerFix #ViceReplay",
+   0,
+   1.32,
+   18.914,
+   0
+  ],
+  [
+   "2026-12-13T17:38:31",
+   "How big is the GTA 6 map? 🗺️ #GTA6 #gtavi #gta6map",
+   0,
+   15.87,
+   13.737,
+   0
+  ],
+  [
+   "2026-12-13T17:37:59",
+   "La relación entre Jason y Lucía en GTA 6 💔 #GTA6 #gtavi #gta6español",
+   0,
+   1.29,
+   18.839,
+   0
+  ],
+  [
+   "2026-12-13T15:50:59",
+   "How to get Tommy Vercetti's shirt in GTA 6: with a portal 👕 #GTA6 #gtavi #gta6secrets",
+   0,
+   0,
+   15.325,
+   0
+  ],
+  [
+   "2026-12-14T14:21:07",
+   "5 GTA 6 Easter eggs you probably walked past 👀 Which one did you find first? Every spot is pinned on the Vice Replay map (no story spoilers). #gta6 #gta6eastereggs #gtavi #leonida #vicecity   ",
+   0,
+   0,
+   33.7,
+   0
+  ]
+ ],
+ "note": "Raw connector values. All 11 rows show views 0; 8 of them with a positive average watch time, so the connector has not reported their views yet and readers treat them as unavailable (studio.opportunities.tiktok_videos), never as 0. Newest post in the window: Dec 14 2:21 PM UTC (no posts reported Dec 15-16). 11 rows, views not available."
+}

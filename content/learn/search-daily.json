@@ -1,5 +1,5 @@
 {
- "covered_to": "2026-12-13",
+ "covered_to": "2026-12-14",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows)",
  "pages": {
   "/": {
@@ -117,6 +117,11 @@
     "clicks": 0,
     "impressions": 5,
     "position": 8.4
+   },
+   "2026-12-14": {
+    "clicks": 2,
+    "impressions": 8,
+    "position": 6.25
    }
   },
   "/contact/": {
@@ -187,6 +192,13 @@
     "clicks": 0,
     "impressions": 1,
     "position": 7.0
+   }
+  },
+  "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+   "2026-12-14": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 50.0
    }
   },
   "/gear/": {
@@ -429,6 +441,11 @@
     "clicks": 0,
     "impressions": 6,
     "position": 22.1667
+   },
+   "2026-12-14": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11.0
    }
   },
   "/guides/gta-6-shopping-guide/": {
