@@ -11754,7 +11754,7 @@
   "slug": "gta6-carro-paul-walker-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 12:35 ET",
@@ -11827,6 +11827,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-18 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -11837,14 +11867,15 @@
   "video": "output/gta6-carro-paul-walker-es/gta6-carro-paul-walker-es-short-es.mp4",
   "duration": 24.6,
   "spec_hash": "1b54af089433ab75b2c3d76b749a1fb31f2fd309834e45266f37d6c707eeb52f",
-  "evaluated_at": "2026-12-16 05:33 ET",
+  "evaluated_at": "2026-12-16 05:34 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "b725569c8fe372821183e9a1bc1de2c70f5892c346873e731832a66df3888cb1"
+  "video_sha256": "b725569c8fe372821183e9a1bc1de2c70f5892c346873e731832a66df3888cb1",
+  "video_id": "IWq29g9GNak"
  },
  "gta6-relacion-jason-lucia-es:short:youtube-es": {
   "slug": "gta6-relacion-jason-lucia-es",
@@ -12687,7 +12718,7 @@
   "slug": "gta6-xbox-almacenamiento-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -12826,6 +12857,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:35 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:35 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:35 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:35 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-16 05:35 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-18 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -12836,14 +12897,15 @@
   "video": "output/gta6-xbox-almacenamiento-es/gta6-xbox-almacenamiento-es-short-es.mp4",
   "duration": 28.8,
   "spec_hash": "2b474d233708b11e3aed2f16de1732d86b001f79ba8943f3cb1d6ef52537ab53",
-  "evaluated_at": "2026-12-16 05:33 ET",
+  "evaluated_at": "2026-12-16 05:35 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "71dfe0d78d9278c4babef2d45cd45c7430e9a9c51e14310eb75619ac157caedc"
+  "video_sha256": "71dfe0d78d9278c4babef2d45cd45c7430e9a9c51e14310eb75619ac157caedc",
+  "video_id": "WlCkBs74y9g"
  },
  "gta6-gift-digital-playstation:short:youtube-en": {
   "slug": "gta6-gift-digital-playstation",
@@ -14180,7 +14242,7 @@
   "slug": "gta6-snap-gun-how-to",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-09 14:42 ET",
@@ -14235,6 +14297,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-16 05:33 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-16 05:34 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-18 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -14245,14 +14337,15 @@
   "video": "output/gta6-snap-gun-how-to/gta6-snap-gun-how-to-short.mp4",
   "duration": 17.3,
   "spec_hash": "a1550284e3b510ef1cc4e38926a89974046f9c6842986954817da5b92569136e",
-  "evaluated_at": "2026-12-16 05:31 ET",
+  "evaluated_at": "2026-12-16 05:33 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "3bff5a97ceab87da3a1c60e4f99f10f5c5f42cea11b26551b681c967edbc6f07"
+  "video_sha256": "3bff5a97ceab87da3a1c60e4f99f10f5c5f42cea11b26551b681c967edbc6f07",
+  "video_id": "ujCG1HU2UN0"
  },
  "gta6-game-awards-goty-win:short:youtube-en": {
   "slug": "gta6-game-awards-goty-win",
