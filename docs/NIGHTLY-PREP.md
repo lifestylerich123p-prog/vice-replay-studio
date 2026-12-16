@@ -18,7 +18,9 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
    the claim (re-render, vice publish), add its phrase to content/learn/cut-claims.json with the reason, evidence and date,
    and note the guide for the 1 PM run to fix; unchanged: say so in one line. QUIET = continue.
 1. **FACT RE-CHECKS** for the next 2 days' Shorts on BOTH channels (while `python -m studio.spend horizon` shows a
-   temporary override, every Short booked up to that time: the 3:45 AM run uploads them a day earlier) (content/learn/approved_queue.json: English slots
+   temporary override, every Short booked up to that time: the 3:45 AM run uploads them a day earlier. Concretely,
+   owner decision v56: the Dec 17 run re-checks Dec 18 leftovers + Dec 19, the Dec 18 run Dec 20; skip ones already
+   uploaded or stamped within 2 days of their slot) (content/learn/approved_queue.json: English slots
    8:00 AM / 6:00 PM, Spanish slots "es" 12:30 PM / 7:00 PM ET; skip ones already uploaded): for each episode whose
    content/learn/factchecks.json date is older than today, re-check its key facts. Source order: official Rockstar /
    PlayStation / Xbox pages first (read them directly), then independent outlets and guides; the ONE source policy is content/learn/source-policy.json
