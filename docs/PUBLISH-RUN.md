@@ -22,7 +22,8 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    PUBLIC is diagnosed from YouTube's own fields and logged for the owner right away, never re-uploaded automatically.
    A Short we held on purpose (private, no publish time, listed in approved_queue.json en_held/es_held) is not a failure.
 1. `python -m studio.spend` (plan). For every item in content/learn/approved_queue.json with an English slot (8:00 AM /
-   6:00 PM ET) or Spanish slot (12:30 PM / 7:00 PM ET) today or tomorrow whose re-check in content/learn/factchecks.json is
+   6:00 PM ET) or Spanish slot (12:30 PM / 7:00 PM ET) today or tomorrow (or later, up to the time `python -m studio.spend
+   horizon` prints while a temporary owner override is active) whose re-check in content/learn/factchecks.json is
    older than 2 days: re-check its key facts (official pages first; record how each source was checked: direct page or
    search summary). A gameplay claim (where/how/unlock/payout/count) needs at least one source read DIRECTLY (or official /
    our own gameplay record) with EXPLICIT support (studio.sources: partial or context quotes don't count); search summaries
@@ -31,7 +32,7 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    otherwise do NOT stamp (it stays held), keep its series number (en_held/es_held) and fill the slot only with a
    qualified reserve through `python -m studio.schedule place` (never force a held video).
 2. `python -m studio.spend upload --budget-min 20` (30-minute timeout; it numbers the map series, renders only what's due
-   within 48 h, runs the test suite if the code changed, evaluates each Short per platform, uploads only AUTO_APPROVED ones
+   within the upload horizon (48 h; a temporary owner override up to 72 h is printed by `python -m studio.spend horizon`), runs the test suite if the code changed, evaluates each Short per platform, uploads only AUTO_APPROVED ones
    scheduled for their slot; studio.youtube_es refuses any token that isn't the Spanish channel). If it prints "TIME
    BUDGET ... stopped before <slug>", run the same command once more: it resumes and never repeats an upload already done.
    A command refused by a tool-permission check: don't retry it another way; record the exact command and refusal in

@@ -106,3 +106,19 @@ def test_regen_renders_only_later_shorts_within_budget(monkeypatch, tmp_path):
     n = spend.regen(now=NOW, run=run, clock=lambda: 0.0, items=_items(reg))
     assert n == 1 and calls == [["render", "weeks-out"]]
     assert reg == set()  # regen never uploads
+
+
+def test_upload_horizon_override_is_temporary_and_capped():
+    import datetime as dt
+    et = spend.quota.ET
+    before = dt.datetime(2026, 12, 16, 3, 45, tzinfo=et)
+    after = dt.datetime(2026, 12, 20, 6, 1, tzinfo=et)
+    cfg = {"hours": 72, "until": "2026-12-20T06:00:00-05:00"}
+    assert spend.horizon_hours(before, cfg) == 72
+    assert spend.horizon_hours(after, cfg) == spend.HORIZON_H          # expires by itself at the reset
+    assert spend.horizon_hours(before, {"hours": 240, "until": "2026-12-20T06:00:00-05:00"}) == spend.HORIZON_MAX_H
+    assert spend.horizon_hours(before, {"hours": 12, "until": "2026-12-20T06:00:00-05:00"}) == spend.HORIZON_H
+    assert spend.horizon_hours(before, {}) == spend.HORIZON_H
+    assert spend.horizon_hours(before, {"hours": "x", "until": "nope"}) == spend.HORIZON_H
+    # the gate still decides: a slot 72 h out is only uploaded when its facts were re-checked within 2 days of it
+    assert spend.HORIZON_MAX_H <= 72

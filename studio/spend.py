@@ -4,6 +4,7 @@ comments").
     python -m studio.spend           # plan: units left today, which approved Shorts fit, how many comments wait
     python -m studio.spend upload    # MAIN CHAT: upload the approved Shorts due within 48 h, earliest slot first
     python -m studio.spend regen     # optional, idle time: re-render later Shorts whose episode changed (no uploads)
+    python -m studio.spend horizon   # the current upload horizon (48 h, or a temporary owner override up to 72 h)
 
 Owner Nov 29 (publishing-worker efficiency): the 3:45 AM upload does the IMMEDIATE obligations only (slots within
 HORIZON_H); Shorts booked weeks out are never rendered or evaluated there (their 2-day fact re-check isn't due, so the
@@ -32,6 +33,7 @@ QUEUE = LEARN / "approved_queue.json"
 PER_CHANNEL = 160  # videos.insert is billed to its own uploads bucket (100/day) since 2026; playlist 50 + thumbnail 50 + reads
 KEEP = 300          # left for comments posted after Shorts go live
 HORIZON_H = 48      # owner Nov 29: the upload run handles slots within the next 48 h only
+HORIZON_MAX_H = 72  # an override never reaches past what the gate allows (fact re-check within 2 days of the slot)
 BUDGET_MIN = 20     # stop starting new items after this many minutes (the scheduled run's command limit is ~25)
 PROGRESS = LEARN / "spend-run.json"
 
@@ -285,6 +287,29 @@ def _save_progress(p):
         pass
 
 
+def horizon_hours(now=None, cfg=None):
+    """Upload horizon in hours: HORIZON_H, or a TEMPORARY owner override from config/channel.json
+    `upload_horizon_override` {"hours", "until" (ISO time), "why"} while `now` is before `until` (owner Dec 16: prepare
+    in case the weekly Claude usage runs out before Sunday, so Shorts are already scheduled on YouTube). Capped at
+    HORIZON_MAX_H; every upload still needs the gate (facts re-checked within 2 days of its slot, QA, duplicates)."""
+    now = now or dt.datetime.now(quota.ET)
+    if cfg is None:
+        try:
+            cfg = json.loads((ROOT / "config" / "channel.json").read_text()).get("upload_horizon_override") or {}
+        except (OSError, ValueError):
+            cfg = {}
+    try:
+        until = dt.datetime.fromisoformat(cfg["until"])
+        hours = int(cfg["hours"])
+    except (KeyError, TypeError, ValueError):
+        return HORIZON_H
+    if until.tzinfo is None:
+        until = until.replace(tzinfo=quota.ET)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=quota.ET)
+    return max(HORIZON_H, min(hours, HORIZON_MAX_H)) if now < until else HORIZON_H
+
+
 def regen(budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
     """Re-render Shorts booked AFTER the upload horizon whose episode changed (no evaluation, no upload), within a time
     budget. Optional idle-time job; renders are also redone at the item's own upload run if this never runs."""
@@ -305,8 +330,12 @@ def regen(budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monoto
     return done
 
 
-def upload(horizon_h=HORIZON_H, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
+def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
     now, t0 = now or dt.datetime.now(quota.ET), clock()
+    if horizon_h is None:
+        horizon_h = horizon_hours(now)
+        if horizon_h != HORIZON_H:
+            print(f"upload horizon {horizon_h} h (temporary owner override in config/channel.json upload_horizon_override)")
     prog = _progress(now)
     this = {"started": now.strftime("%H:%M ET"), "uploaded": [], "held": [], "later": 0, "stopped_before": None}
     prog["runs"].append(this)
@@ -409,5 +438,9 @@ if __name__ == "__main__":
         upload(budget_min=_budget(a))
     elif a[:1] == ["regen"]:
         regen(budget_min=_budget(a))
+    elif a[:1] == ["horizon"]:
+        h = horizon_hours()
+        print(f"upload horizon: {h} h (slots up to {(dt.datetime.now(quota.ET) + dt.timedelta(hours=h)):%a %b %d %I:%M %p} ET)"
+              + ("" if h == HORIZON_H else " - temporary override, config/channel.json upload_horizon_override"))
     else:
         plan()

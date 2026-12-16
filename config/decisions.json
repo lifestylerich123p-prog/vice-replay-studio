@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 55,
- "updated": "2026-12-14",
- "sha": "920f57742195",
+ "version": 56,
+ "updated": "2026-12-16",
+ "sha": "bd32ce312116",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1016,6 +1016,20 @@
     "studio/reserve.py",
     "studio/outcomes.py"
    ]
+  },
+  {
+   "id": "usage-out-prep-dec16",
+   "project": "vice-replay",
+   "since": "2026-12-16",
+   "source": "owner Dec 16 (main chat): 'PREPARE EVERYTHING IN CASE WE RUN OUT OF WEEKLY USAGE BEFORE SUNDAY'",
+   "scope": "until the weekly reset (Sun Dec 20, ~6 AM ET); keeps every gate, licensing, security and spending rule",
+   "rule": "Prepare for the Claude allowance running out before Sunday's reset without weakening any gate. (1) TEMPORARY upload horizon: the 3:45 AM run uploads gate-approved Shorts up to 72 h ahead (config/channel.json upload_horizon_override, expires by itself at the reset; studio.spend horizon), and the 2:04 AM / 3:45 AM fact re-checks cover every Short inside that horizon, so each night's run schedules one more day on YouTube; the 2-day fact re-check rule, QA, duplicates and all other conditions are unchanged. (2) Free slots through Sunday are booked from eligible reserves (nothing displaced). (3) TikTok files through Sunday are prepared on the tiktok-files branch with a posting list (owner posts by hand, only once the YouTube Short is public). (4) Owner runbook docs/USAGE-OUT-PLAN.md: what keeps running without Claude (YouTube-scheduled uploads, GitHub Actions monitoring), what pauses (fact re-checks, uploads, comments, Instagram, reports) and how to resume after the reset. No new schedulers, no credentials moved, no publishing-time changes, $0.",
+   "enforced_by": [
+    "studio/spend.py",
+    "config/channel.json",
+    "tests/test_spend.py",
+    "docs/USAGE-OUT-PLAN.md"
+   ]
   }
  ],
  "changelog": [
@@ -1293,6 +1307,11 @@
    "version": 55,
    "date": "2026-12-14",
    "why": "owner Dec 14 weekly executive directive (weekly-growth-dec14): growth week, reserves, weekly consolidated report Sun Dec 20"
+  },
+  {
+   "version": 56,
+   "date": "2026-12-16",
+   "why": "usage-out-prep-dec16: temporary 72 h upload horizon until the Sunday reset, Sunday slots booked, TikTok posting list, owner runbook"
   }
  ],
  "events": []

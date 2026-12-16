@@ -1,0 +1,45 @@
+# If Claude's weekly usage runs out before Sunday (Dec 16-20, 2026)
+
+Owner Dec 16: "PREPARE EVERYTHING IN CASE WE RUN OUT OF WEEKLY USAGE BEFORE SUNDAY". Decision `usage-out-prep-dec16`.
+The weekly allowance resets Sunday about 6:00 AM ET (same weekly cycle as the Dec 6 reset). Nothing here weakens a gate.
+
+## What keeps working with no Claude at all
+- **YouTube**: every Short already uploaded and scheduled publishes by itself at its slot (YouTube does it, not us).
+  Check in YouTube Studio > Content > the "Scheduled" ones.
+- **Website** vicereplay.com stays up (static site). GitHub Actions keep checking it every 15 min (uptime) and daily
+  (SSL, links, sitemaps); a problem opens a GitHub issue `site-down` / `site-check`.
+- The ops heartbeat may open an issue saying a scheduled job left no log line: expected during an outage, nothing to do.
+
+## What pauses until Claude is back
+- Fact re-checks + uploads of the next Shorts (the 2:04 AM and 3:45 AM runs), so later days are not scheduled.
+- The first comment on each newly public Short, Instagram Reels (the queue waits and catches up within the 4/day cap),
+  the 1:05 PM report, the Spanish director, new reserve production, the daily website line.
+
+## How far YouTube is covered, by when Claude stops
+Until the reset, the 3:45 AM run uploads Shorts up to 72 h ahead (temporary, `python -m studio.spend horizon`; it
+switches itself off at the reset). Facts must still be re-checked within 2 days of each slot, so each night schedules
+one more day:
+
+| Claude stops... | Shorts already scheduled on YouTube through |
+|---|---|
+| before Wed Dec 16, 3:45 AM | Wed Dec 16 (all 4 slots already scheduled) |
+| after the Wed 3:45 AM run | Fri Dec 18 |
+| after the Thu Dec 17 3:45 AM run | Sat Dec 19 |
+| after the Fri Dec 18 3:45 AM run | Sun Dec 20 (whole day) |
+
+Every slot through Sunday is booked (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM). Monday Dec 21 is handled by the
+normal runs after the reset.
+
+## TikTok (you post by hand)
+Branch `tiktok-files`, folder `v/`: `v/POSTING-LIST.md` lists every file through Sunday with its caption and time.
+Post a file only after its YouTube Short is public (same title); if that Short was held or replaced, skip it.
+
+## If something looks wrong while Claude is out
+In YouTube Studio open the scheduled video and set it to **Private** (nothing is deleted; the system reconciles it
+later, never re-uploads automatically).
+
+## After the reset (Sunday ~6 AM ET)
+Scheduled jobs resume at their next time on their own. To catch up sooner, send any message in the main chat
+("resume"): it runs `python -m studio.wakeup`, `python -m studio.approvals verify`, posts missing first comments,
+drains the Instagram queue within the cap and uploads Monday's Shorts through the gate. Duplicate guards prevent any
+double post. The weekly consolidated report still runs Sunday 8:23 PM ET.
