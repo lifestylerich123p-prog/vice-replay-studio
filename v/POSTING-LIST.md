@@ -14,7 +14,7 @@ Post each file only AFTER its YouTube Short is public at the time below (ET). If
 | Thu Dec 17 | 12:30 PM | ES | gta6-map-easter-eggs-filter-short-es.mp4 | Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6 #GTAEnEspañol #gtavi |
 | Thu Dec 17 | 6:00 PM | EN | gta6-portal-needs-ps5-short.mp4 | Gifting a PlayStation Portal? It needs a PS5 #GTA6 #gtavi #gta6tips |
 | Thu Dec 17 | 7:00 PM | ES | gta6-switch-characters-how-short-es.mp4 | Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6 #GTAEnEspañol #gtavi |
-| Fri Dec 18 | 8:00 AM | EN | gta6-garage-locations-short.mp4 | GTA 6 garage locations: where to find 3 🏠 #GTA6 #gtavi #gta6tips |
+| Fri Dec 18 | 8:00 AM | EN | gta6-snap-gun-how-to-short.mp4 | How to get the Snap Gun in GTA 6 #GTA6 #gtavi #gta6tips |
 | Fri Dec 18 | 12:30 PM | ES | gta6-carro-paul-walker-es-short-es.mp4 | ¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6 #GTAEnEspañol #gtavi |
 | Fri Dec 18 | 6:00 PM | EN | gta6-switch-characters-how-short.mp4 | GTA 6 how to switch characters 🔄 #GTA6 #gtavi #gta6tips |
 | Fri Dec 18 | 7:00 PM | ES | gta6-xbox-almacenamiento-es-short-es.mp4 | ¿Vas a regalar almacenamiento para Xbox? #GTA6 #GTAEnEspañol #gtavi |
