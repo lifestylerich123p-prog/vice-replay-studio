@@ -47,7 +47,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
 | 2026-12-02 | gta6-ps5-ssd-equivocado-es | Short | No compres el SSD equivocado para PS5 | es short: 6HlIW0v_ZnI |
 | 2026-12-02 | gta6-primera-persona-es | Short | GTA 6 en primera persona: lo que sí se puede | - |
-| 2026-12-02 | gta6-portal-needs-ps5 | Short | Gifting a PlayStation Portal? It needs a PS5 | - |
+| 2026-12-02 | gta6-portal-needs-ps5 | Short | Gifting a PlayStation Portal? It needs a PS5 | short: OSUwFGRDp-U |
 | 2026-12-02 | gta6-portal-necesita-ps5-es | Short | Antes de regalar un PlayStation Portal: necesita una PS5 | - |
 | 2026-12-02 | gta6-meditar-lugares-es | Short | Lugares para meditar en GTA 6 (y para qué sirve) | es short: g62Ny_RGMD4 |
 | 2026-12-02 | gta6-gift-digital-playstation | Short | How to gift GTA 6 digitally on PlayStation | - |
@@ -62,7 +62,7 @@ Read this first instead of searching the repo.
 | 2026-11-30 | gta6-ps4-xbox-one-es | Short | ¿Se puede jugar GTA 6 en PS4 o Xbox One? | es short: v7CS0RzwxAc |
 | 2026-11-30 | gta6-comprar-casas-es | Short | GTA 6: ¿se pueden comprar casas? (garajes y refugios) | - |
 | 2026-11-29 | gta6-tracker-promo | Short |  | short: nfn91uxsX2k, es short: hW1sv8E97RU |
-| 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | - |
+| 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | short: Yw-XG2uAp6I |
 | 2026-11-29 | gta6-progress-tutorial | Short |  | long-en: i8oDacRQUK8, es long-es: dsulSfhR5TY |
 | 2026-11-29 | gta6-photo-mode-how | Short | GTA 6: How to Open Photo Mode (Photo Studio) | - |
 | 2026-11-29 | gta6-map-walkthrough | Short |  | - |
@@ -87,8 +87,8 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-no-mission-replay | Short | GTA 6 Has No Mission Replay: How to Save Instead | - |
 | 2026-11-26 | gta6-ninja-turtles-where | Short | GTA 6 Ninja Turtles Easter Egg: Where to Find It | es short: ErpD84UKr20 |
 | 2026-11-26 | gta6-mask-where | Short | Where to Buy a Mask in GTA 6 | short: YlVyesTxTZg, es short: 7Dl2SpNcn0E |
-| 2026-11-26 | gta6-map-quiz-places | Short | GTA 6 Map Quiz: Name These 3 Places | - |
-| 2026-11-26 | gta6-map-easter-eggs-filter | Short | GTA 6 Easter Eggs Map: Show Only the Secrets | short: QiHKVdGaVGs |
+| 2026-11-26 | gta6-map-quiz-places | Short | GTA 6 Map Quiz: Name These 3 Places | short: NtvmrXs00o8 |
+| 2026-11-26 | gta6-map-easter-eggs-filter | Short | GTA 6 Easter Eggs Map: Show Only the Secrets | short: QiHKVdGaVGs, es short: P05NaTeDwiA |
 | 2026-11-26 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | short: cz0qm5w73AE, es short: 3cEEhbofoUs |
 | 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk, es short: KYdaOJ_yEQA |
 | 2026-11-26 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | es short: 9vkJW_iUlxc |

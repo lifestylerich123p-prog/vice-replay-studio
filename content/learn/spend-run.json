@@ -1,23 +1,29 @@
 {
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "runs": [
   {
    "started": "03:46 ET",
    "uploaded": [
-    "gta6-sell-jewelry-where:youtube-es",
-    "gta6-sell-cars-where:youtube-en",
-    "gta6-skip-time-sleep:youtube-en",
-    "gta6-con-amigos-es:youtube-es"
+    "gta6-map-easter-eggs-filter:youtube-es",
+    "gta6-map-quiz-places:youtube-en",
+    "gta6-portal-needs-ps5:youtube-en",
+    "gta6-switch-characters-how:youtube-en",
+    "gta6-switch-characters-how:youtube-es"
    ],
-   "held": [],
-   "later": 15,
+   "held": [
+    "gta6-garage-locations:youtube-en",
+    "gta6-carro-paul-walker-es:youtube-es",
+    "gta6-xbox-almacenamiento-es:youtube-es"
+   ],
+   "later": 11,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-sell-jewelry-where:youtube-es": "uploaded",
-  "gta6-sell-cars-where:youtube-en": "uploaded",
-  "gta6-skip-time-sleep:youtube-en": "uploaded",
-  "gta6-con-amigos-es:youtube-es": "uploaded"
+  "gta6-map-easter-eggs-filter:youtube-es": "uploaded",
+  "gta6-map-quiz-places:youtube-en": "uploaded",
+  "gta6-portal-needs-ps5:youtube-en": "uploaded",
+  "gta6-switch-characters-how:youtube-en": "uploaded",
+  "gta6-switch-characters-how:youtube-es": "uploaded"
  }
 }
