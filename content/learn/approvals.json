@@ -5900,7 +5900,7 @@
   "slug": "gta6-sin-doblaje-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:05 ET",
@@ -6003,6 +6003,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-15 7:00 PM ET"
+   ],
+   [
+    "2026-12-15 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6020,7 +6026,8 @@
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "49b342ddce52ccf9db2973b308d0dd5dcd89e3901e6c351ddb0232d74c0a1dba",
-  "video_id": "50RIu7Upgvk"
+  "video_id": "50RIu7Upgvk",
+  "published_verified": "2026-12-15 19:10 ET"
  },
  "gta6-alligators-where:short:youtube-en": {
   "slug": "gta6-alligators-where",
