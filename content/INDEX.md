@@ -62,7 +62,7 @@ Read this first instead of searching the repo.
 | 2026-11-30 | gta6-ps4-xbox-one-es | Short | ¿Se puede jugar GTA 6 en PS4 o Xbox One? | es short: v7CS0RzwxAc |
 | 2026-11-30 | gta6-comprar-casas-es | Short | GTA 6: ¿se pueden comprar casas? (garajes y refugios) | - |
 | 2026-11-29 | gta6-tracker-promo | Short |  | short: nfn91uxsX2k, es short: hW1sv8E97RU |
-| 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | short: Yw-XG2uAp6I |
+| 2026-11-29 | gta6-switch-characters-how | Short | GTA 6: How to Switch Between Jason and Lucia | short: Yw-XG2uAp6I, es short: GU6f87EndxE |
 | 2026-11-29 | gta6-progress-tutorial | Short |  | long-en: i8oDacRQUK8, es long-es: dsulSfhR5TY |
 | 2026-11-29 | gta6-photo-mode-how | Short | GTA 6: How to Open Photo Mode (Photo Studio) | - |
 | 2026-11-29 | gta6-map-walkthrough | Short |  | - |

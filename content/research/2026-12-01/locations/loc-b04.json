@@ -29,8 +29,8 @@
      "published": "2026-11-23",
      "quote": "An uncommon, albino variant of the American alligator, occasionally sighted in Leonida's wetlands.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "5a8b92fb60230462"
+      "at": "2026-12-16",
+      "sha": "e9354d6ef5288af2"
      },
      "support": "explicit",
      "support_why": "albino alligator in Leonida wetlands",
@@ -42,10 +42,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino American Alligator Hamlet The albino American Alligator can be found in the swamps around this area",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "partial",
      "support_why": "albino alligator in Hamlet swamps; hunting not stated",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -73,8 +69,8 @@
      "published": "2026-11-23",
      "quote": "Dangerous, and best engaged from a distance.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "5a8b92fb60230462"
+      "at": "2026-12-16",
+      "sha": "e9354d6ef5288af2"
      },
      "support": "partial",
      "support_why": "dangerous, distance; no SM-69 or species named",
@@ -87,8 +83,8 @@
      "published": "2026-11-18",
      "quote": "Use the SM-69",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "86f4f45fa34b869d"
+      "at": "2026-12-16",
+      "sha": "7a58403899b15a4e"
      },
      "support": "partial",
      "support_why": "use the SM-69; species not in quote",
@@ -107,8 +103,8 @@
      "published": "2026-11-18",
      "quote": "Albino American Alligator : it floats just under the surface rather than resting on land",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "86f4f45fa34b869d"
+      "at": "2026-12-16",
+      "sha": "7a58403899b15a4e"
      },
      "support": "explicit",
      "support_why": "floats just under surface stated",
@@ -126,10 +122,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Alligator Emerald Springs In the water, across the river from the meditation camp.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "partial",
      "support_why": "Emerald Springs spawn only",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -140,10 +132,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Gators Watson Bay Good for deer, wild boar and albino gators",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "partial",
      "support_why": "Watson Bay albino gators only",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -154,10 +142,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Alligator Emerald Springs A spawn point of the albino alligator.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "partial",
      "support_why": "Emerald Springs spawn only",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -205,10 +189,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino American Alligator Hamlet The albino American Alligator can be found in the swamps around this area",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -227,10 +207,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Alligator Emerald Springs In the water, across the river from the meditation camp.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -241,10 +217,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Alligator Emerald Springs A spawn point of the albino alligator.",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -263,10 +235,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Albino Gators Watson Bay Good for deer, wild boar and albino gators",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "e23b8a922b6d0fa3"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"

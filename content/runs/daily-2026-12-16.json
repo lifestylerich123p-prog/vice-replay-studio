@@ -1,0 +1,27 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-16",
+ "checkpoints": [
+  {
+   "at": "2026-12-16T10:24:50.779558+00:00",
+   "step": "render",
+   "message": "Dec 16: rendered gta6-ps5-ssd-install (EN+ES), gta6-ps5-usb-make-room (ES), gta6-scuba-gear-where (EN); topicscan + locintel daily + re-verify",
+   "files": 13
+  }
+ ],
+ "files": {
+  "content/INDEX.md": "afffa5fab317b28168347551afeb2f0f0348f12aa5391958b49bac2b8e9b84cd",
+  "content/learn/location-registry.json": "3d38c1f917c18c9b30ab344bd180af75b250c682e659af54bdb7b9b516ddcec4",
+  "content/learn/locintel-changes.jsonl": "97ade522e21ed63d88e0d4743a497f15f11f79c7015d3d5ea19baa41329b9aa4",
+  "content/learn/locintel-state.json": "a041d06848f9f70407008cf807994f86182d0bdb59c2740d64905bc705fec080",
+  "content/learn/preflight-log.jsonl": "a76bad7bd75c3116f2c2681e00146f94599c6df7eed3697bcf01e55e3efef39c",
+  "content/learn/quota.json": "219b76f2d95a4e835fa3271f88aa875d758017d312712ba25248fe44507fca6c",
+  "content/learn/source-reads.jsonl": "e82db1c24acad9998d5ef37bc158933fd6cd80932d832a857c5920dddb1cd4a0",
+  "content/learn/topic-backlog.json": "53b3aaf8f09d72f7d8a7165ff49627e4c3bebc00f79bff7ae8685dad5d051c1b",
+  "content/research/2026-12-01/locations/loc-b03.json": "c2c1d07bc286b78bbe49aceda72908f0a0e5491ea184551eda5b46dee101d803",
+  "content/research/2026-12-01/locations/loc-b04.json": "0215a9f5e18b3cf04ce7bcdfe452264373306acfb6d59de4b189423a7cea777a",
+  "content/research/videos-registry.json": "76fe5a4d17a74e7928d074ccfa126a7f925b7c8bcd7b355ef3d0509e6c6636c8",
+  "content/runs/daily-2026-12-16-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "c062c109aa5933afa27362d075509842b9ce511efd444a88e4505d92f54c1b66"
+ }
+}
