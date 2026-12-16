@@ -3,6 +3,9 @@
 Owner Dec 16: "PREPARE EVERYTHING IN CASE WE RUN OUT OF WEEKLY USAGE BEFORE SUNDAY". Decision `usage-out-prep-dec16`.
 The weekly allowance resets Sunday about 6:00 AM ET (same weekly cycle as the Dec 6 reset). Nothing here weakens a gate.
 
+Owner Dec 16 8:30 AM: the 5:13 AM daily helper (new Shorts production) is PAUSED until the reset to save usage;
+a reminder re-enables it Sun Dec 20 6:20 AM ET (next run Mon Dec 21). Every slot through Sunday is already booked.
+
 ## What keeps working with no Claude at all
 - **YouTube**: every Short already uploaded and scheduled publishes by itself at its slot (YouTube does it, not us).
   Check in YouTube Studio > Content > the "Scheduled" ones.
