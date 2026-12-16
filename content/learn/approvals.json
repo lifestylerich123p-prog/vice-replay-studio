@@ -10320,7 +10320,7 @@
   "slug": "gta6-sell-cars-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-29 04:11 ET",
@@ -10387,6 +10387,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-16 8:00 AM ET"
+   ],
+   [
+    "2026-12-16 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10402,7 +10408,8 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "b2608e91ae5c4490836cb8d6f99921c6ada54233d00e02b40ca0d8ad78c57c4f",
-  "video_id": "fvh7YL7d4mg"
+  "video_id": "fvh7YL7d4mg",
+  "published_verified": "2026-12-16 08:10 ET"
  },
  "gta6-tracker-promo:short:youtube-en": {
   "slug": "gta6-tracker-promo",

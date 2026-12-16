@@ -829,6 +829,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-16"
+  },
+  "pin:fvh7YL7d4mg": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on fvh7YL7d4mg",
+   "link": "https://studio.youtube.com/video/fvh7YL7d4mg/comments",
+   "steps": "open the link (signed in as this channel), find our comment (\"Found Moses? Reply ✅ — or 😭 if you're st\"...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-16"
   }
  }
 }
