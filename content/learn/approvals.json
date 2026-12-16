@@ -3165,6 +3165,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-11-28: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-16 02:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 02:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-16 02:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -3175,10 +3193,10 @@
   "video": "output/gta6-map-easter-eggs-filter/gta6-map-easter-eggs-filter-short-es.mp4",
   "duration": 15.5,
   "spec_hash": "6ee7da596e3fd3abba1e5c838e2cc90874eb8c0ca094dab9d10c6016a4b63378",
-  "evaluated_at": "2026-12-11 10:25 ET",
+  "evaluated_at": "2026-12-16 02:11 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-11-28: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
@@ -5136,24 +5154,41 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-16 02:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 02:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-16 02:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-03",
-   "6:00 PM"
+   "2026-12-17",
+   "8:00 AM"
   ],
   "title": "GTA 6 map quiz: name these 3 places 🗺️ #GTA6 #Shorts",
   "video": "output/gta6-map-quiz-places/gta6-map-quiz-places-short.mp4",
   "duration": 17.5,
-  "spec_hash": "e08412b245f5294e01a7e9c8b0487eade644132f7a143f466c21f96704de54e3",
-  "evaluated_at": "2026-11-28 03:53 ET",
+  "spec_hash": "96cb47cb3ab912e8bbd497bf639fbd87a63f34ca332db6539d243bfb5fbafbc9",
+  "evaluated_at": "2026-12-16 02:07 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
-  "video_sha256": "8b0509f1d611a8f1d15f30113c3592592b72a0f89f8d3c2388a217b7fa5aece9"
+  "video_sha256": "4d488f44eed9c42ad3f26e035ae36dde16c0b9373cbb0ca2667e78f0e611416c"
  },
  "gta6-4-secrets:short:youtube-en": {
   "slug": "gta6-4-secrets",
@@ -12716,20 +12751,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-16 02:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 02:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-16 02:09 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-26",
-   "8:00 AM"
+   "2026-12-17",
+   "6:00 PM"
   ],
   "title": "Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts",
   "video": "output/gta6-portal-needs-ps5/gta6-portal-needs-ps5-short.mp4",
   "duration": 19.7,
-  "spec_hash": "4011f0e792f19eb0c8e8a3bab4f84fdf2ddf39e81a58038f543955aceb9572e8",
-  "evaluated_at": "2026-12-02 14:52 ET",
+  "spec_hash": "5cf41540a98e2e5248bb868d3167bf656808dfc5f77668b3ac6e8c4308b0bd97",
+  "evaluated_at": "2026-12-16 02:09 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
@@ -14152,6 +14205,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-16 02:13 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-16 02:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-16 02:13 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -14160,18 +14231,18 @@
   ],
   "title": "Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6",
   "video": "output/gta6-switch-characters-how/gta6-switch-characters-how-short-es.mp4",
-  "duration": 25.3,
-  "spec_hash": "b79d4dc5d99761e94e5d45d53544054920f3c13cc3d5b26ad510f04cc1dc7a40",
-  "evaluated_at": "2026-12-11 10:29 ET",
+  "duration": 25.6,
+  "spec_hash": "e992389db52e99299c1b5de355dd2fe0fe8cdc84db410af87aa285bd080e7f38",
+  "evaluated_at": "2026-12-16 02:13 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "6762a77395a7a2eb7d8bbcdb111cbd217145f348b7de686b39f5eeae162ea626"
+  "video_sha256": "d349045e7545e7a947c9ec18fd926df40f443f5c86993245b9a5c735496e7ea1"
  },
  "gta6-switch-characters-how:short:youtube-en": {
   "slug": "gta6-switch-characters-how",
