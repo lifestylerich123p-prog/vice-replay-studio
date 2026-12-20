@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 57,
+ "version": 58,
  "updated": "2026-12-20",
- "sha": "86a58f6f7924",
+ "sha": "27c01f3d3948",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1044,6 +1044,21 @@
     "content/learn/approved_queue.json",
     "docs/USAGE-OUT-PLAN.md"
    ]
+  },
+  {
+   "id": "dec20-ops-directive",
+   "project": "vice-replay",
+   "since": "2026-12-20",
+   "source": "owner Dec 20 (main chat): 'VICE REPLAY — DECEMBER 20 DIRECTIVE'",
+   "scope": "through Jan 31, 2027 for the two schedules; the rest until the owner changes it; keeps every gate, licensing, security, spending and affiliate rule",
+   "rule": "(1) Automation: the 5:13 AM helper and the 12:41 PM footage intake run through Jan 31, 2027 (cron months 12+1; a one-shot task disables both on Feb 1, 2027 unless a later owner decision extends them); protect against stale schedules, duplicate bookings and simultaneous upload workers; keep the 48 h upload horizon. (2) YouTube: protect existing bookings; restore reserves to 7 eligible Shorts per language, then build toward 10; prioritize Dec 22-26 coverage; 2 Shorts a day per language through the existing gates only; the Spanish tattoo Short stays held. (3) Content: start the route-card experiment; Toros / Thrax / Jugular only once each location is independently verified; numbered Spanish guides; develop the English rare-car locations long-form tutorial (long-form gate); test stronger hooks, searchable titles and immediate visual payoffs; compare feed exposure, retention, search traffic and subscriber conversion before any conclusion. (4) Website: complete the Dec 21 deals review, remove unverified prices and expired offers, restore live.json updates, investigate why YouTube sent only 2 site visits, improve relevant calls to action and affiliate click tracking; all licensing and affiliate restrictions stay. (5) Instagram recovery within the 4/day cap; TikTok files prepared, owner posts by hand; no new publishing methods. (6) Take-Two: permission PENDING; prepare the follow-up for the owner's review; never send it or assume permission. (7) Investigate how production and scheduled publishing can continue during Claude allowance outages, preferring deterministic local automation, without weakening quality, copyright, security or financial protections; $0 additional spending. (8) Update MASTER-TASKS, GitHub and continuity records with verified results; continue eligible work without routine approvals.",
+   "enforced_by": [
+    "studio/approvals.py",
+    "studio/spend.py",
+    "studio/reserve.py",
+    "content/learn/approved_queue.json",
+    "rights/licensing-requests.json"
+   ]
   }
  ],
  "changelog": [
@@ -1331,6 +1346,11 @@
    "version": 57,
    "date": "2026-12-20",
    "why": "owner Dec 20 full operational resumption directive"
+  },
+  {
+   "version": 58,
+   "date": "2026-12-20",
+   "why": "dec20-ops-directive: owner Dec 20 directive (schedules to Jan 31, protections, reserves 7->10, Dec 22-26 coverage, route cards, deals review, Take-Two draft for review, outage resilience)"
   }
  ],
  "events": []

@@ -1385,7 +1385,11 @@
     "2026-12-08",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-07"
+   "from_reserve": "2026-12-20",
+   "es": [
+    "2026-12-23",
+    "7:00 PM"
+   ]
   },
   {
    "slug": "gta6-dinero-del-loro-es",
@@ -1471,7 +1475,33 @@
     "2026-12-18",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-16"
+   "from_reserve": "2026-12-20",
+   "es": [
+    "2026-12-22",
+    "7:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-ps5-save-clip",
+   "item": "short",
+   "en": [
+    "2026-12-22",
+    "6:00 PM"
+   ],
+   "from_reserve": "2026-12-20",
+   "es": [
+    "2026-12-23",
+    "12:30 PM"
+   ]
+  },
+  {
+   "slug": "gta6-ps5-screenshot",
+   "item": "short",
+   "en": [
+    "2026-12-23",
+    "6:00 PM"
+   ],
+   "from_reserve": "2026-12-20"
   }
  ],
  "paused": [

@@ -76,6 +76,12 @@ ahead only with verified topics through the gate: claims ledger with EXPLICIT qu
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest, and keep at least 3 (target 7)
 gate-qualified Spanish Shorts in reserve (not booked), produced only from verified topics. Results -> ops-alerts.jsonl (one line).
+**Owner Dec 20 (decision dec20-ops-directive):** (a) reserves back to 7, then toward 10 Spanish Shorts; (b) Dec 22-26
+coverage first: fill the open Spanish slots (check `python -m studio.calcheck`; on Dec 20 at 8 AM the open ES slots were Dec 24
+12:30 PM + 7:00 PM, Dec 25 7:00 PM, Dec 26 12:30 PM + 7:00 PM) only with gate-qualified Shorts, never filler; (c) numbered
+Spanish guides (experiment es-guia-numerada-2026-12 in content/learn/experiments.json): every NEW Spanish tutorial/how-to
+Short gets "(Guía #n)" at the END of its title (search phrase first), the row goes into content/learn/guias-es.json when
+it is booked; published Shorts are never retitled for it. The Spanish tattoo Short stays held.
 **Calendar full + evidence library: see "Shared policy (EN + ES directors)" below.** **Saturday report (Dec 5, ops-alerts line):** accomplished / blocked / learned / how to need fewer Claude resources (reuse evidence,
 smaller runs, reserves built once).
 
@@ -163,6 +169,11 @@ not yet booked; `python -m studio.reserve list --check` prints the count and exi
 "RESERVES BELOW MINIMUM: EN n / ES n" when it fails). Refill from the format verdict in docs/DECEMBER-PLAN.md
 ("Growth phase"): formats the analytics favour first (`python -m studio.oppscore` READY topics; claims ledger, voice,
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
+**Owner Dec 20 (decision dec20-ops-directive):** reserves to 7, then toward 10 per language, English first; Dec 22-26
+coverage before anything else (open English slots on Dec 20 8 AM: Dec 23 8:00 AM, Dec 24 8:00 AM + 6:00 PM, Dec 25 6:00 PM,
+Dec 26 8:00 AM + 6:00 PM; a map/location Short each morning when a verified one exists). Reserve re-checks rewrite the
+episode's evidence dates, which makes the OTHER language's reserve record stale: re-render (deterministic, identical
+artifact), re-evaluate and re-register it before placing.
 3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources). **Paused in the worker since Dec 7** (statuses flipped between containers
 because each container can read different source pages; ops-alerts Dec 7 4:30 PM): it resumes here once quote_verified
 stamps are committed from one environment, so every container classifies alike.

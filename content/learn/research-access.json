@@ -166,7 +166,7 @@
   "insider-gaming.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-01",
+   "tested": "2026-12-20",
    "server": null
   },
   "www.redbull.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-20",
    "server": null
   },
   "gtaintel.com": {
@@ -472,7 +472,7 @@
   "www.vice.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-04",
+   "tested": "2026-12-20",
    "server": null
   },
   "mixed-news.com": {
@@ -669,7 +669,7 @@
   "xboxplay.games": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-08",
+   "tested": "2026-12-20",
    "server": null
   },
   "www.xboxplay.games": {
@@ -909,6 +909,24 @@
    "tested": "2026-12-16",
    "server": null,
    "via": "www.xbox.com"
+  },
+  "www.altchar.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-20",
+   "server": null
+  },
+  "www.ofzenandcomputing.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-20",
+   "server": null
+  },
+  "finalboss.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-20",
+   "server": null
   }
  },
  "owner_change": {

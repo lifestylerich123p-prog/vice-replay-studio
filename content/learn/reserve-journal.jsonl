@@ -62,3 +62,29 @@
 {"at": "2026-12-16T05:31:49-05:00", "op": "gta6-snap-gun-how-to:en", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
 {"at": "2026-12-16T05:31:49-05:00", "op": "gta6-snap-gun-how-to:en", "phase": "queued"}
 {"at": "2026-12-16T05:31:49-05:00", "op": "gta6-snap-gun-how-to:en", "phase": "done"}
+{"at": "2026-12-20T07:23:08-05:00", "op": "gta6-ps5-save-clip:en", "phase": "start", "slot": ["2026-12-22", "6:00 PM"], "replace": null}
+{"at": "2026-12-20T07:24:21-05:00", "op": "gta6-ps5-save-clip:en", "phase": "restored", "identical": true}
+{"at": "2026-12-20T07:24:31-05:00", "op": "gta6-ps5-save-clip:en", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-20T07:24:31-05:00", "op": "gta6-ps5-save-clip:en", "phase": "queued"}
+{"at": "2026-12-20T07:24:31-05:00", "op": "gta6-ps5-save-clip:en", "phase": "done"}
+{"at": "2026-12-20T07:24:36-05:00", "op": "gta6-snap-gun-how-to:es", "phase": "start", "slot": ["2026-12-22", "7:00 PM"], "replace": null}
+{"at": "2026-12-20T07:24:50-05:00", "op": "gta6-snap-gun-how-to:es", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-20T07:24:50-05:00", "op": "gta6-snap-gun-how-to:es", "phase": "queued"}
+{"at": "2026-12-20T07:24:50-05:00", "op": "gta6-snap-gun-how-to:es", "phase": "done"}
+{"at": "2026-12-20T07:24:50-05:00", "op": "gta6-ps5-screenshot:en", "phase": "start", "slot": ["2026-12-23", "6:00 PM"], "replace": null}
+{"at": "2026-12-20T07:26:10-05:00", "op": "gta6-ps5-screenshot:en", "phase": "restored", "identical": true}
+{"at": "2026-12-20T07:26:20-05:00", "op": "gta6-ps5-screenshot:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-20: re-check within 2 days of the slot"]}
+{"at": "2026-12-20T07:26:20-05:00", "op": "gta6-ps5-screenshot:en", "phase": "queued"}
+{"at": "2026-12-20T07:26:20-05:00", "op": "gta6-ps5-screenshot:en", "phase": "done"}
+{"at": "2026-12-20T07:26:20-05:00", "op": "gta6-ps5-save-clip:es", "phase": "start", "slot": ["2026-12-23", "12:30 PM"], "replace": null}
+{"at": "2026-12-20T07:27:24-05:00", "op": "gta6-ps5-save-clip:es", "phase": "restored", "identical": false}
+{"at": "2026-12-20T07:27:24-05:00", "op": "gta6-ps5-save-clip:es", "phase": "abort", "why": ["episode changed since registration: re-evaluate, re-render, re-register"]}
+{"at": "2026-12-20T07:27:24-05:00", "op": "gta6-focus-how-to-raise:es", "phase": "start", "slot": ["2026-12-23", "7:00 PM"], "replace": null}
+{"at": "2026-12-20T07:28:53-05:00", "op": "gta6-focus-how-to-raise:es", "phase": "restored", "identical": false}
+{"at": "2026-12-20T07:29:12-05:00", "op": "gta6-focus-how-to-raise:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-20: re-check within 2 days of the slot"]}
+{"at": "2026-12-20T07:29:12-05:00", "op": "gta6-focus-how-to-raise:es", "phase": "queued"}
+{"at": "2026-12-20T07:29:12-05:00", "op": "gta6-focus-how-to-raise:es", "phase": "done"}
+{"at": "2026-12-20T07:29:51-05:00", "op": "gta6-ps5-save-clip:es", "phase": "start", "slot": ["2026-12-23", "12:30 PM"], "replace": null}
+{"at": "2026-12-20T07:30:12-05:00", "op": "gta6-ps5-save-clip:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-20: re-check within 2 days of the slot"]}
+{"at": "2026-12-20T07:30:12-05:00", "op": "gta6-ps5-save-clip:es", "phase": "queued"}
+{"at": "2026-12-20T07:30:12-05:00", "op": "gta6-ps5-save-clip:es", "phase": "done"}

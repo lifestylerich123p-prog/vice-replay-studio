@@ -1336,6 +1336,30 @@
     "2026-12-12": "6:00 PM",
     "2026-12-13": "8:00 AM"
    }
+  },
+  {
+   "id": "en-route-card-2026-12",
+   "lang": "en",
+   "variable": "route-card format for vehicle-location Shorts (owner Dec 20 'Begin the proposed route-card experiments'; decision dec20-ops-directive)",
+   "status": "registered 2026-12-20; first variant Short once a car location is READY in content/learn/map-candidates.json (2+ independent sources read directly; Toros / Jugular research running, Thrax routes READY since Dec 1)",
+   "variant": "first frame = the payoff (the car's spot pinned on Rockstar's official map, nearest printed label); value-first searchable title that starts with the search phrase ('GTA 6 <car> location: ...'); 35-50 s; numbered route steps on the map, one sourced fact per step; no claim without a direct-read source",
+   "control": "our standard 'where to find' map Short (card + pin, 15-30 s), same category (vehicle/location), matched slot time",
+   "measure": "fair pairs only (same slot time, same category, both languages separate); at 24 h / 72 h / 7 d matched ages: feed exposure (Shorts-feed views), retention (avg % viewed + stayed-to-watch proxy), search traffic (YouTube-search views and search terms), subscriber conversion (subs per 1,000 views); preliminary until n >= 5 per arm; one Short never proves or kills a format",
+   "interaction": "route-card Shorts are not counted in en-named-next (the end-card pill test); no other English format change during the test",
+   "guardrails": "no re-cut of an existing video (a car we already covered needs a genuinely new angle: the route), no unverified gameplay claims, official map + official screenshots only, licensing hold unchanged (no affiliate links next to the map)",
+   "applied": []
+  },
+  {
+   "id": "es-guia-numerada-2026-12",
+   "lang": "es",
+   "variable": "numbered Spanish guides (owner Dec 20 'Introduce numbered Spanish guides'; decision dec20-ops-directive)",
+   "status": "registered 2026-12-20; applied by the Spanish director from its next new tutorial/how-to Short (docs/OPS-JOBS.md es-director, 'Owner Dec 20')",
+   "variant": "Spanish tutorial/how-to Shorts carry '(Guía #n)' at the END of the title (the natural search phrase stays first, GTA 6 mentioned, max one hashtag), numbered in publication order in content/learn/guias-es.json; the end card names the next guide ('SIGUIENTE: GUÍA #n+1') only when it is already booked",
+   "control": "Spanish tutorial/how-to Shorts without a number (everything published before Dec 21)",
+   "measure": "fair pairs at matched slot and age (24 h / 72 h / 7 d): feed exposure, retention (% viewed, stayed proxy), YouTube-search views, subs per 1,000 views, and second-video signals where available (end-screen/related clicks); Spanish analysed on its own; preliminary until n >= 5 per arm",
+   "interaction": "es-native-hook and es-term-localizador keep running; a numbered guide uses the same hook rules so only the number/series continuity differs",
+   "guardrails": "never number a weak Short to fill the series; no re-upload or retitle of published Shorts for this test; titles stay natural Latin American Spanish",
+   "applied": []
   }
  ],
  "results": [
