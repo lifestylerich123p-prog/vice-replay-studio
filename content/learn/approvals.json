@@ -14288,17 +14288,47 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 11:46 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:46 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-ps5-save-clip-short-es.mp4: title/description changed: python -m studio.make_video episodes/gta6-ps5-save-clip.json --short --es --meta-only; rendered title 'Cómo guardar un clip de GTA 6 en PS5 "
+   ],
+   [
+    "2026-12-20 11:47 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
    "2026-12-23",
    "12:30 PM"
   ],
-  "title": "Cómo guardar un clip de GTA 6 en PS5 🎬",
+  "title": "Cómo guardar un clip de GTA 6 en PS5 (Guía #1)",
   "video": "output/gta6-ps5-save-clip/gta6-ps5-save-clip-short-es.mp4",
-  "duration": 23.5,
-  "spec_hash": "d2cd4bac60165430e855d07f4908e5ee238a115d917a0d7caa2d2d3b5e535789",
-  "evaluated_at": "2026-12-20 07:30 ET",
+  "duration": 23.8,
+  "spec_hash": "8a7c94075632852986500e5e020e9b23802906fa13bae7e09aba389eeb614b74",
+  "evaluated_at": "2026-12-20 11:47 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
@@ -14310,7 +14340,7 @@
    "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "ae11b1ed83b9f0b3e2f50dc6773043bb08fdf13053171b223d45eb76955b0205"
+  "video_sha256": "114397bb5f9555f5c126a799ed2fff92a99311829162eaef43a51317a4e386d4"
  },
  "gta6-ps5-clips-to-phone:short:youtube-en": {
   "slug": "gta6-ps5-clips-to-phone",
