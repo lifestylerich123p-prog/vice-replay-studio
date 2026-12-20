@@ -70,6 +70,21 @@ def episode_hash(slug):
     return hashlib.sha256(json.dumps(ep, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
+def content_hash(slug):
+    """episode_hash without the re-check stamps (Dec 20): a fact re-check for the OTHER language's booking rewrites
+    every evidence row's `accessed` date and `quote_verified` {at, sha}, which made this language's reserve look
+    "changed" although nothing in it changed (lesson L-reserve-stamp-staleness). Only those stamps are ignored, and only
+    while the quote is still verified: a quote that is no longer found (quote_verified False, checked downgraded), a new
+    source, or any edit to text, claims or charts still changes this hash. place() re-checks and re-evaluates anyway."""
+    ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+    for c in ep.get("claims") or []:
+        for e in c.get("evidence") or []:
+            e.pop("accessed", None)
+            if e.get("quote_verified"):
+                e["quote_verified"] = True
+    return hashlib.sha256(json.dumps(ep, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
 def artifact_path(slug, lang):
     return ROOT / "output" / slug / f"{slug}-{SUFFIX[lang]}.mp4"
 
@@ -104,6 +119,7 @@ def build_record(slug, lang, frames_checked=""):
         "slug": slug, "lang": lang, "platform": PLATFORM[lang], "proposal_id": ep.get("proposal_id"),
         "registered": dt.datetime.now(approvals.ET).isoformat(timespec="seconds"),
         "episode_sha256": episode_hash(slug),
+        "episode_content_sha256": content_hash(slug),
         "claims": {"n": len(res["claims"]), "blockers": res["blockers"],
                    "source_policy": "content/learn/source-policy.json", "quotes_verified_on": verified,
                    "evidence_urls": sorted({e["url"] for c in ep.get("claims") or [] for e in c.get("evidence") or []
@@ -149,7 +165,7 @@ def verify(slug, lang="es", store=None):
     probs = []
     if (slug, "short") in uploaded(lang):
         probs.append("already uploaded (private/historical uploads never count as reserves)")
-    if episode_hash(slug) != rec["episode_sha256"]:
+    if episode_hash(slug) != rec["episode_sha256"] and content_hash(slug) != rec.get("episode_content_sha256"):
         probs.append("episode changed since registration: re-evaluate, re-render, re-register")
     ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
     probs += [f"claims: {b[:120]}" for b in sources.evaluate(ep)["blockers"]]
@@ -310,7 +326,7 @@ def counts(rows=None, store=None, fast=False):
             if rec.get("placed") or lang not in out or (slug, "short") in uploaded(lang):
                 continue
             try:
-                if episode_hash(slug) == rec.get("episode_sha256"):
+                if episode_hash(slug) == rec.get("episode_sha256") or content_hash(slug) == rec.get("episode_content_sha256"):
                     out[lang] += 1
             except FileNotFoundError:
                 pass

@@ -88,3 +88,36 @@ class BriefLineTest(unittest.TestCase):
             old = reserve.brief_line(now=now + dt.timedelta(hours=13), check=f)
         self.assertIn("EN 8 / ES 8", old)
         self.assertIn("quick count, not fully checked", old)
+
+
+class StampOnlyRecheck(unittest.TestCase):
+    """Dec 20 (lesson L-reserve-stamp-staleness): the other language's fact re-check rewrites `accessed` and
+    `quote_verified`; that alone must not make a reserve stale, but a lost quote or any content edit must."""
+
+    def _ep(self, root, ev):
+        import json
+        (root / "episodes").mkdir(exist_ok=True)
+        ep = {"slug": "x", "short": [{"text": "A line."}],
+              "claims": [{"claim": "c", "evidence": [dict({"url": "https://a.example/p", "quote": "q"}, **ev)]}]}
+        (root / "episodes" / "x.json").write_text(json.dumps(ep))
+
+    def test_restamped_evidence_keeps_the_content_hash_but_a_lost_quote_or_edit_changes_it(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            with mock.patch.object(reserve, "ROOT", root):
+                self._ep(root, {"accessed": "2026-12-18", "quote_verified": {"at": "2026-12-18", "sha": "a"}})
+                full, content = reserve.episode_hash("x"), reserve.content_hash("x")
+                self._ep(root, {"accessed": "2026-12-20", "quote_verified": {"at": "2026-12-20", "sha": "b"}})
+                self.assertNotEqual(reserve.episode_hash("x"), full)
+                self.assertEqual(reserve.content_hash("x"), content)
+                self._ep(root, {"accessed": "2026-12-20", "quote_verified": False})
+                self.assertNotEqual(reserve.content_hash("x"), content)
+                self._ep(root, {"accessed": "2026-12-20", "quote_verified": {"at": "2026-12-20", "sha": "b"}})
+                ep = json.loads((root / "episodes" / "x.json").read_text())
+                ep["short"][0]["text"] = "A different line."
+                (root / "episodes" / "x.json").write_text(json.dumps(ep))
+                self.assertNotEqual(reserve.content_hash("x"), content)

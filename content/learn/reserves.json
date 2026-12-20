@@ -1586,10 +1586,12 @@
    },
    "artifact": {
     "path": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short-es.mp4",
-    "bytes": 7424322,
-    "sha256": "3a53bf63f56f0651fe1491fe7b1b273dead2be4c0eec8a21114d6cd6820cb570",
-    "duration_s": 27.62,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 7501135,
+    "sha256": "8eb758f1b10e033045dff1853cc4e7eedbe89855dd14c82098de145bd452cbd8",
+    "duration_s": 28.01,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-20T08:18:39-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-screenshot.json",
