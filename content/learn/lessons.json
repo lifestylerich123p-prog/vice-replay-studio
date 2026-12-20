@@ -1592,7 +1592,7 @@
    "date": "2026-12-20",
    "areas": [
     "publishing",
-    "testing"
+    "operations"
    ],
    "title": "Instagram drain committed to the website repo during the gate's test run, so the run was rejected",
    "what_happened": "Dec 20 ~6:20 AM ET the main chat ran the Instagram queue drain (it commits a temporary Reel file to the vicereplay-site repo and removes it after posting) while studio.spend upload ran the full test suite; the suite passed (1087) but was marked FAILED because the website checkout HEAD moved, so every Dec 20 Short was held until a re-run ~25 min later.",
