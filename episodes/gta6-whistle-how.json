@@ -1,0 +1,565 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 how to whistle at guards",
+ "slug": "gta6-whistle-how",
+ "first_frame": "list card 'HOW TO WHISTLE': lock on / press Triangle (Y) / the guard walks to you, on an official Grassrivers photo",
+ "short_title": "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
+  "GTA 6 how to whistle: lock on, press Triangle 😗 #GTA6 #Shorts",
+  "GTA 6 how to whistle (lure guards away) #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 how to whistle: lock onto a guard (L2 / LT in most guides; Game8 says R2 / RT), then press Triangle (Y on Xbox) when the Whistle prompt shows. It only works on guards and hostile enemies in hostile areas such as gang hideouts; a random pedestrian gets options like Greet or Provoke instead. The guard walks to where you whistled, so you can slip past their post.\n\nSources: VICE, GTA Base, Shacknews, Game8 (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Lured a guard yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 how to whistle",
+  "GTA 6 whistle",
+  "GTA 6 whistle guard",
+  "GTA 6 stealth",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:whistle",
+ "facts_note": "Dec 20 research (VICE, GTA Base, Shacknews, Game8; every quote machine-checked with studio.sourcecheck quote). Conflict stated, not resolved: the lock-on button is L2/LT in VICE, GTA Base and Shacknews, R2/RT in Game8. Left out: whistling to call a car, taxi or animal (no source says so); takedowns/weapons (not the focus); an unread patch note.",
+ "sources": [
+  "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+  "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+  "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+  "https://game8.co/games/GTA-6/archives/640145"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "HOW TO WHISTLE",
+   "text": "Whistling in GTA 6 pulls a guard straight to you. Lock on, then press Triangle.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "LOCK ON"
+     ],
+     [
+      "2",
+      "PRESS TRIANGLE / Y"
+     ],
+     [
+      "→",
+      "GUARD WALKS TO YOU"
+     ]
+    ],
+    "good": [
+     "PRESS TRIANGLE / Y"
+    ],
+    "bg": "photo:media/official/grassrivers-03.jpg",
+    "src": "VICE · GTA Base · Shacknews · Game8"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: lock onto a guard. Most guides say L2, or LT on Xbox.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 1",
+     "LOCK ON"
+    ],
+    "pink": [
+     "LOCK ON"
+    ],
+    "seed": 911,
+    "sub": "most guides say L2 / LT · Game8 says R2 / RT"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: press Triangle, or Y, when the Whistle prompt shows.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 2",
+     "PRESS TRIANGLE"
+    ],
+    "pink": [
+     "PRESS TRIANGLE"
+    ],
+    "seed": 912,
+    "sub": "Y on Xbox · wait for the Whistle prompt"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "HOSTILE AREAS ONLY",
+   "text": "It only works on guards in hostile areas, like gang hideouts. Pedestrians get Greet or Provoke instead.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GUARDS ONLY",
+     "HOSTILE AREAS"
+    ],
+    "pink": [
+     "HOSTILE AREAS"
+    ],
+    "seed": 913
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "SLIP PAST",
+   "text": "The guard walks over, so you slip past their post.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GUARD WALKS OVER",
+     "YOU SLIP PAST"
+    ],
+    "pink": [
+     "YOU SLIP PAST"
+    ],
+    "seed": 914
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Lured one yet? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LURED ONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "To whistle, lock onto an enemy and press Triangle (Y on Xbox) when the Whistle prompt shows",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Triangle",
+    "Whistle prompt"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "To whistle in GTA 6 on PS5, hold L2 to lock onto a guard or hostile NPC, then press Triangle when the “Whistle” prompt appears.",
+     "quote": "To whistle in GTA 6 on PS5, hold L2 to lock onto a guard or hostile NPC, then press Triangle when the “Whistle” prompt appears.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "PS5: Press L2 to target an NPC, then press Triangle . Xbox Series X|S: Press LT to target an NPC, then press Y .",
+     "quote": "PS5: Press L2 to target an NPC, then press Triangle . Xbox Series X|S: Press LT to target an NPC, then press Y .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a1e5b468139eb6e7"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Hold L2/LT to lock onto an enemy, and then press Triangle/Y to whistle.",
+     "quote": "Hold L2/LT to lock onto an enemy, and then press Triangle/Y to whistle.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cbf6590e558738e2"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640145",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "To whistle, look at an enemy while undetected using R2/RT . Once you have the enemy in focus, press Triangle/Y to whistle at them.",
+     "quote": "To whistle, look at an enemy while undetected using R2/RT . Once you have the enemy in focus, press Triangle/Y to whistle at them.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a0e3c35ae0b36f55"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
+  },
+  {
+   "claim": "Most guides say the lock-on button is L2 (LT on Xbox); Game8 says R2/RT",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L2",
+    "LT"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "To whistle in GTA 6 on PS5, hold L2 to lock onto a guard or hostile NPC, then press Triangle when the “Whistle” prompt appears.",
+     "quote": "To whistle in GTA 6 on PS5, hold L2 to lock onto a guard or hostile NPC, then press Triangle when the “Whistle” prompt appears.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "PS5: Press L2 to target an NPC, then press Triangle . Xbox Series X|S: Press LT to target an NPC, then press Y .",
+     "quote": "PS5: Press L2 to target an NPC, then press Triangle . Xbox Series X|S: Press LT to target an NPC, then press Y .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a1e5b468139eb6e7"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Hold L2/LT to lock onto an enemy, and then press Triangle/Y to whistle.",
+     "quote": "Hold L2/LT to lock onto an enemy, and then press Triangle/Y to whistle.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cbf6590e558738e2"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640145",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "To whistle, look at an enemy while undetected using R2/RT . Once you have the enemy in focus, press Triangle/Y to whistle at them.",
+     "quote": "To whistle, look at an enemy while undetected using R2/RT . Once you have the enemy in focus, press Triangle/Y to whistle at them.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a0e3c35ae0b36f55"
+     }
+    }
+   ],
+   "limitations": "Disputed button: say 'most guides say L2' and name Game8's R2 on screen."
+  },
+  {
+   "claim": "Whistling only works on guards and hostile enemies in hostile areas such as gang hideouts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hostile areas",
+    "gang hideouts"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "The GTA 6 whistle feature only works in hostile areas such as Illegal Operations or main story quests.",
+     "quote": "The GTA 6 whistle feature only works in hostile areas such as Illegal Operations or main story quests.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Not all NPCs can be whistled at. Typically, you can only use this technique on guards and hostile enemies .",
+     "quote": "Not all NPCs can be whistled at. Typically, you can only use this technique on guards and hostile enemies .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a1e5b468139eb6e7"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "To whistle in GTA 6, you need to be in a hostile environment, like a gang hideout.",
+     "quote": "To whistle in GTA 6, you need to be in a hostile environment, like a gang hideout.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cbf6590e558738e2"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640145",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Note that the whistling option only appears when you're undetected in enemy territory . You cannot whistle on command in neutral areas.",
+     "quote": "Note that the whistling option only appears when you're undetected in enemy territory . You cannot whistle on command in neutral areas.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a0e3c35ae0b36f55"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
+  },
+  {
+   "claim": "A random pedestrian gets other options such as Greet or Provoke, not Whistle",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Greet",
+    "Provoke"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "If you’re targeting a random pedestrian, you’ll usually see dialogue options like Greet or Provoke .",
+     "quote": "If you’re targeting a random pedestrian, you’ll usually see dialogue options like Greet or Provoke .",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "You won’t be able to do it to every NPC",
+     "quote": "You won’t be able to do it to every NPC",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cbf6590e558738e2"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
+  },
+  {
+   "claim": "Whistling draws the targeted enemy to your position",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pulls a guard",
+    "walks over"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Doing so will draw the targeted enemy to Jason or Lucia’s location.",
+     "quote": "Doing so will draw the targeted enemy to Jason or Lucia’s location.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cbf6590e558738e2"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640145",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Whistling at an enemy will attract them to your location .",
+     "quote": "Whistling at an enemy will attract them to your location .",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a0e3c35ae0b36f55"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "The whistle draws the target toward your position, so have a route in mind before you press Triangle.",
+     "quote": "The whistle draws the target toward your position, so have a route in mind before you press Triangle.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Whistling allows you to distract NPCs, making them likely to head to the spot where you whistled.",
+     "quote": "Whistling allows you to distract NPCs, making them likely to head to the spot where you whistled.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a1e5b468139eb6e7"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
+  },
+  {
+   "claim": "Use the whistle to lure a guard off their post and slip past",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "slip past",
+    "post"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-whistle-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Whistle while they’re at their post, then wait for them to walk over and investigate. Once they’ve moved, you can use the opening to slip past.",
+     "quote": "Whistle while they’re at their post, then wait for them to walk over and investigate. Once they’ve moved, you can use the opening to slip past.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b2848e62c323b257"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640145",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "This can be useful if you need to lure an enemy away from their position and sneak past them or perform stealth takedowns from behind.",
+     "quote": "This can be useful if you need to lure an enemy away from their position and sneak past them or perform stealth takedowns from behind.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a0e3c35ae0b36f55"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
+  }
+ ]
+}

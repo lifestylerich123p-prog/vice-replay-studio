@@ -1,0 +1,505 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 how to swap plates (first one free)",
+ "slug": "gta6-swap-plates-how",
+ "first_frame": "list card 'SWAP PLATES': register a stolen car = new plates / 1st registration free / mod shop for your own car, on an official photo of a car's rear plate",
+ "short_title": "GTA 6 how to swap plates (first one free) 🚘 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to swap plates (first one free) 🚘 #GTA6 #Shorts",
+  "GTA 6 how to change your license plate #GTA6 #Shorts",
+  "GTA 6 how to swap plates: register the car #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 how to swap plates: register a stolen car and the shop swaps its plates for a newly generated number; your first registration is free, later ones cost money. First place: Moses' garage in Port Gellhorn after his Chapter 2 mission, cars with no tracker only. From Chapter 3, a Pay 'n' Spray registers cars with a Standard tracker. Already own the car? A mod shop restyles the plate (Cosmetics > Plates). If the cops know your car, get it resprayed at a Pay 'n' Spray.\n\nSources: VICE, Game8, GTA Base, Shacknews, PowerPyx, GamesRadar+ (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Swapped your plates yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 how to swap plates",
+  "GTA 6 license plate",
+  "GTA 6 change plates",
+  "GTA 6 register car",
+  "GTA 6 stolen car",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:swap plates",
+ "facts_note": "Dec 20 research (VICE, Game8, GTA Base, Shacknews, PowerPyx, GamesRadar+; quotes machine-checked). Angle: the plate question (registration = new plates; mod shop = plate style), not the keep-a-car question of gta6-keep-stolen-car. The core answer rests on exactly 2 direct sources (VICE, Game8): both must pass the 2-day re-check. Left out: 'a plate swap loses the cops' (no source), 'the number of an owned car can't change' and plate prices (Game8 only), Randy as a registration point (conflict).",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://game8.co/games/GTA-6/archives/638223",
+  "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+  "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+  "https://game8.co/games/GTA-6/archives/637878",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "SWAP PLATES",
+   "text": "Register a stolen car in GTA 6, and it gets new plates. The first one's free.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "REGISTER IT = NEW PLATES"
+     ],
+     [
+      "2",
+      "1ST ONE IS FREE"
+     ],
+     [
+      "3",
+      "OWN CAR? MOD SHOP"
+     ]
+    ],
+    "good": [
+     "1ST ONE IS FREE"
+    ],
+    "bg": "photo:media/official/car-grotti-cheetah-03.jpg",
+    "src": "VICE · Game8 · GTA Base · Shacknews"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "FIRST STOP",
+   "text": "First stop: Moses' garage in Port Gellhorn, from Chapter 2, cars with no tracker.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST STOP",
+     "MOSES' GARAGE"
+    ],
+    "pink": [
+     "MOSES' GARAGE"
+    ],
+    "seed": 931,
+    "sub": "Port Gellhorn · Chapter 2 · no tracker",
+    "bg": "photo:media/official/port-gellhorn-01.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHAPTER 3",
+   "text": "From Chapter 3, a Pay 'n' Spray registers cars with a Standard tracker.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 3",
+     "PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "CHAPTER 3"
+    ],
+    "seed": 932,
+    "sub": "Standard tracker cars too",
+    "bg": "vice"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "OWN CAR",
+   "text": "Already own it? A mod shop restyles the plate, under Cosmetics, Plates.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOD SHOP",
+     "COSMETICS → PLATES"
+    ],
+    "pink": [
+     "COSMETICS → PLATES"
+    ],
+    "seed": 933,
+    "sub": "new plate style for a car you own"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "COPS KNOW IT",
+   "text": "Cops know the car? Respray it at a Pay 'n' Spray.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "COPS KNOW IT?",
+     "RESPRAY IT"
+    ],
+    "pink": [
+     "RESPRAY IT"
+    ],
+    "seed": 934,
+    "sub": "or switch cars",
+    "bg": "photo:media/official/car-grotti-cheetah-02.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Swapped yours? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SWAPPED YOURS?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Registering a stolen car swaps its plates for a newly generated number",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "swaps your plates",
+    "new plates"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "To swap plates on a stolen car in GTA 6 , select Register from the shop’s Services menu. The shop swaps the plates as part of the registration process.",
+     "quote": "To swap plates on a stolen car in GTA 6 , select Register from the shop’s Services menu. The shop swaps the plates as part of the registration process.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638223",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "For stolen cars, their original license plates and vehicle registration numbers will be swapped out for newly generated numbers once they are registered",
+     "quote": "For stolen cars, their original license plates and vehicle registration numbers will be swapped out for newly generated numbers once they are registered",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4f95d3b2fadce5e1"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "Your first vehicle registration is free; later ones cost money",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "free"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "your first registration is completely free, while subsequent registrations cost money",
+     "quote": "your first registration is completely free, while subsequent registrations cost money",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b75d2169f4484a94"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "quote": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "604b187175b8c62f"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "quote": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2e624b7fcd19daef"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "The first place to register is Moses' garage in Port Gellhorn after his Chapter 2 mission, for cars with no tracker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Moses",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "complete Moses’ main story mission in Chapter 2, then bring a car without a tracker to his garage in Port Gellhorn. Open Services , select Register , and pay the fee.",
+     "quote": "complete Moses’ main story mission in Chapter 2, then bring a car without a tracker to his garage in Port Gellhorn. Open Services , select Register , and pay the fee.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638223",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "You can register a stolen vehicle at Moses' Garage in Gellhorn or Randy in Balsero",
+     "quote": "You can register a stolen vehicle at Moses' Garage in Gellhorn or Randy in Balsero",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4f95d3b2fadce5e1"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "From Chapter 3, Pay 'n' Spray registers cars with a Standard tracker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Standard tracker"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers.",
+     "quote": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you must progress the story so that Pay ‘n’ Sprays will register vehicles with Standard trackers. This will not happen until you meet Randy in Chapter 3",
+     "quote": "you must progress the story so that Pay ‘n’ Sprays will register vehicles with Standard trackers. This will not happen until you meet Randy in Chapter 3",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "79a492ff8c17b042"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Standard Tracker Cars = Automatically unlocked early in Chapter 3",
+     "quote": "Standard Tracker Cars = Automatically unlocked early in Chapter 3",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8fd35020237a7471"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "For a car you own, a mod shop changes the plate's style under Cosmetics > Plates",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cosmetics",
+    "Plates"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "If you already own the car and want to change the plate design , take it to a mod shop and open Cosmetics → Plates . From there, you can choose a Standard, School, Sport, or Wildlife plate.",
+     "quote": "If you already own the car and want to change the plate design , take it to a mod shop and open Cosmetics → Plates . From there, you can choose a Standard, School, Sport, or Wildlife plate.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638223",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "visit any Mod Shop in Leonida. Navigate to the Cosmetic tab then choose the Plates option to choose the background style and mount style you like.",
+     "quote": "visit any Mod Shop in Leonida. Navigate to the Cosmetic tab then choose the Plates option to choose the background style and mount style you like.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4f95d3b2fadce5e1"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This is also where you can change up the customizable liveries, decals, and plates on your car in GTA 6.",
+     "quote": "This is also where you can change up the customizable liveries, decals, and plates on your car in GTA 6.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "6169793f474a43ba"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "If the cops recognise your car, respray it at a Pay 'n' Spray or switch cars",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Respray"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+     "type": "guide",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "supports": "Vehicle Recognized The cops can recognize the vehicle you're using. How to clear: get a quick respray or find a new ride.",
+     "quote": "Vehicle Recognized The cops can recognize the vehicle you're using. How to clear: get a quick respray or find a new ride.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2d9f5577acc4a39a"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637878",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Vehicle Recognition The cops know your vehicle . Swap cars or respray your current car at a Pay 'n' Spray to avoid recognition.",
+     "quote": "Vehicle Recognition The cops know your vehicle . Swap cars or respray your current car at a Pay 'n' Spray to avoid recognition.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4da0a518c4826dfb"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can visit any Pay 'n' Spray location in GTA 6 to have your vehicle resprayed. This will remove any vehicle heat that the car has earned",
+     "quote": "You can visit any Pay 'n' Spray location in GTA 6 to have your vehicle resprayed. This will remove any vehicle heat that the car has earned",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "6169793f474a43ba"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  }
+ ]
+}

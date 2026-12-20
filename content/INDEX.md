@@ -25,6 +25,18 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
+| ? | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
+| ? | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
+| 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | - |
+| 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open any store safe | - |
+| 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
+| 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | - |
+| 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | - |
+| 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | - |
+| 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | - |
+| 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | - |
+| 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | - |
 | 2026-12-12 | external-game-awards-goty-justice | receipt only | GTA 6 Wins Game of the Year, Then Justice Drops the Score | short: XSN-LAzeXkQ |
 | 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0 |
@@ -44,7 +56,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
 | 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | - |
 | 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | es short: zapDsfFlt4s |
-| 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | - |
+| 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | es short: EAfZC3IUkDY |
 | 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
 | 2026-12-02 | gta6-ps5-ssd-equivocado-es | Short | No compres el SSD equivocado para PS5 | es short: 6HlIW0v_ZnI |
 | 2026-12-02 | gta6-primera-persona-es | Short | GTA 6 en primera persona: lo que sí se puede | - |

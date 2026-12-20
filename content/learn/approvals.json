@@ -15879,5 +15879,155 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "c2813a6a77a09afe7e8e080cc860c85e105b386b22fb5a06117c2cb841e6957c"
+ },
+ "gta6-whistle-how:short:youtube-en": {
+  "slug": "gta6-whistle-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 11:44 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-20 11:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
+  "video": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
+  "duration": 25.3,
+  "spec_hash": "521ecc7043b4b05dfa63a919815c99c3be6361877b370cc4056a296081ae9bd1",
+  "evaluated_at": "2026-12-20 11:59 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "8029d7c68dc91f71ce868c6d8f190358ac4e124b12a76ab8b319f9cda2cda0ab"
+ },
+ "gta6-advanced-tracker-remove:short:youtube-en": {
+  "slug": "gta6-advanced-tracker-remove",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 11:48 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:48 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 how to remove the Advanced Tracker 🚨 #GTA6 #Shorts",
+  "video": "output/gta6-advanced-tracker-remove/gta6-advanced-tracker-remove-short.mp4",
+  "duration": 23.1,
+  "spec_hash": "187e76a4ebacfce8efd73f18f6696cfda74e13ff0bca78fc874de0c9f5926d42",
+  "evaluated_at": "2026-12-20 11:48 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98"
+ },
+ "gta6-swap-plates-how:short:youtube-en": {
+  "slug": "gta6-swap-plates-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 11:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to swap plates (first one free) 🚘 #GTA6 #Shorts",
+  "video": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
+  "duration": 24.5,
+  "spec_hash": "22c329624b3115e9092d6e8dc7716b1f6dac3dde17afb8fe658977ca8f958f9a",
+  "evaluated_at": "2026-12-20 11:57 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "103d1a4cc793d5da48edbdc24b2903e283cfebab02de2d3001808ea7bba39b19"
  }
 }

@@ -1918,6 +1918,183 @@
     "replaced": null,
     "at": "2026-12-20T07:29:12-05:00"
    }
+  },
+  "gta6-whistle-how:en": {
+   "slug": "gta6-whistle-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:whistle",
+   "registered": "2026-12-20T11:59:52-05:00",
+   "episode_sha256": "40c3eff35aef88a6858a2a1028b595f2aadcaa352120b15660ace67ac1d765ae",
+   "episode_content_sha256": "8092ffde69b5419ece4734b04360a0ba1e6951856bab27c0891953cce753ed99",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/640145",
+     "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "https://www.vice.com/en/article/how-to-whistle-in-gta-6/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ]
+    },
+    "frames_checked": "main chat: check.jpg + sampled frames read Dec 20 (no people/weapons; caption overlap on the Guards-only card fixed)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-03.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+   },
+   "artifact": {
+    "path": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
+    "bytes": 8787688,
+    "sha256": "8029d7c68dc91f71ce868c6d8f190358ac4e124b12a76ab8b319f9cda2cda0ab",
+    "duration_s": 25.28,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
+    "python -m studio.make_video episodes/gta6-whistle-how.json --short",
+    "python -m studio.reserve verify gta6-whistle-how --lang en"
+   ]
+  },
+  "gta6-advanced-tracker-remove:en": {
+   "slug": "gta6-advanced-tracker-remove",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:remove advanced tracker",
+   "registered": "2026-12-20T11:48:03-05:00",
+   "episode_sha256": "c669e964926f8f4b4e216c4726ecd29afb70db1253d25ba4e4e03a74c00fea48",
+   "episode_content_sha256": "5e1947c5948198c41cd12cb26fe95078d39b2b9d77e4df4927fb0082908d9278",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638109",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+     "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+     "https://www.vice.com/en/article/gta-6-how-to-register-a-car/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ]
+    },
+    "frames_checked": "main chat: check.jpg + first frame read Dec 20 (car photos only, no people/weapons, source line readable)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-grotti-cheetah-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+   },
+   "artifact": {
+    "path": "output/gta6-advanced-tracker-remove/gta6-advanced-tracker-remove-short.mp4",
+    "bytes": 8345511,
+    "sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98",
+    "duration_s": 23.07,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-advanced-tracker-remove.json",
+    "python -m studio.make_video episodes/gta6-advanced-tracker-remove.json --short",
+    "python -m studio.reserve verify gta6-advanced-tracker-remove --lang en"
+   ]
+  },
+  "gta6-swap-plates-how:en": {
+   "slug": "gta6-swap-plates-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:swap plates",
+   "registered": "2026-12-20T11:57:08-05:00",
+   "episode_sha256": "ac765f889d052037a332a876962dfc34407ddd5c7c463ebe149d40dc4f7def22",
+   "episode_content_sha256": "8955b58369c269a7143b15a6fd53a8395ca99abf9f1ed2f0fdc3cc0f0c80375a",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637878",
+     "https://game8.co/games/GTA-6/archives/638109",
+     "https://game8.co/games/GTA-6/archives/638223",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/",
+     "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+     "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "https://www.vice.com/en/article/gta-6-how-to-register-a-car/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ]
+    },
+    "frames_checked": "main chat: check.jpg + 5 sampled frames read Dec 20 (no people/weapons after background swaps; Chapter 3 card recolored for contrast)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-grotti-cheetah-02.jpg",
+     "media/official/car-grotti-cheetah-03.jpg",
+     "media/official/port-gellhorn-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+   },
+   "artifact": {
+    "path": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
+    "bytes": 6660435,
+    "sha256": "103d1a4cc793d5da48edbdc24b2903e283cfebab02de2d3001808ea7bba39b19",
+    "duration_s": 24.48,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-swap-plates-how.json",
+    "python -m studio.make_video episodes/gta6-swap-plates-how.json --short",
+    "python -m studio.reserve verify gta6-swap-plates-how --lang en"
+   ]
   }
  }
 }

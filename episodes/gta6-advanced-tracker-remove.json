@@ -1,0 +1,505 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 how to remove the Advanced Tracker",
+ "slug": "gta6-advanced-tracker-remove",
+ "first_frame": "list card 'REMOVE IT': wait for Chapter 4 / any Pay 'n' Spray / Services > Register, on an official car photo",
+ "short_title": "GTA 6 how to remove the Advanced Tracker 🚨 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to remove the Advanced Tracker 🚨 #GTA6 #Shorts",
+  "GTA 6 Advanced Tracker: how to remove it #GTA6 #Shorts",
+  "GTA 6 how to unlock Advanced Tracker removal #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 how to remove the Advanced Tracker: you can't before Chapter 4. Until then, keep your speed up, because slowing down sends your location to the cops. In Chapter 4 guides say a phone call unlocks it (they differ on the exact step before the call). Then any Pay 'n' Spray removes it: Services > Register, pay the fee. Scan the car with the WAiNK app first to see the tracker type and the fee.\n\nSources: VICE, GamesRadar+, GTA Base, PowerPyx, Shacknews, Game8 (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Got a tracked car waiting? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 advanced tracker",
+  "GTA 6 remove advanced tracker",
+  "GTA 6 how to remove tracker",
+  "GTA 6 Pay n Spray",
+  "GTA 6 register car",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:remove advanced tracker",
+ "facts_note": "Dec 20 research (VICE, GamesRadar+, GTA Base, PowerPyx, Shacknews, Game8; quotes machine-checked). Answers ONLY the removal question, unlike the Dec 3 Short gta6-keep-stolen-car and the Dec 13 long guide gta6-advanced-tracker-guide. Conflict stated, not resolved: the exact Chapter 4 step (Mamba GT delivery + call per VICE/PowerPyx/Shacknews/GamesRadar; '15 wishlist cars' per Game8). Left out: post-Chapter-2 mission and character names (spoiler rule), removal glitches, prices.",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+  "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+  "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+  "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+  "https://game8.co/games/GTA-6/archives/638109"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "REMOVE IT",
+   "text": "GTA 6's Advanced Tracker comes off at any Pay 'n' Spray, from Chapter 4.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "WAIT FOR CHAPTER 4"
+     ],
+     [
+      "2",
+      "ANY PAY 'N' SPRAY"
+     ],
+     [
+      "3",
+      "SERVICES → REGISTER"
+     ]
+    ],
+    "good": [
+     "ANY PAY 'N' SPRAY"
+    ],
+    "bg": "photo:media/official/car-grotti-cheetah-01.jpg",
+    "src": "VICE · GamesRadar+ · GTA Base · PowerPyx"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "UNTIL THEN",
+   "text": "Until then, keep your speed up: slow down, and it pings the cops.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "UNTIL THEN",
+     "KEEP YOUR SPEED UP"
+    ],
+    "pink": [
+     "KEEP YOUR SPEED UP"
+    ],
+    "seed": 921,
+    "sub": "slow down = the cops get your location"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHAPTER 4",
+   "text": "In Chapter 4, guides say a phone call unlocks it; they differ on the exact step.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 4",
+     "WAIT FOR THE CALL"
+    ],
+    "pink": [
+     "WAIT FOR THE CALL"
+    ],
+    "seed": 922,
+    "sub": "guides say so · they differ on the exact step"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "PAY 'N' SPRAY",
+   "text": "Then drive to any Pay 'n' Spray, pick Services, Register, and pay the fee.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANY PAY 'N' SPRAY",
+     "SERVICES → REGISTER"
+    ],
+    "pink": [
+     "SERVICES → REGISTER"
+    ],
+    "seed": 923,
+    "sub": "pay the fee · the tracker is gone"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHECK THE FEE",
+   "text": "Scan it with WAiNK first to see the fee.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCAN IT",
+     "WITH WAiNK"
+    ],
+    "pink": [
+     "WITH WAiNK"
+    ],
+    "seed": 924,
+    "sub": "tracker type + registration fee"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Got one waiting? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT ONE WAITING?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Once unlocked, any Pay 'n' Spray removes the Advanced Tracker: Services > Register and pay the fee",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pay 'n' Spray",
+    "Register"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Select Services → Register and pay the fee to remove the tracker and make the car yours.",
+     "quote": "Select Services → Register and pay the fee to remove the tracker and make the car yours.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "cars with advanced trackers can be brought to any Pay 'n' Spray workshop in Leonida and either sold for money or registered to become your personal vehicle",
+     "quote": "cars with advanced trackers can be brought to any Pay 'n' Spray workshop in Leonida and either sold for money or registered to become your personal vehicle",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8ffc50ab2715fa54"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "After completing this mission, Randy calls you and lets you register Advanced Tracker Cars at any Pay ‘n’ Spray.",
+     "quote": "After completing this mission, Randy calls you and lets you register Advanced Tracker Cars at any Pay ‘n’ Spray.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8fd35020237a7471"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you deliver the car to Randy, wait a bit and he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers.",
+     "quote": "Once you deliver the car to Randy, wait a bit and he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "79a492ff8c17b042"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "Advanced Tracker removal is not possible until Chapter 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 4"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "you need to get Randy to agree to remove advanced trackers, and that won't happen until you reach Chapter 4",
+     "quote": "you need to get Randy to agree to remove advanced trackers, and that won't happen until you reach Chapter 4",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8ffc50ab2715fa54"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "you'll have to be patient and reach Chapter 4 of the main story",
+     "quote": "you'll have to be patient and reach Chapter 4 of the main story",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "f2d962b5b3c6c6ac"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Advanced Tracker Pay ’n’ Spray Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "quote": "Advanced Tracker Pay ’n’ Spray Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4. This feature becomes available after you deliver 15 total wishlist cars to Randy",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "604b187175b8c62f"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "An Advanced Tracker sends your location to the cops when you slow down; keeping your speed up stops it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "speed up",
+    "pings the cops"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Slow down for too long and the tracker will give the police your exact location.",
+     "quote": "Slow down for too long and the tracker will give the police your exact location.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "f565e0671ac23977"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Advanced Trackers are more troublesome in that they ping the cops as soon as your car slows down to a certain speed for a few seconds",
+     "quote": "Advanced Trackers are more troublesome in that they ping the cops as soon as your car slows down to a certain speed for a few seconds",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "f2d962b5b3c6c6ac"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Driving fast will prevent the tracker from transmitting your location.",
+     "quote": "Driving fast will prevent the tracker from transmitting your location.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "79a492ff8c17b042"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  },
+  {
+   "claim": "Guides say a phone call in Chapter 4 unlocks Advanced Tracker removal; they differ on the exact step before it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "phone call"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "After completing this mission, Randy calls you and lets you register Advanced Tracker Cars at any Pay ‘n’ Spray.",
+     "quote": "After completing this mission, Randy calls you and lets you register Advanced Tracker Cars at any Pay ‘n’ Spray.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8fd35020237a7471"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you deliver the car to Randy, wait a bit and he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers.",
+     "quote": "Once you deliver the car to Randy, wait a bit and he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "79a492ff8c17b042"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Advanced Tracker Pay ’n’ Spray Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "quote": "Advanced Tracker Pay ’n’ Spray Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    }
+   ],
+   "limitations": "The step before the call is disputed (Mamba GT delivery vs 15 wishlist cars); the script names neither."
+  },
+  {
+   "claim": "A WAiNK scan shows the tracker type and the registration fee",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "WAiNK"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "The scan shows the tracker type and what it costs to register the vehicle.",
+     "quote": "The scan shows the tracker type and what it costs to register the vehicle.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can check the exact registration cost for any car directly through your WAiNK app.",
+     "quote": "You can check the exact registration cost for any car directly through your WAiNK app.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "604b187175b8c62f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You can do this using WAiNK , an in-game app that allows you to check a vehicle's tracker status.",
+     "quote": "You can do this using WAiNK , an in-game app that allows you to check a vehicle's tracker status.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "b75d2169f4484a94"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 11 pages, read Dec 20); not tested by us; no patch version stated."
+  }
+ ]
+}
