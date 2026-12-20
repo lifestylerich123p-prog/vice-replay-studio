@@ -29,14 +29,14 @@ Read this first instead of searching the repo.
 | 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0 |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
-| 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | - |
+| 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | es short: W-UrZVaDJeg |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | - |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
 | 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | main: 8r0zwaZrGd4 |
-| 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | - |
+| 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | short: Vdiky02PsqY, es short: xI_hc5yorkc |
 | 2026-12-07 | gta6-bank-vault-how | Short | GTA 6 How to Open a Bank Vault | short: EvXCsH-n8vc, es short: RkxLHrUxR5U |
 | 2026-12-02 | gta6-xbox-storage-know-first | Short | Buying Xbox storage? Know this first | - |
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | es short: WlCkBs74y9g |
@@ -132,7 +132,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-ibai-cero-espectadores-es | Short | Ibai y el streamer de GTA 6 con cero espectadores | es short: cr78tg_xvmw |
 | 2026-11-24 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | short: sZvpH1td1jU, es short: tPMFnWPspqQ |
 | 2026-11-24 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
-| 2026-11-24 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | - |
+| 2026-11-24 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | short: zSjPq5V0zuA |
 | 2026-11-24 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | short: JnPmmVmyqgo |
 | 2026-11-24 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
 | 2026-11-24 | gta6-cops-remember | Short | GTA 6 Cops Remember Your Outfit: How to Lose Them | short: h9gMGI8gUiU |
