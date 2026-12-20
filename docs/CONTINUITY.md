@@ -279,3 +279,25 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   extremo norte"), military and barber Shorts re-rendered here, vice publish 0 blockers. 4 legacy Amazon links removed
   from public YouTube comments (`studio.comments clean`). White fox (Dec 2 8 AM) still HELD for the 1 PM run.
 
+* **Dec 20 (main chat, owner "VICE REPLAY — DECEMBER 20 DIRECTIVE", decision dec20-ops-directive)**, verified results:
+  - Automation: 5:13 AM helper + 12:41 PM footage intake run through Jan 31, 2027 (a one-shot task disables both Feb 1);
+    `schedule place --free-only` never moves a booking; upload-worker and stale-checkout guards from earlier today kept.
+  - Dec 22-26 coverage: EN 10/10 slots booked (new map Shorts #28 secret radio posters Dec 24 6 PM, #29 Moses' Sultan
+    Dec 25 6 PM, #30 gyms Dec 26 8 AM, #31 store safe codes Dec 26 6 PM; route-card Jugular #26 Dec 23 8 AM and Toros
+    #27 Dec 24 8 AM). ES 8/10 (numbered "Lugar" #47 Jugular Dec 24 7 PM, #48 Toros Dec 25 7 PM); ES Dec 26 12:30 PM +
+    7 PM left to the Spanish director's run. Every new Short: claims ledger no blockers, quotes machine-checked, frames
+    read, `studio.vice publish` 0 blockers, ES pronounce_check --whisper pass. Gate approval happens at the nightly fact
+    re-check inside the 2-day window (NEEDS_REVIEW until then is expected).
+  - Garage Short (gta6-garage-locations) NOT booked: 3 quotes no longer found, and its description claimed map pins
+    that don't exist; needs re-research.
+  - Long-form "GTA 6 Rare Car Locations: Thrax, Toros and Jugular" booked Dec 26 7:00 AM (queue item main): review 1
+    FAIL (4 must-fix, all fixed), review 2 FAIL only on the counted link not yet live; record in
+    docs/LONGFORM-GUIDE-RARE-CARS.md. New gate check: a long video's /v/ link must be on the site's pushed main branch.
+  - Interactive map: 4 new car pins (Jugular, gold Toros, Randy's Thrax, Node's Thrax), 56 pins.
+  - Fixes with tests + lessons: failed quote checks never count as inspected (L-missing-quote-counted-dec20); the
+    unpushed-link gate (L-longform-link-unpushed-dec20); no duplicate not-affiliated line in Short descriptions; long
+    guides get counted /v/ pages; the uploader adds no second guide link next to the video's own counted link.
+  - Reserves: EN 3 / ES 1 eligible (EN backup-usb + clips-to-phone and ES clips-to-phone restored, identical
+    artifacts); BELOW the 7/7 minimum. Note: `studio.reserve restore` defaults to `--lang es`.
+  - Instagram: 3 posts today (DhKzAx8h1nX, DhK6T95AYLw, DhLBnMVTAoY); the rest wait for YouTube to report public.
+  - Take-Two: permission PENDING; follow-up saved as an UNSENT Gmail draft for the owner's review.

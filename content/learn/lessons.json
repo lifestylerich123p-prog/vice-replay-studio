@@ -1688,6 +1688,30 @@
    "measurement": "studio.sources shows 'inspected' counts that match the FOUND lines of studio.sourcecheck; no gate-approved claim rests on a quote_verified false source.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-longform-link-unpushed-dec20",
+   "date": "2026-12-20",
+   "areas": [
+    "publishing",
+    "website"
+   ],
+   "title": "Long video's counted link built but not pushed (404 for viewers)",
+   "what_happened": "The rare-car long guide's description and pinned comment linked https://vicereplay.com/v/gta6-rare-car-locations-guide/; the page was built locally by studio.sitelinks build but not yet released, so the live URL returned 404 (independent review 2, Dec 20). Nothing in the long-form gate checked the link.",
+   "expected": "Every link a video tells viewers to open is live before the video can publish.",
+   "evidence": "review 2 (content/learn/longform-reviews.json, SHA a5e4f175): live check 404 on /v/gta6-rare-car-locations-guide/, other /v/ pages 200; the page was untracked in the site checkout",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The long-form gate (studio.longform checks) verified the description's commercial/affiliate text but not that counted links exist on the published site; long guides weren't built by sitelinks before Dec 20 at all."
+   },
+   "correction": "sitelinks builds long guides with a site_target (utm_medium=long); the page goes out with the next site release; the review is repeated on the same file after the link is live.",
+   "prevention": {
+    "kind": "gate",
+    "ref": "tests/test_longform.py::test_counted_link_must_be_on_the_published_site"
+   },
+   "measurement": "studio.longform check blocks any long video whose vicereplay.com/v/ link isn't on the site's origin/main; count of long videos published with a 404 link (target 0)",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

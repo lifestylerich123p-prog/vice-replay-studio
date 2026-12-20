@@ -31,6 +31,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -88,6 +89,28 @@ def final_description(ep, desc, es_channel=True, root=None):
     if es_channel and "vicereplayes" not in desc.lower():
         desc = desc.rstrip() + "\n🇪🇸 En español: https://www.youtube.com/@vicereplayes"
     return desc
+
+
+V_LINK = re.compile(r"https?://(?:www\.)?vicereplay\.com/v/([a-z0-9-]+)/?")
+
+
+def unpublished_links(text, site=None):
+    """Dec 20 (review 2 of the rare-car guide: the description's counted link was built but never pushed, a 404 on the
+    live site): every vicereplay.com/v/<x>/ link a long video sends must be a page on the site's pushed main branch.
+    Returns (missing, note): the paths not on origin/main, and a note when the site checkout can't be checked."""
+    import subprocess
+    site = Path(site or os.environ.get("VICEREPLAY_SITE") or ap.ROOT.parent / "vicereplay-site")
+    paths = sorted({f"v/{m.group(1)}/index.html" for m in V_LINK.finditer(text or "")})
+    if not paths:
+        return [], None
+    if not (site / ".git").exists():
+        return [], f"site checkout {site} not found: counted links {', '.join(paths)} not verified"
+    missing = []
+    for path in paths:
+        r = subprocess.run(["git", "cat-file", "-e", f"origin/main:{path}"], cwd=site, capture_output=True)
+        if r.returncode != 0:
+            missing.append("/" + path.rsplit("/", 1)[0] + "/")
+    return missing, None
 
 
 def commercial_hits(text):
@@ -231,6 +254,13 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
         aff = affscan.gate_problem(desc, "en")
         if aff:
             block.append(aff)
+    # counted links must be live (pushed to the site's main branch), or viewers told "the link is below" get a 404
+    missing, note = unpublished_links((info.get("description") or "") + "\n" + (ep.get("pinned_comment") or ""))
+    if missing:
+        block.append(f"link: {', '.join(missing)} is not on the published site yet (build with python -m "
+                     "studio.sitelinks build, then python -m studio.release site)")
+    elif note:
+        review.append(note)
     pin_hits = commercial_hits(ep.get("pinned_comment") or "")
     if pin_hits:
         block.append(f"licensing: commercial text in the pinned comment {pin_hits[:3]}")

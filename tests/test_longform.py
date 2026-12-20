@@ -43,6 +43,8 @@ def world(tmp_path, monkeypatch):
     ap.FACTS.write_text(json.dumps({"gta6-shops": {"date": "2026-12-08", "note": "ok"}}))
     ap.TESTS.write_text(json.dumps({"passed": True, "code": ap.code_hash(), "at": NOW.isoformat()}))
     monkeypatch.setattr(ap, "_probe", lambda v: {"w": 1920, "h": 1080, "audio": True, "dur": 148.0})
+    # Dec 20: counted /v/ links must be on the pushed site (studio.longform.unpublished_links)
+    monkeypatch.setenv("VICEREPLAY_SITE", str(_site_repo(tmp_path, ["map-yt-en"])))
     monkeypatch.setattr(ap, "gate", lambda p, *a: ([], []))
     from studio import sources
     monkeypatch.setattr(sources, "evaluate", lambda e: {"claims": [], "blockers": [], "advice": []})
@@ -195,3 +197,37 @@ def test_licensing_not_cleared_without_written_answer(world):
 def test_uploader_uses_the_gate_description_builder():
     src = (ap.Path(__file__).resolve().parent.parent / "studio" / "youtube_upload.py").read_text()
     assert "longform.final_description(" in src and "longform.licensing_cleared()" in src
+
+
+def _site_repo(tmp_path, pages):
+    """A bare 'origin' + clone with the given /v/ pages pushed to main."""
+    import subprocess
+    origin, site = tmp_path / "origin.git", tmp_path / "site"
+    run = lambda *a, cwd=None: subprocess.run(list(a), cwd=cwd, check=True, capture_output=True)
+    run("git", "init", "-q", "--bare", "-b", "main", str(origin))
+    run("git", "clone", "-q", str(origin), str(site))
+    for p in pages:
+        (site / "v" / p).mkdir(parents=True)
+        (site / "v" / p / "index.html").write_text("<meta http-equiv=refresh>")
+    (site / "README").write_text("x")
+    run("git", "add", "-A", cwd=site)
+    run("git", "-c", "user.email=t@example.invalid", "-c", "user.name=t", "commit", "-qm", "x", cwd=site)
+    run("git", "push", "-q", "origin", "HEAD:main", cwd=site)
+    run("git", "fetch", "-q", "origin", cwd=site)
+    return site
+
+
+def test_counted_link_must_be_on_the_published_site(tmp_path):
+    """Dec 20 (rare-car guide review 2): a /v/ link built locally but never pushed is a 404 for viewers."""
+    site = _site_repo(tmp_path, ["gta6-live"])
+    (site / "v" / "gta6-local-only").mkdir(parents=True)
+    (site / "v" / "gta6-local-only" / "index.html").write_text("built, not pushed")
+    missing, note = lf.unpublished_links("a https://vicereplay.com/v/gta6-live/ b https://vicereplay.com/v/gta6-local-only/",
+                                         site=site)
+    assert missing == ["/v/gta6-local-only/"] and note is None
+    assert lf.unpublished_links("no counted link here", site=site) == ([], None)
+
+
+def test_counted_link_unverifiable_without_site_checkout(tmp_path):
+    missing, note = lf.unpublished_links("https://vicereplay.com/v/gta6-x/", site=tmp_path / "nowhere")
+    assert missing == [] and "not verified" in note
