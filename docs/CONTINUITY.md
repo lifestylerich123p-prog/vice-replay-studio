@@ -305,5 +305,14 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     is; ES reserves are the ES director's job. Note: `studio.reserve restore` defaults to `--lang es`.
   - Long guide: review 2 final PASS on the same file once the /v/ link was live (SHA a5e4f175); the long-form gate now
     waits only on the 2-day fact re-check before the Dec 26 7:00 AM slot.
-  - Instagram: 3 posts today (DhKzAx8h1nX, DhK6T95AYLw, DhLBnMVTAoY); the rest wait for YouTube to report public.
+  - Instagram: 4 posts today (DhKzAx8h1nX, DhK6T95AYLw, DhLBnMVTAoY, then DhLhDrGTuj9 from the 1:05 PM drain); the
+    drain stopped at the 4/4 cap, 3 Reels queued for the next run.
   - Take-Two: permission PENDING; follow-up saved as an UNSENT Gmail draft for the owner's review.
+  - Afternoon: EN reserve #8 gta6-golf-where (Leaf Links + Mount Hailes Country Club, pins on Rockstar's printed
+    course labels, added to studio/mappins.py PLACES; 2 claims, 3 sources). Its first description quoted a phrase on
+    the cut-claims list ("northeast of Lake Leonida", cut for Leaf Links): the facts test caught it; removed.
+    Reserves EN 8 / ES 1. 1:05 PM report done (affscan 0/0, sitecheck 0 problems, Windsor TikTok 1 row + Search
+    Console rows through Dec 18). Week 4 cost trial HELD (ops-focus-dec6; docs/DECEMBER-PLAN.md "Week 4 check-in");
+    `studio.usage --save` now merges with stored days (a fresh container had replaced 29 stored days with 2).
+    oppscore: safehouses EN recorded as covered by gta6-buy-houses. Next EN reserve topics in research: drift, go to
+    jail, rob a pawn shop, sell watches (recurring YouTube-suggest questions).

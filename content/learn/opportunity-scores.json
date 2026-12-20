@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T14:59",
+ "at": "2026-12-20T21:38",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -83,6 +83,24 @@
    "explore": false
   },
   {
+   "key": "jewelry-store-rob-how",
+   "lang": "es",
+   "score": 70,
+   "coverage_pct": 85,
+   "rank_value": 60,
+   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 1.0,
+    "history": 0.58,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "ocelot-jugular-where",
    "lang": "es",
    "score": 69,
@@ -137,6 +155,42 @@
    "explore": false
   },
   {
+   "key": "jewelry-store-rob-how",
+   "lang": "en",
+   "score": 68,
+   "coverage_pct": 85,
+   "rank_value": 58,
+   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 1.0,
+    "history": 0.52,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "go-to-jail",
+   "lang": "en",
+   "score": 68,
+   "coverage_pct": 85,
+   "rank_value": 58,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 1.0,
+    "history": 0.52,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "fishing-spots",
    "lang": "en",
    "score": 67,
@@ -151,6 +205,42 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-scale",
+   "lang": "en",
+   "score": 67,
+   "coverage_pct": 85,
+   "rank_value": 57,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": 0.47,
+    "freshness": 1.0,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "mask-shops",
+   "lang": "en",
+   "score": 66,
+   "coverage_pct": 85,
+   "rank_value": 56,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
+   "factors": {
+    "search": 0.38,
+    "freshness": 1.0,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -209,15 +299,33 @@
    "explore": false
   },
   {
+   "key": "mask-shops",
+   "lang": "es",
+   "score": 80,
+   "coverage_pct": 60,
+   "rank_value": 48,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "buy-jewelry",
    "lang": "es",
-   "score": 74,
-   "coverage_pct": 65,
+   "score": 57,
+   "coverage_pct": 85,
    "rank_value": 48,
    "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
@@ -229,13 +337,13 @@
   {
    "key": "map-legend-howto",
    "lang": "es",
-   "score": 72,
-   "coverage_pct": 65,
+   "score": 55,
+   "coverage_pct": 85,
    "rank_value": 47,
    "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
     "search": 0.8,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
@@ -299,15 +407,33 @@
    "explore": false
   },
   {
+   "key": "map-scale",
+   "lang": "es",
+   "score": 78,
+   "coverage_pct": 60,
+   "rank_value": 47,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "trunk-outfits",
    "lang": "en",
-   "score": 72,
-   "coverage_pct": 65,
+   "score": 55,
+   "coverage_pct": 85,
    "rank_value": 47,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
@@ -319,13 +445,13 @@
   {
    "key": "buy-jewelry",
    "lang": "en",
-   "score": 72,
-   "coverage_pct": 65,
+   "score": 55,
+   "coverage_pct": 85,
    "rank_value": 47,
    "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
@@ -371,15 +497,33 @@
    "explore": false
   },
   {
-   "key": "jewelry-store-rob-how",
+   "key": "sharks",
    "lang": "es",
-   "score": 60,
-   "coverage_pct": 65,
+   "score": 65,
+   "coverage_pct": 60,
    "rank_value": 39,
-   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
+   "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
-    "search": 0.8,
-    "freshness": null,
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "go-to-jail",
+   "lang": "es",
+   "score": 65,
+   "coverage_pct": 60,
+   "rank_value": 39,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
     "history": 0.58,
     "usefulness": 0.5,
     "competition": null,
@@ -409,13 +553,13 @@
   {
    "key": "trunk-outfits",
    "lang": "es",
-   "score": 58,
-   "coverage_pct": 65,
+   "score": 45,
+   "coverage_pct": 85,
    "rank_value": 38,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": 0.39,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
@@ -443,24 +587,6 @@
    "explore": false
   },
   {
-   "key": "jewelry-store-rob-how",
-   "lang": "en",
-   "score": 58,
-   "coverage_pct": 65,
-   "rank_value": 38,
-   "gate": "COVERED by gta6-sell-jewelry-where (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "drift-how",
    "lang": "en",
    "score": 45,
@@ -479,33 +605,15 @@
    "explore": false
   },
   {
-   "key": "go-to-jail",
-   "lang": "en",
-   "score": 58,
-   "coverage_pct": 65,
-   "rank_value": 38,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": 0.8,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "named-car-locations",
    "lang": "en",
-   "score": 58,
-   "coverage_pct": 65,
+   "score": 45,
+   "coverage_pct": 85,
    "rank_value": 38,
    "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.52,
     "usefulness": 0.5,
     "competition": null,
@@ -515,17 +623,35 @@
    "explore": false
   },
   {
-   "key": "map-scale",
+   "key": "map-legend-howto",
    "lang": "en",
-   "score": 57,
-   "coverage_pct": 65,
+   "score": 43,
+   "coverage_pct": 85,
    "rank_value": 37,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
-    "search": 0.47,
-    "freshness": null,
+    "search": 0.45,
+    "freshness": 0.0,
     "history": 0.52,
     "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "en",
+   "score": 62,
+   "coverage_pct": 60,
+   "rank_value": 37,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.42,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -543,42 +669,6 @@
     "search": null,
     "freshness": 0.4,
     "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "map-legend-howto",
-   "lang": "en",
-   "score": 56,
-   "coverage_pct": 65,
-   "rank_value": 36,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": 0.45,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "mask-shops",
-   "lang": "en",
-   "score": 56,
-   "coverage_pct": 65,
-   "rank_value": 36,
-   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
-   "factors": {
-    "search": 0.38,
-    "freshness": null,
-    "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -605,6 +695,24 @@
    "explore": false
   },
   {
+   "key": "rare-outfits",
+   "lang": "es",
+   "score": 50,
+   "coverage_pct": 60,
+   "rank_value": 30,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "magazine-styles",
    "lang": "es",
    "score": 50,
@@ -623,12 +731,48 @@
    "explore": false
   },
   {
+   "key": "rare-outfits",
+   "lang": "en",
+   "score": 48,
+   "coverage_pct": 60,
+   "rank_value": 29,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "garages",
    "lang": "es",
    "score": 48,
    "coverage_pct": 60,
    "rank_value": 29,
    "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "tallaloko-knife",
+   "lang": "es",
+   "score": 48,
+   "coverage_pct": 60,
+   "rank_value": 29,
+   "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
     "freshness": 0.1,
@@ -659,20 +803,20 @@
    "explore": false
   },
   {
-   "key": "rare-outfits",
-   "lang": "es",
-   "score": 70,
-   "coverage_pct": 40,
+   "key": "tallaloko-knife",
+   "lang": "en",
+   "score": 46,
+   "coverage_pct": 60,
    "rank_value": 28,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
-    "freshness": null,
-    "history": 0.58,
+    "freshness": 0.1,
+    "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
-    "monetization": 0.3
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -687,42 +831,6 @@
     "search": null,
     "freshness": 0.0,
     "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "mask-shops",
-   "lang": "es",
-   "score": 70,
-   "coverage_pct": 40,
-   "rank_value": 28,
-   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "rare-outfits",
-   "lang": "en",
-   "score": 67,
-   "coverage_pct": 40,
-   "rank_value": 27,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -755,42 +863,6 @@
    "coverage_pct": 60,
    "rank_value": 26,
    "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-scale",
-   "lang": "es",
-   "score": 66,
-   "coverage_pct": 40,
-   "rank_value": 26,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "tallaloko-knife",
-   "lang": "es",
-   "score": 44,
-   "coverage_pct": 60,
-   "rank_value": 26,
-   "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
     "freshness": 0.0,
@@ -832,42 +904,6 @@
     "freshness": 0.0,
     "history": 0.52,
     "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "tallaloko-knife",
-   "lang": "en",
-   "score": 42,
-   "coverage_pct": 60,
-   "rank_value": 25,
-   "gate": "RESEARCH_REQUIRED (status research)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 40,
-   "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.5,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -1271,33 +1307,15 @@
    "explore": false
   },
   {
-   "key": "go-to-jail",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 40,
-   "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.58,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "named-car-locations",
    "lang": "es",
-   "score": 48,
-   "coverage_pct": 40,
+   "score": 32,
+   "coverage_pct": 60,
    "rank_value": 19,
    "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.58,
     "usefulness": 0.5,
     "competition": null,
@@ -2290,24 +2308,6 @@
     "freshness": null,
     "history": 0.52,
     "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "en",
-   "score": 43,
-   "coverage_pct": 40,
-   "rank_value": 17,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.42,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
