@@ -1130,14 +1130,14 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": null,
-   "registered": "2026-12-07T22:39:48-05:00",
-   "episode_sha256": "f5125eaead11c6137a2f20b1afbdf5df685d99a13d40695f6d965234a7446ecb",
+   "registered": "2026-12-20T07:08:53-05:00",
+   "episode_sha256": "6a3ede49b7c1c264977113401eb73bebd475a05a45efbb62c33a93cf820a2b6a",
    "claims": {
     "n": 7,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-07"
+     "2026-12-20"
     ],
     "evidence_urls": [
      "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
@@ -1145,22 +1145,20 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-07",
-    "factcheck_note": "re-checked Dec 8: PlayStation Support extended-storage pages en-us + es-mx (14/14 quotes machine-verified)",
+    "factcheck_date": "2026-12-20",
+    "factcheck_note": "Dec 20 ops worker: PlayStation official support page ps5-extended-storage (EN+ES) read directly, 14/14 quotes found, official",
     "last_evaluate": {
-     "state": "NEEDS_REVIEW",
+     "state": "AUTO_APPROVED",
      "blockers": [],
-     "reviews": [
-      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
-     ]
+     "reviews": []
     },
-    "frames_checked": "main chat Dec 8: 9-frame contact sheet, diagrams verified on the first render; re-render changed only the opening narration (statement hook); 1080x1920 + AAC probed"
+    "frames_checked": "main chat Dec 20: 7-frame sheet, captions readable, headlines unclipped, no black/frozen frames"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+    "code_hash": "df89016827ac4deb186d262e66ade8705772b3b4316fc4882defd2b4a708aad1"
    },
    "artifact": {
     "path": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",

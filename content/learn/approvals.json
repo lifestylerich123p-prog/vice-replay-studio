@@ -13879,7 +13879,7 @@
   "slug": "gta6-ps5-usb-make-room",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-07 22:23 ET",
@@ -13910,21 +13910,55 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "already 2 auto-published Shorts on 2026-12-20 (max 2)"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 07:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "8:00 AM"
+   "2026-12-22",
+   "6:00 PM"
   ],
   "title": "How to move PS5 games to USB to make room for GTA 6",
   "video": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",
   "duration": 29.5,
-  "spec_hash": "453a11a727cb152834d9f0282587633d56ae5a5e29016bc0c5fc5fe32c545551",
-  "evaluated_at": "2026-12-07 22:38 ET",
+  "spec_hash": "cd68efc8b06f32bfc5e1287753fe6951e6ac8703b8dd9ae88745f78c040a8d48",
+  "evaluated_at": "2026-12-20 07:08 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "title: 'How to move PS5 games to USB to make room for GTA 6' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
