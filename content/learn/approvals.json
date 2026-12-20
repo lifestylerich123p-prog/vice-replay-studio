@@ -14426,7 +14426,7 @@
   "slug": "gta6-ps5-clips-to-phone",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-07 22:39 ET",
@@ -14445,21 +14445,55 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 11:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "12:30 PM"
+   "2026-12-22",
+   "7:00 PM"
   ],
   "title": "Cómo pasar clips de GTA 6 de la PS5 al celular 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-  "duration": 31.8,
-  "spec_hash": "5dcadd3aa55dfda86282b401a4188a7125d39661401d977fff4d687644f43780",
-  "evaluated_at": "2026-12-07 22:39 ET",
+  "duration": 32.1,
+  "spec_hash": "d5237815079a5fb8ee5860439abd1feb63555fd7a1b27ad1b552ad3f6f7774d4",
+  "evaluated_at": "2026-12-20 11:44 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "title: 'How to get GTA 6 clips from PS5 to your phone 📱' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
@@ -14467,7 +14501,7 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "7e8190a62e71c62cc0099d7c80c3afb4e5ade95b03a4cc9bffefe7482c4dd1ff"
+  "video_sha256": "863330e35a93efd4d349265c17330f87371f9b7abea4fa482ab928c5aacabb34"
  },
  "gta6-ps5-screenshot:short:youtube-es": {
   "slug": "gta6-ps5-screenshot",
