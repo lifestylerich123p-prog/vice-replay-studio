@@ -117,3 +117,15 @@ class SwapTests(unittest.TestCase):
         old = [{"at": "2026-11-10T10:00", "lang": "en", "swap": [{"slug": "aa-guide"}, {"slug": "y"}]}]
         schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
                       store={}, write=False, now=now, log=old)
+
+
+def test_free_only_never_moves_a_booking():
+    """Dec 20 (owner: "protect all existing bookings"): --free-only takes the first EMPTY slot even when an earlier
+    booked item would normally make way (here the over-target, unproduced secret-x on day 3)."""
+    items = full(5)
+    items[5]["slug"] = "secret-x"   # day 3, 6 PM: movable without free_only (see the test above)
+    qq = q(*items)
+    r = run(qq, "tut", {"tut": "map_tutorial", "secret-x": "secrets"}, within=7, free_only=True)
+    assert r["moved"] is None
+    assert r["placed"]["en"] == [(NOW.date() + dt.timedelta(days=6)).isoformat(), "8:00 AM"]
+    assert next(i for i in qq["items"] if i["slug"] == "secret-x")["en"] == items[5]["en"]

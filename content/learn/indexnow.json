@@ -11,14 +11,20 @@
    "urls": 1,
    "status": 200,
    "meaning": "accepted"
+  },
+  {
+   "at": "2026-12-20T13:38:30+00:00",
+   "urls": 14,
+   "status": 200,
+   "meaning": "accepted"
   }
  ],
  "sent": {
-  "https://vicereplay.com/": "2026-12-08",
-  "https://vicereplay.com/guides/": "2026-12-08",
-  "https://vicereplay.com/es/guias/": "2026-12-08",
+  "https://vicereplay.com/": "2026-12-20",
+  "https://vicereplay.com/guides/": "2026-12-20",
+  "https://vicereplay.com/es/guias/": "2026-12-20",
   "https://vicereplay.com/gear/": "2026-12-08",
-  "https://vicereplay.com/links/": "2026-12-08",
+  "https://vicereplay.com/links/": "2026-12-20",
   "https://vicereplay.com/contact/": "2026-11-18",
   "https://vicereplay.com/privacy/": "2026-12-08",
   "https://vicereplay.com/es/privacidad/": "2026-12-08",
@@ -40,7 +46,7 @@
   "https://vicereplay.com/guides/gta-6-xbox-storage-size/": "2026-11-30",
   "https://vicereplay.com/guides/gta-6-atm-robbery/": "2026-11-25",
   "https://vicereplay.com/guides/gta-6-criminal-profile/": "2026-11-24",
-  "https://vicereplay.com/guides/gta-6-deals/": "2026-12-06",
+  "https://vicereplay.com/guides/gta-6-deals/": "2026-12-20",
   "https://vicereplay.com/guides/gta-6-easter-eggs/": "2026-11-26",
   "https://vicereplay.com/guides/gta-6-hacker-sentence/": "2026-11-24",
   "https://vicereplay.com/guides/gta-6-how-to/": "2026-11-24",
@@ -89,7 +95,7 @@
   "https://vicereplay.com/es/guias/gta-6-online-cuando-sale/": "2026-11-24",
   "https://vicereplay.com/es/guias/gta-6-records-streaming/": "2026-11-24",
   "https://vicereplay.com/es/guias/mapa-gta-6/": "2026-11-30",
-  "https://vicereplay.com/es/guias/ofertas-gta-6/": "2026-12-06",
+  "https://vicereplay.com/es/guias/ofertas-gta-6/": "2026-12-20",
   "https://vicereplay.com/es/guias/perfil-criminal-gta-6/": "2026-11-24",
   "https://vicereplay.com/es/guias/precio-gta-6/": "2026-11-30",
   "https://vicereplay.com/es/guias/secretos-gta-6/": "2026-11-26",
@@ -108,11 +114,13 @@
   "https://vicereplay.com/es/guias/hora-de-lanzamiento-gta-6/": "2026-11-24",
   "https://vicereplay.com/es/guias/gta-6-pc/": "2026-11-26",
   "https://vicereplay.com/es/guias/gta-6-lanzamiento-en-vivo/": "2026-12-07",
-  "https://vicereplay.com/map/places/": "2026-12-08",
-  "https://vicereplay.com/es/mapa/lugares/": "2026-12-08",
-  "https://vicereplay.com/map/wildlife/": "2026-12-08",
-  "https://vicereplay.com/es/mapa/fauna/": "2026-12-08",
-  "https://vicereplay.com/map/mod-shops/": "2026-12-08",
-  "https://vicereplay.com/es/mapa/talleres-de-tuneo/": "2026-12-08"
+  "https://vicereplay.com/map/places/": "2026-12-20",
+  "https://vicereplay.com/es/mapa/lugares/": "2026-12-20",
+  "https://vicereplay.com/map/wildlife/": "2026-12-20",
+  "https://vicereplay.com/es/mapa/fauna/": "2026-12-20",
+  "https://vicereplay.com/map/mod-shops/": "2026-12-20",
+  "https://vicereplay.com/es/mapa/talleres-de-tuneo/": "2026-12-20",
+  "https://vicereplay.com/map/vehicles/": "2026-12-20",
+  "https://vicereplay.com/es/mapa/vehiculos/": "2026-12-20"
  }
 }

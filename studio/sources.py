@@ -71,6 +71,11 @@ def _seen(e):
     their status. A typed "checked": "direct" without the quote doesn't count."""
     if e.get("checked") not in INSPECTED:
         return False
+    if e.get("quote_verified") is False:
+        # Dec 20 (lesson L-missing-quote-counted-dec20): studio.sourcecheck looked and did NOT find the quote (page
+        # changed, or bot-protected). Records without an "accessed" date (evidence copied from an audit) used to keep
+        # counting as inspected; a failed machine check now always disqualifies the source until it's found again.
+        return False
     if e.get("support") in ("partial", "context", "contradicts"):
         return False  # owner Dec 1 phase 2: a quote found on the page must also STATE the claim (semantic audit)
     if e.get("checked") == "direct" and (e.get("accessed") or "") >= PROOF_SINCE and e.get("type") not in ("first-party",):

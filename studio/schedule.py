@@ -3,6 +3,7 @@ Allow the scheduling engine to move weaker, unproduced concepts when a verified 
 with videos that are already publicly scheduled without a documented reason").
 
     python -m studio.schedule place <slug> --lang en|es [--within 14] [--priority timely|followup|evergreen|experiment]
+        [--free-only]   # Dec 20: take the first EMPTY slot only, never move an existing booking
     python -m studio.schedule swap <slug_a> <slug_b> --lang en|es --kind <why-now> --evidence "..." --why "..."
         # exchange two unpublished slots; max 2 per language per 7 days, one move per item per week; logged
 
@@ -66,7 +67,7 @@ def category_of(slug):
 
 
 def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None, uploaded=None, store=None,
-          shares=None, targets=None, write=True):
+          shares=None, targets=None, write=True, free_only=False):
     now = now or dt.datetime.now(approvals.ET)
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     uploaded = uploaded if uploaded is not None else _registry(lang)
@@ -92,7 +93,8 @@ def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None
             if other is None:
                 item[lang] = [day, t]
                 return _done(q, item, None, write)
-            if not movable(other, lang, uploaded, store):
+            if free_only or not movable(other, lang, uploaded, store):
+                # free_only (owner Dec 20 "protect all existing bookings"): take an empty slot, never move a booking
                 continue
             o_cat, o_pri = category_of(other["slug"]), PRIORITY.get(other.get("priority", "evergreen"), 3)
             over = shares.get(o_cat, 0) > targets.get(o_cat, 0)
@@ -227,6 +229,7 @@ def main(argv=None):
     p.add_argument("slug")
     p.add_argument("--lang", choices=("en", "es"), default="en")
     p.add_argument("--priority", choices=list(PRIORITY), default="evergreen")
+    p.add_argument("--free-only", action="store_true", help="only an empty slot: never move an existing booking")
     p.add_argument("--within", type=int, default=14)
     a = ap.parse_args(argv)
     if a.cmd in ("swap", "place"):   # owner Dec 20: never book from a checkout behind GitHub main (studio/publock.py)
@@ -238,7 +241,7 @@ def main(argv=None):
             print(f"{m['slug']} ({a.lang}): {m['from'][0]} {m['from'][1]} -> {m['to'][0]} {m['to'][1]}")
         print(f"logged in {LOG.relative_to(ROOT)}: {e['why']}")
         return
-    r = place(a.slug, a.lang, a.priority, a.within)
+    r = place(a.slug, a.lang, a.priority, a.within, free_only=a.free_only)
     print(f"{a.slug} -> {a.lang} {r['placed'][a.lang]}")
     if r["moved"]:
         print(f"moved {r['moved']['slug']} -> {r['moved'][a.lang]} ({r['moved']['moved_by']})")

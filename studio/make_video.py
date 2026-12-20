@@ -1209,8 +1209,11 @@ def main():
             # cross-promotion (Nov 22): every English Short points Spanish speakers to the sister channel
             lines += ["🇺🇸 Vice Replay in English: https://www.youtube.com/@ViceReplayTV-q8s" if a.es else
                       "🇪🇸 Vice Replay en Español: https://www.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ", ""]
-            lines += ["Vice Replay es un canal de fans, no afiliado con Rockstar Games." if a.es else
-                      "Vice Replay is a fan channel, not affiliated with Rockstar Games.", "", tags]
+            body = (sh.get("description") or "").lower()
+            if not ("no afiliado" in body if a.es else "not affiliated" in body):  # Dec 20: never say it twice
+                lines += ["Vice Replay es un canal de fans, no afiliado con Rockstar Games." if a.es else
+                          "Vice Replay is a fan channel, not affiliated with Rockstar Games.", ""]
+            lines += [tags]
             (out_dir / f"{name}.txt").write_text("\n".join(lines))
             if a.meta_only:
                 renderdeps.write_package(final, ep_disk, item_key, lang)

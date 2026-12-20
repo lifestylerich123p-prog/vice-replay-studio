@@ -1664,6 +1664,30 @@
    "measurement": "No 401 'API keys are not supported' in signed-in YouTube calls",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-missing-quote-counted-dec20",
+   "date": "2026-12-20",
+   "areas": [
+    "research",
+    "publishing"
+   ],
+   "title": "A quote the checker could not find still counted as an inspected source",
+   "what_happened": "Dec 20: building Shorts from Dec 1 audit evidence, studio.sourcecheck reported MISSING quotes (GTABase gym map, GamesRadar safe codes moved into a table, Kotaku/VGC bot-protected) yet studio.sources still counted those sources as inspected ('3 independent, 3 inspected').",
+   "expected": "A source whose quote the machine check failed to find counts for nothing until the quote is found again.",
+   "evidence": "episodes/gta6-gyms-free-cheapest.json claim 0 (GTABase quote_verified false, still counted); episodes/gta6-safe-codes-how.json (GamesRadar quotes missing, ledger still 2 independent).",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.sources._seen only required quote_verified when the evidence had an 'accessed' date of Dec 1 or later; sourcecheck writes 'accessed' only when a quote is FOUND, so audit-copied evidence that then failed the check looked like an older record and kept counting."
+   },
+   "correction": "_seen now returns False whenever quote_verified is False. The affected Shorts were rebuilt with current quotes (GamesRadar table wording, GTABase/PC Gamer WAiNK quotes) or the line was cut (the '22-track' count, the Brooks Boatworks code). A simulation over the 21 booked episodes showed no change.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_sourcecheck.py::FailedQuoteCheck::test_failed_check_never_counts"
+   },
+   "measurement": "studio.sources shows 'inspected' counts that match the FOUND lines of studio.sourcecheck; no gate-approved claim rests on a quote_verified false source.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -134,3 +134,25 @@ class AccessWww(unittest.TestCase):
         cur, calls = self.run_access({"https://example.com/": (200, "x" * 2000, 0)})
         self.assertEqual(cur["hosts"]["example.com"]["status"], "readable")
         self.assertEqual(calls, ["https://example.com/"])
+
+
+class FailedQuoteCheck(unittest.TestCase):
+    """Dec 20 (lesson L-missing-quote-counted-dec20): evidence copied from an audit carries no "accessed" date; when
+    studio.sourcecheck then fails to find its quote (quote_verified False) it must stop counting as inspected."""
+    def ev(self, url, verified, accessed=None):
+        e = {"url": url, "type": "guide", "checked": "direct", "quote": "q" * 20, "support": "explicit",
+             "supports": "q" * 20, "quote_verified": verified}
+        if accessed:
+            e["accessed"] = accessed
+        return e
+
+    def test_failed_check_never_counts(self):
+        self.assertFalse(sources._seen(self.ev("https://www.gtabase.com/a", False)))
+        self.assertFalse(sources._seen(self.ev("https://www.gtabase.com/a", False, accessed="2026-11-28")))
+        self.assertTrue(sources._seen(self.ev("https://www.gtabase.com/a", {"at": "2026-12-20", "sha": "x"})))
+
+    def test_claim_with_one_found_quote_is_not_confirmed(self):
+        c = {"claim": "There are 9 gyms", "kind": "instruction", "wording": "fact",
+             "evidence": [self.ev("https://www.powerpyx.com/a", {"at": "2026-12-20", "sha": "x"}, "2026-12-20"),
+                          self.ev("https://www.gtabase.com/b", False)]}
+        self.assertNotEqual(sources.verdict(c)[0], "confirmed")

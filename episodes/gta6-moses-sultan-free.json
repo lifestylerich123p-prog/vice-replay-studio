@@ -1,0 +1,438 @@
+{
+ "series": "Map Spots",
+ "series_id": "gps",
+ "format": "tips/discovery",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 Moses' Sultan: how to get it free",
+ "slug": "gta6-moses-sultan-free",
+ "style": "vice (lettering cards + Rockstar's official map); no car photo behind a named card",
+ "short_title": "GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts",
+  "GTA 6 free Sultan: where Moses leaves it #GTA6 #Shorts",
+  "How to get the free Sultan in GTA 6 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Moses' Sultan, free: after the Chapter 2 mission Daily Driver, Moses texts you six cars to steal. The first is a Yosemite 1500 on Bastion St. ($1,850), the last a Western Nightblade in Ambrosia ($6,310). Deliver all six and his gift, a custom Emperor Sultan, waits in the garage south of his shop in Port Gellhorn, according to guides. Payouts are base payouts; a car in good condition pays a bonus. No story spoilers.\n\n📍 Map Spot #29 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, PowerPyx, Game8.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the Sultan yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 Moses Sultan",
+  "GTA 6 free car",
+  "GTA 6 Moses",
+  "GTA 6 Port Gellhorn",
+  "GTA 6 Sultan",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "dec1-lead-5",
+ "hook_type": "immediate-answer",
+ "first_frame": "Rockstar's official map, pin 1 on the Port Gellhorn label ('Moses' Sultan'), headline 'FREE SULTAN'",
+ "facts_note": "Dec 1 lead-5 audit; quotes re-read Dec 20 on GTABase, PowerPyx and Game8 (studio.sourcecheck). Left out: the standout total (conflicting), the gang/stronghold details and the shotgun in Ambrosia (audit: don't mention), the middle four cars (not needed), any car photo (no official Sultan picture: map + lettering only).",
+ "claims": [
+  {
+   "claim": "Moses' Sultan is Moses' gift after you deliver every car on his list",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Sultan",
+    "deliver all"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641840",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Moses' Sultan is gifted to the player after you succesfully delivered all the cars that Moses will text you to find around the map",
+     "quote": "Moses' Sultan is gifted to the player after you succesfully delivered all the cars that Moses will text you to find around the map",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8ad7f43bb77413ae"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Deliver every vehicle on his list, then pick the Sultan up at his shop in Port Gellhorn in Collect Moses' Gift",
+     "quote": "Deliver every vehicle on his list, then pick the Sultan up at his shop in Port Gellhorn in Collect Moses' Gift",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "6fecf7dfda5b1057"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Sultan waits in the garage south of / outside Moses' shop in Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "garage",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641840",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "The standout vehicle will be parked inside the separate garage south from Moses' Garage at Port Gellhorn",
+     "quote": "The standout vehicle will be parked inside the separate garage south from Moses' Garage at Port Gellhorn",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8ad7f43bb77413ae"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "he texts you about a reward waiting in the small garage outside his shop",
+     "quote": "he texts you about a reward waiting in the small garage outside his shop",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After the Chapter 2 mission Daily Driver, Moses texts you cars to steal",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Daily Driver",
+    "texts"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "After the Chapter 2 main mission Daily Driver , Moses starts sending you specific vehicles to steal",
+     "quote": "After the Chapter 2 main mission Daily Driver , Moses starts sending you specific vehicles to steal",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Moses will then contact you with further vehicles he wants you to steal",
+     "quote": "Moses will then contact you with further vehicles he wants you to steal",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Moses' list has six cars",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "six"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Moses has a list of six vehicles he wants stolen and delivered to his shop in Port Gellhorn, one at a time",
+     "quote": "Moses has a list of six vehicles he wants stolen and delivered to his shop in Port Gellhorn, one at a time",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Objectives: Declasse Yosemite 1500 Karin Futo Annis Hellion BF Bandito Declasse Vamos Western Nightblade",
+     "quote": "Objectives: Declasse Yosemite 1500 Karin Futo Annis Hellion BF Bandito Declasse Vamos Western Nightblade",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The first car is a Yosemite 1500 on Bastion St., paying $1,850",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Yosemite",
+    "Bastion",
+    "1,850"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Moses' first tip is a Yosemite 1500 on Bastion St.",
+     "quote": "Moses' first tip is a Yosemite 1500 on Bastion St.",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "There’s a Yosemite 1500 on Bastion St.” – Reward: $1,850",
+     "quote": "There’s a Yosemite 1500 on Bastion St.” – Reward: $1,850",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "chase it and block its way. Payout: $1,850",
+     "quote": "chase it and block its way. Payout: $1,850",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The last car is a Western Nightblade in Ambrosia, paying $6,310",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Nightblade",
+    "Ambrosia",
+    "6,310"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "has a Nightblade in Ambrosia",
+     "quote": "has a Nightblade in Ambrosia",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "has a Western Nightblade in Ambrosia.” Reward: $6,310",
+     "quote": "has a Western Nightblade in Ambrosia.” Reward: $6,310",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Payout: $6,310 . What's Next Delivering all six vehicles completes Moses' list",
+     "quote": "Payout: $6,310 . What's Next Delivering all six vehicles completes Moses' list",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FREE SULTAN",
+   "text": "Want a free Sultan in GTA 6? Moses gives you one, in the garage south of his shop in Port Gellhorn.",
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Moses' Sultan · garage by his shop",
+    "n": 1,
+    "src": "Game8 · GTABase"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "First, finish the Chapter 2 mission Daily Driver. Then Moses texts you cars to steal.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 1",
+     "DAILY DRIVER"
+    ],
+    "pink": [
+     "DAILY DRIVER"
+    ],
+    "seed": 781,
+    "sub": "Chapter 2 · then Moses texts you",
+    "bg": "photo:media/official/port-gellhorn-01.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "6 CARS",
+   "text": "Six cars in all. First, a Yosemite 1500 on Bastion Street. Last, a Western Nightblade in Ambrosia.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "Car 1",
+      "YOSEMITE 1500 · $1,850"
+     ],
+     [
+      "Car 6",
+      "NIGHTBLADE · $6,310"
+     ]
+    ],
+    "good": [
+     "YOSEMITE 1500 · $1,850"
+    ]
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "DELIVER ALL 6",
+   "text": "Deliver all six, and the Sultan is yours.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DELIVER ALL 6",
+     "FREE SULTAN"
+    ],
+    "pink": [
+     "FREE SULTAN"
+    ],
+    "seed": 782,
+    "sub": "Moses' gift · Port Gellhorn"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "GOT IT?",
+   "text": "Got it yet? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 783
+   },
+   "keep_media": true
+  }
+ ],
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/641840",
+  "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+  "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+  "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"
+ ],
+ "spot": 29,
+ "cta": "SPOT #30 NEXT: FOLLOW"
+}

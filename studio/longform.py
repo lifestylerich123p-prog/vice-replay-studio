@@ -80,7 +80,10 @@ def guide_link(ep, root=None):
 def final_description(ep, desc, es_channel=True, root=None):
     """The description as studio.youtube_upload sends it (guide link + Spanish-channel line appended)."""
     url, g = guide_link(ep, root)
-    if "vicereplay.com/guides" not in desc:
+    # Dec 20 (docs/YOUTUBE-TO-SITE-2026-12-20.md): the video's OWN counted /v/<slug>/ link already routes to its guide;
+    # a second, uncounted guide link would split the clicks the YouTube -> site measurement relies on. (A /v/ link to
+    # something else, e.g. the map, still gets the guide link.)
+    if "vicereplay.com/guides" not in desc and f"vicereplay.com/v/{ep['slug']}/" not in desc:
         desc = desc.rstrip() + (f"\n\nFull guide: {url}" if g else f"\n\nMore GTA 6 guides: {url}")
     if es_channel and "vicereplayes" not in desc.lower():
         desc = desc.rstrip() + "\n🇪🇸 En español: https://www.youtube.com/@vicereplayes"

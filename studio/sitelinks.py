@@ -230,10 +230,18 @@ def channel_page(key):
     return _redirect(lang, tgt, key, source, medium, "Vice Replay")
 
 
+def long_guide(ep):
+    """Dec 20 (YouTube -> site investigation, docs/YOUTUBE-TO-SITE-2026-12-20.md): a long-form guide with a site_target
+    gets its own counted /v/<slug>/ link, so its description and pinned comment are measured apart from every other
+    placement (Shorts can't carry clickable links; long-form descriptions can)."""
+    return not ep.get("short") and ep.get("format") == "guide" and bool(ep.get("site_target"))
+
+
 def page(ep, lang):
     tgt = target(ep, lang)
-    title = (ep.get("short_es") or {}).get("title") if lang == "es" else ep.get("short_title")
-    return _redirect(lang, tgt, ep["slug"] + ("-es" if lang == "es" else ""), "youtube", "short", title or "")
+    title = (ep.get("short_es") or {}).get("title") if lang == "es" else (ep.get("short_title") or ep.get("title"))
+    medium = "long" if long_guide(ep) else "short"
+    return _redirect(lang, tgt, ep["slug"] + ("-es" if lang == "es" else ""), "youtube", medium, title or "")
 
 
 def build(site=SITE):
@@ -243,7 +251,7 @@ def build(site=SITE):
             ep = json.loads(p.read_text())
         except ValueError:
             continue
-        if not ep.get("short") or not wants_link(ep):
+        if not long_guide(ep) and (not ep.get("short") or not wants_link(ep)):
             continue
         for lang in ("en", "es"):
             if lang == "es" and not (ep.get("short_es") or {}).get("title"):

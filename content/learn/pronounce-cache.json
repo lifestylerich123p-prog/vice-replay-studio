@@ -2252,5 +2252,100 @@
   "heard": "Lo probaste, cuéntame abajo.",
   "match": 1.0,
   "terms": {}
+ },
+ "2e185ba4c2d3279e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Dónde está el Ocelot Jugular en GTA seis? En un garaje junto a una casa en Belville.",
+  "heard": "donde está el ocelot jubular en GTA VI, en un caraje junto a una casa en Belville.",
+  "match": 0.82,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "76af2e0189401c2f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: el clonador de llaves, del capítulo tres según las guías.",
+  "heard": "Paso 1. El clonador de llaves, del capítulo 3, Según las vinas.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "6d8a19e933839f42": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: entra a la fuerza al garaje. La cuadra exacta varía.",
+  "heard": "Paso 2. Entra la fuerza al garaje. La cuadra exacta paría.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "894c60ce0aa47621": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: clona la llave. No tiene rastreador avanzado.",
+  "heard": "Paso 3. Clona la llave. No tiene rastrador avanzado.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "7e1a45957c90be9d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Está vacío? Guarda la partida y vuelve a cargar.",
+  "heard": "Está vacío, cuada la partida y vuelve a cargar.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "86630436dc3c19eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso cuatro: entrégaselo a Randy, para su lista de deseos.",
+  "heard": "Paso 4. Entregracelo a Randy para su lista de deseos.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "73a03457c1138c2e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Comenta sí.",
+  "heard": "¿Lo encontraste? Comenta así.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "a4ddc24d7296082e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Buscas el Pegassi Toros en GTA seis? El dorado está en el garaje de una mansión, al sur de Casanova Island.",
+  "heard": "Buscas el Pedaz y Toros en GTA VI, el dorado está en el garaje de una mansión, al sur de Casanova Island.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f075d0787486bcfa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay otro en las casas de lujo de Starfish Island.",
+  "heard": "Hay otro en las casas de lujo de Starfish Island.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "05a671462325fb6b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y en las salas de exhibición de Southside. ¿No está? Guarda y vuelve a cargar.",
+  "heard": "y en las salas de exhibición de Sultzide, no está cuada y vuelve a cargar.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "01d4212d3d84b357": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Necesitas el clonador de llaves, del capítulo tres según las guías.",
+  "heard": "Necesitas el clonador de llaves del capítulo 3 según las guilas.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "847b66e3c51c71a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tiene rastreador avanzado, así que no bajes la velocidad.",
+  "heard": "Tiene rastrador avanzado, así que no bajes la velocidad.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "3e9723d4fc88c561": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste el dorado? Comenta sí.",
+  "heard": "Encontraste el dorado. Comenta así.",
+  "match": 0.8,
+  "terms": {}
  }
 }

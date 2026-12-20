@@ -1,0 +1,697 @@
+{
+ "series": "Map Spots",
+ "series_id": "gps",
+ "format": "tips/discovery",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 gyms: one is free, the cheapest is $250",
+ "slug": "gta6-gyms-free-cheapest",
+ "style": "vice (lettering cards + Rockstar's official map); no per-gym pins (neighborhoods single-source)",
+ "short_title": "GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts",
+  "GTA 6 gym locations: 9 gyms, 1 free #GTA6 #Shorts",
+  "Best gym in GTA 6? One costs nothing #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 gyms: there are nine membership gyms, all in Vice City. Muscle Sands is free; the cheapest paid gym is the Grand Majestic ($250) and the priciest is Ajax Gym ($1,800). You pay once at the front desk. Strength raises max health, cardio raises max stamina; finish the whole workout or you lose the gains. Jason's house in Key Lento has free workout gear from the start. According to guides; no story spoilers.\n\n📍 Map Spot #30 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Game8, GTABase, Shacknews, GamesRadar+.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Free gym or paid? Reply 💪 with yours 👇",
+ "tags": [
+  "GTA 6 gyms",
+  "GTA 6 gym locations",
+  "GTA 6 Muscle Sands",
+  "GTA 6 how to get stronger",
+  "GTA 6 stamina",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "dec1-en-6",
+ "hook_type": "immediate-answer",
+ "first_frame": "Rockstar's official map zoomed on the Vice City label with a search circle '9 gyms · all in Vice City'",
+ "facts_note": "Dec 1 audit opp-en-6 (PowerPyx, Game8, GTABase, Shacknews, GamesRadar+; quotes re-checked Dec 20). Left out: per-gym neighborhoods (Game8 only), the Starlet Motel free pool gym (single-source), shared membership (single-source), cardio gear at Jason's house (conflicting): we say 'workout gear' only.",
+ "claims": [
+  {
+   "claim": "There are 9 gyms (fitness centers)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "nine gyms",
+    "9 gyms"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "There are 9 Gyms (Fitness Center) Locations in GTA 6",
+     "quote": "There are 9 Gyms (Fitness Center) Locations in GTA 6",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "There are 9 gyms across Leonida",
+     "quote": "There are 9 gyms across Leonida",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=gym",
+     "type": "guide",
+     "published": "updated 2026-11-22",
+     "checked": "direct",
+     "supports": "All GTA 6 Gym Locations (9)",
+     "quote": "All GTA 6 Gym Locations (9)",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "quote_verified": false
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: There are 9 gyms (fitness centers)."
+  },
+  {
+   "claim": "All 9 membership gyms are in Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "all in Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "They are all located inside Vice City",
+     "quote": "They are all located inside Vice City",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "quote": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: All 9 membership gyms are in Vice City."
+  },
+  {
+   "claim": "Muscle Sands is free",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Muscle Sands"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "#6 – Muscle Sands ($0)",
+     "quote": "#6 – Muscle Sands ($0)",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Muscle Sands Area : Ocean Beach Membership : Free",
+     "quote": "Muscle Sands Area : Ocean Beach Membership : Free",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: Muscle Sands is free."
+  },
+  {
+   "claim": "The cheapest paid gym is the Grand Majestic Gym at $250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Grand Majestic",
+    "$250"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "#1 – Grand Majestic Gym ($250)",
+     "quote": "#1 – Grand Majestic Gym ($250)",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "quote": "Grand Majestic Gym Area : Tequesta Membership : $250",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20 (updated 2026-11-27)",
+     "checked": "direct",
+     "supports": "the nearest gym is the Grand Majestic Gym , roughly a three-mile drive from Jason's house, and a membership costs only $250",
+     "quote": "the nearest gym is the Grand Majestic Gym , roughly a three-mile drive from Jason's house, and a membership costs only $250",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "c2f4d22e42eee530"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: The cheapest paid gym is the Grand Majestic Gym at $250."
+  },
+  {
+   "claim": "The most expensive is Ajax Gym at $1,800",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ajax",
+    "1,800"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "#8 – Ajax Gym / Lawton Theater ($1800)",
+     "quote": "#8 – Ajax Gym / Lawton Theater ($1800)",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Ajax Gym / Lawton Theater Area : Washington Beach Membership : $1,800",
+     "quote": "Ajax Gym / Lawton Theater Area : Washington Beach Membership : $1,800",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: The most expensive is Ajax Gym at $1,800."
+  },
+  {
+   "claim": "You buy a membership once, at the front desk",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "front desk",
+    "pay once"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "To join a gym you only need to pay a one-time membership fee",
+     "quote": "To join a gym you only need to pay a one-time membership fee",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2b003bee420f253f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "updated 2026-11-20",
+     "checked": "direct",
+     "supports": "Before using the facilities, characters must purchase a gym membership at the front desk",
+     "quote": "Before using the facilities, characters must purchase a gym membership at the front desk",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fca942e08ac81128"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-22)",
+     "checked": "direct",
+     "supports": "talk to the front desk to purchase your membership",
+     "quote": "talk to the front desk to purchase your membership",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "d8680468359c2dcf"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: You buy a membership once, at the front desk."
+  },
+  {
+   "claim": "Strength raises max Health; cardio raises max Stamina",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "max health",
+    "max stamina"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Strength affects your maximum health",
+     "quote": "Strength affects your maximum health",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Cardio affects your maximum stamina",
+     "quote": "Cardio affects your maximum stamina",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "quote": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fca942e08ac81128"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "increase your Strength and Cardio, which in turn will improve your health and increase your stamina",
+     "quote": "increase your Strength and Cardio, which in turn will improve your health and increase your stamina",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "89ce3bcb9f4c2e61"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: Strength training raises max Health; cardio raises max Stamina."
+  },
+  {
+   "claim": "Finish the whole workout or you lose the gains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lose the gains"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "quote": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "964023d1c38b2c20"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You will need to finish the entire workout to retain your gains, or you risk losing them",
+     "quote": "You will need to finish the entire workout to retain your gains, or you risk losing them",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cd3f583c4422aae1"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: Finish the whole workout or you lose the gains."
+  },
+  {
+   "claim": "Jason's house in Key Lento has free workout gear from the start",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Lento",
+    "Jason's house"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag",
+     "quote": "the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "cd3f583c4422aae1"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Early on you can find a great gym setup at Jason's safehouse in Key Lento",
+     "quote": "Early on you can find a great gym setup at Jason's safehouse in Key Lento",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "d8680468359c2dcf"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "quote": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "89ce3bcb9f4c2e61"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Jason's House Area : Key Lento Membership : Free",
+     "quote": "Jason's House Area : Key Lento Membership : Free",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "26a4703f2344fa54"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: Jason's house in Key Lento has free workout gear from the start."
+  }
+ ],
+ "short": [
+  {
+   "headline": "9 GYMS, 1 FREE",
+   "text": "GTA 6 has nine gyms, all in Vice City, and one is free: Muscle Sands.",
+   "chart": {
+    "type": "map",
+    "at": "Vice City",
+    "label": "9 gyms · all in Vice City",
+    "n": 1,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.05,
+    "to": 0.34
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "PRICES",
+   "text": "Cheapest paid gym: the Grand Majestic, $250. The priciest: Ajax Gym, $1,800.",
+   "say": "Cheapest paid gym: the Grand Majestic, two hundred fifty dollars. The priciest: Ajax Gym, eighteen hundred dollars.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "Muscle Sands",
+      "FREE"
+     ],
+     [
+      "Grand Majestic",
+      "$250"
+     ],
+     [
+      "Ajax Gym",
+      "$1,800"
+     ]
+    ],
+    "good": [
+     "FREE"
+    ],
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "PAY ONCE",
+   "text": "You pay once, at the front desk.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PAY ONCE",
+     "AT THE FRONT DESK"
+    ],
+    "pink": [
+     "AT THE FRONT DESK"
+    ],
+    "seed": 791,
+    "sub": "one-time membership"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "WHAT IT DOES",
+   "text": "Strength raises your max health. Cardio raises your max stamina.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "Strength",
+      "MAX HEALTH"
+     ],
+     [
+      "Cardio",
+      "MAX STAMINA"
+     ]
+    ],
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "FINISH IT",
+   "text": "Finish the whole workout, or you lose the gains.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FINISH THE WORKOUT",
+     "OR LOSE THE GAINS"
+    ],
+    "pink": [
+     "OR LOSE THE GAINS"
+    ],
+    "seed": 792
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "BROKE?",
+   "text": "Broke? Jason's house in Key Lento has free workout gear.",
+   "chart": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Jason's house · free gear",
+    "n": 2,
+    "src": "GTABase · Shacknews · GamesRadar+ · Game8"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "MEMBER?",
+   "text": "Got a membership? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT A MEMBERSHIP?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 793
+   },
+   "keep_media": true
+  }
+ ],
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+  "https://game8.co/games/GTA-6/archives/639273",
+  "https://www.gtabase.com/gta-6/map/?feature=gym",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://www.shacknews.com/article/151398/working-out-gta6",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+  "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6"
+ ],
+ "spot": 30,
+ "cta": "SPOT #31 NEXT: FOLLOW"
+}

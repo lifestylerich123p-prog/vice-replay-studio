@@ -176,6 +176,15 @@ def test_final_description_matches_uploader(world):
     assert "Full guide: https://vicereplay.com/guides/gta-6-shopping-guide/" in d and "@vicereplayes" in d
 
 
+def test_counted_link_is_not_doubled(world):
+    """Dec 20: a description that already carries a counted /v/ link gets no second, uncounted guide link."""
+    ep = {"slug": "gta6-rare-cars"}
+    d = lf.final_description(ep, DESC + "\nGuide: https://vicereplay.com/v/gta6-rare-cars/", root=world["root"])
+    assert "More GTA 6 guides" not in d and "Full guide:" not in d and "@vicereplayes" in d
+    other = lf.final_description({"slug": "gta6-other"}, DESC, root=world["root"])  # a /v/ link to the map only
+    assert "More GTA 6 guides: https://vicereplay.com/guides/" in other
+
+
 def test_licensing_not_cleared_without_written_answer(world):
     (world["root"] / "rights").mkdir()
     (world["root"] / "rights" / "licensing-requests.json").write_text(json.dumps(
