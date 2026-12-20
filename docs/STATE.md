@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-16 01:13 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-20 07:03 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,9 +19,8 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-16 18:00 EN gta6-skip-time-sleep [SCHEDULED]; 12-16 19:00 ES gta6-con-amigos-es [SCHEDULED]; 12-17 08:00 EN gta6-map-quiz-places [SCHEDULED]; 12-17 12:30 ES gta6-map-easter-eggs-filter [SCHEDULED]; 12-17 18:00 EN gta6-portal-needs-ps5 [SCHEDULED]; 12-17 19:00 ES gta6-switch-characters-how [SCHEDULED]
-- held (3): 2026-12-16 12:30 PM ES gta6-fishing-pays: Dec 1 direct-read audit: catch-and-release rests on one independent so | 2026-12-18 8:00 AM EN gta6-photo-mode-how: Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather c | 2026-12-16 7:00 PM ES gta6-photo-mode-how: Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather c
-- reserves: EN 7 / ES 7 eligible (rolling minimum EN 7 / ES 7) [full check Dec 16 10:27 ET]
+- next slots: 12-20 08:00 EN gta6-early-helicopter [SCHEDULED]; 12-20 12:30 ES gta6-ps5-ssd-install [SCHEDULED]; 12-20 18:00 EN gta6-ps5-ssd-install [SCHEDULED]; 12-20 19:00 ES gta6-ps5-usb-make-room [SCHEDULED]; 12-21 08:00 EN gta6-4-secrets [SCHEDULED]; 12-21 12:30 ES gta6-portal-necesita-ps5-es [SCHEDULED]
+- reserves: EN 6 / ES 5 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: EN needs 1, ES needs 2 [full check Dec 20 06:54 ET]
 - weekly targets: week of Dec 14 17 set; last week 8 HIT, 5 MISS, 2 NO BASELINE, 4 PENDING
 - unfinished tasks: 0
 - recent corrections: site:latest-patch -> Latest patch 1.003.000 = Title Update 930.087.001 ; site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G
@@ -32,22 +31,19 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-20T07:10 main · publish-run: 
+- 2026-12-20T07:12 main · reserves: 
+- 2026-12-20T07:10 main · tiktok-files: 
+- 2026-12-20T07:05 main · nightly-prep: 
+- 2026-12-20T07:00 main+worker · publish-run: 
+- 2026-12-20T06:45 main · usage-out-recovery: 
+- 2026-12-16T14:50 worker · inventory: momentum: none to build (winners buy-houses 6.4x, vercetti-portal 3.6x, silent-hill 3.4x, map-size 3.3x; no READY unbooked follow-up). Held: none real; the BLOCKED gta6-tracker-promo Dec 19 8AM entry is stale (promo alre
+- 2026-12-16T13:45 main · daily-report: 
 - 2026-12-16T13:40 main · instagram-queue: 
 - 2026-12-16T12:42 worker · wakeup x8xg-VsTFzY gta6-sell-jewelry-where es: verified public; comment posted
-- 2026-12-16T11:15 worker · es-director: ES reserves were 6/7 after the usage-out placements: built the Spanish version of gta6-focus-how-to-raise (17/17 quotes re-read directly, shared ledger, natural Latin American text, pronounce ok, frames checked, QA pass,
-- 2026-12-16T08:31 main · usage-out-prep: Owner (Allow-sent message, Dec 16 8:30 AM): pause the 5:13 AM daily helper until the weekly reset to save usage; everything else unchanged. Trigger disabled; reminder set for Sun Dec 20 6:20 AM ET to re-enable it (next h
-- 2026-12-16T08:12 worker · wakeup fvh7YL7d4mg gta6-sell-cars-where: verified public; comment posted
-- 2026-12-16T05:40 worker · publish-run: MAIN WORK ORDER (usage-out-prep-dec16, 3 Dec 18 Shorts): garage-locations EN 8AM FAILED the evidence standard (the GTABase map page no longer states the Port Gellhorn garage; Game8 alone = reported, blocked even hedged; 
-- 2026-12-16T05:55 main · usage-out-prep: Owner Dec 16 decision v56: 72 h upload horizon until the Sun reset (released a908c6a before the night runs; publish-run then scheduled all Dec 17 + Fri 6 PM EN), free Sun Dec 20 slots booked (EN ps5-ssd-install 6 PM, ES 
-- 2026-12-16T03:55 worker · publish-run: verified (only held tattoo y5GdfhrwDvM private by design); the upload run took >10 min (re-rendered missing videos of later items) and was finished in the background; uploaded+scheduled EN map-quiz-places NtvmrXs00o8 (De
-- 2026-12-16T03:15 worker · nightly-prep: follow-up: the gate test-pass flag was stale after new code landed; ran python -m studio.approvals tests (1088 passed) and re-evaluated: all four Dec 17 Shorts AUTO_APPROVED (map-quiz-places, map-easter-eggs-filter ES, p
-- 2026-12-16T02:45 worker · nightly-prep: patchwatch quiet (Dec 8/10 update headlines + stash-bag money exploit patched = nothing our Dec 17 claims state); fact re-checks done+stamped, re-rendered for Dec 17: map-quiz-places EN 8AM, map-easter-eggs-filter ES 12:
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
-- HELD ES gta6-fishing-pays (place 2026-12-16 12:30 PM): Dec 1 direct-read audit: catch-and-release rests on one independent source (GTABase) and 'pays nothing' on none; hold until a second direct source or our own gameplay; keeps its number
-- HELD EN gta6-photo-mode-how (place 2026-12-18 8:00 AM): Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather claims single-source (eGamers relays one report); hold until our own gameplay or a second direct source
-- HELD ES gta6-photo-mode-how (place 2026-12-16 7:00 PM): Dec 1 direct-read audit: pause-menu / from-the-prologue / no-weather claims single-source (eGamers relays one report); hold until our own gameplay or a second direct source
 
 ## Pending
 
