@@ -16047,5 +16047,50 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "103d1a4cc793d5da48edbdc24b2903e283cfebab02de2d3001808ea7bba39b19"
+ },
+ "gta6-hurricane-unlock:short:youtube-en": {
+  "slug": "gta6-hurricane-unlock",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 12:11 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 12:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 12:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 how to unlock hurricanes 🌀 #GTA6 #Shorts",
+  "video": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
+  "duration": 24.3,
+  "spec_hash": "18e9af6d96b08a018837ab1fe666ce1f05a8820215fa8aa7958872b352462d12",
+  "evaluated_at": "2026-12-20 12:11 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "b1e598695e82c618bf3b9e8f33338467b33432545d254da6355b5b3bc1cf6e7d"
  }
 }

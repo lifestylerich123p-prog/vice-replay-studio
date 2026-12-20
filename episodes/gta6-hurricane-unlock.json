@@ -1,0 +1,816 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 how to unlock hurricanes",
+ "slug": "gta6-hurricane-unlock",
+ "first_frame": "official map zoomed to Lake Leonida with pin 1 'Freddie's compound · north shore' and the hook 'hurricanes stay locked'",
+ "short_title": "GTA 6 how to unlock hurricanes 🌀 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to unlock hurricanes 🌀 #GTA6 #Shorts",
+  "GTA 6 how to unlock hurricane: Freddie's bunker #GTA6 #Shorts",
+  "GTA 6 no hurricanes? Here's how to unlock them #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 how to unlock hurricanes: complete the Strangers and Freaks side mission Retest Freddie's Defenses. 1) Break into Freddie's compound just north of Lake Leonida once (it isn't marked as a mission): on the east side, use the loader to push a container off a hidden staircase. 2) Wait a few in-game days for Freddie's text. 3) Go back and reach the bunker: a hurricane warning appears and the first hurricane starts. Guides say there's no story requirement. After that, hurricanes are rare, random weather; your phone's Weather app shows whether one is coming. Weather stuck since launch? Update the game: Rockstar's Nov 23 (01.002.002) and Nov 30 (1.003.000) patch notes list fixes for stuck weather, though some players still report no rain. Guides disagree on whether hurricanes flood the roads.\n\nMap: Rockstar Games (official). Sources: VICE, Game8, GTA Base, PowerPyx, Dexerto (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Seen your first hurricane yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 how to unlock hurricane",
+  "GTA 6 hurricane",
+  "GTA 6 weather",
+  "GTA 6 fix weather",
+  "GTA 6 Freddie bunker",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:unlock hurricane + fix weather",
+ "facts_note": "Dec 20 research (VICE, Game8, GTA Base, PowerPyx, Dexerto, PC Gamer, GamesRadar+, eGamers; quotes machine-checked). Rockstar's own patch page was unreadable here; patch lines are Rockstar's words as quoted by 2+ outlets. Conflicts stated or left out: flooding (Game8/GTABase none vs Dexerto flooded roads), weather fully fixed (players still report no rain), reward ($10,000 vs $5,000: left out), Cycle Weather cheat (unconfirmed: left out). No on-demand trigger and no season/date claim (no source).",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+  "https://game8.co/games/GTA-6/archives/640341",
+  "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+  "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+  "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-update-01-002-002-patch-notes"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "HURRICANES",
+   "text": "GTA 6 hurricanes stay locked until you break into a bunker north of Lake Leonida.",
+   "chart": {
+    "type": "map",
+    "at": "Lake Leonida",
+    "label": "Freddie's compound · north shore",
+    "n": 1,
+    "src": "VICE · Game8 · GTA Base · PowerPyx"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: break in once; a loader moves a container off hidden stairs.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 1",
+     "BREAK IN ONCE"
+    ],
+    "pink": [
+     "BREAK IN ONCE"
+    ],
+    "seed": 941,
+    "sub": "east side: loader → container → stairs"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: wait a few in-game days for Freddie's text.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 2",
+     "WAIT FOR THE TEXT"
+    ],
+    "pink": [
+     "WAIT FOR THE TEXT"
+    ],
+    "seed": 942,
+    "sub": "a few in-game days"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: go back and reach the bunker. The first hurricane starts.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 3",
+     "REACH THE BUNKER"
+    ],
+    "pink": [
+     "REACH THE BUNKER"
+    ],
+    "seed": 943,
+    "sub": "hurricane warning → it starts"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "AFTER THAT",
+   "text": "After that, they're rare. Your Weather app shows the next one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AFTER THAT",
+     "RARE + RANDOM"
+    ],
+    "pink": [
+     "RARE + RANDOM"
+    ],
+    "seed": 944,
+    "sub": "check the phone's Weather app"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "NO RAIN?",
+   "text": "No rain at all? Update the game.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO RAIN AT ALL?",
+     "UPDATE THE GAME"
+    ],
+    "pink": [
+     "NO RAIN AT ALL?"
+    ],
+    "seed": 945,
+    "sub": "patch notes: stuck weather fixed Nov 23 + Nov 30",
+    "bg": "vice"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Seen one yet? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEEN ONE YET?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Hurricanes unlock by completing the side mission Retest Freddie's Defenses",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hurricanes",
+    "Freddie"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Hurricanes will start occurring after completing the optional mission Retest Freddie's Defenses",
+     "quote": "Hurricanes will start occurring after completing the optional mission Retest Freddie's Defenses",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "To unlock hurricanes in GTA 6 , complete the Strangers and Freaks side mission “Retest Freddie’s Defenses.”",
+     "quote": "To unlock hurricanes in GTA 6 , complete the Strangers and Freaks side mission “Retest Freddie’s Defenses.”",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "88837379f81d04bc"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "There are actually two side missions involving him, with the second one (Retest Freddie's Defenses) being the one that unlocks hurricanes.",
+     "quote": "There are actually two side missions involving him, with the second one (Retest Freddie's Defenses) being the one that unlocks hurricanes.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "49c0b428531f8ce9"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Completing this mission is also what unlocks hurricane weather.",
+     "quote": "Completing this mission is also what unlocks hurricane weather.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "To unlock hurricanes in GTA 6, you must complete the Retest Freddie's Defenses side mission , part of the 'Strangers & Freaks' questlines.",
+     "quote": "To unlock hurricanes in GTA 6, you must complete the Retest Freddie's Defenses side mission , part of the 'Strangers & Freaks' questlines.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a5e6764848449ca3"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "Freddie's compound is just north of Lake Leonida",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Lake Leonida"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "To start it, break into Freddie’s bunker compound just north of Lake Leonida in North Leonard County.",
+     "quote": "To start it, break into Freddie’s bunker compound just north of Lake Leonida in North Leonard County.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "88837379f81d04bc"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "It unlocks after completing the hidden optional mission titled Retest Freddie's Defenses in North Leonard County , right above Lake Leonida.",
+     "quote": "It unlocks after completing the hidden optional mission titled Retest Freddie's Defenses in North Leonard County , right above Lake Leonida.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Freddie's bunker is located on the northern shore of Lake Leonida , in North Leonard County",
+     "quote": "Freddie's bunker is located on the northern shore of Lake Leonida , in North Leonard County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a5e6764848449ca3"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This mission is started at Freddie’s compound, which is on the north side of Lake Leonida in Leonard County.",
+     "quote": "This mission is started at Freddie’s compound, which is on the north side of Lake Leonida in Leonard County.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "Break into the compound once; a loader pushes a container off a hidden staircase",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "loader",
+    "container"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Before you gain the actual mission though you need to break into his compound at least once on your own. This isn’t marked as a mission beforehand, so you can just go there at any time to break in.",
+     "quote": "Before you gain the actual mission though you need to break into his compound at least once on your own. This isn’t marked as a mission beforehand, so you can just go there at any time to break in.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Get in the loader and push the single container on the ground out of the way to reveal a staircase.",
+     "quote": "Get in the loader and push the single container on the ground out of the way to reveal a staircase.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Get in the loader and push the orange container lying on the ground out of the way: it hides a staircase down to a tunnel.",
+     "quote": "Get in the loader and push the orange container lying on the ground out of the way: it hides a staircase down to a tunnel.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "20ebfbf72888749b"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Since the main entrance is locked, head around to the eastern side, where you'll find several shipping containers and a yellow bulldozer that will help you get inside.",
+     "quote": "Since the main entrance is locked, head around to the eastern side, where you'll find several shipping containers and a yellow bulldozer that will help you get inside.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a5e6764848449ca3"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "Wait a few in-game days for Freddie's text",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "in-game days"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Breaking into Freddie's compound north of Lake Leonida once, then waiting a few in-game days for his text",
+     "quote": "Breaking into Freddie's compound north of Lake Leonida once, then waiting a few in-game days for his text",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "20ebfbf72888749b"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Wait a few in-game days until you receive a text from him, which officially unlocks the side mission.",
+     "quote": "Wait a few in-game days until you receive a text from him, which officially unlocks the side mission.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a5e6764848449ca3"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "After a few in-game days he’ll send a message and you can go there again to start the mission.",
+     "quote": "After a few in-game days he’ll send a message and you can go there again to start the mission.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "Return and reach the bunker: a hurricane warning appears and the first hurricane starts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "first hurricane"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "After meeting Freddie, wait for him to contact you, then return to the compound to test his defenses a second time. A hurricane rolls in during the second visit.",
+     "quote": "After meeting Freddie, wait for him to contact you, then return to the compound to test his defenses a second time. A hurricane rolls in during the second visit.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "88837379f81d04bc"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The game's first hurricane occurs at the end of the mission .",
+     "quote": "The game's first hurricane occurs at the end of the mission .",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "After this a hurricane starts, and Freddie wants to lock down the bunker.",
+     "quote": "After this a hurricane starts, and Freddie wants to lock down the bunker.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "A HURRICANE WARNING IS IN EFFECT You can either stay in the bunker or leave. Either way, you have just unlocked hurricanes in GTA 6 .",
+     "quote": "A HURRICANE WARNING IS IN EFFECT You can either stay in the bunker or leave. Either way, you have just unlocked hurricanes in GTA 6 .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "49c0b428531f8ce9"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "There is no story requirement for the mission",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no story requirement"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Chapter: Any Chapter Quest Giver: Freddie Requirement: Enter Freddie’s compound",
+     "quote": "Chapter: Any Chapter Quest Giver: Freddie Requirement: Enter Freddie’s compound",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a9130048d3f68003"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "There are no story progression requirements, meaning you can unlock hurricanes during any chapter",
+     "quote": "There are no story progression requirements, meaning you can unlock hurricanes during any chapter",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "a5e6764848449ca3"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Mission Type Strangers and Freaks Chapter Chapter 1 Mission Giver Freddie",
+     "quote": "Mission Type Strangers and Freaks Chapter Chapter 1 Mission Giver Freddie",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "20ebfbf72888749b"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "After the mission, hurricanes are a rare, random part of the weather",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "rare"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "After completing Retest Freddie's Defenses, this weather effect will be added as a rare occurrence in the normal weather system .",
+     "quote": "After completing Retest Freddie's Defenses, this weather effect will be added as a rare occurrence in the normal weather system .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "49c0b428531f8ce9"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Once you finish the mission, hurricanes can happen in free roam as part of Leonida’s dynamic weather, though they’re rare.",
+     "quote": "Once you finish the mission, hurricanes can happen in free roam as part of Leonida’s dynamic weather, though they’re rare.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "88837379f81d04bc"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Completing Retest Freddie's Defenses should add the hurricanes to the possible weather phenomena in your game.",
+     "quote": "Completing Retest Freddie's Defenses should add the hurricanes to the possible weather phenomena in your game.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "The phone's Weather app shows whether a hurricane is coming",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Weather app"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "try checking the Weather App on your phone to see if another hurricane will occur in the following days.",
+     "quote": "try checking the Weather App on your phone to see if another hurricane will occur in the following days.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "You can also look up the weather app on your phone to see if this weather condition will return in the upcoming week or not.",
+     "quote": "You can also look up the weather app on your phone to see if this weather condition will return in the upcoming week or not.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "49c0b428531f8ce9"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 22-Dec 8 pages, read Dec 20); not tested by us."
+  },
+  {
+   "claim": "Guides advise updating the game: Rockstar's Nov 23 and Nov 30 patch notes list fixes for stuck weather",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Update the game",
+    "stuck weather"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "If you haven't updated the game yet, we recommend doing so as the November 23, 2026 patch fixed a bug where the weather doesn't change for a long time .",
+     "quote": "If you haven't updated the game yet, we recommend doing so as the November 23, 2026 patch fixed a bug where the weather doesn't change for a long time .",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "939fa0148c1103f1"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "If you’ve been stuck with clear skies since launch, install the November 30 patch and check how the weather behaves the next time you head out into free roam.",
+     "quote": "If you’ve been stuck with clear skies since launch, install the November 30 patch and check how the weather behaves the next time you head out into free roam.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "88837379f81d04bc"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-update-01-002-002-patch-notes",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Fixed an issue that resulted in the weather not changing for extended periods",
+     "quote": "Fixed an issue that resulted in the weather not changing for extended periods",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "39ed296827c449ce"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-update-01-002-002-patch-notes",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The update is version 01.002.002 on PS5 and 1.0.2.2 on Xbox Series X|S .",
+     "quote": "The update is version 01.002.002 on PS5 and 1.0.2.2 on Xbox Series X|S .",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "39ed296827c449ce"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-promises-to-actually-fix-the-weather-this-time-but-pour-one-out-for-the-cool-bug-that-let-you-play-in-a-first-person-view-after-using-the-in-game-phone/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Now, Rockstar says, \"Fixed multiple weather-related issues which resulted in weather progression being stuck or transitioning very rapidly,\"",
+     "quote": "Now, Rockstar says, \"Fixed multiple weather-related issues which resulted in weather progression being stuck or transitioning very rapidly,\"",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "1456cb23b5e66bb1"
+     }
+    }
+   ],
+   "limitations": "Some players still report no rain after the patches (Vice Dec 8, from posts on X); the description says so."
+  }
+ ]
+}

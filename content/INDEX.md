@@ -25,9 +25,9 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
-| ? | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
-| ? | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
+| ? | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
+| 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
+| 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | - |
 | 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open any store safe | - |
 | 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
@@ -37,6 +37,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | - |
 | 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | - |
 | 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | - |
+| 2026-12-20 | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
 | 2026-12-12 | external-game-awards-goty-justice | receipt only | GTA 6 Wins Game of the Year, Then Justice Drops the Score | short: XSN-LAzeXkQ |
 | 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0 |
