@@ -291,13 +291,19 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   - Garage Short (gta6-garage-locations) NOT booked: 3 quotes no longer found, and its description claimed map pins
     that don't exist; needs re-research.
   - Long-form "GTA 6 Rare Car Locations: Thrax, Toros and Jugular" booked Dec 26 7:00 AM (queue item main): review 1
-    FAIL (4 must-fix, all fixed), review 2 FAIL only on the counted link not yet live; record in
+    FAIL (4 must-fix, all fixed), review 2 FAIL only on the counted link not yet live, then PASS; record in
     docs/LONGFORM-GUIDE-RARE-CARS.md. New gate check: a long video's /v/ link must be on the site's pushed main branch.
   - Interactive map: 4 new car pins (Jugular, gold Toros, Randy's Thrax, Node's Thrax), 56 pins.
   - Fixes with tests + lessons: failed quote checks never count as inspected (L-missing-quote-counted-dec20); the
     unpushed-link gate (L-longform-link-unpushed-dec20); no duplicate not-affiliated line in Short descriptions; long
     guides get counted /v/ pages; the uploader adds no second guide link next to the video's own counted link.
-  - Reserves: EN 3 / ES 1 eligible (EN backup-usb + clips-to-phone and ES clips-to-phone restored, identical
-    artifacts); BELOW the 7/7 minimum. Note: `studio.reserve restore` defaults to `--lang es`.
+  - Reserves (noon): EN 7 / ES 1 eligible. New EN reserves gta6-whistle-how, gta6-advanced-tracker-remove,
+    gta6-swap-plates-how, gta6-hurricane-unlock (recurring YouTube-suggest questions, 2+ direct sources per claim,
+    quotes machine-checked, frames read, 0 QA blockers); gta6-ps5-clips-to-phone:en re-registered (its Dec 7 record
+    predated the stamp-insensitive hash). Gloves skipped (only "no store sells them" verified; patch-sensitive).
+    The ES clips-to-phone render here doesn't byte-match the ES director's registered artifact: their record left as
+    is; ES reserves are the ES director's job. Note: `studio.reserve restore` defaults to `--lang es`.
+  - Long guide: review 2 final PASS on the same file once the /v/ link was live (SHA a5e4f175); the long-form gate now
+    waits only on the 2-day fact re-check before the Dec 26 7:00 AM slot.
   - Instagram: 3 posts today (DhKzAx8h1nX, DhK6T95AYLw, DhLBnMVTAoY); the rest wait for YouTube to report public.
   - Take-Two: permission PENDING; follow-up saved as an UNSENT Gmail draft for the owner's review.
