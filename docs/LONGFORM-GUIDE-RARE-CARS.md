@@ -39,8 +39,13 @@ longform-autonomy-dec8. Episode: `episodes/gta6-rare-car-locations-guide.json`. 
 - Prevention: `studio.longform` now blocks any long video whose vicereplay.com/v/ link is not on the site's pushed main
   branch (lesson L-longform-link-unpushed-dec20).
 
+- Site release 3e5e14e7 put the /v/ page live: https://vicereplay.com/v/gta6-rare-car-locations-guide/ returns 200
+  and forwards to /guides/gta-6-stolen-cars-guide/ (utm_medium=long); the target page has no affiliate links.
+- **Review 2 final PASS** (same file, SHA a5e4f175..., must-fix list empty; scores 4/4/4/4/4/4/5/4), recorded with
+  `studio.longform review`. `studio.longform check --at "2026-12-26 7:00 AM"` now shows only "facts not re-checked
+  before posting", which clears at the 2:04 AM fact re-check inside 2 days of the slot.
+
 ## Still to do before Dec 26
-1. Site release with the /v/ page; confirm it returns 200 and forwards to the guide.
-2. Re-review the same file (only the link item was blocking) and record the verdict with `studio.longform review`.
-3. The fact re-check inside 2 days of the slot (2:04 AM run Dec 24/25), then `studio.approvals evaluate
-   episodes/gta6-rare-car-locations-guide.json --item main --at "2026-12-26 7:00 AM"` and the normal upload run.
+1. The fact re-check inside 2 days of the slot (2:04 AM run Dec 24/25), then `studio.approvals evaluate
+   episodes/gta6-rare-car-locations-guide.json --item main --at "2026-12-26 7:00 AM"` and the normal 3:45 AM upload
+   run (queued in approved_queue.json as item "main"). Any re-render changes the SHA and needs a new review.

@@ -15625,6 +15625,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -15635,7 +15653,7 @@
   "video": "output/gta6-ocelot-jugular-where/gta6-ocelot-jugular-where-short.mp4",
   "duration": 24.8,
   "spec_hash": "696788e49d06eb1b9cb8ab82bcb6bd07c80c28d0b16a518bf7cf5eef38cb6c42",
-  "evaluated_at": "2026-12-20 07:55 ET",
+  "evaluated_at": "2026-12-20 09:54 ET",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
@@ -15670,6 +15688,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -15680,11 +15716,10 @@
   "video": "output/gta6-pegassi-toros-where/gta6-pegassi-toros-where-short.mp4",
   "duration": 25.4,
   "spec_hash": "439b7cdf135c0813cd56d5fedafef40cdb451826bafe27be11273ccd61ffc054",
-  "evaluated_at": "2026-12-20 08:16 ET",
+  "evaluated_at": "2026-12-20 09:54 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [
    "title: 'GTA 6 Pegassi Toros location: 3 spots (one is gold)' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
@@ -15692,5 +15727,93 @@
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "abd3bd5445e1dcddcf6e2c9cdc2c94a6c360252cbd3a50d7d1e34f04336b6e5c"
+ },
+ "gta6-secret-radio-posters:short:youtube-en": {
+  "slug": "gta6-secret-radio-posters",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 09:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-24",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 secret radio stations: all 5 poster locations #GTA6 #Shorts",
+  "video": "output/gta6-secret-radio-posters/gta6-secret-radio-posters-short.mp4",
+  "duration": 28.4,
+  "spec_hash": "32042ca70d9b65da1e641294a7d7f9568793cea6b4a1d93beee8a370c2f5c8c4",
+  "evaluated_at": "2026-12-20 09:54 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 secret radio stations: all 5 poster locations' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "44b081ff5cd9c5f9ae8b7cb48a6eb5f4266b16e266a67e24df9ad9b18a2f58ae"
+ },
+ "gta6-moses-sultan-free:short:youtube-en": {
+  "slug": "gta6-moses-sultan-free",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 09:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 09:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-25",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts",
+  "video": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short.mp4",
+  "duration": 24.3,
+  "spec_hash": "fed5a694d2f8f224058f633912bfaad708c5f8198e029160b0c1f116a7e200f4",
+  "evaluated_at": "2026-12-20 09:54 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "c2813a6a77a09afe7e8e080cc860c85e105b386b22fb5a06117c2cb841e6957c"
  }
 }

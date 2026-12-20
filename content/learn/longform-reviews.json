@@ -68,11 +68,12 @@
  },
  "gta6-rare-car-locations-guide": {
   "date": "2026-12-20",
-  "verdict": "fail",
-  "reviewer": "fresh-context independent reviewer (review 2, packet + file, Dec 20)",
+  "verdict": "pass",
+  "reviewer": "fresh-context independent reviewer (review 2 final, packet + file, Dec 20)",
   "kind": "AI assessment (fresh context, not the producer); not a human listen",
   "video_sha256": "a5e4f175b51a44e4e74cbe17451ed5736c895b3ad80137877e341cb5d63c9125",
   "findings": [
+   "Final re-check (same file): sha256 still a5e4f175b51a44e4e74cbe17451ed5736c895b3ad80137877e341cb5d63c9125, equal to video_sha256.txt, so every frame, audio and pin finding below still applies to this file.",
    "Checksum: sha256 of the mp4 matches video_sha256.txt (a5e4f175...9125).",
    "Usefulness: by 0:12 the opening card shows all 5 numbered spots on Rockstar's map, and the title starts with the search phrase. The Jugular has its place and steps by 0:27-0:47, the gold Toros by 0:48-0:56 and the regular Toros by 0:56-1:05. Both Thrax routes follow, with the ferry/boat/helicopter note, 10 No Flusher tags, WAiNK and code 8554013, plus the $29,900 and $70,000 costs and a recap. There is no padding. Pins mark the island or district label, not the exact house. That is honest, because the narration says guides differ on the Jugular block, but a viewer still has to search the area.",
    "Narration: a local faster-whisper (small) transcript matches the script word for word, apart from how it spells the names. Heard in isolation, 'Jugular' and 'Toros' come out correctly. No silence longer than 0.8 s below -45 dB. QC: -14.3 LUFS, -1.4 dBTP, 3% caption WER, no black or frozen frames. There is a 0.25 s fade from black at 0:00, and by 1.0 s the map, headline and pin 1 are on screen.",
@@ -84,25 +85,19 @@
    "Backgrounds: seg 9 now uses vice-city-26 (an aerial of a resort pool, no vehicles), checked at full resolution at 1:31.5 and 1:44. Seg 1 (vice-city-10, towers and water), seg 6 (vice-city-08, night city) and seg 11 (vice-city-15, marina) show no identifiable vehicle. Seg 3 'JUGULAR: 3 STEPS' (0:38-0:47, vice-city-03) still shows small, darkened street traffic just below the card at the bottom right (a red car and a white SUV, about 70 px wide, clearest at ~0:46). It is not a vehicle photo, so it is not blocking. Swap in a car-free still at the next render so nothing under a Jugular card can be read as the Jugular.",
    "Chapters: 0:00/0:14/0:27/0:48/1:15/1:31/1:51/2:07 each land within 0.6 s of the segment starts in timings.json (0.2/14.4/27.53/47.73/74.98/90.85/111.15/126.79). Every chapter is 10 s or longer and the first is 0:00.",
    "Consistency: the title, both thumbnails ('5 SPOTS ON THE MAP'; 'GOLD TOROS + THRAX / WHERE TO FIND THEM'), the opening card ('3 RARE CARS, 5 SPOTS'), recap, description and pinned comment all name the same 3 cars and 5 spots. Neither title nor thumbnail promises more than the video delivers. Neither thumbnail shows a car, so there is no wrong-car risk.",
-   "Description and pinned-comment link: https://vicereplay.com/v/gta6-rare-car-locations-guide/ returns HTTP 404 on the live site today (checked Dec 20; GitHub Pages 404). Other /v/ pages such as /v/canal-es-guias/ return 200, and the target guide /guides/gta-6-stolen-cars-guide/ returns 200. The page is built locally but untracked and unpushed (/home/user/vicereplay-site/v/gta6-rare-car-locations-guide/index.html), and nothing in studio.longform or the upload path checks that the link is live. The video says 'The link is in the description' at 2:11-2:14.",
-   "Link target: the stolen-cars guide covers registering and trackers as the outro says. It has 0 amazon/affiliate/sponsor/discount strings.",
+   "Description and pinned-comment link (the review-2 must-fix), re-checked Dec 20 after the site release (vicereplay-site origin/main 3e5e14e, which tracks v/gta6-rare-car-locations-guide/index.html): https://vicereplay.com/v/gta6-rare-car-locations-guide/ now returns HTTP 200. It is noindex, its canonical is /guides/gta-6-stolen-cars-guide/, and it forwards by meta refresh (2 s) and location.replace (0.6 s) to /guides/gta-6-stolen-cars-guide/?utm_source=youtube&utm_medium=long&utm_campaign=gta6-rare-car-locations-guide, which also returns 200. Resolved.",
+   "Link target: the stolen-cars guide covers registering and trackers, as the outro says. On the live page the only commercial text is the site-wide footer: the Amazon Associates disclosure and a 'Business & sponsors' contact line. The page has no Amazon/affiliate links and no map next to them. Nothing commercial is in the video, description or pinned comment.",
    "Compliance: no story spoilers. Randy and Andrew Node are side-activity contacts, and only chapter numbers appear. No Rockstar logo; thumbnail A's VICE CITY sign is in-game signage. No guns, violence or sexualized imagery (tiny distant sunbathers in the seg 9 aerial are not sexualized, and none of the stills is on the owner.md exclusion list). No affiliate, Amazon, sponsor or discount text in the video, description, pinned comment or tags (affiliate: []). The description has the 'not affiliated with Rockstar Games or Take-Two Interactive' line.",
    "Visual polish (not blocking): on the full-map overview and recap (0:01-0:14, 1:52-2:07), the credit 'Map: Rockstar Games (official)' is clipped at the right edge to 'Map: Rockstar Games (offici'. On the map cards, the 'Source: ...' line is pink text at low opacity over busy map labels and is barely legible. Seg 6 repeats 'KEEP YOUR SPEED UP' in both the headline and the kinetic line, and its card never names the Toros on screen. In the seg 3 list, the '3' sits ~13 px right of '1' and '2'.",
-   "QC WARN: 46% of shots are shared with MIvka1jBpJ0, mostly the official map. That is expected for a map guide, and the narration is new commentary. Low repetitive-content risk, but rotate the stills where possible.",
-   "previous must-fix: fixed: pin numbers. Seg 5 'MORE TOROS' (0:57-1:05) now shows Starfish = 3 and Southside = 4, and seg 9 'NODE'S MANSION' shows Starfish = 3 (1:48.5-1:51). Both match the overview and recap, and the video has no pin 6.",
-   "previous must-fix: fixed: the seg 8/9 'THRAX · WAY 2' background is now media/official/vice-city-26.jpg, a car-free aerial of a resort pool (checked at full resolution, 1:31-1:45). No sedan or SUV under the card.",
-   "previous must-fix: fixed: claim 2 now carries Toros evidence. VICE gta-6-pegassi-toros-location ('You'll need the Key Cloner, which you unlock during the Chapter 3 mission') and Game8 639798 ('Cloned keys are unlocked while progressing through Chapter 3'), both quote-verified. The wording stays hedged ('guides say').",
-   "previous must-fix: fixed: claim 13 now quotes PowerPyx ('Call Randy from the Dalton Island Club ...') and Game8 ('Parking Lot of Dalton Island Clubhouse', which is Game8's heading for the Thrax spot; context confirmed in the repo's cached page text). It also quotes GTABase ('call Randy from the Dalton Island Club'), but GTABase mirrors PowerPyx's walkthrough, so the independent pair is PowerPyx + Game8. Game8 639481 still appears twice, but with two different quotes, not as a duplicate entry."
+   "QC WARN: 46% of shots are shared with MIvka1jBpJ0, mostly the official map. That is expected for a map guide, and the narration is new commentary. Low repetitive-content risk, but rotate the stills where possible."
   ],
-  "must_fix": [
-   "Description and pinned comment link https://vicereplay.com/v/gta6-rare-car-locations-guide/ is HTTP 404 on the live site today. The video tells viewers at 2:11-2:14 that the link is in the description, and no gate checks it before the automatic Dec 26 publish. Push the already-built page (vicereplay-site/v/gta6-rare-car-locations-guide/index.html, currently untracked) with the site release and confirm it returns 200 and forwards to /guides/gta-6-stolen-cars-guide/. The video file needs no change: once the link is live, this same file (sha a5e4f175...) has no other blocking defect."
-  ],
+  "must_fix": [],
   "scores": {
    "usefulness": 4,
    "visual_clarity": 4,
    "pacing": 4,
    "narration_card_match": 4,
-   "consistency": 3,
+   "consistency": 4,
    "title_thumbnail": 4,
    "compliance": 5,
    "audio": 4
