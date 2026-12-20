@@ -13788,7 +13788,7 @@
   "slug": "gta6-ps5-ssd-install",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 21:21 ET",
@@ -13855,6 +13855,12 @@
     "UPLOADING",
     "SCHEDULED",
     "reconciled: already on youtube-es (xI_hc5yorkc), uploaded scheduled by the ops worker's Dec 20 publish run, seen on the channel 2026-12-20T11:51:45Z; video_sha256 here is the main chat's identical-inp"
+   ],
+   [
+    "2026-12-20 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13874,7 +13880,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "ca0ef370fc7672bd4a7223389f581a7327f7cc5f819009084ee972f25ed4716a",
-  "video_id": "xI_hc5yorkc"
+  "video_id": "xI_hc5yorkc",
+  "published_verified": "2026-12-20 12:40 ET"
  },
  "gta6-ps5-usb-make-room:short:youtube-en": {
   "slug": "gta6-ps5-usb-make-room",
