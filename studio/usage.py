@@ -86,6 +86,25 @@ def rollup(days):
     return out
 
 
+def _stored():
+    try:
+        return json.loads(OUT.read_text()).get("days") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def merge(stored, fresh):
+    """Dec 20: a new container only sees its own transcripts, so a save must never drop the days stored before
+    (the Dec 20 save replaced 29 stored days with 2). Stored days are kept; a day seen in both keeps the fuller count
+    (a fresh container may hold only part of a day)."""
+    out = dict(stored or {})
+    for day, v in fresh.items():
+        old = out.get(day)
+        if not old or (v.get("total", {}).get("calls", 0) >= old.get("total", {}).get("calls", 0)):
+            out[day] = v
+    return dict(sorted(out.items()))
+
+
 def report(days=7, save=False):
     r = rollup(scan())
     keep = sorted(r)[-days:]
@@ -101,7 +120,7 @@ def report(days=7, save=False):
     if save:
         OUT.write_text(json.dumps({"_note": "Built by python -m studio.usage from local transcripts (usage blocks only, "
                                             "no text). Vice Replay only; What If Arena is measured on its own machine.",
-                                   "days": r}, indent=1) + "\n")
+                                   "days": merge(_stored(), r)}, indent=1) + "\n")
         lines.append(f"saved {OUT.relative_to(ROOT)}")
     return "\n".join(lines)
 

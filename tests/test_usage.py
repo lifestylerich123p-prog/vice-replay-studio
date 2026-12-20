@@ -35,6 +35,15 @@ class Meter(unittest.TestCase):
         self.assertNotIn("$", usage.report.__doc__ or "")
         self.assertIn("not dollars", usage.report(days=1))
 
+    def test_save_keeps_days_stored_by_earlier_containers(self):
+        # Dec 20: a fresh container saw 2 days and its save replaced 29 stored days.
+        stored = {"2026-12-14": {"total": {"calls": 500}}, "2026-12-16": {"total": {"calls": 900}}}
+        fresh = {"2026-12-16": {"total": {"calls": 92}}, "2026-12-20": {"total": {"calls": 2508}}}
+        m = usage.merge(stored, fresh)
+        self.assertEqual(list(m), ["2026-12-14", "2026-12-16", "2026-12-20"])
+        self.assertEqual(m["2026-12-16"]["total"]["calls"], 900)   # the partial fresh day never shrinks a stored one
+        self.assertEqual(m["2026-12-20"]["total"]["calls"], 2508)
+
 
 if __name__ == "__main__":
     unittest.main()

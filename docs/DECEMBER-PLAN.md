@@ -310,6 +310,23 @@ Candidates for the owner (not auto-applied, no passed trial): (a) pause the 5:13
 already keeps reserves at 7, reverting if either language stays below 7 for 2 days; (b) set the Sunday scout's model to
 Sonnet (a fresh-session trigger, so the change would take effect). No trigger, model or schedule was changed today.
 
+### Week 4 check-in (Dec 20 ~4:35 PM ET; scheduled check-in) — Week 4 trial held (ops-focus-dec6)
+Nothing applied: decision ops-focus-dec6 keeps the December cost-trial weeks 2-4 suspended and the owner has not
+resumed them (the Dec 20 directive asks for deterministic local automation and no extra spending, not the Pro-mode
+trial). No trigger's model, frequency or session mode changed; the Week 4 draft table below stays a draft.
+**Main-container usage, measured** (`python -m studio.usage --days 21 --save`; this container's sessions only, the ops
+worker's own usage is not in this file):
+| Week | Calls | Output tokens | Context read | Context per call |
+|---|---|---|---|---|
+| Dec 1-7 | 15,428 | 15.76M | 4,667M | ~308K |
+| Dec 8-14 | 6,561 | 5.49M | 1,565M | ~244K |
+| Dec 15-20 (Dec 16 + Dec 20 only) | 2,612 | 2.06M | 633M | ~246K |
+Dec 15 and Dec 17-19: **unavailable** (not 0): the allowance ran out Dec 16-19 and the container was replaced, so those
+days' transcripts are not here. Dec 20 (2,508 calls, 475 of them subagents) = the resumption day: two owner directives,
+13 bookings, 5 new reserves, the long guide's second independent review, the daily report.
+**Fix found by this check:** the save replaced the 29 stored days with the 2 days a fresh container can see;
+`studio.usage --save` now merges (stored days kept; a day seen in both keeps the fuller count; tests/test_usage.py).
+
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
   main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram
