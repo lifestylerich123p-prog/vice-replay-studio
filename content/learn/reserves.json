@@ -1381,7 +1381,9 @@
     "bytes": 7010012,
     "sha256": "ebfa030b7f692d6fabb7aa658e48a0e299d5b28586577fd8c7be19bb98c46308",
     "duration_s": 27.3,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-20T09:26:26-05:00",
+    "restored_identical": true
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-backup-usb.json",
@@ -1431,7 +1433,9 @@
     "bytes": 6596318,
     "sha256": "09395d13fef32e5d93d827cf3263b5cc8e90760e59149da52fe6e123ceeede2d",
     "duration_s": 24.39,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-20T09:28:15-05:00",
+    "restored_identical": true
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
@@ -1536,10 +1540,12 @@
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8172494,
-    "sha256": "7e8190a62e71c62cc0099d7c80c3afb4e5ade95b03a4cc9bffefe7482c4dd1ff",
-    "duration_s": 31.79,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 8126822,
+    "sha256": "1e6e222e156303ecaf7efcc78a2eed7967887019a9b9d94c8e8a9ffed9067e0f",
+    "duration_s": 31.7,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-20T09:21:33-05:00",
+    "restored_identical": true
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",

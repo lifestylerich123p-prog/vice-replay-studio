@@ -1486,6 +1486,115 @@
     "t": "La Perle",
     "d": "Un barrio de Vice City que aparece en el mapa de Rockstar. Los fans lo ven como la versión de GTA 6 de Little Haiti en Miami (lectura de fans, no confirmada por Rockstar)."
    }
+  },
+  {
+   "id": "ocelot-jugular",
+   "cat": "cars",
+   "at": "Belville",
+   "src": [
+    "PowerPyx",
+    "VICE",
+    "GTABase",
+    "Game8"
+   ],
+   "en": {
+    "t": "Ocelot Jugular",
+    "d": "In a garage beside a house in Belville, Leonard County (guides differ on the exact block). You need the Key Cloner (Chapter 3, according to guides); garage empty? Save and reload. It counts for Randy's Wish List."
+   },
+   "es": {
+    "t": "Ocelot Jugular",
+    "d": "En un garaje junto a una casa en Belville, Leonard County (las guías no coinciden en la cuadra exacta). Necesitas el clonador de llaves (capítulo 3, según las guías); ¿garaje vacío? Guarda y vuelve a cargar. Cuenta para la lista de deseos de Randy."
+   },
+   "aliases": [
+    "jugular",
+    "ocelot"
+   ],
+   "videos": [
+    "gta6-ocelot-jugular-where",
+    "gta6-ocelot-jugular-es",
+    "gta6-rare-car-locations-guide"
+   ]
+  },
+  {
+   "id": "lustrous-toros-gold",
+   "cat": "cars",
+   "at": "Casanova Island",
+   "src": [
+    "GamesRadar",
+    "Game8",
+    "PC Gamer"
+   ],
+   "en": {
+    "t": "Gold Lustrous Toros",
+    "d": "In a mansion garage on the south side of Casanova Island. Regular Toros: the high-end homes on Starfish Island and the Southside showrooms (not there? save and reload). It has an Advanced Tracker: keep your speed up."
+   },
+   "es": {
+    "t": "Pegassi Toros dorado (Lustrous)",
+    "d": "En el garaje de una mansión en el lado sur de Casanova Island. Toros normal: las casas de lujo de Starfish Island y las salas de exhibición de Southside (¿no está? guarda y vuelve a cargar). Tiene rastreador avanzado: no bajes la velocidad."
+   },
+   "aliases": [
+    "toros",
+    "pegassi",
+    "lustrous"
+   ],
+   "videos": [
+    "gta6-pegassi-toros-where",
+    "gta6-pegassi-toros-es",
+    "gta6-rare-car-locations-guide"
+   ]
+  },
+  {
+   "id": "thrax-dalton-island-club",
+   "cat": "cars",
+   "at": "Dalton Island",
+   "src": [
+    "Game8",
+    "PowerPyx",
+    "GTABase"
+   ],
+   "en": {
+    "t": "Thrax: Randy's job (Dalton Island Club)",
+    "d": "After you deliver cars from his Wish List, Randy sends you to steal a Thrax at the Dalton Island Club. No road: ferry, boat or helicopter. Guides disagree on the chapter (GTABase: 3, PowerPyx: 4)."
+   },
+   "es": {
+    "t": "Thrax: encargo de Randy (Dalton Island Club)",
+    "d": "Después de entregar autos de su lista de deseos, Randy te manda a robar un Thrax en el Dalton Island Club. No hay carretera: ferry, barco o helicóptero. Las guías no coinciden en el capítulo (GTABase: 3, PowerPyx: 4)."
+   },
+   "aliases": [
+    "thrax",
+    "truffade",
+    "randy"
+   ],
+   "videos": [
+    "gta6-rare-car-locations-guide"
+   ]
+  },
+  {
+   "id": "andrew-node-thrax",
+   "cat": "cars",
+   "at": "Starfish Island",
+   "dx": -0.004,
+   "src": [
+    "Game8",
+    "GTABase",
+    "PC Gamer"
+   ],
+   "en": {
+    "t": "Andrew Node's Thrax",
+    "d": "The faster Thrax. Scan the 10 No Flusher tags around Vice Beach with the WAiNK app, then use keypad code 8554013: the car is at Node's mansion on Starfish Island."
+   },
+   "es": {
+    "t": "El Thrax de Andrew Node",
+    "d": "El Thrax más rápido. Escanea los 10 grafitis No Flusher en Vice Beach con la app WAiNK y usa el código 8554013: el auto está en la mansión de Node en Starfish Island."
+   },
+   "aliases": [
+    "thrax",
+    "node",
+    "no flusher"
+   ],
+   "videos": [
+    "gta6-rare-car-locations-guide"
+   ]
   }
  ]
 }

@@ -65,5 +65,48 @@
    "compliance": 5,
    "audio": 5
   }
+ },
+ "gta6-rare-car-locations-guide": {
+  "date": "2026-12-20",
+  "verdict": "fail",
+  "reviewer": "fresh-context independent reviewer (review 1, packet + file, Dec 20)",
+  "kind": "AI assessment (fresh context, not the producer); not a human listen",
+  "video_sha256": "758e469a5a56937126042ffe05716c81a83fc3cf222c8dc5cbf509432e8b46ba",
+  "findings": [
+   "Usefulness: the opening map shows all 5 numbered spots by 0:12, the title starts with the search phrase, and every car gets a place plus a how-to (Key Cloner, trackers, save/reload, ferry/boat/heli, the 10 No Flusher tags, WAiNK, code 8554013, $29,900 / $70,000). There is no padding. Pins mark the printed place label, not the exact house. That is honest, because the narration says guides differ on the Jugular block.",
+   "Map pins checked against Rockstar's HD poster (leonida-map-print.jpg) at the studio.mappins coordinates. Belville, Casanova Island, Starfish Island, Southside and Dalton Island are all printed labels, and every pin sits on its label: overview 0:03-0:14, 0:33-0:37, 0:54, 0:57-1:05, 1:24-1:30, 1:47-1:51, recap 1:54-2:07.",
+   "Pin numbering is inconsistent. The overview and recap number the spots 1 Jugular / 2 Gold Toros / 3 Toros + Node's Thrax (Starfish) / 4 Toros (Southside) / 5 Thrax (Dalton). Segment 6 'MORE TOROS' (0:56-1:05) numbers Starfish as 1 and Southside as 2, which are the Jugular's and Gold Toros' numbers. Segment 10 'NODE'S MANSION' (1:47-1:51) puts a pin '6' on Starfish Island, in a video whose first card says '3 RARE CARS, 5 SPOTS' and whose thumbnail A says '5 SPOTS ON THE MAP'.",
+   "Segment 9 'THRAX · WAY 2' (1:31-1:45) plays over media/official/vice-city-22.jpg, a gas-station street scene. A boxy yellow/green sedan with its headlights on is visible just below the card, beside the captions (clearest at ~1:43, 'IS 8554013'), and an SUV shows faintly inside the card. So a card about Andrew Node's Thrax sits over a different car, which is what lesson L-named-vehicle-wrong-photo forbids. The research note says 'map + skylines only', but this still is not a skyline.",
+   "Ledger gap, 0:14-0:19 narration and description: 'the Jugular and the Toros both need the Key Cloner'. The episode's only Key Cloner claim cites Jugular pages (VICE ocelot-jugular, Game8 639398), so nothing in this ledger says the Toros needs it. The Toros Short (episodes/gta6-pegassi-toros-where.json) has a Toros-specific claim (VICE Toros article + Game8 639798) that was not carried over.",
+   "Ledger gap: 'Dalton Island Club' appears in the pin tag (1:21-1:30), the narration (seg 8, 1:16-1:24), the recap (2:03) and the description. The claim's quotes say only 'in Dalton Island' (Game8 639481) and 'on Dalton Island' (PowerPyx), and Game8 639481 is listed twice. No quote places the Thrax at the Club. 'Dalton Island Club' is also not printed on Rockstar's map (the printed label is 'DALTON ISLAND'), so the tag is descriptive only.",
+   "Every other spoken and on-screen fact matches the ledger exactly, each with 2+ direct quotes: Belville/Leonard County, garage beside a house, break in, save and reload, the Jugular's standard tracker and Wish List; gold Lustrous Toros on the south side of Casanova Island; Toros at the Starfish Island homes and the Southside showrooms; the Toros' Advanced Tracker; about $29,900; the Wish List leading to Randy's job; no road to Dalton Island (ferry, boat or helicopter); guides disagree on the chapter (GTABase 3 / PowerPyx 4, stated in the description); Node's Thrax faster; 10 No Flusher tags; WAiNK; 8554013; Node's mansion on Starfish Island; $70,000. Hedges are in place ('guides say ... Chapter 3', 'Guides differ on the exact block', 'Guides disagree on which chapter').",
+   "Non-blocking accuracy note, seg 7 (1:06-1:14): 'Want to keep it? Registering it costs about $29,900.' Our own stolen-cars guide says advanced-tracker cars can't be registered early, only after Randy's Mamba GT call (Chapter 4 per guides). A Chapter 3 player could be misled. Suggest adding 'later in the story' or 'once Pay 'n' Sprays take advanced trackers'.",
+   "Non-blocking wording: 'Andrew Node's custom Thrax' (1:31). The sources say 'supercharged version'. 'Faster' is backed by PC Gamer and the GTABase stats (9.2/8.9 vs 8.7/8.6).",
+   "Visual clarity: the pins cover the place names they mark, e.g. 'CASANOVA ISLAND' at 0:54, 'STARFISH ISLAND' at 0:57 and 1:47, 'SOUTHSIDE' at 1:03, and 'DALTON ISLAND' reads 'DALT' at 1:24. Only the Dalton tag names its place, so viewers rely on the captions for the place name. Suggest 'Gold Toros · Casanova Island' style tags or offset pins.",
+   "Visual clarity: the source-credit lines on the map cards (faint pink on cyan, e.g. 0:12 and 1:03) are barely readable. The overview map shows white poster margins with grid letters at its left and right edges (0:03-0:14, 1:54-2:07). The 'JUGULAR: 3 STEPS' card's third 'step' is 'RANDY'S WISH LIST', which is not a step. The 'KEEP YOUR SPEED UP' headline tab repeats the kinetic text. All cosmetic.",
+   "Frame 0:00 is black for about 0.1 s (a fade-in), and segments are joined by ~0.2 s dips to black. QC reports no black frames. The map payoff is on screen from 0:00.3.",
+   "Chapters in description.txt land on the segment starts in timings.json: 0:00/0.2, 0:14/14.4, 0:27/27.53, 0:48/47.73, 1:15/74.98, 1:31/90.85, 1:51/111.15, 2:07/126.79. All 8 chapters are 10 s or longer and start at 0:00. The recap, description and pinned comment agree with the segments, apart from the Key Cloner and Dalton Island Club items above.",
+   "Title 'GTA 6 Rare Car Locations: Thrax, Toros and Jugular' (50 chars) leads with the search phrase and delivers exactly these 3 cars. Thumbnail A 'RARE CARS / 5 SPOTS ON THE MAP' is accurate once the pin numbers are fixed. Thumbnail B 'GOLD TOROS + THRAX / WHERE TO FIND THEM' is accurate. Neither over-promises.",
+   "Compliance: no Rockstar logos, guns, violence, sexualized imagery or story spoilers (Chapter 3/4, Randy and Andrew Node are side content). There is no affiliate, Amazon, sponsor or discount text in the video, description or pinned comment. The 'not affiliated with Rockstar Games or Take-Two' line and the Rockstar footage credit are present.",
+   "Description link https://vicereplay.com/v/gta6-rare-car-locations-guide/ forwards to /guides/gta-6-stolen-cars-guide/ (site_target; tests/test_sitelinks_long.py checks it is built). That page covers registering and trackers as the narration promises. Confirm it is live before Dec 26.",
+   "Audio is judged from qc.md only (this is a fresh-context AI review, not a human listen): -14.3 LUFS, -1.4 dBTP, captions vs speech 3% WER, Kokoro voice, our own theme. Code and money are voiced as words ('eight, five, five, four, zero, one, three'; 'Wink' for WAiNK) while the captions show 8554013 / $70,000.",
+   "QC WARN: 46% of shots are shared with MIvka1jBpJ0 (gta6-storage-full, now private). These are official skyline stills, so the repetitive-content risk is low. Fixing the vice-city-22 background is a chance to rotate in a fresh still."
+  ],
+  "must_fix": [
+   "Pin numbers (seg 6 'MORE TOROS', 0:56-1:05, and seg 10 'NODE'S MANSION', 1:47-1:51): Starfish/Southside are numbered 1/2 but are 3/4 in the overview and recap, and Node's mansion is pin '6' although the video and thumbnail say 5 spots and the overview has Node's Thrax at pin 3. Set n=3 and n=4 on the segment 6 steps and n=3 on segment 10, then re-render.",
+   "Seg 9 'THRAX · WAY 2' (1:31-1:45): the background still media/official/vice-city-22.jpg shows a boxy sedan (headlights and grille visible below the card at ~1:43) and an SUV under a card about Andrew Node's Thrax. That puts a different vehicle behind a named-vehicle card (lesson L-named-vehicle-wrong-photo). Replace it with a car-free skyline or aerial still and re-render.",
+   "Claims ledger: 'the Jugular and the Toros both need the Key Cloner' (spoken 0:14-0:19, also in the description) has no Toros evidence in this episode's claims; the only Key Cloner claim cites Jugular pages. Add the Toros Key Cloner claim with its direct quotes (VICE gta-6-pegassi-toros-location: 'You'll need the Key Cloner, which you unlock during the Chapter 3 mission'; Game8 639798), or drop the Toros from that line.",
+   "Claims ledger: 'Dalton Island Club' (pin tag 1:21-1:30, narration seg 8, recap 2:03, description) is not in any quote of its claim, which say only 'in/on Dalton Island'; Game8 639481 is also listed twice. Add 2 independent direct quotes that put the Thrax at the Dalton Island Club and remove the duplicate entry, or say 'on Dalton Island' in the tag, narration and description."
+  ],
+  "scores": {
+   "usefulness": 4,
+   "visual_clarity": 3,
+   "pacing": 4,
+   "narration_card_match": 3,
+   "consistency": 2,
+   "title_thumbnail": 4,
+   "compliance": 5,
+   "audio": 4
+  }
  }
 }

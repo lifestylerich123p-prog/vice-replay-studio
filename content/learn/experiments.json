@@ -1134,6 +1134,28 @@
      "date": "2026-12-18",
      "slot": "12:30 PM",
      "change": "first line 'En GTA seis, el carro de Paul Walker está escondido en una isla.' -> '¿Dónde está el carro de Paul Walker en GTA seis? Escondido en una isla.'; title 'Dónde está el carro de Paul Walker en GTA 6 #GTA6' -> '¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6'; hook_type_es -> question; first frame unchanged (kinetic card over a photo, the answer is spoken, not on the card); the control's Spanish title is already a question without the answer. Spanish fields only, answer from the claims ledger; pronounce_check + preflight --lang es passed 2026-12-08 (not rendered)"
+    },
+    {
+     "at": "2026-12-20",
+     "slug": "gta6-ocelot-jugular-es",
+     "lang": "es",
+     "first_line_es": "¿Dónde está el Ocelot Jugular en GTA seis? En un garaje junto a una casa en Belville.",
+     "slot": [
+      "2026-12-24",
+      "7:00 PM"
+     ],
+     "note": "main chat (Dec 20 directive: numbered Spanish car guides, Lugar #47/#48); the answer is on screen from the first frame (pinned map), spoken at ~3 s"
+    },
+    {
+     "at": "2026-12-20",
+     "slug": "gta6-pegassi-toros-es",
+     "lang": "es",
+     "first_line_es": "¿Buscas el Pegassi Toros en GTA seis? El dorado está en el garaje de una mansión, al sur de Casanova Island.",
+     "slot": [
+      "2026-12-25",
+      "7:00 PM"
+     ],
+     "note": "main chat (Dec 20 directive: numbered Spanish car guides, Lugar #47/#48); the answer is on screen from the first frame (pinned map), spoken at ~3 s"
     }
    ],
    "basis": "owner Dec 2 'Spanish-native hooks'; pronunciation check stays mandatory",

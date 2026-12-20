@@ -84,6 +84,16 @@
   {
    "lang": "en",
    "voice": "af_heart",
+   "name": "Casanova Island",
+   "spoken": "Next stop: Casanova Island.",
+   "heard": "Next stop, Casanova Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/b1bdc0f7b0888dc2.mp3",
+   "sha256": "39d48bf0eaf5b6fbea5be54052106ca262846c4de76af5120d1669ca16de1d1b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
    "name": "Cottonmouth Lake",
    "spoken": "Next stop: Cottonmouth Lake.",
    "heard": "Next stop, Cotton Mouth Lake.",
@@ -100,6 +110,16 @@
    "status": "listen",
    "sample": "audio-names-samples/en/ccc5ce7bef66a9ea.mp3",
    "sha256": "2119ed71afed310eec48fc62afa7f22fbac23f3b0806117f2bbf42bfada5e8d7"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Dalton Island",
+   "spoken": "Next stop: Dalton Island.",
+   "heard": "Next stop, Dalton Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/c1b1a183fadd65ee.mp3",
+   "sha256": "a97665ecb56bfd76d2e8f87ce13b4773abfdd16268d04f9b9e5ffa056b5f2349"
   },
   {
    "lang": "en",
@@ -300,6 +320,16 @@
    "status": "ok",
    "sample": "audio-names-samples/en/6beb2921e55fc11c.mp3",
    "sha256": "27b9fbcf277289e2f207a2de5722988eef703aefbd70ec9fd98480370ba2510d"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Starfish Island",
+   "spoken": "Next stop: Starfish Island.",
+   "heard": "Next stop, Starfish Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/242ef3470e44466f.mp3",
+   "sha256": "704482f5bbda0d0463da7d97c284d9bafee983362e07527dd653f831b47f0123"
   },
   {
    "lang": "en",
@@ -634,6 +664,16 @@
   {
    "lang": "es",
    "voice": "piper:es_MX-claude-high",
+   "name": "Casanova Island",
+   "spoken": "Próxima parada: Casanova Island.",
+   "heard": "Próxima parada, Casanova Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/49421cd493ce3bab.mp3",
+   "sha256": "1afb9db1700024ea675c01008bf295ad43357043974378f5cf29342c6dcea1ed"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
    "name": "Cottonmouth Lake",
    "spoken": "Próxima parada: Cótonmauz Leik.",
    "heard": "Próxima parada, Kotonos Lake.",
@@ -650,6 +690,16 @@
    "status": "listen",
    "sample": "audio-names-samples/es/ad3c8ec4fb585d5a.mp3",
    "sha256": "c763317ff2d963576da68a12f1603d02c6e5f23d353978d258fafedec6ffcc73"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Dalton Island",
+   "spoken": "Próxima parada: Dalton Island.",
+   "heard": "Próxima parada. Dalton, Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/4cc687b9ca862575.mp3",
+   "sha256": "51665a8bcff8ae084c83f0da885dd6e5a62a6a6bed5ea8608b070138e99ec221"
   },
   {
    "lang": "es",
@@ -850,6 +900,16 @@
    "status": "listen",
    "sample": "audio-names-samples/es/015be8ffc5972307.mp3",
    "sha256": "3c8987cf9f29a572a5080a6a0259870bfaac53cf54e4629f53d8cd259c628f7d"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Starfish Island",
+   "spoken": "Próxima parada: Starfish Island.",
+   "heard": "Próxima parada, Starfish Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/52652354ffcd5e8c.mp3",
+   "sha256": "432c7e394935c56368b8e37f615ebb2c15f60affdf7babf801e70dc338968422"
   },
   {
    "lang": "es",

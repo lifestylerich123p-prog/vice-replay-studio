@@ -205,7 +205,7 @@
    "reused_from": "gta6-ocelot-jugular-where"
   },
   {
-   "claim": "Stealing it needs the Key Cloner, which guides say you get in Chapter 3",
+   "claim": "Stealing the Jugular or the Toros needs the Key Cloner, which guides say you get in Chapter 3",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -246,9 +246,42 @@
       "at": "2026-12-20",
       "sha": "d076b76c76a94919"
      }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "You’ll need the Key Cloner , which you unlock during the Chapter 3 mission",
+     "quote": "You’ll need the Key Cloner , which you unlock during the Chapter 3 mission",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "095c5b016f8bdc4d"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639798",
+     "type": "guide",
+     "published": "modified 2026-12-17",
+     "checked": "direct",
+     "supports": "Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "quote": "Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "3a60cbade3d5708a"
+     }
     }
    ],
-   "reused_from": "gta6-ocelot-jugular-where"
+   "reused_from": "gta6-ocelot-jugular-where",
+   "note": "Dec 20 review: Toros evidence carried over from gta6-pegassi-toros-where (VICE Toros article, Game8 639798)."
   },
   {
    "claim": "You break into the garage to get it",
@@ -834,12 +867,44 @@
      }
     },
     {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Call Randy from the Dalton Island Club and he’ll share more info about the Truffade Thrax he’s after",
+     "quote": "Call Randy from the Dalton Island Club and he’ll share more info about the Truffade Thrax he’s after",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "586a0e834aa56635"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "then call Randy from the Dalton Island Club",
+     "quote": "then call Randy from the Dalton Island Club",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fd5e5469d4dbaaf2"
+     }
+    },
+    {
      "url": "https://game8.co/games/GTA-6/archives/639481",
      "type": "guide",
      "published": "2026-11-23 (updated 2026-12-01)",
      "checked": "direct",
-     "supports": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
-     "quote": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
+     "supports": "Parking Lot of Dalton Island Clubhouse",
+     "quote": "Parking Lot of Dalton Island Clubhouse",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "accessed": "2026-12-20",
@@ -851,7 +916,7 @@
     }
    ],
    "reused_from": "gta6-thrax-location",
-   "note": "chapter number left out: GTABase says Chapter 3, PowerPyx (updated) Chapter 4 (correction thrax-chapter, Dec 20)"
+   "note": "chapter number left out: GTABase says Chapter 3, PowerPyx (updated) Chapter 4 (correction thrax-chapter, Dec 20); Dec 20 review: 'Club' quotes added (PowerPyx, GTABase, Game8 'Clubhouse'), duplicate Game8 entry removed"
   },
   {
    "claim": "Guides disagree on which chapter Randy's Thrax job opens in",
@@ -1339,11 +1404,13 @@
     "steps": [
      {
       "at": "Starfish Island",
-      "label": "Toros"
+      "label": "Toros",
+      "n": 3
      },
      {
       "at": "Southside",
-      "label": "Toros"
+      "label": "Toros",
+      "n": 4
      }
     ],
     "src": "GTABase · PC Gamer · GamesRadar+ · PowerPyx"
@@ -1408,7 +1475,7 @@
     "good": [
      "8554013"
     ],
-    "bg": "photo:media/official/vice-city-22.jpg"
+    "bg": "photo:media/official/vice-city-26.jpg"
    },
    "keep_media": true
   },
@@ -1421,7 +1488,7 @@
     "type": "map",
     "at": "Starfish Island",
     "label": "Node's Thrax · mansion",
-    "n": 6,
+    "n": 3,
     "src": "Game8 · GTABase · PC Gamer"
    },
    "keep_media": true
