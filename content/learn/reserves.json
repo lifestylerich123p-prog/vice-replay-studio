@@ -1505,7 +1505,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-20T11:44:37-05:00",
+   "registered": "2026-12-20T18:13:28-05:00",
    "episode_sha256": "db091335906127d083366aff9ea36c9d2b7880da244bc80275c647aaf1665f05",
    "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
@@ -1528,22 +1528,20 @@
      "blockers": [],
      "reviews": []
     },
-    "frames_checked": "Dec 20 ES director: restored render, frames read"
+    "frames_checked": "Dec 20 inventory: ES frames read (contact sheet, all Spanish)"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+    "code_hash": "b8a5fcf14891d26acc05f21356d5dadefe1b933bfac38d73ab96b344c4ada8c8"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8165120,
-    "sha256": "d83b4fe45e94a9396f0f54c1097b2d187ef836dd613ccc8e2c959c5b2cf06eea",
-    "duration_s": 31.67,
-    "stored": "not stored (deterministic render; hash proves it)",
-    "restored": "2026-12-20T12:02:55-05:00",
-    "restored_identical": false
+    "bytes": 8146861,
+    "sha256": "a7ef4354a2da994c5d0c9e83b0a2c045bfdb1187dcdff8d73c0108cc381b7f7d",
+    "duration_s": 31.72,
+    "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",

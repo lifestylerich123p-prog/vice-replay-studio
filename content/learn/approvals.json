@@ -13672,7 +13672,7 @@
   "slug": "gta6-ps5-ssd-install",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 21:12 ET",
@@ -13763,6 +13763,12 @@
     "UPLOADING",
     "SCHEDULED",
     "reconciled: already on youtube-en (Vdiky02PsqY), uploaded scheduled by the ops worker's Dec 20 publish run, seen on the channel 2026-12-20T11:51:42Z; video_sha256 here is the main chat's identical-inp"
+   ],
+   [
+    "2026-12-20 18:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13782,7 +13788,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "a2647909e609116866dcbf9078c6fe1076d08f74c89fc739657c579db35a45f0",
-  "video_id": "Vdiky02PsqY"
+  "video_id": "Vdiky02PsqY",
+  "published_verified": "2026-12-20 18:11 ET"
  },
  "gta6-ps5-ssd-install:short:youtube-es": {
   "slug": "gta6-ps5-ssd-install",
@@ -14536,6 +14543,42 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 18:12 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 18:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 18:12 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 18:13 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 18:13 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 18:13 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -14544,9 +14587,9 @@
   ],
   "title": "Cómo pasar clips de GTA 6 de la PS5 al celular 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-  "duration": 32.1,
+  "duration": 31.7,
   "spec_hash": "d5237815079a5fb8ee5860439abd1feb63555fd7a1b27ad1b552ad3f6f7774d4",
-  "evaluated_at": "2026-12-20 11:44 ET",
+  "evaluated_at": "2026-12-20 18:13 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -14556,7 +14599,7 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "863330e35a93efd4d349265c17330f87371f9b7abea4fa482ab928c5aacabb34"
+  "video_sha256": "a7ef4354a2da994c5d0c9e83b0a2c045bfdb1187dcdff8d73c0108cc381b7f7d"
  },
  "gta6-ps5-screenshot:short:youtube-es": {
   "slug": "gta6-ps5-screenshot",
