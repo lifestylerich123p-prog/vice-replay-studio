@@ -16099,5 +16099,76 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "b1e598695e82c618bf3b9e8f33338467b33432545d254da6355b5b3bc1cf6e7d"
+ },
+ "gta6-golf-where:short:youtube-en": {
+  "slug": "gta6-golf-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 12:51 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 12:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 12:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-20 13:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 13:02 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-golf-where-short.mp4: title/description changed: python -m studio.make_video episodes/gta6-golf-where.json --short --meta-only"
+   ],
+   [
+    "2026-12-20 13:02 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 13:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 13:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 golf courses: where to play ⛳ #GTA6 #Shorts",
+  "video": "output/gta6-golf-where/gta6-golf-where-short.mp4",
+  "duration": 14.2,
+  "spec_hash": "0c72bd95bdcb169111318081a6eadc8df5d546c7a5ae100c9f67f12b93c4d692",
+  "evaluated_at": "2026-12-20 13:02 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "video_sha256": "8f8e41fd84efa03ce05217eb7f0210103fdc93651f51777b503957276498a3ec"
  }
 }

@@ -1,0 +1,223 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 golf courses: where to play",
+ "slug": "gta6-golf-where",
+ "first_frame": "official map with 2 numbered pins on Rockstar's printed course labels: 1 Leaf Links (Vice Beach), 2 Mount Hailes Country Club (Waning Sands)",
+ "short_title": "GTA 6 golf courses: where to play ⛳ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 golf courses: where to play ⛳ #GTA6 #Shorts",
+  "Where to play golf in GTA 6 ⛳ #GTA6 #Shorts",
+  "GTA 6 golf: Leaf Links and Mount Hailes #GTA6 #Shorts"
+ ],
+ "short_description": "Where to play golf in GTA 6: Leaf Links in Vice Beach, and the Mount Hailes Country Club in Waning Sands, Leonard County.\n\nMap: Rockstar Games (official). Sources: eGamers, PowerPyx, GTA Base (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Played a round yet? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 golf",
+  "GTA 6 golf course",
+  "GTA 6 how to play golf",
+  "GTA 6 Leaf Links",
+  "GTA 6 Mount Hailes",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:play golf",
+ "facts_note": "Dec 20 research (eGamers, PowerPyx, GTA Base; quotes machine-checked). WHERE only: how to start a round and the swing controls are GTA Base only (single source), so they're left out. No course count (PowerPyx numbers its list #4-#5; other entries not checked). GTA Base says Mount Hailes is 'northeast of Lake Leonida'; Waning Sands is east of Lake Leonida on Rockstar's map, so the two are compatible; the description leaves the phrase out because it is on the cut-claims list (cut earlier for Leaf Links). Both pins sit on the course names printed on Rockstar's official map (Leaf Links, Mount Hailes Country Club; marker test Dec 20).",
+ "sources": [
+  "https://egamers.io/gta-6-golf-and-pool-guide-every-course-table-and-opponent-location/",
+  "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+  "https://www.gtabase.com/gta-6/articles/how-to-play-golf-in-gta-6-tips-locations-and-mini-golf"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "WHERE TO GOLF",
+   "text": "Here's where to play golf in GTA 6: Leaf Links, and Mount Hailes.",
+   "chart": {
+    "type": "map",
+    "at": "Leaf Links",
+    "label": "Leaf Links",
+    "n": 1,
+    "src": "eGamers · PowerPyx · GTA Base",
+    "style": "steps",
+    "steps": [
+     {
+      "at": "Leaf Links",
+      "label": "Leaf Links"
+     },
+     {
+      "at": "Mount Hailes Country Club",
+      "label": "Mount Hailes"
+     }
+    ],
+    "to": 0.5
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "LEAF LINKS",
+   "text": "One: Leaf Links, the island course in Vice Beach. Pin one.",
+   "chart": {
+    "type": "map",
+    "at": "Leaf Links",
+    "label": "Leaf Links",
+    "n": 1,
+    "src": "eGamers · PowerPyx · GTA Base"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "MOUNT HAILES",
+   "text": "Two: the Mount Hailes Country Club, in Waning Sands, Leonard County.",
+   "chart": {
+    "type": "map",
+    "at": "Mount Hailes Country Club",
+    "label": "Mount Hailes Country Club",
+    "n": 2,
+    "src": "eGamers · PowerPyx"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Played a round yet? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLAYED A ROUND?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Golf is played at Leaf Links in Vice Beach and at Mount Hailes",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Leaf Links",
+    "Vice Beach"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-golf-and-pool-guide-every-course-table-and-opponent-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Regular golf is played at Leaf Links in Vice Beach and at Mount Hailes in Waning Sands.",
+     "quote": "Regular golf is played at Leaf Links in Vice Beach and at Mount Hailes in Waning Sands.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2d8a30a2ead5fe93"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#4 – Leaf Links Golf Challenge – Vice Beach > Leaf Links",
+     "quote": "#4 – Leaf Links Golf Challenge – Vice Beach > Leaf Links",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "c429a1e8c0a25125"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-play-golf-in-gta-6-tips-locations-and-mini-golf",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "Leaf Links Golf Club: Located at Leaf Links",
+     "quote": "Leaf Links Golf Club: Located at Leaf Links",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4faad759372516db"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 18-Dec 6 pages, read Dec 20); no course count claimed."
+  },
+  {
+   "claim": "The Mount Hailes club is in Waning Sands, Leonard County",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Mount Hailes",
+    "Waning Sands"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-golf-and-pool-guide-every-course-table-and-opponent-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Regular golf is played at Leaf Links in Vice Beach and at Mount Hailes in Waning Sands.",
+     "quote": "Regular golf is played at Leaf Links in Vice Beach and at Mount Hailes in Waning Sands.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2d8a30a2ead5fe93"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#5 – Mount Hailes Golf Challenge – Leonard County > Waning Sands (Mount Hailes Club)",
+     "quote": "#5 – Mount Hailes Golf Challenge – Leonard County > Waning Sands (Mount Hailes Club)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "c429a1e8c0a25125"
+     }
+    }
+   ],
+   "limitations": "GTA Base describes it as 'northeast of Lake Leonida'; on Rockstar's map Waning Sands lies east of Lake Leonida, so the descriptions are compatible."
+  }
+ ]
+}

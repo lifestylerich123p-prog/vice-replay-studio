@@ -25,7 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
+| ? | gta6-golf-where | Short | GTA 6 golf courses: where to play | - |
 | 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | - |
@@ -36,6 +36,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | - |
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | - |
 | 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | - |
+| 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
 | 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | - |
 | 2026-12-20 | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
 | 2026-12-12 | external-game-awards-goty-justice | receipt only | GTA 6 Wins Game of the Year, Then Justice Drops the Score | short: XSN-LAzeXkQ |

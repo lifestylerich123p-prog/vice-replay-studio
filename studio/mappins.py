@@ -71,6 +71,8 @@ PLACES = {
     "Borrachero Sound": (231, 574), "Wild Hog Point": (252, 546), "Riquezas Keys": (224, 1161), "Abismo Key": (460, 1246),
     # Dec 20 (Toros / Thrax route cards): read off the HD poster, marker test on the printed label
     "Casanova Island": (814, 663), "Starfish Island": (804, 719), "Dalton Island": (885, 833),
+    # Dec 20 (golf courses): the two printed course labels, marker test on the HD poster
+    "Leaf Links": (792, 585), "Mount Hailes Country Club": (684, 382),
 }
 COLS = {str(i + 1): x for i, x in enumerate([88, 193, 299, 405, 511, 617, 723, 829, 935])}
 ROWS = {r: y for r, y in zip("ABCDEFGHIJKLM", [76, 168, 274, 380, 487, 593, 698, 805, 912, 1018, 1124, 1231, 1327])}
