@@ -16170,5 +16170,92 @@
   ],
   "advice": [],
   "video_sha256": "8f8e41fd84efa03ce05217eb7f0210103fdc93651f51777b503957276498a3ec"
+ },
+ "gta6-busted-what-you-lose:short:youtube-en": {
+  "slug": "gta6-busted-what-you-lose",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 17:05 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 17:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 17:05 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-01",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 busted: what you lose 🚔 #GTA6 #Shorts",
+  "video": "output/gta6-busted-what-you-lose/gta6-busted-what-you-lose-short.mp4",
+  "duration": 23.2,
+  "spec_hash": "6d69ee7660470b7917dda6ec272bef350d94e490cf39e0512e89f31e7a1ceac0",
+  "evaluated_at": "2026-12-20 17:05 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926"
+ },
+ "gta6-sell-watches:short:youtube-en": {
+  "slug": "gta6-sell-watches",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-20 17:05 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 17:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 17:05 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-01",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
+  "video": "output/gta6-sell-watches/gta6-sell-watches-short.mp4",
+  "duration": 22.9,
+  "spec_hash": "6c12ab1563631961e4b97e653bd1a2fe0b8680e0aa2146760eb5c68b6232727b",
+  "evaluated_at": "2026-12-20 17:05 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "2e090b89edf2557c2df0ecd55d836fedff29b36c2ce81b506ac9501d7bfb42e7"
  }
 }

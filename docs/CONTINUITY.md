@@ -314,5 +314,9 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     Reserves EN 8 / ES 1. 1:05 PM report done (affscan 0/0, sitecheck 0 problems, Windsor TikTok 1 row + Search
     Console rows through Dec 18). Week 4 cost trial HELD (ops-focus-dec6; docs/DECEMBER-PLAN.md "Week 4 check-in");
     `studio.usage --save` now merges with stored days (a fresh container had replaced 29 stored days with 2).
-    oppscore: safehouses EN recorded as covered by gta6-buy-houses. Next EN reserve topics in research: drift, go to
-    jail, rob a pawn shop, sell watches (recurring YouTube-suggest questions).
+    oppscore: safehouses EN recorded as covered by gta6-buy-houses.
+  - Evening: EN reserves 10/10 (directive target). #9 gta6-busted-what-you-lose (what a bust costs, what's safe, the
+    Capri cage exception; 8 claims, 23 quotes found; never says 'no jail' or a respawn spot, sources differ) and #10
+    gta6-sell-watches (you can't sell them; wardrobe; 34; 10/20 time cheats after the story; 6 claims, 22 quotes).
+    Researched but not made: rob a pawn shop (READY, but near-duplicate of the booked gta6-safe-codes-how) and drift
+    (PARTIAL: handbrake vs brake-trigger input disputed; needs the owner's own gameplay).

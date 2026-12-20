@@ -1,0 +1,665 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 busted: what you lose",
+ "slug": "gta6-busted-what-you-lose",
+ "first_frame": "list card 'BUSTED = YOU LOSE': pocket cash / BuckMe fee / picked-up guns, on an official photo",
+ "short_title": "GTA 6 busted: what you lose 🚔 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 busted: what you lose 🚔 #GTA6 #Shorts",
+  "GTA 6 can you go to jail? What a bust costs you #GTA6 #Shorts",
+  "GTA 6 busted: bank your cash first 💸 #GTA6 #Shorts"
+ ],
+ "short_description": "What getting Busted costs you in GTA 6: all the cash you're carrying, a small BuckMe fee and any gun you picked up. Money in the bank and your safehouse stash are safe, and guns you own can be collected from your personal car's trunk or an Ammu-Nation weapon locker. Busted while driving your personal car? It can be impounded. The exception: surrender to the crooked cops in Capri and you wake up in a cage at a hidden compound; kick it open to escape and grab a unique shotgun (guides differ on which chapter this unlocks in).\n\nSources: Game8, GTA Base, GamesRadar+, PC Gamer, Dexerto (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Ever lost a pile of cash to a bust? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 busted",
+  "GTA 6 can you go to jail",
+  "GTA 6 what happens when you get busted",
+  "GTA 6 lose money",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:go jail",
+ "facts_note": "Dec 20 research (Game8, GTA Base, GamesRadar+, PC Gamer, Dexerto; post-launch pages only, 2+ independent sources per fact, quotes found on the live pages). NOT said: that there is no jail, or where you respawn after a normal bust (sources differ); any amount (PC Gamer's 'a few hundred dollars' conflicts with 'all your pocket cash' in 3 sources, so the Short says 'the cash you're carrying'); when the Capri encounter unlocks (Chapter 2 vs 3, stated in the description). Spoiler kept off: the fate of the captive at the Capri compound. No gun image on screen.",
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638328",
+  "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+  "https://game8.co/games/GTA-6/archives/640531",
+  "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "BUSTED = YOU LOSE",
+   "text": "Get busted in GTA 6 and all the cash you're carrying is gone.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "POCKET CASH"
+     ],
+     [
+      "2",
+      "BUCKME FEE"
+     ],
+     [
+      "3",
+      "PICKED-UP GUNS"
+     ]
+    ],
+    "good": [
+     "POCKET CASH"
+    ],
+    "src": "Game8 · GTA Base · GamesRadar+ · Dexerto"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "LOST FOR GOOD",
+   "text": "Plus a small BuckMe fee, and any gun you picked up.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "+ BUCKME FEE",
+     "PICKED-UP GUNS GONE"
+    ],
+    "pink": [
+     "PICKED-UP GUNS GONE"
+    ],
+    "seed": 921
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "SAFE",
+   "text": "Bank money and your safehouse stash stay safe.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAFE:",
+     "BANK + STASH"
+    ],
+    "pink": [
+     "BANK + STASH"
+    ],
+    "seed": 922,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "OWNED GUNS",
+   "text": "Guns you own wait in your car's trunk or an Ammu-Nation locker.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OWNED GUNS",
+     "TRUNK OR LOCKER"
+    ],
+    "pink": [
+     "TRUNK OR LOCKER"
+    ],
+    "seed": 923,
+    "bg": "photo:media/official/wyman-car-collection-02.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR CAR",
+   "text": "Busted in your own car? It can be impounded.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR OWN CAR",
+     "CAN BE IMPOUNDED"
+    ],
+    "pink": [
+     "CAN BE IMPOUNDED"
+    ],
+    "seed": 924
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THE EXCEPTION",
+   "text": "One exception: surrender in Capri and crooked cops cage you. Kick it open for a unique shotgun.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAPRI",
+     "THEY CAGE YOU"
+    ],
+    "pink": [
+     "THEY CAGE YOU"
+    ],
+    "seed": 925,
+    "sub": "surrender at 1-2 stars · kick the cage open"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR TURN",
+   "text": "Bank your cash first.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BANK YOUR",
+     "CASH FIRST"
+    ],
+    "pink": [
+     "CASH FIRST"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Getting Busted takes all the cash you're carrying.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "busted",
+    "cash",
+    "pocket cash"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You lose your pocket money and pay a small Buck Me maintenance fee.",
+     "quote": "You lose your pocket money and pay a small Buck Me maintenance fee.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you get wasted or busted, you lose all the cash you're carrying plus a small BuckMe maintenance fee, and any stash bags on you will most likely go too.",
+     "quote": "If you get wasted or busted, you lose all the cash you're carrying plus a small BuckMe maintenance fee, and any stash bags on you will most likely go too.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "63dbcd6300be1a8a"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "All of your Pocket Cash will be lost if you are Wasted or Busted.",
+     "quote": "All of your Pocket Cash will be lost if you are Wasted or Busted.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8ef9603c74faf5d8"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "A bust also costs a small BuckMe maintenance fee.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "buckme",
+    "fee"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You lose your pocket money and pay a small Buck Me maintenance fee.",
+     "quote": "You lose your pocket money and pay a small Buck Me maintenance fee.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you get wasted or busted, you lose all the cash you're carrying plus a small BuckMe maintenance fee, and any stash bags on you will most likely go too.",
+     "quote": "If you get wasted or busted, you lose all the cash you're carrying plus a small BuckMe maintenance fee, and any stash bags on you will most likely go too.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "63dbcd6300be1a8a"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Unowned (picked-up) guns are lost when you're busted.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "picked-up guns",
+    "gun you picked up"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The weapons you lose will be unowned weapons.",
+     "quote": "The weapons you lose will be unowned weapons.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you find yourself Wasted or Busted, they will also be lost forever.",
+     "quote": "If you find yourself Wasted or Busted, they will also be lost forever.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a93301f5297c5fe"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Money in the bank and the safehouse stash are safe from a bust.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "bank",
+    "stash",
+    "safe"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Money stored safely in your bank account or safehouse cannot be lost upon arrest.",
+     "quote": "Money stored safely in your bank account or safehouse cannot be lost upon arrest.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Money in the bank stays safe.",
+     "quote": "Money in the bank stays safe.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "63dbcd6300be1a8a"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "cash in there is safe if you die or get arrested",
+     "quote": "cash in there is safe if you die or get arrested",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "63dbcd6300be1a8a"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "won't lose it when you die or get busted by the cops",
+     "quote": "won't lose it when you die or get busted by the cops",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "6684e7ef5c48f87b"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Owned guns can be collected from your personal car's trunk or an Ammu-Nation weapon locker.",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "trunk",
+    "locker",
+    "ammu-nation"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "by visiting any Ammu-Nation store to retrieve them from the weapon locker",
+     "quote": "by visiting any Ammu-Nation store to retrieve them from the weapon locker",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "then they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores around Leonida",
+     "quote": "then they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores around Leonida",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a93301f5297c5fe"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Busted while driving your personal car, it can be impounded.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "impounded",
+    "own car"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the vehicle you were currently driving will be impounded by the police",
+     "quote": "the vehicle you were currently driving will be impounded by the police",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "807f3198066504af"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "This will also happen if you're Wasted or Busted by the cops while driving your Personal Vehicle.",
+     "quote": "This will also happen if you're Wasted or Busted by the cops while driving your Personal Vehicle.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "3cf530c7b6f54ea0"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "If you're wasted or busted while using your personal vehicle, it may be impounded",
+     "quote": "If you're wasted or busted while using your personal vehicle, it may be impounded",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "5153d29724030003"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Surrender to the crooked Capri cops and you wake up in a cage at a hidden compound.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "capri",
+    "cage"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640531",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Instead of being taken to the police station, a cutscene will play showing you being kidnapped and locked inside a cage in a garage.",
+     "quote": "Instead of being taken to the police station, a cutscene will play showing you being kidnapped and locked inside a cage in a garage.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7fa72333f930cd55"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640531",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Surrender when the officers approach you to trigger the secret mission.",
+     "quote": "Surrender when the officers approach you to trigger the secret mission.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7fa72333f930cd55"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Give yourself up with one or two stars and, rather than being booked, you come round in a cage at a hidden compound.",
+     "quote": "Give yourself up with one or two stars and, rather than being booked, you come round in a cage at a hidden compound.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "39ea352dafc2e965"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Get arrested in posh Capri and the town's crooked cops cage you at a secret compound.",
+     "quote": "Get arrested in posh Capri and the town's crooked cops cage you at a secret compound.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "39ea352dafc2e965"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "You can kick the cage open and get a unique CPD Moreland 850 shotgun.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "kick",
+    "shotgun"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640531",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Take this opportunity to escape by kicking your cage open",
+     "quote": "Take this opportunity to escape by kicking your cage open",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7fa72333f930cd55"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640531",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "obtain the CPD Moreland 850 Shotgun",
+     "quote": "obtain the CPD Moreland 850 Shotgun",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7fa72333f930cd55"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Reward CPD Moreland 850 shotgun",
+     "quote": "Reward CPD Moreland 850 shotgun",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "39ea352dafc2e965"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  }
+ ]
+}

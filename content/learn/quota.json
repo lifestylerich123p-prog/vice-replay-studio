@@ -194,10 +194,10 @@
   "registry_est": 600
  },
  "2026-12-20": {
-  "used": 1640,
+  "used": 1644,
   "calls": {
    "GET playlistItems": 28,
-   "GET channels": 162,
+   "GET channels": 166,
    "GET search": 1,
    "GET commentThreads": 233,
    "POST commentThreads": 12,

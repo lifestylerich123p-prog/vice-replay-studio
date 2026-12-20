@@ -1,0 +1,592 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 how to sell watches (you can't)",
+ "slug": "gta6-sell-watches",
+ "first_frame": "kinetic card 'YOU CAN'T SELL WATCHES' with 'WEAR THEM · COLLECT 34' on an official photo",
+ "short_title": "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
+  "GTA 6 watches: you can't sell them, here's why ⌚ #GTA6 #Shorts",
+  "GTA 6 how to wear watches (and why you can't sell them) #GTA6 #Shorts"
+ ],
+ "short_description": "Can you sell watches in GTA 6? No. Fences buy loose jewelry loot, but watches aren't loot, so they never show up among the goods you can sell, and the stores that buy valuables won't take them. Picking a watch up unlocks it as an accessory: wear it from a wardrobe under Accessories. There are 34 to collect, most of them inside buildings, and after you beat the main story 10 and 20 watches unlock two time cheats (move time forward, pause time of day).\n\nSources: VICE, GamesRadar+, GTA Base (read Dec 20, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "How many watches have you found? Reply with your number ⌚👇",
+ "tags": [
+  "GTA 6 sell watches",
+  "GTA 6 watches",
+  "GTA 6 how to wear watches",
+  "GTA 6 luxury watches",
+  "GTA 6 collectibles",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "backlog:sell watches",
+ "facts_note": "Dec 20 research (VICE Dec 1, GamesRadar+ Dec 8, GTA Base Dec 10; 2+ independent post-launch sources per fact, quotes found on the live pages). Left out: who can wear which watch (GamesRadar+ says both, GTA Base says some are Jason-only or Lucia-only); a search-summary lead that two special watches sell to Yasmani (pages not readable here; contradicted by three direct sources); the Chapter 4 mission named 'Watch It' (no pun). Cheats are 'after you beat the story' only, no ending details. Follow-up link: gta6-sell-jewelry-where (jewelry is sold to fences).",
+ "sources": [
+  "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+  "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "YOU CAN'T SELL WATCHES",
+   "text": "You can't sell watches in GTA 6. Here's what they're actually for.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOU CAN'T",
+     "SELL WATCHES"
+    ],
+    "pink": [
+     "SELL WATCHES"
+    ],
+    "seed": 931,
+    "src": "VICE · GamesRadar+ · GTA Base"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "NOT LOOT",
+   "text": "Fences buy loose jewelry, but watches aren't loot, so no store will take them.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JEWELRY: SELL IT",
+     "WATCHES: NOT LOOT"
+    ],
+    "pink": [
+     "WATCHES: NOT LOOT"
+    ],
+    "seed": 932
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "WEAR IT",
+   "text": "Pick one up and it's unlocked. Wear it from a wardrobe, under Accessories.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WARDROBE",
+     "ACCESSORIES"
+    ],
+    "pink": [
+     "ACCESSORIES"
+    ],
+    "seed": 933
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "34 TO FIND",
+   "text": "There are 34, most of them inside buildings.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "34 WATCHES",
+     "MOSTLY INDOORS"
+    ],
+    "pink": [
+     "34 WATCHES"
+    ],
+    "seed": 934
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THE PAYOFF",
+   "text": "Collect 10 and 20 to unlock two time cheats after you beat the story.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "10",
+      "MOVE TIME FORWARD"
+     ],
+     [
+      "20",
+      "PAUSE TIME OF DAY"
+     ]
+    ],
+    "good": [
+     "PAUSE TIME OF DAY"
+    ],
+    "sub": "cheats unlock after the main story"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR COUNT",
+   "text": "How many have you found? Comment your number.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW MANY?",
+     "COMMENT YOUR NUMBER"
+    ],
+    "pink": [
+     "COMMENT YOUR NUMBER"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "You can't sell watches in GTA 6.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "sell watches",
+    "can't sell"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "No, you can’t sell watches in GTA 6 as they are only a cosmetic item.",
+     "quote": "No, you can’t sell watches in GTA 6 as they are only a cosmetic item.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "16f20fbb3b3d4929"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "they can't be sold for cash",
+     "quote": "they can't be sold for cash",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "You cannot sell Luxury Watches in GTA 6.",
+     "quote": "You cannot sell Luxury Watches in GTA 6.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Fences buy loose jewelry loot, but watches aren't loot and stores won't take them.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "jewelry",
+    "not loot",
+    "loot"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Fences will buy loose jewelry collected as loot. However, watches are considered a separate category.",
+     "quote": "Fences will buy loose jewelry collected as loot. However, watches are considered a separate category.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "16f20fbb3b3d4929"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "That’s also why you won’t see the watch among the goods you can sell from your stash bag when in your item menu.",
+     "quote": "That’s also why you won’t see the watch among the goods you can sell from your stash bag when in your item menu.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "16f20fbb3b3d4929"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Watches in GTA 6 aren't a type of loot that can be sold",
+     "quote": "Watches in GTA 6 aren't a type of loot that can be sold",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "the usual stores that buy those items won't buy your wristwatches",
+     "quote": "the usual stores that buy those items won't buy your wristwatches",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Picking up a watch unlocks it; wear it from a wardrobe under Accessories.",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "wardrobe",
+    "accessories"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Stealing or discovering a watch automatically unlocks it as a clothing accessory for Jason and Lucia.",
+     "quote": "Stealing or discovering a watch automatically unlocks it as a clothing accessory for Jason and Lucia.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "16f20fbb3b3d4929"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "head to any wardrobe or safehouse closet and open the Accessories menu",
+     "quote": "head to any wardrobe or safehouse closet and open the Accessories menu",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "16f20fbb3b3d4929"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "When you pick up a watch, it's unlocked for both Jason and Lucia and can be equipped when looking in their wardrobe under the 'Accessories' tab.",
+     "quote": "When you pick up a watch, it's unlocked for both Jason and Lucia and can be equipped when looking in their wardrobe under the 'Accessories' tab.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "you can equip them at your wardrobe under Accessories → Watches",
+     "quote": "you can equip them at your wardrobe under Accessories → Watches",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "There are 34 collectible watches.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "34"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "There are 34 of these luxury watches to find, with Jason getting 18 of them and Lucia getting 16.",
+     "quote": "There are 34 of these luxury watches to find, with Jason getting 18 of them and Lucia getting 16.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "There are 34 Luxury Watches to collect in GTA 6",
+     "quote": "There are 34 Luxury Watches to collect in GTA 6",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Most watches are found inside buildings.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "inside buildings",
+    "indoors"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "they're often found as Key Valuables in Illegal Operations around GTA 6",
+     "quote": "they're often found as Key Valuables in Illegal Operations around GTA 6",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "plenty of them are also just found in houses and other buildings",
+     "quote": "plenty of them are also just found in houses and other buildings",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Note that almost all the locations involve interiors of some kind",
+     "quote": "Note that almost all the locations involve interiors of some kind",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  },
+  {
+   "claim": "Collecting 10 and 20 watches unlocks two time cheats after the main story.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "10",
+    "20",
+    "cheats",
+    "time"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Move Time Forward Cheat Moves time forward by several in-game hours. Obtain 10 Collectible Watches",
+     "quote": "Move Time Forward Cheat Moves time forward by several in-game hours. Obtain 10 Collectible Watches",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Pause Time of Day Cheat Stops the current time while this cheat is active. Obtain 20 Collectible Watches",
+     "quote": "Pause Time of Day Cheat Stops the current time while this cheat is active. Obtain 20 Collectible Watches",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "You must beat GTA 6's main story to unlock cheat codes.",
+     "quote": "You must beat GTA 6's main story to unlock cheat codes.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4a45029c8ee07cb4"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "one for fast-forwarding time a little, which requires you to have found 10 of these watches",
+     "quote": "one for fast-forwarding time a little, which requires you to have found 10 of these watches",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "becomes available after you've found 20 of these watches",
+     "quote": "becomes available after you've found 20 of these watches",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Collecting these watches is also necessary for a couple of post-game GTA 6 cheats",
+     "quote": "Collecting these watches is also necessary for a couple of post-game GTA 6 cheats",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-20",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "fbe4d19cbbdbbc97"
+     }
+    }
+   ],
+   "limitations": "Written post-launch guides only (read Dec 20, 2026); not checked on our own gameplay; no patch version stated."
+  }
+ ]
+}

@@ -2205,6 +2205,119 @@
     "python -m studio.make_video episodes/gta6-golf-where.json --short",
     "python -m studio.reserve verify gta6-golf-where --lang en"
    ]
+  },
+  "gta6-busted-what-you-lose:en": {
+   "slug": "gta6-busted-what-you-lose",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:go jail",
+   "registered": "2026-12-20T17:05:41-05:00",
+   "episode_sha256": "05cced889780450859bcf32b865c0f56420160906270eb0c4f63ab68c507a33a",
+   "episode_content_sha256": "d30d4384ac43f2b8480335a73270287bc59cd18d47421503940f3beeca4b7e48",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638328",
+     "https://game8.co/games/GTA-6/archives/640531",
+     "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+     "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ]
+    },
+    "frames_checked": "Dec 20: 8 frames read (first frame + one per card): first frame shows the full BUSTED = YOU LOSE list; no caption collisions after removing the trunk-card sub-line; trunk card on a driverless rear car shot, stash card on the safehouse photo; no gun, character close-up or violence on screen; headline not clipped, no black bars"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/safehouse-vehicles-01.jpg",
+     "media/official/wyman-car-collection-02.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "b8a5fcf14891d26acc05f21356d5dadefe1b933bfac38d73ab96b344c4ada8c8"
+   },
+   "artifact": {
+    "path": "output/gta6-busted-what-you-lose/gta6-busted-what-you-lose-short.mp4",
+    "bytes": 8494280,
+    "sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926",
+    "duration_s": 23.17,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-busted-what-you-lose.json",
+    "python -m studio.make_video episodes/gta6-busted-what-you-lose.json --short",
+    "python -m studio.reserve verify gta6-busted-what-you-lose --lang en"
+   ]
+  },
+  "gta6-sell-watches:en": {
+   "slug": "gta6-sell-watches",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:sell watches",
+   "registered": "2026-12-20T17:05:41-05:00",
+   "episode_sha256": "c9f37b575df74e1294ec5b0a757422f1e4b71fec65907a18e51bc52a594da274",
+   "episode_content_sha256": "c9a219f68133d7c74d722c118cbfacf4e140c0943d48484994d6bf73fac4f4d0",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ]
+    },
+    "frames_checked": "Dec 20: 6 frames read (one per card): YOU CAN'T SELL WATCHES opening with source line; captions clear of the cards; list card 10/20 cheats readable; vetted pool photos only (cars, city, aerial pool), no character close-ups or guns; CTA card clean"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "b8a5fcf14891d26acc05f21356d5dadefe1b933bfac38d73ab96b344c4ada8c8"
+   },
+   "artifact": {
+    "path": "output/gta6-sell-watches/gta6-sell-watches-short.mp4",
+    "bytes": 8386903,
+    "sha256": "2e090b89edf2557c2df0ecd55d836fedff29b36c2ce81b506ac9501d7bfb42e7",
+    "duration_s": 22.91,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-sell-watches.json",
+    "python -m studio.make_video episodes/gta6-sell-watches.json --short",
+    "python -m studio.reserve verify gta6-sell-watches --lang en"
+   ]
   }
  }
 }
