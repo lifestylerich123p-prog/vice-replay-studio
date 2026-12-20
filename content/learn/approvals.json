@@ -5957,14 +5957,8 @@
   "slug": "gta6-early-helicopter",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-11-27 04:04 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
    [
     "2026-11-27 04:04 ET",
     "RENDERED",
@@ -6138,6 +6132,12 @@
     "UPLOADING",
     "SCHEDULED",
     "reconciled: already on youtube-en (zSjPq5V0zuA), uploaded scheduled by the ops worker's Dec 20 publish run, seen on the channel 2026-12-20T11:48:12Z; video_sha256 here is the main chat's identical-inp"
+   ],
+   [
+    "2026-12-20 08:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -6155,7 +6155,8 @@
    "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
   "video_sha256": "c1b7d120832a15200fea9fa1efad8868605d693f3fc41f49924dc66769b7416e",
-  "video_id": "zSjPq5V0zuA"
+  "video_id": "zSjPq5V0zuA",
+  "published_verified": "2026-12-20 08:11 ET"
  },
  "gta6-sin-doblaje-es:short:youtube-es": {
   "slug": "gta6-sin-doblaje-es",
