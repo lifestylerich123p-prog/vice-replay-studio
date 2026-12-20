@@ -1,14 +1,16 @@
 {
- "at": "2026-12-20T11:34:19+00:00",
+ "at": "2026-12-20T11:54:14+00:00",
  "have": {
-  "en": 7,
-  "es": 6
+  "en": 6,
+  "es": 5
  },
  "fix": [
+  "gta6-gift-digital-playstation:en",
+  "gta6-regalar-digital-playstation-es:es",
   "gta6-portal-needs-ps5:en",
   "gta6-portal-necesita-ps5-es:es",
   "gta6-ps5-ssd-install:es",
-  "gta6-bank-vault-how:es",
-  "gta6-snap-gun-how-to:es"
+  "gta6-ps5-usb-make-room:es",
+  "gta6-bank-vault-how:es"
  ]
 }

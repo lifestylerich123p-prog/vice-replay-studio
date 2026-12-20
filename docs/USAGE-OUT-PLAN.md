@@ -18,6 +18,14 @@ a reminder re-enables it Sun Dec 20 6:20 AM ET (next run Mon Dec 21). Every slot
 - The first comment on each newly public Short, Instagram Reels (the queue waits and catches up within the 4/day cap),
   the 1:05 PM report, the Spanish director, new reserve production, the daily website line.
 
+## What actually happened, Dec 17-19 (lesson L-silent-worker-outage, repeat #1)
+Claude stopped after Dec 16 (~2:40 PM ET) and came back at the Dec 20 reset. The pre-uploads worked: all 8 Dec 17-18
+Shorts published on time. All 4 Dec 19 slots were missed, because the 2-day fact re-check rule (unchanged) caps how far
+ahead a Short can be uploaded: an outage longer than ~2 days always leaves gaps. Recovery on Dec 20: the missed Shorts
+were never posted late; after a fresh fact re-check they moved to the next FREE slots (Mon Dec 21), nothing displaced.
+Prevention (recommended, owner to confirm): when the weekly allowance is running low before Friday, pause discretionary
+work first (5:13 AM helper, research, extra reports) and keep the 2:04 AM and 3:45 AM runs alive until the reset.
+
 ## How far YouTube is covered, by when Claude stops
 Until the reset, the 3:45 AM run uploads Shorts up to 72 h ahead (temporary, `python -m studio.spend horizon`; it
 switches itself off at the reset). Facts must still be re-checked within 2 days of each slot, so each night schedules

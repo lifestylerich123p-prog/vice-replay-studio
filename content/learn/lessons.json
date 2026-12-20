@@ -1531,8 +1531,13 @@
     "ref": "tests/test_handoff.py::test_heartbeat_flags_missed_jobs_and_lists_stalled_auto_resume_tasks"
    },
    "measurement": "ops-heartbeat issue opened within 12 h of any missed expected job; time from Claude exhaustion to continuation in the pilots (under 1 minute after dispatch)",
-   "repeats": [],
-   "status": "monitoring"
+   "repeats": [
+    {
+     "date": "2026-12-20",
+     "evidence": "Dec 17-19 2026: the shared weekly allowance ran out after Dec 16 ~2:40 PM ET; no Claude session ran until the Dec 20 reset. Detection worked (heartbeat issue #8 opened Dec 17 11:57 UTC) and the Dec 16 prep (72 h upload override) had Dec 17-18 pre-uploaded, so those 8 Shorts published; but all 4 Dec 19 slots were MISSED (horizon ended before Dec 19), plus nightly-prep/publish-run/es-director/inventory/daily reports Dec 17-19 and 4 overdue Instagram Reels. Recovered Dec 20: missed Shorts re-booked into free Dec 21 slots after fresh fact re-checks. Gap to close: pre-upload coverage must reach the expected reset (horizon to the reset day), not a fixed 72 h."
+    }
+   ],
+   "status": "open"
   },
   {
    "id": "L-cut-claim-timestamp-false-match",
@@ -1581,6 +1586,30 @@
    "measurement": "Daily report website block: every 3x+ spike is either listed in web-sweeps.json with evidence or shown with the warning; no week-over-week claim made on a window holding an unexplained spike",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-ig-drain-during-tests",
+   "date": "2026-12-20",
+   "areas": [
+    "publishing",
+    "testing"
+   ],
+   "title": "Instagram drain committed to the website repo during the gate's test run, so the run was rejected",
+   "what_happened": "Dec 20 ~6:20 AM ET the main chat ran the Instagram queue drain (it commits a temporary Reel file to the vicereplay-site repo and removes it after posting) while studio.spend upload ran the full test suite; the suite passed (1087) but was marked FAILED because the website checkout HEAD moved, so every Dec 20 Short was held until a re-run ~25 min later.",
+   "expected": "A gate test run happens with no other writer touching the website checkout, so a passing suite counts on the first try.",
+   "evidence": "upload log Dec 20: 'FAIL: the test run changed the website checkout: HEAD moved 16455ca -> a0cf8f0'; site commits 'Temporary Reel upload' / 7c15985 'Remove temporary Reel upload'; re-run PASSED 1088 at ~6:40 AM",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Two jobs that write to the same checkout were started concurrently by the same chat; the guard worked as designed (it detected the change) but cost a re-run close to the 8 AM slot."
+   },
+   "correction": "Waited for the drain's cleanup commit, pulled the site checkout, re-ran the suite between Instagram posts; never start the IG drain (or any site-repo writer) while a test run, studio.spend upload with stale tests, or studio.release is running.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_build_isolation.py::CheckoutSnapshot.test_the_test_run_fails_when_it_wrote_into_the_checkout"
+   },
+   "measurement": "number of gate test runs rejected for a moved site checkout (target 0 per week; ops-alerts + spend-run logs)",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

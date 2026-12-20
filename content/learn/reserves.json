@@ -1764,14 +1764,14 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "en-snap-gun",
-   "registered": "2026-12-14T10:26:20-05:00",
-   "episode_sha256": "046153a87b74095283bd2d9d23183b384e6f97a4d859dfd63a9404a18cd5cbda",
+   "registered": "2026-12-20T06:54:08-05:00",
+   "episode_sha256": "e64c8464f287dc08bef61a8137c4b0c10af05287dcbad16453064320f455c623",
    "claims": {
     "n": 5,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-14"
+     "2026-12-16"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/640147",
@@ -1784,8 +1784,8 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-14",
-    "factcheck_note": "Dec 14: quotes re-read directly (13/13), studio.sources no blockers; Spanish version added from the same ledger",
+    "factcheck_date": "2026-12-16",
+    "factcheck_note": "reserve placement 2026-12-16: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -1793,19 +1793,19 @@
       "facts last re-checked 2026-12-14: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": null
+    "frames_checked": "main chat Dec 20: 5-frame contact sheet read; captions readable, headline not clipped, no black frames"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "32d08e3a13c8dc93686c7a82c5a686bc31a0457cf6de666beae05b6535b7d725"
+    "code_hash": "df89016827ac4deb186d262e66ade8705772b3b4316fc4882defd2b4a708aad1"
    },
    "artifact": {
     "path": "output/gta6-snap-gun-how-to/gta6-snap-gun-how-to-short-es.mp4",
-    "bytes": 7730785,
-    "sha256": "bc609a649962fc8e8b260cd884054b36a761411505505bd8b04247501f0cd355",
-    "duration_s": 20.03,
+    "bytes": 7504263,
+    "sha256": "677cae7c7145f37fb9b87929039fad31619eea8c9a4dd2d0c15c3a5007a57b76",
+    "duration_s": 19.93,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
