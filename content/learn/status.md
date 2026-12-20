@@ -1,4 +1,4 @@
-# Vice Replay status (Sun Dec 20, 6:58 AM ET, `python -m studio.status`)
+# Vice Replay status (Sun Dec 20, 1:10 PM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
@@ -15,23 +15,30 @@ Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
 - Sun 6:45 AM usage-out-recovery [main]: 
 - Sun 7:00 AM publish-run [main+worker]: 
 - Sun 7:05 AM nightly-prep [main]: 
+- Sun 7:05 AM publish-run [worker]: Dec 20 uploaded+scheduled: EN 8AM early-helicopter zSjPq5V0zuA; ES 12:30 ps5-ssd-install xI_hc5yorkc; EN 6PM ps5-ssd-install Vdiky02PsqY; ES 7PM ps5-usb-make-ro
 - Sun 7:10 AM tiktok-files [main]: 
+- Sun 7:10 AM publish-run [main]: 
 - Sun 7:12 AM reserves [main]: 
+- Sun 7:12 AM reserves [main]: 
+- Sun 8:05 AM bookings [main]: 
+- Sun 8:12 AM wakeup zSjPq5V0zuA gta6-early-helicopter [worker]: verified public; first comment posted
+- Sun 12:20 PM es-director [worker]: clips-to-phone ES restored+re-checked (official PS App pages, 12/12 quotes)+Piper check+frames read+gate AUTO_APPROVED, re-registered as ES reserve; save-clip E
+- Sun 12:41 PM wakeup xI_hc5yorkc gta6-ps5-ssd-install es [worker]: verified public; first comment posted
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
 ## YouTube
+- ⏰ Sun 6:00 PM: How to install an SSD in PS5 for GTA 6 🔧
 - ⏰ Mon 8:00 AM: GTA 6 secrets: Paul Walker's car + 3 more 🚗 #GTA6 #Shorts
 - ⏰ Mon 6:00 PM: How to gift GTA 6 digitally on PlayStation #GTA6 #Shorts
-- Quota: ~8,551 units usable today (~57 uploads), resets 3 AM ET
-- Free slot Tue: 6:00 PM
+- 692 views: Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts
+- 🔥 TAKING OFF: Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts (692 views, 134/h vs 3/h median): make a follow-up (.claude/commands/momentum.md)
+- Quota: ~7,872 units usable today (~52 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
-- 3 subscribers, 2093 views, 58 videos
-- 20 views: No compres el SSD equivocado para PS5 #GTA6
-- 53 views: Dónde encontrar el ovni en GTA 6 #GTA6
+- 3 subscribers, 2134 views, 59 videos
 - 30 views: ¿Vale la pena la PS5 Pro para GTA 6? #GTA6
-- 220 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
+- 223 views: Lugares para meditar en GTA 6 (y para qué sirve) #GTA6
 - 46 views: Dónde cortarte el pelo en GTA 6 💈 #GTA6
 - 15 views: GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6
 - 11 views: Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #GTA6
@@ -43,7 +50,7 @@ Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
 - 159 views: ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald 
 - 31 views: Cangrejo gigante en GTA 6: dónde está y contraseña 🦀 #GTA6
 - 72 views: Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6
-- 140 views: ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un
+- 141 views: ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un
 - 17 views: Cómo subir la relación de Jason y Lucía en GTA 6 #GTA6
 - 26 views: Dónde empezar a cazar en GTA 6 🦌 #GTA6
 - 61 views: Cómo robar bancos en GTA 6: así se abre la bóveda #GTA6
@@ -55,25 +62,28 @@ Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
 - 4 views: Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6
 - 37 views: Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6
 - 2 views: ¿Dónde está el carro de Paul Walker en GTA 6? En una isla #G
-- 0 views: ¿Vas a regalar almacenamiento para Xbox? #GTA6
+- 1 views: ¿Vas a regalar almacenamiento para Xbox? #GTA6
+- 1 views: Cómo instalar un SSD en PS5 para GTA 6 🔧
+- ⏰ Sun 7:00 PM: Cómo mover juegos de PS5 a un USB para GTA 6 💾
 - ⏰ Mon 12:30 PM: Antes de regalar un PlayStation Portal: necesita una PS5 #GT
 - ⏰ Mon 7:00 PM: Cómo regalar GTA 6 en digital en PlayStation #GTA6
 
 ## Instagram
-- Posted today: 1
+- Posted today: 3
   - gta6-skip-time-sleep: https://www.instagram.com/reel/DhKzAx8h1nX/
-- Next 12-17 08:05: gta6-map-quiz-places
-- Next 12-17 18:05: gta6-portal-needs-ps5
+  - gta6-map-quiz-places: https://www.instagram.com/reel/DhK6T95AYLw/
+  - gta6-portal-needs-ps5: https://www.instagram.com/reel/DhLBnMVTAoY/
 - Next 12-18 08:05: gta6-snap-gun-how-to
 - Next 12-18 18:05: gta6-switch-characters-how
 - Next 12-21 08:05: gta6-4-secrets
+- Next 12-21 18:05: gta6-gift-digital-playstation
 
 ## Website
 - Website, last 7 complete days ET (Dec 13-Dec 19): 227 page views, 147 visits (arrivals from outside, not people)
 - Previous 7 days (Dec 6-Dec 12): 332 page views, 223 visits; change -32% page views, -34% visits
 - Without verified automated sweeps (Dec 6 114 (ChatGPT site audit)): 227 vs 218 page views (+4%), 147 vs 120 visits (+22%); sweep sizes are estimates, small numbers
-- Counter health: OK, 384 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 6:58 AM ET): 28 page views, 28 visits
+- Counter health: OK, 410 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 1:10 PM ET): 78 page views, 70 visits
 - Visits by source: Direct / none 124, Google 8, DuckDuckGo 5, Facebook 3, YouTube 2, Bing 2, Instagram 1, X/Twitter 1, Other 1 (sum 147)
 - Top landing pages (visits): / 32, /guides/gta-6-map-leonida-places/ 18, /guides/gta-6-deals/ 12, /guides/gta-6-jewelry/ 11, /guides/gta-6-launch-live/ 10, /guides/gta-6-easter-eggs/ 8
 - Spanish pages: 32 page views; redirect clicks (/v/ + typed short paths): 6
@@ -83,12 +93,12 @@ Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
 - Includes the owner's own visits and our browser checks (Cloudflare can't separate them)
 
 ## Learning
-- Lessons: 66 (17 open/monitoring); 4 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift, L-silent-worker-outage); unenforced: ['L-ig-drain-during-tests']
-- First-pass publishing: 61/93 (66%) approved items never hit a quality hold (quality holds: QA 9, the last passing test run is older than  4, English words on the Spanish Short's scr 4)
+- Lessons: 70 (18 open/monitoring); 5 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift, L-silent-worker-outage, L-ig-drain-during-tests); unenforced: none
+- First-pass publishing: 64/101 (63%) approved items never hit a quality hold (quality holds: QA 12, the last passing test run is older than  4, English words on the Spanish Short's scr 4)
 - Corrections after production: 54 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-08T20:17:37Z (279.7 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
+- Everygen: UNVERIFIED. Last provider reading 2026-12-08T20:17:37Z (285.9 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18
@@ -108,12 +118,12 @@ Last check (2026-12-20 11:34 UTC, `python -m studio.doctor`)
 - $12,500 LACY GTA VI Marathon Pool Campaign (Reach): joined (owner screenshot in chat, Nov 19 7:09 AM)
 - Tomo GTA VI Clipping (Clipping Nation): paused (Nov 19: owner agreed to skip; $235 of $1,000 left with 36 clip
   - 1,865 views: LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Sho
-  - 10,088 views: LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts
+  - 10,091 views: LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts
   - 1,009 views: LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #G
   - 8 views: LACY vs a GTA 6 shark 🦈😳 #LACY #GTA6 #shortsyoutube
   - 2 views: LACY got tackled mid-robbery in GTA 6 😳😭 #LACY #GTA6 #S
   - 7 views: Lacy can't steal cars in GTA 6 😭🔑 #LACY #GTA6 #Shorts
-## Owner actions (Studio-only, 86 pending: python -m studio.owner_actions)
+## Owner actions (Studio-only, 88 pending: python -m studio.owner_actions)
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the English tracker promo Short's Related video to the tracker tutorial -> https://studio.youtube.com/video/nfn91uxsX2k/edit (Details > Related video > pick 'How to Track Your GTA 6 Progress' (i8oDacRQUK8) > Save) [related:nfn91uxsX2k]
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the Related video on 6 shop Shorts to the new shops guide (after 7:00 AM ET Wed Dec 9) -> https://studio.youtube.com/video/CGAd-LB82d4/edit (Do this after 7:00 AM ET Wed Dec 9, when the guide is public (a scheduled video doesn't show in the picker). For each link: Details > Related video > pick 'GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them' (bE_jtmXjhaY) > Save. 1) shoe store https://studio.youtube.com/video/CGAd-LB82d4/edit 2) clothing https://studio.youtube.com/video/kKtexV69F-Q/edit 3) mask https://studio.youtube.com/video/YlVyesTxTZg/edit 4) barber https://studio.youtube.com/video/WvHbn0jE1Ms/edit 5) tattoo https://studio.youtube.com/video/3BaP7cJUbNI/edit 6) sell jewelry https://studio.youtube.com/video/tvpqPOgIyJY/edit. Then reply 'related done' so the 24 h/72 h/7 d readout counts the guide's Shorts traffic from that time.) [related:shops-guide-6]
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the Related video on 6 car Shorts to the vehicles guide (after 7:00 AM ET Tue Dec 15) -> https://studio.youtube.com/video/ICl4UfUd3eg/edit (After the guide 'GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars' (8r0zwaZrGd4) is public (7:00 AM ET Dec 15), signed in as Vice Replay, open each Short: https://studio.youtube.com/video/ICl4UfUd3eg/edit , https://studio.youtube.com/video/3ZnShxwD4vQ/edit , https://studio.youtube.com/video/EhUFepOB3EA/edit , https://studio.youtube.com/video/ChmiOLulOvo/edit , https://studio.youtube.com/video/6j7fonCRcvc/edit , https://studio.youtube.com/video/8oPQBaq1BQQ/edit -> Details -> Related video -> pick the vehicles guide (8r0zwaZrGd4) -> Save. Reply 'done: 25'.) [related:vehicles-guide-6]

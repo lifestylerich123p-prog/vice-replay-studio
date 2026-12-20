@@ -1,0 +1,22 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-20 ~1:20 PM ET, last_7dT (videos created Dec 14 - Dec 20); Windsor Social Media connector disabled account-wide Dec 6, this pull did not use it",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [
+  [
+   "2026-12-14T14:21:07",
+   "5 GTA 6 Easter eggs you probably walked past 👀 Which one did you find first? Every spot is pinned on the Vice Replay map (no story spoilers). #gta6 #gta6eastereggs #gtavi #leonida #vicecity   ",
+   0,
+   0,
+   33.7,
+   0
+  ]
+ ],
+ "note": "Raw connector values. 1 row: the Dec 14 Easter eggs post shows views 0 and average watch time 0 (the connector has not reported it, or it has none yet: unavailable, never read as 0 views). No other TikTok post was created in the window (the owner posts by hand; Dec 16-19 Claude allowance outage). 1 row."
+}

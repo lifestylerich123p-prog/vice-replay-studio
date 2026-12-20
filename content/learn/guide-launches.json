@@ -725,7 +725,8 @@
    ],
    "video_read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "video_readouts": {
     "24 h": {
@@ -786,6 +787,39 @@
       "yqlYG-kIQgI": {
        "placement": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
        "short_views": 92,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "7 d": {
+     "window": "2026-12-07..2026-12-14 PT",
+     "long": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 10,
+      "averageViewPercentage": 8.53,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 2
+     },
+     "related_from": {},
+     "shorts": {
+      "Wl6K3f5FtVU": {
+       "placement": "set (owner-reported Dec 7, #22 step 2)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "Z8jQK8nZ1cQ": {
+       "placement": "set (owner-reported Dec 7, #22 step 3)",
+       "short_views": 1,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "yqlYG-kIQgI": {
+       "placement": "unknown (optional step 3b; the owner's 'completed' doesn't say; recorded separately, outside arm EN-2's two required placements)",
+       "short_views": 96,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
@@ -894,11 +928,13 @@
    },
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "video_read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "video_readouts": {
     "24 h": {
@@ -995,6 +1031,56 @@
       "tvpqPOgIyJY": {
        "placement": "related video pending (owner action related:shops-guide-6)",
        "short_views": 27,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "7 d": {
+     "window": "2026-12-09..2026-12-16 PT",
+     "long": {
+      "views": 3,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 68,
+      "averageViewPercentage": 46.33,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 2,
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "CGAd-LB82d4": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 76,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "kKtexV69F-Q": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "YlVyesTxTZg": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 3,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "WvHbn0jE1Ms": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 220,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3BaP7cJUbNI": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "tvpqPOgIyJY": {
+       "placement": "related video pending (owner action related:shops-guide-6)",
+       "short_views": 37,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
@@ -1103,6 +1189,64 @@
        "affiliate_click_views_note": "measured on 4 of 7 days (count starts 2026-12-09)",
        "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
        "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      }
+     }
+    }
+   },
+   "read_out": [
+    "24 h",
+    "72 h"
+   ],
+   "video_read_out": [
+    "24 h"
+   ],
+   "video_readouts": {
+    "24 h": {
+     "window": "2026-12-15..2026-12-16 PT",
+     "long": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 2,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "ICl4UfUd3eg": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3ZnShxwD4vQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "EhUFepOB3EA": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 1,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "ChmiOLulOvo": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "6j7fonCRcvc": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "8oPQBaq1BQQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 96,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
     }

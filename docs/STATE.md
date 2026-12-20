@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-20 07:03 AM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-20 01:11 PM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,11 +19,11 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-20 08:00 EN gta6-early-helicopter [SCHEDULED]; 12-20 12:30 ES gta6-ps5-ssd-install [SCHEDULED]; 12-20 18:00 EN gta6-ps5-ssd-install [SCHEDULED]; 12-20 19:00 ES gta6-ps5-usb-make-room [SCHEDULED]; 12-21 08:00 EN gta6-4-secrets [SCHEDULED]; 12-21 12:30 ES gta6-portal-necesita-ps5-es [SCHEDULED]
-- reserves: EN 6 / ES 5 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: EN needs 1, ES needs 2 [full check Dec 20 06:54 ET]
+- next slots: 12-20 18:00 EN gta6-ps5-ssd-install [SCHEDULED]; 12-20 19:00 ES gta6-ps5-usb-make-room [SCHEDULED]; 12-21 08:00 EN gta6-4-secrets [SCHEDULED]; 12-21 12:30 ES gta6-portal-necesita-ps5-es [SCHEDULED]; 12-21 18:00 EN gta6-gift-digital-playstation [SCHEDULED]; 12-21 19:00 ES gta6-regalar-digital-playstation-es [SCHEDULED]
+- reserves: EN 8 / ES 1 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: ES needs 6 [full check Dec 20 13:03 ET]
 - weekly targets: week of Dec 14 17 set; last week 8 HIT, 5 MISS, 2 NO BASELINE, 4 PENDING
 - unfinished tasks: 0
-- recent corrections: site:latest-patch -> Latest patch 1.003.000 = Title Update 930.087.001 ; site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G
+- recent corrections: site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G; thrax-chapter -> Guides disagree: Chapter 3 (GTABase) or Chapter 4 
 - Everygen: 56 credits (read 2026-12-08T20:17Z); additional spending $0
 - owner checklist: docs/OWNER-TODO.md (9 numbered items); continuity: docs/CONTINUITY.md section 8
 - latest research: content/research/2026-12-01/opportunities-en.md, content/research/2026-12-01/opportunities-es.md
@@ -31,16 +31,16 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-20T12:41 worker · wakeup xI_hc5yorkc gta6-ps5-ssd-install es: verified public; first comment posted
+- 2026-12-20T12:20 worker · es-director: clips-to-phone ES restored+re-checked (official PS App pages, 12/12 quotes)+Piper check+frames read+gate AUTO_APPROVED, re-registered as ES reserve; save-clip ES re-checked (8/8 quotes), numbered title (Guia #1), booked 
+- 2026-12-20T08:12 worker · wakeup zSjPq5V0zuA gta6-early-helicopter: verified public; first comment posted
+- 2026-12-20T08:05 main · bookings: 
+- 2026-12-20T07:12 main · reserves: 
+- 2026-12-20T07:05 worker · publish-run: Dec 20 uploaded+scheduled: EN 8AM early-helicopter zSjPq5V0zuA; ES 12:30 ps5-ssd-install xI_hc5yorkc; EN 6PM ps5-ssd-install Vdiky02PsqY; ES 7PM ps5-usb-make-room W-UrZVaDJeg. Dec 17-19 runs had not run (outage); Dec 16-
 - 2026-12-20T07:10 main · publish-run: 
 - 2026-12-20T07:12 main · reserves: 
 - 2026-12-20T07:10 main · tiktok-files: 
 - 2026-12-20T07:05 main · nightly-prep: 
-- 2026-12-20T07:00 main+worker · publish-run: 
-- 2026-12-20T06:45 main · usage-out-recovery: 
-- 2026-12-16T14:50 worker · inventory: momentum: none to build (winners buy-houses 6.4x, vercetti-portal 3.6x, silent-hill 3.4x, map-size 3.3x; no READY unbooked follow-up). Held: none real; the BLOCKED gta6-tracker-promo Dec 19 8AM entry is stale (promo alre
-- 2026-12-16T13:45 main · daily-report: 
-- 2026-12-16T13:40 main · instagram-queue: 
-- 2026-12-16T12:42 worker · wakeup x8xg-VsTFzY gta6-sell-jewelry-where es: verified public; comment posted
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 

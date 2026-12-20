@@ -9149,33 +9149,93 @@
   "2026-12-20": {
    "window_et": [
     "2026-12-20T00:00-05:00",
-    "2026-12-20T06:58-05:00"
+    "2026-12-20T13:10-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-20T06:58-05:00",
+   "read_at_et": "2026-12-20T13:10-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 28,
-   "visits": 28,
+   "page_views": 78,
+   "visits": 70,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-gift-guide/": [
+     15,
+     14
+    ],
     "/guides/gta-6-launch-live/": [
-     7,
-     7
+     14,
+     14
     ],
     "/gear/": [
-     7,
-     7
-    ],
-    "/guides/gta-6-gift-guide/": [
-     7,
-     7
+     14,
+     14
     ],
     "/guides/": [
+     12,
+     12
+    ],
+    "/guides/gta-6-map-leonida-places/": [
      6,
-     6
+     3
+    ],
+    "/progress/": [
+     2,
+     0
     ],
     "/": [
+     2,
+     2
+    ],
+    "/about/": [
+     1,
+     1
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     0
+    ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shopping-guide/": [
+     1,
+     1
+    ],
+    "/v/tracker-yt-en/": [
+     1,
+     1
+    ],
+    "/terms/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     1,
+     1
+    ],
+    "/privacy/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
+    ],
+    "/links/": [
+     1,
+     1
+    ],
+    "/e/filter/": [
+     1,
+     0
+    ],
+    "/gifts/": [
      1,
      1
     ]
@@ -9203,20 +9263,62 @@
    ],
    "refs": {
     "": [
-     28,
-     28
+     68,
+     68
+    ],
+    "vicereplay.com": [
+     8,
+     0
+    ],
+    "www.youtube.com": [
+     1,
+     1
+    ],
+    "lm.facebook.com": [
+     1,
+     1
     ]
    },
    "devices": {
-    "desktop": 28
+    "desktop": 70,
+    "mobile": 8
    },
    "countries": {
     "US": [
-     28,
-     28
+     55,
+     53
+    ],
+    "CN": [
+     14,
+     14
+    ],
+    "CH": [
+     5,
+     1
+    ],
+    "AU": [
+     3,
+     1
+    ],
+    "PL": [
+     1,
+     1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-20T12:00:00Z",
+     "/v/tracker-yt-en/",
+     "www.youtube.com",
+     1
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/gifts/",
+     "lm.facebook.com",
+     1
+    ]
+   ],
    "funnel": [
     [
      "2026-12-20T05:00:00Z",
@@ -9236,7 +9338,7 @@
     ],
     [
      "2026-12-20T06:00:00Z",
-     "/gear/",
+     "/guides/gta-6-gift-guide/",
      "",
      "",
      1,
@@ -9244,14 +9346,6 @@
     ],
     [
      "2026-12-20T06:00:00Z",
-     "/guides/gta-6-gift-guide/",
-     "",
-     "",
-     1,
-     1
-    ],
-    [
-     "2026-12-20T07:00:00Z",
      "/gear/",
      "",
      "",
@@ -9261,6 +9355,14 @@
     [
      "2026-12-20T07:00:00Z",
      "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T07:00:00Z",
+     "/gear/",
      "",
      "",
      1,
@@ -9316,6 +9418,166 @@
     ],
     [
      "2026-12-20T11:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T11:00:00Z",
+     "/gear/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-20T12:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T12:00:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/v/tracker-yt-en/",
+     1,
+     0
+    ],
+    [
+     "2026-12-20T12:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/progress/",
+     1,
+     0
+    ],
+    [
+     "2026-12-20T12:00:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/progress/",
+     1,
+     0
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/links/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     3,
+     3
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "vicereplay.com",
+     "/gifts/",
+     1,
+     0
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-early-helicopter/",
+     2,
+     0
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T14:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T14:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T15:00:00Z",
+     "/gear/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-20T15:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "vicereplay.com",
+     "/guides/gta-6-map-leonida-places/",
+     1,
+     0
+    ],
+    [
+     "2026-12-20T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T15:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T16:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-20T17:00:00Z",
      "/gear/",
      "",
      "",
@@ -9323,8 +9585,71 @@
      2
     ]
    ],
-   "minutes": [],
-   "events": []
+   "minutes": [
+    [
+     "2026-12-20T12:04:00Z",
+     "/v/tracker-yt-en/",
+     "www.youtube.com",
+     "",
+     "MobileSafari",
+     "iOS",
+     "mobile",
+     "CH",
+     1
+    ],
+    [
+     "2026-12-20T12:04:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/v/tracker-yt-en/",
+     "MobileSafari",
+     "iOS",
+     "mobile",
+     "CH",
+     1
+    ],
+    [
+     "2026-12-20T13:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-early-helicopter/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "AU",
+     2
+    ],
+    [
+     "2026-12-20T13:37:00Z",
+     "/guides/gta-6-gift-guide/",
+     "vicereplay.com",
+     "/gifts/",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     1
+    ],
+    [
+     "2026-12-20T13:37:00Z",
+     "/gifts/",
+     "lm.facebook.com",
+     "",
+     "ChromeMobile",
+     "Android",
+     "mobile",
+     "US",
+     1
+    ]
+   ],
+   "events": [
+    [
+     "2026-12-20T12:00:00Z",
+     "/e/filter/",
+     "/progress/",
+     1
+    ]
+   ]
   }
  }
 }
