@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 56,
- "updated": "2026-12-16",
- "sha": "bd32ce312116",
+ "version": 57,
+ "updated": "2026-12-20",
+ "sha": "86a58f6f7924",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1030,6 +1030,20 @@
     "tests/test_spend.py",
     "docs/USAGE-OUT-PLAN.md"
    ]
+  },
+  {
+   "id": "resumption-dec20",
+   "project": "vice-replay",
+   "since": "2026-12-20",
+   "source": "owner Dec 20 (main chat): 'OWNER DIRECTIVE — VICE REPLAY, SUNDAY, DECEMBER 20, 2026 — FULL OPERATIONAL RESUMPTION'",
+   "scope": "from the Dec 20 weekly reset; keeps every gate, licensing, security, spending and affiliate rule",
+   "rule": "Resume EN + ES operations after the usage reset without duplicating uploads, comments, jobs or reports. (1) Recovery: wake-ups, approvals verify, calendar reconciliation, health; 5:13 AM helper re-enabled; the 72 h upload override expired at the reset (48 h horizon again). (2) Keep EN 8:00 AM / 6:00 PM and ES 12:30 PM / 7:00 PM; secure today's remaining slots and Monday through the gate; missed slots are re-booked only into FREE slots (nothing displaced); keep >= 7 qualified unbooked reserves per language. (3) Growth priorities: vehicle locations, practical tutorials, search-driven guides, high-demand questions, self-contained videos, stronger 2-second hooks, useful visual demonstrations, natural narration, native Spanish; investigate why small competitors outperform equivalent videos (e.g. the Thrax location Short, 90,870 vs our 117 at 72 h) and develop an ORIGINAL improved format; evaluate numbered/chaptered Spanish guides and English long-form tutorials as recommendations; never copy competitors or use unverified gameplay claims. (4) Learning: refresh analytics, separate feed / search / retention / subscriber conversion / engagement, EN and ES independently, 24 h / 72 h / 7 d, 3x-baseline follow-ups without displacing approved content; AI evaluation advisory only. (5) Website: health, Search Console, Sunday search demand, Dec 21 deals review, map/tracker checks, YouTube-to-site conversion; preserve infrastructure. Take-Two: check correspondence, never resend or assume permission. (6) Instagram queue within 4/day, TikTok packages (manual), never cross-post a held/replaced/not-public video. (7) Monetization review only: no new financial commitments or contracts; Rakuten/GameStop/Newegg stay discontinued. (8) Conserve Claude usage, local tools first, $0, no paid fallbacks. (9) Never modify What If Arena, Elite Vibes Only, The Unknown Files, CardHunter or the Business Portfolio.",
+   "enforced_by": [
+    "studio/approvals.py",
+    "studio/spend.py",
+    "content/learn/approved_queue.json",
+    "docs/USAGE-OUT-PLAN.md"
+   ]
   }
  ],
  "changelog": [
@@ -1312,6 +1326,11 @@
    "version": 56,
    "date": "2026-12-16",
    "why": "usage-out-prep-dec16: temporary 72 h upload horizon until the Sunday reset, Sunday slots booked, TikTok posting list, owner runbook"
+  },
+  {
+   "version": 57,
+   "date": "2026-12-20",
+   "why": "owner Dec 20 full operational resumption directive"
   }
  ],
  "events": []

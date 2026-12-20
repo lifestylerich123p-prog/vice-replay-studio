@@ -3092,7 +3092,7 @@
   "slug": "gta6-map-easter-eggs-filter",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 03:54 ET",
@@ -3249,6 +3249,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-17 12:30 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -3267,7 +3273,8 @@
    "title: 'GTA 6 easter eggs map: only the secrets, free 🥚' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "76cee47a1f873e734755347e66298fbf94a03c4c4225dd31fbb59c07f6f79200",
-  "video_id": "P05NaTeDwiA"
+  "video_id": "P05NaTeDwiA",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-tattoo-shops-where:short:youtube-es": {
   "slug": "gta6-tattoo-shops-where",
@@ -5189,7 +5196,7 @@
   "slug": "gta6-map-quiz-places",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:00 ET",
@@ -5310,6 +5317,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-17 8:00 AM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -5325,13 +5338,14 @@
   "reviews": [],
   "advice": [],
   "video_sha256": "4d488f44eed9c42ad3f26e035ae36dde16c0b9373cbb0ca2667e78f0e611416c",
-  "video_id": "NtvmrXs00o8"
+  "video_id": "NtvmrXs00o8",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-4-secrets:short:youtube-en": {
   "slug": "gta6-4-secrets",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-27 04:02 ET",
@@ -5368,26 +5382,54 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts not re-checked before posting (python -m stud"
+   ],
+   [
+    "2026-12-20 06:37 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:37 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 06:37 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 06:40 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-20 06:40 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-21 8:00 AM ET"
    ]
   ],
   "publish": [
-   "2026-12-04",
+   "2026-12-21",
    "8:00 AM"
   ],
   "title": "GTA 6 secrets: Paul Walker's car + 3 more 🚗 #GTA6 #Shorts",
   "video": "output/gta6-4-secrets/gta6-4-secrets-short.mp4",
-  "duration": 22.9,
-  "spec_hash": "939af90a6919bc13ae9da90aa87eb19b0eb794d0cc76999213925e3dbc2e7bfd",
-  "evaluated_at": "2026-11-28 03:53 ET",
+  "duration": 20.1,
+  "spec_hash": "da4f4b86e72d79d38fc95329a15d92d207bf4759990a7166542aacd9a4896448",
+  "evaluated_at": "2026-12-20 06:37 ET",
   "blockers": [],
-  "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
-   "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "a5a2e9125050844324dec6ffd9f879340fd7e455a19bb1b1c4e14f85addb3753"
+  "video_sha256": "5f376c9bab67339e28b9726cfe2d276a7b5d6eed28ee0e67c89aff511d72f1a9",
+  "video_id": "ntwA5pjSZwg"
  },
  "gta6-mod-shops:short:youtube-en": {
   "slug": "gta6-mod-shops",
@@ -6048,6 +6090,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:29 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 06:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -6057,16 +6117,16 @@
   "title": "Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts",
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short.mp4",
   "duration": 14.0,
-  "spec_hash": "4cd20ee34f918ec593fd8d5cd73e9e05915fdecbea5f22121b654e031b4cab91",
-  "evaluated_at": "2026-12-14 16:30 ET",
+  "spec_hash": "8b998e8e04ee1583256572259424b2dd8dfc9f2cfb10758de91d5404f10ade45",
+  "evaluated_at": "2026-12-20 06:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
-  "video_sha256": "196abd66f298b852967483f1791b44763c38a2cb370a9576b3b393db1564e476"
+  "video_sha256": "c1b7d120832a15200fea9fa1efad8868605d693f3fc41f49924dc66769b7416e"
  },
  "gta6-sin-doblaje-es:short:youtube-es": {
   "slug": "gta6-sin-doblaje-es",
@@ -10176,7 +10236,7 @@
   "slug": "gta6-skip-time-sleep",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-29 04:07 ET",
@@ -10243,6 +10303,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-16 6:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10260,7 +10326,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "579f7e139c5270b5c7af165528c0e88f3948b1fe7ecae848220e1181703b27a1",
-  "video_id": "Z3274fnz-6Y"
+  "video_id": "Z3274fnz-6Y",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-skip-time-sleep:short:youtube-es": {
   "slug": "gta6-skip-time-sleep",
@@ -11107,7 +11174,7 @@
   "slug": "gta6-con-amigos-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-01 10:38 ET",
@@ -11174,6 +11241,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-16 7:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -11191,7 +11264,8 @@
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3a6b73a45649af087c035a8997c2e02fd6d72ee37bbd9832a85a28070a889fb8",
-  "video_id": "8m3So4BjX5o"
+  "video_id": "8m3So4BjX5o",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-garage-locations:short:youtube-en": {
   "slug": "gta6-garage-locations",
@@ -11780,7 +11854,7 @@
   "slug": "gta6-carro-paul-walker-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 12:35 ET",
@@ -11883,6 +11957,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-18 12:30 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -11901,7 +11981,8 @@
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "b725569c8fe372821183e9a1bc1de2c70f5892c346873e731832a66df3888cb1",
-  "video_id": "IWq29g9GNak"
+  "video_id": "IWq29g9GNak",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-relacion-jason-lucia-es:short:youtube-es": {
   "slug": "gta6-relacion-jason-lucia-es",
@@ -12744,7 +12825,7 @@
   "slug": "gta6-xbox-almacenamiento-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:26 ET",
@@ -12913,6 +12994,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-18 7:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -12931,13 +13018,14 @@
    "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "71dfe0d78d9278c4babef2d45cd45c7430e9a9c51e14310eb75619ac157caedc",
-  "video_id": "WlCkBs74y9g"
+  "video_id": "WlCkBs74y9g",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-gift-digital-playstation:short:youtube-en": {
   "slug": "gta6-gift-digital-playstation",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:47 ET",
@@ -12956,31 +13044,61 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 06:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 06:43 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-20 06:43 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-21 6:00 PM ET"
    ]
   ],
   "publish": [
-   "2026-12-19",
-   "8:00 AM"
+   "2026-12-21",
+   "6:00 PM"
   ],
   "title": "How to gift GTA 6 digitally on PlayStation #GTA6 #Shorts",
   "video": "output/gta6-gift-digital-playstation/gta6-gift-digital-playstation-short.mp4",
   "duration": 19.5,
   "spec_hash": "118d153eebce169e9f3078cffaba7b25c5c9e247d474af8de20679198aa81a73",
-  "evaluated_at": "2026-12-02 14:47 ET",
+  "evaluated_at": "2026-12-20 06:42 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
-   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "f2309178d1e563ff01ca8b4208dfc648c8a3d19f25fe11a4909b158df6b78d61"
+  "video_sha256": "f2309178d1e563ff01ca8b4208dfc648c8a3d19f25fe11a4909b158df6b78d61",
+  "video_id": "OUEzOTD0zSI"
  },
  "gta6-regalar-digital-playstation-es:short:youtube-es": {
   "slug": "gta6-regalar-digital-playstation-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:47 ET",
@@ -13011,31 +13129,61 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:44 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 06:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 06:44 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-20 06:44 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-21 7:00 PM ET"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "12:30 PM"
+   "2026-12-21",
+   "7:00 PM"
   ],
   "title": "Cómo regalar GTA 6 en digital en PlayStation #GTA6",
   "video": "output/gta6-regalar-digital-playstation-es/gta6-regalar-digital-playstation-es-short-es.mp4",
-  "duration": 23.1,
+  "duration": 23.0,
   "spec_hash": "9ce2860f4f2e7e49c7c601823d4755feae1c4af30c5f092278120ab924b0c09e",
-  "evaluated_at": "2026-12-02 14:48 ET",
+  "evaluated_at": "2026-12-20 06:44 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
-   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)"
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "8f94aafce14f994db1a1c3d2add7f9d477b92f1ac35fdd2e03344e87fba23f69"
+  "video_sha256": "7e9dd12a7191cf33038253f74f0e9bfd02442165266635cb3c4c30f6368f0bfe",
+  "video_id": "EAfZC3IUkDY"
  },
  "gta6-portal-needs-ps5:short:youtube-en": {
   "slug": "gta6-portal-needs-ps5",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:52 ET",
@@ -13138,6 +13286,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-17 6:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13157,13 +13311,14 @@
    "readability: Short 'short' segment 4 line '5 MBPS MIN · 15 RECOMMENDED' renders at ~75 px (under 80 px on a 1920-tall Short); shorten it to ~14 characters or split the line"
   ],
   "video_sha256": "894304729a682c8da04575551f2d4964acb1dd9b6ec31de2236a3e8804bd11a3",
-  "video_id": "OSUwFGRDp-U"
+  "video_id": "OSUwFGRDp-U",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-portal-necesita-ps5-es:short:youtube-es": {
   "slug": "gta6-portal-necesita-ps5-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:52 ET",
@@ -13182,6 +13337,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:41 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:41 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-20 06:41 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-20 06:41 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-20 06:41 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-21 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -13190,19 +13375,18 @@
   ],
   "title": "Antes de regalar un PlayStation Portal: necesita una PS5 #GTA6",
   "video": "output/gta6-portal-necesita-ps5-es/gta6-portal-necesita-ps5-es-short-es.mp4",
-  "duration": 23.6,
-  "spec_hash": "f1439a3836bba9473168f15568a799aaa80f74e85a816fe1d15b8ba8c9f85ea0",
-  "evaluated_at": "2026-12-02 14:52 ET",
+  "duration": 23.5,
+  "spec_hash": "a3f30ca00813dc015ce076e46096ea2a294dd104a9aff13933fb58ab7f72fd11",
+  "evaluated_at": "2026-12-20 06:41 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "readability: Short 'short' segment 4 line '5 MBPS MIN · 15 RECOMMENDED' renders at ~75 px (under 80 px on a 1920-tall Short); shorten it to ~14 characters or split the line"
   ],
-  "video_sha256": "da4fd8df8829eb3351c2b0b42a01c39cfcb546ef2540d5450c0e309a96ecd76f"
+  "video_sha256": "db4e617e694dc13f5d6e855454f7a802d73cd2c7744276965f4e7134227c731c",
+  "video_id": "XUMQmczQixE"
  },
  "gta6-bank-vault-how:short:youtube-en": {
   "slug": "gta6-bank-vault-how",
@@ -13501,20 +13685,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:32 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 06:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
    "2026-12-20",
-   "8:00 AM"
+   "6:00 PM"
   ],
   "title": "How to install an SSD in PS5 for GTA 6 🔧",
   "video": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short.mp4",
   "duration": 24.2,
   "spec_hash": "90aac0e0d7e4999e5df869cca96f93f82952eac2ba668d9bb5b2e518fde7bc4b",
-  "evaluated_at": "2026-12-07 21:23 ET",
+  "evaluated_at": "2026-12-20 06:32 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
@@ -13546,27 +13748,45 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 06:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-21",
+   "2026-12-20",
    "12:30 PM"
   ],
   "title": "Cómo instalar un SSD en PS5 para GTA 6 🔧",
   "video": "output/gta6-ps5-ssd-install/gta6-ps5-ssd-install-short-es.mp4",
-  "duration": 34.6,
+  "duration": 34.7,
   "spec_hash": "79fe91cecf1722d1a36d3cd8580f142d80e811f14b4f5cd545f2dca27dcf9b48",
-  "evaluated_at": "2026-12-07 21:21 ET",
+  "evaluated_at": "2026-12-20 06:33 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "e56283f603ff8baa74729b8a45c6057beceaca568f703222e575cdbf18406a60"
+  "video_sha256": "ca0ef370fc7672bd4a7223389f581a7327f7cc5f819009084ee972f25ed4716a"
  },
  "gta6-ps5-usb-make-room:short:youtube-en": {
   "slug": "gta6-ps5-usb-make-room",
@@ -13789,20 +14009,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 06:35 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 06:35 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 06:35 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
    "2026-12-20",
-   "12:30 PM"
+   "7:00 PM"
   ],
   "title": "Cómo mover juegos de PS5 a un USB para GTA 6 💾",
   "video": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short-es.mp4",
   "duration": 35.3,
   "spec_hash": "36391b4b6f66800a24e92e3b4fc0b5e031ea5a9209482dc7065c7ca29c4129a6",
-  "evaluated_at": "2026-12-07 22:39 ET",
+  "evaluated_at": "2026-12-20 06:35 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
@@ -13810,7 +14048,7 @@
    "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "946ee7145e3392cd195d9f5e427c44c3b8d3c86cda521645a51b632d084b27e1"
+  "video_sha256": "eeaa3b98906952db069ff62c0fe332276412912bb78601e96514872c6f5e7f2e"
  },
  "gta6-ps5-save-clip:short:youtube-es": {
   "slug": "gta6-ps5-save-clip",
@@ -14268,7 +14506,7 @@
   "slug": "gta6-snap-gun-how-to",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-09 14:42 ET",
@@ -14353,6 +14591,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-18 8:00 AM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -14371,7 +14615,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3bff5a97ceab87da3a1c60e4f99f10f5c5f42cea11b26551b681c967edbc6f07",
-  "video_id": "ujCG1HU2UN0"
+  "video_id": "ujCG1HU2UN0",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-game-awards-goty-win:short:youtube-en": {
   "slug": "gta6-game-awards-goty-win",
@@ -14589,7 +14834,7 @@
   "slug": "gta6-switch-characters-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-11 10:26 ET",
@@ -14704,6 +14949,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-17 7:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -14722,13 +14973,14 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "d349045e7545e7a947c9ec18fd926df40f443f5c86993245b9a5c735496e7ea1",
-  "video_id": "GU6f87EndxE"
+  "video_id": "GU6f87EndxE",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-switch-characters-how:short:youtube-en": {
   "slug": "gta6-switch-characters-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-11 10:29 ET",
@@ -14777,6 +15029,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-18 6:00 PM ET"
+   ],
+   [
+    "2026-12-20 06:21 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -14795,7 +15053,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "2507ac1456d1cc25b37abd5ade9a02abec2596093741f4255e345dc1407180ef",
-  "video_id": "Yw-XG2uAp6I"
+  "video_id": "Yw-XG2uAp6I",
+  "published_verified": "2026-12-20 06:21 ET"
  },
  "gta6-sell-cars-where:short:youtube-es": {
   "slug": "gta6-sell-cars-where",

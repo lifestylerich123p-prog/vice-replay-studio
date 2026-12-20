@@ -1,43 +1,28 @@
 {
- "day": "2026-12-16",
+ "day": "2026-12-20",
  "runs": [
   {
-   "started": "03:46 ET",
+   "started": "06:22 ET",
    "uploaded": [
-    "gta6-map-easter-eggs-filter:youtube-es",
-    "gta6-map-quiz-places:youtube-en",
-    "gta6-portal-needs-ps5:youtube-en",
-    "gta6-switch-characters-how:youtube-en",
-    "gta6-switch-characters-how:youtube-es"
+    "gta6-4-secrets:youtube-en",
+    "gta6-portal-necesita-ps5-es:youtube-es",
+    "gta6-gift-digital-playstation:youtube-en",
+    "gta6-regalar-digital-playstation-es:youtube-es"
    ],
    "held": [
-    "gta6-garage-locations:youtube-en",
-    "gta6-carro-paul-walker-es:youtube-es",
-    "gta6-xbox-almacenamiento-es:youtube-es"
+    "gta6-early-helicopter:youtube-en",
+    "gta6-ps5-ssd-install:youtube-en",
+    "gta6-ps5-ssd-install:youtube-es",
+    "gta6-ps5-usb-make-room:youtube-es"
    ],
-   "later": 11,
-   "stopped_before": null
-  },
-  {
-   "started": "05:33 ET",
-   "uploaded": [
-    "gta6-snap-gun-how-to:youtube-en",
-    "gta6-carro-paul-walker-es:youtube-es",
-    "gta6-xbox-almacenamiento-es:youtube-es"
-   ],
-   "held": [],
-   "later": 11,
+   "later": 4,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-map-easter-eggs-filter:youtube-es": "uploaded",
-  "gta6-map-quiz-places:youtube-en": "uploaded",
-  "gta6-portal-needs-ps5:youtube-en": "uploaded",
-  "gta6-switch-characters-how:youtube-en": "uploaded",
-  "gta6-switch-characters-how:youtube-es": "uploaded",
-  "gta6-snap-gun-how-to:youtube-en": "uploaded",
-  "gta6-carro-paul-walker-es:youtube-es": "uploaded",
-  "gta6-xbox-almacenamiento-es:youtube-es": "uploaded"
+  "gta6-4-secrets:youtube-en": "uploaded",
+  "gta6-portal-necesita-ps5-es:youtube-es": "uploaded",
+  "gta6-gift-digital-playstation:youtube-en": "uploaded",
+  "gta6-regalar-digital-playstation-es:youtube-es": "uploaded"
  }
 }
