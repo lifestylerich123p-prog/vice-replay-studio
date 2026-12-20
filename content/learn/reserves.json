@@ -1396,14 +1396,15 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": null,
-   "registered": "2026-12-07T22:39:49-05:00",
-   "episode_sha256": "9f6fa58d33b7f7f2dfe745ee697d4eeaaade4e3cd39c301d81319eaf5fbcb31b",
+   "registered": "2026-12-20T12:01:34-05:00",
+   "episode_sha256": "db091335906127d083366aff9ea36c9d2b7880da244bc80275c647aaf1665f05",
+   "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
     "n": 6,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-07"
+     "2026-12-20"
     ],
     "evidence_urls": [
      "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
@@ -1411,31 +1412,29 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-07",
-    "factcheck_note": "re-checked Dec 8: PlayStation Support PS App captures pages en-us + es-mx (12/12 quotes machine-verified)",
+    "factcheck_date": "2026-12-20",
+    "factcheck_note": "Dec 20 ES director: official PlayStation App captures pages read directly, 12/12 quotes, official",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+    "frames_checked": "re-registered Dec 20 by main chat: only re-check stamps changed since the Dec 7 registration; EN artifact hash unchanged"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short.mp4",
     "bytes": 6596318,
     "sha256": "09395d13fef32e5d93d827cf3263b5cc8e90760e59149da52fe6e123ceeede2d",
     "duration_s": 24.39,
-    "stored": "not stored (deterministic render; hash proves it)",
-    "restored": "2026-12-20T11:43:09-05:00",
-    "restored_identical": true
+    "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
@@ -1539,10 +1538,12 @@
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8220983,
-    "sha256": "863330e35a93efd4d349265c17330f87371f9b7abea4fa482ab928c5aacabb34",
-    "duration_s": 32.1,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 8165120,
+    "sha256": "d83b4fe45e94a9396f0f54c1097b2d187ef836dd613ccc8e2c959c5b2cf06eea",
+    "duration_s": 31.67,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-20T12:02:55-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",

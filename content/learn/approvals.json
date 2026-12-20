@@ -14365,20 +14365,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 12:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 12:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 12:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "8:00 AM"
+   "2026-12-30",
+   "6:00 PM"
   ],
   "title": "How to get GTA 6 clips from PS5 to your phone 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short.mp4",
   "duration": 24.4,
-  "spec_hash": "c06e505dc40dae37cc5cf38b5dae952be8e16f5f6f9c8e7f2ea8db44039f4ea9",
-  "evaluated_at": "2026-12-07 22:38 ET",
+  "spec_hash": "100060aa8e544dacd5b141f3615d38c99085c34d1b834d29e53ed30e20f6890b",
+  "evaluated_at": "2026-12-20 12:01 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
