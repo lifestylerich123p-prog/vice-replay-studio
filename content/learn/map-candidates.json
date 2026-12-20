@@ -754,21 +754,187 @@
   {
    "key": "ocelot-jugular-where",
    "family": "map",
-   "title_en": "GTA 6 Ocelot Jugular location",
-   "title_es": "Dónde encontrar el Ocelot Jugular en GTA 6",
+   "title_en": "GTA 6 Ocelot Jugular location: the Belville garage",
+   "title_es": "Dónde encontrar el Ocelot Jugular en GTA 6 (Belville)",
    "search": [
-    "gta 6 where to find ocelot jugular"
+    "gta 6 where to find ocelot jugular",
+    "gta 6 ocelot jugular location",
+    "gta 6 bloodless jugular location"
    ],
    "keywords": [
     "ocelot",
-    "jugular"
+    "jugular",
+    "bloodless jugular"
    ],
-   "place": null,
-   "grid": null,
-   "claim_status": "theory",
-   "sources": [],
-   "status": "RESEARCH_REQUIRED",
-   "why": "Nov 30 search_demand GAP (Google+Bing autocomplete score 17, EN). Needs 2+ independent sources for the spawn spot before any Short or pin; no fan wiki as confirmation."
+   "place": "Belville",
+   "grid": "F7 (Belville label)",
+   "claim_status": "community-found",
+   "sources": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "publisher": "VICE (Brent Koepp, 2026-12-03)",
+     "quote": "the Ocelot Jugular can be found inside a detached garage in a residential neighborhood in North Belville",
+     "says": "Detached garage, North Belville; Chapter 3 Key Cloner; break into the garage on the side of the house; save and reload if empty; no Advanced Tracker; deliver to Randy.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'Simply walk up to the detached garage on the side of the house and break into it. If the garage is empty, save your game and reload.' / 'you will need to reach at least Chapter 3 of Grand Theft Auto VI , as the Key Cloner app is required to steal the vehicle' / 'the sports car isn’t equipped with an Advanced Tracker' / 'Drive the Ocelot Jugular to Randy’s location and deliver it to complete the Wishlist objective'"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "publisher": "PowerPyx (Randy's Wish List walkthrough; 2026-11-25)",
+     "quote": "A Jugular can be found in a locked garage beside a house in Belville, north of Peewees – Belville",
+     "says": "Randy's #8 Ocelot Jugular: Leonard County > Belville, locked garage beside a house; reward $9,650.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: '#8 – Ocelot Jugular Location: Leonard County > Belville Reward: $9,650'"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+     "publisher": "PC Gamer (2026-11-24)",
+     "quote": "In the northern edge of Belville there's a little cluster of four homes laid out almost in an X pattern. The southernmost home of that cluster has a garage you can break into.",
+     "says": "Bloodless Jugular in a garage at the northern edge of Belville; Key Cloner; standard tracker; owner has a gun; Randy pays $10,615 + $5,000.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'Once you open the garage door, you'll see the white Ocelot Bloodless Jugular.' / 'It's a town in Leonard County, in the central eastern part of the map, a bit south of Lake Leonida and north of La Perle.' / 'You'll need the key cloner to get in' / 'it's a standard one so it won't transmit your location to the cops' / 'One of the cars Randy wants in GTA 6 is the Ocelot Bloodless Jugular'"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+     "publisher": "GTABase (Bloodless Jugular page)",
+     "quote": "Race-ready Ocelot Jugular found at a wealthy residence in Belville. In the garage beside the house. It is not always there: save and reload, or come back later.",
+     "says": "Bloodless Jugular in the garage beside a wealthy house in Belville; not always there; keyless (Key Cloner); standard tracker.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "First sentence is the shared info line (also on Game8/Dexerto); 'In the garage beside the house. It is not always there...' is GTABase's own. Also quoted: 'The Bloodless Jugular is keyless, so you'll need a Key Cloner to steal it. It's fitted with a Standard Tracker'"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639398",
+     "publisher": "Game8 (Bloodless Jugular page; modified 2026-12-17)",
+     "quote": "The Bloodless Jugular is parked inside a garage near a suburban home at the middle part of Belville. Players may need to break in the garage first before getting the standout vehicle.",
+     "says": "Garage near a home in the middle of Belville; break in; Key Cloner via Chapter 3.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'Cloned keys are unlocked while progressing through Chapter 3 of the main story'"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639113",
+     "publisher": "Game8 (Ocelot Jugular page)",
+     "quote": "The Jugular can be found parked on the side of the road in front of Bite along Atlantic Avenue in Vice Beach.",
+     "says": "Street spawn in Vice Beach (single-source, left out).",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": false,
+     "note": "different spot, single-source"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/jugular",
+     "publisher": "GTABase (Jugular page)",
+     "quote": "The best spot is Little Cuba, followed by Belville and Gloriana Key.",
+     "says": "Member-found heatmap; register $28,550.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": false,
+     "note": "community heatmap: lead only"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/bloodless-jugular/",
+     "publisher": "Dexerto GTA 6 Wiki",
+     "quote": "Race-ready Ocelot Jugular found at a wealthy residence in Belville.",
+     "says": "Same info line as GTABase/Game8.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": false,
+     "note": "copy of the shared info line: lead only"
+    }
+   ],
+   "status": "READY",
+   "why": "Dec 20 research (main chat: prioritize the Jugular once independently verified). READY: five independent publishers read directly today put it in a garage beside a house in Belville (quotes FOUND). Exact block, variant name, owner behaviour and payout differ between guides and stay out of the Short. Origin: Nov 30 search_demand GAP (autocomplete score 17, EN).",
+   "checked": "2026-12-20",
+   "updated": "2026-12-20",
+   "verified_spots": [
+    {
+     "spot": "An Ocelot Jugular sits in the garage beside a house in Belville (Leonard County). Break into the garage, clone the key, drive off. If the garage is empty, save and reload.",
+     "independent": [
+      "VICE",
+      "PowerPyx",
+      "PC Gamer",
+      "GTABase",
+      "Game8"
+     ],
+     "map": "PLACES 'Belville' (F7): an area pin on the town label, not a house pin (guides differ on the block)"
+    }
+   ],
+   "verified_facts": [
+    "The car in the Belville garage counts for Randy's Wish List (VICE: deliver it 'to complete the Wishlist objective'; PowerPyx lists it as Randy's #8; PC Gamer: Randy wants the Bloodless Jugular).",
+    "Guides name it the race-ready 'Bloodless Jugular' (PC Gamer, GTABase, Game8), a custom version of the Ocelot Jugular; VICE and PowerPyx simply call it the Ocelot Jugular.",
+    "You need the Key Cloner; Chapter 3 (VICE 'reach at least Chapter 3', Game8 'progressing through Chapter 3', PowerPyx).",
+    "It has only a standard tracker, no Advanced Tracker (VICE, PC Gamer, GTABase).",
+    "Not always there: save and reload (VICE, GTABase).",
+    "Belville is in Leonard County (PC Gamer, PowerPyx; Rockstar's map prints Belville under LEONARD COUNTY)."
+   ],
+   "disagreements": [
+    "Which part of Belville: VICE 'North Belville' and PC Gamer 'northern edge of Belville' vs Game8 'middle part of Belville' (PowerPyx: 'north of Peewees – Belville'). Pin the Belville label only; if the Short names a part, it says guides differ.",
+    "Variant name: PC Gamer/GTABase/Game8 'Bloodless Jugular' vs VICE/PowerPyx 'Ocelot Jugular' (same garage).",
+    "Owner: PC Gamer 'the owner of the car has a gun and he's not afraid to use it' vs VICE 'you can steal the sports car without any resistance'. Say neither.",
+    "Randy's payout: PC Gamer '$10,615' (+$5,000 pristine) for the Bloodless Jugular vs PowerPyx '$9,650' and GTABase 'about $9,650' for the Jugular. Leave payout out."
+   ],
+   "left_out": [
+    "Street spawns of the standard Jugular: Game8 'in front of Bite along Atlantic Avenue in Vice Beach' + Merlin's Palace Casino, Balsero; GTABase Gloriana Key car meet, South Ocean Way, Hit 'n' Run car park, Vault nightclub, Waxman Island ferry stop; GTABase heatmap Little Cuba > Belville > Gloriana Key (each single-source or community heatmap)",
+    "White colour (PC Gamer only)",
+    "Cluster of four homes in an X, southernmost home (PC Gamer only)",
+    "Scan it with WAiNK to check it's the right car (VICE only)",
+    "Registration $28,550 (GTABase only among readable pages)",
+    "Owner shoots / no resistance (conflicting)",
+    "Payout (conflicting)"
+   ],
+   "route_card": [
+    {
+     "step": 1,
+     "text": "Unlock the Key Cloner first (Chapter 3).",
+     "backed_by": [
+      "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+      "https://game8.co/games/GTA-6/archives/639398"
+     ]
+    },
+    {
+     "step": 2,
+     "text": "Go to Belville, in Leonard County.",
+     "pin": "Belville",
+     "backed_by": [
+      "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/"
+     ]
+    },
+    {
+     "step": 3,
+     "text": "Find the garage beside the house and break in.",
+     "backed_by": [
+      "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+      "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+      "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+      "https://game8.co/games/GTA-6/archives/639398"
+     ]
+    },
+    {
+     "step": 4,
+     "text": "Clone the key and drive off; no Advanced Tracker. Garage empty? Save and reload.",
+     "backed_by": [
+      "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+      "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/"
+     ]
+    }
+   ],
+   "related": [
+    "7XLSoKyp8vE gta6-thrax-location",
+    "ICl4UfUd3eg gta6-keep-stolen-car (+ ES ebh3EME5HAo)",
+    "8r0zwaZrGd4 gta6-advanced-tracker-guide (long)"
+   ],
+   "website_guide": "site/guides/gta-6-stolen-cars-guide.json + site/guides/carros-robados-gta-6.json (Randy's Wish List section); Belville pin in site/map-pins.json"
   },
   {
    "key": "bank-vault-how",
@@ -1029,22 +1195,23 @@
    "added": "2026-12-01",
    "topic": "Where to find the Truffade Thrax ('the Bugatti') in GTA 6",
    "status": "READY",
-   "why": "Two routes are verified by 2+ independent publishers read directly today: (1) Randy's 'Mansion Thrax' side mission at the Dalton Island Club, Chapter 3, after Randy's Wish List (Game8 + PowerPyx; GTABase agrees but its walkthrough mirrors PowerPyx's wording, so it is treated as supporting only); (2) Andrew Node's faster Thrax on Starfish Island after scanning 10 No Flusher tags with WAiNK, garage code 8554013 (Game8 + PC Gamer; GTABase agrees). The draft states only these. CUT from the earlier plan: the Boone Speedway trailer spawn (GamesRadar only; PC Gamer is the same publisher; the only other mention is a GTABase user comment; GTABase's own heatmap says Gloriana Key then Vice City), the Waxman Island ferry origin (Game8 only), whether Node's Thrax needs the Key Cloner (GTABase contradicts itself), and where you register it (Randy per PC Gamer vs Pay 'n' Spray per GTABase). Map: Dalton Island and Starfish Island are NOT printed labels on Rockstar's map; use a region zoom on the printed 'Vice Beach' label only, no exact pin.",
+   "why": "Two routes are verified by 2+ independent publishers read directly today: (1) Randy's 'Mansion Thrax' side mission at the Dalton Island Club, Chapter 3, after Randy's Wish List (Game8 + PowerPyx; GTABase agrees but its walkthrough mirrors PowerPyx's wording, so it is treated as supporting only); (2) Andrew Node's faster Thrax on Starfish Island after scanning 10 No Flusher tags with WAiNK, garage code 8554013 (Game8 + PC Gamer; GTABase agrees). The draft states only these. CUT from the earlier plan: the Boone Speedway trailer spawn (GamesRadar only; PC Gamer is the same publisher; the only other mention is a GTABase user comment; GTABase's own heatmap says Gloriana Key then Vice City), the Waxman Island ferry origin (Game8 only), whether Node's Thrax needs the Key Cloner (GTABase contradicts itself), and where you register it (Randy per PC Gamer vs Pay 'n' Spray per GTABase). Map (corrected Dec 20): Dalton Island and Starfish Island ARE printed on Rockstar's map (the Dec 1 note said they were not); see map_anchors.",
    "verified_facts": [
     "Randy's Thrax request ('Mansion Thrax') sends you to steal a Thrax at the Dalton Island Club (parking lot).",
-    "It is a Chapter 3 side mission that opens after you finish Randy's Wish List.",
     "You reach Dalton Island by ferry (PowerPyx/GTABase also allow boat or helicopter).",
     "Andrew Node's Thrax: scan the 10 No Flusher tags with the WAiNK app around Vice Beach to unlock its location.",
     "The hideout garage keypad code is 8554013.",
     "The car itself is at Andrew Node's mansion on Starfish Island.",
     "Node's Thrax is faster than the standard Thrax.",
-    "Keeping (registering) Node's Thrax costs $70,000."
+    "Keeping (registering) Node's Thrax costs $70,000.",
+    "It opens after you have delivered cars from Randy's Wish List (Game8: 'After returning enough cars to Randy'; PowerPyx: 'After delivering all other cars to Randy')."
    ],
    "left_out": [
     "The ferry leaves from Waxman Island. (single-source)",
     "Where you register Node's Thrax (Randy vs Pay 'n' Spray). (conflicting)",
     "Node's Thrax needs no Key Cloner. (conflicting)",
-    "A standard Thrax sits on a trailer at the Boone Speedway entrance in Hamlet. (single-source)"
+    "A standard Thrax sits on a trailer at the Boone Speedway entrance in Hamlet. (single-source)",
+    "It is a Chapter 3 side mission. (conflicting since PowerPyx's Dec 3 update: PowerPyx now 'Chapter: Chapter 4', GTABase 'Chapter 3'; rechecked 2026-12-20)"
    ],
    "spoiler_risk": "low: Mansion Thrax is an optional Randy side mission (chapter number only); the No Flusher hunt is a side quest. No story beats, endings or characters' fates.",
    "sources": [
@@ -1069,7 +1236,61 @@
     "That leads you to Node's mansion on Starfish Island. Keeping it costs seventy thousand dollars.",
     "Found it? Reply ✅ — or 😭"
    ],
-   "family": "dec1-verified"
+   "family": "dec1-verified",
+   "map_anchors": {
+    "checked": "2026-12-20",
+    "route_1_mansion_thrax": {
+     "printed_label": "Dalton Island (printed on Rockstar's map, island south-east of Port Vice City across Catalan Bay; NOT in PLACES yet)",
+     "grid": "H8/H9 (label centre H9)",
+     "nearest_places_label": "Port Vice City (H8), across the water: do not use it as the pin (different island)",
+     "sources": [
+      {
+       "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+       "quote": "Starting Location: Vice Beach > Dalton Island Chapter: Chapter 4 Quest Giver: Randy",
+       "checked": "2026-12-20"
+      },
+      {
+       "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+       "quote": "Dalton Island has no road connection, so get there by ferry, boat or helicopter, then call Randy from the Dalton Island Club .",
+       "checked": "2026-12-20"
+      },
+      {
+       "url": "https://game8.co/games/GTA-6/archives/639481",
+       "quote": "head to Spa Splendido clubhouse, where you'll find the green Thrax in the parking lot",
+       "checked": "2026-12-20"
+      }
+     ],
+     "in_island": "Spa Splendido club parking lot (Game8 + PowerPyx); ferry on the north side of the island (PowerPyx; GTABase mirrors PowerPyx's walkthrough wording, so supporting only); Game8's ferry from Waxman Island stays single-source"
+    },
+    "route_2_node_thrax": {
+     "printed_label": "Starfish Island (printed on Rockstar's map, directly above the Waxman Island label; NOT in PLACES yet)",
+     "grid": "G8",
+     "nearest_places_label": "Waxman Island (G8), the printed label right under the island",
+     "sources": [
+      {
+       "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+       "quote": "A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island.",
+       "checked": "2026-12-20"
+      },
+      {
+       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+       "quote": "drive west across the water to the jetty of Andrew Node's house—it's the one on the southern side towards the centre, that looks like a backwards L",
+       "checked": "2026-12-20"
+      },
+      {
+       "url": "https://game8.co/games/GTA-6/archives/641955",
+       "quote": "Only then will you be able to locate Andrew Node's Thrax at the southeast mansion at Starfish Island.",
+       "checked": "2026-12-20"
+      }
+     ],
+     "in_island": "south side (PC Gamer 'southern side towards the centre', GTABase 'south side') vs Game8 'southeast mansion': pin the island label, not the house",
+     "tags_area": "No Flusher tags: 'around Vice Beach' (PC Gamer + GTABase; Game8 says 'around Ocean Beach', also a printed label) -> PLACES 'Vice Beach' (G8) as the region for the tag hunt"
+    },
+    "card_order": "Vice Beach region (tags) -> Starfish Island (Node's Thrax) ; Dalton Island (Randy's Thrax) as the second pin. Both new labels must be added to studio/mappins.py PLACES (HD poster marker test) before python -m studio.mappins can pin them.",
+    "map_note": "Starfish Island, Casanova Island and Dalton Island ARE printed on Rockstar's official map (media/official/leonida-map-poster.jpg, checked visually 2026-12-20) but are NOT in studio/mappins.py PLACES yet: add them with the HD-poster marker test before pinning (measured label centres in the 1400 px view, to confirm, not to hand-type: Starfish Island ~(804,719) G8, Casanova Island ~(814,663) G8, Dalton Island ~(885,832) H9). Do NOT pin them by grid square: the G8 centre falls in the water east of Starfish Island. studio.mappins.text_direction_problems cannot check any '<direction> of' line naming these three until they are in PLACES."
+   },
+   "recheck_2026_12_20": "Not re-researched, only re-read for anchors: PowerPyx's Mansion Thrax page (modified 2026-12-03) now says 'Chapter: Chapter 4'; GTABase still says 'Chapter 3' (both quotes FOUND today). 'Chapter 3' now has one source, so lines_en 'In Chapter 3, after his Wish List' must drop 'In Chapter 3' before reuse. The PUBLISHED Short 7XLSoKyp8vE (gta6-thrax-location) says 'Randy, in Chapter 3' on screen and 'Randy's Chapter 3 request' in its description: main chat to decide a correction (lesson L-site-fix-not-traced-to-videos). Our stolen-cars guide already says Randy's later request comes in Chapter 4.",
+   "updated": "2026-12-20"
   },
   {
    "key": "dec1-en-10",
@@ -1775,28 +1996,261 @@
    "key": "named-car-locations",
    "family": "location",
    "lang": "en",
-   "title_en": "GTA 6 Ocelot Jugular location (every spot)",
-   "title_es": "Dónde encontrar el Ocelot Jugular en GTA 6",
+   "title_en": "GTA 6 Pegassi Toros location: 3 real spots (one is gold)",
+   "title_es": "Dónde encontrar el Pegassi Toros en GTA 6 (hay uno dorado)",
    "search": [
-    "gta 6 where to find ocelot jugular",
     "gta 6 pegassi toros location",
+    "gta 6 where to find pegassi toros",
+    "gta 6 lustrous toros location",
+    "gta 6 gold toros"
+   ],
+   "keywords": [
+    "toros",
+    "pegassi toros",
+    "lustrous toros"
+   ],
+   "place": "Casanova Island (Rialto Islands) + Starfish Island + Southside",
+   "grid": "G8 (Casanova Island, Starfish Island), I6 (Southside label)",
+   "claim_status": "community-found",
+   "sources": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+     "publisher": "PC Gamer (Future plc; published 2026-12-09)",
+     "quote": "You can find a Pegassi Toros on Cassonova Island, in the house with the circular driveway on the southern edge",
+     "says": "Gold Lustrous Toros in the garage of a house on the southern edge of Casanova Island; another (not gold) Toros on Starfish Island; advanced tracker; Randy pays $14,575 + $7,500.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'Walk right through the garage gates and break into the garage, and you'll find the Toros inside. As a bonus, it's Pegassi \"Lustrous\" Toros because it's got a shiny gold paint job.' / 'You can find another Pegassi Toros on a different island: Starfish Island. This one isn't gold, but it still fetches the same price.' / 'the Pegassi Toros has an advanced tracker , which means it'll ping the cops with your location if you slow down while driving'. Same owner as GamesRadar+: counted once with it."
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+     "publisher": "GamesRadar+ (Future plc; updated 2026-12-04)",
+     "quote": "The first place to look for a Pegassi Toros is a the house right in the middle of the southern side of Casanova Island, one of the Rialto Islands. In the garage here, you'll find the garish, gilded Lustrous Toros.",
+     "says": "Lustrous Toros: garage, middle of the southern side of Casanova Island (Rialto Islands); Starfish Island easternmost house; Charred Toros at a San4San house in northwest Vice City; 'might' be one in the Sunrise Premium Autos showroom, Southside.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'there's another guaranteed spawn on Starfish Island. Head to the easternmost house, and you'll not only find a Toros parked out front' / 'you might find a Toros parked inside the Sunrise Premium Autos showroom in Southside, VC' / 'there's also a Charred Toros variant that can be stolen from right under San4San's noses at a house in northwest Vice City'. Counted once together with PC Gamer (same owner, decision of the Dec 1 Thrax audit)."
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639798",
+     "publisher": "Game8 (Lustrous Toros page; modified 2026-12-17)",
+     "quote": "The Lustrous Toros is parked inside a mansion garage at the south side of Casanova Island, at Rialto Islands.",
+     "says": "Lustrous Toros in a mansion garage, south side of Casanova Island, Rialto Islands; Key Cloner needed (Chapter 3).",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'The Lustrous Toros cannot be driven until you unlock the Key Cloner option. Cloned keys are unlocked while progressing through Chapter 3 of the main story'"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "publisher": "GTABase (Randy's Wish List; modified 2026-12-10)",
+     "quote": "There's always one outside the Paradise Wines vineyards in North Kelly County, northeast of the Thrillbilly Mudclub. You can also find them at the high-end homes on Starfish Island and in the showrooms of Southside. The Pegassi Charred Toros outside the La Perle Trap House is a unique variant. Payout: about $13,250 .",
+     "says": "Standard Toros: Paradise Wines (single-source 'always'), Starfish Island high-end homes, Southside showrooms; Charred Toros at La Perle Trap House; payout about $13,250.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/lustrous-toros",
+     "publisher": "GTABase (Lustrous Toros page)",
+     "quote": "Luxury Pegassi Toros discovered at a residence in Rialto Islands. Unmistakable, thanks to its golden finish.",
+     "says": "Gold Lustrous Toros at a residence in Rialto Islands; keyless (Key Cloner); Advanced Tracker.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": false,
+     "note": "Supporting only: the same sentence appears word for word on Game8 and Dexerto (probably the in-game description). Also quoted: 'The Lustrous Toros is keyless, so you'll need a Key Cloner to steal it. It's fitted with an Advanced Tracker , which transmits a stolen one's location to the cops unless you keep moving at high speed.'"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros",
+     "publisher": "GTABase (Toros page)",
+     "quote": "It can be registered as your own for $29,900",
+     "says": "Keyless (Key Cloner), Advanced Tracker, register $29,900; heatmap best spots Port Vice City, Vice City, Ambrosia (member finds); 'One spawns at a trap house in La Perle.'",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Heatmap = community member finds: lead only."
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+     "publisher": "GTABase (Charred Toros page)",
+     "quote": "kept at a house in La Perle by San4San. A short stroll from La Perle Fire Station.",
+     "says": "Charred Toros (donk standout) at a San4San house in La Perle; uses a traditional key (single-source).",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639341",
+     "publisher": "Game8 (Charred Toros page)",
+     "quote": "The Charred Toros is being guarded by gang members in front of one of their homes in the middle part of La Perle.",
+     "says": "Charred Toros guarded by gang members in front of their home, middle of La Perle.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "publisher": "PowerPyx (Randy's Wish List walkthrough; 2026-11-25)",
+     "quote": "A Toros can be found inside the center of the three hexagonal showroom buildings in the northeast corner of Southside. If the car isn't present then you can save and reload the game to refresh two of the cars present in the building.",
+     "says": "Toros: Vice City > Southside showroom, reward $13,250; the Wish List opens after Chapter 3 'Clonin' Keys, Makin' Gs', which unlocks the Key Cloner.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: '#5 – Pegassi Toros Location: Vice City > Southside Reward: $13,250' / 'After completing the Chapter 3 main mission “ Clonin’ Keys, Makin’ Gs “, Randy introduces you to his Wish List.' / 'Delivering this is what unlocks the Key Cloner and starts Randy’s Wish List quest.'"
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+     "publisher": "VICE (Brent Koepp, 2026-11-25)",
+     "quote": "the Pegassi Toros can be found outside Pegassi Residences on Bayside Drive in Tequesta Retreat, Vice City",
+     "says": "Pegassi Residences (single-source) and the Vice Beach strip (single-source); Key Cloner from Chapter 3 'Clonin' Keys, Makin' GS'; keep speed up for the tracker; register around $29,900.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Counted for the Key Cloner, tracker and $29,900 facts only. Also quoted: 'You’ll need the Key Cloner , which you unlock during the Chapter 3 mission “Clonin’ Keys, Makin’ GS.”' / 'Keep your speed up so the tracker doesn’t kick in.' / 'it will cost you around $29,900 to Register at any Pay N’ Spray'"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639122",
+     "publisher": "Game8 (Toros page)",
+     "quote": "A Toros can be found parked at one of the beige houses in the high-class northern residential area of Capri.",
+     "says": "Capri (single-source); save and reload if it isn't there; Key Cloner from Chapter 3.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": true,
+     "note": "Also quoted: 'If the Toros does not spawn at the parking lots, you can save and reload your game before returning to check again.'"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/blinged-up/lustrous-toros/",
+     "publisher": "Dexerto GTA 6 Wiki",
+     "quote": "Luxury Pegassi Toros discovered at a residence in Rialto Islands.",
+     "says": "Same info line as GTABase/Game8, no spot of its own.",
+     "checked": "2026-12-20",
+     "read": "direct (studio.sourcecheck fetch + quote FOUND)",
+     "counted": false,
+     "note": "copy of the shared info line: lead only"
+    }
+   ],
+   "status": "READY",
+   "why": "Dec 20 research (main chat: prioritize Toros once independently verified). READY for a narrow 3-spot Short: every spot it states has 2+ independent publishers read directly today (quotes FOUND by studio.sourcecheck). Five other 'best' spots are single-source and are left out; payout conflicts and is left out. Dec 13 scout origin: autocomplete demand + a small channel's car-places Short ran 459x its median; experiment rules apply (n >= 5 before any read).",
+   "updated": "2026-12-20",
+   "previous_title_en": "GTA 6 Ocelot Jugular location (every spot) (Dec 13 scout grouped several cars; Dec 20 main chat assigned this key to the Toros; the Jugular is ocelot-jugular-where)",
+   "other_cars_not_researched": [
     "gta 6 bravado banshee location",
     "gta 6 buckingham jubilee location"
    ],
-   "keywords": [
-    "jugular",
-    "toros",
-    "banshee",
-    "jubilee",
-    "car location"
+   "checked": "2026-12-20",
+   "verified_spots": [
+    {
+     "spot": "Gold 'Lustrous' Toros (one-of-a-kind standout): inside the garage of a mansion on the south side of Casanova Island, one of the Rialto Islands. Break into the garage.",
+     "independent": [
+      "Future plc (PC Gamer + GamesRadar+, counted once)",
+      "Game8"
+     ],
+     "supporting": [
+      "GTABase (its info line 'residence in Rialto Islands' is identical on Game8/Dexerto: probably the in-game description, not counted)"
+     ],
+     "map": "printed label 'Casanova Island' (not in PLACES yet) -> fallback PLACES 'Rialto Islands' (G8)"
+    },
+    {
+     "spot": "Standard Toros at the high-end homes on Starfish Island (GamesRadar: the easternmost house, parked out front).",
+     "independent": [
+      "Future plc (PC Gamer + GamesRadar+)",
+      "GTABase (Randy's Wish List page)"
+     ],
+     "map": "printed label 'Starfish Island' (not in PLACES yet) -> fallback PLACES 'Waxman Island' (G8, the label just below the island)"
+    },
+    {
+     "spot": "Standard Toros inside the car showrooms in Southside, Vice City (PowerPyx: centre of the three hexagonal showrooms, northeast corner of Southside; GamesRadar: Sunrise Premium Autos). Not always there: save and reload.",
+     "independent": [
+      "PowerPyx",
+      "GTABase (Randy's Wish List page)",
+      "Future plc (GamesRadar+, hedged 'might find')"
+     ],
+     "map": "PLACES 'Southside' (I6)"
+    },
+    {
+     "spot": "OPTIONAL bonus, a different car: the 'Charred Toros' donk is kept at a San4San gang house in La Perle (the La Perle Trap House).",
+     "independent": [
+      "Game8",
+      "GTABase"
+     ],
+     "supporting": [
+      "GamesRadar+ ('a house in northwest Vice City', San4San)"
+     ],
+     "map": "PLACES 'La Perle' (G7)",
+     "caution": "Gang-guarded: keep violence out of the first 7 seconds; whether Randy accepts it is NOT verified."
+    }
    ],
-   "place": null,
-   "grid": null,
-   "claim_status": "community-found",
-   "sources": [],
-   "status": "RESEARCH_REQUIRED",
-   "why": "Dec 13 Sunday scout (private report in Drive, experiment A): these car names appear in YouTube + Google autocomplete in both languages; search_demand GAP; a 77-subscriber channel's 'places to find' car Short ran 459x its median. Duplicate check 2026-12-14: no episode or candidate covers these cars. One Short per car only when 2+ directly read sources agree on every spot; our map pins, no gameplay footage. Experiment rules apply (n >= 5 before any read).",
-   "updated": "2026-12-14"
+   "verified_facts": [
+    "You need the Key Cloner, unlocked in the Chapter 3 main mission 'Clonin' Keys, Makin' Gs' (VICE, PowerPyx, Game8).",
+    "The Toros has an Advanced Tracker: it reports your location to the cops if you slow down, so keep moving fast (PC Gamer, GTABase, VICE).",
+    "Registering a Toros costs $29,900 (VICE 'around $29,900', GTABase '$29,900').",
+    "If a Toros isn't at a spot, save and reload and check again (PowerPyx for Southside, Game8 for Toros spawns)."
+   ],
+   "disagreements": [
+    "Which spot is 'the' reliable one: every guide names a different one (VICE: outside Pegassi Residences, Tequesta Retreat; Game8: beige houses in northern Capri; GTABase: 'always one' outside Paradise Wines, North Kelly County; GamesRadar: 'guaranteed' Starfish Island; PowerPyx: Southside showroom). None of these 'guaranteed/always' claims has a second source: never say 'guaranteed' or 'always'.",
+    "Randy's payout: PC Gamer '$14,575 plus a $7,500 condition bonus' vs PowerPyx '$13,250' and GTABase 'about $13,250'. Leave payout out.",
+    "Island spelling: PC Gamer 'Cassonova Island'; GamesRadar, Game8 and Rockstar's map 'Casanova Island' (use the map's spelling)."
+   ],
+   "left_out": [
+    "Outside Pegassi Residences on Bayside Drive, Tequesta Retreat (+ 4:30-6:30 PM tip, Chapter 5 resident note) (VICE only; Insider Gaming/timesaver.gg reportedly agree in search summaries, hosts proxy-refused, not counted)",
+    "Driving the Vice Beach strip (VICE only)",
+    "Beige houses in northern Capri (Game8 only; two Game8 pages = one source)",
+    "'Always one' outside Paradise Wines, North Kelly County (GTABase only)",
+    "Eight Toros locations (The Tab, search summary only)",
+    "That Randy accepts the gold Lustrous Toros (Future only: PC Gamer + GamesRadar)",
+    "Starfish Island is a gated community / tough to steal from (Future only)",
+    "The Charred Toros uses a normal key, no Key Cloner (GTABase only)",
+    "Randy's payout (conflicting)"
+   ],
+   "route_card": [
+    {
+     "step": 1,
+     "text": "Unlock the Key Cloner first: Chapter 3 mission 'Clonin' Keys, Makin' Gs'.",
+     "backed_by": [
+      "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+      "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/"
+     ]
+    },
+    {
+     "step": 2,
+     "text": "Gold one: Casanova Island (Rialto Islands), the mansion on the south side. Break into the garage: the Lustrous Toros is inside.",
+     "pin": "Casanova Island (add to PLACES) / fallback Rialto Islands",
+     "backed_by": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+      "https://game8.co/games/GTA-6/archives/639798",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/"
+     ]
+    },
+    {
+     "step": 3,
+     "text": "Regular ones: the high-end homes on Starfish Island, or the showrooms in Southside. Not there? Save and reload.",
+     "pin": "Starfish Island (add to PLACES) / fallback Waxman Island; Southside",
+     "backed_by": [
+      "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+      "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/"
+     ]
+    },
+    {
+     "step": 4,
+     "text": "Don't slow down: its Advanced Tracker calls the cops. Deliver it to Randy or register it for $29,900.",
+     "backed_by": [
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+      "https://www.gtabase.com/gta-6/vehicles/toros",
+      "https://www.vice.com/en/article/gta-6-pegassi-toros-location/"
+     ]
+    }
+   ],
+   "map_note": "Starfish Island, Casanova Island and Dalton Island ARE printed on Rockstar's official map (media/official/leonida-map-poster.jpg, checked visually 2026-12-20) but are NOT in studio/mappins.py PLACES yet: add them with the HD-poster marker test before pinning (measured label centres in the 1400 px view, to confirm, not to hand-type: Starfish Island ~(804,719) G8, Casanova Island ~(814,663) G8, Dalton Island ~(885,832) H9). Do NOT pin them by grid square: the G8 centre falls in the water east of Starfish Island. studio.mappins.text_direction_problems cannot check any '<direction> of' line naming these three until they are in PLACES.",
+   "related": [
+    "7XLSoKyp8vE gta6-thrax-location (Randy's other car)",
+    "ICl4UfUd3eg gta6-keep-stolen-car (+ ES ebh3EME5HAo)",
+    "8r0zwaZrGd4 gta6-advanced-tracker-guide (long)",
+    "fvh7YL7d4mg gta6-sell-cars-where (+ ES IK-laHLQJ_I)"
+   ],
+   "website_guide": "site/guides/gta-6-stolen-cars-guide.json + site/guides/carros-robados-gta-6.json (Randy's Wish List section); pins in site/map-pins.json once Casanova/Starfish Island are in PLACES"
   }
  ],
  "spanish_seeds_2026_11_26": [

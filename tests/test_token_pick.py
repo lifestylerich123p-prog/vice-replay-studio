@@ -28,3 +28,11 @@ def test_missing_channel_key_stops(monkeypatch):
     setup(monkeypatch, {"YT_REFRESH_TOKEN": "ES"})
     with pytest.raises(SystemExit, match="No saved YouTube key"):
         yu.token_for("UC_EN")
+
+
+def test_signed_in_data_api_calls_avoid_the_api_key_host():
+    # Dec 20: a PUT to www.googleapis.com/youtube/v3 got the proxy's API key and YouTube answered 401.
+    assert yu.oauth_url("https://www.googleapis.com/youtube/v3/videos?part=snippet") == \
+        "https://youtube.googleapis.com/youtube/v3/videos?part=snippet"
+    up = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet"
+    assert yu.oauth_url(up) == up

@@ -1640,6 +1640,30 @@
    "measurement": "studio.publock refusals in publish-run logs; zero duplicate bookings/uploads in approvals verify + calcheck",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-api-key-host-dec20",
+   "date": "2026-12-20",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "Signed-in YouTube write sent to the API-key host",
+   "what_happened": "A dated description correction on 7XLSoKyp8vE was PUT to www.googleapis.com/youtube/v3 and YouTube answered 401 'API keys are not supported'; nothing changed, the audit record was closed as failed",
+   "expected": "The OAuth PUT updates the description and reads back",
+   "evidence": "Dec 20 12:56 UTC 401 on PUT videos?part=snippet; same call on youtube.googleapis.com read back OK at 12:58 UTC",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The session's network proxy adds the read-only API key to www.googleapis.com requests; YouTube refuses writes that carry an API key"
+   },
+   "correction": "youtube_upload.req() now sends every signed-in Data API call to youtube.googleapis.com (oauth_url); upload endpoints unchanged",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_token_pick.py::test_signed_in_data_api_calls_avoid_the_api_key_host"
+   },
+   "measurement": "No 401 'API keys are not supported' in signed-in YouTube calls",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

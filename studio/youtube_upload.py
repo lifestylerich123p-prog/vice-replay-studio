@@ -143,7 +143,15 @@ def token(refresh_env=None):
         sys.exit(f"YouTube sign-in failed ({e.code}): {body[:300]}")
 
 
+def oauth_url(url):
+    """Signed-in Data API calls go to youtube.googleapis.com: the session's network proxy adds the read-only API key
+    to www.googleapis.com, and YouTube then refuses writes with 401 "API keys are not supported" (Dec 20, a
+    description correction). Upload endpoints (/upload/youtube/...) are left as they are."""
+    return url.replace("https://www.googleapis.com/youtube/", "https://youtube.googleapis.com/youtube/", 1)
+
+
 def req(method, url, tok, body=None, ctype="application/json", headers=None):
+    url = oauth_url(url)
     data = json.dumps(body).encode() if isinstance(body, (dict, list)) else body
     h = {"Authorization": f"Bearer {tok}", **({"Content-Type": ctype} if data is not None else {}), **(headers or {})}
     from . import quota

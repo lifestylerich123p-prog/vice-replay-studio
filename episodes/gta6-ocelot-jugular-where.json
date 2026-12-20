@@ -1,0 +1,564 @@
+{
+ "series": "Map Spots",
+ "series_id": "gps",
+ "format": "tips/discovery",
+ "mood": "bright",
+ "use_gameplay": false,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "claim_status": "community-found",
+ "title": "GTA 6 Ocelot Jugular location: the Belville garage",
+ "slug": "gta6-ocelot-jugular-where",
+ "style": "vice (lettering cards on official photos + Rockstar's official map); ROUTE CARD variant (experiment en-route-card-2026-12)",
+ "experiment": {
+  "id": "en-route-card-2026-12",
+  "arm": "variant"
+ },
+ "short_title": "GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts",
+  "GTA 6 Jugular: where it's parked + how to take it #GTA6 #Shorts",
+  "Where to find the Ocelot Jugular in GTA 6 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Ocelot Jugular in GTA 6: according to guides it sits in a garage beside a house in Belville, Leonard County. Unlock the Key Cloner (Chapter 3, according to guides), break into the garage, clone the key and drive off: it has no Advanced Tracker. Garage empty? Save and reload. It counts for Randy's Wish List. Guides differ on the exact block of Belville and on the payout, so we don't state them. No story spoilers.\n\n📍 Map Spot #26 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: VICE, PowerPyx, GTABase, Game8, PC Gamer.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Found the Jugular? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 Ocelot Jugular",
+  "GTA 6 Jugular location",
+  "GTA 6 Belville",
+  "GTA 6 Randy Wish List",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "ocelot-jugular-where",
+ "hook_type": "immediate-answer",
+ "first_frame": "map card 'OCELOT JUGULAR IS PARKED HERE' on Rockstar's official map, pin on the Belville label (area pin: guides differ on the block)",
+ "sources": [
+  "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+  "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+  "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+  "https://game8.co/games/GTA-6/archives/639398",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/"
+ ],
+ "facts_note": "Dec 20 map-intelligence research (content/learn/map-candidates.json ocelot-jugular-where): 5 independent publishers read directly (quotes machine-checked by studio.sourcecheck). Left out as conflicting or single-source: the exact block of Belville, variant name, owner's reaction, payout, colour, street spawns, registration price.",
+ "short": [
+  {
+   "headline": "OCELOT JUGULAR",
+   "text": "The Ocelot Jugular in GTA 6 is in a garage in Belville.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OCELOT JUGULAR",
+     "IS PARKED HERE"
+    ],
+    "pink": [
+     "IS PARKED HERE"
+    ],
+    "seed": 731,
+    "sub": "GTA 6 · Randy's Wish List"
+   }
+  },
+  {
+   "headline": "BELVILLE",
+   "text": "Belville, in Leonard County: a garage beside a house.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Jugular",
+    "n": 1,
+    "src": "VICE · PowerPyx · GTABase · Game8"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: unlock the Key Cloner, in Chapter 3 according to guides.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 1",
+     "KEY CLONER"
+    ],
+    "pink": [
+     "KEY CLONER"
+    ],
+    "seed": 732,
+    "sub": "Chapter 3, according to guides"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: break into the garage. Guides differ on the exact block.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 2",
+     "BREAK INTO THE GARAGE"
+    ],
+    "pink": [
+     "THE GARAGE"
+    ],
+    "seed": 733,
+    "sub": "guides differ on the exact block"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: clone the key and drive. No Advanced Tracker.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 3",
+     "CLONE THE KEY"
+    ],
+    "pink": [
+     "CLONE THE KEY"
+    ],
+    "seed": 734,
+    "sub": "no Advanced Tracker"
+   }
+  },
+  {
+   "headline": "EMPTY GARAGE?",
+   "text": "Empty? Save and reload.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EMPTY GARAGE?",
+     "SAVE + RELOAD"
+    ],
+    "pink": [
+     "SAVE + RELOAD"
+    ],
+    "seed": 735
+   }
+  },
+  {
+   "headline": "STEP 4",
+   "text": "Step four: deliver it to Randy.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEP 4",
+     "DELIVER TO RANDY"
+    ],
+    "pink": [
+     "RANDY"
+    ],
+    "seed": 736,
+    "sub": "Randy's Wish List"
+   }
+  },
+  {
+   "headline": "FOUND IT?",
+   "text": "Found it? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 737
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "An Ocelot Jugular is in a garage beside a house in Belville",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Jugular",
+    "Belville",
+    "garage"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "A Jugular can be found in a locked garage beside a house in Belville, north of Peewees – Belville",
+     "quote": "A Jugular can be found in a locked garage beside a house in Belville, north of Peewees – Belville",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "405a0a8203acc5f2"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "the Ocelot Jugular can be found inside a detached garage in a residential neighborhood in North Belville",
+     "quote": "the Ocelot Jugular can be found inside a detached garage in a residential neighborhood in North Belville",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "In the garage beside the house. It is not always there: save and reload, or come back later.",
+     "quote": "In the garage beside the house. It is not always there: save and reload, or come back later.",
+     "publisher": "GTABase (independent database)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4d4bc38d778e2d2d"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639398",
+     "type": "guide",
+     "published": "modified 2026-12-17",
+     "checked": "direct",
+     "supports": "The Bloodless Jugular is parked inside a garage near a suburban home at the middle part of Belville.",
+     "quote": "The Bloodless Jugular is parked inside a garage near a suburban home at the middle part of Belville.",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "d076b76c76a94919"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Belville is in Leonard County",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Belville",
+    "Leonard County"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "#8 – Ocelot Jugular Location: Leonard County > Belville Reward: $9,650",
+     "quote": "#8 – Ocelot Jugular Location: Leonard County > Belville Reward: $9,650",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "405a0a8203acc5f2"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "It's a town in Leonard County, in the central eastern part of the map, a bit south of Lake Leonida and north of La Perle.",
+     "quote": "It's a town in Leonard County, in the central eastern part of the map, a bit south of Lake Leonida and north of La Perle.",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "065bc65857bab87f"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Stealing it needs the Key Cloner, which guides say you get in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Cloner",
+    "Chapter 3"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "you will need to reach at least Chapter 3 of Grand Theft Auto VI , as the Key Cloner app is required to steal the vehicle",
+     "quote": "you will need to reach at least Chapter 3 of Grand Theft Auto VI , as the Key Cloner app is required to steal the vehicle",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639398",
+     "type": "guide",
+     "published": "modified 2026-12-17",
+     "checked": "direct",
+     "supports": "Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "quote": "Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "d076b76c76a94919"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You break into the garage to get it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "break",
+    "garage"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Simply walk up to the detached garage on the side of the house and break into it. If the garage is empty, save your game and reload.",
+     "quote": "Simply walk up to the detached garage on the side of the house and break into it. If the garage is empty, save your game and reload.",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639398",
+     "type": "guide",
+     "published": "modified 2026-12-17",
+     "checked": "direct",
+     "supports": "Players may need to break in the garage first before getting the standout vehicle.",
+     "quote": "Players may need to break in the garage first before getting the standout vehicle.",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "d076b76c76a94919"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has no Advanced Tracker (only a standard tracker)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced Tracker",
+    "standard tracker"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "the sports car isn’t equipped with an Advanced Tracker",
+     "quote": "the sports car isn’t equipped with an Advanced Tracker",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "it's a standard one so it won't transmit your location to the cops",
+     "quote": "it's a standard one so it won't transmit your location to the cops",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "065bc65857bab87f"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It's fitted with a Standard Tracker",
+     "quote": "It's fitted with a Standard Tracker",
+     "publisher": "GTABase (independent database)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4d4bc38d778e2d2d"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "If the garage is empty, save and reload",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "save",
+    "reload"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Simply walk up to the detached garage on the side of the house and break into it. If the garage is empty, save your game and reload.",
+     "quote": "Simply walk up to the detached garage on the side of the house and break into it. If the garage is empty, save your game and reload.",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "In the garage beside the house. It is not always there: save and reload, or come back later.",
+     "quote": "In the garage beside the house. It is not always there: save and reload, or come back later.",
+     "publisher": "GTABase (independent database)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "4d4bc38d778e2d2d"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Jugular counts for Randy's Wish List",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy",
+    "Wish List"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/ocelot-jugular-gta-6-location/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Drive the Ocelot Jugular to Randy’s location and deliver it to complete the Wishlist objective",
+     "quote": "Drive the Ocelot Jugular to Randy’s location and deliver it to complete the Wishlist objective",
+     "publisher": "VICE (Vice Media)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "82f06af378bb5611"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "#8 – Ocelot Jugular Location: Leonard County > Belville Reward: $9,650",
+     "quote": "#8 – Ocelot Jugular Location: Leonard County > Belville Reward: $9,650",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "405a0a8203acc5f2"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "One of the cars Randy wants in GTA 6 is the Ocelot Bloodless Jugular",
+     "quote": "One of the cars Randy wants in GTA 6 is the Ocelot Bloodless Jugular",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "065bc65857bab87f"
+     }
+    }
+   ]
+  }
+ ],
+ "spot": 26,
+ "cta": "SPOT #27 NEXT: FOLLOW"
+}

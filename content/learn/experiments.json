@@ -1341,13 +1341,24 @@
    "id": "en-route-card-2026-12",
    "lang": "en",
    "variable": "route-card format for vehicle-location Shorts (owner Dec 20 'Begin the proposed route-card experiments'; decision dec20-ops-directive)",
-   "status": "registered 2026-12-20; first variant Short once a car location is READY in content/learn/map-candidates.json (2+ independent sources read directly; Toros / Jugular research running, Thrax routes READY since Dec 1)",
-   "variant": "first frame = the payoff (the car's spot pinned on Rockstar's official map, nearest printed label); value-first searchable title that starts with the search phrase ('GTA 6 <car> location: ...'); 35-50 s; numbered route steps on the map, one sourced fact per step; no claim without a direct-read source",
+   "status": "running from 2026-12-23 8:00 AM ET (first variant: gta6-ocelot-jugular-where, map spot #26)",
+   "variant": "first frame = the payoff (the car's spot pinned on Rockstar's official map, nearest printed label); value-first searchable title that starts with the search phrase ('GTA 6 <car> location: ...'); at most 75 words (~25-28 s: the QA gate caps Shorts at 75 words, never loosened for a test); numbered route steps on the map, one sourced fact per step; no claim without a direct-read source",
    "control": "our standard 'where to find' map Short (card + pin, 15-30 s), same category (vehicle/location), matched slot time",
    "measure": "fair pairs only (same slot time, same category, both languages separate); at 24 h / 72 h / 7 d matched ages: feed exposure (Shorts-feed views), retention (avg % viewed + stayed-to-watch proxy), search traffic (YouTube-search views and search terms), subscriber conversion (subs per 1,000 views); preliminary until n >= 5 per arm; one Short never proves or kills a format",
    "interaction": "route-card Shorts are not counted in en-named-next (the end-card pill test); no other English format change during the test",
    "guardrails": "no re-cut of an existing video (a car we already covered needs a genuinely new angle: the route), no unverified gameplay claims, official map + official screenshots only, licensing hold unchanged (no affiliate links next to the map)",
-   "applied": []
+   "applied": [
+    {
+     "at": "2026-12-20",
+     "slug": "gta6-ocelot-jugular-where",
+     "slot": [
+      "2026-12-23",
+      "8:00 AM"
+     ],
+     "lang": "en"
+    }
+   ],
+   "note": "Dec 20: the planned 35-50 s length was replaced by the gate's 75-word cap, so the test isolates STRUCTURE (pinned map as the first frame + numbered route steps + value-first title), not length."
   },
   {
    "id": "es-guia-numerada-2026-12",
