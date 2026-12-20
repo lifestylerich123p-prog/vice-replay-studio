@@ -24,7 +24,8 @@
     "required_if_no_response": true,
     "after": "about 14 business days",
     "due": "2026-12-17",
-    "how": "main chat prepares a polite follow-up draft for owner review; never sent automatically; same thread, no new request"
+    "how": "main chat prepares a polite follow-up draft for owner review; never sent automatically; same thread, no new request",
+    "prepared": "2026-12-20: unsent Gmail draft in the original thread (business mailbox) + the text in docs/TAKE-TWO-PERMISSION-DRAFT.md"
    },
    "on_response": [
     "save the message and headers (owner forwards or pastes it; the sending mailbox isn't connected)",
@@ -34,7 +35,7 @@
     "never accept a paid licence, contract or financial commitment automatically",
     "recommend the smallest changes to comply"
    ],
-   "status_line": "Dec 20: business Gmail thread checked (read-only): still only our Nov 29 message, no reply from Take-Two. The 14-business-day follow-up was due Dec 17 (check delayed by the Claude usage outage). Follow-up draft (docs/TAKE-TWO-PERMISSION-DRAFT.md, end) is for the owner to send themselves from the same thread; nothing sent by us; permission NOT granted."
+   "status_line": "Dec 20: business Gmail thread re-checked (read-only): still only our Nov 29 message, no reply from Take-Two. The follow-up (docs/TAKE-TWO-PERMISSION-DRAFT.md, end) is now ALSO saved as an UNSENT Gmail draft reply in that same thread, signature line '[Your name]' left for the owner: the owner reviews, edits and sends it themselves (owner Dec 20: 'Prepare the follow-up for my review. Do not send it or assume permission.'). Nothing sent by us; permission NOT granted; status pending."
   }
  ],
  "commercial_baseline": {

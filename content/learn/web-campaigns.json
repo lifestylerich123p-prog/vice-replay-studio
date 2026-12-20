@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-12-08T14:28+00:00",
- "data_through": "2026-12-08T08:50-05:00",
+ "evaluated_at": "2026-12-20T13:28+00:00",
+ "data_through": "2026-12-20T06:58-05:00",
  "placements": [
   {
    "id": "ig",
@@ -589,8 +589,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-08T08:50-05:00"
+     "final": true
     },
     "72h": {
      "clicks": 0,
@@ -598,8 +597,7 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
-     "final": false,
-     "so_far_through": "2026-12-08T08:50-05:00"
+     "final": true
     },
     "7d": {
      "clicks": 0,
@@ -607,8 +605,45 @@
      "likely_human": 0,
      "redirect_page_views": 0,
      "by_source": {},
+     "final": true
+    }
+   }
+  },
+  {
+   "id": "vehicles-yt-en",
+   "paths": [
+    "/v/vehicles-yt-en/"
+   ],
+   "placed_utc": "2026-12-15T12:00:00Z",
+   "where": "description + pinned comment of the vehicles long guide (8r0zwaZrGd4)",
+   "platform": "yt-en",
+   "topic": "vehicles",
+   "lang": "en",
+   "checkpoints": {
+    "24h": {
+     "clicks": 5,
+     "likely_automated": 5,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
+     "final": true
+    },
+    "72h": {
+     "clicks": 5,
+     "likely_automated": 5,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
+     "final": true
+    },
+    "7d": {
+     "clicks": 5,
+     "likely_automated": 5,
+     "likely_human": 0,
+     "redirect_page_views": 0,
+     "by_source": {},
      "final": false,
-     "so_far_through": "2026-12-08T08:50-05:00"
+     "so_far_through": "2026-12-20T06:58-05:00"
     }
    }
   }

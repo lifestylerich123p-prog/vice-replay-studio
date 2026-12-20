@@ -1552,14 +1552,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-07T22:39:49-05:00",
-   "episode_sha256": "9cd5fc6a084785aa7ffb4942d3774840d9ba1bdb96a2334b99cfb6179027e855",
+   "registered": "2026-12-20T08:25:22-05:00",
+   "episode_sha256": "c8760af865b083811b25947675740073659627ca95322102ccd9e8a94b65d2e2",
+   "episode_content_sha256": "feed05c2e06662e8139f810603b0807102b05704c79b9232e0a0d380752cfc6b",
    "claims": {
     "n": 4,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-07"
+     "2026-12-20"
     ],
     "evidence_urls": [
      "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
@@ -1567,37 +1568,43 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-07",
-    "factcheck_note": "re-checked Dec 8: PlayStation Support capture pages en-us + es-mx (12/12 quotes machine-verified)",
+    "factcheck_date": "2026-12-20",
+    "factcheck_note": "reserve placement 2026-12-20: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "main chat Dec 8: 9-frame contact sheet read (all diagram cards, captions, prompt card); 1080x1920 + AAC probed"
+    "frames_checked": "main chat Dec 20: 8 frames, every headline/card/caption Spanish and readable; re-render after renderer code changes since Dec 7"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "6ee8e2107d2adb5adda9a6270e5f3e3b71403ed7c7480b3f3ea72e704edbc284"
+    "code_hash": "72adf720227c2d304d2f0710ae91fbf1bb28ab10e12ab53c8a5b5632bb72f38d"
    },
    "artifact": {
     "path": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short-es.mp4",
     "bytes": 7501135,
     "sha256": "8eb758f1b10e033045dff1853cc4e7eedbe89855dd14c82098de145bd452cbd8",
     "duration_s": 28.01,
-    "stored": "not stored (deterministic render; hash proves it)",
-    "restored": "2026-12-20T08:18:39-05:00",
-    "restored_identical": false
+    "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-screenshot.json",
     "python -m studio.make_video episodes/gta6-ps5-screenshot.json --short --es",
     "python -m studio.reserve verify gta6-ps5-screenshot --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-24",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-20T08:25:43-05:00"
+   }
   },
   "gta6-buy-houses:en": {
    "slug": "gta6-buy-houses",

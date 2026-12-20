@@ -14492,27 +14492,63 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 08:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-20",
+   "2026-12-24",
    "12:30 PM"
   ],
   "title": "Cómo tomar capturas de pantalla de GTA 6 en PS5 📸",
   "video": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short-es.mp4",
-  "duration": 27.6,
-  "spec_hash": "9f552856d1e5d372ccd792364e8e78f787cd520fac46993023ace76ab1461c47",
-  "evaluated_at": "2026-12-07 22:39 ET",
+  "duration": 28.0,
+  "spec_hash": "d6dacf0f575c9f89cb91e48cefff93d0d3bacf2e31c97a70c573b8bf3b38f25b",
+  "evaluated_at": "2026-12-20 08:25 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "3a53bf63f56f0651fe1491fe7b1b273dead2be4c0eec8a21114d6cd6820cb570"
+  "video_sha256": "8eb758f1b10e033045dff1853cc4e7eedbe89855dd14c82098de145bd452cbd8"
  },
  "gta6-buy-houses:short:youtube-en": {
   "slug": "gta6-buy-houses",

@@ -19,7 +19,7 @@ import re as _re
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
-DEALS_CHECKED = "Dec 14"  # Dec 14 audit: list re-read, no typed prices or sale claims, direct amazon.com links, disclosure first (Amazon pages not fetchable from the cloud)
+DEALS_CHECKED = "Dec 20"  # Dec 20 review: list re-read, no typed prices or sale claims; all 3 products live + in stock on amazon.com and the free 30-day Prime trial confirmed on Amazon's page (fetched with compression); PS Store + Xbox Store list GTA VI at $79.99 / Ultimate $99.99, not discounted
 # Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
 # amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
 # listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
