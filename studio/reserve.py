@@ -379,6 +379,8 @@ def main():
     elif a.cmd == "restore":
         print("restored: identical artifact" if restore(a.slug, a.lang) else "restored: hash differs (re-evaluate before placing)")
     else:
+        from . import publock   # owner Dec 20: never book from a checkout behind GitHub main
+        publock.require_fresh("python -m studio.reserve place")
         print(json.dumps(place(a.slug, a.lang, a.replace, a.slot), ensure_ascii=False))
 
 

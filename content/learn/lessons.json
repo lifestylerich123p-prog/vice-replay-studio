@@ -1602,12 +1602,42 @@
     "status": "confirmed",
     "text": "Two jobs that write to the same checkout were started concurrently by the same chat; the guard worked as designed (it detected the change) but cost a re-run close to the 8 AM slot."
    },
-   "correction": "Waited for the drain's cleanup commit, pulled the site checkout, re-ran the suite between Instagram posts; never start the IG drain (or any site-repo writer) while a test run, studio.spend upload with stale tests, or studio.release is running.",
+   "correction": "Waited for the drain's cleanup commit, pulled the site checkout, re-ran the suite between Instagram posts; never start the IG drain (or any site-repo writer) while a test run, studio.spend upload with stale tests, or studio.release is running. Dec 20 (repeat #1): prevention strengthened in code: studio.approvals.checkout_change accepts a HEAD move only when every new commit is the uploader's temporary r/ hosting commit and the working tree is unchanged; anything else still stops the run.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_build_isolation.py::CheckoutSnapshot.test_the_test_run_fails_when_it_wrote_into_the_checkout"
+    "ref": "tests/test_build_isolation.py::CheckoutSnapshot::test_instagram_temp_hosting_commits_during_a_run_are_not_a_test_change"
    },
    "measurement": "number of gate test runs rejected for a moved site checkout (target 0 per week; ops-alerts + spend-run logs)",
+   "repeats": [
+    {
+     "date": "2026-12-20",
+     "evidence": "Dec 20 ~8:10 AM ET: the main chat's studio release ran the test suite while the 1:05-style Instagram drain was posting; the drain's 'Temporary Reel upload' + 'Remove temporary Reel upload' commits moved the site HEAD e5ea182 -> b446fe7 and the release stopped (nothing pushed). Prevention strengthened: studio.approvals.checkout_change now ignores HEAD moves made ONLY by the uploader's temporary r/ commits with an unchanged working tree (tests/test_build_isolation.py::CheckoutSnapshot.test_instagram_temp_hosting_commits_during_a_run_are_not_a_test_change); any other change still stops the release"
+    }
+   ],
+   "status": "monitoring"
+  },
+  {
+   "id": "L-worker-stale-queue-dec20",
+   "date": "2026-12-20",
+   "areas": [
+    "publishing",
+    "scheduling",
+    "operations"
+   ],
+   "title": "A container booked and uploaded from a stale copy of the queue",
+   "what_happened": "Dec 20 at the weekly reset the ops worker's queued 3:45 AM publish run started in its own container from an older approved_queue.json: it uploaded Dec 20 correctly, then booked Mon Dec 21 8:00 AM EN for gta6-gift-digital-playstation (main had booked gta6-4-secrets there) and started a second upload run while the main chat was uploading Monday",
+   "expected": "One upload run at a time, every booking made on the current GitHub main, never two Shorts in one slot",
+   "evidence": "ops-alerts publish-run lines Dec 20 07:05/07:10 ET; YouTube check of both channels: exactly 8 uploads Dec 20-21, no duplicate (main chat interrupted the worker)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "nothing stopped a run from starting on a checkout behind origin/main, and containers had no shared upload lock (they sync only through GitHub)"
+   },
+   "correction": "worker's local placements reverted, its Dec 20 records merged into main; Monday booked once",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_publock.py::StaleCheckout::test_a_checkout_behind_github_main_cannot_book_or_upload"
+   },
+   "measurement": "studio.publock refusals in publish-run logs; zero duplicate bookings/uploads in approvals verify + calcheck",
    "repeats": [],
    "status": "monitoring"
   }

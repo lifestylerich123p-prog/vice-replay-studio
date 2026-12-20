@@ -229,6 +229,9 @@ def main(argv=None):
     p.add_argument("--priority", choices=list(PRIORITY), default="evergreen")
     p.add_argument("--within", type=int, default=14)
     a = ap.parse_args(argv)
+    if a.cmd in ("swap", "place"):   # owner Dec 20: never book from a checkout behind GitHub main (studio/publock.py)
+        from . import publock
+        publock.require_fresh(f"python -m studio.schedule {a.cmd}")
     if a.cmd == "swap":
         e = swap(a.slug_a, a.slug_b, a.lang, a.why, kind=a.kind, evidence=a.evidence)
         for m in e["swap"]:

@@ -55,6 +55,40 @@ class CheckoutSnapshot(unittest.TestCase):
             Path(site, "keep.html").write_text("owner work, overwritten by a test\n")
             self.assertIn("changed again", approvals.checkout_change(before, approvals.site_checkout_state(site), site))
 
+    def test_instagram_temp_hosting_commits_during_a_run_are_not_a_test_change(self):
+        """Lesson L-ig-drain-during-tests: the drain's add/remove commits under r/ move HEAD; nothing else may."""
+        run = lambda site, *a: subprocess.run(["git", *a], cwd=site, capture_output=True, check=True)  # noqa: E731
+        with tempfile.TemporaryDirectory() as d:
+            site = _repo(d)
+            before = approvals.site_checkout_state(site)
+            Path(site, "r").mkdir()
+            Path(site, "r", "abc.mp4").write_bytes(b"reel")
+            run(site, "add", "r/abc.mp4")
+            run(site, "commit", "-qm", "Temporary Reel upload")
+            mid = approvals.site_checkout_state(site)
+            self.assertEqual(approvals.checkout_change(before, mid, site), "")
+            run(site, "rm", "-q", "r/abc.mp4")
+            run(site, "commit", "-qm", "Remove temporary Reel upload")
+            self.assertEqual(approvals.checkout_change(before, approvals.site_checkout_state(site), site), "")
+            # any other commit (message or path) still stops the release
+            before = approvals.site_checkout_state(site)
+            Path(site, "index.html").write_text("rebuilt\n")
+            run(site, "commit", "-qam", "Temporary Reel upload")
+            self.assertIn("HEAD moved", approvals.checkout_change(before, approvals.site_checkout_state(site), site))
+            before = approvals.site_checkout_state(site)
+            Path(site, "r").mkdir(exist_ok=True)
+            Path(site, "r", "x.mp4").write_bytes(b"x")
+            run(site, "add", "r/x.mp4")
+            run(site, "commit", "-qm", "site build")
+            self.assertIn("HEAD moved", approvals.checkout_change(before, approvals.site_checkout_state(site), site))
+            # a temp commit plus an uncommitted change in the working tree is still a change
+            before = approvals.site_checkout_state(site)
+            Path(site, "r", "y.mp4").write_bytes(b"y")
+            run(site, "add", "r/y.mp4")
+            run(site, "commit", "-qm", "Temporary Reel upload")
+            Path(site, "keep.html").write_text("touched\n")
+            self.assertNotEqual(approvals.checkout_change(before, approvals.site_checkout_state(site), site), "")
+
     def test_no_checkout_means_nothing_to_compare(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertIsNone(approvals.site_checkout_state(d))

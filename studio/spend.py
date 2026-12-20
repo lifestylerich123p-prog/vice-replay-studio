@@ -330,7 +330,8 @@ def regen(budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monoto
     return done
 
 
-def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None):
+def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None,
+           guard=None):
     now, t0 = now or dt.datetime.now(quota.ET), clock()
     if horizon_h is None:
         horizon_h = horizon_hours(now)
@@ -372,6 +373,16 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         # each channel is checked on its own (English: 8 AM / 6 PM map plan; Spanish: its own identity, owner Nov 26)
         for lang, need, platform in (("en", ne, "youtube-en"), ("es", ns, "youtube-es")):
             if not need:
+                continue
+            clash = guard.check(it, lang) if guard is not None else ""   # owner Dec 20: another container's booking
+            if clash:
+                print(f"! hold {it['slug']} {platform} (BOOKING CHANGED ON GITHUB): {clash}")
+                held.append((dict(it, en=it[lang]), clash))
+                this["held"].append(f"{it['slug']}:{platform}")
+                if lang == "en":
+                    ne = False
+                else:
+                    ns = False
                 continue
             try:
                 rec = approvals.evaluate(ROOT / "episodes" / f"{it['slug']}.json", it.get("item", "short"), platform,
@@ -435,7 +446,15 @@ def _budget(argv):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["upload"]:
-        upload(budget_min=_budget(a))
+        # owner Dec 20 (lesson L-worker-stale-queue-dec20): never from a checkout behind GitHub main, never two upload
+        # runs at once across containers, and a slot re-booked elsewhere during the run is held (studio/publock.py)
+        from . import publock
+        publock.require_fresh("python -m studio.spend upload")
+        publock.acquire("spend upload")
+        try:
+            upload(budget_min=_budget(a), guard=publock.QueueGuard())
+        finally:
+            publock.release()
     elif a[:1] == ["regen"]:
         regen(budget_min=_budget(a))
     elif a[:1] == ["horizon"]:

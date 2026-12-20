@@ -280,12 +280,45 @@ def site_checkout_state(site=None):
             "status": git("status", "--porcelain", "--untracked-files=all").decode(), "content": h.hexdigest()}
 
 
+# Commit messages studio.instagram_upload uses for its temporary hosting of a Reel/carousel under r/ (added, posted,
+# removed). Lesson L-ig-drain-during-tests (Dec 20, repeated the same day): a drain running during a release moved HEAD
+# and stopped the release although the test run had changed nothing.
+IG_TEMP_COMMITS = {"Temporary Reel upload", "Remove temporary Reel upload",
+                   "Temporary Instagram upload", "Remove temporary Instagram upload"}
+
+
+def _only_ig_temp_commits(before, after, site):
+    """True when HEAD moved ONLY by the Instagram uploader's temporary-hosting commits: same working tree state, the
+    old HEAD is an ancestor, every new commit carries one of IG_TEMP_COMMITS and touches only files under r/."""
+    if before["status"] != after["status"] or before["content"] != after["content"]:
+        return False
+    git = lambda *a: subprocess.run(["git", *a], cwd=site, capture_output=True, text=True)  # noqa: E731
+    if git("merge-base", "--is-ancestor", before["head"], after["head"]).returncode != 0:
+        return False
+    log = git("log", "--format=%x00%s", "--name-only", f"{before['head']}..{after['head']}")
+    if log.returncode != 0:
+        return False
+    commits = [c for c in log.stdout.split("\0") if c.strip()]
+    if not commits:
+        return False
+    for c in commits:
+        lines = [ln for ln in c.splitlines() if ln.strip()]
+        if not lines or lines[0] not in IG_TEMP_COMMITS or not all(p.startswith("r/") for p in lines[1:]):
+            return False
+    return True
+
+
 def checkout_change(before, after, site=None):
     """'' when the checkout is as it was; otherwise what changed + how to keep it safely (Dec 7 lesson
-    L-test-imported-site-builder: stash, never `git checkout -- .`, so legitimate uncommitted work survives)."""
+    L-test-imported-site-builder: stash, never `git checkout -- .`, so legitimate uncommitted work survives).
+    HEAD moved only by the Instagram uploader's temporary r/ commits (a drain running alongside) is not a change made
+    by the test run."""
     if before == after:
         return ""
     site = site or os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site"
+    if before is not None and after is not None and before["head"] != after["head"] \
+            and _only_ig_temp_commits(before, after, site):
+        return ""
     if before is None or after is None:
         what = "the checkout appeared or disappeared"
     elif before["head"] != after["head"]:

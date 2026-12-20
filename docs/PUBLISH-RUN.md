@@ -31,7 +31,12 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    supported -> `python -m studio.approvals factcheck episodes/<slug>.json --note "<what, which sources, direct or summary>"`;
    otherwise do NOT stamp (it stays held), keep its series number (en_held/es_held) and fill the slot only with a
    qualified reserve through `python -m studio.schedule place` (never force a held video).
-2. `python -m studio.spend upload --budget-min 20` (30-minute timeout; it numbers the map series, renders only what's due
+2. `git pull --rebase origin main` first: since Dec 20 (owner directive; lesson L-worker-stale-queue-dec20, studio/publock.py) the
+   upload REFUSES a checkout that is behind GitHub main, refuses while another container's upload run holds the publish lock
+   (`python -m studio.publock status`; the lease ends by itself after 60 min) and holds any Short whose slot another
+   container re-booked during the run; `studio.schedule place|swap` and `studio.reserve place` refuse a stale checkout too.
+   Never work around a refusal: pull, re-plan, run again.
+   `python -m studio.spend upload --budget-min 20` (30-minute timeout; it numbers the map series, renders only what's due
    within the upload horizon (48 h; a temporary owner override up to 72 h is printed by `python -m studio.spend horizon`), runs the test suite if the code changed, evaluates each Short per platform, uploads only AUTO_APPROVED ones
    scheduled for their slot; studio.youtube_es refuses any token that isn't the Spanish channel). If it prints "TIME
    BUDGET ... stopped before <slug>", run the same command once more: it resumes and never repeats an upload already done.
