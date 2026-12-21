@@ -1,13 +1,19 @@
 {
- "pages": 330,
- "indexable": 102,
- "sitemap": 102,
- "weakly_linked": [],
+ "pages": 334,
+ "indexable": 104,
+ "sitemap": 104,
+ "weakly_linked": [
+  [
+   2,
+   "/answers/"
+  ]
+ ],
  "problems": [],
  "warnings": [
   "no meta description on /e/aff/",
   "no meta description on /e/affrz/",
   "no meta description on /e/answer/",
+  "no meta description on /e/ask/",
   "no meta description on /e/catdone/",
   "no meta description on /e/export/",
   "no meta description on /e/filter/",
@@ -31,10 +37,11 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
+  "weakly linked page (2 internal links in): /answers/"
  ],
- "site_commit": "3e5e14e7bfb1",
+ "site_commit": "e11901343654",
  "live_checked": 14,
  "live_failed": [],
- "checked_at": "2026-12-20T18:09"
+ "checked_at": "2026-12-21T12:48"
 }

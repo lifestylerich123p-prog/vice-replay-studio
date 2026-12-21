@@ -23,12 +23,18 @@
    "urls": 2,
    "status": 200,
    "meaning": "accepted"
+  },
+  {
+   "at": "2026-12-21T12:49:07+00:00",
+   "urls": 13,
+   "status": 200,
+   "meaning": "accepted"
   }
  ],
  "sent": {
   "https://vicereplay.com/": "2026-12-20",
-  "https://vicereplay.com/guides/": "2026-12-20",
-  "https://vicereplay.com/es/guias/": "2026-12-20",
+  "https://vicereplay.com/guides/": "2026-12-21",
+  "https://vicereplay.com/es/guias/": "2026-12-21",
   "https://vicereplay.com/gear/": "2026-12-08",
   "https://vicereplay.com/links/": "2026-12-20",
   "https://vicereplay.com/contact/": "2026-11-18",
@@ -88,7 +94,7 @@
   "https://vicereplay.com/guides/gta-6-pc-release-date/": "2026-11-26",
   "https://vicereplay.com/guides/gta-6-launch-streams/": "2026-11-24",
   "https://vicereplay.com/guides/gta-6-launch-checklist/": "2026-12-07",
-  "https://vicereplay.com/es/": "2026-12-08",
+  "https://vicereplay.com/es/": "2026-12-21",
   "https://vicereplay.com/es/guias/regalos-gta-6/": "2026-12-02",
   "https://vicereplay.com/es/guias/comprar-casas-gta-6/": "2026-12-08",
   "https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/": "2026-11-30",
@@ -120,13 +126,15 @@
   "https://vicereplay.com/es/guias/hora-de-lanzamiento-gta-6/": "2026-11-24",
   "https://vicereplay.com/es/guias/gta-6-pc/": "2026-11-26",
   "https://vicereplay.com/es/guias/gta-6-lanzamiento-en-vivo/": "2026-12-07",
-  "https://vicereplay.com/map/places/": "2026-12-20",
-  "https://vicereplay.com/es/mapa/lugares/": "2026-12-20",
-  "https://vicereplay.com/map/wildlife/": "2026-12-20",
-  "https://vicereplay.com/es/mapa/fauna/": "2026-12-20",
-  "https://vicereplay.com/map/mod-shops/": "2026-12-20",
-  "https://vicereplay.com/es/mapa/talleres-de-tuneo/": "2026-12-20",
-  "https://vicereplay.com/map/vehicles/": "2026-12-20",
-  "https://vicereplay.com/es/mapa/vehiculos/": "2026-12-20"
+  "https://vicereplay.com/map/places/": "2026-12-21",
+  "https://vicereplay.com/es/mapa/lugares/": "2026-12-21",
+  "https://vicereplay.com/map/wildlife/": "2026-12-21",
+  "https://vicereplay.com/es/mapa/fauna/": "2026-12-21",
+  "https://vicereplay.com/map/mod-shops/": "2026-12-21",
+  "https://vicereplay.com/es/mapa/talleres-de-tuneo/": "2026-12-21",
+  "https://vicereplay.com/map/vehicles/": "2026-12-21",
+  "https://vicereplay.com/es/mapa/vehiculos/": "2026-12-21",
+  "https://vicereplay.com/answers/": "2026-12-21",
+  "https://vicereplay.com/es/respuestas/": "2026-12-21"
  }
 }

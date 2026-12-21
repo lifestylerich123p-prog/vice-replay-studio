@@ -320,3 +320,17 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     gta6-sell-watches (you can't sell them; wardrobe; 34; 10/20 time cheats after the story; 6 claims, 22 quotes).
     Researched but not made: rob a pawn shop (READY, but near-duplicate of the booked gta6-safe-codes-how) and drift
     (PARTIAL: handbrake vs brake-trigger input disputed; needs the owner's own gameplay).
+* **Dec 21 (main chat, owner "Continue to build and investigate new ... apps systems or anything that could help")**:
+  - Ask Vice Replay (companion-app-dec6 priority 6, free, no AI on the page): /answers/ (37) + /es/respuestas/ (31)
+    LIVE (`python -m studio.answers` shows counts; studio 1146d51f, site e1190134). One answer = one PUBLIC Short whose material claims
+    are still confirmed; narration written out without calls to action; sources + check date; FAQPage data; answers
+    join the site search; /e/ask/ counts search use. `python -m studio.answers refresh` (live public-status read,
+    ~1 unit / 50 videos) runs before each site rebuild (publish-site step 3). Left out today: 56 Shorts without a
+    claims ledger, 8 public Shorts whose material claims are no longer "confirmed" (EN 2021 house, Sahara Arena,
+    fishing, mask, shoe store; ES shoe store, Little Cuba, mask): correction/re-check candidates, never deleted.
+  - Outage dry-run (docs/OUTAGE-RESILIENCE-2026-12-20.md item 3): `python -m studio.fallback dryrun [--days N]`
+    (read-only: no keys, uploads, bookings or writes). Today: EN 20 slots / ~10 days covered (bookings + 8 eligible
+    reserves); ES 10 slots / ~5 days, GAP from Dec 26 12:30 PM (0 eligible ES reserves in this container; the
+    clips-to-phone ES artifact differs here). Replay of the Dec 16 2:40 PM state (`--rev d7df66e2`): the 4 missed
+    Dec 19 slots and Dec 20-21 would have been filled from what was booked/reserved then (counting only; the gate's
+    checks can't be replayed). Weekly in the Sunday 1:05 PM report. Keys decision still the owner's.

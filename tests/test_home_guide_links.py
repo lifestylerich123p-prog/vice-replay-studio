@@ -35,7 +35,8 @@ class HomeGuideLinks(unittest.TestCase):
 
     def test_links_are_internal_only(self):
         for href, label, after in self.ns["HOME_GUIDE_LINKS"]:
-            self.assertTrue(href.startswith("/guides/") and after.startswith("/guides/"), href)
+            # internal pages only (Dec 21: /answers/ joined the guide pages); never another site
+            self.assertTrue(re.match(r"/[a-z]", href) and after.startswith("/guides/"), href)
             self.assertNotIn("amazon", href + label)
         self.assertIn("/guides/gta-6-ps5-pro-worth-it/", [h for h, *_ in self.ns["HOME_GUIDE_LINKS"]])
 
@@ -46,8 +47,10 @@ class HomeGuideLinks(unittest.TestCase):
         self.assertEqual(hrefs[hrefs.index("/guides/gta-6-storage/") + 1], "/guides/gta-6-ps5-pro-worth-it/")
         self.assertEqual(self.ns["home_guide_links"](out), out)  # idempotent across daily builds
         # nothing outside the guide list changes, and no outbound / sponsored link is added
-        self.assertEqual(out.replace('\n    <li><a class="item" href="/guides/gta-6-ps5-pro-worth-it/">Is the PS5 Pro worth it '
-                                     'for GTA 6?<span aria-hidden="true">→</span></a></li>', ""), HOME)
+        ask = re.compile(r'<li><a class="item" href="/answers/">[^<]*<span aria-hidden="true">→</span></a></li>\n    ')
+        self.assertEqual(ask.sub("", out, count=1).replace(
+            '\n    <li><a class="item" href="/guides/gta-6-ps5-pro-worth-it/">Is the PS5 Pro worth it '
+            'for GTA 6?<span aria-hidden="true">→</span></a></li>', ""), HOME)
         self.assertEqual(out.count("http"), HOME.count("http"))
         self.assertEqual(out.count("sponsored"), HOME.count("sponsored"))
 
@@ -55,7 +58,14 @@ class HomeGuideLinks(unittest.TestCase):
         home = HOME.replace('    <li><a class="item" href="/guides/gta-6-storage/">GTA 6 storage full? Free fixes first'
                             '<span aria-hidden="true">→</span></a></li>\n', "")
         hrefs = re.findall(r'<li><a class="item" href="([^"]+)"', self.ns["home_guide_links"](home))
-        self.assertEqual(hrefs[-2:], ["/guides/gta-6-ps5-pro-worth-it/", "/guides/"])
+        self.assertEqual(hrefs[-3:], ["/guides/gta-6-ps5-pro-worth-it/", "/answers/", "/guides/"])
+
+    def test_answers_link_goes_after_characters(self):
+        home = HOME.replace('    <li><a class="item" href="/guides/">', '    <li><a class="item" href="/guides/gta-6-characters/">'
+                            'GTA 6 characters<span aria-hidden="true">→</span></a></li>\n    <li><a class="item" href="/guides/">')
+        hrefs = re.findall(r'<li><a class="item" href="([^"]+)"', self.ns["home_guide_links"](home))
+        self.assertEqual(hrefs[hrefs.index("/guides/gta-6-characters/") + 1], "/answers/")
+        self.assertEqual(hrefs.count("/answers/"), 1)
 
     def test_no_guide_section_no_change(self):
         doc = "<main><h1>x</h1></main>"

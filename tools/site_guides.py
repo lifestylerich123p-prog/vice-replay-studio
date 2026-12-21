@@ -2170,7 +2170,8 @@ def verification_tags():
 HOME_GUIDE_LINKS = (  # Impl 002.2 (owner Dec 6: "Add the relevant homepage link to the PS5 Pro guide"): internal text
     # links in the homepage's guide list, each placed right after the guide it belongs next to. Internal only, never an
     # affiliate link (the guide carries its own disclosure).
-    ("/guides/gta-6-ps5-pro-worth-it/", "Is the PS5 Pro worth it for GTA 6?", "/guides/gta-6-storage/"),)
+    ("/guides/gta-6-ps5-pro-worth-it/", "Is the PS5 Pro worth it for GTA 6?", "/guides/gta-6-storage/"),
+    ("/answers/", "Quick GTA 6 answers from our Shorts, with sources", "/guides/gta-6-characters/"),)  # Dec 21
 
 
 def home_guide_links(doc):
