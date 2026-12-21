@@ -16203,20 +16203,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-31",
+   "2026-12-27",
    "8:00 AM"
   ],
   "title": "GTA 6 golf courses: where to play ⛳ #GTA6 #Shorts",
   "video": "output/gta6-golf-where/gta6-golf-where-short.mp4",
   "duration": 14.2,
   "spec_hash": "0c72bd95bdcb169111318081a6eadc8df5d546c7a5ae100c9f67f12b93c4d692",
-  "evaluated_at": "2026-12-20 13:02 ET",
+  "evaluated_at": "2026-12-20 20:27 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
   ],
   "advice": [],
   "video_sha256": "8f8e41fd84efa03ce05217eb7f0210103fdc93651f51777b503957276498a3ec"
@@ -16287,20 +16305,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-20 20:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-01-01",
-   "8:00 AM"
+   "2026-12-27",
+   "6:00 PM"
   ],
   "title": "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
   "video": "output/gta6-sell-watches/gta6-sell-watches-short.mp4",
   "duration": 22.9,
   "spec_hash": "6c12ab1563631961e4b97e653bd1a2fe0b8680e0aa2146760eb5c68b6232727b",
-  "evaluated_at": "2026-12-20 17:05 ET",
+  "evaluated_at": "2026-12-20 20:27 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",

@@ -2202,7 +2202,15 @@
     "python -m studio.pronounce_check episodes/gta6-golf-where.json",
     "python -m studio.make_video episodes/gta6-golf-where.json --short",
     "python -m studio.reserve verify gta6-golf-where --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "8:00 AM"
+    ],
+    "replaced": null,
+    "at": "2026-12-20T20:27:31-05:00"
+   }
   },
   "gta6-busted-what-you-lose:en": {
    "slug": "gta6-busted-what-you-lose",
@@ -2315,7 +2323,15 @@
     "python -m studio.pronounce_check episodes/gta6-sell-watches.json",
     "python -m studio.make_video episodes/gta6-sell-watches.json --short",
     "python -m studio.reserve verify gta6-sell-watches --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "6:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-20T20:27:45-05:00"
+   }
   }
  }
 }

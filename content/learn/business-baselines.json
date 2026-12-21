@@ -210,6 +210,76 @@
     "value": "youtube-en 6, youtube-es 5 verified public since 2026-11-25 (slots: 2 a day per channel = up to 14 each)",
     "source": "publish-verify.jsonl (YouTube status read back)"
    }
+  },
+  "2026-12-21": {
+   "English channel growth": {
+    "value": "17 subscribers; views 24 h 774, 7 d 6224; total 53334; median views per public Short (48 h+) 303",
+    "source": "studio.growth (2026-12-09T18:14+00:00)"
+   },
+   "Spanish channel growth": {
+    "value": "0 subscribers; views 24 h unavailable, 7 d unavailable; total 1066; median views per public Short (48 h+) 12",
+    "source": "studio.growth (2026-12-09T18:14+00:00)"
+   },
+   "TikTok": {
+    "value": "1 videos in the snapshot; top views 0; new followers (listed videos, 30 d) unavailable",
+    "source": "tiktok-2026-12-20.json"
+   },
+   "Instagram": {
+    "value": "50 posts; median likes 3; views/reach unavailable",
+    "source": "studio.ig_stats"
+   },
+   "Organic search": {
+    "value": "7 clicks / 148 impressions (7 d); pages with impressions (7 d): 14, Spanish: 0",
+    "source": "searchconsole-2026-12-08.json (13 d old)"
+   },
+   "Visits (arrivals)": {
+    "value": "147 visits, 227 page views (2026-12-13..2026-12-19 ET)",
+    "source": "Cloudflare Web Analytics, complete ET days"
+   },
+   "Guide engagement": {
+    "value": "guide page views 130 EN / 18 ES (2026-12-13..2026-12-19)",
+    "source": "Cloudflare, complete ET days"
+   },
+   "Referrals": {
+    "value": "Direct / none 124, Google 8, DuckDuckGo 5, Facebook 3, YouTube 2, Bing 2, Instagram 1, X/Twitter 1, Other 1",
+    "source": "Cloudflare referrer groups"
+   },
+   "Spanish page views": {
+    "value": 32,
+    "source": "Cloudflare, /es/ paths"
+   },
+   "Tracker interactions": {
+    "value": "/e/filter/ 2, /e/gift/ 1, /e/install/ 1, /e/standalone/ 1",
+    "source": "feature counts /e/<name>/ (live since Nov 29 ~5:55 PM ET)"
+   },
+   "Affiliate clicks -> orders -> commissions": {
+    "value": "unavailable clicks, unavailable ordered, unavailable shipped, $unavailable",
+    "source": "not available"
+   },
+   "Subscriber conversion": {
+    "value": "median subs per 1,000 engaged views per Short (studio.growth): EN 0.0, ES 0.0",
+    "source": "studio.growth audit (matched ages)"
+   },
+   "First-pass quality": {
+    "value": "64/101 (63%) approved items never hit a quality hold (quality holds: QA 12, the last passing test run is older than  4, English words on the Spanish Short's scr 4)",
+    "source": "approvals.json history"
+   },
+   "Corrections after production": {
+    "value": "54 claims cut after production (content/learn/cut-claims.json)",
+    "source": "cut-claims.json"
+   },
+   "Repeated errors": {
+    "value": "5 lessons repeated (L-walkthrough-blind-qa, L-deal-expiry-unverified, L-site-text-drift, L-silent-worker-outage, L-ig-drain-during-tests); recurrence rate 4/65 (6%) of lessons 7+ days old recurred; 5 newer not counted",
+    "source": "lessons.json"
+   },
+   "Operating costs": {
+    "value": "Everygen: UNVERIFIED. Last provider reading 2026-12-08T20:17:37Z (293.1 h ago); ledger spends since then 0 -> ESTIMATE 56 (read get_credit_balance and record it",
+    "source": "studio.credits (verified balance or UNVERIFIED)"
+   },
+   "Published content consistency": {
+    "value": "youtube-en 13, youtube-es 12 verified public since 2026-12-14 (slots: 2 a day per channel = up to 14 each)",
+    "source": "publish-verify.jsonl (YouTube status read back)"
+   }
   }
  }
 }
