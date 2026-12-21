@@ -59,7 +59,7 @@
  "facts_note": "Nov 30 5 AM re-check (web search summaries; page fetches blocked here): no houses/apartments for sale in story mode, garages are the only property (Bloxodes, Cyber.sports.ru; VGC/gta.guide/HappyGamer per the main chat's Nov 29 research and our published ES guide); bought in the Vice City Real Estate phone app (Bloxodes, Cyber.sports.ru, Mobalytics lists 'Buy (Real Estate app)'); Chapter 2 unlock (Bloxodes + main chat's sources). Garage PRICES left out on purpose: today's searches didn't reproduce the $4,000 Mitchell Auto Center figure and showed other prices ($34K-$40K), so no number is spoken. Several older pages say Rockstar hasn't confirmed property buying: pre-launch, but the Short says 'según las guías'.",
  "claims": [
   {
-   "claim": "In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale",
+   "claim": "You can't buy houses or apartments in GTA 6 story mode",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -76,17 +76,17 @@
      "type": "guide",
      "published": "2026-11-24",
      "checked": "direct",
-     "supports": "no houses for sale; garages only (main chat Nov 29)",
+     "supports": "No houses or residential properties for sale in story mode",
      "copies": null,
      "quote": "No, you can’t purchase houses or residential properties in GTA 6’s story mode.",
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-13",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9f243b1d2bc9db93"
+      "at": "2026-12-13",
+      "sha": "bc57e5aa3fd53c29"
      },
-     "support": "partial",
-     "support_why": "No houses in story mode; garages not mentioned.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "support": "explicit",
+     "support_why": "States the narrowed claim word for word: no houses or residential properties in story mode.",
+     "support_by": "main chat 2026-12-08 direct read after narrowing the claim (garages-only part moved to claim 1)"
     },
     {
      "url": "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
@@ -113,22 +113,24 @@
      "quote": "Garages are the only properties you can buy in GTA 6.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-13",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "57a4fde8b0c656af"
+      "at": "2026-12-13",
+      "sha": "146f6f9b2d4a2894"
      },
      "support": "explicit",
-     "support_why": "Garages only property; the no-houses part is implied.",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+     "support_why": "'Garages are the only properties you can buy' states that houses/apartments can't be bought; same page: 'Safehouses can't be bought: they unlock as the story moves on.'",
+     "support_by": "main chat 2026-12-08 direct read after narrowing the claim"
     }
    ],
    "audit": {
     "verdict": "verified",
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-comprar-casas-es.json",
-    "conflicts": "Wording nuance only: GTABase says garages are 'the only properties you can buy'; VGC says garages are 'currently the main type of property'. Neither lists any other purchasable property."
-   }
+    "conflicts": "Wording nuance only: GTABase says garages are 'the only properties you can buy'; VGC says garages are 'currently the main type of property'. Neither lists any other purchasable property. Dec 8: claim narrowed to 'no houses/apartments' (both sources state it); the garages-only wording was dropped from the script."
+   },
+   "claim_es": "You can't buy houses or apartments in GTA 6 story mode",
+   "note": "Dec 21 main chat: the old combined claim ('...; garages are the only property for sale') had one direct explicit read; replaced with the English Short's claim and its two direct explicit, machine-verified quotes (VGC + GTABase). Garages-for-sale is carried by the next claim (VGC: eight purchasable garages)."
   },
   {
    "claim": "Garages are bought in the Vice City Real Estate phone app",

@@ -377,7 +377,12 @@
     "2026-12-20",
     "8:00 AM"
    ],
-   "priority": "evergreen"
+   "priority": "evergreen",
+   "es": [
+    "2026-12-27",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-21"
   },
   {
    "slug": "gta6-dexter-apartment-map",
@@ -413,7 +418,12 @@
     "2026-12-04",
     "1:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "es": [
+    "2026-12-27",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-21"
   },
   {
    "slug": "gta6-red-dead-easter-eggs",
@@ -480,7 +490,12 @@
     "2026-12-06",
     "1:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "es": [
+    "2026-12-26",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-21"
   },
   {
    "slug": "gta6-shoe-store-where",
@@ -841,7 +856,12 @@
    "moved_phase4": "Phase 4 flexible slot (Nov 26): moved for the verified clothing-store follow-up of the shoe store winner; secrets were 43% of the 14-day mix vs a 25% target; this item wasn't uploaded yet",
    "moved_by": "2026-11-26: studio.schedule gave 2026-12-01 8:00 AM to gta6-sahara-arena-where (evergreen, location); this one is secrets (over target) and wasn't uploaded yet",
    "moved": "Nov 26 9 PM ET (Phase 10 #8): Dec 21 8 AM -> Dec 14 6 PM, the first free English slot; sea/underwater follow-up of the sunken-treasure winner (7.4x baseline); no other video moved, series number unchanged (#30)",
-   "replaced_by": "2026-12-07: gta6-dinero-del-loro-es (studio.reserve place)"
+   "replaced_by": "2026-12-07: gta6-dinero-del-loro-es (studio.reserve place)",
+   "es": [
+    "2026-12-26",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-21"
   },
   {
    "slug": "gta6-little-cuba-es",

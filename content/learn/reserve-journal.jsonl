@@ -100,3 +100,25 @@
 {"at": "2026-12-20T20:27:45-05:00", "op": "gta6-sell-watches:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-20: re-check within 2 days of the slot"]}
 {"at": "2026-12-20T20:27:45-05:00", "op": "gta6-sell-watches:en", "phase": "queued"}
 {"at": "2026-12-20T20:27:45-05:00", "op": "gta6-sell-watches:en", "phase": "done"}
+{"at": "2026-12-21T08:56:55-05:00", "op": "gta6-black-bear-where:es", "phase": "start", "slot": ["2026-12-26", "12:30 PM"], "replace": null}
+{"at": "2026-12-21T08:57:27-05:00", "op": "gta6-black-bear-where:es", "phase": "abort", "why": "quote re-check failed twice"}
+{"at": "2026-12-21T08:57:28-05:00", "op": "gta6-primera-persona-es:es", "phase": "start", "slot": ["2026-12-26", "7:00 PM"], "replace": null}
+{"at": "2026-12-21T08:58:01-05:00", "op": "gta6-primera-persona-es:es", "phase": "abort", "why": "quote re-check failed twice"}
+{"at": "2026-12-21T08:58:02-05:00", "op": "gta6-early-helicopter:es", "phase": "start", "slot": ["2026-12-27", "12:30 PM"], "replace": null}
+{"at": "2026-12-21T08:58:13-05:00", "op": "gta6-early-helicopter:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
+{"at": "2026-12-21T08:58:13-05:00", "op": "gta6-early-helicopter:es", "phase": "queued"}
+{"at": "2026-12-21T08:58:13-05:00", "op": "gta6-early-helicopter:es", "phase": "done"}
+{"at": "2026-12-21T08:58:13-05:00", "op": "gta6-comprar-casas-es:es", "phase": "start", "slot": ["2026-12-27", "7:00 PM"], "replace": null}
+{"at": "2026-12-21T08:58:45-05:00", "op": "gta6-comprar-casas-es:es", "phase": "abort", "why": "quote re-check failed twice"}
+{"at": "2026-12-21T08:59:33-05:00", "op": "gta6-ghost-ship-where:es", "phase": "start", "slot": ["2026-12-26", "12:30 PM"], "replace": null}
+{"at": "2026-12-21T08:59:48-05:00", "op": "gta6-ghost-ship-where:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
+{"at": "2026-12-21T08:59:48-05:00", "op": "gta6-ghost-ship-where:es", "phase": "queued"}
+{"at": "2026-12-21T08:59:48-05:00", "op": "gta6-ghost-ship-where:es", "phase": "done"}
+{"at": "2026-12-21T08:59:48-05:00", "op": "gta6-mod-shops:es", "phase": "start", "slot": ["2026-12-26", "7:00 PM"], "replace": null}
+{"at": "2026-12-21T09:00:00-05:00", "op": "gta6-mod-shops:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
+{"at": "2026-12-21T09:00:00-05:00", "op": "gta6-mod-shops:es", "phase": "queued"}
+{"at": "2026-12-21T09:00:00-05:00", "op": "gta6-mod-shops:es", "phase": "done"}
+{"at": "2026-12-21T09:00:01-05:00", "op": "gta6-military-base-jets:es", "phase": "start", "slot": ["2026-12-27", "7:00 PM"], "replace": null}
+{"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
+{"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "queued"}
+{"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "done"}

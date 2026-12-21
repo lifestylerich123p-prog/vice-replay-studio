@@ -7697,24 +7697,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json); facts last re-checked 2026-11-26: re-check within 2"
+   ],
+   [
+    "2026-12-21 08:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:59 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-08",
-   "7:00 PM"
+   "2026-12-26",
+   "12:30 PM"
   ],
-  "title": "GTA 6: el BARCO FANTASMA sale a la 1:30 AM 👻 #GTA6 #Shorts",
+  "title": "Cómo ver el barco fantasma en GTA 6 #GTA6",
   "video": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short-es.mp4",
-  "duration": 21.5,
-  "spec_hash": "ed9aa21ebdfa725e8f0de18846ce1f71a7197db38ac41e7941f353c60933d2d0",
-  "evaluated_at": "2026-11-29 04:01 ET",
+  "duration": 24.4,
+  "spec_hash": "1fe5ca1355289408570228553d0ceeb54f03e2c89823cf61624f3ccdb57e84a0",
+  "evaluated_at": "2026-12-21 08:59 ET",
   "blockers": [],
   "reviews": [
-   "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
-   "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "d06fd81798543d8caf783df4debc214da754ba8b390040de35f178b3bffe8519"
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "fba63609763d2128486b7d68b24bbcdb4659b5fc513a2526a13a7fe3d09a9441"
  },
  "gta6-nombres-espanol-mapa-es:short:youtube-es": {
   "slug": "gta6-nombres-espanol-mapa-es",
@@ -8118,17 +8137,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-09",
-   "7:00 PM"
+   "2026-12-28",
+   "12:30 PM"
   ],
-  "title": "GTA 6: 3 lugares SECRETOS que quizás no viste 🤫 #GTA6 #Shorts",
+  "title": "3 lugares secretos de GTA 6 que quizás no viste #GTA6",
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
-  "duration": 26.7,
-  "spec_hash": "b0c9237aac39b1a02030a8178e2b3844bf7f70f9fa87b9c6c7ee9f052e2591ec",
-  "evaluated_at": "2026-12-01 10:44 ET",
+  "duration": 26.9,
+  "spec_hash": "8509ca9cca88a58bd24112ecb3d76c38e4e5bc43142501b93d2238f5a3f19203",
+  "evaluated_at": "2026-12-21 08:55 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
@@ -8136,7 +8173,7 @@
   "advice": [
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "f196b91c55f9ffa0276618573db5f20b6c9c45caae639fd8895c8a76d24573b2"
+  "video_sha256": "bdd019e9a97cac753ee6d3e0a135815f3cc5202fe86bcb2302557c1d72f78f86"
  },
  "gta6-black-bear-where:short:youtube-en": {
   "slug": "gta6-black-bear-where",
@@ -10690,23 +10727,53 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "RENDERED",
+    "BLOCKED",
+    "sources: reported but below the evidence standard can't carry a material claim, even hedged: \"In GTA 6 story mode you can't buy houses or apartments; garages are the only property for sale\" (needs 2 i"
+   ],
+   [
+    "2026-12-21 08:56 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:56 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-13",
-   "12:30 PM"
+   "2026-12-27",
+   "7:00 PM"
   ],
   "title": "¿Se pueden comprar casas en GTA 6? #GTA6",
   "video": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
-  "duration": 25.1,
-  "spec_hash": "82b820154970ad997abb022c2137a4ff824249f9738db4ca37b36738d3f12f2d",
-  "evaluated_at": "2026-12-01 10:44 ET",
+  "duration": 25.0,
+  "spec_hash": "bb67f058451dd6c958fd5ccf84d29deda887ae8958eb1a342856c9b62c631752",
+  "evaluated_at": "2026-12-21 08:56 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
   ],
   "advice": [],
-  "video_sha256": "8ceefb1a766219df48632d62857d8481005f538ba17357da97ab5cddd668884e"
+  "video_sha256": "d7c21da5ba86923ae79d5db6934116e116576a45620c2cb066e8f0c6d689e990"
  },
  "gta6-vintage-pack-still:short:youtube-en": {
   "slug": "gta6-vintage-pack-still",
@@ -11770,17 +11837,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:55 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-06",
-   "7:00 PM"
+   "2026-12-28",
+   "12:30 PM"
   ],
   "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
   "video": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-  "duration": 25.2,
+  "duration": 24.9,
   "spec_hash": "c7c830c4e27f4546863985a30f4dd164521b8acb17425ca258c9b6e82137dedd",
-  "evaluated_at": "2026-12-02 15:03 ET",
+  "evaluated_at": "2026-12-21 08:55 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
@@ -11788,7 +11873,7 @@
   "advice": [
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "3203bc065e78322eb5c5c6ca618bee77c28c333a807f72a08e334850e0026d76"
+  "video_sha256": "69581a6a779cceb8ae195debf8241d1ac33c827e1275c228c36858a7199bcbc5"
  },
  "gta6-tattoo-shops-count-es:short:youtube-es": {
   "slug": "gta6-tattoo-shops-count-es",
@@ -16627,5 +16712,318 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "2e090b89edf2557c2df0ecd55d836fedff29b36c2ce81b506ac9501d7bfb42e7"
+ },
+ "gta6-black-bear-where:short:youtube-es": {
+  "slug": "gta6-black-bear-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-28",
+   "12:30 PM"
+  ],
+  "title": "Dónde está el oso negro en GTA 6 #GTA6",
+  "video": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
+  "duration": 13.1,
+  "spec_hash": "935e687216890f59510cc91995281445598cf5047951288c75f9d096fc6f99b1",
+  "evaluated_at": "2026-12-21 08:53 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "f51eddd02329e72c6cd2277e7b98c700853b8a44efab66a168fd195819382af5"
+ },
+ "gta6-early-helicopter:short:youtube-es": {
+  "slug": "gta6-early-helicopter",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 08:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:58 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-27",
+   "12:30 PM"
+  ],
+  "title": "Dónde encontrar un helicóptero al principio de GTA 6 #GTA6",
+  "video": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
+  "duration": 17.5,
+  "spec_hash": "9777f30c00381a523a8f8ab6bf663805c7ec6cb26668b8657a6e3487514fdffd",
+  "evaluated_at": "2026-12-21 08:58 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
+  ],
+  "video_sha256": "f71f9caa18720f991a828b759eab667493cf2b4116ebec5d187d57a42dcda424"
+ },
+ "gta6-vintage-stanier:short:youtube-es": {
+  "slug": "gta6-vintage-stanier",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-28",
+   "12:30 PM"
+  ],
+  "title": "Dónde está el Stanier del Vintage Pack en GTA 6 #GTA6",
+  "video": "output/gta6-vintage-stanier/gta6-vintage-stanier-short-es.mp4",
+  "duration": 18.9,
+  "spec_hash": "13ec843fb0def476aa67ace22e25d738a1e1e60f94ef66df45cc244d721dbe88",
+  "evaluated_at": "2026-12-21 08:53 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "340f32b96cdeaec1c5fc934a2f09d0ccf50263f2b0db7ce088b57320726c87a7"
+ },
+ "gta6-military-base-jets:short:youtube-es": {
+  "slug": "gta6-military-base-jets",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-06: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-27",
+   "7:00 PM"
+  ],
+  "title": "Dónde encontrar un avión de combate en GTA 6 #GTA6",
+  "video": "output/gta6-military-base-jets/gta6-military-base-jets-short-es.mp4",
+  "duration": 19.8,
+  "spec_hash": "b8d9e52e681818b3bad3220e589a1825564aa42cabadffa5703760909eabf411",
+  "evaluated_at": "2026-12-21 09:00 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 military base: where the fighter jets are ✈️' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "bf048c28029da0d3dbc42d1b7b94169f6ba56b91ccc776a7088e52a2003f9d0c"
+ },
+ "gta6-mod-shops:short:youtube-es": {
+  "slug": "gta6-mod-shops",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 09:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "7:00 PM"
+  ],
+  "title": "Dónde tunear tu carro en GTA 6 #GTA6",
+  "video": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
+  "duration": 17.0,
+  "spec_hash": "07a7a33d8b7ed5444549dd80d3cc7734e801efc5862fde3f77758cbf9bfdddd4",
+  "evaluated_at": "2026-12-21 09:00 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "a5afc18ac4887fa495a4d034b27866b0a56d8133dc61a1a58efa50564605276d"
+ },
+ "gta6-ultimate-cars-where:short:youtube-es": {
+  "slug": "gta6-ultimate-cars-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 08:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 08:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-28",
+   "12:30 PM"
+  ],
+  "title": "Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6",
+  "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short-es.mp4",
+  "duration": 22.9,
+  "spec_hash": "39e97845101cd175a0ba92366ee2dcfc875df6b0b8072285f6646761f1029321",
+  "evaluated_at": "2026-12-21 08:54 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "6e50c74dfa8e0f17546d9ec86463ccae41f5b0c829c6bda58dcb42b70306d91f"
  }
 }

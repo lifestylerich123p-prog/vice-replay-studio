@@ -2361,5 +2361,381 @@
   "heard": "Necesitas el clonador de llaves del capítulo 3 según las fuentes.",
   "match": 0.91,
   "terms": {}
+ },
+ "daa271e184f60309": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El oso negro único de GTA seis vive justo al sur de Jámlet.",
+  "heard": "El oso negro único de GTA 6 vive justo al sur de Hamlet.",
+  "match": 0.92,
+  "terms": {
+   "Hamlet": true,
+   "GTA": true
+  }
+ },
+ "fac9800c382fc78c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Búscalo en los caminos justo al sur de Jámlet.",
+  "heard": "Búscalo en los caminos justo al sur de Hamlet.",
+  "match": 1.0,
+  "terms": {
+   "Hamlet": true
+  }
+ },
+ "f752dcd73627871c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Bret te escribe sobre él cuando cazas para él.",
+  "heard": "Brett te escribe sobre él cuando casas para él.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "833b5dcaad05df50": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu Stanier del cincuenta y cinco del Vintage Pack te espera frente a un hotel famoso.",
+  "heard": "Tustanier del 55 del Vintage Pacte espera frente a un hotel famoso.",
+  "match": 0.64,
+  "terms": {}
+ },
+ "fb558c5767f1780d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Ocean View Hotel, el de GTA Váis Síti.",
+  "heard": "el océan Vievo Hotel, el de GTA Vice City.",
+  "match": 0.89,
+  "terms": {
+   "Vice City": true,
+   "GTA": true
+  }
+ },
+ "30015a76a7e62920": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Viene con su propio garaje.",
+  "heard": "viene con su propio garaje.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5b370f7c3797780c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo tres, mira el índice del mapa, en Exploración: ahí aparece la tarea.",
+  "heard": "Desde el capítulo 3, mira el índice del mapa. En exploración, Aida aparece la tarea.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "032602a15d67eba7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para un caza en GTA seis, las fuentes te mandan a una sola base.",
+  "heard": "Para un casa en GTA 6, las fuentes te mandan a una sola base.",
+  "match": 0.86,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "2258890f31e102c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, los cazas están estacionados en la pista de la base.",
+  "heard": "Según las fuentes, los casas están estacionados en la pista de la base.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "5176c339111cd1ed": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, GTA seis tiene catorce talleres. Empieza por estos dos.",
+  "heard": "Según las fuentes, que te haces tiene 14 talleres, empieza por estos dos.",
+  "match": 0.72,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "9145052d78bbd609": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, Euroform Automotive, en Lítel Cuba.",
+  "heard": "Según las fuentes, Euroform va automotive en Little Cuba.",
+  "match": 0.94,
+  "terms": {
+   "Little Cuba": true
+  }
+ },
+ "71f1244cc7e62dea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Rideout Customs, según las fuentes en Crosstown, si tienes la Últimeit Edíshon.",
+  "heard": "Rideod Customs, sebulas fuentes en crostón si tienes la última y te dicen.",
+  "match": 0.48,
+  "terms": {
+   "Ultimate Edition": false
+  }
+ },
+ "a1c6d3269dbc8d78": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿A cuál irías primero? Comenta, porque",
+  "heard": "¿A cuál irí las primero? Comenta, ¿por qué?",
+  "match": 0.57,
+  "terms": {}
+ },
+ "ce701c4b94c04e5f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pagaste cien dólares. Aquí están tus carros.",
+  "heard": "pagaste 100 dólares. Aquí les están tus carros.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "fc2ba677853ef6d8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, el buggy se desbloquea en el capítulo dos.",
+  "heard": "Según las fuentes, el bují se desbloquea en el capítulo 2.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "9baff18de8fb0a66": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la Squalo está en un muelle de un canal de Washington Beach, capítulo cuatro.",
+  "heard": "Según las fuentes, las cual está en un muelle de un canal de Washington, B .H., capítulo 4.",
+  "match": 0.74,
+  "terms": {}
+ },
+ "da64985e1b753ee8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y según las fuentes, el Cheetah está en un garaje en Tequesta Retreat, capítulo cinco.",
+  "heard": "y según las fuentes, el cheta está en un carácter en Tequesta Retreat, capítulo 5.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "63fb7b8e615b39e8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis te deja robar el cajero entero.",
+  "heard": "que te aceis te deja probar el cajero entero.",
+  "match": 0.59,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "4f9052ac669dc9ff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pon un cabrestante en un taller, en Carrocería, Remolque. Las fuentes nombran Wasteland Off-Road, en Port Guéljorn.",
+  "heard": "Pon un cabrestante en un taller, en carro cerida, premolque, las fuentes nombra mastelando Fluad, en Port Kilhorn.",
+  "match": 0.61,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "12ca3af7bfa333fa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Marcha atrás a un cajero exterior, engánchalo y arranca.",
+  "heard": "Macha atrasa un cajero exterior, encánchalo y arranca.",
+  "match": 0.59,
+  "terms": {}
+ },
+ "497be10265c712b5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La trampa: antes del bloqueador de tinte del capítulo tres, ningún perista acepta billetes marcados.",
+  "heard": "La trampa, antes del bloqueador de tinte del capítulo 3, ningún perista acepta billetes macados.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "d25ccc817169244a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nuestra opinión: espera al bloqueador. Y entonces sí,",
+  "heard": "Nuestra opinión espera al bloqueador y entonces sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cbdecd6b6de17196": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis te deja arrancar un cajero entero de la pared y llevártelo. Te explico cómo: el vehículo que necesitas, dónde poner el cabrestante, cómo abrirlo y la trampa que arruina el dinero.",
+  "heard": "que te haces te deja arrancar un cajeron entero de la pared y llevártelo, te explico como el vehículo que necesitas, donde poner el cabrestante, como abrirlo y la trampa que arruina el dinero.",
+  "match": 0.9,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "3a922fc2029ff3ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Necesitas tres cosas. Un vehículo con cabrestante. Un cajero exterior, de los que están en la pared de la calle. Y un plan de huida, porque en cuanto la máquina se mueve, la policía se entera.",
+  "heard": "Necesitas tres cosas, un vehículo con cabrestante, un cajero exterior de los que están en la pared de la calle y un plan de huida, porque en cuanto la máquina se mueve, la policía se entera.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e3b758d2b3262cca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Opción uno: ponle un cabrestante a tu propia camioneta. Según las guías, los talleres lo venden en Carrocería, luego Remolque. GameSpot señala Wasteland Off-Road, el taller todoterreno al norte de Port Guéljorn.",
+  "heard": "Opción 1. Pone un cabrestante a tu propia camioneta. Según las vidas, los talleres lo venden en carro cerida. Luego remolque. Camespot señala abastelando flowad, el taller todoterreno al norte de Port Gellhorn.",
+  "match": 0.76,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "2c33a8ee96006ef2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Opción dos: olvídate del taller y llévate una grúa. Según las guías, hay cerca de los depósitos de coches y circulando por la ciudad. El precio del cabrestante: las guías no coinciden, así que mira el menú.",
+  "heard": "Opción 2. Olvídate del taller y llévate una grúa. Según las guidas, hay cerca de los depósitos de coches y circulando por la ciudad. El precio del cabrestante. Las guilas no coinciden, así que mira el menú.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "54708baac881099d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahora el golpe. Da marcha atrás hasta el cajero hasta que el gancho se enganche. Luego arranca y la máquina sale de la pared. Para abrirla, según las guías, arrástrala hasta que se rompa o usa una bomba lapa.",
+  "heard": "Ahora haré el golpe, da marcha atrás hasta del cajero hasta que el gancho se enganche, luego arranca y la máquina sale de la pared. Para abrirla, según las vidas, arrastra la dasta que se rompa o usa una bomba, lapa.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "67ea05a842996ccd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La policía llega rápido. Todas las guías coinciden: responde en cuanto el cajero sale de la pared. Elige un cajero con salida despejada, no un callejón del centro, y ábrelo en un sitio tranquilo.",
+  "heard": "La policía llega rápido, todas las guillas coinciden, responde en cuanto el cajero sale de la pared, elige un cajero con salida despejada, no un callejón del centro, y ábrelo en un sitio tranquilo.",
+  "match": 0.97,
+  "terms": {}
+ },
+ "4e9dca3a71da452b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Aquí está la trampa. Según las guías, el dinero puede venir en billetes marcados con tinte, y los peristas no aceptan dinero marcado hasta que tengas el bloqueador de tinte, del capítulo tres. Cuándo se desbloquea el golpe también varía: las guías dicen capítulo dos o tres.",
+  "heard": "Aquí está la trampa. Según las guilas, el dinero puede venir en billetes marcados con tinte y los peristas no aceptan dinero marcado hasta que tengas el bloqueador de tinte del capítulo 3. Cuando se desbloquea el golpe también varida, las guilas dicen capítulo 2 o 3.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "f440567722003326": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Último paso: deposítalo. El efectivo que llevas encima se pierde si te arrestan, así que ingrésalo en un cajero, qué ironía. Nuestra opinión: es el dinero más divertido del juego, pero rinde más con el bloqueador. ¿Tu mejor cajero? Dímelo abajo y suscríbete para una guía de GTA seis cada día.",
+  "heard": "Último paso, deposítalo, el efectivo que llevas encima se pierde si te arrestan, así que ingrésalo en un cajero que, ironía. Nuestra opinión, es el dinero más divertido del juego, pero rinde más con el bloqueador. Tu mejor cajero, dímelo abajo y suscríbete para, una guira de GTA VI cada día.",
+  "match": 0.96,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "0514d9ff14a10189": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis esconde estos tres lugares secretos.",
+  "heard": "¿Qué te haces esconder estos tres lugares secretos?",
+  "match": 0.53,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "bdfed439b31f808f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Uno: el apartamento de Dexter, el de la serie, en Washington Island, según las fuentes.",
+  "heard": "Uno, el Apartamento de Dexter, el de la serie, en Washington Island, según las fuentes.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "221c6f29c4f9257c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos: según las fuentes, esta casa de Belville salió en una foto escondida en un juego de 2021.",
+  "heard": "2. Según las fuentes, esta casa de Belville salió en una foto escondida en un juego de 2021.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "e82c26c82af5f6bd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: el sombrero de Arthur Morgan, en una venta de garaje de Port Guéljorn desde el capítulo dos, según las fuentes.",
+  "heard": "3. El sombrero de Arthur Morgan, en una venta de garaje de Port Calehorn desde el capítulo 2, Según las fuentes.",
+  "match": 0.86,
+  "terms": {
+   "Port Gellhorn": false
+  }
+ },
+ "4b43c9b5eae62bb7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál buscas primero? Comenta uno, dos o tres.",
+  "heard": "¿Cuál buscas primero? Comenta 1, 2 o 3.",
+  "match": 0.62,
+  "terms": {}
+ },
+ "644ae4862dd3b462": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis no hay un modo completo en primera persona.",
+  "heard": "En GTA 6, no hay un modo completo en primera persona.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "d88d0f8559ab46ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No puedes jugar todo el juego así, como en GTA cinco.",
+  "heard": "No puedes jugar todo el juego así, como en GTA V.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "c3583eb9e0f2d8f1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo que sí: si te quedas quieto, puedes mirar en primera persona para ver detalles de cerca.",
+  "heard": "Lo que sí, si que quedas quieto puedes mirar en primera persona para ver detalles de cerca.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "bb0096f14a837690": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En cuanto te mueves, la cámara vuelve atrás.",
+  "heard": "En cuanto te mueves, la cámara vuelve atrás.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ff7afde487ca7e66": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y al apuntar con un arma con mira, también ves en primera persona.",
+  "heard": "y al apuntar con un arma con mira, también ves en primera persona.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "adf092c4173090b5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres el modo completo? Comenta sí o no.",
+  "heard": "Quieres el modo completo. Comenta sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6e02d0a59f9f3490": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "A la una y media de la madrugada, lleva el barco del muelle a la punta este de la isla.",
+  "heard": "A la una y media de la madrugada lleva el barco del muelle a la punta este de la isla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "87b3860217eea4c5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Comenta sí o no, porque",
+  "heard": "¿Lo encontraste?, ¿comenta sí o no, por qué?",
+  "match": 0.8,
+  "terms": {}
+ },
+ "59931d4daedf37ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para un avión de combate en GTA seis, las fuentes te mandan a una sola base.",
+  "heard": "Para un avión de combate en GTA 6, las fuentes te mandan a una sola base.",
+  "match": 0.94,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "56df65f8039f3d03": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, los aviones están estacionados en la pista de la base.",
+  "heard": "Según las fuentes, los aviones están estacionados en la pista de la base.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "929a55ae79c355c6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis tiene catorce talleres, según las fuentes. Empieza por estos dos.",
+  "heard": "que te haces tiene 14 talleres, según las fuentes, empieza por estos dos.",
+  "match": 0.72,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "133b866882a3b36f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Rideout Customs, en Crosstown, según las fuentes. Solo con la Últimeit Edíshon.",
+  "heard": "Rideod Customs, en crostón según las fuentes, solo con la Ultimate Dishon.",
+  "match": 0.75,
+  "terms": {
+   "Ultimate Edition": true
+  }
+ },
+ "24091ad37a8e8855": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la lancha Squalo está en un muelle de un canal de Washington Beach, capítulo cuatro.",
+  "heard": "Según las fuentes, la lancha squalo está en un muelle de un canal de Washington, B .H., capítulo 4.",
+  "match": 0.86,
+  "terms": {}
  }
 }

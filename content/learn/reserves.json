@@ -137,8 +137,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-primera-persona",
-   "registered": "2026-12-02T12:15:25-05:00",
+   "registered": "2026-12-21T08:55:23-05:00",
    "episode_sha256": "add4598f65d20cf2798bc4bd4bb643dde5adb4b5b90afc30fd67e2e7a66f3379",
+   "episode_content_sha256": "6048a9a79a1c3ea57b4826b8a49bfaac342088324f3426b75232009ddde88ad9",
    "claims": {
     "n": 4,
     "blockers": [],
@@ -158,7 +159,7 @@
    },
    "review": {
     "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 es-director reserve: quotes machine-checked, re-rendered",
+    "factcheck_note": "reserve placement 2026-12-02: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
@@ -166,34 +167,26 @@
       "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "es-director Dec 2: contact sheet read, Spanish lettering, no black bars"
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "98c1934d6124b5db4591a079d7f65c475466cce275cb5780879192b34abf494f"
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
    },
    "artifact": {
     "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-    "bytes": 9757576,
-    "sha256": "3203bc065e78322eb5c5c6ca618bee77c28c333a807f72a08e334850e0026d76",
-    "duration_s": 25.15,
+    "bytes": 9993571,
+    "sha256": "69581a6a779cceb8ae195debf8241d1ac33c827e1275c228c36858a7199bcbc5",
+    "duration_s": 24.85,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-primera-persona-es.json",
     "python -m studio.make_video episodes/gta6-primera-persona-es.json --short --es",
     "python -m studio.reserve verify gta6-primera-persona-es --lang es"
-   ],
-   "placed": {
-    "slot": [
-     "2026-12-06",
-     "7:00 PM"
-    ],
-    "replaced": "gta6-alligators-where",
-    "at": "2026-12-02T15:03:55-05:00"
-   }
+   ]
   },
   "gta6-dinero-del-loro-es:es": {
    "slug": "gta6-dinero-del-loro-es",
@@ -1505,7 +1498,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-20T18:13:28-05:00",
+   "registered": "2026-12-21T08:30:57-05:00",
    "episode_sha256": "db091335906127d083366aff9ea36c9d2b7880da244bc80275c647aaf1665f05",
    "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
@@ -1524,23 +1517,25 @@
     "factcheck_date": "2026-12-20",
     "factcheck_note": "Dec 20 ES director: official PlayStation App captures pages read directly, 12/12 quotes, official",
     "last_evaluate": {
-     "state": "AUTO_APPROVED",
+     "state": "NEEDS_REVIEW",
      "blockers": [],
-     "reviews": []
+     "reviews": [
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+     ]
     },
-    "frames_checked": "Dec 20 inventory: ES frames read (contact sheet, all Spanish)"
+    "frames_checked": "Dec 21 main chat: ES contact sheet 11 frames read, all Spanish, captions readable"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "b8a5fcf14891d26acc05f21356d5dadefe1b933bfac38d73ab96b344c4ada8c8"
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8146861,
-    "sha256": "a7ef4354a2da994c5d0c9e83b0a2c045bfdb1187dcdff8d73c0108cc381b7f7d",
-    "duration_s": 31.72,
+    "bytes": 8165120,
+    "sha256": "d83b4fe45e94a9396f0f54c1097b2d187ef836dd613ccc8e2c959c5b2cf06eea",
+    "duration_s": 31.67,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2332,6 +2327,561 @@
     "replaced": null,
     "at": "2026-12-20T20:27:45-05:00"
    }
+  },
+  "gta6-ghost-ship-where:es": {
+   "slug": "gta6-ghost-ship-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:50:48-05:00",
+   "episode_sha256": "a330e736d69e0e363abc30a905be9995c67c4ff9f3d72fa0e94a2a66daa28883",
+   "episode_content_sha256": "c1e8705c32aa14afcb282fd6a3d173e8feb376813ecb1c4b9fbc921a3a620390",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-13"
+    ],
+    "evidence_urls": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "https://www.rockstargames.com/VI/downloads",
+     "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-13",
+    "factcheck_note": "Dec 13 2:04 AM (run late after worker outage, 6:30 AM ET): sourcecheck all quotes re-read directly, studio.sources no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "no claim ledger (\"claims\": source type, direct or search-summary, independence, confidence, wording; python -m studio.sources episodes/<slug>.json)",
+      "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-07.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-15.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short-es.mp4",
+    "bytes": 10050605,
+    "sha256": "fba63609763d2128486b7d68b24bbcdb4659b5fc513a2526a13a7fe3d09a9441",
+    "duration_s": 24.38,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ghost-ship-where.json",
+    "python -m studio.make_video episodes/gta6-ghost-ship-where.json --short --es",
+    "python -m studio.reserve verify gta6-ghost-ship-where --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-26",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-21T08:59:48-05:00"
+   }
+  },
+  "gta6-black-bear-where:es": {
+   "slug": "gta6-black-bear-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:53:17-05:00",
+   "episode_sha256": "6350a75853e0886dcb96debaa2c433fff3a1d922ded57a52c53192561da697ab",
+   "episode_content_sha256": "ce748de556f18495ede814cbb83314efb91ccf9dcfd77e980ed00ad599b7959d",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-09"
+    ],
+    "evidence_urls": [
+     "https://www.gtabase.com/gta-6/animals/unique-black-bear",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-09",
+    "factcheck_note": "Dec 9 2:04 AM: sourcecheck all quotes re-read directly (8/8), studio.sources no blockers (PC Gamer + VGC explicit)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-03.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
+    "bytes": 8915574,
+    "sha256": "f51eddd02329e72c6cd2277e7b98c700853b8a44efab66a168fd195819382af5",
+    "duration_s": 13.06,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-black-bear-where.json",
+    "python -m studio.make_video episodes/gta6-black-bear-where.json --short --es",
+    "python -m studio.reserve verify gta6-black-bear-where --lang es"
+   ]
+  },
+  "gta6-early-helicopter:es": {
+   "slug": "gta6-early-helicopter",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:53:36-05:00",
+   "episode_sha256": "2714ea3f13029b8f61ce0c80bb976ef0434e64b33566b1e9ccd0a662d5be5e95",
+   "episode_content_sha256": "cf32cdcea6fa1a0903f81099f1e35bc8f11ceae54d1c21cc754346093e020cc8",
+   "claims": {
+    "n": 3,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "https://www.vice.com/en/article/gta-6-helicopter-locations/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-20",
+    "factcheck_note": "Dec 20 ops worker: 3 claims re-read directly, PC Gamer first-plane-and-helicopter + Vice helicopter-locations (Buckingham Maverick, Southwind dock, Sherwin Boatworks lot, gate east), 6/6 quotes found, 2 independent",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
+    "bytes": 6624309,
+    "sha256": "f71f9caa18720f991a828b759eab667493cf2b4116ebec5d187d57a42dcda424",
+    "duration_s": 17.49,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-early-helicopter.json",
+    "python -m studio.make_video episodes/gta6-early-helicopter.json --short --es",
+    "python -m studio.reserve verify gta6-early-helicopter --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-21T08:58:13-05:00"
+   }
+  },
+  "gta6-vintage-stanier:es": {
+   "slug": "gta6-vintage-stanier",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:53:58-05:00",
+   "episode_sha256": "6d3eb95e946f50e18ea46d485be34968745bcc87007e69eb491dfb9efc6d90e0",
+   "episode_content_sha256": "80a3f778ac0aec9c3bb18082a6080c0249b1cdae70fb7f3b84237e75adbc2e5f",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-07"
+    ],
+    "evidence_urls": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "https://www.gtabase.com/gta-6/vehicles/vapid-stanier-55",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "https://www.rockstargames.com/VI/ultimate-edition",
+     "https://www.shacknews.com/article/151407/find-ultimate-edition-vice-city-pack-bonuses-gta6",
+     "https://www.videogameschronicle.com/guide/ocean-view-hotel-gta-6-location-guide-where-to-find-the-vapid-55-stainer/",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-vintage-vice-city-pack/9plvssh8849x",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-08",
+    "factcheck_note": "Dec 8 2:04 AM: sourcecheck all quotes re-read directly, studio.sources no blockers, patchwatch Nov 30 + money-glitch headlines not relevant to these claims, re-rendered, vice publish no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-vintage-stanier/gta6-vintage-stanier-short-es.mp4",
+    "bytes": 9488436,
+    "sha256": "340f32b96cdeaec1c5fc934a2f09d0ccf50263f2b0db7ce088b57320726c87a7",
+    "duration_s": 18.92,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-vintage-stanier.json",
+    "python -m studio.make_video episodes/gta6-vintage-stanier.json --short --es",
+    "python -m studio.reserve verify gta6-vintage-stanier --lang es"
+   ]
+  },
+  "gta6-military-base-jets:es": {
+   "slug": "gta6-military-base-jets",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:54:16-05:00",
+   "episode_sha256": "1e69c993f93c729a239040fd75192f53626dcc8419cbb711c24a8c55219b4b58",
+   "episode_content_sha256": "5ec881541ed5b8918d7f1ca454cb3901f085048280a4413bf0ce8e4b43dd9418",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://beebom.com/gta-6-military-base-location/",
+     "https://game8.co/games/GTA-6/archives/638764",
+     "https://game8.co/games/GTA-6/archives/638780",
+     "https://slashgear.com/2321327/gta-6-how-to-steal-fighter-jet-from-military-base-location/",
+     "https://www.bgr.com/2321153/gta-6-how-to-get-into-military-base-mile-zero-guide/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/",
+     "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
+     "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
+     "https://www.rockstargames.com/VI/downloads"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-06",
+    "factcheck_note": "Dec 6 2:04 AM: sourcecheck all quotes re-read directly, studio.sources no blockers, Nov 30 patch already covered (patches.json), re-rendered (new mapseries numbering), vice publish no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-06: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-military-base-jets/gta6-military-base-jets-short-es.mp4",
+    "bytes": 8195170,
+    "sha256": "bf048c28029da0d3dbc42d1b7b94169f6ba56b91ccc776a7088e52a2003f9d0c",
+    "duration_s": 19.81,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-military-base-jets.json",
+    "python -m studio.make_video episodes/gta6-military-base-jets.json --short --es",
+    "python -m studio.reserve verify gta6-military-base-jets --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "7:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-21T09:00:13-05:00"
+   }
+  },
+  "gta6-mod-shops:es": {
+   "slug": "gta6-mod-shops",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:54:33-05:00",
+   "episode_sha256": "7a2a4136714d03fea072679129e75b3b51da9b9dc1c464b4c2d2b8d98be32e52",
+   "episode_content_sha256": "4ca2fc8c11a1a77ec69e4c73aa6a6a7bea6d42220f008356bf60cfe157ff28e9",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://egamers.io/gta-6-grotti-itali-rsx-locations-where-to-find-all-three-versions/",
+     "https://game8.co/games/GTA-6/archives/638824",
+     "https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/",
+     "https://www.dexerto.com/wikis/gta-6/mod-shop-and-garage-locations/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "https://www.powerpyx.com/gta-6-all-mod-shops-locations/",
+     "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-02",
+    "factcheck_note": "Dec 2 ops worker: re-sourced; title now 2 shops",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
+    "bytes": 15749033,
+    "sha256": "a5afc18ac4887fa495a4d034b27866b0a56d8133dc61a1a58efa50564605276d",
+    "duration_s": 17.03,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-mod-shops.json",
+    "python -m studio.make_video episodes/gta6-mod-shops.json --short --es",
+    "python -m studio.reserve verify gta6-mod-shops --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-26",
+     "7:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-21T09:00:00-05:00"
+   }
+  },
+  "gta6-ultimate-cars-where:es": {
+   "slug": "gta6-ultimate-cars-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:54:48-05:00",
+   "episode_sha256": "2033ca642f0868962923e6e988a013caf64a44ddde0a38b9d60013955b3fe090",
+   "episode_content_sha256": "0f1587d34e35c01e080d42ac4552f320addd484adfc4f19044fe3399d411fbf8",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638292",
+     "https://www.dexerto.com/gta/gta-6-locks-in-game-stores-behind-100-ultimate-edition-3379059/",
+     "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+     "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6",
+     "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "https://www.redbull.com/int-en/gta-6-ultimate-edition-bonuses",
+     "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-04",
+    "factcheck_note": "Dec 4 2:04 AM: sourcecheck all quotes re-read directly (readable hosts), studio.sources no blockers, re-rendered, vice publish no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short-es.mp4",
+    "bytes": 18254589,
+    "sha256": "6e50c74dfa8e0f17546d9ec86463ccae41f5b0c829c6bda58dcb42b70306d91f",
+    "duration_s": 22.89,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ultimate-cars-where.json",
+    "python -m studio.make_video episodes/gta6-ultimate-cars-where.json --short --es",
+    "python -m studio.reserve verify gta6-ultimate-cars-where --lang es"
+   ]
+  },
+  "gta6-3-lugares-secretos-es:es": {
+   "slug": "gta6-3-lugares-secretos-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-21T08:55:08-05:00",
+   "episode_sha256": "7e9d4167b077abb22901f589d3a825dac7e6507932274a5d21a430a27b22c1e6",
+   "episode_content_sha256": "7dd41070b51d3fc574eb1a4dbb644bb78c1e9ad3c41c8725b7461340ffb60185",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-06"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/639186",
+     "https://games.gg/news/gta-6-belville-house-2021-image/",
+     "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+     "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
+     "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
+     "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
+     "https://www.theclick.gg/gta-6-dexter-apartment-location/",
+     "https://www.thegamer.com/gta-6-arthur-morgan-red-dead-redemption-2-easter-egg-hat-unlock/",
+     "https://www.thegamer.com/gta-6-grand-theft-auto-dexter-show-reference-discovery/",
+     "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
+     "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-at-the-game-was-likely-hidden-in-a-2021-remaster/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-01",
+    "factcheck_note": "Dec 1 direct-read audit: every claim's quotes found on the fetched pages (studio.sourcecheck); 2+ independent sources or official; corrections applied",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
+    "bytes": 26428218,
+    "sha256": "bdd019e9a97cac753ee6d3e0a135815f3cc5202fe86bcb2302557c1d72f78f86",
+    "duration_s": 26.89,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-3-lugares-secretos-es.json",
+    "python -m studio.make_video episodes/gta6-3-lugares-secretos-es.json --short --es",
+    "python -m studio.reserve verify gta6-3-lugares-secretos-es --lang es"
+   ]
+  },
+  "gta6-comprar-casas-es:es": {
+   "slug": "gta6-comprar-casas-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "es-comprar-casas",
+   "registered": "2026-12-21T08:56:50-05:00",
+   "episode_sha256": "b0ac283a7ca33f1048b8dc6c5f1144e6637a80c18f18d502c2b874795a7619f1",
+   "episode_content_sha256": "2b5169750c8f019e033f8371c92038d7fc8f790eb2f471ada3bcfef9a1428223",
+   "claims": {
+    "n": 4,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-01",
+     "2026-12-13"
+    ],
+    "evidence_urls": [
+     "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+     "https://cyber.sports.ru/games/blogs/3639437.html",
+     "https://game8.co/games/GTA-6/archives/639430",
+     "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+     "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "https://www.gtabase.com/gta-6/properties/",
+     "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+     "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-01",
+    "factcheck_note": "Dec 1 direct-read audit: every claim's quotes found on the fetched pages (studio.sourcecheck); 2+ independent sources or official; corrections applied",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-02.jpg",
+     "media/official/safehouse-vehicles-01.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/wyman-car-collection-03.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
+    "bytes": 8135021,
+    "sha256": "d7c21da5ba86923ae79d5db6934116e116576a45620c2cb066e8f0c6d689e990",
+    "duration_s": 24.95,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-comprar-casas-es.json",
+    "python -m studio.make_video episodes/gta6-comprar-casas-es.json --short --es",
+    "python -m studio.reserve verify gta6-comprar-casas-es --lang es"
+   ]
   }
  }
 }

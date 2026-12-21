@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T21:38",
+ "at": "2026-12-21T13:34",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -13,36 +13,18 @@
   {
    "key": "safehouses",
    "lang": "en",
-   "score": 64,
+   "score": 62,
    "coverage_pct": 85,
-   "rank_value": 54,
+   "rank_value": 53,
    "gate": "READY",
    "factors": {
     "search": 0.45,
-    "freshness": 0.9,
+    "freshness": 0.8,
     "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "vehicle-ownership",
-   "lang": "en",
-   "score": 79,
-   "coverage_pct": 85,
-   "rank_value": 67,
-   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 1.0,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
    },
    "explore": false
   },
@@ -61,6 +43,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "vehicle-ownership",
+   "lang": "en",
+   "score": 76,
+   "coverage_pct": 85,
+   "rank_value": 65,
+   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.9,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -94,42 +94,6 @@
     "freshness": 1.0,
     "history": 0.58,
     "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "ocelot-jugular-where",
-   "lang": "es",
-   "score": 69,
-   "coverage_pct": 85,
-   "rank_value": 59,
-   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.6,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "ocelot-jugular-where",
-   "lang": "en",
-   "score": 68,
-   "coverage_pct": 85,
-   "rank_value": 58,
-   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.6,
-    "history": 0.52,
-    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -237,24 +201,6 @@
     "search": 0.38,
     "freshness": 1.0,
     "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "vehicle-ownership",
-   "lang": "es",
-   "score": 80,
-   "coverage_pct": 60,
-   "rank_value": 48,
-   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -425,6 +371,24 @@
    "explore": false
   },
   {
+   "key": "ocelot-jugular-where",
+   "lang": "es",
+   "score": 72,
+   "coverage_pct": 65,
+   "rank_value": 47,
+   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": null,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "trunk-outfits",
    "lang": "en",
    "score": 55,
@@ -479,16 +443,34 @@
    "explore": false
   },
   {
-   "key": "safehouses",
+   "key": "vehicle-ownership",
    "lang": "es",
-   "score": 74,
+   "score": 77,
    "coverage_pct": 60,
-   "rank_value": 44,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "rank_value": 46,
+   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.9,
     "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "lang": "en",
+   "score": 70,
+   "coverage_pct": 65,
+   "rank_value": 46,
+   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": null,
+    "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -497,17 +479,17 @@
    "explore": false
   },
   {
-   "key": "sharks",
+   "key": "safehouses",
    "lang": "es",
-   "score": 65,
+   "score": 71,
    "coverage_pct": 60,
-   "rank_value": 39,
-   "gate": "RESEARCH_REQUIRED (status idea)",
+   "rank_value": 43,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 1.0,
-    "history": 0.5,
-    "usefulness": 0.6,
+    "freshness": 0.8,
+    "history": 0.58,
+    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -634,24 +616,6 @@
     "freshness": 0.0,
     "history": 0.52,
     "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "en",
-   "score": 62,
-   "coverage_pct": 60,
-   "rank_value": 37,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.42,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -911,6 +875,24 @@
    "explore": false
   },
   {
+   "key": "sharks",
+   "lang": "es",
+   "score": 48,
+   "coverage_pct": 40,
+   "rank_value": 19,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "dec1-en-1",
    "lang": "es",
    "score": 48,
@@ -2308,6 +2290,24 @@
     "freshness": null,
     "history": 0.52,
     "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "en",
+   "score": 43,
+   "coverage_pct": 40,
+   "rank_value": 17,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.42,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
