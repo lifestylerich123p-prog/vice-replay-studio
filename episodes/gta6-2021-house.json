@@ -242,7 +242,8 @@
      "supports": "Rockstar appears to have teased GTA 6 in the 2021 re-release",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-2021-house.json): Players found a GTA 6 house that matches a photo in the 2021 San Andreas remaster"
   },
   {
    "claim": "The house is in Belville, Leonard County",
@@ -279,7 +280,8 @@
      "supports": "location in Leonida reported by the mapping community",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-2021-house.json): The house is in Belville + Belville is in Leonard County"
   },
   {
    "claim": "San Andreas: The Definitive Edition (2021) had a photo of the house in its alien-themed bar",
@@ -316,7 +318,8 @@
      "supports": "the photo hung in the Little Probe Inn",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-2021-house.json): The photo hung in the Lil' Probe'Inn, the alien-themed bar of the 2021 San Andreas remaster"
   },
   {
    "claim": "The garage holds notes from a character convinced they live in a video game",
@@ -345,7 +348,183 @@
      "supports": "garage notes from someone who thinks they are in a game",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-2021-house.json): The garage holds notes from someone convinced he lives inside a video game"
+  },
+  {
+   "claim": "Players found a GTA 6 house that matches a photo in the 2021 San Andreas remaster",
+   "material": true,
+   "kind": "reporting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "A mysterious GTA 6 screenshot discovered in San Andreas Definitive Edition back in 2021 has finally been found in Rockstar’s new game",
+     "quote": "A mysterious GTA 6 screenshot discovered in San Andreas Definitive Edition back in 2021 has finally been found in Rockstar’s new game",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8615c471b8c4a9b0"
+     }
+    },
+    {
+     "url": "https://www.notebookcheck.net/Turns-out-Rockstar-teased-GTA-6-back-in-2021-with-GTA-San-Andreas-re-release.1453634.0.html",
+     "type": "news",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "the same house is present in GTA 6 in the Belville region of Leonida",
+     "quote": "the same house is present in GTA 6 in the Belville region of Leonida",
+     "publisher": "Notebookcheck",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "3baccad45b1186af"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-2021-house.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "The house is in Belville",
+   "material": true,
+   "kind": "reporting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "discovered the house in Belville",
+     "quote": "discovered the house in Belville",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8615c471b8c4a9b0"
+     }
+    },
+    {
+     "url": "https://www.notebookcheck.net/Turns-out-Rockstar-teased-GTA-6-back-in-2021-with-GTA-San-Andreas-re-release.1453634.0.html",
+     "type": "news",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "in the Belville region of Leonida",
+     "quote": "in the Belville region of Leonida",
+     "publisher": "Notebookcheck",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "3baccad45b1186af"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-2021-house.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "Belville is in Leonard County",
+   "material": true,
+   "kind": "reporting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "located in Leonida’s Leonard County",
+     "quote": "located in Leonida’s Leonard County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8615c471b8c4a9b0"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-2021-house.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "The photo hung in the Lil' Probe'Inn, the alien-themed bar of the 2021 San Andreas remaster",
+   "material": true,
+   "kind": "reporting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "inside the Lil’ Probe’Inn, a UFO-themed bar in San Andreas",
+     "quote": "inside the Lil’ Probe’Inn, a UFO-themed bar in San Andreas",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8615c471b8c4a9b0"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-2021-house.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "The garage holds notes from someone convinced he lives inside a video game",
+   "material": true,
+   "kind": "reporting",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
+     "type": "news",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "he’s living inside a video game",
+     "quote": "he’s living inside a video game",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8615c471b8c4a9b0"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-2021-house.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
   }
  ]
 }

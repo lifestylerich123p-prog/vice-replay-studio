@@ -15,7 +15,8 @@ One answer = one Short that YouTube reports PUBLIC on its channel:
 Left out (never guessed): Shorts without a claims ledger (made before Nov 30), not public on YouTube (the cache
 site/answer-videos.json is written by `python -m studio.answers refresh`, a live API read; a video missing from it is
 not public), hidden or retired in the upload registry, any line that contains a phrase from
-content/learn/cut-claims.json, any Short with a material claim that is no longer confirmed, superseded claims.
+content/learn/cut-claims.json, any Short with a material claim that is no longer confirmed, any Short the gate's claim
+check (studio.sources.evaluate) would block today (it reads every claim, including ones marked superseded_by).
 
     python -m studio.answers            # counts per language and what was left out, and why
     python -m studio.answers refresh    # live YouTube read of which registered Shorts are public (~1 unit / 50 videos)
@@ -128,6 +129,9 @@ def ledger(ep):
         out.append({"name": name, "url": e["url"]})
     if not out:
         return False, "no explicit source to show", [], None
+    gate = S.evaluate(ep)["blockers"]  # never looser than the publishing gate (it also reads superseded claims)
+    if gate:
+        return False, f"claim not confirmed (gate): {gate[0][:90]}", [], None
     if not checked:
         return False, "no check date in the ledger", [], None
     return True, "", out[:5], checked

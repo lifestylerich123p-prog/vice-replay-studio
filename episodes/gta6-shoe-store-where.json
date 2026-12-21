@@ -186,7 +186,8 @@
      "supports": "Flip Flop House listed among footwear stores, Key Lento",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-shoe-store-where.json): Flip Flop House in Key Lento is the early-game shoe store near Jason's starting house"
   },
   {
    "claim": "Flip Flop House is next to Sunbelt Highway",
@@ -215,7 +216,8 @@
      "supports": "Key Lento along Sunbelt Highway",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-shoe-store-where.json): Flip Flop House sits off Sunbelt Highway"
   },
   {
    "claim": "The other shoe stores show on the in-game map under Style, then Footwear",
@@ -244,7 +246,169 @@
      "supports": "open the map, select Style, choose the Footwear filter",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-shoe-store-where.json): Shoe stores are listed on the map under Style, then Footwear"
+  },
+  {
+   "claim": "Flip Flop House in Key Lento is the early-game shoe store near Jason's starting house",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-shoe-store-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "If you are still near Jason’s starting house in the Keys, Flip Flop House in Key Lento is much closer",
+     "quote": "If you are still near Jason’s starting house in the Keys, Flip Flop House in Key Lento is much closer",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "6416998472a55692"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Mariana County #1 – Flip Flop House",
+     "quote": "Mariana County #1 – Flip Flop House",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "68fd9e6e7b7b6077"
+     }
+    },
+    {
+     "url": "https://www.playnews.gg/guides/magasin-de-chaussures-gta-6-ou-trouver-le-flip-flop-house-a-key-lento-au-debut-du-jeu",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "Flip Flop House in Key Lento is the shoe store you can reach at the start",
+     "copies": null
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Flip Flop House, Key Lento, an early budget shoe store",
+     "copies": null,
+     "quote": "Flip Flop House is a cheap clothing and footwear store in the early-game of Grand Theft Auto 6",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9f8f6ace115fa640"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-shoe-store-where.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "Flip Flop House sits off Sunbelt Highway",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-shoe-store-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "It sits off Sunbelt Highway",
+     "quote": "It sits off Sunbelt Highway",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "6416998472a55692"
+     }
+    },
+    {
+     "url": "https://www.playnews.gg/guides/magasin-de-chaussures-gta-6-ou-trouver-le-flip-flop-house-a-key-lento-au-debut-du-jeu",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "along Sunbelt Highway in Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Key Lento along Sunbelt Highway",
+     "copies": null,
+     "quote": "It can be found just South-West of Sunbelt Highway in Key Lento",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9f8f6ace115fa640"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-shoe-store-where.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "Shoe stores are listed on the map under Style, then Footwear",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Map > Style (T-Shirt Icon) > Footwear",
+     "quote": "Map > Style (T-Shirt Icon) > Footwear",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "68fd9e6e7b7b6077"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/where-to-buy-clothes-in-gta-6-all-clothing-stores/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "open the map, select Style, choose the Footwear filter",
+     "copies": null,
+     "quote": "Shoes have their own category on the map, separate from the 67 clothing stores",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "98ebd6804655d1f3"
+     },
+     "support": "partial"
+    }
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-shoe-store-where.json",
+    "conflicts": "Gamer Tweak says shoes have their own map category and to pick the Style category, but never names 'Footwear' as the step: partial only"
+   },
+   "wording": "hedged"
   }
  ],
  "factcheck_log": [

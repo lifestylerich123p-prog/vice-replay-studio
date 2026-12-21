@@ -268,7 +268,8 @@
      "supports": "mask location in Key Lento",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-mask-where.json): The earliest mask you can buy is at Chuck's Tackle & Shot near Jason's house in Key Lento + Chuck's Tackle & Shot is just east of Jason's house"
   },
   {
    "claim": "Neck gaiters/bandanas are on the neckwear shelf and can be pulled up over the face (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
@@ -297,7 +298,8 @@
      "supports": "$35 bandana on the Neckwear shelf at Chuck's",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-mask-where.json): A neck gaiter is pulled over the face with its Wear Style in the items menu"
   },
   {
    "claim": "Equip it by holding L1 / LB and choosing it in the Items tab (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
@@ -326,7 +328,8 @@
      "supports": "PS5 controls: L1 opens the wheel",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-mask-where.json): Equip the mask by holding L1 / LB and choosing it under items"
   },
   {
    "claim": "A mask makes you harder to identify but doesn't clear your Heat (Spanish keywords only: the English Short has been public since Nov 27 and isn't re-rendered.)",
@@ -354,7 +357,204 @@
      "supports": "how a mask helps you avoid the police",
      "copies": null
     }
-   ]
+   ],
+   "superseded_by": "2026-12-21 direct re-check (content/research/2026-12-21/audit/gta6-mask-where.json): A mask makes you harder for the police to identify (the narration never says anything about Heat)"
+  },
+  {
+   "claim": "The earliest mask you can buy is at Chuck's Tackle & Shot near Jason's house in Key Lento",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The earliest mask you can buy is at Chuck's Tackle & Shot just down the road from Jason's house in Key Lento",
+     "quote": "The earliest mask you can buy is at Chuck's Tackle & Shot just down the road from Jason's house in Key Lento",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48e161b132f117ca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Chuck's Tackle & Shot in Key Lento sells them",
+     "quote": "Chuck's Tackle & Shot in Key Lento sells them",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9b709c9775888a48"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-mask-where.json",
+    "conflicts": null
+   }
+  },
+  {
+   "claim": "Chuck's Tackle & Shot is just east of Jason's house",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-mask-in-grand-theft-auto-6/",
+     "type": "guide",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "head east of Jason's house to Chuck's Tackle & Shot, the earliest mask shop",
+     "copies": null
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "first mask at Chuck's Tackle and Shot in Key Lento",
+     "copies": null
+    },
+    {
+     "url": "https://www.pcgamesn.com/grand-theft-auto-vi/mask-where-to-find",
+     "type": "news",
+     "published": null,
+     "checked": "search-summary",
+     "supports": "mask location in Key Lento",
+     "copies": null
+    }
+   ],
+   "audit": {
+    "verdict": "not-found",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-mask-where.json",
+    "conflicts": "readable direct sources say 'just down the road' (PC Gamer) / 'near your Key Lento safehouse' (Shacknews) without a direction; 'east' only in search summaries of hosts this environment can't read (xboxplay.games, gta.wiki)"
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "A neck gaiter is pulled over the face with its Wear Style in the items menu",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you can cover your face with it in the items menu",
+     "quote": "you can cover your face with it in the items menu",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48e161b132f117ca"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "single-source",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-mask-where.json",
+    "conflicts": null
+   },
+   "wording": "hedged"
+  },
+  {
+   "claim": "Equip the mask by holding L1 / LB and choosing it under items",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "If you hold L1 then press R1 to cycle to items",
+     "quote": "If you hold L1 then press R1 to cycle to items",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48e161b132f117ca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "wearing it is as simple as holding L1/LB to open your loadout",
+     "quote": "wearing it is as simple as holding L1/LB to open your loadout",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9b709c9775888a48"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-mask-where.json",
+    "conflicts": null
+   }
+  },
+  {
+   "claim": "A mask makes you harder for the police to identify",
+   "material": true,
+   "kind": "game",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "One way to hinder them identifying you is a mask",
+     "quote": "One way to hinder them identifying you is a mask",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48e161b132f117ca"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "making it easier to evade the police",
+     "quote": "making it easier to evade the police",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9b709c9775888a48"
+     }
+    }
+   ],
+   "audit": {
+    "verdict": "supported",
+    "checked": "2026-12-21",
+    "file": "content/research/2026-12-21/audit/gta6-mask-where.json",
+    "conflicts": null
+   }
   }
  ],
  "site_target": "/guides/gta-6-masks/",

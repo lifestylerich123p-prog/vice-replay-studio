@@ -78,9 +78,12 @@ class AnswersTest(unittest.TestCase):
         entries, _ = self.run_build(ep)
         self.assertEqual([s["url"] for s in entries[0]["sources"]], ["https://game8.co/x"])
 
-    def test_superseded_claims_are_ignored(self):
-        entries, _ = self.run_build(episode(claims=[claim(), claim("reported", superseded_by="c2")]))
-        self.assertEqual(len(entries), 1)
+    def test_never_looser_than_the_gate(self):
+        # the gate (sources.evaluate) still reads a claim marked superseded_by, so the answers page does too
+        ep = episode(claims=[claim(), claim("reported", superseded_by="c2", wording="hedged")])
+        entries, skipped = self.run_build(ep)
+        self.assertEqual(entries, [])
+        self.assertIn("(gate)", skipped[0][3])
 
     def test_shop_links_and_first_party_never_shown_as_sources(self):
         ep = episode(claims=[claim(), claim(url="https://vicereplay.com/guides/x/", publisher="Vice Replay")])

@@ -1,0 +1,79 @@
+{
+ "slug": "gta6-mask-where",
+ "checked": "2026-12-21",
+ "by": "main chat direct re-check (studio.sourcecheck grep on readable hosts)",
+ "claims": [
+  {
+   "claim": "The earliest mask you can buy is at Chuck's Tackle & Shot near Jason's house in Key Lento",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "type": "guide",
+     "quote": "The earliest mask you can buy is at Chuck's Tackle & Shot just down the road from Jason's house in Key Lento"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar+",
+     "type": "guide",
+     "quote": "Chuck's Tackle & Shot in Key Lento sells them"
+    }
+   ]
+  },
+  {
+   "claim": "Chuck's Tackle & Shot is just east of Jason's house",
+   "verdict": "not-found",
+   "conflicts": "readable direct sources say 'just down the road' (PC Gamer) / 'near your Key Lento safehouse' (Shacknews) without a direction; 'east' only in search summaries of hosts this environment can't read (xboxplay.games, gta.wiki)",
+   "evidence": []
+  },
+  {
+   "claim": "A neck gaiter is pulled over the face with its Wear Style in the items menu",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "type": "guide",
+     "quote": "you can cover your face with it in the items menu"
+    }
+   ]
+  },
+  {
+   "claim": "Equip the mask by holding L1 / LB and choosing it under items",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "type": "guide",
+     "quote": "If you hold L1 then press R1 to cycle to items"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar+",
+     "type": "guide",
+     "quote": "wearing it is as simple as holding L1/LB to open your loadout"
+    }
+   ]
+  },
+  {
+   "claim": "A mask makes you harder for the police to identify",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+     "publisher": "PC Gamer",
+     "type": "guide",
+     "quote": "One way to hinder them identifying you is a mask"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "publisher": "GamesRadar+",
+     "type": "guide",
+     "quote": "making it easier to evade the police"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "gta6-shoe-store-where",
+ "checked": "2026-12-21",
+ "by": "main chat direct re-check (studio.sourcecheck grep on readable hosts)",
+ "claims": [
+  {
+   "claim": "Flip Flop House in Key Lento is the early-game shoe store near Jason's starting house",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-shoe-store-locations/",
+     "publisher": "The Click",
+     "type": "guide",
+     "quote": "If you are still near Jason’s starting house in the Keys, Flip Flop House in Key Lento is much closer"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "quote": "Mariana County #1 – Flip Flop House"
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "publisher": "XboxPlay",
+     "type": "guide",
+     "quote": "Flip Flop House is a cheap clothing and footwear store in the early-game of Grand Theft Auto 6"
+    }
+   ]
+  },
+  {
+   "claim": "Flip Flop House sits off Sunbelt Highway",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-shoe-store-locations/",
+     "publisher": "The Click",
+     "type": "guide",
+     "quote": "It sits off Sunbelt Highway"
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-shoe-stores-where-to-buy-sneakers-footwear-77395",
+     "publisher": "XboxPlay",
+     "type": "guide",
+     "quote": "It can be found just South-West of Sunbelt Highway in Key Lento"
+    }
+   ]
+  },
+  {
+   "claim": "Shoe stores are listed on the map under Style, then Footwear",
+   "verdict": "single-source",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/?p=371145",
+     "publisher": "PowerPyx",
+     "type": "guide",
+     "quote": "Map > Style (T-Shirt Icon) > Footwear"
+    },
+    {
+     "url": "https://gamertweak.com/where-to-buy-clothes-in-gta-6-all-clothing-stores/",
+     "publisher": "Gamer Tweak",
+     "type": "guide",
+     "quote": "Shoes have their own category on the map, separate from the 67 clothing stores"
+    }
+   ],
+   "conflicts": "Gamer Tweak says shoes have their own map category and to pick the Style category, but never names 'Footwear' as the step: partial only"
+  }
+ ],
+ "note": "hosts xboxplay.games, gamertweak.com and gta.wiki allowed by the owner Dec 21 (environment card); www.playnews.gg answers 403 (bot-protected)"
+}

@@ -2,12 +2,7 @@
  "pages": 334,
  "indexable": 104,
  "sitemap": 104,
- "weakly_linked": [
-  [
-   2,
-   "/answers/"
-  ]
- ],
+ "weakly_linked": [],
  "problems": [],
  "warnings": [
   "no meta description on /e/aff/",
@@ -37,11 +32,8 @@
   "title over 70 characters on /guides/gta-6-launch-streams/ (80)",
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
-  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
-  "weakly linked page (2 internal links in): /answers/"
+  "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)"
  ],
- "site_commit": "e11901343654",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-21T12:48"
+ "site_commit": "6f2ace4cc1df",
+ "checked_at": "2026-12-21T13:00"
 }

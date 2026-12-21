@@ -334,3 +334,12 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     clips-to-phone ES artifact differs here). Replay of the Dec 16 2:40 PM state (`--rev d7df66e2`): the 4 missed
     Dec 19 slots and Dec 20-21 would have been filled from what was booked/reserved then (counting only; the gate's
     checks can't be replayed). Weekly in the Sunday 1:05 PM report. Keys decision still the owner's.
+  - Direct re-check of public Shorts below "confirmed" (content/research/2026-12-21/audit/, adopted, quotes 21/21
+    machine-found): NO contradictions found. Now confirmed by 2 direct sources: mask (earliest at Chuck's Tackle & Shot
+    in Key Lento; hold L1/LB, items; harder to identify), shoe store (Flip Flop House early-game shop in Key Lento; off
+    Sunbelt Highway), 2021 house (match to the 2021 remaster photo; Belville). Still single-source (Shorts stay off the
+    answers page, no correction needed): Chuck's "just east", face cover via Wear Style, map Style > Footwear,
+    Leonard County, the Lil' Probe'Inn photo, the garage notes. Owner allowed hosts www.playnews.gg (answers 403),
+    xboxplay.games, gamertweak.com, gta.wiki (environment card, Dec 21). Not yet re-checked: fishing, Sahara Arena,
+    Vice City vs real Miami. Answers page now also requires zero gate blockers (sources.evaluate reads superseded
+    claims too), so it can never be looser than the publishing gate.
