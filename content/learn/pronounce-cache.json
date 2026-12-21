@@ -2737,5 +2737,58 @@
   "heard": "Según las fuentes, la lancha squalo está en un muelle de un canal de Washington, B .H., capítulo 4.",
   "match": 0.86,
   "terms": {}
+ },
+ "45806a38fa88eebc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Silbar en GTA 6 hace que un guardia venga hacia ti. Fija el objetivo y presiona Triángulo.",
+  "heard": "Silvade en GTA 6 hace que un cuárdia venga hacia ti, fija el objetivo y presiona trilántculo.",
+  "match": 0.82,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "0217a6efd27e8e58": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: fija el objetivo en un guardia. La mayoría de las fuentes dicen L2, o LT en Équisbox.",
+  "heard": "Paso 1. Fija el objetivo en un cuárdia. La mayoría de las fuentes dicen L2, o LT, en Xbox.",
+  "match": 0.89,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "f5bc6d4c6a6889b7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: presiona Triángulo, o Y, cuando aparezca la opción de silbar.",
+  "heard": "Paso 2. Presiona tridángulo o lid cuando aparezca. La opción de Silvar.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "5c347c80b4068163": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo funciona con guardias en zonas hostiles, como escondites de pandillas. Los peatones solo tienen opciones como saludar o provocar.",
+  "heard": "Solo funciona con guardias en zonas hostiles, como escondites de pandillas, los petones solo tienen opciones como saludar o provocar.",
+  "match": 0.95,
+  "terms": {}
+ },
+ "eee2ec7fdc3bfe28": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El guardia camina hasta donde silbaste, y así pasas de largo por su puesto.",
+  "heard": "El guardia camina hasta donde silbaste y así pasas de largo por supuesto.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "8d2b5ea21bc253b2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya atraíste a uno? Comenta sí.",
+  "heard": "Ya traiste a uno. Comenta así.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "72356ed4e196a8f9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: presiona Triángulo, o el botón Y, cuando aparezca la opción de silbar.",
+  "heard": "Paso 2. Presiona tridángulo o el botón y cuando aparezca, la opción de Silvar.",
+  "match": 0.79,
+  "terms": {}
  }
 }

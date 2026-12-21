@@ -13546,7 +13546,7 @@
   "slug": "gta6-portal-necesita-ps5-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:52 ET",
@@ -13595,6 +13595,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-21 12:30 PM ET"
+   ],
+   [
+    "2026-12-21 12:41 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13614,7 +13620,8 @@
    "readability: Short 'short' segment 4 line '5 MBPS MIN · 15 RECOMMENDED' renders at ~75 px (under 80 px on a 1920-tall Short); shorten it to ~14 characters or split the line"
   ],
   "video_sha256": "db4e617e694dc13f5d6e855454f7a802d73cd2c7744276965f4e7134227c731c",
-  "video_id": "XUMQmczQixE"
+  "video_id": "XUMQmczQixE",
+  "published_verified": "2026-12-21 12:41 ET"
  },
  "gta6-bank-vault-how:short:youtube-en": {
   "slug": "gta6-bank-vault-how",
@@ -16365,20 +16372,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-21 12:47 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 12:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 12:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2026-12-30",
    "8:00 AM"
   ],
   "title": "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
   "video": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
   "duration": 25.3,
-  "spec_hash": "521ecc7043b4b05dfa63a919815c99c3be6361877b370cc4056a296081ae9bd1",
-  "evaluated_at": "2026-12-20 11:59 ET",
+  "spec_hash": "9df74df2f499d4e7f91549418373893711c2a2c2f66c6796d87d91e87de3b4a1",
+  "evaluated_at": "2026-12-21 12:47 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
@@ -17025,5 +17050,49 @@
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "6e50c74dfa8e0f17546d9ec86463ccae41f5b0c829c6bda58dcb42b70306d91f"
+ },
+ "gta6-whistle-how:short:youtube-es": {
+  "slug": "gta6-whistle-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-21 12:44 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 12:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 12:44 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "12:30 PM"
+  ],
+  "title": "Cómo silbar a los guardias en GTA 6 😗 #GTA6",
+  "video": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
+  "duration": 34.8,
+  "spec_hash": "2582785a993c334e130cd617ca9484b7417c213c5ab3ca297a6e9743438fea87",
+  "evaluated_at": "2026-12-21 12:44 ET",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "1e1fbee8f28e803c0859a84b494e7a7283c622eda5bb95e04cbc089dfb14fd75"
  }
 }

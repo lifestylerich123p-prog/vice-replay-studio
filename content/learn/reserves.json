@@ -1918,15 +1918,15 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-20T11:59:52-05:00",
-   "episode_sha256": "40c3eff35aef88a6858a2a1028b595f2aadcaa352120b15660ace67ac1d765ae",
-   "episode_content_sha256": "8092ffde69b5419ece4734b04360a0ba1e6951856bab27c0891953cce753ed99",
+   "registered": "2026-12-21T12:47:13-05:00",
+   "episode_sha256": "8e32ad17075560e09b51e01b669ab7e52ed3239bdbc33a95e407ed6dc1b07837",
+   "episode_content_sha256": "b8e9385aca91f3ced553ef7a8a7f6221e5e63b0852f7b1382c4cf91a99338906",
    "claims": {
     "n": 6,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-20"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/640145",
@@ -1936,16 +1936,16 @@
     ]
    },
    "review": {
-    "factcheck_date": null,
-    "factcheck_note": null,
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 ES director: ES version of verified EN reserve; 20/20 quotes re-read (VICE, GTA Base, Shacknews, Game8), corroborated",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "main chat: check.jpg + sampled frames read Dec 20 (no people/weapons; caption overlap on the Guards-only card fixed)"
+    "frames_checked": "Dec 21: EN render unchanged (only short_es added); frames read by main Dec 20"
    },
    "assets": {
     "official_photos_referenced": [
@@ -1953,7 +1953,7 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
@@ -2881,6 +2881,61 @@
     "python -m studio.pronounce_check episodes/gta6-comprar-casas-es.json",
     "python -m studio.make_video episodes/gta6-comprar-casas-es.json --short --es",
     "python -m studio.reserve verify gta6-comprar-casas-es --lang es"
+   ]
+  },
+  "gta6-whistle-how:es": {
+   "slug": "gta6-whistle-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "backlog:whistle",
+   "registered": "2026-12-21T12:44:50-05:00",
+   "episode_sha256": "8e32ad17075560e09b51e01b669ab7e52ed3239bdbc33a95e407ed6dc1b07837",
+   "episode_content_sha256": "b8e9385aca91f3ced553ef7a8a7f6221e5e63b0852f7b1382c4cf91a99338906",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/640145",
+     "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6",
+     "https://www.shacknews.com/article/151643/how-to-whistle-gta6",
+     "https://www.vice.com/en/article/how-to-whistle-in-gta-6/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 ES director: ES version of verified EN reserve; 20/20 quotes re-read (VICE, GTA Base, Shacknews, Game8), corroborated",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+     ]
+    },
+    "frames_checked": "Dec 21 ES director: contact sheet read, all headlines/cards/subs in Spanish, no clipping"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-03.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+   },
+   "artifact": {
+    "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
+    "bytes": 11345186,
+    "sha256": "1e1fbee8f28e803c0859a84b494e7a7283c622eda5bb95e04cbc089dfb14fd75",
+    "duration_s": 34.77,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
+    "python -m studio.make_video episodes/gta6-whistle-how.json --short --es",
+    "python -m studio.reserve verify gta6-whistle-how --lang es"
    ]
   }
  }

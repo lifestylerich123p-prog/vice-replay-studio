@@ -43,7 +43,8 @@
   "https://game8.co/games/GTA-6/archives/640145"
  ],
  "languages": [
-  "en"
+  "en",
+  "es"
  ],
  "short": [
   {
@@ -72,7 +73,32 @@
     "src": "VICE · GTA Base · Shacknews · Game8"
    },
    "keep_media": true,
-   "answer": true
+   "answer": true,
+   "headline_es": "CÓMO SILBAR",
+   "text_es": "Silbar en GTA 6 hace que un guardia venga hacia ti. Fija el objetivo y presiona Triángulo.",
+   "chart_es": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "FIJA EL OBJETIVO"
+     ],
+     [
+      "2",
+      "PRESIONA TRIÁNGULO / Y"
+     ],
+     [
+      "→",
+      "EL GUARDIA VIENE HACIA TI"
+     ]
+    ],
+    "good": [
+     "PRESIONA TRIÁNGULO / Y"
+    ],
+    "bg": "photo:media/official/grassrivers-03.jpg",
+    "src": "VICE · GTA Base · Shacknews · Game8",
+    "locale": "es"
+   }
   },
   {
    "headline": "STEP 1",
@@ -89,7 +115,22 @@
     "seed": 911,
     "sub": "most guides say L2 / LT · Game8 says R2 / RT"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: fija el objetivo en un guardia. La mayoría de las fuentes dicen L2, o LT en Xbox.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PASO 1",
+     "FIJA EL OBJETIVO"
+    ],
+    "pink": [
+     "FIJA EL OBJETIVO"
+    ],
+    "seed": 911,
+    "sub": "según la mayoría L2 / LT · Game8 dice R2 / RT",
+    "locale": "es"
+   }
   },
   {
    "headline": "STEP 2",
@@ -106,7 +147,22 @@
     "seed": 912,
     "sub": "Y on Xbox · wait for the Whistle prompt"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: presiona Triángulo, o el botón Y, cuando aparezca la opción de silbar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PASO 2",
+     "PRESIONA TRIÁNGULO"
+    ],
+    "pink": [
+     "PRESIONA TRIÁNGULO"
+    ],
+    "seed": 912,
+    "sub": "Y en Xbox · espera la opción de silbar",
+    "locale": "es"
+   }
   },
   {
    "headline": "HOSTILE AREAS ONLY",
@@ -122,7 +178,21 @@
     ],
     "seed": 913
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "SOLO EN ZONAS HOSTILES",
+   "text_es": "Solo funciona con guardias en zonas hostiles, como escondites de pandillas. Los peatones solo tienen opciones como saludar o provocar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO GUARDIAS",
+     "ZONAS HOSTILES"
+    ],
+    "pink": [
+     "ZONAS HOSTILES"
+    ],
+    "seed": 913,
+    "locale": "es"
+   }
   },
   {
    "headline": "SLIP PAST",
@@ -138,7 +208,21 @@
     ],
     "seed": 914
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "PASA DE LARGO",
+   "text_es": "El guardia camina hasta donde silbaste, y así pasas de largo por su puesto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL GUARDIA VIENE",
+     "TÚ PASAS DE LARGO"
+    ],
+    "pink": [
+     "TÚ PASAS DE LARGO"
+    ],
+    "seed": 914,
+    "locale": "es"
+   }
   },
   {
    "headline": "YOUR TURN",
@@ -153,6 +237,20 @@
      "COMMENT YES"
     ],
     "bg": "vice"
+   },
+   "headline_es": "TU TURNO",
+   "text_es": "¿Lo lograste? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO LOGRASTE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "bg": "vice",
+    "locale": "es"
    }
   }
  ],
@@ -178,10 +276,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -194,10 +292,10 @@
      "publisher": "GTA Base",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a1e5b468139eb6e7"
+      "at": "2026-12-21",
+      "sha": "f3359eb54362e7c5"
      }
     },
     {
@@ -210,10 +308,10 @@
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cbf6590e558738e2"
+      "at": "2026-12-21",
+      "sha": "2d23cd47947e34e1"
      }
     },
     {
@@ -226,10 +324,10 @@
      "publisher": "Game8",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a0e3c35ae0b36f55"
+      "at": "2026-12-21",
+      "sha": "06964d140f4149e5"
      }
     }
    ],
@@ -256,10 +354,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -272,10 +370,10 @@
      "publisher": "GTA Base",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a1e5b468139eb6e7"
+      "at": "2026-12-21",
+      "sha": "f3359eb54362e7c5"
      }
     },
     {
@@ -288,10 +386,10 @@
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cbf6590e558738e2"
+      "at": "2026-12-21",
+      "sha": "2d23cd47947e34e1"
      }
     },
     {
@@ -304,10 +402,10 @@
      "publisher": "Game8",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a0e3c35ae0b36f55"
+      "at": "2026-12-21",
+      "sha": "06964d140f4149e5"
      }
     }
    ],
@@ -334,10 +432,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -350,10 +448,10 @@
      "publisher": "GTA Base",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a1e5b468139eb6e7"
+      "at": "2026-12-21",
+      "sha": "f3359eb54362e7c5"
      }
     },
     {
@@ -366,10 +464,10 @@
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cbf6590e558738e2"
+      "at": "2026-12-21",
+      "sha": "2d23cd47947e34e1"
      }
     },
     {
@@ -382,10 +480,10 @@
      "publisher": "Game8",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a0e3c35ae0b36f55"
+      "at": "2026-12-21",
+      "sha": "06964d140f4149e5"
      }
     }
    ],
@@ -412,10 +510,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -428,10 +526,10 @@
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cbf6590e558738e2"
+      "at": "2026-12-21",
+      "sha": "2d23cd47947e34e1"
      }
     }
    ],
@@ -458,10 +556,10 @@
      "publisher": "Shacknews",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cbf6590e558738e2"
+      "at": "2026-12-21",
+      "sha": "2d23cd47947e34e1"
      }
     },
     {
@@ -474,10 +572,10 @@
      "publisher": "Game8",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a0e3c35ae0b36f55"
+      "at": "2026-12-21",
+      "sha": "06964d140f4149e5"
      }
     },
     {
@@ -490,10 +588,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -506,10 +604,10 @@
      "publisher": "GTA Base",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a1e5b468139eb6e7"
+      "at": "2026-12-21",
+      "sha": "f3359eb54362e7c5"
      }
     }
    ],
@@ -536,10 +634,10 @@
      "publisher": "VICE",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b2848e62c323b257"
+      "at": "2026-12-21",
+      "sha": "6d2e6ca1ccaf9820"
      }
     },
     {
@@ -552,14 +650,30 @@
      "publisher": "Game8",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "a0e3c35ae0b36f55"
+      "at": "2026-12-21",
+      "sha": "06964d140f4149e5"
      }
     }
    ],
    "limitations": "Written guides only (Nov 24-Dec 11 pages, read Dec 20); not tested by us; no patch version or platform difference stated."
   }
- ]
+ ],
+ "short_es": {
+  "title": "Cómo silbar a los guardias en GTA 6 😗 #GTA6",
+  "title_options": [
+   "Cómo silbar a un guardia en GTA 6",
+   "Silbar en GTA 6: así atraes a un guardia"
+  ],
+  "description": "Cómo silbar en GTA 6: fija el objetivo en un guardia (L2 / LT según la mayoría de las fuentes; Game8 dice R2 / RT) y presiona Triángulo (Y en Xbox) cuando aparezca la opción de silbar. Solo funciona con guardias y enemigos hostiles en zonas hostiles, como escondites de pandillas; un peatón cualquiera solo tiene opciones como saludar o provocar. El guardia camina hasta donde silbaste, así que puedes pasar de largo por su puesto.\n\nFuentes: VICE, GTA Base, Shacknews, Game8 (leídas el 20 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games, Sony ni Take-Two.",
+  "tags": [
+   "silbar GTA 6",
+   "guardias GTA 6",
+   "cómo silbar GTA 6",
+   "sigilo GTA 6",
+   "GTA VI"
+  ]
+ },
+ "short_pinned_comment_es": "¿Ya atraíste a un guardia? Comenta ✅ — o 😭 👇"
 }
