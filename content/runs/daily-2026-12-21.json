@@ -7,17 +7,26 @@
    "step": "topic",
    "message": "Dec 21: topicscan + locintel daily + re-verify loc-b05/b07 (renders in progress)",
    "files": 9
+  },
+  {
+   "at": "2026-12-21T10:50:29.760890+00:00",
+   "step": "render",
+   "message": "Dec 21: rendered 12 Shorts for Dec 24-27 (8 EN + 4 ES episodes); QA checked",
+   "files": 4
   }
  ],
  "files": {
   "content/learn/location-registry.json": "265bebdf4310e15b5807455643a6cfe343b16727e38984a39379c5ca29611d82",
   "content/learn/locintel-changes.jsonl": "c44b23ed9a140440212aa21d71408263fc1a51e179af93510fd63d81cd086f86",
   "content/learn/locintel-state.json": "1dc517e039f916c5808c5fbad150798d3849ce8346b9ae0167163d1f448bb67a",
-  "content/learn/preflight-log.jsonl": "626b65faa993e56849763c742a5a9b9fa77368086b7d773accc3657384659edc",
+  "content/learn/preflight-log.jsonl": "327234d98190c039b9ec1fcb2c7d02a0152ac086519e77ec53aa1a67192e6cae",
   "content/learn/source-reads.jsonl": "a4249da56101e6f2e5bfe5dd68214352eff25e019797a372db7b4a2e7b7ed24d",
   "content/learn/topic-backlog.json": "01408a351edcf8d8c9b28757502aa642684fb79de6221064a8a66d00b5e37b7f",
   "content/research/2026-12-01/locations/loc-b05.json": "d89a8a9e75205079d6a51af0a24e127c581774a56e9b729a075a690ceb33a1aa",
   "content/research/2026-12-01/locations/loc-b07.json": "473814e4a65809282966ce4102354330ec3fb75ab9c617f13d8186dfa823ae60",
-  "content/research/videos-registry.json": "8bf7f012898fdda285fd4b8f3a3e325a70eefd0bd2df6428247c63adbda60360"
+  "content/research/videos-registry.json": "8bf7f012898fdda285fd4b8f3a3e325a70eefd0bd2df6428247c63adbda60360",
+  "content/learn/quota.json": "3c60a2805261835d9576fa4c8f0e006fdb4f8066b660238da8c3440bb5176328",
+  "content/runs/daily-2026-12-21-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "42bfd705a1ac7ea4d1ee665b5afa1347b5dd5138760eede2536ee274b4ddf485"
  }
 }
