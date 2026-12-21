@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 58,
- "updated": "2026-12-20",
- "sha": "27c01f3d3948",
+ "version": 59,
+ "updated": "2026-12-21",
+ "sha": "2d72e173a1f4",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1059,6 +1059,21 @@
     "content/learn/approved_queue.json",
     "rights/licensing-requests.json"
    ]
+  },
+  {
+   "id": "dec21-ops-directive",
+   "project": "vice-replay",
+   "since": "2026-12-21",
+   "source": "owner Dec 21 (main chat): 'VICE REPLAY — MONDAY, DECEMBER 21 IMMEDIATE OPERATIONS AND GROWTH DIRECTIVE'",
+   "scope": "Dec 21 onward until the owner changes it; keeps every gate, licensing, security, spending, affiliate and publishing rule",
+   "rule": "The main chat takes responsibility for English AND Spanish operations today: confirm EN 8:00 AM / 6:00 PM and ES 12:30 PM / 7:00 PM publications (public on YouTube); rebuild Spanish reserves immediately to at least 7 eligible; keep at least 7 English reserves and work toward 10; complete Christmas weekend coverage (Dec 26-27) in both languages; verify the Dec 26 rare-car long guide and its remaining factual checks; resume approved Instagram operations (4/day cap) and prepare TikTok files for manual posting; investigate the previous Claude usage outage and verify the recovery routines. Growth and monetization research continues with verified sources and original production; English and Spanish analytics kept separate. Copyright protections, affiliate disclosures, owner holds and publishing permissions unchanged; the Take-Two follow-up stays UNSENT pending owner approval. Resources: use available APIs, verified free credits and existing local/cloud resources and minimize regular Claude weekly usage; NO additional spending, purchases or automatic top-ups (so no paid Everygen generation: vice-replay-zero-spend still applies; Gemini/Codex only where already connected, none are in this environment). Operate independently within existing permissions; record verified results in docs/MASTER-TASKS.md and the private project records (Drive 'Creator HQ'). 'Do not stop at monitoring. Produce, verify, improve and execute.'",
+   "enforced_by": [
+    "studio/approvals.py",
+    "studio/reserve.py",
+    "studio/spend.py",
+    "content/learn/approved_queue.json",
+    "config/budgets.json"
+   ]
   }
  ],
  "changelog": [
@@ -1351,6 +1366,11 @@
    "version": 58,
    "date": "2026-12-20",
    "why": "dec20-ops-directive: owner Dec 20 directive (schedules to Jan 31, protections, reserves 7->10, Dec 22-26 coverage, route cards, deals review, Take-Two draft for review, outage resilience)"
+  },
+  {
+   "version": 59,
+   "date": "2026-12-21",
+   "why": "dec21-ops-directive: owner Dec 21 directive (both languages today, ES reserves 0->7, EN 7->10, Christmas weekend, long guide checks, IG/TikTok, outage review, no spending)"
   }
  ],
  "events": []
