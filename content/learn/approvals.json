@@ -9671,7 +9671,7 @@
   "slug": "gta6-fast-travel-skip",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-28 03:59 ET",
@@ -9738,25 +9738,52 @@
     "RENDERED",
     "BLOCKED",
     "no rendered video gta6-fast-travel-skip-short-es.mp4"
+   ],
+   [
+    "2026-12-21 03:48 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-21 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-22 12:30 PM ET"
    ]
   ],
   "publish": [
    "2026-12-22",
    "12:30 PM"
   ],
-  "title": null,
-  "video": null,
-  "duration": null,
+  "title": "Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6",
+  "video": "output/gta6-fast-travel-skip/gta6-fast-travel-skip-short-es.mp4",
+  "duration": 20.5,
   "spec_hash": "81b75ccb2061124d3cd823d78c4b16ed5b353d749ae24a8a74678054cf3a917d",
-  "evaluated_at": "2026-12-21 02:07 ET",
-  "blockers": [
-   "no rendered video gta6-fast-travel-skip-short-es.mp4"
-  ],
-  "reviews": [
-   "already 2 auto-published Shorts on 2026-12-22 (max 2)"
-  ],
+  "evaluated_at": "2026-12-21 03:48 ET",
+  "blockers": [],
+  "reviews": [],
   "advice": [],
-  "video_sha256": "3f19f070650e9a857237629d996bdcae71d5453dbfbba7d83ab70bdd569880cd"
+  "video_sha256": "aaa229b2c7dc137002f966bb177ca67989a206b7a142505f2526f0d1322fd851",
+  "video_id": "L8ifiNZt5Jc"
  },
  "gta6-ps5-pro-worth-it-buy:short:youtube-en": {
   "slug": "gta6-ps5-pro-worth-it-buy",
@@ -12275,7 +12302,7 @@
   "slug": "gta6-scuba-gear-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-02 14:00 ET",
@@ -12360,6 +12387,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-22 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -12370,14 +12427,15 @@
   "video": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short.mp4",
   "duration": 18.6,
   "spec_hash": "f5e5ad3a25b359f78aff3432bd1ff81b50ae2808e566d69b3ba79db711e5cd6f",
-  "evaluated_at": "2026-12-21 02:08 ET",
+  "evaluated_at": "2026-12-21 03:50 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "254aafcfce438946be1a5bdd5095bebbd5aa248d2c326616d312c3ff9edc51bd"
+  "video_sha256": "254aafcfce438946be1a5bdd5095bebbd5aa248d2c326616d312c3ff9edc51bd",
+  "video_id": "jFMmXKz9piE"
  },
  "gta6-focus-how-to-raise:short:youtube-en": {
   "slug": "gta6-focus-how-to-raise",
@@ -13942,7 +14000,7 @@
   "slug": "gta6-ps5-usb-make-room",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "BLOCKED",
   "history": [
    [
     "2026-12-07 22:23 ET",
@@ -14009,32 +14067,43 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "RENDERED",
+    "BLOCKED",
+    "no rendered video gta6-ps5-usb-make-room-short.mp4"
    ]
   ],
   "publish": [
-   "2026-12-22",
+   "2026-12-30",
    "6:00 PM"
   ],
-  "title": "How to move PS5 games to USB to make room for GTA 6",
-  "video": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",
-  "duration": 29.5,
+  "title": null,
+  "video": null,
+  "duration": null,
   "spec_hash": "cd68efc8b06f32bfc5e1287753fe6951e6ac8703b8dd9ae88745f78c040a8d48",
-  "evaluated_at": "2026-12-20 07:08 ET",
-  "blockers": [],
-  "reviews": [],
-  "advice": [
-   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
-   "title: 'How to move PS5 games to USB to make room for GTA 6' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  "evaluated_at": "2026-12-21 03:55 ET",
+  "blockers": [
+   "no rendered video gta6-ps5-usb-make-room-short.mp4"
   ],
+  "reviews": [
+   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+  ],
+  "advice": [],
   "video_sha256": "0898c25cf809b8c562327ab0ac4165d5fd5f9bd16ea14f94e6b9017d4e781c86"
  },
  "gta6-ps5-save-clip:short:youtube-en": {
   "slug": "gta6-ps5-save-clip",
   "item": "short",
   "platform": "youtube-en",
-  "state": "BLOCKED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 22:23 ET",
@@ -14095,23 +14164,112 @@
     "RENDERED",
     "BLOCKED",
     "no rendered video gta6-ps5-save-clip-short.mp4"
+   ],
+   [
+    "2026-12-21 03:51 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-21 03:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "already 2 auto-published Shorts on 2026-12-22 (max 2)"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:56 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:56 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-21 03:56 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-22 6:00 PM ET"
    ]
   ],
   "publish": [
    "2026-12-22",
    "6:00 PM"
   ],
-  "title": null,
-  "video": null,
-  "duration": null,
+  "title": "How to save a GTA 6 clip on PS5 after it happened 🎬",
+  "video": "output/gta6-ps5-save-clip/gta6-ps5-save-clip-short.mp4",
+  "duration": 20.9,
   "spec_hash": "08b36bd671e6ae151cd9013e04e854cdd7e9bfb4d618d45cdde173cb5f09e4e3",
-  "evaluated_at": "2026-12-21 02:07 ET",
-  "blockers": [
-   "no rendered video gta6-ps5-save-clip-short.mp4"
-  ],
+  "evaluated_at": "2026-12-21 03:56 ET",
+  "blockers": [],
   "reviews": [],
-  "advice": [],
-  "video_sha256": "4834265fcb18d62131fb9dda2088cae68db2dfbbd5e0d2cf66541a43e6d0b999"
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "title: 'How to save a GTA 6 clip on PS5 after it happened 🎬' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "hook: Short 'short' first sentence is 18 words; the best openers say the result in 3-10 words",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "4834265fcb18d62131fb9dda2088cae68db2dfbbd5e0d2cf66541a43e6d0b999",
+  "video_id": "S_R8CQMxDLw"
  },
  "gta6-ps5-backup-usb:short:youtube-en": {
   "slug": "gta6-ps5-backup-usb",
@@ -15686,7 +15844,7 @@
   "slug": "gta6-snap-gun-how-to",
   "item": "short",
   "platform": "youtube-es",
-  "state": "BLOCKED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-14 10:26 ET",
@@ -15735,23 +15893,55 @@
     "RENDERED",
     "BLOCKED",
     "no rendered video gta6-snap-gun-how-to-short-es.mp4"
+   ],
+   [
+    "2026-12-21 03:49 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-21 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-21 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-21 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-21 03:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-22 7:00 PM ET"
    ]
   ],
   "publish": [
    "2026-12-22",
    "7:00 PM"
   ],
-  "title": null,
-  "video": null,
-  "duration": null,
+  "title": "Cómo conseguir la Snap Gun en GTA 6 #GTA6",
+  "video": "output/gta6-snap-gun-how-to/gta6-snap-gun-how-to-short-es.mp4",
+  "duration": 19.8,
   "spec_hash": "3998636c5d61050eaaa66e64949cca6aa0323c81d3a78369ac657050ece6cb5b",
-  "evaluated_at": "2026-12-21 02:07 ET",
-  "blockers": [
-   "no rendered video gta6-snap-gun-how-to-short-es.mp4"
-  ],
+  "evaluated_at": "2026-12-21 03:49 ET",
+  "blockers": [],
   "reviews": [],
-  "advice": [],
-  "video_sha256": "677cae7c7145f37fb9b87929039fad31619eea8c9a4dd2d0c15c3a5007a57b76"
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "e7b2f4005d90548d7067f4f02d3970edc70de15963a9b3b1d23ca8115b0b1433",
+  "video_id": "Bg5xj3Lcfj0"
  },
  "gta6-focus-how-to-raise:short:youtube-es": {
   "slug": "gta6-focus-how-to-raise",

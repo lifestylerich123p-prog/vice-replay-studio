@@ -93,3 +93,7 @@
 {"at": "2026-12-20T21:59:28+00:00", "slug": "gta6-sell-watches", "pass": true, "blockers": []}
 {"at": "2026-12-20T22:02:27+00:00", "slug": "gta6-busted-what-you-lose", "pass": true, "blockers": []}
 {"at": "2026-12-20T22:02:28+00:00", "slug": "gta6-busted-what-you-lose", "pass": true, "blockers": []}
+{"at": "2026-12-21T08:50:11+00:00", "slug": "gta6-scuba-gear-where", "pass": true, "blockers": []}
+{"at": "2026-12-21T08:55:29+00:00", "slug": "gta6-ps5-save-clip", "pass": false, "blockers": ["QA: title: 'Cómo guardar un clip de GTA 6 en PS5 (Guía #1)' has '#' + a number, which YouTube turns into a hashtag; write 'No. 8' or reword"]}
+{"at": "2026-12-21T08:55:46+00:00", "slug": "gta6-ps5-save-clip", "pass": true, "blockers": []}
+{"at": "2026-12-21T08:56:12+00:00", "slug": "gta6-ps5-save-clip", "pass": true, "blockers": []}
