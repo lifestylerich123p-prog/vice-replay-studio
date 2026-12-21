@@ -344,3 +344,18 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     xboxplay.games, gamertweak.com, gta.wiki (environment card, Dec 21). Not yet re-checked: fishing, Sahara Arena,
     Vice City vs real Miami. Answers page now also requires zero gate blockers (sources.evaluate reads superseded
     claims too), so it can never be looser than the publishing gate.
+* **Dec 21 (main chat, owner "VICE REPLAY — MONDAY, DECEMBER 21 IMMEDIATE OPERATIONS AND GROWTH DIRECTIVE", decision dec21-ops-directive)**, verified results:
+  - Publications: EN 8 AM 4-secrets (ntwA5pjSZwg) and ES 12:30 PM portal-necesita (XUMQmczQixE) verified public;
+    EN 6 PM gift-digital (OUEzOTD0zSI) and ES 7 PM regalar (EAfZC3IUkDY) scheduled, worker wake-ups verify them.
+  - Spanish reserves 0 -> 7 eligible (`reserve list`; + whistle-how ES from the worker): 10 ES renders frame-checked;
+    titles made natural search phrases with one hashtag; Piper problems fixed in the text (caza/casa homophone,
+    "1:30", "St. Lucia", line-initial "GTA seis tiene", "Comenta sí, porque"). 5 of them (black-bear, primera-persona,
+    comprar-casas, 3-lugares, vintage-stanier) cite quotes on bot-protected hosts (VGC, Kotaku) that `reserve place`
+    can't re-find: they need a readable second source before placement (the rule was not loosened).
+  - ES Dec 26-27 covered (all NEEDS_REVIEW until the 2:04 AM re-check): Dec 26 12:30 ghost-ship, 7 PM mod-shops;
+    Dec 27 12:30 early-helicopter, 7 PM military-base-jets. ES Map Spot numbers are set by the upload run.
+  - EN reserves 8 (target 10 not reached: no spare verified EN episode; research leads drift-how, go-to-jail, the
+    scout's "why can't I ..." family). Recovery routines all enabled (list_triggers); the Dec 24 7:20 AM rare-car
+    long-guide upload task re-checks facts before the Dec 26 7 AM slot.
+  - 1:05 PM report: scout report Dec 20 saved privately in Drive and read back; 5 competitor channels added;
+    TikTok Dec 22 files prepared (tiktok-files 4561755, not posted); Instagram 2 Reels today, 3 queued.

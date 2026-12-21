@@ -1198,7 +1198,8 @@
     "72 h"
    ],
    "video_read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ],
    "video_readouts": {
     "24 h": {
@@ -1231,6 +1232,55 @@
       "EhUFepOB3EA": {
        "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
        "short_views": 1,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "ChmiOLulOvo": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "6j7fonCRcvc": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "8oPQBaq1BQQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 96,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "72 h": {
+     "window": "2026-12-15..2026-12-18 PT",
+     "long": {
+      "views": 3,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 3,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "ICl4UfUd3eg": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3ZnShxwD4vQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "EhUFepOB3EA": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 7,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       },
       "ChmiOLulOvo": {
