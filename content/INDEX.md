@@ -25,10 +25,9 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
-| ? | gta6-busted-what-you-lose | Short | GTA 6 busted: what you lose | - |
 | 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
+| 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | - |
 | 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open any store safe | - |
 | 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
@@ -40,14 +39,15 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
 | 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | - |
 | 2026-12-20 | gta6-golf-where | Short | GTA 6 golf courses: where to play | - |
+| 2026-12-20 | gta6-busted-what-you-lose | Short | GTA 6 busted: what you lose | - |
 | 2026-12-20 | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
 | 2026-12-12 | external-game-awards-goty-justice | receipt only | GTA 6 Wins Game of the Year, Then Justice Drops the Score | short: XSN-LAzeXkQ |
 | 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
-| 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0 |
+| 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0, es short: Bg5xj3Lcfj0 |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | es short: W-UrZVaDJeg |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | - |
-| 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | - |
+| 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
@@ -58,7 +58,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | es short: WlCkBs74y9g |
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
-| 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | - |
+| 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | short: jFMmXKz9piE |
 | 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | es short: zapDsfFlt4s |
 | 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | es short: EAfZC3IUkDY |
 | 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |
@@ -91,7 +91,7 @@ Read this first instead of searching the repo.
 | 2026-11-27 | gta6-map-spanish-words | Short | GTA 6 map: 3 hidden Spanish words | - |
 | 2026-11-27 | gta6-map-size-scale | Short | GTA 6 map size: how big Leonida really is | short: AraCKANiXk0, es short: _4eMhXE17qU |
 | 2026-11-27 | gta6-hunting-where | Short | GTA 6: Where to Start Hunting (Bret, Mount Kalaga) | short: VNb02-qFeWU, es short: WbnvYPEgOyM |
-| 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | short: SvfJV_165WU |
+| 2026-11-27 | gta6-fast-travel-skip | Short | GTA 6: How to Fast Travel (the $100 Skip) | short: SvfJV_165WU, es short: L8ifiNZt5Jc |
 | 2026-11-27 | gta6-3-lugares-secretos-es | Short | GTA 6: 3 lugares secretos que quizás no viste | - |
 | 2026-11-26 | gta6-white-fox-where | Short | GTA 6 Legendary Animals: Where to Find the White Fox | es short: OGRl6McD_WY |
 | 2026-11-26 | gta6-vice-city-real-miami | Short | GTA 6's Vice City vs Real Miami: 5 Places | es short: 2W1-Kq9EaXc |
