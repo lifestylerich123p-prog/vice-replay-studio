@@ -5345,7 +5345,7 @@
   "slug": "gta6-4-secrets",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-27 04:02 ET",
@@ -5412,6 +5412,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-21 8:00 AM ET"
+   ],
+   [
+    "2026-12-21 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -5429,7 +5435,8 @@
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "5f376c9bab67339e28b9726cfe2d276a7b5d6eed28ee0e67c89aff511d72f1a9",
-  "video_id": "ntwA5pjSZwg"
+  "video_id": "ntwA5pjSZwg",
+  "published_verified": "2026-12-21 08:10 ET"
  },
  "gta6-mod-shops:short:youtube-en": {
   "slug": "gta6-mod-shops",
