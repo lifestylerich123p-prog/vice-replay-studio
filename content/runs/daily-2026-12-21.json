@@ -1,0 +1,23 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-21",
+ "checkpoints": [
+  {
+   "at": "2026-12-21T10:15:08.806115+00:00",
+   "step": "topic",
+   "message": "Dec 21: topicscan + locintel daily + re-verify loc-b05/b07 (renders in progress)",
+   "files": 9
+  }
+ ],
+ "files": {
+  "content/learn/location-registry.json": "265bebdf4310e15b5807455643a6cfe343b16727e38984a39379c5ca29611d82",
+  "content/learn/locintel-changes.jsonl": "c44b23ed9a140440212aa21d71408263fc1a51e179af93510fd63d81cd086f86",
+  "content/learn/locintel-state.json": "1dc517e039f916c5808c5fbad150798d3849ce8346b9ae0167163d1f448bb67a",
+  "content/learn/preflight-log.jsonl": "626b65faa993e56849763c742a5a9b9fa77368086b7d773accc3657384659edc",
+  "content/learn/source-reads.jsonl": "a4249da56101e6f2e5bfe5dd68214352eff25e019797a372db7b4a2e7b7ed24d",
+  "content/learn/topic-backlog.json": "01408a351edcf8d8c9b28757502aa642684fb79de6221064a8a66d00b5e37b7f",
+  "content/research/2026-12-01/locations/loc-b05.json": "d89a8a9e75205079d6a51af0a24e127c581774a56e9b729a075a690ceb33a1aa",
+  "content/research/2026-12-01/locations/loc-b07.json": "473814e4a65809282966ce4102354330ec3fb75ab9c617f13d8186dfa823ae60",
+  "content/research/videos-registry.json": "8bf7f012898fdda285fd4b8f3a3e325a70eefd0bd2df6428247c63adbda60360"
+ }
+}
