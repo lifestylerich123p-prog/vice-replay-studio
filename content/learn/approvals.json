@@ -13253,7 +13253,7 @@
   "slug": "gta6-gift-digital-playstation",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-02 14:47 ET",
@@ -13302,6 +13302,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-21 6:00 PM ET"
+   ],
+   [
+    "2026-12-21 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -13320,7 +13326,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "f2309178d1e563ff01ca8b4208dfc648c8a3d19f25fe11a4909b158df6b78d61",
-  "video_id": "OUEzOTD0zSI"
+  "video_id": "OUEzOTD0zSI",
+  "published_verified": "2026-12-21 18:10 ET"
  },
  "gta6-regalar-digital-playstation-es:short:youtube-es": {
   "slug": "gta6-regalar-digital-playstation-es",
