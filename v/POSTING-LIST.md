@@ -1,22 +1,13 @@
-# TikTok posting list, Thu Dec 17 - Mon Dec 21 (owner posts by hand)
+# TikTok posting list, Sun Dec 20 - Tue Dec 22 (owner posts by hand)
 
-Updated by the main chat on Sun Dec 20 after the Claude usage outage (Dec 17-19).
-Post each file only AFTER its YouTube Short is public at the time below (ET). If that Short was held or replaced
-(not public on YouTube), skip the file. Files are prepared, not posted.
+Updated by the main chat on Mon Dec 21 (1:05 PM report). Post each file only AFTER its YouTube Short is public at the
+time below (ET). If that Short was held or replaced (not public on YouTube), skip the file. Files are prepared, not posted.
 
-**Sat Dec 19: nothing to post.** The four Dec 19 Shorts were never uploaded (usage outage); they moved to Mon Dec 21
-after a fresh fact re-check, and their files below are today's exact renders. Wed Dec 16 files were removed (older than 3 days).
+Dec 17-18 files were removed (older than 3 days). The Dec 22 files are fresh renders of the uploaded scripts; their
+lengths match the scheduled YouTube uploads (19 / 21 / 21 / 20 s).
 
 | Day | Time (ET) | Lang | File (v/) | Caption |
 |---|---|---|---|---|
-| Thu Dec 17 | 8:00 AM | EN | gta6-map-quiz-places-short.mp4 | GTA 6 map quiz: name these 3 places 🗺️ #GTA6 #gtavi #gta6tips |
-| Thu Dec 17 | 12:30 PM | ES | gta6-map-easter-eggs-filter-short-es.mp4 | Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6 #GTAEnEspañol #gtavi |
-| Thu Dec 17 | 6:00 PM | EN | gta6-portal-needs-ps5-short.mp4 | Gifting a PlayStation Portal? It needs a PS5 #GTA6 #gtavi #gta6tips |
-| Thu Dec 17 | 7:00 PM | ES | gta6-switch-characters-how-short-es.mp4 | Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6 #GTAEnEspañol #gtavi |
-| Fri Dec 18 | 8:00 AM | EN | gta6-snap-gun-how-to-short.mp4 | How to get the Snap Gun in GTA 6 #GTA6 #gtavi #gta6tips |
-| Fri Dec 18 | 12:30 PM | ES | gta6-carro-paul-walker-es-short-es.mp4 | ¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6 #GTAEnEspañol #gtavi |
-| Fri Dec 18 | 6:00 PM | EN | gta6-switch-characters-how-short.mp4 | GTA 6: you can't switch characters until Chapter 2 🔄 #GTA6 #gtavi #gta6tips |
-| Fri Dec 18 | 7:00 PM | ES | gta6-xbox-almacenamiento-es-short-es.mp4 | ¿Vas a regalar almacenamiento para Xbox? #GTA6 #GTAEnEspañol #gtavi |
 | Sun Dec 20 | 8:00 AM | EN | gta6-early-helicopter-short.mp4 | Where to Find a Helicopter Early in GTA 6 #GTA6 #gtavi #gta6tips |
 | Sun Dec 20 | 12:30 PM | ES | gta6-ps5-ssd-install-short-es.mp4 | Cómo instalar un SSD en PS5 para GTA 6 🔧 #GTA6 #GTAEnEspañol #gtavi |
 | Sun Dec 20 | 6:00 PM | EN | gta6-ps5-ssd-install-short.mp4 | How to install an SSD in PS5 for GTA 6 🔧 #GTA6 #gtavi #gta6tips |
@@ -25,3 +16,7 @@ after a fresh fact re-check, and their files below are today's exact renders. We
 | Mon Dec 21 | 12:30 PM | ES | gta6-portal-necesita-ps5-es-short-es.mp4 | Antes de regalar un PlayStation Portal: necesita una PS5 #GTA6 #GTAEnEspañol #gtavi |
 | Mon Dec 21 | 6:00 PM | EN | gta6-gift-digital-playstation-short.mp4 | How to gift GTA 6 digitally on PlayStation #GTA6 #gtavi #gta6tips |
 | Mon Dec 21 | 7:00 PM | ES | gta6-regalar-digital-playstation-es-short-es.mp4 | Cómo regalar GTA 6 en digital en PlayStation #GTA6 #GTAEnEspañol #gtavi |
+| Tue Dec 22 | 8:00 AM | EN | gta6-scuba-gear-where-short.mp4 | GTA 6 scuba gear: where to get it #GTA6 #gtavi #gta6tips |
+| Tue Dec 22 | 12:30 PM | ES | gta6-fast-travel-skip-short-es.mp4 | Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6 #GTAEnEspañol #gtavi |
+| Tue Dec 22 | 6:00 PM | EN | gta6-ps5-save-clip-short.mp4 | How to save a GTA 6 clip on PS5 after it happened 🎬 #GTA6 #gtavi #gta6tips |
+| Tue Dec 22 | 7:00 PM | ES | gta6-snap-gun-how-to-short-es.mp4 | Cómo conseguir la Snap Gun en GTA 6 #GTA6 #GTAEnEspañol #gtavi |
