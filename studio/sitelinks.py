@@ -37,7 +37,7 @@ OLD_BEACON_RE = r"(?:<!-- Cloudflare Web Analytics -->)?<script type='module' sr
 # Nov 29 (owner: measure feature use, privacy-preserving): blank counted pages the map and tracker load in a hidden
 # frame (site/assets/vr-map.js / vr-progress.js vrEvent). Fixed names only; the page carries nothing else.
 EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export", "import", "route", "gift",  # gift: finder used (Dec 2)
-          "install", "standalone", "answer",  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session)
+          "install", "standalone", "answer", "ask",  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session); ask (Dec 21): the answers page search was used (once a page view)
           "aff", "affrz")  # Dec 8 (owner, Amazon monetization recovery): an Amazon (aff) / Razer (affrz) affiliate link was clicked on our page, once per page view; the link itself stays a direct merchant link (AFF_COUNT_JS)
 # Dec 8 (owner, "AMAZON ASSOCIATES — MONETIZATION RECOVERY": measure the funnel up to the affiliate click): pages that
 # carry affiliate links count THAT an affiliate link was clicked, by merchant, at most once per page view per merchant,

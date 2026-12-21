@@ -1604,7 +1604,7 @@ GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 # Spanish hub (all guides by topic, pairs with /guides/); /es/ is the Spanish home: search, map, tracker and the guides
 # Spanish searchers ask for most (es-demand-and-guides.md), linking to the hub. No duplicate full listing on both.
 page("es/guias/", "Todas las guías de GTA 6 en español · Vice Replay", "Todas las guías de GTA 6 en español por tema: mapa y lugares, consejos, trucos, dinero, carros, ropa, consolas y noticias. Con fuentes y sin spoilers.",
-     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
+     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad. <a href="/es/respuestas/">Respuestas rápidas</a>: lo que mostraron nuestros Shorts, por escrito y con fuentes.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + (_mapv2.category_links(_map_v2_categories(), "es") if MAP_V2 else "") + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
 ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta-6", "como-ganar-dinero-gta-6", "carros-robados-gta-6",
               "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6",   # order = Spanish demand ranking, Nov 30
@@ -1619,7 +1619,8 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
      + vs_box("es")
      + '<div class="box"><h3>Empieza aquí</h3><ul class="list" style="margin:0"><li><a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a>: los lugares marcados en el mapa oficial de Rockstar, con filtros y búsqueda.</li>'
        '<li><a href="/es/progreso/">Tu progreso</a>: marca lo que ya encontraste; se guarda en tu navegador, sin cuenta, con copia de seguridad.</li>'
-       '<li><a href="/es/guias/mapa-gta-6/?layer=shops">Tiendas en el mapa</a>: ropa, zapatos, máscaras, tatuajes y salón.</li></ul></div>'
+       '<li><a href="/es/guias/mapa-gta-6/?layer=shops">Tiendas en el mapa</a>: ropa, zapatos, máscaras, tatuajes y salón.</li>'
+       '<li><a href="/es/respuestas/">Respuestas rápidas</a>: dónde está, cómo se hace y qué consola, con fuentes.</li></ul></div>'
      + f'<h2 class="cat">Lo más buscado</h2><div class="cards">{_es_pop}</div>'
      + f'<p><a href="/es/guias/">Ver todas las guías en español ({len(GUIDES_ES)}) →</a></p>' + VS_CSS + VS_JS, lang="es")
 
@@ -1677,7 +1678,7 @@ card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{_mapv2.category_links(_map_v2_categories(), "en") if MAP_V2 else ""}{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/answers/">Quick answers</a>: what our Shorts showed, written out with sources. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{_mapv2.category_links(_map_v2_categories(), "en") if MAP_V2 else ""}{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
 
 # links page
 latest = GUIDES[0]
@@ -2035,6 +2036,100 @@ def progress_page(lang="en"):
 
 progress_page("en")
 progress_page("es")
+
+# Dec 21 (owner: "build new apps, systems or anything that could help"; companion-app-dec6 priority 6): quick answers
+# built only from our own verified, PUBLIC Shorts (studio/answers.py decides what qualifies and the tests check it).
+# Every answer is in the HTML (works without JavaScript); /js/answers.js only filters what is already on the page.
+ASK_PAGES = {"en": "answers/", "es": "es/respuestas/"}
+ALT.update({"answers/": "es/respuestas/", "es/respuestas/": "answers/"})
+ANSWERS_T = {
+    "en": {"title": "GTA 6 Answers: Quick, Source-Checked Answers",
+           "desc": "Quick answers to common GTA 6 questions: where to find things, how to do them and console setup. Each one "
+                   "comes from our Shorts and was checked against its sources, with the date.",
+           "h1": "GTA 6 answers",
+           "intro": "Quick answers to the GTA 6 questions people ask most. Each one comes from one of our Shorts, and every fact "
+                    "in it was checked against 2+ independent sources (or an official one) before it went out.",
+           "note": "Guides can be wrong and patches change things, so each answer shows when we last checked its sources. "
+                   "Missing a question? Ask it in the comments of any of our Shorts.",
+           "label": "Search the answers", "ph": "e.g. sell cars, snap gun, SSD", "found": "{n} answers", "one": "1 answer",
+           "none": "No answer for that yet. Try fewer words, or search the map.", "src": "Sources", "checked": "checked",
+           "watch": "Watch the Short", "map": "On the map", "all": "{n} answers, newest first in each topic."},
+    "es": {"title": "Respuestas de GTA 6: rápidas y con fuentes",
+           "desc": "Respuestas rápidas a lo que más se pregunta de GTA 6: dónde encontrar cosas, cómo hacerlas y ajustes de "
+                   "consola. Cada una sale de nuestros Shorts y la revisamos con sus fuentes, con fecha.",
+           "h1": "Respuestas de GTA 6",
+           "intro": "Respuestas rápidas a lo que más se pregunta de GTA 6. Cada una sale de uno de nuestros Shorts, y cada dato "
+                    "se revisó con 2 o más fuentes independientes (o una oficial) antes de publicarlo.",
+           "note": "Las guías pueden equivocarse y los parches cambian cosas: cada respuesta dice cuándo revisamos sus fuentes "
+                   "por última vez. ¿Te falta una pregunta? Déjala en los comentarios de cualquiera de nuestros Shorts.",
+           "label": "Busca en las respuestas", "ph": "ej.: vender carros, Snap Gun, SSD", "found": "{n} respuestas",
+           "one": "1 respuesta", "none": "Todavía no hay respuesta para eso. Prueba con menos palabras o busca en el mapa.",
+           "src": "Fuentes", "checked": "revisado el", "watch": "Ver el Short", "map": "En el mapa",
+           "all": "{n} respuestas; las más nuevas primero en cada tema."}}
+_MES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def _answer_date(d, lang):
+    y, m, day = (int(x) for x in d[:10].split("-"))
+    return f"{day} {_MES[m - 1]} {y}" if lang == "es" else f"{['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1]} {day}, {y}"
+
+
+def answers_html(entries, lang):
+    from studio import answers as A
+    T, es = ANSWERS_T[lang], lang == "es"
+    mine = [e for e in entries if e["lang"] == lang]
+    secs = []
+    for tid, en_l, es_l, _ in A.TOPICS:
+        cards = []
+        for e in [x for x in mine if x["topic"] == tid]:
+            srcs = ", ".join(f'<a href="{html.escape(s["url"])}" target="_blank" rel="noopener nofollow">{html.escape(s["name"])}</a>'
+                             for s in e["sources"])
+            links = (f'<a href="https://www.youtube.com/shorts/{e["video"]}" target="_blank" rel="noopener">{T["watch"]}</a>'
+                     + (f' · <a href="{e["map"]}">{T["map"]}</a>' if e["map"] else ""))
+            cards.append(f'<article class="vra" id="{e["slug"]}" data-a="{e["slug"]}"><h3>{html.escape(e["q"])}</h3>'
+                         f'<p>{html.escape(" ".join(e["lines"]))}</p>'
+                         f'<p class="vrameta">{T["src"]}: {srcs} · {T["checked"]} {_answer_date(e["checked"], lang)}<br>{links}</p></article>')
+        if cards:
+            secs.append(f'<section data-topic="{tid}"><h2>{es_l if es else en_l}</h2>{"".join(cards)}</section>')
+    tjson = html.escape(json.dumps({"found": T["found"], "one": T["one"], "none": T["none"]}, ensure_ascii=False))
+    style = ('<style>#vr-ask .vra{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;'
+             'background:var(--panel)}#vr-ask .vra h3{margin:0 0 6px}#vr-ask .vra p{margin:0 0 6px}'
+             '#vr-ask .vrameta{font-size:14px;opacity:.85}#vr-ask .vrameta a{display:inline-block;min-height:24px}'
+             '#vr-ask-q{width:100%;min-height:48px;font-size:16px;padding:10px 12px;border-radius:12px;'
+             'border:1px solid var(--line);background:var(--panel);color:inherit;box-sizing:border-box}'
+             '#vr-ask [hidden]{display:none!important}#vr-ask:not(.js) #vr-ask-form{display:none}</style>')
+    return (style + f'<div id="vr-ask" data-t="{tjson}"><h1>{T["h1"]}</h1><p class="lede">{T["intro"]}</p>'
+            + f'<form id="vr-ask-form" role="search" onsubmit="return false"><label for="vr-ask-q"><b>{T["label"]}</b></label>'
+            + f'<input id="vr-ask-q" type="search" placeholder="{html.escape(T["ph"])}" autocomplete="off" enterkeyhint="search"></form>'
+            + f'<p id="vr-ask-count" role="status" aria-live="polite">{T["all"].replace("{n}", str(len(mine)))}</p>'
+            + "".join(secs) + f'<p class="fine">{T["note"]}</p></div><script src="/js/answers.js" defer></script>')
+
+
+def answers_pages():
+    """Both answer pages; returns the newest check date (sitemap lastmod) or None when nothing qualifies."""
+    import shutil
+    from studio import answers as A
+    global ASK_ENTRIES
+    entries, _ = A.build()
+    ASK_ENTRIES = entries
+    probs = A.problems(entries)
+    if probs:
+        raise SystemExit("answers page problems: " + "; ".join(probs))
+    if not entries:
+        return None
+    os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
+    shutil.copy(os.path.join(STUDIO, "site", "assets", "answers.js"), os.path.join(SITE, "js", "answers.js"))
+    for lang, path in ASK_PAGES.items():
+        T, mine = ANSWERS_T[lang], [e for e in entries if e["lang"] == lang]
+        faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": e["q"], "acceptedAnswer": {"@type": "Answer", "text": " ".join(e["lines"])}}
+            for e in mine]}
+        page(path, T["title"], T["desc"], answers_html(entries, lang), jsonld=[faq], lang=lang)
+    return max(e["checked"] for e in entries)
+
+
+ASK_ENTRIES = []
+ANSWERS_LASTMOD = answers_pages()
 MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR_MAP_V2=1)
 
 # Dec 6 audit #6: fallback dates = each page's last real content change in the site history (git log of its text); a
@@ -2042,6 +2137,8 @@ MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR
 urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-12-02"), ("links/", "2026-12-02"), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-12-02"), ("about/", "2026-11-30"), ("es/acerca/", "2026-11-30"), ("progress/", "2026-11-30"), ("es/progreso/", "2026-11-30")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=1 build
     urls += [(p, _REG.get("built") or _newest) for p in MAP_CAT_PAGES]
+if ANSWERS_LASTMOD:  # Dec 21: the answer pages, dated by their newest source check
+    urls += [("answers/", ANSWERS_LASTMOD), ("es/respuestas/", ANSWERS_LASTMOD)]
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
@@ -2316,6 +2413,10 @@ def write_search_index():
             for q, a in faq:
                 if not any(c in (q + " " + a).lower() for c in cut):
                     items.append(["answer", title, q, f"/{path}#faq", a, nice_date(upd, lang)])
+        for e in ASK_ENTRIES:  # Dec 21: quick answers from our verified public Shorts (studio/answers.py)
+            if e["lang"] == lang:
+                items.append(["answer", "Respuestas rápidas" if lang == "es" else "Quick answers", e["q"],
+                              f"/{ASK_PAGES[lang]}#{e['slug']}", " ".join(e["lines"]), nice_date(e["checked"], lang)])
         map_url = "/guides/gta-6-map-leonida-places/" if lang == "en" else "/es/guias/mapa-gta-6/"
         for p in src["pins"]:
             al = p.get("aliases") or []

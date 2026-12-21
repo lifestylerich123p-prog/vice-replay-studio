@@ -55,12 +55,14 @@ class SearchIndex(unittest.TestCase):
             self.assertGreater(len(answers), 20, lang)
             pages = {}
             for kind, title, q, url, a, upd in answers:
-                self.assertTrue(url.endswith("#faq"), url)
+                # Dec 21: or one card of the Ask Vice Replay page (studio/answers.py: public Shorts, confirmed claims)
+                ask = url.split("#")[0] in ("/answers/", "/es/respuestas/")
+                self.assertTrue(url.endswith("#faq") or ask, url)
                 self.assertTrue(upd, url)
                 self.assertFalse([c for c in cut if c in (q + " " + a).lower()], url)
                 path = url.split("#")[0].strip("/")
                 doc = pages.get(path) or pages.setdefault(path, (SITE / path / "index.html").read_text())
-                self.assertIn('<h2 id="faq">', doc, url)
+                self.assertIn(f'id="{url.split("#")[1]}"' if ask else '<h2 id="faq">', doc, url)
                 self.assertNotIn('class="note update"', doc, url)
                 faq = {}
                 for block in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', doc):
