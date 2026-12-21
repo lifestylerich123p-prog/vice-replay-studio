@@ -17,7 +17,7 @@
   "Lost your scuba gear in GTA 6? Here's where #GTA6 #Shorts",
   "GTA 6 scuba gear location after Chapter 1 #GTA6 #Shorts"
  ],
- "short_description": "Where to get scuba gear in GTA 6 after Chapter 1: according to guides, go back to Kenton's Island Dreams dive shop in Key Lento; after the Island Dreams mission you can use his boat any time and the gear is on board. The game takes the gear off on land, so suit up on the boat. No story spoilers.\n\nSources: GamesRadar+, Game8, PowerPyx.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to get scuba gear in GTA 6 after Chapter 1: according to guides, go back to Kenton's Island Dreams dive shop in Key Lento; after the Island Dreams mission you can use his boat any time and the gear is on board. Interact with the scuba gear on the back of the boat to put it on. No story spoilers.\n\nSources: GamesRadar+, Game8, PowerPyx.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Got your scuba gear back? Reply ✅ — or 😭 👇",
  "tags": [
   "GTA 6 scuba gear",
@@ -92,19 +92,19 @@
    }
   },
   {
-   "headline": "SUIT UP ON THE BOAT",
-   "text": "The game takes the gear off when you're back on land, so suit up on the boat.",
+   "headline": "GEAR ON THE BOAT",
+   "text": "Interact with the yellow scuba gear on the back of the boat to put it on.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "SUIT UP",
-     "ON THE BOAT"
+     "GEAR IS ON",
+     "THE BOAT"
     ],
     "pink": [
-     "ON THE BOAT"
+     "THE BOAT"
     ],
-    "sub": "it comes off on land",
+    "sub": "interact to put it on",
     "seed": 524
    }
   },
@@ -148,11 +148,11 @@
      "quote": "Starting Location: Mariana County > Key Lento Chapter: 1 Quest Giver: Kenton Rees",
      "publisher": "PowerPyx (independent)",
      "copies": null,
-     "accessed": "2026-12-03",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "e9c76701fe41c06e"
+      "at": "2026-12-21",
+      "sha": "ea6a3900c27ead7a"
      }
     },
     {
@@ -164,11 +164,11 @@
      "quote": "You can also visit Kenton's dive shop in the eastern part of Key Lento to get scuba gear from his boat",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-03",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "5f1a062612775049"
+      "at": "2026-12-21",
+      "sha": "aa044d886f30972d"
      }
     }
    ]
@@ -194,44 +194,38 @@
      "quote": "Kenton's dive shop and Treasure Hunting are unlocked after completing the mission Island Dreams early in Chapter 1",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-03",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "5f1a062612775049"
+      "at": "2026-12-21",
+      "sha": "aa044d886f30972d"
      }
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like",
      "quote": "After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like",
      "publisher": "VGC (independent)",
      "copies": null,
      "accessed": "2026-12-03",
      "support": "explicit",
-     "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "462d189a27d2285a"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Kenton tells Jason that he can use his boat, and scuba gear",
      "quote": "Kenton tells Jason that he can use his boat, and scuba gear",
      "publisher": "VGC (independent)",
      "copies": null,
      "accessed": "2026-12-03",
      "support": "explicit",
-     "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "462d189a27d2285a"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
@@ -242,56 +236,11 @@
      "quote": "interact with the yellow scuba gear on the back of the boat",
      "publisher": "PowerPyx (independent)",
      "copies": null,
-     "accessed": "2026-12-03",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "e9c76701fe41c06e"
-     }
-    }
-   ]
-  },
-  {
-   "claim": "The scuba gear unequips itself when you're back on land",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "takes the gear off",
-    "back on land"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
-     "type": "guide",
-     "published": "2026-11-18",
-     "checked": "direct",
-     "supports": "If you return to land for too long, it will automatically unequip itself, as will metal detector and bolt gun",
-     "quote": "If you return to land for too long, it will automatically unequip itself, as will metal detector and bolt gun",
-     "publisher": "VGC (independent)",
-     "copies": null,
-     "accessed": "2026-12-03",
-     "support": "explicit",
-     "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "462d189a27d2285a"
-     }
-    },
-    {
-     "url": "https://game8.co/games/GTA-6/archives/639496",
-     "type": "guide",
-     "published": "2026-11-23",
-     "checked": "direct",
-     "supports": "You can unequip it using the inventory wheel or simply move away from the water , and your character will automatically change into swimwear",
-     "quote": "You can unequip it using the inventory wheel or simply move away from the water , and your character will automatically change into swimwear",
-     "publisher": "Game8 (Game8 Inc.)",
-     "copies": null,
-     "accessed": "2026-12-03",
-     "support": "explicit",
-     "quote_verified": {
-      "at": "2026-12-03",
-      "sha": "5f1a062612775049"
+      "at": "2026-12-21",
+      "sha": "ea6a3900c27ead7a"
      }
     }
    ]

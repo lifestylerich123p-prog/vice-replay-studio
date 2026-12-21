@@ -142,7 +142,7 @@
   "mobalytics.gg": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-01",
+   "tested": "2026-12-21",
    "server": null
   },
   "www.gfinityesports.com": {
@@ -962,6 +962,18 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-20",
+   "server": null
+  },
+  "www.gamebrief.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-21",
+   "server": null
+  },
+  "nerdschalk.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-21",
    "server": null
   }
  },

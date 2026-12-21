@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-20 08:30 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-21 02:09 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -19,9 +19,9 @@ and quality gates live only in these files and code gates, never in conversation
 - emergency stop: off
 - EN auto-publish: on, max 2/day
 - ES auto-publish: on, max 2/day
-- next slots: 12-21 08:00 EN gta6-4-secrets [SCHEDULED]; 12-21 12:30 ES gta6-portal-necesita-ps5-es [SCHEDULED]; 12-21 18:00 EN gta6-gift-digital-playstation [SCHEDULED]; 12-21 19:00 ES gta6-regalar-digital-playstation-es [SCHEDULED]; 12-22 08:00 EN gta6-scuba-gear-where [NEEDS_REVIEW]; 12-22 12:30 ES gta6-fast-travel-skip [NEEDS_REVIEW]
-- reserves: EN 8 / ES 0 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: ES needs 7 [full check Dec 20 20:27 ET]
-- weekly targets: week of Dec 14 17 set; last week 8 HIT, 5 MISS, 2 NO BASELINE, 4 PENDING
+- next slots: 12-21 08:00 EN gta6-4-secrets [SCHEDULED]; 12-21 12:30 ES gta6-portal-necesita-ps5-es [SCHEDULED]; 12-21 18:00 EN gta6-gift-digital-playstation [SCHEDULED]; 12-21 19:00 ES gta6-regalar-digital-playstation-es [SCHEDULED]; 12-22 08:00 EN gta6-scuba-gear-where [AUTO_APPROVED]; 12-22 12:30 ES gta6-fast-travel-skip [BLOCKED]
+- reserves: EN 8 / ES 1 eligible (rolling minimum EN 7 / ES 7)  BELOW MINIMUM: ES needs 6 [full check Dec 21 02:08 ET]
+- weekly targets: week of Dec 21 NOT SET (python -m studio.targets set)
 - unfinished tasks: 0
 - recent corrections: site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G; thrax-chapter -> Guides disagree: Chapter 3 (GTABase) or Chapter 4 
 - Everygen: 56 credits (read 2026-12-08T20:17Z); additional spending $0
@@ -44,6 +44,9 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
+- BLOCKED ES gta6-fast-travel-skip (2026-12-22 12:30 PM): no rendered video gta6-fast-travel-skip-short-es.mp4
+- BLOCKED ES gta6-snap-gun-how-to (2026-12-22 7:00 PM): no rendered video gta6-snap-gun-how-to-short-es.mp4
+- BLOCKED EN gta6-ps5-save-clip (2026-12-22 6:00 PM): no rendered video gta6-ps5-save-clip-short.mp4
 
 ## Pending
 
