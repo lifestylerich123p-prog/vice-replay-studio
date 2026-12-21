@@ -9149,31 +9149,31 @@
   "2026-12-20": {
    "window_et": [
     "2026-12-20T00:00-05:00",
-    "2026-12-20T20:25-05:00"
+    "2026-12-21T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-20T20:25-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-21T05:52-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 114,
-   "visits": 103,
+   "page_views": 129,
+   "visits": 118,
    "bot_page_views": 0,
    "pages": {
     "/guides/gta-6-gift-guide/": [
-     23,
-     22
+     27,
+     26
     ],
     "/guides/gta-6-launch-live/": [
-     21,
-     21
+     25,
+     25
     ],
     "/gear/": [
-     21,
-     21
+     25,
+     25
     ],
     "/guides/": [
-     19,
-     19
+     22,
+     22
     ],
     "/guides/gta-6-map-leonida-places/": [
      6,
@@ -9275,8 +9275,8 @@
    ],
    "refs": {
     "": [
-     101,
-     101
+     116,
+     116
     ],
     "vicereplay.com": [
      11,
@@ -9292,13 +9292,13 @@
     ]
    },
    "devices": {
-    "desktop": 104,
+    "desktop": 119,
     "mobile": 10
    },
    "countries": {
     "US": [
-     89,
-     84
+     104,
+     99
     ],
     "CN": [
      14,
@@ -9510,11 +9510,11 @@
     ],
     [
      "2026-12-20T13:00:00Z",
-     "/guides/gta-6-gift-guide/",
-     "",
-     "",
-     3,
-     3
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-early-helicopter/",
+     2,
+     0
     ],
     [
      "2026-12-20T13:00:00Z",
@@ -9534,11 +9534,11 @@
     ],
     [
      "2026-12-20T13:00:00Z",
-     "/guides/gta-6-map-leonida-places/",
-     "vicereplay.com",
-     "/v/gta6-early-helicopter/",
-     2,
-     0
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     3,
+     3
     ],
     [
      "2026-12-20T14:00:00Z",
@@ -9558,7 +9558,15 @@
     ],
     [
      "2026-12-20T15:00:00Z",
-     "/guides/gta-6-map-leonida-places/",
+     "/gear/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-20T15:00:00Z",
+     "/guides/gta-6-gift-guide/",
      "",
      "",
      1,
@@ -9574,15 +9582,7 @@
     ],
     [
      "2026-12-20T15:00:00Z",
-     "/gear/",
-     "",
-     "",
-     2,
-     2
-    ],
-    [
-     "2026-12-20T15:00:00Z",
-     "/guides/gta-6-gift-guide/",
+     "/guides/gta-6-map-leonida-places/",
      "",
      "",
      1,
@@ -9606,7 +9606,7 @@
     ],
     [
      "2026-12-20T18:00:00Z",
-     "/gear/",
+     "/",
      "",
      "",
      1,
@@ -9614,7 +9614,7 @@
     ],
     [
      "2026-12-20T18:00:00Z",
-     "/",
+     "/gear/",
      "",
      "",
      1,
@@ -9630,7 +9630,7 @@
     ],
     [
      "2026-12-20T19:00:00Z",
-     "/gear/",
+     "/",
      "",
      "",
      1,
@@ -9638,7 +9638,7 @@
     ],
     [
      "2026-12-20T19:00:00Z",
-     "/",
+     "/gear/",
      "",
      "",
      1,
@@ -9729,8 +9729,56 @@
      "/gear/",
      "",
      "",
+     2,
+     2
+    ],
+    [
+     "2026-12-21T01:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
      1,
      1
+    ],
+    [
+     "2026-12-21T02:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T03:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T03:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T04:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T04:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     2,
+     2
     ]
    ],
    "minutes": [
@@ -9798,6 +9846,190 @@
      1
     ]
    ]
+  },
+  "2026-12-21": {
+   "window_et": [
+    "2026-12-21T00:00-05:00",
+    "2026-12-21T05:52-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-21T05:52-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 29,
+   "visits": 29,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/": [
+     7,
+     7
+    ],
+    "/gear/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-gift-guide/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-launch-live/": [
+     5,
+     5
+    ],
+    "/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-jewelry/": [
+     2,
+     2
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "": [
+     29,
+     29
+    ]
+   },
+   "devices": {
+    "desktop": 29
+   },
+   "countries": {
+    "US": [
+     29,
+     29
+    ]
+   },
+   "clicks": [],
+   "funnel": [
+    [
+     "2026-12-21T05:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T05:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T06:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T06:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T07:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T07:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T08:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T08:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T08:00:00Z",
+     "/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-21T09:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T10:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-21T10:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-21T10:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [],
+   "events": []
   }
  }
 }

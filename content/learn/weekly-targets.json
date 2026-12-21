@@ -593,6 +593,209 @@
     "long_form": 10,
     "infrastructure": 5
    }
+  },
+  "2026-12-21": {
+   "set_at": "2026-12-21T10:52+00:00",
+   "week": "2026-12-21..2026-12-27",
+   "targets": {
+    "yt_en_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 8145,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0.05,
+     "target": 8553
+    },
+    "yt_en_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 1712,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0.1,
+     "target": 1884
+    },
+    "yt_en_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 1,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0,
+     "target": 3
+    },
+    "yt_es_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 813,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0.15,
+     "target": 935
+    },
+    "yt_es_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 671,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0.15,
+     "target": 772
+    },
+    "yt_es_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 2,
+     "baseline_from": "2026-12-12..2026-12-18",
+     "rate": 0,
+     "target": 3
+    },
+    "ig_followers": {
+     "area": "acquisition",
+     "kind": "level",
+     "label": "Instagram followers (end of week)",
+     "source": "Instagram Graph API followers_count",
+     "baseline": 41,
+     "baseline_from": "reading 2026-12-20T20:25",
+     "rate": 0.05,
+     "target": 44
+    },
+    "yt_en_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's English Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 272.0,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-09)",
+     "rate": null,
+     "target": 272.0
+    },
+    "yt_en_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's English Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 67.2,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-09)",
+     "rate": null,
+     "target": 67.2
+    },
+    "yt_es_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's Spanish Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 29,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-09)",
+     "rate": null,
+     "target": 29
+    },
+    "yt_es_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's Spanish Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 63.4,
+     "baseline_from": "channel median of public Shorts (audit 2026-12-09)",
+     "rate": null,
+     "target": 63.4
+    },
+    "web_external": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from outside sites (search, social, video, links)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 22,
+     "baseline_from": "2026-12-14..2026-12-20",
+     "rate": 0.15,
+     "target": 27
+    },
+    "web_search": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from search engines",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 14,
+     "baseline_from": "2026-12-14..2026-12-20",
+     "rate": 0.2,
+     "target": 17
+    },
+    "web_map": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Arrivals that land on the map pages (EN + ES)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 18,
+     "baseline_from": "2026-12-14..2026-12-20",
+     "rate": 0.2,
+     "target": 22
+    },
+    "web_es": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Spanish page views",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 25,
+     "baseline_from": "2026-12-14..2026-12-20",
+     "rate": 0.1,
+     "target": 30
+    },
+    "amz_shipped": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon items shipped",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "amz_earnings": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon earnings, USD",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "longform": {
+     "area": "long_form",
+     "kind": "milestone",
+     "label": "This week's long guide (config targets.longform_slug) rendered and QA-passed",
+     "source": "output/<slug>/ or the gate's QA record",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    },
+    "site_ok": {
+     "area": "infrastructure",
+     "kind": "guard",
+     "label": "Website stayed up (no failed uptime run, no site-down issue)",
+     "source": "GitHub Actions site monitor",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    }
+   },
+   "allocation": {
+    "audience_acquisition": 40,
+    "content_quality_retention": 25,
+    "website_traffic_monetization": 20,
+    "long_form": 10,
+    "infrastructure": 5
+   }
   }
  },
  "youtube": {
