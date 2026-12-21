@@ -28,10 +28,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Mount Kalaga Base Jump Ambrosia",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
-     },
      "support": "explicit",
      "support_why": "Mount Kalaga Base Jump, Ambrosia",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -65,8 +61,8 @@
      "published": "2026-10-06",
      "quote": "All 25 GTA 6 BASE jump locations on the map",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
+      "at": "2026-12-21",
+      "sha": "26bc06108622f922"
      },
      "support": "explicit",
      "support_why": "25 BASE jump locations",
@@ -79,8 +75,8 @@
      "published": "2026-11-20",
      "quote": "25 base jumps",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9106b6091e6931e3"
+      "at": "2026-12-21",
+      "sha": "87b203db6da10533"
      },
      "support": "explicit",
      "support_why": "25 base jumps",
@@ -99,8 +95,8 @@
      "published": "2026-10-06",
      "quote": "You need a parachute first: buy one at Ammu-Nation under Equipment",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
+      "at": "2026-12-21",
+      "sha": "26bc06108622f922"
      },
      "support": "partial",
      "support_why": "parachute at Ammu-Nation only",
@@ -113,8 +109,8 @@
      "published": "2026-08-27",
      "quote": "Each jump requires the player to parachute and land on a specific target.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9bebfd9b5acc91a6"
+      "at": "2026-12-21",
+      "sha": "9ca22f0cb684f5e8"
      },
      "support": "partial",
      "support_why": "parachute and land on target only",
@@ -127,8 +123,8 @@
      "published": "2026-08-27",
      "quote": "Variable amounts of money",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9bebfd9b5acc91a6"
+      "at": "2026-12-21",
+      "sha": "9ca22f0cb684f5e8"
      },
      "support": "partial",
      "support_why": "variable money only",
@@ -147,8 +143,8 @@
      "published": "2026-11-20",
      "quote": "None of the material we read gave locations for under the bridges, knife flights or base jumps.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9106b6091e6931e3"
+      "at": "2026-12-21",
+      "sha": "87b203db6da10533"
      },
      "support": "partial",
      "support_why": "eGamers lacks locations; other guides not covered",
@@ -161,8 +157,8 @@
      "published": "2026-11-23",
      "quote": "Bluegrass Antenna Mast Base Jumps Area : Bluegrass",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "2762b6cc9415a41e"
+      "at": "2026-12-21",
+      "sha": "995ae79c472e501c"
      },
      "support": "contradicts",
      "support_why": "Game8 does list base jump locations",
@@ -181,8 +177,8 @@
      "published": "2026-11-24",
      "quote": "GTA 6’s northern region is Mount Kalaga National Park, on Leonida’s border.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "ecea8fbe47824be7"
+      "at": "2026-12-21",
+      "sha": "4be0f1185113c7f1"
      },
      "support": "explicit",
      "support_why": "northern region Mount Kalaga National Park",
@@ -195,8 +191,8 @@
      "published": "2026-11-23",
      "quote": "Kalaga Lookout Landmarks Area : Mount Kalaga National Park",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "2762b6cc9415a41e"
+      "at": "2026-12-21",
+      "sha": "995ae79c472e501c"
      },
      "support": "partial",
      "support_why": "park named as area; northern not stated",
@@ -233,10 +229,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Mount Kalaga Base Jump Ambrosia",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -263,8 +255,8 @@
      "published": "2026-10-06",
      "quote": "You need a parachute first: buy one at Ammu-Nation under Equipment",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
+      "at": "2026-12-21",
+      "sha": "26bc06108622f922"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -285,8 +277,8 @@
      "published": "2026-08-27",
      "quote": "Each jump requires the player to parachute and land on a specific target.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9bebfd9b5acc91a6"
+      "at": "2026-12-21",
+      "sha": "9ca22f0cb684f5e8"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -314,8 +306,8 @@
      "published": "2026-11-20",
      "quote": "None of the material we read gave locations for under the bridges, knife flights or base jumps.",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "9106b6091e6931e3"
+      "at": "2026-12-21",
+      "sha": "87b203db6da10533"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -336,8 +328,8 @@
      "published": "2026-11-23",
      "quote": "Bluegrass Antenna Mast Base Jumps Area : Bluegrass",
      "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "2762b6cc9415a41e"
+      "at": "2026-12-21",
+      "sha": "995ae79c472e501c"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -357,10 +349,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Mount Kalaga Base Jump Ambrosia",
-     "quote_verified": {
-      "at": "2026-12-06",
-      "sha": "1f1b5e87402ef497"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
