@@ -14130,7 +14130,7 @@
   "slug": "gta6-ps5-usb-make-room",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 22:24 ET",
@@ -14209,6 +14209,12 @@
     "UPLOADING",
     "SCHEDULED",
     "reconciled: already on youtube-es (W-UrZVaDJeg), uploaded scheduled by the ops worker's Dec 20 publish run, seen on the channel 2026-12-20T11:53:23Z; video_sha256 here is the main chat's identical-inp"
+   ],
+   [
+    "2026-12-20 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -14229,7 +14235,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "eeaa3b98906952db069ff62c0fe332276412912bb78601e96514872c6f5e7f2e",
-  "video_id": "W-UrZVaDJeg"
+  "video_id": "W-UrZVaDJeg",
+  "published_verified": "2026-12-20 19:10 ET"
  },
  "gta6-ps5-save-clip:short:youtube-es": {
   "slug": "gta6-ps5-save-clip",
