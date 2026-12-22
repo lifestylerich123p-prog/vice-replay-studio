@@ -1,0 +1,26 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-22",
+ "checkpoints": [
+  {
+   "at": "2026-12-22T10:15:33.161028+00:00",
+   "step": "topic",
+   "message": "Dec 22: mod-shops ES comment line fixed; topicscan + locintel daily + re-verify loc-b06/b08 (renders in progress)",
+   "files": 12
+  }
+ ],
+ "files": {
+  "content/learn/location-registry.json": "efe914dc93a36ebfbf2adb70fdbb8cd359c3ee79afdf1bf9aacb92cde192a0d6",
+  "content/learn/locintel-changes.jsonl": "cec8c982517ada591d0cba40bb827c1ed8af0adb8ba61a59e31efbe60fd02940",
+  "content/learn/locintel-state.json": "f1ee71411a5ea56a3c7cd16a8803595c11a5d164f713987881f69cd43dc36fc2",
+  "content/learn/preflight-log.jsonl": "22df5a2a60fec9519c5ece369d7c0940f7f1b625e6d0d5bdca2c75bb28692772",
+  "content/learn/pronounce-cache.json": "6a83332f33e5149b1970d32aa34e545a57f405693cadeea59dc5e174107e64dd",
+  "content/learn/reserve-check.json": "ae4ed16fe8cc513b94758c04a6dd9ed8b38f85f253f659e76113082940d8ef53",
+  "content/learn/source-reads.jsonl": "1f4d5368f3a593c0bd83af337ce9e2fb370e68a96b498e6054c8b461a316cc52",
+  "content/learn/topic-backlog.json": "9187fcf4465d39c8276a041ee7dab62dc1c1de7f5c6c0f25fc6e8975e0471b09",
+  "content/research/2026-12-01/locations/loc-b06.json": "cd4a2c092904235b599e2008d3186be62584898c9d1e2a6587d18684c5d7bb1f",
+  "content/research/2026-12-01/locations/loc-b08.json": "a6b84a6c4af49603e12ca6da316ffa6b9209ba380a414d013f8f8868f056fcf7",
+  "content/research/videos-registry.json": "fd76832e5da217770c1f9e33826bb0ea32583e417ffa9fdf4b59cc701eee23d2",
+  "episodes/gta6-mod-shops.json": "f51de03e7c262492365eeafa74e6d61cae417da5c70008a2b5349c3132ff4d38"
+ }
+}

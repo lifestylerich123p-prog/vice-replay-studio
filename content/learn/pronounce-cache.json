@@ -3019,5 +3019,39 @@
   "terms": {
    "Port Gellhorn": true
   }
+ },
+ "be37956f1cb4158d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay catorce talleres en GTA seis. Empieza por estos dos.",
+  "heard": "Según las fuentes, hay 14 talleres en GTA VI. Empieza por estos dos.",
+  "match": 0.85,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ba388d04acc3f08c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y Rideout Customs, según las fuentes, solo con la Últimeit Edíshon.",
+  "heard": "y readout customs, según las fuentes, solo con la Ultimatedison.",
+  "match": 0.76,
+  "terms": {
+   "Ultimate Edition": false
+  }
+ },
+ "56ef8d1c35471f22": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en el faro de Saint Lucía, en la isla Little Hardin.",
+  "heard": "Empieza en el faro de Saim Plusira, en la isla Litleardin.",
+  "match": 0.7,
+  "terms": {
+   "Lucia": false
+  }
+ },
+ "1f7255ae3c2c2944": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿A cuál vas primero? Dímelo abajo, porque",
+  "heard": "¿A cuál vas primero? Dímelo abajo, ¿por qué?",
+  "match": 0.8,
+  "terms": {}
  }
 }
