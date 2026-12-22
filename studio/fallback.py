@@ -3,8 +3,10 @@
 docs/OUTAGE-RESILIENCE-2026-12-20.md, "What can be done now without that decision", item 3: "A dry-run of the
 deterministic chain (machine re-check + evaluate, no upload) to confirm it would have covered Dec 19 from the reserves
 held then." Owner Dec 20 (dec20-ops-directive): "Prioritize deterministic local automation for routine operations."
-Until the owner decides where the YouTube keys may live, nothing here holds or uses keys, uploads, books, re-words or
-writes repository state. It only reads, and reports.
+`dryrun` only reads and reports. `run` (Dec 22, owner "Do what you think best" on the backup publisher, decision
+backup-publisher-dec22) is the real thing, started by .github/workflows/publish-fallback.yml only when Claude's 3:45 AM
+publish run left no log line today: it uses the YouTube keys from that workflow's protected environment and runs the
+same commands as the Claude run (see run() below); it never re-words, edits a claim or lowers a check.
 
 What it simulates, slot by slot (the gate's slots from config/channel.json, both languages), from --start for --days:
   1. a slot already uploaded and scheduled on YouTube = covered (nothing to do);
@@ -20,6 +22,8 @@ reads every quoted source again (no writes to episodes) to see whether the machi
     python -m studio.fallback dryrun [--start YYYY-MM-DD] [--days 4] [--recheck] [--json]
     python -m studio.fallback dryrun --rev <commit> --start 2026-12-17 --days 3   # replay a past outage from the
                                      # queue, registries and reserve records committed then (counting only, no checks)
+    python -m studio.fallback should-run [--force]   # would the fallback run now? (stdlib only; the workflow's first step)
+    python -m studio.fallback run [--force] [--budget-min 40]   # the fallback publishing run (GitHub Actions)
 """
 import argparse
 import datetime as dt
@@ -235,9 +239,187 @@ def report(res):
     return "\n".join(lines)
 
 
+# ---------------------------------------------------------------- Dec 22: the real fallback run (no AI)
+# Owner Dec 22, asked "Which backup publisher should run if Claude is down: GitHub Actions or your Mac?": "Do what you
+# think best" -> option A of docs/OUTAGE-RESILIENCE-2026-12-20.md (decision backup-publisher-dec22). It runs from
+# .github/workflows/publish-fallback.yml ONLY when Claude's 3:45 AM publish run left no log line today, with the same
+# commands, the same gate, the same publish lock and the same duplicate guard. It never re-words, never edits a claim,
+# never lowers a check: anything the machine can't re-verify is HELD and the slot stays empty.
+ALERTS = ROOT / "content" / "learn" / "ops-alerts.jsonl"
+FALLBACK_BY = "github-actions-fallback"
+FALLBACK_JOB = "publish-run-fallback"  # NOT "publish-run": the ops heartbeat keeps reporting Claude's missing run
+FACT_STEP = STEPS[0][0]
+
+
+def claude_ran(day, path=None):
+    """The newest log line of Claude's publish run on `day` (ET date), or None. The fallback's own lines don't count."""
+    try:
+        lines = Path(path or ALERTS).read_text().splitlines()
+    except OSError:
+        return None
+    for ln in reversed(lines):
+        try:
+            d = json.loads(ln)
+            at = dt.datetime.fromisoformat(str(d.get("at", "")))
+        except (ValueError, TypeError, AttributeError):
+            continue
+        if not isinstance(d, dict) or d.get("job") != "publish-run" or d.get("by") == FALLBACK_BY:
+            continue
+        at = at if at.tzinfo else at.replace(tzinfo=ET)
+        if at.astimezone(ET).date() == day:
+            return d
+    return None
+
+
+def should_run(now=None, force=False, root=ROOT, lock_reader=None, alerts=None, stop=None):
+    """(run?, why). Standard library only: the workflow asks this before it installs anything."""
+    now = now or dt.datetime.now(ET)
+    from . import safety
+    st = stop if stop is not None else safety.stop_state()
+    if st.get("stopped"):
+        return False, f"emergency stop is on ({st.get('why') or 'no reason given'}): nothing uploaded"
+    if not force:
+        line = claude_ran(now.astimezone(ET).date(), alerts)
+        if line:
+            return False, f"Claude's publish run logged today at {line.get('at')}: nothing to do"
+    from . import publock
+    try:
+        _, lock = (lock_reader or publock.read_lock)(root)
+    except publock.Refused as e:
+        return False, f"publish lock unreadable: {e}"
+    held = publock.held_by_other(lock, now.astimezone(dt.timezone.utc))
+    if held:
+        return False, held + ": try again later"
+    return True, "forced by hand" if force else "Claude's publish run left no log line today"
+
+
+def machine_recheck(slug, verify=None, root=ROOT):
+    """The fallback's fact re-check: every claim needs a quoted source, and every quote must be found on the page read
+    just now. (ok, note or reason). Only a full pass writes anything (so a site that blocks GitHub's machines never
+    downgrades our evidence); stricter than the Claude run, never looser."""
+    if verify is None:
+        from . import sourcecheck
+        verify = sourcecheck.verify_episode
+    try:
+        ep = json.loads((root / "episodes" / f"{slug}.json").read_text())
+    except (OSError, ValueError):
+        return False, "episode file missing or unreadable"
+    claims = ep.get("claims") or []
+    if not claims:
+        return False, "no claims ledger to re-check"
+    bare = [i + 1 for i, c in enumerate(claims) if not any(e.get("quote") for e in c.get("evidence") or [])]
+    if bare:
+        return False, f"{len(bare)} claim(s) have no quoted source a machine can re-check (claim {bare[0]})"
+    rows = verify(slug, apply=False, refresh=True)
+    missing = [r for r in rows if not r.get("found")]
+    if not rows:
+        return False, "no quotes to re-check"
+    if missing:
+        return False, (f"{len(missing)} of {len(rows)} quotes not found on the live page ({missing[0].get('url')}): "
+                       "held for Claude's next run")
+    verify(slug, apply=True, refresh=False)  # records the pass (pages already read just now)
+    return True, (f"fallback machine re-check ({FALLBACK_BY}, no AI): {len(rows)}/{len(rows)} quotes re-found on pages "
+                  f"read just now; every claim has a quoted source")
+
+
+def _sh(cmd, runner, log, timeout=None):
+    r = runner([sys.executable, "-m", *cmd], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    out = ((r.stdout or "") + (r.stderr or "")).strip()
+    log.append({"cmd": " ".join(cmd), "rc": r.returncode, "tail": out[-1500:]})
+    print(f"$ python -m {' '.join(cmd)}  (exit {r.returncode})\n{out[-3000:]}\n", flush=True)
+    return r.returncode, out
+
+
+def due_rows(now, horizon_h, times=None, eligible=None):
+    """Rows of the timeline whose slot is in the future and within the upload horizon."""
+    queue, reserves = _read("queue"), _read("reserves")
+    regs = {lang: _read(lang) for lang in ("en", "es")}
+    times = times or slot_times(_read("channel"))
+    days = int(horizon_h // 24) + 2
+    tl = timeline(queue, regs, reserves, now.date(), days, now, times, eligible)
+    end = now + dt.timedelta(hours=horizon_h)
+    return {lang: [r for r in rows if now < slot_dt(*r["slot"]) <= end] for lang, rows in tl.items()}
+
+
+def run(now=None, force=False, budget_min=40, runner=subprocess.run, recheck=None, stamp=None, checks=None,
+        eligible=None, horizon_h=None, place_reserves=True, write_alert=True, tests_ok=None):
+    """The fallback publishing run. Returns (exit code, summary dict)."""
+    now = now or dt.datetime.now(ET)
+    ok, why = should_run(now, force)
+    print(("RUN: " if ok else "SKIP: ") + why, flush=True)
+    if not ok:
+        return 0, {"ran": False, "why": why}
+    from . import approvals, spend
+    log, held, stamped, placed = [], [], [], []
+    horizon_h = horizon_h if horizon_h is not None else spend.horizon_hours(now)
+    # 0. verified-public check of passed slots (recovery_hold only; never a re-upload)
+    _sh(["studio.approvals", "verify", "--fix"], runner, log, timeout=900)
+    # 0b. the gate (and studio.reserve place) need a passing test run on this code within 36 h
+    if not (tests_ok or approvals.tests_ok)()[0]:
+        _sh(["studio.approvals", "tests"], runner, log, timeout=3600)
+    # 1. a free slot inside the horizon takes the next eligible reserve (all of studio.reserve place's checks)
+    if place_reserves:
+        if eligible is None:
+            eligible = eligible_reserves()
+        for lang, rows in due_rows(now, horizon_h, eligible=eligible).items():
+            for r in rows:
+                if r["kind"] != "reserve":
+                    continue
+                code, out = _sh(["studio.reserve", "place", r["slug"], "--lang", lang, "--slot",
+                                 f"{r['slot'][0]} {r['slot'][1]}"], runner, log, timeout=1500)
+                (placed if code == 0 else held).append(
+                    {"lang": lang, "slot": r["slot"], "slug": r["slug"]} | ({} if code == 0 else {"why": out[-200:]}))
+    # 2. machine fact re-check of every booked Short inside the horizon whose 2-day re-check is due
+    checks = checks or (lambda ep, lang, slot: approvals.checks(ep, "short", PLATFORM[lang], tuple(slot), now,
+                                                                 run_gate=False))
+    recheck = recheck or machine_recheck
+    stamp = stamp or approvals.stamp_factcheck
+    for lang, rows in due_rows(now, horizon_h).items():
+        for r in rows:
+            if r["kind"] != "booked":
+                continue
+            ep = ROOT / "episodes" / f"{r['slug']}.json"
+            try:
+                block, review, _ = checks(ep, lang, r["slot"])
+            except Exception as e:  # report, never guess
+                held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": f"check failed: {e}"})
+                continue
+            if not any(FACT_STEP.search(m) for m in list(block) + list(review)):
+                continue
+            good, note = recheck(r["slug"])
+            if good:
+                stamp(ep, note)
+                stamped.append(r["slug"])
+            else:
+                held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": note})
+    # 3. the same upload command as the 3:45 AM run (gate, render, tests, duplicates, lock); resume once on a time budget
+    code, out = _sh(["studio.spend", "upload", "--budget-min", str(budget_min)], runner, log, timeout=(budget_min + 25) * 60)
+    if "TIME BUDGET" in out:
+        code, out = _sh(["studio.spend", "upload", "--budget-min", str(budget_min)], runner, log,
+                        timeout=(budget_min + 25) * 60)
+    _sh(["studio.mapseries", "sync"], runner, log, timeout=600)
+    failed = [x["cmd"] for x in log if x["rc"] != 0]
+    summary = {"ran": True, "why": why, "stamped": stamped, "placed": placed, "held": held, "failed_steps": failed,
+               "upload_tail": out[-600:]}
+    if write_alert:
+        what = (f"Claude's 3:45 AM publish run left no log line, so the GitHub Actions fallback ran it ({why}). "
+                f"Facts machine-re-checked + stamped: {', '.join(stamped) or 'none due'}. Reserves placed: "
+                f"{', '.join(p['slug'] + ' ' + ' '.join(p['slot']) for p in placed) or 'none'}. HELD: "
+                f"{'; '.join(h['slug'] + ' ' + ' '.join(h['slot']) + ': ' + h['why'][:120] for h in held) or 'none'}. "
+                f"Failed steps: {', '.join(failed) or 'none'}. Upload run: {out[-300:]}")
+        line = {"at": now.isoformat(timespec="seconds"), "job": FALLBACK_JOB, "by": FALLBACK_BY, "what": what,
+                "needs_owner": True}
+        with open(ALERTS, "a") as f:
+            f.write(json.dumps(line, ensure_ascii=False) + "\n")
+    return (1 if failed else 0), summary
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.fallback", description=__doc__.split("\n")[0])
-    ap.add_argument("cmd", choices=["dryrun"])
+    ap.add_argument("cmd", choices=["dryrun", "should-run", "run"])
+    ap.add_argument("--force", action="store_true", help="run/should-run: even if Claude's publish run logged today")
+    ap.add_argument("--budget-min", type=float, default=40, help="run: studio.spend upload time budget")
+    ap.add_argument("--github-output", help="should-run: also write run=yes|no to this file (GitHub Actions)")
     ap.add_argument("--start", help="first day (YYYY-MM-DD, ET); default today")
     ap.add_argument("--days", type=int, default=4)
     ap.add_argument("--rev", help="replay from a past commit's queue, registries and reserve records")
@@ -249,6 +431,17 @@ def main(argv=None):
     if a.now:
         now = dt.datetime.fromisoformat(a.now)
         now = now if now.tzinfo else now.replace(tzinfo=ET)
+    if a.cmd == "should-run":
+        ok, why = should_run(now, a.force)
+        print(("RUN: " if ok else "SKIP: ") + why)
+        if a.github_output:
+            with open(a.github_output, "a") as f:
+                f.write(f"run={'yes' if ok else 'no'}\n")
+        return 0
+    if a.cmd == "run":
+        code, summary = run(now, a.force, a.budget_min)
+        print(json.dumps(summary, ensure_ascii=False, indent=1))
+        return code
     start = dt.date.fromisoformat(a.start) if a.start else None
     res = dryrun(start, a.days, a.rev, a.recheck, now)
     print(json.dumps(res, ensure_ascii=False, indent=1) if a.json else report(res))

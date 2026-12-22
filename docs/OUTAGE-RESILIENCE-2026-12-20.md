@@ -62,7 +62,10 @@ double-upload even if both run. Option B is a good second fallback if the owner 
 - No new publishing *platform*: the same official YouTube Data API uploads, at the same slots, under the same daily
   caps. TikTok stays manual; Instagram stays within 4/day.
 
-## Decision needed (owner)
+## Decided (owner Dec 22): option A, built
+Asked "If Claude is down, which backup publisher should run: GitHub Actions or your Mac?", the owner answered "Do what you think best" (decision `backup-publisher-dec22`). Built the same day: `python -m studio.fallback should-run|run` and `.github/workflows/publish-fallback.yml` (daily 5:50 AM EST, protected `publishing` environment, keys as encrypted secrets). It only runs on a day Claude's publish run left no log line; its own line is `publish-run-fallback` (needs_owner), so the ops heartbeat still reports Claude's missing run. To turn it off: disable the workflow in GitHub (Actions > publish-fallback > Disable) or delete the `publishing` environment (that also deletes the keys). Not covered by the fallback: first comments, Instagram, comment replies, reports, new Shorts (the reserves cover those days).
+
+## Decision needed (owner) - ANSWERED Dec 22, kept for the record
 May the fallback store the YouTube EN + ES upload keys (and optionally the Instagram key) as GitHub encrypted secrets
 in a protected "publishing" environment of the studio repo, used only by a fallback workflow that runs when the
 Claude 3:45 AM run is missing? If no: option B on the Mac, or stay with C and accept gaps after about 2 days. Until

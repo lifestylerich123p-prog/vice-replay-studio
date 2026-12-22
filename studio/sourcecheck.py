@@ -175,9 +175,10 @@ def passages(text, pattern, ctx=220, limit=8):
     return out
 
 
-def verify_episode(slug, apply=False, root=ROOT):
+def verify_episode(slug, apply=False, root=ROOT, refresh=False):
     """Check every evidence item that carries a `quote`. With apply: found -> checked "direct", accessed today,
-    quote_verified {at, sha}; not found -> quote_verified false (the claim keeps its old status)."""
+    quote_verified {at, sha}; not found -> quote_verified false (the claim keeps its old status). refresh=True reads
+    every page again instead of the local cache (the outage fallback's re-check, Dec 22)."""
     path = root / "episodes" / f"{slug}.json"
     ep = json.loads(path.read_text())
     rows = []
@@ -186,7 +187,7 @@ def verify_episode(slug, apply=False, root=ROOT):
             q = e.get("quote")
             if not q:
                 continue
-            rec, txt = page_text(e["url"])
+            rec, txt = page_text(e["url"], refresh=refresh)
             ok = bool(txt) and has_quote(txt, q)
             rows.append({"claim": ci, "url": e["url"], "status": rec.get("status"), "found": ok, "quote": q[:90]})
             if apply:
