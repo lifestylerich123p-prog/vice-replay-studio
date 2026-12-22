@@ -65,8 +65,14 @@ def _denylist():
     return vals
 
 
+DENYLIST_EMPTY = ("private denylist UNCHECKED: 0 entries, so exact private values (account/offer numbers) were NOT "
+                  "checked; restore ~/.config/vice-replay/denylist.txt or set VR_PRIVATE_DENYLIST_VALUES")
+
+
 def denylist_status():
-    return f"private denylist: {len(_denylist())} entries" + ("" if _denylist() else " (none configured: exact private values aren't checked)")
+    # Dec 22 (audit OPS-4): an empty denylist is never reported as clean; it is a WARNING (it doesn't block)
+    n = len(_denylist())
+    return f"private denylist: {n} entries" if n else "WARNING: " + DENYLIST_EMPTY
 
 
 def mask(s):
@@ -104,28 +110,64 @@ def scan_name(path):
 
 
 def _git(args, cwd):
-    return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, errors="replace")
+    # Dec 22 (audit OPS-5): raw UTF-8 names (git quoted "site/gu\303\255as/a.json" and those files were never scanned)
+    return subprocess.run(["git", "-c", "core.quotePath=false", *args], cwd=cwd, capture_output=True,
+                          encoding="utf-8", errors="replace")
+
+
+DIFF = ["--no-color", "--no-ext-diff", "--src-prefix=a/", "--dst-prefix=b/"]  # the header format _added reads
+
+
+def _unquote(p):
+    """git's C-style quoted path ("b/we\\"ird.json", octal bytes) -> the real path; unquoted paths unchanged."""
+    if len(p) < 2 or p[0] != '"' or p[-1] != '"':
+        return p
+    esc = {"a": 7, "b": 8, "t": 9, "n": 10, "v": 11, "f": 12, "r": 13, '"': 34, "\\": 92}
+    raw, out, i = p[1:-1], bytearray(), 0
+    while i < len(raw):
+        c = raw[i]
+        if c == "\\" and raw[i + 1:i + 4].isdigit() and len(raw[i + 1:i + 4]) == 3:
+            out.append(int(raw[i + 1:i + 4], 8) & 0xFF)
+            i += 4
+        elif c == "\\" and i + 1 < len(raw) and raw[i + 1] in esc:
+            out.append(esc[raw[i + 1]])
+            i += 2
+        else:
+            out += c.encode("utf-8")
+            i += 1
+    return out.decode("utf-8", errors="replace")
 
 
 def _added(diff):
-    """{file: added text} from a unified diff."""
-    files, cur = {}, None
+    """{file: added text} from a unified diff. A header it can't read keeps its raw text as the name, so the added lines
+    are still scanned (Dec 22, audit OPS-5: unreadable headers used to drop every line of that file)."""
+    files, cur, hunk = {}, None, False
     for line in diff.splitlines():
-        if line.startswith("+++ "):
-            cur = line[6:] if line.startswith("+++ b/") else None
+        if line.startswith(("diff --git ", "diff --cc ", "diff --combined ")):
+            cur, hunk = None, False
+        elif not hunk and line.startswith("+++ "):
+            name = line[4:][:-1] if line.endswith("\t") else line[4:]  # git adds a tab after a name with a space
+            name = _unquote(name)
+            cur = None if name == "/dev/null" else (name[2:] if name.startswith("b/") else name)
             if cur:
                 files.setdefault(cur, [])
-        elif cur and line.startswith("+") and not line.startswith("+++"):
+        elif line.startswith("@@"):
+            hunk = True
+        elif hunk and cur and line.startswith("+"):  # inside a hunk, an added "++ x" line is content, not a header
             files[cur].append(line[1:])
     return {f: "\n".join(v) for f, v in files.items()}
 
 
+def _names(out):
+    return [n for n in out.split("\0") if n]
+
+
 def staged(cwd=ROOT):
-    names = _git(["diff", "--cached", "--name-only", "--diff-filter=ACMR"], cwd).stdout.split("\n")
+    names = _names(_git(["diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR"], cwd).stdout)
     out = []
-    for n in filter(None, names):
+    for n in names:
         out += scan_name(n)
-    for f, text in _added(_git(["diff", "--cached", "-U0", "--no-color"], cwd).stdout).items():
+    for f, text in _added(_git(["diff", "--cached", "-U0", *DIFF], cwd).stdout).items():
         if not f.endswith(SKIP_EXT):
             out += scan_text(text, f)
     return out
@@ -139,10 +181,10 @@ def commit_range(rng, cwd=ROOT):
         for e in meta:
             if EMAIL.fullmatch(e) and e.lower() not in ALLOWED_EMAILS:
                 out.append(f"commit {sha[:8]}: personal email in author/committer ({mask(e)})")
-        files = _git(["show", "--name-only", "--format=", sha], cwd).stdout.split("\n")
-        for n in filter(None, files):
+        files = _names(_git(["show", "--name-only", "-z", "--format=", sha], cwd).stdout)
+        for n in files:
             out += [f"commit {sha[:8]}: {x}" for x in scan_name(n)]
-        for f, text in _added(_git(["show", "-U0", "--no-color", "--format=", sha], cwd).stdout).items():
+        for f, text in _added(_git(["show", "-U0", *DIFF, "--format=", sha], cwd).stdout).items():
             if not f.endswith(SKIP_EXT):
                 out += [f"commit {sha[:8]}: {x}" for x in scan_text(text, f)]
     return out
@@ -151,15 +193,22 @@ def commit_range(rng, cwd=ROOT):
 def tree(cwd=ROOT):
     out = []
     deny = _denylist()
-    for f in _git(["ls-files"], cwd).stdout.split("\n"):
-        if not f:
-            continue
+    for f in _names(_git(["ls-files", "-z"], cwd).stdout):
         out += scan_name(f)
         if f.endswith(SKIP_EXT):
             continue
         try:
             text = (Path(cwd) / f).read_text(errors="ignore")
-        except (OSError, IsADirectoryError):
+        except IsADirectoryError:  # a submodule or a link to a folder: its own files are listed where they live
+            continue
+        except FileNotFoundError:  # deleted here but still tracked: scan what git holds
+            r = _git(["show", f":{f}"], cwd)
+            if r.returncode:
+                out.append(f"{f}: tracked file could not be read, NOT scanned")
+                continue
+            text = r.stdout
+        except OSError as e:  # Dec 22 (audit OPS-5): an unreadable tracked file is a finding, never a silent skip
+            out.append(f"{f}: tracked file could not be read ({type(e).__name__}), NOT scanned")
             continue
         out += scan_text(text, f, deny)
     return out
@@ -198,6 +247,9 @@ def main(argv=None):
         if len(found) > 60:
             print(f"  … {len(found) - 60} more")
         return 1
+    if not _denylist():  # Dec 22 (audit OPS-4): patterns passed, but exact private values were not checked
+        print("GUARD: no pattern findings. " + denylist_status())
+        return 0
     print("GUARD: clean (" + denylist_status() + ")")
     return 0
 

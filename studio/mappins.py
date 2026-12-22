@@ -46,6 +46,14 @@ def map_image():
             return Image.open(MAP).convert("RGB")
     Image.MAX_IMAGE_PIXELS = None
     return Image.open(HD_MAP).convert("RGB")
+
+
+def map_identity():
+    """Dec 22 (audit RV-6): which official map a render would use (the HD print or the 2900 px fallback poster), for
+    the renderer's resume key: a card made from the fallback is never reused once the HD map is there."""
+    return f"hd:{HD_MAP.stat().st_size}" if HD_MAP.exists() else f"poster:{MAP.stat().st_size if MAP.exists() else 0}"
+
+
 VIEW_W, VIEW_H = 1023.4, 1400.0  # the 1400 px-high view the positions below were read from (Nov 24)
 
 # Label centers read off the official map (x, y in that view); every name is printed on Rockstar's map (the first 37 checked

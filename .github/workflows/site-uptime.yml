@@ -1,6 +1,8 @@
-# vicereplay.com uptime (owner Nov 30: lightweight scheduled checks, no AI session). Every 15 minutes: key pages, the
-# map scripts, sitemaps and robots.txt. A failure opens ONE issue labelled site-down (GitHub emails the owner); the
-# next passing run closes it. Read-only checks; the token can only read code and write issues.
+# vicereplay.com uptime (owner Nov 30: lightweight scheduled checks, no AI session). Scheduled every 15 minutes: key
+# pages, the map scripts, sitemaps and robots.txt. A failure opens ONE issue labelled site-down (GitHub emails the
+# owner); the next passing run closes it. Read-only checks; the token can only read code and write issues.
+# Dec 22 (audit OPS-3): GitHub runs schedules best effort, not every 15 minutes: Dec 17-22 this ran 2-6 times a day,
+# with gaps up to ~10 h. Treat it as a few checks a day; minute-level uptime needs a pinger outside GitHub.
 name: site-uptime
 on:
   schedule:

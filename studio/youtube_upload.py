@@ -363,13 +363,60 @@ def add_to_playlist(tok, vid, title):
             time.sleep(5 * (attempt + 1))
 
 
-def slot(day, hhmm):
-    """'3:30 PM' on day (ET) -> RFC3339 UTC, or None if that time has already passed (publish now)."""
+SLOT_LEAD = dt.timedelta(minutes=20)  # the upload and YouTube's processing must finish before the publish time
+
+
+def slot(day, hhmm, now=None):
+    """'3:30 PM' on day (ET) -> RFC3339 UTC, or None when that time is less than SLOT_LEAD away or has passed. Dec 22
+    (audit, publish chain): None used to mean "publish now", so a late run made a Short public up to 20 minutes before
+    its slot; callers now HOLD the item on None (only an explicit --now posts immediately)."""
     t = dt.datetime.strptime(hhmm, "%I:%M %p").time()
     when = dt.datetime.combine(day, t, ET)
-    if when <= dt.datetime.now(ET) + dt.timedelta(minutes=20):
+    if when <= (now or dt.datetime.now(ET)) + SLOT_LEAD:
         return None
     return when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def live_id(slug, key, titles, guard):
+    """Dec 22 (audit PC-3): the REAL YouTube id of this item when the registry (any branch) or the channel's own list
+    (same title) has it, else None; approvals.json never gets a description where an id belongs."""
+    reg, live = guard
+    vid = next((v for v, r in reg.items() if (r.get("slug"), r.get("item")) == (slug, key)), None)
+    return vid or next((live[postguard.norm(t)] for t in titles if t and postguard.norm(t) in live), None)
+
+
+def record_found(slug, key, vid, title):
+    """Reconcile a FAILED/UPLOADING gate record with the video found on the channel; when that record now holds the
+    id, the registry gets it too (so the queue, verify and the map series see the upload). Returns the record."""
+    before = (approvals._load().get(approvals.key_of(slug, key, "youtube-en")) or {}).get("state")
+    rec = approvals.reconcile(slug, key, "youtube-en", found_id=vid)
+    if before in ("FAILED", "UPLOADING") and vid and (rec or {}).get("video_id") == vid and \
+            (rec or {}).get("state") == "SCHEDULED":
+        reg_file = ROOT / "content" / "learn" / "uploads.json"
+        reg = json.loads(reg_file.read_text()) if reg_file.exists() else {}
+        if vid not in reg:
+            register_upload(slug, key, vid, title)
+    return rec
+
+
+def reconcile_item(ep, key, tok=None, guard=None):
+    """Dec 22 (audit PC-2): `python -m studio.approvals reconcile ... --platform youtube-en`. A FAILED or UPLOADING
+    gate record asks YouTube (registry on every branch + the channel's upload list) and records the answer. Never
+    uploads. Returns one report line."""
+    slug = ep["slug"]
+    rec = approvals._load().get(approvals.key_of(slug, key, "youtube-en")) or {}
+    if rec.get("state") not in ("FAILED", "UPLOADING"):
+        return f"{slug} ({key}) youtube-en is {rec.get('state')}: nothing to reconcile"
+    tok = tok or token()
+    guard = guard or (postguard.registry_entries(), postguard.channel_titles(tok, req))
+    title = rec.get("title") or ""
+    vid = live_id(slug, key, title_candidates(ep, key, title), guard)
+    rec = record_found(slug, key, vid, title) if vid else approvals.reconcile(slug, key, "youtube-en")
+    if vid:
+        return f"{slug} ({key}) youtube-en: already on YouTube ({vid}): recorded as {rec.get('state')}"
+    return (f"{slug} ({key}) youtube-en: not on YouTube: {rec.get('state')}" +
+            (" (the last attempt is under 30 min old: it may still be running and the channel's lists can lag; "
+             "ask again later)" if rec.get("state") in ("FAILED", "UPLOADING") else ""))
 
 
 def title_candidates(ep, key, title):
@@ -569,8 +616,11 @@ def main():
                 why = postguard.same_story(title_candidates(ep, key, title), recent)
             if why:
                 print(f"skip {key}: {why}. Another chat or run already posted it; --force uploads anyway.")
-                vid_seen = next((v for v, r in guard[0].items() if (r.get("slug"), r.get("item")) == (slug, key)), None)
-                approvals.reconcile(slug, key, "youtube-en", found_id=vid_seen or "on the channel (same title)")
+                # Dec 22 (audit PC-3): the real id (registry or the same title on the channel); a same-story match
+                # without one leaves a failed record held instead of storing a description as its video id
+                found = live_id(slug, key, title_candidates(ep, key, title), guard)
+                if found:
+                    record_found(slug, key, found, title)
                 continue
             approvals.reconcile(slug, key, "youtube-en")  # a failed earlier attempt that never reached YouTube
         # Directive v2.0 (Nov 26): only the exact package the owner approved, for this platform and this time
@@ -581,6 +631,10 @@ def main():
             print(f"BLOCKED {key}: {e}")
             continue
         publish_at = None if a.now else slot(day, when)
+        if publish_at is None and not a.now:  # Dec 22 (audit, publish chain): never public before its slot
+            print(f"HOLD {key}: the {day} {when} ET slot is less than {int(SLOT_LEAD.total_seconds() // 60)} min away: "
+                  f"too close to schedule, and it is never published early; nothing uploaded (book a later slot)")
+            continue
         print(f"uploading {key}: {title}  ->  {'now' if not publish_at else when + ' ET'}")
         approvals.set_state(slug, key, "youtube-en", "UPLOADING", "upload started")
         try:

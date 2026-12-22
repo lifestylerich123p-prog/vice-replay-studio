@@ -40,13 +40,14 @@ import json
 import re
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT.parent / "vicereplay-site"
 LEARN = ROOT / "content" / "learn"
 INDEX = LEARN / "facts-index.json"
 LOG = LEARN / "corrections-log.jsonl"
-ET = dt.timezone(dt.timedelta(hours=-5))
+ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): was a fixed UTC-5, an hour wrong from Mar 8, 2027 (EDT)
 
 
 def _load(p, default):

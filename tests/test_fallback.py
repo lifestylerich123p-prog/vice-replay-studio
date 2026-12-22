@@ -138,17 +138,47 @@ class FallbackRunTest(unittest.TestCase):
     def test_should_run_rules(self):
         now = dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET)
         free = lambda root: ("", {})
+        none = lambda: []
         self._alerts()
-        self.assertEqual(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={})[0], True)
-        self.assertFalse(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={"stopped": True})[0])
+        self.assertEqual(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[:2],
+                         (True, "Claude's publish run left no log line and took no lock today"))
+        self.assertFalse(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={"stopped": True},
+                                      holds_reader=none)[0])
         self._alerts({"at": "2026-12-22T04:00:00-05:00", "job": "publish-run", "by": "worker"})
-        self.assertFalse(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={})[0])
-        self.assertTrue(F.should_run(now, force=True, lock_reader=free, alerts=self.alerts, stop={})[0])
+        self.assertFalse(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[0])
+        self.assertTrue(F.should_run(now, force=True, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[0])
         held = lambda root: ("abc", {"act": "hold", "holder": "otherhost:1", "what": "upload",
                                      "t": "2026-12-22T10:40:00Z", "expires": "2026-12-22T11:40:00Z"})
-        ok, why = F.should_run(now, force=True, lock_reader=held, alerts=self.alerts, stop={})
+        ok, why, alarm = F.should_run(now, force=True, lock_reader=held, alerts=self.alerts, stop={}, holds_reader=none)
         self.assertFalse(ok)
+        self.assertFalse(alarm)
         self.assertIn("publish lock", why)
+
+    def test_a_claude_run_that_uploaded_but_never_logged_keeps_the_fallback_out(self):
+        """Dec 22 review: Claude's log line comes at the END of its run; its lock hold is pushed BEFORE the first
+        upload. A hold today (ET) = Claude uploaded (or is uploading): never a second publisher."""
+        now = dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET)
+        free = lambda root: ("", {})
+        self._alerts()
+        hist = lambda: ["2026-12-22T08:56:08+00:00\tpublish lock: free (spend upload)",
+                        "2026-12-22T08:46:23+00:00\tpublish lock: hold (spend upload)",
+                        "2026-12-21T08:46:22+00:00\tpublish lock: hold (spend upload)"]
+        ok, why, alarm = F.should_run(now, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=hist)
+        self.assertEqual((ok, alarm), (False, False))
+        self.assertIn("03:46 ET", why)
+        # yesterday's hold, or a hold just after midnight UTC that is still yesterday in ET, doesn't count
+        old = lambda: ["2026-12-22T03:00:00+00:00\tpublish lock: hold (spend upload)"]
+        self.assertTrue(F.should_run(now, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=old)[0])
+        # history unreadable: don't run, and say so loudly
+        ok, why, alarm = F.should_run(now, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=lambda: None)
+        self.assertEqual((ok, alarm), (False, True))
+        # an unreadable lock is an alarm too
+        from studio import publock
+
+        def boom(root):
+            raise publock.Refused("network")
+        self.assertEqual(F.should_run(now, lock_reader=boom, alerts=self.alerts, stop={}, holds_reader=lambda: [])[::2],
+                         (False, True))
 
     def _episode(self, claims):
         import json
@@ -181,49 +211,125 @@ class FallbackRunTest(unittest.TestCase):
         self.assertTrue(ok)
         self.assertIn("2/2 quotes", note)
         self.assertEqual(calls, [(False, True), (True, False)])
+        calls.clear()
+        self.assertTrue(F.machine_recheck("x", verify(True), root, apply=False)[0])
+        self.assertEqual(calls, [(False, True)])  # the reserve pre-check writes nothing
 
-    def test_run_order_holds_and_log_line(self):
+    def _run(self, data, recheck, spend_runs, checks, **kw):
         import json
         from unittest import mock
         now = dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET)
-        data = {"queue": {"items": [{"slug": "due", "item": "short", "en": ["2026-12-22", "8:00 AM"]},
-                                    {"slug": "bad", "item": "short", "es": ["2026-12-22", "12:30 PM"]},
-                                    {"slug": "fresh", "item": "short", "en": ["2026-12-22", "6:00 PM"]}]},
-                "reserves": {"reserves": {"res:es": {"registered": "2026-12-01"}}},
-                "en": {}, "es": {}, "channel": {}}
         cmds, stamped = [], []
-        uploads = iter(["TIME BUDGET: stopped before x", "done"])
+        prog = Path(self.tmp.name) / "spend-run.json"
+        res = Path(self.tmp.name) / "reserves.json"  # never the real file
+        res.write_text(json.dumps({"reserves": {"res:es": {"registered": "2026-12-01", "artifact": {"sha": "runner"}}}}))
+        self.res = res
+        runs = iter(spend_runs)
 
-        def runner(cmd, **kw):
+        def runner(cmd, **k):
             cmds.append(" ".join(cmd[2:]))
-            out = next(uploads) if cmd[3:5] == ["spend", "upload"] or cmd[2] == "studio.spend" else "ok"
-            return mock.Mock(returncode=0, stdout=out, stderr="")
-
-        def checks(ep, lang, slot):
-            return [], (["facts last re-checked 2026-12-19: re-check within 2 days of the slot"]
-                        if ep.stem != "fresh" else []), {}
-        with mock.patch.object(F, "_read", lambda name, rev=None, root=None: data[name]), \
-             mock.patch.object(F, "ALERTS", self.alerts), \
-             mock.patch.object(F, "should_run", lambda now, force: (True, "Claude's publish run left no log line today")):
+            if cmd[2] == "studio.spend":
+                rec, out = next(runs)
+                d = json.loads(prog.read_text()) if prog.exists() else {"day": "2026-12-22", "runs": []}
+                d["runs"].append(rec)
+                prog.write_text(json.dumps(d))
+                return mock.Mock(returncode=0, stdout=out, stderr="")
+            if cmd[2] == "studio.reserve" and kw.get("refuse_place"):
+                return mock.Mock(returncode=1, stdout="REFUSED: gate says NEEDS_REVIEW", stderr="")
+            return mock.Mock(returncode=0, stdout="ok", stderr="")
+        with mock.patch.object(F, "_read", lambda name, rev=None, root=None: data.get(name, {})), \
+             mock.patch.object(F, "ALERTS", self.alerts):
             code, s = F.run(now, runner=runner, checks=checks, eligible={"en": set(), "es": {"res"}}, horizon_h=48,
-                            recheck=lambda slug: (slug != "bad", "fallback machine re-check" if slug != "bad" else "1 of 3 quotes not found"),
-                            stamp=lambda ep, note: stamped.append(ep.stem), tests_ok=lambda: (True, ""))
+                            recheck=recheck, stamp=lambda ep, note: stamped.append(ep.stem), tests_ok=lambda: (True, ""),
+                            gate=lambda now, force: (True, "Claude's publish run left no log line today", False),
+                            fresh=kw.get("fresh", lambda: (True, "")), progress=prog, reserves_path=res)
+        return code, s, cmds, stamped
+
+    DATA = {"queue": {"items": [{"slug": "due", "item": "short", "en": ["2026-12-22", "8:00 AM"]},
+                                {"slug": "bad", "item": "short", "es": ["2026-12-22", "12:30 PM"]},
+                                {"slug": "fresh", "item": "short", "en": ["2026-12-22", "6:00 PM"]}]},
+            "reserves": {"reserves": {"res:es": {"registered": "2026-12-01"}}}, "en": {}, "es": {}, "channel": {}}
+
+    @staticmethod
+    def _checks(ep, lang, slot):
+        return [], (["facts last re-checked 2026-12-19: re-check within 2 days of the slot"]
+                    if ep.stem != "fresh" else []), {}
+
+    def test_run_order_holds_and_log_line(self):
+        import json
+        recheck = lambda slug, apply=True: (slug != "bad", "fallback machine re-check" if slug != "bad" else "1 of 3 quotes not found")
+        code, s, cmds, stamped = self._run(
+            self.DATA, recheck,
+            [({"uploaded": ["due:youtube-en"], "held": [], "stopped_before": "fresh"}, "TIME BUDGET: stopped before fresh"),
+             ({"uploaded": ["fresh:youtube-en"], "held": [], "stopped_before": None}, "done")], self._checks)
         self.assertEqual(code, 0)
         self.assertEqual(cmds[0], "studio.approvals verify --fix")
         self.assertTrue(cmds[1].startswith("studio.reserve place res --lang es --slot 2026-12-22 7:00 PM"))
-        self.assertEqual([c for c in cmds if c.startswith("studio.spend upload")], ["studio.spend upload --budget-min 40"] * 2)
+        self.assertEqual([c for c in cmds if c.startswith("studio.spend upload")], ["studio.spend upload --budget-min 20"] * 2)
         self.assertEqual(cmds[-1], "studio.mapseries sync")
         self.assertEqual(stamped, ["due"])
         self.assertEqual([h["slug"] for h in s["held"]], ["bad"])
+        self.assertEqual(s["uploaded"], ["due:youtube-en", "fresh:youtube-en"])
         line = json.loads(self.alerts.read_text().splitlines()[-1])
         self.assertEqual((line["job"], line["by"], line["needs_owner"]), (F.FALLBACK_JOB, F.FALLBACK_BY, True))
         self.assertIn("HELD: bad", line["what"])
+        self.assertIn("due:youtube-en", line["what"])
         self.assertIsNone(F.claude_ran(dt.date(2026, 12, 22), self.alerts))  # its own line never stops tomorrow's run
+
+    def test_an_upload_failure_inside_spend_is_a_failure_even_with_exit_0(self):
+        code, s, cmds, _ = self._run(self.DATA, lambda slug, apply=True: (True, "ok"),
+                                     [({"uploaded": [], "held": [], "failed": "due", "stopped_before": None}, "upload step failed")],
+                                     self._checks)
+        self.assertEqual(code, 1)
+        self.assertIn("upload failed: due", s["failed_steps"])
+        self.assertEqual(len([c for c in cmds if c.startswith("studio.spend")]), 1)  # never retried blindly
+
+    def test_a_reserve_needs_the_strict_recheck_and_a_refusal_is_a_hold_not_a_failure(self):
+        import json
+        # strict pre-check fails -> studio.reserve place never runs
+        rc = lambda slug, apply=True: (slug != "res", "1 claim(s) have no quoted source")
+        code, s, cmds, _ = self._run(self.DATA, rc, [({"uploaded": [], "held": [], "stopped_before": None}, "done")],
+                                     self._checks)
+        self.assertFalse([c for c in cmds if c.startswith("studio.reserve")])
+        self.assertIn("reserve not placed", s["held"][0]["why"])
+        self.assertEqual(code, 0)
+        # the gate refuses the placement -> HOLD, exit 0 (a hold is not a failure)
+        code, s, cmds, _ = self._run(self.DATA, lambda slug, apply=True: (True, "ok"),
+                                     [({"uploaded": [], "held": [], "stopped_before": None}, "done")], self._checks,
+                                     refuse_place=True)
+        self.assertEqual(code, 0)
+        self.assertIn("reserve place refused", s["held"][0]["why"])
+        # the refused placement put the record back as it was before (no runner render hash left behind)
+        self.assertEqual(json.loads(self.res.read_text())["reserves"]["res:es"], {"registered": "2026-12-01"})
+
+    def test_main_moved_stops_before_touching_youtube(self):
+        code, s, cmds, _ = self._run(self.DATA, lambda slug, apply=True: (True, "ok"), [], self._checks,
+                                     fresh=lambda: (False, "1 commit behind GitHub main"))
+        self.assertEqual(cmds, [])
+        self.assertIn("stopped before approvals verify --fix", " ".join(s["notes"]))
+        self.assertTrue(self.alerts.exists())
+
+    def test_a_crash_still_writes_the_log_line(self):
+        def checks(ep, lang, slot):
+            raise KeyboardInterrupt  # not an Exception: must still log (finally)
+        with self.assertRaises(KeyboardInterrupt):
+            self._run(self.DATA, lambda slug, apply=True: (True, "ok"), [], checks)
+        self.assertIn(F.FALLBACK_JOB, self.alerts.read_text())
+
+    def test_timeout_sends_sigint_to_the_whole_group_and_returns_124(self):
+        import sys as _s
+        code = "import time, sys\ntry:\n    time.sleep(30)\nfinally:\n    print('released', flush=True)"
+        r = F._group_run([_s.executable, "-c", code], timeout=1)
+        self.assertEqual(r.returncode, 124)
+        self.assertIn("released", r.stdout)  # the child's finally ran (SIGINT, not SIGKILL)
 
     def test_skip_writes_nothing(self):
         from unittest import mock
-        with mock.patch.object(F, "should_run", lambda now, force: (False, "Claude's publish run logged today")), \
-             mock.patch.object(F, "ALERTS", self.alerts):
-            code, s = F.run(dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET), runner=lambda *a, **k: 1 / 0)
-        self.assertEqual((code, s["ran"]), (0, False))
+        with mock.patch.object(F, "ALERTS", self.alerts):
+            code, s = F.run(dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET), runner=lambda *a, **k: 1 / 0,
+                            gate=lambda now, force: (False, "Claude's publish run logged today", False))
+            self.assertEqual((code, s["ran"]), (0, False))
+            code, s = F.run(dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET), runner=lambda *a, **k: 1 / 0,
+                            gate=lambda now, force: (False, "publish lock unreadable", True))
+            self.assertEqual((code, s["ran"]), (1, False))  # an alarm skip fails the job so GitHub emails
         self.assertFalse(self.alerts.exists())

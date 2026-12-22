@@ -125,7 +125,8 @@ def build_record(slug, lang, frames_checked=""):
                    "evidence_urls": sorted({e["url"] for c in ep.get("claims") or [] for e in c.get("evidence") or []
                                             if not sources.is_lead(e["url"])})},
         "review": {"factcheck_date": fc.get("date"), "factcheck_note": fc.get("note"),
-                   "last_evaluate": {"state": rec.get("state"), "blockers": rec.get("blockers"), "reviews": rec.get("reviews")},
+                   "last_evaluate": {"state": rec.get("state"), "blockers": rec.get("blockers"), "reviews": rec.get("reviews"),
+                                     "video_sha256": rec.get("video_sha256")},
                    "frames_checked": frames_checked or None},
         "assets": {"official_photos_referenced": bgs, "media_official": "git-tracked (media/official)",
                    "voice": (_load(ROOT / "config" / "channel.json", {}).get("voice_es" if lang == "es" else "voice")),
@@ -150,10 +151,22 @@ def register(slug, lang="es", frames_checked=""):
         raise SystemExit(f"{slug}: gate state {last.get('state')} {last.get('blockers')}: evaluate it (approvals evaluate) and fix blockers first")
     if not rec["artifact"]:
         raise SystemExit(f"{slug}: render it first ({rec['repro'][1]})")
+    if last.get("video_sha256") != rec["artifact"]["sha256"]:
+        # Dec 22 (audit Q6): a re-render evaluated on an older file is not gate-qualified (QA binds to the exact file)
+        raise SystemExit(f"{slug}: {NOT_EVALUATED} (gate video {str(last.get('video_sha256'))[:12]}, render "
+                         f"{rec['artifact']['sha256'][:12]}): {_evaluate_cmd(slug, lang)}")
     store = _load(STORE, {"_note": __doc__.split("\n\n")[0], "reserves": {}})
     store["reserves"][f"{slug}:{lang}"] = rec
     _atomic_write(STORE, store)
     return rec
+
+
+NOT_EVALUATED = "not evaluated by the gate on this exact file"
+
+
+def _evaluate_cmd(slug, lang):
+    return (f"python -m studio.approvals evaluate episodes/{slug}.json --platform {PLATFORM[lang]} "
+            f"--at \"YYYY-MM-DD H:MM AM\", then re-register")
 
 
 def verify(slug, lang="es", store=None):
@@ -172,8 +185,14 @@ def verify(slug, lang="es", store=None):
     art = artifact_path(slug, lang)
     if not art.exists():
         probs.append("artifact missing: run restore")
-    elif rec.get("artifact") and _sha(art) != rec["artifact"]["sha256"]:
-        probs.append("artifact hash differs from the record: re-evaluate (the gate binds approval to the exact file)")
+    else:
+        sha = _sha(art)
+        if rec.get("artifact") and sha != rec["artifact"]["sha256"]:
+            probs.append("artifact hash differs from the record: re-evaluate (the gate binds approval to the exact file)")
+        # Dec 22 (audit Q6): the gate's last evaluation must be of THIS file, or the reserve never passed QA on it
+        appr = _load(ROOT / "content" / "learn" / "approvals.json", {}).get(f"{slug}:short:{PLATFORM[lang]}") or {}
+        if appr.get("video_sha256") != sha:
+            probs.append(f"{NOT_EVALUATED}: {_evaluate_cmd(slug, lang)}")
     return probs
 
 
@@ -203,22 +222,45 @@ def _journal(op, phase, **kw):
                            ensure_ascii=False) + "\n")
 
 
+def norm_slot(slot):
+    """('2026-12-24', '8:00 AM') from a (date, time) pair or "YYYY-MM-DD H:MM AM"; ValueError when it doesn't parse.
+    Dec 22 (audit Q4): '08:00 AM' / '8:00 am' got past the slot-holder check and double-booked a slot the gate accepts."""
+    d, t = slot.split(" ", 1) if isinstance(slot, str) else slot
+    when = dt.datetime.strptime(f"{str(d).strip()} {str(t).strip().upper()}", "%Y-%m-%d %I:%M %p")
+    return when.strftime("%Y-%m-%d"), when.strftime("%-I:%M %p")
+
+
+def _key(slot):
+    try:
+        return norm_slot(slot)
+    except (ValueError, TypeError):
+        return tuple(slot)
+
+
 def plan_queue(queue, slug, lang, slot, replace=None):
     """The new queue with `slug` on `slot` (date, time): pure, raises on any unsafe state. `replace` frees its slot."""
     q = json.loads(json.dumps(queue))
     items = q["items"]
-    holder = next((i for i in items if i.get(lang) and tuple(i[lang]) == tuple(slot)), None)
+    slot = norm_slot(slot)
+    holder = next((i for i in items if i.get(lang) and _key(i[lang]) == slot), None)
     if holder is not None and holder["slug"] == slug:
         return q, "already placed"
     mine = next((i for i in items if i["slug"] == slug and i.get("item", "short") == "short"), None)
     if mine is not None and mine.get(lang):
         raise ValueError(f"{slug} already holds {lang} slot {mine[lang]}: not a free reserve")
     if replace:
-        old = next((i for i in items if i["slug"] == replace and i.get(lang) and tuple(i[lang]) == tuple(slot)), None)
+        old = next((i for i in items if i["slug"] == replace and i.get(lang) and _key(i[lang]) == slot), None)
         if old is None:
             raise ValueError(f"{replace} does not hold the {lang} slot {list(slot)}")
-        old.pop(lang)
+        old_slot = list(old.pop(lang))
         old["replaced_by"] = f"{dt.date.today()}: {slug} (studio.reserve place)"
+        # Dec 22 (audit Q2): the replaced Short keeps its place in the map series as a held placeholder (studio.mapseries
+        # numbers it only while a later uploaded Short was numbered with it); without it, a series member taken off its
+        # slot renumbered Shorts already uploaded early (two on-air "#28" badges). A hold for this same slot keeps its why.
+        held = old.get(f"{lang}_held")
+        if not (isinstance(held, dict) and _key(held.get("slot") or ()) == _key(old_slot)):
+            old[f"{lang}_held"] = {"slot": old_slot, "why": f"replaced by {slug} (studio.reserve place)",
+                                   "at": str(dt.date.today())}
     elif holder is not None:
         raise ValueError(f"slot {list(slot)} is held by {holder['slug']}: give --replace {holder['slug']}")
     if mine is None:
@@ -227,6 +269,11 @@ def plan_queue(queue, slug, lang, slot, replace=None):
     mine[lang] = list(slot)
     mine["from_reserve"] = str(dt.date.today())
     return q, "placed"
+
+
+def _bookings(q):
+    """Every item's slots, for the read-back (Dec 22, audit Q7)."""
+    return sorted(json.dumps([i.get("slug"), i.get("item", "short"), i.get("en"), i.get("es")]) for i in q.get("items", []))
 
 
 def place(slug, lang="es", replace=None, slot=None):
@@ -238,8 +285,13 @@ def place(slug, lang="es", replace=None, slot=None):
         if old is None:
             raise SystemExit("give --replace <held-slug> (its slot is taken) or --slot 'YYYY-MM-DD H:MM AM'")
         slot = tuple(old[lang])
-    else:
-        slot = tuple(slot.split(" ", 1)) if isinstance(slot, str) else tuple(slot)
+    try:
+        slot = norm_slot(slot)
+    except ValueError:
+        raise SystemExit(f"{op}: slot {slot!r} is not 'YYYY-MM-DD H:MM AM'")
+    from . import quota
+    if slot[1] not in quota.gate_slots(lang):  # Dec 22 (audit Q4): only the gate's own slots, refused before any work
+        raise SystemExit(f"{op}: {slot[1]} is not a {lang.upper()} publishing slot ({' / '.join(quota.gate_slots(lang))})")
     new_q, state = plan_queue(queue, slug, lang, slot, replace)  # validates before anything else happens
     if state == "already placed":
         print(f"{op}: already on {list(slot)}; verifying read-back only")
@@ -249,7 +301,8 @@ def place(slug, lang="es", replace=None, slot=None):
         same = restore(slug, lang)
         _journal(op, "restored", identical=same)
         probs = verify(slug, lang, store)
-    probs = [p for p in probs if "artifact hash differs" not in p]  # a re-render is re-evaluated below, not blocked
+    probs = [p for p in probs if "artifact hash differs" not in p  # a re-render is re-evaluated below, not blocked
+             and not p.startswith(NOT_EVALUATED)]
     if probs:
         _journal(op, "abort", why=probs)
         raise SystemExit(f"{op}: not placeable: {probs}")
@@ -277,14 +330,25 @@ def place(slug, lang="es", replace=None, slot=None):
     if res["state"] != "AUTO_APPROVED" and not waiting:
         raise SystemExit(f"{op}: gate says {res['state']} for {list(slot)} (nothing changed): "
                          f"{res.get('blockers') or res.get('reviews')}")
+    # Dec 22 (audit Q7): restore/requote/evaluate take minutes; plan again on the queue as it is NOW (pure, raises if
+    # the slot was taken meanwhile), so a booking another tool wrote in between is never overwritten by the old copy
+    fresh = json.loads(QUEUE.read_text())
+    try:
+        new_q, _ = plan_queue(fresh, slug, lang, slot, replace)
+    except ValueError as e:
+        _journal(op, "abort", why=f"queue changed during placement: {e}")
+        raise SystemExit(f"{op}: the queue changed during placement (nothing changed): {e}")
+    if fresh != queue:
+        _journal(op, "re-planned", why="queue changed during placement")
     _atomic_write(QUEUE, new_q)
     _journal(op, "queued")
     back = json.loads(QUEUE.read_text())
-    holders = [i["slug"] for i in back["items"] if i.get(lang) and tuple(i[lang]) == slot]
-    if holders != [slug] or (slug, "short") in uploaded(lang):
+    holders = [i["slug"] for i in back["items"] if i.get(lang) and _key(i[lang]) == slot]
+    if holders != [slug] or _bookings(back) != _bookings(new_q) or (slug, "short") in uploaded(lang):
         _journal(op, "read-back-FAILED", holders=holders)
-        raise SystemExit(f"{op}: read-back failed: slot holders {holders}")
+        raise SystemExit(f"{op}: read-back failed: slot holders {holders} (or another booking differs from the plan)")
     _journal(op, "done")
+    store = _load(STORE, {"reserves": {}})  # Dec 22 (audit Q7): restore() rewrote it above; never write back the old copy
     reg = store["reserves"].get(op)
     if reg:
         reg["placed"] = {"slot": list(slot), "replaced": replace, "at": dt.datetime.now(approvals.ET).isoformat(timespec="seconds")}

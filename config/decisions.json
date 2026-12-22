@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 61,
+ "version": 62,
  "updated": "2026-12-22",
- "sha": "9d0bc89a40f9",
+ "sha": "54836f315d45",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1081,7 +1081,7 @@
    "since": "2026-12-22",
    "source": "owner Dec 22 (main chat), asked 'If Claude is down, which backup publisher should run: GitHub Actions or your Mac?': 'Do what you think best'",
    "scope": "Permanent until the owner changes it; keeps every gate, licensing, security, spending and publishing rule",
-   "rule": "Backup publisher = option A of docs/OUTAGE-RESILIENCE-2026-12-20.md: the GitHub Actions workflow publish-fallback (daily 5:50 AM EST) runs ONLY when Claude's 3:45 AM publish run left no 'publish-run' line in content/learn/ops-alerts.jsonl today, never while the emergency stop is on or another upload run holds the publish lock. It runs the Claude run's own commands (approvals verify --fix, tests if stale, reserve place for free slots inside the upload horizon, studio.spend upload, mapseries sync) through the same gate, publish lock and duplicate guard. Facts are re-checked by machine only: every claim needs a quoted source and every quote must be found on the live page, otherwise the Short is HELD (its slot stays empty); a failed re-check writes nothing. YouTube keys (client id/secret + EN and ES refresh tokens) live only as encrypted secrets of the protected 'publishing' environment (deployments from main only, never exposed to pull requests); no AI, no spending, no Instagram, no new slots, no re-wording. Its log line is job publish-run-fallback (needs_owner true), so the ops heartbeat still reports Claude's missing run. Records are pushed only with python -m studio.release studio. Not a competing publisher: it never runs on a day Claude's run logged.",
+   "rule": "Backup publisher = option A of docs/OUTAGE-RESILIENCE-2026-12-20.md: the GitHub Actions workflow publish-fallback (daily 5:50 AM EST) runs ONLY when Claude's 3:45 AM publish run left no 'publish-run' line in content/learn/ops-alerts.jsonl on GitHub main today AND took no publish lock today (the lock hold is pushed before Claude's first upload, so a run that uploaded and then died before logging keeps it out), never while the emergency stop is on or another upload run holds the publish lock; it stops if GitHub main moves during its run. It runs the Claude run's own commands (approvals verify --fix, tests if stale, reserve place for free slots inside the upload horizon, studio.spend upload, mapseries sync) through the same gate, publish lock and duplicate guard. Facts are re-checked by machine only: every claim needs a quoted source and every quote must be found on the live page, otherwise the Short is HELD (its slot stays empty); a failed re-check writes nothing; a reserve must pass the same re-check before studio.reserve place runs. YouTube keys (client id/secret + EN and ES refresh tokens) live only as encrypted secrets of the protected 'publishing' environment (deployments from main only, never exposed to pull requests), reached only while the repository variable PUBLISH_FALLBACK is 'on' (owner one-time setup, OWNER-TODO #26); no AI, no spending, no Instagram, no new slots, no re-wording. Its log line is job publish-run-fallback (needs_owner true), so the ops heartbeat still reports Claude's missing run. Records are pushed only with python -m studio.release studio. Not a competing publisher: it never runs on a day Claude's run logged.",
    "enforced_by": [
     "studio/fallback.py",
     ".github/workflows/publish-fallback.yml",
@@ -1395,6 +1395,11 @@
    "version": 61,
    "date": "2026-12-22",
    "why": "backup-publisher-dec22: GitHub Actions fallback publisher (owner Dec 22 'Do what you think best')"
+  },
+  {
+   "version": 62,
+   "date": "2026-12-22",
+   "why": "backup-publisher-dec22: lock-history check, PUBLISH_FALLBACK switch, strict reserve re-check (independent review)"
   }
  ],
  "events": []

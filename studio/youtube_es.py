@@ -28,8 +28,8 @@ from pathlib import Path
 
 from . import approvals, postguard
 from .review_page import extra_time, times_for
-from .youtube_upload import (ET, ROOT, add_to_playlist, clean_tags, comment, req, slot, srt_from_timings, token,
-                             shorts_subtitles, token_for, upload, upload_caption, yt_safe)
+from .youtube_upload import (ET, ROOT, SLOT_LEAD, add_to_playlist, clean_tags, comment, req, slot, srt_from_timings,
+                             token, shorts_subtitles, token_for, upload, upload_caption, yt_safe)
 
 import os
 
@@ -195,6 +195,48 @@ def spanish_waits(ep_path):
     return not items or all(spend.es_waits(i) for i in items)
 
 
+def record_found(slug, key, vid, title):
+    """Reconcile a FAILED/UPLOADING Spanish gate record with the video found on the channel; when the record now holds
+    that id, uploads-es.json gets it too. Returns the record."""
+    before = (approvals._load().get(approvals.key_of(slug, key, "youtube-es")) or {}).get("state")
+    rec = approvals.reconcile(slug, key, "youtube-es", found_id=vid)
+    if before in ("FAILED", "UPLOADING") and vid and (rec or {}).get("video_id") == vid and \
+            (rec or {}).get("state") == "SCHEDULED":
+        reg = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
+        if vid not in reg:
+            from .safety import write_json
+            reg[vid] = {"slug": slug, "item": key, "title": title,
+                        "uploaded": dt.datetime.now(dt.timezone.utc).isoformat()[:19], "reconciled": True}
+            write_json(REGISTRY, reg, trailing_newline=False)
+    return rec
+
+
+def reconcile_item(ep, key, tok=None, live=None):
+    """Dec 22 (audit PC-2): `python -m studio.approvals reconcile ... --platform youtube-es`. A FAILED or UPLOADING
+    Spanish gate record asks the Spanish channel (registry + the channel's upload list) and records the answer. Never
+    uploads. Returns one report line."""
+    slug = ep["slug"]
+    rec = approvals._load().get(approvals.key_of(slug, key, "youtube-es")) or {}
+    if rec.get("state") not in ("FAILED", "UPLOADING"):
+        return f"{slug} ({key}) youtube-es is {rec.get('state')}: nothing to reconcile"
+    if tok is None:
+        es_id = config().get("vice-replay-es", {}).get("channel_id")
+        tok = token_for(es_id, ENV) if es_id else token(ENV)
+        check_channel(tok)
+    reg = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
+    vid = next((v for v, r in reg.items() if (r.get("slug"), r.get("item")) == (slug, key)), None)
+    title = rec.get("title") or next((yt_safe(es["title"]) for k, _, es, _ in jobs(ep, {key}) if k == key), "")
+    if not vid and title:
+        live = live if live is not None else postguard.channel_titles(tok, req)
+        vid = live.get(postguard.norm(title))
+    rec = record_found(slug, key, vid, title) if vid else approvals.reconcile(slug, key, "youtube-es")
+    if vid:
+        return f"{slug} ({key}) youtube-es: already on the Spanish channel ({vid}): recorded as {rec.get('state')}"
+    return (f"{slug} ({key}) youtube-es: not on the Spanish channel: {rec.get('state')}" +
+            (" (the last attempt is under 30 min old: it may still be running and the channel's lists can lag; "
+             "ask again later)" if rec.get("state") in ("FAILED", "UPLOADING") else ""))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode", help="episodes/<slug>.json, 'whoami', 'brand', 'description', 'trailer', 'comment' or 'recent'")
@@ -257,12 +299,17 @@ def main():
         if not video.exists():
             print(f"skip {key}: {video.name} not rendered (python -m studio.make_video {a.episode} --short --es)")
             continue
-        if key in done or any(r.get("slug") == slug and r.get("item") == key for r in reg.values()):
-            print(f"skip {key}: already on the Spanish channel")
-            continue
         title = yt_safe(es["title"])
+        seen = next((v for v, r in reg.items() if r.get("slug") == slug and r.get("item") == key), None)
+        if key in done or seen:
+            print(f"skip {key}: already on the Spanish channel")
+            seen = seen or (done.get(key) or {}).get("id")
+            if seen:  # Dec 22 (audit PC-2): a failed record learns the real id; without one it stays held
+                record_found(slug, key, seen, title)
+            continue
         if postguard.norm(title) in live:
             print(f"skip {key}: the Spanish channel already has '{title}'")
+            record_found(slug, key, live[postguard.norm(title)], title)  # Dec 22 (audit PC-2): its real id
             continue
         when = a.at or (short_t if key == "short" else news_t if key == "news" else extra_time(day))
         publish_at = slot(day, when)
@@ -280,6 +327,10 @@ def main():
             approvals.require(slug, key, "youtube-es", title=title, video=video, publish=(day.isoformat(), when))
         except approvals.Blocked as e:
             print(f"BLOCKED {key} (es): {e}")
+            continue
+        if publish_at is None:  # Dec 22 (audit, publish chain): this channel has no --now; never public before its slot
+            print(f"HOLD {key} (es): the {day} {when} ET slot is less than {int(SLOT_LEAD.total_seconds() // 60)} min "
+                  f"away: too close to schedule, and it is never published early; nothing uploaded (book a later slot)")
             continue
         print(f"uploading {key} (es): {title} -> {'now' if not publish_at else when + ' ET'}")
         approvals.set_state(slug, key, "youtube-es", "UPLOADING", "upload started")

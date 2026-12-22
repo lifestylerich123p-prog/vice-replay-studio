@@ -90,6 +90,7 @@ RAZER_REQUIRED_CHECKS = (
 RAZER_ALLOWED_PAGES = ("/gear/", "/es/equipo/")  # existing gear pages (owner Nov 30); never next to the official map
 RAZER_CHANNELS = ("website",)  # website permission does not extend to YouTube, Instagram or TikTok
 CONTRACT_MAX_AGE_DAYS = 35     # the contract (and its notices) must have been re-checked recently
+CONTRACT_REMIND_DAYS = 7       # Dec 22 (audit WEB-4): status reminds the owner this many days before the gate closes
 INACTIVITY_WARN_DAYS = 120     # six months without referrals/sales can end the contract: warn well before
 RAZER_PROHIBITED = (  # permanent policy rules (owner Nov 30); none apply to a $0, no-ads, text-link site, kept explicit
     "paid bidding on Razer trademarks, variations, misspellings or restricted product keywords",
@@ -205,6 +206,27 @@ def razer_link_ok(key, info=None):
     e = (info.get("links") or {}).get(key) or {}
     return bool(e.get("url") and e.get("made_in_impact") is True and e.get("sku_eligible") is True
                 and _d(e.get("sku_checked")))
+
+
+def razer_recheck_reminder(info=None, today=None):
+    """Dec 22 (audit WEB-4): the gate closes silently on day 36 after the last contract check (docs/OPS-JOBS.md
+    promised a reminder at 28+ days that no code gave). From CONTRACT_REMIND_DAYS before closing until it closes, says
+    the exact closing date. Only a reminder: the 35-day rule and the contract data are unchanged."""
+    import datetime as _dt
+    info = merchants().get("razer", {}) if info is None else info
+    today = today or _dt.date.today()
+    if not info.get("enabled"):
+        return ""
+    chk = _d((info.get("contract") or {}).get("last_checked"))
+    if not chk:
+        return ""
+    age = (today - chk).days
+    if not CONTRACT_MAX_AGE_DAYS - CONTRACT_REMIND_DAYS <= age <= CONTRACT_MAX_AGE_DAYS:
+        return ""
+    closes = chk + _dt.timedelta(days=CONTRACT_MAX_AGE_DAYS + 1)  # open while the check is at most 35 days old
+    return (f"Razer contract re-check due: last checked {chk} ({age} days ago); the activation gate closes on {closes} "
+            "unless the owner re-checks the contract in Impact and the date is updated in site/affiliates.json "
+            "(merchants.razer.contract.last_checked)")
 
 
 def razer_inactivity_warning(info=None, today=None):
@@ -409,6 +431,9 @@ def main(argv=None):
                                                           if ok else "CLOSED (links stay off)"))
         for w in why:
             print(f"  - {w}")
+        due = razer_recheck_reminder()
+        if due:
+            print(f"  REMINDER (needs owner): {due}")
         gok, gwhy = gamestop_gate()
         print("GameStop + Newegg (Rakuten network): DISCONTINUED permanently (owner Dec 1, 2026); gate " + ("PASS?!" if gok else "CLOSED"))
         for w in gwhy:

@@ -45,3 +45,97 @@ def test_a_label_that_fits_on_neither_side_never_covers_the_pin():
     im2 = Image.new("RGB", (w, h), (0, 200, 0)); d2 = ImageDraw.Draw(im2)
     mappins._label(d2, x, y, "Helicopter dock", 1.6, w)
     assert im2.getpixel((int(x + 40 * 1.6 + 20), y)) == (13, 7, 23)
+
+
+def _pin_centre(im):
+    """Mean position of the exact-pink pin pixels (disc + ring; the map itself has no exact brand pink)."""
+    import numpy as np
+    from studio import brand
+    a = np.asarray(im)
+    ys, xs = np.nonzero(np.all(a == np.array(brand.PINK, np.uint8), axis=2))
+    return xs.mean(), ys.mean()
+
+
+def test_final_pin_stays_above_the_captions_on_a_short():
+    """Dec 22 (audit RV-1): Mile Zero (ES Short, LUGAR #52) ended at 66% of the frame and 'AL OESTE DE' covered the pin
+    and its number; Toros in Southside (63%) and Jason's house in Key Lento (61%) sat in the caption band too. Captions
+    span ~65-70% of a Short: the finished pin now sits at or above 55-58%."""
+    from studio import charts
+    w, h = 540, 960
+    for at, dy in (("Mile Zero Air Station", -0.02), ("Southside", 0), ("Key Lento", 0)):
+        spec = {"type": "map", "at": at, "dy": dy, "label": "x", "n": 1, "_dur": 2.0}
+        _, py = _pin_centre(charts.map_frame(None, spec, 1.9, w, h))
+        assert py / h <= 0.58, (at, py / h)
+        assert charts.pin_under_captions(spec, w, h) is None
+    # a 16:9 video keeps its framing (no captions band rule there)
+    _, py = _pin_centre(charts.map_frame(None, {"type": "map", "at": "Vice City", "n": 1, "_dur": 2.0}, 1.9, 960, 540))
+    assert abs(py / 540 - 0.5) < 0.05
+    # a spot the view can't lift (Abismo Key, on the map's south edge) is reported, so its card drops the captions
+    assert charts.pin_under_captions({"type": "map", "at": "Abismo Key"}) > charts.PIN_MAX_V
+    assert charts.pin_under_captions({"type": "map", "at": "Vice City"}) is None
+    assert charts.pin_under_captions({"type": "kinetic"}) is None
+    # a steps stop far below the captions (Abismo Key at ~91%) isn't under them; a stop in the band is reported
+    low = {"type": "map", "style": "steps", "steps": [{"at": "Balsero"}, {"at": "Riquezas Keys"}, {"at": "Abismo Key"}]}
+    assert charts.pin_under_captions(low) is None
+    golf = {"type": "map", "style": "steps", "to": 0.5, "steps": [{"at": "Leaf Links"}, {"at": "Mount Hailes Country Club"}]}
+    assert charts.PIN_MAX_V < charts.pin_under_captions(golf) < charts.CAPTION_BAND_V[1]
+
+
+def test_steps_card_stays_inside_the_printed_map_and_labels_avoid_other_pins(monkeypatch):
+    """Dec 22 (audit RV-3): a state-wide steps card (3-lugares-secretos-es cover) widened to the whole poster and showed
+    its white border with the grid ruler digits; 'Dexter' was drawn over pin 2's ring."""
+    import numpy as np
+    from studio import charts
+    boxes = []
+    real = mappins._place_label
+    monkeypatch.setattr(mappins, "_place_label", lambda *a, **k: boxes.append(real(*a, **k)) or boxes[-1])
+    w, h = 1080, 1920  # pins and labels have a fixed pixel size: check them at the real Short size
+    spec = {"type": "map", "style": "steps", "_dur": 4.0, "steps": [{"at": "Washington Island", "label": "Dexter"},
+            {"at": "Belville", "label": "Casa de 2021"}, {"at": "Port Gellhorn", "label": "Sombrero de Arthur"}]}
+    a = np.asarray(charts.map_frame(None, spec, 60.0, w, h)).astype(float)
+    band = int(h * 0.02)
+    assert a[:band].mean() < 225 and a[-band:].mean() < 225  # no white poster border (it measured ~240)
+    pins = charts.final_pins(spec, w, h)
+    ring = 26 * 1.6 * 1.9
+    assert len(boxes) == 3
+    for i, b in enumerate(boxes):
+        for j, (x, y) in enumerate(pins):
+            if j != i:
+                assert b[2] < x - ring or b[0] > x + ring or b[3] < y - ring or b[1] > y + ring, (i, j)
+
+
+def test_fallback_poster_keeps_the_same_framing_and_no_border(monkeypatch):
+    """Dec 22 (audit RV-6): with only the 2900 px poster (HD download failed) the HD pixel boxes let the white border
+    and ruler digits into the bottom of the Mile Zero card. The geometry now scales with the image."""
+    import numpy as np
+    from PIL import Image
+    from studio import charts
+    poster = Image.open(mappins.MAP).convert("RGB")
+    monkeypatch.setitem(charts._MAP, "img", poster)
+    w, h = 540, 960
+    spec = {"type": "map", "at": "Mile Zero Air Station", "dy": -0.02, "n": 1, "_dur": 2.0}
+    a = np.asarray(charts.map_frame(None, spec, 1.9, w, h)).astype(float)
+    assert a[-int(h * 0.05):].mean() < 225  # the border measured ~250 there
+    _, py = _pin_centre(Image.fromarray(a.astype("uint8")))
+    assert py / h <= 0.58
+    # a video render never uses the poster silently; one deliberate low-resolution render can allow it
+    with pytest.raises(RuntimeError):
+        charts.load_map(strict=True)
+    monkeypatch.setenv("VR_MAP_POSTER_OK", "1")
+    assert charts.load_map(strict=True) is poster
+    assert charts.load_map() is poster  # non-video callers (tests, site tools) keep the fallback
+
+
+def test_map_identity_names_hd_or_fallback(monkeypatch, tmp_path):
+    """Dec 22 (audit RV-6): the resume key includes which map was used, so a fallback card is never reused."""
+    from studio import make_video as mv
+    monkeypatch.setattr(mappins, "HD_MAP", tmp_path / "missing.jpg")
+    fallback = mappins.map_identity()
+    assert fallback.startswith("poster:")
+    seg = {"text": "x", "chart": {"type": "map", "at": "Key Lento"}}
+    k1 = mv.segment_key(0, seg, 1080, 1920, True, [], "af_heart", "+8%")
+    hd = tmp_path / "hd.jpg"
+    hd.write_bytes(b"x" * 10)
+    monkeypatch.setattr(mappins, "HD_MAP", hd)
+    assert mappins.map_identity() == "hd:10"
+    assert mv.segment_key(0, seg, 1080, 1920, True, [], "af_heart", "+8%") != k1

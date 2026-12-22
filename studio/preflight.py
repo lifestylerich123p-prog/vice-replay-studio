@@ -11,8 +11,10 @@ stale because the script changed after rendering. Catching the text problems fir
 
 This adds no new rule and changes none: every check is the SAME function the gate (studio.approvals.checks) and the
 QA (studio.vice publish -> viewcheck) already call, so a Short that passes here can still be stopped by the gate, and
-the gate still runs every check on the rendered file. The one difference: the claim ledger is required before the
-render (the gate requires it before publishing anyway, from config/channel.json claims_required_from).
+the gate still runs every check on the rendered file. The differences: the claim ledger is required before the
+render (the gate requires it before publishing anyway, from config/channel.json claims_required_from), and (Dec 22,
+audit F7) a hedged material claim whose Spanish line shows none of its keywords needs "keywords_es" before the render,
+so the gate's hedge check can read that line at all.
 
     python -m studio.preflight episodes/<slug>.json            # both languages the episode has
     python -m studio.preflight episodes/<slug>.json --lang en  # one language
@@ -61,6 +63,16 @@ def check(ep, langs=("en", "es"), today=None):
         sv = sources.evaluate(ep)  # unsupported / over-confident / cut / removed claims, wording vs evidence
         block += ["claims: " + b for b in sv["blockers"]]
         advice += ["claims: " + a for a in sv["advice"][:5]]
+        if "es" in langs and wants_spanish(ep):
+            # Dec 22 (audit F7): a Spanish line that matches none of its claim's keywords is never hedge-checked or
+            # removed-claim-checked ("Key Cloner" vs "clonador de llaves"): a hedged material claim needs keywords_es
+            for c, where in sources.spanish_keyword_gaps(ep):
+                msg = (f"{where}.text_es shows none of the keywords of {c.get('claim', '')[:60]!r}: add its Spanish "
+                       "words as \"keywords_es\"")
+                if c.get("material", True) and c.get("wording") == "hedged":
+                    block.append(f"claims: {msg} (the hedge check can't read that line)")
+                else:
+                    advice.append(f"claims: {msg}")
     else:
         try:
             req_from = json.loads((ROOT / "config" / "channel.json").read_text()).get("claims_required_from")

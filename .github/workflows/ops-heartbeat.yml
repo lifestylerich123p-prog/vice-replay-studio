@@ -6,7 +6,13 @@
 name: ops-heartbeat
 on:
   schedule:
-    - cron: "20 11 * * *"
+    # Dec 22 (audit OPS-3): GitHub starts scheduled runs late, or drops them, under load (Dec 17-22 the 11:20 run
+    # landed between 11 AM and 3:20 PM ET). The morning check therefore has two chances before the 8:00 AM slot, in
+    # winter and summer time: 10:35 UTC (5:35 AM EST / 6:35 AM EDT, right after publish-run's 05:30 deadline) and
+    # 11:05 UTC (6:05 / 7:05 AM; was 11:20 = 7:20 AM EDT). Best effort only: a deadline that must hold needs a
+    # scheduler outside GitHub Actions.
+    - cron: "35 10 * * *"
+    - cron: "5 11 * * *"
     - cron: "40 22 * * *"
   workflow_dispatch: {}
 permissions:

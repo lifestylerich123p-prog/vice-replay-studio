@@ -145,6 +145,29 @@ def series_badge(series, lang, height):
     return im
 
 
+def _headline_fit(text, w, h, vertical):
+    """The headline slab's font and lines."""
+    max_w = int(w * (0.82 if vertical else 0.55))
+    f, lines = fit_lines(text.upper(), HEADLINE_FONT, max_w, int(h * (0.06 if vertical else 0.085)))
+    if vertical and len(lines) > 1:  # Nov 24: a 2-line slab ran into the card under it; shrink to one line first
+        for frac in (0.055, 0.05, 0.046, 0.043):
+            f1 = font(HEADLINE_FONT, int(h * frac))
+            if f1.getlength(text.upper()) <= max_w:
+                f, lines = f1, [text.upper()]
+                break
+    return f, lines
+
+
+def headline_bottom(text, w, h, vertical=False):
+    """Dec 22 (audit RV-8): where headline_card's slab ends (y in pixels; 0 without a headline), so a card can keep its
+    own marks (the map's series badge) under a slab that wrapped to 2 lines."""
+    if not text:
+        return 0
+    f, lines = _headline_fit(text, w, h, vertical)
+    lh = int(f.size * 1.12)
+    return int(h * (0.17 if vertical else 0.14)) + (len(lines) - 1) * (lh + 10) + lh + 2
+
+
 def headline_card(text, w, h, vertical=False, cta=None, series=None, lang="en"):
     """Transparent overlay: slanted pink slab with the segment headline + channel bug (+ a follow pill on a Short's
     last segment, placed above YouTube's bottom UI and below the captions)."""
@@ -161,14 +184,7 @@ def headline_card(text, w, h, vertical=False, cta=None, series=None, lang="en"):
         d.rounded_rectangle([x - px, y - py, x + tw + px, y + f.size + py], radius=int(f.size * 0.6), fill=CYAN + (240,))
         d.text((x, y - f.size * 0.04), cta, font=f, fill=(13, 7, 23))
     if text:
-        max_w = int(w * (0.82 if vertical else 0.55))
-        f, lines = fit_lines(text.upper(), HEADLINE_FONT, max_w, int(h * (0.06 if vertical else 0.085)))
-        if vertical and len(lines) > 1:  # Nov 24: a 2-line slab ran into the card under it; shrink to one line first
-            for frac in (0.055, 0.05, 0.046, 0.043):
-                f1 = font(HEADLINE_FONT, int(h * frac))
-                if f1.getlength(text.upper()) <= max_w:
-                    f, lines = f1, [text.upper()]
-                    break
+        f, lines = _headline_fit(text, w, h, vertical)
         lh = int(f.size * 1.12)
         x0 = int(w * 0.05)
         y0 = int(h * (0.17 if vertical else 0.14))

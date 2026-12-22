@@ -281,6 +281,40 @@ def quote_frame(base, spec, t, w, h):
 GOOD = {"in", "yes", "sí", "si", "real", "true", "✓"}
 
 
+def _list_labels(spec, w, x0, x1, row, fg):
+    """Dec 22 (audit RV-5): each list row's (font, label as drawn, cut?). A label longer than the room left of its tag
+    pill ran under it ("Llama a Paradise Taxi" lost its "i" under "SÍ"): it shrinks down to 3.2% of the width, then
+    ends in "…" (`w` is the short side, as in list_frame)."""
+    out = []
+    for label, tag in spec["items"][:6]:
+        lab = str(label)
+        pad = int(w * 0.018)
+        bw = max(fg.getlength(str(tag)) + pad * 3, (fg.getbbox("A")[3] + pad * 2) * 1.6)
+        room = (x1 - bw - int(w * 0.02)) - x0
+        size = max(int(w * 0.04), min(int(row * 0.42), int(w * 0.065)))
+        fl = brand.font(brand.BODY_FONT, size)
+        while fl.getlength(lab) > room and size > int(w * 0.032):
+            size -= 1
+            fl = brand.font(brand.BODY_FONT, size)
+        cut = fl.getlength(lab) > room
+        while cut and len(lab) > 1 and fl.getlength(lab.rstrip() + "…") > room:
+            lab = lab[:-1]
+        out.append((fl, lab.rstrip() + "…" if cut else lab, cut))
+    return out
+
+
+def list_cuts(spec, w=1080, h=1920):
+    """The list card's labels that can't fit beside their tag pill even at the smallest size (drawn cut with "…")."""
+    if (spec or {}).get("type") != "list" or not spec.get("items"):
+        return []
+    x0, y0, x1, y1 = _region(w, h)
+    w = min(w, h)
+    title_h = int(brand.font(brand.HEADLINE_FONT, int(w * 0.05)).getbbox("A")[3] * 1.5) if spec.get("title") else 0
+    row = (y1 - y0 - (int(h * 0.028) if spec.get("note") else 0) - title_h) / max(1, len(spec["items"][:6]))
+    fg = brand.font(brand.HEADLINE_FONT, max(int(w * 0.04), min(int(row * 0.46), int(w * 0.07))))
+    return [str(it[0]) for it, (_, _, cut) in zip(spec["items"][:6], _list_labels(spec, w, x0, x1, row, fg)) if cut]
+
+
 def list_frame(base, spec, t, w, h):
     """A checklist: rows pop in one after another, each with a tag on the right (IN / CUT, YES / NO, REAL / FAKE).
     Tags in GOOD (or spec["good"]) are cyan, the rest pink. Nov 22 evening (owner: facts only, no footage)."""
@@ -298,15 +332,13 @@ def list_frame(base, spec, t, w, h):
         d.text(((x0 + x1) / 2 - ft.getlength(spec["title"]) / 2, y0), spec["title"], font=ft, fill=brand.WHITE)
         title_h = int(ft.getbbox("A")[3] * 1.5)
     row = (y1 - y0 - note_h - title_h) / max(1, len(items))
-    fl = brand.font(brand.BODY_FONT, max(int(w * 0.04), min(int(row * 0.42), int(w * 0.065))))
     fg = brand.font(brand.HEADLINE_FONT, max(int(w * 0.04), min(int(row * 0.46), int(w * 0.07))))
-    for k, (label, tag) in enumerate(items):
+    for k, ((label, tag), (fl, lab, _)) in enumerate(zip(items, _list_labels(spec, w, x0, x1, row, fg))):
         p = _ease((t - 0.15 - 0.4 * k) / 0.35)
         if p <= 0:
             continue
         cy = y0 + title_h + k * row + row / 2
         shift = (1 - p) * w * 0.08
-        lab = str(label)
         d.text((x0 + shift, cy - fl.getbbox("Ay")[3] / 2), lab, font=fl, fill=brand.WHITE)
         tg = str(tag)
         col = brand.CYAN if tg.lower() in good else brand.PINK
@@ -391,8 +423,36 @@ def quiz_frame(base, spec, t, w, h):
 _MAP = {}
 
 
+def load_map(strict=False):
+    """The official map image (loaded once). Dec 22 (audit RV-6): `strict` (video renders) stops when only the 2900 px
+    fallback poster is there (the HD download failed): a softer map in a publishable Short is never silent.
+    VR_MAP_POSTER_OK=1 allows it for one deliberate render."""
+    import os
+    from . import mappins
+    if "img" not in _MAP:
+        _MAP["img"] = mappins.map_image()
+    if strict and _MAP["img"].size[0] < POSTER_W and os.environ.get("VR_MAP_POSTER_OK") != "1":
+        raise RuntimeError(f"the HD map ({mappins.HD_MAP.relative_to(mappins.ROOT)}) is missing and its download "
+                           f"failed: map cards would use the 2900 px poster. Fetch it again, or set "
+                           f"VR_MAP_POSTER_OK=1 for a deliberate low-resolution render")
+    return _MAP["img"]
+
+
 MAP_AREA = (200, 200, 5575, 7700)  # the printed map inside the poster's white grid border (5775 x 7900 poster)
 MAP_ARTWORK = [(3950, 6200, 5250, 7350), (420, 380, 1420, 1520)]  # seal + "LEONIDA" title; the "Visit Leonida" legend
+POSTER_W = 5775  # the HD printable poster the two boxes above are measured on
+# Dec 22 (audit RV-1): on a Short the final pin stays between 30% and 55% of the frame height (headline slab + series
+# badge above, captions at ~65-70%); a pin (ring radius ~6% of the height) centred in CAPTION_BAND_V sits under them.
+PIN_BAND_V = (0.30, 0.55)
+PIN_MAX_V = 0.58
+CAPTION_BAND_V = (PIN_MAX_V, 0.76)
+
+
+def _geom(W):
+    """Dec 22 (audit RV-6): MAP_AREA / MAP_ARTWORK scaled to the map image in use (the 2900 px fallback poster has the
+    same layout at half the size; absolute HD pixels let its white border and the seal back into frame)."""
+    k = W / POSTER_W
+    return tuple(v * k for v in MAP_AREA), [tuple(v * k for v in b) for b in MAP_ARTWORK]
 
 
 def _map_view(W, H, tx, ty, cx, cy, vw, vh, e=1.0):
@@ -400,7 +460,7 @@ def _map_view(W, H, tx, ty, cx, cy, vw, vh, e=1.0):
     target (tx, ty) between 15% and 85% of the frame (moves blend in with `e`, so a zoom never jumps)."""
     # Nov 24 review: zooms near the coast showed the poster's white border (grid ruler digits, a cut-off "L").
     # Keep the view inside the printed map (MAP_AREA); while the view is still wider than it, keep it all in view.
-    ax0, ay0, ax1, ay1 = MAP_AREA
+    (ax0, ay0, ax1, ay1), artwork = _geom(W)
 
     def _fit(c, v, a0, a1, full):
         lo, hi = min(a0, a1 - v), max(a0, a1 - v)
@@ -408,20 +468,42 @@ def _map_view(W, H, tx, ty, cx, cy, vw, vh, e=1.0):
     x0, y0 = _fit(cx, vw, ax0, ax1, W), _fit(cy, vh, ay0, ay1, H)
     # ...and slide a zoomed view off the poster's own artwork (the "GREAT STATE OF LEONIDA" seal + title, the legend):
     # the smallest move that keeps the pin between 15% and 85% of the frame, blended in with the zoom (no jump).
-    for bx0, by0, bx1, by1 in MAP_ARTWORK:
+    # Dec 22 (audit RV-1): on a Short, first try only moves that keep the pin in PIN_BAND_V (Toros in Southside went up
+    # to 63% of the frame, under the captions, when a sideways move kept it in the middle).
+    bands = (PIN_BAND_V, (0.15, 0.85)) if vh > vw else ((0.15, 0.85),)
+    for bx0, by0, bx1, by1 in artwork:
         if x0 < bx1 and x0 + vw > bx0 and y0 < by1 and y0 + vh > by0 and not (bx0 <= tx <= bx1 and by0 <= ty <= by1):
             moves = []
-            for nx, ny in ((bx0 - vw, y0), (bx1, y0), (x0, by0 - vh), (x0, by1)):
-                ok = (0.15 <= (tx - nx) / vw <= 0.85 and 0.15 <= (ty - ny) / vh <= 0.85 and ax0 <= nx and
-                      nx + vw <= ax1 and ay0 <= ny and ny + vh <= ay1)
-                if ok:
-                    moves.append((abs(nx - x0) + abs(ny - y0), nx, ny))
+            for lo, hi in bands:
+                for nx, ny in ((bx0 - vw, y0), (bx1, y0), (x0, by0 - vh), (x0, by1)):
+                    ok = (0.15 <= (tx - nx) / vw <= 0.85 and lo <= (ty - ny) / vh <= hi and ax0 <= nx and
+                          nx + vw <= ax1 and ay0 <= ny and ny + vh <= ay1)
+                    if ok:
+                        moves.append((abs(nx - x0) + abs(ny - y0), nx, ny))
+                if moves:
+                    break
             if moves:
                 _, nx, ny = min(moves)
                 x0, y0 = x0 + (nx - x0) * e, y0 + (ny - y0) * e
     if vw > W:                                # wider than the map: centre it on a dark band
         x0 = (W - vw) / 2
     return x0, y0
+
+
+def _fit_zoom(W, H, tx, ty, vw, vh, floor=0.6):
+    """Dec 22 (audit RV-1): the final (vw, vh) of a zoom on a Short. Near the printed map's south edge (Mile Zero, Key
+    Lento) or above the seal the view can't move down any further, so the pin ended at 61-66% of the frame, under the
+    captions. Zooming in a little brings it back up (zooming out only pushes it lower there), down to `floor` x the
+    planned size (the same holds for a pin pressed against the north edge); 16:9 views and pins already in PIN_BAND_V
+    keep the planned size."""
+    if vh <= vw:
+        return vw, vh
+    k = 1.0
+    while True:
+        x0, y0 = _map_view(W, H, tx, ty, tx, ty, vw * k, vh * k, 1.0)
+        if PIN_BAND_V[0] <= (ty - y0) / (vh * k) <= PIN_BAND_V[1] or k <= floor:
+            return vw * k, vh * k
+        k = max(floor, k * 0.97)
 
 
 def _map_crop(im, x0, y0, vw, vh, w, h):
@@ -435,8 +517,7 @@ def map_frame(base, spec, t, w, h):
     [x, y] fractions; `dx`/`dy` nudge it), then a pulsing numbered pin and our `label`. Spec: {"type": "map",
     "at": "Kelly County", "label": "UFO · after 2 AM", "n": 1, "to": 0.28 (final visible width share)}."""
     from . import mappins
-    if "img" not in _MAP:
-        _MAP["img"] = mappins.map_image()
+    load_map()
     if spec.get("style", "zoom") != "zoom":  # Phase 3 #5: route / steps / area variants (map_styles below)
         return MAP_STYLES[spec["style"]](spec, t, w, h)
     im = _MAP["img"]
@@ -450,7 +531,7 @@ def map_frame(base, spec, t, w, h):
     sx, sy = W / 2, H / 2
     if spec.get("z0"):  # after a payoff hook already showed the pin: start closer, on the spot, and push in
         vh0, sx, sy = min(vh0, W * float(spec["z0"]) * h / w), tx, ty
-    vh1 = W * float(spec.get("to", 0.28)) * h / w
+    vh1 = _fit_zoom(W, H, tx, ty, W * float(spec.get("to", 0.28)), W * float(spec.get("to", 0.28)) * h / w)[1]
     vh = vh0 * (1 - e) + vh1 * e
     vw = vh * w / h
     cx = sx * (1 - e) + tx * e
@@ -472,19 +553,31 @@ def _map_finish(frame, d, spec, w, h):
     """Credit line + the numbered-series badge, shared by every map style."""
     f = brand.font(brand.BODY_FONT, 26)
     credit = "Mapa: Rockstar Games (oficial)" if spec.get("locale") == "es" else "Map: Rockstar Games (official)"
-    d.text((w - f.getlength(credit) - 24, h - 130), credit, font=f, fill=(255, 255, 255))
-    if spec.get("spot") and h > w:
-        # Nov 26 (owner APPROVE: numbered map series, studio/mapseries.py): "MAP SPOT #7" just under the headline slab
-        # (which ends at ~24% of a Short), inside the safe zone, clear of the pin in the middle
-        es = spec.get("locale") == "es" or spec.get("spot_lang") == "es"
-        txt = ("LUGAR" if es else "MAP SPOT") + f" #{spec['spot']}"
-        fb = brand.font(brand.HEADLINE_FONT, int(h * 0.024))
-        bx, by, pad = int(w * 0.045), int(h * 0.262), int(h * 0.009)
-        bw = fb.getlength(txt)
-        d.rounded_rectangle((bx, by, bx + bw + 2 * pad, by + fb.size + 2 * pad), radius=int(fb.size * 0.35),
-                            fill=brand.PINK, outline=(255, 255, 255), width=3)
-        d.text((bx + pad, by + pad - fb.size * 0.06), txt, font=fb, fill=(255, 255, 255))
+    # Dec 22 (audit RV-2/RV-3): on the same dark plate as the source line (white on the cyan map read at ~1.3:1, and a
+    # state-wide view now ends on the seal's "LEONIDA" lettering)
+    _plated_text(frame, (w - f.getlength(credit) - 24, h - 130), credit, f, (255, 255, 255))
+    badge = _badge(spec, w, h)
+    if badge:
+        txt, fb, box, pad = badge
+        d.rounded_rectangle(box, radius=int(fb.size * 0.35), fill=brand.PINK, outline=(255, 255, 255), width=3)
+        d.text((box[0] + pad, box[1] + pad - fb.size * 0.06), txt, font=fb, fill=(255, 255, 255))
     return frame
+
+
+def _badge(spec, w, h):
+    """The numbered-series badge of a map card on a Short: (text, font, box, pad), or None."""
+    if not (spec.get("type", "map") == "map" and spec.get("spot") and h > w):
+        return None
+    # Nov 26 (owner APPROVE: numbered map series, studio/mapseries.py): "MAP SPOT #7" just under the headline slab
+    # (which ends at ~24% of a Short), inside the safe zone, clear of the pin in the middle
+    es = spec.get("locale") == "es" or spec.get("spot_lang") == "es"
+    txt = ("LUGAR" if es else "MAP SPOT") + f" #{spec['spot']}"
+    fb = brand.font(brand.HEADLINE_FONT, int(h * 0.024))
+    # Dec 22 (audit RV-8): a 2-line headline slab ends at ~31% and hid the badge completely; make_video passes the
+    # slab's real bottom (`_slab_y1`, share of the height) and the badge goes under it
+    bx, pad = int(w * 0.045), int(h * 0.009)
+    by = max(int(h * 0.262), int(float(spec.get("_slab_y1") or 0) * h) + int(h * 0.012))
+    return txt, fb, (bx, by, bx + fb.getlength(txt) + 2 * pad, by + fb.size + 2 * pad), pad
 
 
 # ---------- map styles (owner Nov 26, Phase 3 #5: "Do not make every map video look identical") ----------
@@ -509,7 +602,10 @@ def _span_view(im, pts, w, h, pad=1.7, min_share=0.22):
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
     need_w = max((max(xs) - min(xs)) * pad, (max(ys) - min(ys)) * pad * w / h, W * min_share)
-    vw = min(need_w, W, H * w / h)  # never wider than the map can fill: no black bands (Phase 6 check)
+    # never wider than the map can fill: no black bands (Phase 6 check). Dec 22 (audit RV-3): capped at the PRINTED map
+    # (MAP_AREA), not the whole poster: at the poster's full height the view showed its white border + ruler digits
+    (ax0, ay0, ax1, ay1), _ = _geom(W)
+    vw = min(need_w, ax1 - ax0, (ay1 - ay0) * w / h)
     return cx, cy, vw, vw * h / w
 
 
@@ -528,7 +624,7 @@ def map_route(spec, t, w, h):
     zoom_p = _ease((t - dur * 0.55) / (dur * 0.35))  # then the camera pushes in on the spot
     cx0, cy0, vw0, vh0 = _span_view(im, path, w, h)
     vw1 = im.size[0] * float(spec.get("to", 0.28))
-    vh1 = vw1 * h / w
+    vw1, vh1 = _fit_zoom(im.size[0], im.size[1], b[0], b[1], vw1, vw1 * h / w)  # Dec 22 (audit RV-1)
     vw, vh = vw0 + (vw1 - vw0) * zoom_p, vh0 + (vh1 - vh0) * zoom_p
     cx, cy = cx0 + (b[0] - cx0) * zoom_p, cy0 + (b[1] - cy0) * zoom_p
     x0, y0 = _map_view(im.size[0], im.size[1], b[0], b[1], cx, cy, vw, vh, 1.0)
@@ -564,21 +660,72 @@ def map_route(spec, t, w, h):
     return _map_finish(frame, d, spec, w, h)
 
 
+def _steps_view(im, pts, spec, w, h):
+    """The steps card's view (x0, y0, vw, vh): every stop well inside the frame."""
+    cx, cy, vw, vh = _span_view(im, pts, w, h, pad=1.9, min_share=float(spec.get("to", 0.3)))
+    for _ in range(12):  # the view is pushed inside the printed map: widen it until every stop is well inside
+        x0, y0 = _map_view(im.size[0], im.size[1], pts[-1][0], pts[-1][1], cx, cy, vw, vh, 1.0)
+        fp = [_to_frame(p, x0, y0, vw, vh, w, h) for p in pts]
+        # wider than this leaves black bands above/below the map. Dec 22 (audit RV-3): the printed map (MAP_AREA), not
+        # the whole poster, so a state-wide path never shows the poster's white border with its ruler digits
+        (ax0, ay0, ax1, ay1), _ = _geom(im.size[0])
+        maxw = min(ax1 - ax0, (ay1 - ay0) * w / h)
+        if all(0.12 * w <= x <= 0.88 * w and 0.15 * h <= y <= 0.85 * h for x, y in fp) or vw >= maxw:
+            break
+        vw = min(maxw, vw * 1.18)
+        vh = vw * h / w
+    return x0, y0, vw, vh
+
+
+class _Size:
+    """Geometry-only stand-in for the map image (the view maths only need its size)."""
+    def __init__(self, size):
+        self.size = size
+
+
+def final_pins(spec, w, h):
+    """Dec 22 (audit RV-1): where a finished map card's pin(s) sit on a w x h frame, [(x, y)] in pixels, by the same view
+    maths as the renderer (the geometry scales with the map, so the 46 MB poster isn't needed)."""
+    from . import mappins
+    im = _MAP["img"] if "img" in _MAP else _Size((POSTER_W, 7900))
+    W, H = im.size
+    style = spec.get("style", "zoom")
+    if style == "steps":
+        stops = spec.get("steps") or [{"at": spec.get("at", "Vice City")}]
+        pts = [_pt(mappins, s["at"], im) for s in stops]
+        x0, y0, vw, vh = _steps_view(im, pts, spec, w, h)
+        return [_to_frame(p, x0, y0, vw, vh, w, h) for p in pts]
+    if style == "route":
+        (tx, ty), to = _pt(mappins, spec.get("at", "Vice City"), im), float(spec.get("to", 0.28))
+    else:
+        fx, fy = mappins.where(spec.get("at", "Vice City"))
+        tx, ty = (fx + spec.get("dx", 0)) * W, (fy + spec.get("dy", 0)) * H
+        to = float(spec.get("to", 0.3 if style == "area" else 0.28))
+    vw, vh = _fit_zoom(W, H, tx, ty, W * to, W * to * h / w)
+    x0, y0 = _map_view(W, H, tx, ty, tx, ty, vw, vh, 1.0)
+    return [_to_frame((tx, ty), x0, y0, vw, vh, w, h)]
+
+
+def pin_under_captions(spec, w=1080, h=1920):
+    """Dec 22 (audit RV-1): the height share of a final pin that sits under the captions on a Short (centre in
+    CAPTION_BAND_V), else None. Unknown places / non-map cards: None (other checks report those)."""
+    if (spec or {}).get("type") != "map" or h <= w:
+        return None
+    try:
+        ys = [y / h for _, y in final_pins(spec, w, h)]
+    except (KeyError, ValueError, TypeError):
+        return None
+    under = [y for y in ys if CAPTION_BAND_V[0] < y < CAPTION_BAND_V[1]]
+    return round(max(under), 3) if under else None
+
+
 def map_steps(spec, t, w, h):
     from . import mappins
     im = _MAP["img"]
     stops = spec.get("steps") or [{"at": spec.get("at", "Vice City"), "label": spec.get("label", "")}]
     pts = [_pt(mappins, s["at"], im) for s in stops]
     dur = max(spec.get("_dur", 4.0), 0.5)
-    cx, cy, vw, vh = _span_view(im, pts, w, h, pad=1.9, min_share=float(spec.get("to", 0.3)))
-    for _ in range(12):  # the view is pushed inside the printed map: widen it until every stop is well inside
-        x0, y0 = _map_view(im.size[0], im.size[1], pts[-1][0], pts[-1][1], cx, cy, vw, vh, 1.0)
-        fp = [_to_frame(p, x0, y0, vw, vh, w, h) for p in pts]
-        maxw = min(im.size[0], im.size[1] * w / h)  # wider than this leaves black bands above/below the map
-        if all(0.12 * w <= x <= 0.88 * w and 0.15 * h <= y <= 0.85 * h for x, y in fp) or vw >= maxw:
-            break
-        vw = min(maxw, vw * 1.18)
-        vh = vw * h / w
+    x0, y0, vw, vh = _steps_view(im, pts, spec, w, h)
     frame = _map_crop(im, x0, y0, vw, vh, w, h)
     d = ImageDraw.Draw(frame)
     each = dur * 0.8 / len(stops)
@@ -586,13 +733,18 @@ def map_steps(spec, t, w, h):
     shown = [i for i in range(len(stops)) if t >= i * each]
     if len(shown) > 1:
         d.line([fp[i] for i in shown], fill=brand.PINK, width=max(5, int(w * 0.009)))
+    # Dec 22 (audit RV-3): a label never covers another stop's pin ring (all stops, so a label doesn't sit where a later
+    # pin appears) or an earlier label ("Dexter" ran over pin 2)
+    ring = 26 * 1.6 * 1.9
+    labels = []
     for i in shown:
         k = (t - i * each) * FPS
         grow = min(1.0, k / (0.25 * FPS))
         px, py = fp[i]
         mappins._pin(d, px, py, stops[i].get("n", i + 1), 1.6 * max(0.3, grow))
         if stops[i].get("label") and grow >= 1.0:
-            mappins._label(d, px, py, stops[i]["label"], 1.3, w, stops[i].get("side"))
+            taken = [(x - ring, y - ring, x + ring, y + ring) for j, (x, y) in enumerate(fp) if j != i] + labels
+            labels.append(mappins._place_label(d, px, py, stops[i]["label"], 1.3, w, h, taken, stops[i].get("side")))
     return _map_finish(frame, d, spec, w, h)
 
 
@@ -605,6 +757,7 @@ def map_area(spec, t, w, h):
     e = _ease(t / (dur * 0.55))
     W, H = im.size
     vh0, vh1 = min(H, W * h / w), W * float(spec.get("to", 0.3)) * h / w
+    vh1 = _fit_zoom(W, H, c[0], c[1], vh1 * w / h, vh1)[1]  # Dec 22 (audit RV-1)
     vh = vh0 * (1 - e) + vh1 * e
     vw = vh * w / h
     cx, cy = W / 2 * (1 - e) + c[0] * e, H / 2 * (1 - e) + c[1] * e
@@ -647,13 +800,48 @@ def _source_line(img, spec, w, h):
     label = ("Fuente: " if spec.get("locale") == "es" else "Source: ") + str(spec["src"])
     size = int(min(w, h) * 0.026)
     fn = brand.font(brand.BODY_FONT, size)
-    while fn.getlength(label) > (x1 - x0) and size > 12:
-        size -= 1
-        fn = brand.font(brand.BODY_FONT, size)
-    # vertical: above the card (two-line captions reach up to ~60% of the height); 16:9: under it
-    y = y0 - int(size * 1.55) if h > w else y1 + int(h * 0.02)
-    d.text(((x0 + x1) / 2 - fn.getlength(label) / 2, y), label, font=fn, fill=(200, 190, 220))
+    badge = _badge(spec, w, h)
+    if badge:
+        # Dec 22 (audit RV-2): on a numbered map card the centred line ran across the MAP SPOT / LUGAR badge; it goes
+        # beside the badge (same row) when it fits there at a readable size, else under the badge
+        bx0, by0, bx1, by1 = badge[2]
+        gap = int(w * 0.025)
+        fs = size
+        while brand.font(brand.BODY_FONT, fs).getlength(label) > x1 - bx1 - gap and fs > int(size * 0.8):
+            fs -= 1
+        if brand.font(brand.BODY_FONT, fs).getlength(label) <= x1 - bx1 - gap:
+            fn = brand.font(brand.BODY_FONT, fs)
+            lx, y = bx1 + gap, (by0 + by1) / 2 - fs * 0.62
+        else:
+            x0 = bx0
+            while fn.getlength(label) > (x1 - x0) and size > 12:
+                size -= 1
+                fn = brand.font(brand.BODY_FONT, size)
+            lx, y = bx0, by1 + int(h * 0.012)
+    else:
+        while fn.getlength(label) > (x1 - x0) and size > 12:
+            size -= 1
+            fn = brand.font(brand.BODY_FONT, size)
+        # vertical: above the card (two-line captions reach up to ~60% of the height); 16:9: under it
+        y = y0 - int(size * 1.55) if h > w else y1 + int(h * 0.02)
+        lx = (x0 + x1) / 2 - fn.getlength(label) / 2
+    # Dec 22 (audit RV-2): lavender text straight on the bright map read at ~1.4:1; a dark plate under it (as the
+    # kinetic sub lines have) keeps it readable on any card
+    _plated_text(img, (lx, y), label, fn, (200, 190, 220))
     return img
+
+
+def _plated_text(img, xy, text, fn, fill):
+    """Text on a dark rounded plate (13, 7, 23 at 200/255), drawn in place: readable on the bright map or a photo."""
+    l, t, r, b = ImageDraw.Draw(img).textbbox(xy, text, font=fn)
+    px, py = int(fn.size * 0.45), int(fn.size * 0.22)
+    box = (int(l - px), int(t - py), int(r + px), int(b + py))
+    region = img.crop(box).convert("RGBA")
+    plate = Image.new("RGBA", region.size, (0, 0, 0, 0))
+    ImageDraw.Draw(plate).rounded_rectangle((0, 0, region.size[0] - 1, region.size[1] - 1), radius=int(fn.size * 0.4),
+                                             fill=(13, 7, 23, 200))
+    img.paste(Image.alpha_composite(region, plate).convert(img.mode), box[:2])
+    ImageDraw.Draw(img).text(xy, text, font=fn, fill=fill)
 
 
 ZOOM = 1.12  # photo cards: the picture starts at 112% of the frame and slowly zooms in to 102%

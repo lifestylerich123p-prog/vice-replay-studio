@@ -46,3 +46,24 @@ class RecoveryHold(unittest.TestCase):
             self.assertIn("booked slot", approvals.recovery_hold(r, vid(publish_at="2026-11-30T15:00:00Z"), NOW))
         with mock.patch.object(approvals, "auto_cfg", lambda p: dict(on, on=False, paused_reason="2 failures")):
             self.assertIn("off", approvals.recovery_hold(r, v, NOW))
+
+
+class EmergencyStop(unittest.TestCase):
+    def test_recovery_is_refused_while_the_emergency_stop_is_on(self):
+        """Dec 22 (audit PC-6): the stop covers `approvals verify --fix` making a video public, like every posting path."""
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        from studio import safety
+        r = {"platform": "youtube-en", "state": "SCHEDULED", "publish": ["2026-11-30", "8:00 AM"], "slug": "x",
+             "video_id": "Zz0_testid1"}
+        v = vid(publish_at="2026-11-30T13:00:00Z")
+        on = {"on": True, "paused_reason": None, "max_per_day": 2, "failures": 0, "slots": []}
+        with tempfile.TemporaryDirectory() as d:
+            stop = Path(d) / "emergency-stop.json"
+            stop.write_text(json.dumps({"stopped": True, "why": "owner check", "at": "2026-11-30T12:00:00Z"}))
+            with mock.patch.object(approvals, "auto_cfg", lambda p: on), mock.patch.object(safety, "STOP", stop):
+                self.assertIn("EMERGENCY STOP", approvals.recovery_hold(r, v, NOW))
+                stop.write_text(json.dumps({"stopped": False}))
+                self.assertIsNone(approvals.recovery_hold(r, v, NOW))

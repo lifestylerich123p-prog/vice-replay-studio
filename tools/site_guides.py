@@ -568,7 +568,8 @@ def notice_label(slug, lang):
 # as "related", listed last on the guides index, and never on the homepage's latest list.
 ARCHIVE = {"gta-6-unlock-time", "gta-6-new-zealand-trick", "gta-6-launch-checklist", "gta-6-launch-streams",
            "gta-6-launch-day-survival-guide", "gta-6-game-awards-nominations", "hora-de-lanzamiento-gta-6",
-           "guia-lanzamiento-gta-6"}
+           "guia-lanzamiento-gta-6",
+           "gta-6-black-friday"}  # Dec 22 (audit WEB-1): a dated Nov 20 record; /guides/gta-6-deals/ is current
 CANONICAL = {"gta-6-game-awards-nominations": "guides/gta-6-game-awards/"}  # near-duplicate: Google gets the full page
 MODIFIED = {}
 
@@ -874,8 +875,46 @@ def visible_date(body):
         return None
 
 
+# Dec 22 (audit WEB-2): the Game Awards pages said "Updated November 23" above the Dec 10 results because nobody set
+# "modified". Each guide carries a fingerprint of what it SAYS (<!--vr-sig ...-->: title, description, FAQ and text,
+# without the date line and the shared gear / watch / video / shopping boxes); fix_lastmod compares it with the
+# published page (the site checkout's HEAD) and moves the dates when the words changed but the date didn't.
+_SIG_SKIP = _re.compile(r'<p class="meta">.*?</p>|<div class="video">.*?</div>'
+                        r'|<div class="box"><h3>Gear for GTA 6 \(affiliate links\)</h3>.*?All gear picks</a></p></div>'
+                        r'|<div class="box"><h3>(?:Watch more|Mira más)</h3>.*?</div></div>'
+                        r'|<div class="box"><h3>(?:Shopping in GTA 6|Estilo en GTA 6)</h3>.*?</ul></div>', _re.S)
+
+
+def content_sig(title, desc, body, faq=None):
+    import hashlib
+    text = " ".join([title, desc, _SIG_SKIP.sub(" ", body)] + [f"{q} {a}" for q, a in faq or []])
+    words = " ".join(html.unescape(_re.sub(r"<[^>]+>", " ", text)).split())
+    words = _re.sub(r" (?=[.,;:!?)])", "", words)  # bolding a word isn't a change in what the page says
+    return hashlib.sha256(words.encode("utf-8")).hexdigest()[:16]
+
+
+def carry_guide_date(doc, head, today):
+    """(doc, new ISO date) or (doc, None) to keep it. `head` = the published page. Words changed but dateModified
+    didn't move -> today; words unchanged and the published date is newer than the declared one (an earlier build
+    moved it) -> the published date. Moves the JSON-LD dateModified and the visible "Updated" line together."""
+    sig = lambda d: (_re.search(r"<!--vr-sig ([0-9a-f]+)-->", d or "") or [None, None])[1]
+    mod = lambda d: (_re.search(r'"dateModified": "(\d{4}-\d{2}-\d{2})"', d or "") or [None, None])[1]
+    new_sig, old_sig, cur, old = sig(doc), sig(head), mod(doc), mod(head)
+    if not (new_sig and old_sig and cur and old):
+        return doc, None  # nothing to compare with (first build with fingerprints, new page)
+    want = today if new_sig != old_sig and cur <= old else old if new_sig == old_sig and old > cur else None
+    if not want or want == cur:
+        return doc, None
+    doc = doc.replace(f'"dateModified": "{cur}"', f'"dateModified": "{want}"', 1)
+    lang = "es" if '<html lang="es' in doc else "en"
+    doc = _re.sub(r'(<p class="meta">(?:Updated|Actualizado el) )([^·<]+?)(\s*·)',
+                  lambda m: m.group(1) + nice_date(want, lang) + m.group(3), doc, count=1)
+    return doc, want
+
+
 def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lead=True):
     faq = faq or FAQS.get(slug)
+    sig = content_sig(title, desc, body, faq)
     if lang == "es":
         body = body.replace(SOURCES_EN, SOURCES_ES)
     shown = visible_date(body)  # Dec 6 audit #6: the sitemap, dateModified and the visible date tell the same story
@@ -928,6 +967,7 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     marker = '<div class="sources">'
     body = body.replace(marker, faq_html(faq, lang) + marker, 1) if marker in body else body + faq_html(faq, lang)
+    body += f"<!--vr-sig {sig}-->"
     page(path, f"{title} · Vice Replay", desc, body, image=img, jsonld=ld, lang=lang, canonical=CANONICAL.get(slug))
 GUIDES_ES = []
 
@@ -1142,7 +1182,28 @@ guide("gta-6-game-awards-nominations", "GTA 6 at The Game Awards 2026: 8 Nominat
 {sources([("Insider Gaming: Lucia's actress revealed","https://insider-gaming.com/gta-6-lucia-actress-officially-revealed-during-2026-game-awards-nominations/"),("GamesRadar: Lucia actor revealed","https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-revealed-thanks-to-the-game-awards-best-performance-nomination-and-yes-its-exactly-who-everyone-expected/"),("Destructoid: TGA 2026 nominations","https://www.destructoid.com/gta-6-the-game-awards-tga-nominations-2026/"),("Forbes: Game of the Year nominees","https://www.forbes.com/sites/paultassi/2026/11/17/the-6-game-of-the-year-nominees-at-the-game-awards--did-gta-6-make-it/")])}""")
 
 # 11. Launch live hub (update the UPDATES list every day of launch week; newest first)
-UPDATES = [(u["time"], u["html"]) for u in json.load(open(os.path.join(STUDIO, "site/live.json")))]  # newest first
+# Dec 22 (audit WEB-3): site/live.json feeds BOTH hubs: "html" = the English line, "html_es" + "time_es" = the Spanish
+# one (only events already verified on an English line, translated); the Spanish hub was hand-typed and stopped at Dec 8
+_LIVE = json.load(open(os.path.join(STUDIO, "site/live.json")))
+UPDATES = [(u["time"], u["html"]) for u in _LIVE if u.get("html")]  # newest first
+UPDATES_ES = [(u["time_es"], u["html_es"]) for u in _LIVE if u.get("html_es")]
+
+
+def live_iso(t):
+    """'Dec 20, 9 AM ET' -> '2026-12-20' (the newest such date that isn't after today, ET); None if unreadable."""
+    from zoneinfo import ZoneInfo
+    today = _dt.datetime.now(ZoneInfo("America/New_York")).date()
+    m = _re.match(r"([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})\b", t.strip())
+    if not m:
+        return None
+    d = _dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {today.year}", "%b %d %Y").date()
+    return (d.replace(year=d.year - 1) if d > today else d).isoformat()
+
+
+# Dec 22 (audit WEB-2): a hub's dateModified + sitemap lastmod = its newest item when that is newer than the review date
+# (the English hub said Dec 7 to crawlers while it carried Dec 11 and Dec 20 news)
+LIVE_MODIFIED = max(LIVE_REVIEWED, live_iso(next(u["time"] for u in _LIVE if u.get("html"))) or LIVE_REVIEWED)
+LIVE_MODIFIED_ES = max(LIVE_REVIEWED, live_iso(next(u["time"] for u in _LIVE if u.get("html_es"))) or LIVE_REVIEWED)
 guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After Launch",
  "GTA 6 news, newest first: patch notes, sales and streaming records, The Game Awards and PC news, all checked in 2+ sources, with the date we last reviewed the page.",
  "2026-11-17", f"""<h1>GTA 6 news: <span>live updates</span></h1>
@@ -1165,7 +1226,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 {watchmore("pcoMWOraJA4")}""",
  faq=[("When did GTA 6 come out?", "November 19, 2026, on PS5 and Xbox Series X|S."),
       ("Is GTA 6 on PC?", "Not yet. There's no official PC date; a report says early 2027, but Rockstar hasn't confirmed it.")],
- modified=LIVE_REVIEWED)
+ modified=LIVE_MODIFIED)
 
 # Spanish guides (es/guias/)
 # trucos-gta-6: since Nov 30 a data guide (site/guides/trucos-gta-6.json: step by step, what you lose, PS4/Xbox One)
@@ -1225,25 +1286,19 @@ guide("gta-6-pc", "GTA 6 en PC: sin fecha todavía (lo que se sabe)",
 guide("gta-6-lanzamiento-en-vivo", "GTA 6 en vivo: parches, récords y noticias tras el lanzamiento",
  "Noticias de GTA 6, de la más nueva a la más vieja: notas del parche, récords de ventas y de streaming, The Game Awards y PC. Todo revisado en 2+ fuentes.",
  "2026-11-18", f"""<h1>Noticias de GTA 6: <span>en vivo</span></h1>
-<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: 30 nov · Vice Replay</p>
+<p class="meta">Revisado el {nice_date(LIVE_REVIEWED, "es")} · Última noticia: {UPDATES_ES[0][0]} · Vice Replay</p>
 <p class="lede">GTA 6 salió el <b>19 de noviembre de 2026</b> en PS5 y Xbox Series X|S. Aquí está cada novedad confirmada desde entonces.</p>
 <div class="box"><h3>Lo que viene (hora del Este de EE. UU.)</h3><ul class="list" style="margin:0">
 <li data-ends="2026-12-10"><b>Jue 10 dic, 7:30 PM:</b> The Game Awards. GTA 6 tiene 8 nominaciones. <a href="/es/guias/gta-6-premios-game-awards/">Nuestra previa</a></li>
 <li><b>Próximo parche:</b> sin fecha anunciada. El último es el 1.003.001 (8 dic). <a href="/es/guias/gta-6-notas-del-parche/">Notas del parche</a></li>
 <li><b>PC:</b> sin fecha oficial; un reporte habla de principios de 2027, sin confirmar. <a href="/es/guias/gta-6-pc/">Lo que se sabe</a></li></ul></div>
 <h2>Últimas noticias</h2>
-<div class="note"><b>8 dic</b><br>Rockstar lanzó la actualización 1.003.001 para PS5 y Xbox Series X|S: arregla tres misiones que no avanzaban («Fully Catered», «Power Play» y «The Cartel Heist»), el autoguardado, el efecto de calima y el nivel de búsqueda. Pesa unos 600 MB en PS5 y 1,7 GB en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Todos los arreglos</a>.</div>
-<div class="note"><b>30 nov</b><br>Rockstar lanzó la actualización 1.003 (Title Update 930.087.001) para PS5 y Xbox Series X|S: arregla misiones trabadas en todos los capítulos, cierres, el clima y la tasa de cuadros al reanudar en Xbox. <a href="/es/guias/gta-6-notas-del-parche/">Qué arregla</a>.</div>
-<div class="note"><b>24 nov</b><br>Los creadores más vistos del primer día (Streams Charts): IShowSpeed, 4,47 millones de horas; el VTuber TheBurntPeanut, 3,89 millones. <a href="/es/guias/gta-6-records-streaming/">Récords de streaming</a>.</div>
-<div class="note"><b>23 nov</b><br>Rockstar publicó por fin notas del parche: la actualización 1.002.002 trae 7 arreglos. <a href="/es/guias/gta-6-notas-del-parche/">Los 7 arreglos</a>.</div>
-<div class="note"><b>20 nov</b><br>Take-Two: GTA 6 hizo 3.790 millones de dólares entre preventas y ventas del primer día. <a href="/es/guias/gta-6-cifras-semana-lanzamiento/">Todas las cifras</a>.</div>
-<div class="note"><b>19 nov, 3 AM</b><br>Los trucos existen, pero solo se desbloquean al terminar la historia, y desactivan el guardado y los trofeos durante la sesión. <a href="/es/guias/trucos-gta-6/">Cómo funcionan</a>.</div>
-<div class="note"><b>17 nov</b><br>The Game Awards 2026: GTA 6 recibe 8 nominaciones, incluido Juego del Año. Manni L. Perez, la actriz de Lucía, está nominada a Mejor Actuación.</div>
+{"".join(f'<div class="note"><b>{t}</b><br>{x}</div>' for t, x in UPDATES_ES)}
 <h2>Guías populares</h2>
 <ul class="list"><li><a href="/es/guias/espacio-gta-6/">¿Sin espacio? Primero lo gratis</a></li><li><a href="/es/guias/cuanto-dura-gta-6/">Cuánto dura GTA 6</a></li><li><a href="/es/guias/trucos-gta-6/">Trucos de GTA 6</a></li><li><a href="/es/guias/gta-6-pc/">GTA 6 en PC</a></li></ul>
 {gearbox(GAME + STORAGE, "Enlaces directos (Amazon EE. UU.):")}""",
  faq=[("¿Cuándo salió GTA 6?", "El 19 de noviembre de 2026 en PS5 y Xbox Series X|S."),
-      ("¿GTA 6 está en PC?", "Todavía no. No hay fecha oficial; un reporte habla de principios de 2027, sin confirmar.")], lang="es", modified=LIVE_REVIEWED)
+      ("¿GTA 6 está en PC?", "Todavía no. No hay fecha oficial; un reporte habla de principios de 2027, sin confirmar.")], lang="es", modified=LIVE_MODIFIED_ES)
 
 # Guides written as data by the daily run: site/guides/<slug>.json
 # {"slug","lang":"en|es","title","desc","date","video":"YouTube id or null","card":[line1,line2,"screenshot.jpg"],
@@ -2715,12 +2770,17 @@ def giftfinder_html(lang="en", razer=False):
     fields.insert(3, f'<p class="vrgf"><label for="vr-gift-cat"><b>{T["category"]}</b></label><br>'
                      f'<select id="vr-gift-cat" name="category">{cat_opts}</select></p>')
     cards = []
+    # Dec 22 (audit WEB-4): the pointer to the gear page's Razer link only while that link can show there (gate open);
+    # a closed gate takes the link off /gear/, and the pointer would lead to nothing
+    from studio import affiliate as _aff
+    razer_live = bool(merchants().get("razer", {}).get("enabled")) and _aff.razer_gate(merchants().get("razer", {}))[0]
     for it in items:
         t = it[lang]
         plats = ", ".join(T["plat"][p] for p in it["platforms"])
         links = "".join((merchant_link({"merchant": l["merchant"], "query": l["url"], "label_en": l.get("label_en"), "label_es": l.get("label_es")}, lang, it["category"])
                          if razer or l["merchant"] != "razer" else  # Razer links only on /gear/ + /es/equipo/ (owner Nov 30)
-                         f'<a class="item" href="{"/es/equipo/" if es else "/gear/"}#vr-advisor">{"Enlace de Razer en nuestra página de equipo" if es else "Razer link on our gear page"}<span aria-hidden="true">→</span></a>')
+                         f'<a class="item" href="{"/es/equipo/" if es else "/gear/"}#vr-advisor">{"Enlace de Razer en nuestra página de equipo" if es else "Razer link on our gear page"}<span aria-hidden="true">→</span></a>'
+                         if razer_live else "")
                         if l["merchant"] != "official" else
                         f'<a class="item" href="{html.escape(l["url"])}" target="_blank" rel="noopener">{html.escape(l["label_es" if es else "label_en"])}<span aria-hidden="true">→</span></a>'
                         for l in it.get("links") or [])
@@ -3006,10 +3066,12 @@ def page_words(doc):
 
 def fix_lastmod():
     """Dec 6 audit #6 (owner: "sitemap lastmod values using actual substantive page revisions"). Guides keep their
-    editorial date (= the visible "Updated" date = JSON-LD dateModified). Every other page (home, hubs, gear, links,
-    about, privacy, progress, map category pages) gets the ET date its words last changed: the built page is compared
-    with the last published one (the site checkout's HEAD); unchanged pages keep their published lastmod. Runs last, after
-    every step that edits pages. A build outside the site checkout (tests) keeps the fallback dates."""
+    editorial date (= the visible "Updated" date = JSON-LD dateModified), except (Dec 22, audit WEB-2) when their
+    words changed since the published page and that date didn't move: then all three become today (carry_guide_date).
+    Every other page (home, hubs, gear, links, about, privacy, progress, map category pages) gets the ET date its words
+    last changed: the built page is compared with the last published one (the site checkout's HEAD); unchanged pages
+    keep their published lastmod. Runs last, after every step that edits pages. A build outside the site checkout
+    (tests) keeps the fallback dates."""
     import subprocess
     from zoneinfo import ZoneInfo
     def git(*a):
@@ -3023,16 +3085,29 @@ def fix_lastmod():
     today = _dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
     guides = {f"guides/{s}/" for s, *_ in GUIDES} | {f"es/guias/{s}/" for s, *_ in GUIDES_ES}
     published = dict(_re.findall(r"<loc>" + _re.escape(DOMAIN) + r"/(.*?)</loc><lastmod>(.*?)</lastmod>", git("show", "HEAD:sitemap.xml") or ""))
-    changed = 0
+    changed, moved, carried = 0, [], {}
     for name in ("sitemap.xml", "sitemap-es.xml"):
         f = os.path.join(SITE, name)
         doc = open(f).read()
         def one(m):
             nonlocal changed
             u, d = m.group(2), m.group(4)
-            if u in guides:
-                return m.group(0)
             rel = u + "index.html"
+            if u in guides:  # Dec 22 (audit WEB-2): the editorial date, unless the words changed without it moving
+                if u not in carried:  # once per page: Spanish guides are in both sitemaps
+                    try:
+                        doc_ = open(os.path.join(SITE, rel)).read()
+                    except OSError:
+                        return m.group(0)
+                    doc_, carried[u] = carry_guide_date(doc_, git("show", f"HEAD:{rel}"), today)
+                    if carried[u]:
+                        open(os.path.join(SITE, rel), "w").write(doc_)
+                        moved.append(f"{u} {d} -> {carried[u]}")
+                new = carried[u]
+                if not new:
+                    return m.group(0)
+                changed += new != d
+                return f"{m.group(1)}{u}{m.group(3)}{new}{m.group(5)}"
             try:
                 now = page_words(open(os.path.join(SITE, rel)).read())
             except OSError:
@@ -3046,6 +3121,9 @@ def fix_lastmod():
             return f"{m.group(1)}{u}{m.group(3)}{new}{m.group(5)}"
         doc = _re.sub(r"(<loc>" + _re.escape(DOMAIN) + r"/)(.*?)(</loc><lastmod>)(.*?)(</lastmod>)", one, doc)
         open(f, "w").write(doc)
+    if moved:
+        print("guide dates moved by a content change (set 'modified' in the guide to make it explicit):",
+              "; ".join(moved))
     return changed
 
 

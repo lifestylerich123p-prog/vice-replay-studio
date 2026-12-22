@@ -14,9 +14,13 @@ was uploading Monday. Nothing was duplicated only because the main chat interrup
 3. A lease lock on the branch ``claude/publish-lock`` (one small commit per acquire/release, pushed WITHOUT force, so
    GitHub accepts exactly one winner): one upload run at a time across every container. The lease expires after
    LEASE_MIN minutes so a crashed run can't block publishing; a dead run of this same container is taken over at once.
+   A holder from any other container is never judged dead or ours: only its lease frees it (Dec 22, audit PC-1: every
+   Claude container's host name is "vm", so the host name can't tell containers apart).
 
-The lock file holds no account, session or personal data: the holder is a hash of the container's host name + the pid.
-If GitHub can't be reached, nothing is booked or uploaded (refused, never assumed free).
+The lock file holds no account, session or personal data: the holder is a 10-character container key + the pid. The key
+hashes this machine's kernel boot id with a random id kept once per container OUTSIDE git
+($XDG_STATE_HOME/vice-replay/container-id, else ~/.config/vice-replay/container-id); GitHub Actions runners work the
+same way. If GitHub can't be reached, nothing is booked or uploaded (refused, never assumed free).
 
     python -m studio.publock status        # who holds the lock, and whether this checkout is current
     python -m studio.publock check         # fresh() only (exit 1 when behind GitHub main)
@@ -26,10 +30,11 @@ import hashlib
 import json
 import os
 import re
-import socket
 import subprocess
 import sys
+import tempfile
 import time
+import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -63,9 +68,61 @@ def _net(root, *args, waits=(0, 2, 4, 8, 16)):
     raise Refused(f"can't reach GitHub ({(r.stderr or '').strip()[:160]}): nothing booked or uploaded; try again later.")
 
 
+# Dec 22 (audit PC-1): the holder's container part was sha256(host name), and every Claude container is called "vm",
+# so another container's live run read as dead (its pid isn't in our namespace) or as ours (same pid). The key now
+# mixes the kernel boot id (differs per VM) with a random id stored once outside git (differs per container even when
+# two share a kernel); either one differing makes the containers different. Without a stored id the key is per
+# process: stricter (only the lease frees our own crashed run), never looser.
+BOOT_ID = Path("/proc/sys/kernel/random/boot_id")
+_PROC_ID = uuid.uuid4().hex
+_KEYS = {}
+
+
+def _id_file():
+    base = os.environ.get("XDG_STATE_HOME") or os.path.join(os.path.expanduser("~"), ".config")
+    return Path(base) / "vice-replay" / "container-id"
+
+
+def _stored_id(path):
+    """This container's random id (created once, never replaced); '' when it can't be read or written."""
+    for _ in range(2):
+        try:
+            s = path.read_text().strip()
+            return s if re.fullmatch(r"[0-9a-f]{32}", s) else ""
+        except FileNotFoundError:
+            pass
+        except OSError:
+            return ""
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            fd, tmp = tempfile.mkstemp(prefix=".container-id.", dir=str(path.parent))
+            try:
+                with os.fdopen(fd, "w") as fh:
+                    fh.write(uuid.uuid4().hex + "\n")
+                os.link(tmp, path)  # atomic, and never replaces an id another process wrote first
+            finally:
+                os.unlink(tmp)
+        except FileExistsError:
+            pass
+        except OSError:
+            return ""
+    return ""
+
+
+def container_key():
+    path = _id_file()
+    if str(path) not in _KEYS:
+        try:
+            boot = BOOT_ID.read_text().strip()
+        except OSError:
+            boot = ""
+        mix = f"{boot}|{_stored_id(path) or _PROC_ID}"
+        _KEYS[str(path)] = hashlib.sha256(mix.encode()).hexdigest()[:10]
+    return _KEYS[str(path)]
+
+
 def me():
-    host = hashlib.sha256(socket.gethostname().encode()).hexdigest()[:10]
-    return f"{host}:{os.getpid()}"
+    return f"{container_key()}:{os.getpid()}"
 
 
 def _now():
@@ -181,10 +238,10 @@ def read_lock(root=ROOT):
 
 
 def _alive_here(holder):
-    """True if holder is a live process of THIS container (same host hash); False if it is ours and dead; None if
-    it belongs to another container."""
+    """True if holder is a live process of THIS container (same container key); False if it is ours and dead; None if
+    it belongs to another container (then only its lease expiry frees it)."""
     host, _, pid = (holder or "").partition(":")
-    if host != me().split(":")[0]:
+    if host != container_key():
         return None
     try:
         os.kill(int(pid), 0)

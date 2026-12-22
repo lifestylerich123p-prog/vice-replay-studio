@@ -284,13 +284,36 @@ def check_short(ep, key, title, segs, gameplay_available=False):
                     blockers.append(f"picture: Short '{key}' segment {k + 1} ({ck}) uses '{stem}', which isn't in the vetted "
                                     f"card-photo pool (studio/cardphotos.py SAFE): pick a pool photo of the same place")
     # Nov 23: on the GTA 6-style lettering cards a headline that wraps to 2 lines runs into the big lettering
+    # Dec 22 (audit RV-8): map cards too: a 2-line slab covers the top of the map and pushes the MAP SPOT badge down
     from .. import vicecards
     for k, x in enumerate(segs):
-        if (x.get("chart") or {}).get("type") in set(vicecards.DRAW) | {"text", "quote", "list", "quiz", "bars", "counter"}:
+        kind = (x.get("chart") or {}).get("type")
+        if kind in set(vicecards.DRAW) | {"text", "quote", "list", "quiz", "bars", "counter", "map"}:
             for lab, hl in (("", x.get("headline")), (" (Spanish)", x.get("headline_es"))):
                 if hl and len(hl) > 19 and not _fits_one_line(hl):  # Nov 24: the slab shrinks to one line first
                     warnings.append(f"headline: Short '{key}' segment {k + 1}{lab} headline '{hl}' wraps to 2 lines and "
-                                    f"runs into the lettering card; shorten it (about 24 characters max)")
+                                    + ("covers the top of the map (the series badge moves under it)" if kind == "map"
+                                       else "runs into the lettering card") + "; shorten it (about 24 characters max)")
+    # Dec 22 (audits RV-1, RV-5): what the finished card shows on a 1080 x 1920 Short. A map pin that ends in the
+    # caption band (the map's edge stops the view; the render drops that card's captions), and list labels that can't
+    # fit beside their tag pill even at the smallest size (drawn cut with "...")
+    from .. import charts
+    for k, x in enumerate(segs):
+        for ck, lab in (("chart", ""), ("chart_es", " (Spanish)")):
+            c = x.get(ck)
+            if not isinstance(c, dict):
+                continue
+            low = charts.pin_under_captions(c)
+            if low and c.get("style", "zoom") == "steps":
+                warnings.append(f"map: Short '{key}' segment {k + 1}{lab} has a stop at {low:.0%} of the height, under "
+                                f"the captions; reorder or split the stops so each pin stays readable")
+            elif low:
+                warnings.append(f"map: Short '{key}' segment {k + 1}{lab} pin ends at {low:.0%} of the height, in the "
+                                f"caption band (the map's edge stops the view), so that card renders without captions; "
+                                f"a closer zoom (a smaller `to`) brings the pin up")
+            for cut in charts.list_cuts(c):
+                warnings.append(f"list: Short '{key}' segment {k + 1}{lab} label '{cut}' doesn't fit beside its tag "
+                                f"pill and is cut; shorten the label or the tag")
     if segs:
         # Hook (Nov 22, owner: "research hooks to get the viewers' attention"): our 20 Shorts with retention data:
         # a question as the first sentence kept 35% (median 130 views) vs 60% for a statement (858). Best openers state

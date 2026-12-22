@@ -128,14 +128,48 @@ def test_list_shows_both_chats(chats):
 
 
 def test_settings_hook_gates_the_same_tools():
-    """The hook's matcher in .claude/settings.json and the module's PAID list must stay identical."""
+    """The hook's matcher in .claude/settings.json and the module's matcher must stay identical (Dec 22, audit OPS-2:
+    the matcher now sends EVERY Everygen tool to the hook, which allows only the checked-free list)."""
     import re
     root = MOD.parent.parent
     hook_cfg = json.loads((root / ".claude" / "settings.json").read_text())["hooks"]["PreToolUse"]
     matcher = next(h["matcher"] for h in hook_cfg if "everygen_claim" in h["hooks"][0]["command"])
     src = MOD.read_text()
-    paid = "".join(re.findall(r'r"([^"]*)"', src[src.index("PAID = re.compile("):src.index(")$\")") + 5]))
-    assert matcher == paid
+    assert f'HOOK_MATCHER = "{matcher}"' in src
+    for tool in [*PAID_TOOLS, "mcp__Everygen__generate_voiceover", "mcp__Everygen__a_tool_added_next_year",
+                 "mcp__claude_ai_Everygen__edit_media", "mcp__Everygen__get_credit_balance"]:
+        assert re.search(matcher, tool), tool                   # the hook sees every Everygen call
+    assert not re.search(matcher, "mcp__Google_Drive__search_files")
+
+
+# Dec 22 (audit OPS-2): each of these costs credits (per its own tool description) and ran with no claim before.
+PAID_TOOLS = ["mcp__Everygen__" + t for t in (
+    "edit_media", "design_voice", "restyle_media", "export_edit", "analyze_video", "measure_video", "cut_and_caption",
+    "preview_edit", "browse_social", "read_post", "read_new_comments", "ask_video", "generate_voiceover")]
+
+
+def test_deny_by_default_blocks_every_credit_tool_without_a_claim(chats):
+    for tool in PAID_TOOLS + ["mcp__Everygen__brand_new_tool", "mcp__claude_ai_Everygen__export_edit",
+                              "mcp__plugin_everygen_everygen__restyle_media"]:
+        assert hook(chats["main"], MAIN, tool) == 2, tool
+    assert run(chats["main"], MAIN, "claim", "video:ops2:x", "--credits", "2", "--what", "x")[0] == 0
+    assert hook(chats["main"], MAIN, "mcp__Everygen__export_edit") == 0   # a fresh claim lets it run
+
+
+def test_free_list_runs_without_a_claim_and_other_tools_are_untouched(chats):
+    sys.path.insert(0, str(MOD.parent.parent))
+    from studio import everygen_claim
+    for name in sorted(everygen_claim.FREE):
+        assert hook(chats["main"], MAIN, "mcp__Everygen__" + name) == 0, name
+    assert not (everygen_claim.FREE & {t.rsplit("__", 1)[1] for t in PAID_TOOLS})
+    assert hook(chats["main"], MAIN, "mcp__Google_Drive__search_files") == 0   # not Everygen: not this hook's business
+
+
+def test_hook_fails_closed_on_bad_input(chats):
+    code, out = run(chats["main"], MAIN, "hook", stdin='["not", "an", "object"]')
+    assert code == 2 and "BLOCKED" in out
+    code, out = run(chats["main"], MAIN, "hook", stdin=json.dumps({"tool_name": 7}))
+    assert code == 2 and "BLOCKED" in out
 
 
 def test_account_wide_reservations_and_fresh_balance(chats):

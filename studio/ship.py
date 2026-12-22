@@ -83,9 +83,11 @@ def free_reel_time(q, at, step_min=15):
     return at
 
 
-def queue_reels(ep_path, upload_txt, date=None):
+def queue_reels(ep_path, upload_txt, date=None, uploaded=None):
     """Every uploaded Short also goes to Instagram Reels (owner approved Nov 19): add it to
-    content/learn/reels_queue.json 5 minutes after its YouTube time and print the wake-ups to schedule."""
+    content/learn/reels_queue.json 5 minutes after its YouTube time and print the wake-ups to schedule. `uploaded`
+    (Dec 22, audit PC-4): the items YouTube actually took (output/<slug>/uploaded.json); an "uploading" line whose
+    upload then failed queues nothing."""
     import datetime as dt
     import json
     import re
@@ -97,7 +99,7 @@ def queue_reels(ep_path, upload_txt, date=None):
     added = []
     for m in re.finditer(r"uploading (\S+): .*?->\s+(now|\d{1,2}:\d{2} [AP]M)", upload_txt):
         key, when = m.group(1), m.group(2)
-        if key in ("main", "replies"):
+        if key in ("main", "replies") or (uploaded is not None and key not in uploaded):
             continue
         if when == "now":
             at = dt.datetime.now(et) + dt.timedelta(minutes=2)
@@ -125,14 +127,14 @@ def spanish_ready():
 
 def upload_spanish(ep_path, a):
     """Owner, Nov 22: "manage both channels" -> one approval also posts the Spanish versions of the approved Shorts
-    (same slots) on Vice Replay en Español. Long videos stay English-only."""
+    (same slots) on Vice Replay en Español. Long videos stay English-only. Returns the uploader's exit code."""
     items = [x.strip() for x in a.upload.split(",") if x.strip() and x.strip() not in ("main", "replies")]
     if a.no_es_upload or not items:
-        return
+        return 0
     if not spanish_ready():
         print("SPANISH: not posted (Spanish channel token not loaded in this session); run "
               f"python -m studio.youtube_es {ep_path} --approve {','.join(items)} later.")
-        return
+        return 0
     cmd = [PY, "-m", "studio.youtube_es", str(ep_path), "--approve", ",".join(items)]
     for flag, val in (("--date", a.date), ("--at", a.at)):
         if val:
@@ -142,6 +144,7 @@ def upload_spanish(ep_path, a):
     print("\nSPANISH UPLOAD:\n" + "\n".join(lines))
     if r.returncode:
         print(r.stderr[-1000:])
+    return r.returncode
 
 
 def main():
@@ -208,6 +211,7 @@ def main():
         title = lines[1] if len(lines) > 1 else ""
         print(f"TIKTOK {t.stem}: {title.replace('#Shorts', '').strip()}")
 
+    rc = 0
     if a.upload:
         cmd = [PY, "-m", "studio.youtube_upload", str(ep_path), "--approve", a.upload]
         for flag, val in (("--date", a.date), ("--at", a.at), ("--title", a.title)):
@@ -218,12 +222,18 @@ def main():
         r = run(cmd)
         txt = r.stdout
         summary = [l for l in txt.splitlines() if any(k in l for k in ('"id"', "scheduled_et", "privacy_returned",
-                                                                        "uploading", "COMMENTS", "--comment", "!"))]
+                                                                        "uploading", "COMMENTS", "--comment", "!",
+                                                                        "BLOCKED", "HOLD", "skip "))]
         print("\nUPLOAD:\n" + "\n".join(summary))
         if r.returncode:
             print(r.stderr[-1500:])
-        queue_reels(ep_path, txt, a.date)
-        upload_spanish(ep_path, a)
+            rc = r.returncode
+        try:
+            uploaded = set(json.loads((out / "uploaded.json").read_text()))
+        except (OSError, ValueError):
+            uploaded = set()
+        queue_reels(ep_path, txt, a.date, uploaded=uploaded)
+        rc = upload_spanish(ep_path, a) or rc
 
     if a.tiktok:
         shorts = [v for v in videos if "-short" in v.name]
@@ -243,6 +253,8 @@ def main():
         print("TIKTOK: pushed", ", ".join(v.name for v in shorts), "to branch tiktok-files (folder v/)")
 
     run([PY, "-m", "studio.tidy"])
+    if rc:  # Dec 22 (audit PC-4): a failed upload is a failed command (studio.spend stops on it)
+        sys.exit(rc)
 
 
 if __name__ == "__main__":

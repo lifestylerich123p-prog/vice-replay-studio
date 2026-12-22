@@ -108,6 +108,40 @@ class HeldKeepsNumber(unittest.TestCase):
         ms = mapseries.members(q, {"vidA": {"slug": "a"}}, lambda s: eps[s], "es")
         self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 5), ("b", 6)])
 
+    def test_spanish_held_short_with_no_video_before_later_uploads_leaves_no_gap(self):
+        # Dec 22 (audit Q1): black panther (es_held Dec 13, never uploaded in Spanish) floated to max+1 after every
+        # upload (42 -> 44 -> 46), so hunting #41, sell-cars #43, sell-jewelry #45 aired and the next booked one was #47
+        q = [{"slug": "hunt", "es": ["2026-12-13", "7:00 PM"]},
+             {"slug": "panther", "es_held": {"slot": ["2026-12-13", "12:30 PM"], "why": "gate hold"}},
+             {"slug": "cars", "es": ["2026-12-15", "12:30 PM"]},
+             {"slug": "jewel", "es": ["2026-12-16", "12:30 PM"]},
+             {"slug": "ocelot", "es": ["2026-12-24", "7:00 PM"]},
+             {"slug": "toros", "es": ["2026-12-25", "7:00 PM"]}]
+        eps = {"hunt": {"series": mapseries.SERIES, "spot_es": 41}, "panther": {"series": mapseries.SERIES, "spot_es": 46},
+               "cars": {"series": mapseries.SERIES, "spot_es": 42}, "jewel": {"series": mapseries.SERIES, "spot_es": 43},
+               "ocelot": {"series": mapseries.SERIES}, "toros": {"series": mapseries.SERIES}}
+        up = {"vH": {"slug": "hunt"}}
+        for nxt in ("cars", "jewel"):  # each upload: the next booked one is always the highest aired + 1
+            ms = mapseries.members(q, up, lambda s: eps[s], "es")
+            self.assertNotIn("panther", [m["slug"] for m in ms])
+            booked = [m["n"] for m in ms if not m["vid"]]
+            self.assertEqual(booked[0], max(m["n"] for m in ms if m["vid"]) + 1)
+            up["v" + nxt] = {"slug": nxt}
+        ms = mapseries.members(q, up, lambda s: eps[s], "es")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("hunt", 41), ("cars", 42), ("jewel", 43), ("ocelot", 44),
+                                                              ("toros", 45)])
+        # the episode's floated number is not "stale" (it gets one only when it is booked again)
+        self.assertEqual([m["slug"] for m in mapseries.stale(ms)], ["ocelot", "toros"])
+
+    def test_spanish_held_short_rebooked_gets_the_next_number_where_it_airs(self):
+        q = [{"slug": "a", "es": ["2026-12-01", "7:00 PM"]},
+             {"slug": "held", "es": ["2026-12-20", "7:00 PM"]},
+             {"slug": "b", "es": ["2026-12-03", "7:00 PM"]}]
+        eps = {"a": {"series": mapseries.SERIES, "spot_es": 5}, "held": {"series": mapseries.SERIES, "spot_es": 9},
+               "b": {"series": mapseries.SERIES, "spot_es": 6}}
+        ms = mapseries.members(q, {"vA": {"slug": "a"}, "vB": {"slug": "b"}}, lambda s: eps[s], "es")
+        self.assertEqual([(m["slug"], m["n"]) for m in ms], [("a", 5), ("b", 6), ("held", 7)])
+
 
 if __name__ == "__main__":
     unittest.main()

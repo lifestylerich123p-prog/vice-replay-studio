@@ -19,11 +19,12 @@ import datetime as dt
 import json
 from collections import defaultdict
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content" / "learn" / "ai-usage.json"
 PROJECTS = Path.home() / ".claude" / "projects"
-ET = dt.timezone(dt.timedelta(hours=-5))
+ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): was a fixed UTC-5, an hour wrong from Mar 8, 2027 (EDT)
 FIELDS = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
 
 

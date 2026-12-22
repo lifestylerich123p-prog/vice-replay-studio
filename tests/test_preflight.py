@@ -68,3 +68,21 @@ def test_first_try_rate_is_logged(tmp_path):
     assert "1/3 episodes (33%) passed on the first check" in s and "skipped 1x" in s
     rec = json.loads(log.read_text().splitlines()[-1])
     assert rec["skipped"] == "owner hotfix" and rec["pass"] is False
+
+
+def test_hedged_claim_needs_spanish_keywords_before_the_render():
+    """Dec 22 (audit F7): "Key Cloner" never matched "clonador de llaves", so the Spanish line was never hedge-checked."""
+    claim = {"claim": "The Key Cloner comes in Chapter 3", "material": True, "wording": "hedged",
+             "keywords": ["Key Cloner", "Chapter 3"]}
+    segs = [{"text": "You need the Key Cloner, from Chapter 3 according to guides.",
+             "text_es": "Necesitas el clonador de llaves, del capítulo tres según las fuentes."}] + _ep()["short"][1:]
+    segs[1] = dict(segs[1], text_es="Sigue para el lugar 2.")
+    ep = _ep(short=segs, short_es={"title": "GTA 6: dónde está X"}, claims=[claim])
+    block = preflight.check(ep, ("en", "es"), today=OLD)[0]
+    assert any("short[0].text_es shows none of the keywords" in b and "keywords_es" in b for b in block)
+    assert not any("keywords_es" in b for b in preflight.check(ep, ("en",), today=OLD)[0])  # English-only run
+    fixed = _ep(short=segs, short_es=ep["short_es"], claims=[dict(claim, keywords_es=["clonador de llaves"])])
+    assert not any("keywords_es" in b for b in preflight.check(fixed, ("en", "es"), today=OLD)[0])
+    fact = _ep(short=segs, short_es=ep["short_es"], claims=[dict(claim, wording="fact")])
+    block, advice = preflight.check(fact, ("en", "es"), today=OLD)
+    assert not any("keywords_es" in b for b in block) and any("keywords_es" in a for a in advice)

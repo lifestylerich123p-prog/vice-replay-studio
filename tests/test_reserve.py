@@ -148,3 +148,193 @@ class BookedIsNotAReserve(unittest.TestCase):
                      mock.patch.object(reserve, "uploaded", lambda lang: set()):
                     self.assertEqual(reserve.counts(fast=True, queue=q(), store=json.loads(store.read_text())),
                                      {"en": 1, "es": 0})
+
+
+class ReplaceKeepsSeriesPlace(unittest.TestCase):
+    """Dec 22 (audit Q2): `place --replace` of a booked English map Short popped its slot with no placeholder, so the
+    positional English numbering moved a Short already uploaded early (#3 -> #2: two on-air badges with one number)."""
+
+    def test_replacing_a_series_member_never_renumbers_an_uploaded_short(self):
+        from studio import mapseries
+        queue = {"items": [{"slug": "a", "item": "short", "en": ["2026-12-22", "8:00 AM"]},
+                           {"slug": "b", "item": "short", "en": ["2026-12-23", "8:00 AM"]},
+                           {"slug": "c", "item": "short", "en": ["2026-12-23", "6:00 PM"]},
+                           {"slug": "d", "item": "short", "en": ["2026-12-24", "8:00 AM"]}]}
+        eps = {s: {"series": mapseries.SERIES, "spot": n} for n, s in enumerate("abcd", 1)}
+        eps["howto"] = {"series": "How To"}
+        up = {"vA": {"slug": "a"}, "vC": {"slug": "c"}}  # c was uploaded early (scheduled) with its #3 badge
+        before = {m["slug"]: m["n"] for m in mapseries.members(queue["items"], up, eps.get, "en")}
+        new, state = reserve.plan_queue(queue, "howto", "en", ("2026-12-23", "8:00 AM"), replace="b")
+        self.assertEqual(state, "placed")
+        by = {i["slug"]: i for i in new["items"]}
+        self.assertNotIn("en", by["b"])
+        self.assertEqual(by["b"]["en_held"]["slot"], ["2026-12-23", "8:00 AM"])
+        after = {m["slug"]: m["n"] for m in mapseries.members(new["items"], up, eps.get, "en")}
+        self.assertEqual((after["a"], after["c"]), (before["a"], before["c"]))
+        self.assertEqual(after["d"], 4)
+        self.assertEqual(mapseries.stale(mapseries.members(new["items"], up, eps.get, "en")), [])
+
+    def test_an_existing_hold_for_the_same_slot_keeps_its_reason(self):
+        base = q()
+        base["items"][0]["es_held"] = {"slot": ["2026-12-07", "12:30 PM"], "why": "quote lost", "fix_by": "2026-12-06"}
+        new, _ = reserve.plan_queue(base, "res", "es", ("2026-12-07", "12:30 PM"), replace="held")
+        self.assertEqual(new["items"][0]["es_held"]["why"], "quote lost")
+        base["items"][0]["es_held"] = {"slot": ["2026-11-30", "12:30 PM"], "why": "older hold, since rebooked"}
+        new, _ = reserve.plan_queue(base, "res", "es", ("2026-12-07", "12:30 PM"), replace="held")
+        self.assertEqual(new["items"][0]["es_held"]["slot"], ["2026-12-07", "12:30 PM"])
+
+
+class SlotSpelling(unittest.TestCase):
+    """Dec 22 (audit Q4): '08:00 AM' / '8:00 am' got past the holder check and double-booked a slot the gate accepts."""
+
+    def test_other_spellings_of_a_taken_slot_are_refused(self):
+        for t in ("12:30 pm", "12:30PM", " 12:30 PM"):
+            with self.assertRaises(ValueError):
+                reserve.plan_queue(q(), "res", "es", ("2026-12-07", t))
+        with self.assertRaises(ValueError):
+            reserve.plan_queue(q(), "res", "es", ("2026-12-07", "07:00 PM"))  # held by "other"
+        with self.assertRaises(ValueError):
+            reserve.plan_queue(q(), "res", "es", ("2026-12-07", "half past noon"))
+
+    def test_the_booking_is_written_in_the_gate_spelling(self):
+        new, state = reserve.plan_queue(q(), "res", "es", "2026-12-07 07:00 pm", replace="other")
+        self.assertEqual(state, "placed")
+        self.assertEqual({i["slug"]: i.get("es") for i in new["items"]}["res"], ["2026-12-07", "7:00 PM"])
+        self.assertEqual(reserve.norm_slot(("2026-12-24", "08:00 AM")), ("2026-12-24", "8:00 AM"))
+
+    def test_place_refuses_a_time_that_is_not_a_publishing_slot_before_any_work(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "queue.json").write_text(json.dumps(q()))
+            with mock.patch.object(reserve, "QUEUE", d / "queue.json"), \
+                 mock.patch.object(reserve, "STORE", d / "reserves.json"), \
+                 mock.patch.object(reserve, "JOURNAL", d / "journal.jsonl"):
+                with self.assertRaises(SystemExit) as e:
+                    reserve.place("res", "es", slot="2026-12-24 9:00 AM")
+            self.assertIn("not a ES publishing slot", str(e.exception))
+            self.assertFalse((d / "journal.jsonl").exists())
+            self.assertEqual(json.loads((d / "queue.json").read_text()), q())
+
+
+class GateEvaluatedThisFile(unittest.TestCase):
+    """Dec 22 (audit Q6): a re-render registered on the strength of a gate evaluation of an older file counted as an
+    eligible reserve that never passed QA on the file it would publish."""
+
+    def test_verify_flags_a_render_the_gate_never_evaluated(self):
+        import hashlib
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "episodes").mkdir()
+            (root / "episodes" / "x.json").write_text(json.dumps({"slug": "x", "short": [{"text": "A line."}]}))
+            (root / "output" / "x").mkdir(parents=True)
+            (root / "output" / "x" / "x-short.mp4").write_bytes(b"new render")
+            (root / "content" / "learn").mkdir(parents=True)
+            appr = root / "content" / "learn" / "approvals.json"
+            new_sha = hashlib.sha256(b"new render").hexdigest()
+            with mock.patch.object(reserve, "ROOT", root), mock.patch.object(reserve, "uploaded", lambda lang: set()):
+                store = {"reserves": {"x:en": {"episode_sha256": reserve.episode_hash("x"),
+                                               "artifact": {"sha256": new_sha}}}}
+                appr.write_text(json.dumps({"x:short:youtube-en": {"state": "NEEDS_REVIEW", "video_sha256": "0" * 64}}))
+                probs = reserve.verify("x", "en", store)
+                self.assertTrue(any(p.startswith(reserve.NOT_EVALUATED) for p in probs), probs)
+                self.assertNotIn("artifact", " ".join(p for p in probs if p.startswith(reserve.NOT_EVALUATED)))
+                self.assertEqual(reserve.counts([("x:en", probs)]), {"en": 0, "es": 0})
+                appr.write_text(json.dumps({"x:short:youtube-en": {"state": "NEEDS_REVIEW", "video_sha256": new_sha}}))
+                self.assertEqual(reserve.verify("x", "en", store), [])
+
+    def test_register_refuses_a_render_the_gate_never_evaluated(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        rec = {"claims": {"blockers": []}, "repro": ["", "render"], "artifact": {"sha256": "b" * 64},
+               "review": {"last_evaluate": {"state": "NEEDS_REVIEW", "blockers": [], "video_sha256": "a" * 64}}}
+        with tempfile.TemporaryDirectory() as d:
+            store = Path(d) / "reserves.json"
+            with mock.patch.object(reserve, "STORE", store), mock.patch.object(reserve, "uploaded", lambda lang: set()), \
+                 mock.patch.object(reserve, "build_record", lambda *a: json.loads(json.dumps(rec))):
+                with self.assertRaises(SystemExit) as e:
+                    reserve.register("x", "en")
+                self.assertIn(reserve.NOT_EVALUATED, str(e.exception))
+                self.assertFalse(store.exists())
+                rec["review"]["last_evaluate"]["video_sha256"] = "b" * 64
+                reserve.register("x", "en")
+                self.assertIn("x:en", json.loads(store.read_text())["reserves"])
+
+
+class PlaceWritesTheFreshQueue(unittest.TestCase):
+    """Dec 22 (audit Q7): place() wrote back the queue (and reserve store) it read before minutes of restore/requote/
+    evaluate, silently dropping a booking another tool made in between."""
+
+    def _run(self, during_evaluate):
+        import json
+        import tempfile
+        from pathlib import Path
+        from types import SimpleNamespace
+        from unittest import mock
+        d = Path(tempfile.mkdtemp())
+        queue, store = d / "queue.json", d / "reserves.json"
+        queue.write_text(json.dumps(q()))
+        store.write_text(json.dumps({"reserves": {"res:es": {"artifact": {"sha256": "old"}}}}))
+        calls = []
+
+        def verify(slug, lang, st=None):
+            calls.append(slug)
+            return [reserve.RESTORABLE] if len(calls) == 1 else [reserve.NOT_EVALUATED + ": evaluate it"]
+
+        def restore(slug, lang):  # re-render: the record gets the new file's hash
+            s = json.loads(store.read_text())
+            s["reserves"]["res:es"]["artifact"] = {"sha256": "new"}
+            store.write_text(json.dumps(s))
+            return False
+
+        def evaluate(*a, **k):
+            during_evaluate(queue)
+            return {"state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+
+        with mock.patch.object(reserve, "QUEUE", queue), mock.patch.object(reserve, "STORE", store), \
+             mock.patch.object(reserve, "JOURNAL", d / "journal.jsonl"), \
+             mock.patch.object(reserve, "verify", verify), mock.patch.object(reserve, "restore", restore), \
+             mock.patch.object(reserve, "uploaded", lambda lang: set()), \
+             mock.patch.object(reserve.subprocess, "run",
+                               lambda *a, **k: SimpleNamespace(returncode=0, stdout="3/3 quotes found", stderr="")), \
+             mock.patch.object(reserve.approvals, "stamp_factcheck", lambda *a, **k: None), \
+             mock.patch.object(reserve.approvals, "evaluate", evaluate):
+            try:
+                out = reserve.place("res", "es", replace="held")
+            except SystemExit as e:
+                out = e
+        return out, json.loads(queue.read_text()), json.loads(store.read_text())
+
+    def test_a_booking_written_during_placement_survives(self):
+        import json
+
+        def book_elsewhere(queue):
+            cur = json.loads(queue.read_text())
+            cur["items"].append({"slug": "director", "item": "short", "es": ["2026-12-08", "12:30 PM"]})
+            queue.write_text(json.dumps(cur))
+        out, queue, store = self._run(book_elsewhere)
+        self.assertEqual(out["slot"], ["2026-12-07", "12:30 PM"])
+        by = {i["slug"]: i for i in queue["items"]}
+        self.assertEqual(by["director"]["es"], ["2026-12-08", "12:30 PM"])
+        self.assertEqual(by["res"]["es"], ["2026-12-07", "12:30 PM"])
+        self.assertEqual(store["reserves"]["res:es"]["artifact"], {"sha256": "new"})  # restore's record kept
+        self.assertIn("placed", store["reserves"]["res:es"])
+
+    def test_a_slot_taken_during_placement_aborts_without_writing(self):
+        import json
+        taken = {"items": [{"slug": "held", "item": "short"},
+                           {"slug": "other", "item": "short", "es": ["2026-12-07", "7:00 PM"]},
+                           {"slug": "moved-in", "item": "short", "es": ["2026-12-07", "12:30 PM"]}]}
+        out, queue, _ = self._run(lambda queue: queue.write_text(json.dumps(taken)))
+        self.assertIsInstance(out, SystemExit)
+        self.assertIn("queue changed during placement", str(out))
+        self.assertEqual(queue, taken)

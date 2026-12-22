@@ -142,6 +142,9 @@ def members(queue_items, uploads, load, lang="en"):
         for i, m in enumerate(keep, 1):
             m["n"] = i
         return keep
+    # Dec 22 (audit Q1): Spanish numbers are frozen at upload, so a held Short with no video of its own protects no
+    # number; it used to take max+1 after every upload (black panther 42 -> 44 -> 46) and each new Spanish spot skipped one
+    out = [m for m in out if not (m["placeholder"] and not m["vid"])]
     for m in out:
         if m["vid"]:
             m["n"] = m["stored"] if m["stored"] is not None else m["legacy"]

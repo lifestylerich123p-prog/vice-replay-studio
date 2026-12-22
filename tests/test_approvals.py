@@ -313,3 +313,197 @@ def test_cli_evaluate_without_at_keeps_the_booked_slot(world, monkeypatch):
     monkeypatch.setattr("sys.argv", ["approvals", "evaluate", str(world["ep"])])
     ap.main()
     assert json.loads(ap.STORE.read_text())["gta6-x:short:youtube-en"]["publish"] == list(SLOT)
+
+
+# ---------- Dec 22 audit fixes (publish chain) ----------
+
+def test_pc2_interrupted_upload_is_reconciled_after_the_lease(world):
+    """Audit PC-2: a run killed mid-upload left UPLOADING forever (only found_id or FAILED were handled)."""
+    evaluate(world)
+    ap.set_state("gta6-x", "short", "youtube-en", "UPLOADING", "upload started")
+    soon = dt.datetime.now(ET) + dt.timedelta(minutes=5)
+    assert ap.reconcile("gta6-x", "short", "youtube-en", now=soon)["state"] == "UPLOADING"   # may still be uploading
+    later = dt.datetime.now(ET) + ap.UPLOAD_LEASE + dt.timedelta(minutes=2)
+    r = ap.reconcile("gta6-x", "short", "youtube-en", now=later)                            # nothing on YouTube
+    assert r["state"] == "AUTO_APPROVED" and [h[2] for h in r["history"][-2:]] == ["FAILED", "AUTO_APPROVED"]
+    assert ap.auto_cfg()["failures"] == 1                                                    # counts toward the pause
+
+
+def test_pc2_interrupted_upload_found_on_youtube_gets_its_real_id(world):
+    evaluate(world)
+    ap.set_state("gta6-x", "short", "youtube-en", "UPLOADING", "upload started")
+    r = ap.reconcile("gta6-x", "short", "youtube-en", found_id="Zz0_testid1")
+    assert r["state"] == "SCHEDULED" and r["video_id"] == "Zz0_testid1"
+
+
+def test_pc3_reconcile_never_stores_a_description_as_the_video_id(world):
+    """Audit PC-3: 'on the channel (same title)' was stored as video_id and crashed verify for both channels."""
+    evaluate(world)
+    ap.set_state("gta6-x", "short", "youtube-en", "UPLOADING")
+    ap.set_state("gta6-x", "short", "youtube-en", "FAILED", "timeout")
+    r = ap.reconcile("gta6-x", "short", "youtube-en", found_id="on the channel (same title)")
+    assert r["state"] == "FAILED" and "video_id" not in r                                   # held, never a fake id
+
+
+def _verify_world(world, monkeypatch, records, answer):
+    """Records already SCHEDULED in the store; `answer(url)` is what YouTube returns. Returns the calls made."""
+    from studio import youtube_upload
+    import http.client
+    ap.STORE.write_text(json.dumps(records))
+    monkeypatch.setattr(ap, "VERIFY_LOG", world["out"] / "verify.jsonl")
+    calls = []
+
+    def req(method, url, tok, body=None, **k):
+        if any(c.isspace() for c in url):   # what http.client does with a space in the URL (before any connection)
+            raise http.client.InvalidURL(f"URL can't contain control characters. {url!r}")
+        calls.append((method, url, body))
+        return answer(method, url), {}
+    monkeypatch.setattr(youtube_upload, "req", req)
+    monkeypatch.setattr(youtube_upload, "token", lambda *a: "tok")
+    return calls
+
+
+def _sched(vid, day="2026-11-28", t="8:00 AM", **kw):
+    return {"slug": "gta6-x", "item": "short", "platform": "youtube-en", "state": "SCHEDULED", "video_id": vid,
+            "publish": [day, t], "title": "GTA 6 x", **kw}
+
+
+def test_pc3_verify_skips_a_bad_video_id_and_still_checks_the_others(world, monkeypatch):
+    good = "Zz0_testid1"
+    calls = _verify_world(world, monkeypatch, {"a:short:youtube-en": _sched(good),
+                                                "b:short:youtube-en": _sched("on the channel (same title)")},
+                          lambda m, u: {"items": [{"id": good, "status": {"privacyStatus": "public"}}]})
+    lines = ap.verify(now=dt.datetime(2026, 11, 28, 9, 0, tzinfo=ET))
+    assert any(line.startswith("PUBLISHED") and good in line for line in lines), lines
+    assert any("BAD VIDEO ID" in line for line in lines), lines
+    assert len(calls) == 1 and calls[0][1].endswith(f"id={good}")
+    store = json.loads(ap.STORE.read_text())
+    assert store["a:short:youtube-en"]["state"] == "PUBLISHED" and store["b:short:youtube-en"]["state"] == "SCHEDULED"
+
+
+def test_pc6_emergency_stop_blocks_the_missed_schedule_fix(world, monkeypatch, tmp_path):
+    """Audit PC-6: `approvals verify --fix` made a video public with the emergency stop on."""
+    from studio import safety
+    stop = tmp_path / "emergency-stop.json"
+    stop.write_text(json.dumps({"stopped": True, "why": "owner check", "at": "2026-11-28T13:00:00Z"}))
+    monkeypatch.setattr(safety, "STOP", stop)
+    vid = "Zz0_testid1"
+    late = {"id": vid, "status": {"privacyStatus": "private", "uploadStatus": "processed",
+                                  "publishAt": "2026-11-28T13:00:00Z"}}
+    calls = _verify_world(world, monkeypatch, {"a:short:youtube-en": _sched(vid)}, lambda m, u: {"items": [late]})
+    lines = ap.verify(now=dt.datetime(2026, 11, 28, 8, 40, tzinfo=ET), fix=True)
+    assert not [c for c in calls if c[0] == "PUT"], calls                                 # nothing made public
+    assert any("NOT PUBLIC (missed-schedule)" in line for line in lines), lines
+    log = [json.loads(x) for x in (world["out"] / "verify.jsonl").read_text().splitlines()]
+    assert "EMERGENCY STOP" in log[-1]["fix_refused"]
+    stop.write_text(json.dumps({"stopped": False}))                                        # stop off: the safe fix runs
+    calls.clear()
+    ap.verify(now=dt.datetime(2026, 11, 28, 8, 40, tzinfo=ET), fix=True)
+    assert [c for c in calls if c[0] == "PUT"]
+
+
+def test_pc7_an_approval_to_post_now_expires(world):
+    """Audit PC-7: a "--at now" approval never expired, so it could be used days later with stale facts."""
+    assert evaluate(world, publish="now")["state"] == "AUTO_APPROVED"
+    ap.require("gta6-x", "short", "youtube-en", publish="now", now=NOW + dt.timedelta(minutes=10))
+    with pytest.raises(ap.Blocked, match="older than 30 min"):
+        ap.require("gta6-x", "short", "youtube-en", publish="now", now=NOW + dt.timedelta(days=2))
+
+
+def test_pc7_now_counts_against_the_daily_cap(world):
+    day = NOW.date().isoformat()
+    other = {"slug": "y", "item": "short", "platform": "youtube-en", "state": "SCHEDULED"}
+    ap.STORE.write_text(json.dumps({"y:short:youtube-en": dict(other, publish=[day, "8:00 AM"]),
+                                    "z:short:youtube-en": dict(other, slug="z", publish=[day, "6:00 PM"])}))
+    r = evaluate(world, publish="now")
+    assert r["state"] == "NEEDS_REVIEW" and any("already 2" in x for x in r["reviews"]), r
+
+
+def test_pc7_a_posted_now_record_counts_on_its_day(world):
+    other = {"item": "short", "platform": "youtube-en"}
+    ap.STORE.write_text(json.dumps({
+        "y:short:youtube-en": dict(other, slug="y", state="PUBLISHED", publish="now",
+                                   evaluated_iso="2026-11-28T07:10:00-05:00"),
+        "z:short:youtube-en": dict(other, slug="z", state="SCHEDULED", publish=["2026-11-28", "8:00 AM"])}))
+    r = evaluate(world, publish=("2026-11-28", "6:00 PM"))
+    assert r["state"] == "NEEDS_REVIEW" and any("already 2" in x for x in r["reviews"]), r
+
+
+def test_rv7_spanish_screen_checks_the_fallback_chart_and_every_label():
+    """Audit RV-7: without chart_es the Spanish render shows the English chart; map labels, list items, steps and the
+    versus sides are on screen too."""
+    assert ap.english_on_spanish([{"headline_es": "CANGREJO GIGANTE",
+                                   "chart": {"type": "kinetic", "lines": ["WHERE TO FIND", "THE GIANT CRAB"]}}])
+    assert ap.english_on_spanish([{"headline_es": "AQUÍ", "chart_es": {"type": "map", "at": "Key Lento",
+                                                                         "label": "Find the crab here"}}])
+    assert ap.english_on_spanish([{"headline_es": "GRATIS", "chart_es": {"type": "list",
+                                                                           "items": [["Free gear in the shop", "SÍ"]]}}])
+    assert ap.english_on_spanish([{"headline_es": "RUTA", "chart_es": {"type": "map", "style": "steps", "steps": [
+        {"at": "Key Lento", "label": "Start here"}]}}])
+    assert ap.english_on_spanish([{"headline_es": "PRECIO", "chart_es": {"type": "versus", "a": ["EL CARRO", "SÍ"],
+                                                                           "b": ["THE BOAT", "NO"]}}])
+    # Spanish cards, place names and numbers pass; map pins ("at") aren't printed on screen
+    assert ap.english_on_spanish([
+        {"headline_es": "AQUÍ", "chart_es": {"type": "map", "at": "Vice City Airport", "label": "Aquí está el cangrejo"}},
+        {"headline_es": "GRATIS", "chart_es": {"type": "list", "items": [["Equipo gratis", "SÍ"], ["Little Cuba", "2"]]}},
+        {"headline_es": "VICE CITY", "chart": {"type": "map", "at": "Key Lento", "label": "Key Lento"}},
+        {"headline_es": "TIERS", "chart_es": {"type": "tier", "rows": [["S", ["GTA V · 97"]], ["A", []]]}}]) == []
+
+
+def test_rv7_spanish_gate_blocks_the_english_chart_fallback(world):
+    ep = _spanish(world)
+    ep["short"][0]["chart"] = {"type": "kinetic", "lines": ["WHERE TO FIND", "THE GIANT CRAB"]}
+    world["ep"].write_text(json.dumps(ep))
+    (world["out"] / "gta6-x-short-es.mp4").write_bytes(b"video-es3")
+    r = ap.evaluate(world["ep"], "short", "youtube-es", ("2026-11-28", "12:30 PM"), now=NOW)
+    assert r["state"] == "BLOCKED" and any("English words on the Spanish Short" in b for b in r["blockers"]), r
+
+
+def test_pc2_reconcile_command_asks_the_platform_only_for_failed_records(world, monkeypatch, capsys):
+    from studio import youtube_es, youtube_upload
+    asked = []
+    monkeypatch.setattr(youtube_upload, "reconcile_item", lambda ep, item: asked.append(("en", item)) or "en asked")
+    monkeypatch.setattr(youtube_es, "reconcile_item", lambda ep, item: asked.append(("es", item)) or "es asked")
+    evaluate(world)
+    assert "nothing to reconcile" in ap.reconcile_live(world["ep"], "short", "youtube-en") and asked == []
+    ap.set_state("gta6-x", "short", "youtube-en", "UPLOADING")
+    monkeypatch.setattr("sys.argv", ["approvals", "reconcile", str(world["ep"]), "--platform", "youtube-en"])
+    ap.main()
+    assert asked == [("en", "short")] and "en asked" in capsys.readouterr().out
+
+
+def test_pc2_not_found_is_trusted_only_after_the_lease(world):
+    """Never a blind retry: right after a failure the channel's own lists can lag a fresh upload."""
+    evaluate(world)
+    ap.set_state("gta6-x", "short", "youtube-en", "UPLOADING")
+    ap.set_state("gta6-x", "short", "youtube-en", "FAILED", "timeout")
+    assert ap.reconcile("gta6-x", "short", "youtube-en", now=dt.datetime.now(ET))["state"] == "FAILED"
+    later = dt.datetime.now(ET) + ap.UPLOAD_LEASE + dt.timedelta(minutes=2)
+    assert ap.reconcile("gta6-x", "short", "youtube-en", now=later)["state"] == "AUTO_APPROVED"
+    assert ap.auto_cfg()["failures"] == 0       # a FAILED upload was counted when it failed, not again here
+
+
+def test_f3_from_the_start_date_a_stamp_needs_pages_read_again(world, monkeypatch):
+    """Dec 22 (audit F3, staged): from config fact_reread_gate_from, a fresh factcheck stamp alone is not enough when a
+    claim's quoted pages weren't read again within 2 days of the slot; before that date nothing changes."""
+    from studio import sourcecheck
+    cfg = json.loads(ap.CONFIG.read_text())
+    cfg["fact_reread_gate_from"] = "2026-11-28"
+    ap.CONFIG.write_text(json.dumps(cfg))
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: ["claim 1: 0 of 2 quoted pages read again"])
+    r = evaluate(world)
+    assert r["state"] == "NEEDS_REVIEW"
+    assert any(x.startswith("facts last re-checked 2026-11-26 without reading the pages again") for x in r["reviews"])
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: [])
+    assert evaluate(world)["state"] == "AUTO_APPROVED"
+    cfg["fact_reread_gate_from"] = "2026-11-29"           # the slot (Nov 28) is before the start date
+    ap.CONFIG.write_text(json.dumps(cfg))
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: ["claim 1: stale"])
+    assert evaluate(world)["state"] == "AUTO_APPROVED"
+
+
+def test_f3_reread_reason_is_the_fallback_fact_step():
+    """The outage fallback re-checks facts only for reasons it recognises; the new one must be among them."""
+    from studio import fallback
+    import re
+    assert re.match(fallback.FACT_STEP, "facts last re-checked 2026-12-27 without reading the pages again: 1 claim(s)")

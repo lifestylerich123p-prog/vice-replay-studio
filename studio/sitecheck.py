@@ -26,6 +26,7 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+from . import sources as _src
 from .sources import SAYS_TESTED
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -367,6 +368,34 @@ def date_problems(pages, site, today=None):
     return out
 
 
+def _strings(o):
+    if isinstance(o, str):
+        yield o
+    elif isinstance(o, dict):
+        for v in o.values():
+            yield from _strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _strings(v)
+
+
+def public_data(site):
+    """Dec 22 (audit F6): [(url, text)] for the public non-HTML text files: the search indexes (js/*.json, all their
+    strings) and the RSS feeds (feed.xml), which carry guide and answer text outside any page."""
+    out = []
+    for f in sorted(list(site.glob("js/*.json")) + list(site.rglob("feed.xml"))):
+        if ".git" in f.parts or not f.is_file():
+            continue
+        raw = f.read_text(errors="ignore")
+        if f.suffix == ".json":
+            try:
+                raw = " | ".join(_strings(json.loads(raw)))
+            except ValueError:
+                pass  # not JSON after all: read it as text
+        out.append((url_of(str(f.relative_to(site))), raw))
+    return out
+
+
 def check_site(site=SITE, today=None):
     problems, warnings = [], []
     pages = {}
@@ -522,19 +551,21 @@ def check_site(site=SITE, today=None):
     cut = ROOT / "content" / "learn" / "cut-claims.json"  # claims a video fact-check had to drop
     # the phrase plus its recorded paraphrases/translations ("variants"): a page can carry the cut claim in other words
     # (Dec 7: the Moses line was live as "right next to his garage" / "junto a su taller", never as the key phrase)
-    phrases = [p for c in (json.loads(cut.read_text()).get("claims", []) if cut.exists() else [])
-               for p in [c["phrase"], *(c.get("variants") or [])] if p]
+    entries = (json.loads(cut.read_text()).get("claims", []) if cut.exists() else [])
+    phrases = [p for c in entries for p in [c["phrase"], *(c.get("variants") or [])] if p]
+    # Dec 22 (audits F1, F6): matched by studio.sources.cut_hits: page and phrase normalized the same way (bold numbers,
+    # line breaks, nbsp, curly quotes, accents) and an entry's optional "keywords" catch other wordings (strict rule:
+    # one 3+ word keyword, or 2 of them within 200 characters); the search indexes and feeds are public text too
+    for url, doc in list(pages.items()) + public_data(site):
+        for ph in _src.cut_hits(doc, phrases, entries):
+            problems.append(f"cut claim still on the site: {ph!r} on {url} (content/learn/cut-claims.json)")
     for url, doc in pages.items():
         text = html.unescape(re.sub(r"<[^>]+>", " ", doc)).lower()
-        for ph in phrases:
-            if ph.lower() in text:
-                problems.append(f"cut claim still on the site: {ph!r} on {url} (content/learn/cut-claims.json)")
         # owner Nov 29: "we tested it" only next to a generated test line (studio.sources.tested_line, which needs a
         # complete record: platform, version, date, prerequisites, action, result, our footage, limitations)
         if SAYS_TESTED.search(text) and not re.search(r"(tested by vice replay on|probado por vice replay en) \S", text):
             problems.append(f"says we tested something but shows no first-hand test record: {url}")
     # Impl 002.3 #4 (Dec 6): a claim a video removed (episode claims_removed) can't stay on the page that video links to
-    from . import sources as _src
     for ep_file in sorted((ROOT / "episodes").glob("*.json")):
         try:
             ep = json.loads(ep_file.read_text())

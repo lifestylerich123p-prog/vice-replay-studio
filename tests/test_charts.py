@@ -131,3 +131,64 @@ def test_quiz_card_counts_down_then_reveals():
     assert asked.tobytes() != later.tobytes() != shown.tobytes()
     ep = {"short": [{"text": "x", "text_es": "y", "chart": q}]}
     assert any(w.startswith("spanish:") for w in viewcheck.check(ep, recent=[])[1])
+
+
+def _contrast(c1, c2):
+    def lum(c):
+        v = [x / 255 for x in c[:3]]
+        v = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in v]
+        return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]
+    a, b = sorted((lum(c1), lum(c2)), reverse=True)
+    return (a + 0.05) / (b + 0.05)
+
+
+def test_list_label_stays_clear_of_its_tag_pill():
+    """Dec 22 (audit RV-5): '1. Llama a Paradise Taxi' ran under the 'SÍ' pill (the final 'i' was hidden) on the
+    ES fast-travel Short. The label now shrinks to fit left of its pill."""
+    import numpy as np
+    from studio import brand
+    w, h = 1080, 1920
+    spec = {"type": "list", "title": "VIAJE RÁPIDO", "locale": "es", "items": [
+        ["1. Llama a Paradise Taxi", "SÍ"], ["2. Elige el destino", "SÍ"], ["3. Paga para saltar", "$100"]]}
+    a = np.asarray(charts.list_frame(charts._backdrop(w, h, 1), spec, 60.0, w, h))
+    x0, y0, x1, y1 = charts._region(w, h)
+    title_h = int(brand.font(brand.HEADLINE_FONT, int(w * 0.05)).getbbox("A")[3] * 1.5)
+    row = (y1 - y0 - title_h) / 3
+    band = a[int(y0 + title_h + row * 0.2):int(y0 + title_h + row * 0.8)]
+    cyan = np.nonzero(np.all(band == np.array(brand.CYAN, np.uint8), axis=2))[1]
+    white = np.nonzero(np.all(band == np.array(brand.WHITE, np.uint8), axis=2))[1]
+    assert cyan.min() - white[white < cyan.min()].max() >= int(w * 0.01)  # a visible gap before the pill
+    assert charts.list_cuts(spec) == []
+    # a tag so wide that no label size fits is reported (drawn cut with "…") instead of hiding under the pill
+    wide = {"type": "list", "title": "TRACKER", "items": [["Standard", "PAY 'N' SPRAY, CH. 3+"],
+                                                          ["Advanced", "AFTER RANDY'S MAMBA GT"]]}
+    assert charts.list_cuts(wide) == ["Advanced"]
+    _, w2 = viewcheck.check({"short_title": "GTA 6 tracker 2 kinds", "originality": "test", "short": [
+        {"headline": "2 TRACKERS", "text": "Two trackers.", "chart": wide}]})
+    assert any("'Advanced'" in x and "tag" in x for x in w2)
+
+
+def test_map_source_line_is_readable_and_clear_of_the_series_badge():
+    """Dec 22 (audit RV-2): the map card's source line (lavender, no plate) read at ~1.4:1 on the bright map and ran
+    across the MAP SPOT / LUGAR badge (gyms 'MAP SPOT #30'). It now sits beside the badge on a dark plate."""
+    import numpy as np
+    w, h = 1080, 1920
+    spec = {"type": "map", "at": "Key Lento", "label": "Jason's house", "n": 2, "spot": 30, "spot_lang": "en",
+            "src": "GTABase · Shacknews · GamesRadar+ · Game8", "_dur": 2.0}
+    frame = charts._source_line(charts.map_frame(None, spec, 1.9, w, h), spec, w, h)
+    a = np.asarray(frame)
+    txt = np.all(a == np.array((200, 190, 220), np.uint8), axis=2)
+    ys, xs = np.nonzero(txt)
+    assert len(xs) > 200
+    # the badge as drawn (pink with a white outline from x 4.5% / y 26.2% of a Short)
+    bx0, by0 = int(w * 0.045), int(h * 0.262)
+    badge = a[by0:by0 + 80, bx0:bx0 + 280]
+    assert np.all(badge == np.array((255, 31, 142), np.uint8), axis=2).mean() > 0.4  # badge intact
+    assert not txt[by0:by0 + 80, bx0:bx0 + 290].any()  # no source text on the badge
+    # contrast of the source text against what is right behind it (the plate)
+    box = a[ys.min():ys.max() + 1, xs.min():xs.max() + 1].reshape(-1, 3)
+    behind = np.median(box[~np.all(box == np.array((200, 190, 220), np.uint8), axis=1)], axis=0)
+    assert _contrast((200, 190, 220), behind) >= 4.5
+    # the 16:9 / no-badge placement keeps its plate too
+    plain = charts._source_line(charts._backdrop(w, h, 2), {"type": "bars", "src": "VGC · Metacritic"}, w, h)
+    assert plain.size == (w, h)

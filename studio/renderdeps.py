@@ -96,6 +96,7 @@ def manifest_path(video):
 def shown_text(ep, item="short", lang="en"):
     """Impl 002.3 #4 (Dec 6): the words this render puts on screen or in narration (cards, headlines, chart lines,
     captions), saved in the manifest so a removed claim can be found in the RENDER itself, not only in the script."""
+    from .sources import card_extra, card_main
     out = []
     for s in segments(ep, item):
         v = seg_view(s, lang)
@@ -103,9 +104,9 @@ def shown_text(ep, item="short", lang="en"):
             if isinstance(v.get(f), str) and v[f].strip():
                 out.append(v[f])
         c = v.get("chart") if isinstance(v.get("chart"), dict) else {}
-        t = " ".join(str(x) for x in [c.get("text"), c.get("title"), c.get("sub"), *(c.get("lines") or [])] if x)
-        if t:
-            out.append(t)
+        for t in (card_main(c), card_extra(c)):  # Dec 22 (audit F5): map labels, list items, options... too
+            if t:
+                out.append(t)
     return out
 
 

@@ -14,9 +14,10 @@ One answer = one Short that YouTube reports PUBLIC on its channel:
 
 Left out (never guessed): Shorts without a claims ledger (made before Nov 30), not public on YouTube (the cache
 site/answer-videos.json is written by `python -m studio.answers refresh`, a live API read; a video missing from it is
-not public), hidden or retired in the upload registry, any line that contains a phrase from
-content/learn/cut-claims.json, any Short with a material claim that is no longer confirmed, any Short the gate's claim
-check (studio.sources.evaluate) would block today (it reads every claim, including ones marked superseded_by).
+not public), hidden or retired in the upload registry, any line that contains a phrase or one of its variants from
+content/learn/cut-claims.json (accents, quotes and tags ignored: studio.sources.cut_hits), any Short with a material
+claim that is no longer confirmed, any Short the gate's claim check (studio.sources.evaluate) would block today (it
+reads every claim, including ones marked superseded_by).
 
     python -m studio.answers            # counts per language and what was left out, and why
     python -m studio.answers refresh    # live YouTube read of which registered Shorts are public (~1 unit / 50 videos)
@@ -27,7 +28,6 @@ import datetime as dt
 import json
 import re
 import sys
-import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -95,11 +95,6 @@ def topic(question):
     return "know"
 
 
-def norm(s):
-    s = unicodedata.normalize("NFKD", s.lower())
-    return "".join(ch for ch in s if not unicodedata.combining(ch))
-
-
 def ledger(ep):
     """(ok, why, sources, checked) for an episode's claims ledger."""
     from . import sources as S
@@ -154,7 +149,10 @@ def build(root=None, public=None, registry=None, cut=None):
         cache = _load(CACHE, {})
         public = {lang: set(cache.get(lang) or []) for lang in ("en", "es")}
     registry = registry if registry is not None else {lang: _load(p, {}) for lang, p in REGISTRY.items()}
-    cut = [c.lower() for c in (cut if cut is not None else S.cut_phrases())]
+    # Dec 22 (audit WEB-5): every phrase AND variant, matched the gate's way (studio.sources.cut_hits: both sides
+    # normalized, so 'Benny Moré' is found in accent-stripped text); an explicit `cut` list replaces the registry
+    entries_cut = [] if cut is not None else S.cut_entries()
+    cut = list(cut) if cut is not None else S.cut_phrases()
     pins = _pin_by_video()
     entries, skipped, taken = [], [], set()
     for lang in ("en", "es"):
@@ -182,8 +180,8 @@ def build(root=None, public=None, registry=None, cut=None):
             if NOT_AN_ANSWER.search(q):
                 skipped.append((lang, slug, vid, "a quiz, not an answer"))
                 continue
-            text = norm(" ".join([q] + lines))
-            hit = next((p for p in cut if p in text), None)
+            hits = S.cut_hits(" ".join([q] + lines), cut, entries_cut)
+            hit = hits[0] if hits else None
             if hit:
                 skipped.append((lang, slug, vid, f"contains cut claim '{hit}'"))
                 continue

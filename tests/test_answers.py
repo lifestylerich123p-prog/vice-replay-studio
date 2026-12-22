@@ -45,7 +45,8 @@ class AnswersTest(unittest.TestCase):
         (self.root / "episodes" / "crab-where.json").write_text(json.dumps(ep))
         r = {"slug": "crab-where", "item": "short", "title": "GTA 6 giant crab location 🦀 #gta6",
              "uploaded": "2026-12-19T12:00:00Z", **(rec or {})}
-        return answers.build(self.root, {lang: {VID} if public else set()}, {lang: {VID: r}}, list(cut))
+        return answers.build(self.root, {lang: {VID} if public else set()}, {lang: {VID: r}},
+                             None if cut is None else list(cut))
 
     def test_public_confirmed_short_becomes_an_answer(self):
         entries, skipped = self.run_build(episode())
@@ -97,6 +98,23 @@ class AnswersTest(unittest.TestCase):
         entries, _ = self.run_build(episode(), {"title": "Dónde está el cangrejo gigante en GTA 6"}, lang="es")
         self.assertEqual(entries[0]["lines"][0], "El cangrejo está en el muelle.")
         self.assertEqual(entries[0]["topic"], "where")
+
+    def test_accented_cut_phrase_is_found_in_the_narration(self):
+        # Dec 22 (audit WEB-5): the narration was accent-stripped but the phrase wasn't ('benny moré' never matched)
+        entries, skipped = self.run_build(episode(), {"title": "Dónde está el cangrejo gigante en GTA 6"}, lang="es",
+                                          cut=("cangrejo está en el muelle",))
+        self.assertEqual(entries, [])
+        self.assertIn("cut claim", skipped[0][3])
+
+    def test_cut_claim_variants_are_left_out(self):
+        # Dec 22 (audit WEB-5): only each entry's "phrase" was used, never its recorded variants (translations)
+        reg = self.root / "cut-claims.json"
+        reg.write_text(json.dumps({"claims": [{"phrase": "under the pier boards", "variants": ["bajo las tablas"]}]}))
+        with mock.patch.object(S, "CUT_FILE", reg, create=True):
+            entries, skipped = self.run_build(episode(), {"title": "Dónde está el cangrejo gigante en GTA 6"},
+                                              lang="es", cut=None)
+        self.assertEqual(entries, [])
+        self.assertIn("cut claim", skipped[0][3])
 
 
 class AnswerLinesTest(unittest.TestCase):

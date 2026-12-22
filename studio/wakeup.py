@@ -19,12 +19,13 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from . import safety, tasks
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
-ET = dt.timezone(dt.timedelta(hours=-5))
+ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): was a fixed UTC-5, an hour wrong from Mar 8, 2027 (EDT)
 
 
 def _jsonl(p):

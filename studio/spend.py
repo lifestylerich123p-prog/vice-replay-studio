@@ -189,24 +189,27 @@ def pending():
         need_es = bool(it.get("es")) and key not in es and not es_waits(it) and not es_paused(it)
         if need_en or need_es:
             out.append((it, need_en, need_es))
-    first = lambda it: min(dt.datetime.strptime(f"{d} {t}", "%Y-%m-%d %I:%M %p") for d, t in
-                           [x for x in (it.get("en"), it.get("es")) if x])
-    return sorted(out, key=lambda x: first(x[0]))
+    # Dec 22 (audit Q5): by the earliest slot among the channels still to upload (a Spanish slot days out was sorted
+    # by its English slot that is already up, ahead of Shorts due the same morning)
+    first = lambda it, ne, ns: min(dt.datetime.strptime(f"{d} {t}", "%Y-%m-%d %I:%M %p") for d, t in
+                                   [x for x, need in ((it.get("en"), ne), (it.get("es"), ns)) if need and x])
+    return sorted(out, key=lambda x: first(*x))
 
 
-def plan():
+def plan(with_rest=False):
+    """Approved Shorts that fit today's units (printed); with_rest=True returns (fits, rest, units left)."""
     for n in es_review():
         print(n)
     left = quota.left_today()
     print(f"YouTube units left today: ~{left:,} (resets in {quota.reset_in()})")
     budget = left - KEEP
-    fits = []
-    for it, ne, ns in pending():
+    fits, todo = [], pending()
+    for it, ne, ns in todo:
         cost = PER_CHANNEL * (ne + ns)
         if cost <= budget:
             fits.append((it, ne, ns))
             budget -= cost
-    rest = [x for x in pending() if x not in fits]
+    rest = [x for x in todo if x not in fits]
     for it, ne, ns in fits:
         print(f"- FITS: {it['slug']} ({'EN ' + ' '.join(it['en']) if ne else ''}{' + ' if ne and ns else ''}"
               f"{'ES ' + ' '.join(it['es']) if ns else ''})")
@@ -214,7 +217,7 @@ def plan():
         print(f"- waits: {it['slug']}")
     print(f"After uploads: ~{max(0, budget):,} units for comment replies (50 each): run python -m studio.replies list "
           f"and list --es, answer every real comment, then post.")
-    return fits
+    return (fits, rest, left) if with_rest else fits
 
 
 def commands(it, ne, ns):
@@ -223,9 +226,10 @@ def commands(it, ne, ns):
     if ne and ns and it["en"] == it["es"]:
         return [["python", "-m", "studio.ship", ep, "--upload", key, "--date", it["en"][0], "--at", it["en"][1]]]
     cmds = []
-    if ne:
+    if ne:  # Dec 22 (audit PC-5): --no-es: the Spanish render, checks and upload go through studio.youtube_es and its
+        # own gate, so a Spanish-only pre-render problem never stops an English upload (and the rest of the run)
         cmds.append(["python", "-m", "studio.ship", ep, "--upload", key, "--date", it["en"][0], "--at", it["en"][1],
-                     "--no-es-upload"])
+                     "--no-es", "--no-es-upload"])
     if ns:
         cmds.append(["python", "-m", "studio.youtube_es", ep, "--approve", key, "--date", it["es"][0], "--at", it["es"][1]])
     return cmds
@@ -260,6 +264,13 @@ def renders_needed(it, ne, ns):
 
 def _slot(x):
     return dt.datetime.strptime(f"{x[0]} {x[1]}", "%Y-%m-%d %I:%M %p").replace(tzinfo=quota.ET)
+
+
+def _registered(it, platform):
+    """Dec 22 (audit PC-4): the channel's registry has this item (what a finished upload writes; a BLOCKED, held or
+    skipped item leaves the upload command with exit 0 and no entry)."""
+    name = "uploads-es.json" if platform == "youtube-es" else "uploads.json"
+    return (it["slug"], it.get("item", "short")) in _registry(name)
 
 
 def due(it, ne, ns, now, horizon_h=HORIZON_H):
@@ -330,8 +341,34 @@ def regen(budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monoto
     return done
 
 
+def reread_pages(it, ne, ns, reread=None, config=None):
+    """Dec 22 (audit F3): for a Short about to be uploaded whose slot falls on or after config/channel.json
+    `fact_reread_gate_from`, read its quoted pages again now when the gate would find a claim not re-read within 2 days
+    (sourcecheck.reread: records only quotes found, never downgrades evidence, never stamps a fact check). The gate
+    then decides as always. Returns (found, total) or None when nothing was read."""
+    try:
+        cfg = config if config is not None else json.loads((ROOT / "config" / "channel.json").read_text())
+    except (OSError, ValueError):
+        return None
+    start = cfg.get("fact_reread_gate_from")
+    days = [it[lang][0] for lang, need in (("en", ne), ("es", ns)) if need and it.get(lang)]
+    if not start or not days or min(days) < start:
+        return None
+    from . import sourcecheck
+    try:
+        ep = json.loads((ROOT / "episodes" / f"{it['slug']}.json").read_text())
+        if not sourcecheck.stale_claims(ep, min(days)):
+            return None
+        found, total = (reread or sourcecheck.reread)(it["slug"])
+    except Exception as e:  # a failed read leaves the evidence as it was; the gate holds what isn't fresh
+        print(f"! {it['slug']}: quoted pages not read again ({type(e).__name__}); the gate decides")
+        return None
+    print(f"{it['slug']}: quoted pages read again for the gate: {found}/{total} quotes found")
+    return found, total
+
+
 def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None,
-           guard=None):
+           guard=None, reread=None):
     now, t0 = now or dt.datetime.now(quota.ET), clock()
     if horizon_h is None:
         horizon_h = horizon_hours(now)
@@ -357,7 +394,17 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         passed, tail = approvals.run_tests()
         print(("tests passed: " if passed else "! tests FAILED (nothing posts until they pass): ") + tail)
     held, stopped = [], False
-    for it, ne, ns in (items if items is not None else plan()):
+    if items is None:
+        items, waiting, left = plan(with_rest=True)
+        for it, ne, ns in waiting:  # Dec 22 (audit PC-8): a due Short the local unit estimate leaves out is reported
+            for lang, need, platform in zip(("en", "es"), due(it, ne, ns, now, horizon_h), ("youtube-en", "youtube-es")):
+                if need:
+                    why = (f"waits for YouTube units (~{left:,} left today by the local estimate, which other runs' "
+                           f"calls make a floor; python -m studio.quota)")
+                    print(f"! hold {it['slug']} {platform} (QUOTA): {why}")
+                    held.append((dict(it, en=it[lang]), why))
+                    this["held"].append(f"{it['slug']}:{platform}")
+    for it, ne, ns in items:
         ne, ns = due(it, ne, ns, now, horizon_h)
         if not (ne or ns):
             this["later"] += 1  # booked beyond the horizon: its own run renders/evaluates it (owner Nov 29)
@@ -370,6 +417,7 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         for cmd in renders_needed(it, ne, ns):
             print("$", " ".join(cmd), "(video missing or older than its episode: rendering it first)")
             run(cmd, cwd=ROOT)
+        reread_pages(it, ne, ns, reread)
         # each channel is checked on its own (English: 8 AM / 6 PM map plan; Spanish: its own identity, owner Nov 26)
         for lang, need, platform in (("en", ne, "youtube-en"), ("es", ns, "youtube-es")):
             if not need:
@@ -384,6 +432,25 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
                 else:
                     ns = False
                 continue
+            k = approvals.key_of(it["slug"], it.get("item", "short"), platform)
+            last = (approvals._load().get(k) or {}).get("state")
+            if last in ("FAILED", "UPLOADING"):
+                # Dec 22 (audit PC-2): only YouTube can say whether the last attempt reached it, and the gate refuses
+                # both states, so ask first (this never uploads; the gate and the uploader's checks still follow)
+                cmd = ["python", "-m", "studio.approvals", "reconcile", f"episodes/{it['slug']}.json", "--item",
+                       it.get("item", "short"), "--platform", platform]
+                print("$", " ".join(cmd), f"(the last upload attempt is {last})")
+                run(cmd, cwd=ROOT)
+                rec = approvals._load().get(k) or {}
+                if rec.get("state") in ("SCHEDULED", "PUBLISHED"):
+                    print(f"{it['slug']} {platform}: already on YouTube ({rec.get('video_id')}): recorded, nothing "
+                          f"uploaded")
+                    this.setdefault("reconciled", []).append(f"{it['slug']}:{platform}")
+                    if lang == "en":
+                        ne = False
+                    else:
+                        ns = False
+                    continue
             try:
                 rec = approvals.evaluate(ROOT / "episodes" / f"{it['slug']}.json", it.get("item", "short"), platform,
                                          tuple(it[lang]))
@@ -413,6 +480,12 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
             for plat in (["youtube-en"] if "studio.ship" in cmd and "--no-es-upload" in cmd else
                          ["youtube-es"] if "studio.youtube_es" in cmd else
                          ["youtube-en"] + (["youtube-es"] if ns else [])):
+                if not _registered(it, plat):  # Dec 22 (audit PC-4): exit 0 doesn't mean it went up
+                    why = "the upload command ended without registering it (BLOCKED, HOLD or skip: see its output above)"
+                    print(f"! hold {it['slug']} {plat}: {why}")
+                    held.append((dict(it, en=it["es" if plat == "youtube-es" else "en"]), why))
+                    this["held"].append(f"{it['slug']}:{plat}")
+                    continue
                 prog["done"][f"{it['slug']}:{plat}"] = "uploaded"
                 this["uploaded"].append(f"{it['slug']}:{plat}")
         _save_progress(prog)

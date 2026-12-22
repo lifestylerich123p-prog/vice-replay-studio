@@ -2,7 +2,7 @@
  "hooks": {
   "PreToolUse": [
    {
-    "matcher": "^mcp__Everygen__(generate_.*|find_clips|change_voice|clone_voice|lip_sync|upscale_.*|clone_swap|compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*|manage_credits|cancel_subscription)$",
+    "matcher": "^mcp__.*[Ee]verygen__",
     "hooks": [
      {
       "type": "command",

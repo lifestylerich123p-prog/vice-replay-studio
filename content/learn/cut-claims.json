@@ -299,12 +299,15 @@
    "phrase": "north half of the base",
    "variants": [
     "mitad norte de la base",
-    "the jets sit in the north half"
+    "the jets sit in the north half",
+    "north half of Mile Zero",
+    "mitad norte de Mile Zero"
    ],
    "status": "unverified",
    "checked": "2026-12-01",
    "why": "Dec 1 direct-read audit: fighter jets: 'north half' is PowerPyx only (eGamers copies it); guides agree only on 'by the hangars'",
-   "scope": "military base jets"
+   "scope": "military base jets",
+   "live_wording_found": "2026-12-22 (audit F1): live in site/map-pins.json EN+ES under other words; pins reworded, these variants added"
   },
   {
    "phrase": "closest barber",
@@ -312,11 +315,23 @@
     "barbería más cercana",
     "closest GTA 6 barber",
     "barber next to Jason's house",
-    "barbería junto a la casa de Jason"
+    "barbería junto a la casa de Jason",
+    "closest to Jason's house",
+    "más cercana a la casa de Jason"
    ],
    "status": "unverified",
    "checked": "2026-12-01",
    "why": "Dec 1 direct-read audit: barber: no readable source says Barnacle Beauties is the salon closest to Jason's house",
+   "scope": "barber",
+   "live_wording_found": "2026-12-22 (audit F1): live in site/map-pins.json EN+ES under other words; pins reworded, these variants added"
+  },
+  {
+   "phrase": "barber shop location: the closest one",
+   "status": "unverified",
+   "checked": "2026-12-22",
+   "claim": "Barnacle Beauties is the closest barber (to Jason's house)",
+   "why": "same as 'closest barber' (Dec 1 direct-read audit): no readable source says Barnacle Beauties is the salon closest to Jason's house. Kept as its own phrase so the Ask Vice Replay pages (studio.answers, which reads phrases only) leave the Short out until its YouTube title is changed",
+   "from": "gta6-barber-shop-where: uploaded YouTube title (content/learn/uploads.json), shown on /answers/ (audit F1, Dec 22)",
    "scope": "barber"
   },
   {

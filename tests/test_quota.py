@@ -46,3 +46,17 @@ def test_free_slots_count_the_approved_queue(monkeypatch):
     monkeypatch.setattr(quota, "reserved", lambda lang="en": {tomorrow: [at]})
     plan = dict(quota.free_slots({}, days=2))
     assert slots[1] not in plan[tomorrow]
+
+
+def test_a_low_used_up_reading_closes_its_own_day_only(tmp_path, monkeypatch):
+    """Dec 22 (audit PC-8): other containers spend from the same pool, so a "used up" day where this ledger logged
+    300 units pinned every run to ~0 units for up to 14 days; it now closes that day only."""
+    monkeypatch.setattr(quota, "LEDGER", tmp_path / "quota.json")
+    monkeypatch.setattr(quota, "uploads_today", lambda: 0)
+    past = (dt.datetime.now(quota.PT).date() - dt.timedelta(days=3)).isoformat()
+    (tmp_path / "quota.json").write_text(json.dumps({past: {"used": 300, "exhausted_at_et": "04:00", "limit_seen": 300}}))
+    assert quota.limit() == quota.DAILY and quota.left_today() == quota.DAILY - quota.MARGIN
+    quota.mark_exhausted()                                    # today YouTube says "used up": nothing more today
+    assert quota.left_today() == 0
+    (tmp_path / "quota.json").write_text(json.dumps({past: {"used": 8000, "exhausted_at_et": "22:00", "limit_seen": 8000}}))
+    assert quota.limit() == 8000                              # a plausible ceiling is still learned

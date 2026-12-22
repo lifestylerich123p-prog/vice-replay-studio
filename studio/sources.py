@@ -41,9 +41,12 @@ disputed / unverified (evidence_class()):
 
     python -m studio.sources episodes/<slug>.json      # the ledger, verdict per claim, wording problems
 """
+import functools
+import html
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -376,18 +379,70 @@ def record_advice(c):
     return out
 
 
+# Dec 22 (audit F5): a card shows more than text/title/sub/lines (map and step labels, list items, quiz options, versus
+# sides, kicker/ticker, notes, tier rows); these keys are layout, colour or file names, not words on screen
+CARD_STYLE = {"type", "bg", "img", "src", "locale", "pink", "seed", "side", "style", "at", "winner", "band"}
+CARD_MAIN = ("text", "title", "sub", "lines")
+CARD = ".card"  # suffix of the script line that carries a card's other words
+
+
+def card_main(c):
+    """A card's headline words (text, title, sub, lines) as one line: the hedge check reads them together."""
+    return " ".join(str(x) for x in [c.get("text"), c.get("title"), c.get("sub"), *(c.get("lines") or [])] if x)
+
+
+def card_extra(c):
+    """Dec 22 (audit F5): every other word on the card (labels, items, options, rows...), walked recursively."""
+    out = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k not in CARD_STYLE:
+                    walk(v)
+        elif isinstance(o, (list, tuple)):
+            for v in o:
+                walk(v)
+        elif isinstance(o, (str, int, float)) and not isinstance(o, bool) and str(o).strip():
+            out.append(str(o).strip())
+    walk({k: v for k, v in c.items() if k not in CARD_MAIN})
+    return " ".join(out)
+
+
+def _segment_lines(prefix, s):
+    for f in ("text", "text_es", "say", "say_es", "headline", "headline_es"):
+        if s.get(f):
+            yield f"{prefix}.{f}", s[f]
+    for f in ("chart", "chart_es"):
+        c = s.get(f) or {}
+        if not isinstance(c, dict):
+            continue
+        t = card_main(c)
+        if t:
+            yield f"{prefix}.{f}", t
+        x = card_extra(c)
+        if x:
+            yield f"{prefix}.{f}{CARD}", x
+
+
 def script_lines(ep):
-    """Every line a viewer hears or reads: narration and the lettering on cards (EN and ES)."""
+    """Every line a viewer hears or reads: narration and the lettering on cards (EN and ES). Dec 22 (audit F5): every
+    word on a card (its labels, items and options too) and the segments of multi-Short episodes ("shorts")."""
     for key in ("segments", "short"):
         for i, s in enumerate(ep.get(key) or []):
-            for f in ("text", "text_es", "say", "say_es", "headline", "headline_es"):
-                if s.get(f):
-                    yield f"{key}[{i}].{f}", s[f]
-            for f in ("chart", "chart_es"):
-                c = s.get(f) or {}
-                t = " ".join(str(x) for x in [c.get("text"), c.get("title"), c.get("sub"), *(c.get("lines") or [])] if x)
-                if t:
-                    yield f"{key}[{i}].{f}", t
+            yield from _segment_lines(f"{key}[{i}]", s)
+    for sh in ep.get("shorts") or []:
+        for i, s in enumerate(sh.get("segments") or []):
+            yield from _segment_lines(f"shorts[{sh.get('id')}][{i}]", s)
+
+
+def _shorts_text(ep, keys):
+    """Titles/descriptions of a multi-Short episode's Shorts (EN, and ES as '<field>_es')."""
+    for sh in ep.get("shorts") or []:
+        for src, sfx in ((sh, ""), (sh.get("es") or {}, "_es")):
+            for k in keys:
+                if isinstance(src.get(k), str) and src[k]:
+                    yield f"shorts[{sh.get('id')}].{k}{sfx}", src[k]
 
 
 def published_lines(ep):
@@ -397,6 +452,13 @@ def published_lines(ep):
                      ("short_es.description", (ep.get("short_es") or {}).get("description"))):
         if t:
             yield where, t
+    yield from _shorts_text(ep, ("description",))  # Dec 22 (audit F5)
+
+
+def claim_keywords(c):
+    """A claim's keywords in both languages (Dec 22, audit F7: "keywords_es" holds the Spanish words when the
+    English ones don't appear in the Spanish lines)."""
+    return [k for k in list(c.get("keywords") or []) + list(c.get("keywords_es") or []) if k]
 
 
 def removed_claim_problems(ep):
@@ -404,7 +466,7 @@ def removed_claim_problems(ep):
     viewer reads or hears it, in either language (the Spanish card kept the cut 'GTA 4 + GTA 5 + Red Dead 2' line)."""
     out = []
     for c in ep.get("claims_removed") or []:
-        kws = [k.lower() for k in c.get("keywords") or []]
+        kws = [k.lower() for k in claim_keywords(c)]
         for where, t in published_lines(ep):
             hit = next((k for k in kws if k in t.lower()), None)
             if hit:
@@ -424,7 +486,7 @@ def _claim_hit(c, text, strict=False):
     enough, otherwise 2 different keywords within SITE_WINDOW characters (a lone common word such as 'ocean' in
     'Ocean View Hotel' is not the claim)."""
     low = (text or "").lower()
-    kws = [k.lower() for k in c.get("keywords") or [] if k]
+    kws = [k.lower() for k in claim_keywords(c)]  # Dec 22 (audit F7): Spanish keywords too
     if not strict:
         return next((k for k in kws if k in low), None)
     long_kw = next((k for k in kws if len(k.split()) >= 3 and k in low), None)
@@ -470,17 +532,15 @@ def rendered_claim_problems(ep, video):
     """Removed claims (claims_removed) and fact-check cuts (cut-claims.json) still inside a RENDERED video's files: an
     outdated render is never approved because its script was corrected."""
     out = []
-    phrases = cut_phrases()
+    phrases, entries = cut_phrases(), cut_entries()
     for where, t in rendered_text(video):
         for c in ep.get("claims_removed") or []:
             hit = _claim_hit(c, t)
             if hit:
                 out.append(f"removed claim still in the render ({where}): {t[:70]!r} (keyword {hit!r}; removed: "
                            f"{c.get('claim')!r}): re-render")
-        low = t.lower()
-        for ph in phrases:
-            if ph in low:
-                out.append(f"cut claim {ph!r} still in the render ({where}) (content/learn/cut-claims.json): re-render")
+        for ph in cut_hits(t, phrases, entries):  # Dec 22 (audit F2): variants too, accents/quotes/tags ignored
+            out.append(f"cut claim {ph!r} still in the render ({where}) (content/learn/cut-claims.json): re-render")
     return out
 
 
@@ -505,10 +565,14 @@ def site_claim_problems(ep, langs=("en", "es"), site=None):
     for lang, (path, f) in linked_pages(ep, site).items():
         if lang not in langs or not f.exists():
             continue
-        import html as _html
-        text = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", f.read_text(errors="ignore"))))
+        doc = f.read_text(errors="ignore")
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", doc)))
+        texts = cut_texts(doc)
         for c in ep["claims_removed"]:
-            hit = _claim_hit(c, text, strict=True)
+            # Dec 22 (audit F6): also the normalized page (bold numbers, nbsp, curly quotes, accents), never instead
+            norm = {"keywords": [cut_norm(k) for k in claim_keywords(c)]}
+            hit = _claim_hit(c, text, strict=True) or next(
+                (h for t in texts for h in [_claim_hit(norm, t, strict=True)] if h), None)
             if hit:
                 out.append(f"removed claim {c.get('claim')!r} still on the linked page {path} (keywords {hit!r}): fix "
                            "the page or the claim's keywords")
@@ -519,10 +583,14 @@ def wording_problems(ep, c):
     """Lines that state a non-confirmed claim without a hedge (checked per line, EN and ES)."""
     if c.get("wording") != "hedged":
         return []
-    kws = [k.lower() for k in c.get("keywords") or []]
+    kws = [k.lower() for k in claim_keywords(c)]  # Dec 22 (audit F7): + keywords_es
     out = []
-    for where, t in script_lines(ep):
-        if any(k in t.lower() for k in kws) and not HEDGE.search(t):
+    lines = list(script_lines(ep))
+    main = dict(lines)
+    for where, t in lines:
+        # a card's other words (labels, items: Dec 22, audit F5) count as hedged when the card's headline is
+        ctx = t + " " + main.get(where[:-len(CARD)], "") if where.endswith(CARD) else t
+        if any(k in t.lower() for k in kws) and not HEDGE.search(ctx):
             out.append(f"{where} states it without a hedge: {t[:70]!r}")
     return out
 
@@ -557,11 +625,10 @@ def evaluate(ep):
             advice.append(f"{c.get('claim')!r}: disputed: every line that states it must disclose the uncertainty")
     # Nov 29 (advanced-tracker correction): a claim a fact-check cut (content/learn/cut-claims.json) can't come back in
     # the narration, cards, titles OR descriptions (the old absolute was still in both descriptions)
+    phrases, entries = cut_phrases(), cut_entries()
     for where, t in public_text(ep):
-        low = t.lower()
-        for ph in cut_phrases():
-            if ph in low:
-                block.append(f"{where} repeats a cut claim {ph!r} (content/learn/cut-claims.json): rewrite it")
+        for ph in cut_hits(t, phrases, entries):  # Dec 22 (audit F2): variants (translations) too, accent-insensitive
+            block.append(f"{where} repeats a cut claim {ph!r} (content/learn/cut-claims.json): rewrite it")
     said = [(w, t) for w, t in list(script_lines(ep)) + [("title", ep.get("title", "")), ("title_es", ep.get("title_es", "")),
                                                         ("description", ep.get("description", ""))] if t and SAYS_TESTED.search(t)]
     if said and not tested_claims(ep):
@@ -571,12 +638,82 @@ def evaluate(ep):
     return {"claims": rows, "blockers": block, "advice": advice}
 
 
-def cut_phrases():
+CUT_FILE = Path(__file__).resolve().parent.parent / "content" / "learn" / "cut-claims.json"
+_INLINE_TAG = re.compile(r"</?(?:a|abbr|b|code|em|i|mark|small|span|strong|sub|sup|u)\b[^>]*>", re.I)
+_DECODED_TAG = re.compile(r"</?[a-zA-Z][a-zA-Z0-9]*(?:\s[^<>]{0,200})?/?>")  # '&lt;b&gt;' once entities are decoded
+_QUOTES = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201a": "'", "\u201b": "'", "\u02bc": "'",
+                         "\u201c": '"', "\u201d": '"', "\u201e": '"'})
+
+
+def cut_norm(s, glue=""):
+    """Dec 22 (audits F2, F6, WEB-5): the ONE normalization for matching cut claims, used on both sides (the phrase and
+    the text) by the gate, the render check, the answers page and the website check. Inline tags go without a space
+    ('pays <b>$500</b>' reads 'pays $500'; glue=" " keeps a space instead), other tags become spaces, entities are
+    decoded, NFKC (nbsp -> space), curly quotes and dashes unified, accents stripped ('Moré' = 'More'), whitespace
+    collapsed, casefolded."""
+    s = _INLINE_TAG.sub(glue, str(s or ""))
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
+    s = _DECODED_TAG.sub(" ", _INLINE_TAG.sub(glue, s))
+    s = re.sub(r"[\u2010-\u2015\u2212]", "-", unicodedata.normalize("NFKC", s).translate(_QUOTES))
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", s) if not unicodedata.combining(ch))
+    return re.sub(r"\s+", " ", s).casefold().strip()
+
+
+_norm_phrase = functools.lru_cache(maxsize=8192)(cut_norm)
+
+
+def cut_texts(text):
+    """The text normalized for cut-claim matching: inline tags dropped, and (when that differs) kept as a space, so
+    joining a tag's neighbours never hides a phrase the old matcher found."""
+    a, b = cut_norm(text), cut_norm(text, glue=" ")
+    return (a,) if a == b else (a, b)
+
+
+def cut_entries(path=None):
+    """The registry entries of content/learn/cut-claims.json (claims a fact-check cut)."""
     try:
-        cc = json.loads((Path(__file__).resolve().parent.parent / "content" / "learn" / "cut-claims.json").read_text())
-    except (OSError, ValueError):
+        return json.loads(Path(path or CUT_FILE).read_text()).get("claims", []) or []
+    except (OSError, ValueError, AttributeError):
         return []
-    return [c["phrase"].lower() for c in cc.get("claims", []) if c.get("phrase")]
+
+
+def cut_phrases(path=None):
+    """Every cut phrase AND its recorded paraphrases/translations ("variants"), as written (cut_hits normalizes both
+    sides). Dec 22 (audit F2): the gate read only "phrase", so 76 of the 91 variants (mostly the Spanish wording) passed
+    scripts and renders while the website check blocked them."""
+    out, seen = [], set()
+    for c in cut_entries(path):
+        for p in [c.get("phrase"), *(c.get("variants") or [])]:
+            n = _norm_phrase(p) if isinstance(p, str) else ""
+            if n and n not in seen:
+                seen.add(n)
+                out.append(p)
+    return out
+
+
+def cut_hits(text, phrases=None, entries=None):
+    """Dec 22 (audits F1, F2, F6): the cut claims found in text: each matching phrase/variant (as given), then, for an
+    entry with optional "keywords" that no phrase matched, 'phrase (keywords a + b)' when its keywords show the claim in
+    other words by the strict website rule (_claim_hit: one 3+ word keyword, or 2 different keywords within
+    SITE_WINDOW characters). Both sides go through cut_norm. phrases default cut_phrases(); entries default the
+    registry (pass [] for phrases only)."""
+    texts = cut_texts(text)
+    phrases = cut_phrases() if phrases is None else phrases
+    out = []
+    for ph in phrases:
+        n = _norm_phrase(ph) if isinstance(ph, str) else ""
+        if n and any(n in t for t in texts) and ph not in out:
+            out.append(ph)
+    found = {_norm_phrase(h) for h in out}
+    for c in cut_entries() if entries is None else entries:
+        kws = [_norm_phrase(k) for k in c.get("keywords") or [] if isinstance(k, str) and k.strip()]
+        names = {_norm_phrase(p) for p in [c.get("phrase"), *(c.get("variants") or [])] if isinstance(p, str)}
+        if not kws or names & found:
+            continue
+        hit = next((h for t in texts for h in [_claim_hit({"keywords": kws}, t, strict=True)] if h), None)
+        if hit:
+            out.append(f"{c.get('phrase')} (keywords {hit})")
+    return out
 
 
 def public_text(ep):
@@ -589,6 +726,25 @@ def public_text(ep):
     for k in ("title", "description"):
         if isinstance(es.get(k), str) and es[k]:
             yield f"short_es.{k}", es[k]
+    yield from _shorts_text(ep, ("title", "description"))  # Dec 22 (audit F5): multi-Short episodes
+
+
+def spanish_keyword_gaps(ep):
+    """Dec 22 (audit F7): [(claim, where)] for each segment whose English `text` shows a claim's keyword while its
+    `text_es` shows none of the claim's keywords (keywords + keywords_es): that Spanish line is invisible to the hedge
+    and removed-claim checks until the Spanish words are added as "keywords_es"."""
+    segs = [(f"{key}[{i}]", s) for key in ("segments", "short") for i, s in enumerate(ep.get(key) or [])]
+    segs += [(f"shorts[{sh.get('id')}][{i}]", s) for sh in ep.get("shorts") or []
+             for i, s in enumerate(sh.get("segments") or [])]
+    out = []
+    for c in ep.get("claims") or []:
+        en = [k.lower() for k in c.get("keywords") or [] if k]
+        both = [k.lower() for k in claim_keywords(c)]
+        for where, s in segs:
+            t, es = str(s.get("text") or "").lower(), str(s.get("text_es") or "").lower()
+            if es and any(k in t for k in en) and not any(k in es for k in both):
+                out.append((c, where))
+    return out
 
 
 # --- First-hand verification (owner Nov 29: "Create a first-hand verification system... Display first-hand

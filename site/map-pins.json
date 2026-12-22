@@ -601,11 +601,11 @@
    ],
    "en": {
     "t": "Military base (jets)",
-    "d": "Fighter jets are parked in the north half of Mile Zero Air Station, on Goose Key, west of Key Lento. Getting in brings a very high wanted level."
+    "d": "Fighter jets are parked by the hangars on the airfield of Mile Zero Air Station, on Goose Key, west of Key Lento. Getting in brings a very high wanted level."
    },
    "es": {
     "t": "Base militar (cazas)",
-    "d": "Los cazas están en la mitad norte de Mile Zero Air Station, en Goose Key, al oeste de Key Lento. Entrar te da un nivel de búsqueda muy alto."
+    "d": "Los cazas están estacionados junto a los hangares del aeródromo de Mile Zero Air Station, en Goose Key, al oeste de Key Lento. Entrar te da un nivel de búsqueda muy alto."
    },
    "aliases": [
     "jet",
@@ -615,6 +615,14 @@
    ],
    "videos": [
     "gta6-military-base-jets"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-22",
+     "why": "Dec 22 (audit F1): 'north half' rests on PowerPyx only (eGamers copies it) and was cut on Dec 1 (content/learn/cut-claims.json); GamesRadar + PowerPyx (read directly) agree only that the jets are parked by the hangars on the airfield",
+     "from_en": "Fighter jets are parked in the north half of Mile Zero Air Station, on Goose Key, west of Key Lento. Getting in brings a very high wanted level.",
+     "from_es": "Los cazas están en la mitad norte de Mile Zero Air Station, en Goose Key, al oeste de Key Lento. Entrar te da un nivel de búsqueda muy alto."
+    }
    ]
   },
   {
@@ -1243,11 +1251,11 @@
    ],
    "en": {
     "t": "Barnacle Beauties (barber & salon)",
-    "d": "The first salon, closest to Jason's house: southern Key Lento, next door to The Siren's Chest jewelry store. Newer guides count 18 hair and beauty salons (an older one lists 7); on the map they're orange scissors."
+    "d": "In southern Key Lento, next door to The Siren's Chest jewelry store. Newer guides count 18 hair and beauty salons (an older one lists 7); on the map they're orange scissors."
    },
    "es": {
     "t": "Barnacle Beauties (peluquería)",
-    "d": "La primera peluquería, la más cercana a la casa de Jason: el sur de Key Lento, junto a la joyería The Siren's Chest. Las guías nuevas cuentan 18 peluquerías."
+    "d": "En el sur de Key Lento, junto a la joyería The Siren's Chest. Las guías nuevas cuentan 18 peluquerías."
    },
    "aliases": [
     "barber",
@@ -1258,6 +1266,14 @@
    ],
    "videos": [
     "gta6-barber-shop-where"
+   ],
+   "corrections": [
+    {
+     "date": "2026-12-22",
+     "why": "Dec 22 (audit F1): no readable source says Barnacle Beauties is the salon closest to Jason's house (cut Dec 1, content/research/2026-12-01/audit/gta6-barber-shop-where.json); PowerPyx + GTABase place it in southern Key Lento next to The Siren's Chest",
+     "from_en": "The first salon, closest to Jason's house: southern Key Lento, next door to The Siren's Chest jewelry store. Newer guides count 18 hair and beauty salons (an older one lists 7); on the map they're orange scissors.",
+     "from_es": "La primera peluquería, la más cercana a la casa de Jason: el sur de Key Lento, junto a la joyería The Siren's Chest. Las guías nuevas cuentan 18 peluquerías."
+    }
    ]
   },
   {

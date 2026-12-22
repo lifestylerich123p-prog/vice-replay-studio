@@ -75,3 +75,20 @@ def test_no_plain_tip_warning_while_the_scorecard_says_tips_win(monkeypatch):
     monkeypatch.setattr(viewcheck, "_tips_winning", lambda: True)
     _, w = viewcheck.check(ep({"media": "a.mp4"}, title="Change these GTA 6 settings NOW", headline="SETTINGS"))
     assert not any("plain tip" in x for x in w)
+
+
+def test_map_cards_warn_on_a_wrapping_headline_and_a_pin_in_the_caption_band():
+    """Dec 22 (audits RV-8, RV-1): the 2-line headline warning skipped map cards (a wrapped slab hid the LUGAR badge),
+    and nothing reported a final pin under the captions."""
+    wrap = {"short_title": "GTA 6 giant crab location", "originality": "test", "short": [
+        {"headline": "CRAB", "headline_es": "DÓNDE ESTÁ EL CANGREJO GIGANTE", "text": "The crab is at Vice Beach.",
+         "chart": {"type": "map", "at": "Vice Beach", "n": 1}}]}
+    _, w = viewcheck.check(wrap)
+    assert any("headline" in x and "CANGREJO" in x and "map" in x for x in w)
+    low = {"short_title": "GTA 6 Abismo Key location", "originality": "test", "short": [
+        {"headline": "ABISMO KEY", "text": "It is on Abismo Key.", "chart": {"type": "map", "at": "Abismo Key", "n": 1}}]}
+    _, w = viewcheck.check(low)
+    assert any(x.startswith("map:") and "caption band" in x for x in w)
+    ok = {"short_title": "GTA 6 Vice City location", "originality": "test", "short": [
+        {"headline": "VICE CITY", "text": "It is in Vice City.", "chart": {"type": "map", "at": "Vice City", "n": 1}}]}
+    assert not any(x.startswith("map:") for x in viewcheck.check(ok)[1])

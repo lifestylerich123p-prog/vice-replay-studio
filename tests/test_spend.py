@@ -53,6 +53,8 @@ def _sim(monkeypatch, tmp_path, registry):
     monkeypatch.setattr(approvals, "evaluate", lambda *a, **k: {"state": "AUTO_APPROVED"})
     monkeypatch.setattr(spend, "renders_needed", lambda it, ne, ns: [["render", it["slug"]]])
     monkeypatch.setattr(quota, "left_today", lambda: 0)
+    # Dec 22 (audit PC-4): spend reads the registries after each upload command, like the real uploads*.json
+    monkeypatch.setattr(spend, "_registry", lambda name: {(s, "short") for s in registry})
 
     def run(cmd, cwd=None):
         calls.append(cmd)
@@ -122,3 +124,130 @@ def test_upload_horizon_override_is_temporary_and_capped():
     assert spend.horizon_hours(before, {"hours": "x", "until": "nope"}) == spend.HORIZON_H
     # the gate still decides: a slot 72 h out is only uploaded when its facts were re-checked within 2 days of it
     assert spend.HORIZON_MAX_H <= 72
+
+
+# --- Dec 22 audit fixes (publish chain) ---
+
+def test_pc5_english_only_upload_skips_the_spanish_pre_render_checks():
+    """Audit PC-5: a Spanish-only preflight blocker stopped the English upload and the rest of the run."""
+    split = {"slug": "y", "item": "short", "en": ["2026-11-24", "8:00 AM"], "es": ["2026-11-25", "12:30 PM"]}
+    en_cmd = spend.commands(split, True, True)[0]
+    assert en_cmd[2] == "studio.ship" and "--no-es" in en_cmd and "--no-es-upload" in en_cmd
+    assert "--no-es" in spend.commands(split, True, False)[0]
+
+
+def test_q5_pending_orders_by_the_slots_still_to_upload(monkeypatch, tmp_path):
+    """Audit Q5: an item whose English Short was already up sorted by that old English slot."""
+    q = tmp_path / "approved_queue.json"
+    q.write_text(__import__("json").dumps({"items": [
+        {"slug": "mod-shops", "item": "short", "en": ["2026-12-04", "8:00 AM"], "es": ["2026-12-26", "7:00 PM"]},
+        {"slug": "xbox-storage", "item": "short", "en": ["2026-12-25", "8:00 AM"]},
+        {"slug": "ps5", "item": "short", "es_only": True, "es": ["2026-12-24", "12:30 PM"]}]}))
+    monkeypatch.setattr(spend, "QUEUE", q)
+    monkeypatch.setattr(spend, "_registry", lambda name: {("mod-shops", "short")} if name == "uploads.json" else set())
+    monkeypatch.setattr(spend, "es_waits", lambda it: False)
+    monkeypatch.setattr(spend, "es_paused", lambda it: False)
+    assert [it["slug"] for it, _, _ in spend.pending()] == ["ps5", "xbox-storage", "mod-shops"]
+
+
+def _gate(monkeypatch, tmp_path, reg, records=None, on_cmd=None):
+    """spend.upload with a temporary gate store and a fake run; evaluate refuses FAILED/UPLOADING like the real gate."""
+    from studio import approvals
+    calls, run = _sim(monkeypatch, tmp_path, reg)
+    monkeypatch.setattr(approvals, "STORE", tmp_path / "approvals.json")
+    (tmp_path / "approvals.json").write_text(__import__("json").dumps(records or {}))
+
+    def evaluate(ep, item, platform, publish, *a, **k):
+        rec = approvals._load().get(approvals.key_of(ep.stem, item, platform)) or {}
+        if rec.get("state") in ("FAILED", "UPLOADING", "SCHEDULED", "PUBLISHED"):
+            raise approvals.Blocked(f"{ep.stem} is {rec['state']}")
+        return {"state": "AUTO_APPROVED"}
+    monkeypatch.setattr(approvals, "evaluate", evaluate)
+
+    def run2(cmd, cwd=None):
+        if on_cmd and on_cmd(cmd):
+            calls.append(cmd)
+            return _types.SimpleNamespace(returncode=0)
+        return run(cmd, cwd)
+    return calls, run2
+
+
+EN_ONLY = [{"slug": "tomorrow-en", "item": "short", "en": ["2026-11-30", "8:00 AM"]}]
+
+
+def test_pc2_a_failed_upload_asks_youtube_before_the_gate(monkeypatch, tmp_path):
+    """Audit PC-2: a FAILED record was held by evaluate() in every run; only the uploader (never reached) reconciled."""
+    from studio import approvals
+    key = "tomorrow-en:short:youtube-en"
+    failed = {key: {"slug": "tomorrow-en", "item": "short", "platform": "youtube-en", "state": "FAILED"}}
+
+    def found(cmd):                       # YouTube has it: the reconcile command records the real id
+        if "reconcile" not in cmd:
+            return False
+        d = approvals._load()
+        d[key].update(state="SCHEDULED", video_id="Zz0_testid1")
+        approvals._save(d)
+        return True
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg, failed, found)
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(EN_ONLY[0], True, False)])
+    assert any(c[:4] == ["python", "-m", "studio.approvals", "reconcile"] and "youtube-en" in c for c in calls)
+    assert not [c for c in calls if "--upload" in c] and r["reconciled"] == ["tomorrow-en:youtube-en"]
+
+    def not_found(cmd):                   # not on YouTube: back to the gate, which checks it again before sending once
+        if "reconcile" not in cmd:
+            return False
+        d = approvals._load()
+        d[key]["state"] = "AUTO_APPROVED"
+        approvals._save(d)
+        return True
+    calls, run = _gate(monkeypatch, tmp_path, reg, failed, not_found)
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(EN_ONLY[0], True, False)])
+    assert [c for c in calls if "--upload" in c] and r["uploaded"] == ["tomorrow-en:youtube-en"]
+
+
+def test_pc4_an_upload_command_that_registered_nothing_is_held_not_uploaded(monkeypatch, tmp_path):
+    """Audit PC-4: a BLOCKED / skipped upload exits 0 and was recorded as 'uploaded'."""
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg, on_cmd=lambda cmd: "--upload" in cmd)   # exit 0, no registry entry
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(EN_ONLY[0], True, False)])
+    assert r["uploaded"] == [] and r["held"] == ["tomorrow-en:youtube-en"]
+    prog = __import__("json").loads((tmp_path / "spend-run.json").read_text())
+    assert prog["done"] == {}
+
+
+def test_pc8_due_shorts_the_unit_estimate_leaves_out_are_reported_held(monkeypatch, tmp_path):
+    """Audit PC-8: items that didn't fit the local estimate were never evaluated nor listed as held."""
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg)
+    monkeypatch.setattr(spend, "es_review", lambda: [])
+    monkeypatch.setattr(spend, "pending", lambda: _items(reg))
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0)          # quota.left_today() is 0 in _sim
+    assert set(r["held"]) == {"today-es:youtube-es", "tomorrow-en:youtube-en"} and r["uploaded"] == []
+    assert not [c for c in calls if "--upload" in c or "--approve" in c]
+
+
+def test_f3_pages_are_read_again_only_for_slots_the_stricter_gate_checks(monkeypatch, tmp_path):
+    """Dec 22 (audit F3, staged): spend re-reads a due Short's quoted pages only when its slot is on/after
+    fact_reread_gate_from AND the gate would find a claim not re-read; never otherwise (no network for nothing)."""
+    from studio import sourcecheck
+    eps = tmp_path / "episodes"
+    eps.mkdir()
+    (eps / "a.json").write_text('{"slug": "a", "claims": []}')
+    monkeypatch.setattr(spend, "ROOT", tmp_path)
+    calls = []
+    fake = lambda slug: calls.append(slug) or (3, 4)
+    cfg = {"fact_reread_gate_from": "2026-12-29"}
+    it = {"slug": "a", "en": ["2026-12-29", "8:00 AM"], "es": ["2026-12-28", "7:00 PM"]}
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: ["claim 1: stale"])
+    assert spend.reread_pages(it, True, False, fake, cfg) == (3, 4)
+    assert spend.reread_pages(it, False, True, fake, cfg) is None          # Dec 28: before the gate's start date
+    assert spend.reread_pages(it, True, False, fake, {}) is None           # switch not set
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: [])
+    assert spend.reread_pages(it, True, False, fake, cfg) is None          # already fresh: nothing to read
+    assert calls == ["a"]
+
+    def boom(slug):
+        raise OSError("proxy")
+    monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: ["claim 1: stale"])
+    assert spend.reread_pages(it, True, False, boom, cfg) is None          # a failed read never stops the run

@@ -14,9 +14,10 @@ same minute): 10 credits lost from a balance of ~94. A rule in CLAUDE.md didn't 
   sees the claim and stops. Exactly one chat can hold a job.
 * Before claiming a voice job it also looks for that voice on every branch (git log --all -- media/voice/<slug>/<lang>)
   and in this checkout, so a voice that already exists is never made again.
-* A PreToolUse hook (.claude/settings.json) runs `hook` before every paid Everygen tool call and BLOCKS it unless this
-  chat holds a fresh claim (made in the last 60 minutes and not yet marked done). Each chat runs in its own container,
-  so the claim file is per chat.
+* A PreToolUse hook (.claude/settings.json, and for sessions rooted in the folder above the repo the one
+  tools/install_session_hooks.py writes there) runs `hook` before every Everygen tool call and BLOCKS any tool outside
+  the FREE list unless this chat holds a fresh claim (made in the last 60 minutes and not yet marked done). Each chat
+  runs in its own container, so the claim file is per chat.
 * Redoing a glitched line is allowed on purpose: `claim <job> --again "seg3 glitched"` (logged with the reason).
 * Can't reach GitHub = no claim = no spend (fail closed).
 
@@ -61,10 +62,42 @@ KNOWN_CHATS = {  # session id tail -> name shown in messages
     "01CJRsWP9GjYTirqgQXefGyG": "main chat",
     "01CJRsWQE1kt7hsB4ZMNfXcZ": "Spanish chat",
 }
-PAID = re.compile(r"^mcp__Everygen__(generate_.*|find_clips|change_voice|clone_voice|lip_sync|upscale_.*|clone_swap|"
-                  r"compose_.*|render_composition|remove_background|isolate_voice|remove_voice|depth_video|mask_.*|"
-                  r"manage_credits|cancel_subscription)$")
-PURCHASE = re.compile(r"^mcp__Everygen__(manage_credits|cancel_subscription)$")  # always blocked: owner decides billing
+# Dec 22 (audit OPS-2): deny by default. A list of paid tools missed edit_media, export_edit, design_voice, restyle_media,
+# analyze_video, measure_video, cut_and_caption, preview_edit, browse_social, read_post and read_new_comments, which all
+# cost credits. Now the PreToolUse matcher sends EVERY Everygen tool here (any server prefix: mcp__Everygen__,
+# mcp__claude_ai_Everygen__, ...) and only FREE passes without a claim: read-only tools whose description says free / 0
+# credits / never charges or that read Everygen's own catalogs and this account's records, status/wait checks and
+# cancels of jobs already paid for, the balance and cost quote a claim needs, and download_video (0 credits, tested 3x
+# Nov 20). Everything else, including tools Everygen adds later, needs a fresh claim. Add a tool here only after
+# reading its current description; never by prefix (browse_social and read_post cost credits).
+HOOK_MATCHER = "^mcp__.*[Ee]verygen__"  # .claude/settings.json and the parent folder's settings use exactly this
+EVERYGEN = re.compile(HOOK_MATCHER)
+FREE = frozenset({
+    "get_credit_balance", "estimate_generation_cost", "download_video",
+    "get_workflow", "list_workflows", "get_editing_guide", "read_doc", "search_blocks", "list_supported_models",
+    "list_clone_templates", "list_content_factory_references", "get_content_factory_template", "list_video_kits",
+    "get_video_kit", "list_voices", "list_characters", "list_drive_folder", "browse_library", "browse_meta_ads",
+    "browse_templates", "niche_trends", "read_project_file", "read_edit", "check_edit", "view_edit_frame",
+    "open_edit_preview", "show_clips",
+    "get_clips_status", "get_compose_status", "get_caption_removal_status", "get_caption_render_status",
+    "get_image_generation_status", "get_video_analysis_status", "get_video_generation_status", "get_edit_render",
+    "wait_for_clips", "wait_for_generation", "cancel_generation",
+})
+PURCHASE = re.compile(HOOK_MATCHER + r"(manage_credits|cancel_subscription)$")  # always blocked: owner decides billing
+
+
+def everygen_name(tool):
+    """'mcp__Everygen__edit_media' -> 'edit_media'; None for a tool that isn't Everygen's."""
+    m = EVERYGEN.match(tool or "")
+    return tool[m.end():] if m else None
+
+
+def is_paid(tool):
+    """Deny by default (Dec 22, audit OPS-2): every Everygen tool outside FREE can spend credits."""
+    name = everygen_name(tool)
+    return name is not None and name not in FREE
+
+
 PURPOSES = ("production", "experiment", "research", "development")
 POLICY_FILE = Path("config") / "budgets.json"
 
@@ -421,7 +454,16 @@ def cmd_list(_a):
 def cmd_hook(_a):
     """PreToolUse hook: exit 0 = allow, exit 2 = block (stderr goes back to the model)."""
     try:
-        tool = json.load(sys.stdin).get("tool_name", "")
+        return _hook()
+    except Exception as e:  # noqa: BLE001 - Dec 22 (audit OPS-2): a crash exits 1, which Claude Code does NOT block on
+        sys.stderr.write(f"BLOCKED: the Everygen claim check failed ({type(e).__name__}: {e}); no claim = no spend.\n")
+        return 2
+
+
+def _hook():
+    try:
+        data = json.load(sys.stdin)
+        tool = data.get("tool_name", "") if isinstance(data, dict) else ""
     except ValueError:
         tool = ""
     if tool and PURCHASE.match(tool):
@@ -429,7 +471,7 @@ def cmd_hook(_a):
                          "\"Do not purchase additional credits or upgrade subscriptions without authorization\"). "
                          "Tell the owner what you'd need and why instead.\n")
         return 2
-    if tool and not PAID.match(tool):
+    if tool and not is_paid(tool):
         return 0
     local, me = read_local(), chat_id()
     fresh = []
@@ -438,7 +480,8 @@ def cmd_hook(_a):
     if fresh:
         return 0
     sys.stderr.write(
-        f"BLOCKED: {tool or 'this Everygen call'} spends shared credits and this chat holds no claim. All chats share one "
+        f"BLOCKED: {tool or 'this Everygen call'} can spend shared credits (only the checked-free tools in "
+        "studio/everygen_claim.py FREE run without a claim) and this chat holds no claim. All chats share one "
         "Everygen balance, and on Nov 24 two chats made the same voice twice. First run:\n"
         "  (read Everygen get_credit_balance first)\n"
         "  python -m studio.everygen_claim claim voice:<slug>:es --credits <n> --what \"<what>\" --balance-now <remaining>"

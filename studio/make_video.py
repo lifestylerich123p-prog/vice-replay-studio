@@ -69,7 +69,19 @@ def kokoro_tts(text, voice, speed, wav):
 PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/{lang}/{region}/{name}/{quality}/"
 
 
-def piper_tts(text, voice, speed, wav):
+# Dec 22 (audit RV-4): Piper's model draws random noise on every run, so the same line came out different each time
+# (5/5 Spanish reserve restores differed from the registered take). Seeding onnxruntime before the voice loads keeps
+# the voice's own noise settings (same delivery) and makes a line reproducible: same text, voice, speed, take -> same
+# wav. `take` picks another reading of the same line (promo best-of-N).
+_PIPER_SEEDED = ("import importlib.util, runpy, sys\n"
+                 "import onnxruntime\n"
+                 "getattr(onnxruntime, 'set_seed', lambda s: None)(int(sys.argv.pop(1)))\n"
+                 "sys.argv[0] = 'piper'\n"
+                 "runpy.run_module('piper_tts' if importlib.util.find_spec('piper_tts') else 'piper', "
+                 "run_name='__main__', alter_sys=True)\n")
+
+
+def piper_tts(text, voice, speed, wav, take=0):
     """Piper: free open-source neural voice that runs locally (owner Nov 26: natural Spanish narration without paid
     credits). voice = "piper:es_MX-claude-high" (Apache-2.0; Nov 26 test: Whisper heard "GTA 6" correctly, 0.71 word
     match vs 0.65 for Kokoro em_alex). The model (~63 MB) downloads once into assets/voice/ (not committed)."""
@@ -85,8 +97,8 @@ def piper_tts(text, voice, speed, wav):
             urllib.request.urlretrieve(base + f, VOICE_DIR / (f + ".part"))
             (VOICE_DIR / (f + ".part")).rename(VOICE_DIR / f)
     length = 1 / max(0.5, speed)  # piper's --length_scale: below 1 = faster
-    r = subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(wav), "--length_scale", f"{length:.3f}"],
-                       input=text, text=True, capture_output=True)
+    r = subprocess.run([sys.executable, "-c", _PIPER_SEEDED, str(1 + int(take)), "-m", str(model), "-f", str(wav),
+                        "--length_scale", f"{length:.3f}"], input=text, text=True, capture_output=True)
     if r.returncode or not Path(wav).exists() or Path(wav).stat().st_size < 1000:
         raise RuntimeError(f"piper failed: {r.stderr[-200:]}")
     peak_limit(wav)
@@ -143,16 +155,17 @@ def premium_tts(text, voice, out_base):
     raise ValueError(f"unknown voice engine: {engine}")
 
 
-def tts(text, voice, rate, out_base):
+def tts(text, voice, rate, out_base, take=0):
     """Voice engines: "eleven:<voice_id>" (ElevenLabs) and "openai:<voice>" (OpenAI) are paid APIs;
     Kokoro voices (am_*, af_*, bm_*, bf_*) run locally for free; en-US-*Neural voices use Microsoft
-    edge-tts (needs a normal internet connection). Falls back to robotic espeak-ng."""
+    edge-tts (needs a normal internet connection). Falls back to robotic espeak-ng. `take`: another Piper reading of
+    the same line (Piper is reproducible per take since Dec 22)."""
     from . import pronounce  # Phase 3: GTA names said right (config/pronounce-<lang>.json); captions keep the spelling
     text = pronounce.apply(text, pronounce.lang_of_voice(voice))
     if voice.startswith("piper:"):  # free local voice (Spanish default since Nov 26)
         try:
             speed = 1 + int(rate.strip("%+")) / 100 if rate.strip("%+-").isdigit() else 1.08
-            return piper_tts(text, voice, speed, out_base.with_suffix(".wav"))
+            return piper_tts(text, voice, speed, out_base.with_suffix(".wav"), take)
         except Exception as e:
             print(f"  ! Piper voice failed ({type(e).__name__}: {e}); using Kokoro em_alex")
             voice = "em_alex"
@@ -656,10 +669,11 @@ def segment_key(i, seg, w, h, vertical, enc, voice, rate, vo_file=None):
     vo = None
     if vo_file and (ROOT / vo_file).exists():
         vo = hashlib.sha256((ROOT / vo_file).read_bytes()).hexdigest()
-    from . import pronounce
+    from . import mappins, pronounce
     payload = {"i": i, "seg": seg, "w": w, "h": h, "vertical": vertical, "enc": enc, "voice": voice, "rate": rate,
                "vo": vo, "photos_before": sorted(cardphotos.used()), "code": code_hash(),
-               "lexicon": pronounce.terms(pronounce.lang_of_voice(voice))}  # a respelling change re-voices the card
+               "lexicon": pronounce.terms(pronounce.lang_of_voice(voice)),  # a respelling change re-voices the card
+               "map": mappins.map_identity()}  # Dec 22 (audit RV-6): HD map vs the fallback poster
     return hashlib.sha256(json.dumps(payload, sort_keys=True, default=str).encode()).hexdigest()
 
 
@@ -700,9 +714,16 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     # long videos keep 0.45 s and the soft dip between segments. A segment can still set either key itself.
     dur = round(voice_dur + float(seg.get("pad", 0.2 if vertical else 0.45)), 2)
     warn_scene_cut(i, seg, dur)
+    lang_ = seg.get("_lang", "en")
+    slab = seg.get("headline", "")
+    if vertical and seg.get("chart") and slab and (_said_by_card(slab, seg.get("chart_es") if lang_ == "es" and
+                                                    seg.get("chart_es") else seg["chart"]) or (i == 0 and seg.get("_payoff"))):
+        slab = ""  # Nov 24 hook v2 + review: the card already shouts it; one statement instead of three (any segment)
     if seg.get("chart"):  # our own animated graphic (studio/charts.py): original visuals, not reused footage
         from . import charts
         chart = seg["chart"]
+        if "map" in (chart.get("type"), ((seg.get("_payoff") or {}).get("chart") or {}).get("type")):
+            charts.load_map(strict=True)  # Dec 22 (audit RV-6): never a silent low-resolution map in a video
         if seg.get("_lang") == "es":  # Nov 22: Spanish Shorts showed the English labels/notes and 3,790.5-style numbers
             chart = dict(seg.get("chart_es") or chart)
             chart.setdefault("locale", "es")
@@ -711,6 +732,8 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
                 print(f"  ! segment {i}: Spanish render shows the English chart text {chart_words(chart)}; add `chart_es`")
         if vertical and i == 0:  # a Short's first frame is its cover: show the whole hook card at once
             chart = dict(chart, cover=True)
+        if vertical and slab and chart.get("type") == "map":  # Dec 22 (audit RV-8): the series badge goes under the
+            chart = dict(chart, _slab_y1=round(brand.headline_bottom(slab, w, h, True) / h, 4))  # slab's real bottom
         if vertical and i == 0 and seg.get("_payoff") and chart.get("type") == "kinetic":
             # Nov 24 review ("show the payoff in the first frame"): the hook lettering sits on top of the next card's
             # finished picture (the pinned map, the tier board) instead of a photo card that says nothing yet.
@@ -740,11 +763,6 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     vin, vf = visual_input(media, dur, w, h, i, work, seg.get("media_start"))
     vf = seg_effects(seg, vf, w, h, dur)
     ov = work / f"ov_{i}.png"
-    lang_ = seg.get("_lang", "en")
-    slab = seg.get("headline", "")
-    if vertical and seg.get("chart") and slab and (_said_by_card(slab, seg.get("chart_es") if lang_ == "es" and
-                                                    seg.get("chart_es") else seg["chart"]) or (i == 0 and seg.get("_payoff"))):
-        slab = ""  # Nov 24 hook v2 + review: the card already shouts it; one statement instead of three (any segment)
     brand.headline_card(slab, w, h, vertical, seg.get("cta"), seg.get("_series"), lang_).save(ov)
     lang = seg.get("_lang", "en")
     times = align_words(seg["text"], audio, lang) if seg.get("_align", True) else None
@@ -755,6 +773,12 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     if vertical and i == 0 and (seg.get("_payoff") or _card_says_it(seg["text"], card)):
         caps = ""  # Nov 24 review: one text layer per idea; the hook lettering already says it (and on a payoff hook the
         # captions ran under the pin and its label)
+    if vertical and caps and (card or {}).get("style", "zoom") != "steps":  # one-pin cards (zoom / route / area)
+        from . import charts
+        low = charts.pin_under_captions(card, w, h)
+        if low:  # Dec 22 (audit RV-1): the view can't bring this pin above the captions (map edge): no captions on
+            caps = ""  # this card, so the pin and its number stay readable (the narration still says the place)
+            print(f"  ! segment {i}: the map pin ends at {low:.0%} of the height, in the caption band; no captions here")
     out = work / f"seg_{i:02d}.mp4"
     hard = bool(seg.get("hard_cut", vertical))
     fade_in = "" if (vertical and i == 0) or hard else "fade=t=in:st=0:d=0.25,"  # a Short's first frame is its cover

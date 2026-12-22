@@ -144,6 +144,8 @@ def security(repo):
         found += guard.commit_range("origin/main..HEAD", repo)
     if found:
         return False, f"{len(found)} finding(s): " + "; ".join(found[:5])
+    if not guard._denylist():  # Dec 22 (audit OPS-4): passes (doesn't block), but is never reported as clean
+        return True, "no pattern findings; " + guard.denylist_status()
     return True, "clean (" + guard.denylist_status() + ")"
 
 

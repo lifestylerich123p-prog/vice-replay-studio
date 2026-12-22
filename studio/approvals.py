@@ -28,6 +28,7 @@ Two upload failures in a row switch auto-publishing off and tell the owner (dire
     python -m studio.approvals tests            # run the suite now and record the result
     python -m studio.approvals status           # every video's state
     python -m studio.approvals verify           # SCHEDULED videos whose slot passed: public on YouTube? -> PUBLISHED
+    python -m studio.approvals reconcile episodes/<slug>.json --platform youtube-en   # FAILED/UPLOADING: ask YouTube
     python -m studio.approvals pause "why" | resume
 """
 import argparse
@@ -65,6 +66,14 @@ ALLOWED = {
     "FAILED": {"AUTO_APPROVED", "SCHEDULED", "PUBLISHED", "RENDERED"},  # via reconcile(): the platform is asked first
 }
 DONE = {"UPLOADING", "SCHEDULED", "PUBLISHED"}
+# Dec 22 (audit PC-7): an approval to post right away ("--at now") is good for this long only (facts, tests and the
+# day's cap were judged at that moment); after it the video must be evaluated again
+NOW_WINDOW = dt.timedelta(minutes=30)
+# Dec 22 (audit PC-2): an UPLOADING record older than this, with nothing on the platform, was an interrupted run (an
+# upload is two requests of at most 10 minutes each), never one still in progress
+UPLOAD_LEASE = dt.timedelta(minutes=30)
+_VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")   # Dec 22 (audit PC-3): what YouTube ids look like (verify reads only these)
+_SAFE_ID = re.compile(r"[A-Za-z0-9_-]+")       # never a description ("on the channel (same title)") in video_id
 # fields that don't change the video or its package (internal notes, unused title options, rule texts, stamps)
 IGNORED = {"series", "facts_note", "title_rule", "comment_rule", "short_title_options", "title_options",
            "voice_es_note", "style", "moved", "moved_8am", "facts_checked", "facts_checked_note"}
@@ -193,6 +202,31 @@ def _when(publish):
         return None
     d, t = publish
     return dt.datetime.strptime(f"{d} {t}", "%Y-%m-%d %I:%M %p").replace(tzinfo=ET)
+
+
+def _evaluated(rec):
+    """When the record's last evaluation ran (ET), or None."""
+    try:
+        return dt.datetime.fromisoformat(rec["evaluated_iso"])
+    except (KeyError, TypeError, ValueError):
+        pass
+    try:
+        return dt.datetime.strptime(str(rec.get("evaluated_at")), "%Y-%m-%d %H:%M ET").replace(tzinfo=ET)
+    except ValueError:
+        return None
+
+
+def _day_of(rec, now):
+    """The ET day a record counts toward in the daily cap: its booked slot's day; Dec 22 (audit PC-7): a "now"
+    approval counts on its evaluation day once sent, or while it can still be used (NOW_WINDOW)."""
+    p = rec.get("publish")
+    if isinstance(p, (list, tuple)) and p:
+        return str(p[0])
+    if p == "now":
+        at = _evaluated(rec)
+        if at is not None and (rec.get("state") != "AUTO_APPROVED" or now - at <= NOW_WINDOW):
+            return at.astimezone(ET).date().isoformat()
+    return None
 
 
 def _video_path(slug, item, platform="youtube-en"):
@@ -374,15 +408,31 @@ _NAMES = re.compile(r"\b(little cuba|downtown|port vice city|vice city|vice-dale
                     r"xbox one|xbox series x\|s|xbox series [xs]|ps portal|playstation plus premium|game pass|remote play)\b", re.I)  # Nov 30: product names
 
 
+def _strings(x):
+    """Every text in a card entry ([label, tag], tier rows ["S", [items]], versus sides, {"name"/"label": ...})."""
+    if isinstance(x, str):
+        return [x]
+    if isinstance(x, (list, tuple)):
+        return [t for y in x for t in _strings(y)]
+    if isinstance(x, dict):
+        return [t for k in ("label", "name") for t in _strings(x.get(k))]
+    return []
+
+
 def english_on_spanish(segs):
-    """Lines a Spanish viewer sees (headline_es, the card's lines/text/sub) that are still English. The headline falls
-    back to the English one when headline_es is missing, so a missing one counts too."""
+    """Lines a Spanish viewer sees (headline_es and every lettered field of the card) that are still English. The
+    headline falls back to the English one when headline_es is missing, so a missing one counts too. Dec 22 (audit
+    RV-7): so does the card: without chart_es the Spanish render shows the English chart (make_video), and map labels,
+    list items, steps, notes and the versus sides are on screen as well."""
     out = []
     for i, s in enumerate(segs or []):
-        card = s.get("chart_es") or {}
+        src = "chart_es" if s.get("chart_es") else "chart (no chart_es)"
+        card = s.get("chart_es") or s.get("chart") or {}
         shown = [("headline_es", s.get("headline_es") or s.get("headline") or "")]
-        shown += [("chart_es", str(card.get(k) or "")) for k in ("text", "title", "sub")]
-        shown += [("chart_es", str(x)) for x in card.get("lines") or []]
+        shown += [(src, str(card.get(k) or "")) for k in ("text", "title", "sub", "label", "from_label", "note",
+                                                           "kicker", "ticker", "who", "q", "question", "answer")]
+        shown += [(src, str(x)) for x in card.get("lines") or []]
+        shown += [(src, t) for k in ("vs", "a", "b", "items", "rows", "steps") for t in _strings(card.get(k))]
         for where, t in shown:
             if t and _EN_WORDS.search(_NAMES.sub(" ", t)):
                 out.append(f"segment {i + 1} {where}: {t[:40]!r}")
@@ -451,13 +501,14 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
     if when is not None and when.strftime("%-I:%M %p") not in cfg["slots"]:
         # Nov 26: the authorization covers the plan's slots only (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM)
         review.append(f"{publish[1]} is not an auto-publishing slot ({' / '.join(cfg['slots'])}): book a plan slot")
-    if when is not None:
+    if publish is not None:  # Dec 22 (audit PC-7): "now" counts against today's cap too (it skipped the cap before)
+        day = (when or now).date().isoformat()
         d = store if store is not None else _load()
         same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("item") != "main" and r.get("state") in
-                    ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and str(r.get("publish", [""])[0]) ==
-                    when.date().isoformat() and k != key_of(slug, item, platform)]
+                    ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and _day_of(r, now) == day
+                    and k != key_of(slug, item, platform)]
         if len(same_day) >= cfg["max_per_day"]:
-            review.append(f"already {len(same_day)} auto-published Shorts on {when.date()} (max {cfg['max_per_day']})")
+            review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
     # 1: facts
     if len(ep.get("sources") or []) < 2:
         block.append("fewer than 2 sources in the episode")
@@ -481,6 +532,22 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         review.append("facts not re-checked before posting (python -m studio.approvals factcheck ...)")
     elif (target - dt.date.fromisoformat(fc)).days > 2:
         review.append(f"facts last re-checked {fc}: re-check within 2 days of the slot")
+    else:
+        # Dec 22 (audit F3, staged): a typed stamp alone doesn't show any page was read again. From the date in
+        # config/channel.json `fact_reread_gate_from`, each claim's quoted pages must also have been read again within
+        # 2 days of the slot (studio.spend upload re-reads them for the Shorts it is about to upload; the outage
+        # fallback's machine re-check does too). Same "facts last re-checked" wording, so the fallback treats it as
+        # its fact step.
+        try:
+            reread_from = json.loads(CONFIG.read_text()).get("fact_reread_gate_from")
+        except (OSError, ValueError):
+            reread_from = None
+        if reread_from and target.isoformat() >= reread_from:
+            from . import sourcecheck
+            st = sourcecheck.stale_claims(ep, target)
+            if st:
+                review.append(f"facts last re-checked {fc} without reading the pages again: {len(st)} claim(s) "
+                              f"({st[0]}); python -m studio.sourcecheck episode {slug} --refresh --apply")
     # 8: plan / value
     if not plan_format_ok(ep, item, platform):
         review.append("format outside the 14-day plan (location guide, map tutorial or marked experiment)")
@@ -581,6 +648,7 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
     """Runs the checks and records the verdict: AUTO_APPROVED, BLOCKED or NEEDS_REVIEW (with the reasons)."""
     ep = json.loads(Path(ep_path).read_text())
     slug = ep["slug"]
+    now = now or dt.datetime.now(ET)
     block, review, info = checks(ep_path, item, platform, publish, now, run_gate)
     d = _load()
     k = key_of(slug, item, platform)
@@ -594,6 +662,9 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
     rec.update({"publish": "now" if publish == "now" else list(publish) if publish else None,
                 "title": info.get("title"), "video": info.get("video"), "duration": info.get("duration"),
                 "spec_hash": spec_hash(ep, item, platform), "evaluated_at": dt.datetime.now(ET).strftime("%Y-%m-%d %H:%M ET"),
+                # Dec 22 (audit PC-7): the moment the checks were judged against (a "now" approval expires after
+                # NOW_WINDOW)
+                "evaluated_iso": now.isoformat(timespec="seconds"),
                 "blockers": block, "reviews": review, "advice": info.get("advice", [])})
     if info.get("video"):
         rec["video_sha256"] = _file_hash(info["video"])
@@ -651,6 +722,13 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
         raise Blocked(f"title {title!r} differs from the checked {rec.get('title')!r}")
     if publish is not None and str(publish if publish == "now" else list(publish)) != str(rec.get("publish")):
         raise Blocked(f"slot {publish} differs from the checked {rec.get('publish')}")
+    if rec.get("publish") == "now":
+        # Dec 22 (audit PC-7): "now" has no slot to expire with, so it expires on its own: facts, tests and the day's
+        # cap were judged at evaluation time, never days later
+        at = _evaluated(rec)
+        if at is None or (now or dt.datetime.now(ET)) - at > NOW_WINDOW:
+            raise Blocked(f"{slug} ({item}): the approval to post now ({rec.get('evaluated_at')}) is older than "
+                          f"{int(NOW_WINDOW.total_seconds() // 60)} min: evaluate it again right before posting")
     when = _when(rec.get("publish"))
     if when is not None and when <= (now or dt.datetime.now(ET)):
         raise Blocked(f"the slot {rec['publish']} has passed: a missed slot is never posted automatically")
@@ -665,20 +743,62 @@ def allowed(slug, item, platform, **kw):
         return False, str(e)
 
 
-def reconcile(slug, item, platform, found_id=None):
+def _since_last_change(rec, now):
+    try:
+        at = dt.datetime.strptime(rec["history"][-1][0], "%Y-%m-%d %H:%M ET").replace(tzinfo=ET)
+    except (KeyError, IndexError, TypeError, ValueError):
+        return None
+    return now - at
+
+
+def reconcile(slug, item, platform, found_id=None, now=None):
     """After a failed or timed-out upload the caller asked the platform: found -> SCHEDULED/PUBLISHED with that id,
-    not found -> back to AUTO_APPROVED so the same checked package can be sent once."""
+    not found -> back to AUTO_APPROVED so the same checked package can be sent once. Dec 22 (audit PC-2): "not found"
+    is trusted once the last attempt is UPLOAD_LEASE old (younger, the record stays as it is); an UPLOADING record (the
+    run was killed mid-upload, so nothing recorded the failure) then becomes FAILED (counted toward the 2-failure
+    pause) before AUTO_APPROVED."""
     d = _load()
     rec = d.get(key_of(slug, item, platform))
     if not rec or rec.get("state") not in ("FAILED", "UPLOADING"):
         return rec
+    if found_id and not _SAFE_ID.fullmatch(str(found_id)):
+        return rec  # Dec 22 (audit PC-3): only a real video id is recorded; anything else leaves the record held
+    interrupted = False
     if found_id:
         transition(rec, "SCHEDULED", f"reconciled: already on {platform} ({found_id})")
         rec["video_id"] = found_id
-    elif rec["state"] == "FAILED":
+    else:
+        # Dec 22 (audit PC-2): "not there" counts only once the last attempt is UPLOAD_LEASE old (an upload may still
+        # be running elsewhere, and the channel's own lists can lag a fresh upload): never a blind retry
+        age = _since_last_change(rec, now or dt.datetime.now(ET))
+        if age is None or age < UPLOAD_LEASE:
+            return rec
+        if rec["state"] == "UPLOADING":
+            transition(rec, "FAILED", f"reconciled: the upload started {int(age.total_seconds() // 60)} min ago never "
+                                      f"finished and isn't on {platform}")
+            interrupted = True
         transition(rec, "AUTO_APPROVED", f"reconciled: not on {platform}; the checked package may be sent once")
     _save(d)
+    if interrupted:
+        upload_result(False, f"{slug} {item}: upload interrupted (reconciled)", platform)
     return rec
+
+
+def reconcile_live(ep_path, item="short", platform="youtube-en"):
+    """Dec 22 (audit PC-2): `approvals reconcile`: a FAILED or UPLOADING record asks the platform itself (the
+    uploader's own lookup: registry + the channel's upload list) and records the answer. Nothing is uploaded here; a
+    record that is not found goes back through evaluate() and the uploader's own checks before anything is sent."""
+    ep = json.loads(Path(ep_path).read_text())
+    rec = _load().get(key_of(ep["slug"], item, platform)) or {}
+    if rec.get("state") not in ("FAILED", "UPLOADING"):
+        return f"{ep['slug']} ({item}) on {platform} is {rec.get('state') or 'not in the gate'}: nothing to reconcile"
+    if platform == "youtube-es":
+        from . import youtube_es as up
+    elif platform == "youtube-en":
+        from . import youtube_upload as up
+    else:
+        return f"{platform}: reconcile covers youtube-en and youtube-es only"
+    return up.reconcile_item(ep, item)
 
 
 def upload_result(ok, note="", platform="youtube-en"):
@@ -724,6 +844,11 @@ def diagnose(v, now):
 def recovery_hold(r, v, now):
     """Owner Nov 30: "Before performing automatic visibility recovery, verify the current authorization, eligibility,
     intended publication time and absence of an applicable hold." Returns why NOT to recover, or None."""
+    from . import safety  # Dec 22 (audit PC-6): the emergency stop covers making a video public too
+    try:
+        safety.check(f"making {r.get('video_id')} public")
+    except safety.Stopped as e:
+        return str(e)
     cfg = auto_cfg(r.get("platform", "youtube-en"))
     if not cfg["on"]:
         return f"auto-publishing is off for {r.get('platform')} ({cfg['paused_reason'] or 'switched off'})"
@@ -753,6 +878,15 @@ def verify(now=None, fix=False):
     due = {k: r for k, r in d.items() if r.get("platform") in ("youtube-en", "youtube-es") and r.get("state") == "SCHEDULED"
            and r.get("video_id") and (_when(r.get("publish")) or now) <= now}
     lines = []
+    for k in [k for k, r in due.items() if not _VIDEO_ID.fullmatch(str(r["video_id"]))]:
+        # Dec 22 (audit PC-3): a video_id that isn't a YouTube id (a placeholder) made the whole lookup crash for both
+        # channels; it is reported and left alone, the other videos are still verified
+        r = due.pop(k)
+        lines.append(f"! BAD VIDEO ID {r['video_id']!r} on {k}: not a YouTube id; check the channel and fix the record "
+                     f"by hand (approvals.json)")
+        with open(VERIFY_LOG, "a") as fh:
+            fh.write(json.dumps({"at": now.isoformat()[:16], "platform": r.get("platform"), "video": r["video_id"],
+                                 "title": r.get("title"), "result": "BAD VIDEO ID"}, ensure_ascii=False) + "\n")
     if not due:
         return lines
     live, toks = {}, {}
@@ -813,7 +947,7 @@ def main():
     from . import decisions
     decisions.loaded()  # owner Nov 30: every scheduled job loads the versioned decisions (prints one line)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["evaluate", "factcheck", "tests", "status", "pause", "resume", "verify"])
+    ap.add_argument("cmd", choices=["evaluate", "factcheck", "tests", "status", "pause", "resume", "verify", "reconcile"])
     ap.add_argument("--fix", action="store_true", help="verify: apply the one safe correction (missed schedule -> public)")
     ap.add_argument("target", nargs="?")
     ap.add_argument("--item", default="short")
@@ -848,6 +982,10 @@ def main():
     elif a.cmd == "verify":
         for line in verify(fix=a.fix) or ["nothing due to verify"]:
             print(line)
+    elif a.cmd == "reconcile":  # Dec 22 (audit PC-2): asks the platform; never uploads
+        if not a.target:
+            sys.exit("give the episode: python -m studio.approvals reconcile episodes/<slug>.json --platform youtube-en")
+        print(reconcile_live(a.target, a.item, a.platform))
     elif a.cmd == "pause":
         _set_cfg(a.platform, on=False, paused_reason=a.target or "paused by hand")
         print(f"auto-publishing paused ({a.platform})")

@@ -156,3 +156,113 @@ class FailedQuoteCheck(unittest.TestCase):
              "evidence": [self.ev("https://www.powerpyx.com/a", {"at": "2026-12-20", "sha": "x"}, "2026-12-20"),
                           self.ev("https://www.gtabase.com/b", False)]}
         self.assertNotEqual(sources.verdict(c)[0], "confirmed")
+
+
+class HonestReadDates(unittest.TestCase):
+    """Dec 22 (audit F3): a re-check against the local copy of a page was stamped "read today"; `episode --refresh`
+    never reached verify_episode; a typed factcheck stamp could stand in for re-reading the pages."""
+    URL = "https://www.powerpyx.com/a"
+    QUOTE = "the fox appears after the clue text"
+
+    def episode(self, **ev):
+        root = Path(tempfile.mkdtemp())
+        (root / "episodes").mkdir()
+        e = {"url": self.URL, "type": "guide", "checked": "search-summary", "quote": self.QUOTE, **ev}
+        (root / "episodes" / "s.json").write_text(json.dumps({"slug": "s", "claims": [{"claim": "c", "evidence": [e]}]}))
+        return root
+
+    def test_a_cached_page_is_recorded_with_the_day_it_was_fetched(self):
+        root = self.episode()
+        rec = {"status": "readable", "sha": "h", "at": "2026-12-20T15:00:00Z"}
+        with mock.patch.object(sourcecheck, "page_text", return_value=(rec, "Guide: " + self.QUOTE + ".")):
+            rows = sourcecheck.verify_episode("s", apply=True, root=root)
+        e = json.loads((root / "episodes" / "s.json").read_text())["claims"][0]["evidence"][0]
+        self.assertEqual(rows[0]["read"], "2026-12-20")
+        self.assertEqual(e["accessed"], "2026-12-20")
+        self.assertEqual(e["quote_verified"], {"at": "2026-12-20", "sha": "h", "fetched": "2026-12-20T15:00:00Z"})
+
+    def test_episode_refresh_reaches_the_pages(self):
+        for argv, refresh in ((["episode", "s", "--refresh", "--apply"], True), (["episode", "s", "--apply"], False)):
+            with mock.patch.object(sourcecheck, "verify_episode", return_value=[]) as v:
+                sourcecheck.main(argv)
+            v.assert_called_once_with("s", apply=True, refresh=refresh)
+
+    def cache(self, at):
+        d = Path(tempfile.mkdtemp())
+        patch = mock.patch.object(sourcecheck, "CACHE", d)
+        patch.start()
+        self.addCleanup(patch.stop)
+        sourcecheck._cache_path(self.URL).with_suffix(".json").write_text(json.dumps({"url": self.URL, "at": at}))
+
+    def ep(self, qv):
+        return {"slug": "s", "claims": [{"claim": "c", "evidence": [{"url": self.URL, "quote": self.QUOTE,
+                                                                       "quote_verified": qv}]}]}
+
+    def test_stale_reads_for_the_two_day_rule(self):
+        self.cache("2026-12-20T15:00:00Z")
+        # an old-style stamp "today" from the local copy: the copy's fetch day counts
+        self.assertTrue(sourcecheck.stale_reads(self.ep({"at": "2026-12-22", "sha": "h"}), "2026-12-23"))
+        self.assertEqual(sourcecheck.stale_reads(self.ep({"at": "2026-12-22", "sha": "h"}), "2026-12-22"), [])
+        # a stamp with its fetch time is trusted on any machine (e.g. the GitHub fallback read the page)
+        fresh = {"at": "2026-12-22", "sha": "h", "fetched": "2026-12-22T14:00:00Z"}
+        self.assertEqual(sourcecheck.stale_reads(self.ep(fresh), "2026-12-24"), [])
+        self.assertTrue(sourcecheck.stale_reads(self.ep(fresh), "2026-12-25"))
+        # never machine-checked = not re-read; not found = already not counted as a source
+        self.assertIn("never machine-checked", sourcecheck.stale_reads(self.ep(None), "2026-12-23")[0])
+        self.assertIn("--refresh --apply", sourcecheck.stale_reads(self.ep(None), "2026-12-23")[0])
+        self.assertEqual(sourcecheck.stale_reads(self.ep(False), "2026-12-23"), [])
+
+    def test_stale_claims_needs_two_fresh_quotes_per_claim_not_every_page(self):
+        def ev(url, fetched):
+            qv = {"at": fetched[:10], "sha": "h", "fetched": fetched} if fetched else None
+            return {"url": url, "quote": self.QUOTE, "quote_verified": qv}
+        fresh, old = "2026-12-28T09:00:00Z", "2026-12-20T09:00:00Z"
+        three = {"claims": [{"claim": "c", "evidence": [ev("https://a.com/1", fresh), ev("https://b.com/1", fresh),
+                                                        ev("https://c.com/1", old)]}]}
+        self.assertEqual(sourcecheck.stale_claims(three, "2026-12-29"), [])  # one site down at night is fine
+        one_fresh = {"claims": [{"claim": "c", "evidence": [ev("https://a.com/1", fresh), ev("https://b.com/1", old)]}]}
+        msg = sourcecheck.stale_claims(one_fresh, "2026-12-29")
+        self.assertEqual(len(msg), 1)
+        self.assertIn("1 of 2 quoted pages", msg[0])
+        single = {"claims": [{"claim": "c", "evidence": [ev("https://a.com/1", old)]}]}
+        self.assertTrue(sourcecheck.stale_claims(single, "2026-12-29"))
+        never = {"claims": [{"claim": "c", "evidence": [ev("https://a.com/1", None), ev("https://b.com/1", None)]}]}
+        self.assertTrue(sourcecheck.stale_claims(never, "2026-12-29"))
+        # a claim with no usable quote is studio.sources' to refuse, not this check's
+        refused = {"claims": [{"claim": "c", "evidence": [{"url": "https://a.com/1", "quote": "q",
+                                                           "quote_verified": False}]}]}
+        self.assertEqual(sourcecheck.stale_claims(refused, "2026-12-29"), [])
+
+    def test_reread_records_found_quotes_and_never_downgrades_the_rest(self):
+        root = Path(tempfile.mkdtemp())
+        (root / "episodes").mkdir()
+        old = {"at": "2026-12-20", "sha": "h0", "fetched": "2026-12-20T09:00:00Z"}
+        ep = {"slug": "s", "claims": [{"claim": "c", "evidence": [
+            {"url": "https://a.com/1", "quote": self.QUOTE, "checked": "direct", "accessed": "2026-12-20",
+             "quote_verified": dict(old)},
+            {"url": "https://b.com/1", "quote": self.QUOTE, "checked": "direct", "accessed": "2026-12-20",
+             "quote_verified": dict(old)}]}]}
+        (root / "episodes" / "s.json").write_text(json.dumps(ep))
+
+        def page(url, refresh=False):
+            self.assertTrue(refresh)
+            if "a.com" in url:
+                return {"status": "readable", "sha": "h1", "at": "2026-12-27T08:45:00Z"}, "x " + self.QUOTE + " y"
+            return {"status": "error"}, ""  # b.com is down tonight
+        with mock.patch.object(sourcecheck, "page_text", side_effect=page):
+            self.assertEqual(sourcecheck.reread("s", root=root), (1, 2))
+        a, b = json.loads((root / "episodes" / "s.json").read_text())["claims"][0]["evidence"]
+        self.assertEqual(a["quote_verified"]["fetched"], "2026-12-27T08:45:00Z")
+        self.assertEqual(b["quote_verified"], old)  # untouched, not False
+        self.assertEqual(b["checked"], "direct")
+
+
+class EasternTime(unittest.TestCase):
+    """Dec 22 (audit OPS-8): a fixed UTC-5 offset gives the previous day between 00:00 and 01:00 EDT from Mar 8, 2027."""
+
+    def test_today_and_read_day_follow_daylight_saving(self):
+        import datetime as dt
+        utc = dt.timezone.utc
+        self.assertEqual(sourcecheck.today(dt.datetime(2027, 3, 15, 4, 30, tzinfo=utc)), "2027-03-15")  # 00:30 EDT
+        self.assertEqual(sourcecheck.today(dt.datetime(2026, 12, 22, 4, 30, tzinfo=utc)), "2026-12-21")  # 23:30 EST
+        self.assertEqual(sourcecheck.read_day({"at": "2027-03-15T04:30:00Z"}), "2027-03-15")

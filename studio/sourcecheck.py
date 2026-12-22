@@ -11,7 +11,8 @@ tool fetches the page, checks the quote and only then writes checked "direct" + 
     python -m studio.sourcecheck fetch <url>                 # status, title, dates, publisher; text cached in output/
     python -m studio.sourcecheck grep <url> <regex> [--ctx 220]   # matching passages (to find the exact words)
     python -m studio.sourcecheck quote <url> "<exact words>" # is it on the page? (exit 1 if not)
-    python -m studio.sourcecheck episode <slug> [--apply]    # verify every evidence `quote`; --apply records results
+    python -m studio.sourcecheck episode <slug> [--refresh] [--apply]  # verify every evidence `quote`; --apply records
+                                                             # results; --refresh reads every page again (the re-check)
     python -m studio.sourcecheck adopt <audit.json>... --apply   # merge a helper's audit file, then verify its quotes
 
 Page text is cached under output/source-cache/ (not committed: other publishers' text stays out of the public repos);
@@ -29,6 +30,7 @@ import sys
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "output" / "source-cache"
@@ -37,10 +39,37 @@ ACCESS = ROOT / "content" / "learn" / "research-access.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 # Evidence recorded as "direct" from this date on must carry a machine-checked quote (studio.sources enforces it)
 PROOF_SINCE = "2026-12-01"
+ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): EST and EDT, not a fixed UTC-5 (wrong from Mar 8, 2027)
 
 
-def today():
-    return dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date().isoformat()
+def today(now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    return now.astimezone(ET).date().isoformat()
+
+
+def read_day(rec):
+    """Dec 22 (audit F3): the ET day the page text behind rec was actually fetched (its cache record's "at"), so a
+    re-check that only reread the local copy is never recorded as a read today. Fallbacks: the cached text file's time,
+    then today (a record without either was just fetched)."""
+    at = (rec or {}).get("at")
+    if at:
+        try:
+            t = dt.datetime.fromisoformat(str(at).replace("Z", "+00:00"))
+            return today(t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc))
+        except ValueError:
+            pass
+    p = ROOT / rec["path"] if (rec or {}).get("path") else None
+    if p and p.exists():
+        return today(dt.datetime.fromtimestamp(p.stat().st_mtime, dt.timezone.utc))
+    return today()
+
+
+def fetched_on(url):
+    """ET day the local copy of url was last fetched, or None (no local copy: e.g. a fresh machine)."""
+    try:
+        return read_day(json.loads(_cache_path(url).with_suffix(".json").read_text()))
+    except (OSError, ValueError, AttributeError):
+        return None
 
 
 def host(url):
@@ -175,10 +204,13 @@ def passages(text, pattern, ctx=220, limit=8):
     return out
 
 
-def verify_episode(slug, apply=False, root=ROOT, refresh=False):
-    """Check every evidence item that carries a `quote`. With apply: found -> checked "direct", accessed today,
-    quote_verified {at, sha}; not found -> quote_verified false (the claim keeps its old status). refresh=True reads
-    every page again instead of the local cache (the outage fallback's re-check, Dec 22)."""
+def verify_episode(slug, apply=False, root=ROOT, refresh=False, keep_missing=False):
+    """Check every evidence item that carries a `quote`. With apply: found -> checked "direct", accessed + quote_verified
+    {at, sha} = the day the page text was fetched (Dec 22, audit F3: a check against an older local copy is not a read
+    today); not found -> quote_verified false (the claim keeps its old status). refresh=True reads every page again
+    instead of the local cache (the outage fallback's re-check and `episode --refresh`, Dec 22). keep_missing=True leaves
+    a quote that wasn't found exactly as it was (the publish run's page re-read: a site that is down for a moment never
+    downgrades evidence; that quote simply stays un-re-read). Rows carry "read"."""
     path = root / "episodes" / f"{slug}.json"
     ep = json.loads(path.read_text())
     rows = []
@@ -189,14 +221,20 @@ def verify_episode(slug, apply=False, root=ROOT, refresh=False):
                 continue
             rec, txt = page_text(e["url"], refresh=refresh)
             ok = bool(txt) and has_quote(txt, q)
-            rows.append({"claim": ci, "url": e["url"], "status": rec.get("status"), "found": ok, "quote": q[:90]})
+            day = read_day(rec) if txt else None
+            rows.append({"claim": ci, "url": e["url"], "status": rec.get("status"), "found": ok, "quote": q[:90],
+                         "read": day})
             if apply:
                 if ok:
                     e["checked"] = "direct"
-                    e["accessed"] = today()
-                    e["quote_verified"] = {"at": today(), "sha": rec.get("sha")}
+                    e["accessed"] = day
+                    e["quote_verified"] = {"at": day, "sha": rec.get("sha")}
+                    if rec.get("at"):
+                        e["quote_verified"]["fetched"] = rec["at"]  # the fetch itself (UTC), so the day can be trusted
                     if rec.get("published") and not e.get("published"):
                         e["published"] = rec["published"][:10]
+                elif keep_missing:
+                    continue
                 else:
                     e["quote_verified"] = False
                     if e.get("checked") == "direct" and (e.get("accessed") or "") >= PROOF_SINCE:
@@ -204,6 +242,68 @@ def verify_episode(slug, apply=False, root=ROOT, refresh=False):
     if apply:
         path.write_text(json.dumps(ep, ensure_ascii=False, indent=1) + "\n")
     return rows
+
+
+def _evidence_read_day(e, local_copy=True):
+    """The day a quoted evidence item's page was last read with the quote found on it (ISO date), or None."""
+    qv = e.get("quote_verified") if isinstance(e.get("quote_verified"), dict) else {}
+    if qv.get("fetched"):
+        return read_day({"at": qv["fetched"]})
+    day = qv.get("at") or None
+    cached = fetched_on(e["url"]) if local_copy and day else None
+    return min(day, cached) if day and cached else day
+
+
+def stale_claims(ep, target, days=2, need=2, local_copy=True):
+    """Dec 22 (audit F3, gate form): the claims whose quoted pages weren't read again within `days` days of `target`.
+    A claim is fresh when at least min(need, its usable quotes) of its quotes were found on a page read in that window,
+    so one site that is down at night doesn't hold a claim that two other sources still show; a claim with quotes but
+    none of them usable (all not found) is left to studio.sources, which already refuses it. Messages, first claim
+    first."""
+    target = target if isinstance(target, dt.date) else dt.date.fromisoformat(str(target)[:10])
+    out = []
+    for ci, c in enumerate(ep.get("claims") or []):
+        quoted = [e for e in c.get("evidence") or [] if e.get("quote") and e.get("url")
+                  and e.get("quote_verified") is not False]
+        if not quoted:
+            continue
+        fresh = [e for e in quoted if (d := _evidence_read_day(e, local_copy))
+                 and (target - dt.date.fromisoformat(d[:10])).days <= days]
+        if len(fresh) < min(need, len(quoted)):
+            out.append(f"claim {ci + 1}: {len(fresh)} of {len(quoted)} quoted pages read again within {days} days of "
+                       f"the slot (needs {min(need, len(quoted))})")
+    return out
+
+
+def reread(slug, root=ROOT, verify=None):
+    """The publish run's page re-read (Dec 22, audit F3): read every quoted page again now and record each quote found
+    (keep_missing: a quote not found keeps its old record, nothing is ever downgraded). Never stamps a fact check:
+    that stays the nightly prep's (or the outage fallback's machine re-check). (found, total)."""
+    verify = verify or verify_episode
+    rows = verify(slug, apply=True, root=root, refresh=True, keep_missing=True)
+    return sum(1 for r in rows if r.get("found")), len(rows)
+
+
+def stale_reads(ep, target, days=2, local_copy=True):
+    """Dec 22 (audit F3): the quoted evidence whose page wasn't read (quote found on text fetched that day) within `days`
+    days before `target` (the slot date), as messages. For the gate's 2-day fact re-check: a typed factcheck stamp alone
+    doesn't show that any page was read again. The read day is quote_verified.at, capped by the local copy's fetch day
+    when there is one (stamps written before this fix used the day the check ran). A quote never machine-checked counts
+    as not re-read; one that wasn't found (quote_verified false) already doesn't count as a source (studio.sources).
+    Stamps that carry "fetched" (written from Dec 22 on, on any machine) are trusted as they are."""
+    target = target if isinstance(target, dt.date) else dt.date.fromisoformat(str(target)[:10])
+    out = []
+    for ci, c in enumerate(ep.get("claims") or []):
+        for e in c.get("evidence") or []:
+            if not e.get("quote") or not e.get("url") or e.get("quote_verified") is False:
+                continue
+            day = _evidence_read_day(e, local_copy)
+            if not day:
+                out.append(f"claim {ci + 1}: the quote from {host(e['url'])} was never machine-checked on its page")
+            elif (target - dt.date.fromisoformat(day[:10])).days > days:
+                out.append(f"claim {ci + 1}: the quote from {host(e['url'])} was last read on its page {day[:10]}")
+    return [f"{p}: re-read within {days} days of the slot (python -m studio.sourcecheck episode "
+            f"{ep.get('slug', '<slug>')} --refresh --apply)" for p in out]
 
 
 def _ckey(t):
@@ -294,27 +394,33 @@ def main(argv=None):
         rec, txt = page_text(a.args[0], refresh=a.refresh)
         print(json.dumps({k: v for k, v in rec.items()}, ensure_ascii=False, indent=1))
     elif a.cmd == "grep":
-        rec, txt = page_text(a.args[0])
+        rec, txt = page_text(a.args[0], refresh=a.refresh)
         if not txt:
             print(f"not readable: {rec.get('status')}")
             sys.exit(1)
         for p in passages(txt, a.args[1], a.ctx):
             print("…" + p + "…\n")
     elif a.cmd == "quote":
-        rec, txt = page_text(a.args[0])
+        rec, txt = page_text(a.args[0], refresh=a.refresh)
         ok = bool(txt) and has_quote(txt, a.args[1])
         print(f"{'FOUND' if ok else 'NOT FOUND'} ({rec.get('status')}) {a.args[0]}")
         sys.exit(0 if ok else 1)
     elif a.cmd == "adopt":
         for f in a.args:
             slug, added, created = adopt(Path(f), apply=a.apply)
-            rows = verify_episode(slug, apply=a.apply) if a.apply else []
+            rows = verify_episode(slug, apply=a.apply, refresh=a.refresh) if a.apply else []
             print(f"{slug}: +{added} evidence, {created} new claim(s); quotes found {sum(r['found'] for r in rows)}/{len(rows)}")
     elif a.cmd == "episode":
-        rows = verify_episode(a.args[0], apply=a.apply)
+        # Dec 22 (audit F3): --refresh was parsed but never passed, so "episode --refresh --apply" reread the local copy
+        rows = verify_episode(a.args[0], apply=a.apply, refresh=a.refresh)
         for r in rows:
-            print(f"{'FOUND' if r['found'] else 'MISSING':8} claim {r['claim']} {r['status']:13} {r['url']}  «{r['quote']}»")
+            print(f"{'FOUND' if r['found'] else 'MISSING':8} claim {r['claim']} {r['status']:13} read {r['read'] or '-':10} "
+                  f"{r['url']}  «{r['quote']}»")
         print(f"{sum(r['found'] for r in rows)}/{len(rows)} quotes found" + (" (recorded)" if a.apply else ""))
+        old = sorted(r["read"] for r in rows if r["read"] and r["read"] < today())
+        if old:
+            print(f"{len(old)} quote(s) checked on page copies fetched before today (oldest {old[0]}), recorded with that "
+                  "date: add --refresh to read the pages again")
 
 
 if __name__ == "__main__":

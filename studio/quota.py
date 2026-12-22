@@ -93,9 +93,15 @@ def mark_exhausted():
 def limit():
     """The daily limit we can count on. YouTube documents 10,000 units, but on Nov 21, 2026 seven uploads with
     subtitles (~17,500 units by the documented costs) went through without an error, so the real number is learned:
-    the most recent "quota used up" ceiling if we ever hit one, else the biggest day that finished without hitting it."""
+    the most recent "quota used up" ceiling if we ever hit one, else the biggest day that finished without hitting it.
+    Dec 22 (audit PC-8): the ceiling is what THIS ledger logged, and other containers spend from the same pool, so a
+    "used up" day logged under half the documented limit says nothing about the real limit: it closes that day only
+    (left_today() = 0) and is never learned for the days after it (it had pinned every run to ~0 units for 2 weeks)."""
     d = _load()
-    seen = [v["limit_seen"] for k, v in sorted(d.items()) if v.get("limit_seen")]
+    today = d.get(day(), {})
+    if today.get("limit_seen"):
+        return today["limit_seen"]
+    seen = [v["limit_seen"] for k, v in sorted(d.items()) if (v.get("limit_seen") or 0) >= DAILY // 2]
     if seen:
         return seen[-1]
     fine = [max(v.get("used", 0), v.get("registry_est", 0)) for k, v in d.items() if k < day()]

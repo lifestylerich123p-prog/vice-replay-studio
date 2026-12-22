@@ -95,12 +95,18 @@ def patch_version_warnings(root):
 
 
 ENDED = re.compile(r"\b(?:offers?|deals?|sales?|ofertas?|descuentos?)\b[^.<]{0,100}?\b(?:ended on|ended nov|have all ended|are over|terminaron|se acabaron)", re.I)
+# Dec 22 (audit WEB-1): the Black Friday guide kept "reported on sale" lines and a removed Amazon link for a month
+# because it had no 'expires', and only guides with one were ever looked at. Sale wording now needs a re-check date.
+# The cited articles' own titles ("sources") don't count: they name the event, they don't offer anything.
+SALE_WORDS = re.compile(r"\b(?:on\s+sale|black\s+friday|cyber\s+monday|doorbusters?|price\s+drops?|lightning\s+deals?|"
+                        r"en\s+oferta|rebajad[oa]s?|rebajas)\b", re.I)
 
 
 def freshness(studio_root, today=None, max_days=3):
     """Warnings for time-sensitive site content (Nov 24 owner: "monitor so this doesn't happen"):
-    expired guides (`expires` in site/guides/*.json), deal prices checked more than `max_days` ago (DEALS_CHECKED in
-    tools/site_guides.py) and a live-updates page with no new line for more than `max_days`."""
+    expired guides (`expires` in site/guides/*.json), guides with sale wording and no `expires`, deal prices checked
+    more than `max_days` ago (DEALS_CHECKED in tools/site_guides.py), a live-updates page with no new line for more than
+    `max_days`, and a Spanish live hub older than the English one."""
     root = Path(studio_root)
     today = today or dt.date.today()
     out = []
@@ -115,6 +121,10 @@ def freshness(studio_root, today=None, max_days=3):
         # expiration dates"): a deal page may only say offers ended when it lists where each end date was checked.
         if g.get("expires") and not g.get("expiry_verified") and ENDED.search(json.dumps(g, ensure_ascii=False)):
             out.append(f"guide {g.get('slug', f.stem)} says offers ended without verified end dates (add expiry_verified or use neutral wording)")
+        sale = SALE_WORDS.search(json.dumps({k: v for k, v in g.items() if k != "sources"}, ensure_ascii=False))
+        if sale and not g.get("expires"):
+            out.append(f"guide {g.get('slug', f.stem)} talks about sales ({sale.group(0)!r}) but has no 'expires' "
+                       "date: add the date to re-check it, or reword it")
     src = root / "tools" / "site_guides.py"
     m = re.search(r'^DEALS_CHECKED = "([^"]+)"', src.read_text(), re.M) if src.exists() else None
     checked = _month_day(m.group(1), today) if m else None
@@ -124,9 +134,17 @@ def freshness(studio_root, today=None, max_days=3):
     live = root / "site" / "live.json"
     if live.exists():
         items = json.loads(live.read_text())
-        newest = _month_day(items[0]["time"], today) if items else None
+        en = [i for i in items if i.get("html")]  # Dec 22: a Spanish-only line ("html_es") isn't English news
+        newest = _month_day(en[0]["time"], today) if en else None
         if newest and (today - newest).days > max_days:
-            out.append(f"live updates page: newest line is from {items[0]['time']} ({(today - newest).days} days ago): add today's news to site/live.json")
+            out.append(f"live updates page: newest line is from {en[0]['time']} ({(today - newest).days} days ago): add today's news to site/live.json")
+        # Dec 22 (audit WEB-3): the Spanish hub (html_es lines) stopped at Dec 8 while the English one went on, unseen
+        es = [i for i in items if i.get("html_es")]
+        newest_es = _month_day(es[0]["time"], today) if es else None
+        if newest and newest_es and newest_es < newest:  # (a file without any Spanish lines predates the hub's data)
+            out.append(f"Spanish live hub is behind: its newest line is from {es[0]['time']}, the English one from "
+                       f"{en[0]['time']}: add html_es + time_es (a faithful translation) to the newer "
+                       "site/live.json lines")
     return out
 
 

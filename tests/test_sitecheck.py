@@ -108,6 +108,53 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("cut claim still on the site: 'junto a su taller'", text)
         self.assertNotIn("'stolen too close to his garage'", text)
 
+    def cut_problems(self, claims, pages, extra=None):
+        import studio.sitecheck as sc
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / "content" / "learn").mkdir(parents=True)
+        (tmp / "content" / "learn" / "cut-claims.json").write_text(json.dumps({"claims": claims}, ensure_ascii=False))
+        site = self.build(pages, list(pages))
+        for rel, body in (extra or {}).items():
+            (site / rel).parent.mkdir(parents=True, exist_ok=True)
+            (site / rel).write_text(body)
+        old, sc.ROOT = sc.ROOT, tmp
+        try:
+            return [p for p in check_site(site)["problems"] if p.startswith("cut claim")]
+        finally:
+            sc.ROOT = old
+
+    def test_cut_claim_in_bold_nbsp_curly_quotes_or_line_breaks_is_found(self):
+        # Dec 22 (audit F6): tags became spaces and nothing was normalized, so these were all reported clean
+        claims = [{"phrase": "first hunt pays $500"}, {"phrase": "twice the size of Los Santos"},
+                  {"phrase": "GTABase <b>14"}, {"phrase": "tracker can't be removed"},
+                  {"phrase": "stolen right by his garage"}, {"phrase": "paga <b>500 dólares</b>"}]
+        body = ("<p>The first hunt pays <b>$500</b>.</p><p>Vice City is twice the size of\n Los Santos.</p>"
+                "<p>GTABase <b>14</b> spots.</p><p>The tracker can’t be removed.</p>"
+                "<p>Cars stolen&nbsp;right by his garage.</p><p>La caza paga <b>500 dolares</b>.</p>")
+        got = " | ".join(self.cut_problems(claims, {"/": page("Home", "/", body)}))
+        for c in claims:
+            self.assertIn(repr(c["phrase"]), got)
+
+    def test_cut_claim_paraphrase_found_by_its_keywords(self):
+        # Dec 22 (audit F1): the jets pin said "north half of Mile Zero Air Station", the entry "north half of the base"
+        claims = [{"phrase": "north half of the base", "keywords": ["north half", "mitad norte", "Mile Zero"]}]
+        pages = {"/": page("Home", "/", "<p>Fighter jets are parked in the north half of Mile Zero Air Station.</p>"),
+                 "/es/": page("Inicio", "/es/", "<p>Los cazas están en la <b>mitad norte</b> de Mile Zero Air Station.</p>"),
+                 "/guides/a/": page("A", "/guides/a/", "<p>Mile Zero Air Station is on Goose Key.</p>")}
+        got = " | ".join(self.cut_problems(claims, pages))
+        self.assertIn("(keywords north half + mile zero)' on / (", got)
+        self.assertIn("(keywords mitad norte + mile zero)' on /es/ (", got)
+        self.assertNotIn("/guides/a/", got)
+
+    def test_search_index_and_feed_are_checked(self):
+        # Dec 22 (audit F6): js/search-*.json and feed.xml are public text too
+        claims = [{"phrase": "storm drain", "variants": ["desagüe"]}]
+        extra = {"js/search-es.json": json.dumps({"items": [["guide", "Guías", "Tortugas", "/es/x/", "Están en un desagüe."]]}),
+                 "feed.xml": "<rss><item><description>Look in the &lt;b&gt;storm drain&lt;/b&gt;.</description></item></rss>"}
+        got = " | ".join(self.cut_problems(claims, {"/": page("Home", "/", "<p>Clean.</p>")}, extra))
+        self.assertIn("'desagüe' on /js/search-es.json", got)
+        self.assertIn("'storm drain' on /feed.xml", got)
+
     def test_pins_need_two_sources_unless_official(self):
         f = Path(tempfile.mkdtemp()) / "pins.json"
         f.write_text(json.dumps({"cats": [{"id": "eggs"}, {"id": "places"}], "pins": [

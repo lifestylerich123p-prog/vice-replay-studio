@@ -19,10 +19,11 @@ import datetime as dt
 import json
 import re
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
-ET = dt.timezone(dt.timedelta(hours=-5))
+ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): was a fixed UTC-5, an hour wrong from Mar 8, 2027 (EDT)
 
 
 def _load(p, default):
@@ -94,7 +95,32 @@ def lines(root=ROOT, now=None):
     opp = sorted((root / "content" / "research").glob("*/opportunities-*.md"))
     if opp:
         out.append("- latest research: " + ", ".join(str(p.relative_to(root)) for p in opp[-2:]))
+    try:  # Dec 22 (audit OPS-1, OPS-4): a missing paid-call hook or an empty private denylist is said, never silent
+        if root == ROOT:
+            warn = rails(root)
+            if warn:
+                out.append("- WARNING safety rails: " + "; ".join(warn))
+    except Exception as e:  # the brief never fails
+        out.append(f"- safety rails: unchecked ({type(e).__name__})")
     out.append("- rule: don't redo finished work (python -m studio.tasks pending); wake-ups: python -m studio.wakeup")
+    return out
+
+
+def rails(root=ROOT):
+    """Machine-local protections that live outside git: the parent folder's hooks (tools/install_session_hooks.py) and
+    the private denylist (studio.guard). Returns problems, [] when both are in place."""
+    import importlib.util
+    from . import guard
+    spec = importlib.util.spec_from_file_location("install_session_hooks", root / "tools" / "install_session_hooks.py")
+    ish = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ish)
+    out = []
+    probs = ish.installed(repo=root)
+    if probs:
+        out.append(f"{root.parent}/.claude/settings.json: {', '.join(probs)} (fix: python3 tools/install_session_hooks.py)")
+    if not guard._denylist():
+        out.append("private denylist EMPTY: exact private values are NOT checked before commits/pushes (restore "
+                   "~/.config/vice-replay/denylist.txt or set VR_PRIVATE_DENYLIST_VALUES)")
     return out
 
 

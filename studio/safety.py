@@ -5,7 +5,7 @@
 2. Emergency stop: one committed switch, content/learn/emergency-stop.json, that every posting path checks before it
    posts (YouTube EN/ES uploads through the gate, Instagram, our comments). Per-channel pauses stay in the gate
    (python -m studio.approvals pause/resume --platform ...); this one stops EVERYTHING at once, in every chat after
-   its next git pull.
+   its next git pull. No file = off; a file that exists but can't be read or parsed = ON (fails closed, Dec 22).
 
     python -m studio.safety status
     python -m studio.safety stop "why"      # main chat; commit + push it so scheduled runs see it
@@ -42,11 +42,18 @@ def write_json(path, obj, indent=1, trailing_newline=True):
 
 
 def stop_state(path=None):
+    p = Path(path or STOP)
     try:
-        d = json.loads(Path(path or STOP).read_text())
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {"stopped": False}  # no switch file = never stopped
     except (OSError, ValueError):
-        return {"stopped": False}
-    return d if isinstance(d, dict) else {"stopped": False}
+        d = None
+    if isinstance(d, dict):
+        return d
+    # Dec 22 (audit OPS-6): a switch file that exists but can't be read or parsed (conflict markers from an autostash
+    # pull, a typo) or isn't an object fails CLOSED: stopped until it is fixed or resumed.
+    return {"stopped": True, "why": f"{p.name} unreadable or malformed: fix it or run python -m studio.safety resume"}
 
 
 class Stopped(RuntimeError):
@@ -57,7 +64,8 @@ def check(action="post", path=None):
     """Raise Stopped when the emergency stop is on. Call before any outward posting."""
     s = stop_state(path)
     if s.get("stopped"):
-        raise Stopped(f"EMERGENCY STOP is on ({s.get('why') or 'no reason given'}, since {s.get('at')}): "
+        since = f", since {s.get('at')}" if s.get("at") else ""
+        raise Stopped(f"EMERGENCY STOP is on ({s.get('why') or 'no reason given'}{since}): "
                       f"{action} refused. Resume with python -m studio.safety resume")
 
 

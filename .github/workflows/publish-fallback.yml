@@ -1,12 +1,14 @@
 # Backup publisher (owner Dec 22, asked "Which backup publisher should run if Claude is down: GitHub Actions or your
 # Mac?": "Do what you think best"; decision backup-publisher-dec22; design: docs/OUTAGE-RESILIENCE-2026-12-20.md
 # option A). It runs ONLY when Claude's 3:45 AM publish run left no "publish-run" line in content/learn/ops-alerts.jsonl
-# today (python -m studio.fallback should-run), and never while the emergency stop is on or another upload run holds
-# the publish lock. Same commands, same gate, same publish lock, same duplicate guard as the Claude run; facts are
-# re-checked by machine only (every quote found on the live page, else the Short is HELD and its slot stays empty).
-# The YouTube keys live only in the protected "publishing" environment (deployments from main only, never exposed to
-# pull requests). No AI, no spending, no Instagram, no new slots, no re-wording. Its log line (job
-# publish-run-fallback, needs_owner true) leaves Claude's own publish-run missing, so the ops heartbeat still reports it.
+# today AND took no publish lock today (python -m studio.fallback should-run), never while the emergency stop is on or
+# another upload run holds the lock. Same commands, same gate, same publish lock, same duplicate guard as the Claude run;
+# facts are re-checked by machine only (every claim quoted, every quote found on the live page, else the Short is HELD
+# and its slot stays empty). The YouTube keys live only in the protected "publishing" environment (deployments from
+# main only), which the publishing job reaches only after the owner set the repository variable PUBLISH_FALLBACK=on
+# (OWNER-TODO #26), so GitHub never auto-creates an unprotected environment. No AI, no spending, no Instagram, no new
+# slots, no re-wording. Its log line (job publish-run-fallback, needs_owner true) leaves Claude's own publish-run
+# missing, so the ops heartbeat still reports it.
 name: publish-fallback
 on:
   schedule:
@@ -18,29 +20,49 @@ on:
         required: false
         default: "no"
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: publish-fallback
   cancel-in-progress: false
 jobs:
-  publish:
+  decide:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 10
+    outputs:
+      run: ${{ steps.should.outputs.run }}
+    env:
+      FORCE: ${{ inputs.force }}
+      SET_UP: ${{ vars.PUBLISH_FALLBACK }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Should the fallback run? (Claude's log line + lock history today, emergency stop, publish lock)
+        id: should
+        run: |
+          flag=""; [ "$FORCE" = "yes" ] && flag="--force"
+          python3 -m studio.fallback should-run $flag --github-output "$GITHUB_OUTPUT"
+      - name: Set up? (the owner's one-time step, OWNER-TODO #26)
+        if: steps.should.outputs.run == 'yes' && env.SET_UP != 'on'
+        run: |
+          echo "::error::Claude's publish run is missing today, but the backup publisher isn't set up yet (repository variable PUBLISH_FALLBACK=on + the protected 'publishing' environment with the YouTube keys: docs/OWNER-TODO.md #26). Nothing was uploaded."
+          exit 1
+  publish:
+    needs: decide
+    if: needs.decide.outputs.run == 'yes' && vars.PUBLISH_FALLBACK == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
     environment: publishing
+    permissions:
+      contents: write
     env:
       FORCE: ${{ inputs.force }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Should the fallback run? (Claude's publish run today, emergency stop, publish lock)
-        id: should
-        run: |
-          flag=""; [ "$FORCE" = "yes" ] && flag="--force"
-          python3 -m studio.fallback should-run $flag --github-output "$GITHUB_OUTPUT"
-      - name: YouTube keys present? (names only; the owner adds them once to the "publishing" environment)
-        if: steps.should.outputs.run == 'yes'
+      - name: YouTube keys present? (names only, never values)
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -52,20 +74,17 @@ jobs:
             [ -n "${!v}" ] || missing="$missing $v"
           done
           if [ -n "$missing" ]; then
-            echo "::error::Claude's publish run is missing today, but the backup publisher has no YouTube keys:$missing. Owner step: docs/OWNER-TODO.md (publishing environment)."
+            echo "::error::Claude's publish run is missing today, but the 'publishing' environment lacks:$missing (docs/OWNER-TODO.md #26). Nothing was uploaded."
             exit 1
           fi
       - uses: actions/setup-python@v5
-        if: steps.should.outputs.run == 'yes'
         with:
           python-version: "3.13"
           cache: pip
       - name: Install ffmpeg
-        if: steps.should.outputs.run == 'yes'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Cache the voices, speech model and the official HD map (downloaded once, then reused)
-        if: steps.should.outputs.run == 'yes'
-        uses: actions/cache@v4
+      - name: Restore the voices, speech model and official HD map (downloaded once, then reused)
+        uses: actions/cache/restore@v4
         with:
           path: |
             assets/voice
@@ -73,16 +92,13 @@ jobs:
             ~/.cache/huggingface
           key: publish-models-v1
       - name: Install Python packages
-        if: steps.should.outputs.run == 'yes'
         run: pip install -q -r requirements.txt
       - name: Git identity and the repository's commit hooks
-        if: steps.should.outputs.run == 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash tools/install_hooks.sh
       - name: Fallback publishing run (re-check, gate, upload, series sync)
-        if: steps.should.outputs.run == 'yes'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -91,8 +107,18 @@ jobs:
         run: |
           flag=""; [ "$FORCE" = "yes" ] && flag="--force"
           python -m studio.fallback run $flag
+      - name: Save the model cache (also after a failed run)
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            assets/voice
+            media/official-hd
+            ~/.cache/huggingface
+          key: publish-models-v1
       - name: Save the records (python -m studio.release studio - tests, security scan, push)
-        if: always() && steps.should.outputs.run == 'yes'
+        if: always()
         env:
           VR_PRIVATE_DENYLIST_VALUES: ${{ secrets.VR_PRIVATE_DENYLIST_VALUES }}
         run: |
