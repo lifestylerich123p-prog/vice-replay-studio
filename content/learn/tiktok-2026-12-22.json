@@ -1,0 +1,13 @@
+{
+ "source": "Windsor tiktok_organic via the MAIN connector (read-only), pulled 2026-12-22 ~1:20 PM ET, last_7dT (videos created Dec 16 - Dec 22); Windsor Social Media connector disabled account-wide Dec 6, this pull did not use it",
+ "columns": [
+  "created_utc",
+  "caption",
+  "views",
+  "avg_watch_s",
+  "duration_s",
+  "new_followers"
+ ],
+ "rows": [],
+ "note": "Raw connector values. 0 rows returned for the last 7 days including today (no TikTok posts dated in the window reported by the connector); unavailable, never 0 views."
+}
