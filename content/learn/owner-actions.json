@@ -1071,6 +1071,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-22"
+  },
+  "pin:S_R8CQMxDLw": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on S_R8CQMxDLw",
+   "link": "https://studio.youtube.com/video/S_R8CQMxDLw/comments",
+   "steps": "open the link (signed in as this channel), find our comment (\"Saved one? Comment YES 👇 What's the wild\"...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-22"
   }
  }
 }
