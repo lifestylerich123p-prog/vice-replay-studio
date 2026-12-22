@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 from studio import fallback as F
+from studio import keycheck as K
 
 ROOT = Path(__file__).resolve().parent.parent
 NOW = dt.datetime(2026, 12, 21, 3, 0, tzinfo=F.ET)
@@ -333,3 +334,167 @@ class FallbackRunTest(unittest.TestCase):
                             gate=lambda now, force: (False, "publish lock unreadable", True))
             self.assertEqual((code, s["ran"]), (1, False))  # an alarm skip fails the job so GitHub emails
         self.assertFalse(self.alerts.exists())
+
+
+class KeyCheckTest(unittest.TestCase):
+    """Dec 22 (owner step #26): the owner copied the YouTube keys into GitHub by hand; `keycheck` proves they work and
+    which channel each opens, uploads nothing and never prints a key, a channel id or Google's error text."""
+    IDS = {"en": "UC-EN-test", "es": "UC-ES-test"}
+    ENV = {"YT_CLIENT_ID": "cid-SECRETVALUE", "YT_CLIENT_SECRET": "csec-SECRETVALUE",
+           "YT_REFRESH_TOKEN": "rt-en-SECRETVALUE", "YT_SPANISH_REFRESH_TOKEN": "rt-es-SECRETVALUE"}
+
+    def check(self, owners, env=None, access=None, scopes=None):
+        acc = access or (lambda n: "acc-" + n)
+        return K.keycheck(env=env or self.ENV, ids=self.IDS, access=acc, owner=lambda a: owners[a[len("acc-"):]],
+                          scopes=scopes or (lambda a: {"youtube.upload", "youtube.force-ssl", "yt-analytics.readonly"}))
+
+    def assertClean(self, lines):
+        out = "\n".join(lines)
+        for bad in ("SECRETVALUE", "UC-EN-test", "UC-ES-test", "acc-"):
+            self.assertNotIn(bad, out)
+
+    def test_both_channels_open(self):
+        ok, lines = self.check({"YT_REFRESH_TOKEN": "UC-EN-test", "YT_SPANISH_REFRESH_TOKEN": "UC-ES-test"})
+        self.assertTrue(ok)
+        self.assertIn("YT_REFRESH_TOKEN: OK, opens the English channel", lines)
+        self.assertIn("YT_SPANISH_REFRESH_TOKEN: OK, opens the Spanish channel", lines)
+        self.assertTrue(lines[-1].startswith("RESULT: OK"))
+        self.assertClean(lines)
+
+    def test_swapped_names_still_work_and_are_noted(self):
+        ok, lines = self.check({"YT_REFRESH_TOKEN": "UC-ES-test", "YT_SPANISH_REFRESH_TOKEN": "UC-EN-test"})
+        self.assertTrue(ok)
+        self.assertTrue(all("swapped" in l for l in lines[:2]))
+
+    def test_same_channel_twice_fails_naming_the_missing_one(self):
+        ok, lines = self.check({"YT_REFRESH_TOKEN": "UC-EN-test", "YT_SPANISH_REFRESH_TOKEN": "UC-EN-test"})
+        self.assertFalse(ok)
+        self.assertEqual(lines[-1], "RESULT: FAIL, no working key for the Spanish channel")
+        self.assertIn("same channel as the other key", lines[1])
+        self.assertNotIn("swapped", "\n".join(lines))
+
+    def test_a_foreign_channel_fails(self):
+        ok, lines = self.check({"YT_REFRESH_TOKEN": "UC-EN-test", "YT_SPANISH_REFRESH_TOKEN": "UC-someone-else"})
+        self.assertFalse(ok)
+        self.assertIn("not Vice Replay", lines[1])
+        self.assertNotIn("UC-someone-else", "\n".join(lines))
+
+    def test_refused_keys_never_echo_googles_text(self):
+        def access(n):
+            if n == "YT_SPANISH_REFRESH_TOKEN":
+                raise SystemExit("YOUTUBE CONNECTION EXPIRED: rt-es-SECRETVALUE")
+            raise SystemExit('YouTube sign-in failed (401): {"error": "invalid_client", "hint": "cid-SECRETVALUE"}')
+        ok, lines = self.check({}, access=access)
+        self.assertFalse(ok)
+        self.assertIn("copied whole", lines[0])
+        self.assertIn("not copied whole (invalid_grant)", lines[1])
+        self.assertEqual(lines[-1], "RESULT: FAIL, no working key for the English channel and the Spanish channel")
+        self.assertClean(lines)
+
+    def test_network_errors_name_only_the_kind(self):
+        def owner(a):
+            raise OSError("connection reset while sending rt-en-SECRETVALUE")
+        ok, lines = K.keycheck(env=self.ENV, ids=self.IDS, access=lambda n: "acc-" + n, owner=owner, scopes=lambda a: set())
+        self.assertFalse(ok)
+        self.assertIn("network error", lines[0])
+        self.assertClean(lines)
+
+    def test_missing_settings_are_named_before_any_call(self):
+        calls = []
+        env = {k: v for k, v in self.ENV.items() if k != "YT_SPANISH_REFRESH_TOKEN"}
+        ok, lines = K.keycheck(env=env, ids=self.IDS, access=lambda n: calls.append(n), owner=lambda a: None,
+                               scopes=lambda a: set())
+        self.assertFalse(ok)
+        self.assertEqual(calls, [])
+        self.assertIn("YT_SPANISH_REFRESH_TOKEN", lines[0])
+
+    def test_a_key_without_upload_permission_fails(self):
+        owners = {"YT_REFRESH_TOKEN": "UC-EN-test", "YT_SPANISH_REFRESH_TOKEN": "UC-ES-test"}
+        ok, lines = self.check(owners, scopes=lambda a: {"youtube.readonly"} if "SPANISH" in a else
+                               {"youtube.upload", "youtube.force-ssl"})
+        self.assertFalse(ok)
+        self.assertIn("opens the Spanish channel but may not upload videos or manage playlists and comments", lines[1])
+        ok, _ = self.check(owners, scopes=lambda a: {"youtube"})  # the full scope covers both
+        self.assertTrue(ok)
+
+    def test_http_errors_give_the_code_and_what_to_do_never_the_body(self):
+        import io, urllib.error
+
+        def err(code, body):
+            return urllib.error.HTTPError("https://x.invalid/?key=SECRETVALUE", code, "msg", {}, io.BytesIO(body))
+        cases = {403: (b'{"reason": "quotaExceeded", "k": "SECRETVALUE"}', "daily quota"),
+                 401: (b'{"error": "SECRETVALUE"}', "HTTP 401: Google won't let this key read the channel"),
+                 503: (b"SECRETVALUE", "HTTP 503 from Google (try again later)")}
+        for code, (body, want) in cases.items():
+            def owner(a, code=code, body=body):
+                raise err(code, body)
+            ok, lines = K.keycheck(env=self.ENV, ids=self.IDS, access=lambda n: "acc-" + n, owner=owner,
+                                   scopes=lambda a: set())
+            self.assertFalse(ok)
+            self.assertIn(want, lines[0])
+            self.assertClean(lines)
+
+    def test_failures_are_annotated_for_the_run_summary(self):
+        import contextlib, io
+        from unittest import mock
+        buf = io.StringIO()
+        with mock.patch.object(K, "keycheck", return_value=(False, ["YT_REFRESH_TOKEN: FAIL, x", "RESULT: FAIL, y"])), \
+                contextlib.redirect_stdout(buf):
+            self.assertEqual(K.main(), 1)
+        self.assertIn("::error::YT_REFRESH_TOKEN: FAIL, x", buf.getvalue())
+        buf = io.StringIO()
+        with mock.patch.object(K, "keycheck", return_value=(True, ["RESULT: OK"])), contextlib.redirect_stdout(buf):
+            self.assertEqual(K.main(), 0)
+        self.assertNotIn("::error::", buf.getvalue())
+
+    def test_the_check_runs_on_the_standard_library_alone(self):
+        # the workflow's keycheck job installs nothing (python -S: no site-packages)
+        import subprocess, sys
+        r = subprocess.run([sys.executable, "-S", "-c", "import sys; sys.path.insert(0, '.'); "
+                            "import studio.keycheck, studio.quota"],
+                           cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr[-500:])
+
+
+class FallbackWorkflowTest(unittest.TestCase):
+    """The check run (check_keys = yes) can never publish; the scheduled run is unchanged."""
+
+    def setUp(self):
+        self.text = (ROOT / ".github" / "workflows" / "publish-fallback.yml").read_text()
+        try:
+            import yaml
+        except ImportError:
+            self.skipTest("PyYAML not installed")
+        self.wf = yaml.safe_load(self.text)
+        self.jobs = self.wf["jobs"]
+
+    def test_a_check_run_skips_decide_and_so_publish(self):
+        self.assertIn("inputs.check_keys != 'yes'", self.jobs["decide"]["if"])
+        self.assertEqual(self.jobs["publish"]["needs"], "decide")
+        self.assertIn("vars.PUBLISH_FALLBACK == 'on'", self.jobs["publish"]["if"])
+
+    def test_keycheck_only_checks(self):
+        kc = self.jobs["keycheck"]
+        self.assertEqual(kc["environment"], "publishing")
+        self.assertEqual(kc["needs"], "switch")
+        self.assertIn("inputs.check_keys == 'yes'", kc["if"])
+        self.assertIn("vars.PUBLISH_FALLBACK == 'on'", kc["if"])  # never auto-creates the environment
+        runs = " ".join(st.get("run", "") for st in kc["steps"])
+        self.assertEqual(runs.strip(), "python -m studio.keycheck")
+        self.assertNotIn("permissions", kc)  # read-only token from the workflow default
+
+    def test_switch_reads_the_repository_variable_without_the_environment(self):
+        sw = self.jobs["switch"]
+        self.assertNotIn("environment", sw)
+        self.assertEqual(sw["env"]["SET_UP"], "${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}")
+        self.assertNotIn("secrets.", str(sw))
+
+    def test_defaults_keep_the_schedule_unchanged(self):
+        ins = self.wf[True]["workflow_dispatch"]["inputs"]
+        for k in ("check_keys", "force"):  # a menu, not free text: a typo can't turn a check into a publishing run
+            self.assertEqual(ins[k]["type"], "choice")
+            self.assertEqual(ins[k]["options"], ["no", "yes"])
+            self.assertEqual(ins[k]["default"], "no")
+        self.assertEqual(self.wf["concurrency"]["group"],
+                         "publish-fallback${{ inputs.check_keys == 'yes' && '-keycheck' || '' }}")
+        self.assertEqual(self.wf["permissions"], {"contents": "read"})

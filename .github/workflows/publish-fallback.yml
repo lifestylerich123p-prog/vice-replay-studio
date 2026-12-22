@@ -16,17 +16,25 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even though Claude's publish run logged today (yes / no)"
+        description: "Run even though Claude's publish run logged today"
         required: false
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+      check_keys:
+        description: "Only check the YouTube keys and the PUBLISH_FALLBACK switch; uploads nothing"
+        required: false
+        type: choice
+        options: ["no", "yes"]
         default: "no"
 permissions:
   contents: read
-concurrency:
-  group: publish-fallback
+concurrency:  # a key check never waits behind (or bumps) a queued publishing run
+  group: publish-fallback${{ inputs.check_keys == 'yes' && '-keycheck' || '' }}
   cancel-in-progress: false
 jobs:
   decide:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.check_keys != 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
@@ -48,6 +56,43 @@ jobs:
         run: |
           echo "::error::Claude's publish run is missing today, but the backup publisher isn't set up yet (repository variable PUBLISH_FALLBACK=on + the protected 'publishing' environment with the YouTube keys: docs/OWNER-TODO.md #26). Nothing was uploaded."
           exit 1
+  # Owner's check after step #26 (Actions -> publish-fallback -> Run workflow, check_keys = yes). Never publishes: the
+  # decide job (and so publish) is skipped on a check run. 'switch' reads the REPOSITORY variable the scheduled run reads
+  # (an environment variable of the same name is invisible to the decide job and to a job-level if); 'keycheck' asks
+  # YouTube which channel each key opens (2 quota units) and prints only OK/FAIL per setting name.
+  switch:
+    if: github.ref == 'refs/heads/main' && inputs.check_keys == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      # the same comparison as the publish job's if (GitHub expressions ignore case), so the check never disagrees with it
+      SET_UP: ${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}
+    steps:
+      - name: Is the backup switched on? (repository variable PUBLISH_FALLBACK)
+        run: |
+          if [ "$SET_UP" != "on" ]; then
+            echo "::error::The repository variable PUBLISH_FALLBACK is not 'on', so the backup publisher would never start. Settings -> Secrets and variables -> Actions -> Variables -> Repository variables (an Environment variable of that name is not read). docs/OWNER-TODO.md #26."
+            exit 1
+          fi
+          echo "PUBLISH_FALLBACK = on (repository variable): the backup publisher is switched on."
+  keycheck:
+    needs: switch
+    if: github.ref == 'refs/heads/main' && inputs.check_keys == 'yes' && vars.PUBLISH_FALLBACK == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: publishing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Do the YouTube keys work, and which channel does each open? (uploads nothing; standard library only)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_SPANISH_REFRESH_TOKEN: ${{ secrets.YT_SPANISH_REFRESH_TOKEN }}
+        run: python -m studio.keycheck
   publish:
     needs: decide
     if: needs.decide.outputs.run == 'yes' && vars.PUBLISH_FALLBACK == 'on'

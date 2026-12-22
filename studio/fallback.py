@@ -24,6 +24,7 @@ reads every quoted source again (no writes to episodes) to see whether the machi
                                      # queue, registries and reserve records committed then (counting only, no checks)
     python -m studio.fallback should-run [--force]   # would the fallback run now? (stdlib only; the workflow's first step)
     python -m studio.fallback run [--force] [--budget-min 40]   # the fallback publishing run (GitHub Actions)
+    python -m studio.keycheck   # do the backup publisher's YouTube keys work? (check_keys=yes; uploads nothing)
 """
 import argparse
 import datetime as dt
