@@ -50,7 +50,8 @@
   "https://game8.co/games/GTA-6/archives/637143"
  ],
  "languages": [
-  "en"
+  "en",
+  "es"
  ],
  "short": [
   {
@@ -67,7 +68,21 @@
     ],
     "seed": 931
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "3 EFIGIES",
+   "text_es": "Las tres efigies de árbol que necesitas están en Pelican Valley.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3 EFIGIES DE ÁRBOL",
+     "PELICAN VALLEY"
+    ],
+    "pink": [
+     "PELICAN VALLEY"
+    ],
+    "locale": "es",
+    "seed": 931
+   }
   },
   {
    "headline": "PELICAN VALLEY",
@@ -82,7 +97,19 @@
     "src": "GTA Base · PC Gamer · Dexerto · Game8"
    },
    "keep_media": true,
-   "answer": true
+   "answer": true,
+   "headline_es": "PELICAN VALLEY",
+   "text_es": "Kirk marca la zona de búsqueda aquí, en los pantanos de Pelican Valley.",
+   "chart_es": {
+    "type": "map",
+    "style": "area",
+    "at": "Gullet Marsh",
+    "r": 0.04,
+    "label": "Efigies: busca aquí",
+    "n": 1,
+    "src": "GTA Base · PC Gamer · Dexerto · Game8",
+    "locale": "es"
+   }
   },
   {
    "headline": "UNLOCK IT",
@@ -97,7 +124,20 @@
     "seed": 932,
     "bg": "photo:media/official/grassrivers-02.jpg"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "DESBLOQUÉALA",
+   "text_es": "Se abre después de su primera misión del Skunk Ape, cuando Kirk te escribe.",
+   "chart_es": {
+    "type": "text",
+    "text": "Termina la primera misión de Kirk del Skunk Ape → espera su mensaje",
+    "pink": [
+     "espera su mensaje"
+    ],
+    "src": "GTA Base · Dexerto · Game8",
+    "seed": 932,
+    "bg": "photo:media/official/grassrivers-02.jpg",
+    "locale": "es"
+   }
   },
   {
    "headline": "NORTH OF KIRK",
@@ -112,7 +152,20 @@
     "seed": 933,
     "bg": "photo:media/official/grassrivers-05.jpg"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "AL NORTE DE KIRK",
+   "text_es": "Una está justo al norte del marcador de Kirk en el mapa.",
+   "chart_es": {
+    "type": "text",
+    "text": "Efigie: justo al norte del marcador KK de Kirk",
+    "pink": [
+     "justo al norte"
+    ],
+    "src": "Game8 · Dexerto",
+    "seed": 933,
+    "bg": "photo:media/official/grassrivers-05.jpg",
+    "locale": "es"
+   }
   },
   {
    "headline": "TAKE A BOAT",
@@ -139,7 +192,32 @@
     "bg": "photo:media/official/car-squalo-02.jpg",
     "src": "Dexerto · Game8 · GTA Base"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "TOMA UN BOTE",
+   "text_es": "Toma un bote. La tercera termina la misión.",
+   "chart_es": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "TOMA UN BOTE"
+     ],
+     [
+      "2",
+      "REVISA 3 EFIGIES"
+     ],
+     [
+      "→",
+      "LA TERCERA TERMINA"
+     ]
+    ],
+    "good": [
+     "LA TERCERA TERMINA"
+    ],
+    "bg": "photo:media/official/car-squalo-02.jpg",
+    "src": "Dexerto · Game8 · GTA Base",
+    "locale": "es"
+   }
   },
   {
    "headline": "FOUND THEM?",
@@ -153,6 +231,20 @@
     "pink": [
      "COMMENT YES"
     ],
+    "bg": "vice"
+   },
+   "headline_es": "¿LAS ENCONTRASTE?",
+   "text_es": "¿Encontraste las tres? Comenta sí, porque",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ENCONTRASTE LAS 3?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
     "bg": "vice"
    }
   }
@@ -181,7 +273,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -198,7 +291,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "48d43ffe10edcc2c"
+      "sha": "48d43ffe10edcc2c",
+      "fetched": "2026-12-22T00:09:48Z"
      }
     },
     {
@@ -214,7 +308,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -230,11 +325,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      }
     }
    ],
-   "limitations": "Written guides (Nov 18-21 pages, Game8 updated Dec 3, read Dec 21); not tested by us. Map card (Dec 21 fix): the search circle (r 0.04) sits on Rockstar's printed 'Gullet Marsh' label, not on the printed 'Pelican Valley' label, which lies east-south-east of the in-game marked area. GTA Base's numbered in-game map (search-for-tree-effigies-locations.jpg, fetched Dec 21) and PowerPyx's start-location screenshot both show the Gullet Marsh label inside the marked area, north-east of Kirk's Kk marker; matched to the poster with Boone Speedway and the airstrip, the circle covers about 80% of the marked area, Kirk's marker and all three of GTA Base's numbered spots. It is an area, not an exact pin."
+   "limitations": "Written guides (Nov 18-21 pages, Game8 updated Dec 3, read Dec 21); not tested by us. Map card (Dec 21 fix): the search circle (r 0.04) sits on Rockstar's printed 'Gullet Marsh' label, not on the printed 'Pelican Valley' label, which lies east-south-east of the in-game marked area. GTA Base's numbered in-game map (search-for-tree-effigies-locations.jpg, fetched Dec 21) and PowerPyx's start-location screenshot both show the Gullet Marsh label inside the marked area, north-east of Kirk's Kk marker; matched to the poster with Boone Speedway and the airstrip, the circle covers about 80% of the marked area, Kirk's marker and all three of GTA Base's numbered spots. It is an area, not an exact pin.",
+   "keywords_es": [
+    "Pelican Valley"
+   ]
   },
   {
    "claim": "You need to inspect three tree effigies to finish the mission",
@@ -260,7 +359,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -277,7 +377,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "032855f1d938c0fc"
+      "sha": "032855f1d938c0fc",
+      "fetched": "2026-12-22T00:08:38Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -294,7 +395,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -310,11 +412,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "b1ae4165040452b8"
+      "sha": "b1ae4165040452b8",
+      "fetched": "2026-12-22T00:09:51Z"
      }
     }
    ],
-   "limitations": "GTA Base and PowerPyx word the walkthrough alike, so they are marked same_reporting and count once; Dexerto and GamesRadar+ state it independently."
+   "limitations": "GTA Base and PowerPyx word the walkthrough alike, so they are marked same_reporting and count once; Dexerto and GamesRadar+ state it independently.",
+   "keywords_es": [
+    "tres efigies",
+    "las tres"
+   ]
   },
   {
    "claim": "Kirk marks the search area on your map, in the swamps",
@@ -339,7 +446,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -356,7 +464,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "032855f1d938c0fc"
+      "sha": "032855f1d938c0fc",
+      "fetched": "2026-12-22T00:08:38Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -373,11 +482,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     }
    ],
-   "limitations": "GTA Base and PowerPyx word it alike (same_reporting: counted once); Dexerto is independent."
+   "limitations": "GTA Base and PowerPyx word it alike (same_reporting: counted once); Dexerto is independent.",
+   "keywords_es": [
+    "zona de búsqueda"
+   ]
   },
   {
    "claim": "The mission opens after Kirk's first mission, Search for the Skunk Ape, once Kirk texts you",
@@ -404,7 +517,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -421,7 +535,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -437,11 +552,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      }
     }
    ],
-   "limitations": "GTA Base and PowerPyx add that the text can take a while (not said on screen)."
+   "limitations": "GTA Base and PowerPyx add that the text can take a while (not said on screen).",
+   "keywords_es": [
+    "Skunk Ape",
+    "te escribe"
+   ]
   },
   {
    "claim": "One effigy is just north of Kirk's (KK) marker on the map",
@@ -466,7 +586,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      }
     },
     {
@@ -482,11 +603,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     }
    ],
-   "limitations": "Game8 and Dexerto describe this spot the same way, and it is spot 2 on GTA Base's numbered in-game map. It is not the only spot guides share: Game8's north-east spot is GTA Base's spot 3 and PC Gamer lists 'Northeast Pelican Valley', but Dexerto places its other two elsewhere, so only this one is said on screen (a later version could add the north-east spot after its own check). Kirk's marker is a mission icon, not a label printed on Rockstar's map, so it is not pinned."
+   "limitations": "Game8 and Dexerto describe this spot the same way, and it is spot 2 on GTA Base's numbered in-game map. It is not the only spot guides share: Game8's north-east spot is GTA Base's spot 3 and PC Gamer lists 'Northeast Pelican Valley', but Dexerto places its other two elsewhere, so only this one is said on screen (a later version could add the north-east spot after its own check). Kirk's marker is a mission icon, not a label printed on Rockstar's map, so it is not pinned.",
+   "keywords_es": [
+    "norte del marcador"
+   ]
   },
   {
    "claim": "A boat is the best way to get between the effigies (the swamp is split by water)",
@@ -511,7 +636,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -527,11 +653,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      }
     }
    ],
-   "limitations": "Game8 points to docked boats at the northwest corner of the mission area; Dexerto names an airboat. Neither says which boat is required: the line only says 'take a boat'."
+   "limitations": "Game8 points to docked boats at the northwest corner of the mission area; Dexerto names an airboat. Neither says which boat is required: the line only says 'take a boat'.",
+   "keywords_es": [
+    "bote"
+   ]
   },
   {
    "claim": "Inspecting the third effigy completes the mission automatically",
@@ -556,7 +686,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -573,7 +704,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "032855f1d938c0fc"
+      "sha": "032855f1d938c0fc",
+      "fetched": "2026-12-22T00:08:38Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     },
@@ -590,11 +722,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     }
    ],
-   "limitations": "Three guides agree; GTA Base and PowerPyx count once (same_reporting), Dexerto is independent."
+   "limitations": "Three guides agree; GTA Base and PowerPyx count once (same_reporting), Dexerto is independent.",
+   "keywords_es": [
+    "tercera"
+   ]
   },
   {
    "claim": "Pelican Valley is in Mariana County",
@@ -619,7 +755,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -635,12 +772,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "032855f1d938c0fc"
+      "sha": "032855f1d938c0fc",
+      "fetched": "2026-12-22T00:08:38Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     }
    ],
-   "limitations": "Description only. Both names are printed on Rockstar's official map."
+   "limitations": "Description only. Both names are printed on Rockstar's official map.",
+   "keywords_es": [
+    "Mariana County"
+   ]
   },
   {
    "claim": "Up close, Focus Mode shows the effigies through the trees",
@@ -665,7 +806,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -681,11 +823,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "b1ae4165040452b8"
+      "sha": "b1ae4165040452b8",
+      "fetched": "2026-12-22T00:09:51Z"
      }
     }
    ],
-   "limitations": "Description only. PC Gamer found no way to spot them from afar ('you don't get a map pip ... until you're real close'), which fits 'up close'. Game8 adds they are easier to spot at night because they glow (single source: not used)."
+   "limitations": "Description only. PC Gamer found no way to spot them from afar ('you don't get a map pip ... until you're real close'), which fits 'up close'. Game8 adds they are easier to spot at night because they glow (single source: not used).",
+   "keywords_es": [
+    "Focus Mode"
+   ]
   },
   {
    "claim": "The mission gives no cash reward; it moves Kirk's questline on",
@@ -710,7 +856,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      }
     },
     {
@@ -726,7 +873,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -742,12 +890,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "032855f1d938c0fc"
+      "sha": "032855f1d938c0fc",
+      "fetched": "2026-12-22T00:08:38Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough"
     }
    ],
-   "limitations": "Description only."
+   "limitations": "Description only.",
+   "keywords_es": [
+    "recompensa en efectivo"
+   ]
   },
   {
    "claim": "There are more tree effigies in the swamp than the three the mission needs",
@@ -772,7 +924,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "9e98efebf1f7f460"
+      "sha": "9e98efebf1f7f460",
+      "fetched": "2026-12-22T00:09:00Z"
      },
      "same_reporting": "gtabase-powerpyx-walkthrough",
      "support_why": "an either/or sentence ('more effigies than you need to find, or some of them are randomized'): it does not state that there are more (lesson L-quote-found-not-claim-stated)"
@@ -790,7 +943,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      }
     },
     {
@@ -806,11 +960,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "b1ae4165040452b8"
+      "sha": "b1ae4165040452b8",
+      "fetched": "2026-12-22T00:09:51Z"
      }
     }
    ],
-   "limitations": "Description only. Dexerto and GamesRadar+ state it ('nine ... only need three'); GTA Base's either/or line is context only. The count 'nine' is not used: sources don't say whether any three of them count, and GTA Base says some may be randomized."
+   "limitations": "Description only. Dexerto and GamesRadar+ state it ('nine ... only need three'); GTA Base's either/or line is context only. The count 'nine' is not used: sources don't say whether any three of them count, and GTA Base says some may be randomized.",
+   "keywords_es": [
+    "más efigies"
+   ]
   },
   {
    "claim": "Guides don't all agree on where the other two effigies are",
@@ -835,7 +993,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "48d43ffe10edcc2c"
+      "sha": "48d43ffe10edcc2c",
+      "fetched": "2026-12-22T00:09:48Z"
      },
      "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
     },
@@ -852,7 +1011,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "42ac4c4bcc4505b0"
+      "sha": "42ac4c4bcc4505b0",
+      "fetched": "2026-12-22T00:09:29Z"
      },
      "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
     },
@@ -869,12 +1029,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "882b0b96118f57ab"
+      "sha": "882b0b96118f57ab",
+      "fetched": "2026-12-22T00:13:06Z"
      },
      "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
     }
    ],
-   "limitations": "Non-material context for the description. Game8 (across the river south of the north-west dock; the north-east of the marked area) matches GTA Base's numbered in-game map (1 north-west, 2 just north of Kk, 3 north-east by the Gullet Marsh label), and PC Gamer also lists 'Northeast Pelican Valley' (with southwest and south-central); Dexerto differs (south of Thorpe Adventures; the southern edge of the search area). GTA Base also says some may be randomized. Each quote states only that guide's own spots (support=context). None of these spots is said on screen."
+   "limitations": "Non-material context for the description. Game8 (across the river south of the north-west dock; the north-east of the marked area) matches GTA Base's numbered in-game map (1 north-west, 2 just north of Kk, 3 north-east by the Gullet Marsh label), and PC Gamer also lists 'Northeast Pelican Valley' (with southwest and south-central); Dexerto differs (south of Thorpe Adventures; the southern edge of the search area). GTA Base also says some may be randomized. Each quote states only that guide's own spots (support=context). None of these spots is said on screen.",
+   "keywords_es": [
+    "no coinciden"
+   ]
   }
  ],
  "claims_removed": [
@@ -945,5 +1109,25 @@
   }
  ],
  "spot": 32,
- "cta": "SPOT #33 NEXT: FOLLOW"
+ "cta": "SPOT #33 NEXT: FOLLOW",
+ "short_es": {
+  "title": "Dónde están las efigies de árbol en GTA 6 🌳 #GTA6",
+  "title_options": [
+   "Efigies de árbol en GTA 6: dónde están",
+   "Misión de Kirk en GTA 6: las 3 efigies"
+  ],
+  "description": "Dónde están las efigies de árbol en GTA 6: la misión de Kirk Search for Tree Effigies marca una zona de búsqueda en los pantanos de Pelican Valley, en Mariana County. Se abre después de su primera misión, Search for the Skunk Ape, cuando Kirk te escribe. Una efigie está justo al norte del marcador de Kirk en tu mapa; toma un bote para moverte entre ellas. De cerca, el Focus Mode las muestra entre los árboles. Revisa tres: la tercera completa la misión. No hay recompensa en efectivo; avanza la historia de Kirk. Hay más efigies que las tres que necesitas, y las guías no coinciden en dónde están las otras dos, así que este Short solo nombra la que está al norte del marcador de Kirk. Sin spoilers de la historia.\n\n📍 Lugar #56 de nuestra serie del mapa de GTA 6.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTA Base, PC Gamer, Dexerto, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "efigies GTA 6",
+   "efigies de árbol GTA 6",
+   "GTA 6 Kirk",
+   "GTA 6 Pelican Valley",
+   "Skunk Ape GTA 6",
+   "GTA VI"
+  ]
+ },
+ "short_pinned_comment_es": "¿Encontraste las tres? Comenta ✅ — o 😭 👇",
+ "hook_type_es": "immediate-answer",
+ "spot_es": 56,
+ "cta_es": "LUGAR #57 PRONTO: SÍGUENOS"
 }

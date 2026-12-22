@@ -1763,6 +1763,30 @@
    "measurement": "First frame of every new Spanish map Short says 'Mapa: ... (oficial)'.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-reserve-unreadable-quote-dec22",
+   "date": "2026-12-22",
+   "areas": [
+    "publishing",
+    "research"
+   ],
+   "title": "A reserve quoting a page that refuses automated reads counted as eligible but couldn't be booked",
+   "what_happened": "Dec 22: placing gta6-scuba-gear-where:es on Dec 29 7 PM stopped at '4/6 quotes found': two VGC quotes (search-summary) sit on a page that now answers 403 to automated reads (the site's own bot check; the host is on the environment allowlist). reserve list still counted it as eligible.",
+   "expected": "Every reserve counted as eligible can be placed; place() re-finds every quote.",
+   "evidence": "reserve-journal + sourcecheck episode gta6-scuba-gear-where (MISSING claim 1 bot-protected videogameschronicle.com x2); research-access.json videogameschronicle.com bot-protected since Dec 21; secret-radio-posters 19/26 (VGC + one Kotaku article) but every claim keeps 2+ readable sources, so the gate and F3 (min 2 fresh) still pass.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "reserve.verify() never looked at whether each quoted page can still be read, while place() requires all quotes re-found."
+   },
+   "correction": "verify() now reports 'not placeable as it stands' for a quote whose page refused the last automated read (local copy, no network), so reserve list stops counting it; place() ignores that flag and lets its live re-read decide. Scuba ES: the unreadable VGC quotes moved to the claim's limitations (2 readable sources remain, Game8 + PowerPyx), the Spanish line narrowed to what they show, re-rendered.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_reserve.py::UnreadableQuote::test_quotes_on_refused_pages_are_listed_by_claim"
+   },
+   "measurement": "reserve placements refused for a missing quote (reserve-journal 'abort' rows) per week; target 0 for reserves listed OK",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

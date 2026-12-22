@@ -14347,7 +14347,7 @@
   "slug": "gta6-ps5-usb-make-room",
   "item": "short",
   "platform": "youtube-en",
-  "state": "BLOCKED",
+  "state": "NEEDS_REVIEW",
   "history": [
    [
     "2026-12-07 22:23 ET",
@@ -14426,25 +14426,83 @@
     "RENDERED",
     "BLOCKED",
     "no rendered video gta6-ps5-usb-make-room-short.mp4"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:08 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:08 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-30",
+   "2026-12-28",
    "6:00 PM"
   ],
-  "title": null,
-  "video": null,
-  "duration": null,
-  "spec_hash": "cd68efc8b06f32bfc5e1287753fe6951e6ac8703b8dd9ae88745f78c040a8d48",
-  "evaluated_at": "2026-12-21 03:55 ET",
-  "blockers": [
-   "no rendered video gta6-ps5-usb-make-room-short.mp4"
-  ],
+  "title": "How to move PS5 games to USB to make room for GTA 6",
+  "video": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",
+  "duration": 29.5,
+  "spec_hash": "6ee1fa955718664c596e072a2ca844e0d46dc4ed1a864d95cbe8dd2f4f82fa2d",
+  "evaluated_at": "2026-12-22 14:16 ET",
+  "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
-  "advice": [],
-  "video_sha256": "0898c25cf809b8c562327ab0ac4165d5fd5f9bd16ea14f94e6b9017d4e781c86"
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "title: 'How to move PS5 games to USB to make room for GTA 6' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "ededc19dc473a70026516c24aa43f8241ad2c1fa6f2027e1d3e27b12e7c1d515",
+  "evaluated_iso": "2026-12-22T14:16:17-05:00"
  },
  "gta6-ps5-save-clip:short:youtube-en": {
   "slug": "gta6-ps5-save-clip",
@@ -14665,27 +14723,82 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-20",
-   "8:00 AM"
+   "2026-12-29",
+   "6:00 PM"
   ],
   "title": "How to back up your PS5 to USB for GTA 6 💾",
   "video": "output/gta6-ps5-backup-usb/gta6-ps5-backup-usb-short.mp4",
   "duration": 27.3,
-  "spec_hash": "62b6e973f5d9a2f659ea7387eaab3470fbcb82c380c5c9761d3cd731a2222ba2",
-  "evaluated_at": "2026-12-07 22:38 ET",
+  "spec_hash": "30e633928e1ea89f10caafc1ee4d215f534ce2739105a6cba7cc0b2b3403b509",
+  "evaluated_at": "2026-12-22 14:17 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "ebfa030b7f692d6fabb7aa658e48a0e299d5b28586577fd8c7be19bb98c46308"
+  "video_sha256": "2134dd1e2474043ebfd626e3852ad2a077e35641ae8efd56a08200c9f07fe11d",
+  "evaluated_iso": "2026-12-22T14:17:31-05:00"
  },
  "gta6-ps5-usb-make-room:short:youtube-es": {
   "slug": "gta6-ps5-usb-make-room",
@@ -15012,6 +15125,60 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -15021,11 +15188,11 @@
   "title": "How to get GTA 6 clips from PS5 to your phone 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short.mp4",
   "duration": 24.4,
-  "spec_hash": "100060aa8e544dacd5b141f3615d38c99085c34d1b834d29e53ed30e20f6890b",
-  "evaluated_at": "2026-12-20 12:01 ET",
+  "spec_hash": "3966ccd25e32e28da8da39e3e9e67187f1b0680112ef6c2e61c96dfbe66e5a48",
+  "evaluated_at": "2026-12-22 14:18 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
@@ -15034,7 +15201,8 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "09395d13fef32e5d93d827cf3263b5cc8e90760e59149da52fe6e123ceeede2d"
+  "video_sha256": "2d59950a35e303e8c662c70b3dd8947515ed6e1285c000f427a9049d0b7cd6c2",
+  "evaluated_iso": "2026-12-22T14:18:28-05:00"
  },
  "gta6-ps5-screenshot:short:youtube-en": {
   "slug": "gta6-ps5-screenshot",
@@ -17599,17 +17767,71 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:09 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:16 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-31",
+   "2026-12-28",
    "12:30 PM"
   ],
   "title": "Dónde está el oso negro en GTA 6 #GTA6",
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
   "duration": 13.6,
-  "spec_hash": "1354b86fa014844a1d42ae762c27d2034b07a549c6a11c11693f6505b50a416c",
-  "evaluated_at": "2026-12-22 12:45 ET",
+  "spec_hash": "778a9ce0fa8c3741f24fbbad1fb55f6ae7874b41dffe4ba8783a77c2399047d3",
+  "evaluated_at": "2026-12-22 14:16 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
@@ -17617,8 +17839,8 @@
   "advice": [
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "1e45b810bd78c56603166478fad307582e8f26bdec6ef6d092b615a3ccc6fd52",
-  "evaluated_iso": "2026-12-22T12:44:59-05:00"
+  "video_sha256": "9c730d0225913e12103063289ff4adf89efe7b219a29859009cc0b45500bed88",
+  "evaluated_iso": "2026-12-22T14:16:34-05:00"
  },
  "gta6-early-helicopter:short:youtube-es": {
   "slug": "gta6-early-helicopter",
@@ -18108,25 +18330,80 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:51 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:10 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
    "2026-12-28",
-   "12:30 PM"
+   "7:00 PM"
   ],
   "title": "Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6",
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short-es.mp4",
-  "duration": 22.9,
-  "spec_hash": "39e97845101cd175a0ba92366ee2dcfc875df6b0b8072285f6646761f1029321",
-  "evaluated_at": "2026-12-21 08:54 ET",
+  "duration": 23.0,
+  "spec_hash": "43909abf778b162ea554c0c81d69b3e0c6e659147c7ec8e853abd839147dc9a9",
+  "evaluated_at": "2026-12-22 14:17 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-04: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "6e50c74dfa8e0f17546d9ec86463ccae41f5b0c829c6bda58dcb42b70306d91f"
+  "video_sha256": "bf2d5d4f09a1abd10e98e9d501d360ee112e1f06b10adcf00ed1f5d2d14b9bbd",
+  "evaluated_iso": "2026-12-22T14:16:52-05:00"
  },
  "gta6-whistle-how:short:youtube-es": {
   "slug": "gta6-whistle-how",
@@ -18469,26 +18746,80 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-22 13:56 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:56 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:17 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-31",
+   "2026-12-29",
    "8:00 AM"
   ],
   "title": "GTA 6 Bravado Banshee location + trophy 🏎️ #GTA6 #Shorts",
   "video": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short.mp4",
   "duration": 18.4,
-  "spec_hash": "850af88ed25437b600d8f507ba0baedd9730365c982b02a9f07fc3b681f7f812",
-  "evaluated_at": "2026-12-22 12:47 ET",
+  "spec_hash": "37bfdebf215c73b5828276842b4c3436ece1bcd58d87c327dc891f6aa19a5ac6",
+  "evaluated_at": "2026-12-22 14:17 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "4ae14331a6a56c19edcbdeac8dbbeb9884bce8f9abd6a225495204e54a326181",
-  "evaluated_iso": "2026-12-22T12:47:17-05:00"
+  "video_sha256": "8293d0659757264317208c744d52a67ce624c47da1ed34043c5d2511a1c2404e",
+  "evaluated_iso": "2026-12-22T14:17:18-05:00"
  },
  "gta6-cant-deposit-money:short:youtube-en": {
   "slug": "gta6-cant-deposit-money",
@@ -18597,24 +18928,78 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 13:57 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:12 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2026-12-30",
    "8:00 AM"
   ],
   "title": "GTA 6 Red Hulk location: McKittrick Farm 💪 #GTA6 #Shorts",
   "video": "output/gta6-red-hulk-where/gta6-red-hulk-where-short.mp4",
   "duration": 18.5,
-  "spec_hash": "2e294a52be87211d9dd98dc78d8f85cddfdcf09162d087bc2a62e00ec0b39208",
-  "evaluated_at": "2026-12-21 21:19 ET",
+  "spec_hash": "dc50f0073a3d0ce04c5eba4440d8e7b070589e10ea14ef64e5b92ac2148fa412",
+  "evaluated_at": "2026-12-22 14:18 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [],
-  "video_sha256": "e675d46abf41eccad5f8742477bec5bb4bfd153803278eb1bb81fedb7c3790ab"
+  "video_sha256": "b494160e438a8a3e49e813c7cbc5bb19327fe4f20863add24fa7f66d1860dd22",
+  "evaluated_iso": "2026-12-22T14:18:17-05:00"
  },
  "gta6-scoop-containers:short:youtube-en": {
   "slug": "gta6-scoop-containers",
@@ -18934,5 +19319,390 @@
   ],
   "video_sha256": "94be5d3411173b07283b23e604a3bdd0bdffea122ddb3723d20b19e57743ae37",
   "evaluated_iso": "2026-12-22T12:34:13-05:00"
+ },
+ "gta6-scuba-gear-where:short:youtube-es": {
+  "slug": "gta6-scuba-gear-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 14:00 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:00 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:20 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:20 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:20 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "7:00 PM"
+  ],
+  "title": "Dónde conseguir el equipo de buceo en GTA 6 🤿 #GTA6",
+  "video": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short-es.mp4",
+  "duration": 24.6,
+  "spec_hash": "86d2d46e069929f1f778a35667f705476a0d59198f5d2fea17d7f60aa2566473",
+  "evaluated_at": "2026-12-22 14:22 ET",
+  "evaluated_iso": "2026-12-22T14:22:05-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "e0fc17c2154fe2e20da4acfe7ac42245c5545860009a060c3b393afeac9acca6"
+ },
+ "gta6-moses-sultan-free:short:youtube-es": {
+  "slug": "gta6-moses-sultan-free",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 14:01 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-22 14:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:18 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:19 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:19 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:19 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "12:30 PM"
+  ],
+  "title": "Dónde está Moses en GTA 6 (Sultan gratis) 🚗 #GTA6",
+  "video": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short-es.mp4",
+  "duration": 27.2,
+  "spec_hash": "2c1235be89c921e6b8905f8ffe7602f6c191be9aa0baee2738a96dcccaab1de8",
+  "evaluated_at": "2026-12-22 14:19 ET",
+  "evaluated_iso": "2026-12-22T14:19:21-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "62f9a0772a5242b3b806d325a33efefd7c23d1abda4b3bd127cea1b3e13c751f"
+ },
+ "gta6-bravado-banshee-where:short:youtube-es": {
+  "slug": "gta6-bravado-banshee-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 14:20 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:20 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:20 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "12:30 PM"
+  ],
+  "title": "Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6",
+  "video": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short-es.mp4",
+  "duration": 22.4,
+  "spec_hash": "e18498b7d4275b3837f4f8bfa75c6393c0da0f7bc0762df54cf23baf64cbed8f",
+  "evaluated_at": "2026-12-22 14:25 ET",
+  "evaluated_iso": "2026-12-22T14:25:18-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "ad15f410598f808c604129e6ca8be9cdd88f27b20357e43322d3e5e63a81ed91"
+ },
+ "gta6-tree-effigies-where:short:youtube-es": {
+  "slug": "gta6-tree-effigies-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 14:21 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:21 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:21 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:22 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 14:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "7:00 PM"
+  ],
+  "title": "Dónde están las efigies de árbol en GTA 6 🌳 #GTA6",
+  "video": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short-es.mp4",
+  "duration": 23.8,
+  "spec_hash": "e920dbb7a692557fe2f2ac8a241e2334d7cd444ee7a32c39ab8a1b2f54b6a124",
+  "evaluated_at": "2026-12-22 14:26 ET",
+  "evaluated_iso": "2026-12-22T14:25:51-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "title: 'GTA 6 tree effigies location: Pelican Valley 🌳' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "video_sha256": "4ae66abbfdb8df44a6f529c821e626b6fd50f50ca76602d98047868e92a9aa9d"
+ },
+ "gta6-thrax-location:short:youtube-es": {
+  "slug": "gta6-thrax-location",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 14:21 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 14:21 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 14:21 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "12:30 PM"
+  ],
+  "title": "Dónde conseguir el Thrax (el Bugatti) en GTA 6 🏎️ #GTA6",
+  "video": "output/gta6-thrax-location/gta6-thrax-location-short-es.mp4",
+  "duration": 27.9,
+  "spec_hash": "32f3bc2aa48a963f415e911261024e08d61f2f149bb39c1f2da4d254a354550a",
+  "evaluated_at": "2026-12-22 14:21 ET",
+  "evaluated_iso": "2026-12-22T14:21:36-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+  ],
+  "advice": [
+   "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
+   "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b"
  }
 }

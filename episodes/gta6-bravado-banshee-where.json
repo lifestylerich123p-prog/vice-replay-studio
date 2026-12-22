@@ -19,7 +19,7 @@
   "GTA 6 Banshee location: drive it through the glass #GTA6 #Shorts"
  ],
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete 'gta 6 where is bravado banshee', topic-backlog recurring Dec 12-21)",
- "short_description": "Where to find the Bravado Banshee in GTA 6: it's on display inside the Sunrise Premium Autos showroom at the north end of Southside, Vice City. It's the blue one with a white racing stripe. Clone its key with the Key Cloner (you get it from a main story mission, so it unlocks later in the game), then drive it straight out through the showroom glass: stealing it that way unlocks the Capital Offense trophy. It's also one of the cars on Randy's Wish List. Payouts are left out because guides disagree. No story spoilers.\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 21, 2026): PC Gamer, GamesRadar+, PowerPyx, GTA Base, Game8.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to find the Bravado Banshee in GTA 6: it's on display inside the Sunrise Premium Autos showroom at the north end of Southside, Vice City. It's the blue one with a white racing stripe. Clone its key with the Key Cloner (you get it from a main story mission, so it unlocks later in the game), then drive it straight out through the showroom glass: stealing it that way unlocks the Capital Offense trophy. It's also one of the cars on Randy's Wish List. Payouts are left out because guides disagree. No story spoilers.\n\n📍 Map Spot #33 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 21, 2026): PC Gamer, GamesRadar+, PowerPyx, GTA Base, Game8.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Got the Capital Offense trophy? Reply ✅ — or 😭 👇",
  "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts (map winners had 0 viewer comments)",
  "tags": [
@@ -69,6 +69,20 @@
      "SOUTHSIDE SHOWROOM"
     ],
     "seed": 1301
+   },
+   "headline_es": "BRAVADO BANSHEE",
+   "text_es": "El Bravado Banshee de GTA 6 está en una sala de exhibición de Southside.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BRAVADO BANSHEE",
+     "EN SOUTHSIDE"
+    ],
+    "pink": [
+     "EN SOUTHSIDE"
+    ],
+    "locale": "es",
+    "seed": 1301
    }
   },
   {
@@ -83,6 +97,18 @@
     "n": 1,
     "src": "PC Gamer · GamesRadar+ · PowerPyx",
     "dx": 0.008
+   },
+   "headline_es": "SUNRISE PREMIUM AUTOS",
+   "text_es": "Es Sunrise Premium Autos, en el extremo norte de Southside, en Vice City.",
+   "chart_es": {
+    "type": "map",
+    "at": "Southside",
+    "dy": -0.012,
+    "label": "Sunrise Premium Autos",
+    "n": 1,
+    "src": "PC Gamer · GamesRadar+ · PowerPyx",
+    "dx": 0.008,
+    "locale": "es"
    }
   },
   {
@@ -100,6 +126,22 @@
     ],
     "sub": "racing stripe",
     "seed": 1302,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "FRANJA BLANCA",
+   "text_es": "Es el azul con una franja de carreras blanca.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BANSHEE AZUL",
+     "FRANJA BLANCA"
+    ],
+    "pink": [
+     "FRANJA BLANCA"
+    ],
+    "locale": "es",
+    "seed": 1302,
+    "sub": "franja de carreras",
     "bg": "photo:media/official/vice-city-27.jpg"
    }
   },
@@ -119,6 +161,22 @@
     "sub": "Key Cloner needed",
     "seed": 1303,
     "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "headline_es": "ATRAVIESA EL VIDRIO",
+   "text_es": "Clona la llave y sácalo directo a través del vidrio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLONA LA LLAVE",
+     "ATRAVIESA EL VIDRIO"
+    ],
+    "pink": [
+     "ATRAVIESA EL VIDRIO"
+    ],
+    "locale": "es",
+    "seed": 1303,
+    "sub": "necesitas el Key Cloner",
+    "bg": "photo:media/official/vice-city-01.jpg"
    }
   },
   {
@@ -137,7 +195,22 @@
     "seed": 1304,
     "bg": "photo:media/official/vice-city-10.jpg"
    },
-   "result": true
+   "result": true,
+   "headline_es": "TROFEO DESBLOQUEADO",
+   "text_es": "Así desbloqueas el trofeo Capital Offense.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAPITAL OFFENSE",
+     "TROFEO DESBLOQUEADO"
+    ],
+    "pink": [
+     "TROFEO DESBLOQUEADO"
+    ],
+    "locale": "es",
+    "seed": 1304,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   }
   },
   {
    "headline": "GOT IT?",
@@ -152,6 +225,21 @@
     "pink": [
      "COMMENT YES"
     ],
+    "seed": 1305,
+    "bg": "vice"
+   },
+   "headline_es": "¿LO TIENES?",
+   "text_es": "¿Tienes el trofeo? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TIENES EL TROFEO?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "locale": "es",
     "seed": 1305,
     "bg": "vice"
    }
@@ -182,7 +270,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -198,7 +287,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -214,11 +304,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "405a0a8203acc5f2"
+      "sha": "405a0a8203acc5f2",
+      "fetched": "2026-12-22T00:09:39Z"
      }
     }
    ],
-   "limitations": "Written guides only (Nov 25-Dec 4 pages, read Dec 21); not tested by us; no patch version stated."
+   "limitations": "Written guides only (Nov 25-Dec 4 pages, read Dec 21); not tested by us; no patch version stated.",
+   "keywords_es": [
+    "Southside",
+    "sala de exhibición"
+   ]
   },
   {
    "claim": "The showroom is at the north end of Southside",
@@ -243,7 +338,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -259,11 +355,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "405a0a8203acc5f2"
+      "sha": "405a0a8203acc5f2",
+      "fetched": "2026-12-22T00:09:39Z"
      }
     }
    ],
-   "limitations": "'North tip' (PC Gamer) and 'northeast corner' (PowerPyx) both put it in the north of Southside; the showroom is not printed on Rockstar's map, so the pin sits just northeast of the printed 'Southside' label (inside the north of Southside, west of the printed 'Peacock Bay')."
+   "limitations": "'North tip' (PC Gamer) and 'northeast corner' (PowerPyx) both put it in the north of Southside; the showroom is not printed on Rockstar's map, so the pin sits just northeast of the printed 'Southside' label (inside the north of Southside, west of the printed 'Peacock Bay').",
+   "keywords_es": [
+    "extremo norte"
+   ]
   },
   {
    "claim": "The showroom is Sunrise Premium Autos",
@@ -288,7 +388,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -304,11 +405,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     }
    ],
-   "limitations": "Both outlets belong to Future plc; they are separate pieces of reporting (different authors, dates, details), so they are not marked same_reporting. PowerPyx (independent) confirms the Southside showroom but does not name it."
+   "limitations": "Both outlets belong to Future plc; they are separate pieces of reporting (different authors, dates, details), so they are not marked same_reporting. PowerPyx (independent) confirms the Southside showroom but does not name it.",
+   "keywords_es": [
+    "Sunrise Premium Autos"
+   ]
   },
   {
    "claim": "The showroom Banshee has a white (racing) stripe",
@@ -335,7 +440,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -351,11 +457,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     }
    ],
-   "limitations": "Recognition detail from two Future plc outlets (separate reporting). Both state a white stripe; GamesRadar+ calls it a white racing stripe; only PC Gamer says 'down the middle' (cut: claims_removed)."
+   "limitations": "Recognition detail from two Future plc outlets (separate reporting). Both state a white stripe; GamesRadar+ calls it a white racing stripe; only PC Gamer says 'down the middle' (cut: claims_removed).",
+   "keywords_es": [
+    "franja de carreras blanca",
+    "franja blanca"
+   ]
   },
   {
    "claim": "The showroom Banshee is blue",
@@ -380,7 +491,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -396,11 +508,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a651cfe479b11449"
+      "sha": "a651cfe479b11449",
+      "fetched": "2026-12-22T00:13:09Z"
      }
     }
    ],
-   "limitations": "Written guides only; colour of the showroom car, not of every Banshee (GamesRadar+ says other spawns can be any colour)."
+   "limitations": "Written guides only; colour of the showroom car, not of every Banshee (GamesRadar+ says other spawns can be any colour).",
+   "keywords_es": [
+    "azul"
+   ]
   },
   {
    "claim": "You need the Key Cloner to take it",
@@ -426,7 +542,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -442,7 +559,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "404d0099ead0c077"
+      "sha": "404d0099ead0c077",
+      "fetched": "2026-12-22T00:11:37Z"
      }
     },
     {
@@ -458,11 +576,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a651cfe479b11449"
+      "sha": "a651cfe479b11449",
+      "fetched": "2026-12-22T00:13:09Z"
      }
     }
    ],
-   "limitations": "The Chapter 3 timing is PowerPyx only and is not used in the Short."
+   "limitations": "The Chapter 3 timing is PowerPyx only and is not used in the Short.",
+   "keywords_es": [
+    "Key Cloner",
+    "clona la llave"
+   ]
   },
   {
    "claim": "The Key Cloner comes from a main story mission, so it unlocks later in the game, not from the start (description only; no chapter on screen)",
@@ -488,7 +611,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "32663966cb2cf45e"
+      "sha": "32663966cb2cf45e",
+      "fetched": "2026-12-22T00:57:38Z"
      }
     },
     {
@@ -504,7 +628,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "67c35c09e04f759e"
+      "sha": "67c35c09e04f759e",
+      "fetched": "2026-12-22T00:57:39Z"
      }
     },
     {
@@ -520,7 +645,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a2b81b5d5ba95094"
+      "sha": "a2b81b5d5ba95094",
+      "fetched": "2026-12-22T00:57:39Z"
      }
     },
     {
@@ -536,11 +662,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a651cfe479b11449"
+      "sha": "a651cfe479b11449",
+      "fetched": "2026-12-22T00:13:09Z"
      }
     }
    ],
-   "limitations": "Guides agree it is a Chapter 3 story mission (Clonin' Keys, Makin' Gs / Steal the Zorrusso for Randy); the chapter and mission name are left out of the Short (spoiler-light), the description only says a story mission unlocks it."
+   "limitations": "Guides agree it is a Chapter 3 story mission (Clonin' Keys, Makin' Gs / Steal the Zorrusso for Randy); the chapter and mission name are left out of the Short (spoiler-light), the description only says a story mission unlocks it.",
+   "keywords_es": [
+    "misión principal"
+   ]
   },
   {
    "claim": "Drive the showroom Banshee straight out through the showroom glass",
@@ -565,7 +695,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -581,7 +712,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -597,11 +729,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a651cfe479b11449"
+      "sha": "a651cfe479b11449",
+      "fetched": "2026-12-22T00:13:09Z"
      }
     }
    ],
-   "limitations": "Written guides only; not tested by us."
+   "limitations": "Written guides only; not tested by us.",
+   "keywords_es": [
+    "vidrio"
+   ]
   },
   {
    "claim": "Stealing the showroom Banshee by driving it through the window unlocks the Capital Offense trophy",
@@ -627,7 +763,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -643,11 +780,16 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "a651cfe479b11449"
+      "sha": "a651cfe479b11449",
+      "fetched": "2026-12-22T00:13:09Z"
      }
     }
    ],
-   "limitations": "Sources disagree on whether OTHER cars also unlock it (GamesRadar+ 'or any car' vs PowerPyx 'only from this blue banshee specifically'): the Short only says the showroom Banshee does, which both state. PowerPyx's Randy page spells it 'Capitol Offense'; its trophy guide and GamesRadar+ spell 'Capital Offense'."
+   "limitations": "Sources disagree on whether OTHER cars also unlock it (GamesRadar+ 'or any car' vs PowerPyx 'only from this blue banshee specifically'): the Short only says the showroom Banshee does, which both state. PowerPyx's Randy page spells it 'Capitol Offense'; its trophy guide and GamesRadar+ spell 'Capital Offense'.",
+   "keywords_es": [
+    "Capital Offense",
+    "trofeo"
+   ]
   },
   {
    "claim": "The Bravado Banshee is one of the cars on Randy's Wish List",
@@ -672,7 +814,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "56717e519149b1cb"
+      "sha": "56717e519149b1cb",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -688,7 +831,8 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "c308d2a8ea353086"
+      "sha": "c308d2a8ea353086",
+      "fetched": "2026-12-22T00:08:43Z"
      }
     },
     {
@@ -704,11 +848,15 @@
      "accessed": "2026-12-21",
      "quote_verified": {
       "at": "2026-12-21",
-      "sha": "405a0a8203acc5f2"
+      "sha": "405a0a8203acc5f2",
+      "fetched": "2026-12-22T00:09:39Z"
      }
     }
    ],
-   "limitations": "Description only; payouts differ between guides and are left out."
+   "limitations": "Description only; payouts differ between guides and are left out.",
+   "keywords_es": [
+    "Randy"
+   ]
   }
  ],
  "claims_removed": [
@@ -742,5 +890,30 @@
    ],
    "removed": "2026-12-21 checker fix (lesson L-quote-found-not-claim-stated): only PC Gamer says 'down the middle'; GamesRadar+ says only 'white racing stripe'. Narration, card sub and description now say 'white racing stripe'."
   }
- ]
+ ],
+ "spot": 33,
+ "cta": "SPOT #34 NEXT: FOLLOW",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6",
+  "title_options": [
+   "Bravado Banshee en GTA 6: dónde está",
+   "Cómo conseguir el trofeo Capital Offense en GTA 6"
+  ],
+  "description": "Dónde encontrar el Bravado Banshee en GTA 6: está en exhibición dentro de Sunrise Premium Autos, en el extremo norte de Southside, Vice City. Es el azul con una franja de carreras blanca. Clona su llave con el Key Cloner (lo consigues en una misión principal de la historia, así que se desbloquea más adelante) y sácalo directo a través del vidrio de la sala: robarlo así desbloquea el trofeo Capital Offense. También es uno de los carros de la lista de deseos de Randy. No incluimos pagos porque las guías no coinciden. Sin spoilers de la historia.\n\n📍 Lugar #55 de nuestra serie del mapa de GTA 6.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, GamesRadar+, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Bravado Banshee GTA 6",
+   "dónde está el Banshee GTA 6",
+   "trofeo Capital Offense GTA 6",
+   "GTA 6 Southside",
+   "GTA VI"
+  ]
+ },
+ "short_pinned_comment_es": "¿Ya tienes el trofeo? Comenta ✅ — o 😭 👇",
+ "hook_type_es": "immediate-answer",
+ "spot_es": 55,
+ "cta_es": "LUGAR #56 PRONTO: SÍGUENOS"
 }

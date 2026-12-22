@@ -348,7 +348,12 @@
     "2026-12-02",
     "1:30 PM"
    ],
-   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM"
+   "es_parked_note": "Nov 26: not in the Spanish line-up (docs/ES-RECOVERY.md); Spanish YouTube publishes only the line-up at 12:30 PM / 7:00 PM",
+   "es": [
+    "2026-12-28",
+    "7:00 PM"
+   ],
+   "from_reserve": "2026-12-22"
   },
   {
    "slug": "gta6-early-helicopter",
@@ -819,7 +824,12 @@
    ],
    "approved": "Nov 26 (owner \"DO IT\": map Shorts replace the parked versus/fact Shorts, \"as I confirm them\"): legendary animal #3 (black bear, south Hamlet), in the 80-hours slot; 4 guides; re-check right before upload",
    "plan": "14-day plan (owner directive v2.0, Nov 26): published automatically only if the publishing gate passes (studio/approvals.py)",
-   "moved_plan": "was ['2026-12-10', '12:30 PM']"
+   "moved_plan": "was ['2026-12-10', '12:30 PM']",
+   "es": [
+    "2026-12-28",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-22"
   },
   {
    "slug": "gta6-ninja-turtles-where",
@@ -1377,8 +1387,12 @@
     "2026-12-22",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-03",
-   "moved_by": "2026-12-07: studio.schedule gave 2026-12-09 8:00 AM to gta6-bank-vault-how (evergreen, tutorial); this one is location (over target) and wasn't uploaded yet"
+   "from_reserve": "2026-12-22",
+   "moved_by": "2026-12-07: studio.schedule gave 2026-12-09 8:00 AM to gta6-bank-vault-how (evergreen, tutorial); this one is location (over target) and wasn't uploaded yet",
+   "es": [
+    "2026-12-29",
+    "7:00 PM"
+   ]
   },
   {
    "slug": "gta6-meditar-lugares-es",
@@ -1486,7 +1500,12 @@
     "2026-12-20",
     "7:00 PM"
    ],
-   "booked_note": "2026-12-16 main: booked a free Sunday slot from the eligible reserves (owner Dec 16: prepare in case weekly usage runs out before Sunday); nothing displaced"
+   "booked_note": "2026-12-16 main: booked a free Sunday slot from the eligible reserves (owner Dec 16: prepare in case weekly usage runs out before Sunday); nothing displaced",
+   "en": [
+    "2026-12-28",
+    "6:00 PM"
+   ],
+   "from_reserve": "2026-12-22"
   },
   {
    "slug": "gta6-snap-gun-how-to",
@@ -1573,7 +1592,12 @@
    "en": [
     "2026-12-25",
     "6:00 PM"
-   ]
+   ],
+   "es": [
+    "2026-12-29",
+    "12:30 PM"
+   ],
+   "from_reserve": "2026-12-22"
   },
   {
    "slug": "gta6-gyms-free-cheapest",
@@ -1624,6 +1648,50 @@
    "en": [
     "2026-12-28",
     "8:00 AM"
+   ],
+   "from_reserve": "2026-12-22",
+   "es": [
+    "2026-12-30",
+    "7:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-bravado-banshee-where",
+   "item": "short",
+   "en": [
+    "2026-12-29",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-22",
+   "es": [
+    "2026-12-30",
+    "12:30 PM"
+   ]
+  },
+  {
+   "slug": "gta6-ps5-backup-usb",
+   "item": "short",
+   "en": [
+    "2026-12-29",
+    "6:00 PM"
+   ],
+   "from_reserve": "2026-12-22"
+  },
+  {
+   "slug": "gta6-red-hulk-where",
+   "item": "short",
+   "en": [
+    "2026-12-30",
+    "8:00 AM"
+   ],
+   "from_reserve": "2026-12-22"
+  },
+  {
+   "slug": "gta6-ps5-clips-to-phone",
+   "item": "short",
+   "en": [
+    "2026-12-30",
+    "6:00 PM"
    ],
    "from_reserve": "2026-12-22"
   }

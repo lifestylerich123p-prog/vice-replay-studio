@@ -1168,7 +1168,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-usb-make-room.json",
     "python -m studio.make_video episodes/gta6-ps5-usb-make-room.json --short",
     "python -m studio.reserve verify gta6-ps5-usb-make-room --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "6:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:51:05-05:00"
+   }
   },
   "gta6-ps5-usb-make-room:es": {
    "slug": "gta6-ps5-usb-make-room",
@@ -1386,7 +1394,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-backup-usb.json",
     "python -m studio.make_video episodes/gta6-ps5-backup-usb.json --short",
     "python -m studio.reserve verify gta6-ps5-backup-usb --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "6:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:57:02-05:00"
+   }
   },
   "gta6-ps5-clips-to-phone:en": {
    "slug": "gta6-ps5-clips-to-phone",
@@ -1437,7 +1453,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
     "python -m studio.make_video episodes/gta6-ps5-clips-to-phone.json --short",
     "python -m studio.reserve verify gta6-ps5-clips-to-phone --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "6:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:57:33-05:00"
+   }
   },
   "gta6-ps5-screenshot:en": {
    "slug": "gta6-ps5-screenshot",
@@ -2451,7 +2475,15 @@
     "python -m studio.pronounce_check episodes/gta6-black-bear-where.json",
     "python -m studio.make_video episodes/gta6-black-bear-where.json --short --es",
     "python -m studio.reserve verify gta6-black-bear-where --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:51:19-05:00"
+   }
   },
   "gta6-early-helicopter:es": {
    "slug": "gta6-early-helicopter",
@@ -2743,7 +2775,15 @@
     "python -m studio.pronounce_check episodes/gta6-ultimate-cars-where.json",
     "python -m studio.make_video episodes/gta6-ultimate-cars-where.json --short --es",
     "python -m studio.reserve verify gta6-ultimate-cars-where --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "7:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:51:35-05:00"
+   }
   },
   "gta6-3-lugares-secretos-es:es": {
    "slug": "gta6-3-lugares-secretos-es",
@@ -3064,7 +3104,15 @@
     "python -m studio.pronounce_check episodes/gta6-bravado-banshee-where.json",
     "python -m studio.make_video episodes/gta6-bravado-banshee-where.json --short",
     "python -m studio.reserve verify gta6-bravado-banshee-where --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "8:00 AM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:56:42-05:00"
+   }
   },
   "gta6-cant-deposit-money:en": {
    "slug": "gta6-cant-deposit-money",
@@ -3252,7 +3300,15 @@
     "python -m studio.pronounce_check episodes/gta6-red-hulk-where.json",
     "python -m studio.make_video episodes/gta6-red-hulk-where.json --short",
     "python -m studio.reserve verify gta6-red-hulk-where --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "8:00 AM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T13:57:17-05:00"
+   }
   },
   "gta6-scoop-containers:en": {
    "slug": "gta6-scoop-containers",
@@ -3371,6 +3427,325 @@
     "python -m studio.make_video episodes/gta6-contenedores-scoop-es.json --short --es",
     "python -m studio.reserve verify gta6-contenedores-scoop-es --lang es"
    ]
+  },
+  "gta6-scuba-gear-where:es": {
+   "slug": "gta6-scuba-gear-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "en-scuba-gear",
+   "registered": "2026-12-22T14:22:00-05:00",
+   "episode_sha256": "837f91a412a364064c8dfe54c4880b93cdeceea2a20f501650ad55f5d6483a9f",
+   "episode_content_sha256": "b30617306923baaf3c8b2ac5ede6d69856c9fe93c7557c55163d528c2421ff06",
+   "claims": {
+    "n": 2,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/639496",
+     "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 ops worker: PowerPyx + Game8 read directly (dive shop Key Lento, boat gear); unequip-on-land claim CUT (one readable source), segment replaced",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "e0fc17c2154fe2e20da4acfe7ac42245c5545860009a060c3b393afeac9acca6"
+    },
+    "frames_checked": "8 frames 1.5-23.1 s: hook ¿PERDISTE TU EQUIPO DE BUCEO?, Key Lento, barco de Kenton, equipo a bordo, end card; captions one line, no clipping"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+   },
+   "artifact": {
+    "path": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short-es.mp4",
+    "bytes": 8486000,
+    "sha256": "e0fc17c2154fe2e20da4acfe7ac42245c5545860009a060c3b393afeac9acca6",
+    "duration_s": 24.62,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-scuba-gear-where.json",
+    "python -m studio.make_video episodes/gta6-scuba-gear-where.json --short --es",
+    "python -m studio.reserve verify gta6-scuba-gear-where --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "7:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T14:22:21-05:00"
+   }
+  },
+  "gta6-moses-sultan-free:es": {
+   "slug": "gta6-moses-sultan-free",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "dec1-lead-5",
+   "registered": "2026-12-22T14:01:26-05:00",
+   "episode_sha256": "d35c794e97442c91610a8e54ab660552e9748e17556a5ed790fcf5755b57709e",
+   "episode_content_sha256": "53dd3695332565a6b6e50e1e56a1c23c0913ba57bccd14407030ac9191aecc6c",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-20"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/641840",
+     "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+     "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "fb9a2185711b0ed0ff7958db3165f185a104d04435272372edc5aeb1e58e58be"
+    },
+    "frames_checked": "main chat Dec 22: 8-frame contact sheet read (official map + backgrounds, Spanish map labels/credit, one-line captions)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/port-gellhorn-06.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
+   },
+   "artifact": {
+    "path": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short-es.mp4",
+    "bytes": 7103063,
+    "sha256": "fb9a2185711b0ed0ff7958db3165f185a104d04435272372edc5aeb1e58e58be",
+    "duration_s": 27.19,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-moses-sultan-free.json",
+    "python -m studio.make_video episodes/gta6-moses-sultan-free.json --short --es",
+    "python -m studio.reserve verify gta6-moses-sultan-free --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T14:02:00-05:00"
+   }
+  },
+  "gta6-thrax-location:es": {
+   "slug": "gta6-thrax-location",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "en-thrax-location",
+   "registered": "2026-12-22T14:22:00-05:00",
+   "episode_sha256": "19ccd7158d11dd40035d6f3d6f5a85d3b07eb1b85579ec0df7c54e2df420b753",
+   "episode_content_sha256": "834ef04e67c31b4c3110662c8b003a96611f315c6591af28b1c2103b92318720",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-02"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/639481",
+     "https://game8.co/games/GTA-6/archives/641949",
+     "https://game8.co/games/GTA-6/archives/641955",
+     "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "https://www.gtabase.com/vehicles/gta-6/thrax",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-05",
+    "factcheck_note": "Dec 5 2:04 AM: sourcecheck all quotes re-read directly (readable hosts), studio.sources no blockers, patchwatch Nov 30 patch reviewed: not relevant to this claim set; re-rendered, vice publish no blockers",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b"
+    },
+    "frames_checked": "8 frames 1.7-26.2 s: EL THRAX 2 FORMAS REALES, Randy, Node, GRAFITIS DE NO FLUSHER, Starfish Island, end card; no chapter stated"
+   },
+   "assets": {
+    "official_photos_referenced": [],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+   },
+   "artifact": {
+    "path": "output/gta6-thrax-location/gta6-thrax-location-short-es.mp4",
+    "bytes": 9699893,
+    "sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b",
+    "duration_s": 27.91,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-thrax-location.json",
+    "python -m studio.make_video episodes/gta6-thrax-location.json --short --es",
+    "python -m studio.reserve verify gta6-thrax-location --lang es"
+   ]
+  },
+  "gta6-bravado-banshee-where:es": {
+   "slug": "gta6-bravado-banshee-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "backlog:bravado banshee",
+   "registered": "2026-12-22T14:22:00-05:00",
+   "episode_sha256": "2da53fb2939f58071bfccf3eb9dc04487c5206e5aa2c84c711173fc21758ef3a",
+   "episode_content_sha256": "9430a8324182af19fe4e1e24daa0013b0ac842a1c73da627b302cae7f969cfc5",
+   "claims": {
+    "n": 10,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638246",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
+     "https://www.gtabase.com/gta-6/articles/how-to-get-key-cloner-in-gta-6-to-steal-keyless-cars",
+     "https://www.gtabase.com/gta-6/vehicles/banshee",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/",
+     "https://www.powerpyx.com/?p=380576",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-22",
+    "factcheck_note": "reserve placement 2026-12-22: source quotes re-found, source policy passes",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "753c11bbaccc0d98be60dcdffb8acebe9b176ea0a538f2e543dd24a8b50af9f6"
+    },
+    "frames_checked": "8 frames 1.4-21.0 s: map payoff still Sunrise Premium Autos pin, franja blanca, clona la llave, Capital Offense, end card"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+   },
+   "artifact": {
+    "path": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short-es.mp4",
+    "bytes": 13987159,
+    "sha256": "753c11bbaccc0d98be60dcdffb8acebe9b176ea0a538f2e543dd24a8b50af9f6",
+    "duration_s": 22.41,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-bravado-banshee-where.json",
+    "python -m studio.make_video episodes/gta6-bravado-banshee-where.json --short --es",
+    "python -m studio.reserve verify gta6-bravado-banshee-where --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "12:30 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T14:22:36-05:00"
+   }
+  },
+  "gta6-tree-effigies-where:es": {
+   "slug": "gta6-tree-effigies-where",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "map-candidates:dec6-en-1",
+   "registered": "2026-12-22T14:22:01-05:00",
+   "episode_sha256": "eb8b70ea79d79f4524c594ed98dbcef9c7a1fdbc8ab4e113fdee4350d2e42c7d",
+   "episode_content_sha256": "4a080eade2d1887b9e14e724cd7181cd2fcdec3b09e99f84403fffb228dd1ed5",
+   "claims": {
+    "n": 12,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637143",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+     "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "reserve placement 2026-12-22: source quotes re-found, source policy passes",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "b89d5c2e2267f13941bfed0f986b389879b2741caac4f0e8dcce05f9dc623a11"
+    },
+    "frames_checked": "8 frames 1.5-22.3 s: map payoff still with search circle, Pelican Valley, desbloquéala, al norte de Kirk, toma un bote list, end card"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-squalo-02.jpg",
+     "media/official/grassrivers-02.jpg",
+     "media/official/grassrivers-05.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+   },
+   "artifact": {
+    "path": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short-es.mp4",
+    "bytes": 13225553,
+    "sha256": "b89d5c2e2267f13941bfed0f986b389879b2741caac4f0e8dcce05f9dc623a11",
+    "duration_s": 23.77,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-tree-effigies-where.json",
+    "python -m studio.make_video episodes/gta6-tree-effigies-where.json --short --es",
+    "python -m studio.reserve verify gta6-tree-effigies-where --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "7:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-22T14:22:53-05:00"
+   }
   }
  }
 }

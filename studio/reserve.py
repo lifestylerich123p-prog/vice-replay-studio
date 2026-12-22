@@ -33,7 +33,7 @@ import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import approvals, sources
+from . import approvals, sources, sourcecheck
 
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "content" / "learn" / "reserves.json"
@@ -182,6 +182,11 @@ def verify(slug, lang="es", store=None):
         probs.append("episode changed since registration: re-evaluate, re-render, re-register")
     ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
     probs += [f"claims: {b[:120]}" for b in sources.evaluate(ep)["blockers"]]
+    blocked = unreadable_quotes(ep)
+    if blocked:
+        probs.append(f"{UNREADABLE}: {len(blocked)} quote(s) on a page that refused the last automated read "
+                     f"({blocked[0]}); place() re-finds every quote, so move them to that claim's limitations when "
+                     "2 readable sources remain")
     art = artifact_path(slug, lang)
     if not art.exists():
         probs.append("artifact missing: run restore")
@@ -194,6 +199,28 @@ def verify(slug, lang="es", store=None):
         if appr.get("video_sha256") != sha:
             probs.append(f"{NOT_EVALUATED}: {_evaluate_cmd(slug, lang)}")
     return probs
+
+
+UNREADABLE = "not placeable as it stands"
+
+
+def unreadable_quotes(ep, cache_status=None):
+    """Dec 22 (lesson L-reserve-unreadable-quote-dec22): quotes whose page refused the last automated read (the site's own
+    bot check, or a login). place() re-finds EVERY quote, so a reserve quoting one counted as eligible and was then
+    refused at booking (gta6-scuba-gear-where:es, two VGC quotes). Reads only the local copy's status (no network); a
+    page never fetched here is left to place()'s live re-read. ["claim N: host (status)", ...]."""
+    if cache_status is None:
+        def cache_status(url):
+            try:
+                return json.loads(sourcecheck._cache_path(url).with_suffix(".json").read_text()).get("status")
+            except (OSError, ValueError):
+                return None
+    out = []
+    for ci, c in enumerate(ep.get("claims") or []):
+        for e in c.get("evidence") or []:
+            if e.get("quote") and e.get("url") and cache_status(e["url"]) in ("bot-protected", "login-required"):
+                out.append(f"claim {ci + 1}: {sourcecheck.host(e['url'])} ({cache_status(e['url'])})")
+    return out
 
 
 def restore(slug, lang="es"):
@@ -302,7 +329,8 @@ def place(slug, lang="es", replace=None, slot=None):
         _journal(op, "restored", identical=same)
         probs = verify(slug, lang, store)
     probs = [p for p in probs if "artifact hash differs" not in p  # a re-render is re-evaluated below, not blocked
-             and not p.startswith(NOT_EVALUATED)]
+             and not p.startswith(NOT_EVALUATED)
+             and not p.startswith(UNREADABLE)]  # the live quote re-read below decides (the page may read again now)
     if probs:
         _journal(op, "abort", why=probs)
         raise SystemExit(f"{op}: not placeable: {probs}")

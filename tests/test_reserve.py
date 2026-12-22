@@ -338,3 +338,28 @@ class PlaceWritesTheFreshQueue(unittest.TestCase):
         self.assertIsInstance(out, SystemExit)
         self.assertIn("queue changed during placement", str(out))
         self.assertEqual(queue, taken)
+
+
+class UnreadableQuote(unittest.TestCase):
+    """Dec 22 (lesson L-reserve-unreadable-quote-dec22): place() re-finds every quote, so a reserve quoting a page that
+    refuses automated reads must not count as eligible; place() itself lets its live re-read decide."""
+    EP = {"claims": [
+        {"claim": "a", "evidence": [{"url": "https://game8.co/a", "quote": "x"}, {"url": "https://www.powerpyx.com/a", "quote": "y"}]},
+        {"claim": "b", "evidence": [{"url": "https://www.videogameschronicle.com/g", "quote": "z"},
+                                    {"url": "https://kotaku.com/p", "quote": "w"},
+                                    {"url": "https://www.pcgamer.com/p", "quote": None}]}]}
+    STATUS = {"https://www.videogameschronicle.com/g": "bot-protected", "https://kotaku.com/p": "login-required",
+              "https://www.pcgamer.com/p": "bot-protected", "https://game8.co/a": "readable"}
+
+    def test_quotes_on_refused_pages_are_listed_by_claim(self):
+        out = reserve.unreadable_quotes(self.EP, cache_status=self.STATUS.get)
+        self.assertEqual(out, ["claim 2: www.videogameschronicle.com (bot-protected)", "claim 2: kotaku.com (login-required)"])
+
+    def test_readable_or_never_fetched_pages_pass(self):
+        self.assertEqual(reserve.unreadable_quotes(self.EP, cache_status=lambda url: None), [])
+        self.assertEqual(reserve.unreadable_quotes({"claims": [self.EP["claims"][0]]}, cache_status=self.STATUS.get), [])
+
+    def test_place_lets_the_live_reread_decide(self):
+        import inspect
+        src = inspect.getsource(reserve.place)
+        self.assertIn("not p.startswith(UNREADABLE)", src)

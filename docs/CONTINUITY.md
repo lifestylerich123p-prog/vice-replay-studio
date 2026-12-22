@@ -417,3 +417,20 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   - Reserves EN 13 / ES 8 eligible. vintage-stanier ES stays held (unhedged claim). Calendar: Dec 28 6 PM EN, both Dec 28
     ES slots and Dec 29-31 are open (fill from reserves, max 2 a day per language).
   - Private denylist is EMPTY in this container (guard/release warn UNCHECKED); manual scans done before each push.
+- **Dec 22 afternoon (main chat)**: Dec 28-30 booked (all 4 slots a day), every booked file viewed (contact sheet) and
+  QA'd with 0 blockers; the gate waits only for the 2:04 AM fact re-check (tests 1327 pass on the current code).
+  - EN: Dec 28 6 PM ps5-usb-make-room; Dec 29 8 AM bravado-banshee #33, 6 PM ps5-backup-usb; Dec 30 8 AM red-hulk #34
+    (its description + tags also answer the recurring 'where is kyle' search), 6 PM ps5-clips-to-phone. The PS5-storage
+    trio follows the SSD-install winner (10.1x baseline). All re-rendered with one-line captions.
+  - ES: Dec 28 12:30 PM oso negro #52, 7 PM carros Ultimate #53; Dec 29 12:30 PM Moses/Sultan #54, 7 PM equipo de buceo;
+    Dec 30 12:30 PM Bravado Banshee #55, 7 PM efigies de árbol #56. Banshee, efigies and Moses were turned into Spanish
+    from recurring Spanish searches (topic backlog: 'dónde está moisés', 'bravado banshee', 'dónde están las efigies').
+  - Dec 31 (EN x2, ES x2) left open on purpose: filling it from reserves now would take EN to 7 and ES to 6.
+  - Reserves after bookings: EN 8 / ES 7 eligible (new ES reserve: Thrax/Bugatti). vintage-stanier ES still held.
+  - Fault found and fixed (lesson L-reserve-unreadable-quote-dec22): `reserve place` re-finds EVERY quote, but
+    `reserve list` counted a reserve as eligible even when a quoted page refuses automated reads (VGC 403; some Kotaku
+    articles). Scuba ES was refused at placement (4/6 quotes). verify() now flags such quotes ('not placeable as it
+    stands', local copy only, no network) so the list stops counting them; place() still lets its live re-read decide.
+    Scuba ES: the VGC quotes moved to the claim's limitations (Game8 + PowerPyx remain), Spanish line narrowed.
+  - Thrax ledger corrected: the chapter is out of every claim (GTABase says Chapter 3, PowerPyx's updated guide
+    Chapter 4; corrections-log thrax-chapter); Spanish 'GRAFITIS DE NO FLUSHER' (was ambiguous 'GRAFITIS NO FLUSHER').

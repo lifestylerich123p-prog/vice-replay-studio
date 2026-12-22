@@ -55,6 +55,21 @@
     ],
     "sub": "GTA 6 · after Chapter 1",
     "seed": 521
+   },
+   "headline_es": "¿PERDISTE EL EQUIPO?",
+   "text_es": "Tu equipo de buceo en GTA 6 no desaparece después del Capítulo 1.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PERDISTE TU",
+     "EQUIPO DE BUCEO?"
+    ],
+    "pink": [
+     "EQUIPO DE BUCEO?"
+    ],
+    "seed": 521,
+    "locale": "es",
+    "sub": "GTA 6 · después del Capítulo 1"
    }
   },
   {
@@ -72,6 +87,21 @@
     ],
     "sub": "Island Dreams",
     "seed": 522
+   },
+   "headline_es": "KEY LENTO",
+   "text_es": "Vuelve a la tienda de buceo de Kenton, Island Dreams, en Key Lento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TIENDA DE KENTON",
+     "EN KEY LENTO"
+    ],
+    "pink": [
+     "KEY LENTO"
+    ],
+    "seed": 522,
+    "locale": "es",
+    "sub": "Island Dreams"
    }
   },
   {
@@ -89,6 +119,21 @@
     ],
     "sub": "the gear is on board",
     "seed": 523
+   },
+   "headline_es": "EL BARCO DE KENTON",
+   "text_es": "Después de la misión Island Dreams, vuelve a su tienda: el equipo de buceo está en el barco de Kenton.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "VUELVE AL",
+     "BARCO DE KENTON"
+    ],
+    "pink": [
+     "BARCO DE KENTON"
+    ],
+    "seed": 523,
+    "locale": "es",
+    "sub": "el equipo está a bordo"
    }
   },
   {
@@ -106,6 +151,21 @@
     ],
     "sub": "interact to put it on",
     "seed": 524
+   },
+   "headline_es": "EQUIPO A BORDO",
+   "text_es": "Interactúa con el equipo de buceo amarillo en la parte de atrás del barco para ponértelo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL EQUIPO ESTÁ",
+     "EN EL BARCO"
+    ],
+    "pink": [
+     "EN EL BARCO"
+    ],
+    "seed": 524,
+    "locale": "es",
+    "sub": "interactúa para ponértelo"
    }
   },
   {
@@ -123,6 +183,20 @@
     ],
     "sub": "",
     "seed": 525
+   },
+   "headline_es": "¿LO ENCONTRASTE?",
+   "text_es": "¿Lo encontraste? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO ENCONTRASTE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 525,
+    "locale": "es"
    }
   }
  ],
@@ -148,11 +222,12 @@
      "quote": "Starting Location: Mariana County > Key Lento Chapter: 1 Quest Giver: Kenton Rees",
      "publisher": "PowerPyx (independent)",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-22",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "ea6a3900c27ead7a"
+      "at": "2026-12-22",
+      "sha": "a0e8c1a04e7ba884",
+      "fetched": "2026-12-22T19:02:01Z"
      }
     },
     {
@@ -164,17 +239,23 @@
      "quote": "You can also visit Kenton's dive shop in the eastern part of Key Lento to get scuba gear from his boat",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-22",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "aa044d886f30972d"
+      "at": "2026-12-22",
+      "sha": "0ef330030acba92a",
+      "fetched": "2026-12-22T19:02:01Z"
      }
     }
+   ],
+   "keywords_es": [
+    "Kenton",
+    "Key Lento",
+    "tienda de buceo"
    ]
   },
   {
-   "claim": "After Island Dreams (Chapter 1) you can return any time and use Kenton's boat, which has the scuba gear",
+   "claim": "After Island Dreams (Chapter 1) Kenton's dive shop is unlocked and the scuba gear is on his boat",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -194,38 +275,13 @@
      "quote": "Kenton's dive shop and Treasure Hunting are unlocked after completing the mission Island Dreams early in Chapter 1",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-22",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "aa044d886f30972d"
+      "at": "2026-12-22",
+      "sha": "0ef330030acba92a",
+      "fetched": "2026-12-22T19:02:01Z"
      }
-    },
-    {
-     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
-     "type": "guide",
-     "published": "2026-11-18",
-     "checked": "search-summary",
-     "supports": "After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like",
-     "quote": "After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like",
-     "publisher": "VGC (independent)",
-     "copies": null,
-     "accessed": "2026-12-03",
-     "support": "explicit",
-     "quote_verified": false
-    },
-    {
-     "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/",
-     "type": "guide",
-     "published": "2026-11-18",
-     "checked": "search-summary",
-     "supports": "Kenton tells Jason that he can use his boat, and scuba gear",
-     "quote": "Kenton tells Jason that he can use his boat, and scuba gear",
-     "publisher": "VGC (independent)",
-     "copies": null,
-     "accessed": "2026-12-03",
-     "support": "explicit",
-     "quote_verified": false
     },
     {
      "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
@@ -236,14 +292,41 @@
      "quote": "interact with the yellow scuba gear on the back of the boat",
      "publisher": "PowerPyx (independent)",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-22",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "ea6a3900c27ead7a"
+      "at": "2026-12-22",
+      "sha": "a0e8c1a04e7ba884",
+      "fetched": "2026-12-22T19:02:01Z"
      }
     }
-   ]
+   ],
+   "keywords_es": [
+    "barco",
+    "Island Dreams"
+   ],
+   "limitations": "'Any time' rests on VGC only (search-summary quotes: 'After Island Dreams, Kenton will tell you that you can return to his shop and use his boat whenever you like'; 'Kenton tells Jason that he can use his boat, and scuba gear'); VGC is bot-protected, so those quotes can't be machine-checked and were moved out of the evidence Dec 22. New assets say only what Game8 + PowerPyx show directly."
   }
- ]
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde conseguir el equipo de buceo en GTA 6 🤿 #GTA6",
+  "title_options": [
+   "Equipo de buceo en GTA 6: dónde está",
+   "Cómo bucear en GTA 6 después del Capítulo 1"
+  ],
+  "description": "Dónde conseguir el equipo de buceo en GTA 6 después del Capítulo 1: según las guías, vuelve a la tienda de buceo Island Dreams de Kenton, en Key Lento. Después de la misión Island Dreams su tienda queda desbloqueada y el equipo está en su barco: interactúa con el equipo de buceo amarillo en la parte de atrás del barco para ponértelo. Sin spoilers de la historia.\n\nFuentes: Game8, PowerPyx (leídas el 22 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "equipo de buceo GTA 6",
+   "bucear GTA 6",
+   "GTA 6 Key Lento",
+   "GTA 6 Kenton",
+   "GTA VI"
+  ]
+ },
+ "short_pinned_comment_es": "¿Ya tienes tu equipo de buceo? Comenta ✅ — o 😭 👇",
+ "hook_type_es": "immediate-answer"
 }

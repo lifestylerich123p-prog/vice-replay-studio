@@ -24,7 +24,7 @@
  "short_description": "Bought GTA 6's Ultimate Edition? When the bonus rides unlock: the '67 Dominator Buggy from Chapter 2 (guides disagree on the exact garage, so we don't pin it); the Squalo speedboat on a Washington Beach canal from Chapter 4 (Map index → Personal); the '95 Grotti Cheetah in a garage on Tequesta Retreat, Chapter 5. No story spoilers.\n\n📍 Map Spot #12 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources (read directly Dec 1): PowerPyx, GamesRadar, GTABase.",
  "short_es": {
   "title": "Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6",
-  "description": "Cuándo se desbloquean los carros de la Ultimate Edition de GTA 6: el Dominator Buggy desde el capítulo 2 (en el Paradise Garage de Watson Bay), la lancha Squalo en un canal de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: PowerPyx, GamesRadar, GTABase.",
+  "description": "Cuándo se desbloquean los carros de la Ultimate Edition de GTA 6: el Dominator Buggy desde el capítulo 2 (en el Paradise Garage de Watson Bay), la lancha Squalo en un canal de Washington Beach (capítulo 4) y el Grotti Cheetah del 95 en Tequesta Retreat (capítulo 5). Fuentes: PowerPyx, GamesRadar, GTABase.\n\n📍 Lugar #53 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 Ultimate Edition",
    "GTA 6 Grotti Cheetah",
@@ -227,10 +227,11 @@
      "supports": "claim location, Chapter 2",
      "copies": null,
      "quote": "Collecting the buggy also gives you the Paradise Garage in Watson Bay, an Ultimate Edition garage with a weapon locker",
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "dc1c27afa27a941f"
+      "at": "2026-12-21",
+      "sha": "dc431dd9b0e7c964",
+      "fetched": "2026-12-21T13:59:16Z"
      },
      "support": "context",
      "support_why": "Garage with buggy; Chapter 2 unlock absent.",
@@ -244,10 +245,11 @@
      "supports": "buggy location",
      "copies": null,
      "quote": "GTA 6 Dominator Buggy and Garage (Image credit: Rockstar) Available from: Chapter 2 Location: Thrillbilly Mud Club / Exploration Task",
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "92a1df5a03f44013"
+      "at": "2026-12-21",
+      "sha": "8647fab6d0805583",
+      "fetched": "2026-12-21T13:59:10Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -262,10 +264,11 @@
      "quote": "’67 Vapid Dominator Buggy Found in Mariana County > Grassrivers, inside a garage. Gets marked on map with purple icon shortly after Chapter 2 – Main Mission: Thrillbillies",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "96ad113a836efa10"
+      "at": "2026-12-21",
+      "sha": "0e09260b7bdd4cd6",
+      "fetched": "2026-12-21T13:59:12Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -301,10 +304,11 @@
      "supports": "Squalo near Washington Beach",
      "copies": null,
      "quote": "The boat is docked in a canal, south of the Washington Beach area of the map – just to the left of the Y Hotel.",
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "92a1df5a03f44013"
+      "at": "2026-12-21",
+      "sha": "8647fab6d0805583",
+      "fetched": "2026-12-21T13:59:10Z"
      },
      "support": "partial",
      "support_why": "Boat in canal south of Washington Beach; Chapter 4 absent.",
@@ -335,10 +339,11 @@
      "quote": "The Shitzu Squalo is an exclusive speedboat that becomes available during Chapter 4 and can be found at a dock along the Washington Beach Canal in Vice City.",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "dc1c27afa27a941f"
+      "at": "2026-12-21",
+      "sha": "dc431dd9b0e7c964",
+      "fetched": "2026-12-21T13:59:16Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -353,10 +358,11 @@
      "quote": "Shitzu Squalo Available from a Washington Beach canal dock in Chapter 4 .",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "5b8f42cb5b14cdb2"
+      "at": "2026-12-21",
+      "sha": "2e8299f9c9f26c04",
+      "fetched": "2026-12-21T13:59:17Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -392,11 +398,12 @@
      "quote": "The '95 Grotti Cheetah is parked up in the garage beneath the Pegassi Residences building",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "92a1df5a03f44013"
+      "at": "2026-12-21",
+      "sha": "8647fab6d0805583",
+      "fetched": "2026-12-21T13:59:10Z"
      }
     },
     {
@@ -408,11 +415,12 @@
      "quote": "’95 Grotti Cheetah Found in Vice City > Tequesta Retreat > in the underground parking of Pegassi Residences",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "96ad113a836efa10"
+      "at": "2026-12-21",
+      "sha": "0e09260b7bdd4cd6",
+      "fetched": "2026-12-21T13:59:12Z"
      }
     }
    ]
@@ -437,11 +445,12 @@
      "quote": "’95 Grotti Cheetah Chapter 5",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "92a1df5a03f44013"
+      "at": "2026-12-21",
+      "sha": "8647fab6d0805583",
+      "fetched": "2026-12-21T13:59:10Z"
      }
     },
     {
@@ -453,11 +462,12 @@
      "quote": "Gets marked on map with purple icon after Chapter 5",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "96ad113a836efa10"
+      "at": "2026-12-21",
+      "sha": "0e09260b7bdd4cd6",
+      "fetched": "2026-12-21T13:59:12Z"
      }
     }
    ]
@@ -476,10 +486,11 @@
      "quote": "you have the choice between two editions : Standard for $79.99, or the Ultimate Edition for $99.99.",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "aa8da6beaac5e902"
+      "at": "2026-12-21",
+      "sha": "cba750fd6ac413bd",
+      "fetched": "2026-12-21T13:59:17Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -494,10 +505,11 @@
      "quote": "The Ultimate Edition costs $99.99 compared to the $79.99 of the Standard Edition.",
      "publisher": "Shacknews",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "17bf9ec4458f15b0"
+      "at": "2026-12-21",
+      "sha": "32a1fca256ef3645",
+      "fetched": "2026-12-21T13:59:17Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -511,5 +523,7 @@
     "conflicts": null
    }
   }
- ]
+ ],
+ "spot_es": 53,
+ "cta_es": "LUGAR #54 PRONTO: SÍGUENOS"
 }

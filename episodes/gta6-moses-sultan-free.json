@@ -61,7 +61,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8ad7f43bb77413ae"
+      "sha": "8ad7f43bb77413ae",
+      "fetched": "2026-12-20T13:50:49Z"
      }
     },
     {
@@ -77,9 +78,14 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "6fecf7dfda5b1057"
+      "sha": "6fecf7dfda5b1057",
+      "fetched": "2026-12-20T13:50:49Z"
      }
     }
+   ],
+   "keywords_es": [
+    "Sultan",
+    "entrega los seis"
    ]
   },
   {
@@ -106,7 +112,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8ad7f43bb77413ae"
+      "sha": "8ad7f43bb77413ae",
+      "fetched": "2026-12-20T13:50:49Z"
      }
     },
     {
@@ -122,9 +129,14 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     }
+   ],
+   "keywords_es": [
+    "garaje",
+    "Port Gellhorn"
    ]
   },
   {
@@ -151,7 +163,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -167,9 +180,14 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8e3833493283b0c1"
+      "sha": "8e3833493283b0c1",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     }
+   ],
+   "keywords_es": [
+    "Daily Driver",
+    "mensaje"
    ]
   },
   {
@@ -195,7 +213,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -211,9 +230,13 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8e3833493283b0c1"
+      "sha": "8e3833493283b0c1",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     }
+   ],
+   "keywords_es": [
+    "seis"
    ]
   },
   {
@@ -241,7 +264,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -257,7 +281,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8e3833493283b0c1"
+      "sha": "8e3833493283b0c1",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -273,9 +298,15 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     }
+   ],
+   "keywords_es": [
+    "Yosemite",
+    "Bastion",
+    "1,850"
    ]
   },
   {
@@ -303,7 +334,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -319,7 +351,8 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "8e3833493283b0c1"
+      "sha": "8e3833493283b0c1",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     },
     {
@@ -335,9 +368,15 @@
      "accessed": "2026-12-20",
      "quote_verified": {
       "at": "2026-12-20",
-      "sha": "ac661649072ae948"
+      "sha": "ac661649072ae948",
+      "fetched": "2026-12-20T13:50:50Z"
      }
     }
+   ],
+   "keywords_es": [
+    "Nightblade",
+    "Ambrosia",
+    "6,310"
    ]
   }
  ],
@@ -352,7 +391,17 @@
     "n": 1,
     "src": "Game8 · GTABase"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "SULTAN GRATIS",
+   "text_es": "Moses te regala un Sultan en GTA 6. Está en el garaje al sur de su tienda, en Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Sultan de Moses · garaje de su tienda",
+    "n": 1,
+    "src": "Game8 · GTABase",
+    "locale": "es"
+   }
   },
   {
    "headline": "STEP 1",
@@ -370,7 +419,23 @@
     "sub": "Chapter 2 · then Moses texts you",
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "PASO 1",
+   "text_es": "Primero, termina la misión del Capítulo 2, Daily Driver. Luego Moses te manda por mensaje carros para robar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PASO 1",
+     "DAILY DRIVER"
+    ],
+    "pink": [
+     "DAILY DRIVER"
+    ],
+    "seed": 781,
+    "locale": "es",
+    "sub": "Capítulo 2 · luego Moses te escribe",
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   }
   },
   {
    "headline": "6 CARS",
@@ -391,7 +456,26 @@
      "YOSEMITE 1500 · $1,850"
     ]
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "6 CARROS",
+   "text_es": "Son seis carros en total. El primero es un Yosemite 1500 en Bastion Street. El último, un Western Nightblade en Ambrosia.",
+   "chart_es": {
+    "type": "list",
+    "items": [
+     [
+      "Carro 1",
+      "YOSEMITE 1500 · $1,850"
+     ],
+     [
+      "Carro 6",
+      "NIGHTBLADE · $6,310"
+     ]
+    ],
+    "good": [
+     "YOSEMITE 1500 · $1,850"
+    ],
+    "locale": "es"
+   }
   },
   {
    "headline": "DELIVER ALL 6",
@@ -408,7 +492,22 @@
     "seed": 782,
     "sub": "Moses' gift · Port Gellhorn"
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "ENTREGA LOS 6",
+   "text_es": "Entrega los seis, y el Sultan es tuyo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTREGA LOS 6",
+     "SULTAN GRATIS"
+    ],
+    "pink": [
+     "SULTAN GRATIS"
+    ],
+    "seed": 782,
+    "locale": "es",
+    "sub": "regalo de Moses · Port Gellhorn"
+   }
   },
   {
    "headline": "GOT IT?",
@@ -424,7 +523,21 @@
     ],
     "seed": 783
    },
-   "keep_media": true
+   "keep_media": true,
+   "headline_es": "¿YA LO TIENES?",
+   "text_es": "¿Ya lo tienes? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LO TIENES?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 783,
+    "locale": "es"
+   }
   }
  ],
  "sources": [
@@ -434,5 +547,29 @@
   "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"
  ],
  "spot": 29,
- "cta": "SPOT #30 NEXT: FOLLOW"
+ "cta": "SPOT #30 NEXT: FOLLOW",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está Moses en GTA 6 (Sultan gratis) 🚗 #GTA6",
+  "title_options": [
+   "Sultan gratis de Moses en GTA 6",
+   "Cómo conseguir el Sultan de Moses en GTA 6"
+  ],
+  "description": "Dónde está Moses (Moisés) en GTA 6 y cómo conseguir su Sultan gratis: después de la misión del Capítulo 2 Daily Driver, Moses te manda seis carros para robar. El primero es un Yosemite 1500 en Bastion Street ($1,850); el último, un Western Nightblade en Ambrosia ($6,310). Entrega los seis y su regalo, un Sultan, te espera en el garaje al sur de su tienda en Port Gellhorn, según las guías. Sin spoilers de la historia.\n\n📍 Lugar #54 de nuestra serie del mapa de GTA 6.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, PowerPyx, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Moses GTA 6",
+   "Moisés GTA 6",
+   "Sultan gratis GTA 6",
+   "GTA 6 Port Gellhorn",
+   "carro gratis GTA 6",
+   "GTA VI"
+  ]
+ },
+ "short_pinned_comment_es": "¿Ya tienes el Sultan? Comenta ✅ — o 😭 👇",
+ "hook_type_es": "immediate-answer",
+ "spot_es": 54,
+ "cta_es": "LUGAR #55 PRONTO: SÍGUENOS"
 }
