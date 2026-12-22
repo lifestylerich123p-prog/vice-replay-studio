@@ -1049,6 +1049,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-22"
+  },
+  "pin:jFMmXKz9piE": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on jFMmXKz9piE",
+   "link": "https://studio.youtube.com/video/jFMmXKz9piE/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got your scuba gear back? Reply ✅ — or 😭'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-22"
   }
  }
 }
