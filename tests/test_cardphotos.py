@@ -51,3 +51,47 @@ def test_hook_pictures_are_bright():
     for text in ["4 GTA 6 secrets players just found", "GTA 6 has a real UFO", "The swamp in GTA 6"]:
         name = cardphotos.pick(text, 0).rsplit("/", 1)[-1][:-4]
         assert cardphotos.brightness(name) >= cardphotos.HOOK_MIN, (text, name)
+
+
+def test_gun_shots_never_reach_a_video():
+    """Dec 21: grassrivers-03 (long gun aimed at an alligator) and car-squalo-03 (gun out of a helicopter) left the
+    video pool; no automatic pick or exact-name match may bring them back behind a card."""
+    assert not cardphotos.SAFE & cardphotos.NOT_IN_VIDEO
+    for text in ["swamp grassrivers alligator", "Squalo boat chase", "everglades airboat"]:
+        assert not set(cardphotos.exact(text, video=True)) & cardphotos.NOT_IN_VIDEO, text
+        cardphotos.reset()
+        for i in range(8):
+            assert cardphotos.pick(text, i).rsplit("/", 1)[-1][:-4] not in cardphotos.NOT_IN_VIDEO, (text, i)
+
+
+def test_excluding_a_picture_moves_no_other_card(monkeypatch):
+    """Excluded pictures keep their place in the rotation and pass their turn on: every card whose picture wasn't
+    excluded renders exactly as before, so already-checked reserves don't change background."""
+    texts = ["swamp grassrivers alligator", "Squalo boat chase", "GTA 6 news", "secret island boat", "Vice City nightlife",
+             "hidden places on the map", "fastest car", "everglades airboat", "Port Gellhorn motel", "city skyline"]
+    before = {}
+    monkeypatch.setattr(cardphotos, "NOT_IN_VIDEO", set())
+    monkeypatch.setattr(cardphotos, "SAFE", cardphotos.SAFE | {"grassrivers-03", "car-squalo-03", "grassrivers-04",
+                                                               "vice-city-17", "vice-city-03", "port-gellhorn-01"})
+    for t in texts:
+        for i in range(4):
+            cardphotos.reset()
+            before[(t, i)] = cardphotos.pick(t, i)
+    monkeypatch.undo()
+    moved = 0
+    for (t, i), old in before.items():
+        cardphotos.reset()
+        new = cardphotos.pick(t, i)
+        assert new.rsplit("/", 1)[-1][:-4] not in cardphotos.NOT_IN_VIDEO
+        if old.rsplit("/", 1)[-1][:-4] not in cardphotos.NOT_IN_VIDEO:
+            assert new == old, (t, i, old, new)
+        else:
+            moved += 1
+    assert moved  # the sample does hit excluded pictures, so the skip path is exercised
+
+
+def test_qa_blocks_an_excluded_picture_named_on_a_card():
+    from studio import cardphotos as c
+    assert "vice-city-03" not in c.SAFE and "grassrivers-04" not in c.SAFE
+    src = open("studio/vice/viewcheck.py").read()
+    assert "pool = cardphotos.SAFE" in src

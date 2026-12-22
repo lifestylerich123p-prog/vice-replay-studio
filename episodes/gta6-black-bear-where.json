@@ -22,7 +22,7 @@
  "short_description": "Where to find the black bear, one of GTA 6's unique (\"Snapmatic\") animals: just south of Hamlet (PC Gamer, VGC). Bret Vogel texts you about it as part of his hunting questline. No story spoilers.\n\n📍 Map Spot #16 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: PC Gamer, VGC, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde está el oso negro en GTA 6 #GTA6",
-  "description": "El oso negro único de GTA 6 vive justo al sur de Hamlet. Bret Vogel te escribe sobre él en su línea de caza. Fuentes: PC Gamer, VGC.",
+  "description": "El oso negro único de GTA 6 vive justo al sur de Hamlet. Bret Vogel te escribe sobre él en su línea de caza. Fuentes: PC Gamer, Game8, GTABase, PowerPyx.",
   "tags": [
    "GTA 6 oso negro",
    "GTA 6 animales legendarios",
@@ -58,7 +58,7 @@
   "VGC - All unique Snapmatic animal locations for Bret: https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
   "GTABase - Unique Black Bear: https://www.gtabase.com/gta-6/animals/unique-black-bear"
  ],
- "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source).",
+ "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source). | Dec 21 evening ES reserve fix: Spanish card credits + ES description name the counted sources (PC Gamer, Game8, GTABase, PowerPyx; VGC is an uncounted lead); ES short[2] background grassrivers-03 (long gun) -> mount-kalaga-04 (canyon/wildlife, viewed full size); ES line 'cuando cazas para él' (heard as 'casas') -> 'en sus misiones de cacería' (PC Gamer: 'Bret Vogel's hunting missions'). English fields unchanged (public).",
  "short": [
   {
    "headline": "BLACK BEAR",
@@ -111,7 +111,7 @@
     "dy": 0.008,
     "label": "Oso negro",
     "n": 1,
-    "src": "PC Gamer · VGC",
+    "src": "PC Gamer · Game8 · GTABase",
     "locale": "es"
    }
   },
@@ -119,7 +119,7 @@
    "headline": "BRET'S TEXT",
    "headline_es": "EL MENSAJE DE BRET",
    "text": "Bret texts you about it when you hunt for him.",
-   "text_es": "Bret te escribe sobre él cuando cazas para él.",
+   "text_es": "Bret te escribe sobre él en sus misiones de cacería.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -137,9 +137,9 @@
     "pink": [
      "Bret"
     ],
-    "src": "PC Gamer · VGC",
+    "src": "PC Gamer · PowerPyx · Game8",
     "seed": 262,
-    "bg": "photo:media/official/grassrivers-03.jpg"
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
    }
   },
   {
@@ -240,19 +240,15 @@
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
      "type": "guide",
      "published": "2026-11-27",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "lurking to the South of Hamlet",
-     "quote": "lurking to the South of Hamlet",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-09",
-     "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "475a93d4e5562c5a"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.gtabase.com/gta-6/animals/unique-black-bear",
@@ -271,9 +267,45 @@
       "at": "2026-12-09",
       "sha": "c62cd2245f5bc498"
      }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "The Snapmatic Black Bear can be found roaming the wooded area near the southern outskirts of Hamlet",
+     "quote": "The Snapmatic Black Bear can be found roaming the wooded area near the southern outskirts of Hamlet",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the bear's location: the southern outskirts of Hamlet (= just south of Hamlet).",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "e1a120b379b643f1"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The Unique Black Bear roams the southern edge of Hamlet, in Mariana County",
+     "quote": "The Unique Black Bear roams the southern edge of Hamlet, in Mariana County",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the unique black bear roams the southern edge of Hamlet. Same site as the GTABase animal page (counts once).",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "ea926747b7361c41"
+     }
     }
    ],
-   "limitations": "Guides place it on/near the road loop south of Hamlet; roaming animal, exact spawn varies. launch-week guides (game version not stated); not tested in our own gameplay"
+   "limitations": "Guides place it on/near the road loop south of Hamlet; roaming animal, exact spawn varies. launch-week guides (game version not stated); not tested in our own gameplay | Dec 21: VGC (videogameschronicle.com) is bot-protected for studio.sourcecheck, so its Dec 9 quote can't be re-found: kept as a search-summary lead (not counted, not re-checked); replaced by readable sources read directly Dec 21. PowerPyx's bear paragraph reads like GTABase's (possible shared origin), so PowerPyx is not added here."
   },
   {
    "claim": "Bret texts you about the bear",
@@ -307,22 +339,54 @@
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
      "type": "guide",
      "published": "2026-11-27",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Bret will text you about unique animals around Leonida",
-     "quote": "Bret will text you about unique animals around Leonida",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-09",
+     "quote_verified": false
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Bret periodically texts you standalone tips with the clues for the 9 Snapmatic Animals ... Snapmatic Black Bear Clue: Bret mentioned it has been sighted south of Hamlet",
+     "quote": "Bret periodically texts you standalone tips with the clues for the 9 Snapmatic Animals ... Snapmatic Black Bear Clue: Bret mentioned it has been sighted south of Hamlet",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Bret texts you the clues for the Snapmatic animals, and the black bear's clue is from Bret.",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "475a93d4e5562c5a"
+      "at": "2026-12-21",
+      "sha": "d4e63598b86a3183"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "The Snapmatic Black Bear, also known as the Unique Black Bear, is one of the animals featured in Bret Vogel's Snapmatic hunting requests ... It is recommended to wait for Bret's text about the Snapmatic animals before visiting their locations",
+     "quote": "The Snapmatic Black Bear, also known as the Unique Black Bear, is one of the animals featured in Bret Vogel's Snapmatic hunting requests ... It is recommended to wait for Bret's text about the Snapmatic animals before visiting their locations",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "On the black bear's own page: it is one of Bret's Snapmatic requests and Bret texts you about the Snapmatic animals.",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "e1a120b379b643f1"
      }
     }
    ],
-   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay"
+   "limitations": "launch-week guides (game version not stated); not tested in our own gameplay | Dec 21: VGC (videogameschronicle.com) is bot-protected for studio.sourcecheck, so its Dec 9 quote can't be re-found: kept as a search-summary lead (not counted, not re-checked); replaced by readable sources read directly Dec 21."
   },
   {
    "claim": "The black bear is one of the unique (Snapmatic) animals of Bret Vogel's hunting questline ('legendary animal')",
@@ -378,22 +442,54 @@
      "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
      "type": "guide",
      "published": "2026-11-27",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Every Snapmatic Unique Animal location that Bret asks you to hunt ... Hamlet, Unique Black Bear location",
-     "quote": "Every Snapmatic Unique Animal location that Bret asks you to hunt ... Hamlet, Unique Black Bear location",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "the black bear is listed among the Snapmatic unique animals Bret asks you to hunt",
      "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
      "accessed": "2026-12-09",
+     "quote_verified": false
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "The Snapmatic Black Bear, also known as the Unique Black Bear, is one of the animals featured in Bret Vogel's Snapmatic hunting requests",
+     "quote": "The Snapmatic Black Bear, also known as the Unique Black Bear, is one of the animals featured in Bret Vogel's Snapmatic hunting requests",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the unique black bear is one of Bret Vogel's Snapmatic hunting requests.",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "475a93d4e5562c5a"
+      "at": "2026-12-21",
+      "sha": "e1a120b379b643f1"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Bret periodically texts you standalone tips with the clues for the 9 Snapmatic Animals ... Snapmatic Black Bear Clue: Bret mentioned it has been sighted south of Hamlet",
+     "quote": "Bret periodically texts you standalone tips with the clues for the 9 Snapmatic Animals ... Snapmatic Black Bear Clue: Bret mentioned it has been sighted south of Hamlet",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "The black bear is one of the 9 Snapmatic animals whose clues Bret texts you (guide title: Legendary Animals).",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "d4e63598b86a3183"
      }
     }
    ],
-   "limitations": "'Legendary animal' is PC Gamer's label; VGC/the game call it a unique (Snapmatic) animal. launch-week guides (game version not stated); not tested in our own gameplay"
+   "limitations": "'Legendary animal' is PC Gamer's label; VGC/the game call it a unique (Snapmatic) animal. launch-week guides (game version not stated); not tested in our own gameplay | Dec 21: VGC (videogameschronicle.com) is bot-protected for studio.sourcecheck, so its Dec 9 quote can't be re-found: kept as a search-summary lead (not counted, not re-checked); replaced by readable sources read directly Dec 21."
   }
  ]
 }

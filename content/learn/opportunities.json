@@ -1,5 +1,128 @@
 {
- "at": "2026-12-21T19:37:51.115271+00:00",
+ "at": "2026-12-22T00:08:01.134358+00:00",
  "ratio_rule": 3.0,
- "winners": []
+ "winners": [
+  {
+   "platform": "youtube-en",
+   "id": "Vdiky02PsqY",
+   "title": "How to install an SSD in PS5 for GTA 6 🔧",
+   "age_h": 25.1,
+   "views": 594,
+   "format": "other",
+   "slug": "gta6-ps5-ssd-install",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 591,
+   "baseline": 40,
+   "baseline_n": 7,
+   "baseline_group": "same format",
+   "ratio": 14.8,
+   "family": null,
+   "ready": [],
+   "scores": {},
+   "research_next": [
+    "dec1-lead-1",
+    "dec1-lead-2",
+    "dec1-lead-3",
+    "dec1-lead-4",
+    "dec1-lead-5",
+    "dec1-lead-6",
+    "dec1-loc-garages-en",
+    "dec1-loc-site-pins",
+    "dec1-loc-shipwreck-en-es",
+    "dec1-loc-cards-pawn",
+    "dec6-en-1",
+    "dec6-en-2",
+    "dec6-en-3",
+    "dec6-en-4"
+   ],
+   "research_required": [
+    {
+     "key": "dec1-lead-1",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-2",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-3",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status HOLD",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-4",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-5",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-lead-6",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-garages-en",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-site-pins",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY_AFTER_FREEZE",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-shipwreck-en-es",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status CANDIDATE",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec1-loc-cards-pawn",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status READY",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-1",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-2",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-3",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    },
+    {
+     "key": "dec6-en-4",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status RESEARCH_REQUIRED",
+     "potential_score": 0.588
+    }
+   ],
+   "related_existing": []
+  }
+ ]
 }

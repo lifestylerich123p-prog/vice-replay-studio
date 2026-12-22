@@ -2790,5 +2790,42 @@
   "heard": "Paso 2. Presiona tridángulo o el botón y cuando aparezca, la opción de Silvar.",
   "match": 0.79,
   "terms": {}
+ },
+ "db81e34d4df31ad1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el Ocean View Hotel: ahí está tu Stanier.",
+  "heard": "Ese lo sea un viejo hotel, ahí está tu estanier.",
+  "match": 0.42,
+  "terms": {}
+ },
+ "9674fd76a8b040d8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: el sombrero de Arthur Morgan, en una venta de garaje de Port Guéljorn en el capítulo dos, según las fuentes.",
+  "heard": "3. El sombrero de Arthur Morgan, en una venta de garaje de Port Kale Hornet en el capítulo 2, Según las Juentes.",
+  "match": 0.79,
+  "terms": {
+   "Port Gellhorn": false
+  }
+ },
+ "b1535c342dfc79ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Ocean View Hotel: ve a buscarlo.",
+  "heard": "El Océan Viebrotel, ve a buscarlo.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "a92fbf2df9ffdf6b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pero no puedes caminar en esa vista.",
+  "heard": "pero no puedes caminar en esa vista.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d0cc416f4e1168e5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Bret te escribe sobre él en sus misiones de cacería.",
+  "heard": "Brett te escribe sobre él en sus misiones de cacería.",
+  "match": 0.9,
+  "terms": {}
  }
 }

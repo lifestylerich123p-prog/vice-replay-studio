@@ -12,6 +12,12 @@ Arms: the Short in the experiment's slot that day (variant) and the Short in the
   video's YouTube Analytics daily totals (owner Dec 7, pedro-handoff-dec7: "resolve missing matched-age snapshots
   using the existing analytics system"): cumulative views at each Pacific-time day end (Analytics days are PT),
   interpolated inside the day, labelled `views_src`; a day Analytics hasn't finished yet = "pending", never 0;
+  Dec 21 (L-snapshot-gap repeat: no snapshots Dec 17-19, Claude usage outage): a view count only grows, so when the
+  snapshots on both sides of a longer gap show the same number (or a later one still shows 0), that number is exact
+  (`views_src` = SRC_FLAT); an empty cell carries `views_status` ("pending: ..." until Analytics finishes the PT day it
+  needs, else "unavailable: ..." with the reason and the snapshot bounds), an Analytics daily total outside those
+  bounds is a contradiction, never a number, and one channel without Analytics access no longer stops the other
+  channel's readout;
 * engaged views, average % viewed, average view duration, subscribers gained, likes+comments+shares per 1,000 views,
   search share: YouTube Analytics over the day window [publish day, publish day + age], only once that window is
   older than Analytics' ~2-day lag ("pending" before that; a 0-9 view video's retention is "unavailable", never 0);
@@ -19,7 +25,9 @@ Arms: the Short in the experiment's slot that day (variant) and the Short in the
 * website referrals: counted /v/ link placements for that video (python -m studio.webcampaigns), else "no counted link".
 Verdict rules: fewer than 5 per arm = "preliminary"; a format decision needs 10+ per arm across at least two weeks
 with the same direction at 72 h and 7 d, and the owner decides anything permanent. --save stores each checkpoint once
-under the experiment's "readouts" in content/learn/experiments.json.
+under the experiment's "readouts" in content/learn/experiments.json, only from a run that read its Analytics (an
+--offline or keyless run only completes the views of stored empty cells); --baseline --save refuses to overwrite
+content/learn/pilot-baselines.json when any checkpoint's Analytics couldn't be read.
 """
 import argparse
 import datetime as dt
@@ -35,6 +43,9 @@ ET = ZoneInfo("America/New_York")
 PT = ZoneInfo("America/Los_Angeles")  # YouTube Analytics day boundaries
 SRC_SNAP = "our snapshots"
 SRC_DAILY = "YouTube Analytics daily totals (PT days), interpolated within the day"
+SRC_FLAT = "our snapshots, same count on both sides of a gap (exact)"
+NO_ANALYTICS = "unavailable: our snapshots don't bracket this age and this run has no YouTube Analytics (--offline)"
+OFFLINE = "unavailable: this run has no YouTube Analytics (--offline)"
 AGES = (24, 72, 168, 672)  # owner Dec 1 (Autopilot #7): 24 h, 72 h, 7 d and 28 d
 SLOTS = {"en": ("8:00 AM", "6:00 PM"), "es": ("12:30 PM", "7:00 PM")}
 ANALYTICS_LAG_D = 2
@@ -106,19 +117,43 @@ def measure(vid, published, now, tok=None, snaps=None, analytics=None):
         if now < published + dt.timedelta(hours=h):
             res[h] = {"status": "not reached"}
             continue
-        r = {"views": growth.views_at(snaps, vid, published.astimezone(dt.timezone.utc), h)}
+        pub_utc = published.astimezone(dt.timezone.utc)
+        r = {"views": growth.views_at(snaps, vid, pub_utc, h)}
         if r["views"] is not None:
             r["views_src"] = SRC_SNAP
-        elif getattr(analytics, "daily", None):
-            v = analytics.daily(vid, published, h)
-            if v is not None:
-                r.update(views=v, views_src=SRC_DAILY)
+        else:
+            flat, (lo, hi) = views_flat(snaps, vid, pub_utc, h)
+            lo, hi = (min(lo, hi), max(lo, hi)) if hi is not None else (lo, None)
+            bounds = f" (snapshots bound it to {lo}-{hi})" if hi is not None else f" (snapshots: at least {lo})" if lo else ""
+            clash = None
+            if flat is not None:
+                r.update(views=flat, views_src=SRC_FLAT)
+            elif getattr(analytics, "daily", None):
+                v = analytics.daily(vid, published, h)
+                if v is not None and (v < lo or (hi is not None and v > hi)):
+                    # Dec 21 checker: our own snapshots prove the count was inside the bounds (it only grows); a
+                    # daily total outside them (e.g. a per-video row Analytics hasn't written yet, read as 0) would
+                    # pair one counter against another in the medians, so the cell stays empty and says why
+                    clash = f"unavailable: Analytics daily total {v} contradicts our snapshots"
+                elif v is not None:
+                    r.update(views=v, views_src=SRC_DAILY)
+            if r["views"] is None:  # missing is never 0: say whether it will fill and what the snapshots allow
+                why = getattr(analytics, "why", None)
+                r["views_status"] = (clash or (why(vid, published, h) if why else NO_ANALYTICS if not analytics
+                                     else "unavailable: our snapshots don't bracket this age; no Analytics daily totals")) + bounds
         start = published.date()
         end = start + dt.timedelta(days=max(0, h // 24 - 1))
         if (now.date() - end).days < ANALYTICS_LAG_D:
             r["analytics"] = "pending (Analytics lag ~2 days)"
-        elif analytics:
+        elif not analytics:  # --offline: say so, so --save never stores a checkpoint without its Analytics fields
+            r["analytics"] = OFFLINE
+        else:
             a = analytics(vid, start, end) or {}
+            if a.get("error"):  # a failed read is unavailable, never "<10 views" or 0
+                r["analytics"] = f"unavailable: {a['error']}"
+                r["swiped_away"] = "Studio only"
+                res[h] = r
+                continue
             v = a.get("views") or 0
             r.update(engaged=a.get("engagedViews"), subs=a.get("subscribersGained"),
                      eng_per_1k=round(1000 * sum(a.get(k, 0) or 0 for k in ("likes", "comments", "shares")) / v, 1) if v else None,
@@ -130,6 +165,25 @@ def measure(vid, published, now, tok=None, snaps=None, analytics=None):
         r["swiped_away"] = "Studio only"
         res[h] = r
     return res
+
+
+def views_flat(snaps, vid, published, hours):
+    """Exact views `hours` after `published` across a snapshot gap views_at() won't interpolate (> 36 h). A view count
+    only grows (YouTube's rare spam-view removals aside), so when the last snapshot before that moment and the first
+    one after it show the same number, the count was that number the whole time; with no snapshot before it, the floor
+    is 0 (nothing before publishing), so a later snapshot still at 0 means exactly 0. Returns (views or None,
+    (low, high)); high is None with no later snapshot. The bounds go into an empty cell's status, never its number."""
+    target = published + dt.timedelta(hours=hours)
+    lo, hi = 0, None
+    for t, views in snaps:
+        if vid not in views:
+            continue
+        if t <= target:
+            lo = views[vid]
+        else:
+            hi = views[vid]
+            break
+    return (lo if hi is not None and hi == lo else None), (lo, hi)
 
 
 def views_from_daily(rows, published, hours, through):
@@ -160,10 +214,24 @@ def views_from_daily(rows, published, hours, through):
     return None
 
 
+def _no_analytics(reason):
+    """Stand-in when a channel's Analytics can't be read this run: every cell says so; nothing is guessed."""
+    def fn(vid, start, end):
+        return {"error": reason}
+    fn.daily = lambda vid, published, hours: None
+    fn.why = lambda vid, published, hours: f"unavailable: our snapshots don't bracket this age; {reason}"
+    fn.unavailable = reason
+    return fn
+
+
 def _analytics_fn(lang):
     from .retention import report
     from .youtube_upload import channel_ids, token_for
-    tok = token_for(channel_ids()[lang], "YT_REFRESH_TOKEN" if lang == "en" else "YT_ES_REFRESH_TOKEN")
+    try:  # each channel with its own key; one missing key no longer ends the other channel's readout (Dec 21)
+        tok = token_for(channel_ids()[lang], "YT_REFRESH_TOKEN" if lang == "en" else "YT_ES_REFRESH_TOKEN")
+    except (SystemExit, Exception) as e:  # noqa: BLE001 - token_for exits when no key belongs to the channel
+        return _no_analytics(f"no YouTube Analytics for the {lang.upper()} channel this run "
+                             f"({(str(e) or type(e).__name__)[:90]})")
     cache = {}
 
     def through():
@@ -191,6 +259,19 @@ def _analytics_fn(lang):
                 cache[vid] = None
         return None if cache[vid] is None else views_from_daily(cache[vid], published, hours, through())
 
+    def why(vid, published, hours):
+        """Why daily() had no number for this cell: 'pending' (fills by itself once Analytics finishes the PT day
+        the age ends in) or 'unavailable' (a failed read), so an empty cell is never read as missing data or 0."""
+        need = (published + dt.timedelta(hours=hours) - dt.timedelta(microseconds=1)).astimezone(PT).date()
+        if vid in cache and cache[vid] is None:
+            return "unavailable: our snapshots don't bracket this age; the Analytics read for this video failed this run"
+        last = through()
+        if last is None:
+            return "unavailable: our snapshots don't bracket this age; Analytics channel days not readable this run"
+        if need > last:
+            return f"pending: Analytics has finished PT days through {last}; this age needs PT {need}"
+        return "unavailable: our snapshots don't bracket this age; no Analytics daily row for it"
+
     def fn(vid, start, end):
         base = dict(startDate=start.isoformat(), endDate=end.isoformat(), filters=f"video=={vid}")
         try:
@@ -204,6 +285,7 @@ def _analytics_fn(lang):
         a["search_pct"] = round(100 * sum(r["views"] for r in src if r["insightTrafficSourceType"] == "YT_SEARCH") / tot, 1) if tot else None
         return a
     fn.daily = daily
+    fn.why = why
     return fn
 
 
@@ -245,14 +327,24 @@ def site_refs(slug):
 
 
 def summarize(rows):
-    """Medians per arm and age (views only where measured) + the verdict label."""
+    """Medians per arm and age + the verdict label. Matched ages (readouts-matched-ages): at each age a day counts only
+    when BOTH arms have views at that age (Dec 21: a cell filled for one arm, e.g. from Analytics or an unchanged
+    count, must not compare different days); `pairs_<h>h` says how many same-day pairs each median uses."""
     out = {}
+    valid = [r for r in rows if r.get("video") and r.get("pair") == "valid"]
     for arm in ("variant", "control"):
-        rs = [r for r in rows if r["arm"] == arm and r.get("video") and r.get("pair") == "valid"]
-        out[arm] = {"n": len(rs)}
-        for h in AGES:
-            xs = [r["ages"][h].get("views") for r in rs if isinstance(r["ages"].get(h), dict) and r["ages"][h].get("views") is not None]
+        out[arm] = {"n": len([r for r in valid if r["arm"] == arm])}
+    for h in AGES:
+        days = {}
+        for r in valid:
+            x = (r.get("ages") or {}).get(h)
+            if isinstance(x, dict) and x.get("views") is not None:
+                days.setdefault(r.get("date"), {})[r["arm"]] = x["views"]
+        both = [d for d in days.values() if "variant" in d and "control" in d]
+        for arm in ("variant", "control"):
+            xs = [d[arm] for d in both]
             out[arm][f"views_{h}h"] = round(statistics.median(xs), 1) if xs else None
+        out[f"pairs_{h}h"] = len(both)
     src = {}
     for r in rows:
         if r.get("pair") == "valid":
@@ -290,20 +382,30 @@ def readout(exp, now=None, analytics=None, snaps=None):
 
 
 def save_readouts(exp, out, now=None):
-    """Store each checkpoint once under exp["readouts"]. A stored cell whose views were still unknown (None) is
-    completed later when a run measures them (e.g. from Analytics daily totals); a measured number is never
-    overwritten."""
+    """Store each checkpoint once under exp["readouts"]. A new checkpoint is stored only by a run that read its
+    YouTube Analytics (not --offline, not keyless, not a failed read), because a stored record is never completed
+    later except for its views. A stored cell whose views were still unknown (None) is completed by any later run
+    that measures them (snapshots, an unchanged count or Analytics daily totals: Dec 21 checker, an exact snapshot
+    number needs no Analytics); a measured number is never overwritten."""
     now = now or dt.datetime.now(ET)
     stored = {(r["date"], r["arm"], r["age"]): r for r in exp.setdefault("readouts", [])}
     for r in out["rows"]:
         for h, x in (r.get("ages") or {}).items():
-            if x.get("status") or str(x.get("analytics", "")).startswith("pending"):
+            if x.get("status"):  # age not reached
                 continue
+            no_analytics = str(x.get("analytics", "")).startswith(("pending", "unavailable"))
             old = stored.get((r["date"], r["arm"], h))
             if old is not None:
                 if old.get("views") is None and x.get("views") is not None:
                     old.update(views=x["views"], views_src=x.get("views_src"),
                                views_filled_at=now.isoformat(timespec="minutes"))
+                    old.pop("views_status", None)
+                elif old.get("views") is None and x.get("views_status") and not no_analytics:
+                    # still empty: keep today's reason; a run without Analytics only knows about itself, so the
+                    # stored reason ("pending: ...") stays
+                    old["views_status"] = x["views_status"]
+                continue
+            if no_analytics:  # not yet, or this run couldn't read Analytics: a run that can stores the full checkpoint
                 continue
             rec = {"date": r["date"], "arm": r["arm"], "slug": r["slug"], "video": r["video"], "age": h,
                    **{k: v for k, v in x.items() if k != "swiped_away"}, "read_at": now.isoformat(timespec="minutes")}
@@ -395,6 +497,23 @@ def baseline(slug, lang, now=None, analytics=None, snaps=None, n=5, length=None,
             "verdict_rule": f"fewer than {PRELIM_N} comparables = no baseline; one pilot vs a median is a reading, not a result"}
 
 
+def baseline_gaps(b):
+    """Checkpoints (24 h / 72 h / 7 d, comparables + pilot) whose YouTube Analytics couldn't be read this run (--offline,
+    no key for the channel, quota, a failed read): '<slug> <h>h: <reason>'. Any = the baseline isn't saved, because
+    its engaged / % viewed / subscriber medians would be missing, not measured. Analytics still in its ~2-day lag is
+    normal for young comparables and isn't a gap."""
+    rows = list(b.get("rows") or [])
+    if (b.get("pilot") or {}).get("ages"):
+        rows.append(dict(b["pilot"], slug=f"{b.get('slug')} (pilot)"))
+    out = []
+    for r in rows:
+        for h in AGES[:3]:
+            x = (r.get("ages") or {}).get(h) or {}
+            if str(x.get("analytics", "")).startswith("unavailable"):
+                out.append(f"{r.get('slug')} {h}h: {x['analytics']}")
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.expreadout", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -407,7 +526,10 @@ def main(argv=None):
     ap.add_argument("--offline", action="store_true", help="skip YouTube Analytics (views from snapshots only)")
     a = ap.parse_args(argv)
     if a.baseline:
-        b = baseline(a.baseline, a.lang, analytics=None if a.offline else _analytics_fn(a.lang), length=a.length)
+        fn = None if a.offline else _analytics_fn(a.lang)
+        if getattr(fn, "unavailable", None):
+            print(f"(note: {fn.unavailable}; engaged views, % viewed and subscribers are unavailable this run)")
+        b = baseline(a.baseline, a.lang, analytics=fn, length=a.length)
         print(f"== baseline for {a.baseline} ({a.lang}, {b['length_s']} s): {b['n']} comparable location Shorts")
         for r in b["rows"]:
             print(f"  {r['published'][:10]} {r['slug']} ({r['length_s']} s): " + " | ".join(
@@ -423,6 +545,12 @@ def main(argv=None):
                                                  for k in ("views", "engaged", "pct_viewed", "subs")))
         if a.save:
             p = LEARN / "pilot-baselines.json"
+            gaps = baseline_gaps(b)
+            if gaps:  # Dec 21 checker: unavailable data never overwrites a stored baseline (n=5 engaged/pct/subs)
+                print(f"  NOT saved: {len(gaps)} checkpoint(s) without YouTube Analytics this run (first: {gaps[0]}); "
+                      f"{p.relative_to(ROOT)} keeps its stored baseline. Re-run online with the "
+                      f"{a.lang.upper()} channel's key to save.")
+                return 1
             data = json.loads(p.read_text()) if p.exists() else {}
             data.setdefault(a.baseline, {})[a.lang] = b
             p.write_text(json.dumps(data, indent=1, ensure_ascii=False, default=str) + "\n")
@@ -431,15 +559,20 @@ def main(argv=None):
     path = LEARN / "experiments.json"
     reg = json.loads(path.read_text())
     exps = [e for e in reg["experiments"] if e.get("experiment_slots") and (not a.exp or e["id"] == a.exp)]
-    outs = []
+    outs, fns = [], {}
     for e in exps:
-        fn = None if a.offline else _analytics_fn(e.get("lang", "en"))
-        outs.append(readout(e, analytics=fn))
+        lang = e.get("lang", "en")
+        if not a.offline and lang not in fns:  # one reader (and one cache) per channel, its own key
+            fns[lang] = _analytics_fn(lang)
+            if getattr(fns[lang], "unavailable", None) and not a.json:
+                print(f"(note: {fns[lang].unavailable}; {lang.upper()} view cells come from our snapshots only)")
+        outs.append(readout(e, analytics=fns.get(lang)))
     if a.json:
         print(json.dumps(outs, indent=1, default=str, ensure_ascii=False))
     else:
         for o in outs:
             print(f"== {o['id']}: {o['summary']['verdict']}")
+            empty = []
             for r in o["rows"]:
                 if not r.get("video"):
                     print(f"  {r['date']} {r['arm']:7} {r['slot']:8} {r['slug'] or '(nothing booked)'}: not uploaded")
@@ -447,7 +580,11 @@ def main(argv=None):
                 cells = []
                 for h in AGES:
                     x = r["ages"][h]
-                    cells.append(f"{h}h " + ("-" if x.get("status") else f"{x.get('views')}v"
+                    if x.get("views_status"):  # empty cell: say why, never "None" or 0
+                        empty.append(f"{r['date']} {r['arm']} {h}h: {x['views_status']}")
+                    shown = (f"{x['views']}v" if x.get("views") is not None else
+                             "pending" if str(x.get("views_status", "")).startswith("pending") else "n/a")
+                    cells.append(f"{h}h " + ("-" if x.get("status") else shown
                                              + (f", {x['pct_viewed']}%" if isinstance(x.get('pct_viewed'), (int, float)) else "")
                                              + (f", +{x['subs']} subs" if x.get('subs') is not None else "")))
                 note = (f" [{r['applied'][:40]}]" if r.get("applied") else "") + ("" if r.get("pair") == "valid" else f" <{r.get('pair')}>")
@@ -455,9 +592,16 @@ def main(argv=None):
             s = o["summary"]
             if s.get("views_sources"):
                 print("  view cells by source: " + "; ".join(f"{k}: {v}" for k, v in s["views_sources"].items()))
-            print("  medians: " + "; ".join(f"{arm} n={s[arm]['n']} " + ", ".join(f"{h}h {s[arm][f'views_{h}h']}" for h in AGES)
-                                            for arm in ("variant", "control")))
+            for line in empty:
+                print(f"  empty view cell {line}")
+            print("  medians (same-day pairs with both arms measured): "
+                  + "; ".join(f"{arm} n={s[arm]['n']} " + ", ".join(f"{h}h {s[arm][f'views_{h}h']}" for h in AGES)
+                              for arm in ("variant", "control"))
+                  + "; pairs " + ", ".join(f"{h}h {s[f'pairs_{h}h']}" for h in AGES))
     if a.save:
+        if (a.offline or any(getattr(f, "unavailable", None) for f in fns.values())) and not a.json:
+            print("(note: checkpoints without YouTube Analytics aren't stored as new readouts; this run only completes "
+                  "the view counts of stored empty cells)")
         for o in outs:
             save_readouts(next(x for x in reg["experiments"] if x["id"] == o["id"]), o)
         path.write_text(json.dumps(reg, indent=1, ensure_ascii=False))

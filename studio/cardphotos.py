@@ -65,10 +65,24 @@ EXACT = [
     (r"real dimez", "real-dimez"), (r"\bboobie\b", "boobie-ike"), (r"dre'?quan", "drequan-priest"),
     (r"vice city", "vice-city"),
 ]
-SAFE = {n for names in POOL.values() for n in names}  # viewed Nov 24: OK as a video background
+# POOL keeps its Nov 24 order because pick() rotates through it by a hash of the card's text: taking a name out would
+# move the picture of every other card in that group, so already-checked reserves would render differently. Excluded
+# pictures stay in the rotation list and are skipped; SAFE (the vetted set QA checks, studio/vice/viewcheck.py) never
+# contains them.
+# Dec 21 re-check of all 57 pool pictures at full size + zoomed crops of every person (independent audit, then viewed
+# again in the main chat): grassrivers-03 long gun aimed at an alligator; car-squalo-03 person leaning out of a
+# helicopter holding a gun; grassrivers-04 man in a truck bed holding a raised long gun; vice-city-17 police raid,
+# officers aiming rifles/pistols; vice-city-03 police standoff, officers in firing stances (bottom-right corner);
+# port-gellhorn-01 bare-backed woman in a bikini-style bottom by the motel jeep. Kept after viewing: vice-city-26
+# (aerial pool, tiny sunbathers, not sexualized), leonida-keys-02 (street scene, an NPC on a scooter, not a lead
+# character close-up), safehouse-vehicles-01 (a ~15 px object in a hand, unidentifiable). Published videos that used
+# an excluded picture stay as they are (no-automatic-reupload); unpublished ones get another picture.
+NOT_IN_VIDEO = {"grassrivers-03", "car-squalo-03", "grassrivers-04", "vice-city-17", "vice-city-03", "port-gellhorn-01"}
+SAFE = {n for names in POOL.values() for n in names} - NOT_IN_VIDEO  # viewed Nov 24 + Dec 21: OK as a video background
+assert not SAFE & NOT_IN_VIDEO and not set(HOOK) & NOT_IN_VIDEO
 
 
-def exact(text, video=False):
+def exact(text, video=False, rotation=False):
     """Official screenshots that show exactly what the text names, most specific first. video=True keeps only the
     vetted SAFE set (videos need first-second ad safety; thumbnails, site cards and carousels can use any file in
     media/official, which only holds owner-approved shots)."""
@@ -77,7 +91,7 @@ def exact(text, video=False):
     for rx, prefix in EXACT:
         if re.search(rx, t):
             files = sorted(f.stem for f in OFFICIAL.glob(f"{prefix}*.jpg"))
-            out += [f for f in files if (f in SAFE or not video) and f not in out]
+            out += [f for f in files if (f in SAFE or not video or (rotation and f in NOT_IN_VIDEO)) and f not in out]
     return out
 
 
@@ -131,11 +145,14 @@ def pick(text, index, used=()):
     text and position, never repeating one already used in the same video when another is free."""
     t = (text or "").lower()
     used = set(used) | _USED
-    hits = [n for n in exact(t, video=True) if f"media/official/{n}.jpg" not in used]
-    if hits:  # the exact car / place the line names
-        choice = f"media/official/{hits[index % len(hits)]}.jpg"
-        _USED.add(choice)
-        return choice
+    hits = [n for n in exact(t, video=True, rotation=True) if f"media/official/{n}.jpg" not in used]
+    if hits:  # the exact car / place the line names; an excluded picture passes its turn to the next one
+        k = index % len(hits)
+        ok = [n for n in hits[k:] + hits[:k] if n not in NOT_IN_VIDEO]
+        if ok:
+            choice = f"media/official/{ok[0]}.jpg"
+            _USED.add(choice)
+            return choice
     group = next((g for g, rx in TOPICS if re.search(rx, t)), "city")
     names = [n for n in (HOOK if index == 0 and group == "city" else POOL[group]) if _exists(n)] or \
             [n for g in POOL.values() for n in g if _exists(n)]
@@ -145,6 +162,7 @@ def pick(text, index, used=()):
         return None
     h = int(hashlib.md5(f"{t}|{index}".encode()).hexdigest(), 16)
     order = names[h % len(names):] + names[:h % len(names)]
+    order = [n for n in order if n not in NOT_IN_VIDEO] or [n for n in HOOK if _exists(n)]
     choice = next((n for n in order if f"media/official/{n}.jpg" not in used), order[0])
     _USED.add(f"media/official/{choice}.jpg")
     return f"media/official/{choice}.jpg"

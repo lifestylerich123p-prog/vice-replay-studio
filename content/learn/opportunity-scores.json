@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:34",
+ "at": "2026-12-22T00:10",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -13,13 +13,13 @@
   {
    "key": "safehouses",
    "lang": "en",
-   "score": 62,
+   "score": 60,
    "coverage_pct": 85,
-   "rank_value": 53,
+   "rank_value": 51,
    "gate": "READY",
    "factors": {
     "search": 0.45,
-    "freshness": 0.8,
+    "freshness": 0.7,
     "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
@@ -61,6 +61,42 @@
     "competition": null,
     "website": null,
     "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "lang": "en",
+   "score": 70,
+   "coverage_pct": 85,
+   "rank_value": 60,
+   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.7,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "lang": "es",
+   "score": 71,
+   "coverage_pct": 85,
+   "rank_value": 60,
+   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.7,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -371,24 +407,6 @@
    "explore": false
   },
   {
-   "key": "ocelot-jugular-where",
-   "lang": "es",
-   "score": 72,
-   "coverage_pct": 65,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": null,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "trunk-outfits",
    "lang": "en",
    "score": 55,
@@ -461,16 +479,16 @@
    "explore": false
   },
   {
-   "key": "ocelot-jugular-where",
-   "lang": "en",
-   "score": 70,
-   "coverage_pct": 65,
-   "rank_value": 46,
-   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
+   "key": "safehouses",
+   "lang": "es",
+   "score": 68,
+   "coverage_pct": 60,
+   "rank_value": 41,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
    "factors": {
-    "search": 0.8,
-    "freshness": null,
-    "history": 0.52,
+    "search": null,
+    "freshness": 0.7,
+    "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -479,17 +497,17 @@
    "explore": false
   },
   {
-   "key": "safehouses",
+   "key": "sharks",
    "lang": "es",
-   "score": 71,
+   "score": 65,
    "coverage_pct": 60,
-   "rank_value": 43,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "rank_value": 39,
+   "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
     "search": null,
-    "freshness": 0.8,
-    "history": 0.58,
-    "usefulness": 1.0,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -508,6 +526,24 @@
     "freshness": 1.0,
     "history": 0.58,
     "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-legend-howto",
+   "lang": "en",
+   "score": 45,
+   "coverage_pct": 85,
+   "rank_value": 38,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": 0.51,
+    "freshness": 0.0,
+    "history": 0.52,
+    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -605,17 +641,17 @@
    "explore": false
   },
   {
-   "key": "map-legend-howto",
+   "key": "sharks",
    "lang": "en",
-   "score": 43,
-   "coverage_pct": 85,
+   "score": 62,
+   "coverage_pct": 60,
    "rank_value": 37,
    "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
-    "search": 0.45,
-    "freshness": 0.0,
-    "history": 0.52,
-    "usefulness": 1.0,
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.42,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -875,24 +911,6 @@
    "explore": false
   },
   {
-   "key": "sharks",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 40,
-   "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.5,
-    "usefulness": 0.6,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "dec1-en-1",
    "lang": "es",
    "score": 48,
@@ -2290,24 +2308,6 @@
     "freshness": null,
     "history": 0.52,
     "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "en",
-   "score": 43,
-   "coverage_pct": 40,
-   "rank_value": 17,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.42,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0

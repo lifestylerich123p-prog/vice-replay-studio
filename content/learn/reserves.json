@@ -2032,9 +2032,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:swap plates",
-   "registered": "2026-12-20T11:57:08-05:00",
-   "episode_sha256": "ac765f889d052037a332a876962dfc34407ddd5c7c463ebe149d40dc4f7def22",
-   "episode_content_sha256": "8955b58369c269a7143b15a6fd53a8395ca99abf9f1ed2f0fdc3cc0f0c80375a",
+   "registered": "2026-12-21T20:02:47-05:00",
+   "episode_sha256": "4391f64f5e7fe50b7fcb8297f4cd4afa53e8067ac5a688d7074d083804524d47",
+   "episode_content_sha256": "d2c28f37fe6f9f1c28dd975fcbbe7f5ef39eafb759a72ae77331f2ac1a68024d",
    "claims": {
     "n": 6,
     "blockers": [],
@@ -2062,25 +2062,26 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "main chat: check.jpg + 5 sampled frames read Dec 20 (no people/weapons after background swaps; Chapter 3 card recolored for contrast)"
+    "frames_checked": "Dec 21 main chat: 8-frame sheet read after swapping port-gellhorn-01 (excluded) for port-gellhorn-06; lettering readable, no black frames, no gun"
    },
    "assets": {
     "official_photos_referenced": [
      "media/official/car-grotti-cheetah-02.jpg",
      "media/official/car-grotti-cheetah-03.jpg",
-     "media/official/port-gellhorn-01.jpg"
+     "media/official/port-gellhorn-06.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
-    "bytes": 6660435,
-    "sha256": "103d1a4cc793d5da48edbdc24b2903e283cfebab02de2d3001808ea7bba39b19",
+    "bytes": 6723130,
+    "sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770",
     "duration_s": 24.48,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2927,15 +2928,77 @@
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-    "bytes": 11345186,
-    "sha256": "1e1fbee8f28e803c0859a84b494e7a7283c622eda5bb95e04cbc089dfb14fd75",
-    "duration_s": 34.77,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 11838847,
+    "sha256": "b25b9762ec2562cdef1842d02b0bde14c86cce8264d1e24ea3b7fa97eefa7bc3",
+    "duration_s": 35.09,
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-21T19:17:37-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
     "python -m studio.make_video episodes/gta6-whistle-how.json --short --es",
     "python -m studio.reserve verify gta6-whistle-how --lang es"
+   ]
+  },
+  "gta6-tree-effigies-where:en": {
+   "slug": "gta6-tree-effigies-where",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "map-candidates:dec6-en-1",
+   "registered": "2026-12-21T19:45:09-05:00",
+   "episode_sha256": "d6279c6dab2e2ad5bb42a4740f94cc7118f40f4ba02e296ae7a2acc43bd5128d",
+   "episode_content_sha256": "8e96f74cdedaf30ad5451b3aedf6f293c1321bcdfc3a6149626ef9199a370a15",
+   "claims": {
+    "n": 12,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637143",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+     "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "re-checked Dec 21 evening: 34/34 quotes found live (GTA Base, PowerPyx, PC Gamer, Dexerto, Game8, GamesRadar+); independent checker re-read every source; map area moved to the in-game marked area",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 main chat: 8-frame sheet read (map area on Pelican Valley, captions readable, Squalo boat card, no gun) + checker frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-squalo-02.jpg",
+     "media/official/grassrivers-02.jpg",
+     "media/official/grassrivers-05.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1329091ea1ff7e6e83270261958e705449e19e74739e562a16a16f70e0ba9267"
+   },
+   "artifact": {
+    "path": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short.mp4",
+    "bytes": 11436945,
+    "sha256": "39dc83a13c09173c82230d8cb852eac66d5b0bcdd0dea1f54304e959444b9460",
+    "duration_s": 17.88,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-tree-effigies-where.json",
+    "python -m studio.make_video episodes/gta6-tree-effigies-where.json --short",
+    "python -m studio.reserve verify gta6-tree-effigies-where --lang en"
    ]
   }
  }

@@ -16,7 +16,7 @@
    "GTA 6: comprar casas y garajes, lo que sí puedes #GTA6",
    "GTA 6: no hay casas en venta, pero sí garajes #GTA6"
   ],
-  "description": "¿Se pueden comprar casas en GTA 6? En el modo historia no, según las guías (VGC, gta.guide, HappyGamer): los refugios vienen con la historia y lo único que puedes comprar son garajes. Según las guías, se compran con la app de bienes raíces del teléfono (Vice City Real Estate) desde el capítulo 2. Los precios cambian según el garaje: míralos en la app. Rockstar no ha publicado una lista oficial. Sin spoilers.\n\nGuía completa (garajes, precios y cuántos carros caben): vicereplay.com/es/guias/comprar-casas-gta-6/\n\nFuentes: VGC, Mobalytics, Beebom, Bloxodes, Cyber.sports.ru.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "description": "¿Se pueden comprar casas en GTA 6? En el modo historia no, según las guías (GTABase, Game8): no puedes comprar casas ni apartamentos, y los refugios vienen con la historia. Lo que sí puedes comprar son garajes: según las guías, se compran con la app de bienes raíces del teléfono (Vice City Real Estate) desde el capítulo 2. Los precios cambian según el garaje: míralos en la app. Rockstar no ha publicado una lista oficial. Sin spoilers.\n\nGuía completa (garajes, precios y cuántos carros caben): vicereplay.com/es/guias/comprar-casas-gta-6/\n\nFuentes: GTABase, Game8, PowerPyx.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
   "tags": [
    "GTA 6 comprar casas",
    "GTA 6 casas",
@@ -75,15 +75,10 @@
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
      "published": "2026-11-24",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "No houses or residential properties for sale in story mode",
      "copies": null,
-     "quote": "No, you can’t purchase houses or residential properties in GTA 6’s story mode.",
      "accessed": "2026-12-13",
-     "quote_verified": {
-      "at": "2026-12-13",
-      "sha": "bc57e5aa3fd53c29"
-     },
      "support": "explicit",
      "support_why": "States the narrowed claim word for word: no houses or residential properties in story mode.",
      "support_by": "main chat 2026-12-08 direct read after narrowing the claim (garages-only part moved to claim 1)"
@@ -113,14 +108,32 @@
      "quote": "Garages are the only properties you can buy in GTA 6.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-13",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-13",
-      "sha": "146f6f9b2d4a2894"
+      "at": "2026-12-21",
+      "sha": "c1d4368f4f16eeb1"
      },
      "support": "explicit",
      "support_why": "'Garages are the only properties you can buy' states that houses/apartments can't be bought; same page: 'Safehouses can't be bought: they unlock as the story moves on.'",
      "support_by": "main chat 2026-12-08 direct read after narrowing the claim"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "No, you cannot buy houses or apartments in GTA 6.",
+     "quote": "No, you cannot buy houses or apartments in GTA 6.",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the claim word for word: no houses or apartments to buy.",
+     "support_by": "ES reserve placement fix 2026-12-21 (direct read, studio.sourcecheck quote FOUND)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8abefd74b9e3a5bc"
+     }
     }
    ],
    "audit": {
@@ -130,7 +143,7 @@
     "conflicts": "Wording nuance only: GTABase says garages are 'the only properties you can buy'; VGC says garages are 'currently the main type of property'. Neither lists any other purchasable property. Dec 8: claim narrowed to 'no houses/apartments' (both sources state it); the garages-only wording was dropped from the script."
    },
    "claim_es": "You can't buy houses or apartments in GTA 6 story mode",
-   "note": "Dec 21 main chat: the old combined claim ('...; garages are the only property for sale') had one direct explicit read; replaced with the English Short's claim and its two direct explicit, machine-verified quotes (VGC + GTABase). Garages-for-sale is carried by the next claim (VGC: eight purchasable garages)."
+   "note": "Dec 21 main chat: the old combined claim ('...; garages are the only property for sale') had one direct explicit read; replaced with the English Short's claim and its two direct explicit, machine-verified quotes (VGC + GTABase). Garages-for-sale is carried by the next claim (VGC: eight purchasable garages). Dec 21 ES reserve fix: VGC kept as uncounted leads without a quote (read directly with machine-verified quotes on Dec 1-13; the host is bot-protected from this environment since Dec 21, so `reserve place` can't re-read it). The claim rests on GTABase and Game8, re-read directly Dec 21. Dec 21 evening: short_es.description no longer says garages are the ONLY thing you can buy ('lo único': GTABase alone states it; Game8 says only 'no houses or apartments'); it now says 'lo que sí puedes comprar son garajes'. On-screen credits and the Fuentes line name the counted sources (GTABase, Game8, PowerPyx) instead of VGC/Bloxodes/Mobalytics leads."
   },
   {
    "claim": "Garages are bought in the Vice City Real Estate phone app",
@@ -170,16 +183,11 @@
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
      "published": "2026-11-24",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "There are eight purchasable garages available through the Vice City Real Estate app",
-     "quote": "There are eight purchasable garages available through the Vice City Real Estate app",
      "publisher": "VGC (1981 Media)",
      "copies": null,
      "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9f243b1d2bc9db93"
-     },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
@@ -193,10 +201,10 @@
      "quote": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "57a4fde8b0c656af"
+      "at": "2026-12-21",
+      "sha": "c1d4368f4f16eeb1"
      },
      "support": "partial",
      "support_why": "App installed after mission; garages not mentioned.",
@@ -211,10 +219,10 @@
      "quote": "Buying garages in GTA 6 requires the Vice City Real Estate app. To get it, you need to complete the Chapter 2 mission Daily Driver",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "137457d1fe86dbfb"
+      "at": "2026-12-21",
+      "sha": "8b7bc32785f3e3a6"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -229,10 +237,10 @@
      "quote": "You also unlock Vice City Real Estate App on your phone for buying all Garages",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "19c35a7a92ee9993"
+      "at": "2026-12-21",
+      "sha": "c7a627c2a21f8854"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -244,7 +252,8 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-comprar-casas-es.json",
     "conflicts": null
-   }
+   },
+   "note": "Dec 21 ES reserve fix: VGC kept as uncounted leads without a quote (read directly with machine-verified quotes on Dec 1-13; the host is bot-protected from this environment since Dec 21, so `reserve place` can't re-read it). The claim rests on GTABase (how-to-unlock-garages) and PowerPyx, re-read directly Dec 21."
   },
   {
    "claim": "Garage buying opens in Chapter 2",
@@ -269,15 +278,10 @@
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
      "published": "2026-11-24",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Chapter 2, after Daily Driver (main chat Nov 29)",
      "copies": null,
-     "quote": "To unlock the ability to purchase garages, you’ll first need to complete the Daily Driver mission in Chapter 2.",
      "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9f243b1d2bc9db93"
-     },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
@@ -291,10 +295,10 @@
      "quote": "Shortly after the Chapter 2 mission Daily Driver (stealing the Crawler for Moses), the Vice City Real Estate app is installed on your phone.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "57a4fde8b0c656af"
+      "at": "2026-12-21",
+      "sha": "c1d4368f4f16eeb1"
      },
      "support": "partial",
      "support_why": "Same app-install sentence; garages not mentioned.",
@@ -309,14 +313,32 @@
      "quote": "In order to unlock the ability to purchase and own garages, you must first complete the Chapter 2 mission Daily Driver",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "6d428225a0b69bb9"
+      "at": "2026-12-21",
+      "sha": "81ef73fcd1d47217"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Buying garages in GTA 6 requires the Vice City Real Estate app. To get it, you need to complete the Chapter 2 mission Daily Driver",
+     "quote": "Buying garages in GTA 6 requires the Vice City Real Estate app. To get it, you need to complete the Chapter 2 mission Daily Driver",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Garage buying needs the app, which you get by completing the Chapter 2 mission Daily Driver: buying opens in Chapter 2.",
+     "support_by": "ES reserve placement fix 2026-12-21 (direct read, studio.sourcecheck quote FOUND)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8b7bc32785f3e3a6"
+     }
     }
    ],
    "audit": {
@@ -324,7 +346,8 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-comprar-casas-es.json",
     "conflicts": null
-   }
+   },
+   "note": "Dec 21 ES reserve fix: VGC kept as uncounted leads without a quote (read directly with machine-verified quotes on Dec 1-13; the host is bot-protected from this environment since Dec 21, so `reserve place` can't re-read it). The claim rests on Game8 and GTABase, re-read directly Dec 21."
   },
   {
    "claim": "Safehouses come with the story (line 2)",
@@ -335,16 +358,11 @@
      "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
      "type": "guide",
      "published": "2026-11-24",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Instead, Jason and Lucia gain access to different safehouses as they progress through the campaign.",
-     "quote": "Instead, Jason and Lucia gain access to different safehouses as they progress through the campaign.",
      "publisher": "VGC (1981 Media)",
      "copies": null,
      "accessed": "2026-12-01",
-     "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "9f243b1d2bc9db93"
-     },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
@@ -358,14 +376,32 @@
      "quote": "Safehouses can't be bought: they unlock as the story moves on.",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-01",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-01",
-      "sha": "57a4fde8b0c656af"
+      "at": "2026-12-21",
+      "sha": "c1d4368f4f16eeb1"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640214",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Safehouses are your main base of operations for Jason and Lucia ... their living spaces change automatically as the story progresses",
+     "quote": "Safehouses are your main base of operations for Jason and Lucia ... their living spaces change automatically as the story progresses",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Safehouses (their living spaces) change automatically with story progress: the story gives them, not a purchase.",
+     "support_by": "ES reserve placement fix 2026-12-21 (direct read, studio.sourcecheck quote FOUND)",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "8abefd74b9e3a5bc"
+     }
     }
    ],
    "audit": {
@@ -373,7 +409,8 @@
     "checked": "2026-12-01",
     "file": "content/research/2026-12-01/audit/gta6-comprar-casas-es.json",
     "conflicts": null
-   }
+   },
+   "note": "Dec 21 ES reserve fix: VGC kept as uncounted leads without a quote (read directly with machine-verified quotes on Dec 1-13; the host is bot-protected from this environment since Dec 21, so `reserve place` can't re-read it). The claim rests on GTABase and Game8, re-read directly Dec 21."
   }
  ],
  "short": [
@@ -422,7 +459,7 @@
     "pink": [
      "story"
     ],
-    "src": "VGC · Bloxodes",
+    "src": "GTABase · Game8",
     "seed": 332,
     "bg": "photo:media/official/leonida-keys-02.jpg"
    },
@@ -432,7 +469,7 @@
     "pink": [
      "historia"
     ],
-    "src": "VGC · Bloxodes",
+    "src": "GTABase · Game8",
     "seed": 332,
     "bg": "photo:media/official/leonida-keys-02.jpg"
    }
@@ -494,7 +531,7 @@
     "pink": [
      "Chapter 2"
     ],
-    "src": "Bloxodes · Mobalytics",
+    "src": "GTABase · PowerPyx · Game8",
     "seed": 333,
     "bg": "photo:media/official/safehouse-vehicles-01.jpg"
    },
@@ -504,7 +541,7 @@
     "pink": [
      "capítulo 2"
     ],
-    "src": "Bloxodes · Mobalytics",
+    "src": "GTABase · PowerPyx · Game8",
     "seed": 333,
     "bg": "photo:media/official/safehouse-vehicles-01.jpg"
    }
@@ -549,7 +586,8 @@
     "pink": [
      "COMMENT"
     ],
-    "seed": 335
+    "seed": 335,
+    "bg": "photo:media/official/vice-city-01.jpg"
    },
    "chart_es": {
     "type": "kinetic",
@@ -560,7 +598,8 @@
     "pink": [
      "COMENTA"
     ],
-    "seed": 335
+    "seed": 335,
+    "bg": "photo:media/official/vice-city-01.jpg"
    }
   }
  ]

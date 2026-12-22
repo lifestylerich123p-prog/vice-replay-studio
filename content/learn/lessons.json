@@ -1169,13 +1169,18 @@
     "status": "confirmed",
     "text": "Snapshots were a side effect of studio.status/studio.learn, which only ran inside reports; when the ops worker took the routine jobs the report cadence dropped and nothing else wrote snapshots"
    },
-   "correction": "growth.snapshot() records every public EN + ES upload; studio.wakeup (runs after each of the 4 daily slots) takes one; first two-channel snapshot Dec 7 06:39 ET (112 videos)",
+   "correction": "growth.snapshot() records every public EN + ES upload; studio.wakeup (runs after each of the 4 daily slots) takes one; first two-channel snapshot Dec 7 06:39 ET (112 videos) | Dec 21 (repeat #1, Dec 17-19 outage gap): studio/expreadout.py fills a missed day exactly when the snapshots on both sides agree, otherwise from each channel's YouTube Analytics daily totals (own key per channel, values outside the snapshot bounds rejected); every empty cell says pending/unavailable with its bounds; medians use same-day pairs only; no checkpoint or baseline is saved from a run without Analytics.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_snapshots.py::test_slot_wakeups_bracket_every_matched_age"
+    "ref": "tests/test_expreadout.py::SnapshotGap::test_missed_snapshot_days_fill_from_analytics_or_say_pending"
    },
-   "measurement": "expreadout shows 24 h/72 h view numbers for arms published from Dec 7; history.jsonl has >=3 lines per day",
-   "repeats": [],
+   "measurement": "expreadout shows 24 h/72 h view numbers for arms published from Dec 7; history.jsonl has >=3 lines per day; Dec 21: `python -m studio.expreadout` shows a number or a labelled pending/unavailable reason in every reached cell, never 'Nonev'. Still open by design: snapshots themselves stop when Claude stops (wake-ups are Claude runs); a non-Claude snapshot job needs keys outside the cloud environment = the owner's pending backup-publisher decision.",
+   "repeats": [
+    {
+     "date": "2026-12-22",
+     "evidence": "Dec 20 scout: content/learn/history.jsonl has 0 snapshots on Dec 17-19 (Claude usage outage stopped the snapshot jobs); es-native-hook 7 d cells (Dec 10-12) and en-named-next (Dec 11-12) and the Dec 18 ES pair's 24 h cell were empty. Root cause (Dec 21 code review): the Dec 7 Analytics daily backfill only worked online, printed empty cells as 'Nonev' with no reason, one channel's missing key ended both readouts, and --save stored nothing new since Dec 8. Fix Dec 21 (studio/expreadout.py + tests/test_expreadout.py incl. class CheckerDec21): exact fill when snapshots on both sides of a gap agree, every empty cell labelled pending/unavailable with snapshot bounds, Analytics values outside the bounds rejected, per-channel keys, matched same-day pairs in medians, no checkpoint saved from a run without Analytics, baseline save refused with gaps. Online read-only run: es-native-hook 7 d Dec 10 8/2 and Dec 11 151/30 filled from Analytics; 5 cells pending until Analytics finishes PT Dec 19-21."
+    }
+   ],
    "status": "monitoring"
   },
   {

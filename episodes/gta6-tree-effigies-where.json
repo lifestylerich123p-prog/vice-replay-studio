@@ -1,0 +1,947 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "title": "GTA 6 tree effigies location: Pelican Valley",
+ "slug": "gta6-tree-effigies-where",
+ "first_frame": "Rockstar's official map zoomed on the Pelican Valley swamps: a pulsing search circle 'Tree effigies: search here' on the printed 'Gullet Marsh' label (inside the in-game marked area), hook lettering '3 TREE EFFIGIES / PELICAN VALLEY' on top",
+ "short_title": "GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts",
+  "Where to find the tree effigies in GTA 6 🌳 #GTA6 #Shorts",
+  "GTA 6 Kirk's tree effigies: where to search 🌳 #GTA6 #Shorts"
+ ],
+ "title_rule": "Map Shorts lead with the search phrase (map-candidates dec6-en-1: 'GTA 6 Tree Effigies locations'); 'location' singular because the card shows the search area, not three exact pins",
+ "short_description": "Where to find the tree effigies in GTA 6: Kirk's Search for Tree Effigies mission marks a search area in the swamps of Pelican Valley, Mariana County. It opens after his first mission, Search for the Skunk Ape, once Kirk texts you. One effigy is just north of Kirk's marker on your map; take a boat between them. Up close, Focus Mode shows them through the trees. Inspect three: the third one completes the mission. There is no cash reward, it moves Kirk's questline on. There are more effigies than the three you need, and guides don't all agree on where the other two are, so this Short names only the one just north of Kirk's marker. No story spoilers.\n\nMap: Rockstar Games (official). Sources: GTA Base, PowerPyx, PC Gamer, Dexerto, GamesRadar+, Game8 (read Dec 21, 2026).\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Found all 3? Reply ✅ — or 😭 👇",
+ "tags": [
+  "GTA 6 tree effigies",
+  "GTA 6 tree effigies location",
+  "GTA 6 search for tree effigies",
+  "GTA 6 Kirk mission",
+  "GTA 6 Skunk Ape",
+  "GTA 6 Pelican Valley",
+  "GTA 6 Strangers and Freaks",
+  "GTA 6 side missions",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "proposal_id": "map-candidates:dec6-en-1",
+ "facts_note": "Dec 21 research (GTA Base, PowerPyx, PC Gamer, Dexerto, GamesRadar+, Game8; every quote machine-checked with studio.sourcecheck quote). Topic order: the Urca de Cinco Torres shipwreck (dec1-loc-shipwreck-en-es) was skipped: same Kenton dive-site mechanic and Key Lento wrecks as gta6-sunken-treasure, its candidate entry allows it only as a follow-up if studio.opportunities shows sunken-treasure took off (it doesn't), and its location fact is single-source (Game8 explicit only). Tree effigies: duplicate check Dec 21 found no episode, upload, site guide or covered oppscore row (gta6-skunk-ape-where only names the mission in a limitation). On screen: Pelican Valley swamps, 3 effigies, unlock after Search for the Skunk Ape + Kirk's text, Kirk marks the search area, one effigy just north of Kirk's KK marker (Game8 + Dexerto; also spot 2 on GTA Base's numbered map), take a boat, the third one ends it. Left out (single-source or disputed): the other two spots (Game8's match GTA Base's numbered map and PC Gamer also lists a north-east spot, but Dexerto places them elsewhere; GTA Base says some may be randomized), the Chapter 1 line (removed Dec 21: GTA Base and PowerPyx count once, GamesRadar+ speaks of the whole questline), the 'nine' total (Dexerto + GamesRadar+, but nobody says whether any three count), PC Gamer's 'no map pip until ~50 feet', Game8's 'they glow at night', Thorpe Adventures (not printed on the map), Mr. Mangrove's identity and the questline ending (story). Patch check: no Title Update 1.003 / 1.003.001 note mentioning this mission was found (search summaries only; not verified); GamesRadar+'s page, updated Dec 18, still describes the same steps. The map card is an area circle (r 0.04) on Rockstar's printed 'Gullet Marsh' label (Dec 21 checker fix: the printed 'Pelican Valley' label lies east-south-east of the in-game marked area; GTA Base's numbered in-game map and PowerPyx's screenshot show Gullet Marsh inside it). TAKE A BOAT card background: car-squalo-02 (Dec 21: grassrivers-03 shows a long gun aimed at an alligator). Map spot number NOT assigned: studio.mapseries number is the main chat's step before booking.",
+ "sources": [
+  "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+  "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+  "https://game8.co/games/GTA-6/archives/637143"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short": [
+  {
+   "headline": "3 TREE EFFIGIES",
+   "text": "The three tree effigies you need are in Pelican Valley.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3 TREE EFFIGIES",
+     "PELICAN VALLEY"
+    ],
+    "pink": [
+     "PELICAN VALLEY"
+    ],
+    "seed": 931
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "PELICAN VALLEY",
+   "text": "Kirk marks the search area here, in Pelican Valley's swamps.",
+   "chart": {
+    "type": "map",
+    "style": "area",
+    "at": "Gullet Marsh",
+    "r": 0.04,
+    "label": "Tree effigies: search here",
+    "n": 1,
+    "src": "GTA Base · PC Gamer · Dexerto · Game8"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "UNLOCK IT",
+   "text": "It opens after his first Skunk Ape mission, once Kirk texts you.",
+   "chart": {
+    "type": "text",
+    "text": "Finish Kirk's first Skunk Ape mission → wait for his text",
+    "pink": [
+     "wait for his text"
+    ],
+    "src": "GTA Base · Dexerto · Game8",
+    "seed": 932,
+    "bg": "photo:media/official/grassrivers-02.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "NORTH OF KIRK",
+   "text": "One sits just north of Kirk's map marker.",
+   "chart": {
+    "type": "text",
+    "text": "Effigy: just north of Kirk's KK marker",
+    "pink": [
+     "just north"
+    ],
+    "src": "Game8 · Dexerto",
+    "seed": 933,
+    "bg": "photo:media/official/grassrivers-05.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "TAKE A BOAT",
+   "text": "Take a boat. The third one ends the mission.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "1",
+      "TAKE A BOAT"
+     ],
+     [
+      "2",
+      "INSPECT 3 EFFIGIES"
+     ],
+     [
+      "→",
+      "THE 3RD ENDS IT"
+     ]
+    ],
+    "good": [
+     "THE 3RD ENDS IT"
+    ],
+    "bg": "photo:media/official/car-squalo-02.jpg",
+    "src": "Dexerto · Game8 · GTA Base"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "FOUND THEM?",
+   "text": "Found all three? Comment yes, because",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND ALL 3?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "vice"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The three tree effigies Kirk's 'Search for Tree Effigies' mission needs are in the swamps of Pelican Valley",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pelican Valley"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "A large search area is then marked in the swamps of Pelican Valley.",
+     "quote": "A large search area is then marked in the swamps of Pelican Valley.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Kirk wants you to head back to Pelican Valley to find three more skunk ape tree effigies.",
+     "quote": "Kirk wants you to head back to Pelican Valley to find three more skunk ape tree effigies.",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48d43ffe10edcc2c"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "quote": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "look for carved effigies on trees in Pelican Valley",
+     "quote": "look for carved effigies on trees in Pelican Valley",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     }
+    }
+   ],
+   "limitations": "Written guides (Nov 18-21 pages, Game8 updated Dec 3, read Dec 21); not tested by us. Map card (Dec 21 fix): the search circle (r 0.04) sits on Rockstar's printed 'Gullet Marsh' label, not on the printed 'Pelican Valley' label, which lies east-south-east of the in-game marked area. GTA Base's numbered in-game map (search-for-tree-effigies-locations.jpg, fetched Dec 21) and PowerPyx's start-location screenshot both show the Gullet Marsh label inside the marked area, north-east of Kirk's Kk marker; matched to the poster with Boone Speedway and the airstrip, the circle covers about 80% of the marked area, Kirk's marker and all three of GTA Base's numbered spots. It is an area, not an exact pin."
+  },
+  {
+   "claim": "You need to inspect three tree effigies to finish the mission",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "three tree effigies",
+    "found all three"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Explore the search area and inspect three tree effigies.",
+     "quote": "Explore the search area and inspect three tree effigies.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "To solve the quest you need to inspect 3 Tree Effigies in the swamps.",
+     "quote": "To solve the quest you need to inspect 3 Tree Effigies in the swamps.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "quote": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Kirk tells you that he needs you to find three Tree Effigies left behind by Mr. Mangrove.",
+     "quote": "Kirk tells you that he needs you to find three Tree Effigies left behind by Mr. Mangrove.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "b1ae4165040452b8"
+     }
+    }
+   ],
+   "limitations": "GTA Base and PowerPyx word the walkthrough alike, so they are marked same_reporting and count once; Dexerto and GamesRadar+ state it independently."
+  },
+  {
+   "claim": "Kirk marks the search area on your map, in the swamps",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "search area"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "A large search area is then marked in the swamps of Pelican Valley.",
+     "quote": "A large search area is then marked in the swamps of Pelican Valley.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Then a big search area gets marked in the swamps.",
+     "quote": "Then a big search area gets marked in the swamps.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Once Kirk marks the search area on your map , head into the swamps",
+     "quote": "Once Kirk marks the search area on your map , head into the swamps",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    }
+   ],
+   "limitations": "GTA Base and PowerPyx word it alike (same_reporting: counted once); Dexerto is independent."
+  },
+  {
+   "claim": "The mission opens after Kirk's first mission, Search for the Skunk Ape, once Kirk texts you",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "skunk ape mission",
+    "texts you",
+    "search for the skunk ape"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The mission is unlocked by completing Search for the Skunk Ape and waiting for a text message from Kirk.",
+     "quote": "The mission is unlocked by completing Search for the Skunk Ape and waiting for a text message from Kirk.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Search for Tree Effigies Complete the first mission and wait for Kirk's text.",
+     "quote": "Search for Tree Effigies Complete the first mission and wait for Kirk's text.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Soon after completing the previous quest, Search for the Skunk Ape , Kirk will message both Jason and Lucia about helping him find carved effigies to continue the hunt for Mr. Mangrove.",
+     "quote": "Soon after completing the previous quest, Search for the Skunk Ape , Kirk will message both Jason and Lucia about helping him find carved effigies to continue the hunt for Mr. Mangrove.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     }
+    }
+   ],
+   "limitations": "GTA Base and PowerPyx add that the text can take a while (not said on screen)."
+  },
+  {
+   "claim": "One effigy is just north of Kirk's (KK) marker on the map",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "north of kirk"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The second tree effigy is located near the center of the marked area. Go to where the Kk blip is on the map and look for the effigy on the land north of it.",
+     "quote": "The second tree effigy is located near the center of the marked area. Go to where the Kk blip is on the map and look for the effigy on the land north of it.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "North of Kirk's mission marker: Search the cluster of trees surrounded by water, just north of the pink KK icon.",
+     "quote": "North of Kirk's mission marker: Search the cluster of trees surrounded by water, just north of the pink KK icon.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    }
+   ],
+   "limitations": "Game8 and Dexerto describe this spot the same way, and it is spot 2 on GTA Base's numbered in-game map. It is not the only spot guides share: Game8's north-east spot is GTA Base's spot 3 and PC Gamer lists 'Northeast Pelican Valley', but Dexerto places its other two elsewhere, so only this one is said on screen (a later version could add the north-east spot after its own check). Kirk's marker is a mission icon, not a label printed on Rockstar's map, so it is not pinned."
+  },
+  {
+   "claim": "A boat is the best way to get between the effigies (the swamp is split by water)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "boat"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "An airboat is the easiest way to travel between locations, particularly since several are separated by water.",
+     "quote": "An airboat is the easiest way to travel between locations, particularly since several are separated by water.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "There are some docked boats here that you can use to traverse Pelican Valley. Not only traveling by foot is slower, but it's also more dangerous, as the marshlands are home to alligators .",
+     "quote": "There are some docked boats here that you can use to traverse Pelican Valley. Not only traveling by foot is slower, but it's also more dangerous, as the marshlands are home to alligators .",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     }
+    }
+   ],
+   "limitations": "Game8 points to docked boats at the northwest corner of the mission area; Dexerto names an airboat. Neither says which boat is required: the line only says 'take a boat'."
+  },
+  {
+   "claim": "Inspecting the third effigy completes the mission automatically",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "third one"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The mission completes automatically as soon as you inspect the third one.",
+     "quote": "The mission completes automatically as soon as you inspect the third one.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "After finding the third effigy the quest will automatically complete.",
+     "quote": "After finding the third effigy the quest will automatically complete.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Finding your third effigy automatically completes the mission.",
+     "quote": "Finding your third effigy automatically completes the mission.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    }
+   ],
+   "limitations": "Three guides agree; GTA Base and PowerPyx count once (same_reporting), Dexerto is independent."
+  },
+  {
+   "claim": "Pelican Valley is in Mariana County",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "mariana county"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "quote": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Starting Location: Mariana County > Pelican Valley",
+     "quote": "Starting Location: Mariana County > Pelican Valley",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    }
+   ],
+   "limitations": "Description only. Both names are printed on Rockstar's official map."
+  },
+  {
+   "claim": "Up close, Focus Mode shows the effigies through the trees",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "focus mode"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "When you're close, activate Focus Mode to highlight the carvings through the vegetation, then hold L2/LT to inspect them",
+     "quote": "When you're close, activate Focus Mode to highlight the carvings through the vegetation, then hold L2/LT to inspect them",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "when you're close, use Focus Mode again to see them through the trees, then use L2/LT to study them.",
+     "quote": "when you're close, use Focus Mode again to see them through the trees, then use L2/LT to study them.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "b1ae4165040452b8"
+     }
+    }
+   ],
+   "limitations": "Description only. PC Gamer found no way to spot them from afar ('you don't get a map pip ... until you're real close'), which fits 'up close'. Game8 adds they are easier to spot at night because they glow (single source: not used)."
+  },
+  {
+   "claim": "The mission gives no cash reward; it moves Kirk's questline on",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "no cash reward"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Completing Search for Tree Effigies won't yield any reward other than the progression of Kirk's mission chain.",
+     "quote": "Completing Search for Tree Effigies won't yield any reward other than the progression of Kirk's mission chain.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are no additional cash rewards for finding the tree effigies",
+     "quote": "There are no additional cash rewards for finding the tree effigies",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Reward: None",
+     "quote": "Reward: None",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    }
+   ],
+   "limitations": "Description only."
+  },
+  {
+   "claim": "There are more tree effigies in the swamp than the three the mission needs",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "more effigies"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are actually more effigies than you need to find, or some of them are randomized",
+     "quote": "There are actually more effigies than you need to find, or some of them are randomized",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "context",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough",
+     "support_why": "an either/or sentence ('more effigies than you need to find, or some of them are randomized'): it does not state that there are more (lesson L-quote-found-not-claim-stated)"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "quote": "There are nine Skunk Ape tree effigies scattered across Pelican Valley in Mariana County, but you'll only need to inspect three",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "There are actually nine of them in total, but you only need to find three of them.",
+     "quote": "There are actually nine of them in total, but you only need to find three of them.",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "b1ae4165040452b8"
+     }
+    }
+   ],
+   "limitations": "Description only. Dexerto and GamesRadar+ state it ('nine ... only need three'); GTA Base's either/or line is context only. The count 'nine' is not used: sources don't say whether any three of them count, and GTA Base says some may be randomized."
+  },
+  {
+   "claim": "Guides don't all agree on where the other two effigies are",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "don't all agree"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Northeast Pelican Valley Southwest Pelican Valley South central Pelican Valley",
+     "quote": "Northeast Pelican Valley Southwest Pelican Valley South central Pelican Valley",
+     "publisher": "PC Gamer (Future)",
+     "copies": null,
+     "support": "context",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "48d43ffe10edcc2c"
+     },
+     "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "South of Thorpe Adventures: Cross the water toward the wooded island directly south of the attraction.",
+     "quote": "South of Thorpe Adventures: Cross the water toward the wooded island directly south of the attraction.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "context",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "42ac4c4bcc4505b0"
+     },
+     "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637143",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The third and last tree effigy is near the northeastern section of the marked area.",
+     "quote": "The third and last tree effigy is near the northeastern section of the marked area.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "context",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "882b0b96118f57ab"
+     },
+     "support_why": "each quote states only that guide's own spot; together they show the disagreement (no source says 'guides disagree')"
+    }
+   ],
+   "limitations": "Non-material context for the description. Game8 (across the river south of the north-west dock; the north-east of the marked area) matches GTA Base's numbered in-game map (1 north-west, 2 just north of Kk, 3 north-east by the Gullet Marsh label), and PC Gamer also lists 'Northeast Pelican Valley' (with southwest and south-central); Dexerto differs (south of Thorpe Adventures; the southern edge of the search area). GTA Base also says some may be randomized. Each quote states only that guide's own spots (support=context). None of these spots is said on screen."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Search for Tree Effigies is a Chapter 1 side mission",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "chapter 1"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Search for Tree Effigies: Main Info Mission Type Strangers and Freaks Chapter Chapter 1",
+     "quote": "Search for Tree Effigies: Main Info Mission Type Strangers and Freaks Chapter Chapter 1",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "9e98efebf1f7f460"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Starting Location: Mariana County > Pelican Valley Chapter: 1 Quest Giver: Kirk",
+     "quote": "Starting Location: Mariana County > Pelican Valley Chapter: 1 Quest Giver: Kirk",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "032855f1d938c0fc"
+     },
+     "same_reporting": "gtabase-powerpyx-walkthrough"
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can start and finish the bigfoot questline early on, all the way in Chapter 1 of GTA 6",
+     "quote": "You can start and finish the bigfoot questline early on, all the way in Chapter 1 of GTA 6",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-21",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "b1ae4165040452b8"
+     },
+     "support_why": "covers the whole Kirk questline, which includes this mission; Dexerto disagrees only about the LAST mission (Chapter 2)"
+    }
+   ],
+   "limitations": "Description only. Dexerto places Kirk's LAST mission in Chapter 2 (not this one); GamesRadar+ says the whole questline fits in Chapter 1. Only this mission's chapter is stated.",
+   "removed": "2026-12-21 checker fix: GTA Base and PowerPyx word the walkthrough alike (counted once), GamesRadar+'s line covers the whole questline, and Dexerto puts the questline's last mission in Chapter 2: '(a Chapter 1 side mission)' was dropped from the description."
+  }
+ ]
+}

@@ -13,7 +13,7 @@
  ],
  "title": "GTA 6 how to whistle at guards",
  "slug": "gta6-whistle-how",
- "first_frame": "list card 'HOW TO WHISTLE': lock on / press Triangle (Y) / the guard walks to you, on an official Grassrivers photo",
+ "first_frame": "list card 'HOW TO WHISTLE': lock on / press Triangle (Y) / the guard walks to you, on an official Ambrosia street photo (bikers seen from behind)",
  "short_title": "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
  "short_title_options": [
   "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
@@ -69,7 +69,7 @@
     "good": [
      "PRESS TRIANGLE / Y"
     ],
-    "bg": "photo:media/official/grassrivers-03.jpg",
+    "bg": "photo:media/official/ambrosia-01.jpg",
     "src": "VICE · GTA Base · Shacknews · Game8"
    },
    "keep_media": true,
@@ -95,7 +95,7 @@
     "good": [
      "PRESIONA TRIÁNGULO / Y"
     ],
-    "bg": "photo:media/official/grassrivers-03.jpg",
+    "bg": "photo:media/official/ambrosia-01.jpg",
     "src": "VICE · GTA Base · Shacknews · Game8",
     "locale": "es"
    }
@@ -206,7 +206,8 @@
     "pink": [
      "YOU SLIP PAST"
     ],
-    "seed": 914
+    "seed": 914,
+    "bg": "photo:media/official/vice-city-01.jpg"
    },
    "keep_media": true,
    "headline_es": "PASA DE LARGO",
@@ -221,7 +222,8 @@
      "TÚ PASAS DE LARGO"
     ],
     "seed": 914,
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-01.jpg"
    }
   },
   {

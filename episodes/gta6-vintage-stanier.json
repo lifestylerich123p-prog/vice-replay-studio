@@ -19,7 +19,7 @@
  "short_pinned_comment_es": "¿Lo encontraste? Responde ✅ — o 😭 si sigues buscando 👇",
  "short_es": {
   "title": "Dónde está el Stanier del Vintage Pack en GTA 6 #GTA6",
-  "description": "¿Tienes el pack Vintage Vice City? Tu Vapid Stanier del 55 te espera frente al Ocean View Hotel, y el paquete añade un garaje. Aparece una tarea en el índice del mapa, en Exploración. Fuentes: PC Gamer, GTABase, VGC, GamesRadar.",
+  "description": "¿Tienes el pack Vintage Vice City? Tu Vapid Stanier del 55 te espera frente al Ocean View Hotel, y el paquete añade un garaje. Aparece una tarea en el índice del mapa, en Exploración. Fuentes: PC Gamer, GTABase, Game8, GamesRadar.",
   "tags": [
    "GTA 6 pack Vintage",
    "GTA 6 Vapid Stanier",
@@ -93,7 +93,7 @@
    "headline": "OCEAN VIEW HOTEL",
    "headline_es": "OCEAN VIEW HOTEL",
    "text": "The Ocean View Hotel, the one from GTA Vice City.",
-   "text_es": "El Ocean View Hotel, el de GTA Vice City.",
+   "text_es": "El Ocean View Hotel: ve a buscarlo.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -248,22 +248,36 @@
      "url": "https://www.videogameschronicle.com/guide/ocean-view-hotel-gta-6-location-guide-where-to-find-the-vapid-55-stainer/",
      "type": "guide",
      "published": "2026-11-23",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "can be found outside The Ocean View hotel",
-     "quote": "can be found outside The Ocean View hotel",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-07",
+     "quote_verified": false
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/649984",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "The ‘55 Stanier is parked in front of the Ocean View Hotel along Shore Drive in Ocean Beach",
+     "quote": "The ‘55 Stanier is parked in front of the Ocean View Hotel along Shore Drive in Ocean Beach",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the pre-order '55 Stanier is parked in front of the Ocean View Hotel.",
+     "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-07",
-      "sha": "b52a0bb3583552a7"
+      "at": "2026-12-21",
+      "sha": "1fc15defbb90db4b"
      }
     }
    ],
-   "limitations": "Street name differs between guides (GTABase: Shore Drive; not said in the Short). launch-week guides (game version not stated); not tested in our own gameplay"
+   "limitations": "Street name differs between guides (GTABase: Shore Drive; not said in the Short). launch-week guides (game version not stated); not tested in our own gameplay | Dec 21: VGC (videogameschronicle.com) is bot-protected for studio.sourcecheck, so its Dec 7 quote can't be re-found: kept as a search-summary lead (not counted, not re-checked); replaced by readable sources read directly Dec 21."
   },
   {
    "claim": "It comes with its own garage",
@@ -466,25 +480,21 @@
     "de GTA Vice City"
    ],
    "wording": "fact",
-   "confidence": "high",
+   "confidence": "medium",
    "evidence": [
     {
      "url": "https://www.videogameschronicle.com/guide/ocean-view-hotel-gta-6-location-guide-where-to-find-the-vapid-55-stainer/",
      "type": "guide",
      "published": "2026-11-23",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Returning from GTA: Vice City, The Ocean View Hotel is one of the most recognisable returning landmarks in the game.",
-     "quote": "Returning from GTA: Vice City, The Ocean View Hotel is one of the most recognisable returning landmarks in the game.",
      "publisher": "VGC",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
      "accessed": "2026-12-07",
-     "quote_verified": {
-      "at": "2026-12-07",
-      "sha": "b52a0bb3583552a7"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.gtabase.com/gta-6/vehicles/vapid-stanier-55",
@@ -505,7 +515,7 @@
      }
     }
    ],
-   "limitations": "Guides, not Rockstar; script line short[1] 'the one from GTA Vice City'"
+   "limitations": "Guides, not Rockstar. Dec 21 evening: VGC (videogameschronicle.com) is bot-protected for studio.sourcecheck, so its Dec 7 quote can't be re-found: kept as a search-summary lead (not counted, not re-checked). Only GTABase (read directly) states it; no second readable page found (checked Dec 21: Game8 Stanier/Ocean Beach/Welcome to Vice City, PC Gamer, GamesRadar pre-order + versions, Shacknews 151407 + 149756, PowerPyx rewards + bars, Dexerto real-life locations (says only that it represents the Clevelander Hotel), Xbox Store pack page, Rockstar Ultimate Edition page, gta.wiki (treats the HD and 3D Universe hotels as separate buildings); eGamers error, Kotaku PS2-easter-egg page bot-protected; Sportskeeda, SVG, TheGamesWiki, libertycity.net proxy-refused). So the claim is 'reported' (one qualifying source) and the gate holds the episode. Spanish narration no longer says it (Dec 21: short[1].text_es 'El Ocean View Hotel: ve a buscarlo.'). The English line short[1].text 'The Ocean View Hotel, the one from GTA Vice City.' is in the PUBLIC English Short KMB747OGgkQ (uploaded Dec 8, gate-approved when VGC + GTABase were both machine-checked Dec 7): left unchanged here because it records what is public; main chat decides (second readable source, or the public-Short re-check routine)."
   },
   {
    "claim": "The Vintage Vice City Pack came with purchases made before Nov 19, 2026 23:59:59 (description: 'included with purchases made by November 19')",
@@ -573,17 +583,17 @@
      "type": "official",
      "published": null,
      "checked": "direct",
-     "supports": "Add-ons for this game Grand Theft Auto VI: Vintage Vice City Pack",
-     "quote": "Add-ons for this game Grand Theft Auto VI: Vintage Vice City Pack",
+     "supports": "Add-ons for this game ... Grand Theft Auto VI: Vintage Vice City Pack",
+     "quote": "Add-ons for this game ... Grand Theft Auto VI: Vintage Vice City Pack",
      "publisher": "Xbox Store (Microsoft)",
      "copies": null,
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-07",
+     "accessed": "2026-12-21",
      "quote_verified": {
-      "at": "2026-12-07",
-      "sha": "d69dc08843f864ab"
+      "at": "2026-12-21",
+      "sha": "684c666b9aece0ec"
      }
     },
     {
@@ -784,6 +794,10 @@
   {
    "at": "2026-12-08",
    "what": "descriptions: the car waits outside the hotel and the pack adds a garage (where the garage is was disputed); claim moved to claims_removed"
+  },
+  {
+   "at": "2026-12-21",
+   "what": "Spanish only (checker findings): narration line 2 'El Ocean View Hotel, el de GTA Vice City.' -> 'El Ocean View Hotel: ve a buscarlo.' (the Vice City-return claim has one readable source now: VGC is bot-protected, demoted to a lead); Spanish description credits Game8 instead of VGC; Spanish Short re-rendered (new line Whisper-checked twice: match 0.86 and 0.77, threshold 0.7, not flagged; Whisper hears 'Ocean View' as 'Océan Vie(v)o' as it did in the old line). English line untouched (public since Dec 8, KMB747OGgkQ); claim 3 stays in the ledger as 'reported', so the gate holds this episode until the main chat decides."
   }
  ],
  "hook_type": "immediate-answer",

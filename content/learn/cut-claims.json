@@ -608,6 +608,24 @@
    "claim": "GTA 6 scuba gear unequips itself on land",
    "why": "Dec 21 nightly-prep: only Game8 readable (says move away from the water and the character changes into swimwear); VGC bot-protected, GameBrief/Mobalytics/Nerdschalk refused by the proxy; one inspected source is below the evidence standard, so the line was cut from gta6-scuba-gear-where and replaced by the PowerPyx/Game8 'interact with the gear on the boat'.",
    "date": "2026-12-21"
+  },
+  {
+   "phrase": "Washington Island, east of Vice City",
+   "status": "unsupported",
+   "from": "gta6-3-lugares-secretos-es (description) + site guides gta-6-easter-eggs",
+   "claim": "Dexter's apartment is on Washington Island, east of Vice City",
+   "why": "the sources place it on Washington Island IN Vice City (Dexerto, Shacknews, GamesRadar); 'east of Vice City' is not stated",
+   "evidence": "Dec 21 evening independent checker re-read the ledger sources; the Short's description and both site FAQ lines now say 'in Vice City'",
+   "checked": "2026-12-21"
+  },
+  {
+   "phrase": "Washington Island, al este de Vice City",
+   "status": "unsupported",
+   "from": "gta6-3-lugares-secretos-es (description) + site guides secretos-gta-6",
+   "claim": "Dexter's apartment is on Washington Island, east of Vice City",
+   "why": "the sources place it on Washington Island IN Vice City (Dexerto, Shacknews, GamesRadar); 'east of Vice City' is not stated",
+   "evidence": "Dec 21 evening independent checker re-read the ledger sources; the Short's description and both site FAQ lines now say 'in Vice City'",
+   "checked": "2026-12-21"
   }
  ]
 }
