@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T00:10",
+ "at": "2026-12-22T02:18",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -245,33 +245,15 @@
    "explore": false
   },
   {
-   "key": "garages",
-   "lang": "en",
-   "score": 56,
-   "coverage_pct": 85,
-   "rank_value": 48,
-   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.1,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "lucia-shoes",
    "lang": "es",
-   "score": 57,
-   "coverage_pct": 85,
+   "score": 74,
+   "coverage_pct": 65,
    "rank_value": 48,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": 0.0,
+    "freshness": null,
     "history": 0.58,
     "usefulness": 1.0,
     "competition": null,
@@ -479,6 +461,24 @@
    "explore": false
   },
   {
+   "key": "garages",
+   "lang": "en",
+   "score": 53,
+   "coverage_pct": 85,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.52,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "safehouses",
    "lang": "es",
    "score": 68,
@@ -589,13 +589,13 @@
   {
    "key": "lucia-shoes",
    "lang": "en",
-   "score": 45,
-   "coverage_pct": 85,
+   "score": 59,
+   "coverage_pct": 65,
    "rank_value": 38,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": 0.45,
-    "freshness": 0.0,
+    "freshness": null,
     "history": 0.52,
     "usefulness": 1.0,
     "competition": null,
@@ -749,24 +749,6 @@
    "explore": false
   },
   {
-   "key": "garages",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 60,
-   "rank_value": 29,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "tallaloko-knife",
    "lang": "es",
    "score": 48,
@@ -863,6 +845,24 @@
    "coverage_pct": 60,
    "rank_value": 26,
    "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.58,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "garages",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.0,

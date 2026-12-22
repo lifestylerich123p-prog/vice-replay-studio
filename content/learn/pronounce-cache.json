@@ -2827,5 +2827,197 @@
   "heard": "Brett te escribe sobre él en sus misiones de cacería.",
   "match": 0.9,
   "terms": {}
+ },
+ "3d8ed178a8ad0feb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Algunos contenedores amarillos de Scoop esconden carros.",
+  "heard": "Algunos contenedores amarillos de escop esconden carros.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "74d4dd8cd0cc34d5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay un Gauntlet en Millport y más carros en Port Guéljorn.",
+  "heard": "Según las fuentes, hay un tauntlet en Milport y más carros en Port Kellhorner.",
+  "match": 0.79,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "04aaa18cc0941bfe": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para abrirlos necesitas la herramienta de corte: te la da una misión del capítulo tres.",
+  "heard": "Para abrir los necesitas, la herramienta de corte te la da una misión del capítulo 3.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "8fa1f1765093420c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta: Triángulo o Y, y mantén R2 o RT en la zona rosa.",
+  "heard": "En la puerta, trígangulo y mantén R2RT en la zona rosa.",
+  "match": 0.69,
+  "terms": {}
+ },
+ "f5367842286fa7a0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Puerta bloqueada? Empuja las cajas con un vehículo grande.",
+  "heard": "Puerta bloqueada empuja las cajas con un vehículo grande.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c59a60de8bfc979c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste un carro? Comenta sí, porque",
+  "heard": "Encontraste un carro, comenta así por qué.",
+  "match": 0.62,
+  "terms": {}
+ },
+ "41ee9643afe58239": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Algunos contenedores amarillos esconden carros.",
+  "heard": "Algunos contenedores amarillos esconden carros.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8dfb94fa32211b4b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, presiona Triángulo o Y. Luego mantén R2 o RT en la zona rosa.",
+  "heard": "En la puerta, presiona Trinángulo OGI, luego mantene R2 -RT en la zona rosa.",
+  "match": 0.73,
+  "terms": {}
+ },
+ "3cfe63da32e4da72": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta presiona Triángulo, o Y. Mantén R2, o RT, en la zona rosa.",
+  "heard": "En la puerta presión a trígánculo, oí, mantené R2 o RT en la zona rosa.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "2df10b41dd5dbf85": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste un carro? Comenta que sí, porque",
+  "heard": "Encontraste un carro. Comenta que sí porque.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7da092250c9ecfb8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste un carro? Escribe sí, porque",
+  "heard": "Encontraste un carro. Escribe sí por qué.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "ecf1f2cc548e58bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, presiona triángulo o la Y. Luego mantén R2 o RT en la zona rosa.",
+  "heard": "En la puerta, presiona Trilángulo Olay, luego mantení R2 -RT en la zona rosa.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "9ad1f1410f24e544": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, presiona el triángulo o la Y, y mantén el gatillo derecho en la zona rosa.",
+  "heard": "En la puerta, presiona el trirángulo Lai y mantén el ratillo derecho en la zona rosa.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "6b0a9ac809bc0d7f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, presiona el botón triángulo o la Y, y mantén el gatillo en la zona rosa.",
+  "heard": "En la puerta presiona el botón Tridángulo Olagi y mantén el ratillo en la zona rosa.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "aa27c6383be81335": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, presiona estos botones y deja el indicador en la zona rosa.",
+  "heard": "En la puerta presiona estos botones y deja el indicador en la zona rosa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5a4bca5be58b7d12": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la puerta, usa estos botones y mantén el indicador en la zona rosa.",
+  "heard": "En la puerta, usa estos botones y mantene el indicador en la zona rosa.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "05a488d97eb8e560": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay un Gauntlet en Millport.",
+  "heard": "Según las fuentes, hay un camplet en Midgport.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "440d67722d95c193": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, en Millport hay un Gauntlet.",
+  "heard": "Según las fuentes, en mi port hay un countlet.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "a9253dfb56614cb5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, uno en Millport tiene un Gauntlet.",
+  "heard": "Según las fuentes, 1 emil por tiene un gauntlet.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "5f43513ca33dfb82": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y más carros en Port Guéljorn.",
+  "heard": "y más caros en port que el horn.",
+  "match": 0.57,
+  "terms": {
+   "Port Gellhorn": false
+  }
+ },
+ "6dc3ec952082b1eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y en Port Guéljorn hay más carros.",
+  "heard": "y le importe que el Honay más carros.",
+  "match": 0.4,
+  "terms": {
+   "Port Gellhorn": false
+  }
+ },
+ "7aeb95b7a99852a6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo encontraste? Comenta que sí, porque",
+  "heard": "¿Lo encontraste? Comenta que sí, ¿por qué?",
+  "match": 0.77,
+  "terms": {}
+ },
+ "cfea0e26821989aa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y aquí, en Port Guéljorn, hay más carros.",
+  "heard": "y la key en port quelhón hay más carros.",
+  "match": 0.71,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "b9ecf9c99c7f6475": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y en el puerto de Gellhorn hay más carros.",
+  "heard": "y en el puerto de Gejorna hay más carros.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "12563f9da99d226f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y en este pueblo hay más carros.",
+  "heard": "y en este pueblo hay más carros.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ccebf923a7842d13": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y hay más carros en Port Guéljorn.",
+  "heard": "y hay más carros en Port Calhorn.",
+  "match": 0.86,
+  "terms": {
+   "Port Gellhorn": true
+  }
  }
 }

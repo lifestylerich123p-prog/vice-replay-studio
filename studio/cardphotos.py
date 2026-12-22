@@ -78,8 +78,18 @@ EXACT = [
 # character close-up), safehouse-vehicles-01 (a ~15 px object in a hand, unidentifiable). Published videos that used
 # an excluded picture stay as they are (no-automatic-reupload); unpublished ones get another picture.
 NOT_IN_VIDEO = {"grassrivers-03", "car-squalo-03", "grassrivers-04", "vice-city-17", "vice-city-03", "port-gellhorn-01"}
-SAFE = {n for names in POOL.values() for n in names} - NOT_IN_VIDEO  # viewed Nov 24 + Dec 21: OK as a video background
+# Dec 21: newer official pictures, each viewed at full size (Rockstar's Nov 18 Artwork & Wallpapers pack: the six place
+# postcards cropped to their photo, no border/lettering, Mount Kalaga cropped clear of the kayakers; three GTA VI site
+# images). Vetted for EXPLICIT use only ("bg": "photo:media/official/<name>.jpg"): they stay out of the rotation lists
+# so no existing card moves, and their names don't start with a place prefix that EXACT globs. Brightness under
+# HOOK_MIN (don't open a Short with them): postcard-port-gellhorn-01 38, postcard-grassrivers-01 56,
+# postcard-ambrosia-01 65, site-vice-city-port-dusk-01 77. Provenance: rights/provenance.json.
+EXPLICIT_ONLY = {"postcard-vice-city-01", "postcard-leonida-keys-01", "postcard-grassrivers-01", "postcard-port-gellhorn-01",
+                 "postcard-ambrosia-01", "postcard-mount-kalaga-01", "site-vice-city-port-dusk-01",
+                 "site-seaplane-swamp-01", "site-vice-city-highway-01"}
+SAFE = ({n for names in POOL.values() for n in names} | EXPLICIT_ONLY) - NOT_IN_VIDEO  # viewed Nov 24 + Dec 21
 assert not SAFE & NOT_IN_VIDEO and not set(HOOK) & NOT_IN_VIDEO
+assert not EXPLICIT_ONLY & {n for names in POOL.values() for n in names}
 
 
 def exact(text, video=False, rotation=False):

@@ -95,3 +95,16 @@ def test_qa_blocks_an_excluded_picture_named_on_a_card():
     assert "vice-city-03" not in c.SAFE and "grassrivers-04" not in c.SAFE
     src = open("studio/vice/viewcheck.py").read()
     assert "pool = cardphotos.SAFE" in src
+
+
+def test_new_official_pictures_are_explicit_only():
+    """Dec 21: the postcard/site pictures can be named on a card ("bg": "photo:...") but are never auto-picked, so
+    adding them moved no existing card."""
+    import os
+    for n in cardphotos.EXPLICIT_ONLY:
+        assert n in cardphotos.SAFE and os.path.exists(f"media/official/{n}.jpg"), n
+        assert not any(n.startswith(prefix) for _, prefix in cardphotos.EXACT), n
+    for t in ["Vice City skyline", "grassrivers swamp", "Leonida Keys boat", "Port Gellhorn", "Ambrosia refinery"]:
+        for i in range(6):
+            cardphotos.reset()
+            assert cardphotos.pick(t, i).rsplit("/", 1)[-1][:-4] not in cardphotos.EXPLICIT_ONLY

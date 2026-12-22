@@ -80,7 +80,7 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
 
 ## Rules for this channel
 - **Footage**: everything in `media/` is used as backgrounds. Allowed: official Rockstar screenshots
-  (`media/official/`, 175 incl. 37 Ultimate Edition shots of cars/shops/style, named by place/character/car, incl. vintage-* and `leonida-map-poster.jpg`, Rockstar's
+  (`media/official/`, 184 incl. 37 Ultimate Edition shots of cars/shops/style, named by place/character/car, incl. vintage-* and `leonida-map-poster.jpg`, Rockstar's
   official map: use `magnify`/`zoom` for "where is X" Shorts), silent official clips (`media/trailer/launch-trailer-*`,
   `extended-look-*`: real gameplay from Rockstar's "An Extended Look", and `out-now-*`: 3 short clean shots from the
   Nov 19 "Out Now" video; its club/close-up/logo shots are excluded), and the owner's own gameplay (`media/gameplay/`, pulled from the Drive folder in
@@ -89,7 +89,9 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
   Keep strip-club or sexualized images out (list of excluded shots in owner.md). New official media:
   rockstargames.com/VI/downloads, add only after viewing each. **Exact images first** (owner Nov 24): when a title or
   line names a car, place or character, use THAT official screenshot (`studio.cardphotos.exact`); Rockstar's pack was
-  last updated Nov 4, 2026 and is all in media/official; never other people's images. **Map spots** (owner Nov 24): `studio.mappins` pins numbered spots on Rockstar's
+  last updated Nov 4, 2026 and is all in media/official (Dec 21: + 6 cropped postcards from the Nov 18 Artwork pack and 3
+  GTA VI site images, explicit use only: cardphotos `EXPLICIT_ONLY`; 6 shots with guns or a revealing pose never go in videos:
+  `NOT_IN_VIDEO`); never other people's images. **Map spots** (owner Nov 24): `studio.mappins` pins numbered spots on Rockstar's
   official map by place name or the map's grid ("G7"): `pinned_map` for site pages/thumbnails, carousel `map` pages
   (studio/ig_cards.py), the `map` chart card in Shorts (zoom to a pin); pins live in `site/map-pins.json` (interactive map
   on /guides/gta-6-map-leonida-places/ + /es/guias/mapa-gta-6/; `tools/map_tiles.py`, `tools/map_pictures.py`); only

@@ -1,0 +1,571 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "series": "Map Spots",
+  "use_gameplay": false,
+  "music": "none",
+  "sfx": false,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "short_playlist": "GTA 6 Map: Where to Find It",
+  "mood": "bright",
+  "hashtags": [
+    "GTA6"
+  ],
+  "title": "GTA 6 how to open containers (SCOOP) + cars inside",
+  "slug": "gta6-scoop-containers",
+  "map_short": true,
+  "first_frame": "list card 'HOW TO OPEN': 1 Chapter 3 mission / 2 get the Cut-Off Tool (cyan) / 3 cut the padlock, on the bright official Vice City marina skyline (vice-city-15), hook lettering 'SCOOP CONTAINERS / CHAPTER 3 TOOL' slammed on top",
+  "short_title": "GTA 6 how to open containers (SCOOP) + cars inside 🔓 #GTA6 #Shorts",
+  "short_title_options": [
+    "GTA 6 how to open containers (SCOOP) + cars inside 🔓 #GTA6 #Shorts",
+    "GTA 6 how to open SCOOP containers + cars inside 🔓 #GTA6 #Shorts",
+    "GTA 6 Cut-Off Tool: how to open containers 🔓 #GTA6 #Shorts"
+  ],
+  "title_rule": "How-to Short: the title STARTS with the exact recorded search phrase (recurring backlog key 'open containers': 'gta 6 how to open containers', 6 days Dec 12-21), then '(SCOOP)', the in-game name every guide uses, and '+ cars inside' (what the map card shows: two towns with car containers; Dec 21 checker: the old '+ where' promised more than town-level pins); 50 characters before the emoji and hashtags",
+  "short_description": "How to open SCOOP containers in GTA 6: you need the Cut-Off Tool. A Chapter 3 story mission gives it to you, and you keep it afterwards; before that, the yellow SCOOP containers stay locked. To open one, walk up to its doors, press Triangle (PS5) or Y (Xbox), then hold R2 / RT and keep the gauge in the pink section until the lock breaks. Some doors are blocked: push the boxes away with a big vehicle (guides mention forklifts, telehandlers and bulldozers). Containers with cars inside: players report a Bravado Bullion Gauntlet in Millport and a Monster Futo in Port Gellhorn. The map pins mark the town names printed on Rockstar's map, not the exact containers. Guides don't agree on how many containers there are, so we don't give a total. No story spoilers.\n\nMap: Rockstar Games (official). Sources: GamesRadar+, Dexerto, GTA Base, The Click, PowerPyx (read Dec 21, 2026).\nNot affiliated with Rockstar Games.",
+  "pinned_comment": "Found a car inside? Reply ✅ — or 😭 👇",
+  "tags": [
+    "GTA 6 how to open containers",
+    "GTA 6 SCOOP containers",
+    "GTA 6 SCOOP container locations",
+    "GTA 6 Cut-Off Tool",
+    "GTA 6 how to get the Cut-Off Tool",
+    "GTA 6 containers with cars",
+    "GTA 6 Millport",
+    "GTA 6 Port Gellhorn",
+    "GTA 6 tips",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi"
+  ],
+  "proposal_id": "backlog:open containers",
+  "facts_note": "Dec 21 research (direct reads with studio.sourcecheck: GamesRadar+ Nov 21, Dexerto 'Best SCOOP Containers' Dec 17, GTA Base SCOOP map list updated Dec 21, The Click Nov 24 / Dec 8, PowerPyx Nov 18; every quote machine-checked). Duplicate check Dec 21: no episode, upload (uploads.json / uploads-es.json) or approved_queue item on containers / SCOOP / Cut-Off Tool; backlog key 'open containers' is recurring and not covered; no oppscore row. Core answer (unlock + how to open) has 4 independent direct sources for the Chapter 3 unlock (GamesRadar+, Dexerto, GTA Base, The Click) and 2 for the buttons (GamesRadar+, The Click). Spots: only the two with 2 direct sources that agree and no known conflict: Millport (Bullion Gauntlet: Dexerto + GTA Base #368) and Port Gellhorn (car containers, Monster Futo: Dexerto + GTA Base #330), pinned on Rockstar's printed town labels (steps map, town-level). Left out: La Perle's Oubliette Coquette (Dexerto + GTA Base agree, but a search summary of GTAboom places the Coquette at Vice Beach and GTAboom isn't readable here: not resolved, so dropped); Capri / Ocean Beach / Port Vice City items (single direct source or no printed label); the Millport watch (helicopter); any total count (Dexerto 186, GTA Base 393 incl. wooden crates, others 17 / 23 / 341-392: they disagree); 'free cars' (Dexerto: registering a car costs money); the mission name and its plot (task rule: 'a Chapter 3 mission'). Lead-only (not counted): search summaries; eGamers (restates PowerPyx/GTA Base); Gamer Tweak (wording follows GamesRadar+); Xbox & Play Games (unlock route only). Pictures (all in cardphotos.SAFE, viewed full size Dec 21): vice-city-15 (marina skyline, brightness 157: opening frame), vice-city-10 (towers), port-gellhorn-06 (sunset trailer park, no weapons/people close-ups). Map spot number NOT assigned: studio.mapseries number is the main chat's step before booking. Dec 21 checker fixes (no new claims): door card now says to push the BOXES clear (matches Dexerto 'shift whatever's in the way' + GTA Base 'Push the boxes away with a big vehicle'); car contents hedged as player reports in the narration and description (GTA Base 'Members report' / 'A member found'); loop line 'Comment yes. And remember:' flows into the hook; title starts with the exact backlog phrase. The map card's 'Source:' line is drawn by studio/charts.py _source_line without a plate, so it stays faint on the bright map in every view tried (order reversed, to 0.2/0.45 all widen to the whole state): renderer change needed, not an episode setting.",
+  "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+    "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+    "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+    "https://www.theclick.gg/?p=131871",
+    "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+  ],
+  "languages": [
+    "en"
+  ],
+  "short": [
+    {
+      "headline": "SCOOP CONTAINERS",
+      "text": "Yellow SCOOP containers need a Chapter 3 tool.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "SCOOP CONTAINERS",
+          "CHAPTER 3 TOOL"
+        ],
+        "pink": [
+          "CHAPTER 3 TOOL"
+        ],
+        "seed": 961
+      },
+      "keep_media": true
+    },
+    {
+      "headline": "CUT-OFF TOOL",
+      "text": "A Chapter 3 story mission gives you the Cut-Off Tool. You keep it.",
+      "chart": {
+        "type": "list",
+        "title": "HOW TO OPEN",
+        "items": [
+          [
+            "1",
+            "CHAPTER 3 MISSION"
+          ],
+          [
+            "2",
+            "GET THE CUT-OFF TOOL"
+          ],
+          [
+            "3",
+            "CUT THE PADLOCK"
+          ]
+        ],
+        "good": [
+          "GET THE CUT-OFF TOOL"
+        ],
+        "bg": "photo:media/official/vice-city-15.jpg",
+        "src": "GamesRadar+ · Dexerto · GTA Base · The Click"
+      },
+      "keep_media": true,
+      "answer": true
+    },
+    {
+      "headline": "OPEN IT",
+      "text": "At the doors: Triangle or Y, then hold R2 or RT in the pink.",
+      "chart": {
+        "type": "text",
+        "text": "Doors → Triangle / Y → hold R2 / RT in the pink",
+        "pink": [
+          "in the pink"
+        ],
+        "src": "GamesRadar+ · The Click",
+        "seed": 963,
+        "bg": "photo:media/official/vice-city-10.jpg"
+      },
+      "keep_media": true
+    },
+    {
+      "headline": "DOOR BLOCKED",
+      "text": "Door blocked? Push the boxes away with a big vehicle.",
+      "chart": {
+        "type": "text",
+        "text": "Door blocked? Push the boxes clear with a big vehicle",
+        "pink": [
+          "big vehicle"
+        ],
+        "src": "Dexerto · GTA Base",
+        "seed": 965,
+        "bg": "photo:media/official/port-gellhorn-06.jpg"
+      },
+      "keep_media": true
+    },
+    {
+      "headline": "CARS INSIDE",
+      "text": "Cars inside: players report a Gauntlet in Millport, more in Port Gellhorn.",
+      "chart": {
+        "type": "map",
+        "style": "steps",
+        "steps": [
+          {
+            "at": "Millport",
+            "label": "Millport"
+          },
+          {
+            "at": "Port Gellhorn",
+            "label": "Port Gellhorn"
+          }
+        ],
+        "src": "Dexerto · GTA Base"
+      },
+      "keep_media": true
+    },
+    {
+      "headline": "FOUND ONE?",
+      "text": "Found a car? Comment yes. And remember:",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "FOUND A CAR?",
+          "COMMENT YES"
+        ],
+        "pink": [
+          "COMMENT YES"
+        ],
+        "bg": "vice"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim": "SCOOP containers are the yellow, padlocked shipping containers found around Leonida, and you need the Cut-Off Tool to open them",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "yellow SCOOP containers",
+        "Cut-Off Tool"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "If you want to break into yellow Scoop containers in GTA 6, you're going to need to get a vital piece of equipment first: the Cut-Off Tool.",
+          "quote": "If you want to break into yellow Scoop containers in GTA 6, you're going to need to get a vital piece of equipment first: the Cut-Off Tool.",
+          "publisher": "GamesRadar+ (Future)",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "c8224835f98f32e3"
+          }
+        },
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "SCOOP containers are the padlocked yellow shipping containers dotted all over Leonida",
+          "quote": "SCOOP containers are the padlocked yellow shipping containers dotted all over Leonida",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "type": "guide",
+          "published": "2026-12-21",
+          "checked": "direct",
+          "supports": "the big yellow shipping containers with a padlock, found around Leonida. You open them with the Cut-Off Tool , which you get in the Chapter 3 mission Meet the Heders.",
+          "quote": "the big yellow shipping containers with a padlock, found around Leonida. You open them with the Cut-Off Tool , which you get in the Chapter 3 mission Meet the Heders.",
+          "publisher": "GTA Base",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "eea1291d3a0ad275"
+          }
+        }
+      ],
+      "limitations": "PowerPyx's reward line calls them 'orange' and The Click 'yellow-orange'; GamesRadar+, Dexerto and GTA Base say yellow, and PowerPyx's own walkthrough text says 'yellow containers that say SCOOP'."
+    },
+    {
+      "claim": "You get the Cut-Off Tool in a Chapter 3 story mission; before that, SCOOP containers can't be opened",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "chapter 3",
+        "story mission"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "you won't be able to open any of them until you've played a key GTA 6 mission in Chapter 3",
+          "quote": "you won't be able to open any of them until you've played a key GTA 6 mission in Chapter 3",
+          "publisher": "GamesRadar+ (Future)",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "c8224835f98f32e3"
+          }
+        },
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "You can open SCOOP containers once you get the Cut-Off Tool in the Chapter 3 mission Meet the Heders.",
+          "quote": "You can open SCOOP containers once you get the Cut-Off Tool in the Chapter 3 mission Meet the Heders.",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "type": "guide",
+          "published": "2026-12-21",
+          "checked": "direct",
+          "supports": "the big yellow shipping containers with a padlock, found around Leonida. You open them with the Cut-Off Tool , which you get in the Chapter 3 mission Meet the Heders.",
+          "quote": "the big yellow shipping containers with a padlock, found around Leonida. You open them with the Cut-Off Tool , which you get in the Chapter 3 mission Meet the Heders.",
+          "publisher": "GTA Base",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "eea1291d3a0ad275"
+          }
+        },
+        {
+          "url": "https://www.theclick.gg/?p=131871",
+          "type": "guide",
+          "published": "2026-11-24",
+          "checked": "direct",
+          "supports": "The GTA 6 Cut-Off Tool is unlocked during the Chapter 3 story mission Meet the Heders .",
+          "quote": "The GTA 6 Cut-Off Tool is unlocked during the Chapter 3 story mission Meet the Heders .",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "3a0ba3628c3a78bb"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "Reward: Cut-off Tool (to open orange SCOOP containers)",
+          "quote": "Reward: Cut-off Tool (to open orange SCOOP containers)",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "partial",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "bb38f59e7478f160"
+          }
+        }
+      ],
+      "limitations": "On screen and in the narration only 'a Chapter 3 story mission' (no mission name, no plot). PowerPyx's reward line doesn't state the chapter in the same sentence (its mission card says 'Chapter: Chapter 3'), so it is recorded as partial and not counted. Xbox & Play Games describes the same unlock through the Chapter 3 dockyard job; not used (it doesn't add an independent read)."
+    },
+    {
+      "claim": "You keep the Cut-Off Tool after the mission and can use it in free roam",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "keep it"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "Once you're these, you'll automatically be assigned the equipment and can use it freely outside of the mission.",
+          "quote": "Once you're these, you'll automatically be assigned the equipment and can use it freely outside of the mission.",
+          "publisher": "GamesRadar+ (Future)",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "c8224835f98f32e3"
+          }
+        },
+        {
+          "url": "https://www.theclick.gg/?p=131871",
+          "type": "guide",
+          "published": "2026-11-24",
+          "checked": "direct",
+          "supports": "Finishing Meet the Heders makes the GTA 6 Cut-Off Tool available to both protagonists in free roam.",
+          "quote": "Finishing Meet the Heders makes the GTA 6 Cut-Off Tool available to both protagonists in free roam.",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "3a0ba3628c3a78bb"
+          }
+        }
+      ],
+      "limitations": "GamesRadar+'s sentence has a typo ('you're these') in the original; quoted as published."
+    },
+    {
+      "claim": "To open one: at the container's doors press Triangle (PS5) / Y (Xbox), then hold R2 / RT and keep the gauge in the pink section until the lock is cut",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Triangle",
+        "R2",
+        "pink"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "walk up to its front doors and press Triangle/Y. This will prompt Jason or Lucia to equip the Cut-Off Tool. You'll need to squeeze R2/RT and keep the power within the pink segment of the semi-circle for a short while until you cut through the lock.",
+          "quote": "walk up to its front doors and press Triangle/Y. This will prompt Jason or Lucia to equip the Cut-Off Tool. You'll need to squeeze R2/RT and keep the power within the pink segment of the semi-circle for a short while until you cut through the lock.",
+          "publisher": "GamesRadar+ (Future)",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "c8224835f98f32e3"
+          }
+        },
+        {
+          "url": "https://www.theclick.gg/?p=131871",
+          "type": "guide",
+          "published": "2026-11-24",
+          "checked": "direct",
+          "supports": "Stand at the doors and press Triangle on PS5 or Y on Xbox . The character brings out the cutter. Squeeze R2/RT . A semicircular gauge appears showing the cutter's pressure. Adjust the trigger pressure until the indicator sits in the pink highlighted section .",
+          "quote": "Stand at the doors and press Triangle on PS5 or Y on Xbox . The character brings out the cutter. Squeeze R2/RT . A semicircular gauge appears showing the cutter's pressure. Adjust the trigger pressure until the indicator sits in the pink highlighted section .",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "3a0ba3628c3a78bb"
+          }
+        },
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "Walk up to the padlock, cut it, and the doors swing open.",
+          "quote": "Walk up to the padlock, cut it, and the doors swing open.",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "partial",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        }
+      ],
+      "limitations": "Default controller layout as the guides describe it; not tested by us. Dexerto confirms walk up + cut, not the buttons (partial, not counted). Gamer Tweak gives the same buttons but its wording follows GamesRadar+'s, so it is left out as possibly derived."
+    },
+    {
+      "claim": "A SCOOP container in Millport holds a Bravado Bullion Gauntlet (a muscle car)",
+      "material": true,
+      "kind": "location",
+      "keywords": [
+        "Millport",
+        "Gauntlet"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "Bravado Bullion Gauntlet (Millport)",
+          "quote": "Bravado Bullion Gauntlet (Millport)",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "type": "guide",
+          "published": "2026-12-21",
+          "checked": "direct",
+          "supports": "#368 SCOOP Container (muscle car) C3 Millport A classic muscle car is inside. Members report a Bravado Bullion Gauntlet inside.",
+          "quote": "#368 SCOOP Container (muscle car) C3 Millport A classic muscle car is inside. Members report a Bravado Bullion Gauntlet inside.",
+          "publisher": "GTA Base",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "eea1291d3a0ad275"
+          }
+        }
+      ],
+      "limitations": "Community-found: GTA Base's entry is a member report, Dexerto's list names the car and town only. The map pin sits on Rockstar's printed 'Millport' label: a town-level pin, not the exact container (neither page gives a position we could check against the official map). Narration and description say 'players report' (community-found)."
+    },
+    {
+      "claim": "Port Gellhorn has SCOOP containers with cars inside (players report a Monster Futo)",
+      "material": true,
+      "kind": "location",
+      "keywords": [
+        "Port Gellhorn"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "Monster Futo (Port Gellhorn) Übermacht Burning Cypher (Port Gellhorn)",
+          "quote": "Monster Futo (Port Gellhorn) Übermacht Burning Cypher (Port Gellhorn)",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "type": "guide",
+          "published": "2026-12-21",
+          "checked": "direct",
+          "supports": "#330 SCOOP Container: Port Gellhorn #2 C3 Port Gellhorn A member found a Monster Futo inside.",
+          "quote": "#330 SCOOP Container: Port Gellhorn #2 C3 Port Gellhorn A member found a Monster Futo inside.",
+          "publisher": "GTA Base",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "eea1291d3a0ad275"
+          }
+        }
+      ],
+      "limitations": "Community-found (GTA Base: one member's report). The Short says only 'car containers in Port Gellhorn', no car name on screen. GTA Base also lists a Port Gellhorn container with random contents (buggy / Sanchez / Verus), so not every container there holds the same car. Town-level pin on the printed 'Port Gellhorn' label."
+    },
+    {
+      "claim": "Some containers have their doors blocked: push what's in the way with a big vehicle",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "big vehicle",
+        "blocked"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+          "type": "guide",
+          "published": "2026-12-17",
+          "checked": "direct",
+          "supports": "Blocked doors: look around for a forklift, telehandler or bulldozer and use it to shift whatever's in the way.",
+          "quote": "Blocked doors: look around for a forklift, telehandler or bulldozer and use it to shift whatever's in the way.",
+          "publisher": "Dexerto",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "acfffb2e3274bcd1"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+          "type": "guide",
+          "published": "2026-12-21",
+          "checked": "direct",
+          "supports": "Push the boxes away with a big vehicle to get into the container.",
+          "quote": "Push the boxes away with a big vehicle to get into the container.",
+          "publisher": "GTA Base",
+          "copies": null,
+          "support": "explicit",
+          "accessed": "2026-12-21",
+          "quote_verified": {
+            "at": "2026-12-21",
+            "sha": "eea1291d3a0ad275"
+          }
+        }
+      ],
+      "limitations": "Applies to specific containers (GTA Base lists several: Key Lento, Decor District, Draper Island), not all."
+    }
+  ]
+}

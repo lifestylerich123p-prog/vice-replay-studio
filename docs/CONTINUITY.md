@@ -359,3 +359,28 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     long-guide upload task re-checks facts before the Dec 26 7 AM slot.
   - 1:05 PM report: scout report Dec 20 saved privately in Drive and read back; 5 competitor channels added;
     TikTok Dec 22 files prepared (tiktok-files 4561755, not posted); Instagram 2 Reels today, 3 queued.
+* **Dec 21 night (main chat, owner "CONTINUE UPGRADES AND THING MISSING" + "look online for new map images ... something getting views now")**, verified results:
+  - Picture safety: all 57 video-pool pictures re-viewed (zoomed crops of every person). 6 excluded from videos
+    (cardphotos `NOT_IN_VIDEO`: grassrivers-03, car-squalo-03, grassrivers-04 = guns; vice-city-17, vice-city-03 = police
+    aiming; port-gellhorn-01 = revealing pose). QA (studio/vice/viewcheck.py) blocks any card that names one. Auto-picks
+    skip them without moving any other card (stable rotation; 7 of 8 untouched reserves re-rendered byte-identical).
+    Booked/reserve videos that used one were re-pointed and re-rendered (moses-sultan Dec 25, safe-codes Dec 26,
+    swap-plates, rare-car long guide, black-bear EN chart, whistle, comprar-casas, primera-persona, banshee, deposit).
+    Already-public Shorts are NOT re-uploaded (no-automatic-reupload). Which public Shorts show one is unknown: their
+    render records were tidied, and a pick-replay estimate proved wrong (both Dec 22 scheduled Shorts, scuba-gear EN and
+    snap-gun ES, were frame-checked and are clean). Rare-car long-guide QA re-run on the current file: 0 blockers.
+  - New official images (viewed at full size, provenance rows): 6 postcards from Rockstar's Nov 18 Artwork pack cropped to
+    the photo + 3 GTA VI site images (cardphotos `EXPLICIT_ONLY`, never auto-picked); 2 unlabelled official map close-ups
+    in media/official-hd (map assets, local only). Screenshot pack unchanged since Nov 4.
+  - Rare-car long guide (Dec 26 7 AM): re-rendered after the picture swap; new independent review PASS on the exact file
+    (sha f8d536795afb), re-render reproduced the same hash. Still waits for facts within 2 days + tests (Dec 24 run).
+  - New Shorts from the trend research (independent check + fix passes, quotes re-found live, frames viewed):
+    gta6-criminal-profile-lower (35/35), gta6-red-hulk-where (42/42), gta6-scoop-containers (19/19),
+    gta6-contenedores-scoop-es (19/19). Registered reserves: EN 14 / ES 8. They came from research, not oppscore rows
+    (no prediction recorded). Map Spot numbers come when they're booked.
+  - Correction traced: site criminal-profile guides (EN+ES) carried pre-launch wording (4 levels, "Aggressive",
+    "Shattered"); corrected to the five verified tiers (Professional, Hardened, Violent, Psycho, Irredeemable), how to
+    lower/check it; phrases added to cut-claims.json; old paused gta6-criminal-profile marked SUPERSEDED (never un-pause).
+    Washington Island wording fixed on both easter-egg guides (search index test caught the stale build).
+  - Research saved privately in Drive Creator HQ ("Vice Replay research - new official images + what GTA 6 Shorts get
+    views now - 2026-12-21 night"). Still open: the owner's backup-publisher choice (GitHub Actions vs Mac).

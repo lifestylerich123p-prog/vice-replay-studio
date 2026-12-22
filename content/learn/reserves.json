@@ -137,19 +137,20 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-primera-persona",
-   "registered": "2026-12-21T08:55:23-05:00",
-   "episode_sha256": "add4598f65d20cf2798bc4bd4bb643dde5adb4b5b90afc30fd67e2e7a66f3379",
-   "episode_content_sha256": "6048a9a79a1c3ea57b4826b8a49bfaac342088324f3426b75232009ddde88ad9",
+   "registered": "2026-12-21T20:21:24-05:00",
+   "episode_sha256": "6707c10cdf6bc2e0925c520cc62b7af4d583e78c4fb175e126ad0ee8f59e53a9",
+   "episode_content_sha256": "465ca8fbc3612649410fce4ce3ebf9b62ae1b33dfe6f4720b8990e2f2621137d",
    "claims": {
     "n": 4,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-02"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/638527",
      "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931",
+     "https://www.dexerto.com/gta/gta-6-glitch-lets-players-access-first-person-mode-3430025/",
      "https://www.dexerto.com/gta/huge-gta-6-leak-shows-first-person-gameplay-despite-rockstar-ruling-it-out-at-launch-3416673/",
      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-glitch-adds-the-first-person-mode-that-rockstar-skipped/",
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
@@ -164,22 +165,25 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
    },
    "assets": {
-    "official_photos_referenced": [],
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg"
+    ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-    "bytes": 9993571,
-    "sha256": "69581a6a779cceb8ae195debf8241d1ac33c827e1275c228c36858a7199bcbc5",
-    "duration_s": 24.85,
+    "bytes": 8815607,
+    "sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a",
+    "duration_s": 24.37,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -1498,7 +1502,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T08:30:57-05:00",
+   "registered": "2026-12-21T20:41:49-05:00",
    "episode_sha256": "db091335906127d083366aff9ea36c9d2b7880da244bc80275c647aaf1665f05",
    "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
@@ -1520,22 +1524,23 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet 11 frames read, all Spanish, captions readable"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the re-render read (synthwave cards, Spanish text, no photos, no black frames)"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8165120,
-    "sha256": "d83b4fe45e94a9396f0f54c1097b2d187ef836dd613ccc8e2c959c5b2cf06eea",
-    "duration_s": 31.67,
+    "bytes": 8046949,
+    "sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505",
+    "duration_s": 31.29,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -1918,9 +1923,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-21T12:47:13-05:00",
-   "episode_sha256": "8e32ad17075560e09b51e01b669ab7e52ed3239bdbc33a95e407ed6dc1b07837",
-   "episode_content_sha256": "b8e9385aca91f3ced553ef7a8a7f6221e5e63b0852f7b1382c4cf91a99338906",
+   "registered": "2026-12-21T20:23:42-05:00",
+   "episode_sha256": "0aafc30a1c2c19e981fea198a80c91598139404c25eef8c0ec58b0076a914e8f",
+   "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
     "n": 6,
     "blockers": [],
@@ -1942,23 +1947,25 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21: EN render unchanged (only short_es added); frames read by main Dec 20"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
    },
    "assets": {
     "official_photos_referenced": [
-     "media/official/grassrivers-03.jpg"
+     "media/official/ambrosia-01.jpg",
+     "media/official/vice-city-01.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
-    "bytes": 8787688,
-    "sha256": "8029d7c68dc91f71ce868c6d8f190358ac4e124b12a76ab8b319f9cda2cda0ab",
+    "bytes": 8447914,
+    "sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121",
     "duration_s": 25.28,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2400,19 +2407,23 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T08:53:17-05:00",
-   "episode_sha256": "6350a75853e0886dcb96debaa2c433fff3a1d922ded57a52c53192561da697ab",
-   "episode_content_sha256": "ce748de556f18495ede814cbb83314efb91ccf9dcfd77e980ed00ad599b7959d",
+   "registered": "2026-12-21T20:25:35-05:00",
+   "episode_sha256": "3f421359a753d6ac54fc7be514d066bf218c2949984352f23c9a3a8dbe334547",
+   "episode_content_sha256": "48cdaad69c36b88e09e8c9680a293ea7b30c728358df28e0bf76651013e7ee5b",
    "claims": {
     "n": 3,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-21"
     ],
     "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/651719",
      "https://www.gtabase.com/gta-6/animals/unique-black-bear",
+     "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+     "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
      "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/"
     ]
    },
@@ -2423,24 +2434,25 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-09: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-09: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet read (mount-kalaga-04 on the Bret card, no excluded picture, captions readable)"
    },
    "assets": {
     "official_photos_referenced": [
-     "media/official/grassrivers-03.jpg"
+     "media/official/mount-kalaga-04.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
-    "bytes": 8915574,
-    "sha256": "f51eddd02329e72c6cd2277e7b98c700853b8a44efab66a168fd195819382af5",
-    "duration_s": 13.06,
+    "bytes": 8798665,
+    "sha256": "972d1f12d87c31beb9bf7a3438e5bfb71d3a9b26586db13607e3a7e16c4dcb24",
+    "duration_s": 13.55,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2762,18 +2774,20 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T08:55:08-05:00",
-   "episode_sha256": "7e9d4167b077abb22901f589d3a825dac7e6507932274a5d21a430a27b22c1e6",
-   "episode_content_sha256": "7dd41070b51d3fc574eb1a4dbb644bb78c1e9ad3c41c8725b7461340ffb60185",
+   "registered": "2026-12-21T20:22:45-05:00",
+   "episode_sha256": "15a4f941c7e2649947f312a195dba3b8ab6d01dd129e4c4ae4b1b4ce58d41fd0",
+   "episode_content_sha256": "a114702104315eb4e554170d6c3afdf7515f080bf8e7e7e048592bd59d03264f",
    "claims": {
     "n": 8,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-06"
+     "2026-12-06",
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/639186",
+     "https://game8.co/games/GTA-6/archives/640222",
      "https://games.gg/news/gta-6-belville-house-2021-image/",
      "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
      "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/",
@@ -2782,12 +2796,14 @@
      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-arthur-morgans-hat/",
      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/",
      "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
+     "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/",
      "https://www.shacknews.com/article/151452/where-is-dexters-apartment-gta6",
      "https://www.theclick.gg/gta-6-dexter-apartment-location/",
      "https://www.thegamer.com/gta-6-arthur-morgan-red-dead-redemption-2-easter-egg-hat-unlock/",
      "https://www.thegamer.com/gta-6-grand-theft-auto-dexter-show-reference-discovery/",
      "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/",
-     "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-at-the-game-was-likely-hidden-in-a-2021-remaster/"
+     "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-at-the-game-was-likely-hidden-in-a-2021-remaster/",
+     "https://xboxplay.games/gta-6/gta-6-how-to-get-arthur-morgans-hat-easter-egg-77461"
     ]
    },
    "review": {
@@ -2797,22 +2813,23 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-01: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
-    "bytes": 26428218,
-    "sha256": "bdd019e9a97cac753ee6d3e0a135815f3cc5202fe86bcb2302557c1d72f78f86",
-    "duration_s": 26.89,
+    "bytes": 27063909,
+    "sha256": "d9c00e59029a5b25c1667692322c505f3dfbae7a705a5edf43860e8b3a9c0b46",
+    "duration_s": 26.77,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2826,21 +2843,21 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-comprar-casas",
-   "registered": "2026-12-21T08:56:50-05:00",
-   "episode_sha256": "b0ac283a7ca33f1048b8dc6c5f1144e6637a80c18f18d502c2b874795a7619f1",
-   "episode_content_sha256": "2b5169750c8f019e033f8371c92038d7fc8f790eb2f471ada3bcfef9a1428223",
+   "registered": "2026-12-21T20:22:01-05:00",
+   "episode_sha256": "9d03ea4cdfe0cbd02f7ca6d35fbc11ccb2f48130a3f766a3cffb8167101096d3",
+   "episode_content_sha256": "289b935a072df2a1a3d84b9ff5e66d7ca6670462d566ed6d43366e4cd78772e1",
    "claims": {
     "n": 4,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-01",
-     "2026-12-13"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
      "https://cyber.sports.ru/games/blogs/3639437.html",
      "https://game8.co/games/GTA-6/archives/639430",
+     "https://game8.co/games/GTA-6/archives/640214",
      "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
      "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
      "https://www.gtabase.com/gta-6/properties/",
@@ -2855,27 +2872,29 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-01: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable)"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
    },
    "assets": {
     "official_photos_referenced": [
      "media/official/leonida-keys-02.jpg",
      "media/official/safehouse-vehicles-01.jpg",
+     "media/official/vice-city-01.jpg",
      "media/official/vice-city-22.jpg",
      "media/official/wyman-car-collection-03.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
-    "bytes": 8135021,
-    "sha256": "d7c21da5ba86923ae79d5db6934116e116576a45620c2cb066e8f0c6d689e990",
-    "duration_s": 24.95,
+    "bytes": 7957069,
+    "sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d",
+    "duration_s": 25.28,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2889,9 +2908,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-21T12:44:50-05:00",
-   "episode_sha256": "8e32ad17075560e09b51e01b669ab7e52ed3239bdbc33a95e407ed6dc1b07837",
-   "episode_content_sha256": "b8e9385aca91f3ced553ef7a8a7f6221e5e63b0852f7b1382c4cf91a99338906",
+   "registered": "2026-12-21T20:23:21-05:00",
+   "episode_sha256": "0aafc30a1c2c19e981fea198a80c91598139404c25eef8c0ec58b0076a914e8f",
+   "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
     "n": 6,
     "blockers": [],
@@ -2913,27 +2932,27 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 ES director: contact sheet read, all headlines/cards/subs in Spanish, no clipping"
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
    },
    "assets": {
     "official_photos_referenced": [
-     "media/official/grassrivers-03.jpg"
+     "media/official/ambrosia-01.jpg",
+     "media/official/vice-city-01.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-    "bytes": 11838847,
-    "sha256": "b25b9762ec2562cdef1842d02b0bde14c86cce8264d1e24ea3b7fa97eefa7bc3",
-    "duration_s": 35.09,
-    "stored": "not stored (deterministic render; hash proves it)",
-    "restored": "2026-12-21T19:17:37-05:00",
-    "restored_identical": false
+    "bytes": 11190168,
+    "sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109",
+    "duration_s": 35.0,
+    "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
@@ -2999,6 +3018,382 @@
     "python -m studio.pronounce_check episodes/gta6-tree-effigies-where.json",
     "python -m studio.make_video episodes/gta6-tree-effigies-where.json --short",
     "python -m studio.reserve verify gta6-tree-effigies-where --lang en"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "8:00 AM"
+    ],
+    "replaced": null,
+    "at": "2026-12-21T21:27:58-05:00"
+   }
+  },
+  "gta6-bravado-banshee-where:en": {
+   "slug": "gta6-bravado-banshee-where",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:bravado banshee",
+   "registered": "2026-12-21T20:24:00-05:00",
+   "episode_sha256": "b6f72ee25687500d84b5b347ed45b83e2c031f9600c64e7dfa947bf4911fec0b",
+   "episode_content_sha256": "3151c98d0e52f7e84916a81afeee9f69ab18b977912e38821765d7df17a8be4b",
+   "claims": {
+    "n": 10,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638246",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
+     "https://www.gtabase.com/gta-6/articles/how-to-get-key-cloner-in-gta-6-to-steal-keyless-cars",
+     "https://www.gtabase.com/gta-6/vehicles/banshee",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/",
+     "https://www.powerpyx.com/?p=380576",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+   },
+   "artifact": {
+    "path": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short.mp4",
+    "bytes": 12249245,
+    "sha256": "c80164c251332f24c87cbc3f7f146be5b9447ec472ba00954ef0cc5e00a7d509",
+    "duration_s": 18.38,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-bravado-banshee-where.json",
+    "python -m studio.make_video episodes/gta6-bravado-banshee-where.json --short",
+    "python -m studio.reserve verify gta6-bravado-banshee-where --lang en"
+   ]
+  },
+  "gta6-cant-deposit-money:en": {
+   "slug": "gta6-cant-deposit-money",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:increase bank limit",
+   "registered": "2026-12-21T20:24:19-05:00",
+   "episode_sha256": "4309bcc89abcd71b609604377cb1ab086ca32d7f66ac7c5702c270b0ebf114b3",
+   "episode_content_sha256": "ae4958d0555ede3e9dfb019a0d1dedd6079a010ba77aa002c697d9ec2a681e57",
+   "claims": {
+    "n": 12,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/640504",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "https://xboxplay.games/gta-6/gta-6-how-to-increase-bank-account-limit-full-fix-77527"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+   },
+   "artifact": {
+    "path": "output/gta6-cant-deposit-money/gta6-cant-deposit-money-short.mp4",
+    "bytes": 6696998,
+    "sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c",
+    "duration_s": 19.27,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-cant-deposit-money.json",
+    "python -m studio.make_video episodes/gta6-cant-deposit-money.json --short",
+    "python -m studio.reserve verify gta6-cant-deposit-money --lang en"
+   ]
+  },
+  "gta6-criminal-profile-lower:en": {
+   "slug": "gta6-criminal-profile-lower",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:lower your criminal profile",
+   "registered": "2026-12-21T21:19:59-05:00",
+   "episode_sha256": "0f9319a1cb5f0f56f389893132a0a9cfa4dcc6285123fd4691fc13b920ba907c",
+   "episode_content_sha256": "ca774b75006f62aa824378e1c8ec7314e9542a270142662e56cad29d7aebc567",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638821",
+     "https://game8.co/games/GTA-6/archives/638906",
+     "https://game8.co/games/GTA-6/archives/639368",
+     "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/",
+     "https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6",
+     "https://www.powerpyx.com/gta-6-criminal-profile-explained/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 night main chat: every ledger quote re-found on a live read (studio.sourcecheck episode), source policy passes; independent checker + fix passes in workflow",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/mount-kalaga-02.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-15.jpg",
+     "media/official/vice-city-22.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+   },
+   "artifact": {
+    "path": "output/gta6-criminal-profile-lower/gta6-criminal-profile-lower-short.mp4",
+    "bytes": 7088520,
+    "sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c",
+    "duration_s": 19.04,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-criminal-profile-lower.json",
+    "python -m studio.make_video episodes/gta6-criminal-profile-lower.json --short",
+    "python -m studio.reserve verify gta6-criminal-profile-lower --lang en"
+   ]
+  },
+  "gta6-red-hulk-where:en": {
+   "slug": "gta6-red-hulk-where",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "topic-backlog:red hulk",
+   "registered": "2026-12-21T21:20:00-05:00",
+   "episode_sha256": "a4cb87b9dd19aed316ad3c1005d818de744b137a049f3a8bd59f917bce783449",
+   "episode_content_sha256": "3bc39bab6205ed509f1403f06364e90249095108d1af623af3b1c293135b8269",
+   "claims": {
+    "n": 14,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637134",
+     "https://game8.co/games/GTA-6/archives/639196",
+     "https://game8.co/games/GTA-6/archives/639614",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/red-hulk-easter-egg/",
+     "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+     "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+     "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+     "https://www.powerpyx.com/gta-6-kyle-mckittrick-character/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 night main chat: every ledger quote re-found on a live read (studio.sourcecheck episode), source policy passes; independent checker + fix passes in workflow",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/port-gellhorn-06.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+   },
+   "artifact": {
+    "path": "output/gta6-red-hulk-where/gta6-red-hulk-where-short.mp4",
+    "bytes": 11195115,
+    "sha256": "e675d46abf41eccad5f8742477bec5bb4bfd153803278eb1bb81fedb7c3790ab",
+    "duration_s": 18.47,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-red-hulk-where.json",
+    "python -m studio.make_video episodes/gta6-red-hulk-where.json --short",
+    "python -m studio.reserve verify gta6-red-hulk-where --lang en"
+   ]
+  },
+  "gta6-scoop-containers:en": {
+   "slug": "gta6-scoop-containers",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "backlog:open containers",
+   "registered": "2026-12-21T21:20:00-05:00",
+   "episode_sha256": "d77e306c5df277c0a8b4b80e2d6cf16fba78f3f819525256f867cd79ece87f8b",
+   "episode_content_sha256": "5f576b4a084d77c2be5fd4bc1db957a87b1afed4afb9824d65d6d1baaf56a1c5",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+     "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+     "https://www.theclick.gg/?p=131871"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 night main chat: every ledger quote re-found on a live read (studio.sourcecheck episode), source policy passes; independent checker + fix passes in workflow",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/port-gellhorn-06.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-15.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+   },
+   "artifact": {
+    "path": "output/gta6-scoop-containers/gta6-scoop-containers-short.mp4",
+    "bytes": 6496441,
+    "sha256": "824312299067e60a8133b6098b20fa2fac1b1ffe540b67c6d6d872b4b58f1ff4",
+    "duration_s": 21.68,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-scoop-containers.json",
+    "python -m studio.make_video episodes/gta6-scoop-containers.json --short",
+    "python -m studio.reserve verify gta6-scoop-containers --lang en"
+   ]
+  },
+  "gta6-contenedores-scoop-es:es": {
+   "slug": "gta6-contenedores-scoop-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "backlog:estan contenedores",
+   "registered": "2026-12-21T21:20:00-05:00",
+   "episode_sha256": "c6cbac0256814da64086c83556612e267245c3a4b72e39cdf5c9714d4e47a62f",
+   "episode_content_sha256": "f85a33e5d875990b7773ed8f274e1d8b493edfe805b3ff0c92c7ae726474e026",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-21"
+    ],
+    "evidence_urls": [
+     "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.gtabase.com/gta-6/map/?feature=scoop-container",
+     "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+     "https://www.theclick.gg/?p=131871"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "Dec 21 night main chat: every ledger quote re-found on a live read (studio.sourcecheck episode), source policy passes; independent checker + fix passes in workflow",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ]
+    },
+    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/port-gellhorn-06.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-15.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+   },
+   "artifact": {
+    "path": "output/gta6-contenedores-scoop-es/gta6-contenedores-scoop-es-short-es.mp4",
+    "bytes": 16047372,
+    "sha256": "81865047f071ffd724c10874f3af5fce83dd81b73ce9d8d2a26cbb933aee1039",
+    "duration_s": 26.55,
+    "stored": "not stored (deterministic render; hash proves it)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-contenedores-scoop-es.json",
+    "python -m studio.make_video episodes/gta6-contenedores-scoop-es.json --short --es",
+    "python -m studio.reserve verify gta6-contenedores-scoop-es --lang es"
    ]
   }
  }

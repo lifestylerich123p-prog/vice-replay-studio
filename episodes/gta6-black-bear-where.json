@@ -58,7 +58,7 @@
   "VGC - All unique Snapmatic animal locations for Bret: https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
   "GTABase - Unique Black Bear: https://www.gtabase.com/gta-6/animals/unique-black-bear"
  ],
- "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source). | Dec 21 evening ES reserve fix: Spanish card credits + ES description name the counted sources (PC Gamer, Game8, GTABase, PowerPyx; VGC is an uncounted lead); ES short[2] background grassrivers-03 (long gun) -> mount-kalaga-04 (canyon/wildlife, viewed full size); ES line 'cuando cazas para él' (heard as 'casas') -> 'en sus misiones de cacería' (PC Gamer: 'Bret Vogel's hunting missions'). English fields unchanged (public).",
+ "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source). | Dec 21 evening ES reserve fix: Spanish card credits + ES description name the counted sources (PC Gamer, Game8, GTABase, PowerPyx; VGC is an uncounted lead); ES short[2] background grassrivers-03 (long gun) -> mount-kalaga-04 (canyon/wildlife, viewed full size); ES line 'cuando cazas para él' (heard as 'casas') -> 'en sus misiones de cacería' (PC Gamer: 'Bret Vogel's hunting missions'). English fields unchanged (public). | Dec 21 night: the English card's picture in this file changed from grassrivers-03 (excluded: long gun) to the Spanish card's mount-kalaga-04 so any future render is clean. The public English Short VFz0YZBT7gg still shows grassrivers-03 on this card; it is not re-uploaded (no-automatic-reupload).",
  "short": [
   {
    "headline": "BLACK BEAR",
@@ -129,7 +129,7 @@
     ],
     "src": "PC Gamer · VGC",
     "seed": 262,
-    "bg": "photo:media/official/grassrivers-03.jpg"
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
    },
    "chart_es": {
     "type": "text",

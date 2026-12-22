@@ -122,3 +122,9 @@
 {"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
 {"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "queued"}
 {"at": "2026-12-21T09:00:13-05:00", "op": "gta6-military-base-jets:es", "phase": "done"}
+{"at": "2026-12-21T20:41:54-05:00", "op": "gta6-tree-effigies-where:en", "phase": "start", "slot": ["2026-12-28", "8:00 AM"], "replace": null}
+{"at": "2026-12-21T20:42:05-05:00", "op": "gta6-tree-effigies-where:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot", "the test suite hasn't passed on the current code (python -m studio.approvals tests)"]}
+{"at": "2026-12-21T21:27:50-05:00", "op": "gta6-tree-effigies-where:en", "phase": "start", "slot": ["2026-12-28", "8:00 AM"], "replace": null}
+{"at": "2026-12-21T21:27:58-05:00", "op": "gta6-tree-effigies-where:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]}
+{"at": "2026-12-21T21:27:58-05:00", "op": "gta6-tree-effigies-where:en", "phase": "queued"}
+{"at": "2026-12-21T21:27:58-05:00", "op": "gta6-tree-effigies-where:en", "phase": "done"}

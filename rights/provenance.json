@@ -1096,7 +1096,9 @@
   {
    "file": "media/official/ambrosia-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-whistle-how"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -1437,7 +1439,8 @@
    "file": "media/official/car-squalo-02.jpg",
    "exists": true,
    "episodes": [
-    "gta6-guess-the-ride"
+    "gta6-guess-the-ride",
+    "gta6-tree-effigies-where"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -1639,11 +1642,8 @@
    "file": "media/official/grassrivers-03.jpg",
    "exists": true,
    "episodes": [
-    "gta6-black-bear-where",
     "gta6-con-amigos-es",
     "gta6-ps4-xbox-one-es",
-    "gta6-tree-effigies-where",
-    "gta6-whistle-how",
     "houser-launch-statement"
    ],
    "rights_id": "rockstar-official-screens",
@@ -2261,6 +2261,7 @@
    "episodes": [
     "gta6-beginner-tips-nobody-tells-you",
     "gta6-black-panther-where",
+    "gta6-criminal-profile-lower",
     "gta6-is-out",
     "gta6-map-quiz-places",
     "gta6-new-zealand-trick",
@@ -2628,6 +2629,7 @@
    "exists": true,
    "episodes": [
     "gta6-backrooms-where",
+    "gta6-criminal-profile-lower",
     "gta6-ps4-xbox-one-es",
     "gta6-white-fox-where"
    ],
@@ -2657,9 +2659,11 @@
    "file": "media/official/mount-kalaga-04.jpg",
    "exists": true,
    "episodes": [
+    "gta6-black-bear-where",
     "gta6-hunting-where",
     "gta6-map-quiz-places",
-    "gta6-ninja-turtles-where"
+    "gta6-ninja-turtles-where",
+    "gta6-red-hulk-where"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -2704,10 +2708,8 @@
    "exists": true,
    "episodes": [
     "gta6-atm-robbery-guide",
-    "gta6-moses-sultan-free",
     "gta6-ps4-xbox-one-es",
     "gta6-sell-cars-where",
-    "gta6-swap-plates-how",
     "gta6-white-fox-where"
    ],
    "rights_id": "rockstar-official-screens",
@@ -2749,11 +2751,94 @@
    "file": "media/official/port-gellhorn-06.jpg",
    "exists": true,
    "episodes": [
+    "gta6-contenedores-scoop-es",
     "gta6-map-quiz-places",
+    "gta6-moses-sultan-free",
+    "gta6-red-hulk-where",
+    "gta6-scoop-containers",
     "gta6-sell-jewelry-where",
+    "gta6-swap-plates-how",
     "gta6-ufo-where",
     "gta6-white-fox-where"
    ],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-ambrosia-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-grassrivers-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-leonida-keys-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-mount-kalaga-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-port-gellhorn-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/postcard-vice-city-01.jpg",
+   "exists": true,
+   "episodes": [],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -2989,6 +3074,45 @@
    "status": "conditional"
   },
   {
+   "file": "media/official/site-seaplane-swamp-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/site-vice-city-highway-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
+   "file": "media/official/site-vice-city-port-dusk-01.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "rockstar-official-screens",
+   "source": "official screenshots",
+   "creator": "Rockstar Games / Take-Two Interactive",
+   "license": "Rockstar policy on posting copyrighted Rockstar material (fan use with commentary)",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "no strip-club/sexualized shots (content/owner.md list); no story spoilers; no Rockstar logos",
+   "attribution": "description keeps the 'not affiliated' line",
+   "status": "conditional"
+  },
+  {
    "file": "media/official/stock-305-01.jpg",
    "exists": true,
    "episodes": [],
@@ -3036,15 +3160,20 @@
    "episodes": [
     "gta6-10-numbers",
     "gta6-advanced-tracker-guide",
+    "gta6-bravado-banshee-where",
+    "gta6-cant-deposit-money",
+    "gta6-comprar-casas-es",
     "gta6-launch-day-survival-guide",
     "gta6-new-zealand-trick",
     "gta6-photo-mode-how",
     "gta6-physical-edition-no-disc",
+    "gta6-primera-persona-es",
     "gta6-ps4-xbox-one-es",
     "gta6-rare-car-locations-guide",
     "gta6-remote-play-phone",
     "gta6-stream-wars",
     "gta6-this-week-launch",
+    "gta6-whistle-how",
     "houser-launch-statement"
    ],
    "rights_id": "rockstar-official-screens",
@@ -3061,12 +3190,8 @@
    "exists": true,
    "episodes": [
     "gta6-advanced-tracker-guide",
-    "gta6-bravado-banshee-where",
-    "gta6-cant-deposit-money",
     "gta6-con-amigos-es",
     "gta6-game-awards-explained",
-    "gta6-rare-car-locations-guide",
-    "gta6-safe-codes-how",
     "gta6-sell-jewelry-where",
     "gta6-silent-hill-hotel",
     "gta6-switch-characters-how"
@@ -3119,6 +3244,7 @@
     "gta6-advanced-tracker-guide",
     "gta6-bad-bunny-radio-es",
     "gta6-cant-deposit-money",
+    "gta6-criminal-profile-lower",
     "gta6-fast-travel-skip",
     "gta6-ghost-ship-where",
     "gta6-rare-car-locations-guide",
@@ -3160,11 +3286,14 @@
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-con-amigos-es",
+    "gta6-contenedores-scoop-es",
     "gta6-fast-travel-skip",
     "gta6-no-mission-replay",
     "gta6-rare-car-locations-guide",
     "gta6-remote-play-phone",
+    "gta6-safe-codes-how",
     "gta6-sahara-arena-where",
+    "gta6-scoop-containers",
     "gta6-storage-full",
     "gta6-switch-characters-how"
    ],
@@ -3183,8 +3312,10 @@
    "episodes": [
     "gta6-advanced-tracker-guide",
     "gta6-cant-deposit-money",
+    "gta6-criminal-profile-lower",
     "gta6-map-size-scale",
     "gta6-photo-mode-how",
+    "gta6-rare-car-locations-guide",
     "gta6-remote-play-phone",
     "youtube-24h-gta6-stream"
    ],
@@ -3254,9 +3385,12 @@
     "gta6-advanced-tracker-guide",
     "gta6-beginner-tips-nobody-tells-you",
     "gta6-car-dealership",
+    "gta6-contenedores-scoop-es",
+    "gta6-criminal-profile-lower",
     "gta6-ghost-ship-where",
     "gta6-no-mission-replay",
     "gta6-rare-car-locations-guide",
+    "gta6-scoop-containers",
     "gta6-sell-jewelry-where",
     "youtube-24h-gta6-stream"
    ],
@@ -3355,6 +3489,7 @@
     "gta6-bad-bunny-radio-es",
     "gta6-buy-houses",
     "gta6-comprar-casas-es",
+    "gta6-criminal-profile-lower",
     "gta6-gyms-free-cheapest",
     "gta6-silent-hill-hotel",
     "gta6-skip-time-sleep",
@@ -7671,7 +7806,7 @@
   "owner-gameplay": 1,
   "piper-voice": 44,
   "rockstar-official-gameplay": 32,
-  "rockstar-official-screens": 175,
+  "rockstar-official-screens": 184,
   "vice-replay-diagrams": 52,
   "vice-replay-theme": 4,
   "vicereplay-site-recordings": 6
