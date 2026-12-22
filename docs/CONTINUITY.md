@@ -455,3 +455,8 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     problem). publish-fallback.yml is back to its original jobs (check_keys removed; force is a no/yes menu). Read the
     result with: gh api repos/<owner>/<repo>/actions/workflows/backup-keycheck.yml/runs?per_page=1, or open issues.
     #26 is fully verified when a backup-keycheck run is green.
+  - Dec 22 6:45 PM ET first backup-keycheck run (51200889375, started here): job 'keys' PASSED (all 4 secrets work,
+    both channels, upload + playlist permission); job 'report' red only for the switch; issue #10 (backup-keys)
+    opened. Remaining owner action: the REPOSITORY variable PUBLISH_FALLBACK=on. When the owner says it's done, start
+    backup-keycheck again (POST actions/workflows/backup-keycheck.yml/dispatches ref=main) and read the run: green
+    closes #10 by itself.
