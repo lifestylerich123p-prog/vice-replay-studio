@@ -10830,24 +10830,41 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2026-12-31",
    "12:30 PM"
   ],
   "title": "¿Se pueden comprar casas en GTA 6? #GTA6",
   "video": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
   "duration": 25.3,
-  "spec_hash": "8981f733fcef6588caa3b152028c480ee33d904a4fe4058dc7fc573fbc68c98d",
-  "evaluated_at": "2026-12-21 20:22 ET",
+  "spec_hash": "a373bcb93ceb9bd296fb34d1b460f4ec3080b014139c2f88168d90d24e1bd09d",
+  "evaluated_at": "2026-12-22 10:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [],
-  "video_sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d"
+  "video_sha256": "9fa4a55944615a6bd72537c8ef3ba7ae66295dda5aec23cd537d97bd9b9db7d3"
  },
  "gta6-vintage-pack-still:short:youtube-en": {
   "slug": "gta6-vintage-pack-still",
@@ -11947,26 +11964,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-02: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 10:28 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2026-12-31",
    "12:30 PM"
   ],
   "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
   "video": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-  "duration": 24.4,
-  "spec_hash": "89087751ee637687fbd591501c50f23599a67b3752ad830376ded11bf604b448",
-  "evaluated_at": "2026-12-21 20:21 ET",
+  "duration": 24.2,
+  "spec_hash": "18188c02dabb02ae3432426e0ebebf8abe915f9aed520ee4940fa896183958c4",
+  "evaluated_at": "2026-12-22 10:28 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-02: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a"
+  "video_sha256": "5e35452d396cbebfe8a8bb0dcdf2a3941345b0fdc6da5ac0c9f2c0560cb8e31d"
  },
  "gta6-tattoo-shops-count-es:short:youtube-es": {
   "slug": "gta6-tattoo-shops-count-es",
@@ -15125,21 +15159,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
-   "12:30 PM"
+   "2026-12-31",
+   "7:00 PM"
   ],
   "title": "Cómo pasar clips de GTA 6 de la PS5 al celular 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-  "duration": 31.3,
-  "spec_hash": "d5237815079a5fb8ee5860439abd1feb63555fd7a1b27ad1b552ad3f6f7774d4",
-  "evaluated_at": "2026-12-21 20:41 ET",
+  "duration": 31.7,
+  "spec_hash": "e1d5588fea4990d093fc249f398c703016ec0a1f00c0ae277692c979f2ead6e6",
+  "evaluated_at": "2026-12-22 10:33 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
@@ -15148,7 +15199,7 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505"
+  "video_sha256": "77942bb337c55ac67cc480595bcdeba918b9cc4e069895100d48527ebdae0064"
  },
  "gta6-ps5-screenshot:short:youtube-es": {
   "slug": "gta6-ps5-screenshot",
@@ -17204,26 +17255,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-09: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2026-12-31",
    "12:30 PM"
   ],
   "title": "Dónde está el oso negro en GTA 6 #GTA6",
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
-  "duration": 13.5,
-  "spec_hash": "86fd3eb0e314f4f89022e3299f9fb86f876e258cbddfd749bdf22cd832dd9359",
-  "evaluated_at": "2026-12-21 20:25 ET",
+  "duration": 13.6,
+  "spec_hash": "1354b86fa014844a1d42ae762c27d2034b07a549c6a11c11693f6505b50a416c",
+  "evaluated_at": "2026-12-22 10:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-09: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "972d1f12d87c31beb9bf7a3438e5bfb71d3a9b26586db13607e3a7e16c4dcb24"
+  "video_sha256": "129947e7b213c46abfa480db7939fc954cff3529da5dfebaa0fc48cfffdd4309"
  },
  "gta6-early-helicopter:short:youtube-es": {
   "slug": "gta6-early-helicopter",
@@ -17716,27 +17784,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
-   "12:30 PM"
+   "2026-12-31",
+   "7:00 PM"
   ],
   "title": "Cómo silbar a los guardias en GTA 6 😗 #GTA6",
   "video": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-  "duration": 35.0,
-  "spec_hash": "6365fcceb20af15685164504da5c0d0e80efd961164ca5166018fa8bf205737d",
-  "evaluated_at": "2026-12-21 20:23 ET",
+  "duration": 34.9,
+  "spec_hash": "92b433486df0a921ea84732bf1ec909aa3d9df17c00b926722b9e9ceb0b519ba",
+  "evaluated_at": "2026-12-22 10:33 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109"
+  "video_sha256": "2a6c7c692068b74c7c48ca22c21b1d2702cac36a89f4b650aa5d25096d64d622"
  },
  "gta6-tree-effigies-where:short:youtube-en": {
   "slug": "gta6-tree-effigies-where",
