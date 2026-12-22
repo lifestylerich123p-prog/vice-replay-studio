@@ -293,12 +293,20 @@ def place(slug, lang="es", replace=None, slot=None):
             "note": "waits for the 2:04 AM fact recheck within 2 days of the slot" if waiting else ""}
 
 
-def listing():
+def booked(lang, queue=None):
+    """Slugs holding a `lang` slot in the queue: booked, so not a free reserve (plan_queue's own rule). Dec 22: three
+    Shorts booked without `reserve place` were counted as reserves once their records were re-registered."""
+    q = queue if queue is not None else _load(QUEUE, {"items": []})
+    return {i.get("slug") for i in q.get("items", []) if i.get("item", "short") == "short" and i.get(lang)}
+
+
+def listing(queue=None):
     store = _load(STORE, {"reserves": {}})
+    taken = {lang: booked(lang, queue) for lang in ("en", "es")}
     out = []
     for k, rec in store["reserves"].items():
         slug, lang = k.rsplit(":", 1)
-        if rec.get("placed"):
+        if rec.get("placed") or slug in taken.get(lang, ()):
             continue
         out.append((k, verify(slug, lang, store)))
     return out
@@ -314,16 +322,17 @@ def minimum(root=ROOT):
     return {lang: int(cfg.get(lang, 7)) for lang in ("en", "es")}
 
 
-def counts(rows=None, store=None, fast=False):
+def counts(rows=None, store=None, fast=False, queue=None):
     """Eligible reserves per language. Eligible = no problems, or only a missing artifact (restore() rebuilds it
     deterministically). fast=True (session brief) skips the claims/artifact checks and counts registered, unplaced,
     not-uploaded records whose episode is unchanged."""
     out = {"en": 0, "es": 0}
     if fast:
         store = store if store is not None else _load(STORE, {"reserves": {}})
+        taken = {lang: booked(lang, queue) for lang in out}
         for k, rec in store["reserves"].items():
             slug, lang = k.rsplit(":", 1)
-            if rec.get("placed") or lang not in out or (slug, "short") in uploaded(lang):
+            if rec.get("placed") or lang not in out or slug in taken[lang] or (slug, "short") in uploaded(lang):
                 continue
             try:
                 if episode_hash(slug) == rec.get("episode_sha256") or content_hash(slug) == rec.get("episode_content_sha256"):
@@ -331,7 +340,7 @@ def counts(rows=None, store=None, fast=False):
             except FileNotFoundError:
                 pass
         return out
-    for k, probs in (rows if rows is not None else listing()):
+    for k, probs in (rows if rows is not None else listing(queue)):
         lang = k.rsplit(":", 1)[1]
         if lang in out and all(p == RESTORABLE for p in probs):
             out[lang] += 1

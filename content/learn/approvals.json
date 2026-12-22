@@ -16562,6 +16562,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -16572,7 +16590,7 @@
   "video": "output/gta6-secret-radio-posters/gta6-secret-radio-posters-short.mp4",
   "duration": 28.4,
   "spec_hash": "32042ca70d9b65da1e641294a7d7f9568793cea6b4a1d93beee8a370c2f5c8c4",
-  "evaluated_at": "2026-12-20 09:54 ET",
+  "evaluated_at": "2026-12-22 06:06 ET",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
@@ -16581,7 +16599,7 @@
    "title: 'GTA 6 secret radio stations: all 5 poster locations' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "44b081ff5cd9c5f9ae8b7cb48a6eb5f4266b16e266a67e24df9ad9b18a2f58ae"
+  "video_sha256": "e388fa6e796a9c6579425f6aa632b7b43d127da1581423eaf36c7d48e5d249d5"
  },
  "gta6-moses-sultan-free:short:youtube-en": {
   "slug": "gta6-moses-sultan-free",
@@ -16624,6 +16642,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:06 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -16634,17 +16670,16 @@
   "video": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short.mp4",
   "duration": 24.3,
   "spec_hash": "bfcff7894ff3115cb88d27630be9b50cdf10807e227a6831238f41239c38cd65",
-  "evaluated_at": "2026-12-21 20:02 ET",
+  "evaluated_at": "2026-12-22 06:06 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "1aabeb58a71545d45dccc772c2862d8aeb6ba9470c2451f85c78f8d0462ebc4c"
+  "video_sha256": "65ed271973c8c635611eb130a7d5a06a4c1d7410d723bb1f99e3b9486acc405e"
  },
  "gta6-whistle-how:short:youtube-en": {
   "slug": "gta6-whistle-how",
@@ -16968,6 +17003,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -16978,13 +17031,13 @@
   "video": "output/gta6-golf-where/gta6-golf-where-short.mp4",
   "duration": 14.2,
   "spec_hash": "0c72bd95bdcb169111318081a6eadc8df5d546c7a5ae100c9f67f12b93c4d692",
-  "evaluated_at": "2026-12-20 20:27 ET",
+  "evaluated_at": "2026-12-22 06:07 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
   ],
   "advice": [],
-  "video_sha256": "8f8e41fd84efa03ce05217eb7f0210103fdc93651f51777b503957276498a3ec"
+  "video_sha256": "6bb339d50df57308206737542cf769e1afd5f3ca3242bfe41397fc12633a1557"
  },
  "gta6-busted-what-you-lose:short:youtube-en": {
   "slug": "gta6-busted-what-you-lose",
@@ -17260,6 +17313,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -17270,16 +17341,15 @@
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
   "duration": 17.5,
   "spec_hash": "58f7dace1cc25a52bc10992b47210d80133b72d49625f99394936bc21390e694",
-  "evaluated_at": "2026-12-22 05:33 ET",
+  "evaluated_at": "2026-12-22 06:07 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
   ],
   "advice": [
    "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
-  "video_sha256": "d4534146616b29da563fca3aa09e2a2590748ee44a257e95cf4a18acfaf5086c"
+  "video_sha256": "ff1ddaf43586c394b8c388274464181bd9cbeb9d98ea96d9660829757015b831"
  },
  "gta6-vintage-stanier:short:youtube-es": {
   "slug": "gta6-vintage-stanier",
@@ -17517,6 +17587,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -17525,18 +17613,17 @@
   ],
   "title": "Dónde tunear tu carro en GTA 6 #GTA6",
   "video": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
-  "duration": 17.3,
+  "duration": 16.9,
   "spec_hash": "a8b9876b071f7c223e85a3b9a32976a0d05abc18f0d7cc236ee9f25728e2a6d1",
-  "evaluated_at": "2026-12-22 05:33 ET",
+  "evaluated_at": "2026-12-22 06:07 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "639e0f2e97628ffcba94ecbbc1f7a0a70809e14a6275a9f2a0ddc43d7f6796db"
+  "video_sha256": "921e84790a0e56056aa36250742f49f632d9b749e4035d376a64c07f5e2d57a7"
  },
  "gta6-ultimate-cars-where:short:youtube-es": {
   "slug": "gta6-ultimate-cars-where",
@@ -18155,5 +18242,50 @@
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "21968e17c1daa8658aecece48198f9902ec1835b5a633079284dd6dfbf872c98"
+ },
+ "gta6-gyms-free-cheapest:short:youtube-en": {
+  "slug": "gta6-gyms-free-cheapest",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-22 06:07 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 06:07 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts",
+  "video": "output/gta6-gyms-free-cheapest/gta6-gyms-free-cheapest-short.mp4",
+  "duration": 26.7,
+  "spec_hash": "5d32cc433df37d056da8f4b3290466b4cda23ceb0f3138ec3baae4e8279aace5",
+  "evaluated_at": "2026-12-22 06:07 ET",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 gyms: one is free, the cheapest is $250 💪' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "65712e3e95dd2807b44a0067eabe59037a76b5da51eede01296f4de160d488f0"
  }
 }

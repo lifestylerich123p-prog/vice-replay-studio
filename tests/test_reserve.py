@@ -121,3 +121,30 @@ class StampOnlyRecheck(unittest.TestCase):
                 ep["short"][0]["text"] = "A different line."
                 (root / "episodes" / "x.json").write_text(json.dumps(ep))
                 self.assertNotEqual(reserve.content_hash("x"), content)
+
+
+class BookedIsNotAReserve(unittest.TestCase):
+    """Dec 22: golf-where (EN) and mod-shops / early-helicopter (ES) were booked without `reserve place`; after their
+    records were re-registered they counted as free reserves. A Short holding a slot in a language never counts."""
+
+    def test_booked_reads_the_language_slot(self):
+        self.assertEqual(reserve.booked("es", q()), {"held", "other"})
+        self.assertEqual(reserve.booked("en", q()), set())
+
+    def test_listing_and_fast_count_skip_booked_records(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            store = Path(d) / "reserves.json"
+            store.write_text(json.dumps({"reserves": {"held:es": {"episode_sha256": "x"},
+                                                      "held:en": {"episode_sha256": "x"}}}))
+            with mock.patch.object(reserve, "STORE", store), \
+                 mock.patch.object(reserve, "verify", lambda slug, lang, st=None: []):
+                self.assertEqual([k for k, _ in reserve.listing(q())], ["held:en"])
+                self.assertEqual(reserve.counts(queue=q()), {"en": 1, "es": 0})
+                with mock.patch.object(reserve, "episode_hash", lambda slug: "x"), \
+                     mock.patch.object(reserve, "uploaded", lambda lang: set()):
+                    self.assertEqual(reserve.counts(fast=True, queue=q(), store=json.loads(store.read_text())),
+                                     {"en": 1, "es": 0})

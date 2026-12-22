@@ -384,3 +384,14 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     Washington Island wording fixed on both easter-egg guides (search index test caught the stale build).
   - Research saved privately in Drive Creator HQ ("Vice Replay research - new official images + what GTA 6 Shorts get
     views now - 2026-12-21 night"). Still open: the owner's backup-publisher choice (GitHub Actions vs Mac).
+- **Dec 22 early morning (main chat)**: merged the daily helper branch claude/daily-2026-12-22 (fast-forward; mod-shops ES
+  comment line rewritten so Piper no longer reads it as a question). Its report flagged ES early-helicopter "LUGAR #51"
+  showing "5": root cause in studio/mappins._label, a label too long for either side of a pin was clamped onto the pin
+  (22 map cards had such labels; public ones are left as they are). Fixed (label above the pin, below it in the top third
+  of a Short) + test; the long videos have no affected map card (rare-car review sha unchanged). Re-rendered and viewed
+  the map frames of the 10 unpublished affected Shorts, QA 0 blockers: booked EN secret-radio-posters (Dec 24),
+  moses-sultan-free (Dec 25), gyms-free-cheapest (Dec 26), golf-where (Dec 27); ES mod-shops (Dec 26), early-helicopter
+  (Dec 27, zoom 0.18 so the pin is clear of the caption); reserves EN bravado-banshee-where, hurricane-unlock, ES
+  3-lugares-secretos-es re-registered. All booked ones wait only for the routine fact re-check. vintage-stanier ES stays
+  held (unhedged "returning from Vice City" claim). Reserve count fix: a Short holding a slot in the queue never counts
+  as a reserve (studio.reserve.booked; it had counted 3 booked Shorts). True count EN 13 / ES 8.

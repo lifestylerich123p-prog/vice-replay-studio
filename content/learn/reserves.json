@@ -2103,7 +2103,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:unlock hurricane + fix weather",
-   "registered": "2026-12-20T12:11:14-05:00",
+   "registered": "2026-12-22T06:07:50-05:00",
    "episode_sha256": "634f6b1875f0795bd73f3730c326a9b619bffbc293a68f8fa8e017640273a8c5",
    "episode_content_sha256": "34c10ad8dca4d0c7182a1ea31a6ff2f226747111c463f20e50955641d457c93a",
    "claims": {
@@ -2134,18 +2134,18 @@
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ]
     },
-    "frames_checked": "main chat: 7 + 4 sampled frames read Dec 20 (official map first frame with pin; jet background replaced; no people/weapons)"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
-    "bytes": 7926031,
-    "sha256": "b1e598695e82c618bf3b9e8f33338467b33432545d254da6355b5b3bc1cf6e7d",
+    "bytes": 7932908,
+    "sha256": "a3c597c0035d619d0060137a6a98d60170f3568aee6400d7af0fcba604147657",
     "duration_s": 24.25,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2160,7 +2160,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:play golf",
-   "registered": "2026-12-20T13:02:59-05:00",
+   "registered": "2026-12-22T06:07:50-05:00",
    "episode_sha256": "6c8e3149e0f1fa132c62fe721b9a28b3b7743ccbc945cc9428fdd2b759f6882a",
    "episode_content_sha256": "87df6139c1a3199eeb8f0639f41675e3931f114bfd4f16448e683eb078d1df90",
    "claims": {
@@ -2177,27 +2177,27 @@
     ]
    },
    "review": {
-    "factcheck_date": null,
-    "factcheck_note": null,
+    "factcheck_date": "2026-12-20",
+    "factcheck_note": "reserve placement 2026-12-21: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "Dec 20: 7 frames read (0.1/2.0/3.8/6.0/7.5/10.0/11.6 s): opening card shows both numbered pins above the caption line; pin 1 lands on Rockstar's printed LEAF LINKS label, pin 2 on the printed Mount Hailes Country Club label; captions readable, headline not clipped, no black bars; CTA card clean"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "0a9652dead6aada6b633659238ae51f380012fe7f619dbdae1914bea853f1614"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-golf-where/gta6-golf-where-short.mp4",
-    "bytes": 13576688,
-    "sha256": "8f8e41fd84efa03ce05217eb7f0210103fdc93651f51777b503957276498a3ec",
+    "bytes": 13579808,
+    "sha256": "6bb339d50df57308206737542cf769e1afd5f3ca3242bfe41397fc12633a1557",
     "duration_s": 14.24,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2205,15 +2205,7 @@
     "python -m studio.pronounce_check episodes/gta6-golf-where.json",
     "python -m studio.make_video episodes/gta6-golf-where.json --short",
     "python -m studio.reserve verify gta6-golf-where --lang en"
-   ],
-   "placed": {
-    "slot": [
-     "2026-12-27",
-     "8:00 AM"
-    ],
-    "replaced": null,
-    "at": "2026-12-20T20:27:31-05:00"
-   }
+   ]
   },
   "gta6-busted-what-you-lose:en": {
    "slug": "gta6-busted-what-you-lose",
@@ -2466,15 +2458,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T08:53:36-05:00",
-   "episode_sha256": "2714ea3f13029b8f61ce0c80bb976ef0434e64b33566b1e9ccd0a662d5be5e95",
-   "episode_content_sha256": "cf32cdcea6fa1a0903f81099f1e35bc8f11ceae54d1c21cc754346093e020cc8",
+   "registered": "2026-12-22T06:07:51-05:00",
+   "episode_sha256": "06d5479353d5139bfb48b57ce4fde601f4826f2e8aff5622ee41f1957fb66de4",
+   "episode_content_sha256": "1d61f6b9724a9c42ca32831e2a8371a18987e8c105efe8c2e7b18c08aab821ec",
    "claims": {
     "n": 3,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-20"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
@@ -2482,27 +2474,27 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-20",
-    "factcheck_note": "Dec 20 ops worker: 3 claims re-read directly, PC Gamer first-plane-and-helicopter + Vice helicopter-locations (Buckingham Maverick, Southwind dock, Sherwin Boatworks lot, gate east), 6/6 quotes found, 2 independent",
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "reserve placement 2026-12-21: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
-    "bytes": 6624309,
-    "sha256": "f71f9caa18720f991a828b759eab667493cf2b4116ebec5d187d57a42dcda424",
+    "bytes": 6099914,
+    "sha256": "ff1ddaf43586c394b8c388274464181bd9cbeb9d98ea96d9660829757015b831",
     "duration_s": 17.49,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2510,15 +2502,7 @@
     "python -m studio.pronounce_check episodes/gta6-early-helicopter.json",
     "python -m studio.make_video episodes/gta6-early-helicopter.json --short --es",
     "python -m studio.reserve verify gta6-early-helicopter --lang es"
-   ],
-   "placed": {
-    "slot": [
-     "2026-12-27",
-     "12:30 PM"
-    ],
-    "replaced": null,
-    "at": "2026-12-21T08:58:13-05:00"
-   }
+   ]
   },
   "gta6-vintage-stanier:es": {
    "slug": "gta6-vintage-stanier",
@@ -2651,15 +2635,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T08:54:33-05:00",
-   "episode_sha256": "7a2a4136714d03fea072679129e75b3b51da9b9dc1c464b4c2d2b8d98be32e52",
-   "episode_content_sha256": "4ca2fc8c11a1a77ec69e4c73aa6a6a7bea6d42220f008356bf60cfe157ff28e9",
+   "registered": "2026-12-22T06:07:51-05:00",
+   "episode_sha256": "830cba240fe3dbd674f8549dca0ebb315bebd945f56bec26517d1e238ec651e2",
+   "episode_content_sha256": "191e346b93f673b5c8c0596266d960a82950072a475ac2f9a17fdf4050cf59a4",
    "claims": {
     "n": 6,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-02"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://egamers.io/gta-6-grotti-itali-rsx-locations-where-to-find-all-three-versions/",
@@ -2674,43 +2658,35 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-02",
-    "factcheck_note": "Dec 2 ops worker: re-sourced; title now 2 shops",
+    "factcheck_date": "2026-12-21",
+    "factcheck_note": "reserve placement 2026-12-21: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
      ]
     },
-    "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "522b30b1e97cc5e4b584296c1b8a506693776cc5d2a7e9f389cc085860693904"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
-    "bytes": 15749033,
-    "sha256": "a5afc18ac4887fa495a4d034b27866b0a56d8133dc61a1a58efa50564605276d",
-    "duration_s": 17.03,
+    "bytes": 15630285,
+    "sha256": "921e84790a0e56056aa36250742f49f632d9b749e4035d376a64c07f5e2d57a7",
+    "duration_s": 16.89,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-mod-shops.json",
     "python -m studio.make_video episodes/gta6-mod-shops.json --short --es",
     "python -m studio.reserve verify gta6-mod-shops --lang es"
-   ],
-   "placed": {
-    "slot": [
-     "2026-12-26",
-     "7:00 PM"
-    ],
-    "replaced": null,
-    "at": "2026-12-21T09:00:00-05:00"
-   }
+   ]
   },
   "gta6-ultimate-cars-where:es": {
    "slug": "gta6-ultimate-cars-where",
@@ -2774,7 +2750,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-21T20:22:45-05:00",
+   "registered": "2026-12-22T06:07:51-05:00",
    "episode_sha256": "15a4f941c7e2649947f312a195dba3b8ab6d01dd129e4c4ae4b1b4ce58d41fd0",
    "episode_content_sha256": "a114702104315eb4e554170d6c3afdf7515f080bf8e7e7e048592bd59d03264f",
    "claims": {
@@ -2817,19 +2793,19 @@
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
-    "bytes": 27063909,
-    "sha256": "d9c00e59029a5b25c1667692322c505f3dfbae7a705a5edf43860e8b3a9c0b46",
-    "duration_s": 26.77,
+    "bytes": 26567252,
+    "sha256": "a0001176abe3468ef7c29167f1d723632a1862ad6500210f76a8e7a835493366",
+    "duration_s": 26.67,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -3033,7 +3009,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:bravado banshee",
-   "registered": "2026-12-21T20:24:00-05:00",
+   "registered": "2026-12-22T06:07:50-05:00",
    "episode_sha256": "b6f72ee25687500d84b5b347ed45b83e2c031f9600c64e7dfa947bf4911fec0b",
    "episode_content_sha256": "3151c98d0e52f7e84916a81afeee9f69ab18b977912e38821765d7df17a8be4b",
    "claims": {
@@ -3065,7 +3041,7 @@
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ]
     },
-    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3075,12 +3051,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
    },
    "artifact": {
     "path": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short.mp4",
-    "bytes": 12249245,
-    "sha256": "c80164c251332f24c87cbc3f7f146be5b9447ec472ba00954ef0cc5e00a7d509",
+    "bytes": 12298742,
+    "sha256": "d5f2543832612da0683a50c6c12507b69b844e9cf7ad2027b2d8a2312b915e7c",
     "duration_s": 18.38,
     "stored": "not stored (deterministic render; hash proves it)"
    },
