@@ -1,41 +1,23 @@
 {
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "runs": [
   {
    "started": "03:46 ET",
    "uploaded": [
-    "gta6-fast-travel-skip:youtube-es",
-    "gta6-snap-gun-how-to:youtube-es",
-    "gta6-scuba-gear-where:youtube-en"
-   ],
-   "held": [
-    "gta6-ps5-save-clip:youtube-en"
-   ],
-   "later": 15,
-   "stopped_before": null
-  },
-  {
-   "started": "03:55 ET",
-   "uploaded": [],
-   "held": [],
-   "later": 2,
-   "stopped_before": null,
-   "failed": "gta6-ps5-save-clip"
-  },
-  {
-   "started": "03:56 ET",
-   "uploaded": [
-    "gta6-ps5-save-clip:youtube-en"
+    "gta6-focus-how-to-raise:youtube-es",
+    "gta6-ps5-save-clip:youtube-es",
+    "gta6-ocelot-jugular-where:youtube-en",
+    "gta6-ps5-screenshot:youtube-en"
    ],
    "held": [],
-   "later": 15,
+   "later": 17,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-fast-travel-skip:youtube-es": "uploaded",
-  "gta6-snap-gun-how-to:youtube-es": "uploaded",
-  "gta6-scuba-gear-where:youtube-en": "uploaded",
-  "gta6-ps5-save-clip:youtube-en": "uploaded"
+  "gta6-focus-how-to-raise:youtube-es": "uploaded",
+  "gta6-ps5-save-clip:youtube-es": "uploaded",
+  "gta6-ocelot-jugular-where:youtube-en": "uploaded",
+  "gta6-ps5-screenshot:youtube-en": "uploaded"
  }
 }

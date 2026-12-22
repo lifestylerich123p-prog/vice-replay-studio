@@ -14662,7 +14662,7 @@
   "slug": "gta6-ps5-save-clip",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 22:24 ET",
@@ -14777,6 +14777,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-23 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -14785,9 +14815,9 @@
   ],
   "title": "Cómo guardar un clip de GTA 6 en PS5 (Guía No. 1)",
   "video": "output/gta6-ps5-save-clip/gta6-ps5-save-clip-short-es.mp4",
-  "duration": 23.7,
-  "spec_hash": "e65921b6ffa08a7e86af30e669bc8343c86dc7cb552507e125b3b06f76187280",
-  "evaluated_at": "2026-12-21 21:42 ET",
+  "duration": 23.8,
+  "spec_hash": "1ee592787644f545eb9e1d50a11af136b13d8d255fcb6f18054273f04b61d7f9",
+  "evaluated_at": "2026-12-22 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -14797,7 +14827,8 @@
    "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "52bca77b6010b9fc57185cff9d62e5d79627c5008388cb7a977f217676bd0fe5"
+  "video_sha256": "114397bb5f9555f5c126a799ed2fff92a99311829162eaef43a51317a4e386d4",
+  "video_id": "VxL5gzzwovA"
  },
  "gta6-ps5-clips-to-phone:short:youtube-en": {
   "slug": "gta6-ps5-clips-to-phone",
@@ -14868,7 +14899,7 @@
   "slug": "gta6-ps5-screenshot",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 22:38 ET",
@@ -14905,6 +14936,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 03:54 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-22 03:54 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-22 03:56 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-22 03:56 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-23 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -14914,18 +14975,17 @@
   "title": "How to take GTA 6 screenshots on PS5 📸",
   "video": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short.mp4",
   "duration": 22.8,
-  "spec_hash": "9c412a70226d1683ddeb3aae69577971ba2b3f6b5a53c034b1d4cb96f0a264f8",
-  "evaluated_at": "2026-12-20 07:26 ET",
+  "spec_hash": "cadd16dc7d4cbaa03143da910bbb9f48a7af279b2d58207e484aeb2df6402f66",
+  "evaluated_at": "2026-12-22 03:54 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "27cf09da2b0c376e08a46e5d19b2796398a8611a76190e54ad0e6f1d60c7a639"
+  "video_sha256": "27cf09da2b0c376e08a46e5d19b2796398a8611a76190e54ad0e6f1d60c7a639",
+  "video_id": "8S8uTKjHBv8"
  },
  "gta6-ps5-clips-to-phone:short:youtube-es": {
   "slug": "gta6-ps5-clips-to-phone",
@@ -16206,7 +16266,7 @@
   "slug": "gta6-focus-how-to-raise",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-16 10:27 ET",
@@ -16261,6 +16321,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-22 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-23 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -16270,24 +16360,23 @@
   "title": "Cómo subir el Focus en GTA 6 #GTA6",
   "video": "output/gta6-focus-how-to-raise/gta6-focus-how-to-raise-short-es.mp4",
   "duration": 24.7,
-  "spec_hash": "be593f7ed9b526b29bb0faebc9c335ac249e793024c921abd34c0066a7f1c27f",
-  "evaluated_at": "2026-12-21 21:43 ET",
+  "spec_hash": "02447f5e992f64d13f2c0a2e94bda9b49c0487981f7d02b66539d756ecfbf137",
+  "evaluated_at": "2026-12-22 03:49 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "73827f2cdc1d4c2f52b2e76de8f3276e2e427152cafe4e3a746d501398a3e4f9"
+  "video_sha256": "90728c04113c6bc5b5daaaa8824f2a9fb0a68c486653c7e9ed5633ef53f0e57d",
+  "video_id": "i901utRriAk"
  },
  "gta6-ocelot-jugular-where:short:youtube-en": {
   "slug": "gta6-ocelot-jugular-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-20 07:53 ET",
@@ -16336,6 +16425,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-22 03:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 03:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-22 03:52 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-22 03:52 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-22 03:52 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-23 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -16345,18 +16464,17 @@
   "title": "GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts",
   "video": "output/gta6-ocelot-jugular-where/gta6-ocelot-jugular-where-short.mp4",
   "duration": 24.8,
-  "spec_hash": "696788e49d06eb1b9cb8ab82bcb6bd07c80c28d0b16a518bf7cf5eef38cb6c42",
-  "evaluated_at": "2026-12-20 09:54 ET",
+  "spec_hash": "b8bdb31e5d831e4e68c23b298b2128eeaa749f5bdc2021522428e42708b6de92",
+  "evaluated_at": "2026-12-22 03:52 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 Ocelot Jugular location: the Belville garage' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "5562dbdb4bf0ef3560f88af4dfcd3429f7d63127a073c42be068218a45c939f9"
+  "video_sha256": "5562dbdb4bf0ef3560f88af4dfcd3429f7d63127a073c42be068218a45c939f9",
+  "video_id": "Av7I7s4uOlk"
  },
  "gta6-pegassi-toros-where:short:youtube-en": {
   "slug": "gta6-pegassi-toros-where",
