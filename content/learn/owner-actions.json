@@ -1060,6 +1060,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-22"
+  },
+  "pin:L8ifiNZt5Jc": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on L8ifiNZt5Jc",
+   "link": "https://studio.youtube.com/video/L8ifiNZt5Jc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Vale 100 dólares saltarse el viaje? Res'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-22"
   }
  }
 }
