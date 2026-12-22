@@ -440,61 +440,167 @@ class KeyCheckTest(unittest.TestCase):
         buf = io.StringIO()
         with mock.patch.object(K, "keycheck", return_value=(False, ["YT_REFRESH_TOKEN: FAIL, x", "RESULT: FAIL, y"])), \
                 contextlib.redirect_stdout(buf):
-            self.assertEqual(K.main(), 1)
+            self.assertEqual(K.main([]), 1)
         self.assertIn("::error::YT_REFRESH_TOKEN: FAIL, x", buf.getvalue())
         buf = io.StringIO()
         with mock.patch.object(K, "keycheck", return_value=(True, ["RESULT: OK"])), contextlib.redirect_stdout(buf):
-            self.assertEqual(K.main(), 0)
+            self.assertEqual(K.main([]), 0)
         self.assertNotIn("::error::", buf.getvalue())
 
     def test_the_check_runs_on_the_standard_library_alone(self):
         # the workflow's keycheck job installs nothing (python -S: no site-packages)
-        import subprocess, sys
-        r = subprocess.run([sys.executable, "-S", "-c", "import sys; sys.path.insert(0, '.'); "
-                            "import studio.keycheck, studio.quota"],
-                           cwd=ROOT, capture_output=True, text=True)
+        # ... from a copy holding only studio/ + config/ (the job's sparse checkout), through everything keycheck() loads
+        import shutil, subprocess, sys, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            for part in ("studio", "config"):
+                shutil.copytree(ROOT / part, Path(d) / part, ignore=shutil.ignore_patterns("__pycache__"))
+            code = ("import sys; sys.path.insert(0, '.'); import studio.keycheck as K, studio.youtube_upload as yu, "
+                    "studio.quota as q, studio.monitor; ids = yu.channel_ids(); assert ids['en'] and ids['es']; "
+                    "q.spend('GET', 'https://youtube.googleapis.com/youtube/v3/channels')")
+            r = subprocess.run([sys.executable, "-S", "-c", code], cwd=d, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr[-500:])
 
 
-class FallbackWorkflowTest(unittest.TestCase):
-    """The check run (check_keys = yes) can never publish; the scheduled run is unchanged."""
+class KeyCheckReportTest(unittest.TestCase):
+    """The report job (no keys) turns the switch + the key job's result into ONE backup-keys issue; missing data is a
+    problem, never a pass."""
+    NOW = dt.datetime(2026, 12, 23, 15, 17, tzinfo=dt.timezone.utc)
+    GOOD = "YT_REFRESH_TOKEN: OK, opens the English channel\nYT_SPANISH_REFRESH_TOKEN: OK, opens the Spanish channel\n" \
+           "RESULT: OK, the backup publisher can reach both channels (nothing was uploaded)"
 
-    def setUp(self):
-        self.text = (ROOT / ".github" / "workflows" / "publish-fallback.yml").read_text()
+    def test_all_good_is_ok(self):
+        r = K.summary("on", "success", "true", self.GOOD, "https://run", now=self.NOW)
+        self.assertTrue(r["ok"])
+        self.assertEqual(r["problems"], [])
+
+    def test_switch_off_is_a_problem_even_with_good_keys(self):
+        for sw in ("off", "", None):
+            r = K.summary(sw, "success", "true", self.GOOD, "https://run", now=self.NOW)
+            self.assertFalse(r["ok"])
+            self.assertIn("Repository variables", r["problems"][0]["what"])
+            self.assertEqual(r["problems"][-1], {"level": "info", "what": "run: https://run"})
+        self.assertTrue(K.summary("On", "success", "true", self.GOOD, now=self.NOW)["ok"])  # GitHub ignores case too
+
+    def test_failed_keys_are_listed_one_by_one(self):
+        lines = "YT_REFRESH_TOKEN: OK, opens the English channel\nYT_SPANISH_REFRESH_TOKEN: FAIL, expired\n" \
+                "RESULT: FAIL, no working key for the Spanish channel"
+        r = K.summary("on", "success", "false", lines, now=self.NOW)
+        whats = [p["what"] for p in r["problems"]]
+        self.assertEqual(whats, ["YouTube keys: YT_SPANISH_REFRESH_TOKEN: FAIL, expired",
+                                 "YouTube keys: RESULT: FAIL, no working key for the Spanish channel"])
+
+    def test_a_key_job_that_did_not_finish_is_never_a_pass(self):
+        for result, ok, lines in (("failure", "", ""), ("cancelled", "", ""), ("success", "", ""),
+                                  ("success", "true", ""), ("skipped", "", "")):
+            r = K.summary("on", result, ok, lines, now=self.NOW)
+            self.assertFalse(r["ok"], (result, ok, lines))
+        self.assertIn("did not finish (job result 'failure')", K.summary("on", "failure", "", "", now=self.NOW)
+                      ["problems"][0]["what"])
+
+    def test_issue_opens_once_and_closes_on_recovery(self):
+        from studio import monitor
+        calls, open_issue = [], []
+
+        def api(method, path, token, body=None):
+            calls.append((method, path, body))
+            if method == "GET":
+                return list(open_issue)
+            return {}
+        bad = K.summary("off", "success", "true", self.GOOD, "https://run", now=self.NOW)
+        self.assertEqual(monitor.sync_issue(bad, K.LABEL, "o/r", "t", api=api, prefix="Vice Replay backup publisher"),
+                         "opened")
+        post = [c for c in calls if c[0] == "POST"][0]
+        self.assertEqual(post[2]["labels"], ["backup-keys"])
+        self.assertTrue(post[2]["title"].startswith("Vice Replay backup publisher: it could not start"))
+        self.assertIn("PUBLISH_FALLBACK", post[2]["body"])
+        open_issue.append({"number": 12})
+        open_issue[0]["body"] = post[2]["body"]
+        self.assertEqual(monitor.sync_issue(bad, K.LABEL, "o/r", "t", api=api), "unchanged")  # same problem, new run link
+        worse = K.summary("on", "success", "false", "YT_SPANISH_REFRESH_TOKEN: FAIL, expired\nRESULT: FAIL, x",
+                          "https://run2", now=self.NOW)
+        self.assertEqual(monitor.sync_issue(worse, K.LABEL, "o/r", "t", api=api), "updated")
+        comment = [c for c in calls if c[0] == "POST" and c[1].endswith("/comments")][-1][2]["body"]
+        self.assertIn("YT_SPANISH_REFRESH_TOKEN: FAIL, expired", comment)
+        good = K.summary("on", "success", "true", self.GOOD, now=self.NOW)
+        self.assertEqual(monitor.sync_issue(good, K.LABEL, "o/r", "t", api=api), "closed")
+        site = {"t": "2026-12-23T00:00:00+00:00", "mode": "daily", "ok": False, "problems": [{"level": "warn", "what": "x"}]}
+        self.assertEqual(monitor.sync_issue(site, "site-check", "o/r", "t", api=api), "unchanged")  # site labels as before
+
+    def test_github_output_hands_over_ok_and_lines_and_stays_green(self):
+        import contextlib, io, tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "o"
+            with mock.patch.object(K, "keycheck", return_value=(False, ["YT_REFRESH_TOKEN: FAIL, x", "RESULT: FAIL, y"])), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(K.main(["--github-output", str(out)]), 0)
+            text = out.read_text()
+        self.assertIn("ok=false\n", text)
+        self.assertIn("lines<<KEYCHECK_EOF\nYT_REFRESH_TOKEN: FAIL, x\nRESULT: FAIL, y\nKEYCHECK_EOF\n", text)
+
+    def test_issue_mode_is_red_on_a_problem_and_needs_no_keys(self):
+        import contextlib, io
+        from unittest import mock
+        env = {"SWITCH": "off", "KEYS_RESULT": "success", "KEYS_OK": "true", "KEYS_LINES": self.GOOD}
+        buf = io.StringIO()
+        with mock.patch.dict("os.environ", env, clear=True), contextlib.redirect_stdout(buf):
+            self.assertEqual(K.main(["--issue"]), 1)
+        self.assertIn("::error::the repository variable PUBLISH_FALLBACK is not 'on'", buf.getvalue())
+        self.assertIn("issue step skipped", buf.getvalue())
+        env["SWITCH"] = "on"
+        with mock.patch.dict("os.environ", env, clear=True), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(K.main(["--issue"]), 0)
+
+
+class FallbackWorkflowTest(unittest.TestCase):
+    """The daily key check (backup-keycheck.yml) can never publish; publish-fallback.yml has no check mode."""
+
+    def load(self, name):
         try:
             import yaml
         except ImportError:
             self.skipTest("PyYAML not installed")
-        self.wf = yaml.safe_load(self.text)
-        self.jobs = self.wf["jobs"]
+        text = (ROOT / ".github" / "workflows" / name).read_text()
+        return text, yaml.safe_load(text)
 
-    def test_a_check_run_skips_decide_and_so_publish(self):
-        self.assertIn("inputs.check_keys != 'yes'", self.jobs["decide"]["if"])
-        self.assertEqual(self.jobs["publish"]["needs"], "decide")
-        self.assertIn("vars.PUBLISH_FALLBACK == 'on'", self.jobs["publish"]["if"])
+    def test_the_check_workflow_never_publishes_or_pushes(self):
+        text, wf = self.load("backup-keycheck.yml")
+        text = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#"))  # the code, not the comments
+        for bad in ("studio.fallback", "studio.spend", "studio.release", "git push", "contents: write", "youtube_es",
+                    "studio.ship", "approvals"):
+            self.assertNotIn(bad, text)
+        self.assertEqual(wf["permissions"], {"contents": "read"})
+        self.assertEqual(set(wf["jobs"]), {"keys", "report"})
+        self.assertIn("cron", wf[True]["schedule"][0])
 
-    def test_keycheck_only_checks(self):
-        kc = self.jobs["keycheck"]
-        self.assertEqual(kc["environment"], "publishing")
-        self.assertEqual(kc["needs"], "switch")
-        self.assertIn("inputs.check_keys == 'yes'", kc["if"])
-        self.assertIn("vars.PUBLISH_FALLBACK == 'on'", kc["if"])  # never auto-creates the environment
-        runs = " ".join(st.get("run", "") for st in kc["steps"])
-        self.assertEqual(runs.strip(), "python -m studio.keycheck")
-        self.assertNotIn("permissions", kc)  # read-only token from the workflow default
+    def test_keys_job_holds_the_secrets_and_nothing_else(self):
+        _, wf = self.load("backup-keycheck.yml")
+        k = wf["jobs"]["keys"]
+        self.assertEqual(k["environment"], "publishing")
+        self.assertNotIn("permissions", k)  # the workflow's read-only token
+        runs = [st["run"] for st in k["steps"] if "run" in st]
+        self.assertEqual(runs, ['python -m studio.keycheck --github-output "$GITHUB_OUTPUT"'])
 
-    def test_switch_reads_the_repository_variable_without_the_environment(self):
-        sw = self.jobs["switch"]
-        self.assertNotIn("environment", sw)
-        self.assertEqual(sw["env"]["SET_UP"], "${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}")
-        self.assertNotIn("secrets.", str(sw))
+    def test_report_job_has_no_environment_and_no_secrets(self):
+        _, wf = self.load("backup-keycheck.yml")
+        r = wf["jobs"]["report"]
+        self.assertNotIn("environment", r)
+        self.assertNotIn("secrets.", str(r))
+        self.assertEqual(r["permissions"], {"contents": "read", "issues": "write"})
+        self.assertTrue(r["if"].startswith("always()"))
+        self.assertEqual(r["env"]["SWITCH"], "${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}")
+        runs = " ".join(st.get("run", "") for st in r["steps"])
+        self.assertNotIn("${{", runs)  # values reach the script only through env (no expression injection)
+        self.assertEqual(runs.strip(), "python3 -m studio.keycheck --issue")
 
-    def test_defaults_keep_the_schedule_unchanged(self):
-        ins = self.wf[True]["workflow_dispatch"]["inputs"]
-        for k in ("check_keys", "force"):  # a menu, not free text: a typo can't turn a check into a publishing run
-            self.assertEqual(ins[k]["type"], "choice")
-            self.assertEqual(ins[k]["options"], ["no", "yes"])
-            self.assertEqual(ins[k]["default"], "no")
-        self.assertEqual(self.wf["concurrency"]["group"],
-                         "publish-fallback${{ inputs.check_keys == 'yes' && '-keycheck' || '' }}")
-        self.assertEqual(self.wf["permissions"], {"contents": "read"})
+    def test_publish_workflow_is_unchanged_apart_from_the_menu(self):
+        text, wf = self.load("publish-fallback.yml")
+        self.assertNotIn("check_keys", text)
+        self.assertNotIn("studio.keycheck", text)
+        self.assertEqual(wf["jobs"]["decide"]["if"], "github.ref == 'refs/heads/main'")
+        self.assertEqual(wf["jobs"]["publish"]["if"], "needs.decide.outputs.run == 'yes' && vars.PUBLISH_FALLBACK == 'on'")
+        self.assertEqual(wf["concurrency"]["group"], "publish-fallback")
+        ins = wf[True]["workflow_dispatch"]["inputs"]
+        self.assertEqual(list(ins), ["force"])
+        self.assertEqual((ins["force"]["type"], ins["force"]["options"], ins["force"]["default"]), ("choice", ["no", "yes"], "no"))
+        self.assertEqual(wf["permissions"], {"contents": "read"})

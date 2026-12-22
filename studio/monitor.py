@@ -13,6 +13,7 @@ plain user agent, read-only GETs. Writes content/learn/monitor.json (or --out). 
 on failure, closed on recovery) is what emails the owner, so an outage is reported within ~15 minutes, once.
 """
 import argparse
+import hashlib
 import datetime as dt
 import json
 import os
@@ -286,10 +287,19 @@ def gh(method, path, token, body=None):
 
 ISSUE_TITLES = {"site-down": "site down", "site-check": "daily check problems",
                 "site-functional": "a feature is broken (browser test)",
-                "ops-heartbeat": "a scheduled job or handoff task did not run (studio.handoff heartbeat)"}
+                "ops-heartbeat": "a scheduled job or handoff task did not run (studio.handoff heartbeat)",
+                "backup-keys": "it could not start on an outage day (switch or YouTube keys; studio.keycheck)"}
 
 
-def sync_issue(result, label, repo, token, api=gh):
+UPDATE_ON_CHANGE = {"backup-keys"}  # labels whose open issue gets a comment when the problem list changes
+
+
+def _stable(result):
+    """The problems that matter, without the per-run link (which changes every run)."""
+    return "\n".join(p["what"] for p in result["problems"] if p["level"] != "info")
+
+
+def sync_issue(result, label, repo, token, api=gh, prefix="vicereplay.com"):
     """ONE open issue per label: open it on failure, comment once per state change, close it on recovery."""
     issues = api("GET", f"/repos/{repo}/issues?state=open&labels={label}&per_page=5", token)
     open_ = issues[0] if issues else None
@@ -297,10 +307,23 @@ def sync_issue(result, label, repo, token, api=gh):
     failing = (not result["ok"]) if label in ("site-down", "site-functional") else bool(result["problems"])
     if failing and not open_:
         api("POST", f"/repos/{repo}/issues", token, {
-            "title": f"vicereplay.com: {ISSUE_TITLES.get(label, label)} ({result['t'][:16]}Z)",
+            "title": f"{prefix}: {ISSUE_TITLES.get(label, label)} ({result['t'][:16]}Z)",
             "labels": [label], "body": f"Automatic check ({result['mode']}) found:\n\n{lines}\n\nThis issue closes itself "
-                                      "when the check passes again."})
+                                      "when the check passes again." + (
+                                          "\n\n<!-- problems:" + hashlib.sha256(_stable(result).encode()).hexdigest()[:12]
+                                          + " -->" if label in UPDATE_ON_CHANGE else "")})
         return "opened"
+    if failing and open_ and label in UPDATE_ON_CHANGE:
+        # the problem itself changed (e.g. the switch got fixed but a key expired): say so on the open issue, once
+        mark = "<!-- problems:" + hashlib.sha256(_stable(result).encode()).hexdigest()[:12] + " -->"
+        comments = api("GET", f"/repos/{repo}/issues/{open_['number']}/comments?per_page=100", token) or []
+        last = next((c.get("body") or "" for c in reversed(comments) if "<!-- problems:" in (c.get("body") or "")),
+                    open_.get("body") or "")
+        if mark not in last:
+            api("POST", f"/repos/{repo}/issues/{open_['number']}/comments", token,
+                {"body": f"Changed at {result['t']}: now\n\n{lines}\n\n{mark}"})
+            return "updated"
+        return "unchanged"
     if not failing and open_:
         api("POST", f"/repos/{repo}/issues/{open_['number']}/comments", token,
             {"body": f"Recovered at {result['t']}: all checks pass."})

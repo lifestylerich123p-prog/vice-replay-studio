@@ -1,0 +1,68 @@
+# Can the backup publisher start? (Dec 22, after owner step #26.) Checks every day, and on Run workflow, the two
+# things publish-fallback.yml needs on an outage day: the REPOSITORY variable PUBLISH_FALLBACK = on (an Environment
+# variable of that name is not read) and the four YouTube settings in the protected 'publishing' environment (each key
+# opens one of our channels and may upload + manage playlists/comments: python -m studio.keycheck, 2 YouTube quota
+# units a day, never counted in content/learn/quota.json). It never publishes: no upload command, no git push.
+# A problem opens ONE issue labelled backup-keys (closed again by the next clean run), like the site monitor.
+# Job 'keys' always names the 'publishing' environment (so the keys are checked even while the switch is off). It
+# exists (owner, Dec 22, main-only rule): if it is ever deleted, GitHub would re-create it WITHOUT that rule, so
+# re-add the main-only deployment rule before putting the keys back.
+name: backup-keycheck
+on:
+  schedule:
+    - cron: "17 15 * * *"  # 10:17 AM EST / 11:17 AM EDT: before the 1 PM report, which reads open issues
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: backup-keycheck
+  cancel-in-progress: false
+jobs:
+  keys:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: publishing
+    outputs:
+      ok: ${{ steps.check.outputs.ok }}
+      lines: ${{ steps.check.outputs.lines }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            studio/
+            config/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Do the YouTube keys work, and which channel does each open? (uploads nothing; standard library only)
+        id: check
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_SPANISH_REFRESH_TOKEN: ${{ secrets.YT_SPANISH_REFRESH_TOKEN }}
+        run: python -m studio.keycheck --github-output "$GITHUB_OUTPUT"
+  report:
+    needs: keys
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      # the same comparison as publish-fallback's publish job (GitHub expressions ignore case)
+      SWITCH: ${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}
+      KEYS_RESULT: ${{ needs.keys.result }}
+      KEYS_OK: ${{ needs.keys.outputs.ok }}
+      KEYS_LINES: ${{ needs.keys.outputs.lines }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio
+      - name: Switch + keys result; open or close the backup-keys issue (red run = something to fix)
+        run: python3 -m studio.keycheck --issue

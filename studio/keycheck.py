@@ -2,8 +2,8 @@
 
 The owner copied YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN and YT_SPANISH_REFRESH_TOKEN by hand into GitHub's
 protected 'publishing' environment for .github/workflows/publish-fallback.yml; nothing else tries them before a real
-outage day. GitHub Actions -> publish-fallback -> Run workflow with check_keys = yes runs this (job 'keycheck'); it also
-runs anywhere the four settings are present. Standard library only (the job installs nothing). Kept out of
+outage day. GitHub Actions workflow backup-keycheck (.github/workflows/backup-keycheck.yml, daily + Run workflow)
+runs this in its job 'keys'; it also runs anywhere the four settings are present. Standard library only (the job installs nothing). Kept out of
 studio/fallback.py on purpose: that module's run part never touches keys (tests/test_fallback.py ReadOnlyTest).
 
 For each key: Google turns it into an access token; YouTube says which channel it opens (channels.list mine=true,
@@ -12,16 +12,20 @@ the backup run uses: uploading videos (studio.spend upload) and managing playlis
 pinned comments). Uploads nothing, writes nothing to YouTube, and never prints a key, a channel id or Google's error
 text: only OK / FAIL per setting name, what it opens and what to do.
 
-    python -m studio.keycheck
+    python -m studio.keycheck                                  # print OK / FAIL per key (exit 1 on FAIL)
+    python -m studio.keycheck --github-output "$GITHUB_OUTPUT"  # job 'keys': also hand ok + lines to 'report'
+    python -m studio.keycheck --issue                          # job 'report' (no keys): switch + result -> issue
+
+Runs daily in .github/workflows/backup-keycheck.yml; a problem opens ONE issue labelled backup-keys.
 """
+import argparse
+import datetime as dt
 import json
 import os
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-
-from . import youtube_upload as yu
 
 KEY_NAMES = ("YT_REFRESH_TOKEN", "YT_SPANISH_REFRESH_TOKEN")
 # What the backup run needs from each key (tools/youtube_auth.py asks for these; "youtube" is the scope that covers both)
@@ -52,6 +56,7 @@ def _why_http(e):
 def keycheck(env=None, access=None, owner=None, ids=None, scopes=None):
     """-> (ok, [lines]). Both channels must be opened by a key with the needed permissions. The uploaders pick keys by
     channel (youtube_upload.token_for), so swapped names still work and are only noted."""
+    from . import youtube_upload as yu  # here, not at the top: the report job never loads key code
     env = os.environ if env is None else env
     ids = ids or yu.channel_ids()
     access = access or yu.token
@@ -115,13 +120,66 @@ def keycheck(env=None, access=None, owner=None, ids=None, scopes=None):
     return ok, lines
 
 
-def main():
+LABEL = "backup-keys"
+SWITCH_OFF = ("the repository variable PUBLISH_FALLBACK is not 'on', so the backup publisher never starts: Settings -> "
+              "Secrets and variables -> Actions -> Variables -> Repository variables -> New repository variable "
+              "(an Environment variable of that name is not read; docs/OWNER-TODO.md #26)")
+
+
+def summary(switch, keys_result, keys_ok, keys_lines, run_url="", now=None):
+    """The report job's view (no keys there): -> monitor-style result for monitor.sync_issue. Missing data is a
+    problem, never a pass: a key job that didn't finish or left no lines is reported as such."""
+    t = (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="seconds")
+    problems = []
+    if (switch or "").strip().lower() != "on":
+        problems.append({"level": "critical", "what": SWITCH_OFF})
+    lines = [x for x in (keys_lines or "").splitlines() if x.strip()]
+    bad = [x for x in lines if ": FAIL" in x or x.startswith(("missing", "RESULT: FAIL"))]
+    if keys_ok == "true" and keys_result == "success" and not bad and any(x.startswith("RESULT: OK") for x in lines):
+        pass  # a pass needs the check's own OK line, not just a green job
+    elif bad:
+        problems += [{"level": "critical", "what": "YouTube keys: " + x} for x in bad]
+    else:
+        problems.append({"level": "critical", "what": f"YouTube keys: the check did not finish (job result "
+                                                      f"'{keys_result or 'unknown'}'); see the run log"})
+    if problems and run_url:
+        problems.append({"level": "info", "what": f"run: {run_url}"})
+    return {"t": t, "mode": "daily", "problems": problems, "ok": not problems, "lines": lines}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="python -m studio.keycheck", description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--github-output", help="also write ok=true|false and the lines to this file (GitHub Actions)")
+    ap.add_argument("--issue", action="store_true", help="report job: switch + key result -> the backup-keys issue")
+    a = ap.parse_args(argv)
+    if a.issue:
+        from . import monitor
+        env = os.environ
+        res = summary(env.get("SWITCH"), env.get("KEYS_RESULT"), env.get("KEYS_OK"), env.get("KEYS_LINES"),
+                      env.get("RUN_URL", ""))
+        print("\n".join(res["lines"]) or "(no lines from the key check)")
+        print("switch PUBLISH_FALLBACK:", "on" if (env.get("SWITCH") or "").lower() == "on" else "NOT on")
+        for p in res["problems"]:
+            if p["level"] == "critical":
+                print(f"::error::{p['what']}")
+        token, repo = env.get("GITHUB_TOKEN") or env.get("GH_TOKEN"), env.get("GITHUB_REPOSITORY")
+        if token and repo:
+            print("issue:", monitor.sync_issue(res, LABEL, repo, token, prefix="Vice Replay backup publisher"))
+        else:
+            print("no GITHUB_TOKEN/GITHUB_REPOSITORY: issue step skipped")
+        print("RESULT:", "OK, the backup publisher can start (switch on, both keys work)" if res["ok"] else "FAIL")
+        return 0 if res["ok"] else 1
     ok, lines = keycheck()
     print("\n".join(lines))
     if not ok:  # also on the run's summary page (the lines hold no key, id or Google text)
         for line in lines:
             if "FAIL" in line or line.startswith("missing"):
                 print(f"::error::{line}")
+    if a.github_output:  # the report job decides red/green, so this job stays green and hands over its result
+        with open(a.github_output, "a") as f:
+            f.write(f"ok={'true' if ok else 'false'}\nlines<<KEYCHECK_EOF\n" + "\n".join(lines) + "\nKEYCHECK_EOF\n")
+        return 0
     return 0 if ok else 1
 
 

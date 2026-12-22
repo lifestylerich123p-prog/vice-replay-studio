@@ -443,12 +443,15 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     not the keys). Never suggest force 'yes' as a test. Until then the backup publisher cannot upload.
   - Dec 22 ~6 PM ET owner did #26: screenshot verified environment `publishing`, deployment rule `main`, secret names
     YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN / YT_SPANISH_REFRESH_TOKEN. PUBLISH_FALLBACK was first added as an
-    ENVIRONMENT variable (invisible to the decide job and to job-level ifs); owner told to add it as a REPOSITORY variable
-    and reported 'done' (not yet seen). New: workflow input check_keys=yes -> jobs 'switch' (repository variable on?) +
-    'keycheck' (python -m studio.keycheck: each key -> which of our channels, OK/FAIL only, uploads nothing; decide and
-    publish are skipped). Verified live here with this session's keys (both OK). #26 counts as fully verified when the
-    owner's check_keys run is green (screenshot). Two independent reviews (security + Actions semantics) found the
-    switch test was case-sensitive while the publish job's expression is not (fixed: same expression); also fixed:
-    check_keys/force are menus (a typo can't turn a check into a publishing run), check runs have their own
-    concurrency group, the check also requires the upload + playlist/comment permissions (Google tokeninfo, no quota),
-    HTTP codes without bodies, ::error:: lines on the run summary.
+    ENVIRONMENT variable (invisible to the decide job and to job-level ifs); owner told to add a REPOSITORY variable and
+    said 'done', then 'approve at your best for the channels approach'. This session CAN read Actions runs and start
+    workflow_dispatch (actions/runs, check-runs, dispatches answer; actions/variables and environments stay 403). The
+    check run started here (6:24 PM ET, run 51197090789) failed in 'switch': the repository variable is NOT on. So the
+    backup publisher cannot start until the owner adds it (OWNER-TODO #26 has the exact clicks).
+  - The check now lives in its own workflow .github/workflows/backup-keycheck.yml (daily 15:17 UTC + Run workflow): job
+    'keys' (environment publishing; python -m studio.keycheck: each key -> which of our channels, upload + playlist/
+    comment permission via Google tokeninfo; OK/FAIL only) and job 'report' (no secrets; switch evaluated like the
+    publish job; ONE issue labelled backup-keys opened on any problem, closed by the next clean run; red run on a
+    problem). publish-fallback.yml is back to its original jobs (check_keys removed; force is a no/yes menu). Read the
+    result with: gh api repos/<owner>/<repo>/actions/workflows/backup-keycheck.yml/runs?per_page=1, or open issues.
+    #26 is fully verified when a backup-keycheck run is green.
