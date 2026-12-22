@@ -434,3 +434,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     Scuba ES: the VGC quotes moved to the claim's limitations (Game8 + PowerPyx remain), Spanish line narrowed.
   - Thrax ledger corrected: the chapter is out of every claim (GTABase says Chapter 3, PowerPyx's updated guide
     Chapter 4; corrections-log thrax-chapter); Spanish 'GRAFITIS DE NO FLUSHER' (was ambiguous 'GRAFITIS NO FLUSHER').
+  - Owner answered Dec 22 ~3:10 PM ET: "I'll do step 26" (GitHub `publishing` environment + 4 YouTube secrets +
+    PUBLISH_FALLBACK=on). Don't re-ask. NOT done until the owner says "done: 26" and the main chat verifies it
+    (environment + secret NAMES only via the GitHub API, then one test run of publish-fallback that uploads nothing on
+    a day Claude's run logged). Until then the backup publisher cannot upload.
