@@ -137,7 +137,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-primera-persona",
-   "registered": "2026-12-22T12:10:06-05:00",
+   "registered": "2026-12-22T14:44:21-05:00",
    "episode_sha256": "f5436eb378fa6240643476b2df66037d227fb991e09f8ea19ea168c2dee07de2",
    "episode_content_sha256": "465ca8fbc3612649410fce4ce3ebf9b62ae1b33dfe6f4720b8990e2f2621137d",
    "claims": {
@@ -167,9 +167,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a"
+     "video_sha256": "e8b12a77d43ac472866ea07b7a78626dc4b66fee80eb9d693d4d6cdb74ebc11d"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
    },
    "assets": {
     "official_photos_referenced": [
@@ -177,13 +177,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
    },
    "artifact": {
     "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-    "bytes": 8815607,
-    "sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a",
-    "duration_s": 24.37,
+    "bytes": 8975563,
+    "sha256": "e8b12a77d43ac472866ea07b7a78626dc4b66fee80eb9d693d4d6cdb74ebc11d",
+    "duration_s": 24.16,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -1526,15 +1526,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-22T12:10:41-05:00",
-   "episode_sha256": "f027f274089965fcf5f5b9fc19cc5a009be2470dc3b313603a0e452286298610",
+   "registered": "2026-12-22T14:44:39-05:00",
+   "episode_sha256": "51d224a52377f76f29af75ce8334f52849d86b8bf5d6ca6aba0d1a597ae45f69",
    "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
     "n": 6,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-22"
+     "2026-12-21"
     ],
     "evidence_urls": [
      "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/",
@@ -1543,28 +1543,28 @@
    },
    "review": {
     "factcheck_date": "2026-12-22",
-    "factcheck_note": "Dec 22 ES director: claims re-read directly, no blockers",
+    "factcheck_note": "reserve placement 2026-12-22: source quotes re-found, source policy passes",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505"
+     "video_sha256": "2e3ae72954ba2effc57315a8bd45db6fb4ce960c0892f5dc6813f4c3352a2554"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8046949,
-    "sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505",
-    "duration_s": 31.29,
+    "bytes": 8046532,
+    "sha256": "2e3ae72954ba2effc57315a8bd45db6fb4ce960c0892f5dc6813f4c3352a2554",
+    "duration_s": 31.63,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2859,7 +2859,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-comprar-casas",
-   "registered": "2026-12-22T12:11:08-05:00",
+   "registered": "2026-12-22T14:44:53-05:00",
    "episode_sha256": "5aaa21da5a4a88939d845df31352391e32561023412f151f856d84301fa4dc1e",
    "episode_content_sha256": "289b935a072df2a1a3d84b9ff5e66d7ca6670462d566ed6d43366e4cd78772e1",
    "claims": {
@@ -2890,9 +2890,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d"
+     "video_sha256": "5e8630b64723be5362f9e296140eba8623f5f975269a14e898886a283bbfabc7"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2904,13 +2904,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
    },
    "artifact": {
     "path": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
-    "bytes": 7957069,
-    "sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d",
-    "duration_s": 25.28,
+    "bytes": 8042270,
+    "sha256": "5e8630b64723be5362f9e296140eba8623f5f975269a14e898886a283bbfabc7",
+    "duration_s": 25.18,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2924,7 +2924,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-22T12:11:41-05:00",
+   "registered": "2026-12-22T14:45:14-05:00",
    "episode_sha256": "4385a2dabc64984789e1e5bca1ea65bcbfe7070d203defcdbdfda1c36798df37",
    "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
@@ -2950,9 +2950,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109"
+     "video_sha256": "d87ad261b99c6b04cf3cf64031676886380abb6133ac36ae6038ad83607a3f25"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2961,13 +2961,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
+    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-    "bytes": 11190168,
-    "sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109",
-    "duration_s": 35.0,
+    "bytes": 10850122,
+    "sha256": "d87ad261b99c6b04cf3cf64031676886380abb6133ac36ae6038ad83607a3f25",
+    "duration_s": 34.89,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
