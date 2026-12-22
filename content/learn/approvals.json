@@ -17242,6 +17242,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -17251,16 +17269,17 @@
   "title": "Dónde encontrar un helicóptero al principio de GTA 6 #GTA6",
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
   "duration": 17.5,
-  "spec_hash": "b906d731ba63fc46f076186a91b6969c00bed4393341c65ca2a0f1cd1b8d93d6",
-  "evaluated_at": "2026-12-21 21:46 ET",
+  "spec_hash": "58f7dace1cc25a52bc10992b47210d80133b72d49625f99394936bc21390e694",
+  "evaluated_at": "2026-12-22 05:33 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
-  "video_sha256": "25c8df8916e895c8ad3de192d50a637f734e588a32a8ef7967e22ec000c0dc75"
+  "video_sha256": "d4534146616b29da563fca3aa09e2a2590748ee44a257e95cf4a18acfaf5086c"
  },
  "gta6-vintage-stanier:short:youtube-es": {
   "slug": "gta6-vintage-stanier",
@@ -17480,6 +17499,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-22 05:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -17488,17 +17525,18 @@
   ],
   "title": "Dónde tunear tu carro en GTA 6 #GTA6",
   "video": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
-  "duration": 17.1,
-  "spec_hash": "d1d4c754b5556f3c2a8246d23b19e049c6456d99430b6cfb56aaba5852af8473",
-  "evaluated_at": "2026-12-21 21:45 ET",
+  "duration": 17.3,
+  "spec_hash": "a8b9876b071f7c223e85a3b9a32976a0d05abc18f0d7cc236ee9f25728e2a6d1",
+  "evaluated_at": "2026-12-22 05:33 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "91e8763f0df0597acebc8d53bfefac5d26cccaac3a09a9880ec227b0cbe1c1f5"
+  "video_sha256": "639e0f2e97628ffcba94ecbbc1f7a0a70809e14a6275a9f2a0ddc43d7f6796db"
  },
  "gta6-ultimate-cars-where:short:youtube-es": {
   "slug": "gta6-ultimate-cars-where",

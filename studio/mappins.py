@@ -154,8 +154,18 @@ def _label(d, x, y, text, scale, w, side=None):
     tw = f.getlength(text)
     pad = 12 * scale
     right = side != "left" and x + 40 * scale + tw + 2 * pad < w
-    if not right and side != "left" and x - 40 * scale - tw - 2 * pad < 0:
-        right = (w - x) >= x  # fits on neither side: take the roomier one, then keep it inside the frame
+    if not right and x - 40 * scale - tw - 2 * pad < 0:
+        # Dec 22 (daily-run report, ES early-helicopter "LUGAR #51"): a label that fits on neither side used to be
+        # squeezed into the frame on top of the pin, hiding its number. Put it above the pin instead, centred on it
+        # (below it when the pin is in the top third of a Short, so it never runs into the headline / series badge).
+        bw = tw + 2 * pad
+        lx = max(4, min(w - bw - 4, x - bw / 2))
+        fh = d.im.size[1]
+        cy = y - 62 * scale if (fh <= w or y - 84 * scale > fh * 0.31) else y + 62 * scale
+        d.rounded_rectangle((lx, cy - 22 * scale, lx + bw, cy + 22 * scale), radius=int(10 * scale), fill=(13, 7, 23),
+                            outline=brand.CYAN, width=max(1, int(2 * scale)))
+        d.text((lx + pad, cy - 16 * scale), text, font=f, fill=(255, 255, 255))
+        return
     lx = x + 40 * scale if right else x - 40 * scale - tw - 2 * pad
     lx = max(4, min(w - tw - 2 * pad - 4, lx))  # Nov 24: labels were cut off at the frame edge
     box = (lx, y - 22 * scale, lx + tw + 2 * pad, y + 22 * scale)

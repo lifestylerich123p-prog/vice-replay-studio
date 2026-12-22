@@ -75,7 +75,8 @@
     "label": "Muelle del helicóptero",
     "n": 1,
     "dy": -0.009,
-    "src": "PC Gamer · VICE"
+    "src": "PC Gamer · VICE",
+    "to": 0.18
    }
   },
   {
@@ -351,5 +352,6 @@
  "first_frame": "Official map card zoomed to Southwind with the pin 'Helicopter dock' (the answer) under the question 'EARLY HELICOPTER?'",
  "not_claimed": "No chapter guarantee, no permanent/guaranteed spawn, no wanted-level claim (owner Dec 4 release pass; VICE's 'Chapter 1' and both pages' wanted-level notes deliberately left out).",
  "spot_es": 51,
- "cta_es": "LUGAR #52 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #52 PRONTO: SÍGUENOS",
+ "render_note_es": "Dec 22: zoom 0.18 (default 0.28) so the pin sits mid-frame, clear of the caption; label now goes above a pin when it fits on neither side (studio/mappins._label)"
 }
