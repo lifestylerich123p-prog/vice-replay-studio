@@ -1038,6 +1038,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-21"
+  },
+  "pin:EAfZC3IUkDY": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on EAfZC3IUkDY",
+   "link": "https://studio.youtube.com/video/EAfZC3IUkDY/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Lista gratis de regalos en nuestra web ('...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-22"
   }
  }
 }
