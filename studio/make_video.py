@@ -382,6 +382,38 @@ def caption_style():
         return "classic"
 
 
+CAP_WIDTH = 0.633  # Dec 22, measured: libass draws Montserrat ExtraBold at ASS Fontsize s ~0.633x PIL's width at size s
+
+
+def caption_fits(texts, size, avail):
+    """True when one caption group stays on one line (libass wraps a wider one upward onto a second line, over the
+    follow pill on the last segment and over a map pin above the captions). Counts the spoken word's 124% bounce and
+    the outline."""
+    from PIL import ImageFont
+    f = ImageFont.truetype(brand.BODY_FONT, max(8, int(size)))
+    up = [str(t).upper() for t in texts]
+    full = f.getlength(" ".join(up)) * CAP_WIDTH
+    widest = max(f.getlength(t) for t in up) * CAP_WIDTH
+    return full + 0.24 * widest + 2 * max(4, size // 10) <= avail
+
+
+def split_wide_groups(groups, size, avail, fits=None):
+    """Dec 22 (Spanish 'DESDE EL ESTACIONAMIENTO,' wrapped to two lines over 'LUGAR #51 PRONTO'): a caption group too
+    wide for one line is cut into shorter groups, in order (words are never dropped or reordered; one word that is
+    still too wide stays on its own)."""
+    fits = fits or (lambda g: caption_fits([tk[0] for tk in g], size, avail))
+    out = []
+    for g in groups:
+        rest = list(g)
+        while rest:
+            k = len(rest)
+            while k > 1 and not fits(rest[:k]):
+                k -= 1
+            out.append(rest[:k])
+            rest = rest[k:]
+    return out
+
+
 def caption_file(text, start, total, out, w, h, vertical, times=None, lang="en"):
     """Burned-in animated captions, 3 (Shorts) or 5 tokens at a time. Each group pops in (85% -> 100%), the token
     being spoken bounces (124% -> 112%) in cyan, and numbers show as digits in hot pink ("52 HOURS", "98%").
@@ -399,6 +431,7 @@ def caption_file(text, start, total, out, w, h, vertical, times=None, lang="en")
         groups.append(cur)
     size = int(h * (0.052 if vertical else 0.058))
     margin_v = int(h * (0.30 if vertical else 0.08))
+    groups = split_wide_groups(groups, size, w - 120)  # Dec 22: one line, never wrapped up over the pill or a map pin
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {w}", f"PlayResY: {h}", "",
         "[V4+ Styles]",
@@ -706,6 +739,18 @@ def resume_save(work, i, key, clip, d, hits, photos):
     tmp.replace(side)
 
 
+def payoff_chart(seg):
+    """The next card's chart that a payoff hook shows under its lettering, in the render's language. Dec 22: on a
+    Spanish Short the still kept the English map credit ("Map: Rockstar Games (official)"), because the Spanish locale
+    was only set on the segment's own chart, not on the previewed one."""
+    nxt = seg["_payoff"]
+    es = seg.get("_lang") == "es"
+    pc = dict(nxt.get("chart_es") if es and nxt.get("chart_es") else nxt["chart"])
+    if es:
+        pc.setdefault("locale", "es")
+    return pc
+
+
 def render_segment(i, seg, audio, w, h, vertical, work, enc):
     voice_dur = duration(audio)
     # "pad": seconds held after the line (default 0.45); "hard_cut": no dip to black between segments. Montage Shorts
@@ -737,8 +782,7 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
         if vertical and i == 0 and seg.get("_payoff") and chart.get("type") == "kinetic":
             # Nov 24 review ("show the payoff in the first frame"): the hook lettering sits on top of the next card's
             # finished picture (the pinned map, the tier board) instead of a photo card that says nothing yet.
-            nxt = seg["_payoff"]
-            pc = nxt.get("chart_es") if seg.get("_lang") == "es" and nxt.get("chart_es") else nxt["chart"]
+            pc = payoff_chart(seg)
             band_y1 = 0.285
             if pc.get("type") == "tier":  # the taller Shorts board starts at 26.5%: lettering above it, no board title
                 pc, band_y1 = dict(pc, title=None), 0.25

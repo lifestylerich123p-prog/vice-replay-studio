@@ -1717,6 +1717,52 @@
    "measurement": "studio.longform check blocks any long video whose vicereplay.com/v/ link isn't on the site's origin/main; count of long videos published with a 404 link (target 0)",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-caption-wrap-over-pill-dec22",
+   "date": "2026-12-22",
+   "areas": [
+    "editing"
+   ],
+   "title": "Long caption groups wrapped to two lines over the follow pill and map pins",
+   "what_happened": "Dec 22 contact sheets: on the re-rendered Spanish helicopter Short the last caption 'DESDE EL ESTACIONAMIENTO,' wrapped to a second line and sat on top of the 'LUGAR #51 PRONTO: SÍGUENOS' pill. The caption grouping cut every 3 words without measuring width, so wide groups (long Spanish words, the 124% bounce of the spoken word) were wrapped upward by the subtitle renderer.",
+   "expected": "Every caption group fits on one line, so the follow pill and the map pin above the captions are never covered.",
+   "evidence": "scratchpad libass calibration Dec 22: 14 of 16 flagged groups really rendered as two lines (heights 160-175 px vs 58 px for one line), incl. the last segment of 4 booked Shorts (pegassi-toros-es, early-helicopter es, xbox-storage-know-first, sell-watches)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "caption_file grouped by word count (3 per group on Shorts) and punctuation only; libass wraps any line wider than the play area minus margins (960 px), and the bounce of the spoken word adds up to 24%."
+   },
+   "correction": "studio.make_video.split_wide_groups cuts a too-wide group into shorter ones in order (caption_fits measures Montserrat ExtraBold with the measured libass ratio 0.633, the 24% bounce and the outline); 8 booked unpublished Shorts re-rendered; reserves pick it up on their next render.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_formats.py::OneLineCaptions::test_a_too_wide_group_is_split_in_order_and_a_fitting_one_is_kept"
+   },
+   "measurement": "Contact sheets of the next re-renders show one-line captions; no caption over the follow pill in a booked Short.",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-es-payoff-english-credit-dec22",
+   "date": "2026-12-22",
+   "areas": [
+    "editing"
+   ],
+   "title": "Spanish Short's first frame showed the English map credit",
+   "what_happened": "Dec 22 contact sheet of the Spanish mod-shops Short: the first frame (the hook lettering on the finished map of the next card) carried 'Map: Rockstar Games (official)' while every later map frame said 'Mapa: Rockstar Games (oficial)'.",
+   "expected": "Every frame of a Spanish render uses the Spanish card text, including the payoff still in the first frame.",
+   "evidence": "scratchpad/sheets mod-shops ES Dec 22: frame 0.0-4.6 s English credit, frames from 6.0 s Spanish credit",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "make_video set the Spanish locale only on the segment's own chart; the payoff still drew the NEXT card's chart (chart_es without a locale key), so charts.py fell back to the English credit."
+   },
+   "correction": "make_video.payoff_chart builds the previewed chart in the render's language (locale es on Spanish renders, the episode's card never changed); mod-shops and ghost-ship-where ES re-rendered.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_formats.py::PayoffStillLanguage::test_spanish_payoff_still_uses_the_spanish_locale"
+   },
+   "measurement": "First frame of every new Spanish map Short says 'Mapa: ... (oficial)'.",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -137,7 +137,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-primera-persona",
-   "registered": "2026-12-22T10:28:55-05:00",
+   "registered": "2026-12-22T12:10:06-05:00",
    "episode_sha256": "f5436eb378fa6240643476b2df66037d227fb991e09f8ea19ea168c2dee07de2",
    "episode_content_sha256": "465ca8fbc3612649410fce4ce3ebf9b62ae1b33dfe6f4720b8990e2f2621137d",
    "claims": {
@@ -166,9 +166,10 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a"
     },
-    "frames_checked": "Dec 22 ES director: restored render contact sheet read, all Spanish, no clipping"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -176,13 +177,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "38ec310f8172005bfb031ada7dd1e7de4a0947313cea523a8fa750556d37aa53"
+    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
    },
    "artifact": {
     "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-    "bytes": 9054139,
-    "sha256": "5e35452d396cbebfe8a8bb0dcdf2a3941345b0fdc6da5ac0c9f2c0560cb8e31d",
-    "duration_s": 24.16,
+    "bytes": 8815607,
+    "sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a",
+    "duration_s": 24.37,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -1501,7 +1502,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-22T10:33:28-05:00",
+   "registered": "2026-12-22T12:10:41-05:00",
    "episode_sha256": "f027f274089965fcf5f5b9fc19cc5a009be2470dc3b313603a0e452286298610",
    "episode_content_sha256": "2f27f629e234dabcc02b8e74674242cf00e03c183c2e5c384e7cd7fb5328c2ae",
    "claims": {
@@ -1524,21 +1525,22 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505"
     },
-    "frames_checked": "Dec 22 ES director: restored render contact sheet read, all Spanish"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "38ec310f8172005bfb031ada7dd1e7de4a0947313cea523a8fa750556d37aa53"
+    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8140463,
-    "sha256": "77942bb337c55ac67cc480595bcdeba918b9cc4e069895100d48527ebdae0064",
-    "duration_s": 31.68,
+    "bytes": 8046949,
+    "sha256": "344ed538b799a07020effad37019bc68d55e6f38890c141046f5decb77cd4505",
+    "duration_s": 31.29,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2101,7 +2103,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:unlock hurricane + fix weather",
-   "registered": "2026-12-22T06:07:50-05:00",
+   "registered": "2026-12-22T12:50:03-05:00",
    "episode_sha256": "634f6b1875f0795bd73f3730c326a9b619bffbc293a68f8fa8e017640273a8c5",
    "episode_content_sha256": "34c10ad8dca4d0c7182a1ea31a6ff2f226747111c463f20e50955641d457c93a",
    "claims": {
@@ -2130,20 +2132,21 @@
      "blockers": [],
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-     ]
+     ],
+     "video_sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7"
     },
-    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
+    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
    },
    "artifact": {
     "path": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
-    "bytes": 7932908,
-    "sha256": "a3c597c0035d619d0060137a6a98d60170f3568aee6400d7af0fcba604147657",
+    "bytes": 7894349,
+    "sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7",
     "duration_s": 24.25,
     "stored": "not stored (deterministic render; hash proves it)"
    },
@@ -2397,7 +2400,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-22T10:29:06-05:00",
+   "registered": "2026-12-22T12:50:02-05:00",
    "episode_sha256": "af3eafa86aac35128a5b3ae9938ea99698a04f2263fce79cdfa1f7f2e999bab0",
    "episode_content_sha256": "48cdaad69c36b88e09e8c9680a293ea7b30c728358df28e0bf76651013e7ee5b",
    "claims": {
@@ -2424,9 +2427,10 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "1e45b810bd78c56603166478fad307582e8f26bdec6ef6d092b615a3ccc6fd52"
     },
-    "frames_checked": "Dec 22 ES director: restored render contact sheet read, all Spanish, no clipping"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2434,13 +2438,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "38ec310f8172005bfb031ada7dd1e7de4a0947313cea523a8fa750556d37aa53"
+    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
    },
    "artifact": {
     "path": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
-    "bytes": 8786618,
-    "sha256": "129947e7b213c46abfa480db7939fc954cff3529da5dfebaa0fc48cfffdd4309",
-    "duration_s": 13.6,
+    "bytes": 8917692,
+    "sha256": "1e45b810bd78c56603166478fad307582e8f26bdec6ef6d092b615a3ccc6fd52",
+    "duration_s": 13.59,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2746,7 +2750,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-22T06:07:51-05:00",
+   "registered": "2026-12-22T12:50:03-05:00",
    "episode_sha256": "15a4f941c7e2649947f312a195dba3b8ab6d01dd129e4c4ae4b1b4ce58d41fd0",
    "episode_content_sha256": "a114702104315eb4e554170d6c3afdf7515f080bf8e7e7e048592bd59d03264f",
    "claims": {
@@ -2785,23 +2789,23 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-01: re-check within 2 days of the slot",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372"
     },
-    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
+    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
    },
    "artifact": {
     "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
-    "bytes": 26567252,
-    "sha256": "a0001176abe3468ef7c29167f1d723632a1862ad6500210f76a8e7a835493366",
-    "duration_s": 26.67,
+    "bytes": 28189022,
+    "sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372",
+    "duration_s": 26.77,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2815,7 +2819,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-comprar-casas",
-   "registered": "2026-12-22T10:29:21-05:00",
+   "registered": "2026-12-22T12:11:08-05:00",
    "episode_sha256": "5aaa21da5a4a88939d845df31352391e32561023412f151f856d84301fa4dc1e",
    "episode_content_sha256": "289b935a072df2a1a3d84b9ff5e66d7ca6670462d566ed6d43366e4cd78772e1",
    "claims": {
@@ -2845,9 +2849,10 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d"
     },
-    "frames_checked": "Dec 22 ES director: restored render contact sheet read, all Spanish, no clipping"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2859,13 +2864,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "38ec310f8172005bfb031ada7dd1e7de4a0947313cea523a8fa750556d37aa53"
+    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
    },
    "artifact": {
     "path": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
-    "bytes": 7920721,
-    "sha256": "9fa4a55944615a6bd72537c8ef3ba7ae66295dda5aec23cd537d97bd9b9db7d3",
-    "duration_s": 25.25,
+    "bytes": 7957069,
+    "sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d",
+    "duration_s": 25.28,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -2879,7 +2884,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-22T10:33:09-05:00",
+   "registered": "2026-12-22T12:11:41-05:00",
    "episode_sha256": "4385a2dabc64984789e1e5bca1ea65bcbfe7070d203defcdbdfda1c36798df37",
    "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
@@ -2904,9 +2909,10 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109"
     },
-    "frames_checked": "Dec 22 ES director: restored render contact sheet read, all Spanish"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2915,13 +2921,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "38ec310f8172005bfb031ada7dd1e7de4a0947313cea523a8fa750556d37aa53"
+    "code_hash": "de4010030d85e804a77f0e240597aea5ec49d12f0069ed8f4ca95e19a5f0c914"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-    "bytes": 10740411,
-    "sha256": "2a6c7c692068b74c7c48ca22c21b1d2702cac36a89f4b650aa5d25096d64d622",
-    "duration_s": 34.88,
+    "bytes": 11190168,
+    "sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109",
+    "duration_s": 35.0,
     "stored": "not stored (deterministic render; hash proves it)"
    },
    "repro": [
@@ -3003,7 +3009,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:bravado banshee",
-   "registered": "2026-12-22T06:07:50-05:00",
+   "registered": "2026-12-22T12:50:03-05:00",
    "episode_sha256": "b6f72ee25687500d84b5b347ed45b83e2c031f9600c64e7dfa947bf4911fec0b",
    "episode_content_sha256": "3151c98d0e52f7e84916a81afeee9f69ab18b977912e38821765d7df17a8be4b",
    "claims": {
@@ -3031,11 +3037,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "4ae14331a6a56c19edcbdeac8dbbeb9884bce8f9abd6a225495204e54a326181"
     },
-    "frames_checked": "main chat Dec 22: map frames viewed after the pin-label fix (pin number fully visible, label clear), QA 0 blockers"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -3045,12 +3051,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "65dc9d658fa36c780c12df73f9d4ebb11bc368916b274172efecd12da7c7c0f8"
+    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
    },
    "artifact": {
     "path": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short.mp4",
-    "bytes": 12298742,
-    "sha256": "d5f2543832612da0683a50c6c12507b69b844e9cf7ad2027b2d8a2312b915e7c",
+    "bytes": 12399731,
+    "sha256": "4ae14331a6a56c19edcbdeac8dbbeb9884bce8f9abd6a225495204e54a326181",
     "duration_s": 18.38,
     "stored": "not stored (deterministic render; hash proves it)"
    },

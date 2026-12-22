@@ -396,3 +396,24 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   3-lugares-secretos-es re-registered. All booked ones wait only for the routine fact re-check. vintage-stanier ES stays
   held (unhedged "returning from Vice City" claim). Reserve count fix: a Short holding a slot in the queue never counts
   as a reserve (studio.reserve.booked; it had counted 3 booked Shorts). True count EN 13 / ES 8.
+- **Dec 22 midday (main chat)**: owner answered the backup-publisher question with "Do what you think best": option A,
+  GitHub Actions `publish-fallback` (decision backup-publisher-dec22, v62). It runs only when Claude's 3:45 AM run left no
+  `publish-run` line; owner step #26 (create the protected `publishing` environment + 4 YouTube secrets + repo variable
+  PUBLISH_FALLBACK=on) is still needed before it can publish. The fallback must reach the 8 AM EN upload by 7:40 AM ET.
+  - Fault audit (ultracode, 43 findings) fixed in 7 patches + adversarial review, released eb1f0375 (tests 1322 pass).
+    F3 staged on purpose: from Dec 29 slots the gate also needs the quoted pages read again within 2 days (measured:
+    switching it on now would have held all 18 bookings Dec 24-28); the 3:45 AM run re-reads pages before uploading.
+  - Site e7d7d094: two cut claims (jets, barber) removed from the map pages, verified live.
+  - Spanish map series renumbered at booking: ocelot-jugular-es #46, pegassi-toros-es #47, ghost-ship-where #48,
+    mod-shops #49, early-helicopter #50, military-base-jets #51.
+  - Contact sheets found 2 more render faults, both fixed with tests + lessons: the Spanish first frame (payoff still)
+    kept the English map credit (L-es-payoff-english-credit-dec22); 3-word caption groups too wide for one line
+    wrapped over the follow pill / map pins (L-caption-wrap-over-pill-dec22, measured against libass). Re-rendered and
+    viewed every unpublished booked Short Dec 24-28 + 4 map reserves: QA 0 blockers; the gate waits only for the nightly
+    fact re-check (ps5-screenshot ES Dec 24 already AUTO_APPROVED). Reserves with a mid-video wrap (ps5-usb-make-room,
+    ps5-backup-usb, ps5-clips-to-phone EN+ES, whistle-how EN, advanced-tracker-remove, busted-what-you-lose,
+    ultimate-cars-where ES, criminal-profile-lower, scoop-containers, contenedores-scoop-es) get one-line captions on their
+    next render; none wraps on its last segment. Already uploaded Shorts are not re-uploaded.
+  - Reserves EN 13 / ES 8 eligible. vintage-stanier ES stays held (unhedged claim). Calendar: Dec 28 6 PM EN, both Dec 28
+    ES slots and Dec 29-31 are open (fill from reserves, max 2 a day per language).
+  - Private denylist is EMPTY in this container (guard/release warn UNCHECKED); manual scans done before each push.

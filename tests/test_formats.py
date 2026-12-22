@@ -212,3 +212,33 @@ def test_recipes_fit_the_publish_word_limit():
     from studio import diagrams, formats
     for name, r in formats.RECIPES.items():
         assert r["words"][1] <= 75, name
+
+
+class PayoffStillLanguage(unittest.TestCase):
+    """Dec 22: a Spanish Short's first frame (the payoff still of the next card's map) showed the English credit."""
+
+    def test_spanish_payoff_still_uses_the_spanish_locale(self):
+        from studio import make_video
+        nxt = {"chart": {"type": "map", "at": "Little Cuba"}, "chart_es": {"type": "map", "at": "Little Cuba"}}
+        es = make_video.payoff_chart({"_lang": "es", "_payoff": nxt})
+        self.assertEqual(es["locale"], "es")
+        self.assertNotIn("locale", nxt["chart_es"])  # the episode's own card is never changed
+        only_en = make_video.payoff_chart({"_lang": "es", "_payoff": {"chart": {"type": "map", "at": "Crosstown"}}})
+        self.assertEqual(only_en["locale"], "es")
+        en = make_video.payoff_chart({"_lang": "en", "_payoff": nxt})
+        self.assertNotIn("locale", en)
+
+
+class OneLineCaptions(unittest.TestCase):
+    """Dec 22: a 3-word caption wider than the Short wrapped to two lines, over the follow pill / a map pin."""
+
+    def test_a_too_wide_group_is_split_in_order_and_a_fitting_one_is_kept(self):
+        from studio import make_video
+        toks = lambda s: [(wd, i, i, False) for i, wd in enumerate(s.split())]
+        size, avail = int(1920 * 0.052), 1080 - 120
+        wide = make_video.split_wide_groups([toks("DESDE EL ESTACIONAMIENTO,")], size, avail)
+        self.assertEqual([[t[0] for t in g] for g in wide], [["DESDE", "EL"], ["ESTACIONAMIENTO,"]])
+        for ok in ("THE HIGH-END HOMES", "LUJO DE STARFISH", "ESTACIONADOS EN LA"):
+            self.assertEqual(len(make_video.split_wide_groups([toks(ok)], size, avail)), 1, ok)
+        one = make_video.split_wide_groups([toks("SUPERCALIFRAGILISTICOEXPIALIDOSOSOSOSOSOS")], size, 300)
+        self.assertEqual(len(one), 1)  # a single word is never cut
