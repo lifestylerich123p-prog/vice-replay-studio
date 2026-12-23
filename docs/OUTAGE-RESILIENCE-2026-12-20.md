@@ -120,7 +120,10 @@ Changed Dec 23 (no gate, slot, key or publishing rule changed):
   quotes (here 109 of 120), so on an outage starting that night the backup would HOLD all four EN Shorts of Dec 24-25
   and three of the four ES ones (game8.co, videogameschronicle.com, xbox.com pages). The same Game8 page read from
   Claude's container the same hour had both quotes, so the pages most likely refuse or vary for GitHub's runners; the
-  dry-run now says which pages could not be read there ("unreadable") versus read without the quote. HOLD is the
+  dry-run now says which pages could not be read there ("unreadable") versus read without the quote. CONFIRMED by the
+  second rehearsal (run 51249223297, warm cache, 12.5 min of steps, green): every missing quote is on a page GitHub's
+  runner could not read: game8.co (HTTP 202 challenge), kotaku.com + videogameschronicle.com (bot-protected),
+  www.xbox.com (301); no page was read without its quote. HOLD is the
   designed fail-safe (decision backup-publisher-dec22: every quote found, else HELD); any change to that rule is the
   owner's decision.
 

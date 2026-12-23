@@ -478,8 +478,10 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     publish-models-v2-<hash>) that the publish job restores; one `backup-rehearsal` issue on problems. First run
     dispatched Dec 23 ~12:15 AM ET (run 51245526565): GREEN in 13 min cold, model cache saved (~468 MB). Finding: from
     GitHub's network only 95 of 120 quotes were found (Game8, VGC, xbox.com), so the backup would HOLD most Dec 24-25
-    Shorts on an outage day (fail-safe, by design; changing the rule is the owner's call). The dry-run now reports
-    unreadable pages separately; read the next rehearsal before concluding it's blocking rather than changed pages.
+    Shorts on an outage day (fail-safe, by design; changing the rule is the owner's call). CONFIRMED by rehearsal
+    51249223297 (green, warm cache): all misses are pages GitHub's runner can't read (game8 202, Kotaku + VGC
+    bot-protected, xbox.com 301); no page changed. Owner question pending: keep HOLD, or let the backup accept a quote
+    Claude's own 2:04 AM re-check verified within ~26 h when the page is blocked from GitHub (a gate rule change).
     `fallback should-run` now refuses before 05:30 ET unless forced (so NEVER dispatch publish-fallback by hand to
     test; it would still be a real run after 05:30); 3 retry crons (13:20/16:20/19:20 UTC); records pushed before the
     cache save. GitHub starts this repo's scheduled runs hours late and drops some (measured Dec 18-22): the backup
