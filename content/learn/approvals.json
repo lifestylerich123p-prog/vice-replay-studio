@@ -20544,21 +20544,57 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 13:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:10 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-23: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 13:11 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:11 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:11 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-23: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2027-02-06",
-   "8:00 AM"
+   "2026-12-31",
+   "6:00 PM"
   ],
   "title": "How to redeem your GTA 6 code on PS5 🎁",
   "video": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short.mp4",
   "duration": 25.8,
   "spec_hash": "163fda9347df5ac790952aa43bb56199df4c055d843e4621bca390fc8417ec3b",
-  "evaluated_at": "2026-12-23 13:04 ET",
-  "evaluated_iso": "2026-12-23T13:04:24-05:00",
+  "evaluated_at": "2026-12-23 13:11 ET",
+  "evaluated_iso": "2026-12-23T13:11:01-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "facts last re-checked 2026-12-23: re-check within 2 days of the slot",
    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [

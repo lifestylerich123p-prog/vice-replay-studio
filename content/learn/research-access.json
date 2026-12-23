@@ -1283,6 +1283,18 @@
    "http": 0,
    "tested": "2026-12-23",
    "server": null
+  },
+  "contentrewards.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "whop.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
   }
  },
  "owner_change": {

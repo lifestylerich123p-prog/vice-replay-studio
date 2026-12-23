@@ -549,3 +549,29 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     read? default HOLD), TB-6 (Razer/rights expiry by UTC or ET date), an official PC announcement as one timely Short
     through the gate, CLAUDE.md "Add each newly approved Short" vs book-then-evaluate wording; old patches.json lines
     naming an unofficial project stay in public git history (removal = history rewrite, owner's call).
+- **Dec 23 afternoon ET: owner "Continue work automatically and take decisions that will grown channel I approve" =
+  decision growth-autonomy-dec23 (v65; every gate, fact, rights, licensing, $0 and security rule unchanged).** It
+  answers the morning's owner questions: F8 = the backup keeps HOLDING Shorts whose quotes it can't read (new claims
+  get a second quote from a GitHub-readable page where one exists); TB-6 = keep the stricter basis already in code;
+  an OFFICIAL PC announcement may get one timely EN+ES Short in a free slot through every normal check; no git history
+  rewrite; CLAUDE.md now says "Book each new Short in approved_queue.json first, then evaluate it at that slot".
+  - Growth Shorts (workflow research -> verify -> produce, all QA blockers [] EN+ES, every quote found; main chat read
+    each EN+ES contact sheet): map spot gta6-laptop-password-garage (laptop password -> code 92665 -> free La Perle
+    garage + pink Pfister Growler; no story detail; missable after Chapter 3) booked EN Dec 31 8:00 AM (Map Spot #35)
+    + ES Dec 31 7:00 PM (Lugar #57), pin pink-growler-free-garage; gta6-ps5-redeem-code (PlayStation Support only)
+    booked EN Dec 31 6:00 PM. Reserves registered EN+ES: jewelry-store-rob-how, style-magazines-how, ps5-redeem-code
+    (ES), ps5-download-rest-mode ("PlayStation says to clear at least 212 GB": the cut-claim wording). Reserves EN 13
+    / ES 11, ~14 days of cover each. All Dec 31 slots booked (ES 12:30 PM = PC Remote Play, Guía No. 2).
+  - The verifier's "up to two hundred twelve" flag on physical-edition-no-disc / storage-full was wrong (both clean);
+    the scripts that still say it (gta6-3-days, gta6-trivia-night) are public videos already corrected Dec 6.
+  - 3-lugares-secretos-es parked at 2027-02-06. Still on near slots (NEEDS_REVIEW, inert, can't upload or count):
+    comprar-casas-es, primera-persona-es, ps5-clips-to-phone:es, whistle-how:es, contenedores-scoop-es (local render
+    differs from the registered one: re-evaluating here would bind another file, so place() handles them) and
+    vintage-stanier:es (FIX: the Ocean View Hotel "returning from Vice City (2002)" claim needs hedged wording).
+  - Website: NEW rare-car locations guide pair /guides/gta-6-rare-car-locations/ + /es/guias/carros-raros-gta-6/
+    (Toros, Thrax, Jugular search gaps; 39 sources; lettering card, no official image, no affiliate links; filed under
+    Map & locations). Thrax pins corrected: Randy's Thrax after EVERY Wish List car + the Mamba GT job; Node's code
+    8554013 opens the hideout garage whose clues point to the mansion. map-candidates Key Cloner note updated.
+  - Long guide gta6-rare-car-locations-guide (Dec 26 7:00 AM, not uploaded): Toros registration needs the Mamba GT
+    job; Thrax way 1 wording; description fixed; counted link now opens the new rare-car guide; 61/61 quotes stamped.
+    Re-rendered Dec 23; needs a NEW independent review on the exact file, then the Dec 24 fact re-check and evaluate.

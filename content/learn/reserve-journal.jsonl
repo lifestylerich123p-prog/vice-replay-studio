@@ -174,3 +174,6 @@
 {"at": "2026-12-22T14:22:53-05:00", "op": "gta6-tree-effigies-where:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-22: re-check within 2 days of the slot"]}
 {"at": "2026-12-22T14:22:53-05:00", "op": "gta6-tree-effigies-where:es", "phase": "queued"}
 {"at": "2026-12-22T14:22:53-05:00", "op": "gta6-tree-effigies-where:es", "phase": "done"}
+{"at": "2026-12-23T13:10:38-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "start", "slot": ["2026-12-31", "6:00 PM"], "replace": null}
+{"at": "2026-12-23T13:10:51-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot", "the test suite hasn't passed on the current code (python -m studio.approvals tests)"]}
+{"at": "2026-12-23T13:10:51-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "abort", "state": "NEEDS_REVIEW", "why": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot", "the test suite hasn't passed on the current code (python -m studio.approvals tests)"]}
