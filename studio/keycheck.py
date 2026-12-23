@@ -126,13 +126,53 @@ SWITCH_OFF = ("the repository variable PUBLISH_FALLBACK is not 'on', so the back
               "(an Environment variable of that name is not read; docs/OWNER-TODO.md #26)")
 
 
-def summary(switch, keys_result, keys_ok, keys_lines, run_url="", now=None):
+SWITCH_WHERE = {  # which of GitHub's places holds PUBLISH_FALLBACK (the workflow reports only these words, never a value)
+    "other": ("PUBLISH_FALLBACK is a repository variable, but its value isn't exactly 'on' (a space, quotes or a "
+              "different word?): Settings -> Secrets and variables -> Actions -> Variables -> Repository variables -> "
+              "edit PUBLISH_FALLBACK -> on (docs/OWNER-TODO.md #26)"),
+    "env-only": ("PUBLISH_FALLBACK is set only as an Environment variable of 'publishing', which the backup publisher "
+                 "can't read before it starts: Settings -> Secrets and variables -> Actions -> Variables tab -> section "
+                 "'Repository variables' (below 'Environment variables') -> New repository variable -> PUBLISH_FALLBACK "
+                 "= on (docs/OWNER-TODO.md #26)"),
+    "secret": ("PUBLISH_FALLBACK was saved as a SECRET, which the backup publisher can't read as its switch: "
+               "Settings -> Secrets and variables -> Actions -> Secrets tab -> delete PUBLISH_FALLBACK there (repository "
+               "or 'publishing' environment secret), then the VARIABLES tab -> Repository variables -> New repository "
+               "variable -> PUBLISH_FALLBACK = on (docs/OWNER-TODO.md #26)"),
+    "nowhere": ("no variable named exactly PUBLISH_FALLBACK in this repository (vice-replay-studio), neither under "
+                "Repository variables nor in the 'publishing' environment: Settings -> Secrets and variables -> Actions "
+                "-> VARIABLES tab (not Secrets) -> Repository variables -> New repository variable -> name "
+                "PUBLISH_FALLBACK (check the spelling), value on. If it was added, check it went into vice-replay-studio "
+                "and not another repository (docs/OWNER-TODO.md #26)"),
+}
+
+
+def switch_problem(switch, repo_set=None, env_view=None, secret_set=None):
+    """None when the switch is on; otherwise what is wrong and where. repo_set: 'yes'/'no' (a repository variable of
+    that name exists, report job); env_view: 'on'/'other'/'empty' (what a job in the 'publishing' environment sees,
+    where an environment variable overrides the repository one); secret_set: 'yes'/'no' (a SECRET of that name exists,
+    repository or 'publishing'; only that flag leaves the key job). Unknown inputs fall back to the general text."""
+    if (switch or "").strip().lower() == "on":
+        return None
+    if repo_set == "yes":
+        return SWITCH_WHERE["other"]
+    if repo_set == "no" and secret_set == "yes":
+        return SWITCH_WHERE["secret"]
+    if repo_set == "no" and env_view in ("on", "other"):
+        return SWITCH_WHERE["env-only"]
+    if repo_set == "no" and env_view == "empty":
+        return SWITCH_WHERE["nowhere"]
+    return SWITCH_OFF
+
+
+def summary(switch, keys_result, keys_ok, keys_lines, run_url="", now=None, repo_set=None, env_view=None,
+            secret_set=None):
     """The report job's view (no keys there): -> monitor-style result for monitor.sync_issue. Missing data is a
     problem, never a pass: a key job that didn't finish or left no lines is reported as such."""
     t = (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="seconds")
     problems = []
-    if (switch or "").strip().lower() != "on":
-        problems.append({"level": "critical", "what": SWITCH_OFF})
+    sw = switch_problem(switch, repo_set, env_view, secret_set)
+    if sw:
+        problems.append({"level": "critical", "what": sw})
     lines = [x for x in (keys_lines or "").splitlines() if x.strip()]
     bad = [x for x in lines if ": FAIL" in x or x.startswith(("missing", "RESULT: FAIL"))]
     if keys_ok == "true" and keys_result == "success" and not bad and any(x.startswith("RESULT: OK") for x in lines):
@@ -157,9 +197,12 @@ def main(argv=None):
         from . import monitor
         env = os.environ
         res = summary(env.get("SWITCH"), env.get("KEYS_RESULT"), env.get("KEYS_OK"), env.get("KEYS_LINES"),
-                      env.get("RUN_URL", ""))
+                      env.get("RUN_URL", ""), repo_set=env.get("SWITCH_SET"), env_view=env.get("ENV_SWITCH"),
+                      secret_set=env.get("SECRET_SET"))
         print("\n".join(res["lines"]) or "(no lines from the key check)")
-        print("switch PUBLISH_FALLBACK:", "on" if (env.get("SWITCH") or "").lower() == "on" else "NOT on")
+        print("switch PUBLISH_FALLBACK:", "on" if (env.get("SWITCH") or "").lower() == "on" else "NOT on",
+              f"(repository variable exists: {env.get('SWITCH_SET') or '?'}; seen inside 'publishing': "
+              f"{env.get('ENV_SWITCH') or '?'}; a secret of that name: {env.get('SECRET_SET') or '?'})")
         for p in res["problems"]:
             if p["level"] == "critical":
                 print(f"::error::{p['what']}")

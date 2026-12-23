@@ -481,6 +481,23 @@ class KeyCheckReportTest(unittest.TestCase):
             self.assertEqual(r["problems"][-1], {"level": "info", "what": "run: https://run"})
         self.assertTrue(K.summary("On", "success", "true", self.GOOD, now=self.NOW)["ok"])  # GitHub ignores case too
 
+    def test_the_switch_problem_says_where_it_is(self):
+        cases = {("yes", "on"): "isn't exactly 'on'", ("yes", "empty"): "isn't exactly 'on'",
+                 ("no", "on"): "only as an Environment variable", ("no", "other"): "only as an Environment variable",
+                 ("no", "empty"): "no variable named exactly PUBLISH_FALLBACK", (None, None): "is not 'on'",
+                 ("no", None): "is not 'on'", ("?", "?"): "is not 'on'"}
+        for (repo_set, env_view), want in cases.items():
+            r = K.summary("off", "success", "true", self.GOOD, now=self.NOW, repo_set=repo_set, env_view=env_view)
+            self.assertIn(want, r["problems"][0]["what"], (repo_set, env_view))
+            self.assertIn("OWNER-TODO.md #26", r["problems"][0]["what"])
+        self.assertTrue(K.summary("on", "success", "true", self.GOOD, now=self.NOW, repo_set="yes", env_view="empty")["ok"])
+        for env_view in ("empty", "on", None):  # saved on the Secrets tab: said first, whatever else is there
+            r = K.summary("off", "success", "true", self.GOOD, now=self.NOW, repo_set="no", env_view=env_view,
+                          secret_set="yes")
+            self.assertIn("saved as a SECRET", r["problems"][0]["what"])
+        r = K.summary("off", "success", "true", self.GOOD, now=self.NOW, repo_set="yes", env_view="on", secret_set="yes")
+        self.assertIn("isn't exactly 'on'", r["problems"][0]["what"])  # a repository variable exists: its value is wrong
+
     def test_failed_keys_are_listed_one_by_one(self):
         lines = "YT_REFRESH_TOKEN: OK, opens the English channel\nYT_SPANISH_REFRESH_TOKEN: FAIL, expired\n" \
                 "RESULT: FAIL, no working key for the Spanish channel"
@@ -579,7 +596,13 @@ class FallbackWorkflowTest(unittest.TestCase):
         self.assertEqual(k["environment"], "publishing")
         self.assertNotIn("permissions", k)  # the workflow's read-only token
         runs = [st["run"] for st in k["steps"] if "run" in st]
-        self.assertEqual(runs, ['python -m studio.keycheck --github-output "$GITHUB_OUTPUT"'])
+        self.assertEqual(runs, ['echo "env_switch=$SEEN" >> "$GITHUB_OUTPUT"\n'
+                                'echo "secret_seen=$AS_SECRET" >> "$GITHUB_OUTPUT"\n',
+                                'python -m studio.keycheck --github-output "$GITHUB_OUTPUT"'])
+        view = next(st for st in k["steps"] if st.get("id") == "view")  # only on/other/empty + yes/no reach the log
+        self.assertEqual(view["env"], {"SEEN": "${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || "
+                                               "(vars.PUBLISH_FALLBACK != '' && 'other' || 'empty') }}",
+                                       "AS_SECRET": "${{ secrets.PUBLISH_FALLBACK != '' && 'yes' || 'no' }}"})
 
     def test_report_job_has_no_environment_and_no_secrets(self):
         _, wf = self.load("backup-keycheck.yml")
@@ -589,6 +612,9 @@ class FallbackWorkflowTest(unittest.TestCase):
         self.assertEqual(r["permissions"], {"contents": "read", "issues": "write"})
         self.assertTrue(r["if"].startswith("always()"))
         self.assertEqual(r["env"]["SWITCH"], "${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}")
+        self.assertEqual(r["env"]["SWITCH_SET"], "${{ vars.PUBLISH_FALLBACK != '' && 'yes' || 'no' }}")
+        self.assertEqual(r["env"]["ENV_SWITCH"], "${{ needs.keys.outputs.env_switch }}")
+        self.assertEqual(r["env"]["SECRET_SET"], "${{ needs.keys.outputs.secret_seen }}")
         runs = " ".join(st.get("run", "") for st in r["steps"])
         self.assertNotIn("${{", runs)  # values reach the script only through env (no expression injection)
         self.assertEqual(runs.strip(), "python3 -m studio.keycheck --issue")

@@ -26,6 +26,8 @@ jobs:
     outputs:
       ok: ${{ steps.check.outputs.ok }}
       lines: ${{ steps.check.outputs.lines }}
+      env_switch: ${{ steps.view.outputs.env_switch }}
+      secret_seen: ${{ steps.view.outputs.secret_seen }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,6 +35,16 @@ jobs:
             studio/
             config/
           sparse-checkout-cone-mode: false
+      - name: Where is PUBLISH_FALLBACK? (on / other / empty and yes / no only, never the value)
+        id: view
+        env:
+          # inside an environment, an Environment variable of that name overrides the repository one
+          SEEN: ${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || (vars.PUBLISH_FALLBACK != '' && 'other' || 'empty') }}
+          # saved on the Secrets tab by mistake? (repository or 'publishing' secret; only yes / no leaves this job)
+          AS_SECRET: ${{ secrets.PUBLISH_FALLBACK != '' && 'yes' || 'no' }}
+        run: |
+          echo "env_switch=$SEEN" >> "$GITHUB_OUTPUT"
+          echo "secret_seen=$AS_SECRET" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -55,6 +67,9 @@ jobs:
     env:
       # the same comparison as publish-fallback's publish job (GitHub expressions ignore case)
       SWITCH: ${{ vars.PUBLISH_FALLBACK == 'on' && 'on' || 'off' }}
+      SWITCH_SET: ${{ vars.PUBLISH_FALLBACK != '' && 'yes' || 'no' }}
+      ENV_SWITCH: ${{ needs.keys.outputs.env_switch }}
+      SECRET_SET: ${{ needs.keys.outputs.secret_seen }}
       KEYS_RESULT: ${{ needs.keys.result }}
       KEYS_OK: ${{ needs.keys.outputs.ok }}
       KEYS_LINES: ${{ needs.keys.outputs.lines }}
