@@ -464,3 +464,6 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     WHERE the switch is (yes/no + on/other/empty only). Run 51223675993: PUBLISH_FALLBACK was saved as a SECRET (keys
     still pass). Owner told: delete that secret, add it on the Variables tab under Repository variables. Then start
     backup-keycheck again; green closes #10.
+  - Dec 22 9:10 PM ET: owner moved it; backup-keycheck run 51225353936 GREEN (switch on as a repository variable,
+    4 keys OK for both channels); issue #10 closed itself. OWNER-TODO #26 DONE + VERIFIED. From the next 5:50 AM EST
+    run, publish-fallback starts only if Claude's 3:45 AM publish run left no publish-run line (should-run).
