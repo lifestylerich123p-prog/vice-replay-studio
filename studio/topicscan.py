@@ -224,6 +224,12 @@ def update(found, today=None, texts=None):
 
 
 def main(argv=None):
+    import argparse
+    # Dec 23 (lesson L-topicscan-help-scans): `--help` used to run a real scan (main ignored its arguments) and rewrite
+    # content/learn/topic-backlog.json; any argument is now parsed first, so --help and typos never scan.
+    argparse.ArgumentParser(prog="python -m studio.topicscan",
+                            description="Scan YouTube suggestions (EN/ES), our comments and competitor-comment questions "
+                                        "into content/learn/topic-backlog.json (no options).").parse_args(argv)
     data = update(collect())
     open_ = {c: t for c, t in data["topics"].items() if not t.get("covered") and promotable(t)}
     today = data["updated"]

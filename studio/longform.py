@@ -158,6 +158,10 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
         review.append(f"the slot {publish} has passed: never post a missed slot automatically")
     if when is not None and when.strftime("%-I:%M %p") not in c["slots"]:
         review.append(f"{publish[1]} is not a long-form slot ({' / '.join(c['slots'])})")
+    if when is not None and ap.slot_kind(when.strftime("%-I:%M %p"), ap.auto_cfg(platform)) == "howto":
+        # owner Dec 23 (decision howto-daily-dec23): the daily How-To slot is for How-To Shorts only, never a long video
+        review.append(f"{publish[1]} {ap.HOWTO_ONLY}: long videos never take it (long-form slot: "
+                      f"{' / '.join(c['slots'])})")
     if when is not None:
         d = store if store is not None else ap._load()
         lo, hi = week_of(when.date())

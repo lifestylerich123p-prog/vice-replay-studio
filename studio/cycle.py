@@ -7,8 +7,8 @@ costs, public video availability... Do not report scheduled publication as compl
 
 Each row is PASS / FAIL / WAIT (not due yet) / UNKNOWN (couldn't check), with the evidence. --offline skips YouTube
 reads (channel, publishAt, public). The cycle is OPERATIONAL only when every row is PASS for a day that had uploads.
-Report-only rows (WARN / n/a, Dec 23: site links in descriptions, growth audit age) are shown but never change the
-verdict.
+Report-only rows (WARN / n/a, Dec 23: site links in descriptions, growth audit age, the daily How-To slot) are shown but
+never change the verdict.
 """
 import argparse
 import datetime as dt
@@ -57,8 +57,11 @@ def check(day, offline=False, now=None):
                 pre[(r.get("slug"), l)] = vid
     recs = {(s, l): store.get(approvals.key_of(s, "short", "youtube-es" if l == "es" else "youtube-en")) or {}
             for s, l, _ in items}
+    cfgs = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
+    hs = {l: list(c.get("howto_slots") or []) for l, c in cfgs.items()}  # Dec 23 (howto-daily-dec23)
     add("queue", "PASS" if items else "WAIT", f"{len(items)} Shorts booked {calcheck.label(day)}: "
-        + ", ".join(f"{s} {l.upper()} {t[1]}" for s, l, t in items))
+        + ", ".join(f"{s} {l.upper()} {t[1]}{' (How-To)' if t[1] in hs[l] else ''}" for s, l, t in items))
+    add(*howto_row(day, items, hs))
 
     # 1 overnight fact re-checks: stamped within 2 days of the slot
     fc = _j(LEARN / "factchecks.json", {})
@@ -214,6 +217,29 @@ def cost_row(day, s=None):
     except Exception as e:  # noqa: BLE001
         bal = f"Everygen balance line unavailable ({type(e).__name__}: {str(e)[:60]}; python -m studio.credits show)"
     return "generation cost", "PASS", f"{ev}; {bal}"
+
+
+def howto_row(day, items, hs, is_howto=None):
+    """("How-To slot", PASS | WARN | n/a, evidence): report-only, ignored by verdict(). Owner Dec 23 (decision
+    howto-daily-dec23): each channel's How-To slot that day holds a How-To (category "how-to"); an empty slot is
+    allowed (never weaker content), so it is a WARN, never a FAIL."""
+    if not any(hs.values()):
+        return "How-To slot", "n/a", "no How-To slot configured (config/channel.json howto_slots)"
+    if is_howto is None:
+        from . import approvals, howto
+        cfg = approvals._config_all()
+        is_howto = lambda slug: howto.is_howto_slug(slug, cfg, ROOT / "episodes")  # noqa: E731
+    out, bad = [], False
+    for lang in ("en", "es"):
+        for t in hs.get(lang) or []:
+            held = [s for s, l, slot in items if l == lang and slot[1] == t]
+            good = [s for s in held if is_howto(s)]
+            if good:
+                out.append(f"{lang.upper()} {t}: {good[0]}")
+            else:
+                bad = True
+                out.append(f"{lang.upper()} {t}: " + (f"{held[0]} is NOT a How-To" if held else "empty"))
+    return "How-To slot", "WARN" if bad else "PASS", "; ".join(out)
 
 
 def growth_audit_row(now=None, path=None):

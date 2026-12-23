@@ -84,6 +84,19 @@ class FakeYouTube:
         return [c for c in self.calls if c["method"] == "POST"]
 
 
+@pytest.fixture(autouse=True)
+def no_live_credentials(monkeypatch):
+    """Review Dec 23: a test that reached studio.youtube_upload.token() refreshed the owner's real key, spent a quota
+    unit, wrote content/learn/quota.json and failed in CI (no secrets). No test in this file may touch live keys: a test
+    that needs a token stubs reach.get_token or the function it tests."""
+    from studio import youtube_es, youtube_upload
+
+    def live(*a, **k):
+        raise AssertionError("a reach test reached live YouTube credentials")
+    monkeypatch.setattr(youtube_upload, "token", live)
+    monkeypatch.setattr(youtube_es, "token_for", live)
+
+
 @pytest.fixture
 def tmp_state(tmp_path, monkeypatch):
     monkeypatch.setattr(reach, "JOBS", tmp_path / "reach-jobs.json")
@@ -311,6 +324,7 @@ def test_api_errors_explain_the_owner_step_and_scrub_ids(tmp_state, monkeypatch)
     # fetch with the same failure: a line, never an exception (a daily run can't fail because of it)
     reach.save({"en": {"job_id": "j-en", "job_created": "2026-12-19T00:00:00Z"}})
     install(monkeypatch, FakeYouTube(errors={"/reports": (403, body)}))
+    monkeypatch.setattr(reach, "get_token", lambda lang: TOKEN)
     out = reach.fetch_all(["en"])
     assert out[0].startswith("reach en: unavailable") and "123456789012" not in out[0]
 
@@ -353,6 +367,7 @@ def test_unreadable_download_keeps_earlier_progress_and_retries_it(tmp_state, mo
     media = {"/v1/media/CHANNEL/x/501": b"date,video_id,video_thumbnail_impressions\n20261220,vidA,5\n",
              "/v1/media/CHANNEL/x/502": b"\x1f\x8b\x08truncated"}
     install(monkeypatch, FakeYouTube(report_pages=[[good, bad]], media=media))
+    monkeypatch.setattr(reach, "get_token", lambda lang: TOKEN)
     line = reach.fetch_all(["en"])[0]
     assert "1 new report(s)" in line and "stopped early" in line and "could not be read" in line
     st = json.loads(reach.JOBS.read_text())["en"]
@@ -407,3 +422,38 @@ def test_load_ignores_a_state_file_that_is_not_an_object(tmp_state):
     reach.JOBS.write_text("[1, 2]")
     assert reach.load() == {}
     reach.status()  # documented never to raise
+
+
+def test_cut_off_download_keeps_earlier_progress(tmp_state, monkeypatch):
+    import http.client
+    reach.save({"en": {"job_id": "j-en", "job_created": "2026-12-19T00:00:00Z"}})
+    good, bad = _report("601", "2026-12-20", "2026-12-21T10:00:00Z"), _report("602", "2026-12-21", "2026-12-22T10:00:00Z")
+    media = {"/v1/media/CHANNEL/x/601": b"date,video_id,video_thumbnail_impressions\n20261220,vidA,5\n"}
+    fake = FakeYouTube(report_pages=[[good, bad]], media=media)
+
+    def opener(request, timeout=60):
+        if request.full_url.endswith("/602"):
+            raise http.client.IncompleteRead(b"x" * 13, 500)
+        return fake(request, timeout)
+    monkeypatch.setattr(reach, "_urlopen", opener)
+    line = reach.fetch("en", tok=TOKEN)
+    assert "1 new report(s)" in line and "stopped early" in line
+    st = json.loads(reach.JOBS.read_text())["en"]
+    assert st["report_ids"] == ["601"]
+
+
+def test_redirect_to_plain_http_on_the_same_host_is_refused():
+    import urllib.request
+    h = reach._SameHostRedirect()
+    req = urllib.request.Request(f"https://{reach.HOST}/v1/x", headers={"Authorization": "Bearer t"})
+    with pytest.raises(reach.ReachError):
+        h.redirect_request(req, None, 302, "Found", {}, f"http://{reach.HOST}/x")
+
+
+def test_damaged_language_entries_never_raise(tmp_state):
+    reach.JOBS.parent.mkdir(parents=True, exist_ok=True)
+    for bad in ('{"en": "pending"}', '{"en": ["x"]}', '{"en": {"job_id": "j1", "job_created": 1734900000}}',
+                '{"en": {"job_id": "j1", "last_fetch": 5}}'):
+        reach.JOBS.write_text(bad)
+        reach.status()
+        assert reach.fetch("en", tok=TOKEN).startswith("reach en:")

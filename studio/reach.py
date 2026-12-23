@@ -25,6 +25,7 @@ import argparse
 import csv
 import datetime as dt
 import gzip
+import http.client
 import io
 import json
 import re
@@ -73,8 +74,9 @@ class _SameHostRedirect(urllib.request.HTTPRedirectHandler):
     """urllib copies the Authorization header to a redirect target on ANY host: refuse a redirect off the Reporting API
     host so the key is only ever sent to youtubereporting.googleapis.com (Google's own media redirects stay there)."""
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if urllib.parse.urlparse(newurl).netloc != HOST:
-            raise ReachError(f"refused a redirect to another host ({urllib.parse.urlparse(newurl).netloc or '?'})")
+        u = urllib.parse.urlparse(newurl)
+        if u.scheme != "https" or u.netloc != HOST:  # never the key over plain http or to another host
+            raise ReachError(f"refused a redirect to {u.scheme or '?'}://{u.netloc or '?'}")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
@@ -132,6 +134,8 @@ def api(method, url, tok, body=None, raw=False):
     except (urllib.error.URLError, OSError) as e:
         raise ReachError(f"{HOST} unreachable ({_scrub(getattr(e, 'reason', e))}): the network or its proxy refused "
                          "the connection") from None
+    except http.client.HTTPException as e:  # IncompleteRead & co: a cut-off download, kept as a per-report failure
+        raise ReachError(f"{HOST} download cut off ({type(e).__name__})") from None
     if raw:
         return out
     return json.loads(out) if out else {}
@@ -175,7 +179,9 @@ def load():
         got = json.loads(JOBS.read_text())
     except (OSError, ValueError):
         return {}
-    return got if isinstance(got, dict) else {}
+    if not isinstance(got, dict):
+        return {}
+    return {k: v for k, v in got.items() if k == "note" or isinstance(v, dict)}  # a damaged language entry = no state
 
 
 def save(state):
@@ -482,13 +488,16 @@ def status(now=None):
             continue
         files = sorted(DIR.glob(f"{lang}-*.csv")) if DIR.exists() else []
         last = e.get("last_data_date") or (files[-1].stem[len(lang) + 1:] if files else None)
-        line = (f"reach {lang}: job {e['job_id']} ({e.get('report_type')}, {e.get('how')}, created "
-                f"{(e.get('job_created') or '?')[:16]}); ")
-        line += f"last report day {last}, {len(files)} day file(s)" if last else _not_yet(e, now)
-        if e.get("last_fetch"):
-            line += f"; last fetch {e['last_fetch'][:16]}"
-        if e.get("last_error"):
-            line += f"; last error: {e['last_error'][:160]}"
+        try:
+            line = (f"reach {lang}: job {e['job_id']} ({e.get('report_type')}, {e.get('how')}, created "
+                    f"{str(e.get('job_created') or '?')[:16]}); ")
+            line += f"last report day {last}, {len(files)} day file(s)" if last else _not_yet(e, now)
+            if e.get("last_fetch"):
+                line += f"; last fetch {str(e['last_fetch'])[:16]}"
+            if e.get("last_error"):
+                line += f"; last error: {str(e['last_error'])[:160]}"
+        except Exception:  # noqa: BLE001 - status never raises (a hand-edited or damaged state file)
+            line = f"reach {lang}: state unreadable in {JOBS.name}"
         lines.append(line)
     return lines
 

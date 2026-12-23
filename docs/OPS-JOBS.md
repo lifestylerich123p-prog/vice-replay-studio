@@ -85,6 +85,15 @@ coverage first: fill the open Spanish slots (check `python -m studio.calcheck`; 
 Spanish guides (experiment es-guia-numerada-2026-12 in content/learn/experiments.json): every NEW Spanish tutorial/how-to
 Short gets "(Guía #n)" at the END of its title (search phrase first), the row goes into content/learn/guias-es.json when
 it is booked; published Shorts are never retitled for it. The Spanish tattoo Short stays held.
+**Spanish How-Tos (owner Dec 23, decision howto-daily-dec23, permanent; docs/HOWTO.md):** one Spanish How-To Short a day at
+the Spanish How-To slot (`auto_publish_es.howto_slots` in config/channel.json, on top of the 2 routine Spanish slots).
+Each run: `python -m studio.howto status` (How-To slots + Spanish How-To reserves vs the minimum of 7); when below,
+produce one Spanish How-To first (`python -m studio.howto plan --lang es`: a natural Latin American Spanish search
+phrase, "Cómo ..." first, `"category": "how-to"` in the episode, "(Guía #n)" at the end per the experiment above, Piper +
+pronunciation check, gate standards as any reserve, `studio.reserve register <slug> --lang es`), then
+`python -m studio.howto fill --days 3 --lang es` (books eligible Spanish How-To reserves into free How-To slots through
+`studio.reserve place`; never displaces a booking). A Spanish How-To is its OWN Short for Spanish speakers, not a
+re-voiced English one; never filler.
 **Calendar full + evidence library: see "Shared policy (EN + ES directors)" below.** **Saturday report (Dec 5, ops-alerts line):** accomplished / blocked / learned / how to need fewer Claude resources (reuse evidence,
 smaller runs, reserves built once).
 
@@ -174,7 +183,8 @@ source that EXPLICITLY states it (studio.sources), or cut the claim (cut-claims.
 and fill its slot with a qualified reserve via `python -m studio.schedule place`. 2) Reserves: keep a **rolling minimum
 of 7** (owner Dec 8 'Growth phase'; number in config/channel.json `reserve_minimum`) gate-qualified Shorts per language
 not yet booked; `python -m studio.reserve list --check` prints the count and exits 1 below it (ops-alerts line
-"RESERVES BELOW MINIMUM: EN n / ES n" when it fails). Refill from the format verdict in docs/DECEMBER-PLAN.md
+"RESERVES BELOW MINIMUM: EN n / ES n" when it fails; since Dec 23 it also exits 1 when the How-To reserves are below
+their own minimum: the `how-to reserves: ...` line it prints says which, so name routine vs How-To in the alert). Refill from the format verdict in docs/DECEMBER-PLAN.md
 ("Growth phase"): formats the analytics favour first (`python -m studio.oppscore` READY topics; claims ledger, voice,
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
 **Owner Dec 20 (decision dec20-ops-directive):** reserves to 7, then toward 10 per language, English first; Dec 22-26
@@ -185,6 +195,19 @@ differs from a consistent record still counts as eligible (renders are NOT byte-
 upgrade scan RESERVE-1): don't re-render, re-evaluate and re-register healthy reserves as a refill step (`place` restores
 and evaluates the exact new file at the slot). Re-register only after a real content change or when `list` shows FIX;
 `list` also prints each language's days of cover and first empty slot.
+2b) **How-To reserves + How-To slots** (owner Dec 23, decision howto-daily-dec23, permanent; docs/HOWTO.md): each channel
+publishes ONE dedicated How-To Short a day at its How-To slot (`howto_slots` in config/channel.json), on top of the 2
+routine slots. Keep **>= 7 eligible, unbooked How-To reserves per language** (config `howto.reserve_minimum`; they count
+toward the 7 above too). `python -m studio.howto status --check` exits 1 on an empty How-To slot within 3 days or
+How-To reserves below the minimum (ops-alerts line "HOWTO: EN n/7 reserves, ES n/7; gaps <dates>"). When a language is
+below: this run's first production item (after a momentum follow-up) is a NEW How-To for that language, picked with
+`python -m studio.howto plan --lang en|es` (READY first; RESEARCH_REQUIRED only after the research step), with
+`"category": "how-to"` in the episode, recorded with `python -m studio.oppscore record <key> <slug> --lang en|es`, and the
+same gate standards as any reserve (claims ledger, voice, render, frames, `studio.reserve register`). Then
+`python -m studio.howto fill --days 3`: it books the best eligible How-To reserve into each FREE How-To slot through
+`studio.reserve place` (the exact file evaluated at the exact slot; never displaces a booking; one family not two days
+running when another is available) and reports each slot booked / held with the reason. A How-To slot whose Short fails
+a check stays EMPTY: never a non-How-To, never weaker content.
 3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources). **Paused in the worker since Dec 7** (statuses flipped between containers
 because each container can read different source pages; ops-alerts Dec 7 4:30 PM): it resumes here once quote_verified
 stamps are committed from one environment, so every container classifies alike.

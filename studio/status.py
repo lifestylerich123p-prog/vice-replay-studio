@@ -171,7 +171,8 @@ def main():
         free = [(d, f) for d, f in quota.free_slots(by_day) if f]
         L.append(f"- Quota: ~{quota.left_today():,} units usable today (~{quota.left_today() // quota.UPLOAD} uploads), "
                  f"resets 3 AM ET")
-        L += [f"- Free slot {d:%a}: {', '.join(f)}" for d, f in free]
+        # Dec 23 (howto-daily-dec23): the daily How-To slot is labelled (How-To Shorts only)
+        L += [f"- Free slot {d:%a}: {', '.join(quota.label(s) for s in f)}" for d, f in free]
     except Exception:  # noqa: BLE001 - the status screen must never fail on this
         pass
     L.append("")

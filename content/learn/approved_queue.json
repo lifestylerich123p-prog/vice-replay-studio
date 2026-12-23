@@ -1693,7 +1693,11 @@
     "2026-12-30",
     "6:00 PM"
    ],
-   "from_reserve": "2026-12-22"
+   "from_reserve": "2026-12-23",
+   "es": [
+    "2026-12-26",
+    "4:00 PM"
+   ]
   },
   {
    "slug": "gta6-pc-remote-play",
@@ -1703,7 +1707,12 @@
     "12:30 PM"
    ],
    "booked": "2026-12-23",
-   "note": "GTA 6 PC coverage (decision pc-coverage-dec23): Remote Play how-to, Spanish Guide No. 2; EN is a reserve"
+   "note": "GTA 6 PC coverage (decision pc-coverage-dec23): Remote Play how-to, Spanish Guide No. 2; EN is a reserve",
+   "en": [
+    "2026-12-26",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-23"
   },
   {
    "slug": "gta6-laptop-password-garage",
@@ -1734,6 +1743,32 @@
    ],
    "booked": "2026-12-23",
    "note": "Dec 23 main chat (growth-autonomy-dec23): fills the open EN Dec 31 6 PM slot from reserves; gift-season how-to (physical copies hold a download code; PlayStation Support only, official single source). No swap: redeem-code search evidence is one day, not recurring."
+  },
+  {
+   "slug": "gta6-jewelry-store-rob-how",
+   "item": "short",
+   "en": [
+    "2026-12-24",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-23",
+   "es": [
+    "2026-12-24",
+    "4:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-style-magazines-how",
+   "item": "short",
+   "en": [
+    "2026-12-25",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-23",
+   "es": [
+    "2026-12-25",
+    "4:00 PM"
+   ]
   }
  ],
  "paused": [

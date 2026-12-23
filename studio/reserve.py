@@ -15,11 +15,16 @@ problem) counts as eligible exactly like a missing one; an inconsistent record d
     python -m studio.reserve list [--check]             # reserves with their health (private/historical uploads never count)
                                                         # + eligible count vs the rolling minimum (config reserve_minimum,
                                                         # 7 per language since owner Dec 8); --check exits 1 below it
-                                                        # + runway: days of cover and first empty slot per language
+                                                        # + How-To reserves vs config howto.reserve_minimum (Dec 23,
+                                                        # 7 per language; --check exits 1 below it too)
+                                                        # + runway: days of cover and first empty slot per language,
+                                                        # over every slot of the day (routine + How-To: 3 a day)
     python -m studio.reserve verify <slug> [--lang es]
     python -m studio.reserve parking <slug> [--lang es] # the evaluate command for an UNBOOKED reserve (far parking slot)
     python -m studio.reserve restore <slug> [--lang es] # re-render from the record, compare the hash
     python -m studio.reserve place <slug> --lang es [--replace <held-slug>] [--slot "YYYY-MM-DD H:MM AM"]
+                                                        # Dec 23: a How-To slot (config howto_slots) only for a
+                                                        # How-To reserve (episode "category": "how-to")
     python -m studio.reserve backfill-sha [--apply]    # Dec 23: proven gate-file hashes for pre-Dec 22 records (dry run)
 
 Evaluate an unbooked reserve only at its parking slot (a gate slot 45+ days ahead, `parking`), never at a real near
@@ -192,7 +197,7 @@ def parking_slot(lang, today=None, queue=None):
     day = today + dt.timedelta(days=PARK_DAYS)
     while day.isoformat() in taken:
         day += dt.timedelta(days=1)
-    return day.isoformat(), quota.gate_slots(lang)[0]
+    return day.isoformat(), quota.routine_slots(lang)[0]  # Dec 23: always a ROUTINE slot (any reserve, How-To or not)
 
 
 def _evaluate_cmd(slug, lang):
@@ -400,6 +405,12 @@ def place(slug, lang="es", replace=None, slot=None):
     from . import quota
     if slot[1] not in quota.gate_slots(lang):  # Dec 22 (audit Q4): only the gate's own slots, refused before any work
         raise SystemExit(f"{op}: {slot[1]} is not a {lang.upper()} publishing slot ({' / '.join(quota.gate_slots(lang))})")
+    if slot[1] in quota.howto_slots(lang) and not is_howto_reserve(slug):
+        # owner Dec 23 (decision howto-daily-dec23): the How-To slot takes How-To Shorts only (the gate holds anything
+        # else there); refused before any work, like a wrong slot
+        raise SystemExit(f"{op}: {slot[1]} {approvals.HOWTO_ONLY} ({lang.upper()}): only a How-To reserve (episode "
+                         f"\"category\": \"how-to\") may take it; {slug} is not one. Book a routine slot "
+                         f"({' / '.join(quota.routine_slots(lang))})")
     new_q, state = plan_queue(queue, slug, lang, slot, replace)  # validates before anything else happens
     if state == "already placed":
         print(f"{op}: already on {list(slot)}; verifying read-back only")
@@ -679,6 +690,63 @@ def counts(rows=None, store=None, fast=False, queue=None):
     return {lang: len(s) for lang, s in eligible_slugs(rows, store, fast, queue).items()}
 
 
+# ---- Owner Dec 23 (decision howto-daily-dec23): How-To reserves for the daily How-To slot ---------------------------
+
+def is_howto_reserve(slug, root=None):
+    """The reserve's episode is a How-To (its "category" is the configured How-To category, studio/howto.py)."""
+    from . import howto
+    root = Path(root or ROOT)
+    return howto.is_howto_slug(slug, _load(root / "config" / "channel.json", {}), root / "episodes")
+
+
+def howto_eligible_slugs(lang, rows=None, store=None, fast=False, queue=None, eligible=None, root=None):
+    """{slug} of eligible, unbooked How-To reserves for `lang`: eligible_slugs() (or the `eligible` map already
+    computed by the caller, e.g. a fresh reserve-check.json) narrowed to How-To episodes. Cheap: no extra checks."""
+    elig = eligible if eligible is not None else eligible_slugs(rows, store, fast, queue)
+    return {s for s in (elig.get(lang) or ()) if is_howto_reserve(s, root)}
+
+
+def howto_counts(rows=None, store=None, fast=False, queue=None, eligible=None, root=None):
+    """{lang: n} eligible unbooked How-To reserves (the gate-eligible ones `reserve list` counts)."""
+    elig = eligible if eligible is not None else eligible_slugs(rows, store, fast, queue)
+    return {lang: len(howto_eligible_slugs(lang, eligible=elig, root=root)) for lang in ("en", "es")}
+
+
+def howto_minimum(root=None):
+    """{lang: n} How-To reserve minimum (config `howto.reserve_minimum`, 7 per language); 0 for a language without a
+    How-To slot (no How-To block, `howto.on` false or no `howto_slots`): then nothing changes from before (review Dec 23)."""
+    from . import howto
+    cfg = _load(Path(root or ROOT) / "config" / "channel.json", {})
+    return {lang: howto.reserve_minimum(lang, cfg) if howto.howto_slots(lang, cfg) else 0 for lang in ("en", "es")}
+
+
+def howto_summary_line(have, need):
+    """'how-to reserves: EN x / ES y (minimum 7)' (+ BELOW MINIMUM: ... when a language is short)."""
+    mins = f"minimum {need['en']}" if need["en"] == need["es"] else f"minimum EN {need['en']} / ES {need['es']}"
+    short = shortfall(have, need)
+    return (f"how-to reserves: EN {have.get('en', 0)} / ES {have.get('es', 0)} ({mins})"
+            + ("  BELOW MINIMUM: " + ", ".join(f"{l.upper()} needs {n}" for l, n in short.items()) if short else ""))
+
+
+def howto_brief_line(root=ROOT, now=None, check=None, max_age_h=12):
+    """Session-brief line for the How-To reserves: the last full `list` when fresh, else the quick count (labelled).
+    Never raises (the brief and the doctor go on)."""
+    try:
+        need = howto_minimum(root)
+        now = now or dt.datetime.now(dt.timezone.utc)
+        rec = _load(check or CHECK, {})
+        try:
+            at = dt.datetime.fromisoformat(rec["at"])
+            if (now - at).total_seconds() <= max_age_h * 3600 and isinstance(rec.get("eligible"), dict):
+                return howto_summary_line(howto_counts(eligible=rec["eligible"], root=root), need) + \
+                    f" [full check {at.astimezone(ZoneInfo('America/New_York')).strftime('%b %d %H:%M')} ET]"
+        except (KeyError, ValueError, TypeError):
+            pass
+        return howto_summary_line(howto_counts(fast=True, root=root), need) + " [quick count, not fully checked]"
+    except Exception as e:  # noqa: BLE001
+        return f"how-to reserves: unavailable ({type(e).__name__})"
+
+
 def shortfall(have, need):
     """Per-language deficit against the rolling minimum (only languages below it)."""
     return {lang: need[lang] - have.get(lang, 0) for lang in need if have.get(lang, 0) < need[lang]}
@@ -710,40 +778,53 @@ RUNWAY_DAYS = 60       # how far ahead the runway looks for the first empty slot
 RUNWAY_LOW_DAYS = 5    # below this many days of cover the line says LOW
 
 
-def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS):
-    """Dec 23 (upgrade scan RUNWAY-1): per language {covered_slots, days_of_cover, first_gap}: booked slots ahead plus
-    eligible reserves filling the free slots in order, 2 slots a day. Offline and pure: the same timeline as
-    `studio.fallback dryrun` (counting only, no gate checks), so the two never disagree on what is covered."""
+def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS, howto_times=None, is_howto=None):
+    """Dec 23 (upgrade scan RUNWAY-1): per language {covered_slots, days_of_cover, first_gap, reserves_used}: booked
+    slots ahead plus eligible reserves filling the free slots in order, over EVERY slot of the day (`times`: since the
+    Dec 23 How-To slot 3 a day; days of cover = covered slots / slots a day). Offline and pure: the same timeline as `studio.fallback dryrun` (counting only, no
+    gate checks), so the two never disagree on what is covered. `howto_times` {lang: [time]} marks the How-To slots:
+    only reserves `is_howto(slug)` fills there (studio.fallback.timeline)."""
     from . import fallback
     tl = fallback.timeline(queue, registries, reserves, now.astimezone(approvals.ET).date(), days, now, times,
-                           {lang: set(elig.get(lang) or ()) for lang in ("en", "es")})
+                           {lang: set(elig.get(lang) or ()) for lang in ("en", "es")}, howto_times, is_howto)
     out = {}
     for lang, rows in tl.items():
-        n, cover_days = fallback.cover(rows)
+        n, cover_days = fallback.cover(rows, len(set(times.get(lang) or ())) or 2)
         gap = next((r["slot"] for r in rows if r["kind"] == "gap"), None)
         out[lang] = {"covered_slots": n, "days_of_cover": cover_days, "first_gap": gap,
                      "reserves_used": sum(r["kind"] == "reserve" for r in rows)}
     return out
 
 
+def slots_a_day(root=ROOT):
+    """{lang: gate slots a day} (routine + How-To; 3 since Dec 23) from config/channel.json."""
+    from . import fallback
+    return {lang: len(t) or 2 for lang, t in fallback.slot_times(_load(Path(root) / "config" / "channel.json", {})).items()}
+
+
 def runway_now(elig, now=None, root=ROOT):
-    """runway() from the files on disk (queue, upload registries, reserve records, gate slots)."""
+    """runway() from the files on disk (queue, upload registries, reserve records, gate slots incl. How-To)."""
     from . import fallback
     learn = root / "content" / "learn"
+    channel = _load(root / "config" / "channel.json", {})
     return runway(_load(learn / "approved_queue.json", {"items": []}),
                   {"en": _load(learn / "uploads.json", {}), "es": _load(learn / "uploads-es.json", {})},
                   _load(learn / "reserves.json", {"reserves": {}}), elig, now or dt.datetime.now(approvals.ET),
-                  fallback.slot_times(_load(root / "config" / "channel.json", {})))
+                  fallback.slot_times(channel), howto_times=fallback.howto_times(channel),
+                  is_howto=lambda s: is_howto_reserve(s, root))
 
 
-def runway_text(rw, days=RUNWAY_DAYS):
+def runway_text(rw, days=RUNWAY_DAYS, per_day=None):
+    """`per_day` {lang: slots a day} (slots_a_day(); the gate's routine + How-To slots, 3 a day since Dec 23)."""
     def one(lang):
         r = rw[lang]
         gap = r["first_gap"]
         when = (dt.date.fromisoformat(gap[0]).strftime("%b %d") + f" {gap[1]}") if gap else f"none in {days} days"
-        return f"{lang.upper()} {r['days_of_cover']:g} days of cover (first gap {when})"
+        return f"{lang.upper()} {round(r['days_of_cover'], 1):g} days of cover (first gap {when})"
     low = [lang.upper() for lang in ("en", "es") if rw[lang]["days_of_cover"] < RUNWAY_LOW_DAYS]
-    return ("reserve runway (booked + eligible reserves, 2 a day): " + " / ".join(one(lang) for lang in ("en", "es"))
+    per = per_day if per_day is not None else slots_a_day()
+    rate = f"{per['en']} a day" if per["en"] == per["es"] else f"EN {per['en']} / ES {per['es']} a day"
+    return (f"reserve runway (booked + eligible reserves, {rate}): " + " / ".join(one(lang) for lang in ("en", "es"))
             + (f"  LOW: {', '.join(low)} under {RUNWAY_LOW_DAYS} days" if low else ""))
 
 
@@ -761,7 +842,7 @@ def runway_line(root=ROOT, now=None, check=None, max_age_h=12):
             elig = None
         if not isinstance(elig, dict):
             elig, tag = eligible_slugs(fast=True), " [quick count]"
-        return runway_text(runway_now(elig, now, root)) + tag
+        return runway_text(runway_now(elig, now, root), per_day=slots_a_day(root)) + tag
     except Exception as e:  # the brief never fails
         return f"reserve runway: unavailable ({type(e).__name__})"
 
@@ -868,11 +949,13 @@ def backup_checkable_line(root=ROOT, now=None, check=None, access=None, days=BAC
         if not isinstance(elig, dict):
             # the quick count reads the live reserve records, so only for this checkout
             elig, tag = (eligible_slugs(fast=True), " [quick count]") if Path(root) == ROOT else (None, " [reserves unchecked]")
+        chan = _load(Path(root) / "config" / "channel.json", {})
         tl = fallback.timeline(_load(learn / "approved_queue.json", {"items": []}),
                                {"en": _load(learn / "uploads.json", {}), "es": _load(learn / "uploads-es.json", {})},
                                _load(learn / "reserves.json", {"reserves": {}}), now.astimezone(approvals.ET).date(),
-                               days, now, fallback.slot_times(_load(Path(root) / "config" / "channel.json", {})),
-                               {lang: set(elig.get(lang) or ()) for lang in ("en", "es")} if elig is not None else None)
+                               days, now, fallback.slot_times(chan),
+                               {lang: set(elig.get(lang) or ()) for lang in ("en", "es")} if elig is not None else None,
+                               howto_times=fallback.howto_times(chan), is_howto=fallback.howto_pred(chan, root))
         parts = []
         for lang in ("en", "es"):
             keys = [f"{r['slug']}:{lang}" for r in tl[lang] if r["kind"] in ("booked", "reserve")]
@@ -908,6 +991,9 @@ def main():
         elig = eligible_slugs(rows)
         have, need = {lang: len(s) for lang, s in elig.items()}, minimum()
         print(summary_line(have, need))
+        # owner Dec 23 (decision howto-daily-dec23): How-To reserves for the daily How-To slot, vs their own minimum
+        h_have, h_need = howto_counts(eligible=elig), howto_minimum()
+        print(howto_summary_line(h_have, h_need))
         try:  # Dec 23 (upgrade scan RUNWAY-1); a bad queue row must never stop the reserve check itself
             print(runway_text(runway_now(elig)))
         except Exception as e:
@@ -917,8 +1003,9 @@ def main():
         print({"bad": "BAD ", "warn": "WARN "}.get(level, "") + line)
         _atomic_write(CHECK, {"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "have": have,
                               "fix": [k for k, p in rows if not eligible(p)],
-                              "eligible": {lang: sorted(s) for lang, s in elig.items()}})
-        if a.check and shortfall(have, need):
+                              "eligible": {lang: sorted(s) for lang, s in elig.items()},
+                              "howto": h_have})
+        if a.check and (shortfall(have, need) or shortfall(h_have, h_need)):
             sys.exit(1)
     elif a.cmd == "parking":  # Dec 23 (upgrade scan CAP-1): never evaluate an unbooked reserve at a real near slot
         if "--lang" not in sys.argv:  # the shared default (es) would print a Spanish command for an English reserve

@@ -18,7 +18,10 @@ evaluate() runs the owner's 10 conditions for one video, platform and slot:
  10 limits: auto-publishing switched on (config/channel.json `auto_publish`), the slot in the future, at most
     `max_per_day` auto-published Shorts that day, only at the plan's slot times (`slots`: EN 8:00 AM / 6:00 PM,
     ES 12:30 PM / 7:00 PM), YouTube only: English (`auto_publish`) and Vice Replay en Español (`auto_publish_es`, its
-    own switch, Spanish render + title); TikTok and Instagram keep their own arrangements
+    own switch, Spanish render + title); TikTok and Instagram keep their own arrangements. Owner Dec 23 (decision
+    howto-daily-dec23): each channel also has its daily How-To slot (`howto_slots`, times only in config): only a
+    How-To (episode "category" "how-to") may take it, at most `howto` per_day a day, counted apart from the routine
+    cap; a How-To at a routine slot counts as routine. Long videos never take a How-To slot (studio/longform.py)
 The approval is bound to a fingerprint of the content (spec_hash): change the script, cards, pins, sources,
 description, pinned comment, series number or a voice file and it must be evaluated again before it can post.
 Two upload failures in a row switch auto-publishing off and tell the owner (directive section 7).
@@ -103,16 +106,70 @@ def _save(d, path=None):
     write_json(path, d)
 
 
-def auto_cfg(platform="youtube-en"):
-    """auto_publish (English) / auto_publish_es (Vice Replay en Español, owner Nov 26: its own autonomous channel)."""
-    key = "auto_publish_es" if platform == "youtube-es" else "auto_publish"
+def _config_all():
+    """The whole config/channel.json (read at call time: tests point CONFIG elsewhere); {} when unreadable."""
     try:
-        c = json.loads(CONFIG.read_text()).get(key) or {}
+        c = json.loads(CONFIG.read_text())
     except (OSError, ValueError):
-        c = {}
+        return {}
+    return c if isinstance(c, dict) else {}
+
+
+def auto_cfg(platform="youtube-en"):
+    """auto_publish (English) / auto_publish_es (Vice Replay en Español, owner Nov 26: its own autonomous channel).
+    Owner Dec 23 (decision howto-daily-dec23): `slots` = the routine slots + the daily How-To slot(s) (config
+    `howto_slots`, studio/howto.py; [] while the How-To block is off), no duplicates; `routine_slots` / `howto_slots`
+    keep them apart. `max_per_day` stays the ROUTINE cap; `howto_per_day` caps the How-To slot (0 without one). A time
+    configured as both stays routine (any qualifying Short may take it)."""
+    from . import howto
+    key = "auto_publish_es" if platform == "youtube-es" else "auto_publish"
+    full = _config_all()
+    c = full.get(key) or {}
     default = ["12:30 PM", "7:00 PM"] if platform == "youtube-es" else ["8:00 AM", "6:00 PM"]
+    routine = list(dict.fromkeys(str(t) for t in (c.get("slots") or default)))
+    hs = list(dict.fromkeys(t for t in howto.howto_slots("es" if platform == "youtube-es" else "en", full)
+                            if t not in routine))
     return {"on": bool(c.get("on")), "max_per_day": int(c.get("max_per_day", 2)), "paused_reason": c.get("paused_reason"),
-            "failures": int(c.get("consecutive_failures", 0)), "slots": list(c.get("slots") or default)}
+            "failures": int(c.get("consecutive_failures", 0)), "slots": routine + hs, "routine_slots": routine,
+            "howto_slots": hs, "howto_per_day": howto.settings(full)["per_day"] if hs else 0}
+
+
+def slot_kind(time_s, cfg):
+    """'howto' when `time_s` ("12:00 PM") is one of the channel's How-To slots in `cfg` (auto_cfg), else 'routine'."""
+    from . import howto
+    return "howto" if (howto.norm_time(time_s) or str(time_s)) in (cfg.get("howto_slots") or []) else "routine"
+
+
+HOWTO_ONLY = "is the How-To slot"  # the gate's wording; studio.fallback / calcheck / schedule / reserve match on it
+
+
+def howto_slot_problem(ep, platform, time_s, cfg=None, config=None):
+    """Owner Dec 23 (decision howto-daily-dec23): the reason a Short may NOT take the slot `time_s` because it is the
+    channel's How-To slot and the episode is not a How-To (its "category" is not the configured How-To category);
+    "" when the slot is not a How-To slot or the episode is a How-To. A How-To at a routine slot is fine (routine)."""
+    from . import howto
+    cfg = cfg if cfg is not None else auto_cfg(platform)
+    if slot_kind(time_s, cfg) != "howto" or howto.is_howto(ep, config if config is not None else _config_all()):
+        return ""
+    lang = "Spanish" if platform == "youtube-es" else "English"
+    return (f"{time_s} {HOWTO_ONLY} ({lang} channel): only a How-To Short (episode \"category\": \"how-to\") may take "
+            f"it; book a routine slot ({' / '.join(cfg.get('routine_slots') or [])}) or a How-To")
+
+
+def _rec_kind(rec, cfg):
+    """The cap a gate record counts toward: the slot kind stored at its evaluation, else its slot's kind now ("now"
+    approvals have no slot: routine)."""
+    if rec.get("slot_kind") in ("howto", "routine"):
+        return rec["slot_kind"]
+    p = rec.get("publish")
+    return slot_kind(p[1], cfg) if isinstance(p, (list, tuple)) and len(p) == 2 else "routine"
+
+
+def cfg_line(cfg):
+    """'max 2/day + 1 How-To at 12:00 PM' (status / brief wording)."""
+    hs = cfg.get("howto_slots") or []
+    return f"max {cfg.get('max_per_day', 2)}/day" + (
+        f" + {cfg.get('howto_per_day', 1)} How-To at {' / '.join(hs)}" if hs else "")
 
 
 def _set_cfg(platform="youtube-en", **kw):
@@ -519,8 +576,16 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
     elif when is not None and when <= now:
         review.append(f"the slot {publish} has passed: never post a missed slot automatically")
     if when is not None and when.strftime("%-I:%M %p") not in cfg["slots"]:
-        # Nov 26: the authorization covers the plan's slots only (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM)
+        # Nov 26: the authorization covers the plan's slots only (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM; Dec 23:
+        # + each channel's How-To slot)
         review.append(f"{publish[1]} is not an auto-publishing slot ({' / '.join(cfg['slots'])}): book a plan slot")
+    # Owner Dec 23 (decision howto-daily-dec23): the How-To slot takes How-To Shorts only; each kind has its own cap
+    kind = slot_kind(when.strftime("%-I:%M %p"), cfg) if when is not None else "routine"
+    info["slot_kind"] = kind
+    if kind == "howto":
+        hp = howto_slot_problem(ep, platform, when.strftime("%-I:%M %p"), cfg)
+        if hp:
+            review.append(hp)
     if publish is not None:  # Dec 22 (audit PC-7): "now" counts against today's cap too (it skipped the cap before)
         day = (when or now).date().isoformat()
         d = store if store is not None else _load()
@@ -529,8 +594,12 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         # reserves are evaluated at a far parking slot instead (python -m studio.reserve parking)
         same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("item") != "main" and r.get("state") in
                     ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and _day_of(r, now) == day
-                    and k != key_of(slug, item, platform)]
-        if len(same_day) >= cfg["max_per_day"]:
+                    and k != key_of(slug, item, platform) and _rec_kind(r, cfg) == kind]
+        if kind == "howto":
+            if len(same_day) >= cfg["howto_per_day"]:
+                review.append(f"already {len(same_day)} How-To Short(s) at the How-To slot on {day} "
+                              f"(max {cfg['howto_per_day']})")
+        elif len(same_day) >= cfg["max_per_day"]:
             review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
     # 1: facts
     if len(ep.get("sources") or []) < 2:
@@ -710,6 +779,8 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
                 # NOW_WINDOW)
                 "evaluated_iso": now.isoformat(timespec="seconds"),
                 "blockers": block, "reviews": review, "advice": info.get("advice", [])})
+    if item != "main":  # Dec 23 (howto-daily-dec23): which daily cap the record counts toward (routine / howto)
+        rec["slot_kind"] = info.get("slot_kind", "routine")
     if info.get("video"):
         rec["video_sha256"] = _file_hash(info["video"])
     if platform == "youtube-es" and item != "main":
@@ -779,6 +850,16 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
         raise Blocked(f"title {title!r} differs from the checked {rec.get('title')!r}")
     if publish is not None and str(publish if publish == "now" else list(publish)) != str(rec.get("publish")):
         raise Blocked(f"slot {publish} differs from the checked {rec.get('publish')}")
+    if item != "main" and _rec_kind(rec, cfg) == "howto":
+        # Dec 23 (howto-daily-dec23): the YouTube fingerprint doesn't cover "category", so a How-To-slot approval is
+        # re-checked here: an episode no longer marked How-To never takes the How-To slot
+        from . import howto
+        if not howto.is_howto(ep, _config_all()):
+            why = f"booked at the How-To slot {rec.get('publish')} but the episode is no longer a How-To (category)"
+            transition(rec, "NEEDS_REVIEW", why)
+            if store is None:
+                _save(d)
+            raise Blocked(f"{slug} ({item}): {why}: evaluate again at a routine slot")
     if rec.get("publish") == "now":
         # Dec 22 (audit PC-7): "now" has no slot to expire with, so it expires on its own: facts, tests and the day's
         # cap were judged at evaluation time, never days later
@@ -1144,7 +1225,7 @@ def main():
         for pf in ("youtube-en", "youtube-es"):
             cfg = auto_cfg(pf)
             print(f"auto-publishing {pf}: {'ON' if cfg['on'] else 'PAUSED: ' + str(cfg['paused_reason'])}, "
-                  f"max {cfg['max_per_day']}/day")
+                  f"{cfg_line(cfg)}")
         for k, r in sorted(_load().items(), key=lambda kv: str(kv[1].get("publish"))):
             print(f"{r.get('state', '?'):14} {k:52} {r.get('publish')}  {(r.get('title') or '')[:50]}")
             for x in (r.get("blockers") or []) + (r.get("reviews") or []):

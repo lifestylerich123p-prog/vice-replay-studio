@@ -5,7 +5,8 @@ the publishing queue for mismatches between calendar dates, weekday labels, time
     python -m studio.calcheck --live     # also YouTube's real publishAt for videos the gate marked SCHEDULED
 
 Checks: every slot is a real date with a valid time; future gate-bound slots are plan slots (EN 8:00 AM / 6:00 PM,
-ES 12:30 PM / 7:00 PM); the gate's approved slot matches the queue (else the upload would be refused); weekday words
+ES 12:30 PM / 7:00 PM, + each channel's daily How-To slot from config howto_slots, Dec 23) and the How-To slot holds a
+How-To (category "how-to"); the gate's approved slot matches the queue (else the upload would be refused); weekday words
 written next to a date in notes ("Sat Nov 28") match the real weekday; ET -> UTC uses America/New_York (DST-safe).
 Reports must name weekdays with `label(date)`, never by hand.
 """
@@ -62,13 +63,20 @@ def note_date(mon, day, anchor, year=None):
     return min(cands, key=lambda c: abs((c - anchor).days)) if cands else None
 
 
+def _is_howto(slug):
+    from . import approvals, howto
+    return howto.is_howto_slug(slug, approvals._config_all(), ROOT / "episodes")
+
+
 def check(queue=None, store=None, now=None, year=None):
     from . import approvals
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     store = store if store is not None else approvals._load()
     now = now or dt.datetime.now(ET)
     problems, rows = [], []
-    slots = {"en": approvals.auto_cfg("youtube-en")["slots"], "es": approvals.auto_cfg("youtube-es")["slots"]}
+    cfgs = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
+    slots = {lang: c["slots"] for lang, c in cfgs.items()}   # Dec 23: routine + How-To slots
+    hslots = {lang: list(c.get("howto_slots") or []) for lang, c in cfgs.items()}
     uploaded = {}
     for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json")):
         try:
@@ -95,6 +103,11 @@ def check(queue=None, store=None, now=None, year=None):
                     rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")):
                 problems.append(f"{where}: {label(s[0])} {s[1]} is not a plan slot ({' / '.join(slots[lang])}); "
                                 "the gate will hold it")
+            if future and key == "short" and not already and s[1] in hslots[lang] and not (
+                    rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")) and not _is_howto(it["slug"]):
+                # owner Dec 23 (decision howto-daily-dec23): the How-To slot takes How-To Shorts only
+                problems.append(f"{where}: {label(s[0])} {s[1]} is the How-To slot but {it['slug']} is not a How-To "
+                                "(episode \"category\": \"how-to\"); the gate will hold it")
             if rec and rec.get("publish") and rec["publish"] != "now" and list(rec["publish"]) != list(s) and \
                     rec.get("state") in ("AUTO_APPROVED", "UPLOADING", "SCHEDULED"):
                 problems.append(f"{where}: queue says {label(s[0])} {s[1]} but the gate approved {rec['publish']} "
@@ -162,10 +175,12 @@ def main(argv=None):
     a = ap.parse_args(argv)
     problems, rows = check()
     end = dt.datetime.now(ET) + dt.timedelta(days=a.days)
+    from . import approvals
+    hs = {lang: approvals.auto_cfg(p).get("howto_slots") or [] for lang, p in (("en", "youtube-en"), ("es", "youtube-es"))}
     print(f"Next {a.days} days (ET, with UTC):")
     for when, lang, slug, lab, t, utc in rows:
         if when <= end:
-            print(f"  {lab} {t:>8} ET  {lang.upper()}  {slug}  ({utc})")
+            print(f"  {lab} {t:>8} ET  {lang.upper()}  {slug}{'  [How-To slot]' if t in hs[lang] else ''}  ({utc})")
     if a.live:
         problems += live()
     print("\n".join(["PROBLEMS:"] + [f"  - {p}" for p in problems]) if problems else "calendar OK")

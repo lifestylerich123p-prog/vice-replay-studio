@@ -11,6 +11,8 @@ Checks:
 4. Disk: free space for renders.
 5. Upload registry: content/learn/uploads.json exists and is current.
 6. Instagram: the Reels token works, the account answers, today's publishing quota, overdue queued Reels.
+7. How-To slot (owner Dec 23, decision howto-daily-dec23): tomorrow's How-To slot on each channel holds a booked How-To,
+   and the How-To reserves are at their minimum (local files only).
 """
 import argparse
 import datetime as dt
@@ -96,6 +98,45 @@ def map_gaps(items, load_episode, start, days=7):
         if any(isinstance(s.get("chart"), dict) and s["chart"].get("type") == "map" for s in segs):
             have.add(en[0])
     return [d for d in ((start + dt.timedelta(days=k)).isoformat() for k in range(days)) if d not in have]
+
+
+def howto_slot_gaps(items, load_episode, day, cfg_by_lang, is_howto):
+    """Owner Dec 23 (decision howto-daily-dec23): ["EN 12:00 PM", ...] How-To slots on `day` (ISO date) that hold no
+    booked How-To. `cfg_by_lang` {lang: approvals.auto_cfg(...)}; `is_howto(ep)` the episode test. Pure, no network."""
+    gaps = []
+    for lang in ("en", "es"):
+        for t in cfg_by_lang[lang].get("howto_slots") or []:
+            holder = next((i for i in items if isinstance(i.get(lang), (list, tuple)) and list(i[lang][:2]) == [day, t]
+                           and i.get("item", "short") == "short" and not (lang == "en" and i.get("es_only"))), None)
+            ok = False
+            if holder is not None:
+                try:
+                    ok = is_howto(load_episode(holder["slug"]))
+                except (OSError, ValueError, KeyError):
+                    ok = False
+            if not ok:
+                gaps.append(f"{lang.upper()} {t}" + (f" ({holder['slug']} is not a How-To)" if holder else ""))
+    return gaps
+
+
+def howto_lines(items, load_episode, tomorrow, cfg_by_lang, is_howto, reserve_line):
+    """(warn, ok) lines for the How-To slot: tomorrow's How-To slot (EN and ES) without a booked How-To, and How-To
+    reserves below their minimum (`reserve_line` = reserve.howto_brief_line()). No network."""
+    warn, ok = [], []
+    if not any(c.get("howto_slots") for c in cfg_by_lang.values()):
+        return warn, ok
+    gaps = howto_slot_gaps(items, load_episode, tomorrow, cfg_by_lang, is_howto)
+    if gaps:
+        warn.append(f"No How-To booked tomorrow ({tomorrow}) at the How-To slot: {', '.join(gaps)} (owner Dec 23: one "
+                    "How-To a day per channel): python -m studio.schedule place <how-to-slug> --lang en|es --kind howto, "
+                    "or python -m studio.reserve place <how-to-reserve> --lang en|es --slot \"<day> <How-To slot>\"")
+    else:
+        ok.append(f"Tomorrow's How-To slots hold a How-To ({tomorrow})")
+    if "BELOW MINIMUM" in reserve_line or "unavailable" in reserve_line:
+        warn.append(reserve_line[:1].upper() + reserve_line[1:] + ": make How-Tos (python -m studio.howto plan)")
+    else:
+        ok.append(reserve_line[:1].upper() + reserve_line[1:])
+    return warn, ok
 
 
 def readiness_lines(late):
@@ -251,6 +292,21 @@ def main():
         {"ok": ok, "warn": warn, "bad": bad}.get(level, warn).append(msg)
     except Exception as e:  # noqa: BLE001 - the health check must not crash
         warn.append(f"Unbooked gate-record check failed: {type(e).__name__}")
+    # 1c3. Owner Dec 23 (decision howto-daily-dec23): tomorrow's How-To slot (EN + ES) holds a How-To; How-To reserves
+    # at their minimum. Local files only
+    try:
+        from . import approvals, howto, reserve
+        root = LEARN.parent.parent
+        cfg_all = approvals._config_all()
+        w_, o_ = howto_lines(json.loads((LEARN / "approved_queue.json").read_text())["items"],
+                             lambda s: json.loads((root / "episodes" / f"{s}.json").read_text()),
+                             (dt.datetime.now(approvals.ET).date() + dt.timedelta(days=1)).isoformat(),
+                             {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")},
+                             lambda ep: howto.is_howto(ep, cfg_all), reserve.howto_brief_line(root))
+        warn += w_
+        ok += o_
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        warn.append(f"How-To slot check failed: {type(e).__name__}")
     # 1b0. Dec 23 (round 2 review, DH-4): the growth audit's age (studio.cycle's row), report only
     level, msg = growth_audit_line()
     (ok if level == "ok" else warn).append(msg)

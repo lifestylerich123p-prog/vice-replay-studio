@@ -4,10 +4,13 @@ with videos that are already publicly scheduled without a documented reason").
 
     python -m studio.schedule place <slug> --lang en|es [--within 14] [--priority timely|followup|evergreen|experiment]
         [--free-only]   # Dec 20: take the first EMPTY slot only, never move an existing booking
+        [--kind routine|howto]   # Dec 23: howto = the first EMPTY How-To slot (How-To episodes only; never moves
+                                 # anything); routine (default) never offers the How-To slot
     python -m studio.schedule swap <slug_a> <slug_b> --lang en|es --kind <why-now> --evidence "..." --why "..."
         # exchange two unpublished slots; max 2 per language per 7 days, one move per item per week; logged
 
-Puts an item into the earliest plan slot (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM; config auto_publish*.slots)
+Puts an item into the earliest ROUTINE plan slot (EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM; config auto_publish*.slots;
+the daily How-To slot, config howto_slots, only through --kind howto and only for a How-To)
 that is free, or held by a WEAKER item that can still move: not uploaded (registry), not past the gate into
 UPLOADING / SCHEDULED / PUBLISHED, no "pinned": true, not a numbered map-series Short and not already rendered
 (owner Phase 4: only unproduced concepts move; Phase 10: never displace approved videos unnecessarily), and weaker = lower priority class or (same class) a category
@@ -66,13 +69,31 @@ def category_of(slug):
     return mix.category(json.loads(p.read_text())) if p.exists() else "experimental"
 
 
+def is_howto(slug):
+    """The episode is a How-To (category, studio/howto.py), read with the gate's own config."""
+    from . import howto
+    return howto.is_howto_slug(slug, approvals._config_all(), ROOT / "episodes")
+
+
+KINDS_PLACE = ("routine", "howto")
+
+
 def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None, uploaded=None, store=None,
-          shares=None, targets=None, write=True, free_only=False):
+          shares=None, targets=None, write=True, free_only=False, kind="routine"):
+    """kind="routine" (default): the routine slots only (a non-How-To never lands in, or is moved into, a How-To slot).
+    kind="howto" (owner Dec 23, decision howto-daily-dec23): the How-To slot(s) only, How-To slugs only, the first
+    EMPTY one: never moves a booking (place_howto)."""
+    if kind not in KINDS_PLACE:
+        raise ValueError(f"kind must be one of {', '.join(KINDS_PLACE)}")
     now = now or dt.datetime.now(approvals.ET)
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     uploaded = uploaded if uploaded is not None else _registry(lang)
     store = store if store is not None else approvals._load()
-    slots = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")["slots"]
+    cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
+    if kind == "howto":
+        return place_howto(slug, lang, within, now, q, uploaded, store, cfg, write)
+    # Dec 23: routine slots only (the How-To slot is never offered here, so nothing weaker can land in it)
+    slots = cfg.get("routine_slots") or [t for t in cfg["slots"] if t not in (cfg.get("howto_slots") or [])]
     targets = targets or mix.targets()
     if shares is None:
         c = mix.booked(within, now.replace(tzinfo=None))[lang]
@@ -119,6 +140,39 @@ def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None
                         break
                 return _done(q, item, moved, write)
     raise ValueError(f"no free or movable {lang} slot in the next {within} days")
+
+
+def place_howto(slug, lang, within, now, q, uploaded, store, cfg, write=True):
+    """The first EMPTY How-To slot (config howto_slots) from tomorrow within `within` days for a How-To slug. Never
+    moves or replaces a booking; refuses a non-How-To, an uploaded item and one whose gate approval is bound to the slot
+    it holds now. The gate evaluates it at that slot as always (studio.approvals: How-To category + every check)."""
+    hslots = list(cfg.get("howto_slots") or [])
+    if not hslots:
+        raise ValueError(f"no {lang} How-To slot configured (config/channel.json howto_slots, howto.on)")
+    if not is_howto(slug):
+        raise ValueError(f"{slug} is not a How-To (episode \"category\": \"how-to\" or \"tutorial\"): only How-Tos take the How-To slot; "
+                         f"book it with --kind routine")
+    if (slug, "short") in uploaded:
+        raise ValueError(f"{slug} is already uploaded on the {lang} channel")
+    item = next((i for i in q["items"] if i["slug"] == slug and i.get("item", "short") == "short"), None)
+    rec = store.get(approvals.key_of(slug, "short", "youtube-es" if lang == "es" else "youtube-en")) or {}
+    if item is not None and item.get(lang) and rec.get("state") in ("AUTO_APPROVED", "UPLOADING", "SCHEDULED",
+                                                                     "PUBLISHED"):
+        raise ValueError(f"{slug} already passed the gate at {item[lang]} ({rec['state']}): its approval is bound to it")
+    from . import howto
+    # times normalised (review Dec 23: a '12:00 pm' holder was not seen and the slot was double-booked)
+    held = {(str(i[lang][0]), howto.norm_time(i[lang][1]) or str(i[lang][1])) for i in q["items"]
+            if i.get(lang) and i is not item and len(i[lang]) == 2}
+    for d in range(1, within + 1):
+        day = (now.date() + dt.timedelta(days=d)).isoformat()
+        for t in hslots:
+            if (day, t) not in held:
+                if item is None:
+                    item = {"slug": slug, "item": "short"}
+                    q["items"].append(item)
+                item[lang] = [day, t]
+                return _done(q, item, None, write)
+    raise ValueError(f"no free {lang} How-To slot in the next {within} days (bookings are never moved for one)")
 
 
 def _done(q, item, moved, write):
@@ -194,6 +248,11 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
         if dt.datetime.strptime(it[lang][0] + " " + it[lang][1], "%Y-%m-%d %I:%M %p") <= now:
             raise ValueError(f"{slug}'s slot is already in the past")
     a, b = items[slug_a], items[slug_b]
+    cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
+    for it, new in ((a, b[lang]), (b, a[lang])):
+        # owner Dec 23 (decision howto-daily-dec23): a non-How-To never moves into the How-To slot
+        if approvals.slot_kind(new[1], cfg) == "howto" and not is_howto(it["slug"]):
+            raise ValueError(f"{it['slug']} is not a How-To: it can't take the How-To slot {new[0]} {new[1]}")
     for it, new in ((a, b[lang]), (b, a[lang])):
         try:
             exp = json.loads((ROOT / "episodes" / f"{it['slug']}.json").read_text()).get("expires")
@@ -231,6 +290,8 @@ def main(argv=None):
     p.add_argument("--priority", choices=list(PRIORITY), default="evergreen")
     p.add_argument("--free-only", action="store_true", help="only an empty slot: never move an existing booking")
     p.add_argument("--within", type=int, default=14)
+    p.add_argument("--kind", choices=KINDS_PLACE, default="routine",
+                   help="routine (default: routine slots) or howto (the How-To slot, How-To episodes only, empty slots only)")
     a = ap.parse_args(argv)
     if a.cmd in ("swap", "place"):   # owner Dec 20: never book from a checkout behind GitHub main (studio/publock.py)
         from . import publock
@@ -241,7 +302,7 @@ def main(argv=None):
             print(f"{m['slug']} ({a.lang}): {m['from'][0]} {m['from'][1]} -> {m['to'][0]} {m['to'][1]}")
         print(f"logged in {LOG.relative_to(ROOT)}: {e['why']}")
         return
-    r = place(a.slug, a.lang, a.priority, a.within, free_only=a.free_only)
+    r = place(a.slug, a.lang, a.priority, a.within, free_only=a.free_only, kind=a.kind)
     print(f"{a.slug} -> {a.lang} {r['placed'][a.lang]}")
     if r["moved"]:
         print(f"moved {r['moved']['slug']} -> {r['moved'][a.lang]} ({r['moved']['moved_by']})")

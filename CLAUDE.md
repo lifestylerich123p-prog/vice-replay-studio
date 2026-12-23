@@ -27,9 +27,11 @@ non-GTA campaign; What If Arena = AI videos.
 **Owner Phase 10 (Nov 26; applied after the Nov 27 cycle was verified):** English **8:00 AM + 6:00 PM ET**, Spanish
 **12:30 PM + 7:00 PM ET**, **max 2 routine automatic Shorts per channel per day**, only through the publishing gate
 (`config/channel.json` `auto_publish` / `auto_publish_es`: change numbers there, don't restate them elsewhere). Slots are
-opportunities, not quotas: never publish weak content to fill one. **No 3rd English Short yet**: the Dec 8 review
-(report-only) recommends whether a 3rd daily Short would add engaged views without hurting quality or cost; the owner
-decides. Pre-gate exceptions already booked may stay if they pass every check; one big verified event (Game Awards
+opportunities, not quotas: never publish weak content to fill one. **Daily How-To slot** (owner Dec 23, decision howto-daily-dec23,
+permanent): each channel also has ONE dedicated How-To slot a day (`howto_slots` in config/channel.json) on top of the 2 routine slots: only
+category "how-to" Shorts, every gate check, an empty slot rather than weak content; >= 7 How-To reserves per language
+(`python -m studio.howto status|plan|fill|learn`, docs/HOWTO.md; the Dec 8 review saw no sign a 3rd Short adds views;
+`studio.howto learn` compares routine Shorts before/after the How-To slot began and How-Tos vs other Shorts, matched ages). Pre-gate exceptions already booked may stay if they pass every check; one big verified event (Game Awards
 results) may get a timely post through the same checks (docs/AUTOMATION.md). Upload early, scheduled (3:45 AM run).
 Why: Nov 22-24 data put morning Shorts far ahead of afternoon/evening; Nov 26 map cards 46.6 views/h vs versus 4.0.
 **What to make** (owner Nov 24-26 + Phase 10): map/location and how-to Shorts first; every day has at least one map

@@ -1,0 +1,1412 @@
+{
+ "_note": "Verified How-To topic dossiers (owner Dec 23 'DAILY HOW-TO CONTENT EXPANSION', decision howto-daily-dec23). Researched Dec 23 from our search data (topic-backlog RECURRING, search-demand GAPs, oppscore) and sources read directly, then adversarially re-verified (every URL re-fetched, quotes re-found, duplicates re-checked). Every topic came back FIX: produce it ONLY with its `corrections` applied. `order` = production order per language (the first 7 are the planned How-To slots; the rest are spares). Facts are re-checked within 2 days of each slot by the gate as always (python -m studio.approvals factcheck). Rejected: see `rejected`.",
+ "researched": "2026-12-23",
+ "order": {
+  "en": [
+   "drift-how",
+   "auto-drive-how",
+   "flip-car-how",
+   "fix-railing",
+   "relationship-how",
+   "leave-engine-running",
+   "heal-how",
+   "trunk-outfits",
+   "easier-driving-settings"
+  ],
+  "es": [
+   "es-classic-controls-sprint",
+   "es-bank-limit-deposit",
+   "es-hurricane-unlock",
+   "es-map-fog-reveal",
+   "es-sell-watches",
+   "es-busted-what-you-lose",
+   "es-safe-codes-how",
+   "es-ps5-backup-usb",
+   "es-store-weapons-trunk-locker",
+   "es-criminal-profile-lower"
+  ]
+ },
+ "topics": {
+  "drift-how": {
+   "lang": "en",
+   "title": "GTA 6 how to drift (brake, then countersteer)",
+   "hook": "GTA 6 drift in 3 inputs: turn in, tap the handbrake, steer the other way.",
+   "answer": "1) Carry speed into the corner. 2) Break the rear loose as you turn in: tap the handbrake (X on PS5, A on Xbox), or the brake (L2/LT). 3) The moment the back steps out, countersteer: push the left stick the other way. 4) Feed the gas (R2/RT) to hold the slide, and ease off if it spins. 5) Practice where there's no traffic.",
+   "claim_status": "community-found",
+   "visuals": "car-grotti-cheetah-01..04, rideout-customs-02/03, car-canis-one-eyed-willie-02 (cars pool). Cards: 'TURN IN → TAP X/A (or L2) → STEER THE OTHER WAY → FEATHER R2'. The owner's own drift gameplay would upgrade it (rights/gameplay-shot-list.md). No trailer clips.",
+   "risks": "Sources disagree on the button. GTABase says handbrake X/A; Game8 says L2/LT drifts and calls X/A the 'sharp turn'; XboxPlay says either. Present both ('handbrake, or the brake') and don't call one the only way. Cut the 'Drift Setup for $5,000 at Vice Auto Customs' claim: only one readable source (XboxPlay); the others (gta6-life, gta6.house) were not read. Cut the practice spots (Gellhorn Raceway, VCIA): single readable source. A cards-only drift Short is weaker than gameplay, so book it after the owner sends footage if possible.",
+   "search_evidence": "topic-backlog.json: 'drift' RECURRING 16 days (2026-11-29 to 2026-12-23), 36 hits ('gta 6 how to drift'). That makes it the top recurring EN how-to suggestion in the backlog. map-candidates.json drift-how is status RESEARCH_REQUIRED; oppscore EN rank 39.",
+   "duplicate_check": "clear. oppscore drift-how = RESEARCH_REQUIRED (no COVERED/POSSIBLE). grep of episodes for 'drift|handbrake': no Short teaches drifting. Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "Holding the handbrake (X/A) while turning at speed drifts the car",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "publisher": "GTABase",
+     "quote": "Hold X / A while turning at speed to pull a handbrake turn and drift around sharp corners",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Either the brake (L2/LT) or the handbrake (X/A) breaks the rear loose",
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844",
+     "publisher": "XboxPlay.games",
+     "quote": "either press the brake ( L2/LT ) or handbrake ( X/A ) to ‘hop’ your car and dislodge its back",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Brake (L2/LT) while turning, countersteer and press the gas",
+     "url": "https://game8.co/games/GTA-6/archives/638538",
+     "publisher": "Game8",
+     "quote": "To drift in GTA 6, hold L2 on the PS5 or LT on the Xbox while turning, making sure to counter-steer and press the gas as soon as the rear of the car turns",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Countersteer once the rear steps out",
+     "url": "https://game8.co/games/GTA-6/archives/638538",
+     "publisher": "Game8",
+     "quote": "counter-steer and press the gas as soon as the rear of the car turns",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Countersteer once the rear steps out",
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844",
+     "publisher": "XboxPlay.games",
+     "quote": "counter-steer by moving your Left Stick in the reverse direction to which you are turning",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "Strongest demand of the set (16 days, 36 hits, verified) and a clear duplicate check (the only 'drift' in episodes is 'drift far from shore' in beginner-tips). But the input is wrong: every source says HOLD, not tap. GTABase: 'Hold X / A while turning at speed'. Game8: 'hold L2 ... while turning'. XboxPlay: 'press'. Handbrake X/A rests on GTABase + XboxPlay; brake L2/LT rests on Game8 + XboxPlay; Game8 calls X/A a 'sharp turn'. XboxPlay's countersteer example ('rightwards if turning right') contradicts itself, so use Game8's wording. Drift Setup $5,000 and the practice spots are XboxPlay only.",
+   "corrections": "Hook: 'GTA 6 drift: turn in, hold the handbrake (X/A) or brake (L2/LT), steer the other way.' Step 2: 'As you turn in at speed, hold the handbrake (X/A) or the brake (L2/LT) to kick the back out' (default controls). Card: 'HOLD X/A (or L2)', not 'TAP'. Countersteer: Game8 'counter-steer and press the gas as soon as the rear of the car turns' + XboxPlay's 'counter-steer by moving your Left Stick in the reverse direction'; don't use its example. Keep the Drift Setup price and the named practice spots cut."
+  },
+  "auto-drive-how": {
+   "lang": "en",
+   "title": "GTA 6 how to auto drive (Cinematic Mode)",
+   "hook": "GTA 6 can drive itself: set a waypoint, hold D-pad Down, press Options.",
+   "answer": "1) Get in any vehicle and set a waypoint on the map, because auto drive needs a destination. 2) Get onto a public road. 3) Hold D-pad Down and, while holding it, press Options (PS5) or Menu (Xbox) to open Cinematic Mode. 4) Hold the button the bottom-right prompt shows to enable auto drive. 5) Use L2/R2 (LT/RT) to pick speed 1, 2 or 3. It follows traffic laws, so it is not fast travel. 6) Optional: Settings > Gameplay > Auto Drive > Unrestricted lets it work away from paved roads.",
+   "claim_status": "community-found",
+   "visuals": "media/official/site-vice-city-highway-01.jpg (EXPLICIT_ONLY: explicit 'bg' only) for the hook. car-vapid-stanier-01 and vintage-vice-city-pack-vapid-stanier-01 (cars pool). leonida-map-poster.jpg with a waypoint pin card (studio.mappins) for the 'set a destination' step. Button steps drawn as our lettering cards (D-pad Down + Options, hold the prompt, L2/R2 speed 1-3). No trailer clips and no guns.",
+   "risks": "Game8's 'Unrestricted' quote was NOT FOUND by the checker, so the off-road line rests on GTABase alone. Keep it in the description or find a second source. The prompt's button changes with the control scheme, so say 'hold the button the prompt shows'. Don't call it fast travel. Note the Dec 23 TOPIC: gta6-fast-travel-skip covers the paid taxi skip.",
+   "search_evidence": "content/learn/topic-backlog.json: 'auto drive' RECURRING, 10 days (first 2026-11-29, last 2026-12-23), 12 hits, YouTube suggestion 'gta 6 how to auto drive'. Game8, GTABase, GamesRadar, theclick.gg and PowerPyx each have a dedicated guide, which also points to demand. No row in search-terms.json yet.",
+   "duplicate_check": "clear. oppscore.gate({'key':'auto-drive-how'}, en) = RESEARCH_REQUIRED (status none): no COVERED or POSSIBLE. grep of episodes/*.json for 'auto drive|auto-drive|cinematic': no English Short. Not in approved_queue.json items or reserves.json. Not in map-candidates.json. Contrast with gta6-fast-travel-skip: this one is free but slow, a different answer.",
+   "claims": [
+    {
+     "text": "Auto drive needs a destination set on the map",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "auto drive only works if the game’s AI has somewhere to take you",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Auto drive needs a destination set on the map",
+     "url": "https://game8.co/games/GTA-6/archives/638696",
+     "publisher": "Game8",
+     "quote": "To auto-drive, you must first set a destination",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Hold D-pad Down and press Options/Menu to enter Cinematic Mode",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Hold Down on the D-pad and, while holding it, press Options (PS5) or Menu (Xbox Series X|S) to enter Cinematic Mode",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Hold D-pad Down and press Options/Menu to enter Cinematic Mode",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "publisher": "GamesRadar+",
+     "quote": "hold Down on the D-pad to access the camera options, then while still holding it press Options (PS5) or Menu (Xbox) to enter the CINEMATIC menu",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Hold D-pad Down and press Options/Menu to enter Cinematic Mode",
+     "url": "https://game8.co/games/GTA-6/archives/638696",
+     "publisher": "Game8",
+     "quote": "hold the down button on the D-pad and press the Options/Menu button to access Cinematic Mode",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "An 'enable auto drive' prompt appears in the bottom-right corner",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "A button prompt will appear in the bottom-right corner to enable auto drive",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "An 'enable auto drive' prompt appears in the bottom-right corner",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "publisher": "GamesRadar+",
+     "quote": "You'll then see a prompt for ENABLE AUTO DRIVE in the bottom right corner",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Three driving speeds, picked with the triggers",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "There are three speed settings (1, 2 and 3), which you change with L2 and R2 (LT and RT on Xbox)",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Three driving speeds, picked with the triggers",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "publisher": "GamesRadar+",
+     "quote": "The triggers will also let you choose between three driving speeds",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "It obeys traffic rules, so it is slower than driving yourself (not fast travel)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "your character follows traffic laws, so driving manually is much faster",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "It obeys traffic rules, so it is slower than driving yourself (not fast travel)",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "publisher": "GamesRadar+",
+     "quote": "Jason or Lucia will obey all road rules and spend a lot of time sat in traffic",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Settings > Gameplay > Auto Drive: Unrestricted lets it drive off paved roads (one source: description only, or find a second)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "pause the game, go to Settings > Gameplay , and set Auto Drive to Unrestricted",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "Everything except the off-road line holds up, with 3 independent sources read directly and quoted (GTABase, GamesRadar, Game8 638696). The guides disagree on what 'Unrestricted' does. GTABase says it works away from paved roads; Game8's settings page (archives/638129) says 'Unrestricted : Auto-driving activates regardless of the traffic. May lead to road collisions'; theclick says it makes auto drive 'available in more situations'. The research note's 'Game8 quote NOT FOUND' happened because the wording is on 638129, not on the auto-drive page. Duplicate check is clear: oppscore gives (None, None) and no episode mentions auto drive or cinematic. The visuals exist and are allowed. site-vice-city-highway-01 is EXPLICIT_ONLY (needs an explicit bg) with brightness 149, which is fine for the hook.",
+   "corrections": "Step 6 becomes 'Optional: Settings > Gameplay, set Auto Drive to Unrestricted so it switches on in more situations'. Evidence: theclick.gg/gta-6-difficulty-settings 'changing it from Restricted to Unrestricted makes it available in more situations' + game8.co/games/GTA-6/archives/638129 'Unrestricted : Auto-driving activates regardless of the traffic. May lead to road collisions'. Never say 'off-road' or 'anywhere' (GTABase alone, and contradicted). All other lines stay as written."
+  },
+  "flip-car-how": {
+   "lang": "en",
+   "title": "GTA 6 how to flip your car back over",
+   "hook": "Car on its roof in GTA 6? Get out and shove it: hold Square or X.",
+   "answer": "1) You can't right the car from the driver's seat, so get out. 2) Walk into the side of the overturned car until Jason or Lucia braces against it and the shove prompt appears. 3) Hold Square on PS5 or X on Xbox (Default controls; Circle/B on Classic) to push it back onto its wheels. 4) Come at it from the high side: from a low angle it can fall back on you. 5) Shoving uses Stamina, so if nothing happens wait a few seconds and try again.",
+   "claim_status": "community-found",
+   "visuals": "car-vapid-buggy-01..04 (cars pool, off-road buggy, the most natural 'rolled it' look). safehouse-vehicles-02 as a second background. Our lettering cards: 'UPSIDE DOWN? GET OUT' then 'WALK INTO THE SIDE' then 'HOLD □ / X'. No crash or violence footage.",
+   "risks": "Guides disagree on where to stand. Game8 says near the trunk, GTABase says the side, Shacknews says alongside a flat surface. Use 'walk into the car until the shove prompt shows'. The low-angle and Stamina tips rest on one source each, so hedge them. GTABase says some vehicles can't be pushed (MB-210 truck, golf cart); leave that out of a flip Short. Scooter Bros tow help unlocks only in Chapter 2 (Game8), so don't promise it.",
+   "search_evidence": "topic-backlog.json: 'flip car' RECURRING, 12 days (2026-11-29 to 2026-12-23), 14 hits ('gta 6 how to flip car'). 'push car' is RECURRING too, 12 days, 14 hits ('gta 6 how to push car'). Game8 ('How to Flip Your Car and Get Your Car Unstuck'), GTABase, GamesRadar and Shacknews (Dec 11) each have a dedicated guide.",
+   "duplicate_check": "POSSIBLE (word overlap only). oppscore.gate({'key':'flip-car-how'}, en) = POSSIBLE DUPLICATE vs gta6-car-dealership. They only share 'car'; that one asks 'is there a dealership', a different topic, so record distinct_from. grep of episodes for 'flip your car|push a car|flip it': none. Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "You can't drive an upside-down car back upright; you must get out and approach on foot",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "you cannot easily drive a vehicle back to its upright position once it flips over in GTA 6 . Instead, you need to exit your ride and approach it on foot",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "You flip it back by getting out and shoving it by hand",
+     "url": "https://www.shacknews.com/article/151645/flip-car-gta-6",
+     "publisher": "Shacknews",
+     "quote": "you can get it back upright by exiting the vehicle and flipping it over by hand",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Walk into the car until your character braces, then hold the prompt to shove",
+     "url": "https://www.shacknews.com/article/151645/flip-car-gta-6",
+     "publisher": "Shacknews",
+     "quote": "move against it until your character props themself up against the car, and when it prompts you, hold the on-screen button prompt to give the vehicle a big shove",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Approach from the side; hold Square/X (Default) or Circle/B (Classic)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "PS5 players hold Square (Default) or Circle (Classic). Xbox Series X|S players hold X (Default) or B (Classic)",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Approach from the side; hold Square/X (Default) or Circle/B (Classic)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Approach the car from the side while it's flipped over",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Hold Square (PS5) / X (Xbox) to push it back onto its wheels",
+     "url": "https://game8.co/games/GTA-6/archives/637441",
+     "publisher": "Game8",
+     "quote": "hold the Square button (PS5) or X button (Xbox) to push it back onto its wheels",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "From a low angle the car can fall back on you",
+     "url": "https://www.shacknews.com/article/151645/flip-car-gta-6",
+     "publisher": "Shacknews",
+     "quote": "If you come at a vehicle from a low angle, it could bounce back and fall on top of you instead",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (single source: hedge or keep as a tip)"
+    },
+    {
+     "text": "Pushing uses Stamina",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Pushing a car requires Stamina",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (single source: hedge)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "The core is verified. Get out and shove: GTABase + Shacknews. Hold Square/X: GTABase + Game8 637441. Three problems: (1) GTABase's 'Pushing a car requires Stamina' is in its PUSH section, not the flip section, so it doesn't state the flip claim, and it is single-source. (2) The low-angle / fall-back tip is Shacknews only, and hedging doesn't make a single-source claim publishable. (3) GTABase says you 'cannot easily' drive it upright, not 'can't'. The Classic-scheme buttons are GTABase only. safehouse-vehicles-02 is a dirt bike in front of a garage, which doesn't fit 'flip your car'. The POSSIBLE match with gta6-car-dealership is word overlap only.",
+   "corrections": "Cut step 5 (Stamina) and step 4 (low angle / high side). Step 1: 'You can't easily drive it back upright, so get out'. Step 3: 'Hold Square (PS5) or X (Xbox) on default controls, or whatever button the prompt shows'; drop the Classic buttons. Swap safehouse-vehicles-02 for a car, e.g. car-vapid-buggy-04 or car-vapid-stanier-01. Record distinct_from ['gta6-car-dealership'] on the candidate."
+  },
+  "fix-railing": {
+   "lang": "en",
+   "title": "GTA 6 how to fix the railing at Jason's house",
+   "hook": "Can't find the railing in GTA 6? It's the gap by the weights.",
+   "answer": "1) Open the map: the repair jobs at Jason's house in Key Lento show up there. 2) There are 4 repairs: front steps, leaky roof (ladder), bedroom wall plus paint, and the railing. 3) The railing gap is out back, right next to the weights (the squat rack). Interact at the gap. 4) Nail the new planks in by pressing the button the game prompts (R2/RT). 5) Do it early: the repairs stop being available once Lucia comes home, and each one raises your relationship.",
+   "claim_status": "community-found",
+   "visuals": "leonida-keys-01 (hook pool, bright) and leonida-keys-04 (water pool) for the Keys. A 'Key Lento' pin on leonida-map-poster.jpg via studio.mappins, only if the label is printed on the official map (check pin labels first). A '4 REPAIRS' checklist card. No character close-ups (jason-duval-* are not in SAFE).",
+   "risks": "Sources differ on the exact spot: PC Gamer says the lower back deck between the ladder and the weights; GTABase says the top of the second staircase next to the squat rack. Say only 'next to the weights/squat rack'. 'Lucia returns from prison' is an early Chapter 1 story beat (shown in official trailers), so keep it out of the title and thumbnail and say 'before Lucia moves in'. The relationship effect is GTABase-only (both pages share one origin), so hedge it or pair it with PC Gamer's 'positive welcome' line. The topic is time-limited: new players.",
+   "search_evidence": "topic-backlog.json, all RECURRING YouTube suggestions: 'fix railing' 8 days (2026-12-12 to 2026-12-23), 20 hits ('gta 6 how do you fix the railing', 'gta 6 how to fix railing'). 'railing' 8 days, 10 hits ('gta 6 where is railing'). 'fix house' 8 days, 10 hits. Game8 lists 'How to Repair House and Fix Railing'. Christmas starters are now reaching this early, missable task.",
+   "duplicate_check": "clear. oppscore.gate({'key':'fix-railing'}, en) = RESEARCH_REQUIRED (status none). The key 'house-repairs-railing' gives POSSIBLE vs gta6-2021-house, but that is an easter-egg house, a different topic. grep of episodes for 'railing|house repair|roof': none. The ES gta6-relacion-jason-lucia-es only touches repairs as a relationship tip. Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "The railing gap is next to the weights / squat rack",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+     "publisher": "PC Gamer",
+     "quote": "You'll spot the paintbrush interact icon on the gap in the railings just between where the ladder and weights are",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "The railing gap is next to the weights / squat rack",
+     "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Fix Railing : at the top of the second staircase, next to the squat rack",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Four repairs: roof, bedroom panels + paint, front stairs, railing",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+     "publisher": "PC Gamer",
+     "quote": "You have to fix the rooftiles, put up the panels in Jason's bedroom and paint them, repair the stairs up to the decking at the front, and finally, fix the railing",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Four repairs: roof, bedroom panels + paint, front stairs, railing",
+     "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "There are four repairs to complete around the property",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Do the repairs before Lucia comes home: they are missable",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+     "publisher": "PC Gamer",
+     "quote": "Complete Jason's house repairs before Lucia arrives",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Do the repairs before Lucia comes home: they are missable",
+     "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Once Lucia returns from prison, the activity is no longer available",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Each repair improves Jason and Lucia's relationship",
+     "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Each repair you complete also improves Jason and Lucia's relationship",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Each repair improves Jason and Lucia's relationship",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase (same origin as above, not independent)",
+     "quote": "repairing Jason's house early in the story (a missable activity)",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "The task isn't announced: find it on the map; the nail gun is R2/RT (GTABase only, so hedge or show as 'press the prompt')",
+     "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "secure the planks with the nail gun: press R2 ( RT on Xbox) as many times as required",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "Location and the 4 repairs are verified (PC Gamer + GTABase). I found extra independent sources the ledger was missing. Shacknews article 151406 (safehouse-repairs-gta6): 'You can find the back deck repairs near the workout equipment' and 'make sure the home is properly taken care of before she arrives'. Game8 637163's relationship table lists Fix Railing/Wall/Paint/Roof as +4 hearts. That gives the relationship effect a second source independent of GTABase (the two GTABase pages share one origin). 'No longer available once Lucia returns' is stated only on GTABase; PC Gamer and Shacknews only say to do it before she arrives. 'Open the map to find it' and 'R2/RT nail gun' are GTABase only. Jason's house in Key Lento is already verified in the gyms and fishing ledgers. Key Lento is a printed map label. Duplicate check is clear.",
+   "corrections": "Step 5: 'Do them before Lucia arrives' (PC Gamer + Shacknews + GTABase); don't say they disappear. Relationship line: use Game8 637163 + GTABase, not the second GTABase page. Step 1: 'Head to Jason's house in Key Lento' instead of 'open the map'. Step 4: 'tap the button the prompt shows'. Add the Shacknews location quote. Never use Game8's mission names. Keep Lucia's prison return out of the title and thumbnail."
+  },
+  "relationship-how": {
+   "lang": "en",
+   "title": "GTA 6 how to increase Jason and Lucia's relationship",
+   "hook": "Want 4 hearts in GTA 6? Start by answering the phone.",
+   "answer": "1) Check the level by holding D-pad Right (HUD) or in the Jason & Lucia menu. There are 4 levels. 2) Small things count: greet each other, hold hands, buy or hand over a snack or drink, and answer calls and texts. 3) Spend time together: gym, shopping, sports and activities as a couple. 4) Early on, finish the house repairs (missable). 5) What lowers it: ignoring calls and messages, long stretches apart, leaving your partner behind. 6) Play both characters: both need to show affection to stay at the top level.",
+   "claim_status": "community-found",
+   "visuals": "Places only: ambrosia-01, vice-city-22, leonida-keys-01 (SAFE pool). The jason-and-lucia-* and character close-up shots are NOT in SAFE (cardphotos video=True), so don't use them. Draw a 4-heart meter card and a 'DO / DON'T' list card. Nothing romantic or sexual on screen.",
+   "risks": "The sources cover romance and intimate scenes; keep it wholesome (no 'Head Home' or intimate-scene talk, no 'thick' or sexualized angles). Guides name level 2 differently (GTABase 'Not So Hot', PC Gamer 'Partners in Crime'), so don't name the levels. Skip the 'Quick Buck loop' exploit. Hedge the D-pad Right / HUD path (one origin). Story choices that affect it are spoiler-adjacent: leave them out.",
+   "search_evidence": "topic-backlog.json: 'increase relationship' RECURRING 11 days (2026-12-01 to 2026-12-23), 13 hits; 'improve relationship' 7 days, 9 hits; 'max relationship' 7 days, 7 hits; 'increase love' 6 days, 8 hits (all EN YouTube suggestions). The Spanish twin (gta6-relacion-jason-lucia-es) is a registered ES reserve, proof the angle was judged worth producing.",
+   "duplicate_check": "clear for EN. oppscore.gate({'key':'relationship-how'}, en) = RESEARCH_REQUIRED (no dup). The key 'relationship-jason-lucia' gives POSSIBLE vs gta6-jason-quiet (Steve McQueen inspiration, a different topic). The only relationship episode is Spanish (gta6-relacion-jason-lucia-es, reserve), and the rule is per language. Its claims ledger can be reused via studio.sources lookup, but its VGC quotes can't be re-read (bot-protected), so use the GTABase, Game8 and PC Gamer quotes below. No EN booking or reserve.",
+   "claims": [
+    {
+     "text": "The relationship has 4 levels",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase",
+     "quote": "it can rise or fall across four relationship levels",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "The relationship has 4 levels",
+     "url": "https://game8.co/games/GTA-6/archives/637163",
+     "publisher": "Game8",
+     "quote": "There are 4 relationship levels between Jason and Lucia",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "The relationship has 4 levels",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "publisher": "PC Gamer",
+     "quote": "one being the lowest and four being the highest",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Small gestures raise it: greet, buy a drink, hold hands, answer calls and messages",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase",
+     "quote": "Greet your partner when you meet up. Buy them a drink. Hold hands while you walk together. Answer their calls and messages when you're apart",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Small gestures raise it: greet, buy a drink, hold hands, answer calls and messages",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "publisher": "PC Gamer",
+     "quote": "Greeting your partner when you get together",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Small gestures raise it: greet, buy a drink, hold hands, answer calls and messages",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "publisher": "PC Gamer",
+     "quote": "Buying and handing food or drinks to your partner",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Small gestures raise it: greet, buy a drink, hold hands, answer calls and messages",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "publisher": "PC Gamer",
+     "quote": "Holding hands",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "It drops when you ignore calls or messages, spend long apart or leave your partner behind",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase",
+     "quote": "Ignoring calls and messages, spending lots of time apart, and abandoning your partner while traveling together",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "It drops when you ignore calls or messages, spend long apart or leave your partner behind",
+     "url": "https://game8.co/games/GTA-6/archives/637163",
+     "publisher": "Game8",
+     "quote": "ignoring calls and messages , avoiding your partner, and leaving them behind",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "It drops when you ignore calls or messages, spend long apart or leave your partner behind",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+     "publisher": "PC Gamer",
+     "quote": "Ignoring your partner for a while",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Check it in the Jason & Lucia menu or by holding Right on the D-pad (GTABase only: hedge)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase",
+     "quote": "In the Jason & Lucia menu, or by holding RIGHT to see it on the HUD",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Both characters need to show affection to stay at the top level (GTABase only: hedge)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "publisher": "GTABase",
+     "quote": "both Jason and Lucia need to show affection for the relationship to stay at Hot Together",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "Verified: 4 levels (GTABase + Game8 + PC Gamer), the small gestures (GTABase + PC Gamer) and what lowers it (3 sources). Checking the level is NOT GTABase-only: Game8 637163 says 'open the Jason and Lucia menu via pressing the Touchpad or holding right on D-pad', so no hedge is needed there. 'Answer calls and messages' gets a second source from PC Gamer's 'Responding to texts'. Step 6 ('both need to show affection to stay at the top level') is GTABase only. GTABase also says the top level decides the best ending, which is a spoiler. ambrosia-01 shows a biker gang on motorcycles, which doesn't fit a couples how-to. The ES twin doesn't block EN (duplicates are per language).",
+   "corrections": "Cut step 6. Add the Game8 menu quote and PC Gamer's 'Responding to texts' to the ledger. Never mention endings, mission names, robberies together, 'Head Home' or intimate scenes, or level names. Swap ambrosia-01 for vice-city-22 or leonida-keys-01."
+  },
+  "leave-engine-running": {
+   "lang": "en",
+   "title": "GTA 6 how to leave your car running",
+   "hook": "Double-tap to get out in GTA 6 and your engine keeps running.",
+   "answer": "1) Come to a full stop. 2) Double-tap Triangle (PS5) or Y (Xbox) instead of a single press: you step out and the engine keeps running, ready for a quick getaway. 3) Don't do it at speed: double-tapping while moving makes you bail out and the car keeps going. 4) Bonus: on a boat the same double-tap keeps it on course while you walk around the deck. 5) Bonus 2: in a car, hold Circle/B to duck out of the cops' sight.",
+   "claim_status": "community-found",
+   "visuals": "car-grotti-cheetah-02 and vice-city-10 (cars/city pools). car-squalo-01 for the boat bonus (NOT car-squalo-03, which is NOT_IN_VIDEO). Card: 'STOP → △△ / YY = ENGINE ON'. No getaway or robbery imagery in the first 7 s.",
+   "risks": "theclick says the radio stays on too: the words are fine, but never put radio audio in the Short (no official music). Buttons can differ by control scheme (theclick: check Exit Vehicle in Land / Water Vehicles). GamesRadar frames it as being 'for a faster getaway after your next robbery': don't use that framing in the hook. The Circle/B button for ducking has one source.",
+   "search_evidence": "topic-backlog.json: 'leave car running' RECURRING 8 days (2026-12-12 to 2026-12-23), 10 hits ('gta 6 how to leave car running'). theclick.gg has a dedicated guide ('How to Keep Car Engine Running When You Get Out'); GTABase and GamesRadar list it among hidden car tricks.",
+   "duplicate_check": "clear. oppscore.gate({'key':'leave-engine-running'}, en) = RESEARCH_REQUIRED (no dup). grep of episodes for 'engine running|leave.*running|double tap': none. Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "Double-tap Triangle/Y to get out with the engine left running",
+     "url": "https://www.theclick.gg/gta-6-how-to-keep-car-engine-running/",
+     "publisher": "theclick.gg",
+     "quote": "double-tap Triangle on PS5 or Y on Xbox Series X|S as you get out",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Double-tap Triangle/Y to get out with the engine left running",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "publisher": "GTABase",
+     "quote": "Double tap TRIANGLE / Y You leave the engine running",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Double-tap Triangle/Y to get out with the engine left running",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+     "publisher": "GamesRadar+",
+     "quote": "Double-tap Triangle/Y to exit a vehicle while leaving the engine running",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "At speed the double-tap is a bail-out: the car keeps going",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "publisher": "GTABase",
+     "quote": "At speed, the accelerator jams and the vehicle keeps speeding forward",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "At speed the double-tap is a bail-out: the car keeps going",
+     "url": "https://www.theclick.gg/gta-6-how-to-keep-car-engine-running/",
+     "publisher": "theclick.gg",
+     "quote": "the same double-tap while moving can launch you out of the vehicle",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "On a boat it keeps course and speed while you walk the deck",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+     "publisher": "GamesRadar+",
+     "quote": "double-tap Triangle/Y while sailing a boat to step away from the controls while still maintaining current course and speed",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (GTABase's table also has 'Leave a boat on course' = a second source to quote-check if used)"
+    },
+    {
+     "text": "Hold Circle/B in a car to duck and hide from the cops",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "publisher": "GTABase",
+     "quote": "hold CIRCLE / B to duck down and hide from the cops",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Hold Circle/B in a car to duck and hide from the cops",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+     "publisher": "GamesRadar+",
+     "quote": "ducking down in your seat so the cops can't see you",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (does not name the button: Circle/B rests on GTABase)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "Double-tap Triangle/Y and the at-speed bail-out are verified with 3 sources each (theclick, GTABase, GamesRadar). The boat line is also confirmed by GTABase's table: 'Leave a boat on course ... The boat keeps going on its course while you move around the vessel freely'. The note 'GamesRadar does not name the duck button' is wrong. GamesRadar says 'Hold Circle/B (Square/X for Classic controls) in a stationary vehicle to duck behind the wheel / dashboard and hide from passing cops', and adds that cops still spot you if your car has Heat. So the bonus line needs the 'stationary' qualifier. Duplicate check is clear. car-squalo-01 is fine; car-squalo-03 is correctly avoided.",
+   "corrections": "Replace the GamesRadar duck quote with the 'Hold Circle/B ... in a stationary vehicle to duck behind the wheel / dashboard and hide from passing cops' quote. Bonus 2 becomes 'Stopped in a car? Hold Circle/B to duck out of passing cops' sight' (not while driving, and no promise it works once they're on to the car). Add GTABase's boat-row quote as a third source. Keep the getaway/robbery framing and radio audio out."
+  },
+  "heal-how": {
+   "lang": "en",
+   "title": "GTA 6 how to heal and refill your health",
+   "hook": "Health stuck at the white line in GTA 6? That's as far as it regenerates.",
+   "answer": "1) Health only partly comes back by itself: natural regeneration stops at the white line on the bar. 2) Zombix is the quick heal: buy it at grocery and convenience stores and use it from the loadout (hold L1 + Square on PS5, LB + X on Xbox). 3) Food or drinks with the heart icon restore health and can temporarily extend the bar. 4) Sleeping in your safehouse bed refills it completely. 5) For a permanently bigger bar, do strength workouts at a gym.",
+   "claim_status": "community-found",
+   "visuals": "vice-city-08 and vice-city-11 (city pool: street and store fronts for 'grocery store'). Health-bar card we draw ('WHITE LINE = natural cap'). A 'ZOMBIX: L1 + □ / LB + X' card. No combat, guns or blood. Open calm (first 7 s ad rule).",
+   "risks": "Guides disagree on how much Zombix restores (GTABase: fully; a search-summary guide: half), so say 'the fastest heal', not 'full'. Adrenaline and body armor are combat items: leave them out. The 'white line' detail has one readable source: hedge it. Don't name the Chapter 1 mission where the first Zombix is found.",
+   "search_evidence": "topic-backlog.json: 'heal' RECURRING 8 days (2026-12-12 to 2026-12-23), 10 hits ('gta 6 how to heal'); 'increase health' 8 days, 10 hits. Game8 ('How to Increase Health'), GTABase ('How to Heal in GTA 6'), theclick.gg and XboxPlay each have a dedicated guide.",
+   "duplicate_check": "clear, with a partial-overlap note. oppscore.gate({'key':'heal-how'}, en) = RESEARCH_REQUIRED (no dup). grep of episodes for 'zombix|heal': only incidental lines in gta6-gyms-free-cheapest / gta6-focus-how-to-raise (permanent stats from workouts), so the 'increase health permanently' part is POSSIBLE overlap: keep that to one line. Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "Health only partly regenerates; full refill needs Zombix, food/drink or sleep",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Your health bar only partially recovers on its own: to refill it you'll need Zombix , food and drink, or a good night's sleep",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Health only partly regenerates; full refill needs Zombix, food/drink or sleep",
+     "url": "https://www.theclick.gg/gta-6-how-to-heal/",
+     "publisher": "theclick.gg",
+     "quote": "To get back to full health, use Zombix, suitable food or drink, or sleep in a safehouse bed",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Natural regeneration stops at the white line (theclick only: hedge, or show as 'only part of the bar')",
+     "url": "https://www.theclick.gg/gta-6-how-to-heal/",
+     "publisher": "theclick.gg",
+     "quote": "ordinary regeneration stops at the white dividing line on the health bar",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Zombix is sold at grocery/convenience stores",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Buy it at local grocery stores",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Zombix is sold at grocery/convenience stores",
+     "url": "https://www.theclick.gg/gta-6-how-to-heal/",
+     "publisher": "theclick.gg",
+     "quote": "You can buy more from grocery and convenience stores around Leonida",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Use Zombix from the loadout: hold L1 + Square / LB + X",
+     "url": "https://www.theclick.gg/gta-6-how-to-heal/",
+     "publisher": "theclick.gg",
+     "quote": "hold L1 and press Square on PS5, or LB and X on Xbox, to use Zombix from your loadout",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (GTABase says 'Keep some extra Zombix in your loadout ( L1 / LB )': quote-check it as the second source for the L1/LB part)"
+    },
+    {
+     "text": "Food/drinks with the heart icon restore and can temporarily extend health",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Certain food and drinks restore health, and some also temporarily extend your health bar",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Food/drinks with the heart icon restore and can temporarily extend health",
+     "url": "https://www.theclick.gg/gta-6-how-to-heal/",
+     "publisher": "theclick.gg",
+     "quote": "Look for the health-buff heart symbol when choosing food or drink",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Sleeping at your safehouse fully restores health",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Sleeping at your safehouse fully restores your health",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Strength workouts permanently extend the health bar",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "Strength workouts permanently extend your health bar",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (reuse the gym claims in gta6-gyms-free-cheapest via studio.sources lookup for a second source)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "The hook rests on the 'white line', which only theclick states; GTABase only says 'partially'. For the Zombix input, only 'loadout on L1/LB' has 2 sources (GTABase '( L1 / LB )' + theclick 'Open the loadout wheel with L1/LB'); '+ Square/X' is theclick only. The heart-icon detail is theclick only. Strength workouts extending the bar now has a second source: theclick 'Weight training increases Strength and permanently extends the health bar'. Grocery stores, sleep and food are 2-source. vice-city-08 and vice-city-11 are night/dusk skylines, not store fronts. vice-city-08's brightness is 63, below HOOK_MIN 85. Duplicate check: the only overlap is the max-health line in the gyms Shorts.",
+   "corrections": "New hook: 'Health won't fully refill in GTA 6? It only comes back part way.' (GTABase + theclick). Step 1: 'only part of the bar comes back by itself' (no white line). Step 2: 'buy Zombix at grocery or convenience stores and use it from your loadout (hold L1/LB)'; drop Square/X. Step 3: 'certain food and drinks restore health and can temporarily extend the bar'; drop the heart icon. Add theclick's weight-training quote. Don't caption vice-city-08 or vice-city-11 as a store, and don't open with vice-city-08. No mission names (theclick names the mission where you get the first Zombix)."
+  },
+  "trunk-outfits": {
+   "lang": "en",
+   "title": "GTA 6 how to store outfits in your car trunk",
+   "hook": "Your GTA 6 car can carry 5 outfits. Here's how to load them.",
+   "answer": "1) At your safehouse wardrobe (or a changing room), save the look under Saved Outfits. 2) Highlight the saved outfit and press Square (PS5) or X (Xbox) to add it to the trunk; a small car icon marks it. 3) Each character can keep up to 5 outfits in their personal vehicle. 4) At the car, open the storage (Triangle/Y), hold L1/LB for Loadout, go to Items (coat hanger), cycle with L2/R2 and put one on. 5) Why: a quick outfit swap on the road helps once cops recognise what you're wearing.",
+   "claim_status": "community-found",
+   "visuals": "safehouse-vehicles-01 and safehouse-vehicles-02 (personal vehicles, cars pool; safehouse-vehicles-01 kept after the Dec 21 check). stock-305-03 (city pool) for the clothing-store step. Card: 'WARDROBE → □/X → TRUNK (max 5)'. No lucia-*/jason-* close-ups, no swimwear.",
+   "risks": "Players reported a bug after the Nov 30 update with trunk slots showing as taken (search summary of theclick's missing-wardrobe page): re-check before the slot. Guides disagree on the wardrobe limit (10 vs 15), so don't state it. Rear-engined cars keep storage at the front (theclick): say 'your car's storage'. Overlaps the cops-remember theme: give it the 'carry outfits' angle and point to that Short only as a related link.",
+   "search_evidence": "Our own oppscore run on Dec 23 (written to scratch) puts trunk-outfits at the top of the EN rows: rank 48, score 74, search factor 0.8 (map-candidates search phrases 'gta 6 how to change outfit in car', 'gta 6 store clothes in car', 'gta 6 save outfits'). topic-backlog.json: 'change outfits' RECURRING 7 days (2026-12-12 to 2026-12-22), 7 hits. Game8 has a dedicated guide ('How to Store Clothes in Trunk'). proposals.json already holds the unproduced candidate gta6-store-outfits-car ('GTA 6 how to store outfits in your car').",
+   "duplicate_check": "POSSIBLE (oppscore), judged distinct. oppscore = POSSIBLE DUPLICATE vs gta6-lucia-outfits (paused; about Lucia's 8 outfits, not storage), so record distinct_from. gta6-cops-remember covers losing cops by changing clothes but never mentions the trunk (grep 'trunk' only hits gta6-atm-robbery-guide and gta6-busted-what-you-lose, both about guns/stash). This is NOT a new idea: it is the existing proposal gta6-store-outfits-car, never produced, booked or reserved. map-candidates trunk-outfits is status 'researching' with gamerant and kotaku sources; the readable sources below replace those.",
+   "claims": [
+    {
+     "text": "Press Square/X on a saved outfit to add it to the trunk",
+     "url": "https://game8.co/games/GTA-6/archives/638732",
+     "publisher": "Game8",
+     "quote": "you can press square (PS5) or the X (Xbox) button to store the outfit to your vehicle's trunk",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Press Square/X on a saved outfit to add it to the trunk",
+     "url": "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+     "publisher": "theclick.gg",
+     "quote": "Highlight a saved outfit and press Square on PS5 or X on Xbox to add it to the trunk",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "A car icon marks stored outfits (theclick only: hedge or show without claim)",
+     "url": "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+     "publisher": "theclick.gg",
+     "quote": "A small car symbol appears beside outfits you’ve stored",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Up to 5 outfits per character in the personal vehicle",
+     "url": "https://game8.co/games/GTA-6/archives/638732",
+     "publisher": "Game8",
+     "quote": "You can store up to 5 outfits on your personal vehicle",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Up to 5 outfits per character in the personal vehicle",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-change-clothes-and-outfits-in-gta-6",
+     "publisher": "GTABase",
+     "quote": "The game allows each character to store up to 5 outfits in the car",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Up to 5 outfits per character in the personal vehicle",
+     "url": "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+     "publisher": "theclick.gg",
+     "quote": "Each protagonist can keep five outfits and up to three of each accessory type in their personal vehicle inventory",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Up to 5 outfits per character in the personal vehicle",
+     "url": "https://egamers.io/gta-6-clothing-stores-how-to-change-outfits/",
+     "publisher": "eGamers.io",
+     "quote": "Five outfits fit a personal vehicle trunk",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "At the car: hold L1/LB for Loadout, Items, coat hanger, cycle with L2/R2",
+     "url": "https://game8.co/games/GTA-6/archives/638732",
+     "publisher": "Game8",
+     "quote": "By holding your left bumper (L1/LB) in the trunk, you will access the Loadout menu",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "At the car: hold L1/LB for Loadout, Items, coat hanger, cycle with L2/R2",
+     "url": "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+     "publisher": "theclick.gg",
+     "quote": "Hold L1/LB for Loadout, press R1/RB for Items, highlight the hanger and cycle outfits with L2/R2 (LT/RT)",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Open the vehicle's storage with Triangle/Y (theclick only: hedge)",
+     "url": "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+     "publisher": "theclick.gg",
+     "quote": "At your personal vehicle, stand beside the storage compartment and press Triangle/Y at Open",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "5 outfits per character is verified against 3 readable pages (Game8, GTABase, eGamers). Storing from a wardrobe or changing room is backed by GTABase ('This can be done via a wardrobe or changing room') plus Game8. The Square/X and L1/LB-loadout-hanger steps rest on Game8 + theclick. theclick.gg/gta-6-how-to-change-clothes returned a bot challenge ('One moment, please...', 73 chars) on 3 of my 4 reads Dec 23. All 5 quotes match the research run's cached copy (22:01Z), but under lesson L-reserve-unreadable-quote-dec22 the live re-read at placement can fail, which would leave those steps on Game8 alone. The car icon and 'Triangle/Y at Open' are theclick only. safehouse-vehicles-02 is a dirt bike, and motorbikes have no trunk. The gta6-lucia-outfits match is word overlap only. The demand numbers check out.",
+   "corrections": "Cut the car-icon line and the 'Triangle/Y at Open' line. Narrate: up to 5 outfits per character in your personal vehicle; save them at a wardrobe or changing room; swap them from the car's storage via the loadout (hold L1/LB). Re-read theclick at booking; if it's still challenged, show the button steps as 'press the prompt' or hold the Short. Swap safehouse-vehicles-02 for safehouse-vehicles-01 or car-vapid-stanier-01. Record distinct_from ['gta6-lucia-outfits'] on map-candidates trunk-outfits. Re-check the reported trunk-slot bug before the slot."
+  },
+  "easier-driving-settings": {
+   "lang": "en",
+   "title": "GTA 6 how to make driving easier (2 settings)",
+   "hook": "Crashing every chase in GTA 6? Flip this one setting on.",
+   "answer": "1) Pause > Settings > Gameplay and scroll to the bottom (the Accessibility options). 2) Turn on Reduced Vehicle Damage: your car survives crashes and long chases much longer. 3) Turn on Simplified Mini Games: hotwiring (and workouts) need simpler inputs. 4) Both are off by default, and you can switch them back any time in the same save. 5) Guides report trophies and achievements still unlock with them on.",
+   "claim_status": "community-found",
+   "visuals": "car-grotti-cheetah-03, car-canis-one-eyed-willie-01, rideout-customs-01 (cars pool). The settings path drawn as our own menu card (Settings > Gameplay > bottom: two toggles OFF to ON). Don't show a game-UI screenshot unless it is from the owner's own gameplay. No gun imagery: don't mention Accessible Combat on screen beyond one line.",
+   "risks": "Leave out deadzone and camera numbers: guides contradict each other (raise to 7 vs lower to 2). The trophy claim may trace back to Push Square for both theclick and eGamers (same_reporting), so hedge it as 'guides report' or cut it. Keep Auto Drive out to avoid overlapping the auto-drive Short. dec6-en-4 notes the owner wants official or owner-gameplay confirmation of the menu for accessibility tutorials; nothing official is readable (support.rockstargames.com = error-92).",
+   "search_evidence": "content/learn/search-demand-2026-12-20.md row 56: 'gta 6 how to make driving easier', score 14, **GAP** (Google + Bing autocomplete). topic-backlog.json: 'drive better' RECURRING 12 days (2026-11-29 to 2026-12-23), 14 hits; 'fix driving' 10 days, 12 hits; 'workout' 10 days; 'hotwire' 8 days, 10 hits. map-candidates.json dec6-en-4 ('GTA 6 accessibility settings', owner Dec 6 priority) is still RESEARCH_REQUIRED.",
+   "duplicate_check": "POSSIBLE (partial). oppscore.gate({'key':'easier-driving-settings'}, en) = RESEARCH_REQUIRED (no dup). However, gta6-how-long-to-beat names Accessible Combat + Reduced Vehicle Damage in its DESCRIPTION (not in its narration), and site/live.json has an 'easy mode' line. No Short is about these settings. The Simplified Mini Games angle is new. Related open candidate: dec6-en-4 (could record this as covering part of it). Not booked and not reserved.",
+   "claims": [
+    {
+     "text": "Accessible Combat and Reduced Vehicle Damage are in Settings > Gameplay and are off by default",
+     "url": "https://www.theclick.gg/gta-6-difficulty-settings/",
+     "publisher": "theclick.gg",
+     "quote": "individual assistance options under Settings > Gameplay, including Accessible Combat and Reduced Vehicle Damage. Both switches are off by default",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "They sit at the bottom of Settings > Gameplay",
+     "url": "https://egamers.io/gta-6-difficulty-options-assists-no-easy-mode/",
+     "publisher": "eGamers.io",
+     "quote": "Pause, Settings, Gameplay, then scroll to the very bottom. Two options wait there: Accessible Combat and Reduced Vehicle Damage",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Reduced Vehicle Damage makes cars tougher, which helps with crashes and chases",
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "publisher": "Game8",
+     "quote": "make fights and car chase sections easier",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Reduced Vehicle Damage makes cars tougher, which helps with crashes and chases",
+     "url": "https://www.theclick.gg/gta-6-difficulty-settings/",
+     "publisher": "theclick.gg",
+     "quote": "It increases vehicle durability, which is useful during longer chases or difficult driving missions",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Reduced Vehicle Damage makes cars tougher, which helps with crashes and chases",
+     "url": "https://egamers.io/gta-6-difficulty-options-assists-no-easy-mode/",
+     "publisher": "eGamers.io",
+     "quote": "Reduced Vehicle Damage cuts what your ride suffers",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Reduced Vehicle Damage is recommended ON for driving",
+     "url": "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-amp-camera-77763",
+     "publisher": "XboxPlay.games",
+     "quote": "Reduced Vehicle Damage On Gameplay - Accessibility",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Simplified Mini Games makes hotwiring, exercising and basketball simpler",
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "publisher": "Game8",
+     "quote": "Simplifies the interactions for mini games such as exercising, hotwiring, and basketball",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Simplified Mini Games makes hotwiring, exercising and basketball simpler",
+     "url": "https://www.theclick.gg/gta-6-difficulty-settings/",
+     "publisher": "theclick.gg",
+     "quote": "Struggling with fiddly prompts: enable Simplified Mini Games",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Simplified Mini Games is off by default",
+     "url": "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+     "publisher": "Dexerto",
+     "quote": "Simplified Mini Games Off",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "You can change them during an existing game",
+     "url": "https://www.theclick.gg/gta-6-difficulty-settings/",
+     "publisher": "theclick.gg",
+     "quote": "You can change the settings during an existing game",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND (single source: hedge)"
+    },
+    {
+     "text": "Trophies/achievements are not affected",
+     "url": "https://egamers.io/gta-6-difficulty-options-assists-no-easy-mode/",
+     "publisher": "eGamers.io",
+     "quote": "Neither affects PlayStation trophies or Xbox achievements",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    },
+    {
+     "text": "Trophies/achievements are not affected",
+     "url": "https://www.theclick.gg/gta-6-difficulty-settings/",
+     "publisher": "theclick.gg (cites Push Square)",
+     "quote": "Both settings preserve trophy eligibility",
+     "read": "direct fetch 2026-12-23 + studio.sourcecheck quote FOUND"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "The duplicate note is wrong. In episodes/gta6-how-long-to-beat.json, shorts[0] NARRATES the same thing (segments 1-2): 'Go to Settings, Gameplay, and scroll all the way down... turn on Reduced Vehicle Damage, so your car survives the chase... reports say trophies still unlock'. It was uploaded as M7oKevOPY08 'GTA 6 has a hidden EASY MODE (2 switches)', retired, and has been private since Nov 23. gta6-this-week-launch segment 6 also mentions it. So it's not a public duplicate, but the Reduced Vehicle Damage hook repeats that Short. Facts: Dexerto's 'Simplified Mini Games Off' is from its 'BEST SETTING FOR PS5 & XBOX' table, a recommendation not the default; the same table recommends Reduced Vehicle Damage Off, which contradicts XboxPlay. 'Off by default' for Reduced Vehicle Damage and 'change it mid-save' are theclick only. On trophies, theclick cites 'Push Square's trophy guide' (copied, so a lead only) and eGamers gives no provenance, so at most one counts. Neither covers Simplified Mini Games.",
+   "corrections": "Lead with Simplified Mini Games (hotwiring and workouts). Evidence: Game8 638129 + theclick 'Rockstar’s accessibility documentation confirms simplified simultaneous inputs for tasks such as workouts and hotwiring'; this replaces the 'fiddly prompts' quote, which doesn't state hotwiring. Keep Reduced Vehicle Damage as the second toggle (Settings > Gameplay, bottom: theclick + eGamers; tougher in chases: Game8 + theclick + eGamers). Cut every 'off by default' line, the 'switch back any time' line and the trophy line. Fix the duplicate note and record the relation to gta6-how-long-to-beat (private M7oKevOPY08)."
+  },
+  "es-classic-controls-sprint": {
+   "lang": "es",
+   "title": "Cómo correr en GTA 6 y poner los controles clásicos",
+   "hook": "En GTA seis se corre con L3, no con X. ¿Lo quieres como en GTA cinco? Cambia a controles clásicos.",
+   "answer": "1) En GTA 6 se corre con L3 (clic al stick izquierdo; LS en Xbox), no tocando X/A: X/A ahora es saltar. 2) Para volver a lo de GTA 5: pausa > Configuración > primera pestaña 'Control Scheme' (esquema de control). 3) Cambia 'Default' por 'Classic'. 4) Con Clásico: correr = X/A, saltar = Cuadrado/X, golpe = Círculo/B, agacharse = L3. 5) Hay 3 esquemas: Default, Classic y zurdo (Left-Handed).",
+   "claim_status": "community-found",
+   "visuals": "Our own lettering and diagram cards of the button names (PS5: L3, Cruz/X, Cuadrado, Círculo; Xbox: LS, A, X, B), a before/after card 'Default vs Clásico', and an immediate-answer first card 'CORRER = L3'. Backgrounds: place shots only, e.g. vice-city-08, vice-city-12, leonida-keys-02 (no character close-ups; never vice-city-03 or vice-city-17, which are NOT_IN_VIDEO). There is no official settings-menu image; the owner's capture (shot list #17-21) would upgrade it later.",
+   "risks": "The in-game Spanish labels (what the Spanish text build calls 'Control Scheme' and 'Classic') are not verified. Show the English label with a Spanish gloss until a Spanish-UI source or an owner capture confirms it. 'Run' vs 'sprint' (some guides say a second click sprints) is not in these sources, so leave it out. 'Cómo se juega' is a broad query; controls-first is the answer the ES backlog chose on Dec 7. The three sources were last updated Nov 19, Nov 27 and Dec 10; the gate's 2-day fact recheck applies as usual.",
+   "search_evidence": "topic-backlog.json 'juega': 'gta 6 como se juega', RECURRING on 16 days, 28 hits (the highest Spanish recurring question). map-candidates.json es_backlog (Nov 29) item 'Cómo correr en GTA 6 (y poner los controles clásicos)': Spanish autocomplete 'gta 6 controles' and 'controles gta 6 ps5'. Spanish competitor outliers: Érika García 'Los 5 controles secretos de GTA VI', 26.7K views in 29 h (3.4x her average); gamer_secreto16 '5 trucos...', 28.8K (2.6x). Dec 7 note: produce it as the 'cómo se juega' answer. Until now that item rested on search summaries only; it now has direct reads.",
+   "duplicate_check": "clear. In-memory studio.oppscore gate (key classic-controls-sprint, es) = RESEARCH_REQUIRED (no candidate entry), with no COVERED or POSSIBLE match in either language. No episode mentions L3 sprint or the Classic scheme (grep of episodes/*.json). Not booked in approved_queue.json ES slots, not in reserves.json.",
+   "claims": [
+    {
+     "text": "By default you run by clicking L3 (left stick), not by tapping X/A",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "publisher": "GamesRadar+",
+     "quote": "the GTA 6 default control scheme has running set to L3/LS (rather than tapping X/A, which is now assigned to jumping)",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (sourcecheck functions, read-only wrapper)"
+    },
+    {
+     "text": "By default you run by clicking L3 (left stick), not by tapping X/A",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "publisher": "GTA Base",
+     "quote": "Instead of repeatedly tapping X on PS5 or A on Xbox, you click L3 (the left stick) to run.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Switch Default to Classic under Settings > Control Scheme",
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "publisher": "eGamers.io",
+     "quote": "Pause. Settings. First tab, Control Scheme. Default becomes Classic.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Switch Default to Classic under Settings > Control Scheme",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "publisher": "GamesRadar+",
+     "quote": "navigate to Settings to find the option to switch from the default scheme to the Classic control scheme in GTA 6",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Classic puts Run on X/A, Jump on Square/X, Melee on Circle/B, Crouch on L3",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "publisher": "GTA Base",
+     "quote": "the Classic control scheme in Settings moves Run back to X / A and Crouch to L3 , while Jump moves to Square / X and Melee to Circle / B",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Classic puts Run on X/A, Jump on Square/X, Melee on Circle/B, Crouch on L3",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "publisher": "GamesRadar+",
+     "quote": "GTA 6 Classic Control changes Button Action X/A Run/Sprint Circle/B Melee Square/X Climb/Jump L3 Crouch",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Three schemes: Default, Classic and Left-Handed",
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "publisher": "eGamers.io",
+     "quote": "The game offers three schemes in total: Default, Classic and Left-Handed.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Three schemes: Default, Classic and Left-Handed",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "publisher": "GTA Base",
+     "quote": "or you can enable a Left-Handed control scheme",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 8 quotes are on their pages today and say what the claims say. GamesRadar (Nov 18/19), GTABase (updated Dec 10) and eGamers (Nov 27) are 3 independent hosts.\n\n**Demand:** checked. 'juega' is d16 h28. The map-candidates es_backlog item (Nov 29) holds the Érika García 26.7K/3.4x and gamer_secreto16 28.8K/2.6x figures and the dec7 note.\n\n**Duplicates:** clear in both languages (oppscore None). No episode mentions L3 or the Classic scheme. Not booked and not reserved.\n\n**Problems:**\n1. vice-city-12 is not in cardphotos.SAFE, so an explicit bg with it is a viewcheck QA blocker.\n2. The GTABase quote 'or you can enable a Left-Handed control scheme' doesn't state that there are three schemes.\n3. 'primera pestaña' rests on eGamers alone.\n4. The default 'X/A = saltar' line has no ledger claim.\n5. 'juega' is not the highest Spanish recurring question by hits ('tacon' has 37). It is the longest-running one (16 days).\n6. The es_backlog item is category 'tutorial', but the How-To slot only accepts 'how-to'.",
+   "corrections": "- **Backgrounds:** vice-city-08, leonida-keys-02, vice-city-22 or vice-city-10 only. No vice-city-12.\n- **Three schemes claim:** replace the GTABase quote with 'GTA 6 has three control schemes, which you can switch and preview in Settings > Control Scheme' (gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout). Keep eGamers 'The game offers three schemes in total: Default, Classic and Left-Handed.' The same GTABase quote is a third source for the Settings > Control Scheme path.\n- **Answer step 2:** 'Pausa > Configuración > Control Scheme (esquema de control)'. Drop 'primera pestaña'.\n- **New claim, 'In the default scheme X/A is jump':** GamesRadar '(rather than tapping X/A, which is now assigned to jumping)' + GTABase 'Chain Jumps: Press X / A right after climbing an obstacle to jump again'.\n- **search_evidence wording:** 'the longest-running Spanish recurring question (16 days, 28 hits)'.\n- **Episode:** category 'how-to'.\n- **Unchanged:** the English menu labels with a Spanish gloss, and no run/sprint double-click line."
+  },
+  "es-bank-limit-deposit": {
+   "lang": "es",
+   "title": "Cómo guardar dinero en el banco en GTA 6 #GTA6",
+   "hook": "¿El cajero no te deja depositar en GTA seis? Tu cuenta está llena: el tope es de quince mil dólares en el Capítulo uno.",
+   "answer": "1) Tu cuenta BuckMe tiene tope: 15 mil dólares en el Capítulo 1 (después de la misión Buck Me). 2) Si está llena, el cajero no acepta más depósitos. 3) Haz espacio gastando desde tu cuenta en tiendas, o mueve dinero a Family Savings en la app BuckMe ('Buck Yourself'). 4) Ojo: lo que entra a Family Savings ya no sale nunca. 5) El tope sube con la historia: 100 mil (Cap. 2), 500 mil (Cap. 3) y 2 millones (Cap. 4); los pagos que no caben quedan pendientes.",
+   "claim_status": "community-found",
+   "visuals": "A counter or step chart card for the cap ($15,000 > $100,000 > $500,000 > $2 millones) and a 2-way list card 'Gasta / Family Savings (no sale)'. Backgrounds: Vice City place shots, e.g. vice-city-12, vice-city-21, vice-city-22 (not vice-city-03 or vice-city-17). No BuckMe phone screenshot exists, so use our cards only. No cash-pile imagery.",
+   "risks": "The Spanish in-game names for 'Checking', 'Family Savings' and 'Buck Yourself' are not verified. Keep the English names with a Spanish gloss. The Family Savings $5,000 figure is explicit only at GTABase and xboxplay.games (GamesRadar only says there is a limit): cut the figure or say 'también tiene su propio tope'. Chapter numbers only, no story details. All amounts are in-game money from the sources, so no real-world price claims.",
+   "search_evidence": "topic-backlog.json, 5 recurring uncovered Spanish phrasings: 'gta 6 como guardar dinero' (d8 h10), 'gta 6 como guardar dinero en el banco' (d8 h10), 'gta 6 como subir la cuenta de banco' (d8 h10), 'gta 6 como guardar tu dinero' (d8 h10), 'gta 6 como guardar mas dinero' (d1 h3). growth-audit.json ES: 1,840 of about 2,200 28-day views came from YouTube search, so exact search phrases pay. The English twin gta6-cant-deposit-money is an EN reserve.",
+   "duplicate_check": "new for Spanish. The English twin gta6-cant-deposit-money has no short_es and was never uploaded to ES. The in-memory oppscore gate (es) says POSSIBLE DUPLICATE vs gta6-bank-vault-how: that is a word match only (vault robbery, a different topic), so record distinct_from. Partial overlap: tip 2 of gta6-beginner-tips-nobody-tells-you (ES text 'guarda tu dinero en el banco... deposita en cualquier cajero'), which was produced but never published on ES and doesn't cover the cap. Not booked in ES slots, not in ES reserves.",
+   "claims": [
+    {
+     "text": "Checking cap is $15,000 in Chapter 1 after the Buck Me mission",
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "publisher": "VICE",
+     "quote": "You start with a $15,000 Checking limit after the “Buck Me” mission in Chapter 1.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-cant-deposit-money; read-only wrapper)"
+    },
+    {
+     "text": "Checking cap is $15,000 in Chapter 1 after the Buck Me mission",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Checking Limit $15K: Automatically available after completing Chapter 1's Buck Me mission",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "An ATM deposit only goes through while the account has room",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "publisher": "GamesRadar+",
+     "quote": "You can deposit up to $20,000 into your personal BuckMe Checking Account at a time, so long as you aren't up against your account balance.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "An ATM deposit only goes through while the account has room",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "You can deposit up to $20,000 per transaction, provided your account has enough available space.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Move money to Family Savings in the BuckMe app to free space",
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "publisher": "VICE",
+     "quote": "Open BuckMe on your in-game phone, select Family Savings, and use Buck Yourself to move money from Checking toward your current goal",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Move money to Family Savings (or spend it) to free space",
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "publisher": "Game8",
+     "quote": "you'll need to spend $20,000 or put it into your Family Savings to free up space before you can receive the pending payment.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Money moved into Family Savings can never come back out",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "publisher": "GamesRadar+",
+     "quote": "The thing with Family Savings is that once money has been transferred in, it can never be transferred out.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Money moved into Family Savings can never come back out",
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "publisher": "VICE",
+     "quote": "Any money you move into Family Savings stays there permanently.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Cap rises to $100,000 in Chapter 2 (after Coffee Break)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Checking Limit $100K: Becomes available after completing Chapter 2's Coffee Break",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Cap rises to $100,000 in Chapter 2 (after Coffee Break)",
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "publisher": "VICE",
+     "quote": "It rises to $100,000 after “Coffee Break” in Chapter 2",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 10 quotes found today (VICE Nov 29, GTABase BuckMe Nov 26, GTABase ATM Nov 28, GamesRadar, Game8). Each cited claim has 2+ independent hosts.\n\n**Demand:** checked. Five phrasings at d8 h10, plus 'guardar mas dinero' at d1 h3. growth-audit shows ES YT_SEARCH at 1,840 of 2,216 views over 28 days.\n\n**Duplicates:** oppscore POSSIBLE vs gta6-bank-vault-how is a word match only. gta6-cant-deposit-money has no short_es and no ES upload. Not booked, not reserved.\n\n**Problems:**\n1. The hook opens with a question. viewcheck blocks that unless hook_type is 'question' with a map or photo first frame.\n2. Answer step 5 ($500K in Ch. 3, $2M in Ch. 4, pending payments) and step 3's 'gastando en tiendas' have no ledger claims, although the pages support them.\n3. The title and search phrase 'cómo guardar dinero en el banco' ask how to deposit, but the answer never says how (ATM + Triangle/Y).\n4. vice-city-12 and vice-city-21 are not in SAFE (QA blocker).\n5. GTABase's BuckMe page ties Family Savings to the endings, which would be a spoiler.\n6. GTABase's ATM page says Family Savings goals raise the cap, while VICE, GTABase BuckMe and Game8 tie it to the story. Say only 'sube al avanzar en la historia'.",
+   "corrections": "- **New step 1:** 'Ve a un cajero (ATM), pulsa Triángulo/Y y elige depositar'. Sources: GamesRadar gta-6-atm 'Walk up to the ATM and press Triangle / Y, and you'll then be given the option to deposit and withdraw money' + GTABase ATM 'Deposit Cash: Transfer the pocket cash you are carrying into your BuckMe checking account'.\n- **Ledger claims to add:**\n  - $500K: GTABase 'Checking Limit $500K: Becomes available after completing Chapter 3's Credit Check' + VICE 'then to $500,000 after “Credit Check” in GTA 6 Chapter 3'.\n  - $2M: GTABase 'Checking Limit $2M: Becomes available after beginning Chapter 4' + VICE 'You get the final upgrade, BuckMe Premium, automatically at the start of GTA 6 Chapter 4'.\n  - Pending: GamesRadar money page 'all incoming transactions will be pending until there's space for a full deposit' + GTABase BuckMe 'the payments become pending until you have room in your account for them'.\n  - Spend at stores: VICE 'spend money from your checking at stores until there's enough room for the full payout' + Game8 640504.\n- **Hook (statement):** 'En GTA seis tu cuenta del banco tiene tope: quince mil dólares en el Capítulo uno.'\n- **Backgrounds:** vice-city-22, -01, -10, -11, -27 (SAFE). Drop vice-city-12 and -21.\n- **Wording:** never mention endings or Family Savings milestones. Use chapter numbers only, no mission names. Leave the Family Savings $5,000 figure out."
+  },
+  "es-hurricane-unlock": {
+   "lang": "es",
+   "title": "Cómo desbloquear los huracanes en GTA 6 #GTA6",
+   "hook": "Los huracanes de GTA seis no llegan solos: se desbloquean con una misión secreta junto al lago Leonida.",
+   "answer": "1) Los huracanes se desbloquean con la misión secundaria (Extraños y Locos) 'Retest Freddie's Defenses'. 2) Ve al complejo de Freddie, en la orilla norte del lago Leonida, y entra una vez por tu cuenta: por el lado este, usa la cargadora para mover el contenedor que tapa una escalera. 3) Espera unos días del juego hasta que Freddie te escriba. 4) Vuelve y llega al búnker: sale la alerta de huracán y empieza el primero. 5) Después son raros y aleatorios; la app del Clima de tu teléfono avisa si viene uno.",
+   "claim_status": "community-found",
+   "visuals": "A map card zoomed to the printed 'Lake Leonida' label (studio.mappins knows it), labelled 'Complejo de Freddie · orilla norte', as the English twin does. Then kinetic cards on grassrivers-01, -02, -05, -06 and mount-kalaga-01..06 (never grassrivers-03 or -04, which are NOT_IN_VIDEO). A step list card 1-2-3.",
+   "risks": "PowerPyx was unreadable here today (TLS error 60), so it is not counted. Every claim still has 2+ readable independent hosts today: 'no story requirement' rests on Dexerto + GTABase, the loader/container step on GTABase + Dexerto. Keep the mission name in English (the Spanish localization is unverified). Don't title on 'búnker' (intent unproven). A side mission, not a story spoiler. Weather-patch line: say 'actualiza el juego' only, citing the ledger's patch-note claim (4 hosts).",
+   "search_evidence": "topic-backlog.json, recurring uncovered: 'gta 6 como desbloquear los huracanes' (d8 h10), 'gta 6 como desbloquear el clima' (d8 h10), 'gta 6 como hacer que llueva' (d8 h10). Possibly also 'gta 6 como entrar al bunker' (d8 h10): the hurricane mission starts at Freddie's bunker (Dexerto 'Freddie's bunker'), but searchers' intent there isn't proven. The English twin gta6-hurricane-unlock is an EN reserve.",
+   "duplicate_check": "new for Spanish. In-memory oppscore gate (key hurricane-unlock): ES = clear (RESEARCH_REQUIRED, no match); EN = COVERED by gta6-hurricane-unlock, which has no short_es and no ES upload. Not booked in ES slots, not in ES reserves.",
+   "claims": [
+    {
+     "text": "Hurricanes unlock by completing the side mission Retest Freddie's Defenses",
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "publisher": "VICE",
+     "quote": "To unlock hurricanes in GTA 6 , complete the Strangers and Freaks side mission “Retest Freddie’s Defenses.”",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-hurricane-unlock; read-only)"
+    },
+    {
+     "text": "Hurricanes unlock by completing the side mission Retest Freddie's Defenses",
+     "url": "https://game8.co/games/GTA-6/archives/640341",
+     "publisher": "Game8",
+     "quote": "Hurricanes will start occurring after completing the optional mission Retest Freddie's Defenses",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Freddie's bunker is on the north shore of Lake Leonida",
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "publisher": "Dexerto",
+     "quote": "Freddie's bunker is located on the northern shore of Lake Leonida , in North Leonard County",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "A loader pushes away the container hiding the staircase",
+     "url": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+     "publisher": "GTA Base",
+     "quote": "Get in the loader and push the orange container lying on the ground out of the way: it hides a staircase down to a tunnel.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Wait a few in-game days for Freddie's text",
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "publisher": "Dexerto",
+     "quote": "Wait a few in-game days until you receive a text from him, which officially unlocks the side mission.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Afterwards hurricanes are a rare part of the normal weather",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "After completing Retest Freddie's Defenses, this weather effect will be added as a rare occurrence in the normal weather system .",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Afterwards hurricanes are a rare part of the normal weather",
+     "url": "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+     "publisher": "VICE",
+     "quote": "Once you finish the mission, hurricanes can happen in free roam as part of Leonida’s dynamic weather, though they’re rare.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (library quote; host re-read today; read-only)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 7 quotes found today. VICE, Game8, Dexerto and GTABase (two pages counted as one) are independent.\n\n**Demand:** checked: huracanes, clima and llueva are each d8 h10, and 'entrar al bunker' is also d8 h10.\n\n**Duplicates:** ES is clear. EN is COVERED by gta6-hurricane-unlock, which has no short_es and no ES upload. Not booked, not reserved.\n\n**Problems:**\n1. '(Extraños y Locos)' is an invented, unverified Spanish localization, and the topic's own risks say to keep the English names.\n2. The loader step cites only GTABase in the ledger. Dexerto states it too, so add that quote.\n3. Answer step 4 ('sale la alerta de huracán') and step 5 (weather app) have no ledger claims. Also, 'avisa' implies a push alert, which no source says. The sources say you check the app.\n4. grassrivers-01, grassrivers-06 and mount-kalaga-03 are not in SAFE (QA blocker).\n5. Dexerto's 'just above the letter L in Leonard County' tip doesn't fit Rockstar's poster: LEONARD COUNTY is printed southeast of Lake Leonida. Four sources agree on north of the lake, so keep that and don't use the 'L' tip.\n\nNote: GTABase lists the mission as available from Chapter 1. One reader comment there about Chapter 1 is a lead only.",
+   "corrections": "- **Step 1:** 'Los huracanes se desbloquean con la misión secundaria Retest Freddie's Defenses.' No Spanish mission or category name.\n- **Loader claim, add:** Dexerto 'Use the construction loader to move the orange shipping container and reveal a hidden underground entrance'.\n- **Step 4 becomes:** 'Vuelve, entra al búnker y, al final, sale una alerta de huracán en la tele de Freddie: sal y verás el primero.' Sources: GTABase strangers 'a hurricane warning comes up on Freddie's TV' + Dexerto 'a hurricane warning will appear on his television' + Game8 'The game's first hurricane occurs at the end of the mission'.\n- **Step 5 becomes:** 'Después son raros; revisa la app del Clima de tu teléfono para ver si viene uno.' Sources: GTABase 'You can also look up the weather app on your phone to see if this weather condition will return in the upcoming week' + Game8 'try checking the weather app on your phone to see if another hurricane will occur in the following days'.\n- **Backgrounds:** grassrivers-02, -05 and mount-kalaga-01, -02, -04, -05, -06 only.\n- **Map card:** at 'Lake Leonida', label 'Complejo de Freddie · al norte del lago'.\n- **Leave out:** mines, drones and the 'equip an automatic weapon' step."
+  },
+  "es-map-fog-reveal": {
+   "lang": "es",
+   "title": "Cómo desbloquear el mapa de GTA 6 rápido #GTA6",
+   "hook": "El mapa de GTA seis empieza tapado. Toma un hidroavión en Southwind y lo destapas en unas horas.",
+   "answer": "1) El mapa de GTA 6 empieza tapado (niebla) y se destapa al visitar cada zona. 2) Lo más rápido es volar: consigue un hidroavión en Southwind, cerca de Key Lento (en el hangar junto a Sherwin Boatworks). 3) Vuela sobre todas las zonas que sigan oscuras; no hace falta recorrer cada calle. 4) No robes un jet de la base militar: te da nivel de búsqueda al instante. 5) Revisa el mapa al final y vuelve por los huecos que queden.",
+   "claim_status": "community-found",
+   "visuals": "Rockstar's official map leonida-map-poster.jpg with zoom and magnify to the printed 'Southwind' and 'Key Lento' labels (both in studio.mappins). site-seaplane-swamp-01 is EXPLICIT_ONLY and fits here because the line names the seaplane explicitly. Backgrounds: leonida-keys-01..07. A list card 'Visita = se destapa'. Do not show the military base or any jets.",
+   "risks": "We have no capture of the fogged map, so use the official map and cards only. Never present the official poster as the in-game fog. The 'per-segment' clearing mechanic is explicit only at eGamers (theClick credits PowerPyx, which is unreadable today), so don't state segments as fact. Don't recommend the military-base jet (immediate wanted level per GTABase). Some searchers may want the official map download: link gta6-mapa-oficial-es in the description and pinned comment.",
+   "search_evidence": "topic-backlog.json 'desbloquear mapa': 'gta 6 como desbloquear mapa', RECURRING on 8 days, 10 hits, uncovered. Spanish map searches are the channel's strongest family ('gta 6 mapa', 'mapa oficial', 'mapa interactivo': Nov 24 research note in gta6-mapa-oficial-es). New for both languages.",
+   "duplicate_check": "clear. In-memory oppscore gate (key map-fog-reveal): ES and EN both clear. Different angle from the published gta6-mapa-oficial-es (Rockstar's official map download) and gta6-interactive-map-howto (our website map). No episode mentions fog, niebla or avioneta. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "The map starts covered by fog of war that clears as you visit new areas",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "the GTA 6 map is initially obscured by a fog of war that gradually clears up as you visit new areas",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "The map starts blacked out after the first Chapter 1 mission",
+     "url": "https://www.gamesradar.com/gta-6-map/",
+     "publisher": "GamesRadar+",
+     "quote": "You can see the full map of Leonida when you get past the first mission in Chapter 1, but it's completely blacked out, with just some vague borders.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Flying a plane over the obscured areas is the fastest way to reveal the map",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "The most efficient way of revealing the map is by using a plane and flying around all the areas that are obscured.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Flying a plane over the obscured areas is the fastest way to reveal the map",
+     "url": "https://egamers.io/how-to-clear-the-gta-6-map-fog-fast-fly-a-crop-duster-across-leonida/",
+     "publisher": "eGamers.io",
+     "quote": "Flying is the quickest way to clear the fog from the GTA 6 map.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Early seaplanes at Southwind",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "A better way to go about this is to grab a seaplane from the location at Southwind",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Early seaplanes at Southwind (hangar with Mammoth Dodo seaplanes), about 2.5 miles from Jason's house in Key Lento",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "publisher": "PC Gamer",
+     "quote": "on your right (to the south) is a small hangar with (typically) a few Mammoth Dodo seaplanes parked inside and around it",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 6 quotes found today (GTABase Dec 1, GamesRadar, eGamers Nov 19/21, PC Gamer Nov 18).\n\n**Demand:** checked: 'desbloquear mapa' is d8 h10.\n\n**Duplicates:** clear in both languages; no fog or niebla Short.\n\n**Problems:**\n1. 'cerca de Key Lento' and 'en el hangar junto a Sherwin Boatworks' rest on PC Gamer alone. VICE's helicopter page mentions Sherwin Boatworks only for a helicopter, not seaplanes. Rockstar's map prints Southwind west of Key Lento, which is an official direction.\n2. Step 4 (military-base jet means an instant wanted level) cites GTABase only. Game8 638780 confirms it today. It is off-topic and invites military imagery.\n3. The hook's 'en unas horas' rests on GTABase alone ('a few hours at most').\n4. Step 3 has no ledger claim.\n5. leonida-keys-03 and -05 are not in SAFE (QA blocker).\n6. A bare leonida-map-poster segment with magnify and no chart card counts as a footage segment, which viewcheck blocks.\n7. Overlap: gta6-early-helicopter (EN, has short_es, not on ES) also sends players to Sherwin Boatworks in Southwind. It's a different angle: record distinct_from and link it.",
+   "corrections": "- **Step 2:** 'Lo más rápido es volar: toma un hidroavión en Southwind, al oeste de Key Lento.' Sources: GTABase 'grab a seaplane from the location at Southwind' + PC Gamer 'a few Mammoth Dodo seaplanes'. The direction comes from Rockstar's map labels. Drop 'cerca' and Sherwin Boatworks.\n- **Step 3 claim:** GTABase 'you don't have to explore every nook and cranny of the world' + eGamers 'Your aircraft doesn't reveal a circle around itself, so there's no need to trace every shoreline.'\n- **Step 4:** cut it. To keep it instead, cite GTABase + Game8 (game8.co/games/GTA-6/archives/638780) 'Stealing a jet, helicopter, tank, or an airplane will immediately activate 5-star wanted levels.'\n- **Hook:** 'El mapa de GTA seis empieza tapado. Vuela sobre él en un hidroavión desde Southwind y se destapa.' No time claim.\n- **Visuals:**\n  - Map via chart type 'map' at 'Southwind' and 'Key Lento' (studio.mappins), never a bare poster segment.\n  - site-seaplane-swamp-01 as an explicit bg (it is SAFE).\n  - Backgrounds leonida-keys-01, -02, -04, -06, -07 only.\n  - No military base or jets.\n- **Bookkeeping:** distinct_from gta6-early-helicopter, gta6-mapa-oficial-es and gta6-interactive-map-howto. Link gta6-mapa-oficial-es in the description and pinned comment."
+  },
+  "es-sell-watches": {
+   "lang": "es",
+   "title": "Cómo vender relojes en GTA 6 (no se puede) #GTA6",
+   "hook": "Los relojes de GTA seis no se venden. Sirven para otra cosa: póntelos.",
+   "answer": "1) No: los relojes de GTA 6 no se venden, ni con los peristas ni en tiendas. 2) Los peristas compran joyas sueltas del botín, pero los relojes son otra categoría: no aparecen en tu bolsa de botín. 3) Al recoger uno se desbloquea como accesorio para Jason y Lucía. 4) Póntelo en cualquier armario: Accesorios. 5) Hay 34 para coleccionar, casi todos dentro de edificios.",
+   "claim_status": "community-found",
+   "visuals": "Style and shop pictures: vice-city-style-01/02/03 and goodtime-gear-01. A big answer card 'NO SE VENDEN' as the first frame. A counter card '34 relojes (Jason 18 · Lucía 16)'. Background place shots from Vice City (not vice-city-03 or -17). No character close-ups.",
+   "risks": "The answer is 'no', so the title and hook must say it plainly (no bait). The ledger's 'time cheats after you beat the main story' line touches the post-story: drop it or keep it spoiler-free. The scorer's POSSIBLE flag vs sell-cars is a word match, so record distinct_from.",
+   "search_evidence": "topic-backlog.json: 'donde estan los relojes gta 6' (RECURRING, d8 h10, uncovered) and 'gta 6 como vender los relojes' (d1 h3). The English twin gta6-sell-watches is EN-only.",
+   "duplicate_check": "new for Spanish. The English twin gta6-sell-watches has no short_es and no ES upload. The in-memory oppscore gate (es) says POSSIBLE DUPLICATE vs gta6-sell-cars-where: a word match only ('sell'; a different topic), so record distinct_from. The published ES Silent Hill Short mentions a watch inside one safe, which is incidental. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "You can't sell watches in GTA 6",
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "You cannot sell Luxury Watches in GTA 6.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-sell-watches; read-only)"
+    },
+    {
+     "text": "You can't sell watches in GTA 6",
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "publisher": "VICE",
+     "quote": "No, you can’t sell watches in GTA 6 as they are only a cosmetic item.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Fences buy loose jewelry loot; watches are a separate category",
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "publisher": "VICE",
+     "quote": "Fences will buy loose jewelry collected as loot. However, watches are considered a separate category.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Watches aren't sellable loot",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "publisher": "GamesRadar+",
+     "quote": "Watches in GTA 6 aren't a type of loot that can be sold",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Picking a watch up unlocks it for both; wear it from the wardrobe under Accessories",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "publisher": "GamesRadar+",
+     "quote": "When you pick up a watch, it's unlocked for both Jason and Lucia and can be equipped when looking in their wardrobe under the 'Accessories' tab.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "There are 34 watches",
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "There are 34 Luxury Watches to collect in GTA 6",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "There are 34 watches",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "publisher": "GamesRadar+",
+     "quote": "There are 34 of these luxury watches to find, with Jason getting 18 of them and Lucia getting 16.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 7 quotes found today (GTABase Dec 10, VICE Dec 1, GamesRadar updated Dec 21).\n\n**Demand:** checked. 'donde estan los relojes' is d8 h10 and 'vender los relojes' d1 h3.\n\n**Duplicates:** oppscore POSSIBLE vs gta6-sell-cars-where is a word match only. gta6-sell-watches has no short_es and no ES upload; it is booked EN-only on Dec 27.\n\n**Problems:**\n1. Step 3's 'se desbloquea como accesorio para Jason y Lucía' misleads. GTABase: 'Some watches can only be worn by Jason. Likewise, some are only available for Lucia.' GamesRadar gives 18 for Jason and 16 for Lucia.\n2. Step 5's 'casi todos dentro de edificios' is unsupported. GamesRadar says only 'plenty of them are also just found in houses and other buildings'.\n3. Step 2's 'no aparecen en tu bolsa de botín' is VICE-only.\n4. vice-city-style-01/02/03 and goodtime-gear-01 are not in SAFE (QA blocker; style shots can show characters).\n5. GTABase's cheat-codes line requires beating the main story: keep it out.",
+   "corrections": "- **Step 2:** 'Los peristas compran joyas sueltas, pero los relojes son otra categoría.' Sources: VICE 'Fences will buy loose jewelry collected as loot. However, watches are considered a separate category.' + GTABase 'the usual stores that buy those items won't buy your wristwatches'. Drop the loot-bag line.\n- **Step 3:** 'Al recoger uno se desbloquea, sin importar quién lo recoja; cada reloj es de un personaje: 18 de Jason y 16 de Lucía.' Sources: GTABase 'It doesn't matter who collects the Luxury Watch, either.' + GamesRadar 'with Jason getting 18 of them and Lucia getting 16'.\n- **Step 4:** keep the wardrobe > Accesorios step (VICE + GamesRadar + GTABase 'equip them at your wardrobe under Accessories → Watches').\n- **Step 5:** 'Hay 34 para coleccionar.' Drop 'casi todos dentro de edificios'.\n- **Backgrounds:** vice-city-01, -08, -10, -11, -22, -27 (SAFE). No style or shop shots.\n- **Leave out:** the cheat and post-story lines."
+  },
+  "es-busted-what-you-lose": {
+   "lang": "es",
+   "title": "Qué pasa si te arrestan en GTA 6 (lo que pierdes)",
+   "hook": "Si te arrestan en GTA seis pierdes todo el efectivo que llevas encima. Lo del banco, no.",
+   "answer": "1) Si te arrestan pierdes todo el efectivo que llevas encima y pagas una pequeña cuota de BuckMe. 2) Lo que tienes en el banco y en tu escondite (refugio) está a salvo. 3) Las armas que recogiste se pierden; las compradas las recuperas en la cajuela o en Ammu-Nation. 4) Si te arrestan manejando tu vehículo personal, puede acabar en el depósito. 5) Consejo: deposita antes de hacer locuras.",
+   "claim_status": "community-found",
+   "visuals": "A 2-column list card 'PIERDES: efectivo encima · cuota BuckMe · armas recogidas' / 'A SALVO: banco · escondite · armas compradas'. A car picture for the impound line (safehouse-vehicles-01/02). Vice City place backgrounds (not vice-city-03 or -17). No police close-ups, no guns, nothing violent in the first 7 seconds.",
+   "risks": "Cut the English twin's last two lines for Spanish: the 'crooked Capri cops' cage and the unique CPD Moreland 850 shotgun reward (gun focus and side-content surprise). Spanish search demand for arrests is unmeasured; it fills the How-To slot as a gap topic. Keep the weapons line to one sentence and link topic 4.",
+   "search_evidence": "studio.oppscore lists go-to-jail (es) as RESEARCH_REQUIRED, score 62, data coverage 60% ('¿Puedes ir a la cárcel en GTA 6?'). map-candidates notes 'ES stays open (no Spanish render)'. Spanish backlog: only the related 'donde estan mis armas gta 6' (d5 h5). EN demand: 'go jail' d3 h3, and the EN search factor is 0.8. Spanish search phrasing for arrests is not measured.",
+   "duplicate_check": "new for Spanish. In-memory oppscore gate: go-to-jail (es) is clear (RESEARCH_REQUIRED); busted-what-you-lose (es) is POSSIBLE vs gta6-beginner-tips-nobody-tells-you, whose ES line says 'morir puede borrar el dinero que llevas encima' (death, not arrest; produced, never published on ES). The English twin gta6-busted-what-you-lose has no short_es. Not booked, not reserved. It overlaps topic es-store-weapons-trunk-locker on owned guns: point to that Short instead of repeating it.",
+   "claims": [
+    {
+     "text": "A bust takes all the cash you're carrying",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "If you get wasted or busted, you lose all the cash you're carrying plus a small BuckMe maintenance fee, and any stash bags on you will most likely go too.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-busted-what-you-lose; read-only)"
+    },
+    {
+     "text": "A bust takes your pocket money plus a small BuckMe fee",
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "publisher": "Game8",
+     "quote": "You lose your pocket money and pay a small Buck Me maintenance fee.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Bank and safehouse money are safe from an arrest",
+     "url": "https://game8.co/games/GTA-6/archives/638328",
+     "publisher": "Game8",
+     "quote": "Money stored safely in your bank account or safehouse cannot be lost upon arrest.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Bank money stays safe",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Money in the bank stays safe.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Busted while driving your personal vehicle, it can be impounded",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+     "publisher": "GTA Base",
+     "quote": "If you're wasted or busted while using your personal vehicle, it may be impounded",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Busted while driving your personal vehicle, it can be impounded",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/",
+     "publisher": "GamesRadar+",
+     "quote": "This will also happen if you're Wasted or Busted by the cops while driving your Personal Vehicle.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 6 quotes found today (GTABase money Nov 19/26, Game8 638328, GTABase vehicles Dec 8, GamesRadar vehicles).\n\n**Demand:** opportunity-scores.json has go-to-jail (es) at 62, RESEARCH_REQUIRED. But the EN 'go jail' figure is stale: topic-backlog now shows d16 h18, not d3 h3. 'donde estan mis armas' is d5 h5.\n\n**Duplicates:** oppscore POSSIBLE vs gta6-beginner-tips-nobody-tells-you, which is a different subject (no mission replay and saves) and not on ES. gta6-busted-what-you-lose has no short_es. Not booked, not reserved.\n\n**Problems:**\n1. Step 2's 'y en tu escondite (refugio)' rests on Game8 alone. GTABase mentions only Jason's Chapter 1 floorboard stash, which is lost at the end of Chapter 1.\n2. The step 3 weapons line has no ledger claims.\n\nVisuals named (safehouse-vehicles-01/02) are SAFE.",
+   "corrections": "- **Step 2:** 'Lo que tienes en el banco está a salvo.' Sources: Game8 'Money stored safely in your bank account or safehouse cannot be lost upon arrest.' + GTABase 'Money in the bank stays safe.' Cut the escondite/refugio part.\n- **Step 3 claims, add:**\n  - Lost: GamesRadar weapon-ownership 'If you find yourself wasted or busted, they will also be lost forever.' + GTABase 'Unowned weapons , the ones you find in the world or pick up from enemies, are lost if you drop them or get wasted or busted'.\n  - Recovered: GTABase 'you can recover them from your personal vehicle's trunk or a weapon locker' + GamesRadar 'then they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores around Leonida'.\n  - Keep it to one sentence and link the es-store-weapons Short.\n- **search_evidence:** 'EN demand: go jail d16 h18 (topic-backlog)'.\n- **Backgrounds:** SAFE Vice City shots (e.g. vice-city-01, -10, -22). Never vice-city-03 or -17.\n- **Unchanged:** cut the Capri-cops cage line and the shotgun reward."
+  },
+  "es-safe-codes-how": {
+   "lang": "es",
+   "title": "Cómo abrir cajas fuertes en GTA 6 (códigos) #GTA6",
+   "hook": "Amenaza al cajero y te da el código de la caja fuerte. Y si no, usa Focus.",
+   "answer": "1) En las tiendas, amenaza al empleado frente a la caja fuerte: la opción cambia a 'Safe Code'. 2) Si no funciona, usa Focus para resaltar dónde está escrito el código (notas, pantallas, tablones). 3) Los códigos de tienda son aleatorios y cambian en cada robo: no copies los de internet. 4) Algunas cajas tienen código fijo: la del tráiler al sur de Grassrivers es 44017, según las guías.",
+   "claim_status": "community-found",
+   "visuals": "Kinetic step cards, and a map card zoomed to the printed 'Grassrivers' label with 'Caja del tráiler · al sur · 44017', as the English twin does. Backgrounds: grassrivers-01/02/05/06 (never grassrivers-03 or -04, NOT_IN_VIDEO). A big code card '44017'. No clerk-threat imagery, no guns.",
+   "risks": "Threatening the clerk implies a gun: text and cards only, calm opening. Spanish demand is unmeasured. Several ledger quotes are short fragments: the gate's explicit-only check passed them, but read the context before scripting. Hedge the fixed-code line as 'según las guías', which is allowed because it has 2 sources (GamesRadar also calls that trailer a random residence). A Spanish map pin needs studio.mapseries numbering.",
+   "search_evidence": "No Spanish backlog phrase for 'caja fuerte' or 'código'; the nearest is 'gta 6 como robar casa de empeño' (d8 h10), and pawn shops have back safes. The ES published Silent Hill Short (safe code 955214) is among the channel's search finders ('gta 6 backrooms'-style secrets). EN twin gta6-safe-codes-how. Spanish demand unmeasured: treat as the How-To experiment share.",
+   "duplicate_check": "new for Spanish as a general How-To. In-memory oppscore gate (es): POSSIBLE DUPLICATE vs gta6-cheat-codes-that-work, a word match only ('codes'; cheats are a different topic), so record distinct_from. The published ES gta6-silent-hill-hotel gives one specific safe code (955214), not the general method: link it. The English twin gta6-safe-codes-how has no short_es and no ES upload; it is EN map-series Spot #31, so a Spanish pin needs 'python -m studio.mapseries number'. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "At store safes, threatening the clerk gives a Safe Code option",
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "quote": "Threaten an employee and pick the Safe Code? option",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-safe-codes-how; read-only)"
+    },
+    {
+     "text": "At store safes, threatening the clerk gives a Safe Code option",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+",
+     "quote": "the threaten option will turn into",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Focus highlights where the code is written (notes, screens)",
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "quote": "look for the code on notes, computer screens, and noticeboards",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Focus highlights where the code is written",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+",
+     "quote": "highlight the location of the safe code",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Store safe codes are random and change every robbery",
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "quote": "the combination changes every robbery",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Store safe codes are random and change every robbery",
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "publisher": "eGamers.io",
+     "quote": "Store safe codes are random per robbery",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Fixed code: the Grassrivers trailer is 44017",
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "publisher": "Dexerto",
+     "quote": "Cottonmouth Lake trailer safe Grassrivers 44017",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Fixed code: the Grassrivers trailer is 44017",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "publisher": "GamesRadar+",
+     "quote": "Grassrivers Trailer 44017",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 8 quotes found today (Dexerto Nov 26, GamesRadar modified Dec 23, eGamers Nov 29). The fixed code 44017 is listed by both Dexerto and GamesRadar.\n\n**Direction check:** 'south of Grassrivers' (GamesRadar) and 'Cottonmouth Lake trailer' (Dexerto) agree with Rockstar's map, which prints Cottonmouth Lake south of the Grassrivers label.\n\n**Demand:** checked, but weak: 'robar casa de empeño' is d8 h10 and Spanish demand is otherwise unmeasured. It fits the experiment share.\n\n**Duplicates:** oppscore POSSIBLE vs gta6-cheat-codes-that-work is a word match only. gta6-safe-codes-how has no short_es; it is booked EN Dec 26.\n\n**Problems:**\n1. For 'Focus highlights where the code is written', the Dexerto quote ('look for the code on notes, computer screens, and noticeboards') never mentions Focus, so it doesn't state the claim (lesson L-quote-found-not-claim-stated).\n2. grassrivers-01 and -06 are not in SAFE (QA blocker).\n3. Threatening the clerk means aiming a gun (GamesRadar: hold LT/L2). Keep it to text cards.",
+   "corrections": "- **Focus claim:** replace the Dexerto quote with eGamers 'a Focus mode sweep for written notes around the store' (or 'Focus mode lights them up'). Keep GamesRadar 'highlight the location of the safe code'. Dexerto's notes/screens quote can stay as support for 'the code is written on notes and screens'.\n- **Step 4:** 'Algunas cajas tienen código fijo: la del tráiler junto al lago Cottonmouth, al sur de Grassrivers, es 44017.'\n- **Map card:** at the printed 'Cottonmouth Lake' label (or 'Grassrivers' as the EN twin does), number it with studio.mapseries, src 'GamesRadar+ · Dexerto'.\n- **Backgrounds:** grassrivers-02 and -05 only.\n- **Visuals and description:** no clerk-threat imagery and no guns. Link gta6-silent-hill-hotel (955214).\n- **Bookkeeping:** record distinct_from gta6-cheat-codes-that-work."
+  },
+  "es-ps5-backup-usb": {
+   "lang": "es",
+   "title": "Cómo hacer una copia de seguridad de PS5 para GTA 6",
+   "hook": "Antes de restaurar tu PS5, haz esta copia: restaurar borra todo lo que hay en la consola.",
+   "answer": "1) Conecta una USB con formato FAT32 o exFAT a la PS5. 2) Ve a Configuración > Sistema > Software del sistema > Copia de seguridad y restauración > Realizar copia de seguridad de tu PS5. 3) Elige qué datos guardar y no apagues la consola mientras copia. 4) Ojo: los juegos que tengas en un almacenamiento USB ampliado o en el SSD M.2 no entran en la copia, y los trofeos tampoco. 5) Restaurar la copia borra todo lo que hay en la consola: haz la copia antes.",
+   "claim_status": "confirmed",
+   "visuals": "Diagram cards of PlayStation's own menu path in Spanish (Configuración > Sistema > Software del sistema > Copia de seguridad y restauración), our lettering describing the official PlayStation UI (no screenshots), like the English twin's diagram cards. A warning card 'RESTAURAR BORRA TODO'. Optional closing background: a place shot such as vice-city-12.",
+   "risks": "Translation slip on the es-MX page: it says 'Al realizar copias de seguridad de los datos, la consola PS5 borrará todos los datos guardados en ella' (backing up erases), while en-US and en-GB say RESTORING erases. The Spanish line must follow the English meaning and cite the en-US quote for that claim; never quote the es-MX sentence. Official sources may carry a platform How-To alone. Spanish demand is unmeasured. No gamesharing or sign-in sharing advice.",
+   "search_evidence": "No Spanish backlog phrase. Evergreen platform How-To in the ES channel's PS5 series (ES PS5 tutorials published: SSD install is in the ES top 10 by 72 h rate at 35 views; save-clip, screenshot and USB-make-room are also published). EN twin gta6-ps5-backup-usb is EN-only. Demand unmeasured: a spare.",
+   "duplicate_check": "new for Spanish. In-memory oppscore gate (es): POSSIBLE DUPLICATE vs gta6-ps5-usb-make-room, which moves games to USB extended storage (a different task), so record distinct_from. The English twin has no short_es and no ES upload. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "FAT32 or exFAT USB drives are supported",
+     "url": "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/",
+     "publisher": "PlayStation México Soporte (official)",
+     "quote": "Se admiten unidades USB con formato FAT32 o exFAT",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Menu path to back up the PS5",
+     "url": "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/",
+     "publisher": "PlayStation México Soporte (official)",
+     "quote": "Ve a Configuración > Sistema . Selecciona Software del sistema > Copia de seguridad y restauración > Realizar copia de seguridad de tu PS5",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Games on USB extended storage or M.2 SSD aren't in the backup",
+     "url": "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/",
+     "publisher": "PlayStation México Soporte (official)",
+     "quote": "Las aplicaciones y los juegos guardados en el almacenamiento ampliado USB o el almacenamiento SSD M.2 no se incluyen en los datos de copia de seguridad.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Trophies aren't included in the backup",
+     "url": "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/",
+     "publisher": "PlayStation México Soporte (official)",
+     "quote": "Los trofeos no se incluyen en los datos de la copia de seguridad.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Restoring erases all data on the console",
+     "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "When restoring data, your PS5 console will erase all data saved on your console.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 5 quotes are on PlayStation's own es-MX and en-US support pages today (official, so they count alone).\n\n**Translation slip confirmed:** es-MX says 'Al realizar copias de seguridad de los datos, la consola PS5 borrará todos los datos', while en-US says 'When restoring data...'. The topic handles this correctly.\n\n**Answer steps:** step 3's 'elige qué datos' and 'no apagues' appear on the official page but have no ledger claims.\n\n**Demand:** checked as stated. gta6-ps5-ssd-install has 35 views in the ES growth-audit 'Strongest' table. save-clip, screenshot and usb-make-room are on uploads-es.json.\n\n**Duplicates:** oppscore POSSIBLE vs gta6-ps5-usb-make-room (moving games to USB) is a different task. gta6-ps5-backup-usb has no short_es and is booked EN Dec 29.\n\n**Problems:**\n1. The optional closing background vice-city-12 is not in SAFE (QA blocker).\n2. The EN twin is category 'tutorial'; the How-To slot requires 'how-to'.\n3. Nit: the title is 50 characters, over viewcheck's 45-character warning.",
+   "corrections": "- **Ledger claims, add:** es-MX 'No apagues la consola PS5® mientras realizas copias de seguridad o restauraciones de datos.' and 'Selecciona los tipos de datos que deseas respaldar'.\n- **Restore-erases claim:** cite only en-US 'When restoring data, your PS5 console will erase all data saved on your console.'; never the es-MX sentence.\n- **Closing background:** vice-city-22 or vice-city-10 (SAFE), or none.\n- **Episode:** category 'how-to'.\n- **Optional shorter title:** 'Cómo hacer una copia de seguridad de PS5 (GTA 6)'.\n- **Unchanged:** stays a spare; no account-sharing or restore-on-another-console advice."
+  },
+  "es-store-weapons-trunk-locker": {
+   "lang": "es",
+   "title": "Cómo guardar armas en GTA 6: cajuela y casillero #GTA6",
+   "hook": "Tus armas compradas en GTA seis nunca se pierden: están en la cajuela de tu carro o en el casillero de Ammu-Nation.",
+   "answer": "1) Las armas que COMPRAS en Ammu-Nation (o que te regalan en misiones) son tuyas y no se pierden. 2) Ve a la parte de atrás de tu vehículo personal y abre la cajuela con Triángulo/Y. 3) Abre tu arsenal con L1/LB y guarda las armas largas ahí. 4) Sin carro cerca: usa el casillero verde dentro de algunos Ammu-Nation (revisa en el mapa si esa tienda lo tiene). 5) Las armas que recoges del suelo se pierden si mueres o te arrestan, así que guárdalas en la cajuela.",
+   "claim_status": "community-found",
+   "visuals": "Car pictures for the trunk: safehouse-vehicles-01/02/03 and car-vapid-ganado-01 (a truck). A 2-column list card 'COMPRADA = se guarda / RECOGIDA = se pierde' and button cards (Triángulo/Y, L1/LB). There is no official Ammu-Nation screenshot, so use a lettering card for the locker. No gun pictures at all: never vintage-vice-city-weapon-pattern-01 or any NOT_IN_VIDEO shot.",
+   "risks": "This is a weapons topic: card-only visuals, a calm opening (ad rules), and storage only, with no shooting or violence talk. Press vs hold for L1/LB differs (GTABase 'Press', Game8 'Hold'), so write 'abre tu arsenal con L1/LB' without saying press or hold. The 'unowned weapons in the trunk are lost after you log out' line (Game8, seen only in a search summary) is unverified: leave it out. Say 'algunos Ammu-Nation' (not every store has a locker).",
+   "search_evidence": "topic-backlog.json, recurring uncovered: 'gta 6 como guardar armas' (d8 h20), 'gta 6 como guardar tus armas' (d8 h10), 'donde estan mis armas gta 6' (d5 h5), 'donde estan los casilleros gta 6' (d3 h5; the casilleros are Ammu-Nation's weapon lockers). No Short in either language covers this.",
+   "duplicate_check": "clear. In-memory oppscore gate (key store-weapons-trunk-locker): ES and EN both clear. Related but different: gta6-busted-what-you-lose (EN-only) has one line on recovering owned guns. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "Owned weapons (bought at Ammu-Nation) are recovered from the personal vehicle's trunk or a weapon locker",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-store-weapons-in-your-vehicle-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Owned weapons , the ones you buy at Ammu-Nation, are never really lost: if you drop them or get wasted, you can recover them from your personal vehicle's trunk or a weapon locker.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Owned weapons are recovered from the personal vehicle's trunk or an Ammu-Nation locker",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "publisher": "GamesRadar+",
+     "quote": "then they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores around Leonida",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Owned = bought at Ammu-Nation or gifted in a mission",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "publisher": "GamesRadar+",
+     "quote": "Owned weapons must be either purchased from Ammu-Nation stores located all across Leonida or be otherwise gifted to you by a character in one of the GTA 6 Missions .",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Picked-up (unowned) weapons are lost if dropped, wasted or busted: stow them in the trunk",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-store-weapons-in-your-vehicle-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Unowned weapons , the ones you find in the world or pick up from enemies, are lost if you drop them or get wasted or busted, so stow them in your trunk if you want to keep them.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Open the personal vehicle's trunk with Triangle/Y",
+     "url": "https://game8.co/games/GTA-6/archives/640131",
+     "publisher": "Game8",
+     "quote": "walk up to the rear of your vehicle (or front for some luxury cars) and press Triangle/Y to pop it open",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Open the personal vehicle's trunk with Triangle/Y",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-store-weapons-in-your-vehicle-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "Walk to the back of your personal vehicle and press Triangle / Y to open the trunk.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    },
+    {
+     "text": "Ammu-Nation's green locker; not every gun shop has one (check the map's Features list)",
+     "url": "https://game8.co/games/GTA-6/archives/640131",
+     "publisher": "Game8",
+     "quote": "Take note that not every gun shop has a weapons locker . Hover over an Ammu-Nation icon on your map and check the Features list to confirm it includes one first before heading there.",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (read-only wrapper)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 7 quotes found today (GTABase Nov 21, GamesRadar, Game8 Nov 25).\n\n**Demand:** checked. 'guardar armas' is d8 h20, 'guardar tus armas' d8 h10, 'donde estan mis armas' d5 h5 and 'casilleros' d3 h5.\n\n**Duplicates:** clear in both languages. Not booked, not reserved.\n\n**Problems:**\n1. 'o que te regalan en misiones' rests on GamesRadar alone (GTABase and Game8 say bought at Ammu-Nation).\n2. 'casillero verde' and 'revisa en el mapa si esa tienda lo tiene' rest on Game8 alone.\n3. The 'picked-up weapons are lost' claim cites only GTABase, though GamesRadar states it too.\n4. Step 5's 'guárdalas en la cajuela' conflicts with Game8: 'Not every gun you put in your trunk is saved permanently.' GTABase also says only a limited number fit.\n5. The L1/LB loadout and longarms step has no ledger claim.\n6. safehouse-vehicles-03 is not in SAFE (QA blocker).\n7. 'Algunos Ammu-Nation' understates the sources: GTABase and GamesRadar say 'most'.",
+   "corrections": "- **Step 1:** 'Las armas que COMPRAS en Ammu-Nation son tuyas y no se pierden.' Drop the gift clause.\n- **Step 3:** 'Abre tu arsenal con L1/LB y guarda las armas largas con Cuadrado/X.' Sources: GTABase 'Press L1 / LB to open your loadout. Highlight the weapon you want and press Square / X to stow longarms' + Game8 'Hold L1/LB to bring up the loadout menu. From here, you can swap guns, equipment, and even stow longarms in one click using Square/X'. Don't say press or hold.\n- **Step 4:** 'Sin carro cerca: usa el casillero de armas de la mayoría de los Ammu-Nation (no todos lo tienen).' Sources: GTABase 'found in most Ammu-Nation stores across the map' + GamesRadar 'at most Ammu-Nation stores around Leonida' + Game8 'not every gun shop has a weapons locker'. Drop 'verde' and the map tip.\n- **Step 5:** 'Las que recoges del suelo se pierden si mueres o te arrestan: solo las compradas son tuyas para siempre.' Add GamesRadar 'If you find yourself wasted or busted, they will also be lost forever.' Drop the trunk advice for picked-up weapons.\n- **Visuals:** safehouse-vehicles-01, safehouse-vehicles-02 and car-vapid-ganado-01 only. Card-only, no gun imagery, calm opening."
+  },
+  "es-criminal-profile-lower": {
+   "lang": "es",
+   "title": "Cómo bajar tu perfil criminal en GTA 6 #GTA6",
+   "hook": "¿Tu perfil criminal en GTA seis está por los suelos? Así se baja, y hay un nivel que ya no tiene vuelta.",
+   "answer": "1) Revisa tu perfil: derecha en la cruceta. 2) No mates: neutraliza (disparos a brazos y piernas, derribos no letales); te aleja de Violento y Psicópata. 3) Ve en sigilo: los crímenes limpios te acercan a Profesional. 4) Sé amable: acariciar perros y gatos ayuda. 5) Ojo: 'Irredeemable' (Irredimible) es permanente, no se puede bajar.",
+   "claim_status": "community-found",
+   "visuals": "A 5-step tier ladder card (Profesional > Hardened > Violento > Psicópata > Irredimible) and kinetic step cards on Vice City place shots (vice-city-12, -21, -22). Pet-petting line: a card only. No violence imagery, no guns, nothing graphic in the first 7 seconds.",
+   "risks": "Two ledger claims fall to one readable source today because PowerPyx is unreadable here (TLS error 60): 'robberies without the alarm / clean getaway earn Professional' (Game8 only) and 'Jason and Lucia have separate profiles' (GTABase only). Cut both lines. The paused Spanish explainer gives FOUR tiers incl. 'Agresivo', which conflicts with the verified five: never publish both, and fix or retire the old one. The in-game Spanish tier names are unverified; keep the English names with a gloss. 'Subir el honor' demand is an interpretation.",
+   "search_evidence": "topic-backlog.json: 'gta 6 como subir el honor' (RECURRING, d7 h7, uncovered). Honor is Red Dead 2's system, and the criminal profile is GTA 6's closest equivalent (our interpretation, not proven). The EN twin gta6-criminal-profile-lower is an EN reserve. A spare only.",
+   "duplicate_check": "POSSIBLE DUPLICATE. The in-memory oppscore gate (es) flags gta6-criminal-profile, a Spanish explainer ('GTA 6 sabe lo MALO que eres', ES description: 'Para bajarlo: menos violencia innecesaria'), produced, paused in approved_queue 'paused', never uploaded to ES. The How-To angle (concrete steps to lower it) is new. Replace or retire the paused explainer rather than publishing both. Not booked, not reserved.",
+   "claims": [
+    {
+     "text": "Avoid casualties; shoot non-lethal areas (arms, legs) to lower the profile",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "However, you must also avoid casualties during missions to lower your Criminal Profile",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger gta6-criminal-profile-lower; read-only)"
+    },
+    {
+     "text": "Non-lethal takedowns keep you away from Violent/Psycho",
+     "url": "https://game8.co/games/GTA-6/archives/639368",
+     "publisher": "Game8",
+     "quote": "While this only contributes to your Hardened Profile, it at least prevents you from moving toward the Violent or Psycho Criminal Profiles",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only)"
+    },
+    {
+     "text": "Five tiers (Professional, Hardened, Violent, Psycho, Irredeemable)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6",
+     "publisher": "GTA Base",
+     "quote": "There are five Criminal Profiles in total",
+     "read": "studio.sourcecheck quote FOUND 2026-12-23 (re-check of ledger; read-only; the ledger's second source for the tier names is Game8)"
+    }
+   ],
+   "verdict": "FIX",
+   "verifier_reason": "**Sources:** all 3 listed quotes found today (GTABase updated Dec 12, Game8 639368). PowerPyx is unreachable (rc 60), so it counts for nothing.\n\n**Problems:**\n1. The ledger covers only 3 of the 5 answer steps.\n2. Steps 1, 3, 4 and 5 can be supported today without PowerPyx (sources in the corrections).\n3. Step 2's 'disparos a brazos y piernas' rests on GTABase alone now, and it adds gun-violence talk.\n4. The hook opens with a question (viewcheck blocker). Its 'por los suelos' is also ambiguous.\n5. vice-city-12 and -21 are not in SAFE (QA blocker).\n6. Game8 says Irredeemable influences the ending, which would be a spoiler: never mention it.\n\n**Demand:** checked: 'subir el honor' is d7 h7, but reading it as criminal profile is our interpretation, so keep this a last spare.\n\n**Duplicates:** POSSIBLE vs gta6-criminal-profile is confirmed. That one's ES text says 'Cuatro niveles: profesional, agresivo, violento y psicópata', which conflicts with the verified five, and it is paused, never on ES. Not booked, not reserved.",
+   "corrections": "- **Step 1 (check your profile):** 'mantén derecha en la cruceta'. Sources: GTABase 'You can check where Jason and Lucia stand at any time by holding Right on the D-pad' + Game8 'open the Jason and Lucia menu via pressing the Touchpad or holding the Right D-pad'.\n- **Step 2:** 'No mates: neutraliza sin matar (derribos no letales); te aleja de Violento y Psicópata.' Sources: Dexerto criminal-profile-system 'Using non-lethal takedowns instead of killing enemies' + Game8 'you can incapacitate them instead of killing them' + the Game8 Hardened quote already cited. Cut 'brazos y piernas'.\n- **Step 3 (stealth):** GTABase 'you need to constantly be doing missions stealthily' + Game8 'Lowering your Criminal Profile to Hardened or Professional requires you to commit crimes cleanly'.\n- **Step 4 (pets):** GTABase 'Petting Cats and Dogs' + Game8 'These include kind gestures like petting animals' + Dexerto 'Feeding stray animals and petting dogs or cats'.\n- **Step 5 (Irredeemable):** GTABase 'Note that if you are Irredeemable, it is impossible to lower it under any non-glitched circumstances' + Dexerto 'However, Irredeemable is permanent.' + Game8 638821 'There is no going back from an Irredeemable Criminal Profile' (Game8 counts once).\n- **Five tiers, add:** Game8 'categorizes Jason and Lucia into five distinct tiers'.\n- **Hook (statement):** 'En GTA seis tu perfil criminal se puede bajar, pero un nivel ya no tiene vuelta.'\n- **Backgrounds:** vice-city-22, -08, -11 (SAFE).\n- **Before publishing:** retire or fix the paused ES explainer gta6-criminal-profile; never publish both.\n- **Unchanged:** keep the alarm/clean-getaway and separate-profiles lines cut; use English tier names with a gloss; no ending reference."
+  }
+ },
+ "rejected": {
+  "xbox-auto-uploads-off": {
+   "title": "GTA 6 Xbox auto uploads: how to turn them off",
+   "reason": "(1) No demand signal: no topic-backlog or search-terms row in roughly 25 days of scans, only competitor guides from Nov 21-24. The how-to rule is an empty slot rather than weak content. (2) claim_status 'confirmed' is overstated. The only official page is an Aug 2023 Xbox Insider Alpha note announcing OneDrive auto-upload under Settings > Preferences > Capture & share; it doesn't state the Xbox-network 'Don't upload' option or the default. support.xbox.com reads as a 12-character shell (re-read Dec 23), so current menu names can't be confirmed officially. 'On by default' is GamesRadar only. (3) It's a generic Xbox setting with a weak GTA 6 angle. The reason both guides give is bans over sexual-content clips (GamesRadar links strip clubs; Game8: 'explicit images'), which can't be the video's angle. The menu path itself is 2-source (GamesRadar + Game8)."
+  }
+ }
+}

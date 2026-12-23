@@ -8,11 +8,13 @@ backup-publisher-dec22) is the real thing, started by .github/workflows/publish-
 publish run left no log line today: it uses the YouTube keys from that workflow's protected environment and runs the
 same commands as the Claude run (see run() below); it never re-words, edits a claim or lowers a check.
 
-What it simulates, slot by slot (the gate's slots from config/channel.json, both languages), from --start for --days:
+What it simulates, slot by slot (the gate's slots from config/channel.json, both languages: the routine slots + the
+daily How-To slot, owner Dec 23 decision howto-daily-dec23), from --start for --days:
   1. a slot already uploaded and scheduled on YouTube = covered (nothing to do);
   2. a booked, not-yet-uploaded Short = the fallback would restore its render, machine re-check its quotes, evaluate and
-     upload it (the same commands as the 3:45 AM run);
-  3. a free slot = the fallback would place the next eligible reserve there (`studio.reserve place`, oldest first);
+     upload it (the same commands as the 3:45 AM run); a non-How-To booked at the How-To slot is HELD;
+  3. a free slot = the fallback would place the next eligible reserve there (`studio.reserve place`, oldest first; the
+     How-To slot only takes a How-To reserve, routine slots take other reserves first);
   4. nothing left = a GAP (the slot stays empty; a slot is never filled with weaker content).
 Live mode (default) also runs the gate's checks (studio.approvals.checks, read-only, without the heavy QA pass, which
 runs at upload) on every item it would upload, and sorts what they say into steps the fallback performs itself
@@ -78,9 +80,33 @@ def slots(start, days, times):
     return out
 
 
-def slot_times(channel):
+def _routine_times(channel):
     auto = {"en": channel.get("auto_publish") or {}, "es": channel.get("auto_publish_es") or {}}
-    return {lang: list(auto[lang].get("slots") or DEFAULT_SLOTS[lang]) for lang in ("en", "es")}
+    return {lang: list(dict.fromkeys(str(t) for t in (auto[lang].get("slots") or DEFAULT_SLOTS[lang])))
+            for lang in ("en", "es")}
+
+
+def howto_times(channel):
+    """{lang: [How-To slot times]} (owner Dec 23, decision howto-daily-dec23): from the config's `howto_slots` only
+    (studio/howto.py; never hard-coded), whether the routine slots come from the config or DEFAULT_SLOTS. A time that is
+    also a routine slot stays routine."""
+    from . import howto
+    routine = _routine_times(channel)
+    return {lang: [t for t in dict.fromkeys(howto.howto_slots(lang, channel)) if t not in routine[lang]]
+            for lang in ("en", "es")}
+
+
+def slot_times(channel):
+    """{lang: [every gate slot time]}: the routine slots (config, else DEFAULT_SLOTS) + the How-To slot(s) (config)."""
+    routine, ht = _routine_times(channel), howto_times(channel)
+    return {lang: routine[lang] + ht[lang] for lang in ("en", "es")}
+
+
+def howto_pred(channel, root=None):
+    """slug -> True when its episode is a How-To (category), read from `root`/episodes with `channel`'s How-To block."""
+    from . import howto
+    eps = Path(root or ROOT) / "episodes"
+    return lambda slug: howto.is_howto_slug(slug, channel, eps)
 
 
 def booked(queue, lang):
@@ -112,28 +138,42 @@ def reserve_pool(reserves, registry, lang, eligible=None):
     return [s for _, s in sorted(rows)]
 
 
-def timeline(queue, registries, reserves, start, days, now, times, eligible=None):
-    """{lang: [row]}; row = {slot, kind (uploaded|booked|reserve|gap|passed), slug}. Pure: no files, no network."""
+def timeline(queue, registries, reserves, start, days, now, times, eligible=None, howto_times=None, is_howto=None):
+    """{lang: [row]}; row = {slot, kind (uploaded|booked|reserve|gap|passed), slug[, howto]}. Pure: no files, no
+    network (`is_howto` is the caller's predicate). Owner Dec 23 (decision howto-daily-dec23): a slot in `howto_times`
+    {lang: [time]} is the How-To slot (row "howto": True): a free one takes only a How-To reserve (`is_howto(slug)`,
+    oldest first), else it is a GAP (never weaker content); routine slots take non-How-To reserves first, a How-To
+    reserve only when no other is left (it may run at a routine slot). Without howto_times every slot is routine."""
+    is_howto = is_howto or (lambda slug: False)
     out = {}
     for lang in ("en", "es"):
         book, up = booked(queue, lang), uploaded(registries.get(lang))
         pool = reserve_pool(reserves, registries.get(lang), lang, (eligible or {}).get(lang) if eligible else None)
         booked_slugs = {it["slug"] for it in book.values()}
         pool = [s for s in pool if s not in booked_slugs]
+        hset = set((howto_times or {}).get(lang) or ())
+        pool_h = [s for s in pool if hset and is_howto(s)] if hset else []
+        pool_r = [s for s in pool if s not in pool_h]
         rows = []
         for s in slots(start, days, times[lang]):
             it = book.get(s)
+            at_howto = s[1] in hset
             if slot_dt(*s) <= now:
                 kind, slug = "passed", it["slug"] if it else None
             elif it and (it["slug"], it.get("item", "short")) in up:
                 kind, slug = "uploaded", it["slug"]
             elif it:
                 kind, slug = "booked", it["slug"]
-            elif pool:
-                kind, slug = "reserve", pool.pop(0)
+            elif at_howto and pool_h:
+                kind, slug = "reserve", pool_h.pop(0)
+            elif not at_howto and (pool_r or pool_h):
+                kind, slug = "reserve", (pool_r or pool_h).pop(0)
             else:
                 kind, slug = "gap", None
-            rows.append({"slot": list(s), "kind": kind, "slug": slug})
+            row = {"slot": list(s), "kind": kind, "slug": slug}
+            if at_howto:
+                row["howto"] = True
+            rows.append(row)
         out[lang] = rows
     return out
 
@@ -158,8 +198,9 @@ def classify(blockers, reviews, render_status=None):
     return steps, holds
 
 
-def cover(rows):
-    """(covered slots before the first gap or hold, days of cover). Passed slots are skipped."""
+def cover(rows, slots_a_day=2):
+    """(covered slots before the first gap or hold, days of cover at `slots_a_day`: the callers pass the timeline's
+    own number of slot times, 3 a day since the Dec 23 How-To slot). Passed slots are skipped."""
     n = 0
     for r in rows:
         if r["kind"] == "passed":
@@ -167,7 +208,7 @@ def cover(rows):
         if r["kind"] == "gap" or r.get("holds"):
             break
         n += 1
-    return n, n / 2
+    return n, n / (slots_a_day or 2)
 
 
 def live_checks(tl, now, recheck=False):
@@ -261,13 +302,17 @@ def dryrun(start=None, days=4, rev=None, recheck=False, now=None):
     start = start or now.date()
     queue, reserves = _read("queue", rev), _read("reserves", rev)
     regs = {lang: _read(lang, rev) for lang in ("en", "es")}
-    times = slot_times(_read("channel", rev))
+    channel = _read("channel", rev)
+    times, ht, pred = slot_times(channel), howto_times(channel), howto_pred(channel)  # Dec 23: + the How-To slot
     if rev:  # a replay counts what was committed then; the gate's checks read today's files, so they don't run
-        tl = timeline(queue, regs, reserves, start, days, now, times)
+        tl = timeline(queue, regs, reserves, start, days, now, times, None, ht, pred)
     else:
-        tl = live_checks(timeline(queue, regs, reserves, start, days, now, times, eligible_reserves()), now, recheck)
+        tl = live_checks(timeline(queue, regs, reserves, start, days, now, times, eligible_reserves(), ht, pred), now,
+                         recheck)
+    per = {lang: len(times[lang]) or 2 for lang in times}
     return {"at": now.isoformat(timespec="minutes"), "start": start.isoformat(), "days": days, "rev": rev,
-            "langs": {lang: {"rows": rows, "covered_slots": cover(rows)[0], "days_of_cover": cover(rows)[1]}
+            "langs": {lang: {"rows": rows, "covered_slots": cover(rows, per[lang])[0],
+                             "days_of_cover": cover(rows, per[lang])[1], "per_day": per[lang]}
                       for lang, rows in tl.items()}}
 
 
@@ -276,11 +321,13 @@ def report(res):
     lines = [head, "Nothing was uploaded, booked or written; no keys were used."]
     for lang, d in res["langs"].items():
         lines.append(f"\n{lang.upper()}: {d['covered_slots']} slots covered before the first gap/hold "
-                     f"(~{d['days_of_cover']:g} days at 2 a day)")
+                     f"(~{round(d['days_of_cover'], 1):g} days at {d.get('per_day', 2)} a day)")
         for r in d["rows"]:
             what = {"uploaded": "already scheduled on YouTube", "booked": "booked: fallback uploads it",
                     "reserve": "free: fallback places reserve", "gap": "GAP: nothing eligible",
                     "passed": "passed"}[r["kind"]]
+            if r.get("howto"):  # Dec 23 (howto-daily-dec23): the How-To slot takes How-To Shorts only
+                what = "How-To " + ("slot: GAP: no eligible How-To reserve" if r["kind"] == "gap" else what)
             line = f"  {r['slot'][0]} {r['slot'][1]:>8}  {what}" + (f"  {r['slug']}" if r["slug"] else "")
             if r.get("holds"):
                 line += "\n      HOLD: " + "\n      HOLD: ".join(h[:150] for h in r["holds"])
@@ -519,9 +566,12 @@ def due_rows(now, horizon_h, times=None, eligible=None):
     """Rows of the timeline whose slot is in the future and within the upload horizon."""
     queue, reserves = _read("queue"), _read("reserves")
     regs = {lang: _read(lang) for lang in ("en", "es")}
-    times = times or slot_times(_read("channel"))
+    channel = _read("channel")
+    times = times or slot_times(channel)
     days = int(horizon_h // 24) + 2
-    tl = timeline(queue, regs, reserves, now.date(), days, now, times, eligible)
+    # Dec 23 (howto-daily-dec23): the How-To slot is filled only from How-To reserves (else it stays a GAP)
+    tl = timeline(queue, regs, reserves, now.date(), days, now, times, eligible, howto_times(channel),
+                  howto_pred(channel))
     end = now + dt.timedelta(hours=horizon_h)
     return {lang: [r for r in rows if now < slot_dt(*r["slot"]) <= end] for lang, rows in tl.items()}
 
@@ -660,6 +710,13 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
                     block, review, _ = checks(ep, lang, r["slot"])
                 except Exception as e:  # report, never guess
                     held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": f"check failed: {e}"})
+                    skip.add(f"{r['slug']}:{PLATFORM[lang]}")
+                    continue
+                not_howto = next((m for m in list(block) + list(review) if approvals.HOWTO_ONLY in m), None)
+                if not_howto:
+                    # Dec 23 (howto-daily-dec23): a non-How-To booked at the How-To slot is held here (never re-checked,
+                    # stamped or handed to spend): the gate would hold it too; the slot stays empty
+                    held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": not_howto})
                     skip.add(f"{r['slug']}:{PLATFORM[lang]}")
                     continue
                 if not any(FACT_STEP.search(m) for m in list(block) + list(review)):

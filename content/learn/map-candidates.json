@@ -1074,7 +1074,7 @@
   },
   {
    "key": "trunk-outfits",
-   "family": "shopping",
+   "family": "howto",
    "title_en": "GTA 6 how to change outfits from your car",
    "title_es": "GTA 6: cómo cambiarte de ropa desde el carro",
    "search": [
@@ -1094,17 +1094,29 @@
    "claim_status": "community-found",
    "sources": [
     "https://game8.co/games/GTA-6/archives/638732",
-    "https://gamerant.com/gta-6-how-to-store-outfits-in-car-vehicle/",
-    "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+    "https://www.theclick.gg/gta-6-how-to-change-clothes/",
+    "https://www.gtabase.com/gta-6/articles/how-to-change-clothes-and-outfits-in-gta-6",
+    "https://egamers.io/gta-6-clothing-stores-how-to-change-outfits/"
    ],
-   "status": "researching",
+   "status": "verified",
    "notes": "Nov 30 shopping-cluster research (content/research/2026-11-30/shopping-cluster.md): evidence class REPORTED (2+ non-fan outlets, search summaries only: guide hosts blocked in this session), so scripts must be hedged; becomes verified after one direct read or the owner's gameplay check. Up to 5 outfits in a registered personal vehicle's trunk; wardrobe/changing rooms; police remember outfits. Saved-outfit cap disputed (10 vs 15): leave out. Not a repeat of gta6-cops-remember (fact Short): this is the how-to.",
    "langs": [
     "en",
     "es"
    ],
    "credits": 0,
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "lang": "en",
+   "topic": "GTA 6 how to store outfits in your car trunk",
+   "category": "how-to",
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-lucia-outfits"
+   ],
+   "rank_langs": [
+    "en"
+   ]
   },
   {
    "key": "lucia-shoes",
@@ -1998,12 +2010,18 @@
    "claim_status": "community-found",
    "sources": [
     "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
-    "https://thedroidguy.com/gta-6-drifting-car-how-to-drift-1303054",
-    "https://techwiser.com/gta-6-drift/"
+    "https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844",
+    "https://game8.co/games/GTA-6/archives/638538"
    ],
-   "status": "RESEARCH_REQUIRED",
-   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'drift' d3 h6. Duplicate check 2026-12-07: no drift Short, guide or pin. Search summaries (not evidence yet): handbrake (X on PS5 / A on Xbox) while turning at speed, countersteer, ease on the throttle; best-car picks differ by guide (Elegy named by one) = no 'best car' claim unless 2 agree; no drift score confirmed = say nothing about scoring. Button labels must match the default control scheme (the ES 'Classic scheme' lead shows schemes differ). Next: 2 direct reads; step-tutorial recipe, no map.",
-   "updated": "2026-12-07"
+   "status": "verified",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "updated": "2026-12-07",
+   "topic": "GTA 6 how to drift (brake, then countersteer)",
+   "category": "how-to",
+   "dossier": "content/learn/howto-topics.json",
+   "rank_langs": [
+    "en"
+   ]
   },
   {
    "key": "go-to-jail",
@@ -2412,6 +2430,379 @@
    "topic": "GTA 6 1010 mural locations: where they are and what finding them does",
    "status": "RESEARCH_REQUIRED",
    "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Confirm what '1010' refers to in the guides before any title uses the name."
+  },
+  {
+   "key": "auto-drive-how",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to auto drive (Cinematic Mode)",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6",
+    "https://game8.co/games/GTA-6/archives/638696",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "flip-car-how",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to flip your car back over",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+    "https://www.shacknews.com/article/151645/flip-car-gta-6",
+    "https://game8.co/games/GTA-6/archives/637441"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-car-dealership"
+   ],
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "fix-railing",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to fix the railing at Jason's house",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+    "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "relationship-how",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to increase Jason and Lucia's relationship",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://game8.co/games/GTA-6/archives/637163",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "leave-engine-running",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to leave your car running",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.theclick.gg/gta-6-how-to-keep-car-engine-running/",
+    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "heal-how",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to heal and refill your health",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+    "https://www.theclick.gg/gta-6-how-to-heal/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "easier-driving-settings",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "en",
+   "topic": "GTA 6 how to make driving easier (2 settings)",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.theclick.gg/gta-6-difficulty-settings/",
+    "https://egamers.io/gta-6-difficulty-options-assists-no-easy-mode/",
+    "https://game8.co/games/GTA-6/archives/638129",
+    "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-amp-camera-77763",
+    "https://www.dexerto.com/wikis/gta-6/best-console-settings/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "en"
+   ]
+  },
+  {
+   "key": "es-classic-controls-sprint",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo correr en GTA 6 y poner los controles clásicos",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ]
+  },
+  {
+   "key": "es-bank-limit-deposit",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo guardar dinero en el banco en GTA 6 #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+    "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+    "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+    "https://game8.co/games/GTA-6/archives/640504",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ],
+   "distinct_from": [
+    "gta6-bank-vault-how"
+   ],
+   "distinct_note": "checked Dec 23: gta6-bank-vault-how is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+  },
+  {
+   "key": "es-hurricane-unlock",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo desbloquear los huracanes en GTA 6 #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/",
+    "https://game8.co/games/GTA-6/archives/640341",
+    "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+    "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+    "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ]
+  },
+  {
+   "key": "es-map-fog-reveal",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo desbloquear el mapa de GTA 6 rápido #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",
+    "https://www.gamesradar.com/gta-6-map/",
+    "https://egamers.io/how-to-clear-the-gta-6-map-fog-fast-fly-a-crop-duster-across-leonida/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ]
+  },
+  {
+   "key": "es-sell-watches",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo vender relojes en GTA 6 (no se puede) #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+    "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-sell-cars-where",
+    "gta6-sell-jewelry-where"
+   ],
+   "rank_langs": [
+    "es"
+   ],
+   "distinct_note": "checked Dec 23: gta6-sell-jewelry-where is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+  },
+  {
+   "key": "es-busted-what-you-lose",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Qué pasa si te arrestan en GTA 6 (lo que pierdes)",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://game8.co/games/GTA-6/archives/638328",
+    "https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-beginner-tips-nobody-tells",
+    "gta6-beginner-tips-nobody-tells-you"
+   ],
+   "rank_langs": [
+    "es"
+   ],
+   "distinct_note": "checked Dec 23: gta6-beginner-tips-nobody-tells-you is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+  },
+  {
+   "key": "es-safe-codes-how",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo abrir cajas fuertes en GTA 6 (códigos) #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+    "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-cheat-codes-that-work",
+    "gta6-cheat-codes"
+   ],
+   "rank_langs": [
+    "es"
+   ],
+   "distinct_note": "checked Dec 23: gta6-cheat-codes is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+  },
+  {
+   "key": "es-ps5-backup-usb",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo hacer una copia de seguridad de PS5 para GTA 6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "confirmed",
+   "sources": [
+    "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/",
+    "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "distinct_from": [
+    "gta6-ps5-usb-make-room",
+    "gta6-no-60fps-ps5-pro"
+   ],
+   "rank_langs": [
+    "es"
+   ],
+   "distinct_note": "checked Dec 23: gta6-no-60fps-ps5-pro is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+  },
+  {
+   "key": "es-store-weapons-trunk-locker",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo guardar armas en GTA 6: cajuela y casillero #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-store-weapons-in-your-vehicle-in-gta-6",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+    "https://game8.co/games/GTA-6/archives/640131"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ]
+  },
+  {
+   "key": "es-criminal-profile-lower",
+   "added": "2026-12-23",
+   "family": "howto",
+   "lang": "es",
+   "topic": "Cómo bajar tu perfil criminal en GTA 6 #GTA6",
+   "category": "how-to",
+   "status": "verified",
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6",
+    "https://game8.co/games/GTA-6/archives/639368"
+   ],
+   "dossier": "content/learn/howto-topics.json",
+   "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
+   "rank_langs": [
+    "es"
+   ]
   }
  ],
  "spanish_seeds_2026_11_26": [

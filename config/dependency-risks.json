@@ -14,19 +14,19 @@
    "recheck_by": "2027-01-23"
   },
   "soupsieve==2.9.2:GHSA-4j63-6c4x-wfg4": {
-   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "reason": "Not reachable here (checked Dec 23, 2026, two independent checks): every soupsieve 2.9.2 advisory needs CSS-selector matching with :has() + ~, descendant combinators, nested :is/:not/:where/:has or crafted escapes. Our code uses BeautifulSoup find/find_all only (studio/sourcecheck.py); the one runtime selector in the lock is gdown's fixed select_one(\"#download-form\") on Google Drive's confirmation page (studio/clip.py, studio/campaign_inbox.py), a single-ID selector that uses none of the affected constructs. Re-check this if gdown is upgraded. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve).",
    "recheck_by": "2027-01-23"
   },
   "soupsieve==2.9.2:GHSA-mmhr-3c5m-f64f": {
-   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "reason": "Not reachable here (checked Dec 23, 2026, two independent checks): every soupsieve 2.9.2 advisory needs CSS-selector matching with :has() + ~, descendant combinators, nested :is/:not/:where/:has or crafted escapes. Our code uses BeautifulSoup find/find_all only (studio/sourcecheck.py); the one runtime selector in the lock is gdown's fixed select_one(\"#download-form\") on Google Drive's confirmation page (studio/clip.py, studio/campaign_inbox.py), a single-ID selector that uses none of the affected constructs. Re-check this if gdown is upgraded. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve).",
    "recheck_by": "2027-01-23"
   },
   "soupsieve==2.9.2:GHSA-7g44-g9rc-x53w": {
-   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "reason": "Not reachable here (checked Dec 23, 2026, two independent checks): every soupsieve 2.9.2 advisory needs CSS-selector matching with :has() + ~, descendant combinators, nested :is/:not/:where/:has or crafted escapes. Our code uses BeautifulSoup find/find_all only (studio/sourcecheck.py); the one runtime selector in the lock is gdown's fixed select_one(\"#download-form\") on Google Drive's confirmation page (studio/clip.py, studio/campaign_inbox.py), a single-ID selector that uses none of the affected constructs. Re-check this if gdown is upgraded. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve).",
    "recheck_by": "2027-01-23"
   },
   "soupsieve==2.9.2:GHSA-6655-6qjp-jx7x": {
-   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "reason": "Not reachable here (checked Dec 23, 2026, two independent checks): every soupsieve 2.9.2 advisory needs CSS-selector matching with :has() + ~, descendant combinators, nested :is/:not/:where/:has or crafted escapes. Our code uses BeautifulSoup find/find_all only (studio/sourcecheck.py); the one runtime selector in the lock is gdown's fixed select_one(\"#download-form\") on Google Drive's confirmation page (studio/clip.py, studio/campaign_inbox.py), a single-ID selector that uses none of the affected constructs. Re-check this if gdown is upgraded. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve).",
    "recheck_by": "2027-01-23"
   }
  }

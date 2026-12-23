@@ -152,19 +152,46 @@ def reset_in():
 GATE_DEFAULT = {"en": ("8:00 AM", "6:00 PM"), "es": ("12:30 PM", "7:00 PM")}
 
 
-def gate_slots(lang="en"):
-    """The publishing slots (ET) from config/channel.json `auto_publish` / `auto_publish_es` (owner Phase 10, Nov 26:
-    English 8:00 AM + 6:00 PM, Spanish 12:30 PM + 7:00 PM, max 2 a day). The config is the one source of truth."""
+def _channel_cfg():
     try:
         cfg = json.loads((ROOT / "config" / "channel.json").read_text())
-        slots = (cfg.get("auto_publish" if lang == "en" else "auto_publish_es") or {}).get("slots")
     except (OSError, ValueError):
-        slots = None
-    return tuple(slots or GATE_DEFAULT[lang])
+        return {}
+    return cfg if isinstance(cfg, dict) else {}
+
+
+def routine_slots(lang="en", cfg=None):
+    """The routine publishing slots (ET) from config/channel.json `auto_publish` / `auto_publish_es` (owner Phase 10,
+    Nov 26: English 8:00 AM + 6:00 PM, Spanish 12:30 PM + 7:00 PM, max 2 a day). The config is the one source of truth."""
+    cfg = _channel_cfg() if cfg is None else cfg
+    slots = (cfg.get("auto_publish" if lang == "en" else "auto_publish_es") or {}).get("slots")
+    return tuple(dict.fromkeys(str(s) for s in (slots or GATE_DEFAULT[lang])))
+
+
+def howto_slots(lang="en", cfg=None):
+    """Owner Dec 23 (decision howto-daily-dec23): the channel's daily How-To slot(s) from config `howto_slots`
+    (studio/howto.py; empty while the How-To block is off). A time that is also a routine slot stays routine."""
+    from . import howto
+    cfg = _channel_cfg() if cfg is None else cfg
+    routine = routine_slots(lang, cfg)
+    return tuple(dict.fromkeys(t for t in howto.howto_slots(lang, cfg) if t not in routine))
+
+
+def gate_slots(lang="en"):
+    """Every slot the gate publishes at: the routine slots first, then the How-To slot(s) (Dec 23), no duplicates.
+    `gate_slots(lang)[0]` is a routine slot."""
+    cfg = _channel_cfg()
+    return routine_slots(lang, cfg) + howto_slots(lang, cfg)
+
+
+def label(slot, lang="en"):
+    """'12:00 PM (How-To)' for a How-To slot, the time alone otherwise (display only; free_slots returns times)."""
+    return f"{slot} (How-To)" if slot in howto_slots(lang) else slot
 
 
 def slots_for(d, lang="en"):
-    """The publishing slots of a day (ET): the gate's slots (same every day; old 9:30/11:00/12:30/3:30/8:30 retired)."""
+    """The publishing slots of a day (ET): the gate's slots (same every day; old 9:30/11:00/12:30/3:30/8:30 retired),
+    routine + How-To (Dec 23), in time order."""
     return sorted(gate_slots(lang), key=lambda s: dt.datetime.strptime(s, "%I:%M %p"))
 
 
@@ -236,10 +263,11 @@ def main():
     print(f"Room for {left // UPLOAD} more upload(s) today (~{UPLOAD:,} units each with subtitles, playlist, comment).")
     sched = scheduled()
     plan = free_slots(sched)
-    print("\nFree publishing slots (the gate's slots from config/channel.json; a video within 45 min of a slot fills it):")
+    print("\nFree publishing slots (the gate's slots from config/channel.json, routine + How-To; a video within 45 min "
+          "of a slot fills it):")
     for d, free in plan:
         n = len(sched.get(d, []))
-        print(f"- {d:%a %b %d}: {n} scheduled; free: {', '.join(free) or 'none'}")
+        print(f"- {d:%a %b %d}: {n} scheduled; free: {', '.join(label(s) for s in free) or 'none'}")
     if len(sys.argv) > 1 and sys.argv[1] == "spare":
         print(f"\nSpare units after today's free slots: {spare_units(len(plan[0][1])):,}")
 

@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 65,
+ "version": 66,
  "updated": "2026-12-23",
- "sha": "103cd7f9a035",
+ "sha": "c4199d84fa9f",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1122,6 +1122,19 @@
     "studio/fallback.py",
     "studio/patchwatch.py"
    ]
+  },
+  {
+   "id": "howto-daily-dec23",
+   "project": "vice-replay",
+   "since": "2026-12-23",
+   "source": "owner Dec 23 (main chat): 'VICE REPLAY - DAILY HOW-TO CONTENT EXPANSION ... each system must automatically produce and publish at least one dedicated How-To video per day, in addition to its existing publishing schedule ... a dedicated daily publishing slot for How-To content without disrupting existing scheduled videos ... a reserve of at least seven ready-to-publish How-To videos per system ... No additional spending or routine human approvals. This must become a permanent part of the Vice Replay infrastructure'",
+   "scope": "Permanent; English and Spanish YouTube (the Vice Replay systems in this repo; What If Arena, ClipCircuit and the other projects are not modified, standing rule). Keeps every gate, fact-check, source, rights, licensing, spending ($0, free local voices) and publishing rule.",
+   "rule": "Each channel gets ONE dedicated How-To slot a day (config/channel.json auto_publish.howto_slots / auto_publish_es.howto_slots) on top of its 2 routine slots, which stay as they are (max_per_day remains the routine cap). Only an episode with category 'how-to' may take a How-To slot, through every normal gate check (studio/approvals.py); one that fails stays held and the slot stays empty (never weaker content to fill it). Keep >= 7 eligible unbooked How-To reserves per language (config howto.reserve_minimum; python -m studio.howto status) besides the rolling reserve minimum. Topics come from research of searches/questions/problems (studio.oppscore, topicscan, search terms) and the How-To learning readout (python -m studio.howto learn: views, % viewed, search traffic, engagement at matched ages). Paid tools stay off ($0; Everygen only under its existing claim rules).",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/howto.py",
+    "studio/approvals.py"
+   ]
   }
  ],
  "changelog": [
@@ -1449,6 +1462,11 @@
    "version": 65,
    "date": "2026-12-23",
    "why": "owner Dec 23 growth-autonomy-dec23: continue automatically, decide growth moves; F8/TB-6/PC-announcement/history/booking questions decided"
+  },
+  {
+   "version": 66,
+   "date": "2026-12-23",
+   "why": "howto-daily-dec23: owner Dec 23 daily How-To slot per channel (EN + ES) + 7 How-To reserves per language"
   }
  ],
  "events": []

@@ -177,3 +177,28 @@
 {"at": "2026-12-23T13:10:38-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "start", "slot": ["2026-12-31", "6:00 PM"], "replace": null}
 {"at": "2026-12-23T13:10:51-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot", "the test suite hasn't passed on the current code (python -m studio.approvals tests)"]}
 {"at": "2026-12-23T13:10:51-05:00", "op": "gta6-ps5-redeem-code:en", "phase": "abort", "state": "NEEDS_REVIEW", "why": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot", "the test suite hasn't passed on the current code (python -m studio.approvals tests)"]}
+{"at": "2026-12-23T17:48:25-05:00", "op": "gta6-jewelry-store-rob-how:en", "phase": "start", "slot": ["2026-12-24", "12:00 PM"], "replace": null}
+{"at": "2026-12-23T17:48:36-05:00", "op": "gta6-jewelry-store-rob-how:en", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-23T17:48:36-05:00", "op": "gta6-jewelry-store-rob-how:en", "phase": "queued"}
+{"at": "2026-12-23T17:48:36-05:00", "op": "gta6-jewelry-store-rob-how:en", "phase": "done"}
+{"at": "2026-12-23T17:48:36-05:00", "op": "gta6-style-magazines-how:en", "phase": "start", "slot": ["2026-12-25", "12:00 PM"], "replace": null}
+{"at": "2026-12-23T17:48:49-05:00", "op": "gta6-style-magazines-how:en", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-23T17:48:49-05:00", "op": "gta6-style-magazines-how:en", "phase": "queued"}
+{"at": "2026-12-23T17:48:49-05:00", "op": "gta6-style-magazines-how:en", "phase": "done"}
+{"at": "2026-12-23T17:48:49-05:00", "op": "gta6-pc-remote-play:en", "phase": "start", "slot": ["2026-12-26", "12:00 PM"], "replace": null}
+{"at": "2026-12-23T17:49:00-05:00", "op": "gta6-pc-remote-play:en", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot"]}
+{"at": "2026-12-23T17:49:00-05:00", "op": "gta6-pc-remote-play:en", "phase": "queued"}
+{"at": "2026-12-23T17:49:00-05:00", "op": "gta6-pc-remote-play:en", "phase": "done"}
+{"at": "2026-12-23T17:49:00-05:00", "op": "gta6-jewelry-store-rob-how:es", "phase": "start", "slot": ["2026-12-24", "4:00 PM"], "replace": null}
+{"at": "2026-12-23T17:49:29-05:00", "op": "gta6-jewelry-store-rob-how:es", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-23T17:49:29-05:00", "op": "gta6-jewelry-store-rob-how:es", "phase": "queued"}
+{"at": "2026-12-23T17:49:29-05:00", "op": "gta6-jewelry-store-rob-how:es", "phase": "done"}
+{"at": "2026-12-23T17:49:29-05:00", "op": "gta6-style-magazines-how:es", "phase": "start", "slot": ["2026-12-25", "4:00 PM"], "replace": null}
+{"at": "2026-12-23T17:49:49-05:00", "op": "gta6-style-magazines-how:es", "phase": "evaluated", "state": "AUTO_APPROVED", "blockers": [], "reviews": []}
+{"at": "2026-12-23T17:49:49-05:00", "op": "gta6-style-magazines-how:es", "phase": "queued"}
+{"at": "2026-12-23T17:49:49-05:00", "op": "gta6-style-magazines-how:es", "phase": "done"}
+{"at": "2026-12-23T17:49:49-05:00", "op": "gta6-ps5-clips-to-phone:es", "phase": "start", "slot": ["2026-12-26", "4:00 PM"], "replace": null}
+{"at": "2026-12-23T17:51:02-05:00", "op": "gta6-ps5-clips-to-phone:es", "phase": "restored", "identical": false}
+{"at": "2026-12-23T17:51:18-05:00", "op": "gta6-ps5-clips-to-phone:es", "phase": "evaluated", "state": "NEEDS_REVIEW", "blockers": [], "reviews": ["facts last re-checked 2026-12-23: re-check within 2 days of the slot"]}
+{"at": "2026-12-23T17:51:18-05:00", "op": "gta6-ps5-clips-to-phone:es", "phase": "queued"}
+{"at": "2026-12-23T17:51:18-05:00", "op": "gta6-ps5-clips-to-phone:es", "phase": "done"}

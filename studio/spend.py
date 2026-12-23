@@ -15,7 +15,9 @@ the next run resumes, and uploads already done are never repeated (the upload re
 studio.youtube_es duplicate guards against the live channel). Progress of the day's runs: content/learn/spend-run.json.
 
 Order: (1) approved Shorts from content/learn/approved_queue.json that aren't up yet, uploaded early and scheduled
-for their own slots (each upload is checked with `studio.vice publish` first; studio.ship's duplicate guard skips
+for their own slots, the daily How-To slot included (owner Dec 23, decision howto-daily-dec23: same horizon, same gate,
+which also checks the How-To category there; an EN How-To gets its Instagram Reel at slot + 5 min like any EN Short)
+(each upload is checked with `studio.vice publish` first; studio.ship's duplicate guard skips
 anything already posted); (2) every unanswered comment on both channels (`studio.replies list` / `list --es`, the
 standing auto-reply approval). Subtitle files on Shorts are off (config/channel.json `shorts_subtitles`), so a Short
 costs ~1,750 units per channel. Facts are re-checked by the chat right before running `upload`.
@@ -99,10 +101,18 @@ def es_threshold(rule, days=7):
 
 
 def es_times():
-    """The Spanish channel's slots = the gate's `auto_publish_es.slots` (Nov 26: 12:30 PM / 7:00 PM ET test slots), so a
-    winner is never booked at a time the gate would hold."""
+    """The Spanish channel's ROUTINE slots = the gate's `auto_publish_es.slots` (Nov 26: 12:30 PM / 7:00 PM ET test
+    slots), so a winner is never booked at a time the gate would hold; never the How-To slot (Dec 23: How-Tos only)."""
     from . import approvals
-    return tuple(approvals.auto_cfg("youtube-es")["slots"])
+    cfg = approvals.auto_cfg("youtube-es")
+    return tuple(cfg.get("routine_slots") or cfg["slots"])
+
+
+def slot_label(slot, lang):
+    """'2026-12-24 12:00 PM (How-To)' for a booking at the channel's How-To slot (display only)."""
+    from . import approvals
+    cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
+    return " ".join(slot) + (" (How-To)" if approvals.slot_kind(slot[1], cfg) == "howto" else "")
 
 
 def next_es_slot(after, taken):
@@ -212,9 +222,9 @@ def plan(with_rest=False):
             fits.append((it, ne, ns))
             budget -= cost
     rest = [x for x in todo if x not in fits]
-    for it, ne, ns in fits:
-        print(f"- FITS: {it['slug']} ({'EN ' + ' '.join(it['en']) if ne else ''}{' + ' if ne and ns else ''}"
-              f"{'ES ' + ' '.join(it['es']) if ns else ''})")
+    for it, ne, ns in fits:  # Dec 23: How-To-slot bookings upload like any other (labelled; the gate checks the kind)
+        print(f"- FITS: {it['slug']} ({'EN ' + slot_label(it['en'], 'en') if ne else ''}{' + ' if ne and ns else ''}"
+              f"{'ES ' + slot_label(it['es'], 'es') if ns else ''})")
     for it, ne, ns in rest:
         print(f"- waits: {it['slug']}")
     print(f"After uploads: ~{max(0, budget):,} units for comment replies (50 each): run python -m studio.replies list "
@@ -501,7 +511,8 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
                 else:
                     ns = False
                 continue
-            print(f"AUTO_APPROVED {it['slug']} {platform} for {' '.join(it[lang])} ET: all publishing conditions passed")
+            print(f"AUTO_APPROVED {it['slug']} {platform} for {slot_label(it[lang], lang)} ET: all publishing conditions "
+                  f"passed")
         if not (ne or ns):
             continue
         for cmd in commands(it, ne, ns):

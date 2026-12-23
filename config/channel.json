@@ -117,7 +117,10 @@
     ],
     "consecutive_failures": 0,
     "paused_reason": null,
-    "_note": "Owner Nov 26 (Autonomous publishing authorization update): English YouTube Shorts publish automatically at their slot only when studio/approvals.py passes all 10 conditions. Pause: python -m studio.approvals pause \"why\"; two failed uploads in a row pause it automatically."
+    "_note": "Owner Nov 26 (Autonomous publishing authorization update): English YouTube Shorts publish automatically at their slot only when studio/approvals.py passes all 10 conditions. Pause: python -m studio.approvals pause \"why\"; two failed uploads in a row pause it automatically.",
+    "howto_slots": [
+      "12:00 PM"
+    ]
   },
   "auto_publish_es": {
     "on": true,
@@ -128,7 +131,10 @@
     ],
     "consecutive_failures": 0,
     "paused_reason": null,
-    "_note": "Owner Nov 26 (Vice Replay en Español autonomous growth directive): Spanish Shorts publish automatically only when studio/approvals.py passes every check for platform youtube-es (destination channel verified by studio.youtube_es, Spanish render + title, facts, QA, duplicates). Pause: python -m studio.approvals pause \"why\" --platform youtube-es."
+    "_note": "Owner Nov 26 (Vice Replay en Español autonomous growth directive): Spanish Shorts publish automatically only when studio/approvals.py passes every check for platform youtube-es (destination channel verified by studio.youtube_es, Spanish render + title, facts, QA, duplicates). Pause: python -m studio.approvals pause \"why\" --platform youtube-es.",
+    "howto_slots": [
+      "4:00 PM"
+    ]
   },
   "auto_publish_longform": {
     "on": true,
@@ -227,5 +233,20 @@
     "hours": 72,
     "until": "2026-12-20T06:00:00-05:00",
     "why": "Owner Dec 16: 'PREPARE EVERYTHING IN CASE WE RUN OUT OF WEEKLY USAGE BEFORE SUNDAY'. Until the weekly reset (Sun ~6 AM ET) the 3:45 AM run uploads gate-approved Shorts up to 72 h ahead (facts still re-checked within 2 days of each slot), so they are already scheduled on YouTube if Claude runs stop. Expires by itself; delete after Dec 20."
+  },
+  "howto": {
+    "on": true,
+    "category": "how-to",
+    "categories": [
+      "how-to",
+      "tutorial"
+    ],
+    "since": "2026-12-24",
+    "per_day": 1,
+    "reserve_minimum": {
+      "en": 7,
+      "es": 7
+    },
+    "_note": "Owner Dec 23 'VICE REPLAY - DAILY HOW-TO CONTENT EXPANSION' (decision howto-daily-dec23): a permanent category; each channel (EN, ES) publishes at least one dedicated How-To Short a day at its own How-To slot (auto_publish.howto_slots / auto_publish_es.howto_slots), in addition to the 2 routine slots, which are unchanged (max_per_day stays the routine cap). Only a How-To episode (category in `categories`: 'how-to' or 'tutorial', the step-by-step guides the owner listed) may take a How-To slot, through every normal gate check; a slot whose Short fails a check stays empty (never filled with weaker content). Keep >= reserve_minimum eligible unbooked How-To reserves per language (python -m studio.howto status). `since` = the first day of the How-To slot (studio.howto learn compares routine Shorts before and after it)."
   }
 }

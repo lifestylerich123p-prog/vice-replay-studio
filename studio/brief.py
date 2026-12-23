@@ -41,11 +41,15 @@ def lines(root=ROOT, now=None):
     s = safety.stop_state(learn / "emergency-stop.json")
     out.append("- EMERGENCY STOP ON: " + str(s.get("why")) if s.get("stopped") else "- emergency stop: off")
     cfg = _load(root / "config" / "channel.json", {})
+    hslots = howto_slots(cfg)
     for key, plat in (("auto_publish", "EN"), ("auto_publish_es", "ES")):
         c = cfg.get(key) or {}
+        hs = hslots[plat.lower()]
         out.append(f"- {plat} auto-publish: {'on' if c.get('on') else 'OFF'}"
                    + (f" (paused: {c.get('paused_reason')})" if c.get("paused_reason") else "")
-                   + f", max {c.get('max_per_day', 2)}/day")
+                   + f", max {c.get('max_per_day', 2)}/day"
+                   # owner Dec 23 (decision howto-daily-dec23): the daily How-To slot, on top of the routine cap
+                   + (f" + {howto_per_day(cfg)} How-To at {' / '.join(hs)}" if hs else ""))
     q = _load(learn / "approved_queue.json", {"items": []})
     appr = _load(learn / "approvals.json", {})
     slots, holds = [], []
@@ -57,7 +61,8 @@ def lines(root=ROOT, now=None):
                 st = (appr.get(f"{it['slug']}:{it.get('item', 'short')}:{plat}") or {}).get("state", "booked")
                 when = f"{it[lang][0]} {_t(it[lang][1])}"
                 if when >= now.strftime("%Y-%m-%d %H:%M"):
-                    slots.append((it[lang][0], _t(it[lang][1]), lang.upper(), it["slug"], st))
+                    tag = " How-To" if it[lang][1] in hslots[lang] else ""
+                    slots.append((it[lang][0], _t(it[lang][1]), lang.upper() + tag, it["slug"], st))
             h = it.get(f"{lang}_held")
             if isinstance(h, dict) and h.get("slot", ["0"])[0] >= today:
                 holds.append(f"{h['slot'][0]} {h['slot'][1]} {lang.upper()} {it['slug']}: {h.get('why', '')[:70]}")
@@ -69,6 +74,7 @@ def lines(root=ROOT, now=None):
         from . import reserve
         if root == ROOT:
             out.append("- " + reserve.brief_line(root))
+            out.append("- " + reserve.howto_brief_line(root))  # Dec 23 (howto-daily-dec23): How-To reserves vs minimum
             out.append("- " + reserve.runway_line(root))  # Dec 23 (upgrade scan RUNWAY-1): days of cover + first gap
     except Exception as e:  # the brief never fails
         out.append(f"- reserves: unavailable ({type(e).__name__})")
@@ -192,6 +198,27 @@ def rails(root=ROOT):
         out.append("private denylist EMPTY: exact private values are NOT checked before commits/pushes (restore "
                    "~/.config/vice-replay/denylist.txt or set VR_PRIVATE_DENYLIST_VALUES)")
     return out
+
+
+def howto_slots(cfg):
+    """{lang: [How-To slot times]} from the config's How-To block (studio/howto.py); [] when off or unreadable."""
+    try:
+        from . import howto
+        out = {}
+        for lang, key in (("en", "auto_publish"), ("es", "auto_publish_es")):
+            routine = (cfg.get(key) or {}).get("slots") or []
+            out[lang] = [t for t in howto.howto_slots(lang, cfg) if t not in routine]
+        return out
+    except Exception:  # noqa: BLE001 - the brief never fails
+        return {"en": [], "es": []}
+
+
+def howto_per_day(cfg):
+    try:
+        from . import howto
+        return howto.settings(cfg)["per_day"]
+    except Exception:  # noqa: BLE001
+        return 1
 
 
 def _t(s):

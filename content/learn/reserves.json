@@ -1562,16 +1562,26 @@
    },
    "artifact": {
     "path": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
-    "bytes": 8046532,
-    "sha256": "2e3ae72954ba2effc57315a8bd45db6fb4ce960c0892f5dc6813f4c3352a2554",
+    "bytes": 8040668,
+    "sha256": "1b5167d9be45a953e03571e2740a36f48baba5ba859f04d9b7d70c6bd549da3c",
     "duration_s": 31.63,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (deterministic render; hash proves it)",
+    "restored": "2026-12-23T17:51:02-05:00",
+    "restored_identical": false
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-clips-to-phone.json",
     "python -m studio.make_video episodes/gta6-ps5-clips-to-phone.json --short --es",
     "python -m studio.reserve verify gta6-ps5-clips-to-phone --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-26",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:51:18-05:00"
+   }
   },
   "gta6-ps5-screenshot:es": {
    "slug": "gta6-ps5-screenshot",
@@ -3828,7 +3838,15 @@
     "python -m studio.pronounce_check episodes/gta6-pc-remote-play.json",
     "python -m studio.make_video episodes/gta6-pc-remote-play.json --short",
     "python -m studio.reserve verify gta6-pc-remote-play --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-26",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:49:00-05:00"
+   }
   },
   "gta6-jewelry-store-rob-how:en": {
    "slug": "gta6-jewelry-store-rob-how",
@@ -3894,7 +3912,15 @@
     "python -m studio.pronounce_check episodes/gta6-jewelry-store-rob-how.json",
     "python -m studio.make_video episodes/gta6-jewelry-store-rob-how.json --short",
     "python -m studio.reserve verify gta6-jewelry-store-rob-how --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-24",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:48:36-05:00"
+   }
   },
   "gta6-jewelry-store-rob-how:es": {
    "slug": "gta6-jewelry-store-rob-how",
@@ -3960,7 +3986,15 @@
     "python -m studio.pronounce_check episodes/gta6-jewelry-store-rob-how.json",
     "python -m studio.make_video episodes/gta6-jewelry-store-rob-how.json --short --es",
     "python -m studio.reserve verify gta6-jewelry-store-rob-how --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-24",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:49:29-05:00"
+   }
   },
   "gta6-style-magazines-how:en": {
    "slug": "gta6-style-magazines-how",
@@ -4023,7 +4057,15 @@
     "python -m studio.pronounce_check episodes/gta6-style-magazines-how.json",
     "python -m studio.make_video episodes/gta6-style-magazines-how.json --short",
     "python -m studio.reserve verify gta6-style-magazines-how --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-25",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:48:49-05:00"
+   }
   },
   "gta6-style-magazines-how:es": {
    "slug": "gta6-style-magazines-how",
@@ -4086,7 +4128,15 @@
     "python -m studio.pronounce_check episodes/gta6-style-magazines-how.json",
     "python -m studio.make_video episodes/gta6-style-magazines-how.json --short --es",
     "python -m studio.reserve verify gta6-style-magazines-how --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-25",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-23T17:49:49-05:00"
+   }
   },
   "gta6-ps5-redeem-code:en": {
    "slug": "gta6-ps5-redeem-code",

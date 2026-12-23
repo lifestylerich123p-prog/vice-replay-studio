@@ -1840,6 +1840,30 @@
    "measurement": "every outward email sent through a connector: RAW read-back shows no google.com/url in the new text",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-topicscan-help-scans",
+   "date": "2026-12-23",
+   "areas": [
+    "research",
+    "operations"
+   ],
+   "title": "topicscan --help ran a real scan",
+   "what_happened": "A research agent ran 'python -m studio.topicscan --help' to read its options; main() ignored arguments, so it fetched YouTube suggestions and rewrote content/learn/topic-backlog.json (Dec 23, 21:54 UTC).",
+   "expected": "--help prints usage and changes nothing",
+   "evidence": "research-en agent report in workflow wf_3e12bb7e-2f3; topic-backlog.json mtime 21:54:07 UTC",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio/topicscan.py main(argv) never parsed argv"
+   },
+   "correction": "main() parses its arguments with argparse before scanning; --help and unknown options exit without a scan",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_topicscan_help.py::test_help_and_unknown_arguments_never_scan"
+   },
+   "measurement": "the test passes; no unintended backlog rewrites reported by agents",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

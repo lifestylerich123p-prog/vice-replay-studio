@@ -3,6 +3,7 @@ experiments and discoveries, 10% interactive map tutorials, 10% experimental con
 on actual performance. Do not permanently eliminate a format based on one unsuccessful video").
 
     python -m studio.mix            # booked Shorts in the next 14 days per channel, share per category vs target
+                                    # (routine slots only; Dec 23: the daily How-To slot's bookings on their own line)
 
 Targets live in config/channel.json `content_mix` (edit there when results say so). An episode can name its
 category with "category"; otherwise it's inferred: media/site demo or map tutorial -> map_tutorial; owner gameplay or
@@ -55,15 +56,29 @@ def category(ep):
     return "experimental"
 
 
-def booked(days=14, now=None):
+def _howto_slots():
+    """{lang: [How-To slot times]} (the gate's own config, studio/approvals.auto_cfg)."""
+    from . import approvals
+    return {lang: list(approvals.auto_cfg(p).get("howto_slots") or [])
+            for lang, p in (("en", "youtube-en"), ("es", "youtube-es"))}
+
+
+def booked(days=14, now=None, slots="routine"):
+    """{lang: Counter(category)} of Shorts booked from today for `days` days. Owner Dec 23 (decision howto-daily-dec23):
+    the content-mix shares are over the ROUTINE slots only (slots="routine", the default); slots="howto" counts the
+    How-To slot bookings (reported on their own line), slots="all" both."""
     now = now or dt.datetime.now()
     end = (now + dt.timedelta(days=days)).date().isoformat()
     q = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())["items"]
+    hs = _howto_slots() if slots != "all" else {"en": [], "es": []}
     out = {"en": Counter(), "es": Counter()}
     for it in q:
         for lang in ("en", "es"):
             slot = it.get(lang)
             if slot and now.date().isoformat() <= slot[0] <= end and it.get("item", "short") == "short":
+                at_howto = slot[1] in hs[lang]
+                if (slots == "routine" and at_howto) or (slots == "howto" and not at_howto):
+                    continue
                 p = ROOT / "episodes" / f"{it['slug']}.json"
                 if p.exists():
                     out[lang][category(json.loads(p.read_text()))] += 1
@@ -72,13 +87,17 @@ def booked(days=14, now=None):
 
 def main():
     t = targets()
+    hb = booked(slots="howto")
     for lang, c in booked().items():
         n = sum(c.values()) or 1
-        print(f"{'English' if lang == 'en' else 'Spanish'} channel, next 14 days ({sum(c.values())} Shorts):")
+        print(f"{'English' if lang == 'en' else 'Spanish'} channel, next 14 days ({sum(c.values())} Shorts at the routine "
+              f"slots):")
         for k, want in t.items():
             have = round(100 * c.get(k, 0) / n)
             flag = "" if abs(have - want) <= 10 else ("  <- under" if have < want else "  <- over")
             print(f"  {k:13} {have:3}% (target {want}%){flag}")
+        print(f"  How-To slot bookings (not in the mix shares): {sum(hb[lang].values())}"
+              + (f" ({', '.join(f'{k} {v}' for k, v in hb[lang].most_common())})" if hb[lang] else ""))
     print("gameplay needs the owner's recordings (media/gameplay); until then its share goes to map tutorials + location (rights/gameplay-sources.md).")
 
 

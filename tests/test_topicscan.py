@@ -192,7 +192,7 @@ class NeverPromote(unittest.TestCase):
                      ("gta 6 how to get it for free", "en", "youtube-suggest")]           # passes SKIP: never_promote
             with mock.patch.object(t, "OUT", out), mock.patch.object(t, "collect", lambda: found), \
                     mock.patch.object(t, "known_text", lambda: []), mock.patch("sys.stdout") as so:
-                t.main()
+                t.main([])
             printed = "".join(str(c.args[0]) for c in so.write.call_args_list if c.args)
             data = json.loads(out.read_text())
         self.assertEqual(data["topics"]["free ps5"]["never_promote"], "scam intent")   # stored record left as it was

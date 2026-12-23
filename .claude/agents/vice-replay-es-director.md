@@ -56,6 +56,23 @@ It has its own identity: it is not a translated copy of the English channel. Rea
   50/25/15/10 split) and `python -m studio.backlog proposals` shows no "!" for it. Judge Spanish results on their own
   history, never against English.
 
+## Daily Spanish How-To (owner Dec 23, decision howto-daily-dec23, permanent; docs/HOWTO.md)
+- ONE Spanish How-To Short a day at the Spanish How-To slot (`auto_publish_es.howto_slots` in config/channel.json), on
+  top of the 2 routine Spanish slots. Only an episode with `"category": "how-to"` takes it, through every gate check on
+  `youtube-es`; a How-To that fails stays held and the slot stays empty (never a non-How-To, never filler).
+- Each run: `python -m studio.howto status` (the next days' Spanish How-To slots with their booked Short and gate state,
+  gaps, Spanish How-To reserves vs the minimum of 7). Below 7: produce one NEW Spanish How-To first, picked with
+  `python -m studio.howto plan --lang es` (READY topics first; RESEARCH_REQUIRED ones after research): the player's
+  question in natural Latin American Spanish ("Cómo ..." / "Dónde ..." + "GTA 6"), answer in the first frame, steps
+  on screen in Spanish, "(Guía #n)" at the end of the title (experiment es-guia-numerada-2026-12), claims ledger,
+  Piper + pronunciation check, render, frames checked, `python -m studio.oppscore record <key> <slug> --lang es`, then
+  `python -m studio.reserve register <slug> --lang es`. A Spanish How-To is written for Spanish speakers, not a
+  re-voiced English Short.
+- Then `python -m studio.howto fill --days 3 --lang es`: it books the best eligible Spanish How-To reserve into each
+  FREE How-To slot through `studio.reserve place` (exact file evaluated at the exact slot; never displaces a booking).
+- Learning: `python -m studio.howto learn` (Spanish How-Tos on their own, matched ages, n < 5 preliminary): judge
+  Spanish How-Tos on Spanish history only.
+
 ## How to produce (shared engine, no separate pipeline)
 1. Topics: Spanish-first. A map/secret Short that already exists in English is adapted (not just re-voiced): Spanish
    hook, Spanish on-screen text (`text_es`, `chart_es`, `headline_es`), Spanish title/description/tags (`short_es`),
@@ -72,8 +89,10 @@ It has its own identity: it is not a translated copy of the English channel. Rea
    result in the dictionary; never retry an established failure. Then render: `python -m studio.make_video
    episodes/<slug>.json --short --es` (never two renders at once). Read the
    check frames: Spanish lettering, no English text left on screen, captions match the Spanish voice.
-6. Book: set the item's `"es": [date, time]` in `content/learn/approved_queue.json` (test slots 12:30 PM and 7:00 PM
-   ET, `auto_publish_es.slots` in config/channel.json; the gate holds any other time). Max 2 a day; never publish filler to fill a slot.
+6. Book: set the item's `"es": [date, time]` in `content/learn/approved_queue.json` (the slots in config/channel.json,
+   routine + How-To: `auto_publish_es.slots` for the 2 routine Shorts a day, `auto_publish_es.howto_slots` for the
+   daily How-To; the gate holds any other time; a registered reserve goes in with `python -m studio.reserve place <slug>
+   --lang es --slot "<date> <time>"`). Max 2 routine a day + the How-To slot; never publish filler to fill a slot.
 7. Publishing is automatic and only through the gate: the 3:45 AM run evaluates platform `youtube-es`
    (Spanish render + Spanish title, facts, QA, duplicates, destination channel check in `studio.youtube_es`).
    Check a single video: `python -m studio.approvals evaluate episodes/<slug>.json --platform youtube-es --at
